@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblattwertoperationen
 
 ## Einführung
@@ -48,11 +42,3 @@ Erfahren Sie in diesem ausführlichen Schritt-für-Schritt-Tutorial, wie Sie mit
 Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie Arbeitsblätter in Excel-Arbeitsmappen mit Aspose.Cells für .NET verschieben. Optimieren Sie Ihre Excel-Dateiverwaltung.
 ### [Entfernen Sie mit Aspose.Cells einen bestimmten Seitenumbruch aus dem Arbeitsblatt](./remove-specific-page-break/)
 Erfahren Sie in dieser ausführlichen Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Cells für .NET bestimmte Seitenumbrüche in Excel-Arbeitsblättern entfernen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

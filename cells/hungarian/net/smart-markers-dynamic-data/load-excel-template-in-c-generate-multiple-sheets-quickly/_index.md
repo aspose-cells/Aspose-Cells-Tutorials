@@ -51,10 +51,6 @@ title: Excel sablon betöltése C#-ban – Több lap gyors generálása
 url: /hu/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel sablon betöltése C#‑ban – Gyorsan több munkalap generálása
 
 Gondolkodtál már azon, hogyan **load excel template**‑t C#‑ban betölts, és azonnal egy munkafüzetet hozz létre minden alkalmazott, ügyfél vagy tranzakció számára egy külön lapként? Nem vagy egyedül. Sok jelentéskészítési helyzetben egy jól formázott sablonnal kezdünk, majd **fill excel with data**‑t kell végezni, és **generate multiple sheets**‑t anélkül, hogy kézzel írnál egy ciklust a munkalapok klónozásához.  
@@ -239,17 +235,10 @@ namespace ExcelSmartMarkerDemo
         public string Department { get; set
 ```
 
-
 ## What Should You Learn Next?
-
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

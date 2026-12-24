@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Consolidatiefuncties programmatisch in .NET
 
 ## Invoering
@@ -99,11 +93,3 @@ U heeft toegang tot uitgebreide documentatie [hier](https://reference.aspose.com
 Absoluut! U kunt hulp krijgen via hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Waar kan ik een licentie voor Aspose.Cells kopen?
 Je kunt een licentie kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

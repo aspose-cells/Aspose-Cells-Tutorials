@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握.NET Excel自动化：使用Aspose.Cells添加超链接
 
 ## 介绍
@@ -199,11 +192,3 @@ Aspose.Cells 与各种系统无缝集成，增强了不同部门的数据工作�
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 有了这些资源，您就可以使用 Aspose.Cells 深入探索 Excel 自动化。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

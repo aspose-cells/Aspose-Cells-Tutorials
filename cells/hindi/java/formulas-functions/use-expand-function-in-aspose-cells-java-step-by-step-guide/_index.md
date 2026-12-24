@@ -37,10 +37,6 @@ title: Aspose.Cells Java में एक्सपैंड फ़ंक्श�
 url: /hi/java/formulas-functions/use-expand-function-in-aspose-cells-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java में expand फ़ंक्शन का उपयोग – चरण‑दर‑चरण गाइड
 
 यदि आपको Java से जेनरेट किए गए Excel वर्कबुक में **expand फ़ंक्शन** का उपयोग करना है, तो यह ट्यूटोरियल Aspose.Cells के साथ इसे करने का तरीका दिखाता है। आप सीखेंगे कि **excel workbook java बनाना**, `EXPAND` फ़ंक्शन लागू करना, **पहले एरे वैल्यू को प्राप्त करना**, **cell value java पढ़ना**, और अंत में **excel file aspose लिखना** कैसे है।
@@ -220,8 +216,3 @@ Workbook saved to output.xlsx
 - [Create Excel Workbook Aspose Cells Java](/cells/hindi/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook Button Aspose Cells Java](/cells/hindi/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

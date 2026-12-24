@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Overlappende inhoud verbergen met Cross Hide Right tijdens het opslaan naar HTML
 
 ## Invoering
@@ -88,11 +82,3 @@ Absoluut! Aspose.Cells ondersteunt een reeks Excel-formaten, waaronder XLS, XLSX
 U kunt ondersteuning vinden op de [Aspose Forum](https://forum.aspose.com/c/cells/9) waar u vragen kunt stellen en ervaringen kunt delen.
 ### Hoe koop ik Aspose.Cells?
 U kunt Aspose.Cells kopen door de website te bezoeken [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

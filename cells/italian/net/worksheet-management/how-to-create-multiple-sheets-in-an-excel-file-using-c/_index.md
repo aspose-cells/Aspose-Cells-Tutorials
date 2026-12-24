@@ -52,10 +52,6 @@ title: Come creare più fogli in un file Excel usando C#
 url: /it/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare più fogli in un file Excel usando C#
 
 Se hai bisogno di **creare più fogli** in una cartella di lavoro Excel da C#, questo tutorial ti fornisce una soluzione pronta all'uso. Alla fine della guida avrai un programma che genera un foglio master, crea fogli di dettaglio tramite smart markers e salva il risultato come file **XLSX**—gestendo in modo sicuro **nomi di fogli duplicati**.
@@ -246,8 +242,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea Excel Workbook C# – Guida passo‑passo per scrivere date e salvare come XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Crea nuovo Workbook in C# – Aggiungi formula e salva file Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Crea workbook excel e salvalo su file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 페이지 맞춤 옵션 구현
 
 ## 소개
@@ -86,12 +80,3 @@ Aspose.Cells는 Excel 파일 조작을 처리하는 .NET 라이브러리로, Exc
 물론입니다! 구매 옵션을 확인하실 수 있습니다. [여기](https://purchase.aspose.com/buy).
 ### Aspose.Cells를 사용하는 동안 문제가 발생하면 어떻게 해야 하나요?
 도움이 필요하면 Aspose에 질문을 게시할 수 있습니다. [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

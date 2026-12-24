@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie efektów wypełnienia gradientowego w programie Excel
 
 ## Wstęp
@@ -137,11 +131,3 @@ Możesz uzyskać dostęp do forum wsparcia [Tutaj](https://forum.aspose.com/c/ce
 Bezpłatna wersja próbna ma pewne ograniczenia, w tym znak wodny na plikach wyjściowych. Rozważ zakup licencji, aby uzyskać pełną funkcjonalność.
 ### Gdzie mogę znaleźć dokumentację Aspose.Cells?
 Można znaleźć kompleksową dokumentację [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

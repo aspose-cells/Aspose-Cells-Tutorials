@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skriva ut rubriker programmatiskt i Excel
 
 ## Introduktion
@@ -79,11 +73,3 @@ Ja! Aspose.Cells låter dig exportera till många olika format, inklusive PDF, C
 Du kan komma åt supportforumet [här](https://forum.aspose.com/c/cells/9) för alla dina frågor och felsökningsbehov.
 ### Kan Aspose.Cells användas med andra programmeringsspråk?  
 Ja, Aspose.Cells har versioner för Java, Python och andra språk, vilket möjliggör mångsidig utveckling över olika plattformar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

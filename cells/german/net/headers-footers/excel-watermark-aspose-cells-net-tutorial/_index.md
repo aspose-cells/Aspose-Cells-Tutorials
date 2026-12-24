@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells .NET Wasserzeichen in Excel hinzu
 
 In der heutigen digitalen Welt ist der Schutz sensibler Daten beim Teilen von Dokumenten wie Tabellenkalkulationen entscheidend. Wasserzeichen – ein subtiler, aber wirkungsvoller visueller Hinweis – können Vertraulichkeit oder Eigentum signalisieren. Diese umfassende Anleitung führt Sie durch die Verwendung von Aspose.Cells für .NET zum Hinzufügen und Anpassen von Wasserzeichen-Texteffekten in Excel-Tabellen.
@@ -171,12 +164,3 @@ Entdecken Sie weitere Anpassungsmöglichkeiten in der [Aspose.Cells-Dokumentatio
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Nachdem Sie nun über das Wissen verfügen, ist es an der Zeit, diese Techniken in die Praxis umzusetzen und Ihre Excel-Dokumente effektiv zu sichern!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

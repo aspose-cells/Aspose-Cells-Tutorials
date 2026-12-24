@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kaszkádos legördülő menük Excelben
-
 
 ## Bevezetés az Excel kaszkádos legördülő menüibe
 
@@ -128,11 +121,3 @@ Bár a Java alapvető ismerete hasznos, az Aspose.Cells for Java kiterjedt dokum
 ### Hol találok további forrásokat és dokumentációt az Aspose.Cells for Java-hoz?
 
 Az Aspose.Cells for Java átfogó dokumentációját és erőforrásait a következő címen érheti el: [itt](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

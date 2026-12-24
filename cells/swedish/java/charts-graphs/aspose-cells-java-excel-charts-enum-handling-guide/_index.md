@@ -11,12 +11,6 @@ url: /sv/java/charts-graphs/aspose-cells-java-excel-charts-enum-handling-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa Aspose Cells-version och diagram‑enum‑hantering i Java
 
 ## Introduktion
@@ -245,11 +239,3 @@ A: Ja—extrahera serievärden via `chart.getNSeries().get(i).getValues()` och s
 **Senast uppdaterad:** 2026-04-11  
 **Testad med:** Aspose.Cells 25.3 for Java  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

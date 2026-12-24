@@ -32,10 +32,6 @@ title: Skapa multiplikationstabell i Excel med Python – Fullständig guide
 url: /sv/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa multiplikationstabell i Excel med Python – Fullständig guide
 
 Har du någonsin undrat hur man **skapar multiplikationstabell** i Excel utan att manuellt skriva in varje cell? Du är inte ensam. I många rapporteringsscenario behöver du ett snabbt 5×5 (eller större) rutnät av produkter, och att göra det för hand är slöseri med tid.  
@@ -204,8 +200,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET‑handledning: Hur man enkelt skapar och ändrar Excel‑arbetsböcker](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [Hur man skapar och formaterar namngivna områden i Excel med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

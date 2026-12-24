@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Полное руководство: Манипулирование данными с помощью Aspose.Cells .NET
 
 ## Введение
@@ -226,11 +219,3 @@ PM> Install-Package Aspose.Cells
 
 4. **Могу ли я настроить формат вывода своих отчетов?**
    - Конечно! Aspose.Cells предлагает обширные возможности форматирования, позволяющие адаптировать ваши отчеты по мере необходимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

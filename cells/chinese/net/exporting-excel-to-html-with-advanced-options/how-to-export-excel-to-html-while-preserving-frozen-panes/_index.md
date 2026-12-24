@@ -32,10 +32,6 @@ title: 如何在导出 Excel 为 HTML 时保留冻结窗格
 url: /zh/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 导出为 HTML 并保留冻结窗格
 
 如果您需要将 Excel 导出为 HTML 并保持冻结窗格可见，本指南将一步步教您如何实现。您将学习如何将 Excel 转换为 HTML、将工作簿保存为 HTML，并在不进行额外后处理的情况下保留冻结窗格。
@@ -183,8 +179,3 @@ class Program
 - [保存 Excel 为 HTML 并冻结窗格 – 完整 C# 指南](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [如何将 Excel 导出为 HTML – 在 C# 中保留冻结窗格](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [导出 Excel 为 HTML – 在 C# 中保留冻结行](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

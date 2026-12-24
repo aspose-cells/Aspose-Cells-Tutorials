@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 문서 버전 관리
 
 ## 소개
@@ -174,11 +167,3 @@ A: 다음을 사용하여 이전 문서 버전을 지정합니다. `DocumentVers
 - **지원 포럼**: 도움을 받고 통찰력을 공유하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 
 이 포괄적인 가이드를 통해 이제 Aspose.Cells for .NET을 사용하여 Excel 문서 버전을 효과적으로 관리할 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

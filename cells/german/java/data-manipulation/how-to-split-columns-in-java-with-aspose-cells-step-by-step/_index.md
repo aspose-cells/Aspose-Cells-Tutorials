@@ -36,10 +36,6 @@ title: Wie man Spalten in Java mit Aspose.Cells aufteilt – Schritt‑für‑Sc
 url: /de/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Spalten in Java mit Aspose.Cells aufteilt – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **Spalten aufteilen** in einem Excel-Arbeitsblatt programmgesteuert müssen, zeigt Ihnen diese Anleitung den kompletten Prozess mit Aspose.Cells für Java. Sie lernen außerdem, wie man **String in Spalten aufteilt**, **Excel‑Formeln automatisiert** auswertet und **eine Formel in eine Zelle schreibt** mit kompakt­em, produktionsreifem Code.
@@ -224,8 +220,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [aspose cells java – Split Names into Columns](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Auto-Fit Excel Columns in Java Using Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [How to Delete Blank Columns in Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a classificação de dados do Excel com Aspose.Cells Java
 
 ## Introdução
@@ -212,11 +205,3 @@ Incentivamos você a tentar implementar a solução discutida aqui em seus proje
 - **Fórum de Suporte**: [Suporte Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia abrangente, você pode implementar e otimizar com confiança a classificação de dados do Excel em seus aplicativos Java usando o Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

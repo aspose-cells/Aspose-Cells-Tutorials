@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra teckenstorlek i Excel
 
 ## Introduktion
@@ -123,11 +117,3 @@ Absolut! Du kan hitta hjälp och stöd på [Aspose-forumet](https://forum.aspose
 Du kan spara i olika format, inklusive XLS, XLSX, CSV och andra.
 ### Var kan jag köpa Aspose.Cells?
 Du kan köpa licensen från [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

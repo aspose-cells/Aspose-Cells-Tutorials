@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lưu tệp Excel dưới dạng XLSB bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -144,12 +137,3 @@ Hãy thử áp dụng các kỹ thuật này ngay hôm nay và cải thiện cá
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Với các tài nguyên này, bạn có thể tìm hiểu sâu hơn về các chức năng của Aspose.Cells và hợp lý hóa các tác vụ xử lý Excel của mình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

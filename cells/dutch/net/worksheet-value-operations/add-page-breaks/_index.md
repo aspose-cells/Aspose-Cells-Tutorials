@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-einden toevoegen in werkblad met Aspose.Cells
 
 ## Invoering
@@ -80,12 +74,3 @@ U kunt een pagina-einde verwijderen met behulp van de `HofizontalPageBreaks.Remo
 Aspose.Cells biedt geen automatische functie om pagina-einden toe te voegen op basis van de grootte van de inhoud, maar u kunt programmatisch berekenen waar pagina-einden moeten komen op basis van het aantal rijen/kolommen.
 ### Kan ik pagina-einden instellen op basis van een specifiek celbereik?
 Ja, u kunt pagina-einden voor elke cel of elk celbereik opgeven door de bijbehorende celverwijzing op te geven, zoals 'A1' of 'B15'.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

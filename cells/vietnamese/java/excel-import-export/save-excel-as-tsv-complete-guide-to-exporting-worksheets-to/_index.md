@@ -44,10 +44,6 @@ title: Lưu Excel dưới dạng TSV – Hướng dẫn toàn diện xuất các
 url: /vi/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Excel dưới dạng TSV – Hướng Dẫn Toàn Diện về Xuất Bảng Tính ra Văn Bản
 
 Bạn đã bao giờ cần **save Excel as TSV** nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi muốn chuyển một bảng tính thành tệp phân cách bằng tab để xử lý tiếp. Tin tốt là gì? Chỉ với vài dòng Java và Aspose.Cells, bạn có thể xuất một worksheet ra văn bản, xuất sheet dưới dạng plain text, và thậm chí xuất chuỗi dữ liệu Excel mà không gặp rắc rối.
@@ -263,14 +259,8 @@ Có câu hỏi hay gặp trường hợp đặc biệt? Hãy để lại bình l
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, mở rộng các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

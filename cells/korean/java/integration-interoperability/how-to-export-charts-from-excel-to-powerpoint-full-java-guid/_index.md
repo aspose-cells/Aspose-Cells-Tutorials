@@ -45,10 +45,6 @@ title: Excel에서 PowerPoint로 차트 내보내는 방법 – 전체 Java 가�
 url: /ko/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 차트를 PowerPoint로 내보내는 방법 – 전체 Java 가이드
 
 Excel 워크북에서 차트를 직접 PowerPoint 슬라이드로 **내보내는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 종종 데이터 기반 스프레드시트를 프레젠테이션용 데크로 변환해야 하는데, 수동 복사‑붙여넣기 지옥을 피하고 싶어 합니다. 이 튜토리얼에서는 **스프레드시트를 PowerPoint로 변환**하고, 결과를 PPTX 파일로 저장하며, 차트 처리를 실시간으로 미세 조정할 수 있는 깔끔하고 프로그래밍적인 솔루션을 단계별로 안내합니다.
@@ -252,7 +248,6 @@ Java를 사용해 Excel에서 PowerPoint로 차트를 **내보내는 방법**을
 
 궁금한 점이 있으면 언제든 문의해 주세요,
 
-
 ## 다음에 배울 내용은?
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하거나 대체 구현 방식을 탐구할 수 있는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 API 기능을 마스터하고 프로젝트에 적용할 수 있도록 돕습니다.
@@ -260,8 +255,3 @@ Java를 사용해 Excel에서 PowerPoint로 차트를 **내보내는 방법**을
 - [How to Create and Export Charts in Java Using Aspose.Cells&#58; A Complete Guide](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

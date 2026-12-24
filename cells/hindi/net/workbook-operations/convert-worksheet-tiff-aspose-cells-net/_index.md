@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कशीट को TIFF इमेज में बदलें
 ## परिचय
 एक्सेल वर्कशीट को इमेज में बदलना विभिन्न प्लेटफॉर्म पर डेटा शेयर करने के लिए आवश्यक है, साथ ही फ़ॉर्मेटिंग की स्थिरता भी बनाए रखता है। यह ट्यूटोरियल दर्शाता है कि किसी एक्सेल वर्कशीट को उच्च-गुणवत्ता वाली TIFF इमेज में बदलने के लिए Aspose.Cells for .NET का उपयोग कैसे करें।
@@ -147,11 +140,3 @@ Aspose.Cells का उपयोग करते समय अपने एप�
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Créer des feuilles de calcul dynamiques avec les Smart Markers dans Aspo
 url: /fr/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créez des feuilles de calcul dynamiques avec les Smart Markers dans Aspose.Cells
 
 Vous êtes-vous déjà demandé comment **créer des feuilles de calcul dynamiques** qui s’étendent automatiquement en fonction de vos données ? Peut‑être avez‑vous contemplé un modèle Excel statique en pensant « Il doit bien y avoir une façon plus intelligente. » Bonne nouvelle : vous pouvez **créer des feuilles de calcul dynamiques** en un clin d’œil en tirant parti des **smart markers aspose.cells**.  
@@ -243,8 +239,3 @@ L’exécution de ce programme générera un fichier `Output\DynamicReport.xlsx`
 Vous disposez maintenant d’une recette solide, de bout en bout, pour **créer des feuilles de calcul dynamiques** avec les smart markers d’Aspose.Cells. En préparant une source de données, en chargeant un modèle riche en marqueurs, en ajustant `SmartMarkerOptions` et en invoquant le processeur, vous laissez la bibliothèque gérer toute la lourde tâche.  
 
 À partir d’ici
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad verbergen en zichtbaar maken
 
 ## Invoering
@@ -150,11 +144,3 @@ Absoluut! U kunt voorwaardelijke logica in uw code implementeren om te bepalen o
 
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor vragen of problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

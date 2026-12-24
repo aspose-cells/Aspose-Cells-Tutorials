@@ -53,12 +53,6 @@ url: /cs/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sešitu Excel s Aspose.Cells Java – Kompletní průvodce
 
 ## Úvod
@@ -243,11 +237,3 @@ A: Můžete si vybrat dočasnou zkušební licenci, trvalou licenci nebo model z
 - [Mistrovská manipulace s buňkami sešitu pomocí Aspose.Cells v Javě: Kompletní průvodce automatizací Excelu](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Mistrovské stylování sešitu v Excelu s Aspose.Cells Java: Komplexní průvodce pro vývojáře](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)
 - [Tutoriály automatizace Excelu a dávkového zpracování pro Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

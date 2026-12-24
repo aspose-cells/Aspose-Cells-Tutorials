@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte podrobnosti OData ze sešitu pomocí Aspose.Cells
 
 ## Zavedení
@@ -86,11 +80,3 @@ Ano! Aspose.Cells si můžete vyzkoušet zdarma. Stačí přejít na [stránka s
 Pokud potřebujete pomoc, nejlepším místem k návštěvě je [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9), kde můžete klást otázky a spojit se s ostatními uživateli.
 ### Mohu Aspose.Cells používat pro komerční účely?  
 Ano, můžete! Jen mějte na paměti, že si budete muset zakoupit licenci. Cenové možnosti si můžete ověřit na [koupit stránku](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

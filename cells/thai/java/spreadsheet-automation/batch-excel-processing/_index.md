@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลแบบแบตช์ Excel
-
 
 การจัดการไฟล์ Excel หลายไฟล์ในกระบวนการแบบแบตช์อาจใช้เวลานานและอาจเกิดข้อผิดพลาดได้หากทำด้วยตนเอง ในบทช่วยสอนนี้ เราจะมาสำรวจวิธีเพิ่มประสิทธิภาพงานประมวลผล Excel แบบแบตช์โดยใช้ Aspose.Cells สำหรับ Java ซึ่งเป็น Java API ที่ทรงพลังสำหรับการทำงานกับไฟล์ Excel
 
@@ -111,11 +104,3 @@ fileWorkbook.save("output.pdf", SaveFormat.PDF);
    สำรวจเอกสาร API ได้ที่ [https://reference.aspose.com/เซลล์/จาวา/](https://reference.aspose.com/cells/java/) เพื่อข้อมูลเชิงลึกและตัวอย่าง
 
 เพิ่มประสิทธิภาพงานประมวลผล Excel แบบแบตช์ของคุณและเพิ่มประสิทธิภาพการทำงานด้วย Aspose.Cells สำหรับ Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

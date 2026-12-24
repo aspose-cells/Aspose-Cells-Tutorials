@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'ottimizzazione delle tabelle pivot con Aspose.Cells .NET
 
 ## Introduzione
@@ -158,11 +151,3 @@ Pronti a migliorare le vostre capacità di analisi dei dati? Implementate la sol
 - **Acquistare**: Ottieni la tua patente tramite [Portale di acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea**: Inizia con una prova gratuita o richiedi una licenza temporanea tramite i rispettivi link.
 - **Supporto**: Per qualsiasi domanda, visita il [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o design de pasta de trabalho e o processamento SmartMarker com Aspose.Cells Java
 
 Bem-vindo ao guia definitivo sobre como utilizar o Aspose.Cells para Java para criar pastas de trabalho e processar marcadores inteligentes com eficiência! Se você busca otimizar tarefas de automação do Excel, especialmente ao lidar com relatórios baseados em dados, este tutorial o guiará por tudo o que você precisa. Ao final desta jornada, você estará apto a criar relatórios dinâmicos do Excel usando a tecnologia SmartMarker.
@@ -202,11 +195,3 @@ Os próximos passos incluem experimentar modelos mais complexos ou integrar essa
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Aproveite o poder do Aspose.Cells para Java e transforme suas tarefas de processamento de dados com facilidade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

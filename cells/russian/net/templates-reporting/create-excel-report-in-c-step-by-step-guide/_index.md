@@ -23,10 +23,6 @@ title: Создание отчёта Excel в C# – пошаговое рук�
 url: /ru/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel‑отчёта в C# – Пошаговое руководство
 
 Нужно **создать excel‑отчёт** из живых данных? Вы не один задаётесь этим вопросом. В этом руководстве мы пройдёмся по **том, как заполнять excel** с помощью шаблона, поддерживающего SmartMarker, а затем **экспортировать данные в excel** в виде отшлифованной книги, которую можно передать заинтересованным сторонам.  
@@ -234,8 +230,3 @@ namespace ExcelReportDemo
 Попробуйте, измените источник данных и наблюдайте, как отчёт генерируется за секунды. Далее вы можете добавить диаграммы, условное форматирование или даже генерировать PDF‑файлы напрямую из книги — каждый из этих шагов естественно вытекает из освоенных концепций.
 
 Есть вопросы или сложный сценарий? Оставляйте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

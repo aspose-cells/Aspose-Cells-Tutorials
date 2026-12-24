@@ -36,10 +36,6 @@ title: Konvertera Excel till PowerPoint och ange utskriftsområde
 url: /sv/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Excel till PowerPoint och ange utskriftsområde
 
 Om du behöver **convert Excel to PowerPoint**, visar den här guiden exakt hur du gör det i C#. Genom att först definiera ett utskriftsområde styr du vilka celler som visas på varje bild, och den slutliga PPTX-filen matchar dina layoutförväntningar. Lösningen svarar också på “how to export Excel” och “how to set print area” med samma kodbas.
@@ -246,8 +242,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man anger ett utskriftsområde i Excel med Aspose.Cells för .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ange utskriftsområde i Excel och exportera till PowerPoint – steg‑för‑steg‑guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Ange utskriftsområde Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

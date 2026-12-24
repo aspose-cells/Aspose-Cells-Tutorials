@@ -36,10 +36,6 @@ title: Copiar tabla dinámica entre libros de trabajo – Guía paso a paso en J
 url: /es/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar tabla dinámica entre libros – Tutorial completo de Java
 
 ¿Alguna vez necesitaste **copiar una tabla dinámica** de un libro a otro y te preguntaste por qué los trucos habituales de copiar‑pegar rompen el diseño? No estás solo. En muchos flujos de informes la tabla dinámica vive en un archivo maestro, pero los procesos posteriores requieren una copia ligera.  
@@ -227,8 +223,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Manipulación de tablas dinámicas de Excel con Aspose.Cells Java&#58; Guía completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Cómo actualizar la fuente de una tabla dinámica de Excel con Aspose.Cells para Java&#58; Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatizar el estilo y guardado de tablas dinámicas de Excel con Aspose.Cells para Java&#58; Guía completa](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

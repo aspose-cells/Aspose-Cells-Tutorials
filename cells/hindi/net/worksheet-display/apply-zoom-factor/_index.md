@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट पर ज़ूम फैक्टर लागू करें
 
 ## परिचय
@@ -137,13 +131,3 @@ Aspose.Cells XLS, XLSX, CSV, आदि सहित विभिन्न प्
 
 ### मुझे अतिरिक्त सहायता कहां मिल सकती है?  
 आप Aspose फ़ोरम पर सहायता पा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

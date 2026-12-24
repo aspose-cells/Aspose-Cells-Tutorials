@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ändern Sie die Textrichtung in Excel-Kommentaren mit Aspose.Cells .NET
 
 ## Einführung
@@ -170,12 +163,3 @@ Möchten Sie Ihre Excel-Anpassungsfähigkeiten erweitern? Versuchen Sie noch heu
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Tauchen Sie ein in Aspose.Cells für .NET und verändern Sie noch heute Ihre Arbeit mit Excel-Dateien!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

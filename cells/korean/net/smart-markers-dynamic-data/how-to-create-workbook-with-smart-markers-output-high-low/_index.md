@@ -22,10 +22,6 @@ title: 스마트 마커로 워크북 만들기 – 출력 고저
 url: /ko/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 마커로 워크북 만들기 – Output High Low
 
 값이 “High”인지 “Low”인지 자동으로 판단하는 **how to create workbook**을 궁금해 본 적 있나요? 아마 재무 대시보드를 만들고 있고 그 로직을 Excel 파일에 바로 넣어야 할 수도 있습니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 살펴보겠습니다—Aspose.Cells 스마트 마커를 사용해 **output high low** 값을 출력하고, **create Excel programmatically** 하며, 마지막으로 **save workbook xlsx** 로 배포합니다.
@@ -181,8 +177,3 @@ workbook.Save("report.csv", SaveFormat.Csv);
 - **스타일 추가** – `Style` 객체를 사용해 “High” 셀은 빨간색, “Low” 셀은 초록색으로 색칠합니다.
 
 자유롭게 실험하고, 오류를 만들고, 질문이 있으면 언제든 돌아오세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

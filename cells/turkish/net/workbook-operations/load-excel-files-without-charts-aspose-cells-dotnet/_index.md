@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Grafikler Olmadan Excel Dosyalarını Verimli Şekilde Yükleme
 
 ## giriiş
@@ -179,11 +172,3 @@ Excel işlemlerinizi optimize etmeye başlamaya hazır mısınız? Çözümü bu
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/).
 - **Aspose.Cells'i indirin**: En son sürümü şu adresten edinin: [Bültenler Sayfası](https://releases.aspose.com/cells/net/).
 - **Lisans Satın Al**: Tam erişim için bir lisans satın alın [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

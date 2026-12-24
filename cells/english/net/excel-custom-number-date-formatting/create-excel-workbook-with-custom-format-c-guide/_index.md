@@ -77,10 +77,6 @@ title: Create Excel Workbook with Custom Format – C# Guide
 url: /net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook with Custom Format – C# Guide
 
 Ever needed to **create excel workbook** from scratch, drop a number into a cell, and then ship that file as a CSV? You're not the only one. In many reporting pipelines the whole point of generating an Excel file is to hand it off to another system that only understands CSV, and getting the formatting right can be a pain.  
@@ -217,17 +213,10 @@ Next steps? Try adding more cells, experimenting with date formats, or using `Cs
 
 Got a twist you’d like to share? Drop a comment, and let’s keep the conversation going. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

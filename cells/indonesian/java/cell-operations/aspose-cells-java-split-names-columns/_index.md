@@ -13,12 +13,6 @@ url: /id/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai **aspose cells java**: Membagi Nama menjadi Kolom
 
 Selamat datang di tutorial **aspose cells java** kami yang komprehensif. Dalam panduan ini Anda akan belajar **cara membagi nama** yang disimpan dalam satu kolom Excel menjadi dua kolom terpisah—nama depan dan nama belakang—dengan menggunakan fitur text‑to‑columns yang kuat. Baik Anda sedang membersihkan daftar kontak, menyiapkan data untuk impor CRM, atau sekadar membutuhkan cara cepat untuk merestrukturisasi spreadsheet, tutorial ini menunjukkan secara tepat bagaimana **save workbook xlsx** setelah transformasi.
@@ -171,14 +165,6 @@ J: Mendukung beragam format file Excel, termasuk XLSX, XLS, CSV, dan lainnya.
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Selamat coding, dan nikmati memanfaatkan kekuatan penuh **aspose cells java** dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

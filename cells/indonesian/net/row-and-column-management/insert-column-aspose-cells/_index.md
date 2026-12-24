@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan Kolom di Aspose.Cells .NET
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Ya, Anda dapat memformat kolom dengan menerapkan gaya ke sel di kolom tersebut s
 Data pada kolom di sebelah kanan akan bergeser satu kolom, sehingga semua data yang ada tetap dipertahankan.
 ### Az Aspose.Cells kompatibilis a .NET Core-ral?  
 Ya, Aspose.Cells mendukung .NET Core, membuatnya serbaguna untuk berbagai aplikasi .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells で Excel の外部リソースを PDF に制御する
 
 ## 導入
@@ -115,11 +109,3 @@ Aspose.Cellsの最新バージョンは、以下からダウンロードでき�
 サポートに関するお問い合わせは、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?  
 一時ライセンスを申請できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

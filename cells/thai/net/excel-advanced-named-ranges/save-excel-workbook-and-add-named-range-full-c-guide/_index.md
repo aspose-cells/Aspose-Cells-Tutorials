@@ -29,10 +29,6 @@ title: บันทึกไฟล์ Excel Workbook และเพิ่ม Na
 url: /th/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Excel Workbook และเพิ่ม Named Range – คู่มือเต็ม C#
 
 เคยต้องการ **บันทึก Excel workbook** หลังจากเพิ่มชื่อกำหนดเองบางชื่อบนแผ่นงานหรือไม่? คุณไม่ได้เป็นคนเดียว ในเครื่องมือรายงานหรือแอปพลิเคชันที่ขับเคลื่อนด้วยข้อมูลหลาย ๆ ครั้ง เราจะสร้าง named range แล้วอ้างอิงมันในสูตร และสุดท้ายบันทึกการเปลี่ยนแปลงกลับไปยังดิสก์  
@@ -206,8 +202,3 @@ class Program
 - [สร้างและบันทึก Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)  
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)  
 - [สร้างและบันทึก Excel Workbook เป็น PDF ด้วย Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

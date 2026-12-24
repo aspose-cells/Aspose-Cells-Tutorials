@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός αριθμού πρώτης σελίδας του φύλλου εργασίας
 
 ## Εισαγωγή
@@ -79,12 +73,3 @@ workbook.Save(dataDir + "SetFirstPageNumber_out.xls");
 Ναι, το Aspose.Cells σάς επιτρέπει να ελέγχετε διάφορες ιδιότητες φύλλου εργασίας, όπως κεφαλίδες, υποσέλιδα και περιθώρια.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;  
 Για λεπτομερείς οδηγούς και αναφορές API, επισκεφθείτε τη διεύθυνση [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

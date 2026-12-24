@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zoptymalizować właściwości fragmentatora programu Excel za pomocą Aspose.Cells .NET do dynamicznego filtrowania danych
 
 ## Wstęp
@@ -205,12 +198,3 @@ tym samouczku dowiedziałeś się, jak optymalizować właściwości fragmentato
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Możesz swobodnie przeglądać te zasoby i skontaktować się ze społecznością Aspose, jeśli napotkasz jakiekolwiek wyzwania. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

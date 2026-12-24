@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Đường viền vào Ô trong Excel
 
 ## Giới thiệu
@@ -118,11 +112,3 @@ Có! Aspose.Cells cung cấp bản dùng thử miễn phí, bạn có thể tìm
 Có, bạn có thể yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tùy chỉnh nhiều thứ hơn là chỉ đường viền bằng Aspose.Cells không?
 Chắc chắn rồi! Bạn có thể thay đổi màu ô, phông chữ, công thức và nhiều thứ khác nữa. Khả năng là vô tận.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

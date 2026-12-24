@@ -33,10 +33,6 @@ title: Buat Workbook Excel di C# – Terapkan Format Angka Kustom
 url: /id/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel di C# – Terapkan Format Angka Kustom
 
 Membuat workbook excel di C# lebih mudah daripada yang Anda kira. Dalam panduan ini kami akan memandu Anda melalui penerapan format angka kustom, memformat sel dalam notasi ilmiah, mengatur gaya sel secara programatik, dan akhirnya menyimpan workbook ke file xlsx.
@@ -227,14 +223,8 @@ Kami baru saja **create excel workbook** dari awal, **apply custom number format
 - **Beberapa sheet:** Gunakan `workbook.Worksheets.Add("Summary")` untuk membangun dasbor.  
 - **Styling lanjutan:** Border, pemformatan bersyarat, dan validasi data
 
-
 ## Tutorial Terkait
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать свойства книги и листа Excel в HTML с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -176,12 +169,3 @@ Console.WriteLine("ExportDocumentWorkbookAndWorksheetPropertiesInHTML executed s
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Используя Aspose.Cells для .NET, вы получаете возможность обрабатывать экспорт Excel в HTML с точностью и эффективностью. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

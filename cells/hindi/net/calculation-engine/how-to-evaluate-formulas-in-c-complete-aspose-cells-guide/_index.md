@@ -47,10 +47,6 @@ title: C# में फ़ॉर्मूले का मूल्यांक�
 url: /hi/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में फ़ॉर्मूले कैसे मूल्यांकन करें – पूर्ण Aspose.Cells गाइड
 
 क्या आपने कभी सोचा है **फ़ॉर्मूले कैसे मूल्यांकन करें** एक स्प्रेडशीट में बिना Excel खोले? शायद आपको सर्वर पर रिपोर्ट जेनरेट करनी है, या आप एक डेटा‑पाइपलाइन बना रहे हैं जो तुरंत Excel फ़ाइलें बनाती है। संक्षेप में, आपको प्रोग्रामेटिक रूप से सेल्स की गणना करने का भरोसेमंद तरीका चाहिए।  
@@ -312,8 +308,3 @@ Row 5: 2
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: C#에서 Excel을 HTML로 변환하기 – 완전 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel을 HTML로 변환하기 – 완전 가이드
 
 .NET 애플리케이션에서 **Excel을 HTML로 변환**해야 할 때 시작점을 몰라 고민한 적 있나요? 혼자가 아닙니다—많은 개발자들이 무거운 클라이언트‑사이드 라이브러리를 사용하지 않고 웹 페이지에 스프레드시트 데이터를 표시하려 할 때 이 문제에 부딪힙니다.  
@@ -243,14 +239,8 @@ Aspose.Cells를 활용해 C#에서 **Excel을 HTML로 변환**하는 방법을 �
 
 ![Excel을 HTML로 변환한 예시](excel-to-html.png "Excel이 HTML로 변환된 스크린샷 – convert excel to html")
 
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells for .NET을 사용해 Excel 파일을 HTML로 변환하기: 겹쳐진 콘텐츠 숨기기](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Aspose.Cells for .NET을 사용해 툴팁이 포함된 Excel을 HTML로 변환하기: 단계별 가이드](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용해 HTML을 Excel로 변환하기: 종합 가이드](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

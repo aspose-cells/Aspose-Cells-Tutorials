@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατεύθυνση κειμένου σχολίου Master Excel χρησιμοποιώντας Aspose.Cells για Java
 
 Στη διαχείριση δεδομένων, η παρουσίαση είναι το κλειδί. Η αλλαγή της κατεύθυνσης του κειμένου στα σχόλια του Excel μπορεί να βελτιώσει την αναγνωσιμότητα και να διασφαλίσει τη σαφήνεια σε διαφορετικά γλωσσικά υπόβαθρα. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Cells για Java για να προσαρμόσετε την κατεύθυνση του κειμένου σχολίων, υποστηρίζοντας γλώσσες με γραφή από δεξιά προς τα αριστερά, όπως τα Αραβικά ή τα Εβραϊκά.
@@ -154,12 +147,3 @@ wb.save(dataDir + "CTDOfComment_out.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να πειραματίζεστε με το Aspose.Cells για Java σήμερα και μεταμορφώστε τον τρόπο που χειρίζεστε έγγραφα Excel στις εφαρμογές σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

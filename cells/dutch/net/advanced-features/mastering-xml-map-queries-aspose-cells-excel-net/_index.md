@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XML-kaartquery's in Excel onder de knie krijgen met Aspose.Cells voor .NET
 
 In het huidige datagedreven landschap is het efficiënt verwerken en raadplegen van XML-gegevens in Excel-spreadsheets cruciaal voor zowel bedrijven als ontwikkelaars. De Aspose.Cells-bibliotheek biedt een robuuste oplossing om XML-kaarten naadloos te integreren en te raadplegen in uw .NET-applicaties met behulp van C#. Deze uitgebreide handleiding begeleidt u bij het implementeren van XML-kaartquery's met Aspose.Cells voor .NET, waardoor u krachtige mogelijkheden op het gebied van gegevensbeheer kunt benutten.
@@ -152,11 +145,3 @@ Je hebt nu geleerd hoe je Aspose.Cells voor .NET kunt instellen en gebruiken om 
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Met deze uitgebreide handleiding bent u klaar om Aspose.Cells voor .NET in uw projecten te gebruiken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

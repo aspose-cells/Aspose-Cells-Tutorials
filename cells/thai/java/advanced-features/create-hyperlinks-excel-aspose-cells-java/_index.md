@@ -62,10 +62,6 @@ url: /th/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มไฮเปอร์ลิงก์ใน Excel ด้วย Aspose.Cells สำหรับ Java – คู่มือขั้นตอนต่อขั้นตอน
 
 ## บทนำ
@@ -231,17 +227,8 @@ A5: ตรวจสอบว่าการอ้างอิงเซลล์�
 **ทดสอบด้วย:** Aspose.Cells for Java 25.3  
 **ผู้เขียน:** Aspose  
 
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้างเวิร์กบุ๊ก Excel ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [วิธีสร้างและจัดรูปแบบเซลล์ Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [วิธีเพิ่มไฮเปอร์ลิงก์ให้กับรูปภาพใน Excel ด้วย Aspose.Cells สำหรับ Java](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

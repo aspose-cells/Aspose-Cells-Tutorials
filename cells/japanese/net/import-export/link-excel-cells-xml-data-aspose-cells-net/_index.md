@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel セルを XML データにリンクする
 ## 導入
 XMLソースの動的なデータをExcelスプレッドシートに統合するのは、特にリアルタイム更新が必要な場合、困難な場合があります。Aspose.Cells for .NETを使えば、ExcelセルをXMLマップ要素に簡単にリンクできるため、データワークフローの自動化を強化できます。このチュートリアルでは、Aspose.Cellsを使用してExcelセルをXMLデータに効果的にリンクする方法を説明します。
@@ -127,11 +120,3 @@ A: 効率的なメモリ管理手法を活用し、データ処理ルーチン�
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose フォーラム - セルのサポート](https://forum.aspose.com/c/cells/9)
 この包括的なガイドに従うことで、Aspose.Cellsを.NETアプリケーションに統合し、Excelの自動化を強化できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

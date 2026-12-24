@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra filformatidentifiering med Aspose.Cells .NET
 
 ## Introduktion
@@ -189,11 +182,3 @@ Redo att förbättra dina .NET-applikationer? Testa att implementera dessa tekni
 - [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/)
 - [Ladda ner Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)
 - [Köplicens](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

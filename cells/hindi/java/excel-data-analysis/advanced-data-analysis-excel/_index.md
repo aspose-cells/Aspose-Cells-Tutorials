@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # उन्नत डेटा विश्लेषण एक्सेल
-
 
 ## परिचय
 
@@ -208,11 +201,3 @@ Java के लिए Aspose.Cells स्थापित करने के ल
 ### मैं अपने विश्लेषण परिणामों को किस प्रारूप में निर्यात कर सकता हूँ?
 
 Java के लिए Aspose.Cells विश्लेषण परिणामों को PDF और CSV सहित विभिन्न प्रारूपों में निर्यात करने का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

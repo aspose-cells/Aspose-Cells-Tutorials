@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách định dạng giá trị chuỗi biểu đồ trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ A5: Khám phá hướng dẫn chi tiết và mẫu mã tại [Tài liệu Aspose
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Với những tài nguyên này, bạn đã được trang bị đầy đủ để bắt đầu tận dụng Aspose.Cells cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

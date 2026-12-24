@@ -38,10 +38,6 @@ title: Jak utworzyć skoroszyt Excel w C# z niestandardowym formatowaniem i zapi
 url: /pl/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel w C# z niestandardowym formatowaniem i zapisać jako XLSX
 
 Jeśli potrzebujesz **create Excel workbook C#**, które importuje dane, stosuje niestandardowy format liczbowy i zmienia kolor czcionki komórki, ten tutorial pokaże Ci dokładnie, jak to zrobić. Otrzymasz gotowy do uruchomienia przykład, który w kilka sekund wygeneruje sformatowany plik `StyleArrayImport.xlsx`.
@@ -322,8 +318,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel w C# – Zastosuj niestandardowy format liczbowy](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Utwórz skoroszyt Excel z niestandardowym formatem – Przewodnik C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Utwórz skoroszyt Excel C# – Przewodnik krok po kroku, jak zapisywać daty i zapisywać jako XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

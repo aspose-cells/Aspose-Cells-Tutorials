@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells：加载 Excel 并设置 PDF 创建时间
 
 ## 介绍
@@ -172,11 +165,3 @@ Aspose.Cells可以集成到各种实际应用程序中：
 - **购买：** 通过以下方式获取许可证 [Aspose 购买页面](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证：** 免费试用 Aspose.Cells [Aspose 免费试用](https://releases.aspose.com/cells/net/) 并申请临时执照 [Aspose 临时许可证页面](https://purchase.aspose.com/temporary-license/)
 - **支持：** 加入社区 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

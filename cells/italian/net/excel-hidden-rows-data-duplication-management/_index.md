@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione delle righe nascoste e della duplicazione dei dati in Excel
 
 ## Introduzione
@@ -36,11 +30,3 @@ Ora parliamo della duplicazione dei dati, un problema comune ma spesso trascurat
 Scopri come recuperare gli indici di riga nascosti dopo aver aggiornato il filtro automatico in Excel utilizzando Aspose.Cells per .NET. Semplifica la gestione dei dati.
 ### [Rinomina automaticamente le colonne duplicate durante l'esportazione dei dati Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Rinomina automaticamente le colonne duplicate in Excel con Aspose.Cells per .NET! Segui la nostra guida passo passo per semplificare l'esportazione dei dati senza sforzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

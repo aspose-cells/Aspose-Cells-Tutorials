@@ -57,10 +57,6 @@ title: C#에서 WRAPCOLS를 사용하는 방법 및 워크북을 XLSX로 저장�
 url: /ko/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 WRAPCOLS 사용 방법 및 워크북을 XLSX로 저장하기
 
 Excel 파일에서 데이터를 재구성하기 위해 **WRAPCOLS 사용 방법**이 필요하다면, 이 가이드는 완전하고 실행 가능한 솔루션을 보여줍니다. **excel wrapcols 예제**를 확인하고, **WRAPROWS**로 **범위를 행으로 나누는 방법**을 배우며, 마지막으로 **워크북을 XLSX로 저장**하는 과정을 **프로그램matically**하게 진행합니다.
@@ -221,17 +217,10 @@ workbook.Save("output.csv", SaveFormat.Csv);   // Export to CSV
 
 코딩을 즐기시고, Excel 워크플로우 자동화를 만끽하세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 한 연관 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hoe schrijf je een lambda in Excel met Python – Stapsgewijze gids
 url: /nl/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Lambda Schrijven in Excel met Python – Stapsgewijze Gids
 
 Heb je je ooit afgevraagd **how to write lambda** in een Excel‑formule wanneer je spreadsheets automatiseert vanuit Python? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan bij het combineren van de kracht van Excel’s nieuwe dynamische array‑functies met een Python‑gedreven workflow. In deze tutorial lopen we een compleet, uitvoerbaar voorbeeld door dat precies laat zien — plus we behandelen **create excel workbook python**, **how to read cells**, en het handige **how to use byrow**‑patroon.
@@ -215,8 +211,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkboek maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hoe een Excel-werkboek laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hoe werkboek‑gebonden benoemde bereiken maken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

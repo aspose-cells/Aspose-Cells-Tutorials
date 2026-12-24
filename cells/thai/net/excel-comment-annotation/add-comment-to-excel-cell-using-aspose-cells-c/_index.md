@@ -51,10 +51,6 @@ title: เพิ่มคอมเมนต์ในเซลล์ Excel ด้
 url: /th/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคอมเมนต์ในเซลล์ Excel ด้วย Aspose.Cells C#
 
 เคยสงสัยไหมว่า **เพิ่มคอมเมนต์ในเซลล์ Excel** โดยไม่ต้องเปิดไฟล์ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องทำอัตโนมัติการสร้างรายงานหรือแผ่นตรวจคุณภาพ ข่าวดีคือ? ด้วยเครื่องมือ Smart Marker ของ Aspose.Cells คุณสามารถใส่คอมเมนต์ลงในเซลล์ใดก็ได้ด้วยบรรทัดเดียวของโค้ด C#.
@@ -219,8 +215,3 @@ sm.Apply(new { Comment = "Line 1\nLine 2\nLine 3" });
 - [เพิ่มรูปภาพในคอมเมนต์ Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

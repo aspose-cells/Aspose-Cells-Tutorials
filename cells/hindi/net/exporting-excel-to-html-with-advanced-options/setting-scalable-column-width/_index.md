@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में प्रोग्रामेटिक रूप से स्केलेबल कॉलम चौड़ाई सेट करना
 
 ## परिचय
@@ -103,11 +97,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 HTML के अलावा, आप Excel फ़ाइलों को XLSX, CSV, PDF आदि प्रारूपों में परिवर्तित कर सकते हैं!
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप Aspose पर जाकर सहायता प्राप्त कर सकते हैं [मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

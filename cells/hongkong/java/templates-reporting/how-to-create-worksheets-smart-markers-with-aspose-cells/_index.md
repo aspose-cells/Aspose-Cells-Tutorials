@@ -67,10 +67,6 @@ title: 如何使用 Aspose.Cells 建立工作表智慧標記
 url: /zh-hant/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 建立工作表智慧標記
 
 如果您需要在 Java 工作簿中 **建立工作表智慧標記**，本指南將向您展示使用 Aspose.Cells 的具體步驟。您將看到如何設定 `SmartMarkerOptions`，使每個明細工作表獲得唯一且可預測的名稱。
@@ -265,8 +261,3 @@ public class DuplicateDetailSheetNames {
 - [精通 Aspose.Cells Java：在工作表中使用智慧標記處理動態資料](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [使用智慧標記在 Aspose.Cells for Java 中建立動態圖表 | 步驟指南](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java 智慧標記工作表](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo ordenar archivos de Excel por color de celda con Aspose.Cells Java: una guía completa
 
 ## Introducción
@@ -180,11 +173,3 @@ Explore características adicionales de Aspose.Cells, como el filtrado de datos 
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Embárcate hoy en tu viaje con Aspose.Cells y transforma tu forma de manejar archivos de Excel en Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

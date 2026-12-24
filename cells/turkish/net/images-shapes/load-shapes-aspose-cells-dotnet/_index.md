@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Verimli Şekil Yükleme
 
 ## giriiş
@@ -135,11 +128,3 @@ C: Yardım için Aspose forumunu kullanın veya müşteri hizmetleriyle iletişi
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu tekniklere hakim olarak .NET uygulamalarınızda Excel dosya işleme yeteneklerinizi önemli ölçüde artırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

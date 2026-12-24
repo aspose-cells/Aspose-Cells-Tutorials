@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Updating Rich Text Cells and Font Settings
 
 ## Introduction
@@ -206,12 +199,3 @@ A5: Integrate it with Java-based web applications or data processing scripts to 
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Try implementing this solution in your next Java project and experience the power of Aspose.Cells firsthand!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

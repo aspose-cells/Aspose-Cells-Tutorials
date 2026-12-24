@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire i riempimenti sfumati di Excel in HTML utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -146,11 +139,3 @@ A5: Per la valutazione è sufficiente una prova gratuita o una licenza temporane
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a esportare i tuoi file Excel con riempimenti sfumati in HTML utilizzando Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

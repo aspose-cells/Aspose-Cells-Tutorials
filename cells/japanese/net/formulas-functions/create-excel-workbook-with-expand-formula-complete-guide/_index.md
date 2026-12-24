@@ -31,10 +31,6 @@ title: EXPAND関数でExcelブックを作成する – 完全ガイド
 url: /ja/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXPAND 関数で Excel ワークブックを作成する – 完全ガイド
 
 プログラムで **Excel ワークブックを作成**し、単一の数式でテーブル全体を埋められる方法を知りたくありませんか？ あなた一人だけではありません。多くのレポートやデータエクスポートのシナリオでは、ユーザーのダウンロードフォルダーにワークブックを配置し、セルに数式を散布して自動的に評価させる必要があります。
@@ -227,8 +223,3 @@ class Program
 - [Aspose.Cells .NET を使用した Excel のブックスコープ 名前付き範囲の作成方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Aspose.Cells .NET による Excel 自動化：ブック作成と外部リンク設定](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel ブックの読み込みと印刷サイズ設定方法](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

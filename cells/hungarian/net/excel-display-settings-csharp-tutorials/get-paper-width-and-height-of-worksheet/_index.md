@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A munkalap papírszélességének és magasságának lekérése
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Az alapvető kódolási ismeretek segítenek, de a könnyebb megértés érdeké
 
 ### Hol találok további példákat?
 A [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) rengeteg példát és oktatóanyagot kínál.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

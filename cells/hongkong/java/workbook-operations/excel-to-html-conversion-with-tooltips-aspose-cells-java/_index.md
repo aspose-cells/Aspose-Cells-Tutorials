@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 將 Excel 轉換為帶有工具提示的 HTML
 
 ## 介紹
@@ -159,12 +152,3 @@ A5：優化Java記憶體設置，依序處理文件，以有效管理資源使�
 - **免費試用**：立即開始免費試用 [Aspose 免費試用](https://releases。aspose.com/cells/java/).
 - **臨時執照**：從 [Aspose 臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**：訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

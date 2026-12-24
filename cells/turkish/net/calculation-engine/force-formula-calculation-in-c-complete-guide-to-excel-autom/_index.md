@@ -24,10 +24,6 @@ title: C#'de Kuvvet Formülü Hesaplaması – Excel Otomasyonu İçin Tam Rehbe
 url: /tr/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Formül Hesaplamasını Zorlamak – Excel Otomasyonu İçin Tam Kılavuz
 
 C# ile oluşturulan bir Excel dosyasında **formül hesaplamasını zorlamak** gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle yeni Office‑365 fonksiyonları olan `REDUCE` gibi fonksiyonları kullanırken ya da bir Markdown belgesini bir elektronik tabloya dönüştürürken *Excel formüllerini* anlık olarak hesaplamak istediğinde bir engelle karşılaşıyor.  
@@ -236,8 +232,3 @@ Deneyin, formülleri özelleştirin, Markdown kaynağını değiştirin; üretim
 ![formül hesaplamasını zorlamak diyagramı](force-formula-calculation.png "Formül hesaplamasını zorlamak sürecini gösteren diyagram")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

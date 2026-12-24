@@ -68,12 +68,6 @@ url: /zh/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 创建 Excel 工作簿：添加标签形状
 
 ## 介绍
@@ -275,12 +269,3 @@ A: 访问社区论坛 [Aspose 的支持论坛](https://forum.aspose.com/c/cells/
 - [Aspose.Cells Java：创建并保存 Excel 工作簿 - 分步指南](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [使用 Aspose.Cells for Java 创建带按钮的 Excel 工作簿：综合指南](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [使用 Aspose.Cells Java 创建 Excel 工作簿 - 完整指南](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

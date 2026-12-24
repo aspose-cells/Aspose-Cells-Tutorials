@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 크기 및 위치 변경
 
 ## 소개
@@ -139,11 +133,3 @@ Aspose.Cells는 무료로 사용해 볼 수 있지만, 프로덕션 애플리케
 
 ### 임시면허가 있나요?  
 예, Aspose.Cells를 단기간 평가할 수 있는 임시 라이센스를 취득할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

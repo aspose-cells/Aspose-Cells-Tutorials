@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-kolombreedtes in pixels instellen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -185,12 +178,3 @@ Klaar om dieper in Excel-automatisering te duiken? Probeer deze stappen eens in 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 We hopen dat deze tutorial informatief is geweest en je helpt de kracht van Aspose.Cells voor .NET in je projecten te benutten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

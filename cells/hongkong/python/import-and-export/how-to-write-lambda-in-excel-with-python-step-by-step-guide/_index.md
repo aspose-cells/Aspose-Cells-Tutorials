@@ -47,10 +47,6 @@ title: 如何在 Excel 中使用 Python 撰寫 Lambda – 步驟指南
 url: /zh-hant/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Python 撰寫 Lambda – 步驟指南
 
 有沒有想過在使用 Python 自動化試算表時，**how to write lambda** 在 Excel 公式中會是什麼樣子？你並不孤單。許多開發者在嘗試結合 Excel 全新動態陣列函數與 Python 工作流程時卡住了。在本教學中，我們將逐步示範一個完整、可執行的範例，正好展示這點 — 同時也會提到 **create excel workbook python**、**how to read cells**，以及方便的 **how to use byrow** 模式。
@@ -215,8 +211,3 @@ Row averages: [20.0, 15.0, 12.0, 0.0, 200.0]
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [如何在 Aspose.Cells for .NET 中載入未定義名稱的 Excel 工作簿](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 建立工作簿範圍的命名區域](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

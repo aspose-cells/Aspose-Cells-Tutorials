@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toestaan voorleidende apostrof
 
 ## Invoering
@@ -162,11 +156,3 @@ Aspose.Cells ondersteunt verschillende formaten, zoals XLS, XLSX, CSV en vele an
 
 ### Hoe koop ik een licentie voor Aspose.Cells?
 U kunt een licentie voor Aspose.Cells rechtstreeks via hun aankooppagina kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

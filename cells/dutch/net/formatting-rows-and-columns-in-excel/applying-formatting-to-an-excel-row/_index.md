@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmaak programmatisch toepassen op een Excel-rij
 
 ## Invoering
@@ -123,12 +117,3 @@ U kunt door meerdere rijen heen lussen met behulp van een `for` herhalen en deze
 Ja, net als bij rijen kunt u kolommen benaderen met behulp van de `Columns` verzameling en pas stijlen erop toe.
 ### Kan ik Aspose.Cells gebruiken met .NET Core-toepassingen?  
 Ja, Aspose.Cells is volledig compatibel met .NET Core, zodat u het op verschillende platforms kunt gebruiken.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

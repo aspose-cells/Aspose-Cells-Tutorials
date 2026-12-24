@@ -36,10 +36,6 @@ title: Ustaw obszar wydruku i wyeksportuj arkusz Excela do PNG w C#
 url: /pl/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw obszar wydruku i wyeksportuj arkusz Excel do PNG w C#
 
 Jeśli potrzebujesz **ustawić obszar wydruku** przed wyeksportowaniem arkusza Excel do PNG, ten przewodnik pokaże Ci, jak to zrobić. Zobaczysz kompletny przykład w C#, który konfiguruje opcje eksportu obrazu, dostosowuje obszar wydruku arkusza i zapisuje wynik jako obraz.
@@ -202,8 +198,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wyeksportować Excel do PNG – pełny przewodnik krok po kroku](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [Jak wyeksportować zakres Excela jako obraz przy użyciu C# i Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [Arkusz Excel do PNG – eksport tabeli przestawnej jako PNG w C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавлять гиперссылки на изображения в рабочие книги .NET с помощью Aspose.Cells для улучшения интерактивности
 
 ## Введение
@@ -216,12 +209,3 @@ public static void InitializeWorkbook()
 - **Форумы поддержки:** [Форум сообщества Aspose](https://forum.aspose.com/c/cells/9)
 
 Это всеобъемлющее руководство предоставляет вам инструменты, необходимые для эффективного использования Aspose.Cells для .NET в ваших приложениях. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและกำหนดรูปแบบตาราง Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -202,12 +195,3 @@ workbook.Save(Path.Combine(outputDir, "styled_output.xlsx"));
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เมื่อทำตามคำแนะนำนี้ คุณได้ก้าวไปอีกขั้นในการเชี่ยวชาญ Aspose.Cells สำหรับ .NET สำรวจเพิ่มเติมเพื่อปลดล็อกศักยภาพทั้งหมดของมัน!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

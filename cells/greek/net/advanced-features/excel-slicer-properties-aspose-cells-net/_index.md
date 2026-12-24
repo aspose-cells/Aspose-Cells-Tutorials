@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να βελτιστοποιήσετε τις ιδιότητες του αναλυτή Excel χρησιμοποιώντας το Aspose.Cells .NET για δυναμικό φιλτράρισμα δεδομένων
 
 ## Εισαγωγή
@@ -205,12 +198,3 @@ workbook.Save("outputChangeSlicerProperties.xlsx", SaveFormat.Xlsx);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους και να επικοινωνήσετε με την κοινότητα Aspose εάν αντιμετωπίσετε οποιεσδήποτε δυσκολίες. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

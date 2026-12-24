@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak rozdělit buňky v Excelu pomocí Aspose.Cells pro Javu: Podrobný návod
 
 ## Zavedení
@@ -151,11 +144,3 @@ Jste připraveni posunout své dovednosti v oblasti správy tabulek na další �
 - **Dočasná licence**Získejte dočasnou licenci pro prodloužené testování od [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/)
 
 S touto příručkou jste dobře vybaveni pro zvládání operací s Excelem v Javě pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

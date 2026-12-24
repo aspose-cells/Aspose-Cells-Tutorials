@@ -35,10 +35,6 @@ title: Hogyan készítsünk Excel munkafüzetet C#-ban, és állítsunk be képl
 url: /hu/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel munkafüzetet C#‑ban és állítsunk be képleteket
 
 Ha **Excel munkafüzet C#‑ban** kódot szeretnél, amely képletet ír be egy cellába, ez az útmutató pontosan megmutatja, hogyan teheted. Megtanulod, hogyan állíts be képletet egy munkalapon, hogyan használd a beépített PI függvényt, és hogyan számítsd ki egy szög kotangensét – mindezt az Aspose.Cells segítségével.
@@ -178,8 +174,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

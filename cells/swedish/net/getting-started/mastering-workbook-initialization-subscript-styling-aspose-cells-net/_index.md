@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra arbetsboksinitialisering och subskriptstil med Aspose.Cells .NET
 
 Inom datamanipulation kan programmatiskt skapande och formatering av Excel-filer effektivisera arbetsflöden och öka produktiviteten. För utvecklare som arbetar inom .NET-ekosystemet erbjuder Aspose.Cells en kraftfull lösning för att automatisera dessa uppgifter. Den här handledningen guidar dig genom att initiera en arbetsbok och tillämpa nedsänkt formatering med Aspose.Cells för .NET.
@@ -173,11 +166,3 @@ Du har lärt dig hur man initierar en arbetsbok och tillämpar nedsänkt skriptf
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja implementera dessa tekniker i dina .NET-applikationer och förbättra dina Excel-filhanteringsfunktioner idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

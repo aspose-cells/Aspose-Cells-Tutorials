@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Külső fájlra mutató hivatkozás hozzáadása az Excelben
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Ideiglenes jogosítványt lehet igényelni [itt](https://purchase.aspose.com/tem
 Átfogó útmutatókat és példákat a dokumentációban talál. [itt](https://reference.aspose.com/cells/net/).
 ### Elérhető a technikai támogatás az Aspose.Cells felhasználók számára?
 Igen, kérhet segítséget az Aspose támogatási fórumán. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Cara memindahkan tabel pivot ke lembar lain di C# menggunakan Aspose.Cell
 url: /id/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memindahkan tabel pivot ke lembar lain di C# menggunakan Aspose.Cells
 
 Jika Anda perlu **memindahkan tabel pivot ke lembar lain** dalam file .xlsx, panduan ini menunjukkan langkah‑langkah tepatnya. Anda juga akan belajar cara **memuat workbook Excel C#** dengan Aspose.Cells, menyalin tabel pivot yang terkait, dan menyimpan hasilnya tanpa kehilangan koneksi data apa pun.
@@ -287,8 +283,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

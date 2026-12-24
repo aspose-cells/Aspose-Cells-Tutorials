@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Sayısal Tabloları Programatik Olarak Okuma
 
 ## giriiş
@@ -89,11 +83,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak genişletilmiş kullanım için bir 
 Doğru yükleme seçeneklerini kullandığınızdan ve dosya yolunun doğru olduğundan emin olun. Daha fazla destek için şurayı ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?  
 Geçici lisans başvurusunda bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

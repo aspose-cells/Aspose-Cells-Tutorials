@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein Diagramm-PDF mit der gewünschten Seitengröße
 
 ## Einführung
@@ -147,11 +141,3 @@ Sie können Hilfe von der Aspose-Community auf deren [Support-Forum](https://for
 
 ### Wie kann ich Aspose.Cells kaufen?  
 Sie können Aspose.Cells kaufen von der [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

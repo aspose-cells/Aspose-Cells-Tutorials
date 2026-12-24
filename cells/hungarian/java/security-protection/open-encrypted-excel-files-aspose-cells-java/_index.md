@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titkosított Excel-fájlok feloldása az Aspose.Cells for Java segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -169,11 +162,3 @@ Arra biztatunk, hogy alkalmazd a ma tanultakat, és nézd meg, hogyan javíthatj
 - **Vásárlás:** Teljes hozzáféréshez vásároljon licencet a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Kezdj egy ingyenes próbaverzióval, hogy kötelezettségek nélkül felfedezhesd a funkciókat.
 - **Támogatás:** Csatlakozz az Aspose közösségéhez a támogatói fórumokon segítségért és beszélgetésekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

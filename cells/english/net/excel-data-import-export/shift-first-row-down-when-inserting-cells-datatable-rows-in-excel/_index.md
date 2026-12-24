@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-data-import-export/shift-first-row-down-when-inserting-cells-datatable-rows-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Shift First Row Down When Inserting DataTable Rows in Excel
 
 ## Introduction
@@ -182,11 +176,3 @@ You can create a variety of Excel file formats, including XLSX, XLS, CSV, and mo
 
 ### Where can I get support for Aspose.Cells?
 You can ask questions or find help in the [Aspose forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

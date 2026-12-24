@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας Exce
 url: /el/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα excel workbook και να γράψετε ημερομηνία σε κελί χρησιμοποιώντας το Aspose.Cells σε Java
 
 Αν χρειάζεστε να **create excel workbook** προγραμματιστικά, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες παράδειγμα Java που αναλύει μια ημερομηνία ιαπωνικής εποχής και γράφει την προκύπτουσα τιμή `DateTime` σε ένα κελί του φύλλου εργασίας. Στο τέλος του οδηγού θα μπορείτε να αναπαράγετε τη λύση σε οποιοδήποτε έργο Java που χρησιμοποιεί το Aspose.Cells.
@@ -213,8 +209,3 @@ public class JapaneseEraParse {
 - [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Πώς να δημιουργήσετε Excel workbook με ημερομηνίες ιαπωνικής εποχής σε Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [Πώς να δημιουργήσετε & μορφοποιήσετε Excel Cells χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Hogyan használjuk a wrapcols‑t, hogy egy listát több oszlopba konver
 url: /hu/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a wrapcols‑t egy lista több oszlopba konvertálásához Java‑ban
 
 Ha Java projektben kell **how to use wrapcols**, ez az útmutató pontos lépéseket mutat. Megtanulja, hogyan állítsa be a képletet, konvertálja a listát oszlopokba, és hozza létre a többoszlopos elrendezést manuális másolás‑beillesztés nélkül.
@@ -225,8 +221,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk a WRAPCOLS‑t Java‑ban – Teljes útmutató az Excel tömbképletekhez](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Hogyan használjuk a WRAPCOLS‑t Java‑ban – Teljes Excel WRAPCOLS példa](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [Hogyan használjuk a Reduce‑t Excelben Java‑val – Lambda képlet útmutató](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

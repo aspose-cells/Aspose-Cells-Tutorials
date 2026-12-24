@@ -71,10 +71,6 @@ url: /vi/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi chỉ số ô thành tên bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -261,12 +257,3 @@ A: Aspose cung cấp một [diễn đàn hỗ trợ](https://forum.aspose.com/c/
 - [Truy cập ô Excel theo chỉ số trong Aspose.Cells cho Java : Hướng dẫn toàn diện](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [Chuyển đổi chỉ số hàng cột ô Excel với Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Chuyển đổi CSV sang Excel với Aspose.Cells cho Java – Hướng dẫn thao tác Workbook & Cell](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

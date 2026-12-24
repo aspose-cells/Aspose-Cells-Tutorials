@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何实现 Aspose.Cells .NET 创建和管理 Excel 工作簿
 
 在当今数据驱动的世界中，高效管理电子表格对企业和开发人员都至关重要。无论您是要自动化报表还是将数据集成到应用程序中，以编程方式创建和操作 Excel 文件都可以节省时间并减少错误。本教程将指导您使用 Aspose.Cells for .NET 创建工作簿并向单元格添加超链接。学习完本文后，您将掌握在 .NET 环境中简化 Excel 任务所需的知识。
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "outputAddingLinkToExternalFile.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过使用这些资源，您可以进一步探索 Aspose.Cells 的功能，并使用强大的 Excel 自动化功能增强您的 .NET 应用程序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

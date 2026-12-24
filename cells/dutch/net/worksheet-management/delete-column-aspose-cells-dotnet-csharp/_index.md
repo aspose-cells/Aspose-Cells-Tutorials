@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een kolom verwijderen met Aspose.Cells .NET in C#
 
 Bij gegevensbeheer is het programmatisch bijwerken en bewerken van Excel-bestanden vaak essentieel. Het verwijderen van kolommen uit werkbladen op basis van veranderende vereisten of foutieve invoer is een veelvoorkomende taak. Deze handleiding helpt u naadloos kolommen te verwijderen met Aspose.Cells voor .NET in uw C#-applicaties.
@@ -173,12 +166,3 @@ Het verwijderen van een kolom uit een Excel-werkblad met Aspose.Cells in C# is e
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door Aspose.Cells voor .NET te gebruiken, kunt u Excel-bestanden in uw C#-applicaties efficiënt en nauwkeurig beheren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

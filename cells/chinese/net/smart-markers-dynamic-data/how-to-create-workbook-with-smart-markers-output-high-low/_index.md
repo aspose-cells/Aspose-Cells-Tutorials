@@ -20,10 +20,6 @@ title: 如何使用智能标记创建工作簿 – 输出高低
 url: /zh/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用智能标记创建工作簿 – 输出高/低
 
 是否曾想过 **如何创建工作簿**，让它自动判断数值是 “High” 还是 “Low”？也许你正在构建一个金融仪表盘，需要把这种逻辑直接写进 Excel 文件中。在本教程中，我们将一步步演示——使用 Aspose.Cells 智能标记 **输出高低** 值，**以编程方式创建 Excel**，并最终 **保存工作簿 xlsx** 以供分发。
@@ -179,8 +175,3 @@ workbook.Save("report.csv", SaveFormat.Csv);
 - **添加样式**——使用 `Style` 对象将 “High” 单元格设为红色，“Low” 单元格设为绿色。  
 
 尽情实验、敢于出错，然后回来提问。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szeletelő tulajdonságainak módosítása az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Feltétlenül! Kapcsolatba léphetsz a következő címen: [támogató fórum](h
 
 ### Az Aspose.Cells segítségével diagramokat is hozhatok létre?
 Igen! Az Aspose.Cells a szeletelők és adattáblázatok mellett kiterjedt funkciókkal rendelkezik diagramok létrehozásához és kezeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

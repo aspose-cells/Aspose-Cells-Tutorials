@@ -24,10 +24,6 @@ title: Rechnungsstellung automatisieren – Dynamische Arbeitsblattbenennung & W
 url: /de/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisierte Rechnungserstellung – Dynamische Arbeitsblattbenennung & Wiederholung in C#
 
 Haben Sie sich jemals gefragt, wie man **die Rechnungserstellung automatisiert**, ohne für jede Bestellung manuell Arbeitsblätter zu kopieren? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie für jede Rechnung ein separates Arbeitsblatt benötigen, das gleichzeitig den Bestellnummer im Blattnamen widerspiegelt. In diesem Tutorial lösen wir dieses Problem mit dem `SmartMarkerProcessor` von SmartMarker und zeigen Ihnen **wie man Arbeitsblätter** dynamisch benennt, während wir auch **wie man ein Arbeitsblatt** für jeden Datensatz wiederholt. Am Ende haben Sie ein sofort ausführbares C#‑Beispiel, das eine Arbeitsmappe erzeugt, in der jede Rechnung auf einem eigenen, gut benannten Tab liegt.
@@ -294,8 +290,3 @@ Wir haben gerade **die Rechnungserstellung automatisiert**, indem wir die Wieder
 Von der Datenabfrage, über das Einrichten einer Vorlage, die Konfiguration von `SmartMarkerOptions` bis hin zur Behandlung von Randfällen – Sie haben nun eine vollständige, ausführbare Lösung. Als Nächstes können Sie Tabellen für Positionen hinzufügen, bedingte Formatierung anwenden oder dieselben Daten nach PDF exportieren, um eine vollständig automatisierte Rechnungs‑Pipeline zu erhalten.
 
 Bereit, den nächsten Schritt zu gehen? Erkunden Sie verwandte Themen wie „Massen‑Excel‑Export mit Aspose.Cells“, „PDF‑Konvertierung von Arbeitsblättern“ oder „Versand generierter Rechnungen direkt aus C#“. Der Himmel ist das Limit – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

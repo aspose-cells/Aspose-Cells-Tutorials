@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى HTML في Java باستخدام Aspose.Cells: دليل خطوة بخطوة
 
 ## مقدمة
@@ -158,11 +151,3 @@ System.out.println("Excel to HTML conversion performed successfully.");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لتبسيط تحويلات Excel إلى HTML اليوم باستخدام Aspose.Cells لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

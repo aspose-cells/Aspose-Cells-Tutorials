@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat validaci buňky v souboru ODS
 
 ## Zavedení
@@ -85,12 +79,3 @@ Aspose.Cells primárně podporuje jazyky .NET, včetně C# a VB.NET.
 Pomoc můžete najít na komunitním fóru [zde](https://forum.aspose.com/c/cells/9).
 ### Jak použiji validaci buněk v souboru ODS?
 Ověření můžete použít pomocí `Validation` majetek `Cell` třída v knihovně Aspose.Cells.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

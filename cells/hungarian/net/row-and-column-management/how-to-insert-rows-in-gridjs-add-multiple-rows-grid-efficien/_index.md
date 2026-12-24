@@ -25,10 +25,6 @@ title: Hogyan szúrjunk be sorokat a GridJs-ben – Több sor hozzáadása a rá
 url: /hu/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be sorokat a GridJs‑ben – Több sor hozzáadása a rácshoz hatékonyan
 
 Valaha is elgondolkodtál **hogyan szúrjunk be sorokat** egy hatalmas GridJs táblába anélkül, hogy lefagyna a felhasználói felület? Lehet, hogy elakadtál, miközben **sorokat** próbáltál egy‑esével hozzáadni, és a teljesítmény egyszerűen összeomlott. A jó hír, hogy a GridJs egy kötegelt API‑t kínál, amely lehetővé teszi, hogy **több sort adjunk hozzá a rácshoz** egyetlen hívásban, így a rendszer gyors marad még akkor is, ha milliók számát kell kezelni.
@@ -255,8 +251,3 @@ Futtasd a programot, és a konzol kimenete megerősíti, hogy a tíz sor a megfe
 Ezután érdemes lehet **hogyan töröljünk sorokat** felfedezni, megvalósítani **undo/redo** funkciókat a kötegelt szerkesztésekhez, vagy integrálni a GridJs‑t egy háttérszolgáltatással, amely igény szerint streameli az adatokat. Mindezek a témák közvetlenül az itt tanultakon alapulnak.
 
 Nyugodtan kísérletezz – változtasd a köteg méretét, próbálj meg a rács legelső sorába beszúrni, vagy kombinálj több köteget egyetlen tranzakcióban. Minél többet játszol vele, annál magabiztosabb leszel a nagy méretű adatkezelésben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

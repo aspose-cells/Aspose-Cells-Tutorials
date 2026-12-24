@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с файлами Excel .NET с помощью Aspose.Cells: поток и разрывы страниц
 
 В динамичной области разработки программного обеспечения освоение программной обработки файлов Excel имеет решающее значение. Независимо от того, создаете ли вы отчеты, автоматизируете обработку данных или интегрируете сложные системы, эффективная обработка файлов Excel может сэкономить бесчисленное количество часов. Это всеобъемлющее руководство проведет вас через использование Aspose.Cells для .NET для открытия файла Excel через FileStream и управления разрывами страниц рабочих листов, преобразуя ваш подход к автоматизации Excel.
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "/output.xls");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Мы надеемся, что этот урок поможет вам уверенно справляться с манипуляциями с файлами Excel. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

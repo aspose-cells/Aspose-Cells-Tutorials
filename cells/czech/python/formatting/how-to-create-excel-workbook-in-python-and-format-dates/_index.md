@@ -51,10 +51,6 @@ title: Jak vytvořit sešit Excel v Pythonu a formátovat data
 url: /cs/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit v Pythonu a formátovat data
 
 Pokud potřebujete **create Excel workbook Python** a aplikovat vizuální nápovědy založené na datech, tento průvodce vám ukáže přesné kroky. Uvidíte, jak vložit data do buněk Excelu, formátovat tyto buňky pomocí `mm/dd/yyyy`, obarvit buňky podle data a nakonec **save workbook as XLSX**.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit Python s Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Vytvořit Excel sešit Python – krok za krokem s Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Vytvořit Excel sešit Python – kompletní průvodce s Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

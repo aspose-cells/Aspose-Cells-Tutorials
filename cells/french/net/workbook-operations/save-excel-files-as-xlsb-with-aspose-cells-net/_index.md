@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Enregistrer des fichiers Excel au format XLSB avec Aspose.Cells .NET
 
 ## Introduction
@@ -144,12 +137,3 @@ Pour plus d'informations sur Aspose.Cells pour .NET :
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Grâce à ces ressources, vous pouvez approfondir les capacités d'Aspose.Cells et rationaliser vos tâches de traitement Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

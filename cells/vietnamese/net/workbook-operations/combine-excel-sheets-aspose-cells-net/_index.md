@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách kết hợp các trang tính Excel thành một tệp văn bản duy nhất bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -188,12 +181,3 @@ A5: Hoàn toàn được. Bạn có thể thiết lập `opts.Separator` thành 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy thử nghiệm các công cụ và kỹ thuật này để thành thạo quản lý dữ liệu Excel trong các ứng dụng .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

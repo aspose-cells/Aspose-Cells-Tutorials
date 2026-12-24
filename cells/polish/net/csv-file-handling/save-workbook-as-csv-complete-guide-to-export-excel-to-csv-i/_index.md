@@ -59,10 +59,6 @@ title: Zapisz skoroszyt jako CSV – Kompletny przewodnik po eksporcie Excela do
 url: /pl/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako CSV – Kompletny przewodnik po eksporcie Excel do CSV w C#
 
 Zastanawiałeś się kiedyś, jak **save workbook as CSV** bez utraty precyzji? Może próbowałeś przeciągnąć plik Excel do edytora tekstu i skończyło się na zniekształconych liczbach. Ta frustracja jest realna, szczególnie gdy potrzebujesz, aby notacja naukowa pozostała nienaruszona dla dalszej analizy. W tym samouczku przejdziemy przez dokładne kroki, aby **export Excel to CSV** przy użyciu C#, skonfigurujemy wyjście tak, aby liczby zachowały pięciocyfrową dokładność znaczącą i odpowiemy na pytanie „jak zapisać Excel jako CSV” raz na zawsze.
@@ -262,8 +258,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

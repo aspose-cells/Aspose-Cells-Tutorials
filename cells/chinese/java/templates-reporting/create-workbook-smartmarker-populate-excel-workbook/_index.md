@@ -36,10 +36,6 @@ title: 创建工作簿 SmartMarker – 填充 Excel 工作簿
 url: /zh/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建工作簿 SmartMarker – 填充 Excel 工作簿
 
 是否曾经需要 **create workbook smartmarker** 逻辑却不知从何入手？你并非唯一——许多开发者在尝试即时生成 Excel 文件时都会遇到这个难题。好消息是？只要掌握两个核心概念——初始化一个支持 SmartMarker 的工作簿，然后向其提供数据，就可以自动 *populate Excel workbook* 单元格，过程其实相当简单。
@@ -172,8 +168,3 @@ SmartMarker 使用 *模板*——包含占位符（如 `${Name}`）的字符串�
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步一步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [使用 Aspose.Cells for Java 创建带按钮的 Excel 工作簿：完整指南](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

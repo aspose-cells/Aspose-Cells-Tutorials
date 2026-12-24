@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní operace s Excelem v Javě: Načítání sešitu a počítání buněk pomocí Aspose.Cells
 
 ## Zavedení
@@ -153,12 +146,3 @@ Pro bližší zkoumání zvažte ponoření se do pokročilých funkcí, jako je
 - **Nákup a licencování**Prozkoumejte možnosti licencování prostřednictvím [stránka nákupu](https://purchase.aspose.com/buy).
 
 Vydejte se na cestu k zvládnutí práce s tabulkami s Aspose.Cells a vylepšete své Java aplikace ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

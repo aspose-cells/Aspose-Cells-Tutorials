@@ -74,12 +74,6 @@ url: /fr/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment concaténer des cellules à l'aide des fonctions texte d'Excel en Java
 
 Dans ce tutoriel, vous découvrirez **comment concaténer des cellules** et travaillerez avec d'autres fonctions texte essentielles d'Excel en utilisant l'API Aspose.Cells for Java. Que vous ayez besoin de fusionner des noms, de créer des URL dynamiques ou de nettoyer des données importées, maîtriser ces fonctions rendra vos feuilles de calcul beaucoup plus puissantes et votre code Java plus propre.
@@ -271,11 +265,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Comment convertir du texte en nombres dans Excel en utilisant Aspose.Cells for Java](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Maîtriser la manipulation des cellules de classeur avec Aspose.Cells en Java : guide complet d'automatisation Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Maîtriser les fonctions d'add‑in Excel avec Aspose.Cells for Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Chart Axis Detection with Aspose.Cells .NET
 
 ## Introduction
@@ -157,11 +150,3 @@ A: Consider applying for a temporary license or renewing your existing one throu
 - **Support:** [Aspose Forums](https://forum.aspose.com/c/cells/9)
 
 Happy coding and chart managing with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

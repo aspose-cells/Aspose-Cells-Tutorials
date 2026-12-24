@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak identifikovat buňky v pojmenované oblasti pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -173,12 +166,3 @@ Zvažte prozkoumání dalších funkcí Aspose.Cells, jako je programově vytvá
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S touto příručkou jste dobře vybaveni k využití síly Aspose.Cells ve vašich .NET aplikacích. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

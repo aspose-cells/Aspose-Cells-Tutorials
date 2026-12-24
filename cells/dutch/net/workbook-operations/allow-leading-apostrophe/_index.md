@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorloopapostrof toestaan in werkmap met Aspose.Cells
 
 ## Invoering
@@ -120,11 +114,3 @@ Absoluut! Je kunt beginnen met een gratis proefperiode. [hier](https://releases.
 A `WorkbookDesigner` is een klasse in Aspose.Cells die wordt gebruikt voor het werken met Excel-sjabloonbestanden die slimme markeringen voor gegevensbinding bevatten.
 ### Waar kan ik ondersteuning vinden als ik vragen heb?  
 U kunt het Aspose-ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c/cells/9) voor hulp bij vragen of problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

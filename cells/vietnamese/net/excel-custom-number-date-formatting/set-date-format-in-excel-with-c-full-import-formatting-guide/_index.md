@@ -62,10 +62,6 @@ title: Đặt định dạng ngày trong Excel bằng C# – Hướng dẫn đ�
 url: /vi/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt định dạng ngày trong Excel bằng C# – Hướng dẫn Định dạng Nhập toàn diện
 
 Bạn đã bao giờ cần **đặt định dạng ngày** trong một bảng Excel được tạo từ mã C#, nhưng đồng thời muốn cột có nền hoặc màu chữ tùy chỉnh? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo, bạn lấy một `DataTable` từ cơ sở dữ liệu, chèn nó vào một worksheet, và sau đó phải vội vàng để làm cho ngày tháng hiển thị đúng và các cột nổi bật với màu sắc phù hợp.  
@@ -261,8 +257,6 @@ Sau đó điều chỉnh kiểu để hiển thị định dạng tùy chỉnh c
 
 Dưới đây là chương trình đầy đủ, sẵn sàng sao chép‑dán. Chạy nó như một ứng dụng console, và bạn sẽ nhận được một file Excel được định dạng đẹp mắt.
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -270,8 +264,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Đặt màu chữ trong các ô Excel bằng Aspose.Cells cho .NET](/cells/english/net/formatting/setting-font-color/)
 - [Đặt màu chữ trong Excel .NET với Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Đặt độ rộng cột Excel tính bằng pixel bằng Aspose.Cells cho .NET | Hướng dẫn Từng bước](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

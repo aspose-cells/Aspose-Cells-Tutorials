@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí optimalizace excelových listů se sloučenými buňkami pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -210,12 +203,3 @@ Prozkoumejte další funkce Aspose.Cells ponořením se do jeho rozsáhlé dokum
 - **Bezplatná zkušební verze**Vyzkoušejte si Aspose.Cells s bezplatnou zkušební verzí dostupnou na [tento odkaz](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**Požádejte o dočasnou licenci pro prozkoumání pokročilých funkcí [zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**V případě jakýchkoli dotazů navštivte [Fórum Aspose](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

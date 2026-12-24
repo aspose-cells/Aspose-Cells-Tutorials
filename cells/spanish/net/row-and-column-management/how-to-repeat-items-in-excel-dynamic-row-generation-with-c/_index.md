@@ -22,10 +22,6 @@ title: Cómo repetir elementos en Excel – Generación dinámica de filas con C
 url: /es/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Repetir Elementos en Excel – Generación Dinámica de Filas con C#
 
 ¿Alguna vez te has preguntado **cómo repetir elementos en Excel** sin copiar filas manualmente? Tal vez tengas una lista de pedidos, cada uno con varios artículos, y necesites una hoja de cálculo ordenada que se expanda automáticamente. En este tutorial verás exactamente eso: generaremos filas de Excel dinámicamente y **poblar una plantilla de Excel C#** usando la poderosa función Smart Marker de Aspose.Cells.
@@ -231,8 +227,3 @@ Ahora dispones de una solución completa y autónoma para **cómo repetir elemen
 Si encontraste útil esta guía, dale una estrella en GitHub, compártela con tus compañeros o deja un comentario abajo. ¡Feliz codificación y disfruta del poder de la generación automática de Excel!
 
 ![Captura de pantalla de filas de Excel generadas que muestra cómo repetir elementos en Excel](/images/repeat-items-excel.png "cómo repetir elementos en Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

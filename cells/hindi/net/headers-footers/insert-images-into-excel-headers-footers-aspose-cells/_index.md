@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके हेडर और फूटर में छवियाँ कैसे डालें
 
 ## परिचय
@@ -183,11 +176,3 @@ workbook.Save(dataDir + "InsertImageInHeaderFooter_out.xls");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 यह व्यापक गाइड आपको अपने प्रोजेक्ट में .NET के लिए Aspose.Cells का आत्मविश्वास से उपयोग करने के लिए ज्ञान से लैस करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

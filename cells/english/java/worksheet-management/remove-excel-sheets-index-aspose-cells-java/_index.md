@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient Removal of Excel Sheets by Index with Aspose.Cells for Java
 ## Introduction
 Managing Excel workbooks programmatically can be challenging, especially when you need to remove unnecessary sheets efficiently. This tutorial demonstrates how to use **Aspose.Cells for Java** to remove worksheets by their index quickly and effectively.
@@ -140,11 +133,3 @@ For more comprehensive guides and documentation:
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 We hope this tutorial empowers you to harness the full potential of Aspose.Cells for Java in your data management tasks. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

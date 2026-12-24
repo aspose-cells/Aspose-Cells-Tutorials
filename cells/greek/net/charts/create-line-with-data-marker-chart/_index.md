@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργήστε ένα γράφημα γραμμών με δείκτες δεδομένων στο Aspose.Cells
 
 Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε ένα γράφημα γραμμών με δείκτες δεδομένων σε ένα βιβλίο εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET. Θα μάθετε πώς να δημιουργείτε τυχαία δεδομένα, να τα εισάγετε σε ένα φύλλο εργασίας και να διαμορφώνετε ένα οπτικά ελκυστικό γράφημα με προσαρμόσιμα στυλ. Ο οδηγός καλύπτει τα πάντα, από τη ρύθμιση του βιβλίου εργασίας σας έως την αποθήκευση του τελικού αρχείου. Είτε αυτοματοποιείτε αναφορές Excel είτε βελτιώνετε την οπτικοποίηση δεδομένων, αυτό το παράδειγμα βήμα προς βήμα θα σας βοηθήσει να εφαρμόσετε γραφήματα γραμμών χωρίς κόπο χρησιμοποιώντας C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης:  
 
 Για να χρησιμοποιήσετε το Aspose.Cells για .NET στο έργο σας, ακολουθήστε τα εξής βήματα:  
@@ -54,11 +43,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

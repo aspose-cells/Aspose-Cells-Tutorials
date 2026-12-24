@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Internationales Makroblatt in Arbeitsmappe erkennen
 
 ## Einführung
@@ -84,11 +78,3 @@ Ja, Sie finden die vollständige Dokumentation für Aspose.Cells [Hier](https://
 Aspose.Cells unterstützt verschiedene Excel-Formate, darunter `.xls`, `.xlsx`, `.xlsm`, `.csv`und mehr.
 ### Wo erhalte ich Support für Aspose.Cells?
 Sie können über das Aspose-Forum auf Support zugreifen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

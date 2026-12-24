@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s excelovými soubory pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -157,11 +150,3 @@ A5: Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) Pro podporu k
 - **Nákup:** Chcete-li si zakoupit licenci, navštivte [Nákupní portál Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** Získejte dočasnou licenci od [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

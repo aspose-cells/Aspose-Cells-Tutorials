@@ -49,10 +49,6 @@ title: Créer un classeur Excel en Python – Guide de mise en forme conditionne
 url: /fr/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel Python – Guide de mise en forme conditionnelle
 
 Vous êtes‑vous déjà demandé comment **create Excel workbook Python** à partir de zéro et le rendre élégant sans ouvrir l'interface utilisateur ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent **set cell background color** ou appliquer des styles basés sur la date de façon programmatique.  
@@ -266,8 +262,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Maîtriser le formatage des cellules Excel et la gestion des classeurs avec Aspose.Cells pour .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Comment créer des plages nommées limitées au classeur dans Excel avec Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

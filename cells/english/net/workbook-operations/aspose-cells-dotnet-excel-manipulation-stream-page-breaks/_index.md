@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering .NET Excel File Manipulation with Aspose.Cells: Stream & Page Breaks
 
 In the dynamic field of software development, mastering Excel file manipulation programmatically is essential. Whether you're generating reports, automating data processing, or integrating complex systems, efficient handling of Excel files can save countless hours. This comprehensive guide will walk you through using Aspose.Cells for .NET to open an Excel file via FileStream and manipulate worksheet page breaks—transforming your approach to Excel automation.
@@ -154,11 +147,3 @@ To further enhance your capabilities, explore additional features of Aspose.Cell
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this tutorial empowers you to tackle Excel file manipulations with confidence. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

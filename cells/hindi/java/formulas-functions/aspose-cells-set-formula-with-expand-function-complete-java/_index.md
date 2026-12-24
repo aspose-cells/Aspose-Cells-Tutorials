@@ -37,10 +37,6 @@ title: Aspose.Cells में EXPAND फ़ंक्शन के साथ फ�
 url: /hi/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells set formula with EXPAND function – पूर्ण Java गाइड
 
 यदि आपको प्रोग्रामेटिक रूप से **aspose cells set formula** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको बिल्कुल सही तरीका दिखाता है। आप सीखेंगे कि कैसे EXPAND फ़ंक्शन का उपयोग करके एक डायनेमिक रेंज बनाई जाए जो प्रारंभिक सेल से पाँच पंक्तियों और पाँच कॉलम तक विस्तारित हो, वह भी पूरी तरह से Java कोड से।
@@ -226,7 +222,6 @@ public class ExpandFunctionDemo {
 
 विभिन्न प्रारंभिक सेल, वैरिएबल साइज या नामित रेंज के साथ प्रयोग करें ताकि आपका ऑटोमेशन परिदृश्य पूरी तरह फिट हो। यदि आपको यह **expand function example** उपयोगी लगा, तो इसे अपनी टीम के साथ शेयर करें या GitHub पर सुधार योगदान दें। Happy coding!
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दर्शाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -234,8 +229,3 @@ public class ExpandFunctionDemo {
 - [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

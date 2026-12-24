@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar fórmulas de rango con nombre en .NET usando Aspose.Cells
 
 ## Introducción
@@ -174,12 +167,3 @@ Ya ha aprendido a implementar fórmulas de rango con nombre en un contexto local
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Lleve la automatización de Excel al siguiente nivel implementando fórmulas de rango con nombre con Aspose.Cells para .NET hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

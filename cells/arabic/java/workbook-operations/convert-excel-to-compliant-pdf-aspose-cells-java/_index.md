@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى PDF متوافق باستخدام Aspose.Cells في Java
 
 ## مقدمة
@@ -197,11 +190,3 @@ pdfOptions.setCompliance(PdfCompliance.PDF_A_1_B);
 
 5. **أين يمكنني العثور على مزيد من المعلومات حول معايير PDF/A المختلفة؟**
    - يمكنك استكشاف [المنظمة الدولية للمعايير (ISO)](https://www.iso.org/standards.html) موقع ويب للحصول على توثيق مفصل حول مستويات الامتثال المختلفة لـ PDF/A.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

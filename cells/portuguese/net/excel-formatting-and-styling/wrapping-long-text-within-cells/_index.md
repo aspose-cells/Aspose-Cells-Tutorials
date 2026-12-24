@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quebra de texto longo dentro de células no Excel
 
 ## Introdução
@@ -109,11 +103,3 @@ Com certeza! Você pode percorrer o intervalo de células desejado e aplicar o e
 O Aspose.Cells suporta vários formatos, incluindo XLSX, CSV e PDF, entre outros.
 ### Onde posso encontrar documentação detalhada sobre o Aspose.Cells?  
 Confira o [documentação](https://reference.aspose.com/cells/net/) para maiores informações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

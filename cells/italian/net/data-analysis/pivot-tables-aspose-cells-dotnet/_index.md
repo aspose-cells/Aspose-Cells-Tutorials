@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e formattare tabelle pivot utilizzando Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -214,12 +207,3 @@ Hai imparato con successo a creare e formattare tabelle pivot utilizzando Aspose
 - "Crea tabelle pivot con Aspose.Cells"
 - "Formatta i dati di Excel usando Aspose.Cells"
 - "Analizza i dati nelle applicazioni .NET con Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

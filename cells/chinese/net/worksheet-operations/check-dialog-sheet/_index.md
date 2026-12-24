@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查工作表是否为对话框工作表
 
 ## 介绍
@@ -133,12 +127,3 @@ Aspose.Cells for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 
 ### 我可以在哪里获得 Aspose.Cells 的支持？  
 您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

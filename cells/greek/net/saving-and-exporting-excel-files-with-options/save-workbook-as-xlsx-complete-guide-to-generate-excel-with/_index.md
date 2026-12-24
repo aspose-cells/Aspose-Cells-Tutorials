@@ -33,10 +33,6 @@ title: Αποθήκευση βιβλίου εργασίας ως XLSX – Πλή
 url: /el/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση βιβλίου εργασίας ως XLSX – Πλήρης Οδηγός για Δημιουργία Excel με Δεδομένα
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε βιβλίο εργασίας ως XLSX** αλλά δεν ήσασταν σίγουροι ποιες κλήσεις API γράφουν πραγματικά το αρχείο στο δίσκο; Δεν είστε μόνοι. Είτε δημιουργείτε έναν πίνακα ελέγχου αναφορών είτε ένα κουμπί εξαγωγής με ένα κλικ, η εξοικείωση με το πώς να **δημιουργήσετε Excel με δεδομένα** είναι μια απαραίτητη δεξιότητα για κάθε .NET προγραμματιστή.
@@ -197,8 +193,3 @@ worksheet.Cells["C1"].PutValue("Result");
 - [Δημιουργία Δυναμικών Εκθέσεων Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Αυτοματοποίηση Βιβλίων Εργασίας Excel με Aspose.Cells .NET&#58; Χρήση Smart Markers για Αποτελεσματική Επεξεργασία Δεδομένων](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Δημιουργία και Αποθήκευση Βιβλίου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

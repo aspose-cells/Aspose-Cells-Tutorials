@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap sorfejléceinek megjelenítése és elrejtése
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Igen, az Aspose támogatást nyújt a fórumain keresztül, amelyekhez hozzáfé
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Ideiglenes engedélyt kérhet értékelési célokra a következő címen: [ezt a linket](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

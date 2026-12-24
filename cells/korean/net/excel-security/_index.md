@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 보안
 
 ## 소개
@@ -35,18 +29,9 @@ Excel 데이터 보안과 관련하여 Aspose.Cells for .NET을 사용하는 것
 
 결론적으로, 동료 Excel 애호가 여러분, Aspose.Cells for .NET의 세계는 여러분의 잠재력으로 가득 차 있습니다. 저희가 정성껏 제작한 튜토리얼은 이러한 도구를 완벽하게 익히는 데 도움이 될 것입니다. 즐겁게 학습하시고, 더 자세한 설명은 링크를 확인하는 것도 잊지 마세요!
 
-
 ## 튜토리얼 
 | 제목 | 설명 |
 | --- | --- |
 | [Excel 워크시트에 대한 고급 보호 설정](./advanced-protection-settings-for-excel-worksheet/) Aspose.Cells for .NET을 사용하여 고급 보호 설정으로 Excel 데이터를 안전하게 보호하세요! 이 포괄적인 튜토리얼에서 단계별로 컨트롤을 구현하는 방법을 알아보세요. |  
 | [Excel 워크시트의 셀 잠금](./lock-cell-in-excel-worksheet/) | Aspose.Cells for .NET을 사용하여 Excel 워크시트의 셀을 잠그는 방법을 알아보세요. 안전한 데이터 관리를 위한 간단한 단계별 튜토리얼입니다. |  
 | [Excel 통합 문서 쓰기 보호 시 작성자 지정](./specify-author-while-write-protecting-excel-workbook/) | 이 단계별 가이드에서는 Aspose.Cells for .NET을 사용하여 작성자를 지정하는 동시에 Excel 통합 문서에 쓰기 보호를 설정하는 방법을 알아봅니다. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

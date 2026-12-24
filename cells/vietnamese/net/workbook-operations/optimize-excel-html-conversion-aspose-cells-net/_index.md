@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Aspose.Cells .NET để tối ưu hóa Excel thành HTML với các cột có thể mở rộng
 
 ## Giới thiệu
@@ -178,11 +171,3 @@ Sẵn sàng thử chưa? Việc thực hiện các bước này có thể cải 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Cells cho .NET ngay hôm nay và mở khóa các khả năng mạnh mẽ trong quản lý tệp Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एन्क्रिप्टेड एक्सेल फ़ाइलें खोलना
 
 ## परिचय
@@ -87,11 +81,3 @@ Aspose.Cells विभिन्न प्रारूपों का समर�
 हां, Aspose.Cells .NET कोर और .NET फ्रेमवर्क के साथ संगत है।
 ### यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 आप मदद के लिए पूछ सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9), जहां उपयोगकर्ता और डेवलपर्स दोनों मुद्दों पर चर्चा करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

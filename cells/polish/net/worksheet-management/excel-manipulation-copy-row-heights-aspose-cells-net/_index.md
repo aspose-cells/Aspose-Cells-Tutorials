@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji w programie Excel: kopiowanie wysokości wierszy za pomocą Aspose.Cells dla platformy .NET
 
 Excel to potężne narzędzie używane przez profesjonalistów na całym świecie do efektywnego zarządzania danymi. Jednak utrzymanie spójnego formatowania na wielu arkuszach może być trudne. Ten samouczek przeprowadzi Cię przez korzystanie z **Aspose.Cells dla .NET** aby płynnie kopiować wysokości wierszy z jednego zakresu do drugiego w programie Excel, zapewniając jednolitość i usprawniając przepływ pracy.
@@ -198,11 +191,3 @@ Poznaj inne funkcje Aspose.Cells, aby jeszcze bardziej zautomatyzować i zoptyma
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Oceń produkt za pomocą bezpłatnej wersji próbnej lub licencji tymczasowej [Tutaj](https://releases.aspose.com/cells/net/).
 
 Rozpocznij już dziś podróż ku mistrzostwu w programie Excel, wykorzystując możliwości pakietu Aspose.Cells dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,12 +59,6 @@ url: /id/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel Java – Cara Mengotomatiskan Excel dengan Aspose.Cells untuk Java
 
 **Pendahuluan**
@@ -287,16 +281,8 @@ Langkah selanjutnya meliputi mengeksplorasi fitur lanjutan seperti tabel pivot, 
 **Diuji Dengan:** Aspose.Cells 25.3 for Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cara Menghapus Baris di Excel Menggunakan Aspose.Cells untuk Java | Panduan & Tutorial](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

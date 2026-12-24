@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java에서 통합 문서 생성 및 텍스트 줄바꿈 마스터하기
 
 Aspose.Cells for Java의 강력한 기능을 활용하여 동적인 Excel 통합 문서를 만들고 싶으신가요? 이 튜토리얼에서는 Aspose.Cells를 사용하여 통합 문서 생성, 워크시트 구성, 셀 크기 조정, 명시적인 줄바꿈을 사용한 텍스트 추가, 텍스트 줄바꿈을 위한 셀 스타일 지정, 작업 저장 등의 모든 과정을 안내합니다. 이 가이드를 마치면 Java 애플리케이션에서 이러한 기능을 효과적으로 활용할 수 있게 될 것입니다.
@@ -218,11 +211,3 @@ Aspose.Cells for Java는 다음과 같은 용도로 사용할 수 있습니다.
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 Aspose.Cells for Java를 사용하여 프로젝트에서 강력한 Excel 기능을 구현할 준비가 되었을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

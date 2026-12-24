@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ダイナミックピボットテーブル
-
 
 ピボットテーブルは、スプレッドシート内のデータを集計・操作できる強力なデータ分析ツールです。このチュートリアルでは、Aspose.Cells for Java APIを使用して動的なピボットテーブルを作成する方法を説明します。
 
@@ -109,11 +102,3 @@ pivotTable.calculateData();
 ### Q5: Aspose.Cells は Excel の高度なピボット テーブル機能をサポートしていますか?
 
 はい、Aspose.Cells は Excel の高度なピボット テーブル機能を幅広くサポートしており、複雑なピボット テーブルを作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Kopírovat řádky v Excelu – zachovat kontingenční tabulku při dupl
 url: /cs/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – Zachování kontingenční tabulky při duplikaci řádků
 
 Už jste někdy potřebovali **copy rows excel** a zároveň zachovat kontingenční tabulku nedotčenou? V tomto tutoriálu vás provedeme kompletním, spustitelným řešením, které vám ukáže **how to copy rows**, udrží chování **preserve pivot table** a dokonce **duplicate rows with pivot** napříč listy pomocí Aspose.Cells pro .NET.
@@ -218,8 +214,3 @@ Pokud narazíte na potíže, zanechte komentář níže nebo mě kontaktujte na 
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

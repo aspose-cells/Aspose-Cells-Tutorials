@@ -30,10 +30,6 @@ title: สร้างไฟล์ Excel ด้วย Python และ Aspose.Ce
 url: /th/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย Python และ Aspose.Cells
 
 เคยสงสัยไหมว่าจะ **สร้าง Excel workbook python** อย่างไรโดยไม่ต้องต่อสู้กับวัตถุ COM หรือจัดการกับ CSV hack? คุณไม่ได้เป็นคนเดียว ในหลายโครงการที่มีข้อมูลจำนวนมาก คุณต้องการวิธีที่สะอาดและโปรแกรมเมติกเพื่อสร้างสเปรดชีต ใส่แถวของตัวเลข และให้ Excel ทำงานหนักเช่นการบวกคอลัมน์ด้วยสูตรเดียว  
@@ -201,8 +197,3 @@ workbook.save("column_sums.xlsx")
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

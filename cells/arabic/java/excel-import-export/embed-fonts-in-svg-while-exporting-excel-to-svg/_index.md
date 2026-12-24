@@ -51,10 +51,6 @@ title: تضمين الخطوط في SVG أثناء تصدير Excel إلى SVG
 url: /ar/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في SVG أثناء تصدير Excel إلى SVG
 
 إذا كنت بحاجة إلى **تضمين الخطوط في SVG أثناء تصدير Excel إلى SVG**، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك باستخدام Aspose.Cells for Java. سنغطي أيضًا كيفية **تحديد منطقة الطباعة**، **تحديد خيارات الطباعة**، و**استخدام دالة WRAPCOLS** لتنسيق البيانات دون فقدان التخطيط.
@@ -223,8 +219,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

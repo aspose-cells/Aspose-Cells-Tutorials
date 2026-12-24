@@ -14,12 +14,6 @@ url: /pl/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak znaleźć ukryte zewnętrzne odnośniki w skoroszytach Excel przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -212,11 +206,3 @@ A: Wczytaj skoroszyt z hasłem używając `Workbook(String fileName, LoadOptions
 **Ostatnia aktualizacja:** 2026-05-03  
 **Testowano z:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

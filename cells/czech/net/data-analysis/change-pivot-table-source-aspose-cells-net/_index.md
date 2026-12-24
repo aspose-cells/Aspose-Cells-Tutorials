@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak změnit zdrojová data kontingenční tabulky pomocí Aspose.Cells pro .NET
 
 dnešním světě založeném na datech vám programová správa a aktualizace souborů aplikace Excel může ušetřit nespočet hodin, které byste jinak strávili ručními aktualizacemi. Tento tutoriál vás provede změnou zdrojových dat v kontingenční tabulce pomocí knihovny Aspose.Cells pro .NET – výkonného nástroje pro automatizaci úloh v aplikaci Excel.
@@ -191,12 +184,3 @@ A: Před použitím nových dat je ověřte a ujistěte se, že žádné struktu
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

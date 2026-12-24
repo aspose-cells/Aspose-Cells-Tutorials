@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra .NET Excel-filmanipulation med Aspose.Cells: Ström och sidbrytningar
 
 Inom det dynamiska området mjukvaruutveckling är det viktigt att bemästra programmatisk hantering av Excel-filer. Oavsett om du genererar rapporter, automatiserar databehandling eller integrerar komplexa system kan effektiv hantering av Excel-filer spara otaliga timmar. Den här omfattande guiden guidar dig genom hur du använder Aspose.Cells för .NET för att öppna en Excel-fil via FileStream och manipulera sidbrytningar i kalkylblad – vilket förändrar din syn på Excel-automation.
@@ -149,11 +142,3 @@ För att ytterligare förbättra dina möjligheter, utforska ytterligare funktio
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här handledningen ger dig möjlighet att hantera Excel-filer med självförtroende. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de ContentType Özelliklerinde Ustalaşma
 
 ## giriiş
@@ -168,11 +161,3 @@ Excel çözümlerinizi geliştirmeye hazır mısınız? Bu çözümü bir sonrak
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 .NET için Aspose.Cells'i ContentType Özelliklerini yönetmek için uygulamak yalnızca Excel çalışma kitaplarınızı geliştirmekle kalmaz, aynı zamanda uygulamalarınıza bir esneklik ve güç katmanı da ekler. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

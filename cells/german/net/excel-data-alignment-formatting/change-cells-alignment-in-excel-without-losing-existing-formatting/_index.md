@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern Sie die Ausrichtung von Excel-Zellen, ohne die Formatierung zu verlieren
 
 ## Einführung
@@ -184,11 +178,3 @@ Bei Fragen oder Support-Problemen besuchen Sie die [Support-Forum](https://forum
 
 ### Kann ich mehrere Stile gleichzeitig anwenden?
 Ja, Sie können mehrere Style-Objekte erstellen und diese je nach Bedarf nacheinander oder bedingt anwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

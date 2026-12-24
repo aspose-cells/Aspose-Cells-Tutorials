@@ -24,10 +24,6 @@ title: Αντιγραφή Πίνακα Pivot σε Java – Διατήρηση, �
 url: /el/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή Πίνακα Pivot σε Java – Διατήρηση, Εξαγωγή σε PPTX
 
 Ποτέ χρειάστηκε να **αντιγράψετε πίνακα pivot** από ένα βιβλίο εργασίας σε άλλο χωρίς να χάσετε τον υποκείμενο ορισμό του pivot; Δεν είστε ο μόνος που το σκέφτεται. Σε πολλά πραγματικά έργα θα βρείτε τον εαυτό σας να μετακινεί δεδομένα, και το τελευταίο που θέλετε είναι ένας σπασμένος pivot που πετάει σφάλματα κατά το χρόνο εκτέλεσης.  
@@ -196,8 +192,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lecture et conversion efficaces de fichiers CSV avec Aspose.Cells Java
 
 ## Introduction
@@ -157,11 +150,3 @@ A5 : Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) 
 - **Essai gratuit :** Commencez avec un essai gratuit à partir de [Sorties d'Aspose](https://releases.aspose.com/cells/java/).
 - **Licence temporaire :** Obtenez une licence temporaire pour des tests prolongés via [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Obtenez de l'aide et du soutien communautaire au [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

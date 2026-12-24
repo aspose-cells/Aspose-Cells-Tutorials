@@ -7,12 +7,6 @@ weight: 25
 url: /net/excel-shapes-controls/add-rectangle-control-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Rectangle Control to Worksheet in Excel
 
 ## Introduction
@@ -108,11 +102,3 @@ Yes, Aspose.Cells supports .NET Core, as well as .NET Framework and other .NET-b
 Yes, you can place the rectangle within specific rows and columns, or use the `PlacementType` to control how it is anchored.
 ### Is there a free trial available for Aspose.Cells?  
 Yes, you can get a [free trial](https://releases.aspose.com/) from the website to test the library’s features before purchasing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση χαρακτήρων και κελιών στο Excel
 
 ## Εισαγωγή
@@ -36,11 +30,3 @@
 Μάθετε πώς να μορφοποιείτε επιλεγμένους χαρακτήρες στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με το βήμα προς βήμα εκπαιδευτικό μας βίντεο.
 ### [Ενεργοποίηση ενός κελιού μέσω προγραμματισμού στο Excel](./making-a-cell-active/)
 Μάθετε πώς να ορίσετε μέσω προγραμματισμού ένα ενεργό κελί στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον ολοκληρωμένο οδηγό.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

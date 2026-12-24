@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία με κωδικό πρόσβασης Excel
-
 
 ## Εισαγωγή στην προστασία με κωδικό πρόσβασης Excel
 
@@ -131,11 +124,3 @@ public class ExcelPasswordProtection {
 ### Υπάρχουν περιορισμοί στην προστασία με κωδικό πρόσβασης σε αρχεία Excel;
 
 Η προστασία με κωδικό πρόσβασης σε αρχεία Excel είναι ένα ισχυρό μέτρο ασφαλείας, αλλά είναι απαραίτητο να επιλέγετε ισχυρούς κωδικούς πρόσβασης και να τους διατηρείτε εμπιστευτικούς για να μεγιστοποιήσετε την ασφάλεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

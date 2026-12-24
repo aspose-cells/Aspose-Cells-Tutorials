@@ -36,10 +36,6 @@ title: Comment appliquer le format de nombre dans Excel avec Aspose.Cells
 url: /fr/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment appliquer un format de nombre Excel avec Aspose.Cells
 
 Si vous devez **appliquer un format de nombre Excel** lors du chargement de données depuis un `DataTable`, ce guide vous montre exactement comment faire. Vous apprendrez également à **définir le format de date Excel**, **définir le format de devise Excel**, et à **conserver la ligne d’en-tête Excel** pendant l’importation, de sorte que la feuille de calcul résultante ait un aspect professionnel sans traitement supplémentaire.
@@ -220,14 +216,8 @@ N’hésitez pas à expérimenter avec différents IDs de nombre ou chaînes per
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [apply number format excel – Guide étape par étape pour le formatage des colonnes](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Set date format in Excel with C# – Guide complet de formatage d’importation](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Hogyan ágyazzunk be betűtípusokat az Excel HTML-re konvertálásakor a
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat Excel HTML-re konvertálásakor az Aspose.Cells használatával
 
 Az Excel munkafüzet HTML-re konvertálásakor a betűtípusok beágyazása elengedhetetlen az eredeti megjelenés böngészők közötti megőrzéséhez. Ha Excel‑t HTML‑re kell konvertálni, miközben a saját betűtípusokat érintetlenül szeretné megtartani, ez az útmutató bemutatja a teljes folyamatot. Emellett megmutatjuk, hogyan exportálhatja az Excelt HTML‑ként, és miért fontos a betűtípusok beágyazása a HTML‑ben a következetes megjelenítés érdekében.
@@ -238,8 +234,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

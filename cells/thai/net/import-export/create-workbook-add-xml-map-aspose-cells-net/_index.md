@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างเวิร์กบุ๊กและเพิ่มแผนที่ XML ลงไปโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -185,11 +178,3 @@ wb.Save(outputDir + "outputAddXmlMapInsideWorkbook.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 โดยการใช้ทรัพยากรเหล่านี้ คุณสามารถสำรวจฟังก์ชันการทำงานของ Aspose.Cells เพิ่มเติมและปรับปรุงความสามารถในการจัดการข้อมูลของคุณในแอปพลิเคชัน .NET ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

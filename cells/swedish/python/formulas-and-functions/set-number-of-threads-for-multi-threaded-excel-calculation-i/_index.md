@@ -30,10 +30,6 @@ title: Ställ in antal trådar för multitrådad Excel‑beräkning i Python
 url: /sv/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange antal trådar för flerkärnig Excel‑beräkning i Python
 
 Har du någonsin funderat på hur du **anger antal trådar** så att dina Excel‑formler beräknas snabbare? Du är inte ensam – många data‑ingenjörer fastnar när stora arbetsböcker sänker CPU‑prestandan. Den goda nyheten? Med bara några rader Python kan du **aktivera flerkärnig beräkning** och **öka Excel‑beräkningshastigheten** dramatiskt.
@@ -236,17 +232,10 @@ Dina exakta siffror kommer att variera, men du bör märka en tydlig minskning a
 
 Vi har precis **anger antal trådar** för ett Python‑drivet Excel‑arbetsflöde, **aktiverat flerkärnig beräkning**, och visat hur det kan **öka Excel‑beräkningshastigheten**. Genom att ladda
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Optimera Excel‑beräkningar med Aspose.Cells Java: Mästra beräkningskedjor för effektiv arbetsbokshantering](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Hur man laddar en Excel‑arbetsbok & anger skrivare‑storlekar med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Ange Excels första sidnummer](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

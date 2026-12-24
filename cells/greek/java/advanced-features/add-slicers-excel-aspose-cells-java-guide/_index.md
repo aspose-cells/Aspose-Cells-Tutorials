@@ -75,10 +75,6 @@ url: /el/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε slicer στο Excel με Aspose.Cells for Java
 
 ## Εισαγωγή
@@ -275,14 +271,6 @@ workbook.save("output_with_slicer.xlsx");
 **Δοκιμή με:** Aspose.Cells 25.3 for Java  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -360,11 +348,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Διαχείριση βιβλίων εργασίας Excel και slicers με Aspose.Cells for Java: Ολοκληρωμένος Οδηγός](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Απόκτηση δεξιοτήτων σε Pivot Tables στο Excel με Aspose.Cells for Java: Ολοκληρωμένος Οδηγός Ανάλυσης Δεδομένων](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Πώς να φιλτράρετε αποτελεσματικά δεδομένα κατά τη φόρτωση βιβλίων εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

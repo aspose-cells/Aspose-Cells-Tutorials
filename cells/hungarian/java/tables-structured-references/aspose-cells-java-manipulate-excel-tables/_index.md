@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Excel táblázatkezelés elsajátítása
 
 ## Bevezetés
@@ -173,12 +166,3 @@ További információkért érdemes lehet mélyebben is elolvasni az Aspose.Cell
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével jó úton haladsz afelé, hogy kiaknázd az Aspose.Cells for Java teljes potenciálját a projektjeidben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

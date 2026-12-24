@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 实现工作表的打印区域
 
 ## 介绍
@@ -82,11 +76,3 @@ workbook.Save(dataDir + "SetPrintArea_out.xls");
 当然。每个工作表都有自己的 `PageSetup` 属性，允许您为每个设置唯一的打印区域。
 ### 如何获得 Aspose.Cells 的免费试用版？  
 您可以免费试用 [这里](https://releases.aspose.com/) 或请求 [临时执照](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

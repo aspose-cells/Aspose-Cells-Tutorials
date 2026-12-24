@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Desproteja e salve pastas de trabalho do Excel
 
 ## Introdução
@@ -172,11 +165,3 @@ Os próximos passos incluem explorar funcionalidades mais avançadas, como forma
 - **Licença temporária:** Solicite uma licença temporária para acesso a todos os recursos [aqui](https://purchase.aspose.com/temporary-license/)
 
 Com este guia, você agora está preparado para manipular arquivos do Excel com confiança usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

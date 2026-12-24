@@ -38,10 +38,6 @@ title: Hogyan másoljunk ki egy tartományt az Excelből, és exportáljuk Power
 url: /hu/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másoljon tartományt Excelből, és exportálja PowerPointba Java használatával
 
 Ha **hogyan másoljon tartományt** egy Excel munkafüzetből, majd **exportálja az Excelt PowerPointba**, akkor ez az útmutató egy teljes, azonnal futtatható megoldást nyújt. Megmutatja, hogyan másolhat egy pivot‑táblát tartalmazó tartományt, hogyan hozhat létre egy új munkalapot a másoláshoz, és végül **konvertálja az Excelt PPTX‑be** egyetlen metódushívással.
@@ -230,8 +226,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan exportálja az Excelt PowerPointba – Lépésről‑lépésre útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Hogyan másoljon több oszlopot Excelben az Aspose.Cells Java‑val: Teljes útmutató](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Hogyan konvertálja az Excelt PowerPointba az Aspose.Cells for .NET‑vel: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

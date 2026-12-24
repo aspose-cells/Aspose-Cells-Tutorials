@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teilen Sie Bereiche im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -81,12 +75,3 @@ Absolut! Indem Sie verschiedene aktive Zellen festlegen, können Sie vertikale, 
 Ja, verwenden Sie die `RemoveSplit()` Methode zum Entfernen der geteilten Bereiche aus Ihrem Arbeitsblatt.
 ### Benötige ich eine Lizenz, um Aspose.Cells zu verwenden?  
 Ja, Sie können Aspose.Cells zwar kostenlos testen, für den uneingeschränkten Zugriff ist jedoch eine Lizenz erforderlich. Sie können eine temporäre Lizenz erwerben [Hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

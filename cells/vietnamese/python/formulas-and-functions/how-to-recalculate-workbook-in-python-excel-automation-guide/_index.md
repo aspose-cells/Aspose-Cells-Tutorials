@@ -51,10 +51,6 @@ title: Cách Tính Lại Workbook trong Python – Hướng Dẫn Tự Động H
 url: /vi/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tính Lại Workbook trong Python – Hướng Dẫn Tự Động Hóa Excel
 
 Bạn đã bao giờ tự hỏi **cách tính lại workbook** sau khi bạn đã chèn một công thức vào một sheet chưa? Bạn không phải là người duy nhất. Trong nhiều dự án thực tế, bạn đẩy dữ liệu từ Python, rải một combo MAP/LAMBDA tinh vi vào Excel, và sau đó nhìn chằm chằm vào một sheet không thay đổi vì engine không bao giờ chạy tính toán.  
@@ -220,8 +216,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

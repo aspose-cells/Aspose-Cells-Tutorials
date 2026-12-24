@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detección y administración de tipos de hipervínculos en libros de Excel .NET con Aspose.Cells
 
 ## Introducción
@@ -164,12 +157,3 @@ A5: Utilice el `LinkType` propiedad para diferenciar y procesar cada hipervíncu
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Cells y transforme su forma de manejar archivos de Excel en .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

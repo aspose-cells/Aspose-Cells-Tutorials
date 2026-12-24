@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط النمط برمجيًا في Excel
 
 ## مقدمة
@@ -102,11 +96,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تتيح للمطورين إنش
 بالتأكيد! إذا واجهت أي مشكلة، يمكنك طلب المساعدة من مجتمع Aspose. [هنا](https://forum.aspose.com/c/cells/9).
 ### كيف يمكنني تطبيق أنماط مختلفة على نطاقات خلايا مختلفة؟
 يمكنك تعريف متعددة `CellArea` الكائنات وتطبيق قواعد التنسيق الشرطي وأنماط مختلفة على كل منطقة حسب الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

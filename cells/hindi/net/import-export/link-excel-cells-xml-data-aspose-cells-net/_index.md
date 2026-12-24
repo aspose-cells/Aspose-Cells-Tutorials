@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel सेल्स को XML डेटा से लिंक करना
 ## परिचय
 XML स्रोत से गतिशील डेटा को अपने एक्सेल स्प्रेडशीट में एकीकृत करना चुनौतीपूर्ण हो सकता है, खासकर जब वास्तविक समय के अपडेट की आवश्यकता होती है। .NET के लिए Aspose.Cells के साथ, आप आसानी से एक्सेल सेल को XML मैप एलिमेंट से लिंक कर सकते हैं, जिससे आपके डेटा वर्कफ़्लो में ऑटोमेशन बढ़ जाता है। यह ट्यूटोरियल आपको एक्सेल सेल को XML डेटा से प्रभावी ढंग से लिंक करने के लिए Aspose.Cells का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -127,11 +120,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose फ़ोरम - सेल समर्थन](https://forum.aspose.com/c/cells/9)
 इस व्यापक गाइड का पालन करके, आप बेहतर एक्सेल ऑटोमेशन के लिए अपने .NET अनुप्रयोगों में Aspose.Cells को एकीकृत करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

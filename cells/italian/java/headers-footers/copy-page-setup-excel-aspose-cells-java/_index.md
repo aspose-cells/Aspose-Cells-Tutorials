@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copiare le impostazioni di impostazione pagina tra fogli di lavoro in Excel utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -179,11 +172,3 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 - **Prova gratuita:** [Inizia con una prova gratuita](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea:** [Richiedi temporaneamente](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

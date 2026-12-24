@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как установить ширину столбца в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -160,12 +153,3 @@ Aspose.Cells обеспечивает универсальность в разл
 - [Поддержка сообщества](https://forum.aspose.com/c/cells/9)
 
 Следуя этому всеобъемлющему руководству, вы теперь готовы использовать весь потенциал Aspose.Cells for .NET для эффективного управления документами Excel. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

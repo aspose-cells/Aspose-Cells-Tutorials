@@ -56,10 +56,6 @@ title: Jak generować arkusze robocze w Javie przy użyciu SmartMarkerProcessor
 url: /pl/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować arkusze w Java przy użyciu SmartMarkerProcessor
 
 Jeśli potrzebujesz **how to generate worksheets** w pliku Excel, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Po przeczytaniu pierwszych dwóch zdań zrozumiesz, jak generować arkusze i dynamiczne arkusze Excel z kolekcji obiektów oraz będziesz mieć działający przykład kodu, który automatyzuje tworzenie Excela jednym wywołaniem metody.
@@ -248,8 +244,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak generować dynamiczne nazwy arkuszy w Excelu przy użyciu Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Jak tworzyć Excel z szablonu i generować powtarzające się arkusze](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Jak generować raport przy użyciu Excel Smart Markers – Pełny przewodnik Java](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

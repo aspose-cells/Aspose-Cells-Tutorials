@@ -24,10 +24,6 @@ title: Excel-Arbeitsmappe erstellen – Array in Matrix mit WRAPCOLS konvertiere
 url: /de/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen – Array in Matrix umwandeln mit WRAPCOLS
 
 Haben Sie jemals **eine Excel-Arbeitsmappe** von Grund auf erstellen müssen und sind plötzlich an eine Wand gestoßen, als Sie versucht haben, Daten neu zu formen? Sie sind nicht allein. Viele Entwickler greifen zu einem einfachen Array, nur um festzustellen, dass Excel einen richtigen 2‑D‑Bereich erwartet.
@@ -192,8 +188,3 @@ Diese Erweiterungen erhalten die Kernidee — **Excel‑Arbeitsmappe erstellen**
 ---
 
 **Fazit:** Sie haben jetzt eine kompakte, voll funktionsfähige Methode, um eine Excel‑Datei zu erzeugen, flache Daten mit `WRAPCOLS` umzuwandeln, sicherzustellen, dass die Werte berechnet werden, und das Ergebnis auf die Festplatte zu schreiben. Nehmen Sie den Code, passen Sie das Array an, und lassen Sie Ihre nächste Daten‑Export‑Aufgabe ein Kinderspiel sein. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

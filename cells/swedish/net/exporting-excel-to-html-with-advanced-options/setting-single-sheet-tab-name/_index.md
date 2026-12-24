@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in namn på enstaka ark i HTML-export
 
 ## Introduktion
@@ -115,11 +109,3 @@ För omfattande dokumentation, besök [Aspose.Cells-dokumentation](https://refer
 De [Aspose-forum](https://forum.aspose.com/c/cells/9) ge stöd i samhället där du kan ställa frågor och hitta lösningar.
 ### Är det möjligt att hantera dolda ark i HTML-export?  
 Absolut! Genom att ställa in `options.ExportHiddenWorksheet = true;`, dolda ark ingår i exporten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

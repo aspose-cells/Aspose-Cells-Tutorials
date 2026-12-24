@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 中使用命名范围求和值：综合教程
 
 ## 介绍
@@ -179,11 +172,3 @@ book.save(dataDir + "NamedRangeToSumValues_out.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本教程将帮助您全面了解如何使用 Aspose.Cells for Java 实现命名范围和求和函数。立即尝试，在您的应用程序中充分发挥 Excel 自动化的潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Aspose.Cells'te CopyOptions kullanarak aralığı nasıl kopyalarım
 url: /tr/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'ta CopyOptions Kullanarak Aralığı Kopyalama
 
 Aspose.Cells'ta **copy range using CopyOptions**'a ihtiyacınız varsa, bu kılavuz hücre bloğunu nasıl çoğaltacağınızı ve tüm biçimlendirmeyi ve gömülü pivot tablolarını bozulmadan koruyacağınızı tam olarak gösterir. Birçok geliştirici, verileri çalışma sayfaları arasında taşırken biçimi korumakta zorlanır ve `CopyOptions` sınıfı bu sorunu ekstra manuel adımlar olmadan çözer.
@@ -267,8 +263,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

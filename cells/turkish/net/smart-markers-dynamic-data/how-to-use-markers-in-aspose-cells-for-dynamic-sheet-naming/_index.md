@@ -55,10 +55,6 @@ title: Excel'de Dinamik Sayfa Adlandırma İçin Aspose.Cells'te İşaretçileri
 url: /tr/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'ta Dinamik Sayfa Adlandırma için İşaretçileri Nasıl Kullanılır
 
 Hiç **işaretçileri nasıl kullanacağınızı** merak ettiniz mi, sabit bir Excel şablonunu tam teşekküllü bir master‑detail çalışma kitabına dönüştürmek için? Tek başınıza değilsiniz. Birçok geliştirici, özellikle sayfa adlarının JSON veya bir veritabanından gelen veri değerlerini yansıtması gerektiğinde *dynamic sheet naming excel* yeteneklerine ihtiyaç duyduklarında bir duvara çarpar.
@@ -283,8 +279,3 @@ Buradan daha gelişmiş senaryoları keşfedebilirsiniz—tablolar eklemek, hüc
 - [Dinamik Excel Raporlaması için Aspose.Cells Smart Markers'ı C#'ta Nasıl Uygularsınız](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Aspose.Cells .NET Smart Markers Kullanarak Dinamik Excel Raporları Oluşturma](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells .NET'de Uzmanlaşma: Dinamik Excel Raporları için Smart Markers ve Özel Etiketler Uygulama](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

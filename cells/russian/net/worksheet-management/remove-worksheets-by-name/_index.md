@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить рабочие листы по имени с помощью Aspose.Cells
 
 ## Введение
@@ -85,11 +79,3 @@ workbook.Save(dataDir + "output.out.xls");
 ### Как получить временную лицензию для Aspose.Cells?
 Вы можете получить временную лицензию в [Страница покупки Aspose](https://purchase.aspose.com/temporary-license/).
 С Aspose.Cells для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

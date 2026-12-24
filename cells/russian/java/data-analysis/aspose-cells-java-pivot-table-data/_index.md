@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells для Java: доступ к данным сводных таблиц в файлах Excel
 
 ## Введение
@@ -180,11 +173,3 @@ String type = pivotTable.getExternalConnectionDataSource().getType();
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/java/)
 
 Погрузитесь глубже в Aspose.Cells, расширьте свои навыки работы с Java и кардинально измените способ взаимодействия с данными Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

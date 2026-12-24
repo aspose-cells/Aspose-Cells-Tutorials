@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Speichern Sie Excel-Arbeitsmappen in mehreren Formaten mit Aspose.Cells .NET: Ein umfassender Leitfaden
 ## Einführung
 Sie haben Schwierigkeiten, Excel-Arbeitsmappen in Formate wie PDF, HTML oder ältere Excel-Versionen zu konvertieren? In den heutigen vernetzten Systemen ist eine reibungslose Dateikonvertierung für effiziente Arbeitsabläufe unerlässlich. Diese umfassende Anleitung zeigt Ihnen die Verwendung von Aspose.Cells für .NET – einer leistungsstarken Bibliothek, die diese Aufgaben mühelos bewältigt.
@@ -180,11 +173,3 @@ Dieses Tutorial hat Ihnen gezeigt, wie Sie Aspose.Cells für .NET nutzen, um Exc
 - **Herunterladen:** [Aspose.Cells-Versionen](https://releases.aspose.com/cells/net/)
 - **Kaufen:** [Aspose.Cells kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Holen Sie sich eine kostenlose Testversion von Aspose.Cells](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

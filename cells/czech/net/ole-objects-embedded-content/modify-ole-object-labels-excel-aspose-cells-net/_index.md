@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přistupovat k popisku objektu OLE a upravovat ho pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -142,12 +135,3 @@ Nyní jste se naučili, jak přistupovat k popiskům objektů OLE a jak je uprav
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte implementovat tyto techniky ještě dnes a odemkněte plný potenciál automatizace Excelu s Aspose.Cells pro .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

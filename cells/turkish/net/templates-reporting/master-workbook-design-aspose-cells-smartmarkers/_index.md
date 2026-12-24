@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te SmartMarkers'ı kullanarak Çalışma Kitabı Tasarımında Ustalaşma
 
 ## giriiş
@@ -205,11 +198,3 @@ SmartMarkers, Excel şablon hücrelerini doğrudan veri kaynağı alanlarıyla b
 
 **S3: SmartMarkers'ı Excel dışındaki dosya biçimleri için kullanabilir miyim?**
 Aspose.Cells öncelikle Excel dosyaları için tasarlanmıştır; ancak SmartMarkers'ı uygulamadan önce diğer dosya biçimlerini Excel'e dönüştürebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

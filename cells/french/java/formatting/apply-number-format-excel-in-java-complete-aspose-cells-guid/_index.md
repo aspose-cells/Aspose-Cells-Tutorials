@@ -49,10 +49,6 @@ title: Appliquer le format de nombre Excel en Java – Guide complet d’Aspose.
 url: /fr/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer le format de nombre Excel en Java – Guide complet Aspose.Cells
 
 Vous vous êtes déjà demandé comment **apply number format excel** directement depuis du code Java ? Peut-être que vous générez des rapports financiers ou que vous avez besoin d’une façon rapide de mettre en forme une colonne de montants sans ouvrir Excel manuellement. Bonne nouvelle ? Avec Aspose.Cells, vous pouvez le faire en quelques lignes, et vous apprendrez également comment **apply currency style excel**, **create excel workbook java**, et **import datatable to excel** en une seule routine propre.
@@ -194,8 +190,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment appliquer des styles aux cellules Excel avec Aspose.Cells pour Java – Guide complet](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Fusionner des cellules et appliquer des styles dans Excel avec Aspose.Cells pour Java – Guide complet](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Aspose.Cells pour Java : comment créer et formater efficacement des classeurs Excel](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

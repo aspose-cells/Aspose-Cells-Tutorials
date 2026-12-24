@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở khóa bảng tính Excel được bảo vệ bằng mật khẩu
 
 ## Giới thiệu
@@ -154,11 +148,3 @@ Bạn có thể cài đặt nó thông qua NuGet hoặc tải xuống trực ti�
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể tìm thấy sự hỗ trợ từ cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

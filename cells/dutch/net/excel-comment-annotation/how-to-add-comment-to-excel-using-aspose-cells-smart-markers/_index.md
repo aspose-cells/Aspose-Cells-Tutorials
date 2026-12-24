@@ -52,10 +52,6 @@ title: Hoe een opmerking toe te voegen aan Excel met Aspose.Cells smart markers
 url: /nl/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een commentaar toe te voegen aan Excel met Aspose.Cells smart markers
 
 Als je programmatically **commentaar aan Excel** wilt toevoegen, laat deze gids een beknopte, productie‑klare manier zien met behulp van Aspose.Cells smart markers. Of je nu rapporten genereert, data annoteert, of een audit trail opbouwt, je ziet precies hoe je een commentaar in een cel injecteert zonder handmatige bewerking.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Commentaar toevoegen aan Excel – Hoe een Excel‑sjabloon te vullen met Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Afbeelding toevoegen aan Excel‑commentaar met Aspose.Cells voor Java: Een volledige gids](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Commentaar automatiseren met Smart Markers Excel met Aspose.Cells voor Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ovale vormen toevoegen en aanpassen in Excel met Aspose.Cells Java
 
 ## Invoering
@@ -179,11 +172,3 @@ A: Bekijk geheugengebruikspatronen en optimaliseer je code om grote datasets eff
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu in staat om uw Excel-spreadsheets te verbeteren met aangepaste vormen met Aspose.Cells voor Java. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

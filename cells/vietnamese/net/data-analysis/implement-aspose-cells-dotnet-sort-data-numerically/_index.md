@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Aspose.Cells .NET để sắp xếp dữ liệu số trong Excel
 
 Sắp xếp dữ liệu số hiệu quả là rất quan trọng để nâng cao hiểu biết sâu sắc và năng suất. Hướng dẫn này sẽ chỉ cho bạn cách sử dụng Aspose.Cells cho .NET để sắp xếp dữ liệu số trong các tệp Excel bằng C#. Cho dù xử lý dữ liệu tài chính hay các tập dữ liệu khác, việc thành thạo kỹ năng này có thể tiết kiệm thời gian và cải thiện độ chính xác.
@@ -170,12 +163,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử ngay hô
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή φύλλου εργασίας Excel σε εικόνα TIFF χρησιμοποιώντας το Aspose.Cells για .NET
 ## Εισαγωγή
 Η μετατροπή φύλλων εργασίας του Excel σε εικόνες είναι απαραίτητη για την κοινή χρήση δεδομένων σε διαφορετικές πλατφόρμες, διατηρώντας παράλληλα τη συνέπεια στη μορφοποίηση. Αυτό το σεμινάριο δείχνει πώς να χρησιμοποιήσετε το Aspose.Cells για .NET για να μετατρέψετε ένα φύλλο εργασίας του Excel σε εικόνα TIFF υψηλής ποιότητας.
@@ -147,11 +140,3 @@ sr.ToImage(pageIndex, RunExamples.Get_OutputDirectory() + @"outputWorksheetToAnI
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

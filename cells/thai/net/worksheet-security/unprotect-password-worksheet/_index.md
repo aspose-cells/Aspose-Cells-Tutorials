@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยกเลิกการป้องกันแผ่นงานที่ได้รับการป้องกันด้วยรหัสผ่านโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 คุณสามารถสำรวจได้อย่างสมบูรณ์ [เอกสารประกอบอยู่ที่นี่](https://reference-aspose.com/cells/net/).
 ### ฉันสามารถซื้อ Aspose.Cells ได้อย่างไร?
 คุณสามารถซื้อ Aspose.Cells ได้โดยตรงที่ [ลิงค์ซื้อนี้](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

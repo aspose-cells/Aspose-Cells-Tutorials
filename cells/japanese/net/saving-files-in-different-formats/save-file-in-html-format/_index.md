@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML形式でファイルを保存
 
 ## 導入
@@ -85,11 +79,3 @@ Aspose.Cells を使用すると、PDF、HTML、CSV など、さまざまな形�
 もちろんです！ [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### 一時ライセンスを取得するにはどうすればよいですか?
 次のリンクから一時ライセンスをリクエストできます: [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

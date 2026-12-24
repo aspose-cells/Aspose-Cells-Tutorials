@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar márgenes en la hoja de cálculo
 
 ## Introducción
@@ -90,11 +84,3 @@ Puede encontrar ayuda a través del foro de Aspose dedicado a [Aspose.Cells](htt
 ¡Por supuesto! Aspose.Cells ofrece amplias opciones de formato, más allá de los márgenes, incluyendo fuentes, colores y bordes.
 ### ¿Cómo compro una licencia para Aspose.Cells?  
 Puede comprar una licencia directamente desde el [Página de compra de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

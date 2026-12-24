@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить элементы управления ActiveX в Excel с помощью Aspose.Cells Java: полное руководство
 
 ## Введение
@@ -199,11 +192,3 @@ A: Несмотря на оптимизацию производительнос
 - **Покупка**: Купить лицензию через [Сайт покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**Начните с бесплатного или временного доступа по предоставленным ссылкам.
 - **Поддерживать**Присоединяйтесь к обсуждениям или задавайте вопросы на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

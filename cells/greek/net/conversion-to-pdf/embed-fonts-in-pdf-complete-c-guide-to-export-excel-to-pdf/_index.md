@@ -57,10 +57,6 @@ title: Ενσωμάτωση γραμματοσειρών σε PDF – Πλήρη
 url: /el/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειρών σε PDF – Πλήρης Οδηγός C# για Εξαγωγή Excel σε PDF
 
 Έχετε αναρωτηθεί ποτέ πώς να **ενσωματώσετε γραμματοσειρές σε PDF** όταν μετατρέπετε ένα φύλλο Excel σε PDF από C#; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το παραγόμενο PDF επιστρέφει στις προεπιλεγμένες γραμματοσειρές, διαταράσσοντας τη διάταξη που δουλέψατε τόσο σκληρά.
@@ -244,8 +240,3 @@ Embedded fonts:
 - [Αποθήκευση Βιβλίου Εργασίας Excel ως PDF με Προσαρμοσμένες Γραμματοσειρές χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Αποθήκευση Βιβλίου Εργασίας Excel PDF Προσαρμοσμένες Γραμματοσειρές Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Αποθήκευση Βιβλίου Εργασίας Excel PDF Προσαρμοσμένες Γραμματοσειρές Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スプレッドシートで使用されているフォントのリストを取得する
 
 ## 導入
@@ -75,12 +69,3 @@ for (int i = 0; i < fnts.Length; i++)
 助けが必要な場合は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) 素晴らしいリソースです。
 ### Aspose.Cells は .NET Core と互換性がありますか?
 はい、Aspose.Cells は .NET Core プロジェクトとも互換性があります。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

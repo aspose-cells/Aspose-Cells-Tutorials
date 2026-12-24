@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa delad arbetsbok med Aspose.Cells
 
 ## Introduktion
@@ -89,11 +83,3 @@ Aspose.Cells erbjuder en gratis provperiod. Fortsatt användning kräver dock at
 Absolut! Aspose.Cells är utformat för att hantera stora datamängder effektivt.
 ### Var kan jag få support för Aspose.Cells?  
 Du kan komma åt supportforumet [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

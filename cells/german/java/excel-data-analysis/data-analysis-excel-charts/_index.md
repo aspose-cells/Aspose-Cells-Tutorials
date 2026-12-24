@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datenanalyse-Excel-Diagramme
-
 
 ## Einführung
 
@@ -121,11 +114,3 @@ Aspose.Cells für Java unterstützt eine Vielzahl von Diagrammtypen, darunter Ba
 ### Wo finde ich weitere Ressourcen und Tutorials zu Aspose.Cells für Java?
 
 Weitere Ressourcen und Tutorials zu Aspose.Cells für Java finden Sie in der Dokumentation unter [Hier](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

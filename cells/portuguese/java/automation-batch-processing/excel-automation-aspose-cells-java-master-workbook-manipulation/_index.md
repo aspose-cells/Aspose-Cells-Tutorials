@@ -53,12 +53,6 @@ url: /pt/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel com Aspose.Cells Java – Guia Completo
 
 ## Introdução
@@ -241,12 +235,3 @@ A: Você pode escolher uma licença de avaliação temporária, uma licença per
 - [Domine a Manipulação de Células de Pasta de Trabalho com Aspose.Cells em Java: Um Guia Completo para Automação Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Domine a Formatação de Pasta de Trabalho no Excel com Aspose.Cells Java: Um Guia Abrangente para Desenvolvedores](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)
 - [Tutoriais de Automação Excel e Processamento em Lote para Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

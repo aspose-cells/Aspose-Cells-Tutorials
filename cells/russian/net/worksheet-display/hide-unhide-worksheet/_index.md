@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть, показать рабочий лист с помощью Aspose.Cells
 
 ## Введение
@@ -93,11 +87,3 @@ Aspose.Cells для .NET — это библиотека, разработанн
 Вы можете просто проверить `IsVisible` свойство рабочего листа. Если он возвращает `false`, рабочий лист скрыт.
 ### Где я могу получить поддержку по вопросам Aspose.Cells?
 По любым вопросам или проблемам вы можете посетить [Форум поддержки Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Excel exporteren naar PNG met Aspose.Cells – Complete stapsgewijze hand
 url: /nl/net/conversion-and-rendering/export-excel-to-png-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel naar PNG – Complete stapsgewijze handleiding
 
 Heb je ooit **Excel naar PNG moeten exporteren** maar wist je niet welke bibliotheek dit zonder een zware UI kon doen? Je bent niet de enige. In veel rapportagescenario's wil je een statisch beeld van een blad—misschien voor een e‑mailthumbnail of een snelle preview—dus leren hoe je **Excel als PNG kunt opslaan** is een handige truc voor elke .NET‑ontwikkelaar.
@@ -259,8 +255,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Excel naar PNG converteren met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Excel exporteren naar PNG Aspose Cells Java](/cells/german/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

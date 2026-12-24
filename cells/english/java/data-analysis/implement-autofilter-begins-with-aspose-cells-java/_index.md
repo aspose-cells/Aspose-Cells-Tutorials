@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement AutoFilter 'Begins With' Using Aspose.Cells Java
 
 ## Introduction
@@ -192,11 +185,3 @@ For more detailed information and additional resources:
 - **Support:** [Aspose Forum for Support](https://forum.aspose.com/c/cells/9)
 
 With this guide, you're well-equipped to start using Aspose.Cells in your Java applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel kommentnyomtatási beállítások elsajátítása Java-ban az Aspose.Cells segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -199,11 +192,3 @@ A5: Számos formátumot támogat, beleértve az XLS-t és az XLSX-et is, így bi
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdj el elsajátítani az Excel kommentnyomtatást az Aspose.Cells Java segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

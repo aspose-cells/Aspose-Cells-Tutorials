@@ -23,10 +23,6 @@ title: Aspose Cells Eliminar filas – Proteger la fila de encabezado en Excel
 url: /es/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Proteger la fila de encabezado en Excel
 
 ¿Alguna vez intentaste **aspose cells delete rows** de una tabla solo para descubrir que el encabezado desapareció? Ese es un error común al manipular hojas de Excel programáticamente. En esta guía recorreremos una solución completa y ejecutable que **protects the header row**, te muestra cómo **retrieve first table**, y elimina de forma segura **delete Excel table rows** sin romper la estructura.
@@ -272,8 +268,3 @@ Acabamos de demostrar cómo **aspose cells delete rows** mientras **protecting t
 Si encontraste útil este tutorial, dale un pulgar arriba, compártelo con tus compañeros, o deja un comentario con tus propias soluciones a casos límite. ¡Feliz codificación!  
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

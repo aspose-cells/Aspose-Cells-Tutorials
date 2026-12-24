@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel의 색상 설정 및 사용자 지정
 
 ## 소개
@@ -28,11 +22,3 @@ Excel의 흥미로운 기능 중 하나는 조건부 서식입니다. Excel은 �
 ## Excel 튜토리얼의 색상 설정 및 사용자 지정
 ### [MS Excel에서 선택한 색상을 프로그래밍 방식으로 계산](./compute-color-chosen-by-ms-excel/)
 Aspose.Cells for .NET을 사용하여 MS Excel에서 선택한 색상을 계산하는 방법을 알아보세요. 이 단계별 가이드를 따라 Excel의 조건부 서식 색상에 프로그래밍 방식으로 접근해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

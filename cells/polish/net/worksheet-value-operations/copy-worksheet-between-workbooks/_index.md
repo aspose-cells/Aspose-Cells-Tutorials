@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie arkusza kalkulacyjnego z jednego skoroszytu do drugiego za pomocą Aspose.Cells
 
 ## Wstęp
@@ -120,12 +114,3 @@ Możesz użyć `Cells` właściwość umożliwiająca dostęp i manipulowanie ok
 Jeśli wolisz wykluczyć formatowanie, możesz użyć niestandardowego kodu, aby kopiować wartości komórka po komórce.
 ### Czy mogę przetestować tę funkcję bez licencji?  
 Tak, Aspose oferuje [bezpłatny okres próbny](https://releases.aspose.com/) aby odkrywać jego funkcje bez ograniczeń.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

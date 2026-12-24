@@ -32,10 +32,6 @@ title: Cara Mengekspor Tabel Excel – Panduan Lengkap Langkah demi Langkah
 url: /id/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Tabel Excel – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya **cara mengekspor tabel Excel** tanpa harus memuat seluruh workbook ke memori? Anda bukan satu‑satunya. Dalam banyak pekerjaan otomatisasi sistem hilir hanya menerima file `.txt` sederhana, jadi Anda perlu **menyimpan tabel Excel ke file .txt** dengan cepat dan dapat diandalkan.  
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Export Excel Files in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

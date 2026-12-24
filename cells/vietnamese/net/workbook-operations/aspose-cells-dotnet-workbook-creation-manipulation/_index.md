@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo và thao tác sổ làm việc bằng Aspose.Cells .NET
 
 Quản lý hiệu quả sổ làm việc Excel trong các ứng dụng .NET với thư viện Aspose.Cells mạnh mẽ. Hướng dẫn chi tiết này sẽ hướng dẫn bạn cách tạo sổ làm việc mới, truy cập bảng tính, thêm dữ liệu vào ô, chèn hình ảnh có tham chiếu ô và lưu công việc của bạn một cách liền mạch.
@@ -168,11 +161,3 @@ Khám phá thêm với các tài nguyên sau:
 - **Dùng thử miễn phí & Giấy phép:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bạn đã sẵn sàng đưa ứng dụng .NET của mình lên tầm cao mới với tính năng tự động hóa Excel chưa? Hãy bắt đầu thử nghiệm ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

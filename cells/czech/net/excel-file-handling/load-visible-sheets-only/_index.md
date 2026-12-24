@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načíst pouze viditelné listy ze souboru Excelu
 
 ## Zavedení
@@ -111,12 +105,3 @@ Ano, můžete [stáhněte si bezplatnou zkušební verzi](https://releases.aspos
 Ten/Ta/To [dokumentace](https://reference.aspose.com/cells/net/) poskytuje komplexní informace o všech funkcích.
 ### Jak si mohu zakoupit Aspose.Cells?
 Můžete snadno [koupit Aspose.Cells](https://purchase.aspose.com/buy) z jejich nákupní stránky.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

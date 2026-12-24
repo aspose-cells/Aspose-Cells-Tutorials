@@ -43,10 +43,6 @@ title: Cách tạo hoá đơn với Aspose.Cells – Hướng dẫn lập trình
 url: /vi/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Hóa Đơn với Aspose.Cells – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tạo hóa đơn** mà không cần nhập tay các con số vào Excel chưa? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp nhỏ, vấn đề là lấy một mẫu hóa đơn đã có, chèn dữ liệu khách hàng và xuất ra một tệp XLSX gọn gàng, sẵn sàng gửi email.  
@@ -283,14 +279,8 @@ Sau khi đã nắm vững các bước **cách tạo hóa đơn** cơ bản, b�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Tạo và Lưu Tệp Excel với Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Cách Tải Workbook Excel Không Có Defined Names Sử Dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Cách Tải Workbook Excel & Đặt Kích Thước Máy In Sử Dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

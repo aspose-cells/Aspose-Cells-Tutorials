@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Pivot Tables với Custom Sort và Hide trong .NET
 
 ## Giới thiệu
@@ -116,11 +110,3 @@ Bạn có thể nộp đơn xin giấy phép tạm thời thông qua [trang gi�
 Đối với bất kỳ câu hỏi hoặc vấn đề nào, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9), nơi bạn sẽ nhận được sự hỗ trợ từ cộng đồng và nhóm Aspose.
 ### Có bản dùng thử miễn phí cho Aspose.Cells không?
 Có! Bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Cells để kiểm tra các tính năng của nó trước khi mua. Truy cập [trang dùng thử miễn phí](https://releases.aspose.com/) để bắt đầu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

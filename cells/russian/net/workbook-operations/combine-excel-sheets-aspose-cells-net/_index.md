@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как объединить таблицы Excel в один текстовый файл с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -188,12 +181,3 @@ A5: Конечно. Вы можете установить `opts.Separator` на
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Поэкспериментируйте с этими инструментами и методами, чтобы освоить управление данными Excel в приложениях .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

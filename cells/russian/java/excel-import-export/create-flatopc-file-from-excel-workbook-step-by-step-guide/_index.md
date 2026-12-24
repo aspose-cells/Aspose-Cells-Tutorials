@@ -45,10 +45,6 @@ title: Создание FlatOPC‑файла из книги Excel – поша
 url: /ru/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание FlatOPC файла из Excel Workbook – Полный учебник
 
 Когда‑нибудь задумывались, как **создать FlatOPC файл** напрямую из Excel workbook без ручного возни с XML? Вы не одиноки. Во многих корпоративных сценариях вам нужна плоская OPC‑репрезентация для контроля версий или автоматического сравнения, а делать это вручную — боль.
@@ -305,8 +301,3 @@ File size: 1,254,876 bytes
 - [Как создать и сохранить Excel Workbook в формате SVG с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Создание и сохранение Excel Workbook в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

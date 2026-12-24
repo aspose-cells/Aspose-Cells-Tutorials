@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Bentuk Salinan Antar Lembar Kerja Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -226,11 +219,3 @@ Untuk eksplorasi lebih lanjut, kunjungi dokumentasi mereka di [situs web resmi](
 4. **Bisakah Aspose.Cells menangani bentuk kompleks seperti gambar dan bagan?**
    
    Ya, mendukung penyalinan berbagai bentuk, termasuk gambar, bagan, dan kotak teks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und konfigurieren Sie Textfelder in Excel mit Aspose.Cells Java
 
 ## Einführung
@@ -147,11 +140,3 @@ Zum Weiterlesen und Erkunden:
 - **Support-Community:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie dieser Anleitung folgen, sollten Sie nun gut gerüstet sein, um mit der Integration von Aspose.Cells Java in Ihre Projekte zu beginnen und so die Automatisierungs- und Formatierungsfunktionen von Excel zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

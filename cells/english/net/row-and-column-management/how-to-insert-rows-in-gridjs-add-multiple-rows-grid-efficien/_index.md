@@ -22,10 +22,6 @@ title: How to Insert Rows in GridJs – Add Multiple Rows Grid Efficiently
 url: /net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Insert Rows in GridJs – Add Multiple Rows Grid Efficiently
 
 Ever wondered **how to insert rows** into a massive GridJs table without freezing the UI? Maybe you’ve hit a wall trying to **add rows** one‑by‑one and the performance just crumbles. The good news is that GridJs offers a batch API that lets you **add multiple rows grid** in a single call, keeping things snappy even when you’re dealing with millions of entries.
@@ -252,8 +248,3 @@ We’ve covered **how to insert rows** in GridJs using the batch API, demonstrat
 Next, you might want to explore **how to delete rows**, implement **undo/redo** for batch edits, or integrate GridJs with a back‑end service that streams data on demand. All of those topics build directly on the concepts you’ve just learned.
 
 Feel free to experiment—change the batch size, try inserting at the very beginning of the grid, or combine multiple batches in a single transaction. The more you play, the more comfortable you’ll become with large
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

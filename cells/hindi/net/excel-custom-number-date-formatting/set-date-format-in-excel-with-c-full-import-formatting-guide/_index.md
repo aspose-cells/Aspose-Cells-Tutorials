@@ -63,10 +63,6 @@ title: C# के साथ Excel में तिथि फ़ॉर्मेट
 url: /hi/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel में तिथि प्रारूप सेट करें – पूर्ण आयात फ़ॉर्मेटिंग गाइड
 
 क्या आपको कभी C# कोड से उत्पन्न Excel शीट में **तिथि प्रारूप सेट** करने की जरूरत पड़ी है, लेकिन साथ ही कॉलम को कस्टम बैकग्राउंड या टेक्स्ट रंग देना भी चाहते थे? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आप डेटाबेस से एक `DataTable` निकालते हैं, उसे वर्कशीट में डालते हैं, और फिर तिथियों को सही दिखाने और कॉलम को सही रंगों से हाइलाइट करने के लिए जद्दोजहद करते हैं।  
@@ -262,8 +258,6 @@ foreach (DataRow row in dataTable.Rows)
 
 नीचे पूरा, कॉपी‑पेस्ट‑तैयार प्रोग्राम है। इसे एक कंसोल ऐप के रूप में चलाएँ, और आपको एक सुंदर फ़ॉर्मेटेड Excel फ़ाइल मिलेगी।
 
-
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -271,8 +265,3 @@ foreach (DataRow row in dataTable.Rows)
 - [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
 - [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके वर्कशीट्स के बीच कॉपी शेप्स को कैसे लागू करें
 
 ## परिचय
@@ -226,11 +219,3 @@ Workbook workbook = new Workbook("sampleCopyShapesBetweenWorksheets.xlsx");
 4. **क्या Aspose.Cells छवियों और चार्ट जैसी जटिल आकृतियों को संभाल सकता है?**
    
    हां, यह छवियों, चार्ट और टेक्स्टबॉक्स सहित आकृतियों की एक विस्तृत श्रृंखला की प्रतिलिपि बनाने का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

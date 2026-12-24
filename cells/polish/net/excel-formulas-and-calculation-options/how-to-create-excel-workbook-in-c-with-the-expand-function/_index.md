@@ -37,10 +37,6 @@ title: Jak utworzyć skoroszyt Excela w C# z funkcją EXPAND
 url: /pl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel w C# z funkcją EXPAND
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel** programowo, ten przewodnik pokazuje kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak **wypełnić kolumnę liczbami**, zastosować funkcję **EXPAND**, aby rozlać dane w poziomie, **wymusić obliczanie formuł** i w końcu **zapisać skoroszyt jako XLSX**.  
@@ -210,8 +206,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

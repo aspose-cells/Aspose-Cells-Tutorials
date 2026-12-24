@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sbloccare e bloccare le celle di Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -195,11 +188,3 @@ Esplora ulteriori funzionalità della libreria Aspose.Cells per migliorare le tu
 - **Prova gratuita**: [Inizia con la prova gratuita](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Richiedi la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Forum di supporto Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

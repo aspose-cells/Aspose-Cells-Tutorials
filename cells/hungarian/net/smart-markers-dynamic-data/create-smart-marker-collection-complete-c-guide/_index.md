@@ -24,10 +24,6 @@ title: Okos jelölőgyűjtemény létrehozása – Teljes C# útmutató
 url: /hu/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart marker gyűjtemény létrehozása – Teljes C# útmutató
 
 Valaha is szükséged volt **smart marker gyűjtemény** létrehozására egy táblázatban, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő ugyanazon a falon ütközik, amikor először használja az Aspose.Cells SmartMarkers funkcióját. A jó hír? Egészen egyszerű, ha már látod a mintát, és én lépésről‑lépésre végigvezetlek.
@@ -236,8 +232,3 @@ Ha bármilyen problémába ütközöl, vagy szeretnéd megosztani, hogyan alkalm
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

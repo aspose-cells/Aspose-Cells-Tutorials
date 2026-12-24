@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u Excel-blad-ID's in .NET kunt wijzigen met Aspose.Cells
 
 Het programmatisch beheren van Excel-bestanden is cruciaal in de huidige datagedreven omgevingen. Het wijzigen van Excel-sheet-ID's kan de consistentie tussen systemen verbeteren, waardoor deze tutorial essentieel is voor ontwikkelaars die Excel-functionaliteit integreren in applicaties of rapporten automatiseren. Hier bespreken we hoe u Excel-sheet-ID's efficiënt kunt wijzigen met Aspose.Cells voor .NET.
@@ -138,12 +131,3 @@ Klaar voor de volgende stap? Implementeer deze technieken in uw applicaties!
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/net/)
 
 Met deze uitgebreide handleiding bent u nu in staat om vol vertrouwen Excel-sheet-ID's te beheren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

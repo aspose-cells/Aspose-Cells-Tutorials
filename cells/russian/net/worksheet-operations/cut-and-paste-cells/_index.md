@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вырезать и вставить ячейки на рабочем листе
 
 ## Введение
@@ -94,11 +88,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Вы можете найти подробную документацию [здесь](https://reference.aspose.com/cells/net/) для получения дополнительных функций и примеров.
 ### Как я могу получить поддержку, если у меня возникнут проблемы?  
 Если вам нужна помощь, вы всегда можете обратиться по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9) для оказания помощи обществу и экспертам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: How to Export Shapes from Excel to PowerPoint – Complete Guide
 url: /net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Shapes from Excel to PowerPoint – Complete Guide
 
 Ever wondered **how to export shapes** from an Excel file and keep them editable in a PowerPoint deck? You’re not the only one. Whether you’re building a reporting pipeline or simply need a quick way to turn a spreadsheet into a presentation, the ability to **convert worksheet to PowerPoint** without losing shape editability can save you hours of manual work.
@@ -266,17 +262,10 @@ Ready for the next challenge? Try adding custom slide masters, inserting images 
 
 *If you found this **excel to powerpoint tutorial** useful, give it a star on GitHub or share it with a colleague who still copies‑pastes spreadsheets into slides. Happy coding!*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

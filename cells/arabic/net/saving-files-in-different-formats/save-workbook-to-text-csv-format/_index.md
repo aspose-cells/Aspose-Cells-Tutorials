@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المصنف بتنسيق نصي CSV
 
 ## مقدمة
@@ -111,11 +105,3 @@ Aspose.Cells ليس مجانيًا، ولكن يمكنك الحصول على ن�
 نعم، تم تصميم Aspose.Cells للتعامل مع الملفات الكبيرة بكفاءة، ولكن الأداء قد يعتمد على موارد النظام.
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية؟
 يمكنك العثور على وثائق وأمثلة شاملة على [موقع مرجعي](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

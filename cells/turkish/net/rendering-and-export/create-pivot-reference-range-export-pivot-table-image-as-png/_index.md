@@ -26,10 +26,6 @@ title: Pivot Referans Aralığını Oluştur – Pivot Tablo Görüntüsünü PN
 url: /tr/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Referans Aralığını Oluştur – Pivot Tablo Görüntüsünü PNG Olarak Dışa Aktar
 
 Bir Excel çalışma kitabında **pivot referans aralığını** C# ile oluşturmak mı istiyorsunuz? Sadece birkaç satır kodla **pivot tablo görüntüsünü dışa aktarabilir** ve **Excel aralığını png olarak kaydedebilirsiniz**. Deneyimlerime göre, canlı bir pivotu statik bir görüntüye dönüştürmek, analizleri raporlara, e‑postalara veya panolara bütün çalışma kitabını getirmeden eklemenin pratik bir yoludur.
@@ -232,8 +228,3 @@ Aspose.Cells ile C#’ta **pivot referans aralığını oluşturmayı**, **pivot
 Bundan sonra toplu dışa aktarma, farklı görüntü formatları (SVG, JPEG) veya PNG’yi PDF/Word belgelerine gömme gibi konuları keşfedebilirsiniz. Pivotu statik bir grafik olarak yakaladığınızda olanaklar sınırsızdır.
 
 Sorularınız veya zor bir senaryonuz mu var? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

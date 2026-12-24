@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 自訂 Excel 圖表中的文字框
 
 ## 介紹
@@ -156,12 +149,3 @@ lineformat.DashStyle = Aspose.Cells.Drawing.MsoLineDashStyle.Solid;
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 透過實作這些步驟，您將能夠有效地使用 Aspose.Cells for .NET，透過自訂文字方塊控制項來增強您的 Excel 圖表示範。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

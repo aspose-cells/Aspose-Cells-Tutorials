@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-szűrés automatizálása az Aspose.Cells .NET segítségével: Nem üres mezők automatikus szűrésének megvalósítása
 
 **Törzsadat-elemzés automatizálása**: Hatékonyan szűrheti a nem üres bejegyzéseket az Excelben a hatékony Aspose.Cells .NET-hez készült könyvtárral.
@@ -133,11 +126,3 @@ Elsajátítottad az Aspose.Cells for .NET használatának alapjait az Excel szű
 - [Az Aspose.Cells ingyenes próbaverziója](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

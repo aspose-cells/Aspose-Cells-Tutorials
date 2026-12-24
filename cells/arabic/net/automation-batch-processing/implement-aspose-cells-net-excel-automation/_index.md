@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ Aspose.Cells .NET لإنشاء مصنفات Excel وإدارتها
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة جداول البيانات بكفاءة أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. سواء كنت تُؤتمت التقارير أو تُدمج البيانات في التطبيقات، فإن إنشاء ملفات Excel ومعالجتها برمجيًا يُوفّر الوقت ويُقلّل الأخطاء. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لإنشاء مصنفات وإضافة روابط تشعبية إلى الخلايا. بنهاية هذه المقالة، ستكون مُزوّدًا بالمعرفة اللازمة لتبسيط مهام Excel في بيئة .NET.
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "outputAddingLinkToExternalFile.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 من خلال استخدام هذه الموارد، يمكنك استكشاف قدرات Aspose.Cells بشكل أكبر وتعزيز تطبيقات .NET الخاصة بك باستخدام ميزات أتمتة Excel القوية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Как встроить шрифты в HTML из DOCX – Полное �
 url: /ru/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как внедрить шрифты в HTML из DOCX – Полное руководство
 
 Когда‑нибудь задумывались **как внедрить шрифты**, конвертируя файл DOCX в HTML? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда полученный HTML выглядит отлично на их машине, но ломается на другой из‑за отсутствия нужных шрифтов. Хорошая новость: несколько строк кода позволяют внедрить каждый шрифт непосредственно в HTML, чтобы он отображался точно так же, как оригинальный документ Word — без внешних файлов шрифтов.
@@ -262,8 +258,3 @@ foreach (var file in docxFiles)
 - [Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Как извлечь шрифты из файлов Excel с помощью Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

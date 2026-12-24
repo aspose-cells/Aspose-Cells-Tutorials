@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用した Excel の描画オブジェクト イベント処理の習得
 
 ## 導入
@@ -190,12 +183,3 @@ A: 一時ライセンスでは、評価制限なしでAspose.Cellsの全機能�
 - **サポートフォーラム:** [質問する](https://forum.aspose.com/c/cells/9)
 
 今すぐこれらの機能を実装して、Excel 処理能力の変化を実感してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

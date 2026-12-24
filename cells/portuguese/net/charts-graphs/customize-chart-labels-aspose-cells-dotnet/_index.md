@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalize rótulos de gráficos do Excel com Aspose.Cells para .NET: um guia completo
 
 ## Introdução
@@ -152,12 +145,3 @@ Próximos passos? Explore mais o que o Aspose.Cells oferece, aprofundando-se em 
 - [Teste gratuito e licença temporária](https://releases.aspose.com/cells/net/)
 
 Mergulhe no mundo das soluções automatizadas do Excel com o Aspose.Cells e aprimore seus recursos de apresentação de dados hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

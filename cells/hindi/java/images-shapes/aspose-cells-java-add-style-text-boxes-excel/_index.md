@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells जावा ट्यूटोरियल: Excel में टेक्स्ट बॉक्स जोड़ना और स्टाइल करना
 
 डेटा प्रबंधन के क्षेत्र में, जानकारी को प्रभावी ढंग से प्रस्तुत करना महत्वपूर्ण है। चाहे आप विस्तृत रिपोर्ट या इंटरैक्टिव डैशबोर्ड तैयार कर रहे हों, एक अच्छी तरह से संरचित एक्सेल फ़ाइल सभी अंतर ला सकती है। यह मार्गदर्शिका आपको Aspose.Cells for Java का उपयोग करके टेक्स्ट बॉक्स जोड़ने और स्टाइल करने के बारे में बताएगी - एक शक्तिशाली लाइब्रेरी जो Microsoft Excel फ़ाइलों के साथ आपके अनुप्रयोगों को सहजता से जोड़ती है।
@@ -189,11 +182,3 @@ Aspose.Cells के साथ काम करते समय, इष्टत�
 ## संसाधन
 - [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - [Java के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

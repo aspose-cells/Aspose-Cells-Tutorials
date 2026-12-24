@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compatibiliteit van Excel-bestand programmatisch specificeren in .NET
 
 ## Invoering
@@ -248,11 +242,3 @@ Je kunt de `StringValue` eigendom van een `Cell` object om de inhoud van de cel 
 
 ### Kan ik de celopmaak aanpassen aan meer dan alleen de rijhoogte en -breedte?  
 Absoluut! Aspose.Cells biedt uitgebreide celopmaak. Je kunt lettertypen, kleuren, randen, getalnotaties en nog veel meer wijzigen via de `Style` klas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

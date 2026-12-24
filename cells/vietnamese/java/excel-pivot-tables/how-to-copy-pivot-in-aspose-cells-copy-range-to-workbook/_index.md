@@ -57,10 +57,6 @@ title: Cách sao chép pivot trong Aspose.Cells – sao chép phạm vi vào s�
 url: /vi/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép pivot trong Aspose.Cells – sao chép phạm vi vào workbook
 
 Nếu bạn cần **cách sao chép pivot** trong một tệp Excel bằng Aspose.Cells, hướng dẫn này sẽ cho bạn quy trình chính xác. Khi kết thúc tutorial, bạn sẽ có thể **sao chép phạm vi vào workbook** trong khi giữ nguyên định nghĩa của bảng pivot.
@@ -206,8 +202,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Cách Tạo Bảng Pivot trong Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cách Cập Nhật Nguồn Bảng Pivot Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Cách Triển Khai Slicer trong Bảng Pivot Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

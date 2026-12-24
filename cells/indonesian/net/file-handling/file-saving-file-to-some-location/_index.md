@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan File ke Lokasi Tertentu
 
 ## Bevezetés
@@ -111,12 +105,3 @@ Ya, Anda dapat mencoba Aspose.Cells secara gratis dengan mengakses versi uji cob
 Tentu saja! Anda dapat menemukan bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 ### Hol vásárolhatok Aspose.Cells-t?
 Anda dapat membeli lisensi Aspose.Cells [itt](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

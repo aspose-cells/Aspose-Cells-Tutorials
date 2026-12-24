@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động in Excel trong Java bằng Aspose.Cells
 
 Mở khóa sức mạnh của Aspose.Cells for Java để tự động hóa các tác vụ in Excel của bạn một cách dễ dàng. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tạo sổ làm việc từ tệp Excel, truy cập các trang tính và in cả sổ làm việc và các trang tính riêng lẻ bằng Aspose.Cells—một thư viện hàng đầu được thiết kế để xử lý các tệp Excel một cách dễ dàng.
@@ -211,11 +204,3 @@ A: Kiểm tra đường dẫn tệp và quyền của bạn. Đảm bảo rằng
 - **Mua**: [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Hãy thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: автоматизация рабочих книг Excel
 
 ## Введение
@@ -214,11 +207,3 @@ Aspose.Cells для Java можно использовать в различны
 
 3. **Поддерживаются ли другие форматы файлов Excel, помимо XLSX?**
    - Конечно! Aspose.Cells поддерживает различные форматы, включая XLS и CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

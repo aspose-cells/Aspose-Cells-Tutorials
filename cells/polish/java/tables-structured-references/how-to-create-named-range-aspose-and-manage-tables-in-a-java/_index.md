@@ -36,10 +36,6 @@ title: Jak utworzyć nazwany zakres w Aspose i zarządzać tabelami w skoroszyci
 url: /pl/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć named range aspose i zarządzać tabelami w skoroszycie Java
 
 Jeśli potrzebujesz **create named range aspose** podczas pracy z plikami Excel w Javie, ten tutorial pokazuje gotowe rozwiązanie do uruchomienia. Zobaczysz, jak dodać tabelę, nadać jej nazwę wyświetlaną, zdefiniować oddzielny named range, obsłużyć konflikt nazw i w końcu **save workbook xlsx**. Po zakończeniu będziesz mieć działający **aspose workbook example**, który możesz skopiować do swojego projektu.
@@ -193,8 +189,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zaimplementować Named Range z zakresem skoroszytu w Aspose.Cells Java dla lepszego zarządzania danymi Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Utwórz stylowany Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

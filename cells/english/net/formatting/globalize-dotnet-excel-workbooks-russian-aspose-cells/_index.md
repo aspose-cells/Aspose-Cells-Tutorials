@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Globalize .NET Excel Workbooks in Russian Using Aspose.Cells
 
 ## Introduction
@@ -210,11 +203,3 @@ Ready to implement? Try out this solution in your next project and see how it tr
 
 5. **Where can I get support if I encounter issues with Aspose.Cells?**
    Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community and professional support on common challenges.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

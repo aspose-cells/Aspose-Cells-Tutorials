@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como editar comentários encadeados do Excel usando Aspose.Cells .NET
 
 No ambiente de negócios acelerado de hoje, a colaboração eficaz é fundamental. Frequentemente, os membros da equipe deixam comentários em arquivos compartilhados do Excel para esclarecer pontos de dados ou sugerir alterações, o que resulta em uma infinidade de comentários encadeados em células cruciais. Se você procura uma maneira eficiente de gerenciar e editar esses comentários encadeados programaticamente, o Aspose.Cells .NET oferece uma solução poderosa. Este tutorial guiará você pela edição de comentários encadeados no Excel usando o Aspose.Cells para .NET.
@@ -192,11 +185,3 @@ Editar comentários encadeados no Excel com o Aspose.Cells simplifica a colabora
 - **Apoiar:** Interaja com outros desenvolvedores e obtenha suporte no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Seguindo este guia, você estará bem equipado para aproveitar o Aspose.Cells .NET e aprimorar seus aplicativos baseados em Excel. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

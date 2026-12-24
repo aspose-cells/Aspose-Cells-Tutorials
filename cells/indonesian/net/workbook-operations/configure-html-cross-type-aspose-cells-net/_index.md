@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML kereszttípus-beállítások konfigurálása az Aspose.Cells .NET-ben Excel-HTML konverzióhoz
 
 ## Bevezetés
@@ -192,12 +185,3 @@ Most már alaposan ismered a HTML kereszttípus-beállítások konfigurálását
 
 - **Dokumentáció:** [Aspose.Cells .NET dokumentáció](https://reference.aspose.com/cells/net/)
 - **Letöltés:** [Aspose.Cells letöltése .NET-hez](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

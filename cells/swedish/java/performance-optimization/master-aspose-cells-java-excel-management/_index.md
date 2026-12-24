@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv Excel-hantering i Java med Aspose.Cells: En omfattande guide
 
 ## Introduktion
@@ -211,12 +204,3 @@ Absolut! Använd `Workbook.getWorksheets().add()` för att lägga till ett nytt 
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells för Java och förbättra hur du hanterar Excel-data i dina applikationer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

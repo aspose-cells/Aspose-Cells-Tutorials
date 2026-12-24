@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellahivatkozás-konverzió elsajátítása Excelben az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Az Aspose.Cells for .NET-tel kapcsolatos további információkért és eszköz�
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Excel-műveletek elsajátításának útját még ma az Aspose.Cells segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

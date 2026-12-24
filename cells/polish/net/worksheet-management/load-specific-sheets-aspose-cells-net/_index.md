@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ładować określone arkusze za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -175,12 +168,3 @@ Więcej informacji i zasobów znajdziesz tutaj:
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś przygodę z Aspose.Cells for .NET i odkryj pełen potencjał manipulowania danymi w programie Excel w swoich aplikacjach!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

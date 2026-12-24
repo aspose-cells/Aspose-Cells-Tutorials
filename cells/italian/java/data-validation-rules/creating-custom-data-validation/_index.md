@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione di una convalida dei dati personalizzata
-
 
 ## Introduzione
 
@@ -114,11 +107,3 @@ Sì, Aspose.Cells per Java supporta vari tipi di convalida dei dati, tra cui num
 ### Aspose.Cells per Java funziona con file Excel in formati diversi?
 
 Sì, Aspose.Cells per Java supporta un'ampia gamma di formati di file Excel, tra cui XLS, XLSX, XLSM e altri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

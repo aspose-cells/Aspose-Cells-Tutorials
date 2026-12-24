@@ -24,10 +24,6 @@ title: 'Wie man WRAPCOLS verwendet: Erstellen eines zweispaltigen Layouts in C#'
 url: /de/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man WRAPCOLS verwendet: Erstellen eines Zwei‑Spalten‑Layouts in C#
 
 Haben Sie sich jemals gefragt, **wie man WRAPCOLS verwendet**, wenn Sie eine schnelle Zwei‑Spalten‑Ansicht in einem Excel‑ähnlichen Arbeitsblatt benötigen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie versuchen, eine generierte Liste in ordentliche Spalten zu teilen, ohne für jede Zelle eine Schleife zu schreiben. Die gute Nachricht? Mit der `WRAPCOLS`‑Funktion können Sie eine einzelne Formel in `A1` einfügen und Excel (oder eine kompatible Engine) die schwere Arbeit erledigen lassen.
@@ -231,8 +227,3 @@ Als Nächstes könnten Sie erkunden:
 - **Exportieren nach CSV** nach dem Aufbau des Layouts, für nachgelagerte Verarbeitung.
 
 Probieren Sie es aus, passen Sie die Spaltenzahl an und sehen Sie, wie schnell Sie komplexe Tabellenkalkulationen prototypisieren können. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

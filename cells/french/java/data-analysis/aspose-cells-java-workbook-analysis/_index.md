@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'analyse des classeurs et des feuilles de calcul en Java avec Aspose.Cells
 
 ## Introduction
@@ -207,11 +200,3 @@ Oui, vous pouvez l’intégrer à des services cloud comme AWS S3 ou Azure Blob 
 
 **Q2 : Comment gérer efficacement les grands classeurs ?**
 Envisagez d’utiliser des API de streaming et de décomposer le traitement en tâches plus petites pour gérer efficacement l’utilisation de la mémoire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

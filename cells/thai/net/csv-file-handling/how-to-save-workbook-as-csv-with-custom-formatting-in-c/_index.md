@@ -34,10 +34,6 @@ title: วิธีบันทึกเวิร์กบุ๊กเป็น 
 url: /th/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเวิร์กบุ๊กเป็น CSV พร้อมการจัดรูปแบบแบบกำหนดเองใน C#
 
 หากคุณต้องการ **บันทึกเวิร์กบุ๊กเป็น CSV** พร้อมการควบคุมความแม่นยำของทศนิยม, การใส่เครื่องหมายอัญประกาศให้ค่าต่าง ๆ, และการจัดการวันที่แบบยุคญี่ปุ่น, บทแนะนำนี้จะแสดงวิธีทำด้วย Aspose.Cells for .NET คุณจะได้เรียนรู้ **การส่งออก Excel เป็น CSV**, **การตั้งค่ารูปแบบตัวเลขใน Excel**, และ **การใส่เครื่องหมายอัญประกาศให้ค่า CSV** เพื่อให้ผลลัพธ์ตรงตามข้อกำหนดการแลกเปลี่ยนข้อมูลทั่วไป
@@ -193,8 +189,3 @@ using (MemoryStream ms = new MemoryStream())
 - [บันทึกเวิร์กบุ๊กเป็น CSV – คู่มือครบถ้วนสำหรับการส่งออก Excel เป็น CSV ด้วยการควบคุม](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [บันทึกเวิร์กบุ๊กเป็น CSV ใน C# – ส่งออก Excel เป็น CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [สร้างและบันทึกเวิร์กบุ๊ก Excel เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir hojas de Excel a SVG con Aspose.Cells Java
 
 ## Introducción
@@ -185,12 +178,3 @@ Intenta implementar estos pasos con un libro de trabajo de ejemplo de tus propio
    - Además de SVG, admite otros formatos de imagen como PNG, JPEG y PDF.
 5. **¿Cómo manejo archivos grandes de Excel en el uso de Java?**
    - Optimice la gestión de la memoria y considere el procesamiento por lotes para manejar eficientemente archivos grandes.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

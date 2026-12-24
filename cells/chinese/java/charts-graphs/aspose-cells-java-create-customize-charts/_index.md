@@ -13,12 +13,6 @@ url: /zh/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Java 生成柱状图
 
 在当今数据驱动的应用程序中，**生成柱状图** 快速且以编程方式可以将原始数字转化为清晰的可视化洞察。无论您是构建报告仪表板、分析工具，还是简单的导出功能，Aspose.Cells for Java 为您提供流畅的 API，以在不使用 Excel UI 的情况下 **创建 chart java** 项目。在本教程中，您将学习如何设置库，**填充 Excel 单元格**，添加 **图表工作表**，自定义 **图表标题**，以及最终 **导出 workbook excel** 到文件。
@@ -242,11 +236,3 @@ A: 使用 `cells.importArray()` 填充单元格，并在加载完所有数据后
 - [免费试用](https://releases.aspose.com/cells/java/)
 - [临时许可证请求](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man infogar en WAV-fil som ett OLE-objekt i Excel med Aspose.Cells .NET
 
 ## Introduktion
@@ -166,12 +159,3 @@ Redo att implementera den här lösningen i dina projekt? Testa den idag!
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

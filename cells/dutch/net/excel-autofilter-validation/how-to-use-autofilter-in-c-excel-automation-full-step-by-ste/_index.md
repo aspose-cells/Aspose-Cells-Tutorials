@@ -69,10 +69,6 @@ title: Hoe AutoFilter te gebruiken in C# Excel‑automatisering – Volledige st
 url: /nl/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe AutoFilter te gebruiken in C# Excel-automatisering – Complete gids
 
 Heb je je ooit afgevraagd **hoe je AutoFilter** kunt gebruiken wanneer je Excel‑bestanden genereert vanuit C#‑code? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze rijen moeten verbergen die niet aan een bepaalde criterium voldoen.  
@@ -290,8 +286,3 @@ Klaar voor de volgende uitdaging? Probeer:
 - [Hoe AutoFilter te implementeren in Excel met Aspose.Cells voor .NET (Data‑analysegids)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Hoe Autofilter Niet Bevat te gebruiken in Aspose.Cells .NET voor Excel Data‑analyse](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [Hoe Excel Autofilter 'EndsWith' te implementeren met Aspose.Cells voor .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

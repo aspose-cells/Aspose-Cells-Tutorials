@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'de Şekiller Nasıl Eklenir ve Şekillendirilir
 
 ## giriiş
@@ -176,11 +169,3 @@ Farklı şekil türleri ve stilleri deneyin veya kütüphaneyi dinamik Excel bel
 - **İndirmek:** Access Aspose.Cells sürümlerini serbest bırakır [Burada](https://releases.aspose.com/cells/java/).
 - **Satın almak:** Tüm özellikler için bir lisans satın almayı düşünün [Burada](https://purchase.aspose.com/buy).
 - **Destek:** Yardım isteyin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

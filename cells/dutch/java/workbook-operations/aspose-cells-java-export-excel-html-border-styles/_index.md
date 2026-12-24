@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel exporteren naar HTML met behoud van randstijlen met Aspose.Cells voor Java
 
 ## Invoering
@@ -208,11 +201,3 @@ Klaar om dieper te duiken? Probeer deze oplossingen vandaag nog in uw projecten 
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Referentiesite van Aspose](https://reference.aspose.com/cells/java/).
 - **Download**: Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/cells/java/).
 - **Aankoop**: Koop een licentie bij [Aspose Aankooppagina](https://purchase.aspose.com/temporary-license/) voor langdurig gebruik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

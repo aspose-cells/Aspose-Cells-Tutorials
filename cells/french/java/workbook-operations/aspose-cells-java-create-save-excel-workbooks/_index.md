@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java : Créer et enregistrer des classeurs Excel – Guide étape par étape
 
 ## Introduction
@@ -202,11 +195,3 @@ Pour approfondir les fonctionnalités d'Aspose.Cells, explorez des fonctionnalit
 
 2. **Puis-je utiliser Aspose.Cells avec d'autres outils de construction en plus de Maven/Gradle ?**
    - Oui, vous pouvez télécharger et ajouter manuellement des fichiers JAR au classpath de votre projet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

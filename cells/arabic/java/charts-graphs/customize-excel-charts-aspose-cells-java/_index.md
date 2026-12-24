@@ -74,10 +74,6 @@ url: /ar/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تخصيص مخططات Excel بألوان السمة باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -274,11 +270,3 @@ workbook.save(outDir + "MicrosoftTheme_out.xlsx");
 - [كيفية تطبيق السمات على سلاسل المخططات في Excel باستخدام Aspose.Cells Java](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)
 - [كيفية تغيير ألوان سمة Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)
 - [إتقان Excel مع Aspose.Cells Java: إنشاء دفتر عمل وتخصيص المخططات](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

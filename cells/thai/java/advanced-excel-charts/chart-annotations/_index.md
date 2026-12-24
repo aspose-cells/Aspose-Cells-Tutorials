@@ -45,10 +45,6 @@ url: /th/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำอธิบายแผนภูมิ
 
 ## บทนำสู่การอธิบายแผนภูมิด้วย Aspose.Cells for Java
@@ -195,11 +191,3 @@ textFrame.getText().getCharacters().setColor(Color.getRed());
 - [สร้าง Workbook & เพิ่ม Charts ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [เพิ่ม TextBox ไปยัง Excel Chart ด้วย Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
 - [ปรับแต่ง Data Labels ของ Excel Chart ด้วย Aspose.Cells for Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

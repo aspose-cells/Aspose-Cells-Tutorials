@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 透過名稱取得 Excel 工作表 C# 教學課程
 
 ## 介紹
@@ -127,11 +121,3 @@ Aspose.Cells 支援各種格式，包括 XLS、XLSX、CSV 等。
 
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以透過他們的 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

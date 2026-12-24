@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser les fichiers Excel avec Aspose.Cells Java : suppression des styles inutilisés pour des performances améliorées
 
 ## Introduction
@@ -192,11 +185,3 @@ A5 : Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cel
 - **Essai gratuit**Testez les fonctionnalités avec un essai gratuit sur [Essai gratuit d'Aspose](https://releases.aspose.com/cells/java/).
 - **Permis temporaire**:Demander un permis temporaire sur leur [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez le forum communautaire pour obtenir de l'aide à [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

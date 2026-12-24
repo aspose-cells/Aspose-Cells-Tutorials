@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET 入門
 
 ## 導入
@@ -65,12 +58,3 @@ Aspose.Cells for .NET を使用して、Excel ブックの初期化と下付き�
 
 ### [Aspose.Cells .NET でディレクトリを設定し、ワークブックを作成する](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Aspose.Cells for .NET を使用して、プロジェクトディレクトリを適切に構成し、プログラムで Excel ワークブックを作成する方法を学びます。このチュートリアルでは、.NET アプリケーションにおけるファイル整理とワークブック管理のベストプラクティスを紹介します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

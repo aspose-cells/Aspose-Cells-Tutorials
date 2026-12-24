@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekbewerkingen met Aspose.Cells in Java onder de knie krijgen
 
 ## Invoering
@@ -161,12 +154,3 @@ Klaar voor de volgende stap? Ga naar [Aspose's documentatie](https://reference.a
 - [Informatie over gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/java/)
 
 Deze uitgebreide gids biedt je de tools en kennis die je nodig hebt om je Java-applicaties met Aspose.Cells te verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

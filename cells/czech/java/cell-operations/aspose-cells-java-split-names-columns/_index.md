@@ -13,12 +13,6 @@ url: /cs/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání **aspose cells java**: Rozdělení jmen do sloupců
 
 Vítejte v našem komplexním tutoriálu **aspose cells java**. V tomto průvodci se naučíte **jak rozdělit jména**, která jsou uložena v jednom sloupci Excelu, do dvou samostatných sloupců – jméno a příjmení – pomocí výkonné funkce text‑to‑columns. Ať už čistíte seznam kontaktů, připravujete data pro import do CRM, nebo jen potřebujete rychlý způsob, jak přestrukturovat tabulky, tento tutoriál vám přesně ukáže, jak **uložit sešit xlsx** po transformaci.
@@ -172,14 +166,6 @@ A: Podporuje širokou škálu formátů souborů Excel, včetně XLSX, XLS, CSV 
 - **Dočasná licence**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Šťastné programování a užívejte si plný potenciál **aspose cells java** ve svých projektech!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des fichiers Excel
 
 ## Introduction
@@ -40,11 +34,3 @@ Apprenez à conserver les séparateurs pour les lignes vides dans Excel avec Asp
 Découvrez comment charger uniquement les feuilles visibles à partir de fichiers Excel à l’aide d’Aspose.Cells pour .NET dans ce guide étape par étape.
 ### [Créer un fichier Excel de façon programmatique en C# – tutoriel](./create-excel-file-programmatically-in-c-tutorial/)
 Apprenez à créer un fichier Excel programmé en C# avec Aspose.Cells pour .NET, étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

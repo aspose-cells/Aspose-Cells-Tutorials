@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel File Manipulation with Aspose.Cells in Java
 ## Introduction
 Working with Excel files programmatically can be challenging, especially when it comes to tasks like loading or saving documents and managing shapes within worksheets. With the powerful Aspose.Cells library in Java, these challenges become manageable and efficient. This tutorial guides you through using Aspose.Cells for Java to load and save Excel files as well as manipulate shape Z-order positions within your spreadsheets.
@@ -166,11 +159,3 @@ Ensure your output path is valid and check for sufficient permissions. Review er
 - **Free Trial:** [Start Free Trial](https://releases.aspose.com/cells/java/)
 - **Temporary License:** [Get Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose Cells Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

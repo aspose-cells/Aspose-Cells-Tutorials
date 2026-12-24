@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用した Excel のデータ検証
 
 ## 導入
@@ -239,11 +232,3 @@ workbook.Save(outputDir + "/output.out.xlsx");
 
 2. **データの変更に基づいて検証を動的に適用できますか?**
    はい、動的なデータ変更の処理にはイベント ハンドラーを使用します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

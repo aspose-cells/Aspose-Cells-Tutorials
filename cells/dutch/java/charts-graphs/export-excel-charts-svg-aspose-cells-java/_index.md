@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-grafieken exporteren als SVG met Aspose.Cells Java
 
 ## Invoering
@@ -153,11 +146,3 @@ Probeer deze functie vandaag nog uit en verbeter uw Java-gebaseerde gegevensverw
 - **Licentie kopen:** [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** [Aspose Trial](https://releases.aspose.com/cells/java/)
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε ένα όνομα καρτέλας ενός φύλλου σε HTML χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -176,11 +169,3 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 - **Άδεια Αγοράς:** Αποκτήστε μια πλήρη άδεια από [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** Ξεκινήστε με μια δωρεάν δοκιμή ή ζητήστε μια προσωρινή άδεια χρήσης στη διεύθυνση [Άδειες Aspose](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** Συμμετέχετε σε συζητήσεις και λάβετε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 17
 url: /net/excel-shape-text-modifications/specify-far-east-latin-font-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Far East & Latin Font in Excel
 
 ## Introduction
@@ -107,11 +101,3 @@ Yes, Aspose offers a free trial. You can [download it here](https://releases.asp
 You can ask for support and find valuable resources on the [Aspose forums](https://forum.aspose.com/c/cells/9).
 ### Where can I buy Aspose.Cells?
 You can purchase Aspose.Cells directly from the [Aspose website](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

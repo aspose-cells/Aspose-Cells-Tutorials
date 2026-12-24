@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammenführen und Aufheben der Zellzusammenführung in Excel
 
 ## Einführung
@@ -28,11 +22,3 @@ In unserem Tutorial zum [Aufheben der Zusammenführung verbundener Zellen in Exc
 ## Zusammenführen und Aufheben von Zellen in Excel-Tutorials
 ### [Zusammengeführte Zellen in Excel aufheben](./unmerge-merged-cells/)
 Mit Aspose.Cells für .NET können Sie zusammengeführte Zellen in Excel ganz einfach trennen. Folgen Sie unserer Schritt-für-Schritt-Anleitung, um bessere Tabellen zu erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

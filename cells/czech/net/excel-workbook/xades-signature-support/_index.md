@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora podpisů Xades
 
 ## Zavedení
@@ -131,11 +125,3 @@ Aspose.Cells podporuje různé verze frameworku .NET. Zkontrolujte [dokumentace]
 
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9) za podporu a pomoc komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

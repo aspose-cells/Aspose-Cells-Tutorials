@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importovat DataGrid do sešitu aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -185,11 +178,3 @@ Chcete-li dále prozkoumat, co Aspose.Cells nabízí, zvažte vyzkoušení jeho 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete výrazně vylepšit schopnost vaší aplikace interagovat se soubory Excelu a poskytnout tak robustní řešení pro export dat a potřeby tvorby reportů. Zkuste implementovat tohoto průvodce ve svém projektu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

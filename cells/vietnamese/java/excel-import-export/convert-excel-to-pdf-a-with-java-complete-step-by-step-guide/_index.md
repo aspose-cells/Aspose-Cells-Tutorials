@@ -32,10 +32,6 @@ title: Chuyển đổi Excel sang PDF/A bằng Java – Hướng dẫn chi tiế
 url: /vi/java/excel-import-export/convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Excel sang PDF/A bằng Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **chuyển đổi Excel sang PDF/A** và tự hỏi tại sao kết quả đôi khi không vượt qua kiểm tra hợp lệ? Bạn không phải là người duy nhất. Trong nhiều dự án doanh nghiệp, yêu cầu không chỉ là “PDF”, mà là định dạng PDF/A chuẩn lưu trữ, và việc thực hiện đúng trong Java có thể giống như việc truy đuổi một mục tiêu luôn di chuyển.
@@ -211,8 +207,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách chuyển đổi Excel sang PDF trong Java bằng Aspose.Cells: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Chuyển đổi Excel sang PDF tuân thủ bằng Aspose.Cells trong Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Aspose.Cells Java: Hướng dẫn toàn diện chuyển đổi Workbook Excel sang PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Exportar datos a Excel: poblar una plantilla a partir de un array en C#'
 url: /es/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar datos a Excel: Poblar una plantilla a partir de una matriz en C#
 
 ¿Alguna vez necesitaste **exportar datos a Excel** pero no sabías cómo convertir una matriz simple en un libro de trabajo bien formateado? No estás solo: la mayoría de los desarrolladores se topan con ese obstáculo cuando intentan compartir datos con partes interesadas no técnicas. La buena noticia es que, con unas pocas líneas de C#, puedes **cargar una plantilla de Excel**, agregar tus datos y generar al instante un **informe de Excel** que luce profesional.
@@ -228,8 +224,3 @@ Acabamos de recorrer una solución completa para **exportar datos a Excel** usan
 ¿Qué sigue? Prueba cambiar el tipo anónimo por una clase real `Order`, agrega marcadores más complejos como `${OrderDate:MM/dd/yyyy}`, o integra esta lógica en una Web API que devuelva el archivo bajo demanda. El mismo patrón funciona para facturas, hojas de inventario o cualquier salida tabular que necesites compartir.
 
 ¿Tienes preguntas o un escenario complicado? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

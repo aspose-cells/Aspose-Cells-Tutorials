@@ -72,10 +72,6 @@ title: C# ile Excel'i HTML'ye kaydederken fontları nasıl gömülür?
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML olarak kaydederken C# ile yazı tiplerini gömmek
 
 Excel çalışma kitabını HTML olarak kaydederken yazı tiplerini gömmek, tarayıcılar arasında elektronik tablolarınızın tam görünümünü korumak için yaygın bir gereksinimdir. Orijinal yazı tiplerini koruyarak Excel'i HTML'ye dışa aktarmanız gerekiyorsa, bu kılavuz size tam, çalıştırmaya hazır bir çözüm gösterir.
@@ -279,8 +275,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [C# ile Excel'i HTML'ye dışa aktarırken yazı tiplerini nasıl gömebilirsiniz](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [Excel'i HTML'ye dışa aktarırken yazı tiplerini gömme – Tam C# Kılavuzu](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [Excel'i HTML'ye kaydederken wrapcols kullanma ve yazı tiplerini gömme](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

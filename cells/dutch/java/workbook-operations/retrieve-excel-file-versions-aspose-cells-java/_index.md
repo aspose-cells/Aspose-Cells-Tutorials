@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestandsversies ophalen met Aspose.Cells voor Java: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -225,11 +218,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Probeer het vandaag no
    - Ja, je kunt gebruiken `Workbook` met een `LoadOptions` object om wachtwoorden te specificeren.
 3. **Wat zijn enkele veelvoorkomende valkuilen bij het werken met verschillende Excel-versies?**
    - Houd rekening met verschillen in specificaties voor bestandsindelingen tussen versies, zoals de verwerking van VBA-projecten of macro's.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

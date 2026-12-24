@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح ورقة عمل Excel المحمية بكلمة مرور
 
 ## مقدمة
@@ -154,11 +148,3 @@ catch (Exception ex)
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 يمكنك العثور على الدعم الذي يقوده المجتمع على [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

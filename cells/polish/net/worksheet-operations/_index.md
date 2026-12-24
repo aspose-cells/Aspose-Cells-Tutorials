@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operacje arkusza kalkulacyjnego
 
 ## Wstęp
@@ -78,11 +72,3 @@ Dowiedz się, jak dynamicznie tworzyć arkusze kalkulacyjne w Excelu przy użyci
 Dowiedz się, jak w prosty sposób zmienić nazwę arkusza w Excel przy użyciu Aspose.Cells dla .NET w języku C#.
 ### [Utwórz arkusz kalkulacyjny dla każdego elementu – Jak powielać arkusz w C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Dowiedz się, jak dynamicznie tworzyć i powielać arkusze w Excelu przy użyciu Aspose.Cells dla .NET w C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

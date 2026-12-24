@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование файлов Excel в другие форматы
 
 ## Введение
@@ -50,7 +44,6 @@ Aspose.Cells для .NET упрощает преобразование доку�
 
 ## Учебные пособия по конвертации файлов Excel в другие форматы
 ### [How to save Excel as TXT using Aspose.Cells in C#](./how-to-save-excel-as-txt-using-aspose-cells-in-c/)
-
 
 ### [Программное преобразование CSV в JSON в .NET](./converting-csv-to-json/)
 Узнайте, как преобразовать CSV в JSON в .NET с помощью Aspose.Cells. Пошаговое руководство по преобразованию данных с простыми для понимания примерами кода.
@@ -146,10 +139,3 @@ Aspose.Cells для .NET упрощает преобразование доку�
 ### [Экспорт Excel в PowerPoint с редактируемыми диаграммами в C#](./export-excel-to-powerpoint-with-editable-charts-in-c/)
 Узнайте, как экспортировать листы Excel в презентацию PowerPoint с редактируемыми диаграммами, используя C# и Aspose.Cells.
 ### [Встраивание шрифтов в SVG и экспорт Excel в PowerPoint с C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

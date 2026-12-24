@@ -54,10 +54,6 @@ title: كيفية حفظ Excel كـ PPT مع مربعات نص قابلة للت
 url: /ar/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Excel كـ PPT مع مربعات نص قابلة للتحرير في C#
 
 إذا كنت بحاجة إلى **حفظ Excel كـ PPT** مع الحفاظ على قابلية تحرير كل مربع نص وشكل، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. باستخدام Aspose.Cells for .NET يمكنك **تحويل Excel إلى PowerPoint** ببضع أسطر من الشيفرة، مع الحفاظ على التخطيط الأصلي بحيث يمكن تحرير العرض التقديمي الناتج في PowerPoint دون فقدان أي كائنات.
@@ -210,8 +206,3 @@ catch (Exception ex)
 - [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [كيفية إضافة والوصول إلى مربعات النص في Excel باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells .NET (دليل خطوة بخطوة)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

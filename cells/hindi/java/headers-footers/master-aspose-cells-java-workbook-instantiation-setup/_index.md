@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: पेज सेटअप के लिए Excel वर्कबुक को इंस्टेंटिएट करना और कॉन्फ़िगर करना
 
 ## परिचय
@@ -203,11 +196,3 @@ Aspose.Cells बुनियादी कार्यपुस्तिका �
 - **डाउनलोड करना:** नवीनतम संस्करण प्राप्त करें [Aspose का डाउनलोड पृष्ठ](https://releases.aspose.com/cells/java/).
 - **खरीदना:** सीधे लाइसेंस प्राप्त करें [Aspose का खरीद पोर्टल](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ सुविधाओं का परीक्षण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi Tanggal dalam Spreadsheet
-
 
 ## Bevezetés
 
@@ -115,11 +108,3 @@ Ya, Aspose.Cells untuk Java menawarkan berbagai fitur untuk bekerja dengan file 
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan contoh untuk Aspose.Cells untuk Java?
 
 Hivatkozhat a [Referensi API Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/) untuk dokumentasi dan contoh yang lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

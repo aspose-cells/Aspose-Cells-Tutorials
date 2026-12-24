@@ -49,10 +49,6 @@ title: Cómo incrustar fuentes en SVG al convertir archivos de Excel a SVG y Pow
 url: /es/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes en SVG al convertir archivos de Excel a SVG y PowerPoint  
 
 Si necesita **incrustar fuentes en SVG** al convertir un libro de Excel, esta guía le muestra exactamente cómo hacerlo. También aprenderá cómo **exportar un gráfico de Excel a PowerPoint**, y cómo **convertir XLSX a SVG** y **convertir XLSX a PPTX** con gráficos editables.  
@@ -284,8 +280,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo convertir gráficos de Excel a SVG usando Aspose.Cells para .NET (Guía paso a paso)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convertir gráfico de Excel a SVG Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convertir gráfico de Excel a SVG Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

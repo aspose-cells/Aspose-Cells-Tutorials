@@ -51,10 +51,6 @@ title: كيفية إعادة تسمية جدول Excel بأمان باستخدا
 url: /ar/java/tables-structured-references/how-to-safely-rename-excel-table-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إعادة تسمية جدول Excel بأمان باستخدام Aspose.Cells Java
 
 إذا كنت بحاجة إلى **إعادة تسمية جدول Excel** دون التسبب في تعارضات تسمية على مستوى المصنف، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك في Java. يمكن لـ Aspose.Cells اكتشاف تصادم الأسماء وإلقاء استثناء، لذا يجب عليك معالجة الوضع للحفاظ على استقرار المصنف.
@@ -231,8 +227,3 @@ Rename prevented: Name 'SalesData' already exists in the workbook.
 - [إتقان إدارة جداول استعلام Excel باستخدام Aspose.Cells في Java: دليل شامل](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [إدارة جداول استعلام Excel Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

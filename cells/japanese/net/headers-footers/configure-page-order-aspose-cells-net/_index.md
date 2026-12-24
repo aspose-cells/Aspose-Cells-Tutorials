@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel のページ順序を設定する方法
 
 Excelドキュメントのページ順序の設定は、特にレポートやプレゼンテーションを作成する際に、望ましいレイアウトを実現するために不可欠です。Aspose.Cells for .NETは、アプリケーション内でこのプロセスをシームレスに実行するための強力なツールを提供します。このガイドでは、Aspose.Cells for .NETを使用してページ順序を設定し、ワークブックの印刷レイアウトを正確に制御する方法について説明します。
@@ -164,11 +157,3 @@ Aspose.Cells for .NET を使用してページ順序を設定する方法を学�
 - **無料トライアルと一時ライセンス**： [リクエストはこちら](https://releases.aspose.com/cells/net/)
 
 サポートが必要な場合は、お気軽にお問い合わせください。 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

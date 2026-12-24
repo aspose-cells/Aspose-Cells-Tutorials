@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráficos do Excel para análise de dados
-
 
 ## Introdução
 
@@ -121,11 +114,3 @@ O Aspose.Cells para Java oferece suporte a uma ampla variedade de tipos de gráf
 ### Onde posso encontrar mais recursos e tutoriais sobre Aspose.Cells para Java?
 
 Para mais recursos e tutoriais sobre Aspose.Cells para Java, visite a documentação em [aqui](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

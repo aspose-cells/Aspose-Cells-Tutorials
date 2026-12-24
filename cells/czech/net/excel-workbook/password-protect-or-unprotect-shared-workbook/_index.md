@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana sdíleného sešitu heslem nebo odemčení heslem
 
 ## Zavedení
@@ -126,11 +120,3 @@ Aspose.Cells primárně podporuje .NET, ale mají knihovny i pro Javu a další 
 
 ### Jak získám podporu pro Aspose.Cells?
 Můžete se obrátit na jejich fórum podpory a požádat o pomoc: [Podpora Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

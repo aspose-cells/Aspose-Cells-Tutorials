@@ -45,10 +45,6 @@ title: ExcelをHTMLに変換する際のフォント埋め込み方法 – 完�
 url: /ja/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML に変換する際のフォント埋め込み方法 – 完全ガイド
 
 Excel から生成した HTML が元のスプレッドシートと全く同じ見た目になるように **フォントを埋め込む方法** を知りたくありませんか？ あなただけではありません。Excel ファイルを HTML に変換すると、既定の動作ではカスタムフォントが失われ、ページが味気なく不揃いに見えてしまいます。朗報です！数行の Java コードでフォントを保持でき、HTML 出力をピクセル単位で正確に再現できます。
@@ -205,8 +201,3 @@ Aspose.Cells for Java を使って **Excel を HTML に変換する際にフォ�
 - [Aspose.Cells Java で Excel ファイルからフォントを読み込み・抽出する方法 – 完全ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Aspose.Cells Java を使用した Excel から HTML への変換 – ステップバイステップガイド](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java：HTML 変換時の画像設定方法](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

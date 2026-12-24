@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 形狀和標籤訪問
 
 ## 介紹
@@ -36,11 +30,3 @@
 了解如何使用 Aspose.Cells for .NET 存取和修改 Excel 中的 OLE 物件標籤。包含程式碼範例的簡單指南。
 ### [確定 Excel 中的形狀是否為智慧藝術](./determine-smart-art-shape-excel/)
 透過本逐步指南，輕鬆學習如何使用 Aspose.Cells for .NET 檢查 Excel 中的形狀是否為 Smart Art。非常適合自動執行 Excel 任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

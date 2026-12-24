@@ -64,10 +64,6 @@ title: Java에서 Excel을 HTML로 내보내기 – 완전 단계별 가이드
 url: /ko/java/excel-import-export/export-excel-to-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Excel을 HTML로 내보내기 – 완전 단계별 가이드
 
 Java 애플리케이션에서 **export Excel to HTML**이 필요하다면, 이 튜토리얼이 전체 과정을 안내합니다. **save workbook as HTML** 방법, 고정 행 유지, 그리고 동적 템플릿 작성을 위한 스마트‑마커 옵션과 함께 **load Excel workbook Java** 하는 방법을 확인할 수 있습니다.
@@ -253,8 +249,3 @@ public class ExcelToHtmlExporter {
 - [Aspose.Cells for Java를 사용해 테두리 스타일을 유지하면서 Excel을 HTML로 내보내기](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [IStreamProvider와 Aspose.Cells for Java를 활용한 Excel을 HTML로 내보내기: 종합 가이드](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
 - [Aspose.Cells Java를 사용해 Excel 데이터를 HTML5로 내보내는 방법](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

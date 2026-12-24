@@ -24,10 +24,6 @@ title: Πώς να εισάγετε JSON σε πρότυπο Excel – Βήμα 
 url: /el/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εισάγετε JSON σε Πρότυπο Excel – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε JSON** σε ένα πρότυπο Excel χωρίς να γράψετε δεκάδες γραμμές ακατάστατου κώδικα; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδιο όταν πρέπει να τροφοδοτήσουν δυναμικά δεδομένα — όπως μια λίστα ατόμων — σε ένα προ‑σχεδιασμένο βιβλίο εργασίας. Τα καλά νέα; Με μερικά απλά βήματα μπορείτε να φορτώσετε ένα πρότυπο Excel, να ενσωματώσετε ακατέργαστο JSON και να αφήσετε τη μηχανή SmartMarker να κάνει το σκληρό κομμάτι.
@@ -198,8 +194,3 @@ namespace JsonIntoExcelDemo
 Διασχίσαμε **πώς να εισάγετε JSON** σε ένα πρότυπο Excel βήμα‑βήμα, από τη φόρτωση του προτύπου μέχρι την αποθήκευση του τελικού βιβλίου εργασίας. Τώρα διαθέτετε ένα σταθερό, έτοιμο για παραγωγή snippet που δείχνει **load excel template**, **how to populate workbook**, και **populate workbook from json** — όλα σε μια συνεκτική ροή.
 
 Δοκιμάστε το, τροποποιήστε το JSON payload, και δείτε το Aspose.Cells να κάνει το σκληρό κομμάτι για εσάς. Αν αντιμετωπίσετε δυσκολίες, επιστρέψτε στον πίνακα “Συνηθισμένα Πιθανά Προβλήματα & Συμβουλές” ή αφήστε ένα σχόλιο παρακάτω. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

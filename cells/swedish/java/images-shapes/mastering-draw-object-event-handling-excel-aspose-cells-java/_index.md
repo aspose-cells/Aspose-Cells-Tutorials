@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra händelsehantering i Draw-objekt i Excel med Aspose.Cells i Java
 
 ## Introduktion
@@ -190,12 +183,3 @@ A: En tillfällig licens ger fullständig åtkomst till Aspose.Cells-funktioner 
 - **Supportforum:** [Ställ frågor](https://forum.aspose.com/c/cells/9)
 
 Börja implementera dessa funktioner idag och se förändringen i dina Excel-hanteringsmöjligheter!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

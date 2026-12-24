@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak renderować arkusze Excela jako obrazy za pomocą Aspose.Cells dla Java
 ## Wstęp
 Czy masz problemy z wizualizacją danych Excela w aplikacjach Java? Ten przewodnik nauczy Cię, jak renderować arkusze Excela do obrazów przy użyciu potężnej biblioteki Aspose.Cells for Java. Niezależnie od tego, czy jesteś programistą ulepszającym funkcje raportowania, czy też chcesz płynnie integrować wizualizacje Excela, ten samouczek przeprowadzi Cię przez każdy krok.
@@ -145,11 +138,3 @@ Nauczyłeś się, jak renderować arkusze Excela jako obrazy za pomocą Aspose.C
 - **Bezpłatna wersja próbna:** [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 Dzięki tym narzędziom i wskazówkom będziesz na dobrej drodze do opanowania renderowania arkuszy Excela w Javie za pomocą Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

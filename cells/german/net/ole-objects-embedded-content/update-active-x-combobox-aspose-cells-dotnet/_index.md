@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So aktualisieren Sie ein ActiveX-ComboBox-Steuerelement mit Aspose.Cells für .NET
 Haben Sie Probleme mit der programmgesteuerten Aktualisierung von ActiveX-Steuerelementen in Excel-Dateien? Diese Schritt-für-Schritt-Anleitung zeigt Ihnen, wie Sie ein ComboBox-Steuerelement mit Aspose.Cells für .NET aktualisieren und so sicherstellen, dass Ihre Anwendung dynamische Daten effizient verarbeiten kann.
 
@@ -172,11 +165,3 @@ A5: Obwohl die Version sehr vielseitig ist, sollten Sie darauf achten, dass sie 
 - **Kostenlose Testversion**: [Aspose-Freigabe](https://releases.aspose.com/cells/net/)
 - **Antrag auf eine temporäre Lizenz**: [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

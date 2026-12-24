@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw szerokość widoku kolumny w pikselach za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -85,11 +79,3 @@ Tak! Aspose.Cells jest zaprojektowany do wydajnego obsługiwania dużych plików
 Oczywiście! Możesz otrzymać bezpłatną wersję próbną Aspose.Cells [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć pomoc i wsparcie?
 Aby uzyskać pomoc, sprawdź forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

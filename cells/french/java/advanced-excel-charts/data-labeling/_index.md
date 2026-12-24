@@ -65,12 +65,6 @@ url: /fr/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un PDF à partir d'un classeur Excel et ajouter des libellés avec Aspose.Cells pour Java
 
 Dans ce tutoriel, vous apprendrez **comment créer un PDF à partir d'Excel** de façon programmatique en utilisant Aspose.Cells pour Java. Nous parcourrons la création d'un nouveau classeur Excel, l'ajout d'une ligne d'en-tête, l'étiquetage des colonnes, l'insertion d'images, et enfin l'exportation de la feuille vers un document PDF. Un étiquetage approprié transforme les nombres bruts en informations significatives, rendant vos feuilles de calcul plus faciles à lire, analyser et partager avec les parties prenantes.
@@ -250,11 +244,3 @@ Vous disposez maintenant d'un guide complet, de bout en bout, pour **créer des 
 - [Créer et accéder aux feuilles Excel, ajouter des signets PDF avec Aspose.Cells pour Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Enregistrer un fichier Excel Java avec Aspose.Cells – Maîtriser l'automatisation des classeurs](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

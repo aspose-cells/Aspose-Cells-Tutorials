@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में बहु-पंक्ति हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -195,11 +188,3 @@ A5: परिवर्तनों का निरीक्षण करने 
 - **सहायता**किसी भी समस्या के लिए, के माध्यम से संपर्क करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
 
 Aspose.Cells for Java के साथ अपनी समझ और क्षमताओं को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

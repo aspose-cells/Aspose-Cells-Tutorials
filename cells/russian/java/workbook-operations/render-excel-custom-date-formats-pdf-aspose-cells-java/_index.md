@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное преобразование Excel в PDF с пользовательскими форматами дат с помощью Aspose.Cells для Java
 ## Введение
 Возникли проблемы с ручным преобразованием файлов Excel в PDF-файлы, сохраняющие пользовательские форматы дат? Оптимизируйте этот процесс без усилий с помощью **Aspose.Cells для Java**В этом руководстве показано, как эффективно автоматизировать преобразование, гарантируя, что представление данных останется неизменным.
@@ -139,11 +132,3 @@ A5: Посетите форумы Aspose для получения помощи 
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 Следуя этому руководству, вы теперь сможете оптимизировать процессы преобразования документов с помощью Aspose.Cells для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

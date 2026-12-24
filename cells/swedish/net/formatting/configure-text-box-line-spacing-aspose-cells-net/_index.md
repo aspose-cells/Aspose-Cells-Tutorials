@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfigurera radavstånd i textrutor med Aspose.Cells .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -157,11 +150,3 @@ Nästa steg kan innefatta att integrera dessa tekniker i större databehandlings
 
 5. **Hur formaterar jag text i en form?**
    - Åtkomst till `TextBody` egenskapen för formen för att ändra textegenskaper som radavstånd, som visas i den här handledningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

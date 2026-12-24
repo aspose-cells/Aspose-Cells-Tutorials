@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξασκηθείτε στον χειρισμό πολλαπλών γραμμών στο Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -195,11 +188,3 @@ A5: Αποθηκεύστε και ανοίξτε το βιβλίο εργασί�
 - **Υποστήριξη**: Για οποιοδήποτε πρόβλημα, επικοινωνήστε μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόηση και τις δυνατότητές σας με το Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

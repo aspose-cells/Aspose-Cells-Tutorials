@@ -65,10 +65,6 @@ url: /vi/java/advanced-features/excel-external-links-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách cập nhật liên kết ngoại của Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -235,11 +231,3 @@ A: Gọi `setAbsolutePath()` với đường dẫn cơ sở đúng để giải 
 - [Cách tìm liên kết ngoại ẩn trong sổ làm việc Excel bằng Aspose.Cells cho Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [Sửa đổi kết nối dữ liệu Excel bằng Aspose.Cells cho Java – Hướng dẫn từng bước](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
 - [Cách cập nhật nguồn Pivot Table Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Шифрование и защита книги Excel с помощью Aspose.Cells Java: подробное руководство
 
 ## Введение
@@ -179,11 +172,3 @@ workbook.save(outDir + "EncryptingFiles_out.xls"); // Сохранить заш�
    - Убедитесь, что у них правильный пароль, и проверьте, нужно ли установить какие-либо дополнительные разрешения.
 3. **Могу ли я использовать Aspose.Cells для пакетной обработки файлов?**
    - Да, он поддерживает пакетные операции, что может значительно повысить производительность при обработке нескольких файлов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

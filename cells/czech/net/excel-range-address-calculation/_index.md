@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výpočet rozsahu a adres v Excelu
 
 ## Zavedení
@@ -27,17 +21,8 @@ Chtěli jste někdy sloučit několik nesousedních buněk do jedné oblasti? Fu
 
 Dále si povíme o základech manipulace s rozsahy! Už jste se někdy ocitli ztraceni v moři dat a snažili se zjistit, kde se co nachází? Návod na... [Získání adresy, počtu buněk a posunu pro celý rozsah aplikace Excel](./get-address-cell-count-and-offset-for-entire-excel-range/) je navržen tak, aby vám pomohl znovu se orientovat v Excelu. Rozebereme, jak načíst adresu rozsahu, spočítat počet buněk, které zahrnuje, a rychle a přesně vypočítat posuny. Představte si to jako GPS pro svá data – už žádné hádání, kde se co nachází. Do konce této příručky nejen pochopíte teorii, ale také se seznámíte s praktickými příklady, které ukazují reálné aplikace.
 
-
 ## Výukové programy pro výpočet rozsahu a adres v Excelu
 ### [Vytvoření sjednocené oblasti buněk v Excelu](./create-union-range-of-cells-in-excel/)
 Naučte se, jak v Excelu pomocí Aspose.Cells pro .NET vytvořit sjednocenou oblast buněk v jednoduchých krocích. Zlepšete si programově znalosti Excelu.
 ### [Získání adresy, počtu buněk a posunu pro celý rozsah aplikace Excel](./get-address-cell-count-and-offset-for-entire-excel-range/)
 Naučte se, jak manipulovat s oblastmi v Excelu pomocí Aspose.Cells pro .NET. Získejte přehled o adresách, posunech a dalších funkcích v našem snadném tutoriálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

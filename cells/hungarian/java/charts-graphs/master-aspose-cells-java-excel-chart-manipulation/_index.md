@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Egyszerűsítse az Excel diagramok kezelését fejlesztők és elemzők számára
 
 ## Bevezetés
@@ -193,11 +186,3 @@ További kutatásért és részletes információkért:
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Ennek az oktatóanyagnak a követésével jó úton haladsz afelé, hogy jártas legyél az Aspose.Cells for Java használatában, és gyerekjátékká tegyél az Excel diagramok kezelését a projektjeidben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

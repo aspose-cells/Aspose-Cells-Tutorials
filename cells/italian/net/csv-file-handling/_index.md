@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei file CSV
 
 ## Introduzione
@@ -27,7 +23,6 @@ Immagina di organizzare una festa: devi sapere quanti ospiti arriveranno, quali 
 
 Per ulteriori approfondimenti, non esitate a consultare i nostri tutorial dettagliati su [apertura di file CSV](./csv-file-opening-csv-files/) E [utilizzando i parser preferiti](./csv-file-opening-csv-files-with-preferred-parser/)Buona programmazione e che la tua gestione dei CSV sia sempre efficiente!
 
-
 ## Tutorial sulla gestione dei file CSV
 ### [Apertura di file CSV](./csv-file-opening-csv-files/)
 Scopri come aprire file CSV utilizzando Aspose.Cells per .NET con la nostra guida completa e passo passo. Manipolazione dei dati master.
@@ -42,16 +37,10 @@ Impara a creare un nuovo workbook e salvarlo come file CSV usando Aspose.Cells p
 ### [Come creare CSV da Excel usando Aspose.Cells in C#](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 Impara a generare file CSV da un workbook Excel con Aspose.Cells per .NET in C#.
 
-
-
-
 ### [Come esportare un workbook Excel in CSV con Aspose.Cells in C#](./how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 Impara a esportare un workbook Excel in formato CSV usando Aspose.Cells per .NET in C#.
 ### [Come esportare Excel in CSV in C# con Aspose.Cells](./how-to-export-excel-to-csv-in-c-with-aspose-cells/)
 Impara a esportare file Excel in CSV usando Aspose.Cells per .NET passo dopo passo.
-
-
-
 
 ### [Esporta tabella in CSV – Guida completa C# con formati numerici personalizzati](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 Impara a esportare una tabella in CSV usando Aspose.Cells per .NET, con formati numerici personalizzati in C#.
@@ -79,10 +68,3 @@ Impara a salvare una cartella di lavoro Excel come file CSV passo dopo passo usa
 Impara a salvare una cartella di lavoro in CSV mantenendo formattazioni personalizzate con Aspose.Cells per .NET in C#.
 ### [Come salvare una cartella di lavoro come CSV e formattare le celle](./how-to-save-workbook-as-csv-and-format-cells/)
 Impara a salvare una cartella di lavoro come CSV e formattare le celle con Aspose.Cells per .NET in C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

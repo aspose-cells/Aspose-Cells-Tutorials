@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi celle e intervalli nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -104,11 +98,3 @@ Per proteggere l'intero foglio, è sufficiente utilizzare il `Protect()` metodo 
 Assolutamente! Puoi aggiungere tutti gli intervalli modificabili di cui hai bisogno chiamando `allowRanges.Add()` più volte.
 ### Quali altre funzionalità di sicurezza offre Aspose.Cells?
 Aspose.Cells supporta diverse funzionalità di sicurezza, come la crittografia delle cartelle di lavoro, l'impostazione di password per i file e la protezione di celle e fogli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

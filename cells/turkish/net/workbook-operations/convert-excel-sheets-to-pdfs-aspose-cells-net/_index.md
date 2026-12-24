@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Sayfalarını PDF'lere Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -200,11 +193,3 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel çalışma sayfalarının a
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Artık Aspose.Cells for .NET kullanarak Excel sayfalarını PDF'lere dönüştürme bilgisine sahip olduğunuza göre, iş akışınızı bugün otomatikleştirmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

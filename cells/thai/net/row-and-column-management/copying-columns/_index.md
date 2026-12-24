@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกคอลัมน์โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -86,11 +80,3 @@ Aspose.Cells สำหรับ .NET นำเสนอโซลูชันท�
 ใช่แล้ว ด้วยการโหลดสมุดงานแยกกัน คุณสามารถคัดลอกข้อมูลจากแผ่นงานของสมุดงานหนึ่งไปยังอีกสมุดงานหนึ่งได้อย่างง่ายดาย
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?  
 คุณสามารถเยี่ยมชม [ฟอรั่มสนับสนุน Aspose.Cells](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือและคำแนะนำ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

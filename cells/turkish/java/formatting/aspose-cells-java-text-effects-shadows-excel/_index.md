@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de Aspose.Cells Java ile Ana Metin Efektleri Gölgeleri
 
 ## Excel Sunumlarını Biçimlendirme: Şekillere ve Metin Kutularına Dinamik Gölgeler Ekleme
@@ -201,11 +194,3 @@ C5: Evet, belleği etkin bir şekilde yönetmek ve efektleri yalnızca gerekli y
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

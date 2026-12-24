@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez l'insertion et l'enregistrement de données Excel avec Aspose.Cells .NET : guide étape par étape
 ## Introduction
 Gérer manuellement des fichiers Excel peut être fastidieux et source d'erreurs. Automatisez des tâches comme l'insertion de lignes ou la mise à jour de données grâce à Aspose.Cells pour .NET, une puissante bibliothèque qui simplifie ces processus. Ce guide vous aidera à automatiser la manipulation de classeurs en ouvrant des fichiers, en insérant des lignes et en enregistrant les modifications efficacement.
@@ -131,11 +124,3 @@ Les performances peuvent varier en fonction de la taille de l'ensemble de donné
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Rejoignez le forum Aspose](https://forum.aspose.com/c/cells/9)
 Prêt à prendre le contrôle de votre automatisation Excel ? Commencez à mettre en œuvre ces techniques dès aujourd'hui et optimisez vos processus de gestion des données !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

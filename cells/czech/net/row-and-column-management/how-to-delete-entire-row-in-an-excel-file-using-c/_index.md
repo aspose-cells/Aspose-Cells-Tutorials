@@ -36,10 +36,6 @@ title: Jak smazat celý řádek v souboru Excel pomocí C#
 url: /cs/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazat celý řádek v souboru Excel pomocí C#
 
 Pokud potřebujete **smazat celý řádek** v sešitu Excel, tento průvodce vám přesně ukáže, jak to provést pomocí C#. Ať už čistíte importovaná data nebo vytváříte nástroj pro reportování, níže uvedené kroky vám umožní odstranit řádek podle jeho indexu a uložit výsledek bez ztráty ostatních dat.
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak smazat řádek v Excelu pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Ochrana hlavičkového řádku v Excelu](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Efektivní správa řádků v Excelu pomocí Aspose.Cells pro Java: Vkládání a mazání řádků](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

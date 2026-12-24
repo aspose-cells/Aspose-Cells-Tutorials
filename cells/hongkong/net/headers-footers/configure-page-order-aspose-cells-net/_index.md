@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 設定 Excel 中的頁面順序
 
 配置 Excel 文件的頁面順序對於實現所需的佈局至關重要，尤其是在準備報告或簡報時。 Aspose.Cells for .NET 提供了強大的工具，使此過程在您的應用程式中無縫實現。本指南將引導您使用 Aspose.Cells for .NET 配置頁面順序設置，以確保對工作簿的列印佈局進行精確控制。
@@ -164,11 +157,3 @@ namespace PageOrderExample
 - **免費試用和臨時許可證**： [在此請求](https://releases.aspose.com/cells/net/)
 
 如需支持，請隨時透過 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

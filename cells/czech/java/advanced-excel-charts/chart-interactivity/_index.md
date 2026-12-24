@@ -48,12 +48,6 @@ url: /cs/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání popisků dat do grafu Excel a změna typu grafu – Aspose.Cells Java
 
 Interaktivní grafy dávají vašim Excelovým reportům novou úroveň přehledu a **jak přidat tooltipy** umožňují okamžité čtení informací. V tomto tutoriálu se naučíte, jak **přidat popisky dat do grafu Excel**, **změnit typ grafu** a vytvořit interaktivní Java řešení s Aspose.Cells. Také vám ukážeme, jak přidat tooltipy a jednoduchý drill‑down hypertextový odkaz, aby si vaše publikum mohlo data podrobně prozkoumat.
@@ -208,12 +202,3 @@ Nyní víte, jak **přidat popisky dat do grafu Excel**, **změnit typ grafu Exc
 - [Jak upravit grafy Excel a popisky dat pomocí Aspose.Cells pro Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extrahování popisků os grafu Excel pomocí Aspose.Cells Java: Kompletní průvodce](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Vytvoření bublinových grafů v Excelu pomocí Aspose.Cells pro Java: krok za krokem](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

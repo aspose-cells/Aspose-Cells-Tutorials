@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Dış Bağlantılarını Ustalaştırma
 
 ## giriiş
@@ -168,12 +161,3 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri projelerinizde uygulamay
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuz, Aspose.Cells for .NET ile Excel çalışma kitaplarını yönetme sanatında ustalaşmanıza yardımcı olacaktır. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

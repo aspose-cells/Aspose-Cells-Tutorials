@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik Penyamaran Data
-
 
 ## Bevezetés
 
@@ -131,11 +124,3 @@ Dampak kinerja dari penyamaran data sangat bergantung pada kompleksitas kumpulan
 ### Bagaimana saya dapat mempelajari lebih lanjut tentang praktik terbaik penyembunyian data?
 
 Untuk mengeksplorasi praktik terbaik untuk penyembunyian data dan keamanan data, pertimbangkan untuk merujuk pada pedoman khusus industri dan berkonsultasi dengan pakar keamanan data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

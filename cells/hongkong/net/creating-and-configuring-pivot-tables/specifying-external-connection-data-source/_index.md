@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中指定外部連線資料來源
 
 ## 介紹
@@ -90,11 +84,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員以�
 是的！ Aspose.Cells 提供讀取、修改和建立資料透視表以及與外部資料來源互動的功能。
 ### 如何取得 Aspose.Cells 的臨時授權？  
 您可以申請 [此處為臨時駕照](https://purchase.aspose.com/temporary-license/) 用於評估目的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

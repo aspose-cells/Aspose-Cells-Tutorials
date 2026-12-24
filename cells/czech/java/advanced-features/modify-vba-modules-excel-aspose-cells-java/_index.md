@@ -12,12 +12,6 @@ url: /cs/java/advanced-features/modify-vba-modules-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst a upravit VBA moduly v sešitu Excel pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -212,14 +206,6 @@ Ukázali jsme, jak **aspose cells vba** umožňuje načíst sešit Excel, získa
 - [Free Trial Version](https://releases.aspose.com/cells/java/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

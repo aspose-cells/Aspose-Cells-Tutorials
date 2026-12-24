@@ -62,10 +62,6 @@ title: Tạo sổ làm việc Excel mới – Hướng dẫn xuất Unicode và 
 url: /vi/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Làm Việc Excel Mới – Hướng Dẫn Xuất Unicode & XPS
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo sổ làm việc excel mới** có thể xử lý các ký tự đặc biệt và vẫn có thể in ra dưới dạng tệp XPS? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần lưu một glyph Unicode—như một kanji Nhật Bản kèm selector biến thể—trong một ô Excel, rồi xuất nó thành tài liệu XPS chất lượng cao.  
@@ -240,14 +236,8 @@ Có câu hỏi hoặc trường hợp sử dụng thú vị? Để lại bình l
 
 ![Ảnh chụp màn hình đầu ra XPS hiển thị ký tự Unicode đặc biệt – tạo sổ làm việc excel mới](/images/xps-unicode-output.png)
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

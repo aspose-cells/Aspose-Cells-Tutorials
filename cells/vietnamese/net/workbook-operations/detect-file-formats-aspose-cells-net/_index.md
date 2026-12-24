@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ phát hiện định dạng tệp với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -189,11 +182,3 @@ Sẵn sàng nâng cao ứng dụng .NET của bạn? Hãy thử triển khai cá
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

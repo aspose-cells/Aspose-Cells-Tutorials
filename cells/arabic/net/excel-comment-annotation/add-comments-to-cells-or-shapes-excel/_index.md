@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليقات إلى الخلايا أو الأشكال في Excel
 
 ## مقدمة
@@ -114,11 +108,3 @@ workbook.Save(dataDir + "book1.out.xls");
 يمكنك الحصول على الدعم من خلال زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9).
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟
 يمكن الحصول على ترخيص مؤقت من [صفحة ترخيص Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

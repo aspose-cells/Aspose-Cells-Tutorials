@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить цифровую подпись к уже подписанному файлу Excel
 
 ## Введение
@@ -158,11 +152,3 @@ Aspose.Cells поддерживает различные форматы, вкл�
 
 ### Как получить временную лицензию для Aspose.Cells?
 Вы можете запросить временную лицензию у [Страница покупки Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Access 데이터베이스와 Excel 통합
 
 ## 소개
@@ -199,12 +192,3 @@ wd.Workbook.Save(outputDir + "output.xlsx");
 
 - **선적 서류 비치**: [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)
 - **다운로드**: [Aspose.Cells 출시](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

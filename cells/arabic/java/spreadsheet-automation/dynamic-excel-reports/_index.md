@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقارير Excel الديناميكية
-
 
 تُعد تقارير Excel الديناميكية وسيلة فعّالة لعرض البيانات، حيث يُمكنها التكيف والتحديث مع تغيرها. في هذا الدليل، سنستكشف كيفية إنشاء تقارير Excel ديناميكية باستخدام واجهة برمجة تطبيقات Aspose.Cells لـ Java. 
 
@@ -88,7 +81,6 @@ worksheet.calculateFormula(true);
 
 الآن، لديك الأساس لإنشاء تقارير ديناميكية مصممة خصيصًا لتلبية احتياجاتك. جرّب ميزات مختلفة، وستكون على الطريق الصحيح لإنشاء تقارير Excel فعّالة ومستندة إلى البيانات.
 
-
 ## الأسئلة الشائعة
 
 ### 1. ما هي ميزة استخدام Aspose.Cells لـ Java؟
@@ -110,12 +102,3 @@ worksheet.calculateFormula(true);
 ### 5. هل يمكنني تصدير التقارير الديناميكية إلى تنسيقات أخرى؟
 
 نعم، يسمح لك Aspose.Cells for Java بتصدير تقارير Excel الديناميكية إلى تنسيقات مختلفة، بما في ذلك PDF وHTML والمزيد، لتسهيل المشاركة والتوزيع.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

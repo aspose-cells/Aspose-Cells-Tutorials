@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mezisoučet a výpočet v Excelu
 
 ## Zavedení
@@ -34,11 +28,3 @@ Přemýšleli jste někdy, odkud ten otravný vzorec čerpá svá data? Ruční 
 Naučte se, jak vytvářet mezisoučty v Excelu pomocí Aspose.Cells pro .NET s tímto jednoduchým podrobným návodem.
 ### [Sledování precedentů v Excelu](./tracing-precedents-in-excel/)
 Naučte se, jak sledovat precedenty v Excelu s Aspose.Cells pro .NET! Objevte podrobné tutoriály s kódem, které vám pomohou zlepšit vaše dovednosti v práci s tabulkami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

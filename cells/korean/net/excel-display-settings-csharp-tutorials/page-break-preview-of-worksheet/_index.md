@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 페이지 나누기 미리보기
 
 ## 소개
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### 새 C# 파일 만들기
 
 Visual Studio나 IDE를 열고 새 C# 파일을 만드세요(아직 만들지 않았다면). 여기에 구현 코드를 작성하겠습니다.
-
 
 이제 Excel 파일에서 페이지 나누기 미리 보기를 활성화하는 코드를 단계별로 분석해 보겠습니다.
 
@@ -135,11 +128,3 @@ Aspose.Cells는 개발자가 Microsoft Excel을 설치하지 않고도 Excel 파
 
 ### 여러 워크시트에 페이지 나누기 미리보기를 적용할 수 있나요?
 네, 통합 문서의 워크시트를 반복하여 각 워크시트에 동일한 속성을 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

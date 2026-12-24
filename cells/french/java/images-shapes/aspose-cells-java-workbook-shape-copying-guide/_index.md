@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des classeurs et la copie de formes avec Aspose.Cells pour Java
 
 ## Introduction
@@ -183,11 +176,3 @@ Aspose.Cells pour Java peut être utilisé dans divers scénarios :
 Lorsque vous travaillez avec de grands classeurs ou des formes complexes :
 - Optimisez l'utilisation de la mémoire en exploitant les API de streaming d'Aspose.Cells pour gérer efficacement les fichiers volumineux.
 - Réduisez le nombre d’opérations de forme en les regroupant lorsque cela est possible, réduisant ainsi le temps de traitement et la consommation de ressources.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

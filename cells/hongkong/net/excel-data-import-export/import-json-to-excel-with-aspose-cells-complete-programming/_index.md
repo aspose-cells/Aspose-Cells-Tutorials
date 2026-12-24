@@ -44,10 +44,6 @@ title: 使用 Aspose.Cells 匯入 JSON 至 Excel – 完整程式設計指南
 url: /zh-hant/net/excel-data-import-export/import-json-to-excel-with-aspose-cells-complete-programming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯入 JSON 至 Excel – 完整程式指南
 
 有沒有想過 **如何在不自行編寫解析器的情況下匯入 JSON 至 Excel**？你並不孤單。許多開發者在需要將 JSON 資料轉成整齊的試算表以供報表或資料分析時，常會卡關。好消息是？使用 Aspose.Cells，你只需要幾行程式碼就能 **將 JSON 轉換為 XLSX**，而且整個過程既快速又具型別安全性。
@@ -296,8 +292,3 @@ Console.WriteLine($"First imported name: {firstName}");
 - [使用 Aspose.Cells for Java 高效匯入 JSON 至 Excel：完整指南](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [使用 Aspose.Cells Java 匯入 JSON 資料至 Excel：完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [使用 Aspose.Cells for .NET 輕鬆匯入 JSON 至 Excel](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

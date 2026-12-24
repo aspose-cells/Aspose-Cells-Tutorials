@@ -22,10 +22,6 @@ title: 在 C# 中将表导出为 CSV – 完整指南
 url: /zh/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出表格为 CSV – 完整编程指南
 
 是否曾需要 **将表格导出为 CSV**，但不确定该使用哪些选项？你并不孤单。在许多实际应用中，你会需要将结构化表格中的数据提取出来，供只能识别纯文本 CSV 文件的系统使用。
@@ -207,8 +203,3 @@ csvWorkbook.Save(@"C:\Exports\converted.xlsx");
 | **文件路径不可写** | 抛出 `UnauthorizedAccessException`。 | 检查目标文件夹是否存在且进程拥有写入权限。 |
 
 > **记住：** **导出表格为 CSV** 属于 I/O 密集型操作，而非 CPU 密集型。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

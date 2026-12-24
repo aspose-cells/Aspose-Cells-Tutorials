@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kalkylblad i Designer-kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -103,12 +97,3 @@ Ja, du kan ange positionen med hjälp av `Insert` metod snarare än `Add()`.
 Absolut! Ställ bara in `Name` egendomen tillhörande `Worksheet` invända mot det nya namnet.
 ### 5. Kräver Aspose.Cells att Microsoft Excel är installerat?
 Nej, Aspose.Cells är ett fristående bibliotek, så det finns inget behov av att ha Excel installerat på din dator.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

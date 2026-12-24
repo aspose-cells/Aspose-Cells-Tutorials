@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het beheersen van externe koppelingsformules in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -185,11 +178,3 @@ A5: De limiet is afhankelijk van de Excel-versie en de systeembronnen. Overweeg 
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java/)
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Informatie over gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

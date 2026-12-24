@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wstawić kolumnę do programu Excel za pomocą Aspose.Cells .NET: kompleksowy przewodnik
 
 szybko zmieniającym się świecie biznesu automatyzacja zadań może zaoszczędzić czas i zmniejszyć liczbę błędów. Manipulowanie plikami Excel programowo jest kluczową umiejętnością, szczególnie w przypadku generowania raportów lub aktualizacji danych finansowych. Ten kompleksowy przewodnik pokaże Ci, jak używać Aspose.Cells dla .NET do efektywnego wstawiania kolumn do pliku Excel.
@@ -159,12 +152,3 @@ Nauczyłeś się, jak wstawiać kolumny do pliku Excela za pomocą Aspose.Cells 
 - **Wsparcie**Dołącz do [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności. 
 
 Rozpocznij przygodę z Aspose.Cells już dziś i odblokuj potężne możliwości automatyzacji w programie Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

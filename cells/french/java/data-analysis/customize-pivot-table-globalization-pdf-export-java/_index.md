@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personnaliser la globalisation des tableaux croisés dynamiques et l'exportation PDF en Java avec Aspose.Cells
 
 ## Introduction
@@ -188,12 +181,3 @@ Prêt à mettre en œuvre ces solutions ? Commencez dès aujourd'hui par tester
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Passez à l’étape suivante de votre parcours de gestion des données avec Aspose.Cells pour Java !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

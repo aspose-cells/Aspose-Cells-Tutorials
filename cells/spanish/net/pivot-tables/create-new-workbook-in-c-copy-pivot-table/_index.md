@@ -47,10 +47,6 @@ title: Crear nuevo libro de trabajo en C# – Copiar tabla dinámica
 url: /es/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo libro de trabajo en C# – Copiar tabla dinámica
 
 ¿Alguna vez necesitaste **create new workbook** en C# solo para mover una porción de datos que incluye una tabla dinámica? No eres el único. En muchos flujos de informes tomas un puñado de filas, quizá algunas columnas, y esperas que la pivot permanezca exactamente como estaba—sin referencias rotas, sin cálculos faltantes.  
@@ -242,7 +238,6 @@ A: Usa las sobrecargas de `CopyRows`/`CopyColumns` que aceptan un objeto `CopyOp
 
 Acabamos de repasar un escenario de **create new workbook** que **copy pivot table**, **preserve pivot table**, y **export selected range**—todo en puro C#
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -250,8 +245,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear una nueva tabla dinámica programáticamente en .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [Cómo cambiar los datos de origen de una tabla dinámica usando Aspose.Cells para .NET | Guía de análisis de datos](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Cómo gestionar la compatibilidad de tablas dinámicas de Excel con Aspose.Cells para .NET | Guía de análisis de datos](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

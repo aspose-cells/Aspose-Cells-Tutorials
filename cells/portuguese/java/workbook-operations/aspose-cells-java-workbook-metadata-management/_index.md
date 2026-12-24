@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de metadados de pastas de trabalho em Java com Aspose.Cells
 
 ## Introdução
@@ -179,11 +172,3 @@ A5: Visita [Fórum de suporte da Aspose](https://forum.aspose.com/c/cells/9) par
 - **Teste gratuito:** Comece com um teste gratuito para testar os recursos do Aspose.Cells.
 - **Licença temporária:** Solicite uma licença temporária para avaliação aprofundada.
 - **Apoiar:** Acesse o suporte comunitário e profissional por meio do [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

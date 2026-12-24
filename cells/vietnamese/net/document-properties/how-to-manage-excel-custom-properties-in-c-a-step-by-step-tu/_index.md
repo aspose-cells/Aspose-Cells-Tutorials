@@ -56,10 +56,6 @@ title: Cách quản lý thuộc tính tùy chỉnh của Excel trong C# – hư�
 url: /vi/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn tùy chỉnh thuộc tính Excel – hướng dẫn đầy đủ cho lập trình viên C#
 
 Nếu bạn cần lưu trữ siêu dữ liệu như tên người đánh giá, số phiên bản, hoặc mã dự án bên trong một workbook Excel, **hướng dẫn tùy chỉnh thuộc tính Excel** này sẽ chỉ cho bạn cách thực hiện bằng C#. Khi kết thúc hướng dẫn, bạn sẽ có thể thêm, truy xuất và lưu trữ các thuộc tính tùy chỉnh trong tệp *.xlsb* bằng thư viện Aspose.Cells.
@@ -258,8 +254,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo Workbook Excel – Thêm Thuộc tính Tùy chỉnh và Lưu dưới dạng XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Cách Truy cập Thuộc tính Tài liệu Tùy chỉnh trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Thành thạo Thuộc tính Tùy chỉnh Excel bằng Aspose.Cells .NET để Quản lý Dữ liệu Nâng cao](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

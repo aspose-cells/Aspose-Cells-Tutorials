@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Veri Çıkarımında Ustalaşma: .NET için Aspose.Cells Kullanarak Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -189,11 +182,3 @@ Hücre değerlerinin uyumlu olduğundan emin olun `Double` tür dönüşümlerin
 
 **2. Aspose.Cells kullanarak sayısal olmayan verileri dışa aktarabilir miyim?**
 Evet, uyumluluk için uygun veri tiplerini kullanın veya bunları dizelere dönüştürün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

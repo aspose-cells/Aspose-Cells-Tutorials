@@ -70,10 +70,6 @@ title: Создать рабочую книгу Excel в Python и устано�
 url: /ru/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание рабочей книги Excel в Python и установка фона ячейки
 
 Создайте рабочую книгу Excel в Python и примените условное форматирование всего несколькими строками кода. В этом руководстве показано, **как создавать файлы Excel** программно, задавать цвет фона ячейки, автоматически подгонять ширину столбцов Excel и заполнять даты в Excel с помощью библиотеки Aspose.Cells.
@@ -235,8 +231,3 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

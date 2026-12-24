@@ -80,10 +80,6 @@ url: /th/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบแกน Excel อย่างอัตโนมัติด้วย Aspose.Cells สำหรับ Java
 
 ### บทนำ
@@ -271,12 +267,3 @@ A: ใช้ `WorkbookSettings` เพื่อเปิดการโหลด
 - [วิธีการเปลี่ยนป้ายข้อมูลแผนภูมิและแก้ไขแผนภูมิ Excel ด้วย Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [สร้าง Excel Workbook ด้วย Java ด้วย Aspose.Cells – การสร้างเวิร์กบุ๊กและการปรับแต่งแผนภูมิ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [การวิเคราะห์แผนภูมิ Excel ด้วย Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

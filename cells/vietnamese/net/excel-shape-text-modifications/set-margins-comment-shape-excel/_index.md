@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập lề cho chú thích hoặc hình dạng trong Excel
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Bạn có thể mua giấy phép Aspose.Cells bằng cách truy cập vào đây
 Chắc chắn rồi! Aspose.Cells tích hợp dễ dàng vào các dự án .NET và API của nó rất đơn giản.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được hỗ trợ thông qua Aspose [diễn đàn](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

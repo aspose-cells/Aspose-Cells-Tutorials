@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funzionalità di impostazione della pagina del foglio di lavoro
 
 ## Introduzione
@@ -82,11 +76,3 @@ Scopri come impostare l'area di stampa in un foglio di lavoro Excel utilizzando 
 Scopri come implementare la qualità di stampa per i fogli di lavoro in Aspose.Cells per .NET in questa guida semplice da seguire. Perfetta per gestire i documenti Excel in modo efficiente.
 ### [Implementa il titolo di stampa nel foglio di lavoro](./implement-print-title/)
 Scopri come implementare i titoli di stampa nei fogli di lavoro Excel con Aspose.Cells per .NET seguendo questo semplice tutorial passo dopo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

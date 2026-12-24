@@ -67,10 +67,6 @@ title: JavaでExcelをTXTにエクスポートする – 完全ステップバ�
 url: /ja/java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでExcelをTXTにエクスポートする – 完全ステップバイステップガイド
 
 **ExcelをTXTにエクスポートする方法**で数値精度が失われることに悩んだことはありませんか？レガシーシステム向けにプレーンテキストのダンプが必要だったり、特定の有効数字を要求する科学的パイプラインにデータを供給したりするケースがあります。このチュートリアルでは、**完全に実行可能なJavaサンプル**を使ってその方法を詳しく解説します。さらに、**有効数字の設定方法**、**Excelをテキストファイルとして保存**、そしてAspose.Cellsを使用した**ブックをTXTとして保存**の手順も紹介します。
@@ -291,8 +287,3 @@ public class ExportExcelToTxtDemo {
 - [Excelファイルをさまざまな形式で保存する方法（Aspose.Cells Java）](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Aspose.Cells for JavaでExcelをCSVとしてロード・保存する方法：包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells JavaでExcelをHTMLにエクスポートする方法 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

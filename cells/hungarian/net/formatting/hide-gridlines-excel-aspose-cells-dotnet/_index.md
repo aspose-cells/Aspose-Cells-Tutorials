@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Rácsvonalak elrejtése Excelben az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -151,12 +143,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan használhatod az Aspose.Cells for .
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdj el kísérletezni az Aspose.Cells-szel még ma, és emeld a következő szintre az Excel fájlkezelésedet!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

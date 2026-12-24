@@ -19,10 +19,6 @@ title: 將日期時間寫入 Excel – C# 開發者完整指南
 url: /zh-hant/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將日期時間寫入 Excel – C# 開發者完整指南
 
 有沒有曾經需要 **將日期時間寫入 Excel**，卻不確定哪個 API 呼叫才能真正儲存為 Excel 日期？你並非唯一遇到這個問題的人。在許多企業工具中，我們必須把 C# 的 `DateTime` 放入試算表，而結果必須像真正的 Excel 日期一樣——可排序、可篩選，且能用於樞紐分析表。
@@ -176,8 +172,3 @@ With these four steps you can safely **insert date into worksheet** regardless o
 Feel free to experiment—swap the Japanese era for the Gregorian calendar, change the target cell, or output to a different file format (CSV, ODS). The core idea stays the same: parse, convert, and **write datetime to Excel** with confidence.
 
 Happy coding, and may your spreadsheets always sort correctly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

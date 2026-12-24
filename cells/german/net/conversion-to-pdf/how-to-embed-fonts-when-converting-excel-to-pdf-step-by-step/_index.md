@@ -69,10 +69,6 @@ title: Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Sch
 url: /de/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Vollständiges Tutorial
 
 Haben Sie sich schon einmal gefragt, **wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet**, damit die Ausgabe exakt wie die ursprüngliche Tabelle aussieht? Sie sind nicht allein – fehlende oder ersetzte Schriftarten sind ein häufiges Ärgernis, besonders wenn Sie PDFs mit Kollegen teilen, die dieselben Schriftarten nicht installiert haben. In diesem Leitfaden zeigen wir Ihnen eine kompakte, voll funktionsfähige Lösung, die nicht nur **Excel zu PDF konvertiert**, sondern auch garantiert, dass die Schriftarten mit der Datei reisen.
@@ -257,8 +253,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriftarten speichern mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel‑Arbeitsmappe PDF benutzerdefinierte Schriftarten Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel‑Workbook PDF Schriftarten personnalisées Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

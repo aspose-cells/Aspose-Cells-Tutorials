@@ -54,10 +54,6 @@ title: Zapisz Excel jako HTML – Kompletny przewodnik po eksporcie Excela z for
 url: /pl/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Excel jako HTML – Kompletny przewodnik po eksporcie Excela z formatowaniem
 
 Zastanawiałeś się kiedyś, jak **zapisać Excel jako HTML** bez utraty kolorów, obramowań czy formatów liczb? Nie jesteś jedyny. W wielu scenariuszach raportowania potrzebny jest widok skoroszytu gotowy do wyświetlenia w przeglądarce, a najszybszym sposobem jest bezpośredni eksport pliku do HTML.  
@@ -276,8 +272,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Eksportowanie Excela do HTML zachowując style obramowań przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [Konwersja HTML do Excela przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

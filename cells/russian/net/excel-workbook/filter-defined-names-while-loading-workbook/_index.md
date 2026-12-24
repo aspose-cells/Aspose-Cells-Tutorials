@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Фильтрация определенных имен при загрузке рабочей книги
 
 ## Введение
@@ -115,11 +109,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 
 ### Где я могу найти больше примеров и документации?
 Подробную документацию и дополнительные примеры можно найти на странице справки Aspose.Cells. [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

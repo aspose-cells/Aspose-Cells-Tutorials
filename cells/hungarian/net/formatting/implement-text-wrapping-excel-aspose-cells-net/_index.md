@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegkörnyezet implementálása Excelben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -220,11 +213,3 @@ V5: Segítséget kérhet az Aspose fórumon, ahol a közösség tagjai és szak�
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Most, hogy minden eszközzel és tudással rendelkezel, próbáld meg szövegkörnyezetbe csomagolni az Excel-projekteidet az Aspose.Cells for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

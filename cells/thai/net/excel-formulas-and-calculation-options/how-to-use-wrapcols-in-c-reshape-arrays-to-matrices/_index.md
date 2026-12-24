@@ -45,10 +45,6 @@ title: วิธีใช้ WRAPCOLS ใน C# – แปลงอาร์เ�
 url: /th/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ WRAPCOLS ใน C# – แปลงอาร์เรย์เป็นเมทริกซ์
 
 เคยสงสัย **how to use WRAPCOLS** บ้างไหมเมื่อคุณต้องการแปลงรายการตัวเลขแบนเป็นตารางที่เรียบร้อย? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายามแปลงรายการ 1‑มิติเป็นกริด 2‑มิติโดยไม่ต้องเขียนโค้ดวนลูปมากมาย ข่าวดีคือ? ฟังก์ชัน WRAPCOLS (บางครั้งเรียกว่า wrap columns function) ทำงานหนักทั้งหมดในบรรทัดเดียว และคุณสามารถใส่ลงในเวิร์กบุ๊ก Excel จาก C# ได้โดยตรง.
@@ -203,15 +199,8 @@ workbook.CalculateFormula();
 
 ## ตัวอย่างการทำงานเต็ม (พร้อมคัดลอก‑วาง)
 
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อแสดงช่วงเซลล์เป็นป้ายข้อมูลในแผนภูมิ](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อจัดกลุ่มแถวและคอลัมน์ใน Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [วิธีใช้ฟังก์ชัน IF ของ Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

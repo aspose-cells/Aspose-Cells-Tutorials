@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vylepšení vizuálů v Excelu: Použití efektů odrazu na tvary pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -189,12 +182,3 @@ A5: Navštivte fórum Aspose a odkazy na dokumentaci uvedené v sekci zdrojů, k
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose zdarma](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

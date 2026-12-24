@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírovací list v Excelu
 
 ## Zavedení
@@ -47,11 +41,3 @@ Aspose.Cells pro .NET nabízí výkonné funkce pro manipulaci s Excelovými sou
 | [Vytvořit duplicitní detailní listy v Excelu pomocí C#](./create-duplicated-detail-sheets-in-excel-using-c/) | Naučte se, jak v C# vytvořit duplicitní detailní listy v Excelu pomocí Aspose.Cells. |  
 | [Kopírování sešitu v C# – Export tabulky do jiného listu](./copy-workbook-in-c-export-table-to-another-worksheet/) | Naučte se, jak exportovat tabulku do jiného listu v sešitu pomocí Aspose.Cells pro .NET v C#. |  
 | [Kopírování listu s kontingenční tabulkou v C# pomocí Aspose.Cells](./copy-worksheet-with-pivot-in-c-using-aspose-cells/) | Naučte se, jak zkopírovat list s kontingenční tabulkou v C# pomocí Aspose.Cells. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

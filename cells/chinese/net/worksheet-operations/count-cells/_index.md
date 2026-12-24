@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 计算工作表中单元格的数量
 
 ## 介绍
@@ -83,12 +77,3 @@ Aspose.Cells 是一个用于在 .NET 应用程序中创建和操作 Excel 文件
 您可以在 [Aspose 文档页面](https://reference。aspose.com/cells/net/).
 ### 如何获得 Aspose.Cells 的支持？
 您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

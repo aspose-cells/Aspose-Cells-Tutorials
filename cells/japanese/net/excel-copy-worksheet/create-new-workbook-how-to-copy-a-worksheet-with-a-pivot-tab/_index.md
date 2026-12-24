@@ -20,10 +20,6 @@ title: 新規ブック作成 – ピボットテーブル付きワークシー�
 url: /ja/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しいブックの作成 – ワークシートとピボットテーブルのコピー（C#）
 
 これまでに、**新しいブックを作成**して、最初から作り直すことなく既製のピボットテーブルを含むブックが必要だったことはありませんか？ あなただけではありません。多くのレポートシナリオでは、複雑なピボットを持つマスターファイル（`src.xlsx`）があり、クライアントや別システム向けにクリーンなコピー（`dest.xlsx`）を配布したいことがあります。 良いニュースは？ たった2行の C# で実現でき、この記事でその手順を詳しく解説します。
@@ -251,8 +247,3 @@ namespace CopyPivotDemo
 - Aspose.Cells の `WorkbookDesigner` を活用し、テンプレートベースのレポート生成に挑戦する。
 
 ぜひ試してみて、パスを調整しながらクリーンでピボット対応のブックを簡単に配布できることを実感してください。エッジケースやライセンスに関する質問があればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hindari Halaman Kosong dalam Output PDF di Aspose.Cells
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Ya, Aspose.Cells dirancang untuk menangani buku kerja besar secara efisien tanpa
 Letöltheted innen: [weboldal](https://releases.aspose.com/cells/net/).
 ### Bagaimana cara menggunakan Aspose.Cells dalam proyek saya?
 Setelah mengunduh, Anda dapat menyertakan Aspose.Cells dalam proyek Anda melalui NuGet Package Manager atau dengan menambahkan referensi langsung ke DLL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

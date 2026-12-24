@@ -43,10 +43,6 @@ title: Создание листов из списка – руководств
 url: /ru/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание листов из списка – руководство по шаблону Excel на C#
 
 Когда‑нибудь вам нужно было **create worksheets from list**, но вы не знали, как превратить простую коллекцию в полноценный файл Excel? Вы не одиноки. Во многих сценариях отчётности или HR вы начинаете с единственного шаблона, передаёте ему список отделов и ожидаете новый лист для каждой записи — и всё без ручного копирования листов.
@@ -278,8 +274,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

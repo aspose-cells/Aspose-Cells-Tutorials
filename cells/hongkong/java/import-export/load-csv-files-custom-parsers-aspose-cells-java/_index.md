@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 Java 中使用自訂解析器載入 CSV 文件
 
 ## 介紹
@@ -242,12 +235,3 @@
 
 5. **如果遇到問題，我可以在哪裡找到支援？**
    - 訪問 [Aspose 論壇](https://forum.aspose.com/) 尋求社區專家的協助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

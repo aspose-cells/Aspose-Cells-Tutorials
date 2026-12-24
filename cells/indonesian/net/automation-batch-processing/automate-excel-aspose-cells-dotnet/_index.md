@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Excel dengan Aspose.Cells di .NET
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Kami telah membahas cara menggunakan Aspose.Cells untuk .NET guna mengotomatiska
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk lebih meningkatkan pemahaman dan kemampuan Anda dengan Aspose.Cells untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

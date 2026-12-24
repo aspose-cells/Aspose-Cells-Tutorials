@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo bloquear celdas y proteger hojas en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -147,11 +140,3 @@ En este tutorial, exploramos cómo bloquear celdas individuales y proteger hojas
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Implemente estas funciones hoy y mejore la seguridad de sus libros de Excel utilizando Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

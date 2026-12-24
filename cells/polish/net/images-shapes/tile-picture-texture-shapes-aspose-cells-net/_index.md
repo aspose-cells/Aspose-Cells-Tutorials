@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kafelkować obraz jako teksturę wewnątrz kształtów za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -150,11 +143,3 @@ tym samouczku przyjrzeliśmy się, jak używać Aspose.Cells dla .NET do kafelko
 - **Kup licencję:** [Kup Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Wypróbuj za darmo lub uzyskaj tymczasową licencję](https://releases.aspose.com/cells/net/)
 - **Forum wsparcia:** [Wsparcie społeczności Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatação personalizada de números e datas no Excel
 
 ## Introdução
@@ -69,13 +65,6 @@ Aprenda a criar uma pasta de trabalho Excel em C# aplicando formatação numéri
 ### [Definir Formato Personalizado de Célula em C# – Guia Completo para Gravar e Ler Datas no Excel](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 Aprenda a definir formatos personalizados de células e a gravar e ler datas no Excel usando C# com Aspose.Cells.
 
-
-
-
-
-
-
-
 ### [Converter string para DateTime em C# – Gravar e ler datas no Excel](./convert-string-to-datetime-in-c-write-read-dates-in-excel/)
 Aprenda a converter strings em objetos DateTime e manipular datas ao gravar e ler planilhas do Excel usando Aspose.Cells para .NET.
 ### [Como criar uma pasta de trabalho e converter string para data em C#](./how-to-create-workbook-and-convert-string-to-date-in-c/)
@@ -103,10 +92,3 @@ Aprenda a definir o formato numérico de células e converter datas japonesas em
 
 ### [Definir formato de moeda ao importar dados para o Excel usando C#](./set-currency-format-while-importing-data-into-excel-using-c/)
 Aprenda a definir o formato de moeda ao importar dados para planilhas Excel usando C# com Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

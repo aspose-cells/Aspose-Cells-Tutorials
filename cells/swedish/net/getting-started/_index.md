@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komma igång med Aspose.Cells för .NET
 
 ## Introduktion
@@ -65,12 +58,3 @@ Upptäck specialiserade tekniker för att initiera Excel-arbetsböcker och till�
 
 ### [Konfigurera kataloger och skapa arbetsböcker med Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Lär dig hur du strukturerar dina projektkataloger korrekt och skapar Excel-arbetsböcker programmatiskt med Aspose.Cells för .NET. Den här handledningen visar bästa praxis för filorganisation och arbetsbokshantering i .NET-applikationer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Munkalap kötése a GridJS-hez Pythonban – Teljes lépésről‑lépés
 url: /hu/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap összekapcsolása a GridJS-szel Pythonban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **bind worksheet to GridJS** anélkül, hogy JavaScript akrobáziákkal kellene küzdened? Nem vagy egyedül. Sok Python fejlesztőnek gyors megoldásra van szüksége, hogy egy Excel‑táblát elegáns, kliens‑oldali táblázattá alakítson, és a `cells` munkafüzet és a `gridjs` Python wrapper kombinációja ezt egyszerűvé teszi.
@@ -223,8 +219,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

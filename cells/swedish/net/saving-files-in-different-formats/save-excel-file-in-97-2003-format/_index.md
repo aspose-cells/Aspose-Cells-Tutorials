@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel-fil i 97-2003-format
 
 ## Introduktion
@@ -81,11 +75,3 @@ Ja, du kan prova det med en gratis provperiod tillgänglig [här](https://releas
 Du kan spara Excel-filer i olika format som XLS, XLSX, CSV, PDF och mer.
 ### Var kan jag få support för Aspose.Cells?
 Besök [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

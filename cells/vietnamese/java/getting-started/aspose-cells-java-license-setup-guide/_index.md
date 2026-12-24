@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai và xác minh giấy phép Java của Aspose.Cells: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Sẵn sàng triển khai các giải pháp này trong dự án của bạn? Hãy
 - **Mua**Khám phá các tùy chọn mua hàng và đường dẫn nâng cấp tại [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời thông qua các liên kết được cung cấp.
 - **Ủng hộ**: Cần giúp đỡ? [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) là nguồn thông tin hữu ích của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyegarkan dan Menghitung Item dalam Tabel Pivot di .NET
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Anda dapat menemukan dokumentasi lengkap di [Situs referensi Aspose](https://ref
 Aspose.Cells mendukung berbagai format, termasuk XLSX, XLS, CSV, PDF, dan banyak lagi.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat mencari bantuan di forum komunitas yang tersedia untuk Aspose.Cells [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

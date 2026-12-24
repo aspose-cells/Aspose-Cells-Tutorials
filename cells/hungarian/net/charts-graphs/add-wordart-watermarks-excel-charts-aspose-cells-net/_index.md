@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # WordArt vízjelek hozzáadása Excel-diagramokhoz az Aspose.Cells .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -191,11 +184,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan adhatunk WordArt vízjeleke
 - [Ingyenes próbaverzió és ideiglenes licenc információk](https://releases.aspose.com/cells/net/)
 
 Az útmutató követésével most már alaposan megértheted, hogyan használhatod az Aspose.Cells-t WordArt vízjelek hozzáadásához Excel-diagramokhoz .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

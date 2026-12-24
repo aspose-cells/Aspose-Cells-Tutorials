@@ -59,10 +59,6 @@ title: Hur man duplicerar ett Excel‑ark och behåller pivottabeller intakta i 
 url: /sv/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du duplicerar ett Excel‑ark och behåller pivottabeller intakta i Java
 
 Om du behöver **duplicera ett Excel‑ark** medan du behåller varje pivottabell intakt, visar den här guiden exakt hur du gör. Du får se en kortfattad lösning som kopierar ett ark, kopierar ett specifikt område och till och med kopierar en pivottabell till en annan arbetsbok—allt i ren Java med Aspose.Cells.
@@ -215,8 +211,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur du duplicerar arbetsblad och bevarar pivottabeller i Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [Hur du kopierar pivottabell i Java – Komplett Aspose.Cells‑guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Hur du kopierar område och bevarar en pivottabell i Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

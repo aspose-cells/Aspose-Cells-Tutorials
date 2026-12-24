@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter un vérificateur de version pour Aspose.Cells en C# : guide complet
 
 ## Introduction
@@ -147,11 +140,3 @@ Ce tutoriel explique comment configurer et utiliser un vérificateur de version 
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide complet, vous pourrez intégrer Aspose.Cells pour .NET de manière transparente à vos projets et maintenir un système robuste. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

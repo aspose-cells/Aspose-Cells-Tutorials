@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Obsługa ostrzeżeń programu Excel w środowisku .NET z wywołaniami zwrotnymi Aspose.Cells
 
 ## Wstęp
@@ -179,12 +172,3 @@ Gotowy na ulepszenie swojej aplikacji? Zanurz się głębiej w dokumentacji Aspo
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla .NET, możesz znacznie poprawić swoje możliwości obsługi plików Excel dzięki skutecznemu zarządzaniu ostrzeżeniami. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

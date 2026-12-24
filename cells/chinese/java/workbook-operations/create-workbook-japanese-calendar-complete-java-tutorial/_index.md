@@ -28,10 +28,6 @@ title: 创建工作簿日本日历 – 完整 Java 教程
 url: /zh/java/workbook-operations/create-workbook-japanese-calendar-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建工作簿日语日历 – 完整 Java 教程
 
 是否曾想过如何 **create workbook japanese calendar** 条目而不被地区设置的怪癖绊倒？你并不是唯一有此困惑的人。当你需要在 Excel 文件中存储像 *Reiwa 3/05/01* 这样的日期时，普通的公历解析根本不适用。
@@ -184,8 +180,3 @@ public class JapaneseEraDateExample {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java Display Version – Create Shared Workbook](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

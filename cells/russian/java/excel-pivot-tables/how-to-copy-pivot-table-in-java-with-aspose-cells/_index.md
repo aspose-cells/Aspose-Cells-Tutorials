@@ -36,10 +36,6 @@ title: Как скопировать сводную таблицу в Java с п
 url: /ru/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать сводную таблицу в Java с помощью Aspose.Cells
 
 Если вам нужно **скопировать сводную таблицу** из одной книги в другую, это руководство покажет, как сделать это в Java. Независимо от того, создаёте ли вы движок отчётов или переносите данные, вы увидите надёжный способ сохранить кэш сводной таблицы, её поля и форматирование.
@@ -190,8 +186,3 @@ System.out.println("Destination fields: " + destPt.getFields().size());
 - [Как скопировать диапазон и сохранить сводную таблицу в Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Как скопировать сводную таблицу между листами в Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
 - [Как скопировать сводную таблицу в новую книгу в Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

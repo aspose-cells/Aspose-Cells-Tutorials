@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία μερικών αθροισμάτων στο Excel
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ workbook.Save(dataDir + "output.out.xls");
 Μπορείτε [δοκιμάστε μια δωρεάν δοκιμή](https://releases.aspose.com/) του Aspose.Cells για να εξερευνήσετε τα χαρακτηριστικά του πριν αποφασίσετε να το αγοράσετε.
 ### Ποιες επιλογές υποστήριξης είναι διαθέσιμες;
 Για οποιοδήποτε πρόβλημα, μπορείτε να επισκεφθείτε την [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για να λάβετε βοήθεια και να μοιραστείτε πληροφορίες με μια κοινότητα χρηστών και προγραμματιστών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

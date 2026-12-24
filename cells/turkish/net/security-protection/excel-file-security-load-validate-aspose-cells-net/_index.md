@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Dosya Güvenliği: .NET için Aspose.Cells ile Parolaları Yükleyin ve Doğrulayın
 ## giriiş
 Günümüzün veri odaklı ortamında, hassas bilgileri güvence altına almak hayati önem taşır. Finansal raporları veya gizli proje belgelerini yönetirken, Excel dosyalarınızı yetkisiz erişime karşı korumak son derece önemlidir. Bu eğitim, güvenliği sorunsuz bir şekilde artırmak için Aspose.Cells for .NET kullanarak şifrelenmiş Excel çalışma kitaplarını yükleme ve parolaları doğrulama konusunda size rehberlik eder.
@@ -122,11 +115,3 @@ Uygulamaya hazır mısınız? Bu teknikleri deneyin ve Excel dosya yönetiminizi
 - **Ücretsiz Deneme**: [Aspose.Cells'i Ücretsiz Deneyin](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

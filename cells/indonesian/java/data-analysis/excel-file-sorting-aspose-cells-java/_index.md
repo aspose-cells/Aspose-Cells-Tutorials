@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengurutkan File Excel Berdasarkan Warna Sel Menggunakan Aspose.Cells Java: Panduan Lengkap
 
 ## Bevezetés
@@ -180,11 +173,3 @@ Jelajahi fitur tambahan Aspose.Cells, seperti pemfilteran data dan pembuatan bag
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells hari ini dan ubah cara Anda menangani file Excel di Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

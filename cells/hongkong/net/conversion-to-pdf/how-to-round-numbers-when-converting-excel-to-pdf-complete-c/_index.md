@@ -61,10 +61,6 @@ title: Excel 轉 PDF 時如何四捨五入數字 – 完整 C# 指南
 url: /zh-hant/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 Excel 轉換為 PDF 時四捨五入數字 – 完整 C# 指南
 
 有沒有想過在將 Excel 活頁簿轉換為 PDF 時**如何四捨五入數字**？您並非唯一有此需求的開發者——在處理財務數字或科學資料時，常需要保持數值整潔或易於閱讀，而預設的轉換方式可能會產生一長串難以處理的小數。  
@@ -246,8 +242,3 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 - [如何使用 Aspose.Cells for .NET 將 Excel 轉換為 PDF/A（完整指南）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 匯出 Excel 圖表至 PDF：逐步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 將 Excel 檔案的特定頁面儲存為 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

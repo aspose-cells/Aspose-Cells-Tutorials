@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση αναδίπλωσης κειμένου στο Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -220,11 +213,3 @@ A5: Μπορείτε να ζητήσετε βοήθεια από το φόρου
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9)
 
 Τώρα που έχετε όλα τα εργαλεία και τις γνώσεις, δοκιμάστε να εφαρμόσετε την αναδίπλωση κειμένου στα έργα σας στο Excel με το Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

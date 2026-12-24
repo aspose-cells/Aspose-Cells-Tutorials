@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल उप-योग और गणना
 
 ## परिचय
@@ -34,11 +28,3 @@
 इस आसान चरण-दर-चरण ट्यूटोरियल के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में उप-योग बनाना सीखें।
 ### [एक्सेल में पूर्ववर्ती उदाहरणों का अनुरेखण](./tracing-precedents-in-excel/)
 .NET के लिए Aspose.Cells के साथ Excel में मिसालों का पता लगाना सीखें! अपने स्प्रेडशीट कौशल को बढ़ाने वाले चरण-दर-चरण कोड ट्यूटोरियल खोजें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

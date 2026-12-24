@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení výšky všech řádků v Excelu pomocí Aspose.Cells
 
 ## Zavedení
@@ -95,11 +89,3 @@ Rozhodně! Výšku konkrétních řádků můžete nastavit pomocí `Cells.SetRo
 Ano, Aspose.Cells lze použít v jakémkoli .NET frameworku, což z něj činí všestranný nástroj pro různé aplikační scénáře.
 ### Jak mohu získat podporu pro Aspose.Cells?
 Můžete vyhledat pomoc nebo se zeptat na [Fórum Aspose](https://forum.aspose.com/c/cells/9) věnováno uživatelům Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

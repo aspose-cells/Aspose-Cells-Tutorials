@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating and Styling Pivot Table Cells with Aspose.Cells for .NET
 
 ## Introduction
@@ -193,11 +186,3 @@ Try implementing this solution in your next project, and see how it enhances you
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you can effectively use Aspose.Cells for .NET to enhance the presentation and functionality of your pivot tables. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

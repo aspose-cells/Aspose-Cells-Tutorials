@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 통합 문서 자동 복구 설정 최적화
 
 ## 소개
@@ -139,11 +132,3 @@ A5: 방문 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 커뮤니�
 - **Aspose.Cells 다운로드:** 최신 버전을 받으세요 [Aspose의 릴리스 페이지](https://releases.aspose.com/cells/net/).
 - **구매 및 라이센스:** 전체 액세스를 위해 방문하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스:** 무료 체험판으로 시작하거나 임시 라이센스를 받으세요. [Aspose의 라이선스 페이지](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

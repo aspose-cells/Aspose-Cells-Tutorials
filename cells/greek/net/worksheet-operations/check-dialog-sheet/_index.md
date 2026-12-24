@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος εάν το φύλλο εργασίας είναι φύλλο διαλόγου
 
 ## Εισαγωγή
@@ -133,12 +127,3 @@ Console.WriteLine("FindIfWorksheetIsDialogSheet executed successfully.");
 
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να λάβετε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Excel-Arbeitsmappe mit Aspose.Cells erstellen – Vollständige Anleitung
 url: /de/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen – Vollständiges Aspose.Cells‑Tutorial
 
 Haben Sie schon einmal versucht, **create excel workbook** programmgesteuert zu erstellen, und sind dabei an Grenzen gestoßen, weil die Ausgabe schlicht wirkte oder das PDF seine Schriftarten verlor? Sie sind nicht allein. In vielen realen Projekten – denken Sie an monatliche Verkaufsberichte oder automatisierte Finanz‑Dashboards – benötigen Sie ein professionell gestaltetes Tabellenblatt **und** ein PDF, das das Corporate Branding respektiert.  
@@ -228,7 +224,6 @@ Ja – Aspose.Cells unterstützt .NET Framework 4.0 und neuer, sodass das glei
 
 Sie wissen jetzt, wie man mit Aspose.Cells **create excel workbook**, **apply table style**, **save as xlsx** und **export excel to pdf** durchführt, während **embed fonts pdf** für zuverlässige, standardkonforme Ausgaben eingebettet wird. Dieser End‑zu‑End‑Prozess deckt das Wesentliche ab
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -236,8 +231,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

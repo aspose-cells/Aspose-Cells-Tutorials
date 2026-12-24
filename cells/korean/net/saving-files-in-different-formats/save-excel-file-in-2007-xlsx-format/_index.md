@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일을 2007 xlsx 형식으로 저장
 
 ## 소개
@@ -67,11 +61,3 @@ Aspose.Cells에 대한 예제와 자세한 정보는 설명서에서 확인할 �
 네, Aspose.Cells는 Visual Studio뿐만 아니라 모든 .NET 호환 환경에서 사용할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 커뮤니티 지원을 통해 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

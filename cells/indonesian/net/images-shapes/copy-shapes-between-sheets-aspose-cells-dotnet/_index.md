@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyalin Bentuk Antar Lembar Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -146,11 +139,3 @@ Siap menerapkan apa yang telah Anda pelajari? Cobalah menerapkan teknik-teknik i
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Jelajahi sumber daya ini untuk fungsionalitas dan dukungan lebih lanjut!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

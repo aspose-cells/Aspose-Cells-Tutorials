@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thema's in grafiek toepassen
 
 ## Invoering
@@ -170,11 +164,3 @@ Absoluut! Je kunt doorlussen `worksheet.Charts` en pas thema's toe indien nodig.
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 kunt ondersteuning krijgen en contact maken met een community van gebruikers [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

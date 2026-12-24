@@ -48,10 +48,6 @@ title: Cómo incrustar fuentes en HTML al guardar un libro de trabajo
 url: /es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes en HTML al guardar un libro de trabajo
 
 Si necesitas **cómo incrustar fuentes en HTML** al exportar una hoja de cálculo, este tutorial te muestra una solución completa, lista para ejecutar. Ya sea que estés construyendo un portal de informes o una vista de análisis del lado del cliente, incrustar fuentes garantiza que el HTML renderizado se vea exactamente como el libro de trabajo original, sin importar las fuentes instaladas en el visor.
@@ -292,8 +288,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo incrustar fuentes en HTML – Guía completa en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Cómo exportar Excel a HTML – Guía paso a paso](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Cómo incrustar fuentes en PDF – Guardar libro de trabajo como PDF en C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

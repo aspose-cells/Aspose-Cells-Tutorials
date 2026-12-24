@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: collegare le proprietà del documento in Excel
 
 **Introduzione**
@@ -197,11 +190,3 @@ Per esplorare ulteriormente le capacità di Aspose.Cells, valuta la possibilità
 - **Forum di supporto**: Interagisci con altri utenti ed esperti su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora ulteriormente, implementa in modo creativo e continua a migliorare le tue applicazioni basate su Excel con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

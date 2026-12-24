@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # جداول البيانات المحورية الرئيسية في .NET باستخدام Aspose.Cells: دليل شامل
 
 ## مقدمة
@@ -193,12 +186,3 @@ wb.Save(outputDir + "/outputSpecifyAbsolutePositionOfPivotItem.xlsx");
 ## موارد
 - **التوثيق:** [مرجع Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **تحميل:** [Aspose.Cells لـ .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

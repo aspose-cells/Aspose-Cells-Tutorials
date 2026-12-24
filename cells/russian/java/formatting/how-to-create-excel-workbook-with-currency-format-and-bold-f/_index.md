@@ -60,10 +60,6 @@ title: Как создать Excel‑книгу с форматом валюты
 url: /ru/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Excel‑книгу с форматом валюты и полужирным шрифтом в Java
 
 Если вам нужно **создать Excel‑книгу** программно, это руководство покажет, как это сделать. Мы пройдемся по созданию книги, применению формата валюты, добавлению полужирного шрифта и использованию функции **how to import style** в Aspose.Cells, чтобы каждая импортированная ячейка выглядела одинаково.
@@ -255,8 +251,3 @@ public class StyleArrayImportTutorial {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать и сохранить книгу Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -172,11 +165,3 @@ A5: Посетите их официальную документацию по �
 - **Поддерживать**: Присоединяйтесь к обсуждениям на [Форум Aspose](https://forum.aspose.com/c/cells/9) для поддержки сообщества. 
 
 Начните свой путь по созданию динамических решений Excel с помощью Aspose.Cells для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

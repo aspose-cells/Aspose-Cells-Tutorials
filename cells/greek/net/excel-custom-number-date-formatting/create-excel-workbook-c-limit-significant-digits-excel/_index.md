@@ -29,10 +29,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Περ�
 url: /el/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook C# – Περιορισμός Σημαντικών Ψηφίων Excel
 
 Έχετε ποτέ χρειαστεί να **create excel workbook c#** αλλά δεν ήξερες πώς να διατηρήσεις τους αριθμούς τακτικούς; Δεν είστε ο μόνος. Όταν βάζετε ένα ακατέργαστο double σε ένα κελί, το Excel δείχνει κάθε δεκαδική θέση — ιδανικό για επιστήμονες, όχι τόσο για επιχειρηματικές αναφορές.  
@@ -164,8 +160,3 @@ class Program
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

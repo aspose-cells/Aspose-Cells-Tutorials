@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 分页符
 
 ## 介绍
@@ -35,11 +29,3 @@
 | [Excel 添加分页符](./excel-add-page-breaks/) 在本分步指南中学习如何使用 Aspose.Cells for .NET 在 Excel 中轻松添加分页符。简化您的电子表格。|  
 | [Excel 清除所有分页符](./excel-clear-all-page-breaks/) 探索使用 Aspose.Cells for .NET 清除 Excel 中所有分页符的简易指南。按照我们的分步教程快速获得结果。|  
 | [Excel 删除特定分页符](./excel-remove-specific-page-break/) 通过这份全面的分步指南，轻松了解如何使用 Aspose.Cells for .NET 从 Excel 文件中删除特定的分页符。|  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

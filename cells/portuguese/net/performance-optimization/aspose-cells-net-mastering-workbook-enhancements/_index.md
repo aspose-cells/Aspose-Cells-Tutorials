@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a pasta de trabalho e os aprimoramentos de forma com Aspose.Cells para .NET
 
 Deseja aprimorar suas pastas de trabalho do Excel programaticamente? Seja para automatizar a geração de relatórios ou criar planilhas interativas, dominar a arte da automação do Excel é fundamental. Este guia completo o guiará pelo uso do Aspose.Cells para .NET para criar e configurar pastas de trabalho, adicionar formas como caixas de texto e aplicar estilos como WordArt.
@@ -193,11 +186,3 @@ Agora você explorou como criar, configurar e aprimorar pastas de trabalho do Ex
 - **Fórum de Suporte**: [Fazer perguntas](https://forum.aspose.com/c/cells/9)
 
 Agora que você tem o conhecimento e as ferramentas para criar planilhas sofisticadas do Excel, por que não experimentar? Explore os recursos do Aspose.Cells para .NET e veja como ele pode otimizar seus fluxos de trabalho!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

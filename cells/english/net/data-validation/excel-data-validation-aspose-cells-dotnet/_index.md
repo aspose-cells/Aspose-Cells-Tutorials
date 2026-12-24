@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Data Validation in Excel with Aspose.Cells for .NET
 
 ## Introduction
@@ -244,11 +237,3 @@ We encourage you to try these techniques in your projects!
 
 2. **Can validations be applied dynamically based on data changes?**
    Yes, use event handlers for dynamic data change handling.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

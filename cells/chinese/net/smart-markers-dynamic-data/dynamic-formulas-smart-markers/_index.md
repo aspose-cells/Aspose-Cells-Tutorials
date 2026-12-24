@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在智能标记 Aspose.Cells 中使用动态公式
 
 ## 介绍 
@@ -82,11 +76,3 @@ designer.Process();
 是的！您可以从 [Aspose.Cells下载页面](https://releases。aspose.com/).
 ### 如果在使用 Aspose.Cells 时遇到问题，该怎么办？  
 您可以通过以下方式寻求支持 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求有关任何问题或疑问的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

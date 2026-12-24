@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποίηση απόδοσης Excel με Aspose.Cells .NET: Στοίχιση και ακρίβεια κύριου κειμένου
 
 ## Εισαγωγή
@@ -206,11 +199,3 @@ using (FileStream pngStream = new FileStream(outputDir + "outputCrossType.png", 
 - **Δωρεάν δοκιμή**Εξερευνήστε το Aspose.Cells δωρεάν με ένα [δοκιμαστική έκδοση](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια από [Προσωρινές Άδειες Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Αλληλεπιδράστε με την κοινότητα και λάβετε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

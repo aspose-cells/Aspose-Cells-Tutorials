@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimice el tamaño de archivo de Excel con los niveles de compresión de Aspose.Cells .NET
 
 ## Introducción
@@ -184,12 +177,3 @@ A5: Por supuesto. Utilice scripts o intégrelos en sus flujos de trabajo de auto
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Lleva la gestión de tus archivos de Excel al siguiente nivel con Aspose.Cells .NET y disfruta de un rendimiento optimizado y sin interrupciones. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

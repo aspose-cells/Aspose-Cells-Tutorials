@@ -47,10 +47,6 @@ title: كيفية إيقاف تشغيل AutoFilter في Excel باستخدام J
 url: /ar/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إيقاف AutoFilter في Excel باستخدام Java – دليل كامل
 
 هل تساءلت يومًا **عن كيفية إيقاف AutoFilter في Excel** عندما تقوم بأتمتة الجداول من خلال Java؟ ربما استوردت مصنفًا، لتجد زر الفلتر المزعج يظهر في كل جدول، وتفضّل أن يبقى الورق نظيفًا للمستخدمين النهائيين. في هذا الدرس سنشرح بالضبط ذلك—إزالة زر الفلتر من جدول Excel مع إظهار أفضل طريقة لـ **load Excel workbook using Java**. لا إطالة، مجرد حل عملي قابل للتنفيذ.
@@ -253,7 +249,6 @@ Workbook largeWb = new Workbook(inputPath, opts);
 
 ![how to turn off autofilter in excel](/images/turn-off-autofilter.png "Illustration of an Excel sheet without filter buttons")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -261,8 +256,3 @@ Workbook largeWb = new Workbook(inputPath, opts);
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

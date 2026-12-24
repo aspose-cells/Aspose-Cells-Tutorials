@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τους Συγκεντρωτικούς Πίνακες σε .NET με το Aspose.Cells: Ένας Πλήρης Οδηγός
 
 Η διαχείριση σύνθετων συνόλων δεδομένων και αναγκών δυναμικής αναφοράς στο Excel μπορεί να είναι δύσκολη, ειδικά όταν εργάζεστε με συγκεντρωτικούς πίνακες. Ωστόσο, το Aspose.Cells για .NET προσφέρει ισχυρές λειτουργίες για την απλοποίηση αυτών των εργασιών. Σε αυτόν τον ολοκληρωμένο οδηγό, θα μάθετε πώς να φορτώνετε ένα αρχείο Excel, να αποκτάτε πρόσβαση και να διαμορφώνετε ιδιότητες συγκεντρωτικού πίνακα, να ορίζετε σελίδες φίλτρου αναφοράς κατά ευρετήριο και όνομα και να αποθηκεύετε αποτελεσματικά τις αλλαγές σας χρησιμοποιώντας το Aspose.Cells.
@@ -151,11 +144,3 @@ wb.Save(outputDir + "outputSamplePivotTable.xlsx");
 - [Δωρεάν δοκιμαστικές λήψεις](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

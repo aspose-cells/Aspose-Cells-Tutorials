@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriales de seguridad y protección de Excel para Aspose.Cells Java
 
 Aprenda a proteger documentos de Excel con nuestros completos tutoriales de seguridad de Aspose.Cells para desarrolladores de Java. Estas guías detalladas muestran cómo implementar la protección con contraseña, aplicar firmas digitales, administrar el cifrado de documentos y controlar los permisos de usuario mediante programación. Cada tutorial proporciona ejemplos de código Java funcionales para escenarios de seguridad comunes, lo que le ayuda a crear aplicaciones que mantienen la confidencialidad e integridad de los datos, a la vez que facilitan la colaboración en el contenido de las hojas de cálculo.
@@ -22,7 +15,6 @@ Aprenda a proteger documentos de Excel con nuestros completos tutoriales de segu
 - Implementación paso a paso con ejemplos de código completos
 - Mejores prácticas y técnicas de optimización
 - Soluciones a desafíos comunes en seguridad y protección
-
 
 ## Tutoriales disponibles
 
@@ -116,8 +108,6 @@ Aprenda a validar firmas digitales en archivos Excel usando Aspose.Cells para Ja
 ### [Implementar firmas digitales XAdES en Excel con Aspose.Cells para Java: una guía completa](./xades-digital-signatures-excel-aspose-cells-java/)
 Aprenda a proteger sus documentos de Excel con firmas digitales XAdES usando Aspose.Cells para Java. Esta guía abarca la configuración, ejemplos de código y aplicaciones prácticas.
 
-
-
 ## Recursos adicionales
 
 - [Documentación de Aspose.Cells para Java](https://docs.aspose.com/cells/java/)
@@ -125,12 +115,3 @@ Aprenda a proteger sus documentos de Excel con firmas digitales XAdES usando Asp
 - [Descargar Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

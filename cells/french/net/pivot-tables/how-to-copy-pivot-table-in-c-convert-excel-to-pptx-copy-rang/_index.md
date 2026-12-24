@@ -27,10 +27,6 @@ title: Comment copier un tableau croisé dynamique en C# – Convertir Excel en 
 url: /fr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier un tableau croisé dynamique en C# – Guide complet Excel vers PPTX
 
 Copier un tableau croisé dynamique d’un classeur à un autre est une question fréquente lorsque vous automatisez des rapports basés sur Excel. Dans ce tutoriel, nous parcourrons trois scénarios réels en utilisant **Aspose.Cells for .NET** : copier une plage de tableau croisé dynamique, exporter une feuille de calcul vers un fichier PPTX avec une zone de texte modifiable, et remplir une cellule unique avec un tableau JSON via Smart Markers.  
@@ -242,8 +238,3 @@ R : Oui. Parcourez chaque feuille, appelez `Save` avec les mêmes `ImageOrPrin
 
 **Q : Que faire si mon tableau JSON contient des objets imbriqués ?**  
 R : Définissez `ArrayAsSingle = false` et utilisez un modèle personnalisé qui itère sur
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

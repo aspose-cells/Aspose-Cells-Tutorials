@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Cells के साथ पिक्सेल में कॉलम दृश्य चौड़ाई सेट करें
 
 ## परिचय
@@ -85,11 +79,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 बिलकुल! आप Aspose.Cells का निःशुल्क परीक्षण प्राप्त कर सकते हैं [यहाँ](https://releases.aspose.com/).
 ### मुझे सहायता या समर्थन कहां मिल सकता है?
 सहायता के लिए, Aspose फ़ोरम देखें [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

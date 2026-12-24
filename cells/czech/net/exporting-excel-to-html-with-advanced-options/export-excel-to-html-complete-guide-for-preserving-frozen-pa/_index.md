@@ -71,10 +71,6 @@ title: Export Excel do HTML – Kompletní průvodce zachováním zmražených p
 url: /cs/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel do HTML – Kompletní průvodce zachováním zmrazených panelů
 
 Už jste někdy potřebovali **exportovat Excel do HTML**, ale obávali se, že se vaše zmrazené řádky v prohlížeči ztratí? Nejste v tom sami. V mnoha přehledových panelech zůstávají ty nejvyšší řádky hlavičky viditelné při posouvání a ztráta tohoto chování působí, že UI vypadá rozbité. Dobrá zpráva? Několika řádky C# můžete **převést xlsx do HTML**, zachovat zmrazené panely a získat čistý, připravený soubor pro prohlížeč.
@@ -320,8 +316,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

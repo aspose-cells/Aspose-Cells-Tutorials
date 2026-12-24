@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 数据分析Excel公式
-
 
 ## Aspose.Cells for Java简介
 
@@ -117,11 +110,3 @@ Aspose.Cells for Java 可以轻松处理大型 Excel 文件，因此您不必担
 ### 在哪里可以找到更多有关 Aspose.Cells for Java 的教程和资源？
 
 您可以在以下位置探索有关 Aspose.Cells for Java 的更多教程和文档 [Aspose.Cells Java API参考](https://reference。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

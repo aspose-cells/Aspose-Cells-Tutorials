@@ -38,10 +38,6 @@ title: Преобразовать Excel в PowerPoint и задать облас
 url: /ru/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование Excel в PowerPoint и установка области печати
 
 Если вам нужно **преобразовать Excel в PowerPoint**, это руководство покажет, как сделать это на C#. Определив область печати заранее, вы контролируете, какие ячейки появятся на каждом слайде, а итоговый файл PPTX будет соответствовать вашим ожиданиям по макету. Решение также отвечает на вопросы «как экспортировать Excel» и «как установить область печати», используя одну и ту же кодовую базу.
@@ -248,8 +244,3 @@ namespace ExcelToPowerPointDemo
 - [Как установить область печати в Excel с помощью Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Установка области печати в Excel и экспорт в PowerPoint – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

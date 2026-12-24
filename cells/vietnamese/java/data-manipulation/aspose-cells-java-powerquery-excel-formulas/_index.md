@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Truy cập và xử lý công thức Excel PowerQuery bằng Aspose.Cells Java
 
 Trong lĩnh vực quản lý và phân tích dữ liệu, việc trích xuất thông tin chi tiết từ sổ làm việc Excel là rất quan trọng. Với sự phức tạp ngày càng tăng trong các nguồn dữ liệu, các chuyên gia thường gặp khó khăn với các công thức PowerQuery nhúng trong các tệp Excel. Hướng dẫn này sẽ hướng dẫn bạn cách truy cập và xử lý các công thức này bằng Aspose.Cells for Java, một thư viện mạnh mẽ được thiết kế để đơn giản hóa các tác vụ như vậy.
@@ -170,11 +163,3 @@ Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để đư�
 - **Tài liệu**: Tìm hiểu thêm về các tính năng của Aspose.Cells tại [tham khảo.aspose.com](https://reference.aspose.com/cells/java/).
 - **Tải về**: Tải phiên bản mới nhất của Aspose.Cells từ [phát hành.aspose.com](https://releases.aspose.com/cells/java/).
 - **Mua**: Mua giấy phép hoặc yêu cầu dùng thử tại [mua.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何导出 Excel – 制表符分隔文本指南
 url: /zh/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出 Excel – 完整 C# 教程
 
 有没有想过 **如何导出 Excel** 数据到纯文本文件而不丢失格式？也许你需要一个快速的 TSV（制表符分隔值）用于数据管道，或者你正在向只能读取 `.txt` 的旧系统提供数据。无论哪种情况，你并不孤单——开发者在将数据从电子表格导出时经常会碰到这个难题。
@@ -221,8 +217,3 @@ namespace ExcelToTxtDemo
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

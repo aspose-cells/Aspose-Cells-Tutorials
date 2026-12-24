@@ -23,10 +23,6 @@ title: 'كيفية لف النص في إكسل: لف النص في الخلية�
 url: /ar/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية لف النص في Excel: لف النص داخل الخلية، الضبط التلقائي وحفظه
 
 هل تساءلت يومًا **كيفية لف النص** في ورقة عمل Excel دون تعديل عرض الأعمدة يدويًا؟ لست وحدك. في العديد من سيناريوهات التقارير تحتاج الوصف الطويل إلى البقاء في خلية واحدة، ومع ذلك تريد أن يتوسع العمود بما يكفي لعرض كل سطر بشكل أنيق. الخبر السار؟ باستخدام Aspose.Cells يمكنك برمجيًا لف النص داخل خلية، ضبط عرض العمود تلقائيًا مع مراعاة الأسطر الملتفة، ثم **حفظ ملف Excel** في تدفق واحد سلس.
@@ -193,8 +189,3 @@ Workbook saved successfully to C:\Users\<YourUser>\Desktop\AutoFitWrapped.xlsx
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راسلني على Twitter @YourHandle. لنجعل جداول البيانات مرتبة وكودك أكثر نظافة.*  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

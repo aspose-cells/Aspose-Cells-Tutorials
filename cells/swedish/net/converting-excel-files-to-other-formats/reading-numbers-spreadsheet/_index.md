@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läsa siffror programmatiskt i .NET
 
 ## Introduktion
@@ -89,11 +83,3 @@ Aspose.Cells erbjuder en gratis provperiod, men du behöver en licens för läng
 Se till att du använder rätt laddningsalternativ och att filsökvägen är korrekt. För mer support, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
 ### Hur kan jag få en tillfällig licens för Aspose.Cells?  
 Du kan ansöka om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

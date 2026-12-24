@@ -23,10 +23,6 @@ title: Vytvoření licencovaného sešitu – Kompletní průvodce Aspose.Cells 
 url: /cs/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření licencovaného sešitu – Kompletní průvodce Aspose.Cells pro Java
 
 Už jste se někdy ptali, jak **vytvořit licencovaný sešit** bez chyb souvisejících s licencí? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když poprvé použijí Aspose.Cells. Dobrá zpráva? Oprava je jednoduchá a tento průvodce vás provede krok za krokem.
@@ -215,8 +211,3 @@ Dále můžete zkusit:
 - Práci s velkými datovými sadami — použijte `WorkbookDesigner` pro šablonování.
 
 Klidně experimentujte a pokud narazíte na problémy, zanechte komentář níže. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

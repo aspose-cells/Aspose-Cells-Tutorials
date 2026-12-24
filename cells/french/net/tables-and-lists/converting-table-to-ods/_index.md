@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un tableau en ODS à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -124,11 +118,3 @@ Vous pouvez acheter une licence permanente directement depuis la page d'achat d'
 
 ### Quels types de formats de fichiers puis-je convertir avec Aspose.Cells ?
 Avec Aspose.Cells, vous pouvez convertir entre différents formats, notamment XLSX, XLS, ODS, CSV et bien d'autres !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

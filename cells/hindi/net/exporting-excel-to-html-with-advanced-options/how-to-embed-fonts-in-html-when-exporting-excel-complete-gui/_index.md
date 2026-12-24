@@ -26,10 +26,6 @@ title: एक्सेल निर्यात करते समय HTML म�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में फ़ॉन्ट एम्बेड कैसे करें जब Excel को एक्सपोर्ट किया जाए – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **HTML में फ़ॉन्ट एम्बेड कैसे करें** जबकि एक Excel वर्कबुक को वेब‑रेडी पेज में बदल रहे हों? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि जेनरेट किया गया HTML उनके मशीन पर ठीक दिखता है लेकिन ब्राउज़र में सामान्य फ़ॉलबैक फ़ॉन्ट दिखाता है। अच्छी खबर? कुछ ही C# लाइनों और सही सेव ऑप्शन्स के साथ, आप वही टाइपोग्राफी भेज सकते हैं जो आपने Excel में डिज़ाइन की थी।
@@ -195,8 +191,3 @@ Console.WriteLine($"Workbook exported with embedded fonts to: {outputPath}");
 **उत्तर:** हाँ। `htmlOptions.ExportToSingleFile = false` सेट करें और Aspose.Cells अलग‑अलग CSS और फ़ॉन्ट फ़ाइलों के साथ एक फ़ोल्डर बनाएगा, जिसे कुछ टीमें वर्ज़न कंट्रोल के लिए पसंद करती हैं।
 
 **प्रश्न: अगर मुझे एम्बेड करना हो...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

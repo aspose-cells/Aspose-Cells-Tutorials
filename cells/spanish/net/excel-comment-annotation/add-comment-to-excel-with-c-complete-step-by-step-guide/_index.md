@@ -63,10 +63,6 @@ title: Agregar comentario a Excel con C# – Guía completa paso a paso
 url: /es/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar comentario a Excel con C# – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **agregar comentario a Excel** desde una aplicación C# sin abrir el archivo manualmente? No estás solo. Muchos desarrolladores necesitan **escribir comentario en una celda** de forma programática—ya sea para auditorías, notas de revisión o informes dinámicos. En este tutorial recorreremos una solución limpia, de extremo a extremo, que utiliza la función Smart Marker de Aspose.Cells, y también cubriremos el “por qué” de cada paso para que puedas adaptar el patrón a tus propios proyectos.
@@ -328,8 +324,3 @@ Hemos cubierto cómo **agregar comentario a Excel** usando C#, demostrado la té
 - [Agregar un comentario con imagen en Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Agregar imagen al comentario de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Agregar comentario con imagen Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

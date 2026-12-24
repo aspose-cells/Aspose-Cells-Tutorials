@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek hozzáadása Excelhez az Aspose.Cells .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -167,12 +160,3 @@ További kutatáshoz:
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az utazást még ma, és használja ki az Aspose.Cells for .NET erejét, hogy magasabb szintre emelje Excel dokumentumkezelését. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

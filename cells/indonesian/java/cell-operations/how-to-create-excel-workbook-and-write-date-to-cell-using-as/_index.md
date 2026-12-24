@@ -36,10 +36,6 @@ title: Cara membuat workbook Excel dan menulis tanggal ke sel menggunakan Aspose
 url: /id/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat excel workbook dan menulis tanggal ke sel menggunakan Aspose.Cells di Java
 
 Jika Anda perlu **create excel workbook** secara programatis, tutorial ini menunjukkan secara tepat caranya. Anda akan melihat contoh Java lengkap yang mengurai tanggal era Jepang dan menulis nilai `DateTime` yang dihasilkan ke sel worksheet. Pada akhir panduan Anda akan dapat menggandakan solusi ini di proyek Java mana pun yang menggunakan Aspose.Cells.
@@ -212,8 +208,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Buat Excel Workbook menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cara membuat Excel workbook dengan tanggal era Jepang di Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

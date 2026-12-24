@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operace s obrázky a grafy
 
 ## Zavedení
@@ -48,11 +42,3 @@ Kompletní návod, jak v .NET pomocí Aspose.Cells převést Excel soubory do fo
 Naučte se, jak pomocí Aspose.Cells v C# exportovat vybraný rozsah buněk jako obrázek.
 ### [Jak exportovat kontingenční tabulky jako obrázky pomocí Aspose.Cells v C#](./how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/)
 Naučte se, jak pomocí Aspose.Cells v C# exportovat kontingenční tabulky jako obrázky. Jednoduchý krok za krokem návod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come caricare file Excel in modo efficiente utilizzando Aspose.Cells in .NET
 
 I file Excel possono essere enormi e contenere una vasta gamma di tipi di dati e opzioni di formattazione che rallentano i tempi di caricamento. Con **Aspose.Cells per .NET**, è possibile superare questo problema caricando selettivamente solo le parti necessarie del file, come fogli specifici o dati di celle. Questo tutorial illustra l'utilizzo delle opzioni di LoadFilter per ottimizzare la gestione dei file Excel nelle applicazioni .NET.
@@ -153,11 +146,3 @@ Visita il [pagina della licenza temporanea](https://purchase.aspose.com/temporar
 - **Acquista licenza**: Esplora le opzioni di acquisto su [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita**: Prova le funzionalità di Aspose.Cells utilizzando la loro prova gratuita su [Rilasci di Aspose](https://releases.aspose.com/cells/net/).
 - **Supporto**: Per qualsiasi domanda, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

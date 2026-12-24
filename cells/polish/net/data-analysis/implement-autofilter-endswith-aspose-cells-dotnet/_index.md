@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć autofiltr programu Excel „EndsWith” przy użyciu Aspose.Cells dla platformy .NET
 
 W dzisiejszym świecie opartym na danych efektywne filtrowanie i zarządzanie dużymi zestawami danych ma kluczowe znaczenie zarówno dla firm, jak i deweloperów. Niezależnie od tego, czy pracujesz nad raportami finansowymi, czy analizą sprzedaży, posiadanie odpowiednich narzędzi może znacznie usprawnić Twoje przepływy pracy. Jedną z potężnych funkcji w tej domenie jest funkcjonalność automatycznego filtrowania w programie Excel, która umożliwia użytkownikom bezproblemowe filtrowanie danych na podstawie określonych kryteriów. W tym samouczku zagłębimy się w sposób implementacji filtra „EndsWith” przy użyciu Aspose.Cells dla .NET — solidnej biblioteki, która upraszcza programową pracę z plikami programu Excel.
@@ -156,11 +149,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - **Bezpłatna wersja próbna**:Zacznij od bezpłatnej wersji z [Wydania Aspose](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**:Złóż wniosek o pełny dostęp do funkcji za pośrednictwem licencji tymczasowej na stronie [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do społeczności i zadawaj pytania na [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

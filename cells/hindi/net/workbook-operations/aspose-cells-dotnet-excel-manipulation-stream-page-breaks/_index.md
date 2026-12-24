@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET Excel फ़ाइल मैनिपुलेशन में महारत हासिल करें: स्ट्रीम और पेज ब्रेक्स
 
 सॉफ़्टवेयर डेवलपमेंट के गतिशील क्षेत्र में, प्रोग्रामेटिक रूप से Excel फ़ाइल हेरफेर में महारत हासिल करना आवश्यक है। चाहे आप रिपोर्ट तैयार कर रहे हों, डेटा प्रोसेसिंग को स्वचालित कर रहे हों, या जटिल सिस्टम को एकीकृत कर रहे हों, Excel फ़ाइलों का कुशल संचालन अनगिनत घंटे बचा सकता है। यह व्यापक गाइड आपको FileStream के माध्यम से Excel फ़ाइल खोलने और वर्कशीट पेज ब्रेक में हेरफेर करने के लिए .NET के लिए Aspose.Cells का उपयोग करने के बारे में बताएगा - Excel स्वचालन के लिए आपके दृष्टिकोण को बदल देगा।
@@ -149,11 +142,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपको आत्मविश्वास के साथ एक्सेल फ़ाइल हेरफेर से निपटने में सक्षम बनाता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET für Excel-Weberweiterungen beherrschen
 
 ## Einführung
@@ -179,11 +172,3 @@ Möchten Sie Ihre Excel-Anwendungen verbessern? Probieren Sie diese Lösung noch
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversionen](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz an auf [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Nehmen Sie an Diskussionen teil und erhalten Sie Unterstützung auf der [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

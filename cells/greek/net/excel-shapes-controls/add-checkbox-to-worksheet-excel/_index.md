@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πλαισίου ελέγχου σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ excelBook.Save(dataDir + "book1.out.xls");
 Η πλήρης τεκμηρίωση είναι διαθέσιμη [εδώ](https://reference.aspose.com/cells/net/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Εάν έχετε οποιεσδήποτε ερωτήσεις ή χρειάζεστε βοήθεια, μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose. [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

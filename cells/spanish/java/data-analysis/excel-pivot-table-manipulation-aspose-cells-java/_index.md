@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la manipulación de libros de trabajo y tablas dinámicas con Aspose.Cells Java
 
 ## Introducción
@@ -208,12 +201,3 @@ En este tutorial, aprendiste a usar Aspose.Cells para Java para cargar libros, a
    - ¡Por supuesto! Se integra perfectamente con diversos entornos y frameworks Java.
 
 Explora más en [Recursos oficiales de Aspose](https://releases.aspose.com/cells/java/) y si necesitas ayuda no dudes en preguntar a la comunidad en su [foro de soporte](https://forum.aspose.com/c/cells/9)¡Feliz codificación!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

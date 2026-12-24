@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding invoegen in koptekst/voettekst van werkblad
 
 ## Invoering
@@ -106,11 +100,3 @@ kunt dieper ingaan op de kenmerken en functies van Aspose.Cells door de website 
 Ja, zolang u over de .NET runtime-omgeving beschikt, kunt u Aspose.Cells in elke .NET-compatibele ontwikkelomgeving gebruiken.
 ### Wat moet ik doen als ik problemen ondervind?
 Als u problemen ondervindt of ondersteuning nodig heeft, controleer dan de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van de community en ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

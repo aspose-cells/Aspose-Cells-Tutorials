@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して 2 つのワークブック間でワークシートをコピーする
 
 ## 導入
@@ -92,11 +86,3 @@ destinationWorkbook.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 もちろん！コピーした後は `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` ワークシートの名前を変更します。
 ### Aspose.Cells を使用するにはライセンスが必要ですか?  
 Aspose.Cellsを試してみるには [無料の一時ライセンス](https://purchase.aspose.com/temporary-license/) または、無制限のアクセスのためにフルライセンスを購入してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

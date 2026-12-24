@@ -38,10 +38,6 @@ title: Comment créer une mise en forme conditionnelle dans Excel avec Python
 url: /fr/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une mise en forme conditionnelle dans Excel avec Python
 
 Si vous devez **créer une mise en forme conditionnelle** dans un fichier Excel tout en travaillant avec Python, ce guide vous montre exactement comment le faire. Vous apprendrez à **create excel workbook python**‑style, définir une plage de mise en forme et mettre en évidence des dates sans quitter l'IDE.
@@ -210,8 +206,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel Python mise en forme conditionnelle de date](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [Comment appliquer une mise en forme conditionnelle de période temporelle dans Excel avec Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Créer un classeur Excel Python – Guide complet du style et de la mise en forme conditionnelle](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

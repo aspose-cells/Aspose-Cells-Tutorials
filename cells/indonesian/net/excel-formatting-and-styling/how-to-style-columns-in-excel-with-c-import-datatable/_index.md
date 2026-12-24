@@ -25,10 +25,6 @@ title: Cara Menata Kolom di Excel dengan C# – Impor DataTable
 url: /id/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menata Kolom di Excel dengan C# – Impor DataTable
 
 Pernah bertanya-tanya **bagaimana menata kolom** di lembar kerja Excel sambil menarik data langsung dari `DataTable`? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan sentuhan warna cepat—mungkin merah untuk kolom pertama, biru untuk kolom kedua—tanpa harus mengutak-atik setiap sel secara manual setelah impor.  
@@ -279,8 +275,3 @@ Pendekatan ini dapat diskalakan: tambahkan lebih banyak objek `Style` untuk kolo
 - Gunakan **conditional formatting** untuk menyorot nilai secara dinamis (terkait dengan “color second column excel”).  
 - Ekspor beberapa lembar kerja dari satu set `DataTable` (bagus untuk dasbor bulanan).  
 - Gabungkan ini dengan konversi **CSV → DataTable** untuk membangun sebuah end‑to‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

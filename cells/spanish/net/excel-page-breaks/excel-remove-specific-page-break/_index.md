@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Eliminar salto de página específico
 
 ## Introducción
@@ -126,11 +120,3 @@ Desafortunadamente, una vez que se elimina un salto de página mediante el `Remo
 
 ### ¿Es Aspose.Cells una herramienta gratuita?  
 Aspose.Cells ofrece una prueba gratuita, pero para disfrutar de todas sus funciones, necesitará adquirir una licencia. Puede probarla. [aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

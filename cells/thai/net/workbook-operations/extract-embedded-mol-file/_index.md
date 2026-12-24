@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกไฟล์ Embedded Mol จากเวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -99,11 +93,3 @@ Aspose.Cells เป็นไลบรารีเชิงพาณิชย์ 
 แน่นอน! คุณสามารถทำให้กระบวนการนี้เป็นแบบอัตโนมัติได้โดยการวางโค้ดไว้ในงานตามกำหนดเวลาหรือสคริปต์
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 คุณสามารถตรวจสอบได้ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับรายละเอียดและตัวอย่างเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

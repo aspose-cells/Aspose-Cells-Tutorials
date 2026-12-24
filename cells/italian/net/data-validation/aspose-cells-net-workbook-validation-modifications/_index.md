@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le modifiche di convalida delle cartelle di lavoro in Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -164,12 +157,3 @@ Approfondisci l'argomento con queste preziose risorse:
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfruttando Aspose.Cells per .NET, puoi ottenere una manipolazione e una convalida dei file Excel senza interruzioni all'interno delle tue applicazioni. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

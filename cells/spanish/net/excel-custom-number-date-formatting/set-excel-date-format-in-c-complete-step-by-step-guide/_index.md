@@ -24,10 +24,6 @@ title: Configurar el formato de fecha de Excel en C# – Guía completa paso a p
 url: /es/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # establecer formato de fecha en Excel – Guía completa de C#
 
 ¿Alguna vez has tenido problemas para **establecer el formato de fecha en Excel** al generar hojas de cálculo sobre la marcha? No estás solo. Muchos desarrolladores se topan con una pared cuando la celda muestra una cadena cruda en lugar de una fecha adecuada, especialmente con fechas de era japonesa o cadenas de configuración regional personalizadas.  
@@ -179,8 +175,3 @@ Hemos cubierto todo lo que necesitas para **establecer el formato de fecha en Ex
 - **Fechas con zona horaria:** Combina `DateTimeOffset` con los números seriales de Excel para aplicaciones globales.
 
 ¡Siéntete libre de experimentar, añadir formato condicional o enviar las fechas a una base de datos! Si encuentras algún obstáculo, deja un comentario—¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

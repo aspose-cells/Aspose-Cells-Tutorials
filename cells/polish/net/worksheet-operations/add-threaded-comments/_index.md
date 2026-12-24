@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj komentarze wątkowe w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -79,11 +73,3 @@ Chociaż możesz wypróbować Aspose.Cells z bezpłatną wersją próbną, licen
 Po dodaniu komentarzy możesz je wyświetlić, najeżdżając kursorem na komórkę, w której znajduje się komentarz, lub korzystając z panelu komentarzy.
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?  
 Możesz zapoznać się z [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby uzyskać więcej informacji i szczegółowych przykładów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

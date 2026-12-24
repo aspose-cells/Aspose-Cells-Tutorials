@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar saltos de página en Excel usando Aspose.Cells para .NET
 
 En el mundo moderno, basado en datos, la gestión eficiente de hojas de cálculo de gran tamaño es crucial. Los informes y documentos suelen ser complejos, por lo que los saltos de página son esenciales para mejorar la legibilidad y la organización. Esta guía le mostrará cómo usar Aspose.Cells para .NET para insertar saltos de página horizontales y verticales en sus libros de Excel, optimizando su flujo de trabajo y mejorando la presentación de datos.
@@ -177,11 +170,3 @@ Explore más a fondo experimentando con otras funciones que ofrece Aspose.Cells,
 - [Prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

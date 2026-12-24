@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσαρμοσμένη συνάρτηση SUM στο Excel χρησιμοποιώντας το Aspose.Cells Java: Βελτιώστε τους υπολογισμούς σας
 
 ## Εισαγωγή
@@ -139,11 +132,3 @@ license.setLicense("path/to/your/license/file");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να πειραματίζεστε με το Aspose.Cells για Java σήμερα και ξεκλειδώστε νέες δυνατότητες στις εργασίες επεξεργασίας δεδομένων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

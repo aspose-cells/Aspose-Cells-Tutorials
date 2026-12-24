@@ -51,10 +51,6 @@ title: Como duplicar a planilha e preservar as tabelas dinâmicas em Java
 url: /pt/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como duplicar planilha e preservar tabelas dinâmicas em Java
 
 Como duplicar uma planilha mantendo sua tabela dinâmica intacta é uma necessidade frequente ao automatizar relatórios em Excel. Este guia mostra como copiar a tabela dinâmica para uma nova pasta de trabalho usando Aspose.Cells para Java e também aborda como preservar a tabela dinâmica ao criar uma pasta de trabalho a partir de uma planilha.
@@ -181,8 +177,6 @@ Ao adicionar a planilha a um novo `Workbook` depois que a tabela dinâmica estiv
 
 Abaixo está o programa completo que incorpora todas as etapas discutidas. Salve-o como `CopyPivotTable.java`, ajuste os caminhos dos arquivos e execute-o com sua IDE preferida ou via `javac`/`java`.
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -190,8 +184,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

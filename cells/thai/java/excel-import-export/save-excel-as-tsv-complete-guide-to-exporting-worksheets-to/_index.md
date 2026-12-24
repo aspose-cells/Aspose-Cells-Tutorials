@@ -41,10 +41,6 @@ title: บันทึก Excel เป็น TSV – คู่มือครบ
 url: /th/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Excel เป็น TSV – คู่มือฉบับสมบูรณ์สำหรับการส่งออก Worksheet เป็นข้อความ
 
 เคยต้องการ **save Excel as TSV** แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพยายามแปลงสเปรดชีตเป็นไฟล์ที่คั่นด้วยแท็บสำหรับการประมวลผลต่อไป ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Java และ Aspose.Cells คุณสามารถส่งออก worksheet เป็นข้อความ, ส่งออก sheet plain text, และแม้กระทั่งส่งออก Excel data string ได้โดยไม่ต้องเหนื่อยเลย
@@ -249,8 +245,3 @@ public class ExcelToTsv {
 - [วิธีส่งออกข้อมูล Excel ไปยัง HTML5 ด้วย Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [การส่งออกข้อมูลจาก Excel อย่างง่ายดายด้วย Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [วิธีส่งออก Worksheet ของ Excel ไปเป็น PNG ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή κρυφών φύλλων εργασίας σε HTML με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -164,11 +157,3 @@ A5: Βεβαιωθείτε ότι η ρύθμιση της αδειοδότησ�
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** [Κάντε αίτηση εδώ](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

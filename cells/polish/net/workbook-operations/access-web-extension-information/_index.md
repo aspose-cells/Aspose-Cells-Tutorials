@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do informacji o rozszerzeniu Excel Web Extension za pomocą Aspose.Cells
 
 ## Wstęp
@@ -102,11 +96,3 @@ Oczywiście! Aspose.Cells może obsługiwać różne typy danych, takie jak form
 Możesz zbadać [dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe przewodniki i zasoby.
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.Cells?
 Tak! Możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

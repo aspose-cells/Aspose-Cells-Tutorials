@@ -49,10 +49,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε HT
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές σε HTML κατά την αποθήκευση ενός βιβλίου εργασίας
 
 Αν χρειάζεστε **πώς να ενσωματώσετε γραμματοσειρές σε HTML** κατά την εξαγωγή ενός υπολογιστικού φύλλου, αυτό το tutorial σας δείχνει μια πλήρη, έτοιμη προς εκτέλεση λύση. Είτε δημιουργείτε μια πύλη αναφορών είτε μια προβολή ανάλυσης στην πλευρά του πελάτη, η ενσωμάτωση γραμματοσειρών εγγυάται ότι το παραγόμενο HTML φαίνεται ακριβώς όπως το αρχικό βιβλίο εργασίας, ανεξάρτητα από τις εγκατεστημένες γραμματοσειρές του θεατή.
@@ -293,8 +289,3 @@ class Program
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

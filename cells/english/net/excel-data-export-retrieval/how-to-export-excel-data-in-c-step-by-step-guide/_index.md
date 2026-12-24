@@ -24,10 +24,6 @@ title: How to Export Excel Data in C# – Step‑by‑Step Guide
 url: /net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Excel Data in C# – Complete Programming Guide
 
 Ever wondered **how to export excel** data without losing the original formatting? Maybe you’ve tried a quick copy‑paste and ended up with dates looking like “44728” or missing column headers. That’s frustrating, right? In this tutorial you’ll see a clean, end‑to‑end way to read an Excel worksheet, preserve number format, export with column names, and even pick just the rows you need.
@@ -274,8 +270,3 @@ We’ve just walked through **how to export excel** data using Aspose.Cells, cov
 Ready for the next challenge? Try exporting directly to a CSV while still keeping the original number formatting, or push the `DataTable` into an Entity Framework Core context for bulk database inserts. Both scenarios build on the same fundamentals we covered here.
 
 If you found this guide helpful
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

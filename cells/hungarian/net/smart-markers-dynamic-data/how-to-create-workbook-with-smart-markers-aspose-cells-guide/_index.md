@@ -24,10 +24,6 @@ title: Hogyan hozzunk létre munkafüzetet okos jelölőkkel – Aspose.Cells ú
 url: /hu/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkafüzetet okos jelölőkkel – Aspose.Cells útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre munkafüzetet**, amely automatikusan tölti ki az adatokat egy JSON forrásból? Nem vagy egyedül – a fejlesztők folyamatosan kérdezik, hogyan lehet olyan jelölőket hozzáadni, amelyek tömbökből nyerik ki az értékeket, különösen az Aspose.Cells használatakor. A jó hír? Elég egyszerű, ha megérted az okos‑jelölő (smart‑marker) koncepciót. Ebben az útmutatóban végigvezetünk a munkafüzet létrehozásán, a jelölők hozzáadásán, egy JSON tömb használatán és az okos jelölők konfigurálásán az Aspose.Cells-ben, hogy helyben generálhass Excel fájlokat.
@@ -204,8 +200,3 @@ Ezek a témák mind **smart markers aspose.cells** köré épülnek, így a most
 Próbáld ki a kódot, módosítsd a JSON‑t, és kísérletezz további jelölőkkel. Amint elsajátítod ezeket az építőelemeket, a kifinomult Excel‑jelentések generálása gyerekjáték lesz. Van kérdésed vagy szeretnél egy izgalmas felhasználási esetet megosztani? Írj kommentet lent – jó kódolást!
 
 ![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

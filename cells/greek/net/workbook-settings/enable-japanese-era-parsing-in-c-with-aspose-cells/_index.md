@@ -32,10 +32,6 @@ title: Ενεργοποίηση ανάλυσης ιαπωνικής εποχής
 url: /el/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση Ανάλυσης Ιαπωνικής Εποχής σε C# με Aspose.Cells
 
 Έχετε χρειαστεί ποτέ να **ενεργοποιήσετε την ανάλυση ιαπωνικής εποχής** κατά τη δημιουργία αρχείων Excel για έναν ιαπωνικό πελάτη; Δεν είστε οι μόνοι—πολλοί προγραμματιστές συναντούν πρόβλημα όταν τα κληρονομικά ιαπωνικά ημερολόγια (令和, 平成 κ.λπ.) εμφανίζονται στα δεδομένα. Τα καλά νέα είναι ότι το Aspose.Cells το κάνει παιχνιδάκι να αναγνωρίζει αυτές τις ημερομηνίες εποχής και να τις μετατρέπει σε τυπικές τιμές Γρηγοριανού ημερολογίου.
@@ -193,8 +189,3 @@ class EnableJapaneseEraParsingDemo
 - [Load Excel Workbooks with Culture-Specific Dates using Aspose.Cells for .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Load Workbook Culture Specific Dates Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

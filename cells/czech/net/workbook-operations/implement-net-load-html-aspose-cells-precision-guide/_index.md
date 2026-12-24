@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst HTML do Excelu pomocí Aspose.Cells pro .NET: Průvodce přesnou konfigurací
 
 ## Zavedení
@@ -167,12 +160,3 @@ Chcete-li prozkoumat další funkce a možnosti, zvažte prozkoumání dalších
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte potřebné znalosti, zkuste implementovat tato řešení ve svých projektech a zažijte bezproblémové převody HTML do Excelu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

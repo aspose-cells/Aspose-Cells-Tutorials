@@ -7,18 +7,10 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Veri Güvenliği
-
 
 ## giriiş
 Verilerin kral olduğu bir çağda, Excel elektronik tablolarınızın güvenliğini sağlamak çok önemlidir. Hassas finansal veriler, gizli iş raporları veya diğer kritik bilgilerle uğraşıyor olun, Excel dosyalarınızı yetkisiz erişim ve kurcalamadan korumak çok önemlidir. Java için Aspose.Cells, Excel veri güvenliğinizi artırmak için güçlü araçlar sunar ve bu eğitimde, değerli verilerinizi korumak için gerekli adımlarda size yol göstereceğiz.
-
 
 ## Şifre Koruması
 Şifre koruması ilk savunma hattınızdır. Java için Aspose.Cells ile Excel dosyalarınızı açmak için bir şifre ve değiştirmek için bir şifre belirleyebilirsiniz. Bu çift katmanlı koruma, yalnızca yetkili kişilerin elektronik tablolarınıza erişebilmesini ve bunlarda değişiklik yapabilmesini sağlar. Bu güvenlik önlemini sorunsuz bir şekilde uygulamak için size kod örnekleri sunacağız.
@@ -42,11 +34,3 @@ Java için Aspose.Cells'i kullanarak etkili Veri Maskeleme Tekniklerini öğreni
 Aspose.Cells for Java API'sini kullanarak dosya erişimini nasıl denetleyeceğinizi öğrenin. Kaynak kodu ve SSS içeren adım adım kılavuz.
 ### [Güvenlik için Veri Doğrulaması](./data-validation-for-security/)
 Java için Aspose.Cells ile Veri Güvenliğini Geliştirin. Kapsamlı Veri Doğrulama Tekniklerini Keşfedin. Sağlam Doğrulama ve Korumayı Nasıl Uygulayacağınızı Öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja arkusza kalkulacyjnego programu Excel na obraz za pomocą Aspose.Cells dla platformy .NET
 
 Excel to potężne narzędzie, ale czasami potrzebujesz arkuszy kalkulacyjnych w formie obrazu do prezentacji lub raportów. W tym kompleksowym przewodniku pokażemy Ci, jak przekonwertować arkusz kalkulacyjny Excela na obraz za pomocą Aspose.Cells dla .NET. Pod koniec tego samouczka będziesz wiedzieć, jak używać Aspose.Cells, aby ulepszyć swoje możliwości wizualizacji danych.
@@ -167,11 +160,3 @@ tym samouczku nauczyłeś się, jak używać Aspose.Cells dla .NET do konwersji 
 - **Bezpłatna wersja próbna**: [Wypróbuj darmową wersję](https://releases.aspose.com/cells/net/)
 
 Mamy nadzieję, że ten samouczek pomoże Ci efektywnie wykorzystać Aspose.Cells dla .NET, aby zwiększyć możliwości obsługi danych w programie Excel. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

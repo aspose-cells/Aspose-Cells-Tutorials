@@ -45,10 +45,6 @@ title: Ustaw nazwę tabeli w Excelu przy użyciu Javy – Kompletny przewodnik
 url: /pl/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw nazwę tabeli w Excelu przy użyciu Javy – Kompletny przewodnik
 
 Chcesz **ustawić nazwę tabeli** w skoroszycie Excel przy użyciu Javy? Jesteś we właściwym miejscu. Niezależnie od tego, czy tworzysz silnik raportowania, czy po prostu potrzebujesz uporządkowanego arkusza, znajomość *jak tworzyć tabele* oraz *dodawania nazwanych zakresów* sprawia, że Twój kod jest znacznie łatwiejszy w utrzymaniu.
@@ -213,8 +209,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zaimplementować nazwany zakres z zakresem skoroszytu w Aspose.Cells Java dla lepszego zarządzania danymi w Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Jak ustawić komentarze w obiektach list Excel przy użyciu Aspose.Cells for Java | Przewodnik krok po kroku](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

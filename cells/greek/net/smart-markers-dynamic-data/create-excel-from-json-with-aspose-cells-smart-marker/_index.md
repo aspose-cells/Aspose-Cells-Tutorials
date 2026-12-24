@@ -78,10 +78,6 @@ title: Δημιουργία Excel από JSON με το Aspose.Cells Smart Marke
 url: /el/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel από JSON με Aspose.Cells Smart Marker
 
 Αν χρειάζεστε **δημιουργία Excel από JSON**, αυτό το tutorial παρουσιάζει μια πλήρη, έτοιμη για παραγωγή λύση. Θα δείτε πώς να **συμπληρώσετε ένα πρότυπο Excel**, να ρυθμίσετε **δυναμική ονομασία φύλλων**, και να **δημιουργήσετε πολλαπλά φύλλα εργασίας** αυτόματα με τη μηχανή **Aspose.Cells Smart Marker**.
@@ -284,8 +280,3 @@ class Program
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja programu Excel z Aspose.Cells .NET: główne operacje skoroszytu i globalizacja
 
 ## Wstęp
@@ -186,12 +179,3 @@ Kolejne kroki mogą obejmować integrację tych zadań automatyzacji z większym
 - Wsparcie: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Możesz swobodnie przeglądać te zasoby i w razie potrzeby skontaktować się z nami w celu uzyskania wsparcia. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

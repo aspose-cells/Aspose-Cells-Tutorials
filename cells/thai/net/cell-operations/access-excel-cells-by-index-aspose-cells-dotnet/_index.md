@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เข้าถึงเซลล์ Excel ตามดัชนีแถวและคอลัมน์โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -150,11 +143,3 @@ A5: รองรับรูปแบบต่างๆ มากมาย เ�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยเวอร์ชันทดลองใช้จาก [ส่วนดาวน์โหลด](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**:สมัครได้เลย [ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**: เข้าร่วมชุมชนหรือถามคำถามได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

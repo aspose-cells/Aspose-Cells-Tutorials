@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védje a munkalap egyes sorait az Aspose.Cells használatával
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Bizonyos cellák zárolását feloldhatja a stílusuk elérésével és a beáll
 Igen, a teljes munkalapot védheti úgy, hogy az összes cellára védelmet alkalmaz, és egyetlen cellát sem hagy zárolva.
 ### Hogyan tudom feloldani egy munkalap védelmét?  
 A védelmet a következő felhívásával távolíthatja el: `Unprotect` metódust a munkalapon, és adja meg a védelmi jelszót (ha be volt állítva).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

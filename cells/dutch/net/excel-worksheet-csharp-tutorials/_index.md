@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkblad C#-zelfstudies
 
 ## Invoering
@@ -40,11 +34,3 @@ Het zoeken naar specifieke werkbladen op naam of index kan soms voelen als zoeke
 | [C#-zelfstudie voor het ophalen van Excel-werkbladen op naam](./get-excel-worksheet-by-name-csharp-tutorial/) | Krijg toegang tot Excel-werkbladen op naam in C# met stapsgewijze begeleiding, met behulp van Aspose.Cells voor .NET voor betere code-efficiëntie. |  
 | [Nieuw werkblad maken in C# – Complete gids voor dynamische arrayformules](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Leer hoe u in C# een nieuw werkblad toevoegt en dynamische arrayformules toepast met Aspose.Cells. |  
 | [Werkbladen maken vanuit lijst – C# Excel-sjabloongids](./create-worksheets-from-list-c-excel-template-guide/) | Leer hoe u met C# en Aspose.Cells meerdere werkbladen maakt vanuit een lijst, ideaal voor het genereren van Excel-sjablonen. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

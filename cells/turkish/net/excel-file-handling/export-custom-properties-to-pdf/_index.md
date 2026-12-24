@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Özellikleri Excel'den PDF'e Aktarma
 
 ## giriiş
@@ -100,11 +94,3 @@ Ticari kullanım için lisans gereklidir, ancak ürünü başlangıçta ücretsi
 Topluluk desteği bulabilir ve Aspose forumunda soru sorabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### Kaydedilen PDF çıktısını özelleştirebilir miyim?
 Kesinlikle! `PdfSaveOptions` sınıfı, PDF çıktısının ayrıntılı özelleştirilmesine olanak tanıyan çeşitli özellikler sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

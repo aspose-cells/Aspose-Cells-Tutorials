@@ -54,10 +54,6 @@ title: Docx naar SVG converteren – Volledige gids voor het opslaan van Word al
 url: /nl/net/conversion-and-rendering/convert-docx-to-svg-full-guide-for-saving-word-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converteer docx naar svg – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je **docx naar svg** kunt **converteren** zonder te worstelen met converters van derden? Je bent niet de enige. Veel ontwikkelaars moeten een Word‑bestand omzetten naar een schone, schaalbare SVG voor web‑vriendelijke graphics, en de oplossing is eigenlijk heel eenvoudig met Aspose.Words voor .NET.
@@ -267,8 +263,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkmap te maken en op te slaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hoe Excel‑grafieken te converteren naar SVG met Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Hoe Excel‑grafieken te exporteren als SVG met Aspose.Cells Java voor schaalbare vectorafbeeldingen](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लिंक और कॉन्फ़िगरेशन ऑपरेशन
 
 ## परिचय
@@ -31,11 +25,3 @@
 
 ### [GridJsOptions इंस्टेंस बनाएं – ग्रिड विकल्प जावास्क्रिप्ट कॉन्फ़िगर करें](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 GridJsOptions इंस्टेंस बनाकर ग्रिड विकल्पों को जावास्क्रिप्ट में कॉन्फ़िगर करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

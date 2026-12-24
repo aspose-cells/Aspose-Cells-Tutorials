@@ -60,10 +60,6 @@ title: 使用 C# 创建 Excel 工作簿 – 完整指南与展开功能
 url: /zh/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 C# – 完整指南与 EXPAND 函数
 
 有没有想过如何 **create Excel workbook C#** 而不必与 COM interop 斗争或摆弄 XML？你并不是唯一的。在许多 .NET 项目中，我们需要导出电子表格，填入公式，并交给非技术用户。好消息是？使用像 **Aspose.Cells** 这样的现代库，整个过程轻而易举。
@@ -231,8 +227,3 @@ A: 可以——`workbook.Save(stream, SaveFormat.Xlsx);` 对于返回文件下�
 - [如何使用 Aspose.Cells .NET 在 Excel 中创建工作簿范围的命名范围](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 创建和使用联合范围（C# 指南）](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 创建带图表的 Excel 工作簿 | 步骤指南](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

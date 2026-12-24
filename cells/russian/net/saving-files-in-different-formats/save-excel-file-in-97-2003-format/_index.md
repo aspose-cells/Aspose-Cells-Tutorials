@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить файл Excel в формате 97-2003
 
 ## Введение
@@ -81,11 +75,3 @@ Aspose.Cells — мощная библиотека для .NET, которая �
 Вы можете сохранять файлы Excel в различных форматах, таких как XLS, XLSX, CSV, PDF и других.
 ### Где я могу получить поддержку по Aspose.Cells?
 Посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

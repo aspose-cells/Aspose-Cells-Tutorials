@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 轉換為 HTML
 
 在當今資料驅動的環境中，有效地將複雜的 Excel 表轉換為易於共享的 HTML 格式對於開發人員和企業都至關重要。無論您的目標是在線上發布數據還是創建適合網路的報告，都可以利用強大的庫，例如 **Aspose.Cells for .NET** 可以簡化這個過程。本教學將指導您使用 Aspose.Cells 將 Excel 檔案無縫轉換為 HTML，確保效率和準確性。
@@ -131,11 +124,3 @@ wb.Save(outputPath, SaveFormat.Html);
 - **免費試用**：立即開始免費試用 [Aspose 試驗](https://releases.aspose.com/cells/net/)
 - **臨時執照**：從以下位置取得臨時許可證以進行擴展評估 [Aspose 臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入討論並尋求協助 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporteer Excel Slicer naar PDF met Aspose.Cells voor Java
 
 ### Invoering
@@ -136,12 +129,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Excel-slicerdiagrammen eff
 - **Steun**: Voor verdere hulp kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Door deze richtlijnen te volgen en Aspose.Cells voor Java te gebruiken, bent u goed toegerust om uw Excel-slicers efficiënt om te zetten in PDF's. Begin vandaag nog met de implementatie van deze oplossing in uw projecten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Hur man kopierar en pivottabell till en ny arbetsbok i Java
 url: /sv/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så kopierar du en pivottabell till en ny arbetsbok i Java
 
 Om du behöver **kopiera pivottabell** från en Excel‑fil till en annan, visar den här guiden en komplett, körbar lösning. Du får se hur du bevarar pivottabellens definition, behåller all formatering och undviker vanliga fallgropar när du kopierar ett Excel‑intervall.
@@ -189,8 +185,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa ny arbetsbok i Java – Fullständig guide för att kopiera pivottabell](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Kopiera pivottabell mellan arbetsböcker – Steg‑för‑steg Java‑guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [Hur man kopierar intervall och bevarar en pivottabell i Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

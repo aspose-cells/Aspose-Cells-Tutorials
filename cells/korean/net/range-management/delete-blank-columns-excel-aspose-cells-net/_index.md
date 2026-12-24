@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 빈 열을 삭제하는 방법
 
 ## 소개
@@ -168,12 +161,3 @@ Aspose.Cells는 데이터베이스 및 웹 서비스와 같은 다른 시스템�
 - **무료 평가판 및 임시 라이센스**: [무료 체험판 또는 임시 라이선스 받기](https://releases.aspose.com/cells/net/)
 
 다음 리소스를 탐색하여 Aspose.Cells for .NET에 대한 이해를 높이고 기능을 최대한 활용해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

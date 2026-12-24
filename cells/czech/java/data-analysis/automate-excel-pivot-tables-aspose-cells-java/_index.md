@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace kontingenčních tabulek v Excelu pomocí Aspose.Cells v Javě pro analýzu dat
 
 ## Zavedení
@@ -176,12 +169,3 @@ Připraveni to vyzkoušet? Ponořte se do toho [Dokumentace k Aspose.Cells](http
 - **Nákup:** Kupte si licenci na [Nákupní stránka Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** Otestujte funkce s [Bezplatná zkušební licence](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** Požádejte o dočasný přístup prostřednictvím [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add and Access Text Boxes in Excel using Aspose.Cells .NET
 
 ## Introduction
@@ -198,11 +191,3 @@ Experiment by integrating these techniques into your projects or explore more fe
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With this comprehensive guide, you're well-equipped to start adding and managing text boxes in your Excel workbooks using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

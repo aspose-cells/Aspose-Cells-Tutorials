@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel में पंक्तियों और स्तंभों को समूहीकृत करने के लिए Aspose.Cells for .NET का उपयोग कैसे करें
 
 ## परिचय
@@ -169,11 +162,3 @@ workbook.Save(dataDir + "output.xls");
 - **मुफ्त परीक्षण**: [Aspose.Cells को निःशुल्क आज़माएँ](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

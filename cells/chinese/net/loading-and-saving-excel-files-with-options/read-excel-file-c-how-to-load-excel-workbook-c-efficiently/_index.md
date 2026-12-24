@@ -47,10 +47,6 @@ title: 读取 Excel 文件 C# – 如何高效加载 Excel 工作簿 C#
 url: /zh/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 Excel 文件 C# – 完整的 Excel 工作簿加载指南
 
 是否曾想过 **read Excel file C#** 时不必与 COM interop 或混乱的 CSV 技巧搏斗？你并不孤单。在许多项目中——无论是财务报告生成器还是数据迁移工具——你都需要 **load Excel workbook C#** 快速、安全且完整地加载。  
@@ -275,7 +271,6 @@ namespace ExcelReaderDemo
 
 有问题或想分享你的自定义工作流吗？在下方留言——祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步扩展功能。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并探索替代实现方式。
@@ -283,8 +278,3 @@ namespace ExcelReaderDemo
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Wie man ein Diagramm in Word mit Aspose hinzufügt – Excel‑Diagramm e
 url: /de/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Diagramm mit Aspose in Word einfügt – Excel‑Diagramm einbetten
 
 Wenn Sie **ein Diagramm schnell zu Word hinzufügen** möchten, bietet dieses Tutorial eine komplette, sofort ausführbare Lösung. Sie sehen, wie Sie ein Excel‑Diagramm in eine Word‑Datei einbetten, das Diagramm von Excel nach Word exportieren und schließlich **das Word‑Dokument mit dem Diagramm speichern** – mit nur wenigen Zeilen C#.
@@ -266,14 +262,8 @@ Nächste Schritte, die Sie erkunden könnten:
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Save DOCX from Excel – Complete Guide to Export Charts to Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Create a Bubble Chart in Excel Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

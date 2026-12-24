@@ -53,10 +53,6 @@ title: Lưu Workbook dưới dạng CSV – Hướng dẫn Java đầy đủ đ�
 url: /vi/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng CSV – Hướng dẫn Java đầy đủ để Xuất Excel sang CSV
 
 Bạn đã bao giờ cần **save workbook as csv** nhưng luôn gặp rắc rối với việc làm tròn số? Bạn không phải là người duy nhất. Khi xuất Excel sang CSV, những chữ thập phân thừa có thể biến một báo cáo sạch sẽ thành một mớ hỗn độn các con số.  
@@ -273,8 +269,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ tới các kỹ thuật đ
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

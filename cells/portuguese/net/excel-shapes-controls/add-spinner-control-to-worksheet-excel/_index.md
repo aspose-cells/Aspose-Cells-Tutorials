@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar controle Spinner à planilha no Excel
 
 ## Introdução
@@ -128,11 +122,3 @@ O Aspose.Cells oferece um teste gratuito, mas é necessária uma licença paga p
 Para obter suporte, visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) onde você pode fazer perguntas e encontrar respostas.
 ### É possível adicionar vários Spinners à mesma planilha?
 Com certeza! Você pode adicionar quantos Spinners precisar seguindo os mesmos passos para cada controle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

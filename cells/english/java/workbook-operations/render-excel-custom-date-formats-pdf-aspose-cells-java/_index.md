@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java
 ## Introduction
 Struggling with manual conversions of Excel files to PDFs that preserve custom date formats? Streamline this process effortlessly with **Aspose.Cells for Java**. This guide demonstrates how to automate the conversion efficiently, ensuring your data presentation remains intact.
@@ -144,11 +137,3 @@ A5: Visit the Aspose forums for community assistance, or contact their customer 
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 By following this guide, you're now equipped to streamline your document conversion processes using Aspose.Cells for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

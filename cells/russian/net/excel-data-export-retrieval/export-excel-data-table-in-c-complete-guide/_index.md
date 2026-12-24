@@ -24,10 +24,6 @@ title: Экспорт таблицы данных Excel в C# – Полное 
 url: /ru/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт таблицы данных Excel – Полный пошаговый пример на C#
 
 Нужно **export excel data table** из книги в .NET `DataTable`? Вы попали по адресу — в этом руководстве показано, как именно это сделать, сохранить заголовки столбцов, ограничить количество знаков после запятой и извлечь только первые 100 строк.  
@@ -207,8 +203,3 @@ class ExportExcelDemo
 |----------|--------|
 | **Что делать, если на листе есть объединённые ячейки?** | `ExportDataTable` «разворачивает» объединённые ячейки, беря значение верхней‑левой. Если требуется особая обработка, сначала разъедините их или читайте сырые объекты `Cell`. |
 | **Можно ли экспортировать в `DataSet` вместо `DataTable`?** | Да — используйте `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

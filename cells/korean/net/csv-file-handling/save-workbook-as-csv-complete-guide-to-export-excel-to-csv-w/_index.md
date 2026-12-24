@@ -35,10 +35,6 @@ title: 워크북을 CSV로 저장 – 제어된 자릿수로 Excel을 CSV로 내
 url: /ko/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북을 CSV로 저장 – 제어된 자릿수로 Excel을 CSV로 내보내는 완전 가이드
 
 Excel 워크북을 내보낼 때 **CSV 출력 제한 방법**을 궁금해 본 적 있나요? 아마 **셀에 숫자 쓰기**를 시도했지만 결과 CSV가 필요 없는 많은 소수점 자리수로 지저분하게 보였을 수도 있습니다. 좋은 소식은 Aspose.Cells를 사용하면 **워크북을 CSV로 저장**하면서 유효 숫자의 자릿수를 정확히 제어할 수 있다는 것입니다. 이 튜토리얼에서는 워크북 생성부터 `CsvSaveOptions` 구성까지 모든 단계를 안내하여 파일에 원하는 데이터만 포함되도록 합니다.
@@ -202,8 +198,3 @@ Aspose.Cells, CSV 포맷, 데이터 내보내기 전략에 대해 더 궁금한 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Betűtípusok beágyazása HTML-ben – Teljes útmutató .NET fejlesztő
 url: /hu/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # betűkészletek beágyazása html-ben – Teljes útmutató .NET fejlesztőknek
 
 Gondolkodtál már azon, hogyan **ágyazz be betűkészleteket html-be**, hogy a weboldalak pontosan úgy nézzenek ki, mint az eredeti Word dokumentum? Nem vagy egyedül. Amikor **docx‑t html‑re konvertálsz** egy ügyfélportálhoz vagy egy e‑learning platformhoz, a hiányzó betűkészletek a tervezési hűség néma gyilkosai.
@@ -239,8 +235,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 - [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

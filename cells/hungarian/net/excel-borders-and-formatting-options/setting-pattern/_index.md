@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Minta beállítása programozottan az Excelben
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Az Aspose.Cells segítségével különféle Excel formátumokat hozhat létre �
 Természetesen! Ha bármilyen problémába ütközik, kérjen segítséget az Aspose közösségtől. [itt](https://forum.aspose.com/c/cells/9).
 ### Hogyan alkalmazhatok különböző mintákat különböző cellatartományokra?
 Többet is definiálhatsz `CellArea` objektumokat, és szükség szerint különböző feltételes formázási szabályokat és stílusokat alkalmazzon az egyes területekre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rijen in Excel beveiligen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -156,11 +149,3 @@ Om verder te ontdekken wat Aspose.Cells allemaal kan, kunt u zich verdiepen in g
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om uw kennis en vaardigheden met Aspose.Cells voor .NET te vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

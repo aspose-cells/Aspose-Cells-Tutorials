@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniques avancées de validation des données
-
 
 ## Introduction
 
@@ -111,11 +104,3 @@ Oui, vous pouvez définir des listes déroulantes avec des options prédéfinies
 ### Où puis-je trouver plus de documentation sur Aspose.Cells pour Java ?
 
 Vous trouverez une documentation détaillée et des références sur [Références de l'API Aspose.Cells pour Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

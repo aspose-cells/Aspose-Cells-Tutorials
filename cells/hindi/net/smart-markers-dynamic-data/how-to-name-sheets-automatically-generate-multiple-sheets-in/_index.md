@@ -22,10 +22,6 @@ title: शीट्स को स्वचालित रूप से ना�
 url: /hi/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Name Sheets Automatically – Generate Multiple Sheets in C#
 
 क्या आपने कभी **Excel वर्कबुक में शीट्स का नाम** मैन्युअली “Rename” क्लिक किए बिना रखने के बारे में सोचा है? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपको दर्जनों डिटेल शीट्स को व्यवस्थित नाम देने होते हैं, और इसे हाथ से करना एक दुःस्वप्न है।  
@@ -236,8 +232,3 @@ class Program
 अब आगे क्या? डेटा स्रोत को डेटाबेस क्वेरी से बदलें, कस्टम सफ़िक्स फ़ॉर्मेट के साथ प्रयोग करें, या कई SmartMarker ग्रुप्स को चेन करके एक पूर्ण‑फ़ीचर रिपोर्टिंग इंजन बनाएं। जब लाइब्रेरी दोहराव वाले नामकरण कार्य को संभालती है, तो संभावनाएँ अनंत हैं।
 
 यदि आपको यह गाइड उपयोगी लगा, तो GitHub पर स्टार दें, टीम के साथ शेयर करें, या नीचे कमेंट करके अपने नामकरण ट्रिक्स बताएं। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

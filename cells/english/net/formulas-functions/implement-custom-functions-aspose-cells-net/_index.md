@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Custom Functions in Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -197,11 +190,3 @@ A: Custom functions created with Aspose.Cells are specific to the library's hand
 
 **Q: What if my custom function needs to access external data sources?**
 A: Ensure your logic accounts for potential latency and error handling when accessing these sources.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

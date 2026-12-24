@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java को कैसे लागू करें: संस्करण के साथ Excel को PDF में बदलें
 
 ## परिचय
@@ -190,11 +183,3 @@ Aspose.Cells की अतिरिक्त सुविधाओं जैस�
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 यह मार्गदर्शिका Excel फ़ाइलों को PDF में रूपांतरित करने के लिए Java के लिए Aspose.Cells का उपयोग करने का एक व्यापक अवलोकन प्रदान करती है, यह सुनिश्चित करते हुए कि आपके पास इस समाधान को प्रभावी ढंग से लागू करने के लिए आवश्यक उपकरण और ज्ञान है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

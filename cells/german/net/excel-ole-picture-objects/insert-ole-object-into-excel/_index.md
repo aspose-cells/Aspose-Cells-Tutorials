@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-Objekt in Excel einfügen
 
 ## Einführung
@@ -132,11 +126,3 @@ Sie können je nach Anwendung verschiedene Formate verwenden, darunter Bilder (J
 Aspose.Cells für .NET ist primär für die .NET-Plattform konzipiert. Die Funktionalität kann jedoch je nach Windows-, Mac- oder Cloud-Umgebung variieren.
 ### Wie kann ich Hilfe erhalten, wenn ich auf Probleme stoße?
 Sie erhalten Support über die [Aspose-Forum](https://forum.aspose.com/c/cells/9) wo Entwickler Erkenntnisse und Lösungen austauschen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formules Excel et options de calcul
 
 ## Introduction
@@ -111,11 +105,3 @@ Apprenez à appliquer WRAPCOLS en C# pour transformer des tableaux Excel et enre
 Apprenez à créer un classeur Excel en C# et à y ajouter des formules avec Aspose.Cells, étape par étape.
 ### [Comment créer un classeur Excel C# avec une formule de tableau dynamique](./how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 Apprenez à créer un classeur Excel en C# avec une formule de tableau dynamique grâce à Aspose.Cells pour .NET, étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

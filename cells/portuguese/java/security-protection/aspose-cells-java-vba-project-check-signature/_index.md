@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar e verificar uma assinatura de projeto VBA no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -171,12 +164,3 @@ R: Comece explorando a biblioteca abrangente de funcionalidades do Aspose.Cells,
 - **Teste grátis**: [Obtenha uma avaliação gratuita do Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: एक्सेल से HTML में फ़ॉन्ट एम्ब�
 url: /hi/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में फ़ॉन्ट एम्बेड करने का पूरा गाइड – Excel से
 
 क्या आपने कभी सोचा है **HTML में फ़ॉन्ट एम्बेड कैसे करें** जब आपको एक स्प्रेडशीट को वेब पेज के रूप में साझा करना हो? आप अकेले नहीं हैं। जब आप एक Excel वर्कबुक को HTML में एक्सपोर्ट करते हैं, तो डिफ़ॉल्ट व्यवहार अक्सर मूल फ़ॉन्ट्स को हटा देता है, जिससे आपको सामान्य सिस्टम फ़ॉन्ट्स मिलते हैं जो स्रोत जैसा नहीं दिखते।  
@@ -218,8 +214,3 @@ public class ExcelToHtmlWithFonts {
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

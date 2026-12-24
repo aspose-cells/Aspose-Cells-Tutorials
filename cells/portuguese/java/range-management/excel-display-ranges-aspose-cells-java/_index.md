@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando intervalos de exibição do Excel em Java usando Aspose.Cells
 
 ## Introdução
@@ -198,11 +191,3 @@ Para uma exploração mais aprofundada, considere explorar recursos mais avança
 
 **T4: E se meu conjunto de dados for muito grande para a memória da JVM?**
 - Considere usar técnicas como streaming de dados ou otimizar seu código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

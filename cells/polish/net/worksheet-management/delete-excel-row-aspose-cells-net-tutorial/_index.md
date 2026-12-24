@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć wiersz programu Excel za pomocą Aspose.Cells .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -194,11 +187,3 @@ Aby lepiej poznać możliwości pakietu Aspose.Cells, zapoznaj się z jego obsze
 - **Pobierać**:Pobierz najnowszą wersję z [Strona wydań](https://releases.aspose.com/cells/net/).
 - **Zakup i licencjonowanie**: Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) Aby uzyskać więcej informacji.
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Rozpocznij od bezpłatnego okresu próbnego lub uzyskaj tymczasową licencję na [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

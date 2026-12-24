@@ -24,10 +24,6 @@ title: Bir Metin Kutusuna Kalın Yazı Tipi Uygulama – Adım Adım C# Rehberi
 url: /tr/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Metin Kutusuna Kalın Yazı Tipi Uygulama – Tam C# Öğreticisi
 
 Bir metin kutusuna **kalın yazı tipi uygulamak** istediğinizde nereden başlayacağınızı bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok UI çerçevesinde API biraz dağınık hissedilir ve “bold” kelimesi `Bold`, `Weight` gibi özelliklerin ya da ayrı bir `FontStyle` enum'ının arkasına saklanabilir.  
@@ -233,8 +229,3 @@ Bir sonraki meydan okumaya hazır mısınız? Bu tekniği şu şeylerle birleşt
 Deneyin, yineleyin ve UI'nizin sayısız yerde kalın metinle daha yüksek sesle konuşmasını sağlayın. İyi kodlamalar!  
 
 ![Kalın “Note” metin kutusunu gösteren bir pencerenin ekran görüntüsü – apply bold font örneği](https://example.com/images/bold-font-textbox.png "apply bold font örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

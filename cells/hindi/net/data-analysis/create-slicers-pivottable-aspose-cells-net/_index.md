@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके PivotTables में स्लाइसर बनाएँ
 
 ## परिचय
@@ -195,12 +188,3 @@ Aspose.Cells for .NET का उपयोग करके पिवट टेब
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों का लाभ उठाकर, आप गतिशील एक्सेल डेटा हेरफेर के लिए Aspose.Cells का उपयोग करने में अपने कौशल को और बढ़ा सकते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

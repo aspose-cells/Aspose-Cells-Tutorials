@@ -24,10 +24,6 @@ title: Excel'de Japon Dönemi Tarihlerini Ayrıştırma – C# Geliştiricileri 
 url: /tr/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japon Dönemi Tarihlerini Ayrıştırma – Tam C# Öğreticisi
 
 Hiç **Japon dönemi tarihlerini** bir Excel sayfasından ayrıştırmanız gerekti ve değerlerin garip sayılara dönüşmesinden şikayetçi oldunuz mu? Yalnız değilsiniz. Birçok geliştirici, varsayılan `DateTime` ayrıştırıcısının Japon takvimlerinde kullanılan “Reiwa 1/04/01” biçimini tanımadığı zaman bu soruna takılır.  
@@ -240,8 +236,3 @@ Farklı bir era ya da karışık takvimli bir elektronik tablo mu var? `DateTime
 Deneyin, seçenekleri ayarlayın ve kütüphanenin ağır işi yapmasına izin verin. Kodlamanın tadını çıkarın!  
 
 ![Konsol penceresinde ayrıştırılmış Japon dönemi tarihlerinin ekran görüntüsü – parse japanese era dates example](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

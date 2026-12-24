@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Page Setup with Aspose.Cells for Java
 
 ## Introduction
@@ -238,12 +231,3 @@ Ready to implement this solution? Try configuring an Excel file today!
 - Temporary License: [Request Here](https://purchase.aspose.com/temporary-license/)
 
 Explore these resources to deepen your understanding and expand your capabilities with Aspose.Cells for Java. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

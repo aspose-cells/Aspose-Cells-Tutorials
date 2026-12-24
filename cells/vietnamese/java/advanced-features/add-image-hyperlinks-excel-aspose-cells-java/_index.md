@@ -60,10 +60,6 @@ url: /vi/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo hình ảnh Excel có thể nhấp chuột bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -250,12 +246,3 @@ Bây giờ bạn đã biết cách thêm siêu liên kết vào hình ảnh tron
 - [Cách tạo siêu liên kết trong Excel bằng Aspose.Cells cho Java - Hướng dẫn từng bước](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Cách định dạng ô Excel và thêm siêu liên kết bằng Aspose.Cells cho Java](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Thêm hình ảnh vào bình luận Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

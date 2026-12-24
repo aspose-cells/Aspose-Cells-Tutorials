@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zobrazit vzorce v pracovním listu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -141,11 +134,3 @@ A: Aspose.Cells je vysoce kompatibilní a lze jej integrovat do Spring, Hibernat
 - **Bezplatná zkušební verze**: [Vyzkoušejte zdarma](https://releases.aspose.com/cells/java/)
 - **Žádost o dočasnou licenci**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Hogyan készítsünk munkafüzetet és jelenítsük meg az Excel adatokat
 url: /hu/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkafüzetet és jelenítsük meg az Excel adatokat HTML‑ként – Teljes útmutató
 
 Gondoltad már, hogyan **hozz létre munkafüzetet** programozottan, majd jelenítsd meg azt a böngészőben egy nehézkes Excel‑kiegészítő nélkül? Nem vagy egyedül. Sok fejlesztőnek szüksége van arra, hogy *konvertálja az Excelt HTML‑re* valós időben, különösen irányítópultok vagy jelentési portálok építésekor. Ebben az útmutatóban végigvezetünk a munkafüzet felépítésén, **a munkalap adatfeltöltésén**, és végül **az Excel adatainak web‑barát megjelenítésén** egy lazy‑loading GridJs renderelő segítségével.
@@ -263,8 +259,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre és exportáljunk Excelt HTML‑re az Aspose.Cells Java segítségével | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hogyan exportáljunk Excel adatokat HTML5‑re az Aspose.Cells Java segítségével](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Hogyan szűrjünk hatékonyan adatokat Excel munkafüzetek betöltésekor az Aspose.Cells Java használatával](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

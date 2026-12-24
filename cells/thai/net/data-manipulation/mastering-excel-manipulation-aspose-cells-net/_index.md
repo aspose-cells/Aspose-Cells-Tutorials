@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการ Excel ใน .NET โดยใช้ Aspose.Cells: การปลดล็อกการจัดรูปแบบตามเงื่อนไข
 
 ## การแนะนำ
@@ -204,11 +197,3 @@ Workbook workbook = new Workbook(SourceDir + "sampleGetIconSetsDataBars.xlsx");
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการ Excel ของ .NET ด้วย Aspose.Cells และเปลี่ยนแปลงวิธีการจัดการงานการแสดงภาพข้อมูล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

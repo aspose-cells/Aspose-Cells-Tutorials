@@ -22,10 +22,6 @@ title: Word からチャートをエクスポートする方法 – 完全な C#
 url: /ja/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word からチャートをエクスポートする方法 – 完全な C# ガイド
 
 Word ドキュメントから **チャートをエクスポートする方法** が必要だったことはありますか、でもどこから始めればいいか分からなかったことはありませんか？ あなたは一人ではありません。多くの開発者がレポート自動化時にこの問題に直面します。このチュートリアルでは、実用的なエンドツーエンドのソリューションを順を追って解説します。このソリューションは **チャートをエクスポートする方法** を示すだけでなく、エクスポートされたファイルに **チャートを含める方法** も説明します。最後には、数行の C# で Word からチャートをエクスポートできるようになります。
@@ -156,8 +152,3 @@ A: Aspose.Words は商用ライブラリです。評価目的であれば一時�
 次は何をしますか？選択したチャートだけを抽出したり、Web 用に PNG に変換したり、フォルダー内の Word ファイルを一括処理してチャートを一括エクスポートするバッチプロセスを自動化したりしてみてください。これらの拡張は、ここで習得したコアテクニックを基に構築できます。
 
 質問や問題があればコメントで教えてください。また、このパターンを自分のプロジェクトにどう適用したかシェアしていただけると嬉しいです。コーディングを楽しんで、チャートが常に完璧にレンダリングされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มกล่องข้อความและกำหนดระยะห่างระหว่างบรรทัดใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -280,12 +273,3 @@ public class ExcelDemo {
 - "ตั้งค่าระยะห่างระหว่างบรรทัดใน Excel"
 - "สมุดงาน Excel พร้อมข้อความที่มีสไตล์"
 - “Java และ Aspose.Cells”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

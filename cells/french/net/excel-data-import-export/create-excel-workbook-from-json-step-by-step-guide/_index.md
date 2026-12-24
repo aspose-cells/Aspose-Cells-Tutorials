@@ -25,10 +25,6 @@ title: Créer un classeur Excel à partir de JSON – Guide étape par étape
 url: /fr/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel à partir de JSON – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **créer un classeur Excel** à partir d’une charge JSON mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu’ils essaient de transformer des données d’API en une feuille de calcul propre. La bonne nouvelle ? En quelques lignes de C# et Aspose.Cells, vous pouvez **exporter json en xlsx**, **générer excel à partir de json**, et **remplir excel à partir de json** sans recourir à des convertisseurs tiers.
@@ -262,8 +258,3 @@ Vous savez maintenant **comment créer un classeur Excel** à partir d’une cha
 Prochaines étapes ? Essayez de remplacer le JSON statique par un appel d’API, ajoutez une mise en forme conditionnelle selon les scores, ou générez plusieurs feuilles pour différents domaines de données. Le même modèle fonctionne pour CSV, XML ou même des jeux de résultats de bases de données—il suffit de changer la chaîne source et d’ajuster le token SmartMarker.
 
 Bon codage, et que vos feuilles de calcul restent toujours impeccables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

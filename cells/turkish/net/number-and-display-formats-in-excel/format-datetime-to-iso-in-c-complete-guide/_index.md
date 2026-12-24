@@ -25,10 +25,6 @@ title: C#'ta datetime'ı ISO formatına dönüştürme – Tam Kılavuz
 url: /tr/net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # format datetime to iso in C# – Complete Guide
 
 Hiç **format datetime to iso** yapmanız gerekti, ancak kaynak bir Excel çalışma kitabının içinde mi? Belki hücrede “令和3年5月1日” gibi bir Japon dönemi var ve bunu temiz bir `2021‑05‑01` dizesine nasıl dönüştüreceğinizi merak ediyorsunuz. Yalnız değilsiniz. Bu öğreticide **extract date from excel** yapmayı, Japon dönemini ayrıştırmayı ve ardından **display iso date**'i konsolda göstermeyi birkaç satır C# ve Aspose.Cells ile göstereceğiz.
@@ -221,8 +217,3 @@ Sonraki adımlarınız şunlar olabilir:
 Farklı tarih formatları, saat dilimleri veya hatta özel takvimlerle denemeler yapmaktan çekinmeyin. Aspose.Cells'in esnekliği sayesinde nadiren bir duvara çarparsınız.
 
 İyi kodlamalar, ve tüm tarihlerinizi mükemmel ISO‑uyumlu olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

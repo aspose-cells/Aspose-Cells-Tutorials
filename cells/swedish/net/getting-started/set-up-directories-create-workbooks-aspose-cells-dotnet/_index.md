@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konfigurerar kataloger och skapar arbetsböcker med Aspose.Cells .NET
 
 Inom modern mjukvaruutveckling är effektiv hantering av filkataloger och automatisering av skapande av Excel-arbetsböcker viktiga färdigheter för databehandling. Den här handledningen guidar dig genom att skapa kataloger programmatiskt och använda Aspose.Cells för .NET för att skapa och manipulera Excel-arbetsböcker utan att kräva installation av Microsoft Office.
@@ -244,11 +237,3 @@ Utforska dessa resurser för att fördjupa dina kunskaper:
 - **Gratis provperiod**: [Aspose.Cells Gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

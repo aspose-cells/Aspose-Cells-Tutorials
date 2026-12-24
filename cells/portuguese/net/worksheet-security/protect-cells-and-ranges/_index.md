@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteja células e intervalos na planilha usando Aspose.Cells
 
 ## Introdução
@@ -104,11 +98,3 @@ Para proteger toda a folha, basta usar o `Protect()` método com ou sem senha. P
 Com certeza! Você pode adicionar quantos intervalos editáveis precisar chamando `allowRanges.Add()` várias vezes.
 ### Quais outros recursos de segurança o Aspose.Cells oferece?
 O Aspose.Cells oferece suporte a vários recursos de segurança, como criptografia de pastas de trabalho, definição de senhas de arquivos e proteção de células e planilhas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

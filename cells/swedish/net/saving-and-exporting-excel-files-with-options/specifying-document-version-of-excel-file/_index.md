@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange dokumentversion av Excel-fil programmatiskt i .NET
 
 ## Introduktion
@@ -81,11 +75,3 @@ Du kan utforska Aspose.Cells med en [gratis provperiod](https://releases.aspose.
 Ja, Aspose.Cells kan användas i både skrivbords- och webbapplikationer. Det är mycket mångsidigt och integreras väl med .NET-webbramverk.
 ### Var kan jag få support för Aspose.Cells?  
 Du kan få tillgång till gemenskap och stöd via [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

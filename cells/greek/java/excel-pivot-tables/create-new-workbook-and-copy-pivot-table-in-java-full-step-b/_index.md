@@ -60,10 +60,6 @@ title: Δημιουργία νέου φύλλου εργασίας και αντ
 url: /el/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Φύλλου Εργασίας και Αντιγραφή Πίνακα Pivot σε Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε νέο φύλλο εργασίας** διατηρώντας έναν πολύπλοκο πίνακα pivot από ένα υπάρχον αρχείο; Αν έχετε κολλήσει ποτέ μπροστά σε ένα φύλλο Excel, σκεπτόμενοι «Χρειάζομαι αυτό το pivot σε άλλο βιβλίο εργασίας» και έχετε τριγυρίσει, δεν είστε μόνοι. Τα καλά νέα είναι ότι με το Aspose.Cells for Java μπορείτε να αντιγράψετε έναν πίνακα pivot με λίγες μόνο γραμμές κώδικα.
@@ -277,8 +273,3 @@ public class CopyPivotTableDemo {
 - [Πώς να Δημιουργήσετε Πίνακες Pivot στο Excel Χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Πώς να Ενημερώσετε την Πηγή Πίνακα Pivot στο Excel με Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Διαχείριση Πίνακα Pivot στο Excel με Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

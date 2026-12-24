@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление элемента управления метками в диаграммы с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -164,12 +157,3 @@ A5: Абсолютно. Используйте условную логику в 
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к совершенствованию визуализации данных с помощью Aspose.Cells и выведите способ представления и анализа данных на новый уровень!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Πώς να εφαρμόσετε στυλ κατά τη μετατροπ�
 url: /el/java/formatting/how-to-apply-styles-when-converting-datatable-to-excel-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εφαρμόσετε Στυλ Κατά τη Μετατροπή DataTable σε Excel – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί **πώς να εφαρμόσετε στυλ** όταν χρειάζεται να **μετατρέψετε DataTable σε Excel**; Δεν είστε οι μόνοι. Σε πολλά εσωτερικά εργαλεία παίρνουμε δεδομένα από βάσεις, τα βάζουμε σε ένα `DataTable` και μετά περιμένουμε ένα ωραίο φύλλο χωρίς επιπλέον δουλειά. Αποκάλυψη: πρέπει να πείτε στη βιβλιοθήκη *ακριβώς* τι σημαίνει “ωραίο”.
@@ -272,8 +268,3 @@ fc.getStyle().setBackgroundColor(Color.getLightGreen());
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Merge Cells & Apply Styles in Excel using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

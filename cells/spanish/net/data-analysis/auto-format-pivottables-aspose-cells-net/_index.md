@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formato automático de tablas dinámicas en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -130,11 +123,3 @@ Al dominar las funciones de formato automático de las tablas dinámicas con Asp
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Experimente con estos recursos para profundizar su comprensión y capacidades en el manejo de archivos de Excel mediante programación utilizando Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อัปเดตประวัติบันทึกการแก้ไขในสมุดงานที่แชร์
 
 ## การแนะนำ
@@ -95,12 +89,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 หากคุณต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose.Cells](https://forum-aspose.com/c/cells/9).
 ### ฉันจะซื้อ Aspose.Cells ได้อย่างไร?
 คุณสามารถซื้อได้อย่างปลอดภัย [ที่นี่](https://purchase-aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

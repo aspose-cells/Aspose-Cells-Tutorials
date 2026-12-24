@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Keamanan File Excel: Muat dan Validasi Kata Sandi dengan Aspose.Cells untuk .NET
 ## Bevezetés
 Dalam lingkungan yang digerakkan oleh data saat ini, mengamankan informasi sensitif sangatlah penting. Baik dalam mengelola laporan keuangan atau dokumen proyek rahasia, melindungi file Excel Anda dari akses yang tidak sah adalah hal yang terpenting. Tutorial ini memandu Anda dalam memuat buku kerja Excel yang dienkripsi dan memvalidasi kata sandi menggunakan Aspose.Cells for .NET untuk meningkatkan keamanan dengan lancar.
@@ -122,11 +115,3 @@ Siap untuk menerapkannya? Cobalah teknik-teknik ini dan tingkatkan keamanan peng
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

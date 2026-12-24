@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET Excel 文件中设置字体颜色
 
 ## 介绍
@@ -182,11 +175,3 @@ A5：确保您正确应用了样式并且工作簿以适当的格式保存。
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells for .NET，您可以显著增强 Excel 文件的功能和外观。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

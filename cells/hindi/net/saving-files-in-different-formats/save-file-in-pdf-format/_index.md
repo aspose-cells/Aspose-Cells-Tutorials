@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल को PDF प्रारूप में सहेजें
 
 ## परिचय
@@ -90,11 +84,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 आप उनके माध्यम से संपर्क कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9) सहायता के लिए.
 ### मैं Aspose.Cells के उपयोग के और अधिक उदाहरण कहां पा सकता हूं?
 The [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) विभिन्न कोड उदाहरणों और ट्यूटोरियल्स के लिए एक उत्कृष्ट संसाधन है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

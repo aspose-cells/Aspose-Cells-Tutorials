@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية الخلايا والنطاقات في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -104,11 +98,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 بالتأكيد! يمكنك إضافة أي عدد من النطاقات القابلة للتعديل حسب حاجتك عن طريق استدعاء `allowRanges.Add()` عدة مرات.
 ### ما هي ميزات الأمان الأخرى التي يقدمها Aspose.Cells؟
 يدعم Aspose.Cells ميزات أمان مختلفة مثل تشفير المصنف، وتعيين كلمات مرور للملفات، وحماية الخلايا والأوراق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

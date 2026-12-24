@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Avskydda och spara Excel-arbetsböcker
 
 ## Introduktion
@@ -172,11 +165,3 @@ Nästa steg inkluderar att utforska mer avancerade funktioner som att formatera 
 - **Tillfällig licens:** Begär en tillfällig licens för åtkomst till alla funktioner [här](https://purchase.aspose.com/temporary-license/)
 
 Med den här guiden är du nu rustad att hantera Excel-filer med tillförsikt med Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

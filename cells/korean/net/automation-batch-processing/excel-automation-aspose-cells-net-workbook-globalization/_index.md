@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 자동화: 통합 문서 작업 및 글로벌화 마스터하기
 
 ## 소개
@@ -186,12 +179,3 @@ Aspose.Cells for .NET을 활용하여 통합 문서 작업을 자동화하고, �
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 자료들을 자유롭게 살펴보시고 필요하시면 지원을 요청하세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

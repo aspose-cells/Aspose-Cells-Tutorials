@@ -32,10 +32,6 @@ title: Lưu Workbook Excel từ JSON – Hướng dẫn C# đầy đủ
 url: /vi/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Sổ Excel từ JSON – Hướng Dẫn Toàn Diện C# 
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu sổ Excel** sau khi bạn đã hợp nhất dữ liệu JSON vào nó chưa? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo hoặc xuất dữ liệu, bạn có một payload JSON, bạn cần **chuyển đổi JSON sang Excel**, và bước cuối cùng là lưu trữ sheet đó lên đĩa.  
@@ -190,8 +186,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 Dưới đây là phiên bản đã được tinh chỉnh, minh họa **convert JSON to Excel**, thêm tiêu đề, xử lý mảng rỗng, và lưu thành ba định dạng. Sao chép‑dán vào một dự án console mới và chạy nó.
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, hoạt động với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -199,8 +193,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Nhập Dữ Liệu JSON vào Excel Sử Dụng Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Nhập Dữ Liệu Json Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Nhập Dữ Liệu Json Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

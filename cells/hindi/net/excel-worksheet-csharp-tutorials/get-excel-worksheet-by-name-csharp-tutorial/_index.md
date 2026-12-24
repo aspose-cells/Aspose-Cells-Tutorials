@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नाम से एक्सेल वर्कशीट प्राप्त करें C# ट्यूटोरियल
 
 ## परिचय
@@ -127,11 +121,3 @@ Aspose.Cells विभिन्न प्रारूपों का समर�
 
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप उनके माध्यम से सहायता प्राप्त कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

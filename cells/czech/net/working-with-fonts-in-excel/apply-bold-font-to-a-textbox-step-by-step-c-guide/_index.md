@@ -23,10 +23,6 @@ title: Použijte tučné písmo v textovém poli – krok za krokem průvodce C#
 url: /cs/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít tučný font v Textboxu – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **aplikovat tučný font** do textboxu, ale nebyli jste si jisti, kde začít? Nejste v tom sami. V mnoha UI frameworkech se API zdá být roztříštěné a slovo „bold“ se může skrývat za vlastnostmi jako `Bold`, `Weight` nebo dokonce samostatným výčtem `FontStyle` enum.  
@@ -232,8 +228,3 @@ Jste připraveni na další výzvu? Vyzkoušejte kombinaci této techniky s:
 Experimentujte, iterujte a nechte své UI mluvit hlasitěji s tučným textem tam, kde to má smysl. Šťastné kódování!  
 
 ![Snímek obrazovky okna zobrazujícího tučný textbox „Note“ – příklad aplikace tučného fontu](https://example.com/images/bold-font-textbox.png "příklad aplikace tučného fontu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

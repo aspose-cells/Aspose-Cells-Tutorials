@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen knippen en plakken in een werkblad
 
 ## Invoering
@@ -94,11 +88,3 @@ Absoluut! Met Aspose.Cells kunt u eenvoudig bereiken bewerken, waardoor u eenvou
 Uitgebreide documentatie is beschikbaar [hier](https://reference.aspose.com/cells/net/) voor extra functies en voorbeelden.
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?  
 Als u hulp nodig heeft, kunt u altijd contact opnemen met de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor hulp van de gemeenschap en experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

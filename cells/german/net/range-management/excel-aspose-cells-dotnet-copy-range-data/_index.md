@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Daten in Excel mit Aspose.Cells für .NET kopieren: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -201,12 +194,3 @@ A5: Verwenden Sie effiziente Speicherverwaltungsverfahren und verarbeiten Sie Da
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie mehr und beginnen Sie noch heute mit der Implementierung von Aspose.Cells .NET, um Ihre Möglichkeiten zur Excel-Datenbearbeitung zu verbessern!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सेल के भीतर लंबा टेक्स्ट लपेटना
 
 ## परिचय
@@ -109,11 +103,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Aspose.Cells विभिन्न प्रारूपों का समर्थन करता है, जिनमें XLSX, CSV, और PDF आदि शामिल हैं।
 ### मैं Aspose.Cells पर विस्तृत दस्तावेज़ कहां पा सकता हूं?  
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/cells/net/) अधिक जानकारी के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

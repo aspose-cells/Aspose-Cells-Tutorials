@@ -21,10 +21,6 @@ title: Создание шаблона скидки в C# – пошагово
 url: /ru/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать шаблон скидки – Полный разбор на C# Walkthrough
 
 Когда‑нибудь вам нужно было **create discount template** для отчёта о продажах, но вы не знали, как автоматически загрузить цифры в таблицу? Вы не одиноки. В этом руководстве мы покажем, как именно **create discount template**, затем **apply discount in spreadsheet** ячейки, **inject data into template**, и даже **define variable prefix** для ваших smart markers — всё с чистым кодом на C#.
@@ -216,8 +212,3 @@ class Program
 Эти расширения сохраняют основную идею, одновременно расширяя полезность вашего шаблона скидки.
 
 Есть вопросы или интересный пример использования? Оставьте комментарий ниже, и удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

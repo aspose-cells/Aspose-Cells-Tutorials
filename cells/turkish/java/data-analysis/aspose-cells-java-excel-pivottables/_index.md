@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'i Kullanarak Çalışma Kitabı Oluşturma ve PivotTable Uygulamasında Ustalaşma
 
 ## giriiş
@@ -176,11 +169,3 @@ Sonraki adımlar olarak, grafik oluşturma veya gelişmiş biçimlendirme seçen
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)
 - **İndirmeler:** Aspose.Cells for Java'nın en son sürümünü resmi sitelerinden edinin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

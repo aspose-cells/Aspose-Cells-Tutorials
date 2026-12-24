@@ -23,10 +23,6 @@ title: Cách Lưu Workbook trong C# – Hướng Dẫn Toàn Diện về Tự Đ
 url: /vi/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Workbook trong C# – Hướng Dẫn Tự Động Hoá Excel Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách lưu workbook** trong C# sau khi đã xử lý dữ liệu chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi báo cáo hiển thị hoàn hảo trên màn hình nhưng lại không thể ghi lại vào đĩa. Trong tutorial này, chúng ta sẽ đi qua một ví dụ đầy đủ tính năng, không chỉ cho bạn **cách lưu workbook**, mà còn bao gồm **cách tải Excel**, **cách tạo sheet**, **cách tái sử dụng sheet**, và **cách tạo báo cáo**—tất cả đều sử dụng Aspose.Cells.
@@ -189,8 +185,3 @@ Chúng ta vừa đi qua **cách lưu workbook** trong C# từ đầu đến cu�
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm một biểu đồ hiển thị số lượng đơn hàng, hoặc chuyển định dạng đầu ra sang CSV để xử lý tiếp downstream. Các nguyên tắc—tải, xử lý, và lưu—vẫn áp dụng, vì vậy bạn sẽ thường xuyên tái sử dụng mẫu này trong nhiều nhiệm vụ báo cáo.
 
 Nếu gặp khó khăn hoặc có ý tưởng mở rộng, hãy để lại bình luận. Chúc bạn lập trình vui vẻ, và tận hưởng trải nghiệm mượt mà khi cuối cùng có thể **lưu workbook** đúng cách bạn cần!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

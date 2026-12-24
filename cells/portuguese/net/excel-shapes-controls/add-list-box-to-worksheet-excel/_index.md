@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar caixa de listagem à planilha no Excel
 
 ## Introdução
@@ -115,11 +109,3 @@ Você pode acessar e remover a caixa de listagem do `Shapes` coleção usando `s
 Sim, basta mudar o `LinkedCell` propriedade para qualquer outra célula onde você deseja exibir o valor selecionado.
 ### Como adiciono mais itens à caixa de listagem?  
 Basta atualizar o intervalo de entrada inserindo mais valores nas células especificadas, e a caixa de listagem será atualizada automaticamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

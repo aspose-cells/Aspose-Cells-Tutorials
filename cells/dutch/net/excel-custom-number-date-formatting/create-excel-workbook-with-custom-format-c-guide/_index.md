@@ -79,10 +79,6 @@ title: Maak Excel-werkmap met aangepast formaat – C#‑gids
 url: /nl/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap met aangepast formaat – C#‑gids
 
 Heb je ooit **een Excel-werkmap** vanaf nul moeten **maken**, een getal in een cel moeten plaatsen en vervolgens dat bestand als CSV moeten verzenden? Je bent niet de enige. In veel rapportage‑pipelines is het hele doel van het genereren van een Excel‑bestand om het door te geven aan een ander systeem dat alleen CSV begrijpt, en het correct opmaken kan een pijnlijke klus zijn.  
@@ -226,8 +222,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

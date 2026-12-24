@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование рабочих листов Excel в SVG с помощью Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -171,12 +164,3 @@ class Workbook.Save(string.Format("{0}ConvertWorksheetToSVG_out.svg", outputDir)
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 С этим руководством вы будете хорошо подготовлены к началу конвертации листов Excel в SVG с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

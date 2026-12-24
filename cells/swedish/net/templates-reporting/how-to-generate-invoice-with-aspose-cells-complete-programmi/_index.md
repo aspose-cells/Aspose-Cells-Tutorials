@@ -43,10 +43,6 @@ title: Hur man genererar faktura med Aspose.Cells – Komplett programmeringsgui
 url: /sv/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så genererar du faktura med Aspose.Cells – Komplett programmeringsguide
 
 Har du någonsin undrat **how to generate invoice**-filer utan att manuellt skriva in siffror i Excel? Du är inte ensam. I många småföretagsappar är smärtan att ta en färdig fakturamall, fylla i kunddata och få ut en snygg XLSX‑fil klar för e‑post.  
@@ -288,8 +284,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [How to Create and Save Excel Files with Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

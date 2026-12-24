@@ -35,10 +35,6 @@ title: Crea cartella di lavoro Excel e salva come PDF con array dinamici
 url: /it/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro Excel e salvala come PDF con array dinamici
 
 Se hai bisogno di **creare una cartella di lavoro Excel** in modo programmatico e poi **salvare la cartella di lavoro come PDF**, questa guida ti mostra una soluzione completa, end‑to‑end, in C#. Vedrai anche come **versare risultati di array dinamici** utilizzando la **funzione EXPAND**, il modo moderno di generare array senza VBA.  
@@ -214,8 +210,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea e salva una cartella di lavoro Excel come PDF in ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

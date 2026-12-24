@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Brongegevens van draaitabellen wijzigen met Aspose.Cells voor .NET
 
 In de huidige datagedreven wereld kunt u met het programmatisch beheren en bijwerken van Excel-bestanden talloze uren besparen die u anders aan handmatige updates zou besteden. Deze tutorial begeleidt u bij het wijzigen van brongegevens in een draaitabel met behulp van de Aspose.Cells-bibliotheek voor .NET, een krachtige tool voor het automatiseren van Excel-taken.
@@ -191,12 +184,3 @@ A: Valideer uw nieuwe gegevens voordat u deze toepast. Controleer daarbij of er 
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

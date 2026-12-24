@@ -28,10 +28,6 @@ title: C#'de PDF Seçeneklerini Nasıl Ayarlarsınız – Excel'i Tam Kontrolle 
 url: /tr/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta PDF Seçeneklerini Nasıl Ayarlarsınız – Excel'i PDF Olarak Dışa Aktarma
 
 C#'tan bir Excel çalışma kitabını dışa aktarmanız gerektiğinde **PDF ayarlarını nasıl yapacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, varsayılan PDF çıktısı iyi görünse de uyumluluk kontrollerinde başarısız olduğunda veya biçimlendirme inceliklerini kaçırdığında bir engelle karşılaşıyor.
@@ -279,8 +275,3 @@ Sonraki adımda şunları keşfedebilirsiniz:
 - Tüm Excel dosyası klasörleri için toplu dönüşümleri otomatikleştirme
 
 Seçeneklerle denemeler yapmaktan çekinmeyin ve yorumlarda hangi varyasyonun size en çok zaman kazandırdığını bize bildirin. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

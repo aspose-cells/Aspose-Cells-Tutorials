@@ -27,10 +27,6 @@ title: Exportera pivottabell till PNG i Java – Komplett programmeringsguide
 url: /sv/java/excel-pivot-tables/export-pivot-table-to-png-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera pivottabell till PNG i Java – Komplett programmeringsguide
 
 Har du någonsin behövt **exportera pivottabell** från en Excel-arbetsbok men varit osäker på hur du får en ren bildfil? Du är inte ensam—många utvecklare stöter på samma problem när de bygger rapporteringsdashboards. Den goda nyheten är att med några rader Java‑kod kan du omvandla vilken pivottabell som helst till en skarp **Excel pivottabell‑bild** sparad som PNG.  
@@ -259,8 +255,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur du uppdaterar källan för Excel‑pivottabell med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatisera formatering och sparande av Excel‑pivottabell med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Manipulering av Excel‑pivottabell med Aspose.Cells Java: En omfattande guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

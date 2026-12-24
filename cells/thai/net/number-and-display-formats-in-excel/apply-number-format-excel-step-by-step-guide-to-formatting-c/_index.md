@@ -24,10 +24,6 @@ title: ใช้รูปแบบตัวเลขใน Excel – คู่�
 url: /th/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – วิธีจัดรูปแบบคอลัมน์ใน Excel ด้วย C#
 
 เคยสงสัยหรือไม่ว่า **apply number format excel** ขณะคุณกำลังวนลูปผ่าน `DataTable` อยู่? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อจำเป็นต้องมีหัวข้อสีฟ้า *และ* คอลัมน์ที่มีรูปแบบสกุลเงินในกระบวนการนำเข้าครั้งเดียว ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และอ็อบเจ็กต์สไตล์ที่เหมาะสม คุณสามารถทำได้โดยไม่ต้องทำ post‑processing กับชีต
@@ -266,8 +262,3 @@ class ExcelStyler
 - ลอง **setting column number format** สำหรับวันที่, เปอร์เซ็นต์, หรือโนเทชันทางวิทยาศาสตร์แบบกำหนดเอง
 
 คุณมีวิธีพิเศษที่ลองแล้วหรือไม่? แชร์ในคอมเมนต์—ให้เราต่อเนื่อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

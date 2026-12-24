@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justera text horisontellt i Excel-celler
 
 ## Introduktion
@@ -96,11 +90,3 @@ Absolut! Aspose.Cells erbjuder omfattande alternativ för cellformatering, inklu
 Aspose.Cells stöder ett brett utbud av Excel-format, inklusive XLS, XLSX och fler.
 ### Var kan jag få support för Aspose.Cells?
 Du kan hitta hjälp på [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Jak zastosować niestandardowy format liczbowy w Excelu w C#
 url: /pl/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zastosować niestandardowy format liczbowy w Excelu w C#
 
 Jeśli potrzebujesz **custom number format excel**, który wyświetla określoną liczbę cyfr znaczących, ten przewodnik pokaże Ci dokładnie, jak to zrobić w C#. Zobaczysz, jak ustawić cyfry znaczące, utworzyć skoroszyt Excel i zapisać go jako plik XLSX — wszystko przy użyciu kilku linii kodu.
@@ -208,8 +204,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Niestandardowy format liczbowy Excel w C# – Kompletny przewodnik](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Utwórz skoroszyt Excel C# – Ogranicz cyfry znaczące w Excelu](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Jak zastosować format liczbowy Excel z Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

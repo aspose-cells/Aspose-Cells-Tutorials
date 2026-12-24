@@ -54,10 +54,6 @@ title: Oszlop háttérszín beállítása Excelben C#-val – Teljes útmutató
 url: /hu/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlop háttér beállítása Excelben C#‑vel – Teljes útmutató
 
 Valaha szükséged volt **set column background** egy Excel munkalapon C#‑ből, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor először próbálja programozottan formázni a táblázatokat. A jó hír? Néhány sor kóddal **style specific column**, módosíthatod a **background color excel column** értékét, és még **import datatable excel** is végrehajtható egyetlen zökkenőmentes műveletben.
@@ -272,8 +268,3 @@ Nyugodtan módosítsd a színeket, bővítsd a stílus tömböt, vagy csatlakozt
 - [Hogyan állítsuk be az Excel oszlop szélességét pixelben az Aspose.Cells .NET használatával | Útmutató fejlesztőknek](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Hogyan állítsuk be az oszlopszélességet Excelben az Aspose.Cells for .NET használatával – Teljes útmutató](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Excel oszlopszélességek beállítása pixelben az Aspose.Cells for .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

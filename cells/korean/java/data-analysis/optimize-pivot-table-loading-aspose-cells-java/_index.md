@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 피벗 테이블 로딩 최적화
 
 ## 소개
@@ -159,12 +152,3 @@ wb.save(outDir + "outputParsingPivotCachedRecordsWhileLoadingExcelFile.xlsx");
 - **지원 포럼**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 자료를 살펴보고 Aspose.Cells for Java 사용에 대한 이해를 높이고 기술을 향상시키세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

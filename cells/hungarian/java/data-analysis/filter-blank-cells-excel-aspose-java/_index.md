@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Üres cellák szűrése Excelben az Aspose.Cells for Java használatával: Teljes útmutató
 
 ## Bevezetés
@@ -192,12 +185,3 @@ Arra biztatunk, hogy [próbálja meg megvalósítani ezt a megoldást](https://r
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezt az útmutatót követve magabiztosan implementálhatsz ürescellás szűrést Java-alkalmazásaidban az Aspose.Cells segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

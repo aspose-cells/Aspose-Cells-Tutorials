@@ -28,10 +28,6 @@ title: طباعة إصدار المكتبة في بايثون – دليل Aspos
 url: /ar/python/workbook-operations/print-library-version-in-python-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # طباعة إصدار المكتبة في بايثون – دليل Aspose.Cells الكامل
 
 هل تساءلت يومًا **كيف تطبع إصدار المكتبة** لحزمة طرف ثالث دون الغوص في الوثائق؟ لست الوحيد. في العديد من المشاريع تحتاج إلى التأكد من تثبيت نسخة Aspose.Cells الصحيحة، خاصةً عندما تكون أنابيب CI أو بيئات متعددة متضمنة. يوضح لك هذا الدليل بالضبط كيفية **طباعة إصدار المكتبة** لـ Aspose.Cells في بايثون، وسنغطي أيضًا **كيفية الحصول على إصدار الحزمة**، **استرجاع معلومات الإصدار بايثون**، والطريقة الصحيحة لـ **import aspose.cells python**.
@@ -224,8 +220,3 @@ Aspose.Cells version: 23.8.0
 - [كيفية استرجاع إصدار Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
 - [كيفية تنفيذ فاحص إصدار لـ Aspose.Cells في C# - دليل تحسين الأداء](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
 - [كيفية تعيين إصدار مستند Excel باستخدام Aspose.Cells للـ Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

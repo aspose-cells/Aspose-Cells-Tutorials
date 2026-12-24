@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen toevoegen aan het formule-controlevenster van Microsoft Excel
 
 ## Invoering
@@ -156,12 +150,3 @@ Gedetailleerde documentatie vindt u op Aspose.Cells [hier](https://reference.asp
 
 ### Hoe kan ik problemen melden of ondersteuning krijgen voor Aspose.Cells?  
 U kunt hulp krijgen van de Aspose-community in hun [Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

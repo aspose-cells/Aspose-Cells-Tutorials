@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Основная проверка ошибок в Excel с использованием Aspose.Cells Java
 
 Управление ошибками в таблицах Excel — это распространенная проблема, с которой сталкиваются разработчики и аналитики. Независимо от того, имеете ли вы дело с несоответствиями данных или готовите отчеты, обеспечение точности и согласованности может сэкономить время и сократить количество ошибок. Это всеобъемлющее руководство проведет вас через реализацию опций проверки ошибок в файлах Excel с помощью мощной библиотеки Aspose.Cells для Java.
@@ -183,12 +176,3 @@ A5: Да, Aspose.Cells поддерживает множество формат�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свои знания и возможности с Aspose.Cells для Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

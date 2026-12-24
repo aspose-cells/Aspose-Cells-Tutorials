@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: slimme markeringen en formules implementeren voor Excel-automatisering
 
 ## Invoering
@@ -205,11 +198,3 @@ Door de functies die in deze tutorial worden behandeld te implementeren, hebt u 
 - **Downloaden:** Download de nieuwste versie van [Aspose-releases](https://releases.aspose.com/cells/java/).
 - **Aankoop:** Krijg toegang tot verschillende licentieopties via [Aspose Aankoop](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie:** Begin met een gratis proefperiode of verkrijg een tijdelijke licentie op [Aspose gratis proefperiode](https://releases.aspose.com/cells/java/) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

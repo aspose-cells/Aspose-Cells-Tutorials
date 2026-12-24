@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cargar archivos de texto con separadores personalizados mediante Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -173,12 +166,3 @@ Al dominar la carga de archivos de texto con separadores y codificaciones person
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Cells para .NET y desbloquee el potencial del manejo eficiente de archivos de texto en sus aplicaciones!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

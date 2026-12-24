@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření a konfigurace kontingenčních tabulek
 
 ## Zavedení
@@ -93,11 +87,3 @@ Naučte se, jak analyzovat záznamy z mezipaměti pivot tabulek v .NET pomocí A
 Naučte se, jak programově třídit kontingenční tabulky v .NET pomocí Aspose.Cells. Podrobný návod, který zahrnuje nastavení, konfiguraci, třídění a ukládání výsledků do souborů Excel a PDF.
 ### [Hodnocení formátu zobrazení dat kontingenční tabulky v .NET](./pivot-table-data-display-format-ranking/)
 Naučte se, jak v tomto podrobném návodu vytvářet a spravovat pořadí formátů zobrazení dat kontingenčních tabulek v .NET pomocí Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

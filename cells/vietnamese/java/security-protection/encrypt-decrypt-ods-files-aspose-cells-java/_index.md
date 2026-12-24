@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mã hóa và giải mã các tệp ODS bằng Aspose.Cells cho Java
 
 Trong thế giới dữ liệu ngày nay, việc bảo mật thông tin nhạy cảm là tối quan trọng. Cho dù bạn đang xử lý báo cáo tài chính hay dữ liệu cá nhân, việc đảm bảo các tệp của bạn được bảo vệ là rất quan trọng. Hướng dẫn toàn diện này sẽ hướng dẫn bạn quy trình mã hóa và giải mã các tệp ODS bằng Aspose.Cells for Java—một thư viện mạnh mẽ giúp đơn giản hóa các tác vụ này.
@@ -172,11 +165,3 @@ Bây giờ bạn đã học cách mã hóa và giải mã các tệp ODS bằng 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để triển khai mã hóa và giải mã tệp trong các ứng dụng Java của mình bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

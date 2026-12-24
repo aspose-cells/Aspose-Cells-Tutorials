@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Kağıt Boyutunun Otomatik Olup Olmadığını Kontrol Edin
 
 ## giriiş
@@ -94,11 +88,3 @@ Satın alma sayfalarından lisans satın alabilirsiniz [Burada](https://purchase
 XLS, XLSX, CSV ve daha birçok Excel formatıyla çalışabilirsiniz.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Destek forumları ve kaynakları bulabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

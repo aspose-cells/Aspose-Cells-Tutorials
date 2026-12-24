@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man använder textskugga i Excel med Aspose.Cells .NET
 
 ## Introduktion
@@ -142,11 +135,3 @@ A: Besök [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för o
 - **Gratis provperiod**Börja med en gratis provperiod för att utvärdera Aspose.Cells.
 - **Tillfällig licens**Begär en om du behöver utökad åtkomst.
 - **Stöd**: Kontakta oss på [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

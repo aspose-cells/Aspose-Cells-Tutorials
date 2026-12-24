@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamické rozbalovací seznamy v Excelu
-
 
 ## Úvod do dynamických rozevíracích seznamů v Excelu
 
@@ -113,11 +106,3 @@ Ano, list můžete chránit a zároveň uživatelům umožnit interakci s dynami
 ### Existují nějaká omezení počtu položek v rozevíracím seznamu?
 
 Počet položek v rozevíracím seznamu je omezen maximální velikostí listu aplikace Excel. Je však vhodné udržovat seznam stručný a relevantní ke kontextu, aby se zlepšila uživatelská zkušenost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda fördefinierade stilar och formatering i Excel
 
 ## Introduktion
@@ -106,11 +100,3 @@ Testversionen kan begränsa vissa funktioner, men det är ett bra sätt att komm
 Du kan formatera teckensnitt, färger, ramar och mycket mer, vilket möjliggör omfattande anpassning av dina kalkylblad.
 ### Var kan jag hitta mer detaljerad dokumentation?
 Kontrollera den omfattande [dokumentation](https://reference.aspose.com/cells/net/) för fler exempel och funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

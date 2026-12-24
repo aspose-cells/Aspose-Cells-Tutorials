@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 透過名稱高效存取 Excel 工作表
 
 ## 介紹
@@ -151,11 +144,3 @@ Cell cell = worksheet.getCells().get(0, 0); // 訪問第一個單元格（A1）�
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 當您繼續使用 Aspose.Cells 和 Java 時，請隨意探索這些資源。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

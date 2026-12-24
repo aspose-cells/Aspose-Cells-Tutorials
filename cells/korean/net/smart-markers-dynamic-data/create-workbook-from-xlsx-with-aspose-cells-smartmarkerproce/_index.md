@@ -42,10 +42,6 @@ title: Aspose.Cells SmartMarkerProcessor를 사용하여 XLSX에서 워크북 �
 url: /ko/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells SmartMarkerProcessor로 XLSX에서 워크북 만들기
 
 XLSX에서 **워크북을 만들** 필요를 느낀 적이 있지만, 어떤 API 호출부터 시작해야 할지 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—대부분의 개발자는 단순 파일 읽기에서 본격적인 템플릿 엔진으로 전환할 때 이 장벽에 부딪힙니다.  
@@ -212,8 +208,3 @@ namespace WorkbookFromXlsxDemo
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용하여 Excel에서 워크북 범위 지정된 이름 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel 자동화: Aspose.Cells for .NET을 사용하여 워크북을 만들고 ListBox 추가하기](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man sammanfogar och byter namn på Excel-ark med Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -176,11 +169,3 @@ Redo att komma igång? Implementera den här lösningen i ditt nästa projekt oc
 - **Gratis provperiod och tillfällig licens**Få tillgång till gratis provperioder och begär tillfälliga licenser för testning på deras respektive sidor.
 
 Genom att följa den här handledningen är du nu rustad att hantera komplexa Excel-filoperationer med Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

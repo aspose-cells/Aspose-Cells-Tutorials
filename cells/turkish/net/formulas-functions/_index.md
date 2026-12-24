@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel Formülleri ve Fonksiyonları
 
 ## giriiş
@@ -119,11 +112,3 @@ C# ile Aspose.Cells kullanarak WRAPCOLS işleviyle bir dizi verisini Excel'de ma
 
 ### [C#'ta EXPAND Fonksiyonunu Kullanarak Kotanjant Hesaplama – Tam Kılavuz](./how-to-calculate-cotangent-in-c-using-the-expand-function)
 C# ve Aspose.Cells ile EXPAND fonksiyonunu kullanarak kotanjant değerlerini nasıl hesaplayacağınızı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

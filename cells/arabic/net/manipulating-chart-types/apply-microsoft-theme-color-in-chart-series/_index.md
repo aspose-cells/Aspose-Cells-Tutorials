@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق ألوان سمات Microsoft في سلسلة المخططات
 
 ## مقدمة
@@ -176,11 +170,3 @@ Aspose.Cells هي مكتبة قوية تستخدم لمعالجة ملفات Exc
 
 ### هل يتوفر الدعم إذا واجهت مشاكل؟
 نعم! يمكنك زيارة منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9) للحصول على دعم المجتمع والحصول على المساعدة بشأن أسئلتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

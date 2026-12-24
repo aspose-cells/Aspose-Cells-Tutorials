@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le operazioni sui file Excel in Java utilizzando Aspose.Cells
 
 ## Introduzione
@@ -188,11 +181,3 @@ Prova a implementare queste soluzioni nei tuoi progetti e scopri come semplifica
 - **Documentazione:** Esplora i riferimenti API dettagliati su [Documentazione Java di Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Scaricamento:** Ottieni l'ultima versione di Aspose.Cells per Java da [Pagina delle versioni](https://releases.aspose.com/cells/java/).
 - **Acquisto e licenza:** Per informazioni sugli acquisti o sulle licenze, visitare il sito [pagina di acquisto](https://purchase.aspose.com/buy) E [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

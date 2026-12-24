@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esportazione separata del CSS del foglio di lavoro nell'HTML di output
 
 ## Introduzione
@@ -101,11 +95,3 @@ Sì, Aspose.Cells offre diverse opzioni per personalizzare l'output HTML in base
 Assolutamente sì! Aspose.Cells permette di manipolare grafici, immagini e molti altri elementi all'interno di un foglio di calcolo.
 ### Dove posso trovare risorse aggiuntive?
 Dai un'occhiata al [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide dettagliate e riferimenti API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

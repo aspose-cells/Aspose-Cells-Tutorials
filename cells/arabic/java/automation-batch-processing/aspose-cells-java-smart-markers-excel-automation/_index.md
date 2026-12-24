@@ -61,12 +61,6 @@ url: /ar/java/automation-batch-processing/aspose-cells-java-smart-markers-excel-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # علامات Aspose Cells الذكية: أتمتة Excel باستخدام Java
 
 ## مقدمة
@@ -276,12 +270,3 @@ workbook.save(outDir + "UHProperty-out.xls");
 - [إتقان Aspose.Cells Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)  
 - [إتقان Aspose.Cells Java: إنشاء المصنفات والاستفادة من العلامات الذكية لمعالجة البيانات](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)  
 - [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells Java والعلامات الذكية](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

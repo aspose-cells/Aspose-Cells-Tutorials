@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel: dodawanie modułu VBA do skoroszytów programu Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -156,11 +149,3 @@ Mimo że złożone skrypty VBA są zaawansowane, ważne jest, aby zapewnić ich 
 - **Forum wsparcia:** [Wsparcie dla komórek Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony do implementacji modułów VBA w programie Excel przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

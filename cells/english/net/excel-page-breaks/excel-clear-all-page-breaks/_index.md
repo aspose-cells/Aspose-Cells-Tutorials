@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-page-breaks/excel-clear-all-page-breaks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Clear All Page Breaks
 
 ## Introduction
@@ -113,11 +107,3 @@ You can apply for a temporary license to unlock the full features of Aspose.Cell
 
 ### What formats does Aspose.Cells support?
 Aspose.Cells supports various spreadsheet formats, including XLS, XLSX, CSV, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

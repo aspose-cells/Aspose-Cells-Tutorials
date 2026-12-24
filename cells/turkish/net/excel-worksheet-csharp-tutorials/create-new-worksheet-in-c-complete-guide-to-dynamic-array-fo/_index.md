@@ -46,10 +46,6 @@ title: C#'ta Yeni Çalışma Sayfası Oluştur – Dinamik Dizi Formüllerine Ta
 url: /tr/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Yeni Çalışma Sayfası Oluşturma – Dinamik Dizi Formüllerine Tam Kılavuz
 
 Excel'i manuel olarak açmadan C#'ta **yeni çalışma sayfası oluşturmayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici raporlar üretmek, verileri anlık olarak sıralamak ve sonucu bir .xlsx dosyası olarak göndermek istiyor—hepsi koddan.  
@@ -268,8 +264,3 @@ Deneyin, kaynak aralığı değiştirin, `SORT` yerine `FILTER` koyun ya da çı
 - [Aspose.Cells for .NET kullanarak Excel Çalışma Kitabını ODS olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells kullanarak ASP.NET içinde Excel Çalışma Kitabını PDF olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET ile Excel Tabloları Oluşturma ve Stil Verme | Adım Adım Kılavuz](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

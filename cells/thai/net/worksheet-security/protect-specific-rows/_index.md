@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปกป้องแถวเฉพาะในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -119,11 +113,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 ใช่ คุณสามารถปกป้องเวิร์กชีตทั้งหมดได้ด้วยการใช้การป้องกันกับเซลล์ทั้งหมดและไม่ปล่อยให้มีเซลล์ใดถูกปลดล็อก
 ### ฉันจะยกเลิกการป้องกันเวิร์กชีตได้อย่างไร  
 คุณสามารถลบการป้องกันได้โดยเรียกใช้ `Unprotect` วิธีการบนแผ่นงานและให้รหัสผ่านการป้องกัน (หากมีการตั้งไว้)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

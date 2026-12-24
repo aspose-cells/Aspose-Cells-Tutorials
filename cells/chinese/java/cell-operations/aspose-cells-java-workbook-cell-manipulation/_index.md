@@ -61,12 +61,6 @@ url: /zh/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取 Excel 文件 Java – 使用 Aspose.Cells 掌握工作簿单元格操作
 
 ## 介绍
@@ -263,17 +257,8 @@ Aspose.Cells for Java 在众多真实业务中表现出色：
 **测试环境：** Aspose.Cells for Java 25.3  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [Mastering Excel Workbook Operations with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [Master Aspose.Cells Java for Excel Workbook Management&#58; Comprehensive Guide](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [Master Excel Cell Styling with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

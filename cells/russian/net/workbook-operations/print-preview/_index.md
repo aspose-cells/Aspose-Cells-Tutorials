@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Предварительный просмотр книги перед печатью с использованием Aspose.Cells
 
 ## Введение
@@ -93,11 +87,3 @@ Aspose.Cells — мощная библиотека для обработки ф�
 Нет, Aspose.Cells работает независимо и не требует Excel.
 ### Где я могу найти поддержку Aspose.Cells?
 Поддержка доступна на их [форум](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

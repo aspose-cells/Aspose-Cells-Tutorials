@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportieren Sie Excel mit Aspose.Cells Java nach HTML
 ## Arbeitsmappenvorgänge
 
@@ -168,12 +161,3 @@ Weitere Informationen finden Sie in diesen Ressourcen:
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Nachdem Sie nun über alle Informationen verfügen, ist es an der Zeit, diese Fähigkeiten in die Praxis umzusetzen und zu sehen, wie Aspose.Cells Ihre Datenverarbeitungsfähigkeiten verändern kann!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

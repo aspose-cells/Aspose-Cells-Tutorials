@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Load and Analyze Excel Charts Using Aspose.Cells for .NET
 
 ## Introduction
@@ -174,11 +167,3 @@ Explore further by integrating Aspose.Cells with other systems or diving deeper 
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Excel data manipulation with Aspose.Cells for .NET and unlock new possibilities in data analysis and reporting!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

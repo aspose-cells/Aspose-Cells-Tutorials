@@ -14,12 +14,6 @@ url: /hu/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-fájl mentése Java-ban és szeletelők frissítése az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -255,11 +249,3 @@ A teljesítmény optimalizálása kritikus nagy fájlok vagy összetett művelet
 **Utolsó frissítés:** 2026-02-27  
 **Tesztelve ezzel:** Aspose.Cells for Java 25.3  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # محاذاة النص عموديًا في خلايا Excel
 
 ## مقدمة
@@ -120,11 +114,3 @@ Aspose.Cells هي مكتبة قوية للتعامل مع ملفات Excel في 
 بالتأكيد! يُمكن استخدام Aspose.Cells في تطبيقات .NET مُختلفة، بما في ذلك تطبيقات الويب وتطبيقات سطح المكتب والخدمات.
 ### كيف أحصل على الدعم لـ Aspose.Cells؟  
 إذا كانت لديك أسئلة أو تحتاج إلى مساعدة، يمكنك التواصل مع منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

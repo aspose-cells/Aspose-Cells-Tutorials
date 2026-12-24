@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit oblast tisku v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -153,11 +146,3 @@ Jste připraveni ponořit se hlouběji? Použijte tyto techniky ve svých projek
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete efektivně spravovat oblasti tisku v sešitech aplikace Excel a vylepšit své pracovní postupy pro zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

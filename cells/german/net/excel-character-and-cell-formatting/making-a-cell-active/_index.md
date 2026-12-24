@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Aktivieren einer Zelle in Excel
 
 ## Einführung
@@ -115,12 +109,3 @@ Absolut! Aspose.Cells ist für die effiziente Verarbeitung großer Excel-Dateien
 Nein, Aspose.Cells arbeitet unabhängig von Microsoft Excel und ermöglicht Ihnen, Excel-Dateien auf jedem Server oder in jeder Umgebung zu erstellen und zu bearbeiten.
 ### Wie erhalte ich Support für Aspose.Cells?
 Sie können auf den Support für Aspose.Cells zugreifen über die [Aspose Forum](https://forum.aspose.com/c/cells/9), wo Sie Fragen stellen und Erfahrungen mit anderen Benutzern austauschen können.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

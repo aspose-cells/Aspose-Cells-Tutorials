@@ -67,10 +67,6 @@ title: Cách lưu PDF từ sổ làm việc Excel bằng Aspose.Cells
 url: /vi/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu PDF từ một workbook Excel bằng Aspose.Cells
 
 Nếu bạn cần **cách lưu PDF** từ một workbook Excel, hướng dẫn này sẽ cho bạn quy trình sẵn sàng cho sản xuất bằng cách sử dụng Aspose.Cells cho .NET. Bạn sẽ học cách mở rộng một phạm vi một cách động, bảo tồn các bộ chọn biến thể phông chữ Unicode khi lưu, nhập một tài liệu Markdown trực tiếp vào worksheet, và áp dụng logic Smart Marker với các biểu thức điều kiện.
@@ -275,8 +271,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách lưu các trang cụ thể của tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Lưu workbook Excel dưới dạng PDF với phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Cách xuất PDF từ Excel – Hướng dẫn đầy đủ để lưu workbook dưới dạng PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

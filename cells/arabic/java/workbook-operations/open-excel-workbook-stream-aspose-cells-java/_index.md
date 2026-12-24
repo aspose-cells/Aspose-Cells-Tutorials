@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح مصنف Excel من تدفق باستخدام Aspose.Cells Java
 
 **مقدمة**
@@ -171,11 +164,3 @@ String outDir = "YOUR_OUTPUT_DIRECTORY";
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 من خلال اتباع هذا الدليل الشامل، ستكون مجهزًا بشكل جيد للاستفادة من Aspose.Cells for Java في مشاريعك، مما يعزز كل من الوظائف والكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

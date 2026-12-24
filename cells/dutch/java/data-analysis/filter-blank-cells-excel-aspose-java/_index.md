@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lege cellen in Excel filteren met Aspose.Cells voor Java: een complete handleiding
 
 ## Invoering
@@ -192,12 +185,3 @@ Wij moedigen u aan om [probeer deze oplossing te implementeren](https://releases
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, kunt u met vertrouwen lege-celfiltering implementeren in uw Java-applicaties met Aspose.Cells. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

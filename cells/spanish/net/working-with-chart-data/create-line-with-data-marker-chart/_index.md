@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una línea con un gráfico de marcadores de datos
 
 ## Introducción
@@ -204,11 +198,3 @@ Sí, puedes exportar gráficos directamente como imágenes usando el `Chart.ToIm
 
 ### ¿Aspose.Cells admite gráficos 3D?  
 Sí, Aspose.Cells admite una amplia gama de tipos de gráficos, incluidos gráficos 3D.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

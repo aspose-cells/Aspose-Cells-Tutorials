@@ -22,10 +22,6 @@ title: Excel में आइटम दोहराने का तरीका
 url: /hi/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में आइटम दोहराने का तरीका – C# के साथ डायनामिक रो जेनरेशन
 
 क्या आप कभी **Excel में आइटम दोहराने** का तरीका बिना मैन्युअल रूप से पंक्तियों को कॉपी किए सोचते रहे हैं? शायद आपके पास ऑर्डर की एक सूची है, जिसमें प्रत्येक ऑर्डर में कई लाइन आइटम हैं, और आपको एक साफ़ वर्कशीट चाहिए जो स्वचालित रूप से विस्तृत हो जाए। इस ट्यूटोरियल में आप ठीक वही देखेंगे: हम Excel की पंक्तियों को डायनामिक रूप से जेनरेट करेंगे और **C# के साथ Excel टेम्पलेट को पॉपुलेट** करेंगे Aspose.Cells की शक्तिशाली Smart Marker फीचर का उपयोग करके।
@@ -231,8 +227,3 @@ new { Name = "Banana", Price = 0.59M }
 यदि आपको यह गाइड उपयोगी लगा, तो GitHub पर स्टार दें, टीम के साथ शेयर करें, या नीचे कमेंट छोड़ें। Happy coding, और ऑटोमेटेड Excel जेनरेशन की शक्ति का आनंद लें! 
 
 ![जनरेट किए गए Excel पंक्तियों का स्क्रीनशॉट जो Excel में आइटम दोहराने को दर्शाता है](/images/repeat-items-excel.png "Excel में आइटम दोहराने का तरीका")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

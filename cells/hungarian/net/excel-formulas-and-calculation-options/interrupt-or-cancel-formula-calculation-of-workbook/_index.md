@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet képletszámításának megszakítása vagy visszavonása
 
 ## Bevezetés
@@ -89,12 +83,3 @@ Egyáltalán nem! Az Aspose.Cells kiváló dokumentációt és példákat kíná
 Igen! Az alkalmazás igényei alapján különféle logikákat és számításokat alkalmazhat, beleértve a számítások megszakítására vonatkozó feltételeket is, ahogyan az ebben az oktatóanyagban is látható.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz az Aspose fórumon keresztül [itt](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

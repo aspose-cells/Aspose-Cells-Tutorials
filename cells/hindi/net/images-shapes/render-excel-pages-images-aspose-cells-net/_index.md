@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel पेजों को छवियों के रूप में प्रस्तुत करें
 आज की डेटा-संचालित दुनिया में, जानकारी को आकर्षक तरीके से प्रस्तुत करना महत्वपूर्ण है। एक्सेल शीट को छवियों में परिवर्तित करने से पठनीयता और पहुंच में वृद्धि होती है, जिससे यह रिपोर्ट या प्रस्तुतियाँ साझा करने के लिए आदर्श बन जाती है। यह व्यापक मार्गदर्शिका आपको दिखाएगी कि .NET के लिए शक्तिशाली Aspose.Cells लाइब्रेरी का उपयोग करके किसी Excel फ़ाइल के विशिष्ट पृष्ठों को छवियों के रूप में कैसे प्रस्तुत किया जाए।
 
@@ -168,11 +161,3 @@ Aspose.Cells के साथ काम करते समय, इन सुझ
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

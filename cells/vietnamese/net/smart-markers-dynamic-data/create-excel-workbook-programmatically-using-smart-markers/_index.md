@@ -31,10 +31,6 @@ title: Tạo workbook Excel bằng cách lập trình sử dụng Smart Markers
 url: /vi/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel bằng chương trình sử dụng Smart Markers
 
 Nếu bạn cần **tạo workbook Excel bằng chương trình**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Cells .NET. Bạn cũng sẽ khám phá **cách tạo nhiều sheet chi tiết** từ một nguồn dữ liệu duy nhất và cuối cùng **lưu workbook dưới dạng tệp xlsx** mà không cần bất kỳ bước thủ công nào.  
@@ -249,8 +245,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo Excel Workbook C# – Thêm Comment & Lưu dưới dạng XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Tạo Workbook mới trong C# – Thêm công thức và Lưu tệp Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Tạo Excel Workbook C# – Chèn JSON và Lưu dưới dạng XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

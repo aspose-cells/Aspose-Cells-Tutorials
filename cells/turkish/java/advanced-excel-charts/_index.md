@@ -56,10 +56,6 @@ url: /tr/java/advanced-excel-charts/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel grafiklerine Java ile animasyon ekleme
 
 Günümüzün veri odaklı ortamında, Java ile **add animation to excel** grafiklerini öğrenmek, statik elektronik tablolara etkileyici, hikaye anlatan görseller dönüştürme gücünü verir. Aspose.Cells for Java kullanarak, dosyayı Microsoft Office'te açmadan programlı olarak oluşturabilir, stil verebilir ve **add animation to Excel** çalışma kitaplarını ekleyebilirsiniz. Bu öğretici, paydaşları etkileyecek ve rapor oluşturmayı otomatikleştirecek **create animated Excel charts** oluşturmak için gereken kavramları, faydaları ve adım adım uygulamayı size gösterir.
@@ -170,11 +166,3 @@ Aspose.Cells for Java kullanarak etkileşimli grafikler oluşturmayı öğrenin.
 - [Aspose.Cells for Java ile Excel çalışma kitapları ve grafikler oluşturma: Kapsamlı Rehber](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [Aspose.Cells Java ile Dinamik Excel Grafikler Oluşturma: Geliştiriciler için Kapsamlı Rehber](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells for Java kullanarak Excel Grafiklerine Etiket Ekleme](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

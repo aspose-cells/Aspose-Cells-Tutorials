@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć niestandardowy IStreamProvider w Aspose.Cells .NET do konwersji plików Excel do PDF
 
 ## Wstęp
@@ -212,11 +205,3 @@ Teraz, gdy masz już solidne podstawy, dlaczego nie spróbować wdrożyć tego r
 - **Wsparcie**:Współpracuj ze społecznością i zespołem wsparcia [Forum Aspose](https://forum.aspose.com/c/cells/9). 
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony w narzędzia do implementacji niestandardowych dostawców strumieni w celu wydajnego zarządzania zasobami podczas konwersji z programu Excel do pliku PDF przy użyciu Aspose.Cells dla platformy .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

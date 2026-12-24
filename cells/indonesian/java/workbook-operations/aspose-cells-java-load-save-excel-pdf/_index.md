@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memuat dan Menyimpan Excel sebagai PDF Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -153,11 +146,3 @@ Langkah selanjutnya termasuk mengeksplorasi fitur Aspose.Cells yang lebih canggi
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menerapkan fitur-fitur hebat ini hari ini dan tingkatkan kemampuan pemrosesan buku kerja Excel Anda dengan Aspose.Cells untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

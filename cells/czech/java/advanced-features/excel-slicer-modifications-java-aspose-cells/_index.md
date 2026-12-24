@@ -38,12 +38,6 @@ url: /cs/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání sliceru do kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -214,17 +208,8 @@ Jste připraveni tyto techniky implementovat ve svém projektu? Vyzkoušejte je 
 **Testováno s:** Aspose.Cells 25.3 pro Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Mistrovství Aspose.Cells pro Java: Efektivní načtení a přístup k kontingenčním tabulkám v Excelu](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Uložení Excel souboru v Java a aktualizace slicerů pomocí Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Obnovení Excel sliceru a přizpůsobení pomocí Aspose.Cells pro Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

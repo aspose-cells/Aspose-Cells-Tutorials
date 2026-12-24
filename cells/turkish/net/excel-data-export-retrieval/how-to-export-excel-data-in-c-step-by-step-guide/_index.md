@@ -25,10 +25,6 @@ title: C# ile Excel Verilerini Dışa Aktarma – Adım Adım Rehber
 url: /tr/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Excel Verilerini Dışa Aktarma – Tam Programlama Rehberi
 
 Orijinal biçimlendirmeyi kaybetmeden **excel verilerini nasıl dışa aktaracağınızı** hiç merak ettiniz mi? Belki hızlı bir kopyala‑yapıştır denediniz ve tarihlerin “44728” gibi göründüğünü ya da sütun başlıklarının eksik olduğunu gördünüz. Bu can sıkıcı, değil mi? Bu öğreticide, bir Excel çalışma sayfasını okumanın, sayı biçimini korumanın, sütun adlarıyla dışa aktarmanın ve hatta sadece ihtiyacınız olan satırları seçmenin temiz, uçtan uca bir yolunu göreceksiniz.
@@ -275,8 +271,3 @@ Aspose.Cells kullanarak **how to export excel** verilerini nasıl dışa aktarac
 Bir sonraki meydan okumaya hazır mısınız? Orijinal sayı biçimini koruyarak doğrudan CSV'ye dışa aktarmayı deneyin ya da `DataTable`'ı toplu veri eklemek için bir Entity Framework Core bağlamına gönderin. Her iki senaryo da burada ele aldığımız aynı temeller üzerine kuruludur.
 
 Bu rehberi faydalı bulduysanız
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

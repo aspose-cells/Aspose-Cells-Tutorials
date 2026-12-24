@@ -57,10 +57,6 @@ title: Comment insérer un commentaire Excel en utilisant les marqueurs intellig
 url: /fr/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer un commentaire Excel à l'aide des smart markers d'Aspose.Cells
 
 Si vous devez **insérer un commentaire Excel** de façon programmatique, les smart markers d'Aspose.Cells vous offrent une méthode propre et axée sur les données pour le faire. Dans ce tutoriel, vous verrez exactement **comment ajouter un commentaire** à une feuille de calcul en plaçant un espace réservé smart‑marker, en construisant un modèle et en traitant les marqueurs. L'exemple complet et exécutable fonctionne avec .NET 6+ et la dernière bibliothèque Aspose.Cells pour .NET.
@@ -249,8 +245,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Add Comment Cell in Excel with Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Add Comment to Excel Cell using Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [How to Insert Comment in Excel using Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất và Xuất
 
 ## Giới thiệu
@@ -72,11 +66,3 @@ Hướng dẫn chi tiết cách tạo hình ảnh Pivot dưới dạng PNG từ 
 Hướng dẫn cách thiết lập vùng in trong Excel và xuất ra PNG bằng Aspose.Cells cho .NET.
 ### [Đặt vùng in và xuất trang tính Excel sang PNG trong C#](./set-print-area-and-export-excel-sheet-to-png-in-c/)
 Hướng dẫn cách đặt vùng in và xuất trang tính Excel thành hình ảnh PNG bằng C# sử dụng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /ko/java/charts-graphs/create-chart-workbook-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 차트로 xlsx 파일을 Java에서 생성하는 방법
 
 ## 소개
@@ -265,10 +261,3 @@ A: [official documentation](https://docs.aspose.com/cells/java/)에서 전체 �
 - [Java에서 Aspose.Cells 마스터: 워크북 설정 및 차트로 데이터 시각화](/cells/java/charts-graphs/aspose-cells-java-setup-data-visualization/)
 - [Aspose.Cells Java로 Excel 마스터: 워크북 생성 및 차트 맞춤화](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Aspose.Cells Java로 Excel 차트에 데이터 레이블 추가](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

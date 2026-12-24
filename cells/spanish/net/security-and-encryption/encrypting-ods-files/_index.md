@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cifrado de archivos ODS en .NET
 
 ## Introducción
@@ -114,11 +108,3 @@ Desafortunadamente, si olvida la contraseña, no existe un método sencillo para
 Sí, el uso comercial requiere una licencia, pero puedes explorar las opciones de prueba gratuitas disponibles.
 ### ¿Dónde puedo encontrar más información sobre las características de Aspose.Cells?
 Puedes consultar el extenso [documentación](https://reference.aspose.com/cells/net/) Para obtener más información sobre las características y funcionalidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

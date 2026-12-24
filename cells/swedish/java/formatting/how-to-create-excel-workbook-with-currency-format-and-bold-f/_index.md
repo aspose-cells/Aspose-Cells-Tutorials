@@ -59,10 +59,6 @@ title: Hur man skapar en Excel-arbetsbok med valutaformat och fet stil i Java
 url: /sv/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en Excel-arbetsbok med valutformat och fet stil i Java
 
 Om du behöver **skapa en Excel-arbetsbok** programatiskt visar den här guiden exakt hur. Vi går igenom hur du bygger en arbetsbok, applicerar ett valutformat, lägger till fet stil och använder **how to import style**‑funktionen i Aspose.Cells så att varje importerad cell ser enhetlig ut.
@@ -254,8 +250,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

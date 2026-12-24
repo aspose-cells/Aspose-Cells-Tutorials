@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra alternativen för utskrift av kommentarer i Excel i Java med Aspose.Cells: En komplett guide
 
 ## Introduktion
@@ -199,11 +192,3 @@ A5: Den stöder ett brett utbud av format, inklusive XLS och XLSX, vilket garant
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Börja bemästra utskrift av Excel-kommentarer med Aspose.Cells Java idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

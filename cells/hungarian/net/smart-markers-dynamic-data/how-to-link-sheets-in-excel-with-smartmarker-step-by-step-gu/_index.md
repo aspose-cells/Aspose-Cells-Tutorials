@@ -53,10 +53,6 @@ title: Hogyan kapcsoljunk össze munkalapokat az Excelben a SmartMarkerrel – L
 url: /hu/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapcsoljunk össze munkalapokat Excelben a SmartMarkerrel – Lépésről‑lépésre útmutató
 
 Gondoltad már valaha, **hogyan kapcsoljunk össze munkalapokat** Excelben anélkül, hogy kézzel másolnád a sorokat vagy végtelen VBA ciklusokat írnál? Nem vagy egyedül. A legtöbb fejlesztő akadályba ütközik, amikor egy tiszta master‑detail jelentésre van szüksége, amely szinkronban marad az adatok változásával. A jó hír? A SmartMarkerProcessor elvégzi a nehéz munkát helyetted, néhány C# sorból teljes funkcionalitású master‑detail munkafüzetet készít.
@@ -200,7 +196,6 @@ Ha a tulajdonnév nem egyezik (`MasterKey` vs `Id`), a `SmartMarkerProcessor.Map
 processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 ```
 
-
 ## Mit érdemes még megtanulni?
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -208,8 +203,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Mester külső hivatkozás képletek Excelben Aspose.Cells for Java használatával](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Dinamikus Excel munkalapok Java-ban az Aspose.Cells‑vel: Átfogó útmutató](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dinamikus Excel jelentések Aspose.Cells Java‑val: Névtér és összetett képletek](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

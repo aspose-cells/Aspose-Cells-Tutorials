@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells Java: Uppdatera RTF-celler och teckensnittsinställningar
 
 ## Introduktion
@@ -201,12 +194,3 @@ A5: Integrera det med Java-baserade webbapplikationer eller databehandlingsskrip
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Försök att implementera den här lösningen i ditt nästa Java-projekt och upplev kraften i Aspose.Cells på nära håll!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

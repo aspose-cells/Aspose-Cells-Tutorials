@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vypočítaná pole v kontingenčních tabulkách
 
 ## Zavedení
@@ -85,11 +79,3 @@ Gratulujeme! Naučili jste se, jak vytvářet počítaná pole v kontingenčníc
 
 ### Kde najdu další zdroje o Aspose.Cells pro Javu?
    Dokumentaci k API si můžete prohlédnout na adrese [Dokumentace k Aspose.Cells pro Javu](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

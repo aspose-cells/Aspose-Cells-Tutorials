@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyczne dopasowywanie wierszy i kolumn w programie Excel za pomocą Aspose.Cells Java: bezproblemowe zarządzanie skoroszytem
 
 ## Wstęp
@@ -170,12 +163,3 @@ Dowiedz się więcej o Aspose.Cells, korzystając z poniższych zasobów:
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki tym narzędziom i wiedzy jesteś dobrze wyposażony, aby udoskonalić swoje projekty związane z Excelem, używając Aspose.Cells Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

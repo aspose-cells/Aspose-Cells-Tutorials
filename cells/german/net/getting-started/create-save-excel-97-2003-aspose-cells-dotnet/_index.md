@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und speichern Sie eine Arbeitsmappe im Excel 97-2003-Format mit Aspose.Cells .NET
 
 ## Einführung
@@ -242,11 +235,3 @@ Erkunden Sie diese Ressourcen, um Ihr Verständnis von Aspose.Cells zu vertiefen
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens gerüstet für die Erstellung und Bearbeitung von Excel-Dateien mit Aspose.Cells in Ihren .NET-Anwendungen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

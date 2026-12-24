@@ -34,10 +34,6 @@ title: カスタムセル区切り文字の設定 – ExcelテーブルをTXTに
 url: /ja/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムセル区切り文字の設定 – Excel テーブルを TXT にエクスポート
 
 カスタムセル区切り文字は、Excel シートからきれいなテキストダンプを取得したいときに必要な秘密の調味料です。**export excel table to txt** で、カンマや改行がごちゃごちゃになることなくエクスポートしたいと思ったことはありませんか？このチュートリアルでは、Aspose.Cells for Java を使って、ワークブックの読み込みから **save worksheet as txt file** まで、好きな区切り文字を指定してエクスポートする手順をすべて解説します。
@@ -172,8 +168,3 @@ Banana|5|0.30|1.50
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

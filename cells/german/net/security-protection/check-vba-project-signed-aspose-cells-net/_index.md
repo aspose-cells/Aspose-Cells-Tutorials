@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So überprüfen Sie die VBA-Projektsignatur in Excel-Dateien mit Aspose.Cells .NET für verbesserte Sicherheit
 
 ## Einführung
@@ -170,12 +163,3 @@ Aspose.Cells bietet zahlreiche Funktionen. Überprüfen Sie jedoch die Lizenzbed
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dass dieses Tutorial Ihnen hilft, Ihre Excel-Dateiverwaltung mit Aspose.Cells für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

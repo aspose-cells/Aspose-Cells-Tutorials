@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells для Java: эффективная загрузка и сохранение файлов Excel
 
 ## Введение
@@ -224,13 +217,3 @@ Aspose.Cells для Java универсален и подходит для ра�
    - Рекомендуется JDK 8 или более поздняя версия.
 2. **Можно ли сохранить файл Excel в разных форматах с помощью Aspose.Cells?**
    - Да, Aspose.Cells поддерживает несколько форматов вывода, включая XLSX, PDF, CSV и другие.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

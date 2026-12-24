@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener las líneas de cuadrícula principales del gráfico
 
 ## Introducción
@@ -173,11 +167,3 @@ Puede encontrar documentación completa en [Página de referencia de Aspose](htt
 
 ### ¿Hay una prueba gratuita disponible para Aspose.Cells?
 ¡Sí! Puedes probarlo descargándolo desde [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

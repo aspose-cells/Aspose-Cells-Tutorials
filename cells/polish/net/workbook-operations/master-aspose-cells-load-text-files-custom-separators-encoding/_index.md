@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ładowanie plików tekstowych z niestandardowymi separatorami przy użyciu Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -173,12 +166,3 @@ Opanowując ładowanie plików tekstowych za pomocą niestandardowych separator�
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells for .NET już dziś i odkryj potencjał wydajnej obsługi plików tekstowych w swoich aplikacjach!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

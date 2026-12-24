@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Masterwerkmapverbindingen met Aspose.Cells voor .NET: geavanceerde gegevensverwerking in Excel
 
 ## Invoering
@@ -230,11 +223,3 @@ Je hebt nu geleerd hoe je Excel-werkmappen laadt en hun externe gegevensverbindi
 - **Gratis proefperiode**: [Testfuncties](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

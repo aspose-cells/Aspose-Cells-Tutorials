@@ -47,10 +47,6 @@ title: Как добавить пользовательские свойства
 url: /ru/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить пользовательские свойства в книгу Excel
 
 Если вам нужно **добавить пользовательские свойства** в книгу Excel, это руководство покажет, как сделать это с помощью Aspose.Cells for .NET. Вы также узнаете, как добавить идентификатор проекта, установить имя проверяющего и позже **прочитать пользовательские свойства** из файла.
@@ -277,8 +273,3 @@ namespace ExcelCustomPropertiesDemo
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

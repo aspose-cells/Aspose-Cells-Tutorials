@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter ID exclusivo da planilha
 
 ## Introdução
@@ -85,11 +79,3 @@ Com certeza! O Aspose.Cells opera de forma independente e não requer a instala�
 Você pode trabalhar com vários formatos do Excel, incluindo XLSX, XLS, CSV e muito mais.
 ### Existe um teste gratuito disponível para o Aspose.Cells?
 Sim! Você pode experimentar gratuitamente antes de comprar uma licença. Confira o teste gratuito [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

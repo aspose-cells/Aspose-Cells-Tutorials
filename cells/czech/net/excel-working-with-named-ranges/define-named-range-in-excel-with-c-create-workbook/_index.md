@@ -37,10 +37,6 @@ title: Definovat pojmenovaný rozsah v Excelu pomocí C# – vytvořit sešit
 url: /cs/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definovat pojmenovaný rozsah v Excelu pomocí C# – vytvořit sešit
 
 Pokud potřebujete **definovat pojmenovaný rozsah v Excelu** z C# kódu, tento tutoriál vám přesně ukáže, jak na to. Také uvidíte, jak **přidat tabulku do listu**, vytvořit sešit **programaticky** a nakonec **uložit sešit do souboru** bez opuštění IDE.
@@ -225,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit pojmenovaný rozsah buněk v Excelu](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [Jak implementovat vzorce s pojmenovanými rozsahy v .NET pomocí Aspose.Cells pro automatizaci Excelu](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Jak vytvořit pojmenované rozsahy omezené na sešit v Excelu pomocí Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

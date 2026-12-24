@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Eklenti Fonksiyonunu Kullanarak Veri İşleme
 
 ## giriiş
@@ -115,11 +109,3 @@ Kesinlikle! Aspose.Cells'in ücretsiz denemesini alabilirsiniz [Burada](https://
 Aspose.Cells için desteği şu adresten bulabilirsiniz: [destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells'i nereden satın alabilirim?
 Aspose.Cells'i doğrudan web sitesinden satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: วิธีย้าย Pivot Table ไปยังแผ่นงาน
 url: /th/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีย้าย pivot table ไปยังแผ่นงานอื่นใน C# ด้วย Aspose.Cells
 
 หากคุณต้องการ **move pivot table to another sheet** ในไฟล์ .xlsx คู่มือนี้จะแสดงขั้นตอนที่แน่นอนให้คุณ คุณจะได้เรียนรู้วิธี **load Excel workbook C#** ด้วย Aspose.Cells, คัดลอก pivot table ที่เกี่ยวข้อง, และบันทึกผลลัพธ์โดยไม่สูญเสียการเชื่อมต่อข้อมูลใดๆ
@@ -275,8 +271,3 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 - [คัดลอก Pivot Table ไปยังแผ่นงานอื่น – คู่มือ C# ฉบับสมบูรณ์](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [วิธีคัดลอก pivot table ใน Excel ด้วย C# และ Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

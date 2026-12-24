@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel से PDF रेंडरिंग में त्रुटियों को अनदेखा करें
 
 ## परिचय
@@ -83,11 +77,3 @@ Console.WriteLine("IgnoreErrorsWhileRenderingExcelToPdf executed successfully.\r
 आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### मैं Aspose.Cells के उपयोग के और अधिक उदाहरण कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [प्रलेखन](https://reference.aspose.com/cells/net/) अधिक ट्यूटोरियल और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Aspose Cells Rijen Verwijderen – Koprij Beschermen in Excel
 url: /nl/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Rijen Verwijderen – Koprij Beschermen in Excel
 
 Heb je ooit geprobeerd om **aspose cells delete rows** uit een tabel te verwijderen, alleen om te ontdekken dat de kop verdwenen was? Dat is een veelvoorkomende valkuil bij het programmatisch manipuleren van Excel‑bladen. In deze gids lopen we een volledige, uitvoerbare oplossing door die **de koprij beschermt**, je laat zien hoe je **retrieve first table** kunt **ophalen**, en veilig **delete Excel table rows** kunt uitvoeren zonder de structuur te breken.
@@ -273,8 +269,3 @@ Als je deze tutorial nuttig vond, geef hem een duim‑omhoog, deel hem met teamg
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

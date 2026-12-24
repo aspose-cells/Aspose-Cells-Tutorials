@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengelola Rumus Rentang Bernama dalam Lokal Jerman dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -163,11 +156,3 @@ Untuk mengembangkan keterampilan Anda lebih jauh, jelajahi fitur-fitur Aspose.Ce
 - **Vásárlás**:Pertimbangkan untuk memperoleh lisensi penuh untuk penggunaan yang luas di [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Uji fitur dengan [ingyenes próba](https://releases.aspose.com/cells/java/) atau mendapatkan [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Bergabunglah dengan komunitas dan dapatkan dukungan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

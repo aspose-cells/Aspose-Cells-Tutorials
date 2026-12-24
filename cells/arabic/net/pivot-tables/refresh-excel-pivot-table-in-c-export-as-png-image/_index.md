@@ -22,10 +22,6 @@ title: تحديث جدول محوري في Excel باستخدام C# – تصد�
 url: /ar/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث جدول محوري في Excel باستخدام C# – تصدير كصورة PNG
 
 هل احتجت يومًا إلى **تحديث جدول محوري في Excel** من تطبيق C# ثم تحويله إلى صورة؟ لست الوحيد الذي يحاول حل ذلك. في هذا الدرس سنستعرض خطوة بخطوة كيفية **refresh Excel pivot table**، **load Excel workbook C#**، وأخيرًا **export pivot as image** — كل ذلك في مقتطف نظيف وقابل للتنفيذ.
@@ -226,8 +222,3 @@ class PivotExportDemo
 لا تتردد في التجربة، واكتشاف الأخطاء، وطرح الأسئلة في التعليقات — برمجة سعيدة! 
 
 ![Refresh Excel pivot table screenshot](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

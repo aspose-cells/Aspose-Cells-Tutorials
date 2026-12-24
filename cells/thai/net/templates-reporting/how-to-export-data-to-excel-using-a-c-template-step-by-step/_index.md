@@ -55,10 +55,6 @@ title: วิธีส่งออกข้อมูลไปยัง Excel ด
 url: /th/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกข้อมูลไปยัง Excel ด้วยเทมเพลต C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **export data to Excel** จากแอปพลิเคชัน .NET คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจรที่ทำงานตั้งแต่ต้นจนจบ โดยการโหลดเทมเพลต Excel ที่มีแท็ก Smart Marker อยู่แล้ว คุณสามารถ **automate Excel generation** และสร้าง **employee report Excel** ที่ดูเป็นมืออาชีพโดยไม่ต้องเขียนโค้ดแบบเซลล์ต่อเซลล์
@@ -280,8 +276,3 @@ namespace ExcelExportDemo
 - [ส่งออกข้อมูลไปยัง Excel: เติมข้อมูลในเทมเพลตจากอาเรย์ใน C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [ส่งออกข้อมูลไปยัง Excel – คู่มือเต็มสำหรับการเติมเทมเพลต Excel ด้วย Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [วิธีโหลดเทมเพลตและสร้างรายงาน Excel ด้วย SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

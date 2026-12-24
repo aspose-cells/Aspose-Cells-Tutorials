@@ -26,10 +26,6 @@ title: Wie man ein Arbeitsblatt in C# mit Aspose.Cells kopiert – Komplettanlei
 url: /de/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsblatt in C# mit Aspose.Cells – Komplettanleitung
 
 Haben Sie sich jemals gefragt, **wie man ein Arbeitsblatt** in C# kopiert, ohne dabei eine einzige Pivot-Tabelle oder Formel zu verlieren? Sie sind nicht allein – viele Entwickler stoßen an Grenzen, wenn sie ein Blatt duplizieren müssen und dabei alle Funktionen erhalten wollen. In diesem Tutorial führen wir Sie durch eine praktische, End‑to‑End‑Lösung, die nicht nur die Daten kopiert, sondern auch die **copy worksheet pivot table** beibehält, **copy cell range** verarbeitet und den **add new worksheet code** zeigt, den Sie benötigen.
@@ -283,8 +279,3 @@ class Program
 
 **Q: Funktioniert das mit .xlsx‑Dateien, die mit Excel 2019 erstellt wurden?**  
 A: Absolut. Aspose.Cells unterstützt alle modernen Excel‑Formate, sodass derselbe Code für `.xlsx`, `.xlsm` und sogar ältere `.xls`‑Dateien funktioniert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

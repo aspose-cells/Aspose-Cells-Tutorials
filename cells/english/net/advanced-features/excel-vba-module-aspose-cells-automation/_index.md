@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation: Add VBA Module to Excel Workbooks Using Aspose.Cells for .NET
 
 ## Introduction
@@ -161,11 +154,3 @@ While powerful, it's essential to ensure that complex VBA scripts are tested tho
 - **Support Forum:** [Aspose Cells Support](https://forum.aspose.com/c/cells/9)
 
 With this comprehensive guide, you're well-equipped to implement VBA modules in Excel using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Thuộc Tính Workbook và Worksheet trong HTML
 
 ## Giới thiệu
@@ -144,11 +138,3 @@ Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm PDF, CSV, XM
 
 ### Có phiên bản dùng thử không?  
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Cells từ [trang web](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec les polices dans les feuilles de calcul
 
 ## Introduction
@@ -40,11 +34,3 @@ Découvrez comment définir les polices par défaut pour les options d’enregis
 Découvrez comment spécifier des polices personnalisées pour le rendu de classeurs avec Aspose.Cells pour .NET. Un guide étape par étape pour garantir une sortie PDF parfaite.
 ### [Modifier la police de la zone de texte dans une grille – Guide complet étape par étape](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Apprenez à changer la police d'une zone de texte dans une grille avec Aspose.Cells pour .NET grâce à ce guide complet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

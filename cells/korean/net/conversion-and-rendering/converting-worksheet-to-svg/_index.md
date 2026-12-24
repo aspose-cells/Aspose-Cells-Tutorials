@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 워크시트를 SVG로 변환
 
 ## 소개
@@ -133,11 +127,3 @@ SVG(Scalable Vector Graphics)는 품질 저하 없이 무한대로 확장 가능
 
 ### SVG 출력을 사용자 정의할 수 있나요?
 네, 조정할 수 있습니다. `ImageOrPrintOptions` SVG 출력의 해상도와 크기 조절 등 다양한 측면을 사용자 정의합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำการแบ่งบรรทัดและการห่อข้อความไปใช้ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -163,11 +156,3 @@ Console.WriteLine("Workbook saved successfully.");
 - **ซื้อใบอนุญาต:** สำรวจตัวเลือกการออกใบอนุญาตบน [หน้าการซื้อ](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** ทดลองใช้คุณสมบัติต่างๆ โดยไม่ต้องผูกมัดที่ [ส่วนใบอนุญาตชั่วคราวของ Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เข้าร่วมฟอรัมชุมชนเพื่อรับการสนับสนุนและการสนทนาที่เกี่ยวข้องกับ Aspose.Cells [หน้าฟอรั่ม](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

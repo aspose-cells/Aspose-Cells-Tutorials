@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Arbeitsmappenerstellung und des Textumbruchs in Aspose.Cells für Java
 
 Möchten Sie die Leistungsfähigkeit von Aspose.Cells für Java nutzen, um dynamische Excel-Arbeitsmappen zu erstellen? Dieses Tutorial führt Sie durch die Erstellung einer Arbeitsmappe, die Konfiguration von Arbeitsblättern, die Anpassung von Zellendimensionen, das Hinzufügen von Text mit expliziten Zeilenumbrüchen, das Formatieren von Zellen für den Textumbruch und das Speichern Ihrer Arbeit – alles mit Aspose.Cells. Am Ende dieses Leitfadens sind Sie in der Lage, diese Funktionen effektiv in Ihren Java-Anwendungen zu nutzen.
@@ -218,11 +211,3 @@ Zur weiteren Erkundung:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens vorbereitet, leistungsstarke Excel-Funktionen mit Aspose.Cells für Java in Ihren Projekten zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

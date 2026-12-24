@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Web Uzantıları için Aspose.Cells .NET'te Ustalaşma
 
 ## giriiş
@@ -179,11 +172,3 @@ Excel uygulamalarınızı geliştirmeye hazır mısınız? Bu çözümü bugün 
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Geçici bir lisans talebinde bulunun [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın ve destek alın [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Cara menyimpan Excel sebagai PPT dengan kotak teks yang dapat diedit di C
 url: /id/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Excel sebagai PPT dengan kotak teks yang dapat diedit di C#
 
 Jika Anda perlu **menyimpan Excel sebagai PPT** dan menjaga setiap kotak teks serta bentuk tetap dapat diedit, panduan ini menunjukkan cara melakukannya secara tepat. Dengan menggunakan Aspose.Cells untuk .NET Anda dapat **mengonversi Excel ke PowerPoint** dalam beberapa baris kode, mempertahankan tata letak asli sehingga presentasi yang dihasilkan dapat diedit di PowerPoint tanpa kehilangan objek apa pun.
@@ -212,8 +208,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cara Menambahkan dan Mengakses Kotak Teks di Excel menggunakan Aspose.Cells .NET | Panduan Langkah-demi-Langkah](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Cara Mengonversi Lembar Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah-demi-Langkah)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

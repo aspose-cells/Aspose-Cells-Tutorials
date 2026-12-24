@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中指定共享公式的最大行數
 
 ## 介紹
@@ -105,11 +99,3 @@ Aspose.Cells 提供免費試用，但要繼續使用，您需要購買許可證�
 Aspose.Cells 允許無縫操作 Excel 文件，包括建立、修改和轉換文件，而無需安裝 Microsoft Excel。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多文件？
 您可以探索全面的文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

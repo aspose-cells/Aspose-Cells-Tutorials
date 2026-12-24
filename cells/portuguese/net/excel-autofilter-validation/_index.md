@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autofiltro e Validação do Excel
 
 ## Introdução
@@ -43,13 +39,6 @@ Aprenda a aplicar o AutoFilter em planilhas Excel usando C# com Aspose.Cells, se
 ### [Como desativar o AutoFiltro no Excel com C# – guia completo](./how-to-disable-autofilter-in-excel-with-c-complete-guide/)
 Aprenda a desativar o AutoFiltro em planilhas Excel usando Aspose.Cells para .NET com este guia completo em C#.
 
-
-
-
-
-
-
-
 ### [Remover autofiltro do Excel em C# – Guia completo passo a passo](./remove-autofilter-excel-in-c-complete-step-by-step-guide/)
 Aprenda a remover filtros automáticos de planilhas Excel usando Aspose.Cells para .NET com instruções detalhadas passo a passo.
 ### [Remover AutoFiltro no Excel com C# – guia passo a passo](./remove-autofilter-in-excel-with-c-step-by-step-guide/)
@@ -64,10 +53,3 @@ Aprenda a inserir uma tabela no Excel com C#, limpar o autofiltro e salvar o arq
 Aprenda a remover o AutoFiltro de tabelas Excel usando Aspose.Cells para .NET com este guia passo a passo em C#.
 ### [Remover o AutoFiltro do Excel em C# – guia completo](./remove-autofilter-from-excel-in-c-complete-guide/)
 Aprenda a remover o AutoFiltro do Excel usando Aspose.Cells e C# com este guia completo passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

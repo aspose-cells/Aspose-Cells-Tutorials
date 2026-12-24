@@ -22,10 +22,6 @@ title: C#에서 WRAPCOLS 사용 방법 – 랩 함수로 Excel 워크북 만들�
 url: /ko/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 WRAPCOLS 사용 방법 – Wrap 함수로 Excel 워크북 만들기
 
 C#로 Excel을 자동화할 때 **WRAPCOLS 사용 방법**이 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 수많은 코드를 작성하지 않고 가로 범위를 세로 배열로 변환해야 할 때 난관에 부딪힙니다. 좋은 소식은 Aspose.Cells가 이를 손쉽게 해결해 준다는 것입니다.
@@ -203,8 +199,3 @@ sheet["D1"].Formula = "WRAPROWS(A1:B1, 3)";
 * **프로 팁:** .NET Core 3.1+을 대상으로 할 경우 워크북 생성을 `using` 블록으로 감싸서 모든 리소스가 즉시 해제되도록 하세요.
 * **주의:** `CalculateFormula()`를 호출하지 않고 큰 범위에 동일한 수식을 설정하면 성능 병목이 발생할 수 있습니다. 가능한 경우 수식을 일괄 처리하세요.
 * **팁:** 코드에서 계산된 값을 다시 읽어야 한다면, 호출하세요`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

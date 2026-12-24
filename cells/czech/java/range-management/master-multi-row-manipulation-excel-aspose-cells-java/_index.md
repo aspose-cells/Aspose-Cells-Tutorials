@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte manipulaci s více řádky v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -195,11 +188,3 @@ A5: Uložte a otevřete sešit v Excelu, abyste si mohli vizuálně prohlédnout
 - **Podpora**V případě jakýchkoli problémů se obraťte prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti a schopnosti s Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

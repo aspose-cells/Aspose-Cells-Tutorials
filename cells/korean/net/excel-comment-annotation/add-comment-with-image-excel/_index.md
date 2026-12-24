@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 이미지로 주석 추가
 
 ## 소개
@@ -118,11 +112,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하�
 네, 댓글 텍스트의 글꼴, 크기, 색상을 사용자 지정할 수 있으며, 댓글 자체의 모양과 크기도 변경할 수 있습니다.
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 Aspose.Cells에서 포괄적인 문서를 찾을 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

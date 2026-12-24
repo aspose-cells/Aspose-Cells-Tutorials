@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 檢查 Excel 檔案中的 VBA 專案鎖
 
 ## 介紹
@@ -153,11 +146,3 @@ Console.WriteLine("Is VBA Project Locked for Viewing: " + isLockedForViewing);
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 當您開始使用 Aspose.Cells for .NET 時，請探索這些資源！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

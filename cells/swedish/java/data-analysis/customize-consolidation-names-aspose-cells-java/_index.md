@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man anpassar konsolideringsnamn i Aspose.Cells Java
 
 ## Introduktion
@@ -188,11 +181,3 @@ Testa det och se hur anpassade konsolideringsnamn kan förbättra dina arbetsfl�
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för ytterligare vägledning och stöd om hur du använder Aspose.Cells Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

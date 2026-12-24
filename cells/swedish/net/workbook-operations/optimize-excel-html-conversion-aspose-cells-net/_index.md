@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar Aspose.Cells .NET för att optimera Excel till HTML med skalbara kolumner
 
 ## Introduktion
@@ -178,11 +171,3 @@ Redo att testa det? Genom att implementera dessa steg kan du avsevärt förbätt
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells för .NET idag och lås upp kraftfulla funktioner inom Excel-filhantering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

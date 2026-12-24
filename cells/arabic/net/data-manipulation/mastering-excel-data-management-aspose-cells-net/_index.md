@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة بيانات Excel باستخدام Aspose.Cells .NET: دليل شامل للمطورين والمحللين
 
 ## مقدمة
@@ -156,11 +149,3 @@ Console.WriteLine("Accurate Total Cells: " + largeCellCount);
 - **يدعم**: قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) لدعم المجتمع.
 
 ابدأ رحلتك مع Aspose.Cells اليوم وغيّر طريقة تعاملك مع بيانات Excel في تطبيقات .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

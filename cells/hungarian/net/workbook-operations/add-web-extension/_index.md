@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webbővítmény hozzáadása munkafüzethez az Aspose.Cells használatával
 
 ## Bevezetés
@@ -98,12 +92,3 @@ Természetesen! Több webbővítményt is hozzáadhatsz a lépések megismétlé
 Segítséget kérhetsz az Aspose közösségtől a következő címen: [támogató fórum](https://forum.aspose.com/c/cells/9).
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Az Aspose.Cells teljes dokumentációját itt érheti el: [itt](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

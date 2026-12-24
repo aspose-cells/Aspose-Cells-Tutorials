@@ -25,10 +25,6 @@ title: Cómo incrustar fuentes en PDF – Guardar libro de trabajo como PDF en C
 url: /es/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes en PDF – Guardar libro de trabajo como PDF en C#
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes** al exportar una hoja de cálculo de Excel a un PDF? No estás solo. Muchos desarrolladores se encuentran con la temida advertencia de “fuente faltante” después de guardar un libro de trabajo como PDF, solo para descubrir que el archivo final se ve incorrecto en otra máquina.  
@@ -222,8 +218,3 @@ Save this as `Program.cs`, build the project, and run it. The PDF appears exactl
 We’ve covered **how to embed fonts** when you **save workbook as pdf** using Aspose.Cells, walked through each line of code, and explained why embedding matters for a reliable **convert excel to pdf** workflow. You now know how to **export spreadsheet to pdf**, verify the embedding, and handle typical edge cases like custom fonts or large workbooks.  
 
 Next, you might explore adding headers/footers, protecting the PDF with a password, or batching multiple workbooks in a single run. Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

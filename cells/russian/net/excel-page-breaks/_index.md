@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разрывы страниц Excel
 
 ## Введение
@@ -35,11 +29,3 @@
 | [Excel Добавить разрывы страниц](./excel-add-page-breaks/) | Узнайте, как легко добавлять разрывы страниц в Excel с помощью Aspose.Cells для .NET в этом пошаговом руководстве. Оптимизируйте свои электронные таблицы. |  
 | [Excel Очистить все разрывы страниц](./excel-clear-all-page-breaks/) | Откройте для себя простое руководство по удалению всех разрывов страниц в Excel с помощью Aspose.Cells для .NET. Следуйте нашему пошаговому руководству для быстрых результатов. |  
 | [Excel Удалить определенный разрыв страницы](./excel-remove-specific-page-break/) | Узнайте, как легко удалить определенные разрывы страниц из файлов Excel с помощью Aspose.Cells для .NET в этом подробном пошаговом руководстве. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

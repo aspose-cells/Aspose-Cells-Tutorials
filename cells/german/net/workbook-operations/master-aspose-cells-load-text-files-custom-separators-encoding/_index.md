@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Laden Sie Textdateien mit benutzerdefinierten Trennzeichen mit Aspose.Cells für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -173,12 +166,3 @@ Indem Sie das Laden von Textdateien mit benutzerdefinierten Trennzeichen und Kod
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für .NET und erschließen Sie das Potenzial der effizienten Textdateiverwaltung in Ihren Anwendungen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

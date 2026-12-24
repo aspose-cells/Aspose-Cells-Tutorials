@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excel-berekeningsengine voor .NET-toepassingen
 
 ## Overzicht
@@ -75,13 +70,3 @@ Leer stap voor stap hoe u formules in C# kunt evalueren met Aspose.Cells, inclus
 - Business intelligence-oplossingen die aangepaste formule-implementaties vereisen
 
 Ontdek onze tutorials om de mogelijkheden van de berekeningsengine in Aspose.Cells voor .NET onder de knie te krijgen en uw Excel-automatisering naar een hoger niveau te tillen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

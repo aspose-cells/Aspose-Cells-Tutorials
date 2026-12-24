@@ -42,10 +42,6 @@ title: Aspose.Cells を使用した Java ワークブックでロケールを設
 url: /ja/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した Java ワークブックでロケールを設定する方法
 
 Java ワークブックでロケールを設定することは、スプレッドシートをさまざまな地域に合わせる必要がある場合の一般的な要件です。このガイドでは、ロケールの設定方法、ワークブックの言語変更、そして Aspose.Cells API を使用してカレンダーを日本語に設定する方法を学びます。
@@ -243,8 +239,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose Cells Date Format: How to Set Custom Date Format in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to set cell number format and convert Japanese dates in C# using Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

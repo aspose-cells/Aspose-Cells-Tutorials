@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML-inhoud en kolommen automatisch aanpassen in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -139,11 +132,3 @@ Door Aspose.Cells voor .NET in uw projecten te integreren, kunt u de presentatie
 - **Gratis proefperiode:** https://releases.aspose.com/cells/net/
 - **Tijdelijke licentie:** https://purchase.aspose.com/tijdelijke-licentie/
 - **Steun:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

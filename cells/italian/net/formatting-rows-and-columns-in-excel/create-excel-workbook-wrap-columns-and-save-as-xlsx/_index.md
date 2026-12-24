@@ -24,10 +24,6 @@ title: Crea cartella di lavoro Excel – Avvolgi colonne e salva come XLSX
 url: /it/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel – Avvolgi le Colonne e Salva come XLSX
 
 Hai mai avuto bisogno di **create Excel workbook** programmaticamente e ti sei chiesto come far sì che i dati si adattino bene a un layout a più colonne? Non sei solo. In questo tutorial vedremo come creare la cartella di lavoro, applicare la formula `WRAPCOLS` per **wrap columns in Excel**, forzare il motore a calcolare il risultato e infine **save workbook as XLSX** così potrai aprirlo in qualsiasi programma di fogli di calcolo.
@@ -207,8 +203,3 @@ Ora sai **how to create Excel workbook** oggetti in C#, applicare la potente fun
 - Integra questa logica in un endpoint ASP.NET Core così gli utenti possono scaricare un report personalizzato con un solo click.
 
 Sentiti libero di modificare il conteggio delle colonne, l'intervallo di origine o il percorso di output per adattarli alle esigenze del tuo progetto. Se incontri problemi, lascia un commento qui sotto—buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

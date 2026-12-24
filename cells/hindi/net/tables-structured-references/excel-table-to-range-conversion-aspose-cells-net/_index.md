@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel तालिकाओं को रेंज में बदलें: एक व्यापक गाइड
 
 **डेटा हेरफेर की शक्ति अनलॉक करें: .NET के लिए Aspose.Cells के साथ Excel तालिका रूपांतरण में महारत हासिल करें**
@@ -192,12 +185,3 @@ Console.WriteLine("Output Directory: " + outputDir);
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 यह व्यापक गाइड आपको एक्सेल टेबल रूपांतरण को प्रभावी ढंग से लागू करने के ज्ञान से लैस करेगी। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 스마트 마커 구현
 
 Aspose.Cells for .NET을 사용하여 새 Excel 통합 문서를 손쉽게 초기화하고 스마트 마커를 처리하는 방법을 알아보세요. 이 튜토리얼에서는 처리된 Excel 파일을 설정하고, 데이터를 제공하고, 저장하는 방법을 안내합니다.
@@ -182,11 +175,3 @@ Excel 작업을 자동화할 준비가 되셨나요? 지금 바로 프로젝트�
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/net/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

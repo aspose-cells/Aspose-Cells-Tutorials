@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Çalışma Kitabı Yönetiminde Ustalaşma
 ## Adım Adım Bir Kılavuz
 ### giriiş
@@ -153,11 +146,3 @@ Excel yönetim becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu
 - **Lisans Satın Al:** [Lisans satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans:** [Aspose.Cells ile Başlayın](https://releases.aspose.com/cells/net/)
 Aspose.Cells for .NET hakkındaki anlayışınızı derinleştirmek ve Excel çalışma kitabı yönetimi becerilerinizi geliştirmek için bu kaynakları inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

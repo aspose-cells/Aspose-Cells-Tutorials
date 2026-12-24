@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение пользовательского обработчика событий DrawObject в Aspose.Cells .NET
 
 Улучшите рендеринг документов Excel, реализовав Custom DrawObject Event Handler в Aspose.Cells для .NET. В этом руководстве вы узнаете, как создать пользовательский обработчик для обработки и настройки операций рисования, сосредоточившись на ячейках и изображениях.
@@ -170,11 +163,3 @@ A: Регулярно проверяйте документацию на пре�
 - [Получите бесплатную пробную версию](https://releases.aspose.com/cells/net/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

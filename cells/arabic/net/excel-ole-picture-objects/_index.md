@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كائنات OLE والصور في Excel
 
 ## مقدمة
@@ -46,11 +40,3 @@
 تعلّم كيفية وضع الصور بشكل متناسب في Excel باستخدام Aspose.Cells لـ .NET. اجعل جداول بياناتك أكثر جاذبية بصريًا.
 ### [خلية الصورة المرجعية في Excel](./reference-picture-cell-excel/)
 تعلّم كيفية الإشارة إلى خلية صورة في Excel باستخدام Aspose.Cells لـ .NET من خلال هذا البرنامج التعليمي خطوة بخطوة. حسّن جداول بياناتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

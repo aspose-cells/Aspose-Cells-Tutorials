@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Excel sorok hatékony beszúrása és törlése
 
 ## Bevezetés
@@ -167,11 +160,3 @@ További felfedezéshez érdemes lehet az Aspose.Cells által kínált egyéb fu
 - **Licenc vásárlása:** Kereskedelmi felhasználás esetén érdemes megfontolni a licenc megvásárlását [itt](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc:** Kezdje ingyenes próbaverzióval, vagy kérjen ideiglenes licencet [itt](https://releases.aspose.com/cells/net/) és [itt](https://purchase.aspose.com/temporary-license/), rendre.
 - **Támogatás:** Segítségért látogassa meg az Aspose fórumot a következő címen: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Khám phá số lượng hàng và cột tối đa trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Mặc dù Aspose.Cells có hiệu quả cao, các tập dữ liệu cực lớn 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/)
 - **Tải xuống:** [Nhận bản phát hành mới nhất](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

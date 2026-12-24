@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أمان ملفات Excel: تحميل كلمات المرور والتحقق منها باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 في بيئة اليوم التي تعتمد على البيانات، يُعدّ تأمين المعلومات الحساسة أمرًا بالغ الأهمية. سواءً كنت تُدير تقارير مالية أو مستندات مشاريع سرية، فإن حماية ملفات Excel من الوصول غير المصرح به أمر بالغ الأهمية. يُرشدك هذا البرنامج التعليمي خلال تحميل مصنفات Excel المُشفّرة والتحقق من صحة كلمات المرور باستخدام Aspose.Cells for .NET لتعزيز الأمان بسلاسة.
@@ -122,11 +115,3 @@ bool isCorrectPassword2 = workbook.Settings.WriteProtection.ValidatePassword("56
 - **نسخة تجريبية مجانية**: [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

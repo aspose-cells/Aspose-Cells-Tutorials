@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้าง PNG แบบโปร่งใสจาก Excel โดยใช้ Aspose.Cells .NET
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญในการนำเสนอข้อมูลในรูปแบบภาพ การนำเสนอข้อมูลในรูปแบบภาพถือเป็นสิ่งสำคัญอย่างยิ่ง คุณอาจต้องแปลงแผ่นงาน Excel ให้เป็นรูปภาพที่ผสานเข้ากับเว็บเพจหรือการนำเสนอได้อย่างลงตัว บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการแปลงสเปรดชีต Excel ให้เป็นรูปภาพ PNG แบบโปร่งใสโดยใช้ Aspose.Cells สำหรับ .NET
@@ -144,11 +137,3 @@ sr.ToImage(0, outputDir + "outputCreateTransparentImage.png");
 - **ทดลองใช้งานฟรี**- [Aspose.Cells ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

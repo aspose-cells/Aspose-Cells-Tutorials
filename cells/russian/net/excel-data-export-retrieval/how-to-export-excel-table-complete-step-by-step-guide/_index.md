@@ -32,10 +32,6 @@ title: Как экспортировать таблицу Excel – полное
 url: /ru/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать таблицу Excel – Полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом **как экспортировать таблицу Excel** без загрузки всей книги в память? Вы не одиноки. Во многих автоматизационных задачах целевая система принимает только простой файл `.txt`, поэтому нужно **сохранить таблицу Excel в файл .txt** быстро и надёжно.  
@@ -237,8 +233,3 @@ namespace ExcelTableExport
 - [How to Export Excel Files in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

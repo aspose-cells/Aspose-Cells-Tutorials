@@ -47,10 +47,6 @@ title: إنشاء HTML من جدول في C# – دليل كامل
 url: /ar/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء HTML من جدول في C# – دليل كامل
 
 هل تساءلت يومًا كيف **create HTML from table** البيانات التي توجد داخل مصنف Excel؟ ربما تحتاج إلى تضمين جدول بنمط جدول بيانات على صفحة ويب، أو تريد ببساطة طريقة سريعة لمشاركة عرض للقراءة فقط دون ملف Excel الضخم. في هذا الدرس سنستعرض حلًا عمليًا من البداية إلى النهاية **exports excel table html**, **converts excel table html**, وأخيرًا **saves excel table html** كملف على القرص — كل ذلك ببضع أسطر من C#.
@@ -224,8 +220,3 @@ class Program
 - [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [كيفية تصدير أنماط الحدود المتشابهة من Excel إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [كيفية تحويل ملفات Excel إلى HTML باستخدام Aspose.Cells لـ .NET: إخفاء المحتوى المتراكب](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

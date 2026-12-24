@@ -24,10 +24,6 @@ title: Afbeelding maken vanuit Excel – Exporteer draaitabel naar PNG in C#
 url: /nl/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak afbeelding van Excel – Export pivot naar PNG in C#
 
 Heb je ooit **een afbeelding van Excel moeten maken** maar wist je niet welke API je moet gebruiken? Je bent niet de enige—veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze proberen een live‑pivot‑tabel om te zetten naar een deelbare PNG.  
@@ -249,8 +245,3 @@ Je hebt nu een solide, end‑to‑end recept om **een afbeelding van Excel te ma
 Volgende stappen? Probeer deze exporter te koppelen aan een e‑mailservice om de PNG automatisch te verzenden, of experimenteer met `ImageOrPrintOptions` om PDF’s in plaats van PNG’s te genereren. Hetzelfde patroon werkt voor **excel naar afbeelding converteren** taken in veel formaten.
 
 Heb je meer vragen? Laat een reactie achter, en veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

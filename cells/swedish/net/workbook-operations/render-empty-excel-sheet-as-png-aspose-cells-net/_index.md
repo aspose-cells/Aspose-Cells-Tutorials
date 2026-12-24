@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man renderar ett tomt kalkylblad som en PNG-bild med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -160,12 +153,3 @@ Redo att prova att implementera lösningen? Fördjupa dig genom att utforska fle
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Dra nytta av dessa resurser för att fördjupa din förståelse och tillämpning av Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

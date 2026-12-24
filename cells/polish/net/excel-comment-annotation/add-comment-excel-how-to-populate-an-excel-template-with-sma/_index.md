@@ -27,10 +27,6 @@ title: Dodaj komentarz w Excelu – Jak wypełnić szablon Excela przy użyciu i
 url: /pl/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie komentarzy w Excel – Kompletny przewodnik po wypełnianiu szablonu Excel przy użyciu C#
 
 Czy kiedykolwiek potrzebowałeś **dodawania komentarzy w Excel** „w locie”, ale nie wiedziałeś, jak wstrzyknąć własny tekst do wcześniej zaprojektowanego arkusza? Nie jesteś sam. W wielu procesach raportowania lub QA najprostszym rozwiązaniem jest umieszczenie komentarza w komórce bez ręcznego otwierania Excela.  
@@ -217,8 +213,3 @@ Właśnie przeszliśmy przez konkretny sposób **dodawania komentarzy w Excel** 
 Co dalej? Spróbuj połączyć wiele znaczników — komentarze, wartości komórek, obrazy — w jednym szablonie lub zintegrować tę procedurę z usługą w tle, która generuje codzienne raporty QA. Wzorzec skaluje się, a te same zasady obowiązują niezależnie od tego, jak skomplikowany stanie się Twój skoroszyt.
 
 Masz scenariusz, którego tutaj nie omówiono? Zostaw komentarz, a wspólnie go przeanalizujemy. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

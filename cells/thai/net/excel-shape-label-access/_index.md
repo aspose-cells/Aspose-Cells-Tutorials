@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้าถึงรูปร่างและป้ายกำกับของ Excel
 
 ## การแนะนำ
@@ -36,11 +30,3 @@
 เรียนรู้วิธีการเข้าถึงและปรับเปลี่ยนป้ายชื่อวัตถุ OLE ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET คำแนะนำง่ายๆ พร้อมตัวอย่างโค้ดรวมอยู่ด้วย
 ### [ตรวจสอบว่ารูปร่างเป็น Smart Art ใน Excel หรือไม่](./determine-smart-art-shape-excel/)
 เรียนรู้วิธีตรวจสอบว่ารูปร่างใน Excel เป็น Smart Art หรือไม่ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอนนี้ เหมาะอย่างยิ่งสำหรับการทำงานอัตโนมัติใน Excel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

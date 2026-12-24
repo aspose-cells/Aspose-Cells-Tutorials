@@ -76,10 +76,6 @@ title: Comment enregistrer une feuille Excel en image – Guide complet C#
 url: /fr/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer une feuille Excel en image – Guide complet C#  
 
 Si vous vous êtes déjà demandé **comment enregistrer une feuille Excel en image**, vous êtes au bon endroit. Que vous ayez besoin d’une capture rapide pour un rapport ou que vous souhaitiez intégrer un graphique dans une page web, transformer une feuille Excel en PNG est étonnamment simple avec la bonne bibliothèque. Dans ce tutoriel, nous couvrirons également comment **exporter un tableau croisé dynamique en image**, comment **enregistrer un classeur en png**, et même comment **convertir une plage Excel en image** pour ces scénarios particuliers.
@@ -289,8 +285,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer un graphique Excel avec ligne de tendance et l’exporter en image en utilisant Aspose.Cells pour Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Exporter un classeur Excel en image en utilisant Aspose.Cells pour Java : guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Exporter un classeur Excel en image en utilisant Aspose Cells pour Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

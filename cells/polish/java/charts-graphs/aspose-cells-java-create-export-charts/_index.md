@@ -15,12 +15,6 @@ url: /pl/java/charts-graphs/aspose-cells-java-create-export-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć wykres i eksportować jako obraz w Javie przy użyciu Aspose.Cells – Kompletny przewodnik
 
 ## Wprowadzenie
@@ -207,11 +201,3 @@ A: Zdecydowanie. Klasa `Chart` udostępnia metody takie jak `setTitle()`, `setLe
 - [Pobierz wersję próbną](https://releases.aspose.com/cells/java/)
 - [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

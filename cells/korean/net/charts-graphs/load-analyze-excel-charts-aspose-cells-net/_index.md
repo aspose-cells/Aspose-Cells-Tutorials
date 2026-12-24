@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 차트 로드 및 분석
 
 ## 소개
@@ -169,11 +162,3 @@ Aspose.Cells를 다른 시스템과 통합하거나 광범위한 기능 세트�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 사용하여 Excel 데이터 조작을 마스터하는 여정을 시작하고 데이터 분석 및 보고에서 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

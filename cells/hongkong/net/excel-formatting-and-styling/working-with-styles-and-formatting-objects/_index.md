@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用樣式和格式化對象
 
 ## 介紹
@@ -233,11 +227,3 @@ Aspose.Cells 是一種付費產品；但是，它為想要在購買前測試其�
 
 ### 在哪裡可以找到對 Aspose.Cells 的支援？  
 您可以透過以下方式獲得支持 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 如果您遇到任何問題或有疑問。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

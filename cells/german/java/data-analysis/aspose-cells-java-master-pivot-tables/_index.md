@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot-Tabellen in Java mit Aspose.Cells meistern
 **Erstellen und Ändern von Pivot-Tabellen mit Aspose.Cells für Java**
 
@@ -172,11 +165,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells wie Diagrammerstellung, Formel
 - **Herunterladen:** [Aspose Cells-Veröffentlichungen](https://releases.aspose.com/cells/java/)
 - **Kaufen & Testen:** [Aspose Kauf & kostenlose Testversion](https://purchase.aspose.com/buy)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: hur man använder wrapcols i Java – omforma array i Excel
 url: /sv/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder wrapcols i Java – omforma array i Excel
 
 Om du behöver **how to use wrapcols** för att omvandla en platt lista med värden till ett flerradigt område, visar den här guiden de exakta stegen. Du kommer att se ett **excel wrapcols example** som omformar en 1‑D‑array till ett 3‑rad × 2‑kolumn‑block, och du kommer att lära dig hur man **save workbook to file** med Aspose.Cells.
@@ -242,8 +238,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man öppnar en Excel‑fil med Aspose.Cells för Java: En komplett guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Hur man skapar och slår ihop Excel‑arbetsböcker med Aspose.Cells för Java | Komplett guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Hur man renderar Excel‑ark som bilder med Aspose.Cells för Java (arbetsboksoperationer)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

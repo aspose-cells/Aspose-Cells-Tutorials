@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benchmarking van het laden van grote Excel-bestanden met Aspose.Cells .NET
 
 ## Invoering
@@ -192,12 +185,3 @@ Ontdek de extra functies van Aspose.Cells om uw gegevensverwerkingsmogelijkheden
 - **Ondersteuningsforum:** [Bezoek Aspose Support](https://forum.aspose.com/c/cells/9)
 
 Nu u over de kennis beschikt om grote Excel-bestanden te benchmarken met Aspose.Cells voor .NET, kunt u het eens uitproberen en zien hoe het uw gegevensverwerkingstaken kan stroomlijnen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

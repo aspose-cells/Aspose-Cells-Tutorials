@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير سلاسل HTML من Excel إلى DataTable باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 هل تبحث عن تحويل البيانات بسلاسة من جدول بيانات Excel إلى تنسيقات متوافقة مع الويب؟ `Aspose.Cells` تُبسّط مكتبة .NET هذه العملية. سيرشدك هذا الدليل التفصيلي خطوة بخطوة إلى تصدير قيم سلاسل HTML للخلايا في ملف Excel إلى جدول بيانات باستخدام Aspose.Cells لـ .NET. في النهاية، ستتقن تحويل البيانات بين Excel والتنسيقات المتوافقة مع الويب.
@@ -130,11 +123,3 @@ Console.WriteLine(dt.Rows[2][1].ToString());
 - **نسخة تجريبية مجانية**: [النسخة التجريبية](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

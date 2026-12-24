@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: Excel 워크시트에서 인쇄 제목 자동화
 
 ## 소개
@@ -168,12 +161,3 @@ Aspose.Cells는 효율적이지만 최적의 성능을 위해 다음과 같은 �
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이제 관련 지식을 갖추셨으니, 이 기능을 직접 구현하여 Excel 문서 관리에 어떤 변화를 가져올지 확인해 보시는 건 어떠세요? 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

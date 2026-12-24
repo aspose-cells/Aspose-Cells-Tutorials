@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การหมุนและการเปลี่ยนแปลงทิศทางข้อความใน Excel
 
 ## การแนะนำ
@@ -127,11 +121,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ เช่น XL
 ต้องเพิ่มเฉพาะไลบรารี Aspose.Cells ลงในโปรเจ็กต์ของคุณเท่านั้น
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด  
 คุณสามารถตรวจสอบได้ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำที่ครอบคลุมและการอ้างอิง API
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

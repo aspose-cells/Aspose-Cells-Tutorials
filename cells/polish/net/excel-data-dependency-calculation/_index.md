@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zależności i obliczenia danych w programie Excel
-
 
 ## Wstęp
 Jednym z najważniejszych aspektów automatyzacji programu Excel jest zrozumienie zależności danych — w jaki sposób wartość jednej komórki może być zmieniana przez inne. Aspose.Cells dla .NET zapewnia doskonałą funkcjonalność do obsługi tych scenariuszy. Niezależnie od tego, czy pracujesz nad prostymi obliczeniami, czy nad złożonymi zależnościami opartymi na danych, te samouczki mogą Ci pomóc.
@@ -26,11 +19,3 @@ Czy kiedykolwiek zastanawiałeś się, jak śledzić, które komórki są zależ
 ## Samouczki dotyczące zależności danych i obliczeń w programie Excel
 ### [Śledzenie komórek zależnych w programie Excel](./tracing-dependent-cells-in-excel/)
 Dowiedz się, jak śledzić zależne komórki w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego łatwego w użyciu samouczka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

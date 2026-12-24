@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells verziójának lekérése Java-ban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -148,12 +141,3 @@ Most már megtanultad, hogyan ellenőrizheted az Aspose.Cells könyvtár verzió
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az útmutató hasznos volt. További információkért és segítségért forduljon bizalommal a támogatási fórumokhoz, vagy tekintse meg az Aspose weboldalán elérhető további dokumentációkat. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

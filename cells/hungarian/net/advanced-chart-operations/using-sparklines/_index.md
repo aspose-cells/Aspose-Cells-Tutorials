@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sparkline-ok használata
 
 ## Bevezetés
@@ -175,11 +169,3 @@ Részletes dokumentációt és példákat találhat az Aspose.Cells for .NET-hez
 
 ### Van ingyenes próbaverzió?
 Igen, letöltheti az Aspose.Cells ingyenes próbaverzióját. [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

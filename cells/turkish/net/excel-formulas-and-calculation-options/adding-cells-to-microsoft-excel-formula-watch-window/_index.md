@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Excel Formül İzleme Penceresine Hücre Ekleme
 
 ## giriiş
@@ -156,12 +150,3 @@ Ayrıntılı belgeleri Aspose.Cells'te bulabilirsiniz [Burada](https://reference
 
 ### Aspose.Cells ile ilgili sorunları nasıl bildirebilirim veya destek alabilirim?  
 Aspose topluluğundan yardım alabilirsiniz [Destek forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

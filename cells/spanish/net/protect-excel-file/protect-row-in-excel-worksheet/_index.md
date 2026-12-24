@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger fila en una hoja de cálculo de Excel
 
 ## Introducción
@@ -142,11 +136,3 @@ Sí, puedes desproteger la hoja primero y luego ajustarla. `IsLocked` propiedad 
 
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?
 Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para asistencia y orientación comunitaria.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

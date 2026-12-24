@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में टूलटिप के साथ Excel फ़ाइल को HTML में परिवर्तित करना
 
 ## परिचय
@@ -111,7 +105,6 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 ### क्या एकाधिक शीट वाली एक्सेल फ़ाइल को एकल HTML फ़ाइल में परिवर्तित करना संभव है?
 हाँ! Aspose.Cells आपको यह नियंत्रित करने की अनुमति देता है कि रूपांतरण के दौरान एकाधिक शीट को कैसे संभाला जाए। आप या तो सभी शीट को अलग-अलग HTML पेज के रूप में निर्यात कर सकते हैं या उन्हें एक फ़ाइल में संयोजित कर सकते हैं।
 
-
 ### क्या मैं HTML में टूलटिप्स के स्वरूप को अनुकूलित कर सकता हूँ?
 जबकि Aspose.Cells बुनियादी टूलटिप्स जोड़ता है, आप रूपांतरण के बाद अपनी HTML फ़ाइल में CSS और जावास्क्रिप्ट का उपयोग करके उन्हें और अधिक स्टाइल कर सकते हैं।
 
@@ -120,11 +113,3 @@ Aspose.Cells एक्सेल प्रारूपों की एक वि
 
 ### क्या मैं Aspose.Cells को निःशुल्क आज़मा सकता हूँ?
 हाँ, Aspose एक प्रदान करता है [मुफ्त परीक्षण](https://releases.aspose.com/) उनके सभी उत्पादों के लिए, ताकि आप खरीदारी करने से पहले पूरी क्षमताओं का पता लगा सकें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

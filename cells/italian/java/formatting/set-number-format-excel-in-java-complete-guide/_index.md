@@ -53,10 +53,6 @@ title: Imposta il formato numerico di Excel in Java – Guida completa
 url: /it/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il formato numerico Excel in Java – Guida completa
 
 Ti sei mai chiesto come **impostare il formato numerico Excel** da un programma Java senza impazzire? Non sei l'unico. Che tu stia generando report finanziari o esportando log di sensori, far visualizzare correttamente quei numeri enormi in un file *.xlsx* è una competenza indispensabile.
@@ -271,8 +267,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come impostare una cella attiva in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Imposta Cella Attiva Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Imposta Cella Attiva Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

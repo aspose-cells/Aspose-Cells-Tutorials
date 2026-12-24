@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Contains による Excel データ フィルタリングを実装する方法
 
 ## 導入
@@ -197,11 +190,3 @@ A5: 訪問 [Aspose 一時ライセンスページ](https://purchase.aspose.com/t
 - **サポート**ヘルプを取得する [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
 
 この包括的なガイドを活用すれば、Aspose.Cells for Java をプロジェクトに効果的に実装できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

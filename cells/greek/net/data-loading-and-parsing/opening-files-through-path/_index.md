@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Άνοιγμα αρχείων μέσω διαδρομής
 
 ## Εισαγωγή
@@ -86,11 +80,3 @@ Console.WriteLine("Workbook opened using path successfully!");
 Το Aspose.Cells μπορεί να ανοίξει αρχεία .xls, .xlsx, .csv και άλλες μορφές Excel.
 ### Πού μπορώ να βρω την τεκμηρίωση του Aspose.Cells;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

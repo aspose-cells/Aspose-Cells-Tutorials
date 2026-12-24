@@ -50,10 +50,6 @@ title: Cara menyematkan font saat mengekspor Excel ke HTML – Panduan Lengkap C
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font saat mengekspor Excel ke HTML – Panduan Lengkap C#
 
 Pernah bertanya‑tanya **bagaimana cara menyematkan font** dalam HTML yang Anda hasilkan dari workbook Excel? Mungkin Anda sedang membangun portal pelaporan dan membutuhkan tabel yang diekspor terlihat persis seperti di spreadsheet asli—sampai ke jenis huruf khusus. Dalam tutorial ini kami akan membahas seluruh proses, mulai dari memuat file `.xlsx` hingga menyimpannya sebagai halaman HTML dengan semua font tersemat di dalamnya. Tanpa trik CSS eksternal, tanpa glyph yang hilang.
@@ -215,17 +211,10 @@ Sekarang Anda juga tahu cara **convert xlsx to html**, **create html from excel*
 
 Ada pertanyaan tentang fitur Excel tertentu atau skenario deployment yang berbeda? Tinggalkan komentar di bawah, dan saya akan dengan senang hati membantu. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik‑topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

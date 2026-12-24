@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 조건부 셀 테두리 설정
 
 데이터 관리 영역에서는 정보를 명확하게 표현하는 것이 매우 중요합니다. 조건부 서식을 사용하면 Aspose.Cells for .NET을 사용하여 특정 데이터를 시각적으로 손쉽게 구분할 수 있습니다. 보고서를 작성하거나 스프레드시트를 분석할 때 셀 테두리를 조건부로 설정하면 효율성과 시각적인 효과를 높일 수 있습니다.
@@ -152,11 +145,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 점선 테두리가 있는 조
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따르면 Aspose.Cells를 효과적으로 사용하여 조건부 서식을 적용하여 Excel 파일을 개선하고, 데이터 가시성과 의사 결정 프로세스를 모두 개선할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

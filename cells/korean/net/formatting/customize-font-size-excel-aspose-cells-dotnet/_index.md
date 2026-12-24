@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 셀의 글꼴 크기를 사용자 지정하는 방법 | 전체 가이드
 ## 소개
 프로그래밍 방식으로 글꼴 크기를 사용자 지정하여 Excel 파일의 가독성과 시각적 매력을 향상시키고 싶으신가요? 개발자든 사무직 종사자든 Aspose.Cells for .NET을 사용하여 Excel 셀 내에서 특정 글꼴 크기를 설정하는 방법을 배우면 워크플로우를 간소화할 수 있습니다. 이 튜토리얼에서는 코드를 통해 문서의 미적인 부분을 직접 관리하는 일반적인 어려움을 다룹니다. 
@@ -131,11 +124,3 @@ Aspose.Cells를 사용할 때 다음 팁을 고려하세요.
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 이 가이드를 따라 하면 Aspose.Cells for .NET을 사용하여 Excel 파일을 효율적이고 효과적으로 개선할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

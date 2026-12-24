@@ -75,10 +75,6 @@ title: Comment copier une plage et préserver un tableau croisé dynamique en Ja
 url: /fr/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier une plage et conserver un tableau croisé dynamique en Java
 
 Si vous devez **copier une plage** contenant un tableau croisé dynamique, ce guide vous montre une méthode fiable pour garder le tableau intact. De nombreux développeurs perdent le tableau lorsqu’ils exportent les données, mais l’approche ci‑dessous vous permet de **copier le tableau croisé dynamique** sans en rompre la fonctionnalité. À la fin de ce tutoriel, vous serez capable de **conserver la structure du tableau croisé dynamique**, **exporter les fichiers du tableau croisé dynamique**, et comprendre **comment préserver le tableau** dans différents scénarios.
@@ -262,17 +258,10 @@ Prochaines étapes que vous pourriez explorer :
 * Automatiser la copie pour plusieurs feuilles (utilisez le mot‑clé secondaire **copy pivot table** dans une boucle).
 * Convertir le classeur exporté en CSV tout en conservant les données brutes (toujours la logique **preserve pivot table** pour la source).
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

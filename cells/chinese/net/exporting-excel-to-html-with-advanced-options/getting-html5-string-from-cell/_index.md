@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式从 Excel 单元格获取 HTML5 字符串
 
 ## 介绍
@@ -92,11 +86,3 @@ Aspose.Cells 支持多种编程语言，包括 C#、Java 和 Python。
 Aspose.Cells 针对性能进行了优化，可以高效处理大型电子表格，适合企业级应用程序。
 ### 在哪里可以找到更多使用 Aspose.Cells 的示例？  
 您可以参考完整的 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 了解更多示例和深入教程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

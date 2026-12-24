@@ -59,12 +59,6 @@ url: /fr/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel Java – Comment automatiser Excel avec Aspose.Cells pour Java
 
 **Introduction**
@@ -288,16 +282,8 @@ Les prochaines étapes incluent l'exploration de fonctionnalités avancées tell
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : guide étape par étape](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations sur les classeurs](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Comment supprimer des lignes dans Excel avec Aspose.Cells pour Java | Guide & tutoriel](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

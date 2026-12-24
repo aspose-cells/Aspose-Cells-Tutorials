@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zarządzanie ostrzeżeniami o zamianie czcionek w Aspose.Cells dla Java: kompletny przewodnik
 
 ## Wstęp
@@ -171,11 +164,3 @@ Kolejne kroki mogą obejmować zbadanie innych typów ostrzeżeń lub integracj�
 - **Dokumentacja:** Zapoznaj się ze szczegółowymi odniesieniami API na stronie [Dokumentacja Aspose Cells](https://reference.aspose.com/cells/java/).
 - **Pobierz bibliotekę:** Uzyskaj dostęp do najnowszych wersji Aspose.Cells z [Wydania Aspose](https://releases.aspose.com/cells/java/).
 - **Zakup i licencjonowanie:** Uzyskaj licencję lub wypróbuj bezpłatną wersję próbną za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy) Lub [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

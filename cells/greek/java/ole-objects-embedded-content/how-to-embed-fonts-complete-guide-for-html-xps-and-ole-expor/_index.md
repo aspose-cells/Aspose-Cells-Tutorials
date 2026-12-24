@@ -26,10 +26,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές – Π�
 url: /el/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Γραμματοσειρές – Πλήρης Οδηγός για HTML, XPS και Εξαγωγή OLE
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές** όταν μετατρέπετε ένα βιβλίο εργασίας του Excel σε ιστοσελίδα ή σε εκτυπώσιμο έγγραφο; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το αποτέλεσμα φαίνεται σωστό στον δικό τους υπολογιστή αλλά σπάει σε άλλο επειδή λείπουν οι απαιτούμενες γραμματοσειρές.  
@@ -217,8 +213,3 @@ public class EmbedFontsDemo {
 1. Ανοίξτε το `embeddedFonts.html` σε Chrome/Firefox. Ο πίνακας θα πρέπει να εμφανίζεται χρησιμοποιώντας την ενσωματωμένη γραμματοσειρά (π.χ., Arial) ακόμη και αν αυτή η γραμματοσειρά δεν είναι εγκατεστημένη στον υπολογιστή.  
 2. Ανοίξτε το `withVariations.xps` στον Windows XPS Viewer. Τα emoji όπως 👍 πρέπει να εμφανίζονται σωστά.  
 3. Ανοίξτε το `oleEditable.pptx` στο PowerPoint. Κάντε διπλό‑κλικ στο σχήμα OLE;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

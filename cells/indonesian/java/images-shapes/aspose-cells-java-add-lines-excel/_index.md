@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Baris di Excel Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Siap untuk mempraktikkan pengetahuan ini? Mulailah dengan bereksperimen dengan b
 - **Támogatás:** [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan lengkap ini bertujuan untuk membekali Anda dengan pengetahuan dan peralatan yang diperlukan untuk menggunakan Aspose.Cells Java secara efektif guna menyempurnakan dokumen Excel Anda. Mulailah menerapkan teknik ini hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

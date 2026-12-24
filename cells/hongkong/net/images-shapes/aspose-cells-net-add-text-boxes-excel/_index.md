@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中新增和存取文字框
 
 ## 介紹
@@ -193,11 +186,3 @@ public static void AccessNamedTextBox()
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過這份全面的指南，您可以開始使用 Aspose.Cells for .NET 在 Excel 工作簿中新增和管理文字方塊。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

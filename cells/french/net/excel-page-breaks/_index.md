@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sauts de page Excel
 
 ## Introduction
@@ -35,11 +29,3 @@ Que faire si vous souhaitez supprimer uniquement certains sauts de page ? C'est
 | [Excel Ajouter des sauts de page](./excel-add-page-breaks/) | Découvrez comment ajouter facilement des sauts de page dans Excel avec Aspose.Cells pour .NET grâce à ce guide étape par étape. Optimisez vos feuilles de calcul. |  
 | [Excel Effacer tous les sauts de page](./excel-clear-all-page-breaks/) | Découvrez un guide simple pour supprimer tous les sauts de page dans Excel avec Aspose.Cells pour .NET. Suivez notre tutoriel étape par étape pour des résultats rapides. |  
 | [Supprimer un saut de page spécifique dans Excel](./excel-remove-specific-page-break/) | Apprenez facilement à supprimer des sauts de page spécifiques des fichiers Excel à l'aide d'Aspose.Cells pour .NET dans ce guide complet, étape par étape. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Buat Buku Kerja Baru dan Ekspor Excel ke TXT dengan Presisi
 url: /id/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Baru – Ekspor Excel ke TXT dengan Format Numerik yang Tepat
 
 Pernah bertanya-tanya bagaimana cara **create new workbook** objek di C# dan langsung menuliskannya ke file teks biasa? Anda tidak sendirian. Dalam banyak skenario data‑pipeline kita perlu **export Excel to TXT** sambil menjaga angka tetap dapat dibaca, yang berarti membatasi jumlah digit yang muncul setelah titik desimal.  
@@ -217,8 +213,3 @@ Silakan bereksperimen—ubah nilai `SignificantDigits`, tambahkan lebih banyak l
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

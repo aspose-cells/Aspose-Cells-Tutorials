@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda specifika kolumner i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -109,12 +103,3 @@ Ja, du kan skydda enskilda celler genom att ändra cellstilen och ställa in `Is
 Ja, du kan loopa igenom ett cellområde eller kolumner och låsa upp dem på samma sätt som vi låste upp alla kolumner i kalkylbladet.
 ### Kan jag tillämpa olika skyddsinställningar på olika kolumner?
 Ja, du kan tillämpa olika skyddsinställningar på olika kolumner eller celler genom att använda en kombination av stilar och skyddsflaggor.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

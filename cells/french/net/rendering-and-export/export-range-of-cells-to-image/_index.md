@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter une plage de cellules vers une image avec Aspose.Cells
 
 ## Introduction
@@ -114,11 +108,3 @@ Bien qu'Aspose.Cells soit assez robuste, des plages extrêmement larges peuvent 
 Absolument ! Vous pouvez intégrer ce code dans des applications ou des scripts plus volumineux pour automatiser vos tâches Excel.
 ### Où puis-je obtenir une assistance supplémentaire ?
 Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

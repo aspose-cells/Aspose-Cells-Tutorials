@@ -37,10 +37,6 @@ title: C# ve Aspose.Cells ile Excel'de Pivot Tablosunu Nasıl Kopyalarım
 url: /tr/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de C# ve Aspose.Cells ile Pivot Tablo Nasıl Kopyalanır
 
 Bir çalışma kitabından diğerine **pivot table** kopyalamanız gerekiyorsa, bu öğretici size eksiksiz, çalıştırılabilir bir çözüm gösterir. Kaynak dosyayı nasıl yükleyeceğinizi, pivotun bulunduğu aralığı nasıl tanımlayacağınızı, satırları (pivot tanımı dahil) nasıl kopyalayacağınızı ve sonucu nasıl kaydedeceğinizi tam olarak göreceksiniz. Raporlama hattını otomatikleştiriyor ya da bir taşıma aracı oluşturuyorsanız, aşağıdaki adımlar sadece birkaç C# satırıyla bir pivot tabloyu çoğaltmanıza olanak tanır.
@@ -253,8 +249,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C# ile Pivot Tablo Kopyalama – Tam Adım‑Adım Kılavuz](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablo Kopyala & Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [excel satırlarını kopyala – Satırları Çoğaltırken Pivot Tablosunu Koru](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

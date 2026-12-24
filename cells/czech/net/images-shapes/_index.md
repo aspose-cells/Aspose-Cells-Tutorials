@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Obrázky a tvary v Excelu
 Vizuální prvky transformují dokumenty aplikace Excel z pouhých datových úložišť na poutavé a informativní prezentace. Aspose.Cells pro .NET poskytuje vývojářům výkonná a flexibilní API pro programově vytvářet, upravovat a spravovat obrázky, grafy, objekty SmartArt a další grafické komponenty. Ať už generujete sestavy, vytváříte interaktivní dashboardy nebo vylepšujete vizualizaci dat, tyto tutoriály vás provedou pokročilými technikami manipulace s obrázky a tvary. Od přidávání vlastních ilustrací až po aplikaci sofistikovaných stylingových a renderovacích efektů se naučíte, jak využít Aspose.Cells k vytváření profesionálních a vizuálně poutavých tabulek s minimálním úsilím při kódování.
     
-
 ## Návody na obrázky a tvary
 
 ### [Jak přidat obloukové tvary v Excelu pomocí Aspose.Cells pro .NET: Podrobný návod](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Naučte se, jak vylepšit dokumenty aplikace Excel pomocí dlaždicového uspoř
 
 ### [Jak automatizovat aktualizaci textu SmartArt v Excelu pomocí Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 Naučte se, jak automatizovat aktualizaci textu SmartArt v sešitech aplikace Excel pomocí Aspose.Cells pro .NET, ušetřit čas a snížit počet chyb.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

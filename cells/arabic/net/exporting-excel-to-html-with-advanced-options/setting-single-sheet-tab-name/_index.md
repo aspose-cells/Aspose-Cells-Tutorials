@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين اسم علامة تبويب ورقة واحدة في تصدير HTML
 
 ## مقدمة
@@ -115,11 +109,3 @@ Aspose.Cells for .NET هي مكتبة قوية تتيح للمطورين إنش�
 ال [منتديات Aspose](https://forum.aspose.com/c/cells/9) توفير الدعم المجتمعي حيث يمكنك طرح الأسئلة والعثور على الحلول.
 ### هل من الممكن إدارة الأوراق المخفية في تصدير HTML؟  
 بالتأكيد! عن طريق الإعداد `options.ExportHiddenWorksheet = true;`، يتم تضمين الأوراق المخفية في التصدير.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

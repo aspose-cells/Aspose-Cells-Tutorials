@@ -48,10 +48,6 @@ title: 如何使用智能标记生成工作表 – 完整 Java 指南
 url: /zh/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用智能标记生成工作表 – 完整 Java 指南
 
 是否曾想过**如何自动从单个 Excel 模板生成工作表**？你并不是唯一有此困惑的人。许多开发者在需要为列表中的每个项目创建单独工作表时会遇到瓶颈——比如员工报告、月度报表或产品目录。好消息是？智能标记只需几行代码即可实现。
@@ -223,8 +219,3 @@ for (Worksheet ws : workbook.getWorksheets()) {
 - [如何使用 Aspose.Cells for Java 自动化 Excel 智能标记](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [使用 Aspose.Cells for Java 在 Excel 中添加工作表：完整指南](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [使用 Aspose.Cells 将 Excel 转换为 PDF（Java）：分步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

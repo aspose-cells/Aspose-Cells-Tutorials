@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Satır Sütun Başlıklarını Göster ve Gizle
 
 ## giriiş
@@ -133,11 +127,3 @@ Evet, Aspose, erişebileceğiniz forumları aracılığıyla destek sağlar [Bur
 
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?  
 Değerlendirme amaçlı geçici lisans başvurusunu şu adresten yapabilirsiniz: [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manage Excel Workbooks and Slicers with Aspose.Cells for Java
 ## Introduction
 Are you tired of manually managing complex Excel workbooks filled with slicers? Whether you're a data analyst, business professional, or software developer, automating these tasks can save you countless hours. This comprehensive guide will show you how to use the powerful Aspose.Cells for Java library to manage your Excel files programmatically.
@@ -190,11 +183,3 @@ Next Steps: Implement a small project using these functionalities to deepen your
    - A slicer provides an interactive way to filter data and visualize it within pivot tables.
 3. **Can I use Aspose.Cells without a license?**
    - Yes, but with limitations. Consider applying for a temporary or permanent license for full features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Exportera Excel till HTML – Bevara frysta rader i C#
 url: /sv/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel till HTML – Bevara frysta rader i C#
 
 Har du någonsin behövt **exportera Excel till HTML** och undrat om de frysta raderna du lagt ner timmar på att konfigurera skulle överleva konverteringen? Du är inte ensam. I många rapporteringsdashboards förblir de översta raderna fästa medan användarna scrollar, och att förlora den layouten i HTML‑vyn är ett riktigt problem.  
@@ -204,8 +200,3 @@ Kom ihåg, nyckelstegen är:
 Härifrån kan du utforska vidare—kanske batch‑processa en hel mapp, injicera din egen CSS, eller bädda in HTML i en större rapporteringsportal. Samma mönster fungerar för **save workbook as html** i vilket .NET‑projekt som helst, oavsett om du siktar på ett skrivbordsverktyg eller en molntjänst.
 
 Har du frågor om att hantera diagram, bilder eller skydda känslig data under export? Lämna en kommentar eller kolla in våra relaterade tutorials om **convert xlsx to html** med anpassad styling och **export excel with freeze** för arbetsböcker med flera blad. Lycka till med kodningen, och njut av den smidiga övergången från Excel till webben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

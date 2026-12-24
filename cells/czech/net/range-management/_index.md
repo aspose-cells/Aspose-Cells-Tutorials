@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Správa rozsahů pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -126,11 +119,3 @@ Naučte se, jak efektivně zobrazit skryté řádky a sloupce v Excelu pomocí A
 
 ### [Jak zkopírovat oblast pomocí CopyOptions v Aspose.Cells | Podrobný návod](./how-to-copy-range-using-copyoptions-in-aspose-cells)
 Naučte se, jak pomocí třídy CopyOptions efektivně kopírovat oblasti buněk v Excelu s Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

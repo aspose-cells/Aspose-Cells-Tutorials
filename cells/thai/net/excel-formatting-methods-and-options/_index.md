@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการและตัวเลือกการจัดรูปแบบ Excel
 
 ## การแนะนำ 
@@ -26,11 +20,3 @@
 ## บทช่วยสอนวิธีการและตัวเลือกการจัดรูปแบบ Excel
 ### [การใช้โปรแกรมคัดลอกใน Excel](./using-copy-method/)
 เรียนรู้วิธีใช้เมธอดคัดลอกใน Aspose.Cells สำหรับ .NET เพื่อจัดการไฟล์ Excel อย่างมีประสิทธิภาพ มีคู่มือทีละขั้นตอนรวมอยู่ด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

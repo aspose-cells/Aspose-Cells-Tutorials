@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az ICellsDataTableDataSource használata a Workbook Designerhez
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a teljes hozzáféréshez fi
 Teljesen! Egyszerűen töltse ki a `CustomerList` további bejegyzésekkel a program futtatása előtt.
 ### Hol kaphatok segítséget, ha elakadtam?  
 Aspose-nak van egy [támogató fórum](https://forum.aspose.com/c/cells/9) ahol a felhasználók kérdéseket tehetnek fel és segítséget kaphatnak a közösségtől és az Aspose csapatától.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

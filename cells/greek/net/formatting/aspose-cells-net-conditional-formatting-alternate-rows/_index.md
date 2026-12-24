@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Εφαρμογή μορφοποίησης υπό όρους σε εναλλακτικές γραμμές
 
 ## Εισαγωγή
@@ -191,12 +184,3 @@ book.Save(outputDir + "/output_out.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Με αυτόν τον οδηγό, είστε σε καλό δρόμο για να τελειοποιήσετε τη μορφοποίηση υπό όρους με το Aspose.Cells. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

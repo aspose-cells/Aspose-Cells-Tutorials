@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विकल्पों के साथ एक्सेल फ़ाइलें लोड करना और सहेजना
 
 ## परिचय
@@ -36,11 +30,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके C# में नई वर्कबुक बनाएं और जापानी कैलेंडर के साथ एक्सेल लोड करने का तरीका सीखें।
 ### [Excel फ़ाइल पढ़ें C# – Excel वर्कबुक को C# में कुशलतापूर्वक लोड करना](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Aspose.Cells के साथ .NET में Excel फ़ाइल को तेज़ी से लोड करने के चरण‑दर‑चरण मार्गदर्शन।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

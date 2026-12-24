@@ -22,10 +22,6 @@ title: Write datetime to Excel – Complete Guide for C# Developers
 url: /net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Write datetime to Excel – Complete Guide for C# Developers
 
 Ever needed to **write datetime to Excel** but weren't sure which API call actually stores a proper Excel date? You're not the only one. In many corporate tools we have to drop a C# `DateTime` into a spreadsheet, and the result should behave like a true Excel date—sortable, filterable, and ready for pivot tables.  
@@ -179,8 +175,3 @@ With these four steps you can safely **insert date into worksheet** regardless o
 Feel free to experiment—swap the Japanese era for the Gregorian calendar, change the target cell, or output to a different file format (CSV, ODS). The core idea stays the same: parse, convert, and **write datetime to Excel** with confidence.
 
 Happy coding, and may your spreadsheets always sort correctly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

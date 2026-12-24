@@ -53,10 +53,6 @@ title: ضبط تنسيق الأرقام في Excel باستخدام Java – د�
 url: /ar/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط تنسيق الأرقام في Excel باستخدام Java – دليل شامل
 
 هل تساءلت يومًا كيف **تضبط تنسيق الأرقام في Excel** من برنامج Java دون أن تفقد صبرك؟ لست وحدك. سواءً كنت تُنشئ تقارير مالية أو تُصدّر سجلات حسّاسات، فإن عرض الأرقام الكبيرة بشكل جميل في ملف *.xlsx* يُعد مهارة أساسية.
@@ -264,7 +260,6 @@ public class ExcelNumberFormatDemo {
 
 *Image illustrating the workflow (alt text: “set number format excel workflow diagram showing Java code, scientific notation, and export to xlsx”)*
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تُكمل التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -272,8 +267,3 @@ public class ExcelNumberFormatDemo {
 - [كيفية تعيين خلية نشطة في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java تعيين خلية نشطة Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java تعيين خلية نشطة Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe Excel te exporteren – Complete gids voor C#‑ontwikkelaars
 url: /nl/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel Exporteren – Complete Gids voor C#-Ontwikkelaars
 
 Heb je je ooit afgevraagd **hoe Excel te exporteren** vanuit een C#‑applicatie zonder te worstelen met COM‑interop of rommelige CSV‑hacks? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze vloeiend opgemaakte spreadsheets on‑the‑fly moeten genereren, vooral wanneer de output moet overeenkomen met een vooraf ontworpen sjabloon.  
@@ -262,8 +258,3 @@ Happy coding, en moge je rapporten altijd fout‑vrij zijn!
 --- 
 
 ![how to export excel example](excel-export.png){alt="hoe Excel exporteren voorbeeld"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

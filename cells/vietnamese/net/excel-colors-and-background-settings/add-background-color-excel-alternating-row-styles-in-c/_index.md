@@ -25,10 +25,6 @@ title: Thêm màu nền Excel – Kiểu dòng xen kẽ trong C#
 url: /vi/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm màu nền excel – Kiểu hàng xen kẽ trong C#
 
 Bạn đã bao giờ cần **thêm màu nền excel** cho các hàng nhưng không chắc làm thế nào mà không phải viết hàng ngàn dòng code rắc rối? Bạn không đơn độc—hầu hết các nhà phát triển đều gặp khó khăn này khi lần đầu cố gắng làm cho bảng tính của mình trông hơn chỉ là một đống dữ liệu thô.  
@@ -287,8 +283,3 @@ class Program
 ```
 
 Chạy chương trình, mở `Report.xlsx`, và bạn sẽ thấy nền xen kẽ chính xác như mô tả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

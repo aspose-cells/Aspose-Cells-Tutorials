@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้งาน AutoFilter ใน .NET C# ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -150,11 +143,3 @@ using Aspose.Cells;
 - **ใบอนุญาตชั่วคราว:** [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 
 เจาะลึกระบบจัดการข้อมูล Excel อัตโนมัติและเพิ่มประสิทธิภาพการทำงานของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ title: Jak wygenerować raport Excel, łącząc szablon Excel ze Smart Markers
 url: /pl/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować raport Excel poprzez połączenie szablonu Excel ze Smart Markers
 
 Jeśli potrzebujesz **generować raport Excel** z wielokrotnego użytku skoroszytu, Smart Markers pozwalają szybko i niezawodnie scalać dane. Korzystając z podejścia **merge Excel template** utrzymujesz układ oddzielnie od logiki biznesowej, a ten sam szablon może służyć dziesiątkom raportów.
@@ -255,7 +251,6 @@ Po uruchomieniu programu otwórz `GeneratedReport.xlsx`. Powinieneś zobaczyć:
 
 ![Generated Excel report after merging template with Smart Markers](generated-report.png "Generated Excel report after merging template
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny działający kod z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -263,8 +258,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Aspose Cells Smart Markers: Ładowanie szablonu Excel i generowanie Excel z szablonu](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [Generowanie dynamicznych raportów Excel przy użyciu Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells Smart Markers: Generowanie Excel z modelu w C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

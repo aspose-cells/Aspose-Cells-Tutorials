@@ -57,10 +57,6 @@ title: Πώς να δημιουργήσετε φύλλα από λίστα στ�
 url: /el/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε φύλλα από λίστα σε Java χρησιμοποιώντας Smart Markers
 
 Εάν χρειάζεται να **δημιουργήσετε φύλλα από λίστα** σε μια εφαρμογή Java, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Χρησιμοποιώντας τα Aspose.Cells Smart Markers μπορείτε να **επαναλάβετε πρότυπα φύλλων** για κάθε αντικείμενο σε μια συλλογή, **αυτοματοποιήσετε τη δημιουργία φύλλων** και **συμπληρώσετε το Excel workbook** χωρίς χειροκίνητους βρόχους.
@@ -289,8 +285,3 @@ wb.getSettings().setMemorySetting(MemorySetting.MEMORY_PREFERENCE);
 - [Create detail sheets in Java with Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Create Excel Workbook with Smart Markers – Java Guide](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

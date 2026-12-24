@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة بيانات Excel بكفاءة باستخدام Aspose.Cells .NET: تحميل البيانات والوصول إليها والتحقق من صحتها في ملفات ODS
 
 ## مقدمة
@@ -149,11 +142,3 @@ if (cell.GetValidation() != null)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان إدارة بيانات Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

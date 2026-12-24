@@ -24,10 +24,6 @@ title: Как форматировать валюту в столбце сетк
 url: /ru/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отформатировать валюту в столбце Grid – Полный программный учебник
 
 Когда‑нибудь задавались вопросом **как отформатировать валюту** в столбце сетки, не теряя волосы? Вы не одиноки. Когда вы смотрите на простое число, например `1234.5`, и хотите, чтобы оно волшебным образом превратилось в `$1,234.50`, ответ обычно состоит из нескольких строк конфигурации.  
@@ -228,8 +224,3 @@ Formatted Currency Grid:
 
 - **Dynamic cultures** – переключайте строку формата в зависимости от локали пользователя.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

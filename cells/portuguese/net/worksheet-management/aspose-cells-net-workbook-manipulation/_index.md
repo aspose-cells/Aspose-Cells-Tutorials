@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação de planilhas e pastas de trabalho com Aspose.Cells para .NET
 
 Gerencie pastas de trabalho do Excel com eficiência em seus aplicativos .NET usando a poderosa biblioteca Aspose.Cells. Este guia completo o guiará pela criação de novas pastas de trabalho, acesso a planilhas, gerenciamento de intervalos de células, inserção de valores, aplicação de quebra automática de texto, ajuste automático de linhas e salvamento de pastas de trabalho.
@@ -192,11 +185,3 @@ O Aspose.Cells suporta vários formatos de planilha, como CSV, ODS, etc.
 - **Teste gratuito:** [Obtenha um teste gratuito](https://releases.aspose.com/cells/net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Fórum da Comunidade Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

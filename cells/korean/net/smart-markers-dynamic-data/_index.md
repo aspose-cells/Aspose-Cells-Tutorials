@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells의 동적 데이터를 위한 스마트 마커
 
 ## 소개
@@ -183,13 +177,6 @@ Aspose.Cells와 Smart Marker를 활용해 JSON 데이터를 Excel 파일로 변�
 ### 새 튜토리얼 추가
 ### [C#에서 SmartMarker를 사용해 JSON으로 Excel 만들기](./create-excel-from-json-with-smartmarker-in-c/)
 C#와 Aspose.Cells SmartMarker를 사용해 JSON 데이터를 Excel 파일로 변환하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
 
 --- 
 

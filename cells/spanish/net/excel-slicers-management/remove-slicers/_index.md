@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar segmentaciones de datos en Aspose.Cells .NET
 
 ## Introducción
@@ -101,11 +95,3 @@ En lugar de eliminarlo, simplemente puede establecer la propiedad de visibilidad
 Aspose.Cells ofrece una [prueba gratuita](https://releases.aspose.com/) versión, pero necesitará una licencia paga para obtener funcionalidad completa.
 ### ¿Puedo usar Aspose.Cells con aplicaciones .NET Core?
 Sí, Aspose.Cells es compatible con .NET Core, por lo que puedes usarlo con tus proyectos .NET Core.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

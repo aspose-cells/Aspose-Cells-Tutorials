@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Snadná práce s velkými soubory Excelu pomocí Aspose.Cells .NET a LightCells API
 
 ## Zavedení
@@ -218,11 +211,3 @@ A5: Podívejte se na [Dokumentace Aspose](https://reference.aspose.com/cells/net
 - **Bezplatná zkušební verze**: [Začít](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

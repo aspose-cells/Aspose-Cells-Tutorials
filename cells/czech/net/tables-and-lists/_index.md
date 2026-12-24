@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulky a seznamy
 
 ## Zavedení
@@ -63,23 +59,9 @@ Naučte se, jak smazat řádky z Excel tabulky a změnit její název v C# pomoc
 ### [Jak smazat tabulku v Excelu pomocí C# – krok za krokem](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.Cells v C# smazat tabulku v Excelu v podrobném průvodci krok za krokem.
 
-
-
-
-
-
-
-
 ### [Jak přejmenovat tabulku v Excelu pomocí C# – krok za krokem](./how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 Naučte se přejmenovat tabulku v Excelu pomocí C# s podrobným krok za krokem návodem v Aspose.Cells pro .NET.
 ### [Odstranění záhlaví tabulky v Aspose.Cells – kompletní průvodce](./remove-table-header-in-aspose-cells-complete-guide/)
 Naučte se, jak odstranit záhlaví tabulky v Aspose.Cells pro .NET pomocí tohoto kompletního průvodce.
 ### [Odstranění více řádků ve Wordu – Kompletní průvodce odstraňováním řádků tabulky](./delete-multiple-rows-word-complete-guide-to-removing-table-r/)
 Naučte se, jak pomocí Aspose.Words pro .NET odstranit více řádků z tabulky ve Wordu v několika krocích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

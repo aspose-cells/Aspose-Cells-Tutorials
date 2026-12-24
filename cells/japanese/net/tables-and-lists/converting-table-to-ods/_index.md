@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してテーブルを ODS に変換する
 
 ## 導入
@@ -124,11 +118,3 @@ Aspose.Cells は、.NET アプリケーションで Excel ファイルを管理�
 
 ### Aspose.Cells で変換できるファイル形式は何ですか?
 Aspose.Cells を使用すると、XLSX、XLS、ODS、CSV など、さまざまな形式間で変換できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

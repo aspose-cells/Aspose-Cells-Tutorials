@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Classificar dados em uma coluna com lista de classificação personalizada no Excel
 
 ## Introdução
@@ -144,11 +138,3 @@ Com certeza! Você pode adquirir uma licença temporária se quiser testar todos
 
 ### Posso baixar exemplos ou documentação do Aspose.Cells?
 Sim! A Aspose oferece ampla documentação e projetos de exemplo que podem ser de grande ajuda. Confira o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS fájlok titkosítása .NET-ben
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Természetesen! Beállíthatsz egy szkriptet, amely automatikusan titkosítja a 
 Igen, a kereskedelmi célú felhasználáshoz licenc szükséges, de megtekintheti az elérhető ingyenes próbaverziós lehetőségeket.
 ### Hol találok többet az Aspose.Cells funkcióiról?
 Megtekintheti a kiterjedt [dokumentáció](https://reference.aspose.com/cells/net/) további információkért a funkciókról és funkciókról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

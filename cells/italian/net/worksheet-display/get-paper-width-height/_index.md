@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni larghezza e altezza della carta per la stampa del foglio di lavoro
 
 ## Introduzione
@@ -91,12 +85,3 @@ Aspose.Cells offre una versione di prova, che puoi utilizzare per esplorarne le 
 Aspose.Cells supporta vari formati di carta, tra cui A2, A3, A4, Letter e molti altri.
 ### Dove posso trovare ulteriori risorse o supporto per Aspose.Cells?
 Puoi controllare il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per l'aiuto della comunità e la [documentazione](https://reference.aspose.com/cells/net/) per tutorial e materiali di riferimento.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Šifrování souborů v .NET
 
 ## Zavedení
@@ -90,11 +84,3 @@ Ano, můžete si stáhnout bezplatnou zkušební verzi z jejich [webové stránk
 Podporu lze získat prostřednictvím fóra Aspose na adrese [Podpora Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak si mohu zakoupit Aspose.Cells?
 Licenci si můžete zakoupit od [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

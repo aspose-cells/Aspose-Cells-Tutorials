@@ -22,10 +22,6 @@ title: 'Jak použít WRAPCOLS: Vytvořte dvousloupcové rozložení v C#'
 url: /cs/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít WRAPCOLS: Vytvořit dvousloupcové rozložení v C#
 
 Už jste se někdy ptali, **jak použít WRAPCOLS**, když potřebujete rychlý dvousloupcový pohled v listu stylu Excel? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží rozdělit vygenerovaný seznam do úhledných sloupců, aniž by psali smyčku pro každou buňku. Dobrá zpráva? S funkcí `WRAPCOLS` můžete vložit jediný vzorec do `A1` a nechat Excel (nebo kompatibilní engine) udělat těžkou práci.
@@ -229,8 +225,3 @@ Dále můžete zkoumat:
 - **Export do CSV** po vytvoření rozložení, pro následné zpracování.
 
 Vyzkoušejte to, pozměňte počet sloupců a uvidíte, jak rychle můžete prototypovat složité tabulky. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

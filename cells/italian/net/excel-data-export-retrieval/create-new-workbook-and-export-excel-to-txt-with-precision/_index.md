@@ -23,10 +23,6 @@ title: Crea nuova cartella di lavoro ed esporta Excel in TXT con precisione
 url: /it/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Nuova Cartella di Lavoro – Esporta Excel in TXT con Formattazione Numerica Precisa
 
 Ti sei mai chiesto come **create new workbook** oggetti in C# e scaricarli immediatamente in un file di testo semplice? Non sei l'unico. In molti scenari di data‑pipeline dobbiamo **export Excel to TXT** mantenendo i numeri leggibili, il che significa limitare il numero di cifre che appaiono dopo il punto decimale.  
@@ -213,8 +209,3 @@ Abbiamo preso una nuova istanza **create new workbook**, l'abbiamo riempita di d
 Sentiti libero di sperimentare—cambia il valore `SignificantDigits`, aggiungi più fogli o cambia il formato di output. Se incontri problemi, consulta la documentazione di Aspose.Cells o lascia un commento qui sotto. Buon coding!
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

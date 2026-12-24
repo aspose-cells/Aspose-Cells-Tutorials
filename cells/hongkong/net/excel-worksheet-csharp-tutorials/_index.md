@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 工作表 C# 教學課程
 
 ## 介紹
@@ -40,11 +34,3 @@
 | [透過名稱取得 Excel 工作表 C# 教學課程](./get-excel-worksheet-by-name-csharp-tutorial/) |透過逐步指導在 C# 中按名稱存取 Excel 工作表，使用 Aspose.Cells for .NET 提高程式碼效率。 |  
 | [在 C# 中建立新工作表 – 動態陣列公式完整指南](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) |本完整指南說明如何在 C# 中使用 Aspose.Cells 建立新工作表，並應用動態陣列公式以提升工作表功能。 |  
 | [從清單建立工作表 – C# Excel 範本指南](./create-worksheets-from-list-c-excel-template-guide/) |了解如何使用 Aspose.Cells for .NET 從清單批量建立工作表的步驟。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

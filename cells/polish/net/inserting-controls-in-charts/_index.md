@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie kontrolek na wykresach
 
 ## Wstęp
@@ -48,11 +42,3 @@ Dowiedz się, jak łatwo dodawać obrazy do wykresów Excela za pomocą Aspose.C
 Dowiedz się, jak dodać pole tekstowe do wykresów w programie Excel za pomocą Aspose.Cells dla platformy .NET. Ulepsz wizualizację danych bez wysiłku.
 ### [Wstaw pole wyboru do arkusza wykresu](./insert-checkbox-in-chart-sheet/)
 Dowiedz się, jak w prosty sposób wstawić pole wyboru do arkusza wykresu programu Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego samouczka krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

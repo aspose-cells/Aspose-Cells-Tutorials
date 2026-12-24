@@ -34,10 +34,6 @@ title: Crear libro de Excel con la fórmula EXPAND – Guía completa
 url: /es/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel con la fórmula EXPAND – Guía completa
 
 ¿Alguna vez te has preguntado cómo **create excel workbook** programáticamente y dejar que una sola fórmula llene toda una tabla por ti? No eres el único. En muchos escenarios de informes o exportación de datos necesitas colocar un libro de trabajo en la carpeta Descargas del usuario, esparcir una fórmula por las celdas y que se evalúe automáticamente.  
@@ -231,8 +227,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear rangos con nombre de ámbito de libro en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automatización de Excel con Aspose.Cells .NET&#58; Crear libro y establecer enlaces externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

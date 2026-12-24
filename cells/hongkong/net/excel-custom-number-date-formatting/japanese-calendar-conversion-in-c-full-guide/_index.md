@@ -44,10 +44,6 @@ title: C# 中的日本曆法轉換 – 完整指南
 url: /zh-hant/net/excel-custom-number-date-formatting/japanese-calendar-conversion-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的日本曆法轉換 – 完整指南
 
 曾經需要在從 Excel 工作表提取資料時進行 **japanese calendar conversion** 嗎？你不是唯一對如何將「Reiwa 3‑04‑01」轉換為正確的 .NET `DateTime` 感到困惑的人。在本教學中，我們將逐步說明一個乾淨、端對端的解決方案，不僅能轉換日本年號日期，還會示範如何使用 Aspose.Cells 從 Excel 儲存格 **extract datetime from excel**。完成後，你將擁有一個可直接執行的主控台應用程式，並深入了解為何文化設定如此重要。
@@ -264,8 +260,3 @@ for (int i = 0; i < worksheet.Cells.MaxDataRow + 1; i++)
 - [精通使用 Aspose.Cells Java 在 Excel 中的 1904 日期系統以提升儲存格操作](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [使用 Aspose.Cells .NET 進行 Excel 儲存格參照轉換：完整指南](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [精通使用 Aspose.Cells for .NET 進行 HTML 轉 Excel 的轉換](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić kolor czcionki w plikach .NET Excel za pomocą Aspose.Cells
 
 ## Wstęp
@@ -182,11 +175,3 @@ Aby uzyskać bardziej szczegółowe informacje i zasoby na temat Aspose.Cells dl
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla .NET, możesz znacznie zwiększyć funkcjonalność i wygląd swoich plików Excel. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

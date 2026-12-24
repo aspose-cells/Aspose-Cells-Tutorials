@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel에서 PDF로 변환하는 완벽한 방법: Aspose.Cells .NET을 활용한 완벽한 열 맞춤
 
 ## 소개
@@ -143,11 +136,3 @@ book.Save(OutputDir + "/" + pdfFileName, saveOptions);
 - **무료 체험**: 기능 탐색을 위한 체험판으로 시작하세요 [여기](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 임시면허 신청 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움과 토론을 위해 Aspose 커뮤니티 포럼에 가입하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

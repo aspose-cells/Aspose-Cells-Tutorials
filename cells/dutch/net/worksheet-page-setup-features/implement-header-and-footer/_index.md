@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koptekst en voettekst in werkblad implementeren
 
 ## Invoering
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Hier hebben we een `Workbook` object, dat ons Excel-bestand vertegenwoordigt. De `PageSetup` In het gedeelte 'Koptekst' van het werkblad kunnen we de opties voor de kop- en voettekst wijzigen.
 
-
 ## Stap 2: Toegang tot de eigenschappen van het werkblad en de pagina-instelling
 
 In Aspose.Cells heeft elk werkblad een `PageSetup` eigenschap die lay-outfuncties regelt, inclusief kop- en voetteksten. Laten we de `PageSetup` object voor ons werkblad.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Hiermee, `pageSetup` bevat nu alle instellingen die nodig zijn om kopteksten en voetteksten aan te passen.
 
-
 ## Stap 3: Stel het linkergedeelte van de koptekst in
 
 Kopteksten in Excel zijn verdeeld in drie secties: links, midden en rechts. Laten we beginnen met het instellen van de linkersectie om de naam van het werkblad weer te geven.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Gebruiken `&A` Hiermee kunt u de naam van het werkblad dynamisch weergeven. Dit is vooral handig als u meerdere werkbladen in een werkmap hebt en wilt dat elke koptekst de bijbehorende werkbladtitel weergeeft.
-
 
 ## Stap 4: Datum en tijd toevoegen aan het midden van de koptekst
 
@@ -96,7 +87,6 @@ In deze code:
 - `&T` Voegt de huidige tijd in.
 - `"Times New Roman,Bold"` past Times New Roman vetgedrukt toe op deze elementen.
 
-
 ## Stap 5: Bestandsnaam weergeven in het rechtergedeelte van de koptekst
 
 Om de header af te ronden, geven we aan de rechterkant de bestandsnaam weer, samen met een aangepast lettertype.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` staat voor de bestandsnaam, zodat duidelijk is bij welk bestand de afgedrukte pagina's horen.
 - `&12` verandert de lettergrootte naar 12 voor deze sectie.
 
-
 ## Stap 6: Voeg tekst met een aangepast lettertype toe aan de linkervoettekstsectie
 
 Laten we verder gaan met de voetteksten! We beginnen met het instellen van de linkervoettekst met aangepaste tekst en een specifiek lettertype.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 De `&\"Courier New\"&14` instelling in de bovenstaande code past het lettertype "Courier New" met grootte 14 toe op de opgegeven tekst (`123`). De rest van de tekst blijft in het standaardvoettekstlettertype.
-
 
 ## Stap 7: Paginanummer invoegen in het midden van de voettekst
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Hier, `&P` Voegt het huidige paginanummer toe aan het middengedeelte van de voettekst. Het is een klein detail, maar cruciaal voor professioneel ogende documenten.
 
-
 ## Stap 8: Toon het totale aantal pagina's in de rechtervoettekstsectie
 
 Tot slot maken we de voettekst af door het totale aantal pagina's in de rechtersectie weer te geven.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` Geeft het totale aantal pagina's weer, zodat lezers weten hoe lang het document is.
 
-
 ## Stap 9: Sla de werkmap op
 
 Nadat je de kop- en voetteksten hebt ingesteld, is het tijd om de werkmap op te slaan. Dit is de laatste stap om een Excel-bestand te genereren met volledig aangepaste kop- en voetteksten.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Met deze regel wordt het bestand opgeslagen in de door u aangewezen map, met de aangepaste kop- en voetteksten op de juiste plaats.
-
 
 ## Conclusie
 
@@ -178,11 +163,3 @@ Ja, u kunt verschillende dynamische codes gebruiken (zoals `&D` voor datum of `&
 
 ### Hoe kan ik de hoogte van de kop- of voettekst aanpassen?  
 Aspose.Cells biedt opties binnen de `PageSetup` klasse om de marges van kop- en voetteksten aan te passen, zodat u controle hebt over de afstand.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

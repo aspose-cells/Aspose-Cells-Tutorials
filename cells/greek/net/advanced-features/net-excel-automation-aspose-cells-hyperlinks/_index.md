@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον αυτοματισμό .NET Excel: Προσθήκη υπερσυνδέσμων με το Aspose.Cells
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ workbook.Save(outputDir + "outputAddingLinkToURL2.xlsx");
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Με αυτούς τους πόρους, είστε άρτια εξοπλισμένοι για να εμβαθύνετε στον αυτοματισμό του Excel με το Aspose.Cells. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

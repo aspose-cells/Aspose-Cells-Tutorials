@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất biểu đồ Excel sang SVG bằng Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc trình bày thông tin trực quan có thể cải thiện đáng kể quá trình hiểu và ra quyết định. Tuy nhiên, việc xuất các hình ảnh này từ Excel sang các định dạng thân thiện hơn với web như SVG (Đồ họa vectơ có thể mở rộng) thường đặt ra thách thức do các vấn đề về khả năng tương thích và nhu cầu duy trì chất lượng ở các quy mô khác nhau. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để xuất biểu đồ Excel dưới dạng tệp SVG một cách liền mạch.
@@ -125,11 +118,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xuất biểu
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

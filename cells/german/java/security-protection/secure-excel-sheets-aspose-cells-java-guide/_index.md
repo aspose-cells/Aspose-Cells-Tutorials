@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So sichern Sie Excel-Tabellen mit Aspose.Cells für Java
 
 ## Einführung
@@ -173,12 +166,3 @@ Bereit, Ihre Excel-Tabellen zu schützen? Probieren Sie zunächst die bereitgest
 Für zusätzliche Unterstützung treten Sie dem [Aspose Community Forum](https://forum.aspose.com/c/cells/9) um mit anderen Benutzern und Experten in Kontakt zu treten.
 
 Begeben Sie sich noch heute auf die Reise, um Ihre Excel-Arbeitsmappen zu sichern!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

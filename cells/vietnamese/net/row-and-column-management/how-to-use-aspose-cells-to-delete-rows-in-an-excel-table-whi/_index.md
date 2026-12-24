@@ -37,10 +37,6 @@ title: Cách sử dụng Aspose.Cells để xóa các hàng trong bảng Excel m
 url: /vi/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Aspose.Cells để xóa các hàng trong bảng Excel mà vẫn giữ tiêu đề
 
 Nếu bạn cần **aspose cells delete rows** khỏi một bảng nhưng vẫn giữ hàng tiêu đề, hướng dẫn này cung cấp giải pháp hoàn chỉnh, có thể chạy ngay. Bạn sẽ hiểu tại sao việc gọi trực tiếp `ListObject.DeleteRows` thất bại khi bảng được bảo vệ, và cách khắc phục giới hạn này mà không làm ảnh hưởng đến tính toàn vẹn dữ liệu.
@@ -273,8 +269,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

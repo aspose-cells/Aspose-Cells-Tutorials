@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést excelovské listy do formátu XPS pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -190,11 +183,3 @@ A5: Návštěva [Stránka s dočasnou licencí společnosti Aspose](https://purc
 - **Nákup:** Kupte si licenci přímo přes [Nákupní stránka Aspose](https://purchase.aspose.com/buy) v případě potřeby.
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí a otestujte si možnosti softwaru na adrese [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/java/).
 - **Podpora:** Zapojte se do diskusí a vyhledejte pomoc [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

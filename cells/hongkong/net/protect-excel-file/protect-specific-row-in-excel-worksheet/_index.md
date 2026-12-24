@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保護 Excel 工作表中的特定行
 
 ## 介紹
@@ -158,11 +152,3 @@ Aspose.Cells 是一款商業產品，但您可以免費試用 [這裡](https://r
 
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？  
 如有任何疑問或需要支持，您可以訪問 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

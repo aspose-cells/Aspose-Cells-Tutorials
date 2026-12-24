@@ -22,10 +22,6 @@ title: إنشاء مصنف إكسل بجدول منسق – دليل خطوة ب
 url: /ar/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel – دليل برمجة شامل
 
 هل احتجت يوماً إلى **create excel workbook** يبدو أنيقاً مباشرةً من الكود؟ ربما تقوم بسحب البيانات من قاعدة بيانات، وتريد أن تظهر التواريخ بالتنسيق الصحيح دون الحاجة لتعديلها في Excel لاحقاً. هذه مشكلة شائعة—خاصة عندما يصل الناتج إلى صندوق بريد العميل ويتوقع أن يكون جاهزاً للاستخدام.
@@ -260,8 +256,3 @@ workbook.CalculateFormula();
 أصبح لديك الآن وصفة كاملة من البداية للنهاية لـ **create excel workbook**، **import datatable to excel**، **set column style**، **export data to excel**، و**format excel cells date**—كل ذلك في أقل من عشرة أسطر من كود C#. النهج سريع، موثوق، ويحافظ على تنسيق الملف داخل الكود، بحيث يكون جاهزاً للمستخدمين التجاريين فور فتحه.
 
 هل أنت مستعد للتحدي التالي؟ جرّب إضافة تنسيق شرطي، إدراج مخططات، أو تحويل الـ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

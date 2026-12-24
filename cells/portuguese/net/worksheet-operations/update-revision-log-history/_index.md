@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar histórico do log de revisão na pasta de trabalho compartilhada
 
 ## Introdução
@@ -95,12 +89,3 @@ Sim! Você pode obter uma versão de teste gratuita para testar seus recursos. C
 Se precisar de ajuda, visite o [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Como faço para comprar Aspose.Cells?
 Você pode comprá-lo com segurança [aqui](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

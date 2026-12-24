@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải tệp CSV bằng trình phân tích cú pháp tùy chỉnh trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -242,12 +235,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tải tệp C
 
 5. **Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?**
    - Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/) để được hỗ trợ từ các chuyên gia cộng đồng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

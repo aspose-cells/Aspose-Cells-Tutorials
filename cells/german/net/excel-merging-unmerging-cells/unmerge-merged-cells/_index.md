@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammengeführte Zellen in Excel aufheben
 
 ## Einführung
@@ -151,11 +145,3 @@ Ja, Aspose.Cells ist mit .NET Core kompatibel und daher vielseitig für verschie
 
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells?  
 Die vollständige Dokumentation finden Sie auf der [Aspose.Cells Referenzseite](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

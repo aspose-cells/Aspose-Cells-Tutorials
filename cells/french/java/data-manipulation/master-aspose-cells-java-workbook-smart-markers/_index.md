@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : instanciation, configuration de classeurs et utilisation de marqueurs intelligents
 Exploitez tout le potentiel du traitement des données Excel avec Aspose.Cells pour Java. Ce guide complet vous explique comment configurer un objet Workbook pour gérer les préfixes de guillemets et exploiter les marqueurs intelligents pour l'insertion dynamique de données. Idéal pour les développeurs souhaitant simplifier leurs tâches de manipulation de données en Java.
 
@@ -162,11 +155,3 @@ Prêt à améliorer vos compétences en gestion d'Excel ? Essayez d'appliquer c
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour approfondir votre compréhension et améliorer vos tâches de traitement Excel avec Aspose.Cells pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

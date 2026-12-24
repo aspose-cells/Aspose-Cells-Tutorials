@@ -49,10 +49,6 @@ title: Python ile Excel'de Lambda Nasıl Yazılır – Adım Adım Rehber
 url: /tr/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Python ile Lambda Nasıl Yazılır – Adım Adım Kılavuz
 
 Hiç **lambda nasıl yazılır** sorusunu, Python ile elektronik tabloları otomatikleştirirken bir Excel formülünde merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, Excel’in yeni dinamik dizi fonksiyonlarının gücünü Python‑tabanlı bir iş akışıyla birleştirmeye çalışırken bir duvara çarpıyor. Bu öğreticide, tam olarak bunu gösteren çalıştırılabilir bir örnek üzerinden adım adım ilerleyeceğiz — ayrıca **create excel workbook python**, **how to read cells** ve kullanışlı **how to use byrow** kalıbına da değineceğiz.
@@ -217,8 +213,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

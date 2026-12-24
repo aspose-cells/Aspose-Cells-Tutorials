@@ -11,12 +11,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용한 Excel 차트 라벨 크기 조정 방법
 
 ## 소개
@@ -226,11 +220,3 @@ A: 물론입니다. 차트를 생성한 후 동일한 `setResizeShapeToFitText(t
 **마지막 업데이트:** 2026-03-31  
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

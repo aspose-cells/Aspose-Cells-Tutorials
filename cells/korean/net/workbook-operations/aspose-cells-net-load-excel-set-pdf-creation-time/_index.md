@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells 마스터하기: Excel 로드 및 PDF 생성 시간 설정
 
 ## 소개
@@ -172,11 +165,3 @@ Aspose.Cells의 차트 옵션이나 고급 데이터 조작 기술을 자세히 
 - **구입:** 라이센스를 취득하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스:** Aspose.Cells를 무료로 사용해 보세요. [Aspose 무료 체험판](https://releases.aspose.com/cells/net/) 그리고 임시 면허를 요청하세요 [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** 커뮤니티에 가입하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

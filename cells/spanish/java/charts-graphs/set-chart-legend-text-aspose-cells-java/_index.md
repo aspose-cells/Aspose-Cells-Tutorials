@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar el texto de la leyenda de un gráfico en Aspose.Cells Java
 ## Gráficos y tablas
 
@@ -150,11 +143,3 @@ A estas alturas, ya deberías saber personalizar las leyendas de los gráficos c
 - **Compra**:Comprar una licencia para uso en producción en [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**:Evalúa las funciones con una prueba gratuita o una licencia temporal.
 - **Apoyo**:Para obtener ayuda, visite el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

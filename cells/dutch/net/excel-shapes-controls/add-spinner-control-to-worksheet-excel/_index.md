@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spinner-besturingselement toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -128,11 +122,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor productiegebruik is ee
 Voor ondersteuning, bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) waar u vragen kunt stellen en antwoorden kunt vinden.
 ### Is het mogelijk om meerdere Spinners aan hetzelfde werkblad toe te voegen?
 Absoluut! Je kunt zoveel Spinners toevoegen als je nodig hebt door dezelfde stappen voor elk besturingselement te volgen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Identify Dialog Sheets in Excel Using Aspose.Cells .NET: A Comprehensive Guide
 
 ## Introduction
@@ -167,11 +160,3 @@ Next steps might include exploring data manipulation techniques or automating mo
 - **Free Trial & Temporary License**: Start with a free trial or request a temporary license at the respective links provided.
 
 With this comprehensive guide, you're well-equipped to integrate and leverage Aspose.Cells .NET in your projects effectively. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

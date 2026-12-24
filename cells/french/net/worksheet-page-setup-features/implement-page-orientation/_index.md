@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter l'orientation de la page dans la feuille de calcul
 
 ## Introduction
@@ -83,12 +77,3 @@ Aspose.Cells prend en charge plusieurs versions de .NET, notamment .NET Framewor
 Pour obtenir de l'aide, vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) où la communauté et l'équipe peuvent vous aider.
 ### Où puis-je trouver la documentation complète ?
 Vous pouvez trouver une documentation complète pour Aspose.Cells [ici](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

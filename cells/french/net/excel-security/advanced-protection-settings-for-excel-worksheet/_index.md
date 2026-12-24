@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètres de protection avancés pour la feuille de calcul Excel
 
 ## Introduction
@@ -166,11 +160,3 @@ Vous devrez utiliser la méthode appropriée pour supprimer ou modifier les para
 
 ### Existe-t-il un forum d'assistance pour Aspose.Cells ?
 Absolument ! Vous trouverez du soutien et des ressources communautaires sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

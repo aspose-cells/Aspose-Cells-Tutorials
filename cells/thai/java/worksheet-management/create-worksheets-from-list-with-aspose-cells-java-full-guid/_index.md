@@ -51,10 +51,6 @@ title: สร้างแผ่นงานจากรายการด้ว�
 url: /th/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผ่นงานจากรายการด้วย Aspose.Cells Java – คู่มือเต็ม
 
 เคยสงสัยไหมว่าจะ **create worksheets from list** อย่างไรโดยไม่ต้องเขียนโค้ดซ้ำหลายร้อยบรรทัด? คุณไม่ได้เป็นคนเดียวที่คิดแบบนั้น เมื่อคุณต้องการแผ่นงานใหม่สำหรับแต่ละคำสั่งซื้อ, ใบแจ้งหนี้ หรือแถวข้อมูล การทำด้วยมือเป็นเรื่องน่าอับอาย ข่าวดีคือ Aspose.Cells for Java ทำให้เรื่องนี้ง่ายดาย และคุณยังสามารถให้เอนจิน **allow duplicate sheet names** เมื่อตรงกับสถานการณ์ของคุณได้อีกด้วย.
@@ -290,8 +286,3 @@ public class DuplicateDetailSheetDemo {
 - [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java&#58; คู่มือแบบขั้นตอน](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [สร้างและปรับแต่ง Excel Workbooks ด้วย Aspose.Cells Java&#58; คู่มือแบบขั้นตอน](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [ซ่อน Excel Worksheets ด้วย Aspose.Cells Java&#58; คู่มือแบบขั้นตอน](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

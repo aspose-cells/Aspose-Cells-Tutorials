@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Import Custom Objects to Merged Cells
 
 ## Introduction
@@ -194,11 +187,3 @@ By following this guide, you've learned how to effectively import custom objects
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Happy coding, and explore the full potential of Aspose.Cells for your .NET applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

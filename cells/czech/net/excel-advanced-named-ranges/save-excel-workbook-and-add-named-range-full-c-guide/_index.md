@@ -29,10 +29,6 @@ title: Uložení sešitu Excel a přidání pojmenovaného rozsahu – kompletn�
 url: /cs/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Excel sešitu a přidání pojmenovaného rozsahu – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **uložit Excel sešit** po rozptýlení několika vlastních názvů po listu? Nejste v tom sami. V mnoha nástrojích pro reportování nebo aplikacích řízených daty nakonec vytvoříme pojmenovaný rozsah, odkazujeme na něj ve vzorcích a nakonec změny uložíme na disk.  
@@ -206,8 +202,3 @@ Vyzkoušejte to, upravte referenci nebo použijte název v kontingenční tabulc
 - [Vytvořit a uložit Excel sešit Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit Excel sešit PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

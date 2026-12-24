@@ -47,10 +47,6 @@ title: 如何在 C# 中套用 Excel 的自訂數字格式
 url: /zh-hant/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中套用自訂數字格式 Excel
 
 如果您需要一個 **custom number format excel** 以顯示特定的有效位數，本指南將會完整說明如何在 C# 中實作。您將會看到如何設定有效位數、建立 Excel 工作簿，並將工作簿儲存為 XLSX 檔案──只需幾行程式碼。
@@ -204,8 +200,3 @@ ws.Cells["E1"].SetStyle(negStyle);
 - [C# 中的自訂數字格式 Excel – 完整指南](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [在 C# 中建立 Excel 工作簿 – 限制有效位數 Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [如何使用 Aspose.Cells 套用 number format excel](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

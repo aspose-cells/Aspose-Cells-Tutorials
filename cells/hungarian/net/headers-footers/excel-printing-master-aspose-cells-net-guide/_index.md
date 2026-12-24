@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel nyomtatás elsajátítása az Aspose.Cells for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -171,11 +164,3 @@ Most már rendelkezik a szükséges készségekkel ahhoz, hogy Excel-munkafüzet
 - **Vásárlás**: Szerezzen be licencet a következőn keresztül: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat egy ingyenes próbaverzióval, amely elérhető a weboldalukon [letöltési oldal](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**Jelentkezzen egyre a következőn keresztül: [ideiglenes licencek oldala](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

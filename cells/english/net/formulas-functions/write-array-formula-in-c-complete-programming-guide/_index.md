@@ -45,10 +45,6 @@ title: Write array formula in C# – Complete Programming Guide
 url: /net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Write array formula in C# – Complete Programming Guide
 
 Ever needed to **write array formula** in C# but weren’t sure how to get Excel to spit out a nicely wrapped list? You’re not alone. Many developers hit a wall when they try to *generate Excel array* results without opening the UI. In this tutorial we’ll walk through a concise, end‑to‑end example that **writes an array formula**, **calculates Excel cell**, and **wraps list into columns** to **create a 2‑column array** you can save and inspect.
@@ -217,17 +213,10 @@ Each of these builds on the core technique we covered, letting you automate comp
 
 Give it a try, tweak the column count, plug in your own data, and watch Excel do the heavy lifting for you. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

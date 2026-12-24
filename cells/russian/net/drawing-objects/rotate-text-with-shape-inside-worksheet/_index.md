@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение выравнивания текста фигуры в Excel с помощью Aspose.Cells
 
 В этом руководстве показано, как изменить выравнивание текста внутри фигуры на листе Excel с помощью Aspose.Cells для .NET. Используя мощные функции Aspose.Cells, вы можете предотвратить поворот текста вместе с фигурой и настроить свойства выравнивания текста. В примере показано, как загрузить файл Excel, получить доступ к листу, изменить текст внутри фигуры и сохранить обновленную книгу. Независимо от того, автоматизируете ли вы отчеты, создаете шаблоны или настраиваете визуальные элементы Excel, это пошаговое руководство упрощает задачу.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/rotate-text-with-shape-inside-worksheet" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке:  
 
 Чтобы использовать Aspose.Cells для .NET в своем проекте, выполните следующие действия:  
@@ -46,11 +35,3 @@
 Чтобы приобрести лицензию, перейдите по ссылке [Страница покупки Aspose](https://purchase.aspose.com/buy).  
 Для получения полной документации посетите [Документация Aspose.Cells для .NET](https://docs.aspose.com/cells/net/).  
 Чтобы изучить полный справочник API, посетите [Справочник API Aspose.Cells для .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

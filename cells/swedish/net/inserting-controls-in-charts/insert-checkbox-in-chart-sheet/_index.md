@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga kryssruta i diagramblad
 
 ## Introduktion
@@ -149,11 +143,3 @@ Du kan köpa Aspose.Cells från deras [köplänk](https://purchase.aspose.com/bu
 
 ### Hur kan jag få support om jag stöter på problem?  
 Aspose erbjuder ett supportforum där du kan ställa frågor och hitta lösningar. Kolla in deras [supportsida](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

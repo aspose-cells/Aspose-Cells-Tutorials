@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi casella di controllo al foglio di lavoro in Excel
 
 ## Introduzione
@@ -109,11 +103,3 @@ Sebbene sia possibile utilizzare la versione di prova gratuita, è richiesta una
 La documentazione completa è disponibile [Qui](https://reference.aspose.com/cells/net/).
 ### Come posso ottenere supporto per Aspose.Cells?
 Se hai domande o hai bisogno di assistenza, puoi visitare il forum di supporto di Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

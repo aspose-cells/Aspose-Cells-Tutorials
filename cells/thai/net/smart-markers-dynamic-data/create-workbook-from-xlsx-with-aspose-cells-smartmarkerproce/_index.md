@@ -42,10 +42,6 @@ title: สร้างเวิร์กบุ๊กจากไฟล์ XLSX �
 url: /th/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook จาก XLSX ด้วย Aspose.Cells SmartMarkerProcessor
 
 เคยต้องการ **สร้าง workbook จาก XLSX** แต่ไม่แน่ใจว่าจะเริ่มต้นด้วยการเรียก API ใดไหม? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่ก็เจออุปสรรคนี้เมื่อย้ายจากการอ่านไฟล์อย่างง่ายไปสู่เครื่องมือเทมเพลตเต็มรูปแบบ  
@@ -212,8 +208,3 @@ namespace WorkbookFromXlsxDemo
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

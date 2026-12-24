@@ -51,10 +51,6 @@ title: Nastavte vlastní číselný formát v Excelu pomocí Javy – kompletní
 url: /cs/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastního formátu čísel v Excelu pomocí Javy – Kompletní průvodce
 
 Už jste někdy potřebovali **nastavit vlastní formát čísel** v listu Excelu při práci v Javě? Nejste v tom sami. Ať už vytváříte reportingový engine nebo jen chcete správně zobrazit data japonských érá, zvládnutí tohoto triku vám ušetří nespočet hodin post‑processingu. V tomto tutoriálu projdeme reálný příklad, který **vytvoří Excel workbook Java**, použije formát specifický pro locale, přepočítá vzorce a nakonec **získá DateTime z buňky** a **vypíše datetime hodnotu**.
@@ -242,8 +238,6 @@ Pokud otevřete workbook v tabulkovém programu, uvidíte formátovaný text, al
 
 Pokud dáváte přednost jedinému souboru bez dalších komentářů, zde je minimální verze:
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl ovládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -251,8 +245,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Mastering Data Presentation in Excel&#58; Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

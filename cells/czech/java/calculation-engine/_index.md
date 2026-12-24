@@ -7,12 +7,6 @@ url: /cs/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose Cells – Tutoriály Excel Engine pro Javu
 
 Pokud vytváříte aplikace v Javě, které potřebují číst, zapisovat nebo zpracovávat sešity Excel, **jak používat Aspose Cells** je otázka, na kterou narazíte brzy. Aspose.Cells pro Javu poskytuje výkonný výpočetní engine, který dokáže vyhodnocovat složité vzorce, pracovat s uživatelskými funkcemi a poskytuje jemno‑granulární kontrolu nad chováním přepočítávání. V tomto průvodci projdeme nejoblíbenější scénáře, ukážeme vám, kde najdete připravené příklady, a vysvětlíme, proč je výpočetní engine klíčovým prvkem spolehlivé automatizace Excelu.
@@ -108,11 +102,3 @@ A: Ve výchozím nastavení používá locale sešitu; můžete jej přepsat pom
 **Poslední aktualizace:** 2026-01-27  
 **Testováno s:** Aspose.Cells pro Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

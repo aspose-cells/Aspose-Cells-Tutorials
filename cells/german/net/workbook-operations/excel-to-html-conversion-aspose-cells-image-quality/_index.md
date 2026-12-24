@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Meistern Sie die Konvertierung von Excel in HTML mit benutzerdefinierten Bildeinstellungen unter Verwendung von Aspose.Cells .NET
 
 ## Einführung
@@ -160,11 +153,3 @@ Die nächsten Schritte umfassen die Erkundung zusätzlicher Funktionen von Aspos
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem umfassenden Leitfaden sind Sie nun in der Lage, hochwertige Excel-zu-HTML-Konvertierungen mit Aspose.Cells für .NET durchzuführen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

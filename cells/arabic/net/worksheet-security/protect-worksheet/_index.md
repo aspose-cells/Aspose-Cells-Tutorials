@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية ورقة العمل بأكملها باستخدام Aspose.Cells
 
 ## مقدمة
@@ -90,11 +84,3 @@ fstream.Close();
 يمكنك التنقل بين أوراق العمل الموجودة في المصنف الخاص بك وتطبيق الحماية على كل ورقة على حدة.
 ### كيف يمكنني اختبار ما إذا كانت ورقة العمل محمية؟  
 يمكنك التحقق مما إذا كانت ورقة العمل محمية باستخدام `IsProtected` ممتلكات `Worksheet` فصل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

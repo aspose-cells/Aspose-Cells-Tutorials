@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells για Java: Έλεγχος έκδοσης και ορίων Excel
 
 ## Εισαγωγή
@@ -185,12 +178,3 @@ public class MaxRowsColsXLSXFormat {
 ## Πόροι
 - **Απόδειξη με έγγραφα**: [Aspose Cells για αναφορά Java](https://reference.aspose.com/cells/java/)
 - **Λήψη**: [Απελευθερώσεις Aspose Cells](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

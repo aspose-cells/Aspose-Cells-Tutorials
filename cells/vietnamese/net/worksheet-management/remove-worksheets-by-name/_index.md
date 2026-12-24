@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa trang tính theo tên bằng Aspose.Cells
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Sau khi xóa và lưu một bảng tính, bạn không thể khôi phục nó t�
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể xin giấy phép tạm thời từ [Trang mua hàng Aspose](https://purchase.aspose.com/temporary-license/).
 Với Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

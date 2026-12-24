@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chèn hình ảnh vào Excel bằng Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc cải thiện báo cáo và bài thuyết trình bằng hình ảnh là một nhu cầu phổ biến. Cho dù bạn đang tạo báo cáo bán hàng hay kế hoạch dự án trong Excel, việc nhúng hình ảnh có thể cải thiện đáng kể chất lượng tài liệu của bạn. Hướng dẫn này hướng dẫn bạn cách tải xuống hình ảnh từ URL bằng Java và chèn hình ảnh đó vào sổ làm việc Excel bằng Aspose.Cells for .NET. Bằng cách làm theo hướng dẫn này, bạn sẽ học cách tự động tùy chỉnh tài liệu một cách hiệu quả.
@@ -164,11 +157,3 @@ A3: Hoàn toàn đúng, Aspose.Cells cho phép các tùy chọn vị trí chi ti
 
 **Câu hỏi 4: Tôi phải làm gì nếu không tải xuống hoặc chèn được hình ảnh?**
 A4: Triển khai cơ chế xử lý lỗi trong mã của bạn. Kiểm tra kết nối mạng để biết các vấn đề tải xuống và xác thực tính tương thích của định dạng hình ảnh trước khi chèn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

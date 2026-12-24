@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके निर्देशिकाएँ कैसे सेट करें और कार्यपुस्तिकाएँ कैसे बनाएँ
 
 आधुनिक सॉफ़्टवेयर विकास में, फ़ाइल निर्देशिकाओं को कुशलतापूर्वक प्रबंधित करना और एक्सेल वर्कबुक निर्माण को स्वचालित करना डेटा प्रोसेसिंग कार्यों के लिए आवश्यक कौशल हैं। यह ट्यूटोरियल आपको प्रोग्रामेटिक रूप से निर्देशिकाएँ बनाने और Microsoft Office इंस्टॉलेशन की आवश्यकता के बिना Excel वर्कबुक बनाने और हेरफेर करने के लिए Aspose.Cells for .NET का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -244,11 +237,3 @@ license.SetLicense("path_to_your_license_file");
 - **मुफ्त परीक्षण**: [Aspose.Cells निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

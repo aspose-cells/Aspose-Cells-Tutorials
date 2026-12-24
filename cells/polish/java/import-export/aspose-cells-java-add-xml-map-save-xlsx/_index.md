@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Dodaj mapy XML i zapisz jako XLSX
 
 W dzisiejszym świecie napędzanym danymi efektywne zarządzanie danymi i ich transformacja są kluczowe dla firm każdej wielkości. Niezależnie od tego, czy jesteś przedsiębiorstwem, które chce usprawnić swoje operacje, czy deweloperem pracującym nad zaawansowanymi projektami integracji danych, opanowanie sztuki programistycznego manipulowania plikami Excela może znacznie zwiększyć produktywność. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Cells Java w celu dodawania map XML do skoroszytów i zapisywania ich jako plików XLSX, odblokowując potężne możliwości przetwarzania danych.
@@ -139,11 +132,3 @@ Opanowałeś już kluczowe funkcjonalności Aspose.Cells Java, od inicjowania sk
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strategie zamykání buněk
-
 
 ## Zavedení
 
@@ -140,11 +133,3 @@ Ano, buňky můžete podmíněně uzamknout na základě specifických kritéri�
 ### Jak mohu otestovat své strategie zamykání buněk?
 
 Abyste zajistili účinnost strategií zamykání buněk, důkladně je otestujte s různými scénáři a uživatelskými rolemi. Ověřte, zda vaše pravidla zamykání odpovídají vašim cílům v oblasti zabezpečení dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

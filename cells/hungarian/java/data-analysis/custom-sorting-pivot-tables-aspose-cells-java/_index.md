@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni pivot tábla rendezésének megvalósítása Aspose.Cells-ben Java-val
 
 ## Bevezetés
@@ -184,11 +177,3 @@ További olvasmányokért és támogatásért tekintse meg ezeket a forrásokat:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdd el az Aspose.Cells felfedezését még ma, és fejleszd adatkezelési képességeidet Javával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

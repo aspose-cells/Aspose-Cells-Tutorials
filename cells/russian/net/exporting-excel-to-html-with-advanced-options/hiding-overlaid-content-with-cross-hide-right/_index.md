@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрытие наложенного содержимого с помощью Cross Hide Right при сохранении в HTML
 
 ## Введение
@@ -88,11 +82,3 @@ Aspose.Cells — это мощная библиотека .NET, разработ
 Вы можете найти поддержку на [Форум Aspose](https://forum.aspose.com/c/cells/9) где вы можете задать вопросы и поделиться опытом.
 ### Как купить Aspose.Cells?
 Вы можете приобрести Aspose.Cells, посетив [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

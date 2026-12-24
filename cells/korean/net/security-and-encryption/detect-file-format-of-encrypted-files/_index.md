@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 암호화된 파일의 파일 형식 감지
 
 ## 소개
@@ -84,11 +78,3 @@ Aspose.Cells를 사용하면 암호화된 Excel 파일의 파일 형식을 쉽�
 네, 무료 체험판을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
 ### 더 자세한 문서는 어디에서 찾을 수 있나요?
 Aspose.Cells에 대한 포괄적인 문서를 탐색할 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

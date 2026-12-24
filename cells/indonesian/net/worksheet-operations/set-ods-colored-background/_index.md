@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Színes háttér beállítása az ODS fájlban
 
 ## Bevezetés
@@ -105,11 +99,3 @@ Letöltheted innen: [Aspose.Cells letöltési oldal](https://releases.aspose.com
 Természetesen! Ingyenes próbaverziót szerezhetsz az Aspose.Cells-ből a következő címen: [Aspose.Cells próbaoldal](https://releases.aspose.com/).
 ### Milyen típusú fájlokat hozhatok létre az Aspose.Cells segítségével?
 Különböző táblázatformátumokat hozhat létre, beleértve az XLSX-et, XLS-t, ODS-t és sok mást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

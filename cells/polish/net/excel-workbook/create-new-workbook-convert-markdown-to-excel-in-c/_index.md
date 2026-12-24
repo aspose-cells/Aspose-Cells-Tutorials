@@ -25,10 +25,6 @@ title: Utwórz nowy skoroszyt – konwertuj Markdown na Excel w C#
 url: /pl/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt – konwersja Markdown do Excela w C#
 
 Czy kiedykolwiek musiałeś **utworzyć nowy skoroszyt** z pliku tekstowego i zastanawiałeś się, jak przenieść te dane do Excela bez kopiowania i wklejania? Nie jesteś sam. W wielu projektach — generatorach raportów, skryptach migracji danych czy prostych narzędziach do notatek — mamy plik Markdown leżący gdzieś i chcemy uzyskać schludny plik `.xlsx` jako finalny rezultat.  
@@ -200,8 +196,3 @@ Gotowy na kolejny krok? Spróbuj połączyć tę procedurę z watcherem plików,
 Masz własny pomysł, którym chcesz się podzielić, lub napotkałeś problem? Zostaw komentarz poniżej i kontynuujmy dyskusję. Szczęśliwego kodowania!  
 
 ![Przykład tworzenia nowego skoroszytu](https://example.com/assets/create-new-workbook.png "Przykład tworzenia nowego skoroszytu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

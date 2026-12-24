@@ -20,10 +20,6 @@ title: マスターデータオブジェクトの作成 – 詳細シート作�
 url: /ja/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # マスターデータオブジェクトの作成 – 完全チュートリアル
 
 Excel ワークシート用に **create master data object** が必要だったことはありませんか？しかし、SmartMarker の詳細シートにどう結びつけるか分からずに困ったことはありませんか。多くのレポートシナリオでは、マスターオブジェクトが動的な詳細シートを駆動し、配線を正しく行うのは絵のないパズルを組み立てるように感じられます。
@@ -208,8 +204,3 @@ SmartMarker はデータを効率的にストリーミングしますが、数�
 - `workbook.SaveAsPdf(...)` を使って生成ブックを PDF にエクスポートする
 
 自由に試行錯誤し、壊してからまた組み立て直すことで、ワークシート自動化のスキルが最速で身につきます。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

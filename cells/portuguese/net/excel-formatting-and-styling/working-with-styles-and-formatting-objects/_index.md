@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com Estilos e Objetos de Formatação
 
 ## Introdução
@@ -233,11 +227,3 @@ Você pode aplicar vários estilos, incluindo configurações de fonte, cores, b
 
 ### Onde posso encontrar suporte para o Aspose.Cells?  
 Você pode obter suporte através do [Fórum Aspose](https://forum.aspose.com/c/cells/9) se você encontrar algum problema ou tiver dúvidas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

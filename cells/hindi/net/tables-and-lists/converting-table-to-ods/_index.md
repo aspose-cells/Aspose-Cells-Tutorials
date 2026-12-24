@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके तालिका को ODS में बदलें
 
 ## परिचय
@@ -124,11 +118,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 
 ### मैं Aspose.Cells के साथ किस प्रकार के फ़ाइल स्वरूपों को परिवर्तित कर सकता हूँ?
 Aspose.Cells के साथ, आप XLSX, XLS, ODS, CSV, और कई अन्य सहित विभिन्न प्रारूपों के बीच रूपांतरण कर सकते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

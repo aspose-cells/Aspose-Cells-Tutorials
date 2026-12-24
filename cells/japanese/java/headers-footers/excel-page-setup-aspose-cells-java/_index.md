@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で Excel のページ設定をマスターする
 
 ## 導入
@@ -233,12 +226,3 @@ Aspose.Cells for Java を使って Excel のページ設定オプションを設
 - 一時ライセンス: [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 
 これらのリソースを活用して、Aspose.Cells for Java の理解を深め、活用の幅を広げましょう。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

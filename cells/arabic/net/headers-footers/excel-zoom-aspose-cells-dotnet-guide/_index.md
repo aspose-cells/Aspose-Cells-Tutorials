@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ضبط تكبير ورقة عمل Excel الرئيسية باستخدام Aspose.Cells لـ .NET
 
 هل ترغب في تحسين عروضك التقديمية في ملفات Excel من خلال ضبط تكبير ورقة العمل؟ سيوضح لك هذا الدليل كيفية تعديل عامل تكبير أوراق العمل بسهولة باستخدام مكتبة Aspose.Cells القوية في بيئة .NET، مما يجعل بياناتك أكثر سهولة في الوصول إليها وجاذبية بصريًا.
@@ -159,11 +152,3 @@ A4: استخدم ميزات تحسين الذاكرة التي توفرها Aspo
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

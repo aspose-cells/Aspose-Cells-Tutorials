@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 스레드된 댓글 제거
 
 ## 소개
@@ -92,12 +86,3 @@ Aspose.Cells는 Excel에서 스레드형 댓글과 일반 댓글을 지원합니
 네, Aspose.Cells는 XLS와 최신 XLSX 등 이전 형식을 포함하여 모든 버전의 Excel과 호환됩니다.
 ### 라이브러리가 멀티스레딩을 지원하나요?
 Aspose.Cells는 주로 단일 스레드 사용을 위해 설계되었지만 필요한 경우 애플리케이션 로직에서 스레딩을 구현할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

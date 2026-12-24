@@ -57,10 +57,6 @@ title: 使用 C# 匯出樞紐分析表為圖像 – 完整指南
 url: /zh-hant/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 匯出樞紐分析表為圖像 – 完整指南
 
 有沒有想過如何直接從 Excel 活頁簿 **export pivot table as image** 而不需要截圖？你並不是唯一有此疑問的人。在許多報告情境——例如自動化儀表板或電郵附件——擁有一張清晰的樞紐分析表圖片，比起原始的 `.xlsx` 檔案要方便得多。  
@@ -257,8 +253,3 @@ class ExportPivotImage
 - [使用 Aspose.Cells for .NET 在 Excel 中建立樞紐分析表](/cells/english/net/pivot-tables/create-pivot-table/)
 - [如何使用 Aspose.Cells for .NET 更改樞紐分析表來源資料 | 資料分析指南](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [精通 .NET 中使用 Aspose.Cells 的樞紐分析表格式設定](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

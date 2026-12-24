@@ -50,10 +50,6 @@ title: Zapisz wypełniony skoroszyt programowo przy użyciu Aspose.Cells
 url: /pl/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz wypełniony skoroszyt programowo – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś, jak **zapisz wypełniony skoroszyt programowo** bez ręcznego otwierania Excela? Nie jesteś jedyny — wielu programistów potrzebuje niezawodnego sposobu na **generowanie raportu Excel z szablonu** dla faktur, pulpitów nawigacyjnych lub dzienników audytu.  
@@ -271,8 +267,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Zapisz skoroszyt Excel jako PDF z niestandardowymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

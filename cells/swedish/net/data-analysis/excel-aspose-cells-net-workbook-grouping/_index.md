@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gruppering och sammanfattning av huvudarbetsböcker i Excel med Aspose.Cells .NET
 
 Excel är ett oumbärligt verktyg för dataanalys, men att hantera stora datamängder kan vara utmanande. Med Aspose.Cells för .NET kan du enkelt initiera arbetsböcker, gruppera rader eller kolumner, ange sammanfattningskolumner och spara dina filer effektivt. Den här guiden guidar dig genom dessa funktioner för att förbättra din Excel-filhantering.
@@ -193,11 +186,3 @@ Redo att ta dina Excel-kunskaper till nästa nivå? Försök att implementera de
 ---
 
 Genom att följa den här guiden är du på god väg att bemästra Excel-filhantering med Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

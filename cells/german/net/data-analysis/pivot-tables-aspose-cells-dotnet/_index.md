@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und formatieren Sie PivotTables mit Aspose.Cells für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -214,12 +207,3 @@ Sie haben erfolgreich gelernt, wie Sie PivotTables mit Aspose.Cells für .NET er
 - „Erstellen Sie PivotTables mit Aspose.Cells“
 - „Excel-Daten mit Aspose.Cells formatieren“
 - „Analysieren Sie Daten in .NET-Anwendungen mit Aspose.Cells“
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

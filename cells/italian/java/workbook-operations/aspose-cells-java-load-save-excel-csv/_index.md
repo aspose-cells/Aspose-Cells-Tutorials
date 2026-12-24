@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come caricare e salvare Excel come CSV utilizzando Aspose.Cells per Java
 ## Introduzione
 Convertire set di dati Excel in formati di testo come CSV, mantenendo al contempo dettagli specifici come i separatori, può essere complicato. Questa guida completa illustra come utilizzare Aspose.Cells per Java per caricare, configurare e salvare in modo efficiente le cartelle di lavoro Excel come file CSV. Al termine di questo tutorial, padroneggerai questi processi nelle tue applicazioni Java.
@@ -124,11 +117,3 @@ Esplora ulteriori funzionalità di Aspose.Cells, come la manipolazione dei dati 
 - [Prova gratuita](https://releases.aspose.com/cells/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

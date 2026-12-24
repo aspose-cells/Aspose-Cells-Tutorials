@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operaciones avanzadas con rangos con nombre en Excel
 
 ## Introducción
@@ -46,11 +40,3 @@ Cree un libro de Excel en C# añadiendo un rango con nombre y estableciendo el n
 Aprenda a asignar un nombre a una tabla de Excel y evitar conflictos de nombres usando Aspose.Cells para .NET en este tutorial paso a paso.
 ### [Cómo renombrar nombre de Excel en C# y evitar conflictos de nombres de tabla](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Aprenda a renombrar nombres en Excel con C# y prevenir conflictos con nombres de tablas usando Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

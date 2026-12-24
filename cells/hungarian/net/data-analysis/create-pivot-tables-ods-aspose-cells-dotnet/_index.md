@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot táblák létrehozása ODS fájlokban az Aspose.Cells .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -175,12 +168,3 @@ Következő lépések? Próbáld meg integrálni az Aspose.Cells-t más rendszer
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Most, hogy megvannak az eszközök és a tudás, kezdj el dinamikus pivot táblákat létrehozni ODS fájlokban az Aspose.Cells for .NET segítségével még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитите определенные ячейки на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -106,11 +100,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Чтобы снять защиту с рабочего листа, используйте `Unprotect()` метод, опционально указав пароль, если он был установлен во время защиты.
 ### Могу ли я использовать Aspose.Cells для других манипуляций с Excel, таких как добавление формул или диаграмм?
 Конечно! Aspose.Cells — это надежная библиотека, которая позволяет выполнять широкий спектр операций Excel, включая добавление формул, создание диаграмм и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

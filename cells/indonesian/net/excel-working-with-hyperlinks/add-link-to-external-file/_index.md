@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tautan ke File Eksternal di Excel
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Ideiglenes jogosítványt lehet igényelni [itt](https://purchase.aspose.com/tem
 Anda dapat merujuk ke dokumentasi untuk panduan dan contoh yang lengkap [itt](https://reference.aspose.com/cells/net/).
 ### Apakah dukungan teknis tersedia untuk pengguna Aspose.Cells?
 Ya, Anda dapat mencari bantuan di forum dukungan Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat pracovní listy v Excelu pomocí Aspose.Cells pro Javu: Kompletní průvodce
 
 V dnešním světě založeném na datech může být programová správa excelových tabulek pro vývojáře klíčová. Ať už automatizujete reporty nebo integrujete funkce tabulek do svých aplikací, efektivní práce se soubory Excel je klíčová. Tento tutoriál vás provede používáním Aspose.Cells pro Javu k bezproblémovému přidávání listů do existující tabulky.
@@ -191,11 +184,3 @@ A5: Podívejte se na [Dokumentace Aspose](https://reference.aspose.com/cells/jav
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí dostupnou na [Aspose uvolňuje](https://releases.aspose.com/cells/java/).
 - **Dočasná licence**Získejte dočasný přístup z [zde](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory**Zapojte se do diskusí a získejte pomoc s [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

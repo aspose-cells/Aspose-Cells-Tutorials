@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man tar bort tomma kolumner i Excel med hjälp av Aspose.Cells Java
 
 dagens datadrivna miljö är det avgörande för både företag och utvecklare att effektivt hantera kalkylblad. Att rensa data genom att ta bort onödiga tomma kolumner kan avsevärt förbättra organisationen av din Excel-fil. Den här omfattande guiden visar dig hur du använder Aspose.Cells med Java för att sömlöst eliminera dessa oanvända utrymmen.
@@ -161,12 +154,3 @@ Vid det här laget bör du ha en god förståelse för hur man använder Aspose.
 - **Köp och licensiering:** Läs mer om köpalternativ på [Aspose-köp](https://purchase.aspose.com/buy) eller skaffa en tillfällig licens från [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Gratis provperiod:** Börja med en gratis provperiod för att testa funktioner från [Sida med utgåvor](https://releases.aspose.com/cells/java/)
 - **Stöd:** Engagera dig i samhällsstöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

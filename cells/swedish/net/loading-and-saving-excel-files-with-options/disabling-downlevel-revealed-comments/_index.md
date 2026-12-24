@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inaktivera nednivåvisade kommentarer när du sparar till HTML
 
 ## Introduktion
@@ -87,11 +81,3 @@ Du kan enkelt ansöka om ett tillfälligt körkort genom att besöka [Aspose web
 Nej, att inaktivera visade kommentarer på äldre webbläsare påverkar inte HTML-utdatas visuella utseende. Det förhindrar bara exponering av extra information avsedd för äldre webbläsare.
 ### Kan jag spara arbetsboken i andra format än HTML?
 Ja, Aspose.Cells stöder en mängd olika utdataformat som PDF, CSV och TXT. Du kan utforska fler alternativ i [dokumentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

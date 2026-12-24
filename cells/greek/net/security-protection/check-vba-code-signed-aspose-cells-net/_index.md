@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ελέγξετε εάν ο κώδικας VBA είναι υπογεγραμμένος χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -158,11 +151,3 @@ Console.WriteLine("CheckVbaCodeIsSigned executed successfully.");
 - **Προσωρινή Άδεια**: Εξασφαλίστε μια προσωρινή άδεια μέσω [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας για να ασφαλίσετε και να διαχειριστείτε αποτελεσματικά έργα VBA σε αρχεία Excel με το Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

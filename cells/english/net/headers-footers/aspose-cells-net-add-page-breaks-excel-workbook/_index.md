@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Page Breaks in Excel Using Aspose.Cells for .NET
 
 In the modern data-driven world, efficiently managing large spreadsheets is crucial. Reports and documents often become complex, making page breaks essential for enhancing readability and organization. This guide will show you how to use Aspose.Cells for .NET to insert horizontal and vertical page breaks into your Excel workbooks, streamlining your workflow and improving data presentation.
@@ -182,11 +175,3 @@ Explore further by experimenting with other features offered by Aspose.Cells, su
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

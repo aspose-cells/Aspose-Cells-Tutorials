@@ -22,10 +22,6 @@ title: إنشاء عرض PPT من Excel – دليل كامل لأتمتة C#
 url: /ar/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PPT من Excel – دليل الأتمتة الكامل بلغة C#
 
 هل تساءلت يومًا كيف **إنشاء PPT من Excel** دون فتح PowerPoint يدويًا؟ لست وحدك. يحتاج العديد من المطورين إلى تحويل جداول البيانات إلى عروض شرائح بسرعة، سواء لتقارير أسبوعية، أو لوحات معلومات المبيعات، أو النشرات البريدية الآلية. الخبر السار؟ ببضع أسطر من C# يمكنك **تحويل Excel إلى PPT**، وحتى **أتمتة Excel إلى PPT** كجزء من سير عمل أكبر.
@@ -267,8 +263,3 @@ largePpt.Save(outputPath, SaveFormat.Pptx);
 
 **س: هل يمكنني استهداف PowerPoint 97‑2003 (`.ppt`) بدلاً من `.pptx`؟**  
 ج: نعم — فقط غيّر قيمة تعداد `SaveFormat`: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

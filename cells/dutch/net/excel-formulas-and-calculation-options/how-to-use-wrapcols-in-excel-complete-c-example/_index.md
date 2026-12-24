@@ -52,10 +52,6 @@ title: Hoe WRAPCOLS te gebruiken in Excel – Volledig C#-voorbeeld
 url: /nl/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe WRAPCOLS in Excel te gebruiken – Volledig C#‑voorbeeld
 
 Heb je je ooit afgevraagd **hoe je WRAPCOLS** kunt gebruiken om een één‑dimensionale array over een raster van cellen te verspreiden? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze **rijen uit een array genereren** zonder voor elke cel een lus te schrijven.  
@@ -186,8 +182,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

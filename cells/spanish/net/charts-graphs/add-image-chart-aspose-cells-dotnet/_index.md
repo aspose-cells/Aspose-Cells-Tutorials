@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar una imagen a un gráfico usando Aspose.Cells para .NET
 
 ## Introducción
@@ -149,12 +142,3 @@ A continuación, explore otras opciones de personalización de gráficos proporc
 - **Licencia de compra:** [Compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal:** [Descargas de prueba gratuitas](https://releases.aspose.com/cells/net/) y [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ cài đặt phông chữ mặc định trong Excel để chuyển đổi sang HTML với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -182,11 +175,3 @@ Bạn đã học cách thiết lập phông chữ mặc định khi chuyển đ�
 - **Mua**: [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Tải xuống bản dùng thử](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu cấp phép](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

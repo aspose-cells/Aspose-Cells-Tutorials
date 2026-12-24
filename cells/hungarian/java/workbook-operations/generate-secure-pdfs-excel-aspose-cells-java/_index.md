@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Biztonságos PDF-ek generálása Excelből az Aspose.Cells for Java segítségével
 ## Bevezetés
 mai digitális korban a bizalmas információk védelme kulcsfontosságú. Akár vállalkozó, akár bizalmas adatokat kezelő fejlesztő, a dokumentumok biztonsága kiemelkedő fontosságú. Ez az oktatóanyag a biztonságos PDF-ek Excel-fájlokból történő létrehozásának kihívásaival foglalkozik az Aspose.Cells for Java használatával. Ha ezt a hatékony könyvtárat integrálja projektjeibe, robusztus biztonsági funkciókkal, például jelszóvédelemmel és jogosultságkorlátozásokkal védheti dokumentumait.
@@ -160,11 +153,3 @@ V5: Teljesen biztos! Ez a funkció zökkenőmentesen integrálható bármely Exc
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

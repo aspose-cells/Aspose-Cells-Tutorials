@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai vùng in của trang tính
 
 ## Giới thiệu
@@ -82,11 +76,3 @@ Có, Aspose.Cells cho .NET tương thích với cả môi trường .NET Framewo
 Chắc chắn rồi. Mỗi bảng tính có một `PageSetup` thuộc tính, cho phép bạn thiết lập vùng in riêng biệt cho từng thuộc tính.
 ### Làm thế nào để tôi có thể dùng thử Aspose.Cells miễn phí?  
 Bạn có thể dùng thử miễn phí [đây](https://releases.aspose.com/) hoặc yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

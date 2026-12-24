@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 JSON을 Excel로 효율적으로 가져오기
 
 ## 소개
@@ -171,12 +164,3 @@ A: 물론입니다! Aspose.Cells는 JSON을 포함한 다양한 형식 간의 �
 
 **질문: 더 많은 사례와 커뮤니티 지원은 어디에서 찾을 수 있나요?**
 A: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 토론과 지원을 위해.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

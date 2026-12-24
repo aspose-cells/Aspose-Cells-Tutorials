@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte sešit aplikace Excel pomocí Aspose.Cells v Javě
 ## Podrobný průvodce
 
@@ -197,12 +190,3 @@ Dodržováním tohoto návodu nyní máte robustní řešení pro vytváření a
 - „Aspose.Cells pro Javu“
 - "Automatizace sešitů v Excelu"
 - Integrace Javy a Excelu
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

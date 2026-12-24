@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování chyb a přizpůsobení v Aspose.Cells
 
 ## Zavedení
@@ -36,11 +30,3 @@ Chcete-li se dozvědět, jak ignorovat chyby při vykreslování z Excelu do PDF
 Naučte se, jak vykreslit doplňky Office v Excelu do PDF pomocí Aspose.Cells pro .NET. Postupujte podle našeho podrobného návodu pro efektivní převod dokumentů.
 ### [Ignorování chyb při vykreslování Excelu do PDF pomocí Aspose.Cells](./ignore-errors-while-rendering/)
 Snadno převádějte Excel do PDF v C# pomocí Aspose.Cells, ignorujte chyby při převodu a zefektivněte svůj pracovní postup.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

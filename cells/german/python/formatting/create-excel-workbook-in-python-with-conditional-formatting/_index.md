@@ -37,10 +37,6 @@ title: Excel‑Arbeitsmappe in Python mit bedingter Formatierung erstellen
 url: /de/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer Excel-Arbeitsmappe in Python mit bedingter Formatierung
 
 Wenn Sie **create Excel workbook python** für eine Reporting‑Aufgabe benötigen, zeigt Ihnen dieser Leitfaden, wie Sie eine Arbeitsmappe erzeugen und eine Regel für bedingte Formatierung anwenden, die die Daten von gestern hervorhebt. Sie sehen den genauen Code, warum jede Zeile existiert, und wie Sie die Lösung für andere Datumsbereiche anpassen können.
@@ -227,8 +223,6 @@ Wenn Sie `TimePeriodExample.xlsx` öffnen:
 
 Wenn Sie die Formatierung bestätigen möchten, ohne Excel zu öffnen, können Sie nach dem Speichern den Stil einer Zelle inspizieren:
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -236,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel Automation&#58; Arbeitsmappe erstellen und ListBox mit Aspose.Cells für .NET hinzufügen](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel‑Arbeitsmappe erstellen und Beschriftungen mit Aspose.Cells für Java hinzufügen](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Arbeitsmappe erstellen und ListBox Aspose Cells hinzufügen](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

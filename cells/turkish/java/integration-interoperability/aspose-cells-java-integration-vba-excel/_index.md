@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de VBA'yı Aspose.Cells for Java ile Entegre Etme: Adım Adım Kılavuz
 
 ## giriiş
@@ -180,12 +173,3 @@ Artık Aspose.Cells for Java kullanarak Excel dosyalarına VBA modülleri ekleme
 - **Belgeleme**: Kapsamlı kılavuzlara göz atın [Aspose.Cells Java Referansı](https://reference.aspose.com/cells/java/).
 - **İndirmek**: Java için Aspose.Cells'in en son sürümüne şu adresten erişin: [İndirmeler](https://releases.aspose.com/cells/java/).
 - **Satın almak**: Sürekli kullanım ve tüm özelliklere erişim için lisans satın alın.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

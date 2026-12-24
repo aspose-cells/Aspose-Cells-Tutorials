@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande och manipulering av arbetsböcker med Aspose.Cells .NET
 
 Hantera Excel-arbetsböcker effektivt i .NET-applikationer med det kraftfulla Aspose.Cells-biblioteket. Den här detaljerade guiden guidar dig genom hur du skapar en ny arbetsbok, öppnar kalkylblad, lägger till data i celler, infogar bilder med cellreferenser och sparar ditt arbete smidigt.
@@ -168,11 +161,3 @@ Utforska vidare med dessa resurser:
 - **Gratis provperiod och licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Redo att ta dina .NET-applikationer till nästa nivå med Excel-automation? Börja experimentera idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

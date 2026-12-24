@@ -50,10 +50,6 @@ title: วิธีบันทึกไฟล์ Excel เป็น TXT โด�
 url: /th/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Excel เป็น TXT ด้วย Aspose.Cells ใน C#
 
 หากคุณต้องการ **save Excel as TXT** อย่างรวดเร็ว บทแนะนำนี้จะแสดงกระบวนการทั้งหมดภายในเวลาน้อยกว่าห้านาที คุณจะได้เห็นวิธีการ **export Excel to TXT**, **write value to cell**, และ **set significant digits** เพื่อให้ไฟล์ข้อความมีข้อมูลที่คุณคาดหวังอย่างแม่นยำ
@@ -215,8 +211,3 @@ namespace ExcelToTxtDemo
 - [บันทึก Excel เป็นข้อความ – คู่มือ C# ครบถ้วนสำหรับ Export Excel ไปเป็น TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [สร้าง Workbook ใหม่และ Export Excel ไปเป็น TXT ด้วยความแม่นยำ](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
 - [สร้าง Workbook ใหม่ – Export Excel ไปเป็น TXT ด้วยความแม่นยำเต็ม](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

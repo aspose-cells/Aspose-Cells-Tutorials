@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρώματα και ρυθμίσεις φόντου στο Excel
 
 ## Εισαγωγή
@@ -44,11 +38,3 @@
 Μάθετε πώς να εφαρμόζετε εναλλασσόμενα χρώματα σε γραμμές Excel χρησιμοποιώντας C# και Aspose.Cells για .NET, βελτιώνοντας την αναγνωσιμότητα των δεδομένων.
 ### [Προσθήκη εναλλασσόμενων χρωμάτων στήλης στο Excel με C#](./how-to-add-alternating-column-colors-in-excel-using-c/)
 Μάθετε πώς να εφαρμόζετε εναλλασσόμενα χρώματα στις στήλες του Excel χρησιμοποιώντας Aspose.Cells για .NET με C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

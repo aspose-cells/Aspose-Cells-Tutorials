@@ -32,10 +32,6 @@ title: Anzahl der Threads für mehrthreadige Excel‑Berechnung in Python festle
 url: /de/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anzahl der Threads für mehrkernige Excel‑Berechnung in Python festlegen
 
 Haben Sie sich schon einmal gefragt, **wie man die Anzahl der Threads festlegt**, damit Ihre Excel‑Formeln schneller berechnet werden? Sie sind nicht allein – viele Data‑Engineers stoßen an Grenzen, wenn große Arbeitsmappen die CPU ausbremsen. Die gute Nachricht? Mit nur wenigen Zeilen Python können Sie **mehrkernige Berechnung aktivieren** und **die Excel‑Berechnungsgeschwindigkeit** dramatisch erhöhen.
@@ -238,17 +234,10 @@ Ihre genauen Werte werden variieren, aber Sie sollten eine deutliche Reduktion d
 
 Wir haben gerade **die Anzahl der Threads für einen Python‑gesteuerten Excel‑Workflow festgelegt**, **mehrkernige Berechnung aktiviert** und gezeigt, wie das **die Excel‑Berechnungsgeschwindigkeit erhöhen** kann. Durch das Laden
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 如何在 C# 中使用 Lambda 搭配 Excel 公式 – 完整指南
 url: /zh-hant/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Lambda 搭配 Excel 公式 – 完整指南
 
 有沒有想過在 C# 自動化 Excel 時 **如何使用 lambda**？你並不孤單。許多開發者在需要將 Excel 全新的動態陣列函數與 C# 的 `LAMBDA` 功能結合時，常會卡關。好消息是？只要看清楚各個部件如何配合，這其實相當簡單。
@@ -248,8 +244,3 @@ Hyperbolic cotangent of 1: 1.31303528549933
 - **邊緣情況：** 若活頁簿內含依賴易變函數（例如 `NOW()`）的公式，請在設定完所有公式後呼叫 `workbook.Calculate()`，確保計算結果為最新。  
 - **效能提醒：** 對於巨大的溢出區域，建議在 `EXPAND` 呼叫中限制大小，否則可能會分配過多記憶體。  
 - **相容性：** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra quyền truy cập tệp
-
 
 ## Giới thiệu về Kiểm toán Truy cập Tệp
 
@@ -135,11 +128,3 @@ Bạn có thể triển khai logic lọc trong `FileAccessLogger` lớp. Thêm �
 ### Tôi có thể ghi lại những hành động nào khác ngoài việc mở và lưu tệp?
 
 Bạn có thể mở rộng `ExcelFileManager` lớp để ghi lại các hành động khác như chỉnh sửa, xóa hoặc chia sẻ tệp, tùy thuộc vào yêu cầu của ứng dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

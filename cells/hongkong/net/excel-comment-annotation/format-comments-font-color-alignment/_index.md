@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 格式化註解 - 字型、顏色、對齊方式
 
 ## 介紹
@@ -137,11 +131,3 @@ Aspose.Cells 是一個強大的 .NET 程式庫，可讓開發人員無縫地處�
 是的，您可以循環遍歷單元格範圍並使用本教程中概述的類似方法以程式設計方式新增註解。
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 如需支持，您可以造訪 Aspose 論壇 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

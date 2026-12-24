@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αλλαγή μεγέθους και θέσης γραφημάτων Excel με το Aspose.Cells για Java
 ## Πώς να φορτώσετε, να αλλάξετε το μέγεθος και να επανατοποθετήσετε γραφήματα Excel χρησιμοποιώντας το Aspose.Cells για Java
 ### Εισαγωγή
@@ -148,11 +141,3 @@ workbook.save(outDir + "RepositionChart_out.xls");
 - **Αγορά**Για να αγοράσετε μια άδεια χρήσης, επισκεφθείτε την [Σελίδα αγοράς](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δοκιμάστε το Aspose.Cells κατεβάζοντας μια δωρεάν δοκιμαστική έκδοση ή αποκτώντας μια προσωρινή άδεια χρήσης από τους αντίστοιχους συνδέσμους.
 Βυθιστείτε σε αυτούς τους πόρους για να εξοικειωθείτε με τον χειρισμό γραφημάτων σε αρχεία Excel με το Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

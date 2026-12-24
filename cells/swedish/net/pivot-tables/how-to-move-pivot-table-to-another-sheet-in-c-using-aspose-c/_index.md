@@ -59,10 +59,6 @@ title: Hur man flyttar pivottabell till ett annat blad i C# med Aspose.Cells
 url: /sv/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man flyttar pivottabell till ett annat blad i C# med Aspose.Cells
 
 Om du behöver **move pivot table to another sheet** i en .xlsx‑fil, visar den här guiden de exakta stegen. Du kommer också att lära dig hur du **load Excel workbook C#** med Aspose.Cells, kopierar den associerade pivottabellen och sparar resultatet utan att förlora några datakopplingar.
@@ -282,8 +278,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Kopiera pivottabell till ett annat blad – Komplett C#‑guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [Hur man kopierar pivottabell i Excel med C# och Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Skapa en pivottabell i Excel med Aspose.Cells för .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

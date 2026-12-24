@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la formattazione dei commenti di Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -202,12 +195,3 @@ Se hai domande o hai bisogno di assistenza, visita il [Forum di supporto di Aspo
 
 **3. Come posso gestire in modo efficiente file Excel di grandi dimensioni?**
 - Ottimizzare l'utilizzo della memoria e le strutture dati come descritto nella sezione considerazioni sulle prestazioni.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

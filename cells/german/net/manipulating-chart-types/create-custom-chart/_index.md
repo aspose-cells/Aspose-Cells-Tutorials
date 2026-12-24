@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefiniertes Diagramm erstellen
 
 ## Einführung
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Diese Zeile greift auf das erste Arbeitsblatt (Index 0) zu. Aspose.Cells ermöglicht die Verwendung mehrerer Arbeitsblätter, sodass Sie entsprechend auswählen können.
 
 ## Schritt 4: Hinzufügen von Beispieldaten zum Arbeitsblatt
-
 
 Nachdem das Arbeitsblatt fertig ist, fügen wir nun Beispieldaten zu unseren Zellen hinzu. Ein einfacher Datensatz hilft uns, Diagramme effektiver zu visualisieren.
 
@@ -173,11 +166,3 @@ Ja, Sie können eine vorläufige Lizenz erhalten von [dieser Link](https://purch
 
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells?
 Sie können die vollständige Dokumentation einsehen [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

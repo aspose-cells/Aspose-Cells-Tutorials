@@ -50,10 +50,6 @@ title: Comment intégrer des polices lors de la conversion d’Excel en HTML –
 url: /fr/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices lors de la conversion d'Excel en HTML – Guide complet
 
 Vous vous êtes déjà demandé **comment intégrer des polices** afin que le HTML issu d’Excel ressemble exactement à la feuille de calcul originale ? Vous n'êtes pas le seul. Lors de la conversion d’un fichier Excel en HTML, le comportement par défaut supprime souvent les polices personnalisées, laissant votre page terne et incohérente. Bonne nouvelle : avec quelques lignes de Java, vous pouvez conserver ces polices, rendant le rendu HTML pixel‑perfect.
@@ -210,8 +206,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

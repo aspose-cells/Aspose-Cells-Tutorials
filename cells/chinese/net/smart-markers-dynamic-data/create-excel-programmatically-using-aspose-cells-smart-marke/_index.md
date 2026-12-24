@@ -28,10 +28,6 @@ title: 使用 Aspose.Cells 智能标记以编程方式创建 Excel
 url: /zh/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 智能标记以编程方式创建 Excel
 
 是否曾想过如何 **create Excel programmatically** 而不被繁琐的逐单元格代码淹没？你并不是唯一的遇到这种困惑的人。许多开发者在尝试 *write Excel file* 内容并使其能够适应不断变化的数据集时会碰壁。好消息是，Aspose.Cells 的 **smart markers** 让你只需定义一次公式，库会自动填充相应的数值。
@@ -210,7 +206,6 @@ namespace ExcelSmartMarkerDemo
 
 ---
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
@@ -218,8 +213,3 @@ namespace ExcelSmartMarkerDemo
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

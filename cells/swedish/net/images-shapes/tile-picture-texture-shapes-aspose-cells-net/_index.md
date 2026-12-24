@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man kaklar en bild som textur inuti former med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -150,11 +143,3 @@ den här handledningen utforskade vi hur man använder Aspose.Cells för .NET f�
 - **Köplicens:** [Köp Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** [Prova gratis eller skaffa en tillfällig licens](https://releases.aspose.com/cells/net/)
 - **Supportforum:** [Aspose.Cells Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ quản lý tệp Excel XLSB với Aspose.Cells trong Java
 Quản lý các tệp Excel của bạn một cách dễ dàng bằng cách tìm hiểu cách tải và sửa đổi các kết nối cơ sở dữ liệu ở định dạng XLSB bằng Aspose.Cells cho Java.
 
@@ -162,12 +155,3 @@ Hãy cân nhắc khám phá các tính năng khác như thao tác biểu đồ h
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/cells/java/)
 
 Khám phá các tài nguyên này để hiểu sâu hơn về Aspose.Cells for Java. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

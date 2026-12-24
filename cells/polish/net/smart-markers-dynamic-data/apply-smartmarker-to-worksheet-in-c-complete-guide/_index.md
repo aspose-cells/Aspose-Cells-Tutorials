@@ -43,10 +43,6 @@ title: Zastosowanie SmartMarker w arkuszu w C# – Kompletny przewodnik
 url: /pl/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj SmartMarker w arkuszu w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **zastosować SmartMarker w arkuszu** bez walki z niskopoziomowymi odwołaniami do komórek? Nie jesteś jedyny. W wielu scenariuszach raportowania masz model danych master‑detail i potrzebujesz, aby arkusz automatycznie się rozrastał — dokładnie to, w czym SmartMarker się wyróżnia.
@@ -242,8 +238,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Automatyzacja Excel w .NET: użycie Aspose.Cells do tworzenia FileStream i ochrony arkusza](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Jak podzielić panele arkusza w Excelu przy użyciu Aspose.Cells .NET dla lepszej analizy danych](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Generowanie miniatur arkuszy Excel przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

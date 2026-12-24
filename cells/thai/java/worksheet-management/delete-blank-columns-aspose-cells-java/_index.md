@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบคอลัมน์ว่างใน Excel โดยใช้ Aspose.Cells Java
 
 ในสภาพแวดล้อมที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การจัดการสเปรดชีตอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและนักพัฒนา การลบคอลัมน์ว่างที่ไม่จำเป็นออกเพื่อล้างข้อมูลจะช่วยปรับปรุงการจัดระเบียบไฟล์ Excel ของคุณได้อย่างมาก คู่มือฉบับสมบูรณ์นี้จะแสดงวิธีใช้ Aspose.Cells ร่วมกับ Java เพื่อกำจัดช่องว่างที่ไม่ได้ใช้เหล่านี้อย่างราบรื่น
@@ -161,12 +154,3 @@ workbook.save(dataDir + "DBlankColumns_out.xlsx");
 - **การซื้อและการออกใบอนุญาต:** เรียนรู้เพิ่มเติมเกี่ยวกับตัวเลือกการซื้อได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy) หรือขอใบอนุญาตชั่วคราวจาก [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อทดสอบคุณสมบัติจาก [หน้าเผยแพร่](https://releases.aspose.com/cells/java/)
 - **สนับสนุน:** มีส่วนร่วมกับการสนับสนุนชุมชนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

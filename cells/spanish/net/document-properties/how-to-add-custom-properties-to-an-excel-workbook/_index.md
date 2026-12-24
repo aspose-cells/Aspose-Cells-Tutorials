@@ -47,10 +47,6 @@ title: Cómo agregar propiedades personalizadas a un libro de Excel
 url: /es/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar propiedades personalizadas a un libro de Excel
 
 Si necesita **agregar propiedades personalizadas** a un libro de Excel, esta guía le muestra exactamente cómo hacerlo con Aspose.Cells for .NET. También aprenderá cómo agregar un ID de proyecto, establecer un nombre de revisor y, más adelante, **leer propiedades personalizadas** del archivo.
@@ -275,8 +271,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear libro de Excel – Agregar propiedades personalizadas y guardar como XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Cómo acceder a propiedades de documento personalizadas en Excel usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Dominar las propiedades personalizadas de Excel usando Aspose.Cells .NET para una gestión de datos mejorada](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

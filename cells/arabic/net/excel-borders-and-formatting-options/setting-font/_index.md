@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط الخط برمجيًا في Excel
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.Cells هو منتج تجاري، ولكن يمكنك تجربته مجا�
 نعم! يمكنك ضبط تنسيق صف أو عمود كامل بناءً على قيمة خلية محددة باستخدام التنسيق الشرطي.
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟  
 يمكنك العثور على وثائق وموارد موسعة على [صفحة توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

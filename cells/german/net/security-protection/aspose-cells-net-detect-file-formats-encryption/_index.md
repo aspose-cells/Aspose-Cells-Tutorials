@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Arbeitsmappen- und Arbeitsblattverwaltung mit Aspose.Cells .NET meistern: Dateiformat und Verschlüsselung erkennen
 
 ## Einführung
@@ -158,11 +151,3 @@ Versuchen Sie noch heute, diese Techniken in Ihren Projekten zu implementieren u
 - [Kostenloser Testdownload](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

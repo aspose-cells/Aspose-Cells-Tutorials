@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и сохранение файлов Excel с помощью Aspose.Cells
 В этом руководстве показано, как использовать Aspose.Cells для .NET для создания нового файла Excel программным способом. Вы научитесь проверять наличие каталога, создавать экземпляр объекта Workbook, добавлять лист, вставлять изображение в определенную ячейку и сохранять файл по нужному пути. Следуйте простому фрагменту кода, предоставленному для начала улучшения задач автоматизации Excel.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/adding-pictures" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке
 1. Установите Aspose.Cells: Убедитесь, что у вас установлена библиотека Aspose.Cells. Это можно сделать с помощью NuGet Package Manager, запустив:
    ```
@@ -35,11 +24,3 @@
 Чтобы приобрести лицензию, перейдите по ссылке [Страница покупки Aspose](https://purchase.aspose.com/buy).  
 Для получения полной документации посетите [Документация Aspose.Cells для .NET](https://docs.aspose.com/cells/net/).  
 Чтобы изучить полный справочник API, посетите [Справочник API Aspose.Cells для .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

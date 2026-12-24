@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعديل أساطير مخطط Excel باستخدام Aspose.Cells لـ .NET
 ## دليل شامل
 أطلق العنان لقدراتك في تعديل رموز مخططات Excel بسهولة مع Aspose.Cells لـ .NET. سيرشدك هذا الدليل الشامل خلال تحميل مصنف موجود، والوصول إلى مخططات وأوراق عمل محددة، وتعديل خصائص الرموز، وحفظ التغييرات. تعلّم كيفية تحسين مهاراتك في تصور البيانات باستخدام Java باستخدام هذه المكتبة القوية.
@@ -160,11 +153,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/outputChartLegendEntry.xlsx", SaveFormat.XL
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 استمتع بالبرمجة السعيدة، وعزز معالجاتك لملفات Excel باستخدام Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

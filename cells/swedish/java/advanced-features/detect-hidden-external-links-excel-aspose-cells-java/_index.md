@@ -13,12 +13,6 @@ url: /sv/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man hittar dolda externa länkar i Excel-arbetsböcker med Aspose.Cells för Java
 
 ## Introduktion
@@ -211,11 +205,3 @@ A: Ladda arbetsboken med lösenordet med `Workbook(String fileName, LoadOptions 
 **Senast uppdaterad:** 2026-05-03  
 **Testat med:** Aspose.Cells for Java 25.3  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

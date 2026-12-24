@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 对 Excel 中的数据透视字段进行分组
 
 ## 介绍
@@ -183,11 +176,3 @@ Aspose.Cells 还可以与其他系统集成，让您无缝地在更大的业务�
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells 之旅，释放 Excel 数据的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

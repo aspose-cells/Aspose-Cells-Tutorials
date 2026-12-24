@@ -50,10 +50,6 @@ title: Copiar tabla dinámica en Excel – Guía paso a paso usando Java
 url: /es/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar tabla dinámica Excel – Tutorial Java
 
 ¿Alguna vez te has preguntado cómo **copy pivot table excel** archivos sin perder las conexiones de datos subyacentes? No eres el único. Muchos desarrolladores se topan con un obstáculo cuando intentan mover una tabla dinámica de un libro a otro, solo para terminar con un rango estático o una referencia rota.  
@@ -264,8 +260,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

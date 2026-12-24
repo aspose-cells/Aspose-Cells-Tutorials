@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ouverture de fichiers via le chemin
 
 ## Introduction
@@ -86,11 +80,3 @@ Absolument ! Vous pouvez créer plusieurs `Workbook` objets pour différents fic
 Aspose.Cells peut ouvrir les formats .xls, .xlsx, .csv et d'autres formats Excel.
 ### Où puis-je trouver la documentation Aspose.Cells ?
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

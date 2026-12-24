@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 데이터 종속성 및 계산
-
 
 ## 소개
 Excel 자동화의 가장 중요한 측면 중 하나는 데이터 종속성, 즉 한 셀의 값이 다른 셀의 값에 어떻게 영향을 받는지 이해하는 것입니다. Aspose.Cells for .NET은 이러한 시나리오를 처리하는 데 탁월한 기능을 제공합니다. 간단한 계산이든 복잡한 데이터 기반 종속성이든 이 튜토리얼이 도움이 될 수 있습니다.
@@ -26,11 +19,3 @@ Excel 자동화의 가장 중요한 측면 중 하나는 데이터 종속성, �
 ## Excel 데이터 종속성 및 계산 자습서
 ### [Excel에서 종속 셀 추적](./tracing-dependent-cells-in-excel/)
 이 쉽게 따라할 수 있는 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel에서 종속 셀을 추적하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

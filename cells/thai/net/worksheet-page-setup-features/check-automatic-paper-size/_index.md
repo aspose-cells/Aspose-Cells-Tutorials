@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบว่าขนาดกระดาษของเวิร์กชีตเป็นแบบอัตโนมัติหรือไม่
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 คุณสามารถทำงานกับรูปแบบ Excel ต่างๆ ได้ รวมถึง XLS, XLSX, CSV และอื่นๆ อีกมากมาย
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถค้นหาฟอรัมสนับสนุนและทรัพยากรได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

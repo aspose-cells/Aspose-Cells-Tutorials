@@ -34,10 +34,6 @@ title: แปลงชุดข้อมูลเป็น Excel และกร
 url: /th/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง dataset เป็น Excel และเติมข้อมูลในเทมเพลต Excel
 
 หากคุณต้องการ **แปลง dataset เป็น Excel** และเติมข้อมูลลงในเวิร์กบุ๊กที่มีอยู่โดยอัตโนมัติ คำแนะนำนี้จะแสดงวิธีทำด้วย Aspose.Cells for .NET คุณจะได้เรียนรู้วิธี **โหลดเทมเพลต Excel**, แทนที่ smart markers ด้วยข้อมูล, และ **สร้าง Excel จากเทมเพลต** เพียงไม่กี่บรรทัดของโค้ด
@@ -211,8 +207,3 @@ class Program
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

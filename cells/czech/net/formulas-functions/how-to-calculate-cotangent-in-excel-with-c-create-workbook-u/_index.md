@@ -23,10 +23,6 @@ title: Jak vypočítat kotangens v Excelu pomocí C# – Vytvořit sešit, použ
 url: /cs/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat kotangens v Excelu pomocí C# – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak vypočítat kotangens** přímo v souboru Excel vytvořeném pomocí C#? Možná stavíte finanční model, vědeckou zprávu nebo jen automatizujete nudný úkol v tabulce. Dobrá zpráva? Dá se to udělat v několika řádcích kódu—žádné ruční vzorce, žádné kopírování‑vkládání.
@@ -212,8 +208,3 @@ Probrali jsme **jak vypočítat kotangens** v Excel listu generovaném pomocí C
 Další kroky? Zkuste nahradit úhel ve vzorci `COT` odkazem na buňku (`=COT(PI()*A1/180)`), aby uživatelé mohli zadávat stupně. Nebo prozkoumejte další matematické funkce jako `SIN`, `COS` a `ATAN2`—vše funguje stejným způsobem v generovaném workbooku.
 
 Šťastné kódování a ať jsou vaše tabulky bez chyb! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

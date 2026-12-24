@@ -21,10 +21,6 @@ title: 从 Excel 创建 PowerPoint – 步骤式 C# 指南
 url: /zh/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 创建 PowerPoint – 完整 C# 教程
 
 是否曾经需要 **从 Excel 创建 PowerPoint**，但不确定哪个库能够保持图表可编辑？你并不孤单。在许多报表场景中，你会希望将电子表格转换为幻灯片，而不会失去以后编辑文本框的能力。本指南将向你展示如何使用 Aspose.Cells 和 Aspose.Slides **将 Excel 转换为 PowerPoint**，并涵盖 **将工作表导出为图像** 以及最终 **将演示文稿保存为 PPTX** 的完整过程。
@@ -244,8 +240,3 @@ namespace ExcelToPowerPointDemo
 - **高级样式：** 通过 Aspose.Slides 为幻灯片添加自定义背景、切换效果或动画。  
 
 尽情实验吧——修改 DPI、将 `ShapeType.Ellipse` 换成圆形图片框，甚至在同一幻灯片中嵌入多张图片。当你拥有编程化的控制权时，创意的边界只有想象力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

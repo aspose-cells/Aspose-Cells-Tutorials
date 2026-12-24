@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τα ερωτήματα αντιστοίχισης XML στο Excel με το Aspose.Cells για .NET
 
 Στο σημερινό τοπίο που βασίζεται στα δεδομένα, η αποτελεσματική διαχείριση και η υποβολή ερωτημάτων σε δεδομένα XML σε υπολογιστικά φύλλα Excel είναι ζωτικής σημασίας τόσο για τις επιχειρήσεις όσο και για τους προγραμματιστές. Η βιβλιοθήκη Aspose.Cells προσφέρει μια ισχυρή λύση για την απρόσκοπτη ενσωμάτωση και υποβολή ερωτημάτων σε χάρτες XML στις εφαρμογές σας .NET χρησιμοποιώντας C#. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη διαδικασία υλοποίησης ερωτημάτων χαρτών XML με το Aspose.Cells για .NET, επιτρέποντάς σας να ξεκλειδώσετε ισχυρές δυνατότητες στη διαχείριση δεδομένων.
@@ -152,11 +145,3 @@ foreach (var item in results)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον έτοιμοι να αξιοποιήσετε το Aspose.Cells για .NET στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ustawianie nagłówków i stopek w programie Excel za pomocą Aspose.Cells .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -163,11 +156,3 @@ A: Oczywiście! Aspose.Cells obsługuje .NET Standard, co czyni go kompatybilnym
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę i zwiększyć swoje umiejętności w zakresie automatyzacji programu Excel za pomocą Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

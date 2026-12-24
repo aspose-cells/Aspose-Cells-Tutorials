@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un segment pour un tableau croisé dynamique dans Aspose.Cells .NET
 
 ## Introduction
@@ -107,11 +101,3 @@ Aspose.Cells est une bibliothèque payante, mais vous pouvez l'essayer gratuitem
 Vous pouvez vérifier le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour plus de détails.
 ### Existe-t-il un moyen d’obtenir du support pour Aspose.Cells ?
 Absolument ! Vous pouvez nous contacter pour obtenir de l'aide sur [Forum d'Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

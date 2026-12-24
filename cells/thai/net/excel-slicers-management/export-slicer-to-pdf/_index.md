@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Slicer ไปยัง PDF โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -73,11 +67,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ รวมถึ
 Aspose.Cells เข้ากันได้กับ .NET Standard ซึ่งหมายความว่าสามารถใช้งานกับการใช้งาน .NET ต่างๆ ได้
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?
 คุณสามารถรับการสนับสนุนผ่านฟอรัม Aspose ที่มีอยู่ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

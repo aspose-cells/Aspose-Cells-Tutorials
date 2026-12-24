@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasındaki Belirli Satırı Koru
 
 ## giriiş
@@ -158,11 +152,3 @@ Hayır, Aspose.Cells bir .NET kütüphanesidir ve kurulduktan sonra çevrimdış
 
 ### Aspose.Cells için desteği nereden alabilirim?  
 Herhangi bir soru veya destek için şu adresi ziyaret edebilirsiniz: [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

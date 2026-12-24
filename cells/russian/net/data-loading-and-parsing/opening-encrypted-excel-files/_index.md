@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие зашифрованных файлов Excel
 
 ## Введение
@@ -87,11 +81,3 @@ Aspose.Cells поддерживает различные форматы, вкл�
 Да, Aspose.Cells совместим с .NET Core и .NET Framework.
 ### Где я могу получить поддержку, если у меня возникнут проблемы?
 Вы можете обратиться за помощью по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9), где пользователи и разработчики обсуждают проблемы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

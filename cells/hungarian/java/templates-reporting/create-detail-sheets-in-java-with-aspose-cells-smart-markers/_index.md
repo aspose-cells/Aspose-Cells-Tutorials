@@ -62,10 +62,6 @@ title: Részletes lapok létrehozása Java-ban az Aspose.Cells okos jelölőkkel
 url: /hu/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Részletes munkalapok létrehozása Java-ban az Aspose.Cells okos jelölőkkel
 
 Ha Java‑alkalmazásban **részletes munkalapokat** kell létrehoznod, ez a bemutató megmutatja, hogyan teheted ezt meg az Aspose.Cells okos jelölőkkel. Egy teljes, futtatható példát láthatsz, amely **java create worksheets**, a **sheet name from field** értéket származtatja, és **process data source** néhány kódsorban.
@@ -255,7 +251,6 @@ public class DuplicateDetailSheets {
             "A
 ```
 
-
 ## Mit érdemes még megtanulni?
 
 A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -263,8 +258,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Dinamikus diagramok létrehozása okos jelölőkkel az Aspose.Cells for Java-ban | Lépésről‑lépésre útmutató](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Excel munkafüzetek létrehozása és egyesítése az Aspose.Cells for Java használatával | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

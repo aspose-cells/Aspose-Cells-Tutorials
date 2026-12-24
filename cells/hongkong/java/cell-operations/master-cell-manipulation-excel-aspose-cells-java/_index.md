@@ -10,12 +10,6 @@ url: /zh-hant/java/cell-operations/master-cell-manipulation-excel-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中剪切儲存格
 
 有效處理大型試算表是每日處理資料的開發人員的一項關鍵任務。在本指南中，您將快速且可靠地學習 **如何剪切儲存格**，協助您在不需手動複製貼上的情況下 **優化大型 Excel** 檔案。
@@ -154,11 +148,3 @@ A: 絕對適合。它提供執行緒安全的操作、廣泛的格式支援，�
 **最後更新：** 2026-03-20  
 **測試環境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

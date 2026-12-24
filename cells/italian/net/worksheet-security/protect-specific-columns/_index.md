@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi colonne specifiche nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -109,12 +103,3 @@ Sì, puoi applicare la protezione alle singole celle modificando lo stile della 
 Sì, puoi scorrere un intervallo di celle o colonne e sbloccarle in modo simile a come abbiamo sbloccato tutte le colonne nel foglio di lavoro.
 ### Posso applicare impostazioni di protezione diverse a colonne diverse?
 Sì, è possibile applicare diverse impostazioni di protezione a colonne o celle diverse utilizzando una combinazione di stili e flag di protezione.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

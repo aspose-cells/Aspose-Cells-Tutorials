@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các tùy chọn in khác trong bảng tính
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Có, nó hỗ trợ nhiều định dạng, bao gồm XLSX, CSV và HTML.
 Bạn có thể xin giấy phép tạm thời từ Aspose [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể nhận được sự trợ giúp từ cộng đồng Aspose trên [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

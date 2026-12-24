@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importando objetos personalizados para células mescladas do Excel com Aspose.Cells para Java
 ## Introdução
 Você já enfrentou o desafio de importar dados com eficiência para arquivos do Excel, principalmente ao lidar com células mescladas? Essa tarefa pode ser assustadora sem as ferramentas certas. Felizmente, com o Aspose.Cells para Java, você pode agilizar esse processo sem esforço. Este guia completo orienta você na importação de objetos personalizados para áreas mescladas em planilhas do Excel usando o Aspose.Cells. Ao dominar essa funcionalidade, você aprimorará suas capacidades de tratamento de dados em aplicativos Java.
@@ -164,12 +157,3 @@ Pronto para ir mais longe? Experimente implementar essas técnicas nos seus proj
 - **Licença temporária:** [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 Agora que você está equipado com o conhecimento e as ferramentas, mergulhe em seus projetos e veja como o Aspose.Cells pode transformar suas capacidades de manipulação de dados!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: วิธีเพิ่มสีคอลัมน์สลับใน 
 url: /th/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มสีคอลัมน์สลับใน Excel ด้วย C#
 
 หากคุณต้องการ **alternating column colors excel** ในรายงานที่สร้างจากแอปพลิเคชันของคุณ คำแนะนำนี้จะแสดงวิธีแก้ไขแบบครบถ้วน คุณจะได้เห็นวิธีสร้างไฟล์ Excel จาก `DataTable` ตั้งค่าสีพื้นหลังของเซลล์แบบ C# และนำ `DataTable` ไปยัง Excel พร้อมใช้สไตล์ที่แตกต่างกันสำหรับแต่ละคอลัมน์
@@ -253,8 +249,3 @@ class Program
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel のコメント テキストの方向をマスターする
 
 データ管理において、プレゼンテーションは非常に重要です。Excelコメント内のテキストの方向を変更することで、読みやすさが向上し、異なる言語環境下でも明瞭性を確保できます。このチュートリアルでは、Aspose.Cells for Javaを使用してコメントのテキストの方向を調整する方法を説明します。アラビア語やヘブライ語などの右から左に記述する言語にも対応しています。
@@ -154,12 +147,3 @@ Aspose.Cells と Java を使用する場合は、次のヒントを考慮して�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells for Java を試して、アプリケーションで Excel ドキュメントを処理する方法を変革しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

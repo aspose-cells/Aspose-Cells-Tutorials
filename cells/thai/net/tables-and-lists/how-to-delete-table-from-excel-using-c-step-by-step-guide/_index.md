@@ -33,10 +33,6 @@ title: วิธีลบตารางจาก Excel ด้วย C# – ค�
 url: /th/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบตารางจาก Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **ลบตารางจาก Excel** ด้วยโปรแกรม คำแนะนำนี้จะแสดงวิธีทำอย่างละเอียดด้วย C# คุณจะได้เห็นตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งโหลดเวิร์กบุ๊ก Excel, ลบตารางแรก, แล้วบันทึกผลลัพธ์ รูปแบบเดียวกันนี้ยังครอบคลุม **read excel file c#** และ **load excel workbook c#** อีกด้วย ทำให้คุณสามารถปรับใช้กับสถานการณ์อัตโนมัติใด ๆ
@@ -243,8 +239,3 @@ Modified workbook saved to YOUR_DIRECTORY\output.xlsx
 - [Read Excel File C# – How to Load Excel Workbook C# Efficiently](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [How to delete rows from an Excel table and change its name in C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

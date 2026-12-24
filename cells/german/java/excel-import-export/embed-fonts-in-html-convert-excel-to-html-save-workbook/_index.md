@@ -51,10 +51,6 @@ title: Schriftarten in HTML einbetten – Excel in HTML konvertieren & Arbeitsma
 url: /de/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten in HTML einbetten – Excel in HTML konvertieren & Arbeitsmappe speichern
 
 Haben Sie jemals **Schriftarten in HTML einbetten** müssen, wenn Sie *Excel in HTML konvertieren*? Vielleicht bauen Sie ein Reporting‑Portal und die Standard‑Webschriftarten reichen nicht aus. Die gute Nachricht ist, dass Sie sich nicht mit dem langweiligen, generischen Aussehen zufriedengeben müssen – Aspose.Cells ermöglicht es Ihnen, die genauen Schriftarten, die Sie in der Tabelle verwendet haben, direkt in die erzeugte HTML‑Datei zu packen.
@@ -234,14 +230,8 @@ Viel Spaß beim Coden und genießen Sie das pixel‑perfekte HTML, das Sie jetzt
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

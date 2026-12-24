@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式設定資料欄位格式
 
 ## 介紹
@@ -119,11 +113,3 @@ workbook.Save(dataDir + "output.xls");
 您有幾個選擇！您可以在 [購買頁面](https://purchase.aspose.com/buy)。或者， [臨時執照](https://purchase.aspose.com/temporary-license/) 也可用。
 ### 如果我遇到問題，可以在哪裡找到支援？
 您可以在他們的 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

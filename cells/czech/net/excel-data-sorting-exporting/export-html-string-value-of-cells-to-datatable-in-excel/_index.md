@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export HTML řetězcových hodnot buněk do DataTable v Excelu
 
 ## Zavedení
@@ -142,11 +136,3 @@ Rozhodně! Můžete si to přizpůsobit `ExportTableOptions` aby vyhovovaly vaš
 
 ### Kde najdu podrobnější dokumentaci k Aspose.Cells?  
 Rozsáhlou dokumentaci najdete [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

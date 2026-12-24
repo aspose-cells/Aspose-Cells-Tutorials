@@ -50,10 +50,6 @@ title: डायनामिक एरे फ़ॉर्मूला के स
 url: /hi/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में डायनामिक एरे फ़ॉर्मूला के साथ Excel वर्कबुक कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिक रूप से **create Excel workbook C#** करने की आवश्यकता है, तो यह गाइड आपको Aspose.Cells का उपयोग करके इसे कैसे करना है, बिल्कुल दिखाता है। आपको एक **dynamic array formula example** भी मिलेगा जो आधुनिक Excel फ़ंक्शन्स जैसे `SORT` के लिए **write Excel formula C#** करने का सबसे अच्छा तरीका दर्शाता है।
@@ -279,8 +275,3 @@ workbook.Calculate(); // call once when ready
 - [C# में नया वर्कबुक बनाएं – फ़ॉर्मूला जोड़ें और Excel फ़ाइल सहेजें](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Aspose.Cells .NET के साथ Excel ऑटोमेशन: वर्कबुक और फ़ॉर्मूला गणनाओं में महारत](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [C# में Excel वर्कबुक बनाएं – Aspose.Cells के साथ पूर्ण गाइड](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

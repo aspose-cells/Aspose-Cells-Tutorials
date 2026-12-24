@@ -44,10 +44,6 @@ title: สร้างสมุดงานใหม่ใน C# – คัด�
 url: /th/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook ใหม่ใน C# – คัดลอก Pivot Table
 
 เคยต้องการ **สร้าง workbook ใหม่** ใน C# เพียงเพื่อย้ายส่วนของข้อมูลที่มี pivot table หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ กระบวนการรายงานคุณอาจดึงแถวไม่กี่แถว หรือคอลัมน์ไม่กี่คอลัมน์ และคาดว่า pivot จะคงอยู่เหมือนเดิม—ไม่มีการอ้างอิงที่ขาดหาย ไม่มีการคำนวณที่หายไป. ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ Aspose.Cells คุณสามารถ **คัดลอก pivot table** ได้, รักษาไว้ให้สมบูรณ์, และแม้กระทั่ง **ส่งออกช่วงที่เลือก** โดยไม่ทำให้สิ่งใดเสียหาย. ด้านล่างคุณจะเห็นตัวอย่างที่สมบูรณ์พร้อมรันที่แสดง **วิธีคัดลอกแถว**, รักษา pivot ไว้, และบันทึกผลลัพธ์เป็น workbook ใหม่ทั้งหมด.
@@ -256,8 +252,3 @@ namespace PivotCopyUtility
 - [สร้าง Pivot Table ใหม่โดยโปรแกรมใน .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [วิธีเปลี่ยนแหล่งข้อมูล Pivot Table ด้วย Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [วิธีจัดการความเข้ากันได้ของ Excel Pivot Table กับ Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

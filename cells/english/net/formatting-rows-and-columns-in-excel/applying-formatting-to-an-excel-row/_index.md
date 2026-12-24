@@ -7,12 +7,6 @@ weight: 11
 url: /net/formatting-rows-and-columns-in-excel/applying-formatting-to-an-excel-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applying Formatting to an Excel Row Programmatically
 
 ## Introduction
@@ -123,12 +117,3 @@ You can loop through multiple rows using a `for` loop and apply the same style t
 Yes, similar to rows, you can access columns using the `Columns` collection and apply styles to them.
 ### Can I use Aspose.Cells with .NET Core applications?  
 Yes, Aspose.Cells is fully compatible with .NET Core, allowing you to use it across different platforms.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

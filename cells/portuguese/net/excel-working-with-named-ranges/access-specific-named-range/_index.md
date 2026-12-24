@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acessar intervalo nomeado específico no Excel
 
 ## Introdução
@@ -67,11 +61,3 @@ Sim, você pode acessar vários intervalos nomeados chamando `GetRangeByName` v�
 Sim, o Aspose.Cells suporta diferentes formatos, incluindo .xls, .xlsx e mais.
 ### Onde posso obter suporte para o Aspose.Cells?  
 Você pode encontrar suporte para Aspose.Cells em [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el ID único de la hoja de trabajo
 
 ## Introducción
@@ -85,11 +79,3 @@ Puede instalarlo mediante el Administrador de paquetes NuGet en Visual Studio. S
 Puede trabajar con varios formatos de Excel, incluidos XLSX, XLS, CSV y más.
 ### ¿Hay una prueba gratuita disponible para Aspose.Cells?
 ¡Sí! Puedes probarlo gratis antes de comprar una licencia. Consulta la versión de prueba gratuita. [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

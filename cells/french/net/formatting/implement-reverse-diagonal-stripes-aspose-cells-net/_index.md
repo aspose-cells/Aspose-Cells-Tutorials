@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment appliquer des bandes diagonales inversées dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -164,11 +157,3 @@ En suivant ce guide, vous avez appris à utiliser Aspose.Cells pour appliquer de
 - **Essai gratuit**: [Obtenez une version d'essai gratuite](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez le [Forums Aspose](https://forum.aspose.com/c/cells/9) pour assistance et discussions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

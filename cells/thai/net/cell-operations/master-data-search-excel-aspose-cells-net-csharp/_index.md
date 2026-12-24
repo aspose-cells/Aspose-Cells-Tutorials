@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การค้นหาข้อมูลอย่างมีประสิทธิภาพใน Excel โดยใช้ Aspose.Cells และ C# สำหรับนักพัฒนา .NET
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การจัดการและค้นหาข้อมูลจำนวนมากอย่างมีประสิทธิภาพอาจเป็นงานที่ท้าทาย ไม่ว่าคุณจะเป็นนักพัฒนาที่สร้างแอปพลิเคชันทางธุรกิจหรือเป็นนักวิเคราะห์ที่จัดการสเปรดชีต ความสามารถในการค้นหาข้อมูลเฉพาะภายในไฟล์ Excel ได้อย่างรวดเร็วถือเป็นสิ่งที่มีค่าอย่างยิ่ง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET กับ C# เพื่อค้นหาข้อมูลในไฟล์ Excel อย่างมีประสิทธิภาพ
@@ -157,12 +150,3 @@ A: ใช้ตัวจัดการแพ็คเกจ NuGet เพื่�
 - **สนับสนุน**:เข้าร่วมการสนทนาและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 ใช้พลังของ Aspose.Cells สำหรับ .NET เพื่อเปลี่ยนโฉมความสามารถในการจัดการข้อมูล Excel ของคุณ สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

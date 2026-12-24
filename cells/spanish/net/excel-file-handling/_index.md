@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejo de archivos de Excel
 
 ## Introducción
@@ -43,11 +37,3 @@ Aprenda a cargar solo hojas visibles de archivos de Excel usando Aspose.Cells pa
 
 ### [Crear archivo Excel programáticamente en C# – tutorial](./create-excel-file-programmatically-in-c-tutorial/)
 Aprenda a crear archivos Excel de forma programática en C# usando Aspose.Cells para .NET. Guía paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

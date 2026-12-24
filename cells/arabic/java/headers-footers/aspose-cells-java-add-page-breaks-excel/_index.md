@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة فواصل الصفحات في Excel باستخدام Aspose.Cells لـ Java: دليل شامل
 
 في مجال إدارة البيانات وإعداد التقارير، يُعدّ عرض المعلومات بوضوح أمرًا بالغ الأهمية. غالبًا ما تُصبح جداول البيانات الطويلة غير مُنسقة بشكل صحيح، مما يُصعّب التعامل معها. يتناول هذا البرنامج التعليمي هذا التحدي من خلال شرح كيفية استخدام Aspose.Cells لجافا لإضافة فواصل صفحات أفقية ورأسية في ملفات Excel بكفاءة.
@@ -181,12 +174,3 @@ public class AddVerticalPageBreak {
 - [يدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل الشامل، ستكون على الطريق الصحيح للاستفادة من قوة Aspose.Cells لجافا في مشاريعك المتعلقة بـ Excel. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

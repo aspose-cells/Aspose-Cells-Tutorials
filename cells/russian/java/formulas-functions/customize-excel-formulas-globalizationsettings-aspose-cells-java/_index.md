@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка формул Excel с помощью GlobalizationSettings с использованием Aspose.Cells для Java
 ## Введение
 В современном глобализованном мире программное обеспечение должно легко адаптироваться к различным языкам и регионам. При работе с электронными таблицами в Java с использованием Aspose.Cells вы можете столкнуться с необходимостью сопоставления названий формул с требованиями локализации. Это руководство проведет вас через настройку формул Excel путем внедрения `GlobalizationSettings` в Aspose.Cells для Java.
@@ -147,11 +140,3 @@ public class WorkbookFormulaLocalization {
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 Воспользуйтесь этими ресурсами, чтобы еще больше улучшить свои навыки понимания и внедрения с Aspose.Cells для Java. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

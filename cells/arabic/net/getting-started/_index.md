@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # البدء باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -65,12 +58,3 @@
 
 ### [إعداد الدلائل وإنشاء المصنفات باستخدام Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 تعلّم كيفية هيكلة مجلدات مشروعك بشكل صحيح وإنشاء مصنفات Excel برمجيًا باستخدام Aspose.Cells لـ .NET. يوضح هذا البرنامج التعليمي أفضل الممارسات لتنظيم الملفات وإدارة المصنفات في تطبيقات .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

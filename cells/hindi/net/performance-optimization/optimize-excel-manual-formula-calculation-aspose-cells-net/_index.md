@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके मैन्युअल फ़ॉर्मूला गणना के साथ Excel को अनुकूलित करें
 
 ## परिचय
@@ -155,11 +148,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस ट्यूटोरियल का उद्देश्य Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं को अनुकूलित करने के लिए एक ठोस आधार प्रदान करना है, जिससे आप अपने अनुप्रयोगों के प्रदर्शन और कार्यक्षमता को बढ़ाने में सक्षम हो सकें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výukové programy pro záhlaví a zápatí v Excelu pro Aspose.Cells v Javě
 
 Zvládněte rozvržení stránky a nastavení tisku s našimi podrobnými tutoriály Aspose.Cells pro záhlaví a zápatí v Javě. Tyto praktické průvodce ukazují, jak vytvářet profesionální dokumenty Excel připravené k tisku konfigurací orientace stránky, okrajů, možností škálování a vlastních záhlaví a zápatí. Každý tutoriál obsahuje funkční příklady kódu Java, které ukazují, jak implementovat konzistentní stránkování a rozvržení napříč více listy, a zajistit tak, aby vaše tabulky vypadaly perfektně jak na obrazovce, tak v tisku.
@@ -22,7 +15,6 @@ Zvládněte rozvržení stránky a nastavení tisku s našimi podrobnými tutori
 - Podrobná implementace s kompletními příklady kódu
 - Nejlepší postupy a optimalizační techniky
 - Řešení běžných problémů v záhlavích a zápatích
-
 
 ## Dostupné tutoriály
 
@@ -92,8 +84,6 @@ Naučte se, jak nakonfigurovat soubor Excel pro formát papíru A4 pomocí Aspos
 ### [Nastavení hlavní velikosti papíru v Aspose.Cells Java: Snadná konfigurace záhlaví a zápatí](./set-paper-size-aspose-cells-java-guide/)
 Naučte se, jak nastavit a načíst velikosti papíru, jako jsou A4, A3, A2 a Letter, pomocí Aspose.Cells pro Javu. Tato příručka zahrnuje vše od nastavení až po pokročilé konfigurace.
 
-
-
 ## Další zdroje
 
 - [Dokumentace k Aspose.Cells pro Javu](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Naučte se, jak nastavit a načíst velikosti papíru, jako jsou A4, A3, A2 a Le
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java/)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผ่นงานคัดลอก Excel
 
 ## การแนะนำ
@@ -47,11 +41,3 @@ Aspose.Cells สำหรับ .NET นำเสนอฟังก์ชัน�
 - [วิธีคัดลอกแผ่นงานใน C# ด้วย Aspose.Cells – คู่มือฉบับสมบูรณ์](./how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/) | เรียนรู้ขั้นตอนการคัดลอกแผ่นงานใน C# ด้วย Aspose.Cells อย่างละเอียด พร้อมตัวอย่างโค้ดที่ทำตามได้ง่าย
 - [คัดลอกสมุดงานใน C# – ส่งออกตารางไปยังแผ่นงานอื่น](./copy-workbook-in-c-export-table-to-another-worksheet/) | เรียนรู้วิธีคัดลอกสมุดงานและส่งออกตารางไปยังแผ่นงานอื่นใน Excel ด้วย Aspose.Cells สำหรับ .NET
 - [สร้างแผ่นงานรายละเอียดซ้ำใน Excel ด้วย C#](./create-duplicated-detail-sheets-in-excel-using-c/) | เรียนรู้วิธีสร้างแผ่นงานรายละเอียดซ้ำใน Excel ด้วย C# และ Aspose.Cells อย่างละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

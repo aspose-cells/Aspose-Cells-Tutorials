@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar filas y columnas en Aspose.Cells .NET
 
 ## Introducción
@@ -108,11 +102,3 @@ Aspose.Cells admite diversos formatos, como XLS, XLSX, CSV y muchos más. Puede 
 Puedes mostrar varias filas en un bucle, especificando diferentes alturas según sea necesario. Solo recuerda ajustar los índices de fila en el bucle.
 ### ¿Qué debo hacer si encuentro un error al trabajar con archivos de Excel?  
 Si tiene algún problema, consulte el mensaje de error para obtener pistas. También puede buscar ayuda en el foro de soporte de Aspose para solucionarlo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Come rimuovere l'autofiltro dalla tabella e gestire attività avanzate de
 url: /it/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come rimuovere l'autofiltro da una tabella e gestire attività avanzate di cartella di lavoro in C#
 
 Se hai bisogno di **rimuovere l'autofiltro da una tabella** in un file Excel, questa guida mostra i passaggi esatti usando Aspose.Cells per .NET. Vedrai anche come **copiare un intervallo in una cartella di lavoro**, **esportare grafici in PowerPoint** e **salvare la cartella di lavoro come pptx** mantenendo le forme modificabili. Il codice completo, eseguibile, è incluso così da poterlo inserire direttamente nel tuo progetto e vedere subito i risultati.
@@ -240,14 +236,8 @@ Sentiti libero di adattare percorsi, indici dei fogli e payload JSON per adeguar
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che approfondiscono le tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [How to remove autofilter from table in Excel using Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [How to copy range from Excel and export it to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseren van Excel-afdrukgebieden met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -186,11 +179,3 @@ Voor meer informatie en ondersteuning kunt u de volgende bronnen raadplegen:
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
 
 Begin uw reis om Excel-verwerking te automatiseren met Aspose.Cells en transformeer de manier waarop u met gegevens omgaat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

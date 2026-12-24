@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel nyomtatási beállítások elsajátítása az Aspose.Cells .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -215,11 +208,3 @@ V: Igen, egyszerűen nyissa meg a kívánt munkalapot, és alkalmazza a nyomtat�
 
 **K: Hogyan kezelhetek nagyméretű Excel fájlokat az Aspose.Cells segítségével?**
 A: Bontsa le a feldolgozási feladatokat, vagy növelje a rendszer erőforrásait a nagyobb fájlok hatékony kezelése érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

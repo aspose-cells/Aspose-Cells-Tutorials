@@ -55,10 +55,6 @@ title: Hogyan exportáljunk xlsx-et html-be fagyasztott panelek használatával 
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk xlsx-et html-be befagyasztott panelek használatával C#-ban
 
 Ha **xlsx-et html-be** kell exportálnod, miközben megőrzöd az eredeti befagyasztott paneleket, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megtudod, miért fontos a befagyasztott panelek megőrzése, hogyan konfiguráljuk a mentési beállításokat, és milyen lesz a kapott HTML.
@@ -235,8 +231,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek az ebb
 - [Hogyan exportáljunk Excel-t HTML-be – Befagyasztott panelek megőrzése C#-ban](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Hogyan exportáljunk Excel-t HTML-be rácsvonalakkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Excel exportálása HTML-be az Aspose.Cells for .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

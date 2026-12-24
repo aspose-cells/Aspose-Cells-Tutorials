@@ -24,10 +24,6 @@ title: Pivot tábla másolása C#‑ban – Lépésről lépésre útmutató
 url: /hu/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása C#‑ban – Teljes programozási útmutató
 
 Volt már, hogy **pivot táblát** kellett másolni egy munkafüzet egyik részéről a másikra, de nem tudtad, hogyan tegyed ezt meg anélkül, hogy elveszítenéd a mögöttes adatkapcsolatokat? Nem vagy egyedül. Sok fejlesztő szembesül ezzel a problémával Excel jelentések automatizálásakor, különösen akkor, amikor a pivot egy nagyobb adatblokk része. A jó hír? Az Aspose.Cells segítségével a pivot táblát **pontosan úgy** másolhatod, ahogy megjelenik, és megtanulod, hogyan **excel tartományt másolj**, **excel pivotot duplikálj**, sőt, hogyan **pivotot másolj munkalapra** néhány C#‑sorral.
@@ -236,8 +232,3 @@ Most már tudod, hogyan **másolj pivot táblát** C#‑ban az Aspose.Cells‑sz
 Kísérletezz nyugodtan: változtasd meg a célkoordinátákat, másolj egy teljesen új munkafüzetbe, vagy akár több munkalapon keresztül ciklusba foglald a másolást egy konszolidált jelentés létrehozásához. A lehetőségek végtelenek, és a most megszerzett alapokkal szinte bármilyen Excel‑automatizálási feladatot meg tudsz oldani.
 
 Boldog kódolást, és legyenek a pivotjaid mindig tökéletesen szinkronban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

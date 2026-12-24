@@ -72,10 +72,6 @@ title: Excelで交互に列の色を付ける – フォーマット付きでDat
 url: /ja/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで交互の列カラー – フォーマット付きDataTableインポート
 
 コードを離れずに、Excelエクスポートに視覚的な磨きをかける方法を考えたことはありませんか？**Alternating column colors** は大きなテーブルを読みやすくする簡単な手法で、**import datatable to excel** を行いながら実装できます。このチュートリアルでは、データをワークシートに取り込むだけでなく、列ごとに青緑のフォントパターンを適用する完全な Java ソリューションを順に解説します。
@@ -265,8 +261,3 @@ public class ExcelAlternatingColorsExport {
 - [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

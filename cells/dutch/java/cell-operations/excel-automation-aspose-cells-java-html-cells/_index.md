@@ -28,12 +28,6 @@ Also keep code block placeholders.
 
 Let's produce final translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Werkmap te Maken met Aspose.Cells voor Java: HTML Invoegen in Cellen
 
 ## Introductie
@@ -227,14 +221,6 @@ A: Absoluut. De bibliotheek is pure Java en werkt in elke omgeving waar de JRE b
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

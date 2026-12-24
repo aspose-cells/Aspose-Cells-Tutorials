@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать пользовательский размер бумаги рабочего листа для рендеринга
 
 ## Введение
@@ -145,11 +139,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 
 ### Могу ли я настроить другие аспекты рабочего листа с помощью Aspose.Cells?
 Конечно! Aspose.Cells предлагает надежный набор функций для настройки рабочих листов, включая стили, формулы и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

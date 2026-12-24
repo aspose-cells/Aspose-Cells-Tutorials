@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách Thêm Hình Ảnh Vào Excel Sử Dụng Aspose.Cells Với Java
 
 ## Giới thiệu
@@ -186,12 +179,3 @@ A: Triển khai các khối try-catch xung quanh mã của bạn và tham khảo
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn và xem bạn có thể tiết kiệm được bao nhiêu thời gian bằng cách tự động chèn hình ảnh vào tệp Excel bằng Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nalezení maximálního počtu řádků a sloupců podporovaných formáty XLS a XLSX
 
 ## Zavedení
@@ -86,12 +80,3 @@ Maximální počet řádků podporovaných formátem XLSX (Excel 2007 a novějš
 Maximální počet sloupců podporovaných formátem XLSX (Excel 2007 a novější) je 16 384.
 ### Mohu použít knihovnu Aspose.Cells pro .NET pro práci s jinými formáty souborů aplikace Excel?
 Ano, knihovna Aspose.Cells pro .NET podporuje širokou škálu formátů souborů aplikace Excel, včetně XLS, XLSX, ODS a dalších. Můžete si prohlédnout [dokumentace](https://reference.aspose.com/cells/net/) seznámit se s dostupnými funkcemi a možnostmi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

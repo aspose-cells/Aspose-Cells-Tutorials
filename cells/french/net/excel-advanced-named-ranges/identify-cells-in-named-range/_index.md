@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifier les cellules dans une plage nommée dans Excel
 
 ## Introduction
@@ -135,11 +129,3 @@ Bien que cela ne soit pas obligatoire, avoir des connaissances de base en C# ou 
 
 ### Où puis-je trouver plus d'informations sur Aspose.Cells ?
 Vérifiez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides complets et des références API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

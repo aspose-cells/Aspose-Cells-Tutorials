@@ -20,10 +20,6 @@ title: Dinamikus munkalapok létrehozása okos jelölőkkel az Aspose.Cells-ben
 url: /hu/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus munkalapok létrehozása okos jelölőkkel az Aspose.Cells-ben
 
 Gondolkodtál már azon, hogyan **hozhatsz létre dinamikus munkalapokat**, amelyek automatikusan bővülnek az adataid alapján? Lehet, hogy egy statikus Excel sablont néztél, és azt gondoltad: „Biztos van egy okosabb megoldás.” A jó hír, hogy **dinamikus munkalapokat** pillanatok alatt létrehozhatsz a **smart markers aspose.cells** kihasználásával.  
@@ -241,8 +237,3 @@ A program futtatása egy `Output\DynamicReport.xlsx` fájlt hoz létre, amely mi
 Most már van egy átfogó, végponttól végpontig tartó recept a **dinamikus munkalapok** létrehozásához az Aspose.Cells okos jelölőivel. Az adatforrás előkészítésével, egy jelölőkkel teli sablon betöltésével, a `SmartMarkerOptions` finomhangolásával és a processzor meghívásával a könyvtárra bízhatod a nehéz feladatok elvégzését.  
 
 From here
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

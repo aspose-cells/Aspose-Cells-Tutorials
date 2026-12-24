@@ -35,10 +35,6 @@ title: Excel'de yazdırma alanını nasıl ayarlayıp PNG olarak dışa aktarıl
 url: /tr/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yazdırma Alanını Nasıl Ayarlarsınız ve PNG Olarak Dışa Aktarırsınız
 
 Bir görüntü oluşturmadan önce **set print area excel** yapmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Ayrıca belirli bir aralıktan **how to export png** dosyalarını, **save range as image** ve **add picture to worksheet** tek bir tekrarlanabilir iş akışında nasıl yapacağınızı öğreneceksiniz.
@@ -196,8 +192,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Excel'de Yazdırma Alanını Ayarlayın ve PowerPoint'e Dışa Aktarın – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Aspose.Cells Java ile Excel Yazdırma Alanını HTML'e Dışa Aktarın](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Aspose.Cells for .NET Kullanarak Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

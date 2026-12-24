@@ -44,10 +44,6 @@ title: تعيين اسم للخلية في إكسل باستخدام جافا �
 url: /ar/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين اسم للخلية في Excel باستخدام Java – دليل كامل
 
 هل تساءلت يومًا كيف **assign name to cell** في ورقة عمل Excel دون فتح الواجهة الرسومية؟ لست وحدك. يحتاج العديد من المطورين إلى طريقة برمجية لتوسيم خلية واحدة بحيث يمكن للصيغ والكود الآخر الإشارة إليها بمعرف سهل. في هذا الدرس سنستعرض حلًا نظيفًا بلغة Java لا يقتصر فقط على تعيين اسم للخلية بل يوضح لك أيضًا **add named range Excel**، **create named cell**، وأخيرًا **save workbook as XLSX**.
@@ -215,8 +211,3 @@ public class NamedCellDemo {
 - [كيفية تحويل أسماء خلايا Excel إلى مؤشرات باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [إتقان معالجة خلايا المصنف مع Aspose.Cells في Java: دليل كامل لأتمتة Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [تكرار مصنفات Excel والخلايا باستخدام Aspose.Cells Java: دليل المطور](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

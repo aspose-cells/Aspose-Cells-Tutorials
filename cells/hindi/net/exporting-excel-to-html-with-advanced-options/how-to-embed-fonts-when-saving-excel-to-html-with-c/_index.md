@@ -71,10 +71,6 @@ title: C# के साथ Excel को HTML में सहेजते सम
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में सेव करते समय फ़ॉन्ट एम्बेड कैसे करें (C#)
 
 Excel वर्कबुक को HTML में सेव करते समय फ़ॉन्ट एम्बेड करना एक सामान्य आवश्यकता है ताकि आपके स्प्रेडशीट का लुक सभी ब्राउज़र में समान रहे। यदि आपको Excel को HTML में एक्सपोर्ट करते समय मूल फ़ॉन्ट बनाए रखने हैं, तो यह गाइड एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है।
@@ -278,8 +274,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to embed fonts when exporting Excel to HTML with C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [How to embed fonts when exporting Excel to HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [How to use wrapcols and embed fonts saving Excel to HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Convert excel column to string in Java – 匯出指南
 url: /zh-hant/java/cell-operations/convert-cell-to-string-in-java-complete-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中將 Excel 欄位轉換為字串 – 匯出指南
 
 在使用 Java 處理 Excel 檔案時，是否曾需要 **convert excel column to string**？這是一個常見的問題——尤其是當來源資料包含您想要完整保留的數字，例如 ID 或科學記號。在本教學中，我們將示範一個實作方案，不僅能強制儲存格的值以字串形式儲存，還會說明 **how to export excel cell as text**，並使用自訂設定（例如科學記號）來完成匯出。
@@ -279,10 +275,3 @@ A: 完全可以。先在工作簿中設定條件格式，匯出時格式會被�
 - [使用 Aspose.Cells Java 轉換 Excel 儲存格列與欄索引](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 將 Excel 轉換為文字：完整指南](/cells/java/workbook-operations/convert-excel-text-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 將索引轉換為儲存格名稱](/cells/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Change HTML Link Targets Using Aspose.Cells in Java: A Comprehensive Guide
 
 ## Introduction
@@ -203,12 +196,3 @@ Try implementing this solution in your projects today and see how it improves yo
 - **Free Trial:** [Try Aspose.Cells for Free](https://releases.aspose.com/cells/java/)
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

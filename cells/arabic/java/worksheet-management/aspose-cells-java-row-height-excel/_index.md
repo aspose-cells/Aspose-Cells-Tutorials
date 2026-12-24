@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة ضبط ارتفاع الصفوف في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -189,11 +182,3 @@ workbook.save(outDir + "SettingHeightOfRow_out.xls");
 - **خيارات الشراء**:ابحث عن تفاصيل الترخيص في [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:جرب Aspose.Cells مع النسخة التجريبية المجانية المتوفرة [هنا](https://releases.aspose.com/cells/java/).
 - **منتديات الدعم**:انضم إلى المناقشات واطرح الأسئلة في [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

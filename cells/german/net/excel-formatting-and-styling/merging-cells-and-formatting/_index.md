@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zusammenführen von Zellen und Formatieren in Excel
 
 ## Einführung
@@ -95,11 +89,3 @@ Ja! Sie können eine kostenlose Testversion erhalten von [Hier](https://releases
 Sie finden Unterstützung auf der Aspose [Support-Forum](https://forum.aspose.com/c/cells/9).
 ### Gibt es eine temporäre Lizenz für Aspose.Cells?
 Ja, Sie können eine vorübergehende Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

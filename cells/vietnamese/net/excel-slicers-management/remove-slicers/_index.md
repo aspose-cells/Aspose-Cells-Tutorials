@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Slicer trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -101,11 +95,3 @@ Chắc chắn rồi! Aspose.Cells cho phép bạn làm việc với nhiều đ�
 Aspose.Cells cung cấp một [dùng thử miễn phí](https://releases.aspose.com/) phiên bản này, nhưng bạn sẽ cần giấy phép trả phí để có đầy đủ chức năng.
 ### Tôi có thể sử dụng Aspose.Cells với các ứng dụng .NET Core không?
 Có, Aspose.Cells hỗ trợ .NET Core, do đó bạn có thể sử dụng nó với các dự án .NET Core của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

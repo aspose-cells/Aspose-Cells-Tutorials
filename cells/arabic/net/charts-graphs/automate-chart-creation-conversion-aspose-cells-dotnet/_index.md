@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة إنشاء المخططات وتحويلها في .NET باستخدام Aspose.Cells
 ## المخططات والرسوم البيانية
 رابط تحسين محرك البحث الحالي: automate-chart-creation-conversion-aspose-cells-dotnet
@@ -150,11 +143,3 @@ chart.ToImage(outputPath, ImageFormat.Emf);
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/cells/9)
 
 انطلق في رحلتك لتبسيط إنشاء المخططات وتحويلها في تطبيقات .NET مع Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

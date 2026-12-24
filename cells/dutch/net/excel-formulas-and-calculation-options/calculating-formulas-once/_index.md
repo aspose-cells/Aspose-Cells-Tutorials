@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formules eenmalig programmatisch berekenen in Excel
 
 ## Invoering
@@ -97,11 +91,3 @@ Ja, u kunt specifieke formules berekenen door te mikken op specifieke cellen of 
 Aspose.Cells ondersteunt een breed scala aan bestandsindelingen, waaronder XLS, XLSX, CSV en nog veel meer.
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/cells/9) waar u vragen kunt stellen en antwoorden van de community kunt vinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

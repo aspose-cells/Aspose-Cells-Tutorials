@@ -55,10 +55,6 @@ title: ग्रिड में टेक्स्टबॉक्स फ़ॉ�
 url: /hi/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रिड में टेक्स्टबॉक्स फ़ॉन्ट बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी **डेटा ग्रिड** के अंदर टेक्स्टबॉक्स फ़ॉन्ट बदलना पड़ा लेकिन सही प्रॉपर्टी नहीं पता थी? आप अकेले नहीं हैं—बहुत से डेवलपर्स को एडिटेबल टेबल या डैशबोर्ड बनाते समय यही समस्या आती है। इस ट्यूटोरियल में हम बिल्कुल वही दिखाएंगे कि कैसे टेक्स्टबॉक्स फ़ॉन्ट बदलें, प्रोग्रामेटिकली उसका रंग सेट करें, और यहाँ तक कि फ़ॉन्ट साइज को सेल‑दर‑सेल समायोजित करें।
@@ -292,8 +288,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

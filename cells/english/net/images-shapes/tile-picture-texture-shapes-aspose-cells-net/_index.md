@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Tile a Picture as Texture Inside Shapes Using Aspose.Cells .NET
 
 ## Introduction
@@ -155,11 +148,3 @@ In this tutorial, we explored how to use Aspose.Cells for .NET to tile a picture
 - **Purchase License:** [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial and Temporary License:** [Try Free or Obtain a Temporary License](https://releases.aspose.com/cells/net/)
 - **Support Forum:** [Aspose.Cells Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

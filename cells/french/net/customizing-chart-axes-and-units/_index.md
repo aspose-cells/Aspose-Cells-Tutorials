@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation des axes et des unités du graphique
 
 ## Introduction
@@ -33,11 +27,3 @@ Maintenant que vous maîtrisez la gestion des unités automatiques, il est temps
 Apprenez à gérer les unités automatiques des axes de graphiques dans Excel comme un pro grâce à Aspose.Cells pour .NET ! Tutoriel étape par étape inclus.
 ### [Lire les étiquettes des axes après le calcul du graphique](./read-axis-labels-after-calculating-chart/)
 Libérez votre potentiel avec Aspose.Cells pour .NET. Apprenez à lire facilement les étiquettes des axes des graphiques grâce à notre guide détaillé.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

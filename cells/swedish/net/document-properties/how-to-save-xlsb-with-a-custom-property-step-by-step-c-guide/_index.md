@@ -24,10 +24,6 @@ title: Så sparar du XLSB med en anpassad egenskap – Steg‑för‑steg C#‑g
 url: /sv/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar XLSB med en anpassad egenskap – Komplett C#‑handledning
 
 Har du någonsin funderat **hur man sparar XLSB** efter att du har bifogat en metadata‑bit till bladet? Kanske bygger du en finansiell instrumentpanel och behöver märka varje kalkylblad med sin avdelning, eller så vill du helt enkelt bädda in extra information som inte är en del av celldata. Kort sagt, du måste **öppna en XLSB‑fil**, **skapa en anpassad egenskap**, och sedan **spara arbetsboken** utan att förstöra det binära formatet.
@@ -239,11 +235,4 @@ Redo för nästa utmaning? Prova att enumerera alla befintliga anpassade egenska
 
 Om du tyckte att den här handledningen var hjälpsam, ge den en tumme upp, dela den med kollegor, eller lämna en kommentar nedan med ditt eget användningsfall. Happy coding, och må dina kalkylblad alltid vara välannoterade!  
 
-
-
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

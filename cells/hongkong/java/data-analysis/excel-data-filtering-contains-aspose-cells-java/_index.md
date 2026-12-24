@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 實作包含 Excel 資料過濾
 
 ## 介紹
@@ -197,11 +190,3 @@ A5：訪問 [Aspose 臨時許可證頁面](https://purchase.aspose.com/temporary
 - **支援**：獲取協助 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
 
 透過這份全面的指南，您可以在專案中有效地實作 Aspose.Cells for Java。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

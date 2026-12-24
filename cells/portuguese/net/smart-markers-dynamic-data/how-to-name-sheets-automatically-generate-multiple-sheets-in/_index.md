@@ -22,10 +22,6 @@ title: Como nomear planilhas automaticamente – Gerar múltiplas planilhas em C
 url: /pt/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Nomear Planilhas Automaticamente – Gerar Múltiplas Planilhas em C#
 
 Já se perguntou **como nomear planilhas** em uma pasta de trabalho do Excel sem precisar clicar em “Renomear” manualmente toda vez? Você não está sozinho. Em muitos cenários de relatório você acaba com dezenas de planilhas de detalhe que precisam de nomes sistemáticos, e fazer isso à mão é um pesadelo.  
@@ -236,8 +232,3 @@ Agora você sabe **como nomear planilhas** em uma pasta de trabalho C#, como **g
 Qual o próximo passo? Experimente trocar a fonte de dados por uma consulta ao banco de dados, teste formatos de sufixo personalizados ou encadeie múltiplos grupos de SmartMarker para um motor de relatório completo. O céu é o limite quando você deixa a biblioteca cuidar do trabalho repetitivo de nomeação.
 
 Se este guia foi útil, dê uma estrela no GitHub, compartilhe com a equipe ou deixe um comentário abaixo com seus próprios truques de nomeação. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Buat Tabel Excel di C# – Panduan Langkah demi Langkah
 url: /id/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Tabel Excel di C# – Panduan Langkah‑per‑Langkah
 
 Pernah membutuhkan untuk **create Excel table** secara programatis menggunakan C#? Membuat tabel Excel bisa menjadi mudah ketika Anda mengetahui langkah‑langkah yang tepat. Dalam tutorial ini kami akan membahas contoh lengkap yang dapat dijalankan yang menunjukkan **how to add table**, **define table range**, **hide table header**, dan bahkan **disable table filter** – semuanya tanpa meninggalkan IDE Anda.
@@ -228,8 +224,3 @@ Kami baru saja membahas semua yang Anda perlukan untuk **create Excel table** di
 Selanjutnya, Anda mungkin ingin mengeksplorasi **how to add table** dengan data dinamis, menerapkan gaya khusus, atau mengekspor workbook yang sama ke PDF. Setiap topik tersebut dibangun di atas fondasi yang baru saja Anda kuasai, jadi silakan bereksperimen dan sesuaikan potongan kode ini dengan proyek Anda sendiri.
 
 Ada variasi yang ingin Anda bagikan? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

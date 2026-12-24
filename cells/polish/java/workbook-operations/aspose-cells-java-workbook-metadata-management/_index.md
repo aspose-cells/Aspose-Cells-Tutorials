@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania metadanymi skoroszytu w Javie z Aspose.Cells
 
 ## Wstęp
@@ -179,11 +172,3 @@ A5: Wizyta [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uz
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego, aby sprawdzić możliwości pakietu Aspose.Cells.
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję w celu przeprowadzenia dogłębnej oceny.
 - **Wsparcie:** Uzyskaj dostęp do wsparcia społeczności i profesjonalistów poprzez [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

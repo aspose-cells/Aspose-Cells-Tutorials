@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela upp paneler i arbetsblad
 
 ## Introduktion
@@ -114,11 +108,3 @@ Ja, den `Split()` Metoden fungerar för både XLS- och XLSX-format.
 
 ### Kan jag använda Aspose.Cells utan licens?  
 Ja, men det har sina begränsningar. För en fullständig upplevelse är det bäst att använda en [tillfällig](https://purchase.aspose.com/tempellerary-license/) or [betald licens](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

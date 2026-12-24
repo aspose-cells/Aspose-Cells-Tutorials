@@ -62,10 +62,6 @@ title: How to Render Gridjs – Step‑by‑Step Guide for Dynamic Tables
 url: /python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render Gridjs – Step‑by‑Step Guide for Dynamic Tables
 
 Ever wondered **how to render Gridjs** on a plain HTML page without pulling in a heavyweight framework? You’re not alone. Many developers need a lightweight, sortable table that can be fed data from a JSON file, and Gridjs makes that a piece of cake. In this tutorial we’ll walk through every line you need, from loading the Gridjs library CDN to lazily fetching a configuration JSON and finally calling the render method.
@@ -293,17 +289,10 @@ What’s next? Try adding:
 
 Feel free to experiment, and if you hit any snags, drop a comment below. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

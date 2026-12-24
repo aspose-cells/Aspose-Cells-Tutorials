@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε σελιδοδείκτες PDF με επώνυμους προορισμούς χρησιμοποιώντας το Aspose.Cells .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -183,11 +176,3 @@ A5: Απολύτως! Μπορείτε να κάνετε επανάληψη σε
 - **Αγορά & Δωρεάν Δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή ή αγοράστε άδειες χρήσης στο [Αγορά Aspose](https://purchase.aspose.com/buy) και [Δωρεάν Δοκιμές](https://releases.aspose.com/cells/net/).
 - **Αίτηση Προσωρινής Άδειας:** Αποκτήστε προσωρινή πρόσβαση σε όλες τις λειτουργίες υποβάλλοντας αίτηση για άδεια χρήσης [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Φόρουμ υποστήριξης:** Αλληλεπιδράστε με την κοινότητα ή ζητήστε βοήθεια [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

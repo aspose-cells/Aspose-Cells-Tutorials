@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása: Munkafüzet létrehozása és lista hozzáadása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -207,12 +200,3 @@ Készen állsz mélyebbre merülni? Próbáld meg alkalmazni ezeket a koncepció
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Excel automatizálás elsajátításának útját még ma az Aspose.Cells for .NET segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือการสร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -165,11 +158,3 @@ A: แน่นอน! ปรับแต่งรูปแบบตัวเล
 - **ซื้อ:** สนใจใบอนุญาตเต็มรูปแบบหรือไม่? เยี่ยมชม [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวเพื่อการประเมินผลขยายเวลาได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

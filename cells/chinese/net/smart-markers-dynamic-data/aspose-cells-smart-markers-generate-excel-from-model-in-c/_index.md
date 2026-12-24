@@ -49,10 +49,6 @@ title: Aspose Cells 智能标记：在 C# 中从模型生成 Excel
 url: /zh/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers：使用 C# 从模型生成 Excel
 
 有没有想过 **aspose cells smart markers** 能把一个普通的 C# 对象转换成完整填充的 Excel 工作簿？你并不是唯一有此疑问的人。当你需要快速 *c# generate excel file*——比如月度报告或员工名册——smart markers 就是那种能让你摆脱无尽循环和逐单元格赋值的秘密武器。
@@ -292,8 +288,3 @@ Aspose.Cells 以流式方式处理 smart markers，即使是数万行也能高�
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

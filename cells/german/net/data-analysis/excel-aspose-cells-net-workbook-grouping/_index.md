@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master-Arbeitsmappengruppierung und -zusammenfassung in Excel mit Aspose.Cells .NET
 
 Excel ist ein unverzichtbares Werkzeug für die Datenanalyse, doch die Verwaltung großer Datensätze kann eine Herausforderung sein. Mit Aspose.Cells für .NET können Sie mühelos Arbeitsmappen initialisieren, Zeilen und Spalten gruppieren, Zusammenfassungsspalten festlegen und Ihre Dateien effizient speichern. Diese Anleitung führt Sie durch diese Funktionen und verbessert Ihre Excel-Dateiverwaltung.
@@ -193,11 +186,3 @@ Bereit, Ihre Excel-Kenntnisse auf das nächste Level zu bringen? Versuchen Sie n
 ---
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, die Excel-Dateibearbeitung mit Aspose.Cells für .NET zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

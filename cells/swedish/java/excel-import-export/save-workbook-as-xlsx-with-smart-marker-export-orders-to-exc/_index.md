@@ -51,10 +51,6 @@ title: Spara arbetsbok som XLSX med Smart Marker – Exportera beställningar ti
 url: /sv/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara arbetsbok som XLSX med Smart Marker – Exportera beställningar till Excel
 
 Har du någonsin behövt **save workbook as xlsx** men varit osäker på hur du omvandlar en samling beställningar till snygga Excel‑ark? Du är inte ensam. I många rapporteringsscenarier finns data i objekt, och du vill ha ett polerat kalkylblad utan att manuellt skapa rader och kolumner.  
@@ -306,8 +302,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

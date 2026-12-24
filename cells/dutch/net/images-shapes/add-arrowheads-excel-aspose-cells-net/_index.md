@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pijlpunten toevoegen in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -192,11 +185,3 @@ Volgende stappen? Experimenteer met verschillende lijnconfiguraties en integreer
 - **Licentie kopen**: Verwerf uw volledige licentie voor commercieel gebruik [hier](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Download een tijdelijke versie om functies te testen op [Aspose gratis proefperiode](https://releases.aspose.com/cells/net/).
 - **Steun**: Voor vragen kunt u terecht op het Aspose communityforum op [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Tworzenie instancji i konfigurowanie skoroszytów programu Excel na potrzeby ustawień strony
 
 ## Wstęp
@@ -203,11 +196,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, rozważ zapoznanie się z 
 - **Pobierać:** Pobierz najnowszą wersję z [Strona pobierania Aspose](https://releases.aspose.com/cells/java/).
 - **Zakup:** Nabywaj licencje bezpośrednio przez [Portal zakupowy Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Wypróbuj funkcje, korzystając z bezpłatnej wersji próbnej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

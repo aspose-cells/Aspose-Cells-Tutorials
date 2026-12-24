@@ -7,12 +7,6 @@ weight: 25
 url: /net/creating-and-configuring-pivot-tables/saving-in-ods-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saving Pivot Table in ODS Format Programmatically in .NET
 
 ## Introduction
@@ -133,11 +127,3 @@ It supports numerous formats, including XLSX, XLS, ODS, PDF, and many others.
 You can find help on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### Is there a temporary license available?
 Yes, you can apply for a temporary license through the Aspose site [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

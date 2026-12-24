@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ile Excel Çalışma Kitaplarınızı Güvence Altına Alın
 
 ## Aspose.Cells Java Kullanarak Yazarı Olan Bir Çalışma Kitabı Nasıl Oluşturulur ve Yazma-Koruma Altına Alınır
@@ -134,11 +127,3 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak bir Excel çalışma
 - [Lisans Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

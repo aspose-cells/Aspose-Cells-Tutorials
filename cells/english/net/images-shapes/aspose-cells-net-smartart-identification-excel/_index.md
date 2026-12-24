@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Identify SmartArt in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -161,12 +154,3 @@ We encourage you to implement this solution and see how it can optimize your wor
 - **Temporary License:** [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 
 We hope this tutorial has been helpful. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

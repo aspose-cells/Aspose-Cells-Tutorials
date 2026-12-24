@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man extraherar bilder från Excel med Aspose.Cells Java: En utvecklarguide
 
 ## Introduktion
@@ -165,12 +158,3 @@ Du kan manipulera bilden ytterligare med hjälp av Javas inbyggda bildbibliotek 
 - **Köpa**: [Köp Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens**: [Nedladdning och licensiering](https://releases.aspose.com/cells/java/) / [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

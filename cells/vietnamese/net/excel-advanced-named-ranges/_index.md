@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các thao tác nâng cao với phạm vi được đặt tên trong Excel
 
 ## Giới thiệu
@@ -46,11 +40,3 @@ Hướng dẫn tạo workbook Excel bằng C#, thêm phạm vi được đặt t
 Hướng dẫn cách gán tên cho bảng Excel và ngăn ngừa xung đột tên bằng Aspose.Cells cho .NET.
 ### [Cách đổi tên Excel trong C# và tránh xung đột tên bảng](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Hướng dẫn chi tiết cách đổi tên phạm vi trong Excel bằng C# và ngăn ngừa xung đột tên bảng với Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

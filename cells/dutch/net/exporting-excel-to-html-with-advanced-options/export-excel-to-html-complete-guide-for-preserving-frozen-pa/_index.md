@@ -72,10 +72,6 @@ title: Excel exporteren naar HTML – Complete gids voor het behouden van bevror
 url: /nl/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel naar HTML exporteren – Complete gids voor het behouden van bevroren panelen
 
 Heb je ooit **Excel naar HTML exporteren** moeten, maar was je bang dat je bevroren rijen zouden verdwijnen in de browser? Je bent niet de enige. In veel rapportagedashboards blijven die bovenste koprijen zichtbaar terwijl je scrolt, en het verlies van dat gedrag maakt de UI gebroken. Het goede nieuws? Met een paar regels C# kun je **xlsx naar HTML converteren**, die bevroren panelen behouden, en eindigen met een schoon, browser‑klaar bestand.
@@ -311,8 +307,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel naar HTML exporteren in .NET met Aspose.Cells: Een stap‑voor‑stap gids](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [Hoe Excel naar HTML exporteren met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Hoe vergelijkbare randstijlen van Excel naar HTML exporteren met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

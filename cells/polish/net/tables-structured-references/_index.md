@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabele i odwołania strukturalne w programie Excel
 
 Tabele i strukturalne odwołania to potężne funkcje programu Excel, które przekształcają surowe dane w uporządkowane, dynamiczne i łatwe w zarządzaniu informacje. Aspose.Cells for .NET umożliwia programistom automatyzację złożonych operacji tabelarycznych, tworzenie dynamicznych zakresów nazwanych i wdrażanie zaawansowanych strategii zarządzania danymi. Te samouczki przeprowadzą Cię przez wykorzystanie strukturalnych odwołań w celu ulepszenia analizy danych, raportowania i przepływów pracy Business Intelligence. Dowiedz się, jak programowo tworzyć, stylizować i manipulować tabelami programu Excel, wdrażać niestandardowe zakresy danych i odblokować pełny potencjał możliwości organizacji danych programu Excel przy minimalnym wysiłku kodowania.    
@@ -40,13 +34,3 @@ Dowiedz się, jak wdrażać i optymalizować niestandardowe tabele danych w prog
 
 ### [Jak pobrać wyniki tabeli zapytań za pomocą Aspose.Cells dla .NET: kompleksowy przewodnik](./retrieve-query-table-results-aspose-cells-net)
 Dowiedz się, jak efektywnie pobierać wyniki tabeli zapytań z plików Excela przy użyciu Aspose.Cells dla platformy .NET, korzystając z tego kompleksowego przewodnika.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

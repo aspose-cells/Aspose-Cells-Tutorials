@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat ovládací prvky tlačítka v Excelu pomocí Aspose.Cells pro .NET
 
 V dnešním světě založeném na datech může automatizace úkolů v excelových tabulkách výrazně zvýšit produktivitu. Tento tutoriál vás provede integrací dynamických ovládacích prvků tlačítek do excelových tabulek pomocí Aspose.Cells pro .NET s C#. Dodržením těchto kroků budete moci zefektivnit pracovní postupy přímo v excelových souborech.
@@ -165,11 +158,3 @@ Jste připraveni to vyzkoušet? Implementujte tyto techniky ve svých projektech
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

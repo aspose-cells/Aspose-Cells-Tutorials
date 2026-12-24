@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cálculo de fórmulas en Excel mediante programación
 
 ## Introducción
@@ -118,11 +112,3 @@ Aspose.Cells para .NET es una biblioteca que permite a los desarrolladores manip
 Sí, Aspose.Cells le permite cargar archivos Excel existentes y modificarlos según sea necesario.
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells para .NET?
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

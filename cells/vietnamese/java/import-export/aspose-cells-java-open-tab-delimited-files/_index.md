@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java cho các tệp được phân cách bằng dấu tab
 
 ## Giới thiệu
@@ -134,11 +127,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 - **Dùng thử miễn phí:** Hãy thử các tính năng với bản dùng thử miễn phí có sẵn trên [trang phát hành](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời:** Nộp đơn xin giấy phép tạm thời thông qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Để biết thêm thông tin, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

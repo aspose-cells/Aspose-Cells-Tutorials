@@ -46,10 +46,6 @@ title: إنشاء مصنف إكسل باستخدام C# – دليل كامل ل
 url: /ar/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام C# – دليل كامل لاستخدام EXPAND
 
 هل تساءلت يومًا كيف **create excel workbook** من الصفر باستخدام C#؟ في هذا الدرس سنوضح لك ذلك بالضبط، بالإضافة إلى **how to use expand** لإنشاء **dynamic array formula**. سنغطي أيضًا خطوات **write excel file** و**add sample data** حتى تتمكن من رؤية النتيجة فورًا.  
@@ -196,8 +192,3 @@ class Program
 - [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [كيفية إنشاء مربعات اختيار في Excel باستخدام Aspose.Cells for .NET | درس التحقق من البيانات](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

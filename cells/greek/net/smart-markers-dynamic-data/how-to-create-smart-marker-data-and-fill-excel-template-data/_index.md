@@ -73,10 +73,6 @@ title: Πώς να δημιουργήσετε δεδομένα smart marker κα
 url: /el/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε δεδομένα smart marker και να συμπληρώσετε δεδομένα προτύπου Excel
 
 Αν χρειάζεστε **να δημιουργήσετε δεδομένα smart marker** για ένα βιβλίο εργασίας Excel, τα smart markers του Aspose.Cells το κάνουν εύκολο. Αυτό το tutorial δείχνει πώς να **συμπληρώσετε δεδομένα προτύπου Excel** χρησιμοποιώντας smart markers σε λίγες γραμμές κώδικα C#.
@@ -273,8 +269,3 @@ namespace SmartMarkerDemo
 - [Αυτοματοποίηση βιβλίων εργασίας Excel με Aspose.Cells .NET: Χρήση Smart Markers για Αποτελεσματική Επεξεργασία Δεδομένων](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Κατακτήστε τα Smart Markers & την Ενσωμάτωση DataTable του Aspose.Cells .NET για Αποτελεσματική Διαχείριση Δεδομένων στο Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Συγχώνευση δεδομένων Excel σε C# – Πλήρης Οδηγός Smart Marker](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

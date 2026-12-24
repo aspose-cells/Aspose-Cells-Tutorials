@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avskydda enkelt ark med Aspose.Cells
 
 ## Introduktion
@@ -75,12 +69,3 @@ Aspose.Cells erbjuder en gratis provperiod, men du behöver en licens för forts
 Ja, Aspose.Cells stöder ett brett utbud av Excel-format, inklusive XLS, XLSX och många fler. 
 ### Var kan jag få support för Aspose.Cells?
 Du kan hitta stöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение условного форматирования во время выполнения в Excel
 
 ## Введение
@@ -159,12 +153,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 
 ### Нужна ли мне лицензия для использования Aspose.Cells?
 Да, для коммерческого использования требуется лицензия, но вы можете запросить временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

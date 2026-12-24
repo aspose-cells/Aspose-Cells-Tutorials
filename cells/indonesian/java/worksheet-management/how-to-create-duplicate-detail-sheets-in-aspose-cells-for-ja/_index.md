@@ -47,10 +47,6 @@ title: Cara membuat lembar detail duplikat di Aspose.Cells untuk Java
 url: /id/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat lembar detail duplikat di Aspose.Cells untuk Java
 
 Jika Anda perlu **membuat lembar detail duplikat** dalam sebuah workbook Excel, Aspose.Cells untuk Java mempermudahnya. Tutorial ini menunjukkan secara tepat cara mengizinkan nama lembar duplikat saat menghasilkan lembar detail dengan SmartMarkerProcessor, sehingga Anda dapat menghasilkan workbook yang berisi beberapa lembar dengan nama yang sama.
@@ -210,8 +206,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Buat & Akses Lembar Excel, Tambahkan Bookmark PDF Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Buat & Akses Lembar Excel Tambah Bookmark PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Buat & Akses Lembar Excel Tambah Bookmark PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

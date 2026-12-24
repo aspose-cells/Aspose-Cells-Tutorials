@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de Aspose.Cells for Java ile PivotTable Şeridi Nasıl Devre Dışı Bırakılır
 
 Günümüzün veri odaklı ortamında, büyük veri kümelerini yönetmek ve analiz etmek esastır. Genellikle bu, karmaşık bilgileri özetlemek için güçlü bir araç olan PivotTable'ları içeren Excel dosyalarıyla çalışmayı içerir. Ancak, Aspose.Cells for Java kullanarak PivotTable Şeridini devre dışı bırakarak Excel arayüzünüzü düzene sokmak isteyebileceğiniz zamanlar vardır. Bu eğitim, tam da bunu başarma sürecinde size rehberlik edecektir.
@@ -163,12 +156,3 @@ A5: Ziyaret [Aspose'un resmi belgeleri](https://reference.aspose.com/cells/java/
 - **Ücretsiz Deneme:** [Aspose Hücreleri Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumları:** [Aspose Forum'da Sorular Sorun](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

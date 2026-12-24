@@ -53,10 +53,6 @@ title: 匯出 Excel 範圍為圖片 – 完整 C# 指南
 url: /zh-hant/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Excel 範圍為影像 – 完整 C# 指南
 
 有沒有曾經需要 **export Excel range as image** 但不確定該使用哪個 API 呼叫？你並不孤單。無論是建立報表儀表板，或是需要將樞紐分析表的快照放入 PowerPoint 投影片，將儲存格區塊轉成 PNG 都是一個實用的技巧。
@@ -304,8 +300,3 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 - [使用 Aspose.Cells .NET 匯出 Excel 儲存格為影像&#58; 逐步指南](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [使用 Aspose.Cells for Java 匯出 Excel 活頁簿為影像&#58; 逐步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [使用 Aspose Cells for Java 匯出 Excel 活頁簿為影像](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

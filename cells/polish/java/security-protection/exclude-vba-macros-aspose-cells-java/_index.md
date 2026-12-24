@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wykluczyć makra VBA z skoroszytów programu Excel za pomocą Aspose.Cells dla języka Java: przewodnik po zabezpieczeniach
 
 ## Wstęp
@@ -198,11 +191,3 @@ Gotowy do wdrożenia tego rozwiązania? Zacznij od bezpłatnego okresu próbnego
 
 3. **Co zrobić, jeśli po filtrowaniu mój skoroszyt nadal zawiera kod VBA?**
    - Upewnij się, że ścieżka do pliku jest prawidłowa i sprawdź, czy `LoadOptions` są poprawnie skonfigurowane.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

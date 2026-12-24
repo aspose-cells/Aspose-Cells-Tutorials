@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thay đổi dữ liệu nguồn của bảng Pivot bằng Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc quản lý và cập nhật các tệp Excel theo chương trình có thể giúp bạn tiết kiệm vô số giờ mà nếu không sẽ phải dành cho việc cập nhật thủ công. Hướng dẫn này hướng dẫn bạn cách thay đổi dữ liệu nguồn trong bảng trục bằng thư viện Aspose.Cells cho .NET—một công cụ mạnh mẽ để tự động hóa các tác vụ Excel.
@@ -191,12 +184,3 @@ A: Xác thực dữ liệu mới trước khi áp dụng, đảm bảo không c�
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

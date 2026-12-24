@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：更新富文本单元格和字体设置
 
 ## 介绍
@@ -201,12 +194,3 @@ A5：将其与基于 Java 的 Web 应用程序或数据处理脚本集成，以�
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 尝试在您的下一个 Java 项目中实施此解决方案并亲身体验 Aspose.Cells 的强大功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

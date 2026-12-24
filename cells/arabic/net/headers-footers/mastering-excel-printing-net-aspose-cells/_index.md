@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان الطباعة في Excel باستخدام .NET باستخدام Aspose.Cells: من التحميل إلى العرض
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة مصنفات Excel وطباعتها بكفاءة تحديًا شائعًا يواجهه المطورون. مع Aspose.Cells لـ .NET، يمكنك أتمتة هذه المهام بسهولة، مما يضمن لك طباعة عالية الجودة. سيرشدك هذا الدليل الشامل خلال تحميل مصنف Excel، وتكوين خيارات عرض الأوراق، وإرساله إلى الطابعة - كل ذلك باستخدام Aspose.Cells في .NET.
@@ -167,12 +160,3 @@ sheetRender.ToPrinter(printerSettings); // طباعة ورقة العمل بال
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتجربة Aspose.Cells لـ .NET اليوم لتحسين قدراتك في التعامل مع Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

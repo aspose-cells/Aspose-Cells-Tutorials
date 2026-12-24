@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kopiować wiele kolumn w arkuszu kalkulacyjnym programu Excel za pomocą Aspose.Cells Java
 ## Wstęp
 Skutecznie przearanżuj dane w programie Excel za pomocą Aspose.Cells for Java. Ten kompleksowy przewodnik pokazuje, jak zautomatyzować kopiowanie wielu kolumn w arkuszu kalkulacyjnym, oszczędzając czas i redukując błędy.
@@ -126,11 +119,3 @@ W tym przewodniku opisano, jak kopiować wiele kolumn w arkuszu kalkulacyjnym za
 - [Bezpłatne pobieranie wersji próbnych](https://releases.aspose.com/cells/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

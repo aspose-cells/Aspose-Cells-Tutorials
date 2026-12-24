@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Behärska autopassning av rader i sammanslagna celler med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -209,11 +202,3 @@ Följ vår installationsguide och utforska [Aspose-dokumentation](https://refere
 - **Gratis provperiod**Testa funktioner med den kostnadsfria testversionen.
 - **Tillfällig licens**Ansök om utökade testmöjligheter.
 - **Stöd**Delta i diskussioner eller sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

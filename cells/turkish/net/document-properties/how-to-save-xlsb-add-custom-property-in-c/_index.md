@@ -23,10 +23,6 @@ title: XLSB Nasıl Kaydedilir – C#'ta Özel Özellik Ekle
 url: /tr/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB Nasıl Kaydedilir – C#'ta Özel Özellik Ekleme
 
 Hiç **how to save xlsb** dosyalarını kaydederken içine bir meta veri parçası saklamayı düşündünüz mü? Belki gizli bir ProjectId'ye ihtiyaç duyan bir raporlama motoru geliştiriyorsunuz ya da çalışma sayfalarını sonraki işlemler için etiketlemek istiyorsunuz. **how to save xlsb** bir roket bilimi değil, ancak bunu bir özel özellik ile birleştirmek, birçok geliştiricinin gözden kaçırdığı küçük bir dönemeç ekliyor.
@@ -268,8 +264,3 @@ Sonraki adımlarınız şunlar olabilir:
 Denemeler yapmaktan, özellik adlarını değiştirmekten veya daha geniş uyumluluk için ikili formatı XLSX ile değiştirmekten çekinmeyin. Zor bir senaryonuz mu var? Yorum bırakın, birlikte çözümleyelim. Mutlu kodlamalar!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

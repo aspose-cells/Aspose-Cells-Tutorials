@@ -47,10 +47,6 @@ title: Hoe het autofilter in Excel uitschakelen met C# – volledige gids
 url: /nl/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe autofilter in Excel uitschakelen met C# – volledige gids
 
 Als je **autofilter in Excel** moet **uitschakelen**, laat deze gids je precies zien hoe je dat vanuit C# doet. Of je nu een rapport opschoont vóór publicatie of een data‑export‑pipeline automatiseert, het verwijderen van de filter zorgt ervoor dat het werkblad elke rij weergeeft. Je leert ook hoe je **autofilter van een Excel‑tabel** in één enkele, betrouwbare aanroep **verwijdert**.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe autofilter van Excel‑tabellen te verwijderen met C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [Filter‑UI in Excel wissen met C# – Verwijder AutoFilter‑knop](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Hoe AutoFilter te gebruiken in C# Excel‑automatisering – Volledige stap‑voor‑stap gids](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

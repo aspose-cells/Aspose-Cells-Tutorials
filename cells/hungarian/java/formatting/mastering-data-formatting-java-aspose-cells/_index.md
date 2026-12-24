@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatformázás elsajátítása Java-ban az Aspose.Cells segítségével
 
 Üdvözlünk ebben az átfogó útmutatóban, amely segít kihasználni az Aspose.Cells for Java erejét, az adatformázási lehetőségekre összpontosítva. Akár pénzügyi jelentéseket készít, akár számlákat generál, akár adathalmazokat elemez, ezeknek a technikáknak az elsajátítása egyszerűsíti a munkafolyamatot és növeli a termelékenységet.
@@ -211,11 +204,3 @@ Az Aspose.Cells segítségével átalakíthatod az Excel-adatok Java-ban törté
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Excel elsajátításának útját még ma az Aspose.Cells for Java segítségével, és forradalmasítsa az adatkezelést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างและจัดรูปแบบแผนภูมิ 3 มิติใน Excel โดยใช้ Aspose.Cells 
 
 Aspose.Cells สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้ผู้พัฒนาสามารถสร้าง จัดการ และจัดรูปแบบไฟล์ Excel ได้ด้วยการเขียนโปรแกรม ตัวอย่างนี้สาธิตวิธีการสร้างเวิร์กบุ๊ก Excel ใหม่ การแทรกข้อมูลลงในเวิร์กชีต การเพิ่มแผนภูมิ และการใช้การจัดรูปแบบ 3 มิติกับชุดแผนภูมิ เมื่อทำตามคำแนะนำนี้ คุณจะเรียนรู้วิธีการตั้งค่าข้อมูลหมวดหมู่ กำหนดค่าคุณสมบัติแผนภูมิ และปรับปรุงการแสดงภาพด้วยเอฟเฟกต์ 3 มิติโดยใช้ C#  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 ในการใช้ Aspose.Cells สำหรับ .NET ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -47,11 +36,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

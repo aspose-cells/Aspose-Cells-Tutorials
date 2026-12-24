@@ -58,10 +58,6 @@ title: Alle formules in Excel opnieuw berekenen met Java Aspose.Cells
 url: /nl/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Excel-formules opnieuw berekenen met Java Aspose.Cells
 
 Als je **alle Excel-formules opnieuw moet berekenen** nadat je gegevens in een werkmap hebt gewijzigd, laat deze gids je precies zien hoe je dat in Java doet. Door het Excel‑bestand te laden met Aspose.Cells, een enkele methode aan te roepen en het resultaat op te slaan, kun je dynamische arrays en alle afhankelijke berekeningen in enkele seconden vernieuwen.
@@ -260,8 +256,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Bereken Excel-formules Java: optimaliseren met Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel-automatisering in Java: werkmappen laden & gedeelde formules toepassen met Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Formules detecteren en vinden in Excel met Aspose.Cells voor Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

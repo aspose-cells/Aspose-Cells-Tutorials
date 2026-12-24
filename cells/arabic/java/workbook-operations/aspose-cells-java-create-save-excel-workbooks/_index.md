@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: إنشاء مصنفات Excel وحفظها - دليل خطوة بخطوة
 
 ## مقدمة
@@ -202,11 +195,3 @@ workbook.save(outDir + "/SettingPageSetupProperties_out.xls");
 
 2. **هل يمكنني استخدام Aspose.Cells مع أدوات بناء أخرى بالإضافة إلى Maven/Gradle؟**
    - نعم، يمكنك تنزيل ملفات JAR وإضافتها يدويًا إلى مسار فئة مشروعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

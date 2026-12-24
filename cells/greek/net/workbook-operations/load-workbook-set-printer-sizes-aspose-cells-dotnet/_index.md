@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να φορτώσετε ένα βιβλίο εργασίας του Excel και να ορίσετε μεγέθη εκτυπωτών χρησιμοποιώντας το Aspose.Cells για .NET
 ## Εισαγωγή
 Θέλετε να δημιουργήσετε αναφορές από δεδομένα Excel και να τις προσαρμόσετε για συγκεκριμένες απαιτήσεις εκτύπωσης απευθείας μέσα στην εφαρμογή .NET σας; Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη χρήση του ισχυρού... **Aspose.Cells για .NET** βιβλιοθήκη. Θα μάθετε πώς να φορτώνετε βιβλία εργασίας από ροές μνήμης, να ορίζετε προσαρμοσμένα μεγέθη εκτυπωτή όπως A3 ή A5 και να τα εξάγετε σε μορφή PDF—όλα αυτά χωρίς να χρειάζεται να φύγετε από το περιβάλλον ανάπτυξής σας.
@@ -141,11 +134,3 @@ workbook.Save(outputDir + "outputLoadWorkbookWithPrinterSize-A3.pdf");
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να αξιοποιήσετε τη δύναμη του Aspose.Cells για να διαχειρίζεστε και να εκτυπώνετε αποτελεσματικά δεδομένα Excel με προσαρμοσμένες ρυθμίσεις στις εφαρμογές .NET σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

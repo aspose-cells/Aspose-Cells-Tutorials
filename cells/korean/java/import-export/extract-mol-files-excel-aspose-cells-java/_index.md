@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 내장 분자 파일 추출
 
 ## 소개
@@ -168,11 +161,3 @@ Aspose.Cells for Java를 사용하여 Excel에서 임베디드 .mol 파일을 �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 탐색하여 Aspose.Cells for Java에 대한 이해를 높이고 프로젝트에서 이의 잠재력을 극대화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

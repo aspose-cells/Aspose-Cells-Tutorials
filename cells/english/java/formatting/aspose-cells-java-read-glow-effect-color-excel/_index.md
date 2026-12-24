@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Read Glow Effect Color in Excel with Aspose.Cells for Java
 
 ## Introduction
@@ -163,11 +156,3 @@ For further exploration, consider integrating this functionality into larger sys
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey to master Excel automation with Aspose.Cells Java today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

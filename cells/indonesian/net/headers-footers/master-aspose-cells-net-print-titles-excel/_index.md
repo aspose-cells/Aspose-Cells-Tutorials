@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Mengotomatiskan Judul Cetak di Lembar Kerja Excel
 
 ## Bevezetés
@@ -168,12 +161,3 @@ Anda kini telah menguasai pengaturan judul cetak di lembar kerja Excel menggunak
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Sekarang setelah Anda dibekali dengan pengetahuan, mengapa tidak menerapkan fitur ini dan melihat bagaimana fitur ini dapat mengubah pengelolaan dokumen Excel Anda? Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

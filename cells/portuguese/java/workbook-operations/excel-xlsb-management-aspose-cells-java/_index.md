@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de arquivos XLSB do Excel com Aspose.Cells em Java
 Gerencie seus arquivos do Excel com facilidade aprendendo a carregar e modificar conexões de banco de dados no formato XLSB usando o Aspose.Cells para Java.
 
@@ -162,12 +155,3 @@ Considere explorar outros recursos, como manipulação de gráficos ou cálculo 
 - [Teste gratuito e licença temporária](https://releases.aspose.com/cells/java/)
 
 Explore estes recursos para aprofundar seu conhecimento sobre Aspose.Cells para Java. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

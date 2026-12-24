@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でのドキュメント プロパティへのアクセス
 
 ## 導入
@@ -78,11 +72,3 @@ Aspose.Cells for .NET は、.NET アプリケーションで Excel ファイル�
 はい、フォーラムやドキュメントを含む広範なサポートリソースにアクセスできます。 [ここ](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?
 製品を評価するための一時ライセンスを申請するには、次のサイトをご覧ください。 [このリンク](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

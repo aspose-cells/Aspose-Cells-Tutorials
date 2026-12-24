@@ -23,10 +23,6 @@ title: 如何在 C# 中设置 PDF 选项——全方位控制 Excel 导出为 PD
 url: /zh/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中设置 PDF 选项 – 将 Excel 导出为 PDF
 
 是否曾经想过在需要从 C# 导出 Excel 工作簿时 **如何设置 PDF** 参数？你并不是唯一的遇到这种情况的人。许多开发者在默认的 PDF 输出看起来还可以，但却未通过合规检查或遗漏了格式细节时会卡住。
@@ -274,8 +270,3 @@ A: 使用 `PdfSaveOptions` 并将 `EnableMemoryOptimization = true`，并考虑�
 - 为整个文件夹的 Excel 文件自动批量转换
 
 欢迎随意尝试这些选项，并在评论中告诉我们哪种变体为你节省了最多时间。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

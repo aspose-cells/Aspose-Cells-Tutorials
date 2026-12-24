@@ -12,12 +12,6 @@ keywords:
   - aspose cells java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Automation Java: Create Workbooks & Charts using Aspose
 
 ## Introduction
@@ -233,11 +227,3 @@ A: Yes – you can create or preserve VBA macros in XLSM workbooks.
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

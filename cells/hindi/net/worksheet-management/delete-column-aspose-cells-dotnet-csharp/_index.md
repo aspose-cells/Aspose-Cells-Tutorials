@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में Aspose.Cells .NET का उपयोग करके कॉलम कैसे हटाएँ
 
 डेटा प्रबंधन में, एक्सेल फ़ाइलों को प्रोग्रामेटिक रूप से अपडेट करना और उनमें हेरफेर करना अक्सर आवश्यक होता है। बदलती आवश्यकताओं या गलत प्रविष्टियों के आधार पर वर्कशीट से कॉलम हटाना एक सामान्य कार्य है। यह मार्गदर्शिका आपको अपने C# अनुप्रयोगों में .NET के लिए Aspose.Cells का उपयोग करके कॉलम को सहजता से हटाने में मदद करेगी।
@@ -173,12 +166,3 @@ C# में Aspose.Cells का उपयोग करके Excel वर्क
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells का लाभ उठाकर, आप आसानी और सटीकता के साथ अपने C# अनुप्रयोगों में Excel फ़ाइलों को कुशलतापूर्वक प्रबंधित कर सकते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

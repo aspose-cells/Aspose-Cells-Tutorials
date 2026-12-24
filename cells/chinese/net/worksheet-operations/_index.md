@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作表操作
 
 ## 介绍
@@ -78,11 +72,3 @@ Excel 中经常被忽视的功能之一是处理超链接。您知道吗？使�
 使用 Aspose.Cells for .NET 在 C# 中轻松重命名 Excel 工作表，提供完整的分步指南和示例代码。
 ### [在 C# 中为每个项目创建工作表 – 如何重复工作表](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 使用 Aspose.Cells for .NET 在 C# 中根据每个项目创建并重复工作表的分步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

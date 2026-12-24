@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή ρυθμίσεων διαμόρφωσης σελίδας από το φύλλο εργασίας προέλευσης στο φύλλο εργασίας προορισμού
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ Console.WriteLine("After Paper Size: " + TestSheet2.PageSetup.PaperSize);
 Ναι, αν θέλετε να δοκιμάσετε όλες τις δυνατότητες του Aspose.Cells, μπορείτε να υποβάλετε αίτηση για [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) να χρησιμοποιήσετε τη βιβλιοθήκη για περιορισμένο χρονικό διάστημα.
 ### Μπορώ να προσαρμόσω τις επιλογές διαμόρφωσης σελίδας μου;
 Απολύτως! Το Aspose.Cells προσφέρει ένα ευρύ φάσμα επιλογών για την προσαρμογή των ρυθμίσεων σελίδας—συμπεριλαμβανομένων περιθωρίων, κεφαλίδων, υποσέλιδων και άλλων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

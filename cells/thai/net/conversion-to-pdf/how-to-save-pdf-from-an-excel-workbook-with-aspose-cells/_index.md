@@ -67,10 +67,6 @@ title: วิธีบันทึก PDF จากไฟล์ Excel ด้ว�
 url: /th/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PDF จากเวิร์กบุ๊ก Excel ด้วย Aspose.Cells
 
 หากคุณต้องการ **วิธีบันทึก PDF** จากเวิร์กบุ๊ก Excel คำแนะนำนี้จะแสดงกระบวนการทำงานที่พร้อมใช้งานโดยใช้ Aspose.Cells สำหรับ .NET คุณจะได้เรียนรู้วิธีขยายช่วงแบบไดนามิก, รักษา Unicode font variation selectors เมื่อบันทึก, นำเข้าเอกสาร Markdown ไปยังแผ่นงานโดยตรง, และใช้ตรรกะ Smart Marker พร้อมเงื่อนไข
@@ -275,8 +271,3 @@ class Program
 - [วิธีบันทึกหน้าเฉพาะของไฟล์ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [บันทึกเวิร์กบุ๊ก Excel เป็น PDF ด้วยฟอนต์กำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [วิธีส่งออก PDF จาก Excel – คู่มือครบวงจรสำหรับบันทึกเวิร์กบุ๊กเป็น PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

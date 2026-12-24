@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando las mejoras de libros de trabajo y formas con Aspose.Cells para .NET
 
 ¿Busca optimizar sus libros de Excel mediante programación? Ya sea que automatice la generación de informes o cree hojas de cálculo interactivas, dominar la automatización de Excel es fundamental. Esta guía completa le guiará en el uso de Aspose.Cells para .NET para crear y configurar libros, agregar formas como cuadros de texto y aplicar estilos como WordArt.
@@ -193,11 +186,3 @@ Ya ha explorado cómo crear, configurar y mejorar libros de Excel con Aspose.Cel
 - **Foro de soporte**: [Hacer las cuestiones](https://forum.aspose.com/c/cells/9)
 
 Ahora que tienes los conocimientos y las herramientas para crear sofisticados libros de Excel, ¿por qué no lo intentas? Explora las capacidades de Aspose.Cells para .NET y descubre cómo puede optimizar tus flujos de trabajo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

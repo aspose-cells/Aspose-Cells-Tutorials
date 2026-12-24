@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط Excel باستخدام Aspose.Cells لـ .NET
 يوضح هذا المثال كيفية إنشاء مصنف Excel، وملئه ببيانات نموذجية، وإنشاء مخطط عمودي باستخدام Aspose.Cells لـ .NET. يغطي هذا الدليل خطوة بخطوة إنشاء مصنف، وإضافة البيانات، وتعيين تسميات الفئات، وتكوين المخطط. يوفر Aspose.Cells واجهة برمجة تطبيقات فعّالة لأتمتة إنشاء ملفات Excel ومعالجتها في تطبيقات .NET، مما يُسهّل إنشاء مخططات ديناميكية برمجيًا.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 لاستخدام Aspose.Cells لـ .NET، اتبع الخطوات التالية:  
@@ -46,11 +35,3 @@
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

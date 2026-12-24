@@ -34,10 +34,6 @@ title: 如何使用 Java 將工作簿另存為 PDF 並嵌入字型
 url: /zh-hant/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 將工作簿另存為 PDF 並嵌入字型
 
 如果您需要 **save workbook as PDF** 並確保產生的檔案在任何裝置上顯示相同的字型，本教學將完整說明操作方法。嵌入字型可防止在沒有安裝原始字型的系統上開啟 PDF 時出現缺字問題。在本指南中，您還將學習 **how to embed fonts in PDF**，同時 **convert Excel workbook to PDF**，僅需三行程式碼。
@@ -241,8 +237,3 @@ public class SaveWorkbookAsPdf {
 - [如何在 C# 中嵌入字型 – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [如何在 Java 中將 Excel 轉換為 PDF 時嵌入字型](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [如何從 Excel 匯出 PDF – 完整指南：Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

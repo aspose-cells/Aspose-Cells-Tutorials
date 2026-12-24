@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra anpassade decimal- och gruppavgränsare i .NET Excel med Aspose.Cells
 
 ## Introduktion
@@ -148,11 +141,3 @@ Att anpassa decimal- och gruppavgränsare med Aspose.Cells för .NET är ett kra
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/net/)
 
 Den här omfattande guiden bör ge dig möjlighet att effektivt anpassa decimal- och gruppavgränsare i Excel-filer med hjälp av Aspose.Cells för .NET, vilket förbättrar dina datahanteringsmöjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Arbeitsmappe erstellen mit SmartMarker – Excel‑Arbeitsmappe befüllen
 url: /de/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Workbook SmartMarker erstellen – Excel‑Arbeitsmappe befüllen
 
 Haben Sie schon einmal **Workbook SmartMarker**‑Logik erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – vielen Entwicklern begegnet dieses Problem, wenn sie Excel‑Dateien on‑the‑fly generieren wollen. Die gute Nachricht? Es ist eigentlich ziemlich einfach, sobald Sie die beiden Kernideen verstehen: ein SmartMarker‑aktiviertes Workbook initialisieren und ihm dann Daten zuführen, damit Sie *Excel‑Arbeitsmappe*‑Zellen automatisch befüllen können.
@@ -174,8 +170,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

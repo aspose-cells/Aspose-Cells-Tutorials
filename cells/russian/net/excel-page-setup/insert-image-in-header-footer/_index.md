@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить изображение в верхний и нижний колонтитулы
 
 ## Введение
@@ -157,11 +151,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Подробную документацию вы можете найти [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

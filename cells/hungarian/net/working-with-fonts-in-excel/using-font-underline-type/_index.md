@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus aláhúzás használata Excelben
 
 ## Bevezetés
@@ -124,11 +118,3 @@ Igen! Az Aspose ingyenes próbaverziót és ideiglenes licencet kínál értéke
 Az Aspose.Cells számos formátumot támogat, beleértve az XLS, XLSX, CSV és még sok mást.
 ### Hol találok segítséget vagy támogatást az Aspose.Cells-hez?
 Közösségi támogatást és fórumokat az Aspose weboldalán érhetsz el.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la mise en forme des modèles personnalisés dans Aspose.Cells pour .NET : améliorer les rapports Excel
 
 ## Introduction
@@ -172,12 +165,3 @@ Envisagez d’expérimenter d’autres formats, d’explorer les options d’int
 - [Essai gratuit et licences temporaires](https://releases.aspose.com/cells/net/)
 
 Nous espérons que ce guide vous permettra d'utiliser efficacement Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

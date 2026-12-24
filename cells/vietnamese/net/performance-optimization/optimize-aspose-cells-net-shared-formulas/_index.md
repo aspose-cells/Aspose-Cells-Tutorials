@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa các hoạt động Excel trong .NET với Aspose.Cells: Làm chủ các công thức chung
 
 ## Giới thiệu
@@ -169,12 +162,3 @@ Bằng cách thành thạo các công thức chia sẻ trong Aspose.Cells cho .N
 - Diễn đàn hỗ trợ: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai các kỹ thuật này vào dự án tiếp theo của bạn để xem Aspose.Cells có thể nâng cao khả năng xử lý dữ liệu của bạn như thế nào!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie operacji na plikach Excela za pomocą Aspose.Cells .NET: otwieranie, dostęp, sortowanie i zapisywanie
 
 ## Wstęp
@@ -243,11 +236,3 @@ Dzięki temu przewodnikowi nauczyłeś się otwierać, uzyskiwać dostęp, sorto
 - **Forum wsparcia:** [Wsparcie Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Integrując Aspose.Cells z projektami .NET, zyskujesz solidny zestaw narzędzi do zarządzania plikami Excel, który może znacznie poprawić wydajność i możliwości obsługi danych. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

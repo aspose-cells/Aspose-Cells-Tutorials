@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中為工作表新增標籤
 
 ## 介紹
@@ -104,11 +98,3 @@ Aspose.Cells for .NET 是一個函式庫，可讓開發人員建立、操作和�
 是的，您可以自訂標籤文字的字體、大小和顏色，以及其背景和邊框樣式。
 ### 如何處理儲存工作簿時出現的錯誤？
 確保您要儲存的目錄存在並且您具有寫入權限。您還可以處理程式碼中的異常以捕獲任何問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

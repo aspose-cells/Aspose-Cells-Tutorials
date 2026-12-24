@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Pivot Tablo Hücreleri Oluşturma ve Şekillendirme
 
 ## giriiş
@@ -186,11 +179,3 @@ Bu çözümü bir sonraki projenizde uygulamayı deneyin ve veri görselleştirm
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, pivot tablolarınızın sunumunu ve işlevselliğini geliştirmek için Aspose.Cells for .NET'i etkili bir şekilde kullanabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

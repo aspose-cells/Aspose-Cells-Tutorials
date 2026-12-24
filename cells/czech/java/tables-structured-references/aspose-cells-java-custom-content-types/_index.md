@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat vlastní vlastnosti typu obsahu do sešitů aplikace Excel pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -192,11 +185,3 @@ Navštivte jejich [dokumentace](https://reference.aspose.com/cells/java/) pro ko
 - **Bezplatná zkušební verze**https://releases.aspose.com/cells/java/
 - **Dočasná licence**https://purchase.aspose.com/temporary-license/
 - **Podpora**https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 그리기 개체 이벤트 처리 마스터하기
 
 ## 소개
@@ -190,12 +183,3 @@ A: 임시 라이선스를 사용하면 평가판 제한 없이 Aspose.Cells 기�
 - **지원 포럼:** [질문하기](https://forum.aspose.com/c/cells/9)
 
 오늘부터 이러한 기능을 구현하고 Excel 처리 능력의 변화를 경험해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

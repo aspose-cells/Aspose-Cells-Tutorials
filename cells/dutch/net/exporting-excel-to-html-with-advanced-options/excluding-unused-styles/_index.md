@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ongebruikte stijlen uitsluiten bij het exporteren van Excel naar HTML
 
 ## Invoering
@@ -109,11 +103,3 @@ Jazeker! Aspose.Cells ondersteunt het converteren van Excel-bestanden naar versc
 U kunt hulp krijgen van de Aspose.Cells-community en het ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
 ### Kan ik ongebruikte stijlen toevoegen als ik ze nodig heb?  
 Absoluut! Gewoon instellen `opts.ExcludeUnusedStyles` naar `false` om alle stijlen te omvatten, ongeacht of ze gebruikt of ongebruikt zijn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

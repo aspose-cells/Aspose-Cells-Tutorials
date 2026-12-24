@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare gli slicer nelle tabelle pivot utilizzando Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -210,11 +203,3 @@ Accedendo allo slicer è possibile effettuare ulteriori personalizzazioni o cont
 **Spiegazione:**
 - **Parametri e valori di ritorno:** Prende un `Worksheet` E `PivotTable` come input e non restituisce alcun valore ma modifica il foglio di lavoro aggiungendo un'affettatrice.
 - **Scopo:** Aggiunge un'affettatrice per migliorare l'interattività dei dati all'interno della tabella pivot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

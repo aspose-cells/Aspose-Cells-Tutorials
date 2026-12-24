@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการระบุภาษาของไฟล์ Excel โดยใช้ Aspose.Cells .NET
 ในสภาพแวดล้อมทางธุรกิจระดับโลกในปัจจุบัน การจัดการเอกสารในหลายภาษาถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังเตรียมรายงานสำหรับผู้มีส่วนได้ส่วนเสียระดับนานาชาติหรือกำลังรับรองการปฏิบัติตามกฎระเบียบในท้องถิ่น การกำหนดภาษาของไฟล์ Excel ของคุณอาจเป็นงานง่ายๆ แต่จำเป็น คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อระบุภาษาของไฟล์ Excel ได้อย่างง่ายดาย
 
@@ -141,11 +134,3 @@ A: ปัญหาทั่วไป ได้แก่ การลืมบั
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

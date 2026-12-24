@@ -43,10 +43,6 @@ title: บันทึกภาพ PNG จาก Pivot Table ของ Excel ด
 url: /th/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกภาพ PNG จาก Pivot Table ของ Excel ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **บันทึกภาพ PNG** โดยตรงจาก Pivot Table ของ Excel ด้วย C# ทำอย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า *วิธีส่งออก pivot* ไปเป็นรูปแบบภาพพกพาอย่างไร ในบทแนะนำนี้เราจะอธิบายการอ่านไฟล์ XLSX, ค้นหา Pivot แรก, แปลงเป็นภาพ, และสุดท้าย **บันทึกภาพ PNG** ลงดิสก์ ไม่เสียเวลา แค่โซลูชันที่ชัดเจนและรันได้
@@ -245,8 +241,3 @@ namespace PivotToPngDemo
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

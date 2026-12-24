@@ -66,12 +66,6 @@ url: /ko/java/automation-batch-processing/automate-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용한 Java Excel 워크북 만들기 – 완전 가이드
 
 ## 소개
@@ -312,11 +306,3 @@ A: 예, API는 `ConditionalFormattingCollection`을 제공해 값에 따라 자�
 - [Aspose.Cells로 Java Excel 파일 저장 – 워크북 자동화 마스터](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Aspose.Cells for Java를 활용한 Excel 자동화: 워크북 및 셀 스타일링 가이드](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Aspose.Cells와 Java로 워크북 셀 조작 마스터: Excel 자동화 완전 가이드](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

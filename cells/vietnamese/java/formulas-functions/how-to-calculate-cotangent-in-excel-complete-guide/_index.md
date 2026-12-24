@@ -66,10 +66,6 @@ title: Cách tính cotang trong Excel – Hướng dẫn toàn diện
 url: /vi/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tính Cotangent trong Excel – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tính cotangent trong Excel** mà không cần rút máy tính khoa học ra không? Bạn không phải là người duy nhất. Dù bạn đang xây dựng mô hình tài chính, bảng tính vật lý, hay chỉ đơn giản thích chơi với lượng giác, việc thành thạo hàm cotangent trong Excel có thể tiết kiệm rất nhiều thời gian.
@@ -226,8 +222,6 @@ Hàm `MAP` (có trong các bản Excel mới) áp dụng `COT` cho mỗi phần 
 
 Dưới đây là **toàn bộ file nguồn** bạn có thể sao chép‑dán vào IDE. Không có phụ thuộc ẩn, mọi thứ bạn cần đều có ở đây.
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -235,8 +229,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Sử Dụng Hàm IF trong Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Cách Đặt Phiên Bản Tài Liệu Excel Sử Dụng Aspose.Cells cho Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Cách Đặt Ngôn Ngữ trong Tệp Excel Sử Dụng Aspose.Cells .NET cho Hỗ Trợ Đa Ngôn Ngữ](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

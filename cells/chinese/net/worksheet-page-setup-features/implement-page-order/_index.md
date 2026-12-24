@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中实现页面顺序
 
 ## 介绍
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "SetPageOrder_out.xls");
 虽然 Aspose.Cells 允许打印设置，但您需要在 Excel 中打开保存的文件进行预览，因为 Aspose 中没有直接预览。
 ### 此页面顺序设置是否与 PDF 等其他格式兼容？
 是的，一旦设置，页面顺序将适用于 PDF 导出或其他支持的格式，确保页面流的一致性。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Programatik Olarak Yeni Bir Pivot Tablo Oluşturma
 
 ## giriiş
@@ -137,11 +131,3 @@ Kontrol edebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Kapsa
 
 ### Aspose.Cells için desteği nasıl alabilirim?
 Destek almak için: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

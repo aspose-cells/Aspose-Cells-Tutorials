@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro condivisa
 
 ## Introduzione
@@ -125,11 +119,3 @@ Puoi trovare supporto e porre domande su [Forum di supporto di Aspose.Cells](htt
 
 ### Come posso iniziare a usare Aspose.Cells?
 Inizia scaricando la libreria da [Download di Aspose.Cells](https://releases.aspose.com/cells/net/) pagina e seguire i passaggi di installazione indicati in questa guida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

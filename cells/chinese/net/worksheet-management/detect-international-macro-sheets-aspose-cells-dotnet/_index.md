@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 检测国际宏表
 
 ## 介绍
@@ -184,12 +177,3 @@ Console.WriteLine("Sheet Type: " + sheetType);
 - [支持和社区论坛](https://forum.aspose.com/c/cells/9)
 
 通过遵循这份全面的指南，您将能够使用 Aspose.Cells 在 .NET 应用程序中实现国际宏表检测。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Cách sử dụng SEQUENCE trong C# – Tạo sổ làm việc Excel
 url: /vi/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng SEQUENCE trong C# – Tạo Excel Workbook
 
 Bạn đã bao giờ tự hỏi **cách sử dụng SEQUENCE** để tạo ra một danh sách các số trong một bảng Excel từ C# chưa? Bạn không phải là người duy nhất. Cho dù bạn đang xây dựng một bảng điều khiển báo cáo, cung cấp dữ liệu cho data‑grid, hoặc chỉ cần một cách nhanh chóng để tạo ID, việc thành thạo thủ thuật này sẽ giúp bạn tránh việc phải viết vòng lặp.
@@ -254,8 +250,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình cài đặt thụt lề trong Excel
 
 ## Giới thiệu
@@ -109,11 +103,3 @@ Bạn có thể tải xuống phiên bản dùng thử miễn phí từ [Trang w
 Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm các phiên bản cũ hơn như Excel 97-2003.
 ### Tôi có thể tìm thêm tài liệu ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện về [Trang tham khảo của Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

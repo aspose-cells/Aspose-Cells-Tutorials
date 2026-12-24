@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Scalanie i rozdzielanie komórek w programie Excel
 
 ## Wstęp
@@ -28,11 +22,3 @@ W naszym samouczku na temat [rozłączanie połączonych komórek w programie Ex
 ## Samouczki dotyczące scalania i rozdzielania komórek w programie Excel
 ### [Rozdzielanie połączonych komórek w programie Excel](./unmerge-merged-cells/)
 Łatwe rozdzielanie połączonych komórek w programie Excel za pomocą Aspose.Cells dla .NET. Postępuj zgodnie z naszym przewodnikiem krok po kroku, aby tworzyć lepsze arkusze kalkulacyjne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

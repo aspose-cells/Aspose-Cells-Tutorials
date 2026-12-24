@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Implementando Marcadores Inteligentes e Rótulos Personalizados para Relatórios Dinâmicos do Excel
 
 ## Introdução
@@ -188,12 +181,3 @@ Para continuar explorando os recursos do Aspose.Cells, considere mergulhar em su
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Pronto para dar o próximo passo? Mergulhe no Aspose.Cells para .NET e comece a transformar a geração de relatórios do Excel hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

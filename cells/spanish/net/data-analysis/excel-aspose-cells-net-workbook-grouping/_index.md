@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agrupación y resumen de libros de trabajo en Excel con Aspose.Cells .NET
 
 Excel es una herramienta indispensable para el análisis de datos, pero gestionar grandes conjuntos de datos puede ser un desafío. Con Aspose.Cells para .NET, puede inicializar libros, agrupar filas o columnas, configurar columnas de resumen y guardar sus archivos de forma eficiente y sin esfuerzo. Esta guía le explicará estas funciones para optimizar la gestión de archivos de Excel.
@@ -193,11 +186,3 @@ Ahora tiene las habilidades para inicializar libros, agrupar filas y columnas, c
 ---
 
 Siguiendo esta guía, estarás en el camino correcto para dominar la manipulación de archivos de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

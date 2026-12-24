@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet érvényesíteni az Excel jelszavakat az Aspose.Cells használatával Java-ban
 
 **Engedd szabadjára az Excel biztonságának erejét: Az Aspose.Cells Java elsajátítása**
@@ -183,11 +176,3 @@ A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/
 - **Támogatás**https://forum.aspose.com/c/cells/9
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells megértését és fejleszd a Java projektekben való megvalósítását. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

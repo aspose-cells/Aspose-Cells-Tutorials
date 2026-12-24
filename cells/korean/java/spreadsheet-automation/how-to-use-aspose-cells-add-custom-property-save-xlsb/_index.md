@@ -34,10 +34,6 @@ title: 'Aspose.Cells 사용 방법: 사용자 정의 속성 추가 및 XLSB 저�
 url: /ko/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 사용 방법 – 사용자 정의 속성 추가 및 XLSB 저장
 
 스프레드시트에 메타데이터를 조금 넣고, 이를 압축된 바이너리 파일로 내보내는 **Aspose.Cells 사용 방법**이 궁금하신가요? 여러분만 그런 것이 아닙니다. 많은 기업 환경에서 워크북에 프로젝트 식별자를 태그한 뒤, XLSB 형식만 지원하는 하위 시스템에 전달해야 할 때가 있습니다.  
@@ -226,8 +222,3 @@ ProjectId read from file: 12345
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells를 사용하여 Java에서 Excel 워크북 저장하는 방법](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

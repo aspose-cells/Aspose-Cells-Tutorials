@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells pro Javu: Komplexní průvodce vytvářením a formátováním grafů
 
 ## Zavedení
@@ -243,12 +236,3 @@ public class SavingTheWorkbook {
 
 ## Závěr
 Nyní jste se naučili, jak nastavit Aspose.Cells pro Javu, vytvářet a manipulovat s excelovými sešity, zadávat data do buněk, přidávat grafy, konfigurovat série grafů, formátovat oblasti grafů a legendy a ukládat sešit. Tyto dovednosti vám pomohou efektivně generovat dynamické a informativní vizualizace ve vašich Java aplikacích.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

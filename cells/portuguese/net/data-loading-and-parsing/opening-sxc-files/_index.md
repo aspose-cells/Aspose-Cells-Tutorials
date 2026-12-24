@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrindo arquivos SXC
 
 ## Introdução
@@ -95,11 +89,3 @@ O Aspose.Cells é um produto premium e, embora existam testes gratuitos disponí
 Sim! Depois de carregar o arquivo SXC em um objeto Workbook, você pode manipular facilmente os dados dentro das células.
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?
 Para mais detalhes e funcionalidades avançadas, consulte o [documentação](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

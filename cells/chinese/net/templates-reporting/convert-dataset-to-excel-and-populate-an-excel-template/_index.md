@@ -32,10 +32,6 @@ title: 将数据集转换为Excel并填充Excel模板
 url: /zh/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 DataSet 转换为 Excel 并填充 Excel 模板
 
 如果您需要 **将 DataSet 转换为 Excel** 并自动填充已有工作簿，本指南将展示如何使用 Aspose.Cells for .NET 实现。您将学习如何 **加载 Excel 模板**、用数据替换智能标记，以及 **从模板生成 Excel**，只需几行代码即可完成。
@@ -202,7 +198,6 @@ class Program
 
 ---
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -210,8 +205,3 @@ class Program
 - [添加 Excel 批注 – 如何使用智能标记填充 Excel 模板](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [如何加载模板并使用 SmartMarker 创建 Excel 报表](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Aspose.Cells Java 的 Excel 模板与报表教程](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

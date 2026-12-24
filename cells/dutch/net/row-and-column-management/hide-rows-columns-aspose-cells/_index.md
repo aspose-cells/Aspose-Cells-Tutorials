@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen en kolommen verbergen in Aspose.Cells .NET
 
 ## Invoering
@@ -102,11 +96,3 @@ Nee, het verbergen van rijen of kolommen maakt ze alleen maar onzichtbaar. De ge
 Ja, door te lussen via de `Worksheets` verzameling in de werkmap, kunt u verberg- en zichtbaarmaakacties toepassen op meerdere bladen.
 ### Heb ik een licentie nodig om Aspose.Cells voor .NET te gebruiken?  
 Aspose biedt een tijdelijke licentieoptie [hier](https://purchase.aspose.com/temporary-license/) als je het wilt uitproberen. Voor een volledige licentie, zie de [prijsdetails](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

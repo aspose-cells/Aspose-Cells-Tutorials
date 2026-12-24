@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: ربط خصائص المستند في Excel
 
 **مقدمة**
@@ -197,11 +190,3 @@ workbook.Save(outputDir + "out_sample-document-properties.xlsx");
 - **منتديات الدعم**:التواصل مع المستخدمين والخبراء الآخرين في [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف المزيد، وقم بالتنفيذ بشكل إبداعي، واستمر في تحسين تطبيقاتك المستندة إلى Excel باستخدام Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

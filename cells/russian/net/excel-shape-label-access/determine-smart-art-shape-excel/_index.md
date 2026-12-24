@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определите, является ли форма интеллектуальным искусством в Excel
 
 ## Введение
@@ -96,11 +90,3 @@ Smart Art — это функция Excel, которая позволяет п�
 Вы можете обратиться за помощью по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Доступна полная документация [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

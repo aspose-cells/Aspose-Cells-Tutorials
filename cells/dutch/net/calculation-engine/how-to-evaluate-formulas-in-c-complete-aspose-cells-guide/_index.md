@@ -47,10 +47,6 @@ title: Hoe formules te evalueren in C# – Complete Aspose.Cells-gids
 url: /nl/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formules Evalueren in C# – Complete Aspose.Cells Gids
 
 Heb je je ooit afgevraagd **hoe je formules** in een spreadsheet kunt evalueren zonder Excel te openen? Misschien moet je een rapport genereren op een server, of bouw je een data‑pipeline die Excel‑bestanden in realtime produceert. Kortom, je hebt een betrouwbare manier nodig om cellen programmatisch te berekenen.  
@@ -296,8 +292,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Named Range Formules te Implementeren in .NET met Aspose.Cells voor Excel‑automatisering](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Hoe Excel‑workbooks te Maken en Configureren met Aspose.Cells .NET: Een Stap‑Voor‑Stap Gids](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Hoe Named Ranges te Maken en Stijlen in Excel met Aspose.Cells .NET | Stap‑Voor‑Stap Gids](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

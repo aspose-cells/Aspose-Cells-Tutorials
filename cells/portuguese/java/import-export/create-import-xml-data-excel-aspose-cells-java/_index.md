@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie e importe dados XML no Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -171,12 +164,3 @@ Os próximos passos podem incluir explorar recursos adicionais do Aspose.Cells o
 - Visite o [Documentação Aspose](https://reference.aspose.com/cells/java/) para guias abrangentes e referências de API.
 
 Mergulhe na criação de aplicativos Excel robustos com **Aspose.Cells para Java** hoje!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

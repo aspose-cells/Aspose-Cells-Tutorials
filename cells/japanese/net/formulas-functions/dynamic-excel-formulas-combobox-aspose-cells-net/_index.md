@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で動的な Excel 数式とコンボボックスを実装する
 
 ## 導入
@@ -173,12 +166,3 @@ Aspose.Cells for .NET を使用して、名前付き範囲の作成、これら�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドを使えば、動的でインタラクティブなExcelレポートを簡単に作成できます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

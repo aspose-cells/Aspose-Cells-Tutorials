@@ -24,10 +24,6 @@ title: Excel'i HTML'ye Nasıl Dışa Aktarırsınız – Adım Adım Rehber
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'ye Dışa Aktarma – Tam C# Öğreticisi
 
 Hiç **Excel'i nasıl dışa aktaracağınızı** merak ettiniz mi, böylece Excel yüklü olmadan bir tarayıcıda görüntülenebilsin? Tek başınıza değilsiniz. Birçok geliştirici, teknik olmayan paydaşlarla bir elektronik tabloyu paylaşması gerektiğinde bir engelle karşılaşıyor ve Excel'deki geleneksel “HTML olarak kaydet” seçeneği büyük çalışma kitapları veya dondurulmuş bölmeler için yeterli olmuyor.
@@ -235,8 +231,3 @@ Aspose.Cells kullanarak Excel'i temiz, tarayıcı‑hazır bir HTML dosyasına *
 Deneyin, birkaç şey kırın ve ardından seçenekleri ince ayar yapın. Ne kadar çok denerseniz, Aspose.Cells API'sinin ne kadar esnek olduğunu o kadar takdir edersiniz.
 
 Kodlamaktan keyif alın! 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

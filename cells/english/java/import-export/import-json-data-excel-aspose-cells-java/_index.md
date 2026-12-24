@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Import JSON Data into Excel Using Aspose.Cells Java
 ## Introduction
 Are you struggling with converting JSON data into a structured Excel format? You're not alone! This common challenge, especially when dealing with complex datasets or integrating multiple systems, can be daunting. However, using **Aspose.Cells for Java** simplifies transforming your JSON files into Excel workbooks efficiently and seamlessly.
@@ -169,12 +162,3 @@ For more detailed information and support:
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 Dive into these resources to enhance your mastery of Aspose.Cells for Java and explore its full potential. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

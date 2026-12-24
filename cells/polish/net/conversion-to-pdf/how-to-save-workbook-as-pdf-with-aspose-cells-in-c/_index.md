@@ -38,10 +38,6 @@ title: Jak zapisać skoroszyt jako PDF przy użyciu Aspose.Cells w C#
 url: /pl/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt jako PDF przy użyciu Aspose.Cells w C#
 
 Jeśli potrzebujesz szybko **zapisać skoroszyt jako PDF**, ten tutorial pokazuje dokładny kod i uzasadnienie każdego kroku. Niezależnie od tego, czy tworzysz usługę raportowania, funkcję eksportu dla aplikacji webowej, czy zautomatyzowane zadanie wsadowe, nauczysz się niezawodnie konwertować Excel do PDF przy użyciu Aspose.Cells.
@@ -237,8 +233,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Zapisz skoroszyt jako PDF w C# – Eksportuj Excel do PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

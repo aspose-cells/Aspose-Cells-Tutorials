@@ -33,10 +33,6 @@ title: Cómo calcular la cotangente en Excel con C# – Guía completa
 url: /es/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo calcular la cotangente en Excel con C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo calcular la cotangente** dentro de una hoja de Excel desde código C#? No eres el único: los desarrolladores que crean herramientas de informes o calculadoras científicas se topan con este obstáculo todo el tiempo. En este tutorial recorreremos un ejemplo práctico que no solo muestra el cálculo de la cotangente, sino que también demuestra cómo **crear un libro de Excel**, **establecer la fórmula de una celda**, **escribir una fórmula de matriz** y, finalmente, **recuperar el valor de la celda** — todo con Aspose.Cells.
@@ -179,17 +175,10 @@ A continuación, podrías explorar fórmulas más avanzadas — tal vez `SUMPROD
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

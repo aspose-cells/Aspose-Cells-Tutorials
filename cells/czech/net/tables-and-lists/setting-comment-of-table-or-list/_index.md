@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení komentáře k tabulce nebo seznamu v Excelu
 
 ## Zavedení
@@ -86,12 +80,3 @@ Pokud chcete používat Aspose.Cells i po uplynutí zkušební doby, budete si m
 Rozhodně! Pomoc můžete vyhledat na jejich fóru podpory. [zde](https://forum.aspose.com/c/cells/9).
 ### Kde najdu více podrobností o funkcích Aspose.Cells?  
 Pro komplexní dokumentaci přejděte na [Stránka s dokumentací k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

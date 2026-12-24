@@ -35,10 +35,6 @@ title: 如何使用 Aspose.Cells Java 從 Excel 中移除自動篩選
 url: /zh-hant/java/data-manipulation/how-to-remove-autofilter-from-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 從 Excel 中移除 AutoFilter
 
 如果您需要從 Excel 中移除 AutoFilter，本指南將示範使用 Aspose.Cells for Java 的具體步驟。您將看到如何在工作簿中清除 AutoFilter、刪除附加於 Excel 表格的篩選，並在不遺失資料的情況下儲存結果。
@@ -214,8 +210,3 @@ System.out.println("Filter present? " + hasFilter); // should print false
 - [使用 C# 清除 Excel 篩選 UI – 移除 AutoFilter 按鈕](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [在 Excel 中使用 Aspose.Cells for Java 實作「結尾為」AutoFilter：完整指南](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [在 Excel 中使用 Aspose.Cells Java 實作 AutoFilter「開頭為」](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

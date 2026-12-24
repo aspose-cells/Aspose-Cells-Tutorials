@@ -86,12 +86,6 @@ url: /de/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinieren von Textzeichenfolgen in Excel mit Aspose.Cells für Java
 
 In diesem Tutorial lernen Sie, wie Sie **Textzeichenfolgen in Excel** mithilfe der leistungsstarken **Aspose.Cells für Java**‑Bibliothek **kombinieren**. Wir führen Sie durch das Erstellen einer Excel‑Arbeitsmappe in Java, das Schreiben einer `CONCATENATE`‑Formel, das Anwenden der Funktion, das Neuberechnen von Formeln und schließlich das Speichern der Datei. Am Ende haben Sie ein wiederverwendbares Snippet, das Sie in jedes Java‑Projekt einbinden können, das Excel‑Text manipulieren muss.
@@ -212,11 +206,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Excel-Formeln und -Funktionen Tutorials für Aspose.Cells Java](/cells/java/formulas-functions/)
 - [Excel-Formeln in Java berechnen: Optimieren mit Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Ein Excel-Arbeitsbuch mit Aspose.Cells in Java erstellen: Schritt‑für‑Schritt‑Anleitung](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

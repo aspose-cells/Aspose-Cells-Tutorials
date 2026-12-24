@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование с помощью Get Style или Set Style в Excel
 
 ## Введение
@@ -136,11 +130,3 @@ Aspose.Cells в первую очередь поддерживает .NET, Java 
 Вы можете циклически перебирать коллекции ячеек, чтобы применять стили к нескольким ячейкам одновременно.
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Дополнительные ресурсы и документацию можно найти [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

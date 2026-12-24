@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tabel przestawnych w programie Excel przy użyciu Aspose.Cells dla języka Java: kompleksowy przewodnik po analizie danych
 
 ## Jak ładować, zapisywać i modyfikować tabele przestawne w programie Excel za pomocą Aspose.Cells dla języka Java
@@ -175,12 +168,3 @@ Następnym krokiem jest zapoznanie się z dodatkowymi funkcjami pakietu Aspose.C
 
 ## Zasoby
 - [Dokumentacja Aspose.Cells dla Java](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Excel을 내보낼 때 HTML에 폰트를 삽입하는 방법 – 완전 �
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보낼 때 폰트 포함하기 – 완전 가이드
 
 Ever wondered **how to embed fonts in HTML** while turning an Excel workbook into a web‑ready page? You're not the only one. Many developers hit a wall when the generated HTML looks fine on their machine but displays with generic fallback fonts in the browser. The good news? With a few lines of C# and the right save options, you can ship the exact typography you designed in Excel.
@@ -269,8 +265,3 @@ A: 가능합니다. `htmlOptions.ExportToSingleFile = false`로 설정하면 Asp
 **Q: What if I need to embed**
 
 **Q: 임베드가 필요하면 어떻게 해야 하나요**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

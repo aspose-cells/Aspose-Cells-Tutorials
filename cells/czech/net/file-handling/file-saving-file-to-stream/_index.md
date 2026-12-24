@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání souboru do streamu
 
 ## Zavedení
@@ -93,11 +87,3 @@ Ano, můžete jej používat s omezeními po registraci [bezplatná zkušební v
 Můžete požádat o pomoc od [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?
 Můžete požádat o [dočasná licence](https://purchase.aspose.com/temporary-license/) pokud to potřebujete pro účely vyhodnocení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

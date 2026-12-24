@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用选项加载和保存 Excel 文件
 
 ## 介绍
@@ -36,11 +30,3 @@
 了解如何在 C# 中使用 Aspose.Cells 创建工作簿并加载带有日本日历的 Excel 文件。
 ### [读取 Excel 文件 C# – 高效加载 Excel 工作簿 C#](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 本教程演示如何使用 Aspose.Cells for .NET 在 C# 中高效读取 Excel 文件并加载工作簿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

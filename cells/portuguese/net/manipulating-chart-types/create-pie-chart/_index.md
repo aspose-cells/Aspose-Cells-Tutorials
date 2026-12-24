@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar gráfico de pizza
 
 ## Introdução
@@ -205,11 +199,3 @@ Sim, você pode aplicar cores diferentes a cada fatia definindo o `IsColorVaried
 
 ### Posso automatizar a geração de vários gráficos em uma única pasta de trabalho?
 Sim, você pode criar e personalizar quantos gráficos precisar em um único arquivo do Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

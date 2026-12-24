@@ -57,10 +57,6 @@ title: Создать рабочий лист для каждого элемен
 url: /ru/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание листа для каждого элемента – Как повторять лист в C#
 
 Ever wondered how to **create worksheet per item** when you’re exporting a list of months to Excel? You’re not alone. Most developers hit a wall trying to duplicate a template sheet for each entry in a collection, and the usual copy‑paste loops quickly become a maintenance nightmare.
@@ -243,8 +239,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как разделить области листа в Excel с помощью Aspose.Cells .NET для улучшенного анализа данных](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Как создавать и стилизовать рабочие книги Excel с помощью Aspose.Cells для .NET (руководство 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Генерация миниатюр листов Excel с помощью Aspose.Cells для .NET | Пошаговое руководство](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

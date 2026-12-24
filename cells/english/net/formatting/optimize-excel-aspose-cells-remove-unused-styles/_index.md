@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Your Excel Workbooks with Aspose.Cells: Remove Unused Styles
 
 ## Introduction
@@ -167,11 +160,3 @@ Visit the [official documentation](https://reference.aspose.com/cells/net/) and 
 - **Free Trial**: [Get Started](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Apply Here](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Ask Questions](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

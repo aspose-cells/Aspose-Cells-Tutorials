@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ตัวคั่นทศนิยมและกลุ่มแบบกำหนดเองใน .NET Excel ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -148,11 +141,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/CustomSeparator_out.pdf");
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/net/)
 
 คู่มือที่ครอบคลุมนี้ควรทำให้คุณสามารถปรับแต่งตัวคั่นทศนิยมและตัวคั่นกลุ่มในไฟล์ Excel ได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET ซึ่งช่วยเพิ่มความสามารถในการจัดการข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

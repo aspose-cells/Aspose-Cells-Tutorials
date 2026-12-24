@@ -56,10 +56,6 @@ title: C#에서 Excel 사용자 정의 속성을 관리하는 방법 – 단계�
 url: /ko/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 사용자 정의 속성 튜토리얼 – C# 개발자를 위한 완전 가이드
 
 Excel 워크북 안에 검토자 이름, 버전 번호, 프로젝트 식별자와 같은 메타데이터를 저장해야 한다면, 이 **excel custom properties tutorial**에서는 C#을 사용하여 정확히 수행하는 방법을 보여줍니다. 가이드를 끝까지 따라가면 Aspose.Cells 라이브러리를 이용해 *.xlsb* 파일에 사용자 정의 속성을 추가, 검색 및 영구 저장할 수 있게 됩니다.
@@ -258,8 +254,3 @@ namespace ExcelCustomPropertiesDemo
 - [Excel 워크북 만들기 – 사용자 정의 속성 추가 및 XLSB로 저장](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Aspose.Cells for .NET을 사용해 Excel에서 사용자 정의 문서 속성에 접근하는 방법](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [데이터 관리 강화를 위한 Aspose.Cells .NET 기반 Excel 사용자 정의 속성 마스터](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

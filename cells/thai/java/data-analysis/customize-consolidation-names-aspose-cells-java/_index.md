@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการปรับแต่งชื่อการรวมใน Aspose.Cells Java
 
 ## การแนะนำ
@@ -188,11 +181,3 @@ GlobalizationSettings.setInstance(new CustomSettings());
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 สำรวจแหล่งข้อมูลเหล่านี้เพื่อรับคำแนะนำและการสนับสนุนเพิ่มเติมเกี่ยวกับการใช้ Aspose.Cells Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中將 Excel 匯出為 HTML：逐步指南
 
 在資料管理領域，將複雜的 Excel 文件轉換為 HTML 等可存取的格式可以顯著增強可存取性和可用性。無論您是將 Excel 功能整合到 .NET 應用程式的開發人員，還是旨在實現無縫跨平台資料呈現的管理員，Aspose.Cells for .NET 都能提供強大的解決方案。本綜合指南將引導您輕鬆設定 Aspose.Cells 授權並將 Excel 表格匯出為 HTML。
@@ -214,12 +207,3 @@ namespace AsposeCellsExamples
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells for .NET 掌握 Excel 資料操作的旅程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

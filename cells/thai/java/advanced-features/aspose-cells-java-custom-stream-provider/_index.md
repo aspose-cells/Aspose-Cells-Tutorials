@@ -73,10 +73,6 @@ url: /th/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Excel เป็น PNG ใน Java ด้วยผู้ให้บริการสตรีมแบบกำหนดเอง
 
 ในแอปพลิเคชันที่ขับเคลื่อนด้วยข้อมูลสมัยใหม่ การแปลง **excel to png java** เป็นความต้องการทั่วไปสำหรับการสร้างภาพสแนปช็อตของสเปรดชีตที่เหมาะกับเว็บ ไม่ว่าคุณจะต้องการฝังรูปภาพของเวิร์กชีตในแดชบอร์ด ส่งอีเมลรายงานแบบคงที่ หรือเก็บบันทึกภาพไว้ Aspose.Cells for Java ทำให้กระบวนการนี้ง่ายดาย บทแนะนำนี้จะแสดงวิธีการสร้างผู้ให้บริการสตรีมแบบกำหนดเองเพื่อให้รูปภาพที่เชื่อมโยงสามารถดึงจากแหล่งใดก็ได้—ไฟล์ระบบ ฐานข้อมูล หรือคลาวด์สตอเรจ—ขณะส่งออกเวิร์กบุ๊กเป็น PNG คุณภาพสูง
@@ -210,14 +206,6 @@ Aspose.Cells รองรับ **รูปแบบไฟล์กว่า 50+
 **ทดสอบด้วย:** Aspose.Cells 25.3 (Java)  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -281,11 +269,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: วิธีการเริ่มต้นผู้ให้บริการสตรีมแบบกำหนดเองสำหรับการจัดการไฟล์อย่างมีประสิทธิภาพ](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: การนำเข้าตัวกรองโหลดแบบกำหนดเองและการส่งออกแผ่น Excel เป็นภาพ](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [เพิ่มประสิทธิภาพการโหลด Excel ใน Java ด้วย Aspose.Cells: การนำเข้าตัวกรองเวิร์กชีตแบบกำหนดเองเพื่อประสิทธิภาพที่ดีขึ้น](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

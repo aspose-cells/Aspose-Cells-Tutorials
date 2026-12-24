@@ -30,10 +30,6 @@ title: GridJs 인스턴스 생성 – 완전한 파이썬 가이드
 url: /ko/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs 인스턴스 생성 – 완전한 Python 가이드
 
 Python에서 **create gridjs instance**를 만들면서 머리를 쥐어뜯는 생각을 해본 적 있나요? 당신만 그런 것이 아닙니다. 관리자 대시보드, 제품 카탈로그, 혹은 quick‑look 스프레드시트를 만들든, GridJs를 설정하고 실행하는 것이 첫 번째 장벽입니다.  
@@ -250,8 +246,3 @@ if __name__ == "__main__":
 - [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성하기: 단계별 가이드](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET으로 맞춤형 사이즈 차트 PDF 만들기: 단계별 가이드](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [Aspose.Cells Java에서 커스텀 정적 값 함수 만들기](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

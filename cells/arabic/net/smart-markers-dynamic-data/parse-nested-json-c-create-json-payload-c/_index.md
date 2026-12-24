@@ -19,10 +19,6 @@ title: تحليل JSON المتداخل C# – إنشاء حمولة JSON C#
 url: /ar/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل JSON المتداخل C# – إنشاء حمولة JSON C#  
 
 هل احتجت يوماً إلى **parse nested JSON C#** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما تحتوي بياناتهم على مصفوفات داخل كائنات. الخبر السار هو أنه ببضع أسطر من الشيفرة يمكنك **create JSON payload C#** والسماح لـ SmartMarkers بالتنقل عبر البنية المتداخلة نيابةً عنك.  
@@ -180,8 +176,3 @@ Order Id: 2
 لا تتردد في التجربة—بدّل مصفوفة `Orders` بعملاء، فواتير، أو أي بيانات هرمية تحتاج إلى **parse nested json c#**. النمط يبقى نفسه.
 
 برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

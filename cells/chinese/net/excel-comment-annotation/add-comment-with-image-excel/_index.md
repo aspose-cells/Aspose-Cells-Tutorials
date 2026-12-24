@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中添加带图像的注释
 
 ## 介绍
@@ -118,11 +112,3 @@ Aspose.Cells 提供免费试用，但要获得完整功能，您需要购买许�
 是的，您可以自定义评论文本的字体、大小和颜色，还可以更改评论本身的形状和大小。
 ### 在哪里可以找到有关 Aspose.Cells 的更多文档？
 您可以在 Aspose.Cells 上找到全面的文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

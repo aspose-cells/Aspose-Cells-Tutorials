@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić współczynnik powiększenia arkusza kalkulacyjnego za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -146,12 +139,3 @@ Kolejne kroki mogą obejmować zbadanie bardziej złożonych operacji w programi
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś udoskonalać obsługę plików Excel, wykorzystując zaawansowane funkcje pakietu Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

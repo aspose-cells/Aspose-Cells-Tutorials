@@ -53,10 +53,6 @@ title: C# ile Excel'de Tarih Nasıl Ayrıştırılır – Tam Kılavuz
 url: /tr/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Tarih Nasıl Ayrıştırılır C# ile – Tam Kılavuz
 
 Excel çalışma sayfasında saklanan bir tarihi, dize dönüşümleriyle manuel olarak uğraşmadan **tarihi nasıl ayrıştırılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Japon mali tarihlerini, Avrupa ay‑gün kombinasyonlarını ya da herhangi bir yerel ayarlamaya özgü dizeyi çekiyor olun, C#'ta güvenilir bir `DateTime` elde etmek hareketli bir hedefi kovalamak gibi hissettirebilir.  
@@ -246,8 +242,3 @@ Kırmakta zorlandığınız garip bir tarih formatı mı var? Yorum bırakın, b
 - [Excel Özel Sayı ve Tarih Biçimlendirme](/cells/english/net/excel-custom-number-date-formatting/)
 - [Excel'de Veri Sunumunu Ustalıkla Yönetme: Sayı ve Özel Tarih Biçimlendirme Aspose.Cells for Java ile](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Özel Sayı Tarih Biçimlendirme](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

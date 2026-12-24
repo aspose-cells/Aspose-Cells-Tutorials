@@ -61,10 +61,6 @@ title: Jak exportovat kontingenční tabulky jako obrázky pomocí Aspose.Cells 
 url: /cs/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat kontingenční tabulky jako obrázky pomocí Aspose.Cells v C#
 
 Pokud potřebujete **exportovat kontingenční** data do přenosného obrázku, Aspose.Cells proces zjednodušuje. Tento tutoriál vám ukáže, jak přesně exportovat kontingenční tabulky jako soubory PNG, takže je můžete vložit do zpráv, e‑mailů nebo dokumentace, aniž byste potřebovali Excel na cílovém počítači.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [jak exportovat kontingenční tabulku do png v C# – krok za krokem](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Export kontingenční tabulky jako obrázku s C# – kompletní průvodce](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Obnovit Excel kontingenční tabulku v C# – export jako PNG obrázek](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

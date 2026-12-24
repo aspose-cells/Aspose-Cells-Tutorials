@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートマーカーでネストされたオブジェクトを処理する Aspose.Cells
 
 ## 導入
@@ -103,11 +97,3 @@ Aspose.Cells のスマート マーカーを使用すると、プレースホル
 お気軽にアクセスしてください [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) ご質問がありましたら、
 ### 複雑なネストされたデータ構造を処理できますか?  
 もちろんです! Aspose.Cells は、複雑にネストされたオブジェクトを効率的に処理できるように設計されています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

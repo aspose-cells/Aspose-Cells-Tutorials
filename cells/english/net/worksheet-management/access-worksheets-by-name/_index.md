@@ -7,12 +7,6 @@ weight: 10
 url: /net/worksheet-management/access-worksheets-by-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Worksheets by Name using Aspose.Cells
 
 ## Introduction
@@ -82,12 +76,3 @@ Use a `foreach` loop to iterate through `workbook.Worksheets` and check each wor
 Absolutely! Aspose.Cells supports .NET Core, .NET Framework, and .NET Standard.
 ### Can I edit cell formatting with Aspose.Cells?
 Yes, Aspose.Cells provides extensive options for formatting cells, including font style, color, borders, and more.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

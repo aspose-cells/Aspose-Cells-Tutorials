@@ -68,10 +68,6 @@ title: Penggabungan Data Excel di C# – Panduan Lengkap Smart Marker
 url: /id/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penggabungan data Excel di C# – Panduan Lengkap Smart Marker
 
 Pernahkah Anda perlu melakukan **excel data merging** di C# tanpa menulis loop yang membosankan? Anda bukan satu-satunya—para pengembang terus bertanya, *“Bagaimana cara menggabungkan koleksi bersarang menjadi satu workbook dan tetap menjaga lembar detail yang rapi?”* Kabar baiknya adalah mesin **Smart Marker** Aspose.Cells menangani semua itu untuk Anda, dan panduan ini akan memandu Anda melalui langkah‑langkah yang tepat.
@@ -270,17 +266,10 @@ Punya pertanyaan atau bentuk data rumit yang sedang Anda hadapi? Tinggalkan kome
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

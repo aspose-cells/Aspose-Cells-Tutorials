@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí ScaleCrop a LinksUpToDate v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -161,12 +154,3 @@ Dodržováním tohoto návodu jste se naučili, jak používat Aspose.Cells .NET
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí Aspose.Cells .NET ještě dnes a zrevolucionizujte způsob programově zpracovávání souborů Excelu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

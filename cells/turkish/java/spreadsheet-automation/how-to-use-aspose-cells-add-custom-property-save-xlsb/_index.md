@@ -34,10 +34,6 @@ title: 'Aspose.Cells Nasıl Kullanılır: Özel Özellik Ekle ve XLSB Olarak Kay
 url: /tr/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Nasıl Kullanılır – Özel Özellik Ekleme ve XLSB Olarak Kaydetme
 
 Hiç **Aspose.Cells nasıl kullanılır** diye merak ettiniz mi, elektronik tablolarınıza biraz meta veri ekleyip ardından sıkıştırılmış bir ikili dosya olarak göndermek? Tek başınıza değilsiniz. Birçok kurumsal senaryoda bir çalışma kitabını proje kimliğiyle etiketlememiz ve ardından sadece XLSB formatını anlayan bir alt sistemine teslim etmemiz gerekir.  
@@ -210,8 +206,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for Java kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java Kullanarak Excel'i HTML Olarak Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells Kullanarak Java'da Excel Çalışma Kitabını Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

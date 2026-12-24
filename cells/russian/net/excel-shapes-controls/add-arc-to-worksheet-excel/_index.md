@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить дугу на рабочий лист в Excel
 
 ## Введение
@@ -121,11 +115,3 @@ Aspose.Cells — это мощная библиотека, которая поз
 Aspose.Cells поддерживает несколько языков, включая C#, VB.NET и другие.
 ### Где я могу получить поддержку по Aspose.Cells?
 Вы можете получить поддержку через [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

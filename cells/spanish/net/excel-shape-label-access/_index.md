@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceso a formas y etiquetas de Excel
 
 ## Introducción
@@ -36,11 +30,3 @@ El mecanismo es sencillo. Con los fragmentos de código adecuados, aprenderás a
 Aprenda a acceder y modificar las etiquetas de objetos OLE en Excel con Aspose.Cells para .NET. Guía sencilla con ejemplos de código.
 ### [Determinar si una forma es Smart Art en Excel](./determine-smart-art-shape-excel/)
 Aprenda fácilmente a comprobar si una forma en Excel es Smart Art usando Aspose.Cells para .NET con esta guía paso a paso. Ideal para automatizar tareas de Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

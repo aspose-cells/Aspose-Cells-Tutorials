@@ -24,10 +24,6 @@ title: Πώς να αποθηκεύσετε XLSB με προσαρμοσμένε
 url: /el/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε XLSB με Προσαρμοσμένες Ιδιότητες σε C# – Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε XLSB** διατηρώντας επιπλέον μεταδεδομένα συνδεδεμένα με ένα φύλλο εργασίας; Δεν είστε οι μόνοι. Σε πολλές επιχειρηματικές περιπτώσεις χρειάζεστε ένα δυαδικό αρχείο Excel που να μεταφέρει τα δικά σας ζεύγη κλειδί/τιμή — σκεφτείτε ένα ID σύμβασης, μια σημαία επεξεργασίας ή μια ετικέτα έκδοσης.
@@ -226,8 +222,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 Δοκιμάστε αυτές τις ιδέες και θα γίνετε γρήγορα το άτομο-αναφορά για αυτοματοποίηση Excel στην ομάδα σας. Έχετε ερωτήσεις ή κάποιο δύσκολο σενάριο; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
 ![How to save XLSB with custom property](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

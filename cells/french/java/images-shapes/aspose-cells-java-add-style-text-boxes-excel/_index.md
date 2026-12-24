@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriel Java Aspose.Cells : Ajout et style de zones de texte dans Excel
 
 Dans le domaine de la gestion des données, présenter efficacement les informations est crucial. Que vous créiez des rapports détaillés ou des tableaux de bord interactifs, un fichier Excel bien structuré peut faire toute la différence. Ce guide vous explique comment ajouter et styliser des zones de texte avec Aspose.Cells pour Java, une bibliothèque puissante qui relie facilement vos applications aux fichiers Microsoft Excel.
@@ -189,11 +182,3 @@ Essayez d’implémenter ces techniques dans vos projets dès aujourd’hui et d
 ## Ressources
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

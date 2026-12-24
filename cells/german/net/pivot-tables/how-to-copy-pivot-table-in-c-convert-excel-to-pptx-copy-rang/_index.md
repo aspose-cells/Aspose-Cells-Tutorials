@@ -27,10 +27,6 @@ title: Wie man eine Pivot‑Tabelle in C# kopiert – Excel in PPTX konvertieren
 url: /de/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pivot-Tabellen in C# kopiert – Vollständiger Excel-zu-PPTX-Leitfaden
 
 Wie man eine Pivot‑Tabelle von einer Arbeitsmappe in eine andere kopiert, ist eine häufige Frage, wenn Sie Excel‑basierte Berichte automatisieren. In diesem Tutorial gehen wir drei praxisnahe Szenarien mit **Aspose.Cells for .NET** durch: Kopieren eines Pivot‑Tabellen‑Bereichs, Exportieren eines Arbeitsblatts in eine PPTX‑Datei mit einem editierbaren Textfeld und Befüllen einer einzelnen Zelle mit einem JSON‑Array über Smart Markers.  
@@ -244,8 +240,3 @@ Fühlen Sie sich frei zu experimentieren – ändern Sie den Druckbereich, probi
 
 **F: Was ist, wenn mein JSON‑Array verschachtelte Objekte enthält?**  
 **A:** Setzen Sie `ArrayAsSingle = false` und verwenden Sie eine benutzerdefinierte Vorlage, die über 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

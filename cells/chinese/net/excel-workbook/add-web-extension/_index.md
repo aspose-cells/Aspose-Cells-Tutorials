@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 添加 Web 扩展
 
 ## 介绍
@@ -152,11 +146,3 @@ Aspose.Cells 主要用于 .NET 应用程序，但也有适用于 Java 和其他�
 
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 如果您遇到任何问题或有疑问，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

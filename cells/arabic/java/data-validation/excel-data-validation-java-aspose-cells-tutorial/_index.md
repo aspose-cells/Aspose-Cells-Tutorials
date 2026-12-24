@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التحقق من صحة بيانات Excel في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -195,11 +188,3 @@ A3: سيعرض Aspose.Cells رسالة خطأ محددة بواسطة `setErrorM
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في استكشاف هذه الموارد والبدء في استخدام Aspose.Cells لـ Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

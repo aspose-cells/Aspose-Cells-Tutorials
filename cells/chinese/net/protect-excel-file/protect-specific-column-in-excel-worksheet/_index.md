@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保护 Excel 工作表中的特定列
 
 ## 介绍
@@ -163,11 +157,3 @@ Aspose.Cells 支持多种格式，包括 XLSX、XLS、CSV 等。
 
 ### 如何获得 Aspose.Cells 的支持？
 您可以在以下位置找到帮助和社区支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

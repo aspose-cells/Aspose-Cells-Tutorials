@@ -25,10 +25,6 @@ title: Comment nommer automatiquement les feuilles – Générer plusieurs feuil
 url: /fr/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment nommer automatiquement les feuilles – Générer plusieurs feuilles en C#
 
 Vous vous êtes déjà demandé **comment nommer les feuilles** dans un classeur Excel sans cliquer manuellement sur « Renommer » à chaque fois ? Vous n'êtes pas seul. Dans de nombreux scénarios de reporting, vous vous retrouvez avec des dizaines de feuilles de détail qui nécessitent des noms systématiques, et le faire à la main est un cauchemar.  
@@ -239,8 +235,3 @@ Vous savez maintenant **comment nommer les feuilles** dans un classeur C#, comme
 Et ensuite ? Essayez de remplacer la source de données par une requête de base de données, expérimentez des formats de suffixe personnalisés, ou enchaînez plusieurs groupes SmartMarker pour un moteur de reporting complet. Le ciel est la limite lorsque vous laissez la bibliothèque gérer le travail de nommage répétitif.
 
 Si vous avez trouvé ce guide utile, donnez‑lui une étoile sur GitHub, partagez‑le avec vos collègues, ou laissez un commentaire ci‑dessous avec vos propres astuces de nommage. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

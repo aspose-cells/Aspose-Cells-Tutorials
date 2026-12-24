@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyalin Beberapa Kolom dalam Lembar Kerja Excel Menggunakan Aspose.Cells Java
 ## Bevezetés
 Atur ulang data secara efisien di Excel dengan Aspose.Cells untuk Java. Panduan lengkap ini menunjukkan kepada Anda cara mengotomatiskan penyalinan beberapa kolom dalam lembar kerja, menghemat waktu dan mengurangi kesalahan.
@@ -126,11 +119,3 @@ Panduan ini membahas cara menyalin beberapa kolom dalam lembar kerja menggunakan
 - [Ingyenes próbaverziók letöltése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

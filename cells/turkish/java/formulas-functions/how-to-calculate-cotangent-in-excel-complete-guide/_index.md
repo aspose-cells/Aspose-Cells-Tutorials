@@ -67,10 +67,6 @@ title: Excel'de Kotanjant Nasıl Hesaplanır – Tam Kılavuz
 url: /tr/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Kotanjant Nasıl Hesaplanır – Tam Kılavuz
 
 Bilimsel bir hesap makinesi çıkarmadan **Excel'de kotanjant nasıl hesaplanır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Finans modeli, fizik çalışma sayfası oluşturuyor olun ya da sadece trigonometriden hoşlanıyor olun, Excel'de kotanjant fonksiyonunu ustalaşmak size çok zaman kazandırabilir.
@@ -219,8 +215,6 @@ Veya, `COT`'u diğer dizi fonksiyonlarıyla birleştirin:
 
 Aşağıda, IDE'nize kopyalayıp‑yapıştırabileceğiniz **tam kaynak dosyası** bulunmaktadır. Gizli bağımlılık yok, ihtiyacınız olan her şey burada.
 
-
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım‑adım açıklamalarla birlikte tam çalışan kod örnekleri içerir.
@@ -228,8 +222,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Aspose.Cells for Java Kullanarak Excel Belge Sürümünü Nasıl Ayarlarsınız](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells .NET Kullanarak Excel Dosyalarında Çok Dilli Destek İçin Dili Nasıl Ayarlarsınız](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

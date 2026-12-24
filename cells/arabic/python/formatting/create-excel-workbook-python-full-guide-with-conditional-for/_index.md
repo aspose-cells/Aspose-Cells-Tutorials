@@ -36,10 +36,6 @@ title: إنشاء مصنف إكسل بايثون – دليل كامل مع ال
 url: /ar/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel باستخدام Python – دليل كامل مع التنسيق الشرطي
 
 هل تساءلت يومًا كيف تُنشئ سكريبتات **create excel workbook python** تبدو مصقولة دون الحاجة لفتح Excel يدويًا؟ لست وحدك. في العديد من المشاريع المعتمدة على البيانات نحتاج إلى توليد جداول بيانات، تلوين الخلايا، وحتى وضع علامات على التواريخ التي تقع داخل نطاق معين—كل ذلك من خلال كود Python نقي.
@@ -211,8 +207,3 @@ print(f"Workbook saved to: {output_path}")
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Cách tính tổng hàng với Aspose.Cells GridJs trong Python
 url: /vi/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tính Tổng Hàng với Aspose.Cells GridJs trong Python
 
 Bạn đã bao giờ tự hỏi **cách tính tổng hàng** trong một bảng Excel khổng lồ mà không làm chậm trình duyệt chưa? Bạn không phải là người duy nhất—các lưới dữ liệu lớn có thể trở nên chậm chạp trong chớp mắt. Tin tốt? Với Aspose.Cells GridJs bạn có thể tải lười các hàng, thêm một menu ngữ cảnh tùy chỉnh cho GridJs, và ngay lập tức tính tổng một hàng ngay trong trình duyệt.  
@@ -283,8 +279,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Xóa Một Hàng Excel Sử Dụng Aspose.Cells .NET: Hướng Dẫn Toàn Diện](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Cách Ẩn Tiêu Đề Hàng và Cột trong Excel Sử Dụng Aspose.Cells cho .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [Cách Bỏ Nhóm Hàng & Cột trong Excel bằng Aspose.Cells Java: Hướng Dẫn Từng Bước](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

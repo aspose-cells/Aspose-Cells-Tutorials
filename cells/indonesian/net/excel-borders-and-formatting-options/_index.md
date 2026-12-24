@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Batas dan Opsi Pemformatan Excel
 
 ## Bevezetés
@@ -38,11 +32,3 @@ Pelajari cara mengatur batas secara terprogram di Excel menggunakan Aspose.Cells
 Pelajari cara mengatur font secara terprogram di Excel menggunakan Aspose.Cells untuk .NET. Sempurnakan lembar kerja Anda dengan font yang bergaya.
 ### [Mengatur Pola Secara Terprogram di Excel](./setting-pattern/)
 Pelajari cara mengatur pola secara terprogram di Excel menggunakan Aspose.Cells untuk .NET dengan tutorial langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع مربعات النص في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -190,12 +183,3 @@ workbook.save("path/to/your/output/file.xls");
 
 ## موارد
 - **التوثيق**:استكشف الأدلة التفصيلية و 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

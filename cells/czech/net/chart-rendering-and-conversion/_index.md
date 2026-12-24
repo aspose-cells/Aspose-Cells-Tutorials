@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslování a konverze grafů
 
 ## Zavedení
@@ -56,10 +50,3 @@ Naučte se převádět grafy z Excelu do PDF pomocí Aspose.Cells pro .NET s tí
 Vytvořte PDF s vaším excelovým grafem pomocí Aspose.Cells pro .NET. Naučte se jak v tomto podrobném návodu.
 ### [Export grafu Excel do PowerPointu pomocí C# – kompletní průvodce Aspose.Cells](./export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 Naučte se exportovat grafy z Excelu do PowerPointu pomocí C# a Aspose.Cells v tomto podrobném průvodci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

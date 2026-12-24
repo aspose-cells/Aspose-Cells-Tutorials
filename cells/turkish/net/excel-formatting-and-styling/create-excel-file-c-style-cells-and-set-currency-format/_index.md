@@ -62,10 +62,6 @@ title: Excel dosyası oluşturma C# – hücreleri biçimlendir ve para birimi f
 url: /tr/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create excel file c# – style cells and set currency format
 
 Eğer **create excel file c#** işlemini profesyonel bir görünüme kavuşturmak istiyorsanız, bu rehber size Excel hücrelerini nasıl stilize edeceğinizi ve bir sütunu para birimi olarak nasıl biçimlendireceğinizi adım adım gösterir. `DataTable`'ı içe aktaran, kalın bir başlık uygulayan ve fiyat sütunu için `$#,##0.00` sayı formatını ayarlayan eksiksiz bir uçtan uca örnek göreceksiniz.
@@ -294,8 +290,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

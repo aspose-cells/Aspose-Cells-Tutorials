@@ -35,10 +35,6 @@ title: jak używać wrapcols w Javie – przekształcanie tablicy w Excelu
 url: /pl/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak używać wrapcols w Javie – przekształcanie tablicy w Excelu
 
 Jeśli potrzebujesz **jak używać wrapcols**, aby zamienić płaską listę wartości w zakres wielowierszowy, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz **przykład excel wrapcols**, który przekształca jednowymiarową tablicę w blok 3‑wiersze × 2‑kolumny, oraz dowiesz się, jak **zapisz skoroszyt do pliku** przy użyciu Aspose.Cells.
@@ -242,8 +238,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

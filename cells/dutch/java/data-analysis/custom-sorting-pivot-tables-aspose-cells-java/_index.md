@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementatie van aangepaste draaitabelsortering in Aspose.Cells met Java
 
 ## Invoering
@@ -184,11 +177,3 @@ Voor meer informatie en ondersteuning kunt u de volgende bronnen raadplegen:
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek vandaag nog Aspose.Cells en verbeter uw mogelijkheden voor gegevensmanipulatie met Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

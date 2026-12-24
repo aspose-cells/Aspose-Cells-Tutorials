@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java kullanarak Excel'de XAdES Dijital İmzalarının Uygulanması
 
 Günümüzün dijital çağında, belgelerin gerçekliğini ve bütünlüğünü sağlamak hayati önem taşır. İster bir geliştirici olun, ister hassas verileri işleyen bir kuruluş, dijital imza eklemek o ekstra güvenlik katmanını sağlayabilir. Bu kapsamlı kılavuz, Aspose.Cells for Java kullanarak Excel dosyalarında XAdES (XML Gelişmiş Elektronik İmzalar) dijital imzalarını uygulama konusunda size yol gösterecektir.
@@ -179,12 +172,3 @@ Belge güvenliğinizi artırmaya hazır mısınız? Bugün uygulamaya başlayın
 - Geçici Lisans: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Bu kapsamlı kılavuzu takip ederek, Excel dosyalarında dijital imzalar kullanarak Java uygulamalarınızın güvenliğini ve güvenilirliğini artırmak için gereken bilgiyle kendinizi donattınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

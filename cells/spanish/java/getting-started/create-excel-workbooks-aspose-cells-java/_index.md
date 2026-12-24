@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear y aplicar estilo a un libro de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -199,12 +192,3 @@ Explora más funciones de Aspose.Cells sumergiéndote en el [documentación](htt
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía completa, ya estás listo para aprovechar todo el potencial de Aspose.Cells para Java en tus proyectos. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

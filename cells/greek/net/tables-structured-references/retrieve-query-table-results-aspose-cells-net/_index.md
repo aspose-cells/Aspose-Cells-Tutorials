@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανακτήσετε αποτελέσματα πίνακα ερωτημάτων χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -161,11 +154,3 @@ Console.WriteLine(wb.Worksheets[0].QueryTables[0].ResultRange.Address);
 - **Αίτηση Προσωρινής Άδειας**: Υποβάλετε αίτηση για προσωρινή άδεια στο [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells .NET και ξεκλειδώστε νέες δυνατότητες στον χειρισμό δεδομένων του Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

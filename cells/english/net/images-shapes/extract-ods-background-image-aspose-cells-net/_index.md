@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extract ODS Background Image Using Aspose.Cells for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -156,12 +149,3 @@ Ready to try it out? Dive into the documentation and start implementing!
 - [Free Trial and Temporary License](https://releases.aspose.com/cells/net/)
 
 For additional support, visit the [Aspose Forum](https://forum.aspose.com/c/cells/9). Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

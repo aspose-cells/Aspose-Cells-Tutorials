@@ -38,10 +38,6 @@ title: Ορισμός ονομασμένης περιοχής στο Excel με 
 url: /el/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ονομαστικής περιοχής στο Excel με C# – δημιουργία βιβλίου εργασίας
 
 Αν χρειάζεστε να **ορίσετε ονομαστική περιοχή στο Excel** από κώδικα C#, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Θα δείτε επίσης πώς να **προσθέσετε έναν πίνακα σε ένα φύλλο εργασίας**, να δημιουργήσετε το βιβλίο εργασίας **προγραμματιστικά**, και τέλος **να αποθηκεύσετε το βιβλίο εργασίας σε αρχείο** χωρίς να φύγετε από το IDE.
@@ -226,8 +222,3 @@ class Program
 - [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη και ρύθμιση χρωμάτων θέματος στο Excel
 
 ## Εισαγωγή
@@ -103,11 +97,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 Ναι, αν θέλετε να επαναφέρετε τα προεπιλεγμένα χρώματα θέματος, μπορείτε να τα ανακτήσετε και να τα επαναφέρετε χρησιμοποιώντας τις ίδιες μεθόδους GetThemeColor και SetThemeColor.
 ### Μπορώ να αυτοματοποιήσω αυτήν τη διαδικασία για πολλά βιβλία εργασίας;
 Απολύτως! Το Aspose.Cells σάς επιτρέπει να εφαρμόζετε προγραμματιστικά αλλαγές θέματος σε πολλά βιβλία εργασίας σε μια μαζική διεργασία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

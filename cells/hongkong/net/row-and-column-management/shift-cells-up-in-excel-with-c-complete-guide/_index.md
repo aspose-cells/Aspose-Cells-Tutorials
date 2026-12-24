@@ -47,10 +47,6 @@ title: 使用 C# 在 Excel 中向上移動儲存格 – 完整指南
 url: /zh-hant/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 向上移動儲存格 – 完整指南
 
 有沒有想過在 Excel 檔案中刪除列之後如何 **向上移動儲存格**？你並不是唯一有此疑問的人。無論是清理匯入的資料還是精簡龐大的報告，能在不破壞表格的情況下刪除首列都是每位 C# 開發人員必備的技能。
@@ -222,8 +218,3 @@ class Program
 - [在 Excel 中使用 Aspose.Cells .NET 刪除多列：資料操作的完整指南](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [在 Excel 中使用 Aspose.Cells for .NET 插入與刪除列：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [使用 Aspose.Cells .NET 刪除 Excel 空白列：資料清理指南](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

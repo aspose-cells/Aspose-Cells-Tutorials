@@ -34,10 +34,6 @@ title: 'Formule di Array Dinamici in Java: Crea una Cartella di Lavoro Excel e C
 url: /it/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formule di Array Dinamici in Java: Crea Cartella di Lavoro Excel e Calcola Tutte le Formule
 
 Ti sei mai chiesto come funzionano le **formule di array dinamici** quando automatizzi Excel da Java? Non sei solo: molti sviluppatori si trovano in difficoltà quando devono inserire formule sofisticate come `EXPAND` o `REDUCE` in una cartella di lavoro senza aprire Excel.  
@@ -234,8 +230,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

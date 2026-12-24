@@ -32,10 +32,6 @@ title: Copier le tableau croisé dynamique vers une autre feuille – Guide comp
 url: /fr/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier le tableau croisé dynamique vers une autre feuille – Guide complet C#
 
 Vous avez déjà eu besoin de **copier un tableau croisé dynamique vers une autre feuille** mais vous craigniez de perdre les segments, les champs calculés ou le formatage ? Vous n'êtes pas seul. De nombreux développeurs rencontrent ce problème lorsqu'ils automatisent des rapports Excel, et la frustration est bien réelle. Dans ce guide, nous parcourrons une solution propre, de bout en bout, qui **préserve le tableau croisé dynamique** exactement tel qu'il apparaît.
@@ -196,17 +192,10 @@ N’hésitez pas à expérimenter avec différentes plages sources, ou à combin
 
 ![Capture d'écran montrant le tableau croisé dynamique copié dans une nouvelle feuille](copy-pivot-screenshot.png "exemple de copie d'un tableau croisé dynamique vers une autre feuille")
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Access Pivot Table External Data Sources in .NET using Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

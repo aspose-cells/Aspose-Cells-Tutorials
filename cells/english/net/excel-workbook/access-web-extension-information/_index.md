@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-workbook/access-web-extension-information/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Web Extension Information
 
 ## Introduction
@@ -131,11 +125,3 @@ Aspose.Cells supports multiple languages, including C#, VB.NET, and ASP.NET.
 
 ### Can I try Aspose.Cells for free?
 Absolutely! You can get a free trial by visiting [this link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

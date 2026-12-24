@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan testreszabhatjuk az egylapos fülek nevét HTML-ben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -149,12 +142,3 @@ A: Ellenőrizze a konzol kimenetét és naplóit hibaüzenetek után kutatva. Gy
 - **Támogatás:** [Aspose Fórum Támogatás](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hasznosnak találtad ezt az útmutatót. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

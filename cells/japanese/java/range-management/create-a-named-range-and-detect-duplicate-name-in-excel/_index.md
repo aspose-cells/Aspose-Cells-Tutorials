@@ -31,10 +31,6 @@ title: Excelで名前付き範囲を作成し、重複した名前を検出す�
 url: /ja/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で名前付き範囲を作成し、重複名を検出する
 
 Excel ブックで **名前付き範囲を作成** したい場合や、名前の衝突を回避したい場合に、本ガイドでは Aspose.Cells for Java を使用した具体的な手順を示します。**名前付き範囲の追加**、**Excel テーブルの作成**、**テーブル名の設定**、そして **重複名の検出** エラーを 1 つの自己完結型サンプルで学べます。
@@ -216,8 +212,3 @@ Happy coding!
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

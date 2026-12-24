@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation med Aspose.Cells .NET: En omfattande handledning
 
 ## Introduktion
@@ -242,12 +235,3 @@ Du har nu lärt dig hur du automatiserar repetitiva uppgifter i Excel med hjälp
 - "Excel-automatisering med Aspose.Cells"
 - "Aspose.Cells .NET"
 - "Smart markörbearbetning i Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

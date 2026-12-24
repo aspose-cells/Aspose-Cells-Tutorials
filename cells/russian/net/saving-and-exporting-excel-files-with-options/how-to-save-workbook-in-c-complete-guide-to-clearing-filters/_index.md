@@ -26,10 +26,6 @@ title: Как сохранить рабочую книгу в C# — Полно�
 url: /ru/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить книгу в C# – Полное руководство по очистке фильтров и экспорту Excel
 
 Вы когда‑нибудь задавались вопросом **how to save workbook** после того, как очистили назойливые стрелки фильтра? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно программно удалить фильтр, **read Excel file C#**, а затем сохранить изменения без потери данных. Хорошая новость? Всё довольно просто, как только вы знаете правильные шаги.
@@ -226,8 +222,3 @@ namespace ExcelFilterDemo
 Есть вопросы или сложный сценарий в Excel? Оставьте комментарий ниже, и мы разберёмся вместе. Приятного кодинга!  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Define named range in Excel with C# – create workbook
 url: /net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Define named range in Excel with C# – create workbook
 
 If you need to **define named range in Excel** from C# code, this tutorial shows you exactly how to do it. You’ll also see how to **add a table to a worksheet**, create the workbook **programmatically**, and finally **save workbook to file** without leaving the IDE.
@@ -217,17 +213,10 @@ You now know how to **define named range in Excel** using C#, **add a table to a
 
 Next, explore related topics such as **adding charts to a worksheet**, **exporting to PDF**, or **reading existing workbooks**. Each of those builds on the same fundamentals covered here, so you’ll be ready to extend the solution to more complex automation scenarios. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

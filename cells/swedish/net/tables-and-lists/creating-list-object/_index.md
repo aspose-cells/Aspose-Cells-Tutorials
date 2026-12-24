@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa listobjekt i Excel med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -140,11 +134,3 @@ Nej, Aspose.Cells kräver inte att Excel är installerat på maskinen för att s
 
 ### Var kan jag hitta mer dokumentation?  
 För mer information och utförlig dokumentation, besök webbplatsen [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

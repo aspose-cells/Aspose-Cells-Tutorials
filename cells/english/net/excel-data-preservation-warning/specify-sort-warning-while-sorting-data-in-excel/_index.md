@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-data-preservation-warning/specify-sort-warning-while-sorting-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Sort Warning While Sorting Data in Excel
 
 ## Introduction
@@ -153,11 +147,3 @@ Absolutely! You can check out the free trial [here](https://releases.aspose.com/
 
 ### How can I get support for Aspose.Cells?  
 You can get assistance on the [Aspose support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

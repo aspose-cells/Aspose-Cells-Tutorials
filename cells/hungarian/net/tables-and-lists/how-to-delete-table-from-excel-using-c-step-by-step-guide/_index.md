@@ -35,10 +35,6 @@ title: Hogyan töröljünk táblázatot az Excelből C#-val – lépésről lép
 url: /hu/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töröljünk táblázatot az Excelből C#‑ban – lépésről‑lépésre útmutató
 
 Ha programozott módon kell **delete table from Excel** elvégezni, ez az útmutató pontosan megmutatja, hogyan teheted meg C#‑ban. Egy teljes, futtatható példát láthatsz, amely betölti az Excel munkafüzetet, eltávolítja az első táblázatot, és elmenti az eredményt. Ugyanez a minta lefedi a **read excel file c#** és **load excel workbook c#** témákat is, így bármilyen automatizálási szcenárióhoz alkalmazható.
@@ -225,8 +221,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel fájl olvasása C# – Hogyan töltsünk be Excel munkafüzetet C#‑ban hatékonyan](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [Hogyan töröljünk sorokat egy Excel táblázatból és változtassuk meg a nevét C#‑ban](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [Hogyan nevezzen át egy táblázatot Excelben C#‑val – Lépésről‑lépésre útmutató](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

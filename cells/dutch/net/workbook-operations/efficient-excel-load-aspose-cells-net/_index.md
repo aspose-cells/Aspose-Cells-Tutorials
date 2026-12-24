@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestanden efficiënt laden met Aspose.Cells in .NET
 
 Excel-bestanden kunnen enorm groot zijn en een breed scala aan gegevenstypen en opmaakopties bevatten, waardoor de laadtijd afneemt. **Aspose.Cells voor .NET**, kunt u dit oplossen door selectief alleen de benodigde delen van uw bestand te laden, zoals specifieke werkbladen of celgegevens. Deze tutorial begeleidt u bij het gebruik van LoadFilter-opties om uw Excel-bestandsverwerking in .NET-applicaties te optimaliseren.
@@ -153,11 +146,3 @@ Bezoek de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-lice
 - **Licentie kopen**: Ontdek de aankoopopties op de [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Probeer de functies van Aspose.Cells uit met hun gratis proefperiode op [Aspose-releases](https://releases.aspose.com/cells/net/).
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

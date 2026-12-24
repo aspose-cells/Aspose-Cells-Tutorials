@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Отключите проверку ошибок «Текст как числа» в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -175,12 +168,3 @@ A5: Посетите [Форум поддержки Aspose](https://forum.aspose
 - **Бесплатная пробная версия**: Попробуйте это с [Бесплатная пробная лицензия](https://releases.aspose.com/cells/net/)
 
 Начните внедрять Aspose.Cells для .NET уже сегодня, чтобы оптимизировать задачи автоматизации Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

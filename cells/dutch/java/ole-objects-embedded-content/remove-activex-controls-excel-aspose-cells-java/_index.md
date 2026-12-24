@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ActiveX-besturingselementen uit Excel-werkmappen verwijderen met Aspose.Cells Java
 
 ## Invoering
@@ -190,11 +183,3 @@ Waarom wachten? Begin vandaag nog met de implementatie van deze technieken in uw
 - **Ondersteuningsforum:** [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells Java en ontgrendel het volledige potentieel van Excel-bestandsmanipulatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

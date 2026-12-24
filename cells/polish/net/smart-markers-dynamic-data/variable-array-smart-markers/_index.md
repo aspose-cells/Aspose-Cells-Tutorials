@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementacja zmiennej tablicy z inteligentnymi znacznikami Aspose.Cells
 
 ## Wstęp
@@ -94,12 +88,3 @@ Oczywiście! Smart Markers można używać dla dowolnego typu danych, którym mo
 Wsparcie można znaleźć na stronie [Forum Aspose](https://forum.aspose.com/c/cells/9), gdzie społeczność i pracownicy mogą udzielić Ci pomocy.
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.Cells?  
 Tak, możesz wypróbować Aspose.Cells za darmo, pobierając wersję próbną! [Pobierz tutaj](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger o desproteger con contraseña un libro de trabajo compartido
 
 ## Introducción
@@ -126,11 +120,3 @@ Aspose.Cells es compatible principalmente con .NET, pero también cuenta con bib
 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede solicitar ayuda a través de su foro de soporte: [Soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

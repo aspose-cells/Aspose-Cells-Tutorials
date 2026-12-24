@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση μεταβλητού πίνακα με έξυπνους δείκτες Aspose.Cells
 
 ## Εισαγωγή
@@ -94,12 +88,3 @@ report.Workbook.Save(dataDir + "output.xlsx");
 Μπορείτε να βρείτε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9), όπου η κοινότητα και το προσωπικό μπορούν να σας βοηθήσουν με το ερώτημά σας.
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;  
 Ναι, μπορείτε να δοκιμάσετε το Aspose.Cells δωρεάν κατεβάζοντας τη δοκιμαστική του έκδοση! [Κατεβάστε το εδώ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

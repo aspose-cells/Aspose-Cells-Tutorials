@@ -44,10 +44,6 @@ title: Crea una griglia dati interattiva con Grid.js – Guida completa passo pa
 url: /it/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Griglia Dati Interattiva con Grid.js – Guida Completa Passo‑per‑Passo
 
 Ti sei mai chiesto come **creare una griglia dati interattiva** che consenta agli utenti di ordinare, cercare e paginare le righe senza scrivere un backend? Non sei solo. In molti dashboard il problema più grande è trasformare un dump JSON statico in una tabella elegante e ricercabile—qualcosa che sembra un foglio di calcolo ma gira interamente nel browser.
@@ -208,8 +204,6 @@ Affrontare questi problemi fin dall'inizio ti farà risparmiare ore di debug in 
 
 Di seguito trovi il file HTML completo che puoi salvare come `index.html`. Aprilo in un browser e vedrai una demo completamente funzionale di **creare una griglia dati interattiva** che **visualizza una tabella di dati JSON** con ordinamento, ricerca e un pulsante di aiuto.
 
-
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -217,8 +211,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come Creare un Elenco di Convalida Dati Excel con Aspose.Cells per Java: Guida Passo‑per‑Passo](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Come Creare Caselle di Controllo in Excel usando Aspose.Cells per .NET | Tutorial di Convalida Dati](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Creare e Importare Dati XML in Excel con Aspose.Cells per Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

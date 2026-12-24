@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις ιδιότητες εγγράφου Excel με το Aspose.Cells για .NET
 
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η διαχείριση ιδιοτήτων εγγράφων στο Excel μπορεί να βελτιώσει σημαντικά την οργάνωση και την προσβασιμότητα. Αυτό το σεμινάριο θα σας διδάξει πώς να προσθέτετε και να ανακτάτε προσαρμοσμένες ιδιότητες εγγράφων χρησιμοποιώντας **Aspose.Cells για .NET**—μια ισχυρή βιβλιοθήκη σχεδιασμένη για να βελτιώσει τις δυνατότητες διαχείρισης αρχείων Excel.
@@ -176,11 +169,3 @@ A5: Ενώ αυτός ο οδηγός εστιάζει σε προσαρμοσμ
 - **Υποστήριξη**: Γίνετε μέλος του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για υποστήριξη και καθοδήγηση από την κοινότητα.
 
 Κατακτώντας αυτές τις δυνατότητες, θα είστε άρτια εξοπλισμένοι για να χειρίζεστε προηγμένες εργασίες διαχείρισης αρχείων Excel χρησιμοποιώντας το Aspose.Cells με .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

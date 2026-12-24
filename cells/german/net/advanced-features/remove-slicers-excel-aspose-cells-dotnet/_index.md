@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Entfernen Sie Slicer effizient aus Excel-Dateien mit Aspose.Cells für .NET
 
 ## Einführung
@@ -167,11 +160,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, z. B. das Erstellen dynamisch
 - **Kostenlose Testversion**: [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

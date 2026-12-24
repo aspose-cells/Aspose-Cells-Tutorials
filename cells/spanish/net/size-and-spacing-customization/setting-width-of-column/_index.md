@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el ancho de una columna en Excel con Aspose.Cells
 
 ## Introducción
@@ -77,12 +71,3 @@ Puede establecer el ancho de columna en cualquier valor, expresado en caracteres
 Para establecer el ancho de una fila, puede utilizar el `SetRowHeight` método en lugar del `SetColumnWidth` método.
 ### ¿Hay alguna manera de ocultar una columna en un archivo Excel usando Aspose.Cells?
 Sí, puedes ocultar una columna estableciendo su ancho en 0 usando el `SetColumnWidth` método.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

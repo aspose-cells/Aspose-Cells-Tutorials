@@ -25,10 +25,6 @@ title: Aplicar colores alternados a filas en C# – Guía paso a paso
 url: /es/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar colores de fila alternados en C# – Tutorial completo
 
 ¿Alguna vez necesitaste **aplicar colores de fila alternados** a una hoja de cálculo basada en datos pero no sabías por dónde empezar? No eres el único — la mayoría de los desarrolladores se topan con ese problema la primera vez que intentan que las tablas se vean un poco más amigables. ¿La buena noticia? En solo unas pocas líneas de C# puedes **establecer el color de fondo de la fila**, añadir un **fondo amarillo claro**, y obtener una cuadrícula pulida que mejora instantáneamente la legibilidad.
@@ -246,8 +242,3 @@ R: Sí. Si tu biblioteca admite reglas condicionales, puedes traducir la misma l
 
 **P: ¿Qué pasa si necesito **colorear filas alternadamente** en una tabla PDF en lugar de una hoja de Excel?**  
 R: La mayoría de los generadores de tablas PDF (p. ej., iTextSharp, PdfSharp) permiten establecer un `BackgroundColor` por fila. La misma cálculo de módulo se aplica—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

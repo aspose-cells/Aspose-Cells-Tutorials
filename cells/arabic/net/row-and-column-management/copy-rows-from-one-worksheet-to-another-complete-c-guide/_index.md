@@ -50,10 +50,6 @@ title: نسخ الصفوف من ورقة عمل إلى أخرى – دليل C# 
 url: /ar/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ الصفوف من ورقة عمل إلى أخرى – دليل C# الكامل
 
 هل احتجت يومًا إلى **نسخ الصفوف من ورقة عمل إلى أخرى** لكن لم تكن متأكدًا من كيفية الحفاظ على الصيغ وجداول المحور دون تغيير؟ لست وحدك. في العديد من خطوط تقارير البيانات نحتاج إلى استخراج جزء من البيانات من ورقة رئيسية ووضعه في مصنف جديد للمعالجة اللاحقة. الخبر السار؟ باستخدام Aspose.Cells يمكنك القيام بذلك برمجيًا، وتستغرق العملية بأكملها بضع أسطر فقط.
@@ -224,8 +220,3 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 - [كيفية نسخ الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [نسخ ورقة عمل من مصنف إلى آخر باستخدام Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [كيفية تصدير الصفوف المرئية في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

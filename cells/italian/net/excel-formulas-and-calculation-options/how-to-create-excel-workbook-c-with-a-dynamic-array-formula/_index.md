@@ -50,10 +50,6 @@ title: Come creare una cartella di lavoro Excel in C# con una formula di array d
 url: /it/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel C# con una formula di array dinamico
 
 Se hai bisogno di **create Excel workbook C#** programmaticamente, questa guida ti mostra esattamente come farlo usando Aspose.Cells. Otterrai anche un **dynamic array formula example** che dimostra il modo migliore per **write Excel formula C#** per le funzioni moderne di Excel come `SORT`.
@@ -279,8 +275,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea nuova cartella di lavoro in C# – Aggiungi formula e salva file Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Automazione Excel con Aspose.Cells .NET: Padroneggiare calcoli di cartella di lavoro e formule](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Crea cartella di lavoro Excel C# – Guida completa con Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

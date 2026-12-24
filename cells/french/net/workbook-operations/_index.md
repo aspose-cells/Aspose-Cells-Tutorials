@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opérations du classeur Aspose.Cells
 
 ## Introduction
@@ -602,13 +596,3 @@ Un tutoriel de code pour Aspose.Cells Net
 
 ### [Créer un nouveau classeur en C# – Guide complet de programmation](./create-new-workbook-in-c-complete-programming-guide/)
 Apprenez à créer un classeur Excel en C# avec Aspose.Cells grâce à ce guide complet pas à pas.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

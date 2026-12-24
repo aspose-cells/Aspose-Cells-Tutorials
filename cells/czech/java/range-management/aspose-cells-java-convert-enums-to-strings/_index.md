@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést výčty na řetězce v Excelu pomocí Aspose.Cells pro Javu
 ## Zavedení
 Programová manipulace se soubory Excelu může být složitá, zejména pokud potřebujete přesnou kontrolu nad reprezentací dat. Tento tutoriál vás provede použitím knihovny Aspose.Cells pro Javu k zobrazení verze knihovny a převodu hodnot výčtu křížového typu HTML na řetězce. Tyto funkce zvyšují přesnost a flexibilitu při správě souborů Excelu.
@@ -151,11 +144,3 @@ Nyní jste se naučili, jak zobrazit verzi Aspose.Cells pro Javu a převést vý
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/java/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

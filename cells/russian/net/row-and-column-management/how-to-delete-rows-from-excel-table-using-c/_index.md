@@ -64,10 +64,6 @@ title: Как удалить строки из таблицы Excel с помо�
 url: /ru/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить строки из таблицы Excel в C# – полное руководство по программированию
 
 Если вам нужно **удалить строки из таблицы Excel** в файле .xlsx, этот учебник покажет, как сделать это с помощью C#. Вы увидите краткий, исполняемый пример, который загружает рабочую книгу Excel, удаляет определённые строки из первой таблицы и сохраняет результат. Подход работает с популярной библиотекой Aspose.Cells и может быть адаптирован к другим .NET API для Excel.
@@ -270,8 +266,3 @@ foreach (int rowIdx in rowsToRemove)
 - [Загрузить файл Excel C# – Как удалить строки и удалить конкретные строки](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [Как вставлять и удалять строки в Excel с Aspose.Cells для .NET: Полное руководство](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Как удалить пустые строки в Excel с помощью Aspose.Cells .NET для очистки данных](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

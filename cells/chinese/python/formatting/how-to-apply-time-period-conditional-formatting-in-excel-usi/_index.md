@@ -75,10 +75,6 @@ title: 如何使用 Python 在 Excel 中应用时间段条件格式
 url: /zh/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Python 在 Excel 中应用时间段条件格式
 
 如果你需要 **time period conditional formatting**（时间段条件格式），本教程将向你展示如何使用 Python 完成。你将看到一个完整、可运行的示例，它创建工作簿、突出显示昨天的日期，并 **save workbook as XLSX**（将工作簿保存为 XLSX），代码仅需几行。
@@ -251,8 +247,3 @@ def apply_yesterday_highlight(worksheet, address):
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

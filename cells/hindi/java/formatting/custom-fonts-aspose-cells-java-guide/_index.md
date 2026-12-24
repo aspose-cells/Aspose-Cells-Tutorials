@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells में कस्टम फ़ॉन्ट्स को लागू करना: सुसंगत कार्यपुस्तिका रेंडरिंग सुनिश्चित करना
 
 ## परिचय
@@ -200,11 +193,3 @@ public class SaveWorkbookAsPDF {
 
 4. **मैं Maven में Aspose.Cells को कैसे अपडेट करूं?**
    - अपने ब्राउज़र में संस्करण संख्या बदलें `pom.xml` फ़ाइल को नवीनतम रिलीज़ पर ले जाएं और निर्भरताओं को ताज़ा करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

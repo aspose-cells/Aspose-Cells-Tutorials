@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers Excel-bestandsmanipulatie met Aspose.Cells .NET: Rij- en kolomgroepering
 
 ## Invoering
@@ -194,11 +187,3 @@ Door rij- en kolomgroepering in Aspose.Cells onder de knie te krijgen, kunt u uw
 - **Steun**: Sluit u aan bij het Aspose-communityforum voor hulp.
 
 Klaar om je Excel-bestandsbeheervaardigheden naar een hoger niveau te tillen? Begin vandaag nog met de implementatie van deze krachtige functies met Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

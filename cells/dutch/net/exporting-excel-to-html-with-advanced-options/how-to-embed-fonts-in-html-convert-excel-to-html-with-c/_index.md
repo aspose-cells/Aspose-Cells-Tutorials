@@ -23,10 +23,6 @@ title: Hoe lettertypen in HTML insluiten – Excel naar HTML converteren met C#
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in HTML inbedden – Excel naar HTML converteren met C#
 
 Heb je je ooit afgevraagd **hoe je lettertypen in HTML kunt inbedden** zodat je Excel‑naar‑HTML-conversie pixel‑perfect uitziet? Je bent niet de enige. Wanneer je een werkmap exporteert naar HTML, is het standaardgedrag om te verwijzen naar de systeembrede lettertypen, wat de lay-out kan breken op machines die die lettertypen niet geïnstalleerd hebben.  
@@ -201,8 +197,3 @@ Vervolgens kun je **create HTML from Excel** verkennen voor meerdere werkbladen,
 Probeer het, pas de opties aan, en laat de ingesloten lettertypen het zware werk doen. Als je ergens tegenaan loopt, laat dan een reactie achter — happy coding!  
 
 ![How to embed fonts in HTML example](https://example.com/images/embed-fonts.png "How to embed fonts in HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

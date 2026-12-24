@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميع الصفوف والأعمدة في Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -106,12 +100,3 @@ fstream.Close();
 نعم، أثناء توفر النسخة التجريبية، ستحتاج إلى ترخيص للاستفادة من جميع الميزات. يمكنك الحصول على ترخيص مؤقت. [هنا](https://purchase.aspose.com/temporary-license/).
 ### هل يمكنني تجميع الصفوف والأعمدة باستخدام المنطق الشرطي؟  
 نعم! يمكنك إنشاء تجميع شرطي عن طريق دمج المنطق في الكود قبل التجميع، بناءً على البيانات في كل صف أو عمود.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

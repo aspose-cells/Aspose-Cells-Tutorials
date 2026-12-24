@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация Excel с Aspose.Cells .NET: основные операции с рабочими книгами и глобализация
 
 ## Введение
@@ -186,12 +179,3 @@ ws.Cells.SetColumnWidth(0, 40);
 - Поддерживать: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Не стесняйтесь изучать эти ресурсы и обращаться за поддержкой, если это необходимо. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

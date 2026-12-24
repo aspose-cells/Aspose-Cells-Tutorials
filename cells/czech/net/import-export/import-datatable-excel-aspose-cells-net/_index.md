@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importovat datovou tabulku do listu aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -184,12 +177,3 @@ Další informace a pokročilé funkce naleznete na:
 - [Bezplatná zkušební verze a dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 Pokud máte jakékoli dotazy, obraťte se na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)Šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywne ładowanie kształtów za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -135,11 +128,3 @@ A: Aby uzyskać pomoc, skorzystaj z forum Aspose lub skontaktuj się z działem 
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki opanowaniu tych technik możesz znacznie zwiększyć możliwości obsługi plików Excel w aplikacjach .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

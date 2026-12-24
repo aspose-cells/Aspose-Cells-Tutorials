@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 管理和命名 Excel 中的文字框
 
 在 Excel 工作簿中有效管理文字方塊可以簡化資料呈現並增強使用者互動。本教學將指導您使用 Aspose.Cells for Java 來管理和命名文字框，這是一個用於自動化 Excel 檔案操作的強大工具。
@@ -193,11 +186,3 @@ public class InitializeAsposeCells {
 
 **5.如何解決與缺少依賴項相關的運行時錯誤？**
    - 仔細檢查專案的建置配置（Maven/Gradle），以確保正確包含所有必要的 Aspose.Cells 相依性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

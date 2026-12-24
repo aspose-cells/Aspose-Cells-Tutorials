@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βασικά βιβλία εργασίας Excel με Aspose.Cells .NET
 ## Πώς να δημιουργήσετε και να διαχειριστείτε βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells .NET
 ### Εισαγωγή
@@ -147,12 +140,3 @@
    - Εκτός από το XLSX, υποστηρίζει διάφορες μορφές, όπως CSV, PDF και άλλες, παρέχοντας ευελιξία στις επιλογές εξόδου.
 5. **Πώς μπορώ να αντιμετωπίσω προβλήματα με τύπους που δεν υπολογίζουν σωστά;**
    - Βεβαιωθείτε ότι όλες οι αναφορές είναι σωστές, χρησιμοποιήστε `book.CalculateFormula()` για να επιβληθεί επανυπολογισμός και να ελεγχθεί για σφάλματα στη σύνταξη του τύπου.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

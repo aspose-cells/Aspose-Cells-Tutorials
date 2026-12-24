@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation de fichiers Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -157,11 +150,3 @@ A5 : Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le souti
 - **Achat:** Pour acheter une licence, visitez [Portail d'achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit :** Commencez par un essai gratuit sur [Essais gratuits d'Aspose](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** Obtenir un permis temporaire auprès du [page de licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

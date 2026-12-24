@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Slicer สำหรับ Pivot Table ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -107,11 +101,3 @@ Aspose.Cells เป็นไลบรารีที่ต้องชำระ�
 คุณสามารถตรวจสอบได้ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับรายละเอียดเพิ่มเติม
 ### มีวิธีรับการสนับสนุนสำหรับ Aspose.Cells หรือไม่
 แน่นอน! คุณสามารถติดต่อขอความช่วยเหลือได้ที่ [ฟอรั่มของ Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

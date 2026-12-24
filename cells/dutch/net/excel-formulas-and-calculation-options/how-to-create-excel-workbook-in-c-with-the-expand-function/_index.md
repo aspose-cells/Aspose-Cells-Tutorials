@@ -36,10 +36,6 @@ title: Hoe maak je een Excel-werkmap in C# met de EXPAND-functie
 url: /nl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-werkmap te maken in C# met de EXPAND‑functie
 
 Als je **een Excel‑werkmap** programmatically wilt **maken**, laat deze gids je een complete, kant‑klaar oplossing zien. Je ziet hoe je een **kolom met cijfers vult**, de **EXPAND**‑functie toepast om gegevens horizontaal te laten uitvloeien, **formule‑berekening forceert**, en uiteindelijk de **werkmap opslaat als XLSX**.  
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe cotangens te berekenen in Excel met C# – Werkmap maken, EXPAND gebruiken](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Hoe WRAPCOLS te gebruiken in C# – Excel‑werkmap maken met wrap‑functies](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Hoe een Excel‑werkmap maken en opslaan als ODS met Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

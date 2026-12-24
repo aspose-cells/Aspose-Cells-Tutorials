@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del nome del carattere in Excel utilizzando Aspose.Cells
 
 Impostare il nome del font in un file Excel è essenziale per mantenere un formato di documento professionale e coerente. Con Aspose.Cells per .NET, puoi creare facilmente una cartella di lavoro Excel, aggiungere un foglio di lavoro e modificare gli stili delle celle. Questo tutorial ti guiderà attraverso il processo di impostazione di un nome di font personalizzato per una cella specifica in C#. Segui la guida passo passo e migliora facilmente la formattazione dei tuoi documenti Excel.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 Per utilizzare Aspose.Cells per .NET, seguire questi passaggi:  
@@ -49,11 +38,3 @@ Per utilizzare Aspose.Cells per .NET, seguire questi passaggi:
 Per acquistare una licenza, vai a [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).  
 Per la documentazione completa, visitare [Documentazione di Aspose.Cells per .NET](https://docs.aspose.com/cells/net/).  
 Per esplorare il riferimento API completo, consulta [Riferimento API Aspose.Cells per .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

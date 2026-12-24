@@ -56,10 +56,6 @@ title: Applica colori alternati alle righe in Excel con C# – Guida completa
 url: /it/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare colori di riga alternati in Excel con C# – Guida completa
 
 Hai mai dovuto **applicare colori di riga alternati** quando esporti una `DataTable` C# in Excel? Non sei l’unico—gli sviluppatori chiedono continuamente come rendere quei fogli di calcolo più curati senza dover intervenire manualmente su Excel in seguito. La buona notizia? Puoi farlo programmaticamente in poche righe di codice.
@@ -301,8 +297,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come importare DataTable in Excel usando Aspose.Cells per .NET (Guida passo‑passo)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Applicare colori e sfondi in Excel usando Aspose.Cells per .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automatizzare i colori del tema Excel usando Aspose.Cells .NET per una formattazione efficiente](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

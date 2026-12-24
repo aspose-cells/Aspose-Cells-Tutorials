@@ -54,12 +54,6 @@ url: /hu/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel hiperhivatkozások szerkesztése Java – Több fájl feldolgozása
 
 Amikor **edit Excel hyperlinks Java**-t kell végrehajtani egy munkafüzet-csomagon, a kézi megoldás hibára hajlamos és időigényes. Akár egy vállalati weboldalt migrálsz, elavult URL-eket javítasz, vagy adatköltöztetés után megtisztítod a törött hivatkozásokat, az Aspose.Cells for Java lehetővé teszi, hogy programozottan betöltsd az Excel munkafüzet Java objektumait, módosítsd a hiperhivatkozás URL-eket, és biztonságosan eltávolítsd a törött Excel hivatkozásokat – mindezt egyetlen automatizált futtatásban. Ez az útmutató végigvezet a teljes munkafolyamaton, a projekt beállításától a frissített fájlok mentéséig.
@@ -273,17 +267,8 @@ A: Regularly check your subscription status on the Aspose dashboard and renew or
 **Tesztelve ezzel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Master Aspose.Cells for Java&#58; Load and Modify Excel Workbooks Efficiently](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Mastering Aspose.Cells for Java&#58; Load and Save Excel Files Efficiently](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Extract URL from Excel with Aspose.Cells for Java – Load Data Connections](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

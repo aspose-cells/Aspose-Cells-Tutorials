@@ -47,10 +47,6 @@ title: C#로 Excel 워크북 만들기 – 셀에서 날짜 읽는 완전 가이
 url: /ko/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 만들기 C# – 셀에서 날짜 읽는 전체 가이드
 
 셀에서 날짜를 어떻게 꺼내야 할지 몰라서 **create Excel workbook C#** 가 필요했던 적 있나요? 당신만 그런 것이 아닙니다. 레거시 데이터를 가져오든, 보고서 도구를 만들든, 혹은 스프레드시트를 자동화하든, 날짜를 올바르게 처리하는 일은 특히 소스가 비그레고리안 달력을 사용할 때 큰 골칫거리가 될 수 있습니다.
@@ -274,8 +270,3 @@ namespace ExcelDateDemo
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

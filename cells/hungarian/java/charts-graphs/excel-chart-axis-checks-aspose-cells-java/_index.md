@@ -84,10 +84,6 @@ url: /hu/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programozottan ellenőrizze az Excel tengelyeket az Aspose.Cells for Java segítségével
 
 ### Bevezetés
@@ -275,12 +271,3 @@ Most már rendelkezik egy teljes, termelés‑kész megközelítéssel a **progr
 - [Hogyan változtassuk meg a diagram adatcímkéit és módosítsuk az Excel diagramokat az Aspose.Cells for Java segítségével](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Excel munkafüzet létrehozása Java-val az Aspose.Cells segítségével – Munkafüzet létrehozás és diagram testreszabás](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Excel diagram elemzés az Aspose.Cells Java-val](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -18,10 +18,6 @@ title: 如何在 Excel 中重複項目 – 使用 C# 動態產生列
 url: /zh-hant/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中重複項目 – 使用 C# 動態產生列
 
 有沒有想過 **如何在 Excel 中重複項目** 而不必手動複製列？也許你有一份訂單清單，每筆訂單都有多個明細項目，想要一個能自動展開的工作表。在本教學中，你將看到完整的做法：我們會使用 Aspose.Cells 強大的 Smart Marker 功能，動態產生 Excel 列並 **以 C# 填充 Excel 範本**。
@@ -227,8 +223,3 @@ new { Name = "Banana", Price = 0.59M }
 如果本指南對你有幫助，請在 GitHub 上給予星標，與同事分享，或在下方留言。祝開發順利，盡情享受自動化 Excel 產生的威力！
 
 ![產生的 Excel 列顯示如何在 Excel 中重複項目](/images/repeat-items-excel.png "如何在 Excel 中重複項目")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

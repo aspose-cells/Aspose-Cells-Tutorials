@@ -35,10 +35,6 @@ title: How to use expand function in Excel with Java and Aspose.Cells
 url: /pl/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać funkcji EXPAND w Excelu z Javą i Aspose.Cells
 
 Jeśli potrzebujesz **używać funkcji EXPAND w Excelu** podczas generowania arkuszy kalkulacyjnych z Javy, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz, jak utworzyć skoroszyt, wstawić formułę dynamicznej tablicy `EXPAND`, wymusić obliczenia i odczytać wynik — wszystko przy użyciu Aspose.Cells for Java.
@@ -200,8 +196,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Expand Array in Excel with Java – Step‑by‑Step Guide](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All Formulas](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

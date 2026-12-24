@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में फ़ॉर्मेटिंग के साथ पंक्ति डालें
 
 ## परिचय
@@ -105,12 +99,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 Aspose.Cells विभिन्न प्रारूपों का समर्थन करता है, जिनमें XLSX, CSV, और PDF आदि शामिल हैं।
 ### मैं Aspose.Cells सुविधाओं के बारे में अधिक कैसे जान सकता हूँ?
 आप यहां जाकर अधिक सुविधाएं और कार्यक्षमताएं देख सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

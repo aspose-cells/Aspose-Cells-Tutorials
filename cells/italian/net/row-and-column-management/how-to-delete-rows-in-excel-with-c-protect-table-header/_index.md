@@ -34,10 +34,6 @@ title: come eliminare righe in Excel con C# – proteggere l'intestazione della 
 url: /it/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come eliminare righe in Excel con C# – proteggere l'intestazione della tabella
 
 Se devi sapere **come eliminare righe** in un foglio di lavoro Excel usando C#, questa guida ti mostra un approccio sicuro che protegge l'intestazione della tabella. Vedrai anche come **read excel file c#** senza includere l'intestazione nel tuo set di dati, saltando efficacemente **skip header rows** durante l'elaborazione del foglio.
@@ -179,8 +175,6 @@ Dopo l'eliminazione, potresti voler esportare i dati rimanenti in un `DataTable`
 
 ## Esempio completo, eseguibile  
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -188,8 +182,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come inserire ed eliminare righe in Excel con Aspose.Cells per .NET: Guida completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Come proteggere le righe in Excel usando Aspose.Cells per .NET: Guida completa](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Come eliminare righe vuote in Excel usando Aspose.Cells .NET per la pulizia dei dati](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

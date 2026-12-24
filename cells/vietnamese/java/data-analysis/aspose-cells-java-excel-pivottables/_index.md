@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo sổ làm việc và triển khai PivotTable bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -176,11 +169,3 @@ Các bước tiếp theo, hãy khám phá thêm các chức năng của Aspose.C
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Tải xuống:** Tải phiên bản mới nhất của Aspose.Cells cho Java từ trang web chính thức của họ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

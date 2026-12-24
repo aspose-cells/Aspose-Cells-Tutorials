@@ -31,10 +31,6 @@ title: Cách Đổi Tên Worksheet trong C# – Hướng Dẫn Toàn Diện
 url: /vi/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đổi Tên Worksheet trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **how to rename worksheet** một cách lập trình mà không cần mở Excel chưa? Bạn không phải là người duy nhất. Rất nhiều nhà phát triển cần tạo báo cáo nhanh chóng, và câu hỏi đầu tiên họ đặt ra là cách đổi tên worksheet thành một tên có ý nghĩa như “Report”. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ đầy đủ, có thể chạy được, cho bạn thấy **how to rename worksheet**, cùng một vài mẹo bổ sung như tạo workbook Excel, đặt tên worksheet, và thậm chí tạo một worksheet báo cáo có thể tái sử dụng sau này.
@@ -228,8 +224,3 @@ Nếu bạn gặp bất kỳ vấn đề nào—có thể là lỗi “invalid s
 - [Cách Tách Các Ô Trên Worksheet Trong Excel Sử Dụng Aspose.Cells .NET để Phân Tích Dữ Liệu Nâng Cao](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Đặt Màu Tab Worksheet Trong Excel Sử Dụng Aspose.Cells .NET - Hướng Dẫn Toàn Diện](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Cách Kiểm Tra Bảo Vệ Mật Khẩu Worksheet Trong Excel bằng Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

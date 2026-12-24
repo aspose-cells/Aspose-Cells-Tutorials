@@ -15,12 +15,6 @@ url: /el/java/charts-graphs/aspose-cells-java-create-export-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Δημιουργήσετε Διάγραμμα και να το Εξάγετε ως Εικόνα σε Java Χρησιμοποιώντας το Aspose.Cells – Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -205,11 +199,3 @@ chart.toImage(dataDir + "chart.png", options);
 - [Λήψη Δωρεάν Δοκιμής](https://releases.aspose.com/cells/java/)
 - [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Criar Pasta de Trabalho Excel em Java – Guia Completo Passo a Passo
 url: /pt/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel Java – Guia Completo Passo a Passo
 
 Já se perguntou como **create Excel workbook Java** aplicações sem lutar com fluxos de arquivos de baixo nível? Você não está sozinho. Muitos desenvolvedores esbarram em um obstáculo quando precisam gerar planilhas dinamicamente, especialmente quando fórmulas como `WRAPCOLS` estão envolvidas.  
@@ -269,8 +265,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Como Criar e Salvar uma Pasta de Trabalho Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

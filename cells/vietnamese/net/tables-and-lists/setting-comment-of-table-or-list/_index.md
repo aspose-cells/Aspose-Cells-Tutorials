@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt chú thích cho bảng hoặc danh sách trong Excel
 
 ## Giới thiệu
@@ -86,12 +80,3 @@ Nếu bạn muốn sử dụng Aspose.Cells ngoài giới hạn dùng thử, b�
 Chắc chắn rồi! Bạn có thể tìm kiếm sự trợ giúp trên diễn đàn hỗ trợ của họ [đây](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể tìm thêm thông tin chi tiết về các tính năng của Aspose.Cells ở đâu?  
 Để có tài liệu toàn diện, hãy truy cập [Trang tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

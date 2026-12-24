@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come importare in modo efficiente array in una cartella di lavoro di Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -191,11 +184,3 @@ R: Familiarizza con i concetti base di Java e configura un ambiente di sviluppo.
 - [Scarica Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Informazioni sulla prova gratuita e sulla licenza temporanea](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

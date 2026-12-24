@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงไฟล์ Excel เป็น DOCX ด้วยโปรแกรมใน .NET
 
 ## การแนะนำ
@@ -125,11 +119,3 @@ Console.WriteLine("ConvertExcelFileToDocx executed successfully.");
 
 ### เค้าโครงไฟล์ Excel ส่งผลต่อการแปลง DOCX หรือไม่?
 เค้าโครงของไฟล์ Excel จะถูกเก็บรักษาไว้เท่าที่เป็นไปได้ระหว่างการแปลง อย่างไรก็ตาม การจัดรูปแบบที่ซับซ้อนอาจต้องมีการปรับเปลี่ยนด้วยตนเองบางส่วนหลังจากการแปลง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

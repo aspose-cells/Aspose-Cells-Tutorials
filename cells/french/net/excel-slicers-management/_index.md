@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des segments Excel
 
 ## Introduction
@@ -51,11 +45,3 @@ Découvrez comment supprimer facilement les segments des fichiers Excel à l'aid
 Maîtrisez les slicers de rendu avec Aspose.Cells pour .NET. Suivez notre guide détaillé et créez facilement des présentations Excel attrayantes.
 ### [Mettre à jour les slicers dans Aspose.Cells .NET](./update-slicers/)
 Apprenez à mettre à jour les segments dans Excel à l’aide d’Aspose.Cells pour .NET avec ce guide étape par étape et améliorez vos compétences en analyse de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

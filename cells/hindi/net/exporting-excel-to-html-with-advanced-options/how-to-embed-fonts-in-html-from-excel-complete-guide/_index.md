@@ -25,10 +25,6 @@ title: एक्सेल से HTML में फ़ॉन्ट एम्ब�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से HTML में फ़ॉन्ट एम्बेड करने का तरीका – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to embed fonts** को एक HTML फ़ाइल में जो Excel वर्कबुक से जेनरेट होती है? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि एक्सपोर्ट किया गया HTML उनके मशीन पर ठीक दिखता है लेकिन दूसरे डिवाइस पर मूल टाइपोग्राफी खो जाता है। अच्छी खबर? Aspose.Cells के साथ समाधान काफी सरल है, और आप अपने फ़ॉन्ट को सीधे HTML आउटपुट में एम्बेड कर सकते हैं।
@@ -194,8 +190,3 @@ htmlSaveOptions.FontsList = new string[] { "Calibri", "Times New Roman" };
 - **Export Excel to PDF with embedded fonts** – प्रिंट‑रेडी दस्तावेज़ों के लिए परफेक्ट।
 - **Convert multiple worksheets to a single HTML file** – `HtmlSaveOptions.OnePagePerSheet` के बारे में जानें।
 - **Dynamic HTML generation in ASP.NET Core** – फ़ाइल सिस्टम को छुए बिना HTML को सीधे ब्राउज़र में स्ट्रीम करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

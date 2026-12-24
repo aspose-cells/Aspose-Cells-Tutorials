@@ -51,10 +51,6 @@ title: 如何在 Aspose.Cells 中使用标记实现 Excel 动态工作表命名
 url: /zh/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Cells 中使用标记实现 Excel 动态工作表命名
 
 是否曾想过 **如何使用标记** 将静态 Excel 模板转变为功能完整的主从工作簿？你并不孤单。许多开发者在需要 *dynamic sheet naming excel* 功能时会碰壁，尤其是当工作表名称必须反映来自 JSON 或数据库的数据值时。
@@ -279,8 +275,3 @@ namespace DynamicSheetNamingDemo
 - [如何在 C# 中实现 Aspose.Cells 智能标记以进行动态 Excel 报告](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [使用 Aspose.Cells .NET 智能标记生成动态 Excel 报告](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [精通 Aspose.Cells .NET：实现智能标记和自定义标签以生成动态 Excel 报告](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

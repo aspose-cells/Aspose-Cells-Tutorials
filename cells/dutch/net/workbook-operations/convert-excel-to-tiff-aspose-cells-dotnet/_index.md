@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel naar TIFF converteren met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -145,11 +138,3 @@ Klaar om dit in de praktijk te brengen? Ga naar de onderstaande bronnen voor mee
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze oplossing te implementeren, kunt u de mogelijkheden van uw .NET-toepassingen aanzienlijk uitbreiden. U beschikt nu over een robuust hulpmiddel waarmee u Excel-werkmappen eenvoudig kunt converteren naar TIFF-afbeeldingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

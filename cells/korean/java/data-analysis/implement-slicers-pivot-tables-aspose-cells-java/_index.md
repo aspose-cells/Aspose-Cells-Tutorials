@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 피벗 테이블에 슬라이서를 구현하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -210,11 +203,3 @@ class FeatureAddSlicerToPivotTable {
 **설명:**
 - **매개변수 및 반환 값:** 걸립니다 `Worksheet` 그리고 `PivotTable` 입력으로 사용하고 값을 반환하지 않지만 슬라이서를 추가하여 워크시트를 수정합니다.
 - **목적:** 피벗 테이블 내에서 데이터 상호 작용을 강화하기 위해 슬라이서를 추가합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

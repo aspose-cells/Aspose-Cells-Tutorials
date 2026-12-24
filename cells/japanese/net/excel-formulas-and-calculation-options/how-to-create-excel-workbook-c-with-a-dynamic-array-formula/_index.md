@@ -46,10 +46,6 @@ title: C#で動的配列数式を使用してExcelブックを作成する方法
 url: /ja/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#で Excel workbook を動的配列数式とともに作成する方法
 
 プログラムで **create Excel workbook C#** が必要な場合、このガイドでは Aspose.Cells を使用して正確に行う方法を示します。また、`SORT` のような最新の Excel 関数向けに **write Excel formula C#** の最適な方法を示す **dynamic array formula example** も提供します。
@@ -275,8 +271,3 @@ workbook.Calculate(); // call once when ready
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

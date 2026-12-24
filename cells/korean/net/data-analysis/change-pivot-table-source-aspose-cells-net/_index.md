@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 피벗 테이블 소스 데이터를 변경하는 방법
 
 오늘날과 같은 데이터 중심 환경에서 Excel 파일을 프로그래밍 방식으로 관리하고 업데이트하면 수동 업데이트에 소요될 수 있는 엄청난 시간을 절약할 수 있습니다. 이 튜토리얼에서는 Excel 작업 자동화를 위한 강력한 도구인 .NET용 Aspose.Cells 라이브러리를 사용하여 피벗 테이블의 원본 데이터를 변경하는 방법을 안내합니다.
@@ -191,12 +184,3 @@ A: 물론입니다. 필요에 따라 각 워크시트나 지정된 범위를 반
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Excel에서 ISO 날짜 형식 지정 – 완전한 C# 가이드
 url: /ko/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 format date iso – Complete C# Guide
 
 Excel 시트에서 날짜를 **format date iso** 해야 할 때가 있나요? 일본 연호 날짜를 다루거나 API 페이로드에 깔끔한 `yyyy‑MM‑dd` 문자열이 필요할 때 말이죠. 이 튜토리얼에서는 **read Excel datetime** 셀을 어떻게 읽고, **extract datetime Excel** 값을 어떻게 추출한 뒤 ISO‑8601 형식으로 변환하는지 단계별로 보여드립니다. 추측 없이 바로 적용할 수 있는 예제를 통해 Aspose.Cells를 사용하고, 각 라인이 왜 중요한지 설명하며 최종 출력을 제공하니 프로젝트에 복사‑붙여넣기만 하면 됩니다. 마무리되면 “令和3年5月1日” 같은 특수 연호 문자열도 표준 ISO 날짜로 변환해 데이터베이스, JSON, 혹은 필요한 어디든 사용할 수 있습니다.
@@ -208,8 +204,3 @@ Excel 워크북에서 C#으로 **format date iso** 하는 모든 과정을 살�
 다음 단계로는 날짜가 들어 있는 전체 열을 순회하고, ISO 결과를 새 시트에 기록하거나 웹 서비스용 JSON 페이로드에 바로 넣어보세요. 히브리력, 이슬람력 등 다른 달력 시스템에 관심이 있다면 Aspose.Cells와 .NET `CultureInfo`를 활용해 동일하게 실험해볼 수 있습니다.
 
 궁금한 점이나 해결되지 않는 복잡한 날짜 형식이 있으면 아래 댓글로 알려 주세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit typ tvaru datových popisků v grafech pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -151,11 +144,3 @@ Vyzkoušejte implementovat toto řešení ještě dnes a transformujte své dato
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí ještě dnes na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Získejte dočasnou licenci od Aspose.Cells a plně si ověřte jeho vlastnosti. [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Zapojte se do diskusí nebo vyhledejte pomoc v [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

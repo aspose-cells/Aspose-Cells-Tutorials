@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat Aspose.Cells v Javě: Převod Excelu do PDF s verzováním
 
 ## Zavedení
@@ -190,11 +183,3 @@ Experimentujte s dalšími funkcemi Aspose.Cells, jako je převod grafů nebo ma
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato příručka poskytuje komplexní přehled o použití nástroje Aspose.Cells pro Javu k převodu souborů aplikace Excel do formátu PDF a zajišťuje, že máte nástroje a znalosti potřebné k efektivní implementaci tohoto řešení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

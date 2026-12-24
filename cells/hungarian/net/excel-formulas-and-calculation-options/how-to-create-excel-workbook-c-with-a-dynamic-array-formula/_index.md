@@ -50,10 +50,6 @@ title: Hogyan hozhatunk létre Excel munkafüzetet C#-ban dinamikus tömbképlet
 url: /hu/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel munkafüzetet C#-ban dinamikus tömbképlettel
 
 Ha programozott módon **create Excel workbook C#**-t kell létrehoznod, ez az útmutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Cells használatával. Emellett kapsz egy **dynamic array formula example**-t, amely bemutatja a legjobb módot a **write Excel formula C#** írására a modern Excel függvények, például a `SORT` esetén.
@@ -277,8 +273,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Új munkafüzet létrehozása C#‑ban – Képlet hozzáadása és Excel fájl mentése](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel automatizálás Aspose.Cells .NET‑tel: Munkafüzet és képlet számítások elsajátítása](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel munkafüzet létrehozása C#‑ban – Teljes útmutató Aspose.Cells‑szel](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Επανάληψη δεδομένων στο Excel – Συμπλήρωσ
 url: /el/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επανάληψη δεδομένων στο Excel – Συμπλήρωση προτύπου με SmartMarker
 
 Έχετε ποτέ χρειαστεί να **επαναλάβετε δεδομένα στο Excel** αλλά δεν ήξερες πώς να αποφύγεις την χειροκίνητη αντιγραφή‑επικόλληση; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς έχετε μια λίστα αντικειμένων που πρέπει να επεκταθεί σε γραμμές αυτόματα, και η χειροκίνητη εκτέλεση είναι συνταγή για λάθη.
@@ -210,8 +206,3 @@ class Program
 ## Συμπέρασμα
 
 Τώρα ξέρετε πώς να **επαναλάβετε δεδομένα στο Excel** αποδοτικά αξιοποιώντας το SmartMarkerProcessor. Ορίζοντας ένα απλό αντικείμενο δεδομένων, φορτώνοντας ένα βιβλίο εργασίας προτύπου και καλώντας το `Process`, μπορείτε να **συμπληρώσετε πρότυπο Excel**, να **επαναλάβετε γραμμές στο Excel**, και γενικά **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

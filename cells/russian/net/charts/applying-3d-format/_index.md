@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание и форматирование 3D-диаграмм в Excel с помощью Aspose.Cells 
 
 Aspose.Cells for .NET — это мощная библиотека, которая позволяет разработчикам программно создавать, изменять и форматировать файлы Excel. В этом примере показано, как создать новую книгу Excel, вставить данные в лист, добавить диаграмму и применить 3D-форматирование к серии диаграмм. Следуя этому руководству, вы узнаете, как настроить данные категорий, настроить свойства диаграммы и улучшить визуализацию с помощью 3D-эффектов с помощью C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы использовать Aspose.Cells для .NET, выполните следующие действия:  
 
@@ -47,11 +36,3 @@ Aspose.Cells for .NET — это мощная библиотека, котора
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

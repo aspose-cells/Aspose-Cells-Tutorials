@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importer des tableaux multidimensionnels dans Excel à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -156,12 +149,3 @@ N'oubliez pas de télécharger un [essai gratuit](https://releases.aspose.com/ce
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/java/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

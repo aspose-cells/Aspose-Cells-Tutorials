@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer un tutoriel optimisé pour le référencement : Personnalisation des couleurs d'un classeur avec Aspose.Cells Java
 
 ## Introduction
@@ -226,11 +219,3 @@ Essayez d’implémenter ces personnalisations dans vos projets et voyez comment
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9) 
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells et transformez la façon dont vous gérez les données des feuilles de calcul !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

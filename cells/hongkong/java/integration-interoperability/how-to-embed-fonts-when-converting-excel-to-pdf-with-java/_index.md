@@ -29,10 +29,6 @@ title: 如何在使用 Java 將 Excel 轉換為 PDF 時嵌入字型
 url: /zh-hant/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將 Excel 轉換為 PDF 時嵌入字型
 
 有沒有想過 **如何嵌入字型**，讓你的 PDF 在任何電腦上都能與原始 Excel 工作表一模一樣？你並不孤單——許多開發者都會遇到產生的 PDF 退回預設字型，導致版面錯亂的問題。好消息是，只要寫幾行 Aspose.Cells Java 程式碼，就能 **convert Excel to PDF** 並保留所有字型。
@@ -220,7 +216,6 @@ PDF created successfully with embedded fonts at: C:/Documents/varPdf.pdf
 
 ![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "how to embed fonts flow diagram")
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容密切相關，能在此基礎上延伸更多技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通其他 API 功能，或在專案中探索替代實作方式。
@@ -228,8 +223,3 @@ PDF created successfully with embedded fonts at: C:/Documents/varPdf.pdf
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

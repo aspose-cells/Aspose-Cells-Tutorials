@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa sổ làm việc Excel & PDF bằng Aspose.Cells Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -184,11 +177,3 @@ Bằng cách tích hợp các tính năng này, bạn đã nâng cao khả năng
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Cells for Java và khai thác toàn bộ tiềm năng của công cụ quản lý tệp Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

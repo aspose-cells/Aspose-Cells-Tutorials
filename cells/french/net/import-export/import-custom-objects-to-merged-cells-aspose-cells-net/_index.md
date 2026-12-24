@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : Importer des objets personnalisés dans des cellules fusionnées
 
 ## Introduction
@@ -187,11 +180,3 @@ En suivant ce guide, vous avez appris à importer efficacement des objets person
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Bon codage et explorez tout le potentiel d'Aspose.Cells pour vos applications .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

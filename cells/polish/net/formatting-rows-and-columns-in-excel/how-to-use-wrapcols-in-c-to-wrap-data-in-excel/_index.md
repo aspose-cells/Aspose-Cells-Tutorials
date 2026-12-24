@@ -35,10 +35,6 @@ title: Jak używać wrapcols w C# do zawijania danych w Excelu
 url: /pl/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać wrapcols w C# do zawijania danych w Excelu
 
 Jeśli potrzebujesz **how to use wrapcols**, aby przekształcić pionową listę w wiele kolumn, ten przewodnik pokaże Ci dokładne kroki. Dowiesz się także, jak **calculate Excel formulas**, aby wynik został zapisany w pliku, który zapisujesz.
@@ -200,8 +196,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 
 - [Jak używać WRAPCOLS w C# dla tablic Excel i zapisywania skoroszytu](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [Jak utworzyć skoroszyt Excel i podzielić dane przy użyciu WRAPCOLS w C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

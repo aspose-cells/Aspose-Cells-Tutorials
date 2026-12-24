@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแผ่นงาน Excel เป็นรูปภาพ TIFF ด้วย Aspose.Cells ใน Java
 ## การดำเนินการสมุดงาน
 ### วิธีการโหลดและเรนเดอร์แผ่นงาน Excel เป็นรูปภาพ TIFF โดยใช้ Aspose.Cells สำหรับ Java
@@ -161,11 +154,3 @@ sr.toImage(0, outDir + "WorksheetToImage_out.tiff");
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

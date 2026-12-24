@@ -53,10 +53,6 @@ title: Convert Markdown to Excel – Complete Guide Using Aspose.Cells
 url: /java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Markdown to Excel – Complete Guide Using Aspose.Cells
 
 Ever needed to **convert markdown to excel** but weren’t sure how to keep the embedded pictures intact? You’re not alone—many developers hit this snag when automating report pipelines. In this tutorial we’ll walk through a hands‑on solution that not only **convert markdown to excel**, it also **load markdown with images**, and finally **save workbook as xlsx** without losing a single pixel.
@@ -219,17 +215,10 @@ Set `setReadExternalImages(true)` in `MarkdownImportOptions`. Aspose will downlo
 
 We’ve covered everything you need to **convert markdown to excel** using Aspose.Cells: preparing the workbook, configuring `load markdown with images`, executing the conversion, and finally **save workbook as xlsx**. You now have a reliable way to **export markdown to spreadsheet**, complete with image
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Load and Save Excel as Markdown Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Convert Excel to Markdown with Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Aspose Cells Java Excel To Markdown](/cells/german/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

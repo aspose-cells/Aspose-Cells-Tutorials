@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý và đặt tên cho TextBox trong Excel bằng Aspose.Cells cho Java
 
 Quản lý hộp văn bản hiệu quả trong sổ làm việc Excel của bạn có thể hợp lý hóa việc trình bày dữ liệu và tăng cường tương tác của người dùng. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells for Java để quản lý và đặt tên hộp văn bản, một công cụ mạnh mẽ để tự động hóa thao tác tệp Excel.
@@ -193,11 +186,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng khác của As
 
 **5. Làm thế nào để giải quyết lỗi thời gian chạy liên quan đến việc thiếu phụ thuộc?**
    - Kiểm tra lại cấu hình xây dựng của dự án (Maven/Gradle) để đảm bảo tất cả các phụ thuộc cần thiết của Aspose.Cells đều được bao gồm chính xác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

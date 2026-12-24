@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penyesuaian Otomatis Baris dalam Sel yang Digabungkan Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -209,11 +202,3 @@ Ikuti panduan pengaturan kami dan jelajahi [Aspose dokumentáció](https://refer
 - **Ingyenes próbaverzió**: Uji fitur dengan unduhan uji coba gratis.
 - **Ideiglenes engedély**: Ajukan permohonan untuk kemampuan pengujian yang lebih luas.
 - **Támogatás**: Bergabunglah dalam diskusi atau cari bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

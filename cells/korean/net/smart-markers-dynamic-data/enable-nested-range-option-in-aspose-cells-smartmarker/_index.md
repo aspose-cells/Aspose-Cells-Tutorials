@@ -31,10 +31,6 @@ title: Aspose.Cells SmartMarker에서 중첩 범위 옵션 활성화
 url: /ko/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells SmartMarker에서 중첩 범위 옵션 활성화
 
 Aspose.Cells SmartMarkerProcessor에서 **중첩 범위 옵션을 활성화**하는 방법이 궁금하셨나요? 이 기능을 활성화하면 주문 및 라인 항목과 같은 계층형 데이터를 문제 없이 처리할 수 있습니다.  
@@ -245,8 +241,3 @@ class Program
 - [Smart Markers를 사용한 중첩 객체 처리 Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Aspose.Cells for Java를 사용하여 중첩 데이터로 Excel 채우기: 종합 가이드](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Excel 중첩 데이터 채우기 Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

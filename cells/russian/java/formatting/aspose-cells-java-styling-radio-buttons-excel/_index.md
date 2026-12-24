@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: стилизация таблиц Excel и добавление радиокнопок
 
 ## Введение
@@ -200,11 +193,3 @@ public class SaveWorkbookWithControls {
 
 ## Ресурсы
 - **Документация**: Подробные руководства и справочные материалы по API можно найти по адресу [Документация Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как установить и настроить размеры бумаги в Excel с помощью Aspose.Cells .NET
 
 В современном цифровом ландшафте настройка макетов печати имеет важное значение для профессиональных документов, таких как отчеты, счета-фактуры или презентации с большим объемом данных. В этом руководстве вы узнаете, как устанавливать и настраивать размеры бумаги в Excel с помощью Aspose.Cells для .NET — мощной библиотеки для управления электронными таблицами.
@@ -202,11 +195,3 @@ Aspose.Cells можно интегрировать в веб-приложени�
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

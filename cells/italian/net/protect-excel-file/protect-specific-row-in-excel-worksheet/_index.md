@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi riga specifica nel foglio di lavoro Excel
 
 ## Introduzione
@@ -158,11 +152,3 @@ No, Aspose.Cells è una libreria .NET e può funzionare offline una volta instal
 
 ### Dove posso ottenere supporto per Aspose.Cells?  
 Per qualsiasi domanda o supporto, puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

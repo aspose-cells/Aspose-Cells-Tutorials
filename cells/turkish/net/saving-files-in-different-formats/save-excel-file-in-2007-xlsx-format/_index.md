@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını 2007 xlsx Formatında Kaydet
 
 ## giriiş
@@ -67,11 +61,3 @@ Aspose.Cells hakkında örnekler ve detaylı bilgi için dokümanları inceleyeb
 Evet, Aspose.Cells'i yalnızca Visual Studio'da değil, herhangi bir .NET uyumlu ortamda kullanabilirsiniz.
 ### Aspose.Cells için desteği nasıl alabilirim?
 Topluluk desteğine şu şekilde erişebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

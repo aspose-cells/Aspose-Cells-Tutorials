@@ -56,10 +56,6 @@ title: Hoe een Excel-rapportlijst te maken met Aspose.Cells smart markers
 url: /nl/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-rapportlijst te maken met Aspose.Cells smart markers
 
 Als je een **excel-rapportlijst** moet maken vanuit geneste ordergegevens, biedt deze tutorial een kant‑klaar oplossing. Je zult zien hoe je **orders naar excel kunt exporteren** door gebruik te maken van Aspose.Cells smart markers, zodat het hele proces eindigt met één methode‑aanroep.
@@ -318,8 +314,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Excel-lijstobjecten met Aspose.Cells .NET: Een stapsgewijze handleiding](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Hoe Excel-tabellen maken en opmaken met Aspose.Cells voor .NET | Stapsgewijze handleiding](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Hoe zichtbare Excel-rijen exporteren met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

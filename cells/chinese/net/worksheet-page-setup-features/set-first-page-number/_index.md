@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置工作表首页页码
 
 ## 介绍
@@ -79,12 +73,3 @@ workbook.Save(dataDir + "SetFirstPageNumber_out.xls");
 是的，Aspose.Cells 允许您控制各种工作表属性，如页眉、页脚和边距。
 ### 在哪里可以找到有关 Aspose.Cells 的更多文档？  
 有关详细指南和 API 参考，请访问 [Aspose.Cells 文档](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

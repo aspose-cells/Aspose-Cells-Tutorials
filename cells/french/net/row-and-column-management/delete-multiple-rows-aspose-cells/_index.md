@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer plusieurs lignes dans Aspose.Cells .NET
 
 ## Introduction
@@ -98,11 +92,3 @@ Oui, mais vous devrez les supprimer individuellement ou en plusieurs appels pour
 Oui, vous avez besoin d'une licence valide pour une utilisation commerciale. Vous pouvez en acheter une ou en essayer une. [permis temporaire](https://purchase.aspose.com/temporary-license/) si vous évaluez la bibliothèque.
 ### Comment puis-je annuler une suppression si je supprime accidentellement les mauvaises lignes ?  
 Aspose.Cells ne dispose pas de fonction d'annulation intégrée. Il est donc préférable de conserver une sauvegarde du fichier d'origine avant toute modification.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

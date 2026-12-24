@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับแต่งป้ายชื่อตารางสรุปข้อมูลใน .NET โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -207,11 +200,3 @@ A5: ติดต่อฝ่ายสนับสนุน Aspose พร้อ�
 - **ดาวน์โหลด:** [ดาวน์โหลด Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **ซื้อ:** [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [เริ่มทดลองใช้งานฟรี](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

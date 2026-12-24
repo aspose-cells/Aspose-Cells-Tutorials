@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите автора при защите книги Excel от записи
 
 ## Введение
@@ -119,11 +113,3 @@ Aspose.Cells — платная библиотека, но вы можете п�
 
 ### Что делать, если мне нужна поддержка?  
 Для вопросов и устранения неполадок сообщество Aspose очень полезно. Вы можете посетить их [форум поддержки](https://forum.aspose.com/c/cells/9) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

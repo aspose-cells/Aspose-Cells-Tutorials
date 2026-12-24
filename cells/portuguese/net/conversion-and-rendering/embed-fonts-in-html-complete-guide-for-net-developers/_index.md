@@ -55,10 +55,6 @@ title: Incorporar fontes em HTML – Guia completo para desenvolvedores .NET
 url: /pt/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # incorporar fontes em html – Guia Completo para Desenvolvedores .NET
 
 Já se perguntou como **incorporar fontes em html** para que suas páginas da web pareçam exatamente como o documento Word original? Você não está sozinho. Quando você precisa **converter docx para html** para um portal de cliente ou uma plataforma de e‑learning, fontes ausentes são os assassinos silenciosos da fidelidade do design.
@@ -236,8 +232,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Converter Excel para HTML de Forma Eficiente Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Converter Excel para HTML com Apresentação Aprimorada Usando Aspose.Cells em .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Converter Excel para HTML Usando Aspose.Cells Java: Um Guia Passo a Passo](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -83,12 +83,6 @@ url: /pt/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominando a Automação do Excel: Crie uma Pasta de Trabalho Excel e Adicione Gráficos Usando Aspose.Cells Java
 
 ## Introdução
@@ -335,12 +329,3 @@ A: Adquira uma licença perpétua, uma assinatura, ou solicite uma licença temp
 - [Criar uma Pasta de Trabalho e Adicionar Gráficos com Aspose.Cells para Java: Um Guia Abrangente](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Criar e Salvar Pastas de Trabalho Excel - Um Guia Passo a Passo](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Automação de Excel e Tutoriais de Processamento em Lote para Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

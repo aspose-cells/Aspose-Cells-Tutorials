@@ -50,10 +50,6 @@ title: วิธีสร้างเวิร์กบุ๊ก Excel ด้ว
 url: /th/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel workbook ใน Python และจัดรูปแบบวันที่
 
 หากคุณต้องการ **create Excel workbook Python** และใช้สัญญาณภาพตามวันที่ คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นวิธีแทรกวันที่ลงในเซลล์ Excel, จัดรูปแบบเซลล์ด้วย `mm/dd/yyyy`, เติมสีให้เซลล์ตามวันที่, และสุดท้าย **save workbook as XLSX**.
@@ -228,8 +224,3 @@ def apply_yesterday_highlight(worksheet, address_range):
 - [สร้าง Excel Workbook Python ด้วย Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [สร้าง Excel Workbook Python – คู่มือขั้นตอนโดยละเอียดด้วย Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [สร้าง Excel Workbook Python – คู่มือเต็มรูปแบบด้วย Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

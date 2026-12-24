@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ورقة العمل إلى صورة في .NET
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.Cells هي مكتبة .NET تتيح للمطورين إنشاء ملفا�
 يمكنك الوصول إلى منتدى الدعم لـ Aspose.Cells [هنا](https://forum.aspose.com/c/cells/9).
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟
 يمكن الحصول على ترخيص مؤقت من خلال زيارة موقعهم [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

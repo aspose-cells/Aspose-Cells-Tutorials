@@ -64,10 +64,6 @@ title: Formel-Export in Java einbinden – Excel‑Zellen in Text konvertieren
 url: /de/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formeln‑Export in Java einbinden – Excel‑Zellen in Text konvertieren
 
 Haben Sie schon einmal **Formeln‑Export einbinden** müssen, wenn Sie Daten aus einer Excel‑Arbeitsmappe auslesen? Vielleicht bauen Sie einen Reporting‑Service, der die ursprünglichen Formeln erhalten muss, während er dennoch einen sauberen Text‑Blob liefert. In diesem Fall sind Sie hier genau richtig. Dieser Leitfaden führt Sie Schritt für Schritt durch die Konvertierung von Excel‑Zellen in Klartext — *einschließlich* aller eingebetteten Formeln — mit Aspose.Cells für Java.
@@ -276,8 +272,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

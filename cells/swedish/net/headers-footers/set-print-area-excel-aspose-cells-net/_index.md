@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in ett utskriftsområde i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -153,11 +146,3 @@ Redo att dyka djupare? Använd dessa tekniker i dina projekt och se hur de kan f
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Genom att använda Aspose.Cells för .NET kan du effektivt hantera utskriftsområden i Excel-arbetsböcker och förbättra dina dokumentbehandlingsarbetsflöden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

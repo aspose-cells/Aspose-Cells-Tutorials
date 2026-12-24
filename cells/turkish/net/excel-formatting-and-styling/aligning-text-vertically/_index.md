@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Hücrelerinde Metni Dikey Olarak Hizalama
 
 ## giriiş
@@ -120,11 +114,3 @@ Belgeler şu adreste bulunabilir: [bu bağlantı](https://reference.aspose.com/c
 Kesinlikle! Aspose.Cells, web uygulamaları, masaüstü uygulamaları ve servisler dahil olmak üzere çeşitli .NET uygulamalarında kullanılabilir.
 ### Aspose.Cells için desteği nasıl alabilirim?  
 Sorularınız varsa veya yardıma ihtiyacınız varsa Aspose destek forumuna ulaşabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

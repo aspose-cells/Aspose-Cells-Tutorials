@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αντικειμένου λίστας στο Excel χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;  
 Για περισσότερες πληροφορίες και αναλυτική τεκμηρίωση, επισκεφθείτε τον ιστότοπο [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng đường viền cho phạm vi ô trong Excel
 
 ## Giới thiệu
@@ -96,11 +90,3 @@ Bạn có thể tìm thấy tài liệu [đây](https://reference.aspose.com/cel
 Aspose.Cells có thể hoạt động với nhiều định dạng Excel khác nhau, bao gồm XLS, XLSX, ODS, v.v.
 ### Tôi có thể nhận được hỗ trợ cho các vấn đề liên quan đến Aspose.Cells như thế nào?
 Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

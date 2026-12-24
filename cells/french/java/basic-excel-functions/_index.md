@@ -49,12 +49,6 @@ url: /fr/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fonctions Excel de base
 
 ## Introduction aux fonctions Excel de base
@@ -116,8 +110,6 @@ Dévoilez les secrets des fonctions texte d’Excel avec Aspose.Cells for Java. 
 ### [Tutoriel des fonctions date d’Excel](./excel-date-functions-tutorial/)
 Apprenez les fonctions date d’Excel avec Aspose.Cells for Java. Explorez des tutoriels pas à pas avec le code source.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Questions fréquentes
 
 **Q : Quelle fonction Excel de base dois‑je utiliser pour totaliser une colonne de nombres ?**  
@@ -146,10 +138,3 @@ A : Non, Aspose.Cells implémente son propre moteur de formules, ainsi toutes 
 - [Manipulation efficace de classeur Excel en Java avec Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Tutoriels de manipulation de données Excel pour Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Tutoriels d’automatisation et de traitement par lots Excel pour Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Retrieve Excel File Versions Using Aspose.Cells for Java: A Developer's Guide
 
 ## Introduction
@@ -230,11 +223,3 @@ Ready to start implementing this solution in your projects? Try it out today!
    - Yes, you can use `Workbook` with a `LoadOptions` object to specify passwords.
 3. **What are some common pitfalls when working with different Excel versions?**
    - Be aware of differences in file format specifications across versions, such as handling VBA projects or macros.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

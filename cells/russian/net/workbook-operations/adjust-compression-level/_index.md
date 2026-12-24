@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройте уровень сжатия в рабочей книге
 
 ## Введение
@@ -104,11 +98,3 @@ Aspose.Cells поддерживает несколько уровней сжат
 Да! Вы можете получить бесплатную пробную версию Aspose.Cells [здесь](https://releases.aspose.com/).
 ### Где я могу найти поддержку Aspose.Cells?  
 По любым вопросам или для получения поддержки вы можете посетить форум поддержки Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

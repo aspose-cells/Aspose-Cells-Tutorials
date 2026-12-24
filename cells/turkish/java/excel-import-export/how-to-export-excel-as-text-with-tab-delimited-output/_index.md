@@ -55,10 +55,6 @@ title: Excel'i sekme ayrımlı metin olarak nasıl dışa aktarılır
 url: /tr/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Metin Olarak Dışa Aktarma ve Sekme‑Ayırmalı Çıktı Oluşturma
 
 Eğer **Excel'i metin olarak dışa aktarmanız** gerekiyorsa, bu öğretici bir çalışma kitabından sekme‑ayırmalı bir dosya oluşturma sürecini adım adım gösterir. Veri‑göçü hattı kuruyor olsanız ya da sonraki işleme için hızlı bir CSV‑stilinde döküm ihtiyacınız varsa, aşağıdaki adımlar **tablo metnini kaydetmenize** izin verir ve ayırıcılar ile alıntılamalar üzerinde tam kontrol sağlar.
@@ -204,8 +200,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [excel'i dışa aktarma – Sekme‑Ayırmalı Metin Rehberi](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Aspose.Cells kullanarak Özel Ayırıcıyla Excel'i Metin Dosyası Olarak Kaydet](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Aspose.Cells ile Excel'i Metin Olarak Kaydetme – adım‑adım rehber](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

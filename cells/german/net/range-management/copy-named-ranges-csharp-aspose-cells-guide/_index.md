@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benannte Bereiche in C# mit Aspose.Cells kopieren: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -167,12 +160,3 @@ A5: Implementieren Sie Try-Catch-Blöcke um Ihren Code, um Ausnahmen reibungslos
 - **Support-Forum**: [Aspose.Cells Community-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells auf Ihre Reise und verändern Sie die Art und Weise, wie Sie Excel-Daten in .NET-Anwendungen verwalten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

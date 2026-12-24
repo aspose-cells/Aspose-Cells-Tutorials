@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ชื่อเรื่อง: การเรียงลำดับข้อมูล Excel หลักด้วยรายการที่กำหนดเองโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -193,11 +186,3 @@ Aspose.Cells สำหรับ .NET มีความยืดหยุ่น�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มนำโซลูชั่นเหล่านี้ไปใช้ตั้งแต่วันนี้ และปรับปรุงงานการจัดการข้อมูล Excel ของคุณให้มีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

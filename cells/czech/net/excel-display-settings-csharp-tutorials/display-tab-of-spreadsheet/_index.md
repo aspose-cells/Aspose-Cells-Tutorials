@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazit záložku tabulky
 
 ## Zavedení
@@ -101,11 +95,3 @@ Ano, Aspose.Cells podporuje převod souborů aplikace Excel do různých formát
 
 ### Existuje bezplatná zkušební verze pro Aspose.Cells?
 Ano, můžete si stáhnout [bezplatná zkušební verze zde](https://releases.aspose.com/) abyste si před nákupem prohlédli všechny funkce Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

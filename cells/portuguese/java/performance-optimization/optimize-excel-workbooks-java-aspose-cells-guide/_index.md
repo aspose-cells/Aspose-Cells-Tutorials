@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize pastas de trabalho do Excel em Java usando Aspose.Cells: um guia de desempenho
 
 ## Introdução
@@ -199,12 +192,3 @@ Pronto para começar? Implemente esta solução no seu próximo projeto e experi
 3. **Posso usar o Aspose.Cells gratuitamente?**
    - Sim, você pode baixar uma licença temporária para fins de avaliação ou comprar uma licença completa para uso comercial.
 4. **Quais são os principais benefícios
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

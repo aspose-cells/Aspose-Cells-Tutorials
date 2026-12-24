@@ -53,10 +53,6 @@ title: Cách Sử Dụng WRAPCOLS – Hướng Dẫn Toàn Diện cho Tự Độ
 url: /vi/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Sử Dụng WRAPCOLS – Toàn Bộ Quy Trình Tự Động Hóa Excel với C#
 
 Bạn đã bao giờ tự hỏi **cách sử dụng WRAPCOLS** khi cần chuyển một danh sách phẳng thành một bảng gọn gàng trong file Excel được tạo bằng C# chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine báo cáo, xuất kết quả khảo sát, hay chỉ đơn giản là chơi với dữ liệu, hàm WRAPCOLS có thể ngay lập tức chuyển đổi một mảng thành số cột bạn chỉ định.
@@ -344,8 +340,3 @@ Các tutorial dưới đây liên quan chặt chẽ tới các kỹ thuật đã
 - [Aspose.Cells .NET: Cách Tạo & Định Dạng Sổ Làm Việc Excel Bằng Chương Trình](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [Cách Tạo và Lưu Workbook Excel dưới Định Dạng ODS Sử Dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cách Tạo Named Ranges Có Phạm Vi Toàn Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

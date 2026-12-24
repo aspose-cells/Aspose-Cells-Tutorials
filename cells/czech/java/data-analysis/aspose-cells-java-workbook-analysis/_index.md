@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí analýzy sešitů a listů v Javě s Aspose.Cells
 
 ## Zavedení
@@ -207,11 +200,3 @@ Ano, můžete jej integrovat s cloudovými službami, jako je AWS S3 nebo Azure 
 
 **Otázka 2: Jak efektivně zpracovat velké sešity?**
 Zvažte použití streamovacích API a rozdělení zpracování na menší úlohy pro efektivní správu využití paměti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

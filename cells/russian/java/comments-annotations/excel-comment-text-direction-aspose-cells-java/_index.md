@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер направления текста комментариев Excel с помощью Aspose.Cells для Java
 
 В управлении данными презентация играет ключевую роль. Изменение направления текста в комментариях Excel может улучшить читаемость и обеспечить ясность для людей с разным языковым фоном. Это руководство поможет вам использовать Aspose.Cells для Java для настройки направления текста комментариев, поддерживая языки с письмом справа налево, такие как арабский или иврит.
@@ -154,12 +147,3 @@ wb.save(dataDir + "CTDOfComment_out.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните экспериментировать с Aspose.Cells для Java уже сегодня и измените способ обработки документов Excel в своих приложениях!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

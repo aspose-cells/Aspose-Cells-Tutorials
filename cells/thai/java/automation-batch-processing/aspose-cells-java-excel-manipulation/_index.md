@@ -65,12 +65,6 @@ url: /th/java/automation-batch-processing/aspose-cells-java-excel-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านไฟล์ Excel ด้วย Java กับ Aspose.Cells – คู่มือเต็ม
 
 ## บทนำ
@@ -248,17 +242,8 @@ A: ใช้ batch updates, หลีกเลี่ยงการเปลี�
 **ทดสอบกับ:** Aspose.Cells for Java 25.3 (หรือใหม่กว่า)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนโดยละเอียด](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [การอัตโนมัติ Excel ด้วย Aspose.Cells Java: คู่มือครอบคลุมการจัดการ Workbook](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [วิธีสร้างและส่งออก Excel ไปยัง HTML ด้วย Aspose.Cells Java | คู่มือการดำเนินการ Workbook](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

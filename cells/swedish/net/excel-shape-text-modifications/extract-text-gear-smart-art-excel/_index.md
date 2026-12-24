@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera text från kugghjulstyp Smart Art i Excel
 
 ## Introduktion
@@ -121,11 +115,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för längre tids användning kr
 Absolut! Du kan hitta stöd från samhället på [Aspose.Cells-forumet](https://forum.aspose.com/c/cells/9).
 ### Kan jag extrahera andra SmartArt-typer med den här metoden?
 Ja, med smärre ändringar kan du extrahera text från olika SmartArt-former genom att ändra villkoren i din kod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Regex Replacement in Excel with Aspose.Cells .NET
 
 ## Introduction
@@ -167,12 +160,3 @@ Implement try-catch blocks around your code to catch and handle exceptions grace
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you'll be well-equipped to harness the power of Aspose.Cells for .NET in your Excel automation projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

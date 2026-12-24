@@ -43,10 +43,6 @@ title: Maak een interactieve datagrid met Grid.js – Volledige stapsgewijze han
 url: /nl/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een interactieve gegevensraster met Grid.js – Volledige stapsgewijze handleiding
 
 Heb je je ooit afgevraagd hoe je een **interactief gegevensraster** kunt **maken** dat gebruikers laat sorteren, zoeken en door de rijen kan bladeren zonder een backend te schrijven? Je bent niet de enige. In veel dashboards is het grootste pijnpunt het omzetten van een statische JSON‑dump naar een slank, doorzoekbaar tabel—iets dat aanvoelt als een spreadsheet maar volledig in de browser draait.
@@ -272,7 +268,6 @@ Below is the complete HTML file that you can save as `index.html`. Open it in a 
 </html
 ```
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -280,8 +275,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe maak je een Excel-gegevensvalidatielijst met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Hoe maak je selectievakjes in Excel met Aspose.Cells voor .NET | Gegevensvalidatie‑tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [XML‑gegevens maken & importeren in Excel met Aspose.Cells voor Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

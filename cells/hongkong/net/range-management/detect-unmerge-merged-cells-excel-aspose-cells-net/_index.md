@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中偵測並取消合併儲存格
 ## 牧場管理指南
 
@@ -149,11 +142,3 @@ Console.WriteLine("Successfully detected and unmerged merged cells.");
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for .NET 提升您的 Excel 檔案管理！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

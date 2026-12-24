@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke cellen in een werkblad beveiligen met Aspose.Cells
 
 ## Invoering
@@ -106,11 +100,3 @@ Ja, met Aspose.Cells kunt u hele rijen of kolommen vergrendelen door de `IsLocke
 Om de beveiliging van een werkblad op te heffen, gebruikt u de `Unprotect()` methode, waarbij optioneel het wachtwoord wordt verstrekt als er een wachtwoord is ingesteld tijdens de beveiliging.
 ### Kan ik Aspose.Cells gebruiken voor andere Excel-bewerkingen, zoals het toevoegen van formules of grafieken?
 Absoluut! Aspose.Cells is een robuuste bibliotheek waarmee u een breed scala aan Excel-bewerkingen kunt uitvoeren, waaronder het toevoegen van formules, het maken van grafieken en nog veel meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

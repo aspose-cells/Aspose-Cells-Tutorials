@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So öffnen Sie tabulatorgetrennte Dateien mit Aspose.Cells für .NET
 
 Das effiziente Öffnen tabulatorgetrennter Dateien kann eine Herausforderung sein, insbesondere bei großen Datensätzen oder spezifischen Konfigurationen. Diese umfassende Anleitung führt Sie durch die Verwendung von Aspose.Cells für .NET, um diese Dateien nahtlos in Ihren C#-Anwendungen zu öffnen.
@@ -147,12 +140,3 @@ Ausführlichere Informationen finden Sie in den folgenden Ressourcen:
 - **Kostenlose Testversion und temporäre Lizenz**: [Testen Sie Aspose kostenlos](https://releases.aspose.com/cells/net/) | [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Wir hoffen, dieses Tutorial hat Ihnen den Einstieg in Aspose.Cells für .NET erleichtert. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

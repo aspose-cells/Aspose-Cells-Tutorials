@@ -24,10 +24,6 @@ title: Donmuş Bölmelerle Excel'i HTML Olarak Kaydet – Tam C# Rehberi
 url: /tr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML olarak Kaydet – Tam C# Rehberi
 
 Hiç **Excel'i HTML olarak kaydetmek** isteyip dondurulmuş satırların veya sütunların kaybolacağından endişe ettiniz mi? Yalnız değilsiniz. Bu rehberde, popüler Aspose.Cells .NET kütüphanesini kullanarak bu kullanışlı dondurma bölmelerini koruyarak **Excel HTML nasıl dışa aktarılır** konusunu adım adım inceleyeceğiz.
@@ -246,8 +242,3 @@ class FullExportDemo
 ```
 
 Programı çalıştırın (`dotnet run`) ve şu sonuca ulaşacaksınız
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

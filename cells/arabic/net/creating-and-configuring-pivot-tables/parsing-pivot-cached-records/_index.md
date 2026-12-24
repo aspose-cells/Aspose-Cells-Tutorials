@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل سجلات Pivot المخزنة مؤقتًا أثناء تحميل ملف Excel في .NET
 
 ## مقدمة
@@ -131,11 +125,3 @@ Aspose.Cells هي مكتبة .NET قوية تستخدم لإدارة ملفات 
 يمكنك العثور على وثائق مفصلة [هنا](https://reference.aspose.com/cells/net/).
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 للحصول على الدعم، يمكنك زيارة منتدى Aspose للحصول على المساعدة [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

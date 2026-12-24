@@ -25,10 +25,6 @@ title: Cách xuất dữ liệu Excel trong C# – Hướng dẫn từng bước
 url: /vi/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Dữ Liệu Excel trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách xuất excel** dữ liệu mà không mất định dạng gốc chưa? Có thể bạn đã thử sao chép‑dán nhanh và kết quả là ngày tháng hiển thị dưới dạng “44728” hoặc thiếu tiêu đề cột. Thật là bực bội, đúng không? Trong tutorial này, bạn sẽ thấy một cách tiếp cận sạch sẽ, từ đầu tới cuối để đọc một worksheet Excel, bảo tồn định dạng số, xuất kèm tên cột, và thậm chí chỉ lấy những hàng bạn cần.
@@ -275,8 +271,3 @@ Chúng ta vừa đi qua **cách xuất excel** dữ liệu bằng Aspose.Cells, 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử xuất trực tiếp sang CSV vẫn giữ định dạng số gốc, hoặc đưa `DataTable` vào ngữ cảnh Entity Framework Core để chèn hàng loạt vào cơ sở dữ liệu. Cả hai kịch bản đều dựa trên những nền tảng chúng ta đã học ở đây.
 
 If you found this guide helpful
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

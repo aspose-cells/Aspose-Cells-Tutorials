@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プログラムでExcelの色を操作する
 
 ## 導入
@@ -158,11 +152,3 @@ Aspose.Cellsのライセンスを購入することができます [ここ](http
 
 ### Aspose.Cells の一時ライセンスを取得できますか?
 はい、Asposeでは評価目的で一時的なライセンスを取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

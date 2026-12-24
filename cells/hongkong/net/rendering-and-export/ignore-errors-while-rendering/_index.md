@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 忽略 Excel 到 PDF 渲染中的錯誤
 
 ## 介紹
@@ -83,11 +77,3 @@ Console.WriteLine("IgnoreErrorsWhileRenderingExcelToPdf executed successfully.\r
 您可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
 ### 在哪裡可以找到更多使用 Aspose.Cells 的範例？
 查看 [文件](https://reference.aspose.com/cells/net/) 了解更多教學和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

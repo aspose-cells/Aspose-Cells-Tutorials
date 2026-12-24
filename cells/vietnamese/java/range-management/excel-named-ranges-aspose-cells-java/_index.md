@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Name Ranges trong Excel với Aspose.Cells cho Java
 
 Mở khóa sức mạnh của các phạm vi được đặt tên trong Excel bằng Aspose.Cells for Java để hợp lý hóa các tác vụ quản lý dữ liệu của bạn.
@@ -192,11 +185,3 @@ Bây giờ bạn đã thành thạo việc tạo và sử dụng các phạm vi 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để khai thác sức mạnh của các phạm vi được đặt tên với Aspose.Cells for Java trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,23 +7,12 @@ keywords: [Aspose.Cells, .NET, Excel, workbook, textbox, Far East font, Latin fo
 url: /net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook with Far East & Latin Fonts
 
 This example demonstrates how to use Aspose.Cells for .NET to create an Excel workbook, add a textbox to a worksheet, and set both Far East and Latin font names for the text within that textbox. The code showcases initializing the workspace, manipulating worksheet elements, and saving the workbook with specific font formatting tailored for diverse language requirements.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions
 1. Install Aspose.Cells for .NET: 
    - Use NuGet Package Manager in your Visual Studio project:
@@ -42,11 +31,3 @@ This example demonstrates how to use Aspose.Cells for .NET to create an Excel wo
 To purchase a license, go to [Aspose Purchase Page](https://purchase.aspose.com/buy).  
 For complete documentation, visit [Aspose.Cells for .NET Documentation](https://docs.aspose.com/cells/net/).  
 To explore the full API reference, check out [Aspose.Cells for .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

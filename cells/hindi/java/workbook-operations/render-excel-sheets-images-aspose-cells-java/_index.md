@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके एक्सेल शीट को छवियों के रूप में कैसे प्रस्तुत करें
 ## परिचय
 क्या आप अपने जावा एप्लीकेशन में एक्सेल डेटा को विज़ुअलाइज़ करने में संघर्ष कर रहे हैं? यह गाइड आपको सिखाएगा कि शक्तिशाली Aspose.Cells for Java लाइब्रेरी का उपयोग करके एक्सेल शीट को इमेज में कैसे रेंडर किया जाए। चाहे आप रिपोर्टिंग कार्यक्षमताओं को बढ़ाने वाले डेवलपर हों या एक्सेल विज़ुअल को सहजता से एकीकृत करना चाहते हों, यह ट्यूटोरियल आपको प्रत्येक चरण से परिचित कराएगा।
@@ -145,11 +138,3 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 - **मुफ्त परीक्षण:** [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 इन उपकरणों और युक्तियों के साथ, आप Aspose.Cells के साथ जावा में एक्सेल शीट रेंडरिंग में महारत हासिल करने की राह पर हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

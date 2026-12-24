@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट डेटा सेट करना
 
 ## परिचय
@@ -166,11 +160,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो उपयो�
 
 ### मैं Aspose.Cells के लिए तकनीकी सहायता कैसे प्राप्त करूं?  
 सहायता के लिए आप यहां जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

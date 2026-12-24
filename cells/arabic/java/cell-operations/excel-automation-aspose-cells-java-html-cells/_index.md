@@ -11,21 +11,6 @@ url: /ar/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-
-
-
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر عمل باستخدام Aspose.Cells for Java: تضمين HTML في الخلايا
 
 ## مقدمة
@@ -220,14 +205,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - [تحميل النسخة التجريبية المجانية](https://releases.aspose.com/cells/java/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

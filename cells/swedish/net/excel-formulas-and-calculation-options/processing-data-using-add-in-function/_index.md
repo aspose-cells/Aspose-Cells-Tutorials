@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bearbeta data med hjälp av tilläggsfunktionen i Excel
 
 ## Introduktion
@@ -115,11 +109,3 @@ Absolut! Du kan få en gratis provperiod av Aspose.Cells [här](https://releases
 Du kan hitta stöd för Aspose.Cells genom deras [supportforum](https://forum.aspose.com/c/cells/9).
 ### Var kan jag köpa Aspose.Cells?
 Du kan köpa Aspose.Cells direkt från webbplatsen [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

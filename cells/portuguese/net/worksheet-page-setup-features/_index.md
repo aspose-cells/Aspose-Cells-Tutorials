@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recursos de configuração de página da planilha
 
 ## Introdução
@@ -82,11 +76,3 @@ Aprenda a definir a área de impressão em uma planilha do Excel usando o Aspose
 Aprenda a implementar a qualidade de impressão em planilhas no Aspose.Cells para .NET neste guia fácil de seguir. Perfeito para gerenciar documentos do Excel com eficiência.
 ### [Implementar Imprimir Título na Planilha](./implement-print-title/)
 Aprenda a implementar títulos de impressão em planilhas do Excel com o Aspose.Cells para .NET usando este tutorial passo a passo simples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

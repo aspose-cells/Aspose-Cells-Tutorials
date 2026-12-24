@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasındaki Konulu Yorumları Düzenle
 
 ## giriiş
@@ -103,12 +97,3 @@ Kesinlikle! Sayfadaki tüm yorumlar arasında dolaşabilir ve gerektiğinde düz
 Tam dokümantasyona erişebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells kullanırken sorunlarla karşılaşırsam ne olur?
 Herhangi bir soru veya yardım için destek forumunu ziyaret etmekten çekinmeyin [Burada](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

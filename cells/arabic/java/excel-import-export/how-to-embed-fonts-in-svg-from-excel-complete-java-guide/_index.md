@@ -60,10 +60,6 @@ title: كيفية تضمين الخطوط في SVG من Excel – دليل Java 
 url: /ar/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في SVG من Excel – دليل Java الكامل
 
 تعد مسألة كيفية تضمين الخطوط في SVG من ملف Excel سؤالًا شائعًا بين المطورين الذين يحتاجون إلى رسومات حادة وقابلة للتوسع للويب. سواء كنت تحول لوحة تحكم مبيعات إلى توضيح متجه أو تريد ببساطة أن تبدو المخططات المستندة إلى Excel متطابقة في المتصفح، فإن ضبط الخطوط بشكل صحيح أمر حاسم. في هذا الدرس سنستعرض **export Excel to SVG** مع التأكد من أن كل حرف يبقى مضمّنًا، بحيث يكون الملف النهائي مستقلًا تمامًا.
@@ -234,8 +230,3 @@ public class ExcelToSvg {
 - [Convert Excel to SVG Using Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java: دليل شامل](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

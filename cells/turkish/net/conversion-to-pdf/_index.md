@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'ye Dönüştürme
 
 ## giriiş
@@ -78,11 +72,3 @@ Aspose.PDF ile yazı tipi varyasyon seçicilerini kullanarak PDF dosyalarını n
 Aspose.Cells for .NET ile dinamik dizileri kullanarak bir Excel çalışma kitabı oluşturun ve PDF olarak kaydedin.
 ### [C#'ta Aspose.Cells ile Çalışma Kitabını PDF Olarak Kaydet](./how-to-save-workbook-as-pdf-with-aspose-cells-in-c/)
 Aspose.Cells kullanarak C# ile çalışma kitabını PDF'ye kaydetmenin adım adım rehberi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

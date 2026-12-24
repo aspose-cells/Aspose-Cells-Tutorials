@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τύπος άμεσου υπολογισμού στο Excel μέσω προγραμματισμού
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ System.Console.WriteLine("Result of Sum(A1:A2): " + results.ToString());
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για υποστήριξη, μη διστάσετε να επικοινωνήσετε μαζί τους στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

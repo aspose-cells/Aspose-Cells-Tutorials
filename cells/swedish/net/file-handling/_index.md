@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filhantering
 
 ## Introduktion
@@ -36,11 +30,3 @@ Lås upp kraften i att spara filer i .NET med Aspose.Cells. Lär dig att spara E
 Lär dig hur du sparar en Excel-fil till en dataström med Aspose.Cells för .NET med den här steg-för-steg-guiden full av exempel.
 ### [Spara textfil med anpassad avgränsare](./file-saving-text-file-with-custom-separator/)
 Lär dig hur du sparar en textfil med en anpassad avgränsare med Aspose.Cells för .NET. Steg-för-steg-guide och tips ingår.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

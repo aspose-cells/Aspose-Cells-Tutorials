@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس تعليمية حول رؤوس وتذييلات Excel لـ Aspose.Cells Java
 
 تعرّف على تخطيط الصفحة الرئيسي وإعدادات الطباعة باستخدام دروسنا التعليمية المفصلة حول الرؤوس والتذييلات في جافا باستخدام Aspose.Cells. تشرح هذه الأدلة العملية كيفية إنشاء مستندات إكسل احترافية وجاهزة للطباعة من خلال ضبط اتجاه الصفحة، والهوامش، وخيارات التحجيم، والرؤوس والتذييلات المخصصة. يتضمن كل درس أمثلة عملية لأكواد جافا توضح كيفية تطبيق ترقيم الصفحات وتخطيطها بشكل متسق عبر أوراق عمل متعددة، مما يضمن ظهور جداول بياناتك بشكل مثالي على الشاشة وفي الطباعة.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات الشائعة في الرؤوس والتذييلات
-
 
 ## البرامج التعليمية المتاحة
 
@@ -92,8 +84,6 @@
 ### [إعداد حجم الورقة الرئيسي في Aspose.Cells Java: تكوين الرؤوس والتذييلات بسهولة](./set-paper-size-aspose-cells-java-guide/)
 تعرّف على كيفية ضبط واسترجاع أحجام الورق مثل A4 وA3 وA2 وLetter باستخدام Aspose.Cells لـ Java. يغطي هذا الدليل كل شيء، من الإعداد إلى الإعدادات المتقدمة.
 
-
-
 ## موارد إضافية
 
 - [توثيق Aspose.Cells لـ Java](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

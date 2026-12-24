@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание динамических отчетов Excel с использованием Aspose.Cells Java и интеллектуальных маркеров
 
 ## Введение
@@ -235,11 +228,3 @@ A: Умные маркеры допускают вложенные свойст�
 
 **В: Какие существуют варианты лицензирования Aspose.Cells?**
 A: Варианты включают бесплатную пробную версию, временную лицензию и полную покупку. Посетить [Сайт Aspose](https://purchase.aspose.com/buy) для получения более подробной информации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování a stylování v Excelu
 
 ## Zavedení
@@ -81,11 +75,3 @@ Naučte se stylovat sloupce v Excelu pomocí Aspose.Cells pro .NET a importovat 
 ### [Použití stylů buněk s Aspose.Cells – Import DataTable s formátováním](./apply-cell-styles-with-aspose-cells-import-datatable-with-fo/)
 Naučte se, jak importovat DataTable do Excelu a aplikovat styly buněk pomocí Aspose.Cells pro .NET.
 ### [Vytvořit soubor Excel v C# – stylovat buňky a nastavit formát měny](./create-excel-file-c-style-cells-and-set-currency-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

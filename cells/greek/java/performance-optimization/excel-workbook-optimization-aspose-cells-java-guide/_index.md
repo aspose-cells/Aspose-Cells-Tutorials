@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποίηση βιβλίου εργασίας Master Excel με Aspose.Cells Java
 
 ## Εισαγωγή
@@ -190,12 +183,3 @@ vbaProj.save(outDir + "VBAReferences_out.xlsm");
 - **Αγοράστε ή δοκιμάστε δωρεάν:** Μάθετε περισσότερα σχετικά με τις επιλογές αγοράς και τις δωρεάν δοκιμές στο [Αγορά Aspose](https://purchase.aspose.com/buy) και [Δωρεάν Δοκιμές](https://releases.aspose.com/cells/java/)
 
 Αυτός ο οδηγός παρέχει μια σταθερή βάση για τη βελτιστοποίηση των βιβλίων εργασίας του Excel με το Aspose.Cells σε Java. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

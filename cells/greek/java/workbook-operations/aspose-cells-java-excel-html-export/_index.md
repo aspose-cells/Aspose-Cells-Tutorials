@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία και εξαγωγή αρχείων Excel σε HTML χρησιμοποιώντας Aspose.Cells Java
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ wb.save(outDir + "/ExcelToHTML_out.html", opts);
 - **Απόδειξη με έγγραφα:** Μάθετε περισσότερα στο [Ιστότοπος τεκμηρίωσης Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Λήψη βιβλιοθήκης:** Αποκτήστε την τελευταία έκδοση από [Σελίδα λήψεων του Aspose](https://releases.aspose.com/cells/java/).
 - **Άδεια Αγοράς:** Εξερευνήστε τις επιλογές αδειοδότησης στο [Σελίδα αγορών της Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak vytvořit sešit XLSB v Javě – krok za krokem
 url: /cs/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit XLSB sešit v Javě – krok za krokem průvodce
 
 Pokud potřebujete **vytvořit XLSB sešit v Javě**, tento tutoriál vám ukáže přesné kroky, jak to provést pomocí Aspose.Cells. Také se naučíte, jak **uložit sešit jako XLSB** a přidat vlastní vlastnosti listu, takže soubor bude připraven pro další zpracování nebo reportování.
@@ -189,8 +185,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit soubory xlsb s vlastními vlastnostmi pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Vytvořit nový sešit Aspose – přidat vlastní vlastnost Excel a uložit jako XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Vytvořit Excel sešit v Javě pomocí Aspose.Cells – Kompletní průvodce](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

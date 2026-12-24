@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment afficher les caractères Unicode dans une conversion PDF .NET avec Aspose.Cells
 
 ## Introduction
@@ -172,12 +165,3 @@ Prêt à vous lancer dans la conversion ? Implémentez cette solution dans votr
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide, vous serez parfaitement équipé pour gérer Unicode dans vos conversions PDF .NET avec Aspose.Cells. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

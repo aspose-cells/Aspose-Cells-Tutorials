@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wenden Sie Zellenstile in Excel mit Aspose.Cells für .NET an
 
 ## Einführung
@@ -187,11 +180,3 @@ Zu den nächsten Schritten könnte die Erkundung von Optionen für die bedingte 
 - **Unterstützung**: [Community-Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie dieser Anleitung folgen, beherrschen Sie die Anwendung von Zellenstilen in Excel mit Aspose.Cells für .NET. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

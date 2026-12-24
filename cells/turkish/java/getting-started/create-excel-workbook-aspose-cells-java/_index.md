@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells kullanarak bir Excel Çalışma Kitabı Oluşturun
 ## Adım Adım Bir Kılavuz
 
@@ -197,12 +190,3 @@ Bu kılavuzu takip ederek artık Aspose.Cells for Java kullanarak Excel çalış
 - "Java için Aspose.Cells"
 - "Excel Çalışma Kitabı otomasyonu"
 - "Java Excel entegrasyonu"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

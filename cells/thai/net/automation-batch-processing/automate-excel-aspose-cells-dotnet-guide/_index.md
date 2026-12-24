@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและปรับแต่งเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ A5: Aspose.Cells สำหรับ .NET เป็นระบบข้ามแ
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณจะสามารถนำคุณลักษณะการจัดการเวิร์กบุ๊ก Excel ไปใช้กับแอปพลิเคชัน .NET ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

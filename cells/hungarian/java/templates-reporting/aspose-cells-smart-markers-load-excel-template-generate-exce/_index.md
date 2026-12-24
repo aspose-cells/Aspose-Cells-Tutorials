@@ -31,10 +31,6 @@ title: 'Aspose Cells intelligens jelölők: Excel sablon betöltése és Excel g
 url: /hu/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: Excel sablon betöltése és Excel generálása sablonból
 
 Gondoltad már, hogyan **excel sablont betölteni** és azonnal adatokat feltölteni anélkül, hogy rendezetlen ciklusokat írnál? Nem vagy egyedül. A **Aspose Cells Smart Markers** segítségével egy statikus munkafüzetet összekapcsolhatsz egy adatforrással, és a könyvtár automatikusan kibővíti a sorokat, újraszámolja a képleteket, és egy vadonatúj fájlt állít elő – mindezt néhány sor kóddal.
@@ -213,8 +209,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Aspose.Cells Java mesterfokon: Smart Markerek és képletek implementálása Excel automatizáláshoz](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Hogyan automatizáljuk az Excel smart markereket az Aspose.Cells for Java segítségével](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Dinamikus Excel jelentések létrehozása Aspose.Cells Java és Smart Markerek használatával](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

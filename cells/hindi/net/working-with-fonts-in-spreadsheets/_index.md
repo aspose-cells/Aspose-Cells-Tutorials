@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्प्रेडशीट में फ़ॉन्ट के साथ काम करना
 
 ## परिचय
@@ -40,11 +34,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके वर्कबुक रेंडरिंग के लिए कस्टम फ़ॉन्ट निर्दिष्ट करना सीखें। सही PDF आउटपुट सुनिश्चित करने के लिए चरण-दर-चरण मार्गदर्शिका।
 ### [ग्रिड में टेक्स्टबॉक्स फ़ॉन्ट बदलें – पूर्ण चरण‑दर‑चरण गाइड](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 .NET के लिए Aspose.Cells का उपयोग करके ग्रिड में टेक्स्टबॉक्स का फ़ॉन्ट बदलने के चरणों को सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

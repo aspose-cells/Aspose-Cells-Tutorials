@@ -43,10 +43,6 @@ title: Crea cartella di lavoro da XLSX con Aspose.Cells SmartMarkerProcessor
 url: /it/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una cartella di lavoro da XLSX con Aspose.Cells SmartMarkerProcessor
 
 Hai mai avuto bisogno di **creare una cartella di lavoro da XLSX** ma non eri sicuro da quale chiamata API partire? Non sei solo—la maggior parte degli sviluppatori si imbatte in questo ostacolo quando passa da una semplice lettura di file a un motore di template completo.  
@@ -213,8 +209,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automazione Excel: creare una cartella di lavoro e aggiungere una ListBox usando Aspose.Cells per .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

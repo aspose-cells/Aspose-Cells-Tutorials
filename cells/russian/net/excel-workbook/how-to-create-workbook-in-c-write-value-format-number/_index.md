@@ -24,10 +24,6 @@ title: Как создать рабочую книгу в C# – записат�
 url: /ru/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Workbook в C# – Записать значение и отформатировать число
 
 Создание workbook в C# — распространённая задача, когда необходимо генерировать файлы Excel «на лету». В этом руководстве мы пошагово покажем, как записать значение в ячейку и отформатировать число в ячейке, чтобы итоговый лист выглядел аккуратно.
@@ -226,8 +222,3 @@ A: Да. Используйте `Cells["A:A"]`, чтобы получить вс
 Далее вы можете изучить **format cell number** для дат, процентов или условного форматирования — каждый из этих вариантов опирается на те же принципы, которые мы рассмотрели. Погрузитесь в документацию Aspose.Cells для более продвинутых вариантов стилизации или попробуйте объединить несколько листов в один workbook для более насыщенных отчётов.
 
 Удачной разработки, и помните: хорошо отформатированная таблица — это просто
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

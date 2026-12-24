@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetl lub ukryj paski przewijania w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -95,11 +89,3 @@ Chociaż Aspose.Cells oferuje bezpłatną wersję próbną, aby odblokować wszy
 Biblioteka obsługuje szeroką gamę funkcji, takich jak czytanie, pisanie i formatowanie arkuszy kalkulacyjnych, a także wykonywanie złożonych obliczeń.
 ### Gdzie mogę znaleźć więcej dokumentacji?  
 Można znaleźć kompleksową dokumentację wszystkich funkcji i funkcjonalności Aspose.Cells [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

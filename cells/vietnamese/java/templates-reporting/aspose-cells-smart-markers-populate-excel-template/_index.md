@@ -45,10 +45,6 @@ title: Aspose Cells Smart Markers – Điền dữ liệu vào mẫu Excel
 url: /vi/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers – Điền mẫu Excel
 
 Bạn đã bao giờ tự hỏi làm thế nào để **populate excel template** mà không phải viết vô số vòng lặp và gán giá trị ô‑cứ‑ô? Câu trả lời thường là **Aspose Cells Smart Markers**, một cách khai báo để ràng buộc các đối tượng Java của bạn trực tiếp vào một workbook Excel. Trong hướng dẫn này, chúng ta sẽ đi qua việc tải workbook, định nghĩa mẫu smart‑marker master‑detail, cung cấp mô hình dữ liệu, và cuối cùng lưu kết quả thành một file **generate excel report** đã được điền đầy đủ.
@@ -220,8 +216,6 @@ Chú ý cách các hàng master‑detail được tạo tự động—không c�
 ### 1. Xử lý Tập dữ liệu Lớn  
 Khi bạn cần tạo báo cáo với hàng chục ngàn dòng, hãy bật streaming:
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -229,8 +223,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Tự động hoá Excel Smart Markers với Aspose.Cells cho Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Làm chủ Aspose.Cells Java: Triển khai Smart Markers & Công thức cho Tự động hoá Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Điền dữ liệu vào Excel bằng Aspose.Cells và Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

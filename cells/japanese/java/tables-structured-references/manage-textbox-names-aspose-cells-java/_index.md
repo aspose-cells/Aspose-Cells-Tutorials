@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel のテキスト ボックスを管理し、名前を付ける
 
 Excelブック内のテキストボックスを効果的に管理することで、データの表示を効率化し、ユーザーインタラクションを向上させることができます。このチュートリアルでは、Excelファイルの操作を自動化する強力なツールであるAspose.Cells for Javaを使用して、テキストボックスの管理と名前付けを行う方法を説明します。
@@ -193,11 +186,3 @@ Aspose.Cells を使用して大規模なブック内のテキスト ボックス
 
 **5. 依存関係の不足に関連するランタイム エラーを解決するにはどうすればよいですか?**
    - プロジェクトのビルド構成 (Maven/Gradle) を再確認し、必要な Aspose.Cells 依存関係がすべて正しく含まれていることを確認します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

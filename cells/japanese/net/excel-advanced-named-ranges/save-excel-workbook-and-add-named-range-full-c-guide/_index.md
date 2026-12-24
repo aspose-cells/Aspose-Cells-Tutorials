@@ -27,10 +27,6 @@ title: Excelブックを保存し、名前付き範囲を追加する – 完全
 url: /ja/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックの保存と名前付き範囲の追加 – 完全な C# ガイド
 
 シート上にいくつかのカスタム名を付けた後、**Excel ワークブックを保存**する必要がありましたか？ あなたは一人ではありません。多くのレポートツールやデータ駆動型アプリでは、名前付き範囲を作成し、数式で参照し、最後に変更をディスクに保存します。  
@@ -206,8 +202,3 @@ class Program
 - [Excel ワークブックの作成と保存（Aspose Cells .NET）](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel ワークブックを PDF として作成・保存（Asp.NET Aspose Cells）](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

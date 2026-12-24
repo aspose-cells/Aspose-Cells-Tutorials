@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET を使用して列をコピーする
 
 ## 導入
@@ -86,11 +80,3 @@ Aspose.Cells for .NET は、Excel ファイルをプログラムで処理する�
 はい、個別のワークブックを読み込むことで、あるワークブックのワークシートから別のワークシートにデータを簡単にコピーできます。
 ### 問題が発生した場合、どうすればサポートを受けられますか?  
 訪問することができます [Aspose.Cells サポートフォーラム](https://forum.aspose.com/c/cells/9) 助けと指導を求めます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

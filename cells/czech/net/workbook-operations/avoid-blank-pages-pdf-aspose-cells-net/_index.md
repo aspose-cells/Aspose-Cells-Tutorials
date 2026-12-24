@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak se vyhnout prázdným stránkám ve výstupu PDF pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -165,11 +158,3 @@ Ano, Aspose.Cells lze integrovat s různými systémy, jako jsou databáze nebo 
 - **Podpora**: [Fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 Vyzkoušejte implementaci řešení ještě dnes a uvidíte, jak vám Aspose.Cells může vylepšit možnosti zpracování dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

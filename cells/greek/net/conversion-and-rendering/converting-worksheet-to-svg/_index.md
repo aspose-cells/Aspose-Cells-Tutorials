@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή φύλλου εργασίας σε SVG σε .NET
 
 ## Εισαγωγή
@@ -133,11 +127,3 @@ for (int i = 0; i < sr.PageCount; i++)
 
 ### Μπορώ να προσαρμόσω την έξοδο SVG;
 Ναι, μπορείτε να τροποποιήσετε το `ImageOrPrintOptions` για να προσαρμόσετε διάφορες πτυχές της εξόδου SVG, όπως η ανάλυση και η κλιμάκωση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

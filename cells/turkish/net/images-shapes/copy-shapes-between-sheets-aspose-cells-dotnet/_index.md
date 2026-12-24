@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Sayfaları Arasında Şekilleri Kopyalama: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -146,11 +139,3 @@ Artık Aspose.Cells for .NET kullanarak çalışma sayfaları arasında şekille
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Daha gelişmiş işlevler ve destek için bu kaynakları keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

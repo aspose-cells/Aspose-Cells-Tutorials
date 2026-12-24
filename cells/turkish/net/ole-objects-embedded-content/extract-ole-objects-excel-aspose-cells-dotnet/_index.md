@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET kullanarak bir Excel Dosyasından OLE Nesnelerini Çıkarma
 
 ## giriiş
@@ -196,11 +189,3 @@ Aspose.Cells'in yeteneklerini daha fazla keşfetmek için çalışma kitabı dü
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, artık Aspose.Cells for .NET'i kullanarak Excel dosyalarındaki gömülü nesneleri güvenle işleyebilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Crea cartella di lavoro Excel – Aggiungi proprietà personalizzate e sa
 url: /it/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel – Aggiungi Proprietà Personalizzate e Salva come XLSB
 
 Hai mai avuto bisogno di **create Excel workbook** programmaticamente ma anche di mantenere alcuni metadati allegati? Forse stai costruendo un motore di reporting che etichetta ogni file con un ID report, nome dell'autore o numero di versione. In tal caso, imparare come **add custom properties** mentre **set worksheet name** e infine **save as XLSB** ti farà risparmiare molto lavoro manuale di post‑processing.
@@ -240,8 +236,3 @@ Sentiti libero di lasciare un commento se incontri difficoltà, o condividi come
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Crea cartella di lavoro Excel con proprietà personalizzate"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

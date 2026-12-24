@@ -51,10 +51,6 @@ title: Создать рабочую книгу Excel на C# и сохрани�
 url: /ru/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать книгу Excel C# и сохранить как XLSB
 
 Если вам нужно **create Excel workbook C#** для отчётной процедуры, вероятно, вы также хотите, чтобы файл сохранял дополнительную метаданные, такие как владелец отчёта. В этом руководстве показано, как **set worksheet custom property** и затем **save workbook as XLSB** в едином, воспроизводимом рабочем процессе.
@@ -220,8 +216,3 @@ namespace ExcelAutomation
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

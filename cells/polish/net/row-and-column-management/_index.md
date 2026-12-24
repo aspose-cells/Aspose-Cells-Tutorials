@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie wierszami i kolumnami
 
 ## Wstęp
@@ -120,11 +114,3 @@ Dowiedz się, jak usuwać wiersze w Excelu w C# zachowując nagłówek tabeli.
 Dowiedz się, jak w C# utworzyć nowy skoroszyt Excel i zamienić kolumnę w wiersz przy użyciu Aspose.Cells.
 ### [Jak używać WRAPCOLS w C# i zapisać skoroszyt jako XLSX](./how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/)
 Dowiedz się, jak zastosować metodę WRAPCOLS w C# i zapisać plik jako XLSX przy użyciu Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

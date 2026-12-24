@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel za pomocą Aspose.Cells .NET: dodawanie tekstu, komentarzy i obrazów do komórek programu Excel
 
 W dzisiejszym świecie opartym na danych automatyzacja zadań w programie Microsoft Excel może zaoszczędzić cenny czas i zwiększyć produktywność. Niezależnie od tego, czy jesteś programistą, który chce usprawnić przetwarzanie danych, czy pracownikiem biurowym, który dąży do wydajności, opanowanie automatyzacji programu Excel jest kluczowe. Ten samouczek przeprowadzi Cię przez proces używania Aspose.Cells dla .NET, aby bez wysiłku dodawać tekst, komentarze i obrazy do komórek programu Excel.
@@ -199,11 +192,3 @@ Integrując Aspose.Cells for .NET z przepływem pracy, możesz wydajnie automaty
 - **Wsparcie**:Dołącz do forum społeczności, aby uzyskać wsparcie i wziąć udział w dyskusji. [Odwiedź forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony, aby udoskonalić zadania automatyzacji programu Excel za pomocą Aspose.Cells dla .NET. Zacznij wdrażać te funkcje już dziś, aby zobaczyć znaczny wzrost produktywności!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

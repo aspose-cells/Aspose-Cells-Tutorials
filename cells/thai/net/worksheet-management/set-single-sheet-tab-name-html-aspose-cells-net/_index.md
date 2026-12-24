@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการปรับแต่งชื่อแท็บแผ่นเดียวใน HTML โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -149,12 +142,3 @@ A: ใช่ โดยใช้เพิ่มเติม `HtmlSaveOptions` ค
 - **สนับสนุน:** [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าคุณจะพบว่าคู่มือนี้มีประโยชน์ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

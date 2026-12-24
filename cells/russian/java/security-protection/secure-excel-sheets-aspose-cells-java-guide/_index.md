@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как защитить таблицы Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -173,12 +166,3 @@ excel.save(outDir + "/AdvancedProtection_out.xls");
 Для получения дополнительной поддержки присоединяйтесь к [Форум сообщества Aspose](https://forum.aspose.com/c/cells/9) для общения с другими пользователями и экспертами.
 
 Начните свой путь к защите своих рабочих книг Excel уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

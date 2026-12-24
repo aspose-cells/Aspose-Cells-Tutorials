@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # レンダリング用にワークシートにカスタム用紙サイズを実装する
 
 ## 導入
@@ -95,11 +89,3 @@ Aspose.Cells for .NET は、開発者が .NET アプリケーションで Excel 
 Aspose.Cellsは無料トライアルを提供していますが、トライアル期間終了後も継続してご利用いただくにはライセンスのご購入が必要です。詳細はこちらをご覧ください。 [ここ](https://purchase。aspose.com/buy).
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 サポートを受けたり、コミュニティに参加したりすることができます。 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cara menyegarkan pivot dan menyisipkan gambar ke dalam Excel – Panduan 
 url: /id/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyegarkan pivot dan menyisipkan gambar ke Excel – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menyegarkan pivot** ketika data sumber berubah, dan kemudian menempatkan gambar grafik atau tabel baru langsung ke lembar yang sama? Anda bukan satu-satunya. Dalam banyak alur pelaporan data berada di database, tabel pivot menariknya, dan file Excel akhir harus menampilkan angka terbaru sebagai gambar—agar pengguna downstream tidak sengaja mengedit sumber.  
@@ -235,8 +231,3 @@ Selanjutnya, Anda dapat menjelajahi:
 Silakan bereksperimen—ganti PNG dengan JPEG, ubah DPI, atau tambahkan beberapa gambar. Ide dasarnya tetap sama: jaga data tetap segar, tangkap sebagai gambar, dan sematkan di tempat yang Anda butuhkan.
 
 Selamat coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

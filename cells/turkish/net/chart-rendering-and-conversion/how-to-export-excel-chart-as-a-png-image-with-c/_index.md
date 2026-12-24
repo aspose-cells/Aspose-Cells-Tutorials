@@ -35,10 +35,6 @@ title: C# ile Excel grafiğini PNG görüntüsü olarak dışa aktarma
 url: /tr/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel grafiğini C# ile PNG görüntüsü olarak dışa aktarma
 
 Taşınabilir bir görüntüye **Excel grafiğini dışa aktarma** ihtiyacınız varsa, bu rehber eksiksiz, çalıştırmaya hazır bir çözüm sunar. Aspose.Cells kullanarak sadece üç satır kodla **Excel grafik görüntüsünü kaydet** PNG formatında, ayrıca öğreticide **image format png ayarla** ve **Excel resim dosyasını kaydet** nasıl yapılır da açıklanıyor.
@@ -209,8 +205,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET Kullanarak Excel Pasta Grafiğini Görüntüye Dönüştürme: Adım Adım Kılavuz](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [Grafiği PNG Olarak Dışa Aktar – Aspose.Cells ile Excel'i HTML'ye Dönüştürme Tam Kılavuzu](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [Aspose.Cells .NET Kullanarak Excel Hücrelerini Görüntüye Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

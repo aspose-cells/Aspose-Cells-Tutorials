@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Slicer di Aspose.Cells .NET
 
 ## Bevezetés
@@ -101,11 +95,3 @@ Tentu saja! Aspose.Cells memungkinkan Anda bekerja dengan berbagai format Excel,
 Aspose.Cells menawarkan [ingyenes próba](https://releases.aspose.com/) versi, tetapi Anda memerlukan lisensi berbayar untuk fungsionalitas penuh.
 ### Dapatkah saya menggunakan Aspose.Cells dengan aplikasi .NET Core?
 Ya, Aspose.Cells mendukung .NET Core, sehingga Anda dapat menggunakannya dengan proyek .NET Core Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

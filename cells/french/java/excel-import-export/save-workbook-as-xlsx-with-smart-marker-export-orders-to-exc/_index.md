@@ -53,10 +53,6 @@ title: Enregistrer le classeur au format XLSX avec Smart Marker – Exporter les
 url: /fr/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le classeur au format XLSX avec Smart Marker – Exporter les commandes vers Excel
 
 Vous avez déjà eu besoin de **enregistrer le classeur au format xlsx** sans savoir comment transformer une collection de commandes en feuilles Excel bien structurées ? Vous n'êtes pas seul. Dans de nombreux scénarios de reporting, les données résident dans des objets, et vous souhaitez un tableau élégant sans créer manuellement les lignes et les colonnes.  
@@ -319,17 +315,10 @@ public class ExportOrders {
 
 Exécutez la classe, localisez `
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

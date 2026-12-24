@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok használata az Excelben
 
 ## Bevezetés
@@ -74,11 +68,3 @@ Pelajari cara menyematkan font ke dalam file Excel yang diekspor menggunakan C# 
 Pelajari cara menyalin properti font dari sel Excel ke kontrol TextBox menggunakan Aspose.Cells for .NET dalam panduan langkah demi langkah ini.
 ### [Menerapkan Font Tebal pada Kotak Teks – Panduan Langkah-demi-Langkah C#](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Pelajari cara menerapkan font tebal pada kotak teks di Excel menggunakan Aspose.Cells for .NET dengan panduan langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

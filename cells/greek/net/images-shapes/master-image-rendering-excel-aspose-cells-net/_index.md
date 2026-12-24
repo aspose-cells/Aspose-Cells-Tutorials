@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Απόδοση κύριας εικόνας στο Excel χρησιμοποιώντας Aspose.Cells για .NET
 
 ## Πώς να ορίσετε τη μορφή pixel και να αποδώσετε εικόνες χρησιμοποιώντας το Aspose.Cells για .NET
@@ -161,12 +154,3 @@ sr.ToImage(0, RunExamples.Get_OutputDirectory() + "outputSetPixelFormatRenderedI
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Μη διστάσετε να πειραματιστείτε με τον κώδικα και τις διαμορφώσεις που ταιριάζουν στις συγκεκριμένες ανάγκες σας και μη διστάσετε να επικοινωνήσετε στα φόρουμ του Aspose εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Arbeitsmappe in C# kopieren – Tabelle in ein anderes Arbeitsblatt expor
 url: /de/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe in C# kopieren – Tabelle in ein anderes Arbeitsblatt exportieren
 
 Haben Sie sich jemals gefragt, wie man **copy workbook in C#** durchführt, während man gleichzeitig einen bestimmten Datenbereich in ein neues Blatt verschiebt? Sie sind nicht allein. Viele Entwickler stoßen bei der Automatisierung von Berichten, Rechnungen oder Datenmigrationen auf dieses Problem. Die gute Nachricht? Mit ein paar Zeilen Aspose.Cells‑Code können Sie sowohl die Arbeitsmappe duplizieren als auch **export table to another worksheet** in einem einzigen, übersichtlichen Workflow.
@@ -201,8 +197,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Arbeitsblatt von einer Arbeitsmappe in eine andere kopieren mit Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Blätter innerhalb einer Arbeitsmappe mit Aspose.Cells für .NET kopieren – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Daten innerhalb einer Arbeitsmappe kopieren mit Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية تصدير مخطط إكسل كصورة PNG باستخدام C
 url: /ar/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير مخطط Excel كصورة PNG باستخدام C#
 
 إذا كنت بحاجة إلى **how to export Excel chart** إلى صورة محمولة، يوضح هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. باستخدام Aspose.Cells يمكنك **save Excel chart image** بتنسيق PNG باستخدام ثلاث أسطر من الشيفرة فقط، كما يشرح الدليل أيضًا كيفية **set image format png** و **save Excel picture file** بأمان.
@@ -209,8 +205,3 @@ using (var ms = new MemoryStream())
 - [تحويل مخطط Excel الدائري إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [تصدير المخطط كـ PNG – دليل كامل لتحويل Excel إلى HTML باستخدام Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

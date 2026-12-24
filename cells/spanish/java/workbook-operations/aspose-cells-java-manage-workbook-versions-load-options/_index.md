@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de Aspose.Cells para Java: gestión de versiones de libros y opciones de carga
 
 ## Introducción
@@ -173,11 +166,3 @@ Los próximos pasos incluyen experimentar con diferentes configuraciones o integ
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para profundizar tu comprensión y habilidades con Aspose.Cells para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で図形の接続ポイントを抽出する
 ## 導入
 Excelの自動化において、複雑な図やフローチャートを作成する開発者にとって、図形の接続ポイントの抽出は極めて重要なタスクです。このチュートリアルでは、強力なAspose.Cells for .NETライブラリを活用し、C#でこれらのポイントを効率的に取得する方法を説明します。レポートの自動化でもデータ可視化ツールの構築でも、図形の接続ポイントへのアクセス方法を理解することで、アプリケーションの機能を大幅に向上させることができます。
@@ -118,11 +111,3 @@ Excelの自動化に様々な可能性をもたらす強力なツール、Aspose
 - [無料試用版](https://releases.aspose.com/cells/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

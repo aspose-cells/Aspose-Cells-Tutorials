@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok másolása munkafüzeten belül az Aspose.Cells használatával
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Abszolút! Az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core k�
 A `AddCopy` A metódus megőrzi az összes tartalmat és formázást, így a másolt munkalap pontosan úgy fog kinézni, mint az eredeti.
 ### Mi van, ha egy munkalapot egy másik munkafüzetbe szeretnék másolni?
 Használhatod a `Copy` metódus egy másik munkafüzetre való hivatkozással, például `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

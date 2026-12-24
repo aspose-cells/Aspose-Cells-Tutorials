@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert SmartArt to Group Shapes in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -159,11 +152,3 @@ Try implementing these techniques in your projects and see how they streamline y
 - Purchase: [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - Free Trial: [Download Trial Version](https://releases.aspose.com/cells/net/)
 - Temporary License: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

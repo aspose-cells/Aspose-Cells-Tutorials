@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그래밍 방식으로 Excel 테마 사용자 지정
 
 ## 소개
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 XLSX, XLS, CSV 등 다양한 형식으로 저장할 수 있습니다!
 ### Aspose.Cells에 대한 문서는 어디에서 찾을 수 있나요?  
 포괄적인 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

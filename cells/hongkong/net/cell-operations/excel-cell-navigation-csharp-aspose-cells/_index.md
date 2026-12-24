@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 C# 中導覽 Excel 儲存格：逐步指南
 ## 介紹
 由於涉及大量操作和方法，以程式設計方式瀏覽 Excel 文件中的行、列和儲存格通常看起來很困難。輸入 Aspose.Cells for .NET－一個旨在簡化此過程的強大函式庫。本指南將引導您了解如何使用 Aspose.Cells for .NET 的枚舉器有效地管理和遍歷 Excel 資料。無論您處理的是大型資料集還是只需要精確的單元操作，掌握這些技術都可以顯著增強應用程式的功能。
@@ -155,11 +148,3 @@ A5：探索 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 以�
 - **免費試用**： [Aspose 下載](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/categories/cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

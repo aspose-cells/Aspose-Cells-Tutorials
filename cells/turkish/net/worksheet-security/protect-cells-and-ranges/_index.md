@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Çalışma Sayfasındaki Hücreleri ve Aralıkları Koruyun
 
 ## giriiş
@@ -104,11 +98,3 @@ Tüm sayfayı korumak için, sadece şunu kullanın: `Protect()` şifreli veya �
 Kesinlikle! İhtiyacınız olan kadar düzenlenebilir aralık ekleyebilirsiniz. `allowRanges.Add()` Birkaç kez.
 ### Aspose.Cells başka hangi güvenlik özelliklerini sunuyor?
 Aspose.Cells, çalışma kitabı şifreleme, dosya parolaları ayarlama ve hücreleri ve sayfaları koruma gibi çeşitli güvenlik özelliklerini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

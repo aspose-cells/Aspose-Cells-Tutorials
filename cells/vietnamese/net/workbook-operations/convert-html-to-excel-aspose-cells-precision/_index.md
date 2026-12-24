@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi HTML sang Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -200,12 +193,3 @@ Trong hướng dẫn này, bạn đã học cách chuyển đổi nội dung HTM
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn này, giờ đây bạn đã có thể xử lý chuyển đổi HTML sang Excel một cách chính xác và dễ dàng bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

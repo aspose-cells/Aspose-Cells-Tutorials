@@ -32,10 +32,6 @@ title: Crear plantilla de Excel con marcadores inteligentes en C# – Guía comp
 url: /es/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una plantilla de Excel con marcadores inteligentes en C# – Guía completa
 
 ¿Alguna vez te has preguntado cómo **crear una plantilla de Excel** que pueda reaccionar a los datos al instante? No estás solo—muchos desarrolladores se topan con un obstáculo cuando necesitan una hoja de cálculo reutilizable que cambie su contenido según los valores de entrada.  
@@ -235,7 +231,6 @@ Siéntete libre de experimentar—cambia la lógica condicional, conecta una bas
 
 ¡Feliz codificación! 🚀
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -243,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Automatización de Excel: crear un libro de trabajo y agregar un ListBox usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Crear y guardar un libro de trabajo de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Poblar Excel con datos usando Aspose.Cells y Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kullanıcı Tarafından Tanımlanan Sayılarla Görüntüleme Biçimlerini Özelleştirme
 
 ## giriiş
@@ -126,12 +120,3 @@ Aspose.Cells, XLSX, CSV ve PDF dahil olmak üzere birçok formatı destekler. Ba
 Kesinlikle! Negatif sayıları farklı renkler veya sembollerle görüntülemek için özel sayı biçimlerini kullanabilirsiniz.
 ### Aspose.Cells for .NET ücretsiz mi?
 Aspose.Cells ücretsiz deneme sunuyor, ancak tam işlevsellik için geçerli bir lisansa ihtiyacınız olacak. Bir tane alabilirsiniz [burada geçici lisans](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

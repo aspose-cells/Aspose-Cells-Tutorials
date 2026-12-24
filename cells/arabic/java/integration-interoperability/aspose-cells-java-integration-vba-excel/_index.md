@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دمج VBA في Excel باستخدام Aspose.Cells لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -180,12 +173,3 @@ public class AddVBAModuleAndCode {
 - **التوثيق**:انغمس في الأدلة الشاملة في [مرجع Aspose.Cells Java](https://reference.aspose.com/cells/java/).
 - **تحميل**:يمكنك الوصول إلى أحدث إصدار من Aspose.Cells لـ Java على [التنزيلات](https://releases.aspose.com/cells/java/).
 - **شراء**:شراء ترخيص للاستخدام المستمر والوصول إلى الميزات الكاملة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

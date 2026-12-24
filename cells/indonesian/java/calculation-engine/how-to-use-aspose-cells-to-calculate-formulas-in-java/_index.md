@@ -47,10 +47,6 @@ title: Cara menggunakan Aspose.Cells untuk menghitung rumus di Java
 url: /id/java/calculation-engine/how-to-use-aspose-cells-to-calculate-formulas-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan Aspose.Cells untuk menghitung rumus di Java
 
 Jika Anda perlu **aspose cells calculate formulas** saat membangun aplikasi Java, panduan ini menunjukkan solusi lengkap yang dapat dijalankan. Anda akan melihat cara membuat workbook, menerapkan fungsi `EXPAND` dan `COT`, menghitung ulang sheet, dan **save workbook as xlsx** tanpa meninggalkan IDE Anda.
@@ -215,7 +211,6 @@ Bereksperimenlah dengan fungsi berbeda, memperluas rentang secara dinamis, dan i
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -223,8 +218,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Buat Simpan Workbook Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Buat Simpan Workbook Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Buat Simpan Workbook Excel Aspose Cells Java](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

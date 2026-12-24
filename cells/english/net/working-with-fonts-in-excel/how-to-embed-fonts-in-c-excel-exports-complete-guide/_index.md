@@ -23,10 +23,6 @@ title: How to Embed Fonts in C# Excel Exports – Complete Guide
 url: /net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Embed Fonts in C# Excel Exports – Complete Guide
 
 Ever wondered **how to embed fonts** in an Excel export so the output looks exactly the same on every machine? You're not the only one. When you send a worksheet to a client who doesn’t have the same typefaces installed, the document can end up looking garbled, especially if it contains special Unicode symbols. In this tutorial we’ll walk through a hands‑on solution that not only shows **how to embed fonts**, but also covers **export excel to svg**, **how to write unicode**, and **how to export xps** using Aspose.Cells.  
@@ -172,8 +168,3 @@ We’ve covered **how to embed fonts** in both XPS and SVG exports, demonstrated
 Ready for the next challenge? Try embedding a custom TrueType font that isn’t installed on the server, or experiment with exporting to PDF while preserving embedded fonts. Both paths build on the same principles we explored here.
 
 Happy coding, and may your exported documents always look pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

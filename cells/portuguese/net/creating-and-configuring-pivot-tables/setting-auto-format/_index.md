@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurando a formatação automática da tabela dinâmica programaticamente no .NET
 
 ## Introdução
@@ -99,11 +93,3 @@ Com certeza! Você pode começar com uma versão de teste gratuita disponível [
 Certifique-se de que a tabela dinâmica esteja referenciada corretamente e que o tipo de formatação automática exista; caso contrário, ela poderá retornar às configurações padrão.
 ### Posso automatizar esse processo com tarefas agendadas?
 Sim! Ao incorporar este código a uma tarefa agendada, você pode automatizar a geração e a formatação de relatórios regularmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Nasıl Uygulanır: VBA Proje Korumasını Kontrol Etme
 
 ## giriiş
@@ -175,11 +168,3 @@ Hemen harekete geçin ve bu çözümü projelerinize uygulamaya çalışın!
 - **Destek:** [Forum Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza başlayın ve Java'da Excel işlemlerinin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

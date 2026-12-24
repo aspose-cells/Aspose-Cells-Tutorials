@@ -28,10 +28,6 @@ title: HTML에 글꼴 삽입 – Aspose.Cells를 사용하여 Excel 워크북을
 url: /ko/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에 폰트 삽입 – Aspose.Cells로 Excel 워크북을 HTML로 내보내기
 
 Excel 시트를 내보낼 때 **HTML에 폰트를 삽입**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 생성된 HTML이 원본 Excel 스타일 대신 일반적인 sans‑serif 폰트를 표시하면서 난관에 봉착합니다. 좋은 소식은? 몇 줄의 코드만으로 **워크북을 HTML로 저장**하고 모든 폰트를 그대로 유지할 수 있다는 것입니다.
@@ -172,17 +168,10 @@ saveOptions.CssClassPrefix = "myExcel_";
 
 코딩 즐겁게, 그리고 HTML이 언제나 원본 Excel 시트와 똑같이 보이길 바랍니다!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공해 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صيغ تحليل البيانات في إكسل
-
 
 ## مقدمة إلى Aspose.Cells لـ Java
 
@@ -117,11 +110,3 @@ pivotTable.calculateData();
 ### أين يمكنني العثور على المزيد من البرامج التعليمية والموارد لـ Aspose.Cells for Java؟
 
 يمكنك استكشاف دروس تعليمية ووثائق إضافية حول Aspose.Cells for Java على [مرجع واجهة برمجة تطبيقات Aspose.Cells Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

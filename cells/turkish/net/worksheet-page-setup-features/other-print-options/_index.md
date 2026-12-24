@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasındaki Diğer Yazdırma Seçenekleri
 
 ## giriiş
@@ -112,11 +106,3 @@ Evet, XLSX, CSV ve HTML dahil olmak üzere çok çeşitli formatları destekler.
 Aspose'dan geçici bir lisans alabilirsiniz [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Cells için desteği nereden bulabilirim?  
 Aspose topluluğundan yardım alabilirsiniz [Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

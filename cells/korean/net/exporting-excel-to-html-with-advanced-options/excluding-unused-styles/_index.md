@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보내는 동안 사용하지 않는 스타일 제외
 
 ## 소개
@@ -109,11 +103,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 Aspose.Cells 커뮤니티 및 지원 포럼에서 도움을 받을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
 ### 필요할 경우 사용하지 않는 스타일을 포함할 수 있나요?  
 물론입니다! 간단히 설정했습니다 `opts.ExcludeUnusedStyles` 에게 `false` 사용 여부와 관계없이 모든 스타일을 포함합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

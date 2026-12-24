@@ -41,10 +41,6 @@ title: 在 Java 中以程式方式建立 Excel – 步驟指南
 url: /zh-hant/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中以程式方式建立 Excel – 完整指南
 
 有沒有曾經需要**以程式方式建立 Excel**，卻不知從何入手？依我的經驗，最大的障礙是弄清楚如何*寫入數值*，以取得所需的精確度，同時仍能**儲存工作簿 Excel**檔案而不出問題。  
@@ -220,8 +216,3 @@ Excel file created: significant-digits.xlsx
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 工作簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells 在 Java 中建立 Excel 檔案並套用樣式](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

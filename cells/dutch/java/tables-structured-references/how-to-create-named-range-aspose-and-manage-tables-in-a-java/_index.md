@@ -35,10 +35,6 @@ title: Hoe een genaamd bereik maken met Aspose en tabellen beheren in een Java-w
 url: /nl/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een named range aspose te maken en tabellen te beheren in een Java-werkmap
 
 Als je **create named range aspose** moet uitvoeren tijdens het werken met Excel‑bestanden in Java, laat deze tutorial je een kant‑en‑klaar werkende oplossing zien. Je ziet hoe je een tabel toevoegt, de tabel een weergavenaam geeft, een aparte named range definieert, een naamconflict afhandelt, en uiteindelijk **save workbook xlsx**. Aan het einde heb je een functioneel **aspose workbook example** dat je in je project kunt kopiëren.
@@ -192,8 +188,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

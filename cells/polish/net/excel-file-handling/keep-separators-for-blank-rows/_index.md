@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachowaj separatory dla pustych wierszy w programie Excel
 
 ## Wstęp
@@ -83,11 +77,3 @@ Aspose.Cells obsługuje różne formaty, w tym CSV, XLSX, PDF i inne.
 Możesz zapoznać się z kompleksowym [dokumentacja](https://reference.aspose.com/cells/net/) forum wsparcia społeczności [Tutaj](https://forum.aspose.com/c/cells/9).
 ### Jak uzyskać tymczasową licencję na Aspose.Cells?
 Możesz uzyskać tymczasową licencję do celów ewaluacyjnych [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

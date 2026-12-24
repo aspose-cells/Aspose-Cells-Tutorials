@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET で Aspose.Cells ライセンスを設定および検証する方法
 
 ## 導入
@@ -180,11 +173,3 @@ A: をご覧ください [Asposeフォーラム](https://forum.aspose.com/c/cell
 - **一時ライセンス:** [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 
 ぜひこれらのリソースを自由に調べて、今すぐプロジェクトに Aspose.Cells を実装し始めてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

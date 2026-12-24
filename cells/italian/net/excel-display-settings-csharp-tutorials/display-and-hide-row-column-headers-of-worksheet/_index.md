@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizza e nascondi le intestazioni di riga e colonna del foglio di lavoro
 
 ## Introduzione
@@ -133,11 +127,3 @@ Sì, Aspose fornisce supporto tramite i suoi forum, ai quali puoi accedere [Qui]
 
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?  
 È possibile richiedere una licenza temporanea per scopi di valutazione presso [questo collegamento](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

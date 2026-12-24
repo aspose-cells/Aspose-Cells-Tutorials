@@ -31,10 +31,6 @@ title: Převod Excelu do PDF/A pomocí Javy – Kompletní průvodce krok za kro
 url: /cs/java/excel-import-export/convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu na PDF/A pomocí Javy – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **převést Excel na PDF/A** a přemýšleli, proč výstup někdy neprochází validací? Nejste v tom sami. V mnoha podnikových projektech požadavek není jen „PDF“, ale archivní formát PDF/A, a dosáhnout toho v Javě může připomínat honbu za pohyblivým cílem.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel na PDF v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Převod Excelu na kompatibilní PDF pomocí Aspose.Cells v Javě: Komplexní průvodce](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Aspose.Cells Java: Komplexní průvodce převodem Excel sešitů na PDF](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

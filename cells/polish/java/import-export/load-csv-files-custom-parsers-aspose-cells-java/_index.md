@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ładować pliki CSV za pomocą niestandardowych parserów w Javie z Aspose.Cells
 
 ## Wstęp
@@ -242,12 +235,3 @@ Aby dalej zgłębiać możliwości pakietu Aspose.Cells, warto zapoznać się z 
 
 5. **Gdzie mogę znaleźć pomoc, jeśli napotkam problemy?**
    - Odwiedź [Forum Aspose](https://forum.aspose.com/) aby uzyskać pomoc od ekspertów społeczności.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel in HTML und verbergen Sie Kommentare mit Aspose.Cells Java
 
 ## Einführung
@@ -159,12 +152,3 @@ Um das Potenzial der Bibliothek weiter zu erkunden, können Sie mit zusätzliche
 - **Herunterladen**: Holen Sie sich die neueste Version von [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/java/)
 - **Kaufen & Testen**: Informieren Sie sich über die Preise und erhalten Sie eine Testlizenz auf [Asposes Kaufseite](https://purchase.aspose.com/buy) oder [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Diskutieren Sie mit im [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

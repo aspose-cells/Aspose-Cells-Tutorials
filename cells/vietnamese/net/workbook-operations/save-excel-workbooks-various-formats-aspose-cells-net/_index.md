@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lưu sổ làm việc Excel ở nhiều định dạng với Aspose.Cells .NET: Hướng dẫn toàn diện
 ## Giới thiệu
 Bạn đang gặp khó khăn khi chuyển đổi sổ làm việc Excel sang các định dạng như PDF, HTML hoặc các phiên bản Excel cũ hơn? Trong các hệ thống kết nối ngày nay, việc chuyển đổi tệp liền mạch là rất quan trọng đối với quy trình làm việc hiệu quả. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng Aspose.Cells cho .NET—một thư viện mạnh mẽ được thiết kế để xử lý các tác vụ này một cách dễ dàng.
@@ -180,11 +173,3 @@ Hướng dẫn này đã chỉ cho bạn cách tận dụng Aspose.Cells cho .NE
 - **Tải xuống:** [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)
 - **Mua:** [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Nhận bản dùng thử miễn phí Aspose.Cells](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

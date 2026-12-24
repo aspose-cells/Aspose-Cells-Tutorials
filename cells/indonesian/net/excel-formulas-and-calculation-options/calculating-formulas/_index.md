@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghitung Rumus di Excel Secara Terprogram
 
 ## Bevezetés
@@ -118,11 +112,3 @@ Természetesen! Ingyenes próbaverziót kaphatsz [itt](https://releases.aspose.c
 Ya, Aspose.Cells memungkinkan Anda memuat file Excel yang ada dan memodifikasinya sesuai kebutuhan.
 ### Hol találok további dokumentációt az Aspose.Cells for .NET-ről?
 Anda dapat menemukan dokumentasi yang lengkap [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

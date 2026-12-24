@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier le stockage du concepteur de formulaires utilisateur VBAMacro dans un classeur à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -136,11 +130,3 @@ Bien qu'il soit fortement recommandé en raison de ses fonctionnalités convivia
 Vous pouvez explorer le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour plus d'exemples et d'explications approfondies.
 ### Comment résoudre les problèmes lors de l’utilisation d’Aspose.Cells ?
 Vous devriez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'aide de la communauté et du personnel de soutien d'Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

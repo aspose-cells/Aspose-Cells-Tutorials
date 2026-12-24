@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dezimaldatenvalidierung in Excel
 
 ## Einführung
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Stellen Sie sich eine Arbeitsmappe als leere Leinwand für Ihre Daten vor. Sie hat noch keinen Inhalt, ist aber bereit zum Malen.
 
 ## Schritt 4: Erstellen und Zugreifen auf das Arbeitsblatt
-
 
 Lassen Sie uns nun ein Arbeitsblatt erstellen und auf das erste Blatt in der Arbeitsmappe zugreifen:
 
@@ -218,11 +211,3 @@ Mit Aspose.Cells können Sie verschiedene Datentypen validieren, darunter Ganzza
 
 ### Wo finde ich weitere Aspose.Cells-Dokumentation?
 Sie können die umfangreiche Dokumentation erkunden [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

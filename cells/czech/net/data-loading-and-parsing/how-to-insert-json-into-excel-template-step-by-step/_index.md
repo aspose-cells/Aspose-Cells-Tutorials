@@ -22,10 +22,6 @@ title: Jak vložit JSON do šablony Excel – krok po kroku
 url: /cs/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit JSON do šablony Excel – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak vložit JSON** do šablony Excel, aniž byste museli psát desítky řádků nečistého kódu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují vložit dynamická data – například seznam lidí – do předem navrženého sešitu. Dobrá zpráva? S několika jednoduchými kroky můžete načíst šablonu Excel, vložit surový JSON a nechat motor SmartMarker udělat těžkou práci.
@@ -196,8 +192,3 @@ Všechny tyto možnosti staví na stejných základních konceptech, které jsme
 Prošli jsme **jak vložit JSON** do šablony Excel krok za krokem, od načtení šablony po uložení finálního sešitu. Nyní máte robustní, připravený k nasazení úryvek kódu, který demonstruje **load excel template**, **how to populate workbook** a **populate workbook from json** – vše v jednom soudržném toku.
 
 Vyzkoušejte to, upravte JSON payload a nechte Aspose.Cells udělat těžkou práci za vás. Pokud narazíte na problémy, podívejte se znovu na tabulku „Časté úskalí a tipy“ nebo zanechte komentář níže. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

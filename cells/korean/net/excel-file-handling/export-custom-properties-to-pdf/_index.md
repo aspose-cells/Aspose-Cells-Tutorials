@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 PDF로 사용자 정의 속성 내보내기
 
 ## 소개
@@ -100,11 +94,3 @@ Console.WriteLine("ExportCustomPropertiesToPDF executed successfully.");
 Aspose 포럼에서 커뮤니티 지원을 찾고 질문할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
 ### 저장된 PDF 출력을 사용자 정의할 수 있나요?
 물론입니다! `PdfSaveOptions` 클래스는 PDF 출력을 세부적으로 사용자 정의할 수 있는 다양한 속성을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

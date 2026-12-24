@@ -48,10 +48,6 @@ title: C# ile Excel'de Dizi Oluşturma – Adım Adım Rehber
 url: /tr/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel'de Dizi Nasıl Oluşturulur – Tam Kılavuz
 
 Hiç Excel sayfasını kullanıcı arayüzünü açmadan **how to create array** nasıl oluşturabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler, toplu veri, şablon raporlar veya dinamik panolar gerektiğinde *how to create array* programlı olarak nasıl yapılır sorusunu sürekli soruyor. İyi haber? Birkaç C# satırıyla bir çalışma kitabı oluşturabilir, bir diziye genişleyen bir formül ekleyebilir, yeniden hesaplayabilir ve dosyayı kaydedebilirsiniz—bütün bunları Excel'i manuel olarak dokunmadan yapabilirsiniz.
@@ -228,8 +224,3 @@ Formülü denemekten, ayarlamaktan veya bu kod parçacığını daha büyük bir
 - [Aspose.Cells .NET ile Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Nasıl Oluşturulur](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Aspose.Cells .NET ile Excel'de Adlandırılmış Aralıklar Nasıl Oluşturulur ve Biçimlendirilir | Adım Adım Kılavuz](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [Aspose.Cells .NET ile Excel'de Birleşik Aralıklar Nasıl Oluşturulur ve Kullanılır (C# Rehberi)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

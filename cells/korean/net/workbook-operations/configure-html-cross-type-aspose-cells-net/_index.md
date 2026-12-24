@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET에서 Excel-HTML 변환을 위한 HTML 교차 유형 설정을 구성하는 방법
 
 ## 소개
@@ -192,12 +185,3 @@ HTML 교차 유형 설정을 구성하면 다음과 같은 시나리오에서 �
 
 - **선적 서류 비치:** [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)
 - **다운로드:** [.NET용 Aspose.Cells 가져오기](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

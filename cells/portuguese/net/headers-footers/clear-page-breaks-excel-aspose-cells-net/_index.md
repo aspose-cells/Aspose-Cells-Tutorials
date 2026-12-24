@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Limpar quebras de página no Excel usando Aspose.Cells para .NET: um guia completo
 
 ## Introdução
@@ -149,11 +142,3 @@ Incentivamos você a experimentar esta solução e explorar os amplos recursos d
 - **Fórum de suporte:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao utilizar o Aspose.Cells para .NET, aprimore seu gerenciamento de arquivos do Excel e garanta uma apresentação de dados perfeita em seus projetos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

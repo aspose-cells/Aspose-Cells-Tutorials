@@ -23,10 +23,6 @@ title: Odśwież tabelę przestawną Excela w C# – Eksportuj jako obraz PNG
 url: /pl/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odśwież tabelę przestawną Excel w C# – Eksport jako obraz PNG
 
 Kiedykolwiek potrzebowałeś **odświeżyć tabelę przestawną Excel** z aplikacji C# i zamienić ją w obraz? Nie jesteś jedynym, który się nad tym zastanawia. W tym samouczku pokażemy dokładnie, jak **odświeżyć tabelę przestawną Excel**, **wczytać skoroszyt Excel w C#**, i w końcu **wyeksportować tabelę przestawną jako obraz** — wszystko w czystym, gotowym do uruchomienia fragmencie kodu.
@@ -209,8 +205,3 @@ Następnie możesz zbadać **export pivot as image** w innych formatach (PDF, SV
 Śmiało eksperymentuj, łam rzeczy i zadawaj pytania w komentarzach — powodzenia w kodowaniu!
 
 ![Zrzut ekranu odświeżania tabeli przestawnej Excel](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

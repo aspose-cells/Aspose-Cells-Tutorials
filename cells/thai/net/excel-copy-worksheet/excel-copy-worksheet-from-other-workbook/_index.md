@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกแผ่นงาน Excel จากสมุดงานอื่น
 
 ## การแนะนำ
@@ -149,11 +143,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 
 ### มีการสนับสนุนใด ๆ สำหรับผู้ใช้งาน Aspose.Cells หรือไม่  
 แน่นอน! คุณสามารถรับการสนับสนุนได้ผ่าน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

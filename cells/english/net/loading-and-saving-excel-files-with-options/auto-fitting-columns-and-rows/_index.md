@@ -7,12 +7,6 @@ weight: 10
 url: /net/loading-and-saving-excel-files-with-options/auto-fitting-columns-and-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto-Fit Columns and Rows while Loading HTML in Workbook
 
 ## Introduction
@@ -88,11 +82,3 @@ You can apply styles using Aspose.Cells’ extensive styling options after loadi
 Yes, Aspose.Cells for .NET supports .NET Framework 4.0 and later.
 ### Can I load other types of content besides HTML into Excel using Aspose.Cells?
 Yes, Aspose.Cells supports loading various formats like CSV, JSON, and XML into Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

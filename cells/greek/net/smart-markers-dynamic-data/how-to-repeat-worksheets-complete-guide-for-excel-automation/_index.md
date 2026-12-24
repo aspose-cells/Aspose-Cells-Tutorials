@@ -79,10 +79,6 @@ title: Πώς να Επαναλάβετε Φύλλα Εργασίας – Πλή
 url: /el/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επαναλάβετε Φύλλα Εργασίας – Πλήρης Οδηγός για Αυτοματοποίηση Excel
 
 Έχετε αναρωτηθεί ποτέ **πώς να επαναλάβετε φύλλα εργασίας** σε ένα αρχείο Excel χωρίς να τα αντιγράφετε χειροκίνητα ένα‑ένα; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφοράς έχετε ένα φύλλο προτύπου που πρέπει να αντιγράψετε για κάθε μήνα, τμήμα ή οποιοδήποτε άλλο τμήμα δεδομένων. Τα καλά νέα; Με μερικές γραμμές C# μπορείτε να **δημιουργήσετε δυναμικά φύλλα Excel** αυτόματα, επιτρέποντας στο βιβλίο εργασίας να μεγαλώνει καθώς μεγαλώνουν τα δεδομένα σας.
@@ -248,8 +244,3 @@ namespace ExcelWorksheetRepeater
 - [Δημιουργία Δυναμικών Εκθέσεων Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Πώς να Συγχωνεύσετε και Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Πώς να Συγχωνεύσετε Φύλλα Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

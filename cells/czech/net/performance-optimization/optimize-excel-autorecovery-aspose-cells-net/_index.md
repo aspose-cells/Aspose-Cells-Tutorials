@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace nastavení automatického obnovení sešitu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -139,11 +132,3 @@ A5: Návštěva [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) pro 
 - **Stáhnout Aspose.Cells:** Získejte nejnovější verzi z [Stránka s vydáním Aspose](https://releases.aspose.com/cells/net/).
 - **Nákup a licencování:** Pro plný přístup navštivte [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence:** Začněte s bezplatnou zkušební verzí nebo si získejte dočasnou licenci na [Licenční stránka společnosti Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

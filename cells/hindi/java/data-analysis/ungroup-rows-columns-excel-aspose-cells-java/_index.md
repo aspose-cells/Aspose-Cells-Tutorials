@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में पंक्तियों और स्तंभों को कैसे असमूहीकृत करें
 
 ## परिचय
@@ -166,12 +159,3 @@ Aspose.Cells की क्षमताओं का और अधिक अन�
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/cells/java/)
 
 बेझिझक हमसे संपर्क करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) यदि आपके पास और प्रश्न हैं या सहायता की आवश्यकता है। आज ही इन समाधानों को लागू करना शुरू करें और Aspose.Cells Java के साथ अपने Excel डेटा प्रबंधन को सुव्यवस्थित करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

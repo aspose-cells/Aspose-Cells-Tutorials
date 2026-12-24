@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在電子表格中使用字體
 
 ## 介紹
@@ -40,11 +34,3 @@
 了解如何使用 Aspose.Cells for .NET 為工作簿渲染指定自訂字體。確保完美 PDF 輸出的分步指南。
 ### [在網格中更改文字方塊字體 – 完整步驟指南](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 本教學說明如何使用 Aspose.Cells for .NET 在網格內的文字方塊中設定和變更字體，提供完整的操作步驟。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.Cells ile Tarih Doğrulaması Nasıl Uygulanır
 ## Aspose.Cells Kullanarak .NET Uygulamalarında Veri Doğrulaması
 
@@ -172,11 +165,3 @@ C5: Evet, dinamik kullanıcı girişi doğrulaması için bunu arka uç mantığ
 - **Ücretsiz Deneme:** Ücretsiz denemeyle denemeye başlayın [Burada](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans:** Tüm özellikleri keşfetmek için geçici bir lisans başvurusunda bulunun [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu:** Daha fazla soru için topluluk tartışmalarına katılın [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

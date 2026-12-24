@@ -49,10 +49,6 @@ title: Osadź czcionki w SVG i eksportuj Excel do PowerPointa przy użyciu C#
 url: /pl/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w SVG i eksportowanie Excela do PowerPoint przy użyciu C#
 
 Jeśli potrzebujesz **osadzić czcionki w SVG** podczas pracy z plikami Excel w C#, ten przewodnik pokazuje kompletną, kompleksową rozwiązanie. Dowiesz się także, jak **eksportować Excel do PowerPoint**, **zapisać skoroszyt jako SVG** oraz **wypełnić Excel z JSON** przy użyciu Aspose.Cells dla .NET.
@@ -231,8 +227,6 @@ Smart Marker przeszukuje szablon w poszukiwaniu znaczników otoczonych `${}`. Gd
 
 Poniżej znajduje się minimalna aplikacja konsolowa, która demonstruje wszystkie cztery scenariusze w jednym pliku wykonywalnym. Możesz ją uruchomić po dostosowaniu ścieżek plików.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -240,8 +234,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak osadzić czcionki w SVG przy konwertowaniu plików Excel do SVG i PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Osadzanie czcionek w HTML – Eksportowanie skoroszytu Excel do HTML przy użyciu Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

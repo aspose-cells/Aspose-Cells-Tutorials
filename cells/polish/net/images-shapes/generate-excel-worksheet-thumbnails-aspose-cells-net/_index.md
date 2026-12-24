@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Generuj miniatury arkuszy kalkulacyjnych programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -159,11 +152,3 @@ A: Sprawdź swoje `ImageOrPrintOptions` ustawienia i upewnij się, że wszystkie
 - **Bezpłatna wersja próbna**: [Zacznij tutaj](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

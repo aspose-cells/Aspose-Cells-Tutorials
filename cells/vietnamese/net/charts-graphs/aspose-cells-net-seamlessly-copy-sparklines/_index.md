@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sao chép Sparklines trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện dành cho nhà phát triển C#
 ### Biểu đồ & Đồ thị
 
@@ -160,11 +153,3 @@ Khám phá các tính năng khác của Aspose.Cells, chẳng hạn như thao t�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình với Aspose.Cells .NET ngay hôm nay và nâng cao khả năng xử lý tệp Excel của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

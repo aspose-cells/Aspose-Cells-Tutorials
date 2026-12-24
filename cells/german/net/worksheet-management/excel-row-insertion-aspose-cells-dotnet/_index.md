@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells .NET Zeilen in Excel ein und füllen sie aus: Eine umfassende Anleitung
 
 ## Einführung
@@ -175,12 +168,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Excel-Dateien mit Aspose.Cells f�
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Tauchen Sie ein in Aspose.Cells für .NET und schöpfen Sie das volle Potenzial der Excel-Dateibearbeitung in Ihren Projekten aus!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

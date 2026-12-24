@@ -30,10 +30,6 @@ title: إنشاء قالب إكسل مع العلامات الذكية في C# �
 url: /ar/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء قالب Excel مع العلامات الذكية في C# – دليل كامل
 
 هل تساءلت يومًا كيف **create excel template** التي يمكنها التفاعل مع البيانات في الوقت الفعلي؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى جدول بيانات قابل لإعادة الاستخدام يتغير محتواه بناءً على قيم الإدخال.  
@@ -233,7 +229,6 @@ Open the file and you’ll see "High" in cell A1.
 
 برمجة سعيدة! 🚀
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -241,8 +236,3 @@ Open the file and you’ll see "High" in cell A1.
 - [أتمتة Excel: إنشاء دفتر عمل وإضافة ListBox باستخدام Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [إنشاء وحفظ دفتر عمل Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [ملء Excel بالبيانات باستخدام Aspose.Cells والعلامات الذكية](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

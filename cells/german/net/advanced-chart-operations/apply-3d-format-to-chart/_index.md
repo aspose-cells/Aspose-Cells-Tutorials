@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-Format auf Diagramm anwenden
 
 ## Einführung
@@ -220,11 +214,3 @@ Ja, Sie können verschiedene Effekte wie Schatten, Farbverläufe und verschieden
 
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Für Unterstützung besuchen Sie bitte die [Aspose Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung und Hilfe der Gemeinschaft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassa delsummor med Aspose.Cells för Java
 
 ## Introduktion
@@ -156,11 +149,3 @@ Försök att implementera dessa lösningar i ditt nästa projekt för att se hur
 - **Gratis provperiod**: https://releases.aspose.com/cells/java/
 - **Tillfällig licens**https://purchase.aspose.com/temporary-license/
 - **Stöd**: https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

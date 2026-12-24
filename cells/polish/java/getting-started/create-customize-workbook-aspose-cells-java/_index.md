@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i dostosowywanie skoroszytu głównego w Javie przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -166,12 +159,3 @@ Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/) i
 - **Forum wsparcia:** [Społeczność Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony do tworzenia i dostosowywania skoroszytów programu Excel przy użyciu Aspose.Cells for Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

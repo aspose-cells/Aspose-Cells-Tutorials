@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 中的 Excel OLE 物件和嵌入內容
 
 使用 OLE（物件連結和嵌入）物件和嵌入內容對於建立豐富的互動式 Excel 文件至關重要。 Aspose.Cells for .NET 提供了強大的功能，可以精確、靈活地以程式設計方式管理這些元素。這些教學課程將引導您嵌入各種文件類型、提取 OLE 物件、管理自訂 XML 部分以及處理 Excel 工作簿中的 ActiveX 控制項。
@@ -19,7 +12,6 @@
 OLE 技術可讓您將各種內容類型（例如音訊檔案、文件或應用程式）直接合併到電子表格中，同時保留其原有的功能。透過掌握這些技術，您將創建更具動態性和互動性的 Excel 文檔，增強資料呈現，並簡化文檔工作流程。無論您需要嵌入 WAV 檔案、提取嵌入物件或操作自訂 XML 部分，Aspose.Cells for .NET 都提供了全面的解決方案來自動化這些流程，而無需安裝 Microsoft Excel。
 
 請按照這些逐步教學學習如何在 .NET 應用程式中無縫使用 OLE 物件、嵌入內容、連結檔案和附件。
-
 
 ## OLE 物件和嵌入內容教學
 
@@ -55,13 +47,3 @@ Aspose.Cells Net 代碼教程
 
 ### [使用 Aspose.Cells for .NET 更新 Excel 中的 ActiveX ComboBox - 逐步指南](./update-active-x-combobox-aspose-cells-dotnet)
 透過本綜合指南了解如何使用 Aspose.Cells for .NET 更新 Excel 中的 ActiveX ComboBox 控制項。非常適合需要動態資料解決方案的開發人員。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Jak použít wrapcols a vložit písma při ukládání Excelu do HTML
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat wrapcols a vložit písma při ukládání Excelu do HTML
 
 Pokud potřebujete **jak používat wrapcols** ve vzorci Aspose.Cells, tento průvodce vám ukáže přesné kroky. Také se naučíte, jak **vložit písma do HTML** a **uložit Excel jako HTML**, aby výstup vypadal na všech prohlížečích identicky.  
@@ -141,8 +137,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak používat WRAPCOLS v C# – Vytvořit Excel sešit s funkcemi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Jak vložit písma do HTML – Převést Excel do HTML pomocí C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Jak převést soubory Excel do HTML pomocí Aspose.Cells pro .NET: Skrytí překrytého obsahu](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

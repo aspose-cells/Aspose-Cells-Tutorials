@@ -23,10 +23,6 @@ title: Criar Modelo de Desconto em C# – Guia Passo a Passo
 url: /pt/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Modelo de Desconto – Guia Completo em C#
 
 Já precisou **criar modelo de desconto** para um relatório de vendas, mas não sabia como inserir os números em uma planilha automaticamente? Você não está sozinho. Neste tutorial vamos mostrar exatamente como **criar modelo de desconto**, então **aplicar desconto na planilha** nas células, **injetar dados no modelo**, e ainda **definir prefixo de variável** para seus marcadores inteligentes — tudo com código C# limpo.
@@ -232,8 +228,3 @@ Pronto para o próximo nível? Experimente:
 Essas extensões mantêm a ideia central intacta enquanto ampliam a utilidade do seu modelo de desconto.
 
 Tem perguntas ou um caso de uso interessante? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

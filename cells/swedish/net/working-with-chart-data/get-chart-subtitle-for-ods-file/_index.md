@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta underrubrik för diagram för ODS-fil
 
 ## Introduktion
@@ -143,11 +137,3 @@ Du kan begära en tillfällig licens för utvärderingsändamål från Asposes k
 
 ### Var kan jag hitta support för Aspose.Cells?
 Support finns tillgänglig via Aspose-forumet, där du kan ställa frågor och hitta befintliga lösningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

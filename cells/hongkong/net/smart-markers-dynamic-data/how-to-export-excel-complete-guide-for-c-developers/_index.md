@@ -21,10 +21,6 @@ title: 如何匯出 Excel – C# 開發者完整指南
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出 Excel – C# 開發者完整指南
 
 有沒有想過 **如何匯出 Excel** 從 C# 應用程式，而不必與 COM interop 糾纏或使用雜亂的 CSV 變通方法？你並不孤單。許多開發者在需要即時產生精美試算表，尤其是輸出必須符合預先設計好的範本時，常會卡關。
@@ -259,8 +255,3 @@ A: Smart Marker 引擎會直接留下空的明細區塊。若需要佔位列，�
 --- 
 
 ![how to export excel example](excel-export.png){alt="如何匯出 Excel 範例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

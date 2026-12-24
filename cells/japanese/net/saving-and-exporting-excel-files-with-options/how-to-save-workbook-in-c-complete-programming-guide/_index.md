@@ -56,10 +56,6 @@ title: C#でワークブックを保存する方法 – 完全プログラミン
 url: /ja/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でブックを保存する方法 – 完全プログラミングガイド
 
 プログラムで変更を加えた後、**ブックを保存する方法**を考えたことはありますか？Excel シートを読み込み、いくつかのセルを調整し、そして最新の数式結果を失わずにファイルをディスクに戻す必要があるかもしれません。良いニュースは？Aspose.Cells のような堅実なライブラリを使えばかなりシンプルです。
@@ -205,8 +201,3 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 - [Aspose.Cells .NET を使用して Excel ファイルを複数形式で保存する方法 (2023 ガイド)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Aspose.Cells for .NET を使用して定義名なしで Excel ブックをロードする方法](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

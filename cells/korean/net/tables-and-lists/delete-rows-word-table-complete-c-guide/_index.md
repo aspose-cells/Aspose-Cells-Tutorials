@@ -56,10 +56,6 @@ title: Word 테이블 행 삭제 – 완전 C# 가이드
 url: /ko/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete rows word table – Complete C# Guide
 
 워드 테이블에서 **행을 삭제**해야 하는 상황을 겪어본 적 있나요? 시작점이 막막할 수 있습니다. 많은 개발자들이 생성된 보고서를 정리하거나 데이터 기반 테이블을 다듬을 때 이 문제에 부딪히곤 합니다. 좋은 소식은, 몇 줄의 C# 코드와 Aspose.Words만 있으면 원하지 않는 행을 손쉽게 제거할 수 있다는 점입니다. 이 가이드에서는 *행을 삭제하는 방법*을 단계별로 살펴보고, **delete multiple rows word**와 같이 여러 행을 한 번에 삭제하는 까다로운 경우도 다룹니다.
@@ -235,8 +231,3 @@ Happy coding, and may your Word tables stay tidy!
 - [Aspose.Cells for Java를 사용한 Excel 행 삭제 방법 | 가이드 및 튜토리얼](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Aspose.Cells .NET을 사용한 Excel 빈 행 삭제 – 데이터 정리](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Aspose.Cells for .NET으로 Excel 행 삽입 및 삭제: 종합 가이드](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

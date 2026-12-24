@@ -30,10 +30,6 @@ title: حفظ المصنف بصيغة XLSX – دليل شامل لإنشاء إ
 url: /ar/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المصنف كـ XLSX – دليل كامل لإنشاء Excel بالبيانات
 
 هل احتجت يومًا إلى **حفظ المصنف كـ XLSX** لكن لم تكن متأكدًا أي استدعاءات API هي التي تكتب الملف إلى القرص؟ لست وحدك. سواء كنت تبني لوحة تقارير أو زر تصدير بنقرة واحدة، فإن إتقان كيفية **إنشاء Excel بالبيانات** هو مهارة أساسية لأي مطور .NET.
@@ -196,8 +192,3 @@ worksheet.Cells["C1"].PutValue("Result");
 - [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [أتمتة مصنفات Excel باستخدام Aspose.Cells .NET&#58; استغلال العلامات الذكية لمعالجة البيانات بكفاءة](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [إنشاء وحفظ مصنف Excel كملف PDF في ASP.NET باستخدام Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

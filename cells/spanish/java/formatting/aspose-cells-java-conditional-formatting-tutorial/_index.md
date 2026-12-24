@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando el formato condicional en Aspose.Cells Java: una guía completa
 
 ## Introducción
@@ -182,11 +175,3 @@ Sí, puedes hacer referencia a celdas en diferentes hojas usando referencias est
 
 **P4: ¿Cómo puedo garantizar la compatibilidad con versiones anteriores de Excel al guardar libros de trabajo?**
 Especifique el formato de guardado deseado (p. ej., XLS o XLSX) para mantener la compatibilidad con varias versiones de Excel. Aspose.Cells admite varios formatos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

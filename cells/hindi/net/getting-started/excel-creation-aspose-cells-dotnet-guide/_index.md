@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलें कैसे बनाएँ और स्टाइल करें
 
 ## परिचय
@@ -201,11 +194,3 @@ if (!isExists)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 यह गाइड .NET में Aspose.Cells का उपयोग करके Excel फ़ाइलें बनाने और स्टाइल करने के लिए एक ठोस आधार प्रदान करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

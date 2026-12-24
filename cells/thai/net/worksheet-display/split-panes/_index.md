@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกบานหน้าต่างในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -81,12 +75,3 @@ workbook.Save(dataDir + "output.xls");
 ใช่ ใช้ `RemoveSplit()` วิธีการลบช่องที่แยกออกจากเวิร์กชีตของคุณ
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Cells หรือไม่?  
 ใช่ แม้ว่าคุณจะทดลองใช้ Aspose.Cells แบบทดลองใช้ฟรีได้ แต่จำเป็นต้องมีใบอนุญาตจึงจะเข้าถึงได้โดยไม่มีข้อจำกัด คุณสามารถขอรับใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

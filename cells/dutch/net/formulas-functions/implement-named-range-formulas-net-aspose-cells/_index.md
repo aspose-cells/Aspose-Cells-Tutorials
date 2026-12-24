@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u benoemde bereikformules in .NET implementeert met behulp van Aspose.Cells
 
 ## Invoering
@@ -174,12 +167,3 @@ Je hebt nu geleerd hoe je formules voor benoemde bereiken implementeert in een g
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Til uw Excel-automatisering naar een hoger niveau door vandaag nog benoemde bereikformules te implementeren met Aspose.Cells voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

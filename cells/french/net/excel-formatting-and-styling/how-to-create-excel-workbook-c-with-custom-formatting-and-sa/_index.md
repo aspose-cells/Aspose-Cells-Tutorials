@@ -39,10 +39,6 @@ title: Comment créer un classeur Excel en C# avec une mise en forme personnalis
 url: /fr/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel C# avec un formatage personnalisé et l’enregistrer en XLSX
 
 Si vous devez **créer un classeur Excel C#** qui importe des données, applique un format numérique personnalisé et modifie la couleur de police des cellules, ce tutoriel vous montre exactement comment procéder. Vous obtiendrez un exemple prêt à l’exécution qui génère un fichier `StyleArrayImport.xlsx` formaté en quelques secondes.
@@ -303,8 +299,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel en C# – Appliquer un format numérique personnalisé](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Créer un classeur Excel avec format personnalisé – Guide C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Créer un classeur Excel C# – Guide étape par étape pour écrire des dates et enregistrer en XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

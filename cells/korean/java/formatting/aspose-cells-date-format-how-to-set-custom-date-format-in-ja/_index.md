@@ -61,10 +61,6 @@ title: 'Aspose Cells 날짜 형식: Java에서 사용자 지정 날짜 형식 �
 url: /ko/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 날짜 형식 – 완전한 Java 가이드
 
 Aspose Cells for Java에서 사용자 정의 날짜 형식을 설정하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 일본 고객을 위한 보고서를 생성하든, 워크북 전체에 일관된 날짜 스타일이 필요하든, **aspose cells date format**을 마스터하는 것은 필수입니다.
@@ -317,8 +313,3 @@ Java에서 워크북의 **aspose cells date format**을 설정하는 방법을 �
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

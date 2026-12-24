@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल पेज ओरिएंटेशन सेट करें
 
 ## परिचय
@@ -115,11 +109,3 @@ Aspose.Cells for .NET एक्सेल फाइलों को प्रो�
 
 ### क्या Aspose.Cells बड़ी Excel फ़ाइलों को संभाल सकता है?
 हां, Aspose.Cells बड़ी फ़ाइलों को संभालने के लिए अनुकूलित है और विभिन्न कार्यों को कुशलतापूर्वक कर सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komentarze i adnotacje programu Excel w Aspose.Cells dla platformy .NET
 
 Komentarze i adnotacje są niezbędne do współpracy nad dokumentami Excela, zapewniając kontekst, informacje zwrotne i wyjaśnienia w arkuszach kalkulacyjnych. Aspose.Cells for .NET oferuje kompleksowe możliwości programowego dodawania, edytowania i zarządzania komentarzami, umożliwiając deweloperom implementację funkcji przeglądu dokumentów i adnotacji w swoich aplikacjach. Te samouczki przeprowadzą Cię przez pracę z komentarzami i wątkami dyskusji w plikach Excela.
@@ -19,7 +12,6 @@ Komentarze i adnotacje są niezbędne do współpracy nad dokumentami Excela, za
 Dowiesz się, jak tworzyć i formatować komentarze komórkowe z niestandardowym tekstem, informacjami o autorze i ustawieniami widoczności, pracować z nowoczesnymi komentarzami wątkowymi dla dyskusji wieloosobowych, edytować istniejące komentarze w celu aktualizacji opinii i wyodrębniać informacje o komentarzach w celu śledzenia recenzji. Te możliwości adnotacji umożliwiają aplikacjom wdrażanie przepływów pracy recenzji dokumentów, śledzenie zmian, zapewnianie pomocy kontekstowej i ułatwianie współpracy zespołowej w plikach Excel.
 
 Niezależnie od tego, czy tworzysz systemy współpracy przy dokumentach, wdrażasz procesy przeglądu, czy dodajesz kontekstowe wskazówki do arkuszy kalkulacyjnych, te samouczki dostarczają praktycznych przykładów efektywnego zarządzania komentarzami i adnotacjami programu Excel w aplikacjach .NET bez konieczności korzystania z programu Microsoft Excel.
-
 
 ## Komentarze i adnotacje Tutoriale
 ### [Dodawanie komentarzy do tabel programu Excel za pomocą Aspose.Cells .NET: przewodnik krok po kroku](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Dowiedz się, jak efektywnie odczytywać wątki komentarzy z plików programu Ex
 
 ### [Usuwanie komentarzy wątkowych z plików Excela przy użyciu Aspose.Cells dla .NET](./remove-threaded-comments-aspose-cells-net)
 Dowiedz się, jak skutecznie usuwać wątkowe komentarze z skoroszytów programu Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik obejmuje wskazówki dotyczące konfiguracji, implementacji i wydajności.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 從 Excel 建立圖像 – 在 C# 中將樞紐分析表匯出為 PNG
 url: /zh-hant/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 建立圖像 – 在 C# 中匯出樞紐分析表為 PNG
 
 是否曾需要 **create image from Excel**，卻不確定要使用哪個 API？你並不孤單——許多開發者在嘗試將即時的樞紐分析表轉換為可分享的 PNG 時，都會卡在這裡。
@@ -246,8 +242,3 @@ imageOptions.PrintArea = "A1:D20";
 接下來的步驟是什麼？可以把這個匯出器與郵件服務串接，自動寄送 PNG，或嘗試將 `ImageOrPrintOptions` 改為產生 PDF。相同的模式同樣適用於 **convert excel to image** 的各種格式需求。
 
 還有其他問題嗎？歡迎留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

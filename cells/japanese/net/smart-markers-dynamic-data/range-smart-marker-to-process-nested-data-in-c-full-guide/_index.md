@@ -67,10 +67,6 @@ title: C#でネストされたデータを処理するためのRangeスマート
 url: /ja/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でネストされたデータを処理するレンジ スマートマーカー – 完全チュートリアル  
 
 エンドレスにループを書かずに **レンジ スマートマーカーでネストされたデータを処理** したいと思ったことはありませんか？ あなたは一人ではありません。Excel テンプレートが注文と明細行のような階層オブジェクトを反映しなければならないとき、多くの開発者が壁にぶつかります。  
@@ -288,14 +284,8 @@ Happy coding, and may your Excel automations stay tidy and powerful!
 
 ## What Should You Learn Next?
 
-
 以下のチュートリアルは、本ガイドで示したテクニックを基に、さらに関連するテーマを深く掘り下げたものです。各リソースには、ステップバイステップの解説と完全動作コード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में एक्सेल से पीडीएफ रूपांतरण
 
 ## परिचय
@@ -92,11 +86,3 @@ Aspose.Cells .NET Framework 4.0 और उच्चतर का समर्थ
 पीडीएफ के अलावा, आप XLSX, CSV आदि प्रारूपों में भी सहेज सकते हैं!
 ### मैं Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप इसका संदर्भ ले सकते हैं [दस्तावेज़ यहाँ](https://reference.aspose.com/cells/net/) अधिक गहन जानकारी के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

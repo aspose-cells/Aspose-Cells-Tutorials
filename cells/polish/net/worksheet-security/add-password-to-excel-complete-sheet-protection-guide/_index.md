@@ -24,10 +24,6 @@ title: Dodaj hasło do Excela – Kompletny przewodnik po ochronie arkusza
 url: /pl/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj hasło do Excela – Kompletny przewodnik po ochronie arkusza
 
 Zastanawiałeś się kiedyś, jak **add password to Excel** pliki bez tracenia włosów? Nie jesteś jedyny — wielu programistów napotyka problem, gdy muszą zabezpieczyć wrażliwe dane w arkuszach kalkulacyjnych. Dobra wiadomość? Kilka linii C# i Aspose.Cells pozwala włączyć ochronę arkusza, wybrać dokładnie potrzebne opcje ochrony arkusza Excel oraz nawet zezwolić na wybór odblokowanych komórek dla płynniejszego doświadczenia użytkownika.
@@ -212,8 +208,3 @@ Teraz, gdy znasz podstawy, rozważ następujące pomysły:
 ---
 
 *Miłego kodowania! Jeśli ten przewodnik pomógł Ci dodać hasło do Excela, daj znać w komentarzach lub podziel się własnymi modyfikacjami. Im więcej się uczymy razem, tym bezpieczniejsze stają się nasze arkusze kalkulacyjne.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

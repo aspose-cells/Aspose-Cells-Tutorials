@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auditoría de acceso a archivos
-
 
 ## Introducción a la auditoría de acceso a archivos
 
@@ -135,11 +128,3 @@ Puede implementar la lógica de filtrado en el `FileAccessLogger` clase. Agregue
 ### ¿Qué otras acciones puedo registrar además de abrir y guardar archivos?
 
 Puedes extender el `ExcelFileManager` clase para registrar otras acciones como editar, eliminar o compartir archivos, según los requisitos de su aplicación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

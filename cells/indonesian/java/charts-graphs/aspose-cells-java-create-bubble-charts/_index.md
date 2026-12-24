@@ -12,12 +12,6 @@ url: /id/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Diagram: Diagram Bubble Excel dengan Aspose.Cells Java
 
 Tingkatkan laporan Excel Anda dengan diagram bubble dinamis menggunakan Aspose.Cells untuk Java. Dalam tutorial ini, Anda akan belajar **cara membuat diagram** objek yang memvisualisasikan data sebagai diagram bubble, membuat presentasi Anda lebih mendalam dan interaktif. Kami akan membimbing Anda melalui setiap langkah—dari menyiapkan lingkungan pengembangan hingga mengonfigurasi data diagram dan akhirnya menyimpan workbook.
@@ -203,11 +197,3 @@ workbook.save(dataDir + "/HToCrBChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
 **Terakhir Diperbarui:** 2026-04-02  
 **Diuji Dengan:** Aspose.Cells 25.3 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

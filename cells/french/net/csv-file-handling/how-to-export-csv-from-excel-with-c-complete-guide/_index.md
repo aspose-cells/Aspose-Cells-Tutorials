@@ -58,10 +58,6 @@ title: Comment exporter un CSV depuis Excel avec C# – Guide complet
 url: /fr/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter un CSV depuis Excel avec C# – Guide complet
 
 Vous vous êtes déjà demandé **comment exporter un csv** directement depuis un classeur Excel sans ouvrir Excel lui‑même ? Vous n'êtes pas seul. Dans de nombreux scénarios de pipelines de données, vous devez **enregistrer le classeur en csv** rapidement, préserver la précision numérique et garder le processus entièrement automatisé. Ce tutoriel vous montre exactement cela — comment exporter un CSV avec C#, configurer l'exportation pour **définir les chiffres significatifs**, et gérer les particularités de la conversion XLSX en CSV.
@@ -290,8 +286,3 @@ Si ce guide vous a été utile, envisagez d’explorer :
 - **Bibliothèques alternatives** – EPPlus ou ClosedXML supportent également l’export CSV, bien que l’API diffère légèrement.
 
 N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés, ou à partager comment vous avez adapté la logique de précision des chiffres à votre domaine. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

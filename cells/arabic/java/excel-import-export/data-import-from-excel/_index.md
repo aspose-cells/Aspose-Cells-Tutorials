@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد البيانات من Excel
-
 
 في هذا الدليل الشامل، سنشرح لك عملية استيراد البيانات من ملفات Excel باستخدام مكتبة Aspose.Cells القوية لجافا. سواء كنت تعمل على تحليل البيانات أو إعداد التقارير أو أي تطبيق جافا يتطلب تكامل بيانات Excel، فإن Aspose.Cells تُبسط هذه المهمة. لنبدأ.
 
@@ -79,7 +72,6 @@ public class ExcelDataImport {
 
 لقد تعلمت الآن كيفية استيراد البيانات من Excel باستخدام Aspose.Cells لـ Java. توفر هذه المكتبة إمكانيات واسعة للعمل مع ملفات Excel في تطبيقات Java، مما يجعل دمج البيانات أمرًا في غاية السهولة.
 
-
 ## الأسئلة الشائعة
 
 ### 1. هل يمكنني استيراد البيانات من جداول Excel محددة؟
@@ -98,11 +90,3 @@ public class ExcelDataImport {
    قم بزيارة وثائق Aspose.Cells [هنا](https://reference.aspose.com/cells/java/) للحصول على الموارد والأمثلة المتعمقة.
 
 لا تتردد في استكشاف المزيد وتعديل هذا الكود ليناسب متطلبات استيراد البيانات الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

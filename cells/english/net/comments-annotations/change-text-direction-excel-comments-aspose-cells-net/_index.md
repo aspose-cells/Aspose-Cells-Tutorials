@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Change Text Direction in Excel Comments Using Aspose.Cells .NET
 
 ## Introduction
@@ -175,12 +168,3 @@ Ready to take your Excel customization skills further? Try implementing this sol
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Dive into Aspose.Cells for .NET and transform how you work with Excel files today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

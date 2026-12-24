@@ -34,10 +34,6 @@ title: Comment supprimer un tableau d’Excel avec C# – guide étape par étap
 url: /fr/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer un tableau d'Excel avec C# – guide étape par étape
 
 Si vous devez **supprimer un tableau d'Excel** de manière programmatique, ce guide vous montre exactement comment le faire avec C#. Vous verrez un exemple complet et exécutable qui charge un classeur Excel, supprime le premier tableau et enregistre le résultat. Le même modèle couvre également **read excel file c#** et **load excel workbook c#**, afin que vous puissiez l'adapter à n'importe quel scénario d'automatisation.
@@ -242,8 +238,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Lire un fichier Excel C# – Comment charger efficacement un classeur Excel C#](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [Comment supprimer des lignes d'un tableau Excel et changer son nom en C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [Comment renommer un tableau dans Excel avec C# – Guide étape par étape](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

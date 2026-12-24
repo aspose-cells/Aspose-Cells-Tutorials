@@ -11,12 +11,6 @@ url: /hu/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Átfogó útmutató: Címkék hozzáadása Excel diagramokhoz az Aspose Cells for Java segítségével
 
 ## Bevezetés
@@ -178,11 +172,3 @@ Ismerje meg részletesebben az Aspose Cells for Java‑t:
 **Utolsó frissítés:** 2026-03-31  
 **Tesztelt verzió:** Aspose Cells 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

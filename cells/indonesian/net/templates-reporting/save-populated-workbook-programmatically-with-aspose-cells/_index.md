@@ -52,10 +52,6 @@ title: Simpan workbook yang terisi secara programatis dengan Aspose.Cells
 url: /id/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # simpan workbook terisi secara programatis – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **menyimpan workbook terisi secara programatis** tanpa membuka Excel secara manual? Anda tidak sendirian—banyak pengembang membutuhkan cara andal untuk **menghasilkan laporan Excel dari templat** untuk faktur, dasbor, atau log audit.  
@@ -270,17 +266,10 @@ Dari sini Anda dapat:
 
 Cobalah, ubah templatnya, dan saksikan otomatisasi Excel Anda menjadi sangat mudah. Ada pertanyaan atau ingin berbagi variasi keren? Tinggalkan komentar di bawah—selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

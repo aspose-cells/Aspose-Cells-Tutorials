@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sicurezza dei file Excel: carica e convalida le password con Aspose.Cells per .NET
 ## Introduzione
 Nell'attuale ambiente basato sui dati, la protezione delle informazioni sensibili è fondamentale. Che si tratti di gestire report finanziari o documenti di progetto riservati, proteggere i file Excel da accessi non autorizzati è fondamentale. Questo tutorial vi guiderà nel caricamento di cartelle di lavoro Excel crittografate e nella convalida delle password utilizzando Aspose.Cells per .NET per rafforzare la sicurezza in modo impeccabile.
@@ -122,11 +115,3 @@ Pronti all'implementazione? Provate queste tecniche e aumentate la sicurezza del
 - **Prova gratuita**: [Prova Aspose.Cells gratuitamente](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

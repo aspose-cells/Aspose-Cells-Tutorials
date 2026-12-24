@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير بيانات المصدر لجدول محوري برمجيًا في .NET
 
 ## مقدمة
@@ -113,11 +107,3 @@ Aspose.Cells هي مكتبة .NET قوية للعمل مع ملفات Excel، م
 يقدم Aspose.Cells نسخة تجريبية مجانية، ولكن للاستفادة الكاملة من الميزات، يجب شراء ترخيص. يمكنك الاطلاع على التفاصيل. [هنا](https://purchase.aspose.com/buy).
 ### أين يمكنني العثور على المزيد من الأمثلة والدعم؟
 لمزيد من الأمثلة والدعم، راجع [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) ومنتدى مجتمعهم [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

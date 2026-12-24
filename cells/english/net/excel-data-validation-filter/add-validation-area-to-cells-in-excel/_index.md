@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-data-validation-filter/add-validation-area-to-cells-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Validation Area to Cells in Excel
 
 ## Introduction
@@ -134,11 +128,3 @@ Aspose offers libraries for various programming languages, including C#, Java, P
 
 ### Where can I get support for Aspose.Cells?
 You can seek assistance through their [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

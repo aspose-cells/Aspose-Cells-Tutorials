@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpiecz hasłem projekt VBA skoroszytu programu Excel za pomocą Aspose.Cells
 
 ## Wstęp
@@ -76,12 +70,3 @@ Jeśli zapomnisz hasła, nie będziesz mieć dostępu do projektu VBA bez zewnę
 Tak, możesz usunąć ochronę projektu VBA za pomocą `Unprotect` metodę poprzez podanie prawidłowego hasła.
 ### Czy ochrona hasłem działa we wszystkich wersjach programu Excel?
 Tak, o ile plik Excela ma odpowiedni format (.xlsm), ochrona hasłem powinna działać w różnych wersjach programu Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

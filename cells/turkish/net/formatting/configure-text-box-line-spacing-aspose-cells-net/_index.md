@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Metin Kutusu Satır Aralığını Yapılandırma: Adım Adım Kılavuz
 
 ## giriiş
@@ -157,11 +150,3 @@ Sonraki adımlar arasında bu tekniklerin daha büyük veri işleme iş akışla
 
 5. **Bir şeklin içindeki metni nasıl biçimlendiririm?**
    - Erişim `TextBody` Bu eğitimde gösterildiği gibi, satır aralığı gibi metin özelliklerini değiştirmek için şeklin özelliği.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

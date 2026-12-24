@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة ملحق الويب
 
 ## مقدمة
@@ -152,11 +146,3 @@ Aspose.Cells مخصص في المقام الأول لتطبيقات .NET ولك�
 
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 إذا واجهت أي مشاكل أو كان لديك أسئلة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

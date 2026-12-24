@@ -48,10 +48,6 @@ title: Vytvořit vlastní vlastnost Aspose – Kompletní průvodce Excel
 url: /cs/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření vlastního vlastnosti Aspose – Kompletní průvodce Excel
 
 Už jste se někdy zamysleli, jak **create custom property aspose** pro sešit Excelu bez nutnosti psát VBA? Nejste sami. V mnoha scénářích reportování potřebujete označit list pomocí *ReportId* nebo nějakých metadat, která jsou přímo v souboru. Naštěstí Aspose.Cells to usnadňuje a v tomto tutoriálu uvidíte přesně, jak **add custom property excel**, **retrieve custom property value** a dokonce **read excel file aspose** v několika řádcích C#.
@@ -196,8 +192,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Správa vlastních vlastností sešitu Excel pomocí Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Uložení Excelu jako textového souboru s vlastním oddělovačem pomocí Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Správa vlastností sešitu Excel Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

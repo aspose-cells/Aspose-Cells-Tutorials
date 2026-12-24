@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Importando Objetos Personalizados para Células Mescladas
 
 ## Introdução
@@ -187,11 +180,3 @@ Seguindo este guia, você aprendeu a importar objetos personalizados com eficiê
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Boa codificação e explore todo o potencial do Aspose.Cells para seus aplicativos .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

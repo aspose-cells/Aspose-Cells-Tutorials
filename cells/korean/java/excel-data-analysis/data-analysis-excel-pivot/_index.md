@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 데이터 분석 Excel 피벗
-
 
 ## Java용 Aspose.Cells 소개
 
@@ -118,11 +111,3 @@ Aspose.Cells for Java는 웹사이트에서 다운로드할 수 있습니다. [�
 ### Aspose.Cells for Java에 대한 라이선스 요구 사항은 있습니까?
 
 네, Aspose.Cells for Java는 상용 라이브러리이므로 프로젝트에서 사용하려면 유효한 라이선스가 필요합니다. 라이선스 세부 정보 및 가격 정보는 Aspose 웹사이트를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

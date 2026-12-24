@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να διαμορφώσετε πίνακες Excel χρησιμοποιώντας Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -202,12 +195,3 @@ workbook.Save(Path.Combine(outputDir, "styled_output.xlsx"));
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, έχετε κάνει ένα σημαντικό βήμα προς την τελειοποίηση του Aspose.Cells για .NET. Εξερευνήστε περαιτέρω για να αξιοποιήσετε πλήρως τις δυνατότητές του!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

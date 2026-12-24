@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Ẩn đường lưới trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -151,12 +143,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu thử nghiệm với Aspose.Cells ngay hôm nay và đưa khả năng xử lý tệp Excel của bạn lên một tầm cao mới!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

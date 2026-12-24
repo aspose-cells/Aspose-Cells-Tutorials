@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblatt nach Index löschen C#-Tutorial
 
 ## Einführung
@@ -135,11 +129,3 @@ Wenn Sie die Arbeitsmappe nach dem Löschen nicht gespeichert haben, können Sie
 
 ### Wo finde ich ausführlichere Dokumentation zu Aspose.Cells?
 Sie können die Dokumentation überprüfen [Hier](https://reference.aspose.com/cells/net/) für umfassende Anleitungen und zusätzliche Funktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und formatieren Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET (Handbuch 2023)
 
 ## Einführung
@@ -215,11 +208,3 @@ A5: Die [Aspose.Cells GitHub-Repository](https://github.com/aspose-cells) bietet
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/net/)
 - **Kaufen**Kaufen Sie eine Lizenz oder erhalten Sie eine Testversion unter [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion auf [Aspose Downloads](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

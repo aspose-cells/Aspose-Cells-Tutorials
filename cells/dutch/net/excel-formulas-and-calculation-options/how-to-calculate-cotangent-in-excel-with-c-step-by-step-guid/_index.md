@@ -25,10 +25,6 @@ title: Hoe de cotangens te berekenen in Excel met C# – Stapsgewijze handleidin
 url: /nl/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de cotangens te berekenen in Excel met C# – Complete tutorial
 
 Heb je je ooit afgevraagd **hoe je cotangens** direct in een Excel-werkblad vanuit een C#-applicatie kunt berekenen? Misschien bouw je een financieel model, een wetenschappelijke rekenmachine, of automatiseer je gewoon een rapport, en heb je de cotangens van een hoek nodig zonder gegevens naar een apart hulpmiddel te halen. Het goede nieuws? Met een paar regels code kun je **een Excel-werkmap maken**, een `COT`-formule in een cel plaatsen, en Excel het rekenen laten doen.
@@ -237,8 +233,3 @@ Elk van die onderwerpen omvat vanzelfsprekend **excel-werkmap maken**, **celform
 We hebben alles behandeld wat je moet weten over **hoe je cotangens berekent** in Excel met C#. Van **excel-werkmap maken** tot **hoe expand te gebruiken**, van **celformule instellen** tot **hoe je excel opslaat**, het volledige, uitvoerbare voorbeeld ligt nu binnen handbereik. Open het bestand, pas de formules aan, en zie hoe Excel het zware werk doet.
 
 Als je ergens tegenaan loopt, laat dan een reactie achter hieronder of raadpleeg de Aspose.Cells‑documentatie voor diepere API‑details. Veel plezier met coderen, en moge je spreadsheets altijd de juiste waarden teruggeven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

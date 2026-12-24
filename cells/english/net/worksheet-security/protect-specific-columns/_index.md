@@ -7,12 +7,6 @@ weight: 15
 url: /net/worksheet-security/protect-specific-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Specific Columns in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -109,12 +103,3 @@ Yes, you can apply protection to individual cells by modifying the cell style an
 Yes, you can loop through a range of cells or columns and unlock them similarly to how we unlocked all columns in the worksheet.
 ### Can I apply different protection settings to different columns?
 Yes, you can apply different protection settings to different columns or cells by using a combination of styles and protection flags.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

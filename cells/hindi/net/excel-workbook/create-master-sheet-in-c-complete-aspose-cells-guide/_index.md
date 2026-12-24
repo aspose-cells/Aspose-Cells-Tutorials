@@ -23,10 +23,6 @@ title: C# में मास्टर शीट बनाएं – Aspose.Cell
 url: /hi/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में मास्टर शीट बनाएं – पूर्ण Aspose.Cells गाइड
 
 क्या आपको कभी Excel फ़ाइल में **create master sheet** बनाने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि समान बेस नाम वाली कई detail शीट्स को कैसे संभालें? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपके पास दर्जनों detail टैब हो सकते हैं, और अधिकांश लाइब्रेरीज़ का डिफ़ॉल्ट व्यवहार यह है कि जब दो शीट्स का नाम एक जैसा हो जाता है तो एक अपवाद (exception) फेंकती हैं।  
@@ -221,8 +217,3 @@ namespace MasterSheetDemo
 | टिप | क्यों महत्वपूर्ण है |
 |-----|--------------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

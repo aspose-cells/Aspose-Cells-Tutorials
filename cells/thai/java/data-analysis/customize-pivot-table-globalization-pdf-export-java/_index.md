@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับแต่งตารางสรุปข้อมูลและการส่งออก PDF ใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -188,12 +181,3 @@ Workbook workbook = new Workbook("path/to/excel/file.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ก้าวต่อไปในการจัดการข้อมูลของคุณด้วย Aspose.Cells สำหรับ Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

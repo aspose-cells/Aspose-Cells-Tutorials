@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sao chép các trang tính giữa các sổ làm việc
 
 ## Giới thiệu
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Dòng mã đơn giản này sẽ nhập thư viện Aspose.Cells, đây chính là cổng thông tin dẫn đến mọi tính năng kỳ diệu của Excel mà chúng ta sắp khám phá.
-
 
 Bây giờ bạn đã thiết lập mọi thứ, chúng ta hãy cùng tìm hiểu quy trình sao chép bảng tính giữa các sổ làm việc Excel. Mỗi bước được chia nhỏ để dễ hiểu. Vì vậy, ngay cả khi bạn mới sử dụng Aspose.Cells, bạn vẫn có thể làm theo.
 
@@ -127,11 +120,3 @@ Có! Aspose.Cells hỗ trợ đầy đủ việc sao chép các trang tính có 
 ### Làm thế nào để sao chép một bảng tính vào một vị trí cụ thể trong bảng tính mới?
 
 Bạn có thể chỉ định mục lục nơi bảng tính được sao chép sẽ được đặt bằng cách sử dụng `Worksheets.AddCopy` phương pháp này cho phép kiểm soát tốt hơn vị trí đặt tờ giấy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

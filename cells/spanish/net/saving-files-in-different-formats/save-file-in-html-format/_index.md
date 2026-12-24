@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar archivo en formato HTML
 
 ## Introducción
@@ -85,11 +79,3 @@ Con Aspose.Cells, puedes guardar archivos en varios formatos, incluidos PDF, HTM
 ¡Por supuesto! Puedes encontrar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Cómo obtengo una licencia temporal?
 Puedes solicitar una licencia temporal a través de este enlace: [Licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 콤보 상자 추가
 
 ## 소개
@@ -146,11 +140,3 @@ Aspose.Cells는 XLSX, XLS, CSV, PDF 등 다양한 형식으로 파일을 저장�
 아니요, 엄격한 제한은 없습니다. 프로젝트에 필요한 만큼 콤보 상자를 추가할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 당신은에서 지원을 받을 수 있습니다 [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

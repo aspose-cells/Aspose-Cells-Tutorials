@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Grafik Trend Çizgisi Denklemleri Nasıl Çıkarılır
 
 ## giriiş
@@ -187,11 +180,3 @@ Kesinlikle! Birden fazla dosyayı ve grafiği verimli bir şekilde işlemek içi
 - **Destek**: Sorularınız için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Aspose.Cells for .NET'i kullanarak Excel otomasyon yeteneklerinizi geliştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

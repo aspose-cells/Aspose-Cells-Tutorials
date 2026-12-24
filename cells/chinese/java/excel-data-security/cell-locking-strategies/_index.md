@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 单元锁定策略
-
 
 ## 介绍
 
@@ -140,11 +133,3 @@ worksheet.protect(ProtectionType.ALL);
 ### 我如何测试我的单元格锁定策略？
 
 为了确保单元格锁定策略的有效性，请使用各种场景和用户角色对其进行全面测试。验证锁定规则是否符合您的数据安全目标。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

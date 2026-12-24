@@ -33,10 +33,6 @@ title: Aspose.Cells로 Excel에서 PowerPoint 만들기 – 단계별 가이드
 url: /ko/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 PowerPoint 만들기 (Aspose.Cells 사용) – 단계별 가이드
 
 Excel에서 PowerPoint를 **생성**해야 한다면, 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 수행하는 방법을 보여줍니다. **Excel을 PowerPoint로 내보내기**, XLSX 워크북을 PPTX 프레젠테이션으로 변환하고, C# 프로젝트를 떠나지 않고 결과 슬라이드를 사용자 지정하는 방법을 배울 수 있습니다.
@@ -212,8 +208,3 @@ presentation.Save(pptxPath, SaveFormat.Pptx);
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

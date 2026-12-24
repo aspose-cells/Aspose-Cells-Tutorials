@@ -25,10 +25,6 @@ title: Υπολογισμός Τύπου Δύναμης σε C# – Πλήρης
 url: /el/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαναγκασμός Υπολογισμού Τύπων σε C# – Πλήρης Οδηγός για Αυτοματοποίηση Excel
 
 Ποτέ χρειάστηκε να **εξαναγκάσετε τον υπολογισμό τύπων** σε ένα αρχείο Excel που δημιουργήθηκε από C#, αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν θέλουν να *υπολογίσουν τύπους Excel* σε πραγματικό χρόνο, ειδικά με τις νεότερες λειτουργίες του Office‑365 όπως `REDUCE` ή όταν μετατρέπουν ένα έγγραφο Markdown σε υπολογιστικό φύλλο.  
@@ -257,8 +253,3 @@ dotnet run
 ![Διάγραμμα εξαναγκασμού υπολογισμού τύπων](force-formula-calculation.png "Διάγραμμα που απεικονίζει τη διαδικασία εξαναγκασμού υπολογισμού τύπων")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhodnoťte IsBlank pomocí inteligentních markerů v Aspose.Cells
 
 ## Zavedení
@@ -118,11 +112,3 @@ Pokud je datová sada prázdná, inteligentní značky se nenaplní žádnými d
 I když je k dispozici bezplatná zkušební verze, pro další používání bude vyžadováno zakoupení licence. Více informací naleznete [zde](https://purchase.aspose.com/buy).
 ### Kde mohu získat podporu pro Aspose.Cells?
 Podporu můžete najít v [Fórum Aspose](https://forum.aspose.com/c/cells/9) kde je aktivní komunita a technická podpora.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

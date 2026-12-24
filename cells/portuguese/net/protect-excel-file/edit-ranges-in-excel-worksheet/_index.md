@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editar intervalos na planilha do Excel
 
 ## Introdução
@@ -158,11 +152,3 @@ Embora este tutorial se concentre no .NET, o Aspose.Cells está disponível para
 
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?  
 Você pode explorar a documentação completa [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός πλάτους προβολής στήλης σε pixel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ Console.WriteLine("SetColumnViewWidthInPixels executed successfully.");
 Απολύτως! Μπορείτε να αποκτήσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Cells [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να βρω βοήθεια ή υποστήριξη;
 Για υποστήριξη, ανατρέξτε στο φόρουμ του Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

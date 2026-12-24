@@ -13,12 +13,6 @@ url: /cs/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak najít skryté externí odkazy v sešitech Excel pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -208,11 +202,3 @@ A: Načtěte sešit s heslem pomocí `Workbook(String fileName, LoadOptions opti
 **Poslední aktualizace:** 2026-05-03  
 **Testováno s:** Aspose.Cells pro Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

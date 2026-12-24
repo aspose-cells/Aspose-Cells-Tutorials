@@ -38,10 +38,6 @@ title: Πώς να δημιουργήσετε κανόνα μορφοποίησ�
 url: /el/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε κανόνα μορφοποίησης υπό όρους για ημερομηνίες σε Python
 
 Αν χρειάζεστε **να δημιουργήσετε κανόνα μορφοποίησης υπό όρους** που αντιδρά σε ημερομηνίες, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells for Python. Είτε δημιουργείτε έναν πίνακα αναφορών είτε ένα αυτοματοποιημένο φύλλο εργασίας, θα δείτε πώς να επισημάνετε τις ημερομηνίες του χθες, να εφαρμόσετε προσαρμοσμένο χρώμα φόντου και **να προσαρμόσετε αυτόματα** το πλάτος των στηλών ώστε το αποτέλεσμα να φαίνεται επαγγελματικό.
@@ -228,8 +224,3 @@ print(f"Workbook saved to {output_path}")
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: 사용자 지정 셀 구분자 설정 – Excel 테이블을 TXT로 내�
 url: /ko/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 지정 셀 구분자 설정 – Excel 테이블을 TXT로 내보내기
 
 사용자 지정 셀 구분자는 Excel 시트에서 깔끔한 텍스트 덤프를 원할 때 필요한 비밀 소스입니다. **export excel table to txt** 를 할 때 쉼표와 줄바꿈이 뒤섞인 엉망이 되는 것이 궁금하셨나요? 이 튜토리얼에서는 Aspose.Cells for Java를 사용해 워크북을 로드하고 **save worksheet as txt file** 을 원하는 구분자로 저장하는 전체 과정을 단계별로 살펴보겠습니다.
@@ -172,8 +168,3 @@ Banana|5|0.30|1.50
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

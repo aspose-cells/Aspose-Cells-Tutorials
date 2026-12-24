@@ -7,12 +7,6 @@ weight: 21
 url: /net/excel-working-with-named-ranges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Named Ranges in Excel
 
 ## Introduction
@@ -38,11 +32,3 @@ Unlock the power of Excel by accessing named ranges with our easy guide using As
 Learn how to access specific named ranges in Excel using Aspose.Cells for .NET with this comprehensive, step-by-step tutorial and sample code.
 ### [Define named range in Excel with C# – create workbook](./define-named-range-in-excel-with-c-create-workbook/)
 Learn how to define a named range in Excel using C# and Aspose.Cells by creating a new workbook from scratch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

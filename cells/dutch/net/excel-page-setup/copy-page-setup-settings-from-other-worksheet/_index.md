@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-instellingsinstellingen kopiëren van ander werkblad
 
 ## Invoering
@@ -158,11 +152,3 @@ U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/ce
 
 ### Kan ik een tijdelijke licentie voor Aspose.Cells krijgen?  
 Absoluut! Je kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om het product te evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

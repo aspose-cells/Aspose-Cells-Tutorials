@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل ملفات Excel وتعديلها باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -170,12 +163,3 @@ wb.Save(outputDir + "/RefreshAndCalculatePivotTable_out.pdf", SaveFormat.Pdf);
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 الآن بعد أن أصبحت مجهزًا بالمعرفة والأدوات، يمكنك المضي قدمًا ومحاولة تنفيذ هذه الحلول في مشاريعك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása az Aspose.Cells for .NET segítségével: Fájlok hatékony megnyitása, formázása, mentése és kezelése
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Végigmentünk az Excel-fájlok megnyitásán, módosításán és mentésén az
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval itt: [Aspose weboldala](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** Szerezzen be ideiglenes engedélyt [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** Csatlakozz az Aspose közösséghez a következő címen: [támogató fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

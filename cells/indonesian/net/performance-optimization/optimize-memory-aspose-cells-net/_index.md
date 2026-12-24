@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengoptimalkan Penggunaan Memori di Buku Kerja Excel .NET dengan Aspose.Cells
 
 ## Bevezetés
@@ -160,11 +153,3 @@ Tutorial ini membahas cara mengoptimalkan penggunaan memori dalam buku kerja dan
 - **Ingyenes próbaverzió:** Unduh uji coba gratis dari [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély:** Ideiglenes engedély igénylése a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Bergabunglah dengan komunitas dan cari bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

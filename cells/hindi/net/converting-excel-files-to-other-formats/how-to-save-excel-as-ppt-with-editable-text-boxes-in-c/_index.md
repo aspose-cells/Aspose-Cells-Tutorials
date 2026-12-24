@@ -56,10 +56,6 @@ title: C# में संपादन योग्य टेक्स्ट ब
 url: /hi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में संपादन योग्य टेक्स्ट बॉक्स के साथ Excel को PPT के रूप में सहेजना
 
 यदि आपको **Excel को PPT के रूप में सहेजना** है और हर टेक्स्टबॉक्स और शेप को संपादन योग्य रखना है, तो यह गाइड आपको बिल्कुल बताता है कि कैसे। Aspose.Cells for .NET का उपयोग करके आप कुछ ही कोड लाइनों में **Excel को PowerPoint में बदल सकते** हैं, मूल लेआउट को संरक्षित रखते हुए ताकि परिणामी प्रस्तुति को PowerPoint में किसी भी ऑब्जेक्ट को खोए बिना संपादित किया जा सके।
@@ -212,8 +208,3 @@ catch (Exception ex)
 - [Aspose.Cells for .NET का उपयोग करके Excel को PowerPoint में कैसे कन्वर्ट करें: एक पूर्ण गाइड](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells .NET का उपयोग करके Excel में टेक्स्ट बॉक्स कैसे जोड़ें और एक्सेस करें | चरण‑दर‑चरण गाइड](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Aspose.Cells .NET का उपयोग करके Excel शीट्स को इमेजेज़ में कैसे कन्वर्ट करें (चरण‑दर‑चरण गाइड)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのリストデータの入力規則
-
 
 ## Excelのリストデータの入力規則の概要
 
@@ -136,11 +129,3 @@ Aspose.Cells for Java は、整数、小数、テキストの長さ、日付範�
 ### Excel でエラー メッセージの外観をカスタマイズできますか?
 
 はい、ユーザーが無効なデータを入力したときに表示されるエラーメッセージをカスタマイズできます。Aspose.Cells for Java では、カスタムエラーメッセージを設定して、ユーザーに明確な指示を提供できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

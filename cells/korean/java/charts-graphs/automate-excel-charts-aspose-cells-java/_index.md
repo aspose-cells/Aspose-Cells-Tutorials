@@ -49,12 +49,6 @@ url: /ko/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 Excel에 차트 추가하는 방법: 종합 가이드
 
 ## 소개
@@ -213,16 +207,8 @@ A: [Aspose Forum](https://forum.aspose.com/c/cells/9)은 Aspose 엔지니어와 
 **테스트 환경:** Aspose.Cells for Java 25.3  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells for Java로 워크북 생성 및 차트 추가: 종합 가이드](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel 마스터하기: 워크북 생성 및 차트 맞춤 설정](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Aspose.Cells for Java를 사용하여 Excel 차트에 레이블 추가하는 방법](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

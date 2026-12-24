@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i Ustalaştırma: Excel Dosyalarını PDF'ye Dönüştürme
 
 ## giriiş
@@ -169,11 +162,3 @@ A: [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose ça
 - **İndirmek**: Aspose.Cells'in en son sürümünü şu adresten edinin: [onların yayın sayfası](https://releases.aspose.com/cells/net/).
 - **Satın almak**: Tüm özelliklerin kilidini açmak için bir lisans edinin [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: ile test etmeye başlayın [ücretsiz deneme indirme](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

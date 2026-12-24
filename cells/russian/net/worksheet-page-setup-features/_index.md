@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Возможности настройки страницы рабочего листа
 
 ## Введение
@@ -82,11 +76,3 @@
 Узнайте, как реализовать качество печати для рабочих листов в Aspose.Cells для .NET в этом простом руководстве. Идеально подходит для эффективного управления документами Excel.
 ### [Реализовать заголовок печати на рабочем листе](./implement-print-title/)
 Узнайте, как реализовать печатные заголовки в рабочих листах Excel с помощью Aspose.Cells для .NET, используя это простое пошаговое руководство.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

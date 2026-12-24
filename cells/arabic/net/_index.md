@@ -5,93 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس Aspose.Cells لـ .NET Visual  
 تُقدم دروس Aspose.Cells المرئية لـ .NET تجربة تعليمية شاملة ومفصلة للمطورين الذين يتطلعون إلى أتمتة معالجة ملفات Excel في تطبيقات .NET. تغطي هذه الدروس مجموعة واسعة من المهام، بدءًا من إنشاء جداول البيانات الأساسية ومعالجة البيانات، وصولًا إلى الميزات المتقدمة مثل المخططات والجداول المحورية وحسابات الصيغ. صُممت كل دورة تعليمية لتكون جذابة بصريًا وسهلة المتابعة، مما يجعل مهام أتمتة Excel المعقدة في متناول الجميع حتى للمطورين ذوي الخبرة المحدودة.  
 
 تُنظّم الدروس التعليمية في صفحات متداخلة، تُركّز كل منها على وظائف مُحدّدة لتبسيط عملية التعلّم. سواءً كنت ترغب في استيراد/تصدير البيانات، أو تنسيق الخلايا ديناميكيًا، أو إنشاء تقارير احترافية، ستُرشدك هذه الأدلة إلى الأكواد البرمجية والتقنيات اللازمة. باتباع هذه الدروس، ستكتسب رؤى عملية حول كيفية تعظيم إمكانيات Aspose.Cells لـ .NET، وبناء حلول جداول بيانات فعّالة وغنية بالميزات بسهولة.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [إتقان المخططات البيانية باستخدام Aspose.Cells في .NET](./charts/)
 تعلّم كيفية إنشاء وتخصيص وإدارة المخططات البيانية في تطبيقات .NET باستخدام Aspose.Cells. استكشف أنواعًا مختلفة من المخططات البيانية من خلال أمثلة سهلة وفعّالة.
 
-{{< tutorial-card link="./charts/applying-3d-format/" title="إنشاء وتنسيق المخططات ثلاثية الأبعاد في Excel" imgSrc="./charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-chart-size-and-position/" title="تغيير حجم الرسم البياني وتغيير موضعه في Excel" imgSrc="./charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-tick-label-direction/" title="تغيير اتجاه علامة التجزئة في الرسم البياني في Excel" imgSrc="./charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-chart-pdf-with-desired-page-size/" title="إنشاء ملف PDF من مخطط Excel بحجم صفحة محدد" imgSrc="./charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-line-with-data-marker-chart/" title="إنشاء مخطط خطي باستخدام علامات البيانات في Aspose.Cells" imgSrc="./charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="البحث عن نوع قيم X وY في نقاط الرسم البياني" imgSrc="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/get-chart-sub-title-for-ods-file/" title="الحصول على عنوان فرعي للمخطط من ملف ODS باستخدام Aspose.Cells" imgSrc="./charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/set-shape-type-of-data-labels-of-chart/" title="تعديل شكل تسمية بيانات الرسم البياني في Excel" imgSrc="./charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/setting-category-data/" title="إنشاء مخطط Excel باستخدام Aspose.Cells لـ .NET" imgSrc="./charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [رسم الكائنات باستخدام Aspose.Cells لـ .NET](./drawing-objects/)
 تعلّم كيفية إنشاء وتخصيص وإدارة المخططات البيانية في تطبيقات .NET باستخدام Aspose.Cells. استكشف أنواعًا مختلفة من المخططات البيانية من خلال أمثلة سهلة وفعّالة.
 
-{{< tutorial-card link="./drawing-objects/access-and-modify-label-of-ole-object/" title="تعديل تسميات كائنات Ole في Excel باستخدام Aspose.Cells" imgSrc="./drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/adding-pictures/" title="إنشاء ملفات Excel وحفظها باستخدام Aspose.Cells" imgSrc="./drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/rotate-text-with-shape-inside-worksheet/" title="تعديل محاذاة نص الشكل في Excel باستخدام Aspose.Cells" imgSrc="./drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/send-shape-front-or-back-in-worksheet/" title="معالجة ترتيب Z للأشكال في Excel باستخدام Aspose.Cells" imgSrc="./drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="إنشاء مصنف Excel باستخدام الخطوط اللاتينية والشرق الأقصى" imgSrc="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/tile-picture-as-texture-inside-shape/" title="تعبئة نسيج البلاط في Excel باستخدام Aspose.Cells" imgSrc="./drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [التنسيق في Aspose.Cells لـ .NET - الأنماط والألوان والمزيد](./formatting/)
 تعرف على كيفية تطبيق التنسيق في Aspose.Cells لـ .NET، بما في ذلك الأنماط والألوان والخطوط والحدود والمزيد لتقارير Excel الاحترافية.
 
-{{< tutorial-card link="./formatting/adding-borders-to-range/" title="إضافة حدود إلى نطاق في Excel باستخدام Aspose.Cells" imgSrc="./formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/colors-and-background/" title="تطبيق الألوان والخلفيات في Excel باستخدام Aspose.Cells" imgSrc="./formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/merging-cells/" title="دمج الخلايا في Excel باستخدام Aspose.Cells لـ .NET" imgSrc="./formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-color/" title="تعيين لون الخط في خلايا Excel باستخدام Aspose.Cells" imgSrc="./formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-name/" title="تعيين اسم الخط في Excel باستخدام Aspose.Cells" imgSrc="./formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-size/" title="تعيين حجم الخط في Excel باستخدام Aspose.Cells" imgSrc="./formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/text-alignment-horizontal/" title="محاذاة النص أفقيًا في Excel باستخدام Aspose.Cells" imgSrc="./formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/wrapping-text/" title="التفاف النص في خلايا Excel باستخدام Aspose.Cells" imgSrc="./formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [جداول المحور في Aspose.Cells لـ .NET](./pivot-tables/)
 تعلّم كيفية إنشاء جداول محورية وتنسيقها وإدارتها في Aspose.Cells لـ .NET. أنشئ تقارير ديناميكية وحلل البيانات بسهولة باستخدام C#.
-
-{{< tutorial-card link="./pivot-tables/create-pivot-table/" title="إنشاء جدول محوري في Excel باستخدام Aspose.Cells" imgSrc="./pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./pivot-tables/pivot-table-save-in-ods/" title="حفظ جدول محوري بتنسيق ODS في Aspose.Cells" imgSrc="./pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## دروس تعليمية
 
@@ -335,11 +264,3 @@
 استكشف دروس Aspose.Cells لـ .NET التي تتناول الوصول إلى البيانات، وتخصيص XML، والتوقيعات، وإضافات الويب، والمزيد. حسّن مهاراتك في أتمتة Excel بسهولة.
 ### [عمليات خريطة XML](./xml-map-operations/)
 اكتشف دروس Aspose.Cells الشاملة لـ .NET والتي تغطي عمليات خريطة XML لتعزيز مهاراتك في Excel بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में वर्कशीट में आयत नियंत्रण जोड़ें
 
 ## परिचय
@@ -108,11 +102,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 हां, आप आयत को विशिष्ट पंक्तियों और स्तंभों के भीतर रख सकते हैं, या इसका उपयोग कर सकते हैं `PlacementType` यह नियंत्रित करने के लिए कि इसे कैसे लंगर डाला जाए।
 ### क्या Aspose.Cells के लिए कोई निःशुल्क परीक्षण उपलब्ध है?  
 हाँ, आप प्राप्त कर सकते हैं [मुफ्त परीक्षण](https://releases.aspose.com/) खरीदने से पहले लाइब्रेरी की विशेषताओं का परीक्षण करने के लिए वेबसाइट से एक लिंक प्राप्त करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

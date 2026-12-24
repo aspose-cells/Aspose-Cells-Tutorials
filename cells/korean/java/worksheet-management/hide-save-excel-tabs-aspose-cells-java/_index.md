@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel 탭을 손쉽게 숨기고 저장하기
 
 ## 소개
@@ -165,12 +158,3 @@ Aspose.Cells 성능을 최적화하려면:
 - [지원하다](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 Aspose.Cells for Java를 사용하여 Excel 파일을 효과적으로 관리하고 사용자 지정할 수 있습니다. 지금 바로 프로젝트에 이 솔루션을 구현해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

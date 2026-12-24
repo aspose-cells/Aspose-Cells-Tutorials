@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lindungi Lembar Kerja Excel
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Anda dapat melindungi berbagai elemen, termasuk semua perubahan, format, dan str
 
 ### Hol találok további példákat?
 Anda dapat menjelajahi dokumentasi dan contoh terperinci [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

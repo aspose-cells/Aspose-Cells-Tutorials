@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Akıllı İşaretleyicilerle Özel Etiketler Ekleyin
 
 ## giriiş
@@ -91,11 +85,3 @@ Aspose.Cells for .NET'i Visual Studio'daki NuGet paket yöneticisini kullanarak 
 Evet, Aspose.Cells for .NET şunları sunar: [ücretsiz deneme](https://releases.aspose.com/) Satın alma işlemi yapmadan önce kütüphanenin özelliklerini ve işlevselliğini değerlendirmenize olanak tanır.
 ### Aspose.Cells for .NET hakkında daha fazla bilgi ve desteği nerede bulabilirim?
 Bunu bulabilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Ve [forum desteği](https://forum.aspose.com/c/cells/9) Aspose.Cells for .NET için Aspose web sitesinde. Ek olarak, satın alabilirsiniz [bir lisans](https://purchase.aspose.com/buy) veya [geçici lisans talebinde bulunun](https://purchase.aspose.com/temporary-license/) Eğer ticari bir projede kütüphaneyi kullanmanız gerekiyorsa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

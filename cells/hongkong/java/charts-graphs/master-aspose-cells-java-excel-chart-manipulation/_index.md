@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：簡化開發人員與分析師的 Excel 圖表操作
 
 ## 介紹
@@ -193,11 +186,3 @@ Aspose.Cells for Java 提供了基本圖表操作以外的多種應用程式：
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 透過學習本教程，您將能夠熟練 Aspose.Cells for Java，從而使您在專案中輕鬆操作 Excel 圖表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

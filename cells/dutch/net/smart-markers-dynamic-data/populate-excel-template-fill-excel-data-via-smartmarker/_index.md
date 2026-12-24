@@ -42,10 +42,6 @@ title: Excel-sjabloon vullen – Excel-gegevens invullen via SmartMarker
 url: /nl/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑sjabloon vullen – Excel‑gegevens invullen via SmartMarker
 
 Heb je ooit een **Excel‑sjabloon moeten vullen** maar wist je niet hoe je het proces kunt automatiseren? In deze tutorial laten we je zien hoe je **Excel kunt vullen met gegevens** met behulp van Aspose.Cells SmartMarker – een tool die een statische werkmap omzet in een dynamische rapportgenerator.
@@ -218,15 +214,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 Hieronder vind je het complete, zelfstandige programma dat je kunt kopiëren‑plakken in een console‑applicatie. Het bevat alle using‑directives, gegevensvoorbereiding, verwerking en opslaan.
 
-
-
 ## Wat moet je hierna leren?
 
 - [Vul Excel met gegevens met behulp van Aspose.Cells en Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hoe Excel‑cellen vullen met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Excel‑gegevens exporteren automatiseren met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में सेल्स और रेंज को सुरक्षित करें
 
 ## परिचय
@@ -104,11 +98,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 बिल्कुल! आप कॉल करके जितनी चाहें उतनी संपादन योग्य रेंज जोड़ सकते हैं `allowRanges.Add()` कई बार.
 ### Aspose.Cells कौन सी अन्य सुरक्षा सुविधाएँ प्रदान करता है?
 Aspose.Cells विभिन्न सुरक्षा सुविधाओं का समर्थन करता है जैसे कार्यपुस्तिका एन्क्रिप्शन, फ़ाइल पासवर्ड सेट करना, और कोशिकाओं और शीटों की सुरक्षा करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

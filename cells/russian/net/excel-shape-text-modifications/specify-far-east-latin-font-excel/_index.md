@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите шрифт Дальнего Востока и латиницы в Excel
 
 ## Введение
@@ -107,11 +101,3 @@ Aspose.Cells — это библиотека .NET для создания и у�
 Вы можете обратиться за поддержкой и найти ценные ресурсы на [Форумы Aspose](https://forum.aspose.com/c/cells/9).
 ### Где я могу купить Aspose.Cells?
 Вы можете приобрести Aspose.Cells напрямую у [Сайт Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

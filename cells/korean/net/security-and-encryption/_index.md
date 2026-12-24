@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 보안 및 암호화
 
 ## 소개
@@ -38,11 +32,3 @@ Aspose.Cells를 사용하여 .NET에서 암호화된 파일의 파일 형식을 
 Aspose.Cells for .NET을 사용하여 Excel 파일을 암호로 보호하세요. 이 가이드에서는 단계별 암호화 방법을 안내합니다.
 ### [.NET에서 ODS 파일 암호화](./encrypting-ods-files/)
 Aspose.Cells for .NET을 사용하여 ODS 파일을 암호화하고 복호화하는 방법을 알아보세요. 데이터 보안을 위한 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

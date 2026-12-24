@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des fichiers CSV
 
 ## Introduction
@@ -27,7 +23,6 @@ Imaginez une fête : vous devez savoir combien d'invités arrivent, quels en-ca
 
 Pour plus d'informations, n'hésitez pas à consulter nos tutoriels détaillés sur [ouverture de fichiers CSV](./csv-file-opening-csv-files/) et [en utilisant les analyseurs préférés](./csv-file-opening-csv-files-with-preferred-parser/)Bon codage et que votre gestion CSV soit toujours efficace !
 
-
 ## Tutoriels sur la gestion des fichiers CSV
 ### [Ouverture de fichiers CSV](./csv-file-opening-csv-files/)
 Apprenez à ouvrir des fichiers CSV avec Aspose.Cells pour .NET grâce à notre guide complet et détaillé. Maîtrisez la manipulation des données.
@@ -42,14 +37,8 @@ Apprenez à créer un classeur, y ajouter des données et l'exporter au format C
 ### [Comment créer un CSV à partir d'Excel en utilisant Aspose.Cells en C#](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 Apprenez à créer un fichier CSV depuis un classeur Excel avec Aspose.Cells en C#, étape par étape.
 
-
-
-
 ### [Comment exporter un classeur Excel au format CSV avec Aspose.Cells en C#](./how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 Apprenez à exporter un classeur Excel vers CSV en C# avec Aspose.Cells, étape par étape.
-
-
-
 
 ### [Exporter un tableau en CSV – Guide complet C# avec formats numériques personnalisés](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 Apprenez à exporter des tableaux en CSV avec Aspose.Cells en C#, en appliquant des formats numériques personnalisés.
@@ -79,10 +68,3 @@ Apprenez à enregistrer un classeur au format CSV avec Aspose.Cells pour .NET en
 Apprenez à enregistrer un classeur au format CSV en C# avec Aspose.Cells, étape par étape.
 ### [Comment exporter Excel vers CSV en C# avec Aspose.Cells](./how-to-export-excel-to-csv-in-c-with-aspose-cells/)
 Apprenez à exporter des classeurs Excel au format CSV en C# avec Aspose.Cells, étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

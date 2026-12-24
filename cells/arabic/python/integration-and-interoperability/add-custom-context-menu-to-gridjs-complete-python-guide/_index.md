@@ -29,10 +29,6 @@ title: إضافة قائمة سياق مخصصة إلى GridJs – دليل با
 url: /ar/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة قائمة سياق مخصصة إلى GridJs – دليل Python كامل
 
 هل تساءلت يومًا كيف **تضيف عناصر قائمة سياق مخصصة** إلى جدول GridJs مدعوم بملف Excel؟ لست وحدك. في العديد من التطبيقات التي تتعامل مع بيانات ضخمة تحتاج إلى قائمة النقر بزر الفأرة الأيمن لتسمح للمستخدمين بوضع علامة على الصفوف، أو تعليم العناصر كمراجعة، أو بدء إجراء على الخادم—دون مغادرة الشبكة.  
@@ -287,7 +283,6 @@ def index():
 def command(name):
 ```
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مصدر يتضمن أمثلة شاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -295,8 +290,3 @@ def command(name):
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

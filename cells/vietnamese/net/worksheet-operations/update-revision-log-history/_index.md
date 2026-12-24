@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật Lịch sử Nhật ký Sửa đổi trong Sổ làm việc Chia sẻ
 
 ## Giới thiệu
@@ -95,12 +89,3 @@ Có! Bạn có thể nhận phiên bản dùng thử miễn phí để kiểm tr
 Nếu bạn cần trợ giúp, hãy truy cập [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào để tôi mua Aspose.Cells?
 Bạn có thể mua nó một cách an toàn [đây](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

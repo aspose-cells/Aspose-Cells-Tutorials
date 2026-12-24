@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memposisikan Ulang Grafik Excel dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -174,11 +167,3 @@ Dalam tutorial ini, kami telah membahas cara mengubah posisi grafik dalam buku k
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés**:Akses versi terbaru dari [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás és ingyenes próbaverzió**: Mulailah dengan uji coba atau pembelian melalui [Aspose weboldala](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

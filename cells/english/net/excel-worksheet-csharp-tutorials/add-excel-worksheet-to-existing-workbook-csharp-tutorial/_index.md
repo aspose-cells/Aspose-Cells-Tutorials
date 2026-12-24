@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Excel Worksheet To Existing Workbook C# Tutorial
 
 ## Introduction
@@ -152,11 +146,3 @@ You can find support and ask questions on their [support forum](https://forum.as
 
 ### How do I get a temporary license for Aspose.Cells?
 You can request a temporary license from Aspose’s website [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

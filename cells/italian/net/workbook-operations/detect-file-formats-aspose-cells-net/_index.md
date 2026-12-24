@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare il rilevamento del formato file con Aspose.Cells .NET
 
 ## Introduzione
@@ -189,11 +182,3 @@ Pronti a potenziare le vostre applicazioni .NET? Provate a implementare queste t
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Scarica Aspose.Cells per .NET](https://releases.aspose.com/cells/net/)
 - [Acquista licenza](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

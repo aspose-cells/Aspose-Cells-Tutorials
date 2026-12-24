@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中更改切片器屬性
 
 ## 介紹
@@ -167,11 +161,3 @@ Aspose.Cells 是一個功能強大的函式庫，用於管理各種格式的 Exc
 
 ### 我也可以使用 Aspose.Cells 來建立圖表嗎？
 是的！除了切片器和資料表之外，Aspose.Cells 還具有用於建立和操作圖表的廣泛功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

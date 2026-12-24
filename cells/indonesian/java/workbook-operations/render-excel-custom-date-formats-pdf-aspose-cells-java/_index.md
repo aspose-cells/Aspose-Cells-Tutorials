@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi Excel ke PDF secara Efisien dengan Format Tanggal Kustom Menggunakan Aspose.Cells untuk Java
 ## Bevezetés
 Kesulitan dengan konversi manual file Excel ke PDF yang mempertahankan format tanggal khusus? Sederhanakan proses ini dengan mudah dengan **Aspose.Cells untuk Java**Panduan ini menunjukkan cara mengotomatiskan konversi secara efisien, memastikan presentasi data Anda tetap utuh.
@@ -139,11 +132,3 @@ A5: Kunjungi forum Aspose untuk bantuan komunitas, atau hubungi dukungan pelangg
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 Dengan mengikuti panduan ini, Anda sekarang siap untuk menyederhanakan proses konversi dokumen Anda menggunakan Aspose.Cells untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

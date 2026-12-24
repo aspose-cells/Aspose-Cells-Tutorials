@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE och bildobjekt
 
 ## Introduktion
@@ -46,11 +40,3 @@ Lär dig hur du positionerar bilder absolut i Excel med hjälp av Aspose.Cells f
 Lär dig hur du placerar bilder proportionellt i Excel med Aspose.Cells för .NET. Gör dina kalkylblad mer visuellt tilltalande.
 ### [Referensbildcell i Excel](./reference-picture-cell-excel/)
 Lär dig hur du refererar till en bildcell i Excel med hjälp av Aspose.Cells för .NET med den här steg-för-steg-handledningen. Förbättra dina kalkylblad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel 파일을 CSV로 잘라내고 저장하기
 
 오늘날의 데이터 중심 환경에서 Excel 파일을 효과적으로 관리하고 CSV 형식으로 변환하는 것은 원활한 데이터 처리 및 통합에 필수적입니다. 이 튜토리얼에서는 Java에서 Aspose.Cells 라이브러리를 사용하여 Excel 통합 문서를 로드하고, 불필요한 빈 행과 열을 삭제하고, CSV 파일로 저장하는 방법을 안내합니다. 이 모든 과정을 성능이나 정확성 저하 없이 수행할 수 있습니다.
@@ -154,11 +147,3 @@ Aspose.Cells for Java의 강력한 기능을 활용하여 Excel 통합 문서를
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/java/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

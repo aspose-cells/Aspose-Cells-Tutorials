@@ -32,10 +32,6 @@ title: C# を使用して Excel テーブルからオートフィルタを削除
 url: /ja/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Excel テーブルからオートフィルタを削除する方法
 
 Excel から **オートフィルタを削除** する必要がある場合、このガイドでは C# を使ってプログラム的に実行する方法を示します。フィルタ矢印を非表示にし、テーブルフィルタを無効にして、ワークシートをすっきりさせる方法を学びます。
@@ -217,8 +213,3 @@ namespace ExcelFilterRemoval
 - [C# で Excel のフィルタ矢印を非表示にする – 完全ガイド](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [C# で Excel のフィルタ UI をクリア – AutoFilter ボタンを削除](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [C# Excel 自動化で AutoFilter を使用する方法 – 完全ステップバイステップ ガイド](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

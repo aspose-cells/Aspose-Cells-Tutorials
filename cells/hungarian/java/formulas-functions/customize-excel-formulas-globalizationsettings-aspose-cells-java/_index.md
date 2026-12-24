@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-képletek testreszabása a globalizációs beállításokkal az Aspose.Cells for Java használatával
 ## Bevezetés
 A mai globalizált világban a szoftvereknek zökkenőmentesen kell alkalmazkodniuk a különböző nyelvekhez és régiókhoz. Amikor Java-ban táblázatokkal dolgozik az Aspose.Cells segítségével, előfordulhat, hogy a képletek nevét a lokalizációs követelményekhez kell igazítania. Ez az oktatóanyag végigvezeti Önt az Excel-képletek testreszabásán a következők megvalósításával: `GlobalizationSettings` az Aspose.Cells-ben Java-ban.
@@ -147,11 +140,3 @@ Mostanra már alaposan ismernie kell az Excel-képletek testreszabásának módj
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 Használd ki ezeket az anyagokat, hogy tovább bővítsd az Aspose.Cells for Java megértését és megvalósítási készségeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

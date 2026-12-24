@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Voorwaardelijke opmaak in Aspose.Cells Java onder de knie krijgen: een complete gids
 Ontgrendel de kracht van datapresentatie door voorwaardelijke opmaak in Excel onder de knie te krijgen met Aspose.Cells voor Java. Deze gids leidt je door de basisprincipes, zodat je je spreadsheets kunt verbeteren met dynamische en visueel aantrekkelijke opmaak.
 
@@ -216,11 +209,3 @@ public class SetBorderStyle {
 - **Prestatiedashboards**: Markeer belangrijke prestatie-indicatoren in realtime.
 
 Door Aspose.Cells te integreren met andere systemen, zoals databases of cloudservices, kunt u de functionaliteit verder uitbreiden. Zo kunt u uitgebreidere en geautomatiseerde dataoplossingen creëren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

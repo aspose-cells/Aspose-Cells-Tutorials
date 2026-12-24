@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách kết xuất bảng tính Excel dưới dạng hình ảnh bằng Aspose.Cells .NET để trực quan hóa dữ liệu liền mạch
 
 Trong thế giới dữ liệu ngày nay, việc truyền đạt hiệu quả các thông tin chi tiết từ các tập dữ liệu phức tạp là rất quan trọng. Các biểu diễn trực quan của dữ liệu, chẳng hạn như biểu đồ và hình ảnh, giúp truyền đạt các phát hiện dễ dàng hơn. Nếu bạn đang làm việc với các tệp Excel trong các ứng dụng .NET và cần một cách liền mạch để chuyển đổi các bảng tính thành hình ảnh, thì hướng dẫn này dành cho bạn. Tại đây, chúng ta sẽ khám phá cách sử dụng Aspose.Cells cho .NET để hiển thị các bảng tính Excel dưới dạng hình ảnh với các tùy chọn có thể tùy chỉnh.
@@ -216,11 +209,3 @@ A: Có, bằng cách thiết lập `OnlyArea` Tùy chọn trong cấu hình kế
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose cho .Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Incrustar fuentes HTML – De Excel a HTML con incrustación completa de 
 url: /es/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes HTML – Guía completa para convertir libros de Excel a HTML
 
 ¿Alguna vez te has preguntado cómo **incrustar fuentes HTML** para que tu hoja de Excel se vea exactamente igual en un navegador? No estás solo. Cuando generas HTML a partir de Excel sin incrustar los tipos de letra, el resultado suele verse irregular, sobre todo si el libro original usa fuentes personalizadas o que no son del sistema.  
@@ -265,8 +261,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

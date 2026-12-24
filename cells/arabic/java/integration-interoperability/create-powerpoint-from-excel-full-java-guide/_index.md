@@ -77,10 +77,6 @@ title: إنشاء PowerPoint من Excel – دليل Java الكامل
 url: /ar/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PowerPoint من Excel – دليل Java كامل
 
 هل تساءلت يومًا كيف **تنشئ PowerPoint من Excel** دون فتح التطبيقات يدويًا؟ لست وحدك. كثير منا يحتاج إلى تحويل جداول البيانات الغنية بالبيانات إلى عروض تقديمية جاهزة، سواءً لمراجعات المبيعات الأسبوعية أو لتحديثات سريعة لأصحاب المصلحة. الخبر السار؟ ببضع أسطر من كود Java يمكنك أتمتة العملية بالكامل—بدون نسخ‑لصق، بدون تنسيق يدوي.
@@ -282,7 +278,6 @@ public class ExcelToPowerPoint {
 
 ها أنت ذا—حل شامل من البداية إلى النهاية **لإنشاء PowerPoint من Excel** باستخدام Java. غطينا الكود الأساسي، شرحنا **كيفية تصدير بيانات Excel** كشرائح PPTX، وتناولنا المشكلات الشائعة مثل حجم الملفات الكبير والمعالجة الدفعة. الآن يمكنك أتمتة تحديثات العروض الأسبوعية، توليد عروض جاهزة للعملاء في لحظات، أو دمج هذا التحويل في خط أنابيب تقارير أكبر. تريد التعمق أكثر؟ جرّب إضافة عناوين شرائح مخصصة، دمج روابط تشعبية، أو دمج الناتج مع Aspose.Sl
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -290,8 +285,3 @@ public class ExcelToPowerPoint {
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

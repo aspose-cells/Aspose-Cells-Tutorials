@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć i stylizować skoroszyty programu Excel przy użyciu Aspose.Cells dla platformy .NET (przewodnik na rok 2023)
 
 ## Wstęp
@@ -215,11 +208,3 @@ A5: Ten [Repozytorium Aspose.Cells GitHub](https://github.com/aspose-cells) zawi
 - **Pobierać**:Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/cells/net/)
 - **Zakup**:Kup licencję lub uzyskaj wersję próbną na [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Pobieranie Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

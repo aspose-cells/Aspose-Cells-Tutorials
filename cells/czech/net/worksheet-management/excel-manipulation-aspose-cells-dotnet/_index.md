@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s excelovými listy pomocí Aspose.Cells .NET: Kopírování a přesouvání listů v rámci sešitů a mezi nimi
 
 ## Zavedení
@@ -196,12 +189,3 @@ Prozkoumejte další funkce Aspose.Cells, jako je manipulace s daty a možnosti 
 ## Zdroje
 - [Dokumentace](https://reference.aspose.com/cells/net/)
 - [Stažení](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

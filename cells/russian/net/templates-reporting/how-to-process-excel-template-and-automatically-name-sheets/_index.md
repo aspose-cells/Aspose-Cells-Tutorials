@@ -56,10 +56,6 @@ title: Как обработать шаблон Excel и автоматичес�
 url: /ru/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обрабатывать шаблон Excel и автоматически именовать листы в C#
 
 Если вам нужно **обрабатывать шаблон Excel** в .NET‑приложении, это руководство покажет надёжный способ генерировать книги и **автоматически именовать листы**. С помощью `SmartMarkerProcessor` из GroupDocs.Parser вы можете привязывать данные к шаблону, создавать листы‑детали «на лету» и поддерживать книгу в порядке без ручного переименования.
@@ -301,8 +297,3 @@ class ExcelTemplateProcessor
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 如何导出图表——完整的 PowerPoint C# 指南
 url: /zh/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出图表 – 完整的 PowerPoint C# 指南
 
 是否曾经想过 **如何导出图表** 从 PowerPoint 幻灯片而不失去后续编辑的能力？你并不是唯一有此疑问的人。在许多报告流程中，图表数据存储在 PPTX 中，一旦将文件交给他人，接收者通常需要微调某个数值或更改标签。好消息是，只需几行 C# 代码，你就可以保留可编辑性，甚至还能同时导出嵌入的 OLE 对象。
@@ -226,8 +222,3 @@ foreach (ISlide slide in presentation.Slides)
 - [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 图表转换为 SVG（分步指南）](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [如何使用 Aspose.Cells .NET 为 Excel 图表应用主题：分步指南](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

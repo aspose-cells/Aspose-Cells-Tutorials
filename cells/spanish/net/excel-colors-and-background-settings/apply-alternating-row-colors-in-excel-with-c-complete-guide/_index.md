@@ -56,10 +56,6 @@ title: Aplicar colores alternados en filas de Excel con C# – Guía completa
 url: /es/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar colores de fila alternados en Excel con C# – Guía completa
 
 ¿Alguna vez necesitaste **aplicar colores de fila alternados** cuando exportas un `DataTable` de C# a Excel? No eres el único—los desarrolladores preguntan constantemente cómo hacer que esas hojas de cálculo se vean pulidas sin tener que manipular Excel manualmente después. ¿La buena noticia? Puedes hacerlo programáticamente en solo unas pocas líneas de código.
@@ -301,8 +297,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo importar DataTable a Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Aplicar colores y fondos en Excel usando Aspose.Cells para .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automatizar colores de tema de Excel usando Aspose.Cells .NET para un formateo eficiente](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

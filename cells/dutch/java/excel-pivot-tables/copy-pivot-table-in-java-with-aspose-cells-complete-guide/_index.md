@@ -78,10 +78,6 @@ title: Draaitabel kopiëren in Java met Aspose.Cells – Complete gids
 url: /nl/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer draaitabel in Java met Aspose.Cells – Complete Gids
 
 Heb je ooit een **draaitabel moeten kopiëren** van het ene Excel‑bestand naar het andere, maar wist je niet waar te beginnen? Je bent niet de enige. In veel rapportage‑pipelines moeten we een draaitabel‑gedreven samenvatting van een master‑werkmap naar een lichtgewicht bestand verplaatsen voor distributie, en dit handmatig doen is een gedoe.  
@@ -283,17 +279,10 @@ Probeer het met je eigen bestanden, pas het bereik aan, en zie hoe de draaitabel
 
 ![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe je de bron van een Excel‑draaitabel bijwerkt met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Draaitabel‑laden optimaliseren in Java met Aspose.Cells: Een uitgebreide gids](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Excel‑draaitabelmanipulatie met Aspose.Cells Java: Een uitgebreide gids](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

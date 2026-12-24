@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Workbook에서 XAdESSignature 지원
 
 ## 소개
@@ -106,11 +100,3 @@ XAdES(XML Advanced Electronic Signatures)는 전자 문서의 무결성과 진�
 물론입니다! 무료 체험판을 받으실 수 있습니다. [여기](https://releases.aspose.com/).
 ### 더 많은 예제와 튜토리얼은 어디에서 볼 수 있나요?
 더 많은 예제와 자세한 설명서를 탐색할 수 있습니다. [Aspose.Cells 웹사이트](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

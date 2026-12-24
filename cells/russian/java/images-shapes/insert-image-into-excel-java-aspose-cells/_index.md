@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как вставить изображения в Excel с помощью Java и Aspose.Cells
 
 ## Введение
@@ -235,11 +228,3 @@ A4: Убедитесь, что пути к каталогам существую
 
 **В5: Может ли Aspose.Cells обрабатывать различные форматы изображений?**
 A5: Да, он поддерживает различные форматы, включая JPEG, PNG, BMP, GIF и другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

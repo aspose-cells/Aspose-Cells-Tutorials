@@ -68,10 +68,6 @@ title: Δημιουργία αρχείου Excel με Java – Πλήρης οδ
 url: /el/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείου Excel με Java – Οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε αρχείο Excel Java** χωρίς να παλεύετε με τα χαμηλού επιπέδου API του POI; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν πρέπει να δημιουργήσουν ένα βιβλίο εργασίας Excel, να εφαρμόσουν νέες συναρτήσεις και να το εξάγουν ως *.xlsx* σε μια ενιαία, καθαρή ροή.  
@@ -257,8 +253,3 @@ public class NewFunctionsDemo {
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML με Aspose.Cells Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Αποθήκευση αρχείου Excel Java με Aspose.Cells – Κατακτώντας την Αυτοματοποίηση Βιβλίου Εργασίας](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

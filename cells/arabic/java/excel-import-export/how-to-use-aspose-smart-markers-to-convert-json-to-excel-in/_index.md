@@ -52,10 +52,6 @@ title: كيفية استخدام العلامات الذكية Aspose لتحوي
 url: /ar/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام علامات Aspose الذكية لتحويل JSON إلى Excel في Java
 
 إذا كنت بحاجة إلى **علامات Aspose الذكية** لتحويل JSON إلى Excel، فإن هذا الدليل يوضح حلًا جاهزًا للتنفيذ. ستتعرف على كيفية كتابة JSON إلى Excel، تعبئة مصنف Excel من JSON، وإنشاء ملف بسطر واحد من الشيفرة.
@@ -261,8 +257,3 @@ license.setLicense("Aspose.Total.Java.lic");
 - [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة‑بـ‑خطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells Java والعلامات الذكية](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
 - [إتقان Aspose.Cells Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

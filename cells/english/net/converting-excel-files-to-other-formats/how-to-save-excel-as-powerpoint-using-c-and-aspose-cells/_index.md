@@ -33,10 +33,6 @@ title: How to save Excel as PowerPoint using C# and Aspose.Cells
 url: /net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save Excel as PowerPoint using C# and Aspose.Cells
 
 If you need to **save Excel as PowerPoint** in a .NET project, this guide shows you a complete, ready‑to‑run solution. You’ll see how to load an XLSX workbook, make every textbox on the sheet editable, and export the result to a PPTX file—all with just a few lines of C#.
@@ -200,17 +196,10 @@ You now know how to **save Excel as PowerPoint** with C# by loading an XLSX work
 
 Next, explore related topics such as **convert Excel to PowerPoint with Aspose.Slides**, **how to edit textboxes programmatically after conversion**, or **batch‑process multiple workbooks**. Each of these builds on the core steps covered here and can further automate your reporting workflow.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

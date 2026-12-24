@@ -47,10 +47,6 @@ title: Jak použít Aspose.Cells k výpočtu vzorců v Javě
 url: /cs/java/calculation-engine/how-to-use-aspose-cells-to-calculate-formulas-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Aspose.Cells k výpočtu vzorců v Javě
 
 Pokud potřebujete **aspose cells calculate formulas** při tvorbě Java aplikace, tento průvodce vám ukáže kompletní, spustitelný příklad. Uvidíte, jak vytvořit sešit, použít funkce `EXPAND` a `COT`, přepočítat list a **save workbook as xlsx** přímo z IDE.
@@ -215,7 +211,6 @@ Experimentujte s různými funkcemi, dynamicky rozšiřujte oblasti a integrujte
 
 ---
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -223,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Vytvořit a uložit Excel sešit Aspose Cells Java](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

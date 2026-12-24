@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में कक्षों की श्रेणी को कैसे स्थानांतरित करें
 
 ## परिचय
@@ -196,11 +189,3 @@ Aspose.Cells की अन्य विशेषताओं जैसे सू
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, अब आप अपनी परियोजनाओं में Aspose.Cells for .NET का प्रभावी ढंग से उपयोग करने में सक्षम हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

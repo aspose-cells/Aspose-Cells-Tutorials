@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 페이지 설정 기능
 
 ## 소개
@@ -82,11 +76,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트의 인쇄 영역을 설
 따라 하기 쉬운 가이드를 통해 Aspose.Cells for .NET에서 워크시트의 인쇄 품질을 구현하는 방법을 알아보세요. Excel 문서를 효율적으로 관리하는 데 적합합니다.
 ### [워크시트에 인쇄 제목 구현](./implement-print-title/)
 이 간단한 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel 워크시트에 인쇄 제목을 구현하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

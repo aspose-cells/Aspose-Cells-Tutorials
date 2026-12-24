@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 통합 문서에서 정규식 바꾸기
 
 ## 소개
@@ -136,11 +130,3 @@ Aspose.Cells는 .NET용으로 빌드되었지만, .NET Core 또는 .NET 5+를 �
 
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 방문하시면 지원을 받으실 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 도움이나 질문이 있으시면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

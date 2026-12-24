@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลง Excel เป็น MHTML ใน .NET
 
 ## การแนะนำ
@@ -119,11 +113,3 @@ Aspose.Cells มีประสิทธิภาพมาก แต่คุณ
 
 ### ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถขอใบอนุญาตชั่วคราวได้โดยไปที่ [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

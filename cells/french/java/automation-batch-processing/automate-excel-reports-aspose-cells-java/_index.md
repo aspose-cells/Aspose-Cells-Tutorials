@@ -13,12 +13,6 @@ url: /fr/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Construire un tableau de bord KPI Excel – Icônes de feu tricolore avec Aspose.Cells Java  
 
 Excel reste l'outil de référence pour les tableaux de bord KPI, mais ajouter manuellement des icônes de feu tricolore, ajuster les largeurs de colonnes et garder le fichier performant est un casse‑tête. Dans ce tutoriel, vous **construirez un tableau de bord KPI Excel** de A à Z avec Aspose.Cells for Java, en apprenant à configurer dynamiquement les largeurs de colonnes, appliquer des icônes de mise en forme conditionnelle et gérer efficacement de gros fichiers Excel. À la fin, vous disposerez d’un classeur prêt pour la production qui peut être enregistré avec une seule ligne de code Java.  
@@ -224,11 +218,3 @@ A5 : Parcourez les cellules de chaque colonne, calculez la longueur maximale d
 **Dernière mise à jour :** 2026-04-21  
 **Testé avec :** Aspose.Cells Java 25.3  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controllo dell'accesso ai file
-
 
 ## Introduzione all'audit dell'accesso ai file
 
@@ -135,11 +128,3 @@ Sì, puoi personalizzare il formato e la destinazione del registro modificando `
 ### Quali altre azioni posso registrare oltre all'apertura e al salvataggio dei file?
 
 Puoi estendere il `ExcelFileManager` classe per registrare altre azioni quali modifica, eliminazione o condivisione di file, a seconda dei requisiti dell'applicazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: كيفية استخدام WRAPCOLS في C# وحفظ المصنف كملف
 url: /ar/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS في C# وحفظ المصنف كملف XLSX
 
 إذا كنت بحاجة إلى **كيفية استخدام WRAPCOLS** لإعادة تنظيم البيانات في ملف Excel، فإن هذا الدليل يوضح لك حلاً كاملاً وقابلاً للتنفيذ. سترى **مثالًا على excel wrapcols**، وتتعلم كيفية **تقسيم النطاق إلى صفوف** باستخدام WRAPROWS، وتختتم بـ **حفظ المصنف كملف XLSX**—كل ذلك يتم **برمجيًا**.
@@ -221,7 +217,6 @@ workbook.Save("output.csv", SaveFormat.Csv);   // Export to CSV
 
 برمجة سعيدة، واستمتع بأتمتة عمليات Excel الخاصة بك!
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -229,8 +224,3 @@ workbook.Save("output.csv", SaveFormat.Csv);   // Export to CSV
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hình ảnh & Hình dạng trong Excel
 Các thành phần trực quan chuyển đổi các tài liệu Excel từ kho dữ liệu đơn thuần thành các bài thuyết trình hấp dẫn, nhiều thông tin. Aspose.Cells for .NET cung cấp cho các nhà phát triển các API mạnh mẽ, linh hoạt để tạo, sửa đổi và quản lý hình ảnh, biểu đồ, SmartArt và các thành phần đồ họa khác theo chương trình. Cho dù bạn đang tạo báo cáo, tạo bảng thông tin tương tác hay tăng cường trực quan hóa dữ liệu, các hướng dẫn này sẽ hướng dẫn bạn thông qua các kỹ thuật thao tác hình ảnh và hình dạng nâng cao. Từ việc thêm hình minh họa tùy chỉnh đến áp dụng các hiệu ứng tạo kiểu và kết xuất tinh vi, bạn sẽ học cách tận dụng Aspose.Cells để tạo các bảng tính chuyên nghiệp, hấp dẫn về mặt trực quan với nỗ lực mã hóa tối thiểu.
     
-
 ## Hướng dẫn về Hình ảnh & Hình dạng
 
 ### [Cách thêm hình vòng cung trong Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Tìm hiểu cách cải thiện tài liệu Excel của bạn bằng cách xếp
 
 ### [Cách tự động cập nhật văn bản SmartArt trong Excel bằng Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 Tìm hiểu cách tự động cập nhật văn bản SmartArt trong sổ làm việc Excel bằng Aspose.Cells cho .NET, tiết kiệm thời gian và giảm lỗi.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

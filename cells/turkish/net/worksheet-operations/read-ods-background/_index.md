@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS Arka Plan Görselini Oku
 
 ## giriiş
@@ -98,11 +92,3 @@ Evet, daha fazla resim çıkarmak için birden fazla çalışma sayfası ve ilgi
 Kesinlikle! Aspose.Cells XLS, XLSX, CSV ve daha fazlası gibi çok sayıda formatı destekler.
 ### Sıkışırsam nereden yardım alabilirim?
 Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve geliştiricilerden yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: كيفية تصدير ورقة العمل إلى CSV بدقة في جاف
 url: /ar/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير ورقة العمل إلى CSV مع الدقة في Java
 
 إذا كنت بحاجة إلى **export worksheet to CSV** مع التحكم في عدد الأرقام ذات الدلالة، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك باستخدام Aspose.Cells for Java. ستتعلم كيفية تحميل ملف Excel، ضبط الدقة المطلوبة، و **save workbook as CSV** في بضع خطوات بسيطة.
@@ -223,8 +219,3 @@ workbook.save("largeFile.csv", SaveFormat.CSV, exportOptions);
 - [كيفية تحميل وحفظ Excel كـ CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [كيفية تصدير CSV باستخدام Java – ضبط الأرقام ذات الدلالة وتصدير نطاق إلى CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [تقليم وحفظ ملفات Excel كـ CSV باستخدام Aspose.Cells في Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

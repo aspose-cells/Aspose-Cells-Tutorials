@@ -54,12 +54,6 @@ url: /pt/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editar Hiperlinks do Excel Java – Processar Vários Arquivos
 
 Quando você precisa **editar hiperlinks do Excel Java** em um lote de pastas de trabalho, fazê‑lo manualmente é propenso a erros e consome tempo. Seja migrando um site corporativo, corrigindo URLs desatualizados ou limpando links quebrados após uma migração de dados, o Aspose.Cells for Java permite que você carregue programaticamente objetos de pasta de trabalho Excel Java, modifique URLs de hiperlinks e remova com segurança links Excel quebrados — tudo em uma única execução automatizada. Este guia orienta você por todo o fluxo de trabalho, desde a configuração do projeto até a gravação dos arquivos atualizados.
@@ -273,17 +267,8 @@ A: Verifique regularmente o status da sua assinatura no painel da Aspose e renov
 **Testado com:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Domine Aspose.Cells para Java: Carregar e Modificar Pastas de Trabalho Excel com Eficiência](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Dominar Aspose.Cells para Java: Carregar e Salvar Arquivos Excel com Eficiência](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Extrair URL do Excel com Aspose.Cells para Java – Carregar Conexões de Dados](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

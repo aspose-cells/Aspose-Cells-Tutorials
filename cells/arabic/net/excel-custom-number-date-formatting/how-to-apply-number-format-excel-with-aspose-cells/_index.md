@@ -35,10 +35,6 @@ title: كيفية تطبيق تنسيق الأرقام في Excel باستخدا
 url: /ar/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق تنسيق الأرقام في Excel باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **apply number format excel** أثناء تحميل البيانات من `DataTable`، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم أيضًا كيفية **set date format excel**، **set currency format excel**، و **preserve header row excel** أثناء الاستيراد، بحيث يبدو ورقة العمل الناتجة احترافية دون معالجة إضافية.
@@ -223,8 +219,3 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 - [تطبيق تنسيق الأرقام في Excel – دليل خطوة بخطوة لتنسيق الأعمدة](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [إنشاء مصنف Excel C# – تطبيق تنسيق العملة واستيراد DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [تعيين تنسيق التاريخ في Excel باستخدام C# – دليل كامل لتنسيق الاستيراد](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

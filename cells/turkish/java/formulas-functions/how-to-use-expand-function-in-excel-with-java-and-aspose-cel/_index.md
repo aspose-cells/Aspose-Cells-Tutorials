@@ -35,10 +35,6 @@ title: How to use expand function in Excel with Java and Aspose.Cells
 url: /tr/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de expand işlevini Java ve Aspose.Cells ile nasıl kullanılır
 
 Java'dan elektronik tablolar oluştururken **Excel'de expand işlevini kullanmanız** gerekiyorsa, bu kılavuz size tam adımları gösterir. Bir çalışma kitabı oluşturmayı, bir `EXPAND` dinamik‑dizi formülü eklemeyi, hesaplamayı zorlamayı ve sonucu okumayı—hepsi Aspose.Cells for Java ile—göreceksiniz.
@@ -198,8 +194,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Java ile Excel'de Dizi Genişletme – Adım Adım Kılavuz](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Java'da Dinamik Dizi Formülleri: Excel Çalışma Kitabı Oluşturma ve Tüm Formülleri Hesaplama](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [Java Excel Çalışma Kitabında SEQUENCE Kullanımı – Adım Adım Kılavuz](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

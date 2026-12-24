@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpečení v Excelu
 
 ## Zavedení
@@ -35,18 +29,9 @@ Váš sešit může obsahovat citlivé informace a je naprosto rozumné ho chtí
 
 Závěrem, milí kolegové nadšenci do Excelu, svět Aspose.Cells pro .NET je plný potenciálu, který čeká na odemčení. Naše pečlivě vytvořené tutoriály jsou vaším klíčem k zvládnutí těchto nástrojů. Přeji vám příjemné učení a nezapomeňte se podívat na odkazy s podrobnějšími pokyny!
 
-
 ## Návody 
 | Název | Popis |
 | --- | --- |
 | [Nastavení pokročilé ochrany pro excelový list](./advanced-protection-settings-for-excel-worksheet/) Zabezpečte svá data v Excelu pomocí pokročilého nastavení ochrany pomocí Aspose.Cells pro .NET! Naučte se v tomto komplexním tutoriálu krok za krokem implementovat ovládací prvky. |  
 | [Zamknout buňku v listu aplikace Excel](./lock-cell-in-excel-worksheet/) | Naučte se uzamknout buňky v listech aplikace Excel pomocí Aspose.Cells pro .NET. Snadný podrobný návod pro bezpečnou správu dat. |  
 | [Zadání autora při ochraně sešitu aplikace Excel proti zápisu](./specify-author-while-write-protecting-excel-workbook/) | V tomto podrobném návodu se dozvíte, jak chránit sešit aplikace Excel proti zápisu a zároveň zadávat autora pomocí Aspose.Cells pro .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Sayfa Düzeni için Excel Çalışma Kitaplarını Örnekleme ve Yapılandırma
 
 ## giriiş
@@ -203,11 +196,3 @@ Becerilerinizi daha da geliştirmek için Aspose.Cells kütüphanesinin formül 
 - **İndirmek:** En son sürümü şu adresten edinin: [Aspose'un indirme sayfası](https://releases.aspose.com/cells/java/).
 - **Satın almak:** Lisansları doğrudan şu şekilde edinin: [Aspose'un satın alma portalı](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme:** Ücretsiz denemeyle özellikleri test edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

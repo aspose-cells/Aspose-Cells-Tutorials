@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ustalaşma: Kimliğe Göre Özel XML Parçalarını Seçme
 
 ## giriiş
@@ -200,11 +193,3 @@ Daha fazla öğrenme ve destek için şu kaynakları inceleyin:
 - **Destek Forumu**: Sohbete katılın [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'te ustalaşma yolculuğunuza çıkın ve Excel veri yönetiminde yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

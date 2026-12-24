@@ -59,10 +59,6 @@ title: كيفية تصدير جداول Pivot كصور باستخدام Aspose.C
 url: /ar/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير جداول المحور كصور باستخدام Aspose.Cells في C#
 
 إذا كنت بحاجة إلى **how to export pivot** البيانات إلى صورة محمولة، فإن Aspose.Cells يجعل العملية بسيطة. يوضح هذا الدليل بالضبط كيفية تصدير جداول المحور كملفات PNG، بحيث يمكنك تضمينها في التقارير أو رسائل البريد الإلكتروني أو الوثائق دون الحاجة إلى Excel على الجهاز المستهدف.
@@ -211,8 +207,3 @@ class PivotExportDemo
 - [كيفية تصدير جدول محوري إلى PNG في C# – دليل خطوة بخطوة](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [تصدير جدول محوري كصورة باستخدام C# – دليل كامل](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [تحديث جدول محوري في Excel باستخدام C# – تصدير كصورة PNG](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Excel-fájl létrehozása programozottan C#‑val – Lépésről‑lép�
 url: /hu/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-fájl programozott létrehozása C#‑val – Teljes útmutató
 
 Valaha szükséged volt **create Excel file programmatically**‑ra, de nem tudtad, hol kezdjed? Nem vagy egyedül. Akár jelentéskészítő motorral dolgozol, adatokat exportálsz egy web API‑ból, vagy csak egy napi táblázatot automatizálsz, ennek a feladatnak az elsajátítása órákat takaríthat meg a kézi munkában.
@@ -211,8 +207,3 @@ Most már tudod, hogyan **create Excel file programmatically** C#‑ban, hogyan 
 Nyugodtan kísérletezz – cseréld ki a szöveget, módosítsd a cellacímét, vagy próbálj ki más mentési formátumot (CSV, PDF, stb.). Az alapminta ugyanaz marad, és az Aspose.Cells segítségével egy erőteljes eszköztárad van a kezedben.
 
 Boldog kódolást, és legyenek a táblázataid mindig rendezettek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

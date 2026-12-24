@@ -49,10 +49,6 @@ title: Cách xuất PPTX từ Excel – Hướng dẫn Java đầy đủ
 url: /vi/java/excel-import-export/how-to-export-pptx-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất PPTX từ Excel – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách xuất pptx** trực tiếp từ một workbook Excel mà không mất khả năng chỉnh sửa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần chuyển bảng tính thành các slide trình chiếu ngay lập tức, đặc biệt khi biểu đồ và hình dạng phải vẫn có thể chỉnh sửa. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế sử dụng Aspose.Cells và Aspose.Slides, cho bạn thấy chính xác **cách xuất pptx** đồng thời bảo tồn bố cục gốc.
@@ -258,8 +254,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Xuất vùng in Excel sang HTML với Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cách tạo biểu đồ Excel với đường xu hướng và xuất sang hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

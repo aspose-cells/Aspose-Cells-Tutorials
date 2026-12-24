@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออก Excel ไปยัง HTML พร้อมคอลัมน์ที่ปรับขนาดได้โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -209,11 +202,3 @@ public class ExcelToHtmlConverter {
 - **สนับสนุน**: https://forum.aspose.com/c/cells/9
 
 เริ่มต้นการเดินทางของคุณในการเชี่ยวชาญการจัดการไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java และปรับปรุงการนำเสนอข้อมูลของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

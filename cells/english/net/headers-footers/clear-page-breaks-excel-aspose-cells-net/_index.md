@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Clear Page Breaks in Excel Using Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -154,11 +147,3 @@ We encourage you to try this solution and explore Aspose.Cells's extensive capab
 - **Support Forum:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By leveraging Aspose.Cells for .NET, enhance your Excel file management and ensure seamless data presentation in your projects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

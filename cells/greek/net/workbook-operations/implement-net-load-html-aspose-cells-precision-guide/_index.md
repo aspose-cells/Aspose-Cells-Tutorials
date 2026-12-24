@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να φορτώσετε HTML στο Excel με το Aspose.Cells για .NET: Οδηγός ακριβούς διαμόρφωσης
 
 ## Εισαγωγή
@@ -167,12 +160,3 @@ HtmlLoadOptions loadOptions = new HtmlLoadOptions(LoadFormat.Html);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Τώρα που είστε εξοπλισμένοι με τις γνώσεις, δοκιμάστε να εφαρμόσετε αυτές τις λύσεις στα έργα σας και να ζήσετε απρόσκοπτες μετατροπές από HTML σε Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

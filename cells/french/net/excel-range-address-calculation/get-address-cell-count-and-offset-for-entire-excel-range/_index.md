@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir l'adresse, le nombre de cellules et le décalage pour toute la plage Excel
 
 ## Introduction
@@ -130,11 +124,3 @@ Oui, il existe des bibliothèques alternatives, telles que EPPlus et ClosedXML, 
 Vous pouvez vérifier le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides détaillés et des références API.
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?  
 Pour obtenir de l'aide et des questions, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) où vous pouvez trouver de l'aide de la communauté et de l'équipe de support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

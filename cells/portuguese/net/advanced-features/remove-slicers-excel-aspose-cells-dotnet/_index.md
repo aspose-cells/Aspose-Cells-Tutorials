@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Remova segmentações de arquivos do Excel com eficiência usando Aspose.Cells para .NET
 
 ## Introdução
@@ -167,11 +160,3 @@ Explore outros recursos do Aspose.Cells, como a criação de gráficos dinâmico
 - **Teste grátis**: [Obtenha um teste gratuito](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

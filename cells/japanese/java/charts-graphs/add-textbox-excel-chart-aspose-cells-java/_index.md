@@ -13,12 +13,6 @@ url: /ja/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java を使用して Excel チャートにテキストボックスを追加する方法
 
 ## はじめに
@@ -244,10 +238,3 @@ A: 公式 Aspose.Cells ドキュメントとサンプルリポジトリには、
 **最終更新日:** 2026-04-05  
 **テスト環境:** Aspose.Cells Java 25.3  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

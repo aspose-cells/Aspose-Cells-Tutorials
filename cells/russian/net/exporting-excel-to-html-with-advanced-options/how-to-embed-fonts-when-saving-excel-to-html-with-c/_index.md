@@ -72,10 +72,6 @@ title: Как встроить шрифты при сохранении Excel в
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как внедрять шрифты при сохранении Excel в HTML с помощью C#
 
 Как внедрять шрифты при сохранении рабочей книги Excel в HTML — это распространённая потребность для сохранения точного внешнего вида ваших таблиц во всех браузерах. Если вам нужно экспортировать Excel в HTML, сохранив оригинальные шрифты, это руководство покажет готовое решение, готовое к запуску.
@@ -279,8 +275,3 @@ class Program
 - [How to embed fonts when exporting Excel to HTML with C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [How to embed fonts when exporting Excel to HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [How to use wrapcols and embed fonts saving Excel to HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

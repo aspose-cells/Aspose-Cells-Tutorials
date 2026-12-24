@@ -34,10 +34,6 @@ title: Vytvořit Excel sešit s podmíněným formátováním data v Pythonu
 url: /cs/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Pythonu s podmíněným formátováním podle data
 
 Pokud potřebujete **create Excel workbook Python** a automaticky zvýraznit buňky, které odpovídají konkrétnímu datu, tento tutoriál vám přesně ukáže, jak na to. Naučíte se použít **conditional formatting based on date**, aby se včerejší data rozsvítila růžově, pomocí knihovny Aspose.Cells.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET | průvodce krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Automatizace Excelu: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية إجبار حساب الصيغ في Java باستخدام Aspo
 url: /ar/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إجبار حساب الصيغ في Java باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **إجبار حساب الصيغ** في مصنف Java، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم **تعيين صيغة الخلية**، استدعاء دالة **EXPAND**، و**كتابة ملف Excel باستخدام Java** باستخدام Aspose.Cells في بضع خطوات فقط.
@@ -179,8 +175,3 @@ public class ExpandDemo {
 - [Master Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

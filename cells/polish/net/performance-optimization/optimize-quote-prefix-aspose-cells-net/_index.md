@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja prefiksu cytatu w arkuszach kalkulacyjnych .NET przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -174,11 +167,3 @@ Rozważ eksperymentowanie z innymi właściwościami stylu i zbadaj możliwości
 - [Uzyskaj bezpłatną licencję próbną](https://releases.aspose.com/cells/net/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

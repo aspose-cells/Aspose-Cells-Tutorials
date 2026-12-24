@@ -72,10 +72,6 @@ title: Java에서 범위를 복사하고 피벗 테이블을 보존하는 방법
 url: /ko/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 범위를 복사하고 피벗 테이블을 보존하는 방법
 
 피벗 테이블을 포함하는 **how to copy range**가 필요하다면, 이 가이드는 피벗을 온전하게 유지하는 신뢰할 수 있는 방법을 보여줍니다. 많은 개발자들이 데이터를 내보낼 때 피벗이 사라지는 문제에 직면하지만, 아래 접근 방식은 **copy pivot table** 데이터를 기능을 손상시키지 않고 복사할 수 있게 해줍니다. 이 튜토리얼을 마치면 **preserve pivot table** 구조를 유지하고, **export pivot table** 파일을 만들며, 다양한 시나리오에서 **how to preserve pivot**를 이해할 수 있게 됩니다.
@@ -264,8 +260,3 @@ Pivot table copied successfully. File saved as DestWithPivot.xlsx
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

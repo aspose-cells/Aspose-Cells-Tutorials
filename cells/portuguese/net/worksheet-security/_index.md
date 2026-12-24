@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Segurança de planilha
 
 ## Introdução
@@ -78,11 +72,3 @@ Aprenda a bloquear células no Excel usando o Aspose.Cells para .NET com este gu
 Aprenda a bloquear a linha de cabeçalho de uma planilha Excel usando Aspose.Cells para .NET com C# passo a passo.
 ### [Especifique o autor ao proteger a pasta de trabalho contra gravação usando Aspose.Cells](./specify-author-write-protect-workbook/)
 Aprenda como especificar um autor ao proteger contra gravação uma pasta de trabalho do Excel usando o Aspose.Cells para .NET neste tutorial passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập trang Excel
 
 ## Giới thiệu
@@ -60,7 +54,6 @@ Hãy đối mặt với sự thật—không ai muốn phải xử lý các thi�
 
 Với rất nhiều hướng dẫn trong tầm tay, việc thành thạo Aspose.Cells cho .NET không phải là một nhiệm vụ khó khăn. Mỗi hướng dẫn được thiết kế để cung cấp sự rõ ràng và các giải pháp thực hành giúp nâng cao kỹ năng quản lý bảng tính của bạn. Từ cài đặt in đến kích thước trang, mỗi hướng dẫn đưa bạn đến gần hơn với việc trở thành chuyên gia Excel. Vậy, bạn đã sẵn sàng để nâng cấp bảng tính của mình chưa? Hãy bắt đầu khám phá các hướng dẫn của chúng tôi ngay hôm nay và mở khóa tiềm năng quản lý dữ liệu của bạn! 
 
-
 ## Hướng dẫn 
 | Tiêu đề | Mô tả |
 | --- | --- |
@@ -82,11 +75,3 @@ Với rất nhiều hướng dẫn trong tầm tay, việc thành thạo Aspose.
 | [Thiết lập chất lượng in Excel](./set-excel-print-quality/) Tìm hiểu cách thiết lập chất lượng in Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước của chúng tôi. Các kỹ thuật mã hóa đơn giản để có kết quả in tốt hơn. |  
 | [Đặt Tiêu đề In Excel](./set-excel-print-title/) | Học cách thiết lập tiêu đề in Excel hiệu quả bằng Aspose.Cells cho .NET. Đơn giản hóa quy trình in của bạn với hướng dẫn từng bước của chúng tôi. |  
 | [Đặt hệ số tỷ lệ Excel](./set-excel-scaling-factor/) | Học cách dễ dàng thao tác các tệp Excel và tùy chỉnh hệ số tỷ lệ bằng Aspose.Cells cho .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Memasukkan dan Menghapus Baris Excel Secara Efisien
 
 ## Bevezetés
@@ -167,11 +160,3 @@ Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari fitur lain yang
 - **Licenc vásárlása:** Untuk penggunaan komersial, pertimbangkan untuk membeli lisensi [itt](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc:** Mulailah dengan uji coba gratis atau minta lisensi sementara [itt](https://releases.aspose.com/cells/net/) és [itt](https://purchase.aspose.com/temporary-license/), rendre.
 - **Támogatás:** Untuk bantuan, kunjungi forum Aspose di [Aspose támogatás](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

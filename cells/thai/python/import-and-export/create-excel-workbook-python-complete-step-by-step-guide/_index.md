@@ -54,10 +54,6 @@ title: สร้างสมุดงาน Excel ด้วย Python – คู
 url: /th/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook Python – คู่มือขั้นตอนเต็ม
 
 ต้องการ **create Excel workbook python** หรือไม่? ในบทแนะนำนี้เราจะเดินผ่านการสร้าง workbook ตั้งแต่ต้น, **add formula to cell**, **concatenate a range with commas**, **calculate workbook formulas**, และสุดท้าย **read cell value python**.  
@@ -251,8 +247,3 @@ python excel_textjoin.py
 - [Excel Automation: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการดำเนินการ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel Automation สร้าง Workbook เพิ่ม Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

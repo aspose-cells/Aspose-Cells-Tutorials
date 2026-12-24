@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Rotate Text with Shapes in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -143,11 +136,3 @@ A: Visit [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/) f
 - **Support**: For any queries, visit the support forum at [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Embark on enhancing your Excel documents today by leveraging Aspose.Cells for .NET and discover new possibilities in data presentation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

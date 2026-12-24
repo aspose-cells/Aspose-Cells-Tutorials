@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Trình xử lý sự kiện DrawObject tùy chỉnh trong Aspose.Cells .NET
 
 Cải thiện khả năng hiển thị tài liệu Excel của bạn bằng cách triển khai Trình xử lý sự kiện DrawObject tùy chỉnh trong Aspose.Cells cho .NET. Hướng dẫn này hướng dẫn bạn cách tạo trình xử lý tùy chỉnh để xử lý và tùy chỉnh các thao tác vẽ, tập trung vào ô và hình ảnh.
@@ -170,11 +163,3 @@ A: Sửa đổi `Draw` phương pháp ghi thông tin vào tệp hoặc cơ chế
 - [Nhận bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

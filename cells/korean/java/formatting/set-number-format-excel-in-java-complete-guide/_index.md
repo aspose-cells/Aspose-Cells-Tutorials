@@ -51,10 +51,6 @@ title: Java에서 Excel 숫자 형식 설정 – 완전 가이드
 url: /ko/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Number Format Excel in Java – Complete Guide
 
 Java 프로그램에서 **set number format Excel**을 설정하는 방법을 고민해 본 적 있나요? 머리카락이 빠질 정도로 복잡하지도 않습니다. 재무 보고서를 만들든, 센서 로그를 내보내든, *.xlsx* 파일에 큰 숫자를 깔끔하게 표시하는 것은 필수 스킬입니다.
@@ -264,17 +260,10 @@ Java에서 **set number format excel**을 구현하는 모든 과정을 살펴�
 
 *Image illustrating the workflow (alt text: “set number format excel workflow diagram showing Java code, scientific notation, and export to xlsx”)*
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 확장하거나 변형하는 내용으로, 완전한 코드 예제와 단계별 설명을 제공합니다.
 
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

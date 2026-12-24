@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: การหมุนข้อความด้วยรูปร่างใน Excel
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ wb.save(outDir + "/outputRotateTextWithShapeInsideWorksheet.xlsx");
 - ใบอนุญาตชั่วคราว: [ใบอนุญาต Aspose](https://purchase.aspose.com/temporary-license/)
 
 ลองทดลองใช้เทคนิคเหล่านี้ และยกระดับการจัดการเอกสาร Excel ของคุณไปสู่อีกระดับด้วยการใช้ Aspose.Cells สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

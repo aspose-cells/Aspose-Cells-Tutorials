@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Формат отображения данных сводной таблицы Ранжирование в .NET
 
 ## Введение
@@ -107,11 +101,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Вы можете обратиться к всеобъемлющему [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения подробных инструкций и ссылок на API.
 ### Что делать, если у меня возникнут проблемы?
 Если у вас возникнут какие-либо проблемы, не стесняйтесь обращаться к сообществу и поддержке на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

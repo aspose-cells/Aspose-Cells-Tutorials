@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí uživatelských vlastností v sešitech Aspose.Cells.NET
 
 V dnešním světě založeném na datech je schopnost přizpůsobovat a efektivně spravovat sešity aplikace Excel klíčová jak pro firmy, tak pro vývojáře. Ať už chcete vylepšit organizaci dat nebo přidat do tabulek specifická metadata, zvládnutí vlastních vlastností v sešitech .NET pomocí Aspose.Cells může být zásadní. V tomto tutoriálu vás provedeme přidáním jednoduchých vlastních vlastností a vlastností typu DateTime do sešitu aplikace Excel pomocí Aspose.Cells pro .NET.
@@ -186,11 +179,3 @@ Vyzkoušejte implementovat tato řešení ještě dnes a zefektivnit tak své pr
 - **Podpora**: [Připojte se k fóru Aspose](https://forum.aspose.com/c/cells/9)
 
 Neváhejte si prohlédnout tyto zdroje, kde najdete pokročilejší témata a podporu komunity. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

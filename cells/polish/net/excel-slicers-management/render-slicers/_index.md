@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderuj Slicers w Aspose.Cells .NET
 
 ## Wstęp
@@ -104,11 +98,3 @@ Tak! Możesz zacząć od bezpłatnego okresu próbnego dostępnego [Tutaj](https
 Tak, możesz ustawić obszar wydruku na zakres obejmujący wiele fragmentatorów i renderować je razem.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?  
 Możesz uzyskać wsparcie społeczności na [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie ekstrakcji danych: korzystanie z Aspose.Cells dla .NET w celu pobierania danych z komórek programu Excel
 
 ## Wstęp
@@ -190,12 +183,3 @@ A: Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) oraz 
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

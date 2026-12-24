@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entfernen Sie Bereiche in Excel mit Aspose.Cells für .NET (C#-Handbuch)
 
 ## Einführung
@@ -173,12 +166,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET Bereic
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit den Funktionen von Aspose.Cells für .NET können Sie die Handhabung Ihrer Excel-Dateien auf ein neues Niveau heben. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

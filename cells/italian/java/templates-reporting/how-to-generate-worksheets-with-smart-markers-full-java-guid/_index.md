@@ -52,10 +52,6 @@ title: Come generare fogli di lavoro con Smart Markers – Guida completa Java
 url: /it/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come generare fogli di lavoro con Smart Markers – Guida completa Java
 
 Ti sei mai chiesto **come generare fogli di lavoro** automaticamente da un unico modello Excel? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di un foglio separato per ogni elemento di un elenco—pensa a report dei dipendenti, estratti conto mensili o cataloghi di prodotti. La buona notizia? I smart markers ti permettono di farlo con poche righe di codice.
@@ -227,8 +223,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come automatizzare gli Smart Markers di Excel con Aspose.Cells per Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Come aggiungere fogli di lavoro in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Come convertire Excel in PDF in Java usando Aspose.Cells: Guida passo‑passo](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

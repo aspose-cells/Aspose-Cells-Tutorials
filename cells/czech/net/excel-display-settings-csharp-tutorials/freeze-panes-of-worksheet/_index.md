@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmrazit panely listu
 
 ## Zavedení
@@ -146,11 +140,3 @@ Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.
 
 ### Mohu používat Aspose.Cells na různých platformách?
 Aspose.Cells pro .NET je navržen pro práci s .NET Framework, .NET Core a .NET Standard, takže je všestranný pro různé aplikace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

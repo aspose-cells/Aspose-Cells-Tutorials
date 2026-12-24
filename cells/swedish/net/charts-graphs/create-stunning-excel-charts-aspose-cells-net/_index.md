@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande av Excel-diagram med Aspose.Cells för .NET
 
 ## Introduktion
@@ -219,11 +212,3 @@ klass Arbetsbok Spara {
 3. **Akademisk forskning**Presentera forskningsresultat effektivt med hjälp av anpassade diagram i akademiska artiklar eller presentationer.
 
 4. **Finansiell prognos**Utveckla finansiella modeller med dynamiska diagram för att förutsäga framtida trender och resultat för bättre strategisk planering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otevřít soubory SpreadsheetML pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -146,12 +139,3 @@ A5: Zkontrolujte [Dokumentace Aspose](https://reference.aspose.com/cells/java/) 
 - **Bezplatná zkušební verze**: [Začněte svou bezplatnou zkušební verzi ještě dnes](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Získejte zde svůj dočasný řidičský průkaz](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Ptejte se a sdílejte znalosti](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

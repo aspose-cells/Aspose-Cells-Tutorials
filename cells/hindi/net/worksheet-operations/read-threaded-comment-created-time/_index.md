@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में थ्रेडेड टिप्पणियों का निर्माण समय पढ़ें
 
 ## परिचय
@@ -92,11 +86,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 बिल्कुल! आप सेल संदर्भ को संशोधित कर सकते हैं `GetThreadedComments` किसी भी सेल से टिप्पणियों तक पहुंचने की विधि।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 सहायता के लिए आप यहां जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

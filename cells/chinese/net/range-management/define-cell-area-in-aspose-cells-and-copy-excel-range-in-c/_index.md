@@ -45,10 +45,6 @@ title: 在 Aspose.Cells 中定义单元格区域并在 C# 中复制 Excel 区域
 url: /zh/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中定义单元格区域并在 C# 中复制 Excel 区域
 
 如果您需要 **define cell area** 用于一个范围，然后在同一工作表上复制该范围，本指南将向您展示如何使用 Aspose.Cells for .NET 完成此操作。无论是移动透视表驱动的报表还是复制数据块，您只需几个步骤即可掌握完整流程。
@@ -204,7 +200,6 @@ class Program
 
 祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术密切相关的主题，每篇资源都提供了完整的代码示例和逐步解释，帮助您掌握更多 API 功能并在项目中探索替代实现方案。
@@ -212,8 +207,3 @@ class Program
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

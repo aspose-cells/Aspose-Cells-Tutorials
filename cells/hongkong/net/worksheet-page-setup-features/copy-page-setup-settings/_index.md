@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將頁面設定從來源工作表複製到目標工作表
 
 ## 介紹
@@ -92,11 +86,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，用於管理 Excel 文件
 是的，如果您想測試 Aspose.Cells 的全部功能，您可以申請 [臨時執照](https://purchase.aspose.com/temporary-license/) 在限定時間內使用圖書館。
 ### 我可以自訂我的頁面設定選項嗎？
 絕對地！ Aspose.Cells 提供了多種自訂頁面設定的選項 - 包括邊距、頁首、頁尾等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

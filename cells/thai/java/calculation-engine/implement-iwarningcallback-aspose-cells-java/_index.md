@@ -76,10 +76,6 @@ url: /th/java/calculation-engine/implement-iwarningcallback-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจัดการคำเตือนด้วย IWarningCallback ใน Aspose.Cells Java
 
 ## บทนำ
@@ -265,11 +261,3 @@ A: สำรวจ [Aspose.Cells Java Documentation](https://reference.aspose.co
 - [Aspose.Cells Java: คู่มือเครื่องมือคำนวณแบบกำหนดเอง](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [ควบคุมโหมดการคำนวณด้วยตนเองใน Aspose.Cells Java](/cells/java/calculation-engine/aspose-cells-java-manual-calculation-mode/)
 - [เชี่ยวชาญ Aspose.Cells Java: วิธีหยุดการคำนวณสูตรใน Excel Workbook](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

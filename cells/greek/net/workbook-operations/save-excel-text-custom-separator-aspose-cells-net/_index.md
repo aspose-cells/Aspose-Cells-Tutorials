@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποθηκεύσετε ένα αρχείο Excel ως αρχείο κειμένου με προσαρμοσμένο διαχωριστικό χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -181,11 +174,3 @@ wb.Save(outputFilePath, options);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αξιοποιώντας το Aspose.Cells για .NET, μπορείτε να διαχειρίζεστε αποτελεσματικά δεδομένα Excel και να τα ενσωματώνετε απρόσκοπτα στις εφαρμογές σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Sayfalarını JPEG Görüntülerine Dönüştürme
 
 Günümüzün hızlı dünyasında, Excel sayfalarını resimlere verimli bir şekilde dönüştürmek iş akışlarını kolaylaştırabilir ve sunumları iyileştirebilir. Bu eğitim, dosya düzenleme görevlerini basitleştiren güçlü bir kitaplık olan Aspose.Cells for .NET'i kullanarak Excel çalışma sayfalarını JPEG resimlerine dönüştürmenize rehberlik edecektir.
@@ -148,11 +141,3 @@ Sonraki adımlar, farklı işleme seçenekleriyle denemeler yapmak ve Aspose.Cel
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: كيفية تكرار ورقة العمل والحفاظ على الجد�
 url: /ar/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكرار ورقة العمل والحفاظ على جداول Pivot في Java
 
 تكرار ورقة العمل مع الحفاظ على جدول Pivot الخاص بها هو حاجة متكررة عند أتمتة تقارير Excel. يوضح هذا الدليل كيفية نسخ Pivot إلى مصنف جديد باستخدام Aspose.Cells for Java، كما يغطي كيفية الحفاظ على Pivot عند إنشاء مصنف من ورقة.
@@ -179,8 +175,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 فيما يلي البرنامج الكامل الذي يدمج جميع الخطوات التي نوقشت. احفظه كملف `CopyPivotTable.java`، عدّل مسارات الملفات، وشغّله باستخدام بيئة التطوير المفضلة لديك أو عبر `javac`/`java`.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 تغطي الدروس التالية مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -188,8 +182,3 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 - [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [كيفية تنفيذ مقاطع التصفية (Slicers) في جداول Pivot باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

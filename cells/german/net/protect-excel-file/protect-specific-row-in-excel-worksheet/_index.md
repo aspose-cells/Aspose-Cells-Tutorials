@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestimmte Zeile im Excel-Arbeitsblatt schützen
 
 ## Einführung
@@ -158,11 +152,3 @@ Nein, Aspose.Cells ist eine .NET-Bibliothek und kann nach der Installation offli
 
 ### Wo erhalte ich Support für Aspose.Cells?  
 Für Anfragen oder Unterstützung können Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

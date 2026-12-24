@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้สไตล์กับเซลล์ Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -204,12 +197,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์และให้ข้อมูล ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa alternativet för rapportfiltersidor i .NET
 
 ## Introduktion
@@ -110,11 +104,3 @@ Ja, du kan prova Aspose.Cells med en gratis provperiod. Hitta det [här](https:/
 Du kan få stöd genom [Aspose supportforum](https://forum.aspose.com/c/cells/9).
 ### Var kan jag köpa Aspose.Cells?
 Du kan köpa en licens direkt på deras [webbplats](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

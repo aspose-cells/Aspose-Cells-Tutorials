@@ -48,10 +48,6 @@ title: Aspose Cells GridJs 教程 – 使用惰性加载将 Excel 数据导出�
 url: /zh/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells GridJs 教程 – 使用惰性加载导出 Excel 数据 JSON
 
 是否曾想过如何在不让浏览器卡死的情况下，从庞大的电子表格 **导出 Excel 数据 JSON**？在本 Aspose Cells GridJs 教程中，我们将一步步演示一个完整、可直接运行的方案，使用惰性加载 **导出工作表为 JSON**，仅在需要时按需获取所需的行。
@@ -254,7 +250,6 @@ grid_options.ExportFormulas = True
 
 准备好迈出下一步了吗？尝试添加列排序、自定义单元格渲染器，甚至服务器端过滤，让你的 GridJs 网格真正交互式。如果遇到问题，欢迎在下方留言；祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程与本指南紧密相关，基于本篇演示的技术进一步展开。每个资源都包含完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在自己的项目中探索替代实现方案。
@@ -262,8 +257,3 @@ grid_options.ExportFormulas = True
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

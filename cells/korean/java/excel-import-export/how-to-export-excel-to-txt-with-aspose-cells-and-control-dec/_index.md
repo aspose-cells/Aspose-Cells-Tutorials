@@ -34,10 +34,6 @@ title: Aspose.Cells를 사용하여 Excel을 TXT로 내보내고 소수점 자�
 url: /ko/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 TXT로 내보내고 소수점 자리수를 제어하는 방법 (Aspose.Cells 사용)
 
 Excel을 **TXT로 내보내**고 출력이 특정 소수점 자리수를 유지하도록 해야 한다면, 이 가이드는 완전한 솔루션을 제공합니다. 소수점 자리수를 제한하고, 유효 숫자를 유지하며, Aspose.Cells for Java 라이브러리를 사용해 **워크북을 TXT로 저장**하는 방법을 확인할 수 있습니다.
@@ -183,8 +179,3 @@ public class ExportExcelToTxtDemo {
 - [Aspose.Cells Java를 사용해 Excel을 HTML로 생성 및 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel을 텍스트로 저장 – Excel을 TXT로 내보내는 완전한 C# 가이드](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 이미지로 내보내기: 단계별 가이드](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

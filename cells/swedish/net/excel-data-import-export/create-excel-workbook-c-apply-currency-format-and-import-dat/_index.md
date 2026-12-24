@@ -24,10 +24,6 @@ title: Skapa Excel-arbetsbok i C# – Använd valutaformat och importera DataTab
 url: /sv/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel‑arbetsbok C# – Tillämpa valutformat och importera DataTable
 
 Har du någonsin behövt **create Excel workbook C#** som redan ser ut som en färdig rapport? Kanske hämtar du försäljningssiffror från en databas och vill att pris‑kolumnen ska visas i dollar utan att manuellt justera Excel. Känns igen? Du är inte ensam – de flesta utvecklare stöter på detta när de först automatiserar Excel‑export.
@@ -278,8 +274,3 @@ Från här kan du utforska:
 Prova dessa och du blir snabbt go‑to‑personen för Excel‑rapportering i ditt team. Har du ett eget knep du vill dela? Lägg en kommentar nedan – happy coding!  
 
 ![skapa excel arbetsbok c# skärmbild](image.png "skapa excel arbetsbok c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

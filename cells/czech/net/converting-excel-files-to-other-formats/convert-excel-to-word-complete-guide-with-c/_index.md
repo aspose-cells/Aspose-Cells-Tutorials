@@ -55,10 +55,6 @@ title: Převod Excelu do Wordu – Kompletní průvodce s C#
 url: /cs/net/converting-excel-files-to-other-formats/convert-excel-to-word-complete-guide-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do Wordu – Kompletní průvodce s C#
 
 Už jste se někdy zamysleli, jak **převést Excel do Wordu** bez ručního kopírování‑vkládání? Nejste v tom sami. Ať už potřebujete odeslat zprávu, vložit graf do nabídky, nebo jen automatizovat nudnou úlohu, převod tabulky do dokumentu Word vám může ušetřit hodiny.
@@ -223,15 +219,8 @@ workbook.Save(saveOptions);
 
 Níže je kompletní, připravená ke spuštění konzolová aplikace, která demonstruje **převod excelu do wordu**, **export dat z excelu do word dokumentu**, **jak uložit excel jako docx** a **převod grafu z excelu do wordu**. Klidně ji zkopírujte, vložte a upravte.
 
-
-
 ## Co byste se měli naučit dál?
 
 - [Jak převést soubory Excel do DOCX pomocí Aspose.Cells pro .NET v C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Jak převést Excel do PDF/A pomocí Aspose.Cells pro .NET (Komplexní průvodce)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

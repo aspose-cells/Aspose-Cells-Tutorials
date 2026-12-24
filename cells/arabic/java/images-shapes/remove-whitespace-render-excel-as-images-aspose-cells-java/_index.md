@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إزالة المسافات البيضاء وعرض جداول بيانات Excel كصور باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -191,11 +184,3 @@ A1: زيادة حجم كومة Java باستخدام `-Xmx` عند بدء تطب
 
 **س3: ما هي تنسيقات الصور المدعومة في Aspose.Cells لـ Java؟**
 A3: تشمل التنسيقات المدعومة EMF، وPNG، وJPEG، وBMP، وGIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

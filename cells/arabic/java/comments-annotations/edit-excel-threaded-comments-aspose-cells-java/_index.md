@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحرير التعليقات المترابطة في Excel باستخدام Aspose.Cells في Java
 
 يُعدّ برنامج Excel أساسيًا للتعاون وإدارة البيانات، ولكن تحرير التعليقات المترابطة برمجيًا قد يكون صعبًا. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام مكتبة Aspose.Cells لتحرير التعليقات المترابطة بكفاءة في ملف Excel باستخدام Java.
@@ -161,12 +154,3 @@ workbook.save(filePath); // حفظ التغييرات مرة أخرى في ال�
 - **نسخة تجريبية مجانية**: [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

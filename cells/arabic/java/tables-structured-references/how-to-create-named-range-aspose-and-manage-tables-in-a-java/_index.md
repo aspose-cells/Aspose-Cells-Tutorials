@@ -34,10 +34,6 @@ title: كيفية إنشاء نطاق مسمى باستخدام Aspose وإدا�
 url: /ar/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء نطاق مسمى Aspose وإدارة الجداول في دفتر عمل Java
 
 إذا كنت بحاجة إلى **إنشاء نطاق مسمى Aspose** أثناء العمل مع ملفات Excel في Java، فإن هذا الدرس يوضح لك حلاً جاهزًا للتنفيذ. سترى كيفية إضافة جدول، إعطاء الجدول اسم عرض، تعريف نطاق مسمى منفصل، معالجة تعارض الأسماء، وأخيرًا **حفظ دفتر العمل بصيغة xlsx**. في النهاية، ستحصل على **مثال دفتر عمل Aspose** عملي يمكنك نسخه إلى مشروعك.
@@ -191,8 +187,3 @@ public class DefineNameConflictDemo {
 - [كيفية تنفيذ نطاق مسمى بنطاق دفتر العمل في Aspose.Cells Java لإدارة بيانات Excel محسنة](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [إنشاء نطاق مسمى بنمط Excel باستخدام Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

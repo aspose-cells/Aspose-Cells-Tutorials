@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Łączenie komórek programu Excel z danymi XML za pomocą Aspose.Cells .NET
 ## Wstęp
 Integrowanie dynamicznych danych ze źródła XML z arkuszami kalkulacyjnymi Excel może być trudne, zwłaszcza gdy potrzebne są aktualizacje w czasie rzeczywistym. Dzięki Aspose.Cells dla .NET możesz łatwo połączyć komórki Excel z elementami mapy XML, zwiększając automatyzację w przepływach pracy z danymi. Ten samouczek przeprowadzi Cię przez używanie Aspose.Cells do skutecznego łączenia komórek Excel z danymi XML.
@@ -127,11 +120,3 @@ A: Stosuj efektywne metody zarządzania pamięcią i usprawniaj procedury przetw
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Aspose Forum - Wsparcie dla komórek](https://forum.aspose.com/c/cells/9)
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony do zintegrowania Aspose.Cells z aplikacjami .NET w celu udoskonalenia automatyzacji programu Excel. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

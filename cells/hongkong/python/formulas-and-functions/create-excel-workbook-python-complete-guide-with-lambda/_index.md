@@ -26,10 +26,6 @@ title: 使用 Python 建立 Excel 活頁簿 – 完整指南與 Lambda
 url: /zh-hant/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 建立 Excel 工作簿 – 完整指南與 Lambda
 
 有沒有想過如何 **create Excel workbook Python** 腳本來自動化乏味的數字運算？你並不孤單——許多開發者在需要產生工作表、插入公式，並將結果拉回程式碼時，常會卡住。
@@ -198,8 +194,6 @@ print(results)   # -> [6, 15, 24]
 
 ## 完整可執行範例（直接複製貼上）
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -207,8 +201,3 @@ print(results)   # -> [6, 15, 24]
 - [使用 Aspose.Cells Java 建立 Excel 工作簿 - 完整指南](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [使用 Aspose.Cells 建立 Excel 工作簿與自動化報告](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

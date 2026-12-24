@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تطبيق تنسيق الأشكال ثلاثية الأبعاد في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -170,12 +163,3 @@ workbook.save(outputDir + "WorkingWithThreeDFormat_out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) 
 
 استغل قوة Aspose.Cells Java لتحويل عرض بيانات Excel الخاص بك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

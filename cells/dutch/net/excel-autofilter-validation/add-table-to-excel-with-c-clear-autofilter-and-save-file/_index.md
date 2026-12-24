@@ -49,10 +49,6 @@ title: Tabel toevoegen aan Excel met C# – Autofilter wissen en bestand opslaan
 url: /nl/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel toevoegen aan Excel met C# – Autofilter wissen en bestand opslaan
 
 Heb je je ooit afgevraagd **hoe je een tabel aan Excel kunt toevoegen** met C# zonder je haar uit je hoofd te trekken? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een probleem aan wanneer ze een gestructureerde tabel proberen te maken, er een AutoFilter op toepassen, en later beseffen dat ze die filter moeten wissen voordat ze opslaan. In deze tutorial lopen we het volledige proces door — een tabel aan Excel toevoegen, een **excel autofilter example c#** toepassen, die filter wissen, en uiteindelijk **save excel file c#** zonder restjes.
@@ -266,8 +262,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe AutoFilter in Excel te implementeren met Aspose.Cells voor .NET (Data‑analyse gids)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Hoe Slicers toe te voegen aan Excel‑tabellen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [Hoe randen toe te voegen aan Excel‑cellen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

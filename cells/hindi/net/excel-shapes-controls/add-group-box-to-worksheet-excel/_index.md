@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में ग्रुप बॉक्स जोड़ें
 
 ## परिचय
@@ -151,11 +145,3 @@ Aspose.Cells एक्सेल फाइलों के प्रबंधन 
 हाँ! आप इसे निःशुल्क आज़मा सकते हैं [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/).
 ### मैं Aspose.Cells के लिए अधिक संसाधन या समर्थन कहां पा सकता हूं?
 The [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) यह समुदाय के साथ सहायता प्राप्त करने और ज्ञान साझा करने के लिए एक उत्कृष्ट स्थान है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

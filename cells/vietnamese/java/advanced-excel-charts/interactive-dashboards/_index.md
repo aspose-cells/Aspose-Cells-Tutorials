@@ -49,12 +49,6 @@ url: /vi/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo bảng điều khiển tương tác trong Excel với nút
 
 Trong thế giới nhanh chóng của quyết định dựa trên dữ liệu, **việc tạo một bảng điều khiển tương tác trong Excel** cho phép bạn biến một bảng tính tĩnh thành một trung tâm báo cáo tự phục vụ. Bằng cách thêm một nút vào sheet, bạn cung cấp cho người dùng cuối một điều khiển nhấp‑để‑chạy quen thuộc, ngay lập tức làm mới biểu đồ hoặc chạy logic Java tùy chỉnh — tất cả mà không rời Excel. Hướng dẫn từng bước này sẽ chỉ cho bạn cách thiết lập một workbook trống, nhập dữ liệu, xây dựng biểu đồ cột, gắn nút làm mới biểu đồ, và cuối cùng xuất bảng điều khiển ra PDF bằng Aspose.Cells for Java.
@@ -205,11 +199,3 @@ Bây giờ bạn đã học cách **thêm nút vào Excel**, xây dựng biểu 
 - [Tạo Workbook Excel với Nút bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Tạo Biểu đồ Tương tác trong Excel với Hộp kiểm bằng Aspose.Cells cho Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Tạo Biểu đồ Excel Động với Aspose.Cells Java: Hướng dẫn toàn diện cho nhà phát triển](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

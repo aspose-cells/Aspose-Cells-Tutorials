@@ -30,10 +30,6 @@ title: ฝังฟอนต์ใน XPS ด้วย C# – คู่มือ
 url: /th/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน XPS ด้วย C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้องการ **ฝังฟอนต์ใน XPS** แต่ไม่แน่ใจว่าจะเปิดใช้ฟลัก API ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อส่งออก PDF หรือเอกสารอื่นเป็นรูปแบบ XPS ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และตัวเลือกที่เหมาะสม คุณสามารถบรรจุฟอนต์เหล่านั้นไว้ในไฟล์ XPS และรับประกันการแสดงผลที่สอดคล้องกันทุกที่
@@ -216,8 +212,3 @@ class EmbedFontsInXpsDemo
 - [ส่งออก Excel ไปเป็น XPS ด้วย Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [วิธีดึงฟอนต์จากไฟล์ Excel ด้วย Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [เรนเดอร์ Excel เป็น PNG, TIFF, PDF ด้วยฟอนต์กำหนดเองใน .NET โดยใช้ Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

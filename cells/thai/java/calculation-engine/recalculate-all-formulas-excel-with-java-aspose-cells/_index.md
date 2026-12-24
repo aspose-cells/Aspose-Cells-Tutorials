@@ -56,10 +56,6 @@ title: คำนวณสูตรทั้งหมดใน Excel ใหม่
 url: /th/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำนวณสูตร Excel ทั้งหมดใหม่ด้วย Java Aspose.Cells
 
 หากคุณต้อง **คำนวณสูตร Excel ทั้งหมดใหม่** หลังจากเปลี่ยนแปลงข้อมูลในเวิร์กบุ๊ก คู่มือนี้จะแสดงวิธีทำใน Java อย่างละเอียด โดยการโหลดไฟล์ Excel ด้วย Aspose.Cells เรียกเมธอดเดียว แล้วบันทึกผลลัพธ์ คุณสามารถรีเฟรชอาร์เรย์แบบไดนามิกและการคำนวณที่ขึ้นกับกันได้ภายในไม่กี่วินาที
@@ -258,8 +254,3 @@ Happy coding!
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

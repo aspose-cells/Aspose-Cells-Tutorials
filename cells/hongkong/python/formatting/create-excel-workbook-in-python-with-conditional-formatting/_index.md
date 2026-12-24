@@ -33,10 +33,6 @@ title: 使用 Python 建立具條件格式的 Excel 活頁簿
 url: /zh-hant/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 建立 Excel 活頁簿並套用條件格式化
 
 如果您需要 **create Excel workbook python** 來完成報告任務，本指南將示範如何產生活頁簿並套用條件格式化規則，以突顯昨天的日期。您將看到完整程式碼、每行程式碼的目的，以及如何將此解決方案套用到其他日期範圍。
@@ -223,8 +219,6 @@ print(f"Workbook saved to {output_path}")
 
 如果您想在不開啟 Excel 的情況下確認格式化結果，可在儲存後檢查儲存格的樣式：
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南技術密切相關的主題，並在此基礎上進一步說明。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -232,8 +226,3 @@ print(f"Workbook saved to {output_path}")
 - [Excel Automation：使用 Aspose.Cells for .NET 建立活頁簿並加入 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [使用 Aspose.Cells for Java 建立 Excel 活頁簿並加入標籤](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation 建立活頁簿並加入 ListBox（Aspose Cells）](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

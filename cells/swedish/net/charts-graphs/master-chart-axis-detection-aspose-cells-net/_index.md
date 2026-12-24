@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra diagramaxeldetektering med Aspose.Cells .NET
 
 ## Introduktion
@@ -152,11 +145,3 @@ A: Överväg att ansöka om en tillfällig licens eller förnya din befintliga v
 - **Stöd:** [Aspose-forum](https://forum.aspose.com/c/cells/9)
 
 Lycka till med kodning och diagramhantering med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

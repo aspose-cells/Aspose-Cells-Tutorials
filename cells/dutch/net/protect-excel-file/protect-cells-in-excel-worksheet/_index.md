@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen beveiligen in Excel-werkblad
 
 ## Invoering
@@ -165,11 +159,3 @@ De documentatie is te vinden [hier](https://reference.aspose.com/cells/net/).
 
 ### In welke bestandsindelingen kan ik Excel-bestanden opslaan?
 Aspose.Cells ondersteunt meerdere formaten, waaronder XLSX, XLS, CSV en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

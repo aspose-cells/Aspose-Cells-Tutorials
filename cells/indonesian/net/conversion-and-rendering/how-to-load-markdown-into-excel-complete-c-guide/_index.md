@@ -25,10 +25,6 @@ title: Cara Memuat Markdown ke Excel – Panduan Lengkap C#
 url: /id/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Markdown ke Excel – Panduan Lengkap C#
 
 Pernah bertanya-tanya **cara memuat markdown** dan langsung mengubahnya menjadi lembar Excel? Anda bukan satu‑satunya. Banyak pengembang menemui kebuntuan ketika harus mengubah tabel markdown bergaya dokumentasi menjadi spreadsheet untuk pelaporan atau analisis data.  
@@ -247,8 +243,3 @@ Selanjutnya, Anda mungkin ingin:
 - **Ekspor ke format lain** (CSV, PDF) menggunakan overload `Workbook.Save` yang sama.
 
 Silakan bereksperimen, dan jika menemukan kendala, tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah tabel teks biasa menjadi dasbor Excel yang profesional!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hogyan dolgozzuk fel a dátumot Excelben C#‑al – Teljes útmutató
 url: /hu/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassunk ki dátumot Excelben C#‑val – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan olvassunk ki dátumot** egy Excel munkalapról anélkül, hogy kézzel kellene string konverziókat végezni? Nem vagy egyedül. Akár japán pénzügyi dátumokat, európai hónap‑nap kombinációkat vagy bármilyen nyelvspecifikus karakterláncot dolgozol fel, egy megbízható `DateTime` C#‑ban megszerzése olyan, mintha egy mozgó célt próbálnál elkapni.  
@@ -260,8 +256,3 @@ Van egy makacs dátumformátum, amit nem tudsz feltörni? Írj kommentet, és eg
 - [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

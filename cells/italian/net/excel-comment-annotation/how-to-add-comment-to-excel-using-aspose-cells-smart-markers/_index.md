@@ -51,10 +51,6 @@ title: Come aggiungere un commento in Excel usando i marker intelligenti di Aspo
 url: /it/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un commento a Excel usando i marker intelligenti di Aspose.Cells
 
 Se devi **aggiungere un commento a Excel** in modo programmatico, questa guida mostra un metodo conciso e pronto per la produzione usando i marker intelligenti di Aspose.Cells. Che tu generi report, annoti dati o crei una traccia di audit, vedrai esattamente come inserire un commento in una cella senza modifiche manuali.
@@ -223,8 +219,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Aggiungi commento a Excel – Come popolare un modello Excel con marker intelligenti](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Aggiungi immagine al commento di Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

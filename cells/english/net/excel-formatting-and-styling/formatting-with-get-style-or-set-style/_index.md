@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-formatting-and-styling/formatting-with-get-style-or-set-style/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatting with Get Style or Set Style in Excel
 
 ## Introduction
@@ -136,11 +130,3 @@ Aspose.Cells primarily supports .NET, Java, and several other programming langua
 You can loop through cell collections to apply styles to multiple cells simultaneously.
 ### Where can I find further documentation on Aspose.Cells?
 Additional resources and documentation can be found [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 서식 방법 및 옵션
 
 ## 소개 
@@ -26,11 +20,3 @@ Excel 서식을 완벽하게 익히는 것은 단순히 도구의 기능을 아�
 ## Excel 서식 방법 및 옵션 자습서
 ### [Excel에서 프로그래밍 방식으로 복사 방법 사용](./using-copy-method/)
 Aspose.Cells for .NET의 복사 메서드를 사용하여 Excel 파일을 효율적으로 조작하는 방법을 알아보세요. 단계별 가이드가 포함되어 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

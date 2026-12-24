@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione di righe e colonne in Excel
 
 ## Introduzione
@@ -27,7 +21,6 @@ Immagina di avere a che fare con un foglio Excel pieno di dati di vendita. Devi 
 
 Ora che le tue colonne sono perfette, non dimentichiamoci delle righe! Formattare le righe può dare vita ai tuoi dati, aiutando a evidenziare tendenze o metriche importanti. Con Aspose.Cells, applicare la formattazione a una riga di Excel a livello di codice è un gioco da ragazzi: con poche righe di codice, puoi ottenere risultati sorprendenti. Il nostro tutorial su [applicazione della formattazione a una riga di Excel a livello di programmazione](./applying-formatting-to-an-excel-row/) è progettato per guidarti attraverso questo processo senza intoppi. 
 
-
 ## Tutorial sulla formattazione di righe e colonne in Excel
 ### [Personalizzazione delle impostazioni di formato di una colonna](./customizing-a-column/)
 Scopri come personalizzare il formato di una colonna in Excel utilizzando Aspose.Cells per .NET con questa guida passo passo. Perfetta per gli sviluppatori che automatizzano le attività di Excel.
@@ -39,11 +32,3 @@ Scopri come creare una cartella di lavoro Excel, avvolgere le colonne e salvarla
 Scopri come formattare le colonne di Excel in C# utilizzando Aspose.Cells per .NET con questa guida completa passo passo.
 ### [Come utilizzare wrapcols in C# per avvolgere i dati in Excel](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Scopri come usare il metodo wrapcols in C# per avvolgere i dati nelle celle di Excel con Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

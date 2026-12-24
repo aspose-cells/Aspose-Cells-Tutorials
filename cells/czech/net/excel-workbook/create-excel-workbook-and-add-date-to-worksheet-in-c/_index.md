@@ -34,10 +34,6 @@ title: Vytvořte sešit Excel a přidejte datum do listu v C#
 url: /cs/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření excel sešitu a přidání data do listu v C#
 
 Pokud potřebujete **vytvořit excel sešit** programově, tento návod vám ukáže, jak **zapsat datum do excelu** a **uložit excel soubor** jako *.xlsx* sešit. Uvidíte kompletní, spustitelný příklad, který parsuje řetězec japonské císařské éry a uloží výsledný `DateTime` do buňky A1.
@@ -238,8 +234,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit C# – Přidat komentář a uložit jako XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Vytvořit nový sešit v C# – Přidat vzorec a uložit Excel soubor](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Vytvořit Excel sešit – Zalamovat sloupce a uložit jako XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

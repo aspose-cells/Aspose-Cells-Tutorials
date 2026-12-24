@@ -23,10 +23,6 @@ title: Hoe grafieken vanuit Word te exporteren – Complete C#-gids
 url: /nl/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Grafieken Exporteren uit Word – Complete C# Gids
 
 Heb je ooit **hoe je grafieken exporteert** uit een Word‑document nodig gehad, maar wist je niet waar je moest beginnen? Je bent niet de enige; veel ontwikkelaars lopen tegen dit probleem aan bij het automatiseren van rapporten. In deze tutorial lopen we een praktische, end‑to‑end oplossing door die niet alleen laat zien **hoe je grafieken exporteert**, maar ook uitlegt **hoe je grafieken opneemt** in het geëxporteerde bestand. Aan het einde kun je grafieken uit Word exporteren met slechts een paar regels C#.
@@ -157,8 +153,3 @@ We hebben zojuist behandeld **hoe je grafieken exporteert** uit een Word‑docum
 Wat nu? Probeer alleen geselecteerde grafieken te extraheren, ze naar PNG te converteren voor webgebruik, of een batch‑proces te automatiseren dat een map met Word‑bestanden doorloopt en hun grafieken in één keer exporteert. Elk van die uitbreidingen bouwt voort op de kerntechniek die je nu beheerst.
 
 Laat gerust een reactie achter als je ergens vastloopt, of deel hoe je dit patroon hebt aangepast voor je eigen projecten. Veel programmeerplezier, en moge je grafieken altijd perfect renderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: ส่งออกช่วงแผ่นงานใน C# – คู�
 url: /th/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกช่วงแผ่นงานใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยต้องการ **export worksheet range** แต่ผลลัพธ์เริ่มต้นไม่ตรงกับที่คุณต้องการหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องดึงบล็อกของเซลล์ไปยังไฟล์ CSV หรือ JSON ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถ **export excel range** ได้ไม่เพียงเท่านั้น ยังสามารถ **customize cell export** ให้ตรงกับรูปแบบใด ๆ ที่ต้องการต่อไป
@@ -177,8 +173,3 @@ Inside the `CellExport` handler you have access to `e.ColumnIndex`. Use a `switc
 ขั้นตอนต่อไป? ลองเปลี่ยนการใส่วงเล็บเป็นรูปแบบที่เป็นมิตรกับ JSON, หรือทดลองใช้ตรรกะเงื่อนไขที่ข้ามแถวที่ซ่อนอยู่ คุณอาจสำรวจการส่งออกโดยตรงไปยัง `MemoryStream` สำหรับการตอบสนองของเว็บ‑API — ไม่ต้องใช้ไฟล์ชั่วคราว
 
 หากคุณทำตามขั้นตอนทั้งหมดแล้ว คุณจะมีแพทเทิร์นที่แข็งแรงและนำกลับมาใช้ใหม่ได้สำหรับการส่งออกช่วงแผ่นงานใด ๆ อย่างแม่นยำ Happy coding, and feel free to drop a comment if you hit a snag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

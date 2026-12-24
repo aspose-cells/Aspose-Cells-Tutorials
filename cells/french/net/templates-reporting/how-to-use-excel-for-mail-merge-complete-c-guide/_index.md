@@ -33,10 +33,6 @@ title: Comment utiliser Excel pour le publipostage – Guide complet C#
 url: /fr/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Excel pour la fusion de courrier – Guide complet C#
 
 Vous vous êtes déjà demandé **comment utiliser Excel pour la fusion de courrier** sans ouvrir Excel manuellement à chaque fois ? Vous n'êtes pas le seul. Dans de nombreux tableaux de bord d'entreprise, nous devons injecter des données dans une feuille de calcul pré‑formatée, puis envoyer le résultat à un client ou à un système de reporting. La bonne nouvelle ? En quelques lignes de C#, vous pouvez transformer un classeur vide en un modèle de fusion complet et laisser le moteur faire le travail lourd.
@@ -257,8 +253,3 @@ Voilà — un exemple complet et exécutable qui démontre **comment utiliser 
 - [Comment accéder à une cellule Excel par son nom avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Comment ajouter des bordures aux cellules Excel avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Comment ajouter des sauts de page dans Excel avec Aspose.Cells pour .NET – guide complet](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

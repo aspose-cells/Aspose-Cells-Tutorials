@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj łącze do innej komórki arkusza w programie Excel
 
 ## Wstęp
@@ -109,11 +103,3 @@ Nie, Aspose.Cells działa niezależnie od programu Microsoft Excel.
 Oczywiście! Możesz utworzyć wiele hiperłączy wskazujących na różne arkusze, stosując to samo podejście.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?  
 Możesz skontaktować się ze społecznością Aspose, aby uzyskać wsparcie [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

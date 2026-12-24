@@ -23,10 +23,6 @@ title: Ladda Excel‑fil i C# – Hur man tar bort rader och tar bort specifika 
 url: /sv/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ladda Excel-fil C# – Hur man tar bort rader och tar bort specifika rader
 
 Har du någonsin behövt **load Excel file C#** och sedan rensa bort rader du inte behöver? Kanske du städar upp en dataexport, eller så har du en mall där vissa rader måste försvinna innan du skickar arbetsboken till en kund. Oavsett är problemet detsamma: du har en `.xlsx` på disken, du vill öppna den i .NET, och du behöver **delete rows** utan att förstöra några dolda tabeller eller listobjekt.
@@ -211,8 +207,3 @@ Vi har gått igenom ett praktiskt scenario med **load excel file c#**, demonstre
 Prova det på ett riktigt dataset — kanske rensa upp en försäljningsrapport eller ta bort testrader från en mall. När du är bekväm, experimentera med villkorade raderingar och tabell‑medvetna operationer. API:t är robust nog för både enkla skript och företagsklassade batch‑processorer.
 
 Lycka till med kodandet, och tveka inte att lämna en kommentar om du stöter på problem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

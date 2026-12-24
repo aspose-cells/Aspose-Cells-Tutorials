@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatiskan Buku Kerja Excel dengan Aspose.Cells untuk .NET
 ## Bevezetés
 Apakah Anda ingin menyederhanakan proses pembuatan dan penataan buku kerja Excel di aplikasi .NET Anda? Berjuang dengan kerumitan dalam mengelola nilai dan gaya sel secara terprogram? Tidak perlu mencari lebih jauh! Panduan komprehensif ini akan memandu Anda menggunakan Aspose.Cells untuk .NET, pustaka canggih yang menyederhanakan tugas-tugas ini. Dengan memanfaatkan Aspose.Cells untuk .NET, Anda dapat membuat buku kerja secara efisien, mengakses sel-sel tertentu, mengatur nilainya, menerapkan penyusutan teks agar sesuai, dan menyimpan file Anda dengan mudah.
@@ -149,11 +142,3 @@ A5: Kunjungi [Aspose Cells dokumentáció](https://reference.aspose.com/cells/ne
 - **Letöltés:** Dapatkan versi terbaru dari [Kiadások oldala](https://releases.aspose.com/cells/net/).
 - **Vásárlás és ingyenes próbaverzió:** Pelajari lebih lanjut tentang opsi lisensi di [Vásárlási oldal](https://purchase.aspose.com/buy) és [Ingyenes próbaverziók letöltése](https://releases.aspose.com/cells/net/).
 - **Támogatás:** Bergabunglah dalam diskusi atau cari bantuan di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

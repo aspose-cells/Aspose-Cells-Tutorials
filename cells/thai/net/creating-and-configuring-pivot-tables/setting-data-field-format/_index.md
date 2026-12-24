@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่ารูปแบบฟิลด์ข้อมูลตามโปรแกรมใน .NET
 
 ## การแนะนำ
@@ -119,11 +113,3 @@ workbook.Save(dataDir + "output.xls");
 คุณมีทางเลือกสองสามทาง! คุณสามารถซื้อใบอนุญาตได้ที่ [หน้าสำหรับซื้อ](https://purchase.aspose.com/buy). หรืออีกทางหนึ่ง [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) ก็มีจำหน่ายเช่นกัน.
 ### ฉันสามารถรับการสนับสนุนได้ที่ไหนหากมีปัญหา?
 คุณสามารถหาการสนับสนุนได้ที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

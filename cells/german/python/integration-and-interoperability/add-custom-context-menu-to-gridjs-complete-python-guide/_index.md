@@ -32,10 +32,6 @@ title: Benutzerdefiniertes Kontextmenü zu GridJs hinzufügen – Vollständiger
 url: /de/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benutzerdefiniertes Kontextmenü zu GridJs hinzufügen – Vollständiger Python‑Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **benutzerdefinierte Kontextmenü**‑Einträge zu einer GridJs‑Tabelle hinzufügt, die von einer Excel‑Arbeitsmappe unterstützt wird? Sie sind nicht allein. In vielen datenintensiven Apps benötigen Sie dieses Rechtsklick‑Menü, um Benutzern zu ermöglichen, Zeilen zu markieren, Elemente als überprüft zu kennzeichnen oder eine serverseitige Aktion auszulösen – ohne das Grid zu verlassen.
@@ -290,7 +286,6 @@ def index():
 def command(name):
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
@@ -298,8 +293,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

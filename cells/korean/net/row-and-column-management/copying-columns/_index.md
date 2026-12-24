@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Cells를 사용하여 열 복사
 
 ## 소개
@@ -86,11 +80,3 @@ Aspose.Cells for .NET은 Excel 파일을 프로그래밍 방식으로 처리하�
 네, 별도의 통합 문서를 로드하면 한 통합 문서의 워크시트에서 다른 통합 문서의 워크시트로 데이터를 쉽게 복사할 수 있습니다.
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?  
 방문할 수 있습니다 [Aspose.Cells 지원 포럼](https://forum.aspose.com/c/cells/9) 도움과 안내를 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

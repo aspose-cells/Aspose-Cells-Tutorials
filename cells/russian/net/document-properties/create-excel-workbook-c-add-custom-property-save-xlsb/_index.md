@@ -25,10 +25,6 @@ title: Создание книги Excel на C# – добавление по
 url: /ru/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook C# – Добавление пользовательского свойства и сохранение в XLSB
 
 Нужно **create Excel workbook C#** и внедрить некоторую пользовательскую метадату? В этом руководстве мы пройдем процесс добавления пользовательского свойства, **save workbook as XLSB**, и позже **retrieve the custom property value** — всё с лаконичным, готовым к запуску кодом.  
@@ -200,8 +196,3 @@ A: Вызовите `CustomProperties.Remove("ProjectId")` перед сохра
 Не стесняйтесь менять пример, заменять числовой ID на GUID или экспериментировать с различными форматами файлов. API прост, а реальная сила проявляется в том, как вы используете скрытую метадату в своей бизнес‑логике.
 
 Удачной разработки! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

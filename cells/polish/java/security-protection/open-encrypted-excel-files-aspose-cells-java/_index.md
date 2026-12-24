@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odblokuj zaszyfrowane pliki Excel za pomocą Aspose.Cells dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -169,11 +162,3 @@ Zachęcamy do wdrożenia tego, czego nauczyłeś się dzisiaj i zobaczenia, jak 
 - **Zakup:** Aby uzyskać pełny dostęp, należy zakupić licencję na stronie [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego, aby poznać funkcje bez zobowiązań.
 - **Wsparcie:** Dołącz do społeczności Aspose na forach wsparcia, aby uzyskać pomoc i wziąć udział w dyskusji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

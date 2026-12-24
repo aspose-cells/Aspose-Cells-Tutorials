@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πλήρης οδηγός για την ανανέωση και τον υπολογισμό ενσωματωμένων συγκεντρωτικών πινάκων χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -201,11 +194,3 @@ for (int idx = 0; idx < ptChildren.length; idx++) {
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, θα είστε άρτια εξοπλισμένοι για να αντιμετωπίσετε σύνθετες εργασίες διαχείρισης δεδομένων Excel χρησιμοποιώντας το Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

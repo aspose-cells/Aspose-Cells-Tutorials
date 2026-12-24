@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel शीट को JPEG छवियों में बदलें
 
 आज की तेज़-रफ़्तार दुनिया में, एक्सेल शीट को इमेज में कुशलतापूर्वक परिवर्तित करने से वर्कफ़्लो को सुव्यवस्थित किया जा सकता है और प्रस्तुतियों को बेहतर बनाया जा सकता है। यह ट्यूटोरियल आपको .NET के लिए Aspose.Cells का उपयोग करके एक्सेल वर्कशीट को JPEG इमेज में बदलने के बारे में मार्गदर्शन करेगा - एक शक्तिशाली लाइब्रेरी जो फ़ाइल हेरफेर कार्यों को सरल बनाती है।
@@ -148,11 +141,3 @@ bitmap.Save(outputDir + "SheetImage.out.jpg");
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

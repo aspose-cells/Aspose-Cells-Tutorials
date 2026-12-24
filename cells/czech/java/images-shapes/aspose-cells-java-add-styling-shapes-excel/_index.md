@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidávat a upravovat tvary v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -176,11 +169,3 @@ Experimentujte s různými typy a styly tvarů nebo integrujte knihovnu do vět�
 - **Stáhnout:** Přístup k vydáním Aspose.Cells z [zde](https://releases.aspose.com/cells/java/).
 - **Nákup:** Pro plnou funkcionalitu zvažte zakoupení licence [zde](https://purchase.aspose.com/buy).
 - **Podpora:** Vyhledejte pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

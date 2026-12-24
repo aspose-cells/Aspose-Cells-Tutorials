@@ -30,10 +30,6 @@ title: Incrustar fuentes PDF con Aspose.Cells – Guía completa de C#
 url: /es/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes PDF con Aspose.Cells – Guía completa en C#
 
 ¿Alguna vez te has preguntado cómo **embed fonts PDF** cuando conviertes un libro de Excel con Aspose.Cells? No estás solo—muchos desarrolladores se topan con el problema cuando el PDF generado se ve incorrecto en máquinas que no tienen instaladas las fuentes originales.  
@@ -226,8 +222,6 @@ Porque la caché de la tabla dinámica reside en la hoja de cálculo, copiar las
 
 Juntando todo, aquí tienes el programa completo que puedes colocar en una aplicación de consola y ejecutar de inmediato:
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -235,8 +229,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Cómo exportar gráficos de Excel a PDF usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Cómo exportar segmentaciones de Excel a PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

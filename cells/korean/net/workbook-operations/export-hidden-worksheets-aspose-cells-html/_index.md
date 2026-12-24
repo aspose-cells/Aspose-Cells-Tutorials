@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 숨겨진 워크시트를 HTML로 내보내기
 
 ## 소개
@@ -164,11 +157,3 @@ A5: 애플리케이션을 실행하기 전에 라이선스 설정이 올바른�
 - **무료 체험:** [Aspose.Cells를 사용해 보세요](https://releases.aspose.com/cells/net/)
 - **임시 면허:** [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: إنشاء تقرير رئيسي‑تفصيلي في C# – تعبئة ق
 url: /ar/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تقرير رئيس‑تفصيل في C# – تعبئة قالب Excel باستخدام SmartMarker
 
 هل احتجت يوماً **إنشاء تقرير رئيس‑تفصيل** في C# لكنك لم تكن متأكدًا من كيفية جلب البيانات إلى ملف Excel؟ لست وحدك. في هذا الدليل سنستعرض الخطوات الدقيقة **لتعبئة قالب Excel**، **دمج البيانات في Excel**، و**تحميل دفتر عمل Excel C#**‑style بحيث تحصل على تقرير رئيس‑تفصيل مصقول جاهز للتوزيع.
@@ -265,8 +261,3 @@ namespace MasterDetailReportDemo
 ## الخلاصة
 
 أنت الآن تعرف **كيفية إنشاء تقرير رئيس‑تفصيل** في C# باستخدام Aspose.Cells SmartMarker، من بناء مصدر البيانات إلى **loading Excel workbook C#**، **populating Excel template**، وأخيرًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

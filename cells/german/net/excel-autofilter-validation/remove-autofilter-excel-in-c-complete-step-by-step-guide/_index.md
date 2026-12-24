@@ -24,10 +24,6 @@ title: Autofilter in Excel mit C# entfernen – Vollständige Schritt‑für‑S
 url: /de/net/excel-autofilter-validation/remove-autofilter-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AutoFilter in Excel in C# entfernen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **remove autofilter excel** aus einer Tabelle entfernen müssen, waren sich aber nicht sicher, welchen API‑Aufruf Sie verwenden sollen? Sie sind nicht der Einzige – viele Entwickler stoßen bei der Automatisierung von Berichten auf dieses Problem. Die gute Nachricht ist, dass Sie mit wenigen Zeilen C# den Filter löschen, die Ansicht zurücksetzen und Ihre Arbeitsmappe ordentlich halten können.
@@ -222,8 +218,3 @@ Jetzt können Sie diese Logik in größere Datenverarbeitungs‑Pipelines einbet
 Fühlen Sie sich frei zu experimentieren: Versuchen Sie, Filter auf mehreren Tabellen zu löschen, passwortgeschützte Dateien zu behandeln oder sogar Filter dynamisch basierend auf Benutzereingaben umzuschalten. Das Muster bleibt gleich, und der Nutzen ist eine reibungslosere, vorhersehbare Excel‑Automatisierung.
 
 Viel Spaß beim Coden, und möge Ihre Excel‑Tabellen filterfrei bleiben, wenn Sie es benötigen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

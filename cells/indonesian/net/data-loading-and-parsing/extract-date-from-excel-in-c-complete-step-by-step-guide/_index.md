@@ -25,10 +25,6 @@ title: Ekstrak tanggal dari Excel di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak tanggal dari Excel – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **ekstrak tanggal dari Excel** tetapi tidak yakin cara menangani format yang spesifik budaya? Anda tidak sendirian. Baik Anda mengambil periode fiskal dari spreadsheet Jepang atau sekadar menormalkan tanggal untuk pipeline pelaporan, triknya adalah memuat workbook dengan benar, membaca sel yang tepat, dan memberi tahu .NET budaya apa yang harus digunakan.
@@ -215,8 +211,3 @@ Selamat coding, semoga setiap spreadsheet yang Anda temui menghasilkan tanggal y
 ---  
 
 ![Extract date from Excel example](image.png "Extract date from Excel"){: alt="extract date from excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 18
 url: /net/row-and-column-management/unhide-rows-columns-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unhide Rows and Columns in Aspose.Cells .NET
 
 ## Introduction
@@ -108,11 +102,3 @@ Absolutely! You can download a free trial version from the [Aspose website](http
 You can unhide multiple rows in a loop, specifying different heights as needed. Just remember to adjust the row indices in your loop.
 ### What should I do if I encounter an error while working with Excel files?  
 If you run into issues, check the error message for clues. You can also seek help from the Aspose support forum for troubleshooting.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel'de Sayfa Sonlarını Temizleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -149,11 +142,3 @@ Bu çözümü denemenizi ve Aspose.Cells'in kapsamlı yeteneklerini keşfetmeniz
 - **Destek Forumu:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'i kullanarak Excel dosya yönetiminizi geliştirin ve projelerinizde kusursuz veri sunumunu garantileyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

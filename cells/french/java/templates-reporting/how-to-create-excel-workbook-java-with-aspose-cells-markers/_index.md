@@ -69,10 +69,6 @@ title: Comment créer un classeur Excel en Java avec des marqueurs Aspose.Cells
 url: /fr/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel Java avec les marqueurs Aspose.Cells
 
 Si vous avez besoin de **créer un classeur Excel Java** dont le code écrit un tableau JSON dans une seule cellule, ce tutoriel vous montre exactement comment faire. En utilisant les marqueurs intelligents d'Aspose.Cells, vous pouvez traiter un tableau complet comme une seule valeur, évitant ainsi les boucles manuelles et les écritures cellule par cellule.
@@ -232,8 +228,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Exporter un classeur Excel en image avec Aspose.Cells for Java : guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

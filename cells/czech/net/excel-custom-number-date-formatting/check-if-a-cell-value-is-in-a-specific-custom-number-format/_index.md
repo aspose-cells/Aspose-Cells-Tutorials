@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte, zda je hodnota buňky v určitém vlastním číselném formátu
 
 ## Zavedení
@@ -147,11 +141,3 @@ Aspose.Cells primárně podporuje jazyky .NET, jako jsou C# a VB.NET.
 
 ### Jak mohu nahlásit problém nebo získat podporu?
 Můžete klást otázky nebo hlásit problémy na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε υπερσυνδέσμους εικόνας σε βιβλία εργασίας .NET χρησιμοποιώντας το Aspose.Cells για βελτιωμένη διαδραστικότητα
 
 ## Εισαγωγή
@@ -216,12 +209,3 @@ public static void InitializeWorkbook()
 - **Φόρουμ υποστήριξης:** [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
 
 Αυτός ο ολοκληρωμένος οδηγός σάς παρέχει τα εργαλεία που χρειάζεστε για να χρησιμοποιήσετε αποτελεσματικά το Aspose.Cells για .NET στις εφαρμογές σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

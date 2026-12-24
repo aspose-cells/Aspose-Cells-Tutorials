@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รายงาน Excel แบบไดนามิก
-
 
 รายงาน Excel แบบไดนามิกเป็นวิธีที่มีประสิทธิภาพในการนำเสนอข้อมูลที่สามารถปรับเปลี่ยนและอัปเดตได้เมื่อข้อมูลของคุณเปลี่ยนแปลง ในคู่มือนี้ เราจะสำรวจวิธีการสร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells สำหรับ Java API 
 
@@ -88,7 +81,6 @@ worksheet.calculateFormula(true);
 
 ตอนนี้คุณมีพื้นฐานในการสร้างรายงานแบบไดนามิกที่เหมาะกับความต้องการเฉพาะของคุณแล้ว ทดลองใช้ฟีเจอร์ต่างๆ แล้วคุณจะสร้างรายงาน Excel ที่ทรงพลังและขับเคลื่อนด้วยข้อมูลได้
 
-
 ## คำถามที่พบบ่อย
 
 ### 1. ข้อดีของการใช้ Aspose.Cells สำหรับ Java คืออะไร?
@@ -110,12 +102,3 @@ Aspose.Cells สำหรับ Java มอบชุดคุณลักษณ�
 ### 5. ฉันสามารถส่งออกรายงานแบบไดนามิกไปยังรูปแบบอื่นได้หรือไม่
 
 ใช่ Aspose.Cells สำหรับ Java ช่วยให้คุณสามารถส่งออกรายงาน Excel แบบไดนามิกของคุณเป็นรูปแบบต่างๆ รวมถึง PDF, HTML และอื่นๆ อีกมากมาย เพื่อการแบ่งปันและแจกจ่ายได้อย่างง่ายดาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Foglio di lavoro di spostamento di Excel
 
 ## Introduzione
@@ -136,11 +130,3 @@ Puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/
 
 ### Posso generare report Excel con Aspose.Cells?
 Sì! Aspose.Cells offre potenti funzionalità per creare e generare report Excel complessi in modo fluido.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 如何將 Markdown 轉換為 Excel 並使用 Expand 函數
 url: /zh-hant/net/conversion-and-rendering/how-to-convert-markdown-to-excel-and-use-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 markdown 轉換為 Excel 並使用 expand 函數
 
 如果您需要 **將 markdown 轉換為 Excel**，本指南將向您展示使用 Aspose.Cells for .NET 的完整可執行解決方案。同時，您還會看到如何 **在 Excel 中使用 expand 函數** 以在不使用 VBA 的情況下產生動態陣列。這兩項工作在構建從輕量級 markdown 文件到豐富 Excel 活頁簿的報告管道時相當常見。
@@ -237,8 +233,3 @@ namespace AsposeCellsDemo
 - [How to use Aspose.Cells ImportFromMarkdown to create Excel from Markdown in C# – step‑by‑step guide](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 - [Convert Markdown to Excel – Complete Guide Using Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
 - [How to Load Markdown and Convert It to Excel – Step‑by‑Step Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

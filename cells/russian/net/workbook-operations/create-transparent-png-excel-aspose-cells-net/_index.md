@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание прозрачных PNG-файлов из Excel с помощью Aspose.Cells .NET
 
 В современном мире, где все основано на данных, визуальное представление информации имеет решающее значение для эффективной коммуникации. Часто вам может потребоваться преобразовать таблицы Excel в изображения, которые легко интегрируются в веб-страницы или презентации. В этом руководстве вы узнаете, как преобразовать электронную таблицу Excel в прозрачное изображение PNG с помощью Aspose.Cells for .NET.
@@ -144,11 +137,3 @@ sr.ToImage(0, outputDir + "outputCreateTransparentImage.png");
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

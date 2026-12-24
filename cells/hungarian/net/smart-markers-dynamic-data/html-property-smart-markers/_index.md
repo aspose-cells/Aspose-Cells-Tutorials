@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML tulajdonságok használata intelligens jelölőkben Aspose.Cells .NET
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Igen, amíg helyesen formázod az intelligens jelölőket, HTML-t használhatsz 
 Elsősorban olyan Excel formátumokkal működik, mint az XLS, XLSX és CSV.
 ### Van ügyfélszolgálat az Aspose.Cells-hez?
 Igen, igénybe veheti a támogatást a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

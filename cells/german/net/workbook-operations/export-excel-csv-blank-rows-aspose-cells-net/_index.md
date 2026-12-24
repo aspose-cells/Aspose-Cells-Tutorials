@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So exportieren Sie Excel-Dateien als CSV mit leeren Zeilentrennzeichen mithilfe von Aspose.Cells für .NET
 
 ## Einführung
@@ -133,12 +126,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie die weiteren Funktionen 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Tauchen Sie tiefer in die bereitgestellten Ressourcen ein und erkunden Sie die umfangreichen Funktionen von Aspose.Cells für .NET. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

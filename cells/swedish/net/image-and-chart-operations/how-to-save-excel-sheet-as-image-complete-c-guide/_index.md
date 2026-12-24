@@ -76,10 +76,6 @@ title: Hur man sparar Excel-ark som bild – Komplett C#-guide
 url: /sv/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar Excel‑blad som bild – Komplett C#‑guide
 
 Om du någonsin har undrat **how to save excel sheet as image**, är du på rätt plats. Oavsett om du behöver en snabb ögonblicksbild för en rapport eller vill bädda in ett diagram på en webbsida, är det förvånansvärt enkelt att omvandla ett Excel‑blad till en PNG med rätt bibliotek. I den här handledningen kommer vi också att gå igenom hur man **export pivot table as image**, hur man **save workbook as png**, och till och med hur man **convert excel range to image** för de mer ovanliga scenarierna.
@@ -291,8 +287,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar Excel-diagram med trendlinje och exporterar till bild med Aspose.Cells för Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Exportera Excel-arbetsbok som bild med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Exportera Excel-arbetsbok som bild med Aspose Cells för Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

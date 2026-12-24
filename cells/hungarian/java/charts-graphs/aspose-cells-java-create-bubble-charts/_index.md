@@ -12,12 +12,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre diagramot: Excel buborékdiagram az Aspose.Cells Java-val
 
 Fejlessze Excel jelentéseit dinamikus buborékdiagramokkal az Aspose.Cells for Java segítségével. Ebben az útmutatóban megtanulja, **hogyan hozzunk létre diagram** objektumokat, amelyek adatokat ábrázolnak buborékdiagramként, így prezentációi átfogóbbak és interaktívabbak lesznek. Lépésről lépésre végigvezetjük a fejlesztői környezet beállításától a diagram adatainak konfigurálásáig, egészen a munkafüzet mentéséig.
@@ -203,11 +197,3 @@ A: Látogassa meg az [Aspose ideiglenes licenc oldalát](https://purchase.aspose
 **Utolsó frissítés:** 2026-04-02  
 **Tesztelve a következővel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostęp do komórek programu Excel według indeksu przy użyciu Aspose.Cells dla .NET
 
 Witamy w tym kompleksowym przewodniku na temat dostępu do komórek Excela według ich indeksów wierszy i kolumn przy użyciu Aspose.Cells dla .NET. Jeśli chcesz programowo manipulować lub wyodrębniać dane z plików Excela, ten samouczek dostarczy Ci niezbędnych narzędzi i technik.
@@ -131,11 +124,3 @@ A: Warto rozważyć wykorzystanie funkcji przesyłania strumieniowego Aspose.Cel
 - **Forum wsparcia:** W razie pytań odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 
 Rozpocznij przygodę z Aspose.Cells for .NET już dziś i zrewolucjonizuj sposób obsługi plików Excel w swoich aplikacjach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

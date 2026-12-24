@@ -51,10 +51,6 @@ title: Jak vložit písma při převodu Excelu do HTML pomocí Aspose.Cells
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při převodu Excelu do HTML pomocí Aspose.Cells
 
 Vkládání písem do HTML při převodu sešitu Excel je nezbytné pro zachování původního vzhledu napříč prohlížeči. Pokud potřebujete převést Excel do HTML a zachovat vlastní písma, tento návod ukazuje kompletní postup. Také se dozvíte, jak exportovat Excel jako HTML a proč má vkládání písem do HTML význam pro konzistentní vykreslování.
@@ -235,8 +231,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel do HTML – Průvodce krok za krokem](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Jak vložit písma do HTML – Kompletní C# průvodce](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Jak vložit písma při převodu Excelu do PDF – Průvodce krok za krokem](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Formato de número personalizado en Excel con C# – Guía completa
 url: /es/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de número personalizado en Excel – Tutorial Full‑Stack C#
 
 ¿Alguna vez te has preguntado cómo aplicar un estilo de **custom number format excel** directamente desde C#? Tal vez hayas intentado volcar un DataTable en una hoja de cálculo solo para ver números simples, sin colores y sin formato de moneda. Ese es un punto de dolor común, especialmente cuando necesitas un informe pulido para los interesados.
@@ -291,8 +287,3 @@ Sí—llama a `worksheet.AutoFitColumns();` después de la importación. Ejecuta
 ## Conclusión
 
 Hemos cubierto todo lo que necesitas para **custom number format excel** archivos desde C#: obtener datos de un `DataTable`, **import datatable to excel**, aplicar un **set column background color**, usar **format column as currency**, y finalmente **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

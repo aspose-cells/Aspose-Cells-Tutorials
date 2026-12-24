@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Verberg rasterlijnen in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -151,12 +143,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je Aspose.Cells voor .NET kunt 
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met experimenteren met Aspose.Cells en til uw Excel-bestandmanipulatie naar een hoger niveau!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

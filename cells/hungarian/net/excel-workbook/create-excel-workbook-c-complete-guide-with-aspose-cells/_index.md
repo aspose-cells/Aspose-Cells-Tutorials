@@ -45,10 +45,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Teljes útmutató az Aspose.
 url: /hu/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C# – Teljes útmutató az Aspose.Cells segítségével
 
 Valaha is szükséged volt **Excel munkafüzet C#** létrehozására a semmiből, és azon tűnődtél, hogyan lehet élő képleteket beilleszteni anélkül, hogy magad nyitnád meg az Excelt? Nem vagy egyedül. Akár jelentéskészítő motor, számlagenerátor vagy egyszerűen csak adatfeldolgozást automatizálsz, a **Excel képletek programozott írásának** elsajátítása órákat spórol meg a kézi munkában.
@@ -254,8 +250,3 @@ Kísérletezz nyugodtan, és ne habozz kommentet írni, ha elakadsz. Boldog kód
 - [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

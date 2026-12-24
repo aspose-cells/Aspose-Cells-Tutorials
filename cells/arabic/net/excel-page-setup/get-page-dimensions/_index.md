@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على أبعاد الصفحة
 
 ## مقدمة
@@ -149,11 +143,3 @@ Aspose.Cells هي مكتبة .NET تستخدم لإنشاء ملفات Excel و�
 
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على المساعدة بزيارة منتدى دعم Aspose: [دعم Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

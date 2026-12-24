@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells .NET Excelhez való feltételes formázásának elsajátítása
 
 ## Bevezetés
@@ -180,12 +173,3 @@ Gratulálunk! Megtanultad, hogyan használhatod az Aspose.Cells for .NET-et hat�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el használni az Aspose.Cells használatát még ma, hogy egyszerűsítse Excel adatkezelési folyamatait!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

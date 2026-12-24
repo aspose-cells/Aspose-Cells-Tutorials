@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートで OpenXml の Sheet_SheetId プロパティを活用する
 
 ## 導入
@@ -97,12 +91,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても Excel �
 サポートを受けるには [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells を使用して Excel ファイルを最初から作成できますか?
 もちろんです！Aspose.Cells を使用すると、Excel ファイルをプログラムで作成、変更、変換できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

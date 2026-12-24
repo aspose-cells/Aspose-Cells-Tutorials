@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel Pivot Excel
 
 Tabel Pivot Excel merupakan alat yang ampuh untuk analisis dan pelaporan data. Dengan Aspose.Cells untuk Java, Anda dapat memanfaatkan potensinya secara maksimal dan menjadi ahli Tabel Pivot. Dalam tutorial ini, kami akan memandu Anda melalui konsep dan operasi penting.
@@ -94,11 +88,3 @@ Pelajari cara menyalin Tabel Pivot di Aspose.Cells untuk Java secara mudah.
 Pelajari cara menyalin Tabel Pivot di Aspose.Cells untuk Java secara langkah demi langkah.
 ### [Menyalin Tabel Pivot Antara Buku Kerja – Panduan Langkah-demi-Langkah Java](./copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 Pelajari cara menyalin Tabel Pivot antar workbook menggunakan Aspose.Cells untuk Java dalam panduan langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

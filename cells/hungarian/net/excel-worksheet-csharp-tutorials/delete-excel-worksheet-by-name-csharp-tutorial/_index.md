@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalap törlése név szerint C# oktatóanyag
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Miután egy munkalapot töröltünk és mentettük a módosításokat, azt nem t
 
 ### Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?
 Megtekintheti az átfogó [dokumentáció](https://reference.aspose.com/cells/net/) elérhető további funkciók és funkciók felfedezéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

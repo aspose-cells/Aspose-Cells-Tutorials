@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mesterszintű Excel cellastílus-kezelés Java-ban az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -170,12 +163,3 @@ További olvasmányokért és forrásokért tekintse meg:
 - **Támogatási fórum:** https://forum.aspose.com/c/cells/9
 
 Ez az oktatóanyag segít elkezdeni az Excel cellastílusok használatát Java nyelven az Aspose.Cells használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

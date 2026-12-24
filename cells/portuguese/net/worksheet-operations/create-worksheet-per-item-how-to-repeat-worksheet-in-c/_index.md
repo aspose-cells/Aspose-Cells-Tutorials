@@ -56,10 +56,6 @@ title: Criar Planilha Por Item – Como Repetir a Planilha em C#
 url: /pt/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Planilha Por Item – Como Repetir Planilha em C#
 
 Já se perguntou como **criar planilha por item** ao exportar uma lista de meses para o Excel? Você não está sozinho. A maioria dos desenvolvedores encontra dificuldades ao tentar duplicar uma planilha modelo para cada entrada em uma coleção, e os loops de copiar‑colar habituais rapidamente se tornam um pesadelo de manutenção.
@@ -242,8 +238,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como dividir painéis de planilha no Excel usando Aspose.Cells .NET para análise de dados avançada](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Como criar e estilizar pastas de trabalho Excel usando Aspose.Cells para .NET (Guia 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Gerar miniaturas de planilhas Excel usando Aspose.Cells para .NET | Guia passo a passo](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

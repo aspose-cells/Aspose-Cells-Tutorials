@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkbladrijen in Excel ontgrendelen en beveiligen met Aspose.Cells voor Java
 
 ## Invoering
@@ -180,11 +173,3 @@ A5: De gratis proefperiode biedt volledige toegang, maar voegt een watermerk toe
 - **Download**: Laatste versie van [Aspose's downloadpagina](https://releases.aspose.com/cells/java/).
 - **Aankoop**: Koop een licentie rechtstreeks via [Het aankoopportaal van Aspose](https://purchase.aspose.com/buy) voor ononderbroken toegang.
 - **Steun**: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor eventuele vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

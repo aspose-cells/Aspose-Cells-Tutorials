@@ -45,10 +45,6 @@ title: Excel에서 Word 만들기 – XLSX 내보내기 완전 가이드
 url: /ko/java/excel-import-export/create-word-from-excel-complete-guide-to-exporting-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Word 만들기 – XLSX 내보내기 완전 가이드
 
 Ever needed to **Excel에서 Word 만들기** but weren’t sure which library could do it without a million work‑arounds? You’re not alone. Many developers hit the same wall when they try to **Excel을 Word로 변환** for reporting or documentation purposes.  
@@ -214,8 +210,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells Java를 사용하여 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells를 사용한 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Aspose.Cells Java를 사용하여 Excel 시트를 XPS 형식으로 변환하는 방법](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

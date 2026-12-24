@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet-kezelés elsajátítása Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -153,12 +146,3 @@ Ebben az oktatóanyagban megtanultad, hogyan kezelheted a könyvtárakat, valami
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Nyugodtan böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells for .NET ismereteidet, és boldog kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

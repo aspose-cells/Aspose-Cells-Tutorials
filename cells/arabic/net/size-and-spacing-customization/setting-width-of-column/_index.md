@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين عرض العمود في Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -77,12 +71,3 @@ fstream.Close();
 لتعيين عرض الصف، يمكنك استخدام `SetRowHeight` الطريقة بدلا من `SetColumnWidth` طريقة.
 ### هل هناك طريقة لإخفاء عمود في ملف Excel باستخدام Aspose.Cells؟
 نعم، يمكنك إخفاء عمود عن طريق تعيين عرضه إلى 0 باستخدام `SetColumnWidth` طريقة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

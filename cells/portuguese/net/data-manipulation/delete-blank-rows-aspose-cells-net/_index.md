@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como excluir linhas em branco no Excel usando Aspose.Cells .NET para limpeza de dados
 
 ## Introdução
@@ -171,11 +164,3 @@ A5: Visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells
 - **Teste grátis**: Teste os recursos com uma avaliação gratuita disponível no site.
 - **Licença Temporária**: Solicite uma licença temporária para avaliar a funcionalidade completa.
 - **Apoiar**: Para obter mais assistência, visite o fórum de suporte do Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

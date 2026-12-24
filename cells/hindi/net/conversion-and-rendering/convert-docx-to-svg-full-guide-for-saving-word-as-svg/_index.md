@@ -54,10 +54,6 @@ title: docx को svg में बदलें – Word को SVG के र�
 url: /hi/net/conversion-and-rendering/convert-docx-to-svg-full-guide-for-saving-word-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx को svg में बदलें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **convert docx to svg** को थर्ड‑पार्टी कन्वर्टर्स के साथ जूझे बिना कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को एक Word फ़ाइल को साफ़, स्केलेबल SVG में बदलने की जरूरत होती है जो वेब‑फ़्रेंडली ग्राफ़िक्स के लिए उपयुक्त हो, और समाधान Aspose.Words for .NET के साथ वास्तव में काफी सरल है।
@@ -267,8 +263,3 @@ A: एक पृष्ठ निकालने के लिए `doc.GetPageInf
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में बनाना और सहेजना](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells in Java का उपयोग करके Excel चार्ट्स को SVG में बदलना](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Scalable Vector Graphics के लिए Aspose.Cells Java का उपयोग करके Excel चार्ट्स को SVG के रूप में एक्सपोर्ट करना](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

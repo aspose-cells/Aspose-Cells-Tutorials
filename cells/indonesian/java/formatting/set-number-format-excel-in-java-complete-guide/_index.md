@@ -53,10 +53,6 @@ title: Mengatur Format Angka Excel di Java – Panduan Lengkap
 url: /id/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Number Format Excel di Java – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **set number format Excel** dari program Java tanpa membuat rambut rontok? Anda bukan satu-satunya. Baik Anda menghasilkan laporan keuangan atau mengekspor log sensor, menampilkan angka-angka besar dengan rapi dalam file *.xlsx* adalah keterampilan yang wajib dimiliki.
@@ -264,17 +260,10 @@ Cobalah itu, dan Anda akan menjadi orang yang diandalkan untuk otomatisasi Excel
 
 *Gambar yang menggambarkan alur kerja (alt text: “set number format excel workflow diagram showing Java code, scientific notation, and export to xlsx”)*
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

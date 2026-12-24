@@ -35,10 +35,6 @@ title: Hur man exporterar diagram till docx från Excel med Aspose.Cells för Ja
 url: /sv/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera diagram till docx från en Excel-arbetsbok med Java
 
 Om du behöver **export chart to docx** direkt från en Excel‑fil, visar den här handledningen en färdig‑att‑köra‑lösning. I slutet av guiden kommer du också att veta hur du **convert Excel workbook to docx** samtidigt som du bevarar ett redigerbart diagram, så att det resulterande Word‑dokumentet kan ändras utan att förlora kvalitet.
@@ -206,8 +202,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar Excel‑diagram med trendlinje och exporterar till bild med Aspose.Cells för Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Automatisera åtkomst till Excel‑diagram med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Anpassa Excel‑diagrammets datalabels med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

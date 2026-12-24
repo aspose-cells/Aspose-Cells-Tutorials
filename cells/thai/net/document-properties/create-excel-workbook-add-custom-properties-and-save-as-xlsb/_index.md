@@ -22,10 +22,6 @@ title: สร้างเวิร์กบุ๊ก Excel – เพิ่ม�
 url: /th/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook – เพิ่ม Custom Properties และบันทึกเป็น XLSB
 
 เคยต้อง **create Excel workbook** ด้วยโปรแกรมและต้องการเก็บ metadata แนบมาด้วยหรือไม่? บางทีคุณอาจกำลังสร้างเครื่องมือรายงานที่ใส่แท็กให้ไฟล์แต่ละไฟล์ด้วย Report ID, ชื่อผู้เขียน, หรือหมายเลขเวอร์ชัน ในกรณีนั้น การเรียนรู้วิธี **add custom properties** ขณะ **set worksheet name** และสุดท้าย **save as XLSB** จะช่วยคุณประหยัดการทำงานหลังจากนั้นเป็นจำนวนมาก
@@ -221,8 +217,3 @@ namespace ExcelDemo
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="สร้าง Excel workbook พร้อม custom properties"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

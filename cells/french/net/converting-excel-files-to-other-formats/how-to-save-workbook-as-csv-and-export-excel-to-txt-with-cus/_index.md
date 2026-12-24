@@ -38,10 +38,6 @@ title: Comment enregistrer le classeur au format CSV et exporter Excel en TXT av
 url: /fr/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur au format CSV et exporter Excel en TXT avec un formatage personnalisé en C#
 
 Si vous devez **enregistrer un classeur au format CSV** tout en exportant une feuille de calcul en texte brut et en appliquant un format numérique personnalisé, ce guide vous présente une solution complète, prête à l’emploi. Vous verrez comment conserver la précision numérique, convertir chaque valeur de cellule en majuscules et gérer les dates du calendrier japonais—le tout avec Aspose.Cells pour .NET.
@@ -253,17 +249,10 @@ N’hésitez pas à adapter le code à vos propres pipelines de données, et lai
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Enregistrer le classeur au format texte CSV](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Enregistrer le classeur au format texte CSV](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Enregistrer le classeur au format texte CSV](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

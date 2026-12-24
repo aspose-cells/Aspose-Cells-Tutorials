@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření objektu seznamu v Excelu pomocí Aspose.Cells
 
 ## Zavedení
@@ -140,11 +134,3 @@ Ne, Aspose.Cells nevyžaduje, aby byl v počítači nainstalován Excel pro vytv
 
 ### Kde najdu další dokumentaci?  
 Pro více informací a podrobnou dokumentaci navštivte stránky [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF-creatietijd instellen in .NET
 
 ## Invoering
@@ -82,11 +76,3 @@ U kunt verschillende PDF-eigenschappen instellen met behulp van de `PdfSaveOptio
 Ja, u kunt een lijst met bestanden doorlopen en hetzelfde conversieproces op elk bestand toepassen.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt ondersteuning krijgen van de Aspose-community op hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

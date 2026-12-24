@@ -7,12 +7,6 @@ weight: 15
 url: /net/manipulating-chart-types/modify-line-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modify Line Chart
 
 ## Introduction
@@ -166,11 +160,3 @@ Check out the documentation [here](https://reference.aspose.com/cells/net/).
 
 ### What if I encounter an issue while using Aspose.Cells?
 Make sure to seek help in the Aspose support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

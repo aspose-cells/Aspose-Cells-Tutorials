@@ -25,10 +25,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Εφα�
 url: /el/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook C# – Εφαρμογή Μορφής Νομίσματος και Εισαγωγή DataTable
 
 Κάποτε χρειάστηκε να **δημιουργήσετε Excel workbook C#** που να μοιάζει ήδη με ένα επαγγελματικό αναφορά; Ίσως εξάγετε αριθμούς πωλήσεων από μια βάση δεδομένων και θέλετε η στήλη τιμής να εμφανίζεται σε δολάρια χωρίς να παίζετε με το Excel χειροκίνητα. Ακούγεται γνώριμο; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αυτοματοποιούν τις εξαγωγές Excel για πρώτη φορά.
@@ -279,8 +275,3 @@ From here you might explore:
 Give those a try, and you’ll quickly become the go‑to person for Excel reporting in your team. Got a twist you’d like to share? Drop a comment below—happy coding!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

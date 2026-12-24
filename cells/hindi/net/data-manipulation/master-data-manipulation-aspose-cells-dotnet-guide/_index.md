@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # व्यापक गाइड: Aspose.Cells .NET के साथ डेटा हेरफेर
 
 ## परिचय
@@ -226,11 +219,3 @@ Aspose.Cells क्षमताओं का और अधिक पता ल�
 
 4. **क्या मैं अपनी रिपोर्ट के आउटपुट प्रारूप को अनुकूलित कर सकता हूँ?**
    - बिल्कुल! Aspose.Cells आपकी रिपोर्ट को आवश्यकतानुसार तैयार करने के लिए व्यापक स्वरूपण विकल्प प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

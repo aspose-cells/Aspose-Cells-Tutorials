@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างแผนภูมิด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์ในการสร้างแผนภูมิ Excel ใน C#
 
 ## การแนะนำ
@@ -198,12 +191,3 @@ workbook.Save(outputDir + "outputHowToCreateChart.xlsx");
 
 ## ทรัพยากร
 - **เอกสารประกอบ:** สำรวจเพิ่มเติมที่ [เอกสารประกอบอย่างเป็นทางการของ Aspose](https://docs-aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

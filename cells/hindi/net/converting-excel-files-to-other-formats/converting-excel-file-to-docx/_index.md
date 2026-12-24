@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से Excel फ़ाइल को DOCX में परिवर्तित करना
 
 ## परिचय
@@ -125,11 +119,3 @@ Console.WriteLine("ConvertExcelFileToDocx executed successfully.");
 
 ### क्या Excel फ़ाइल लेआउट DOCX रूपांतरण को प्रभावित करता है?
 रूपांतरण के दौरान एक्सेल फ़ाइल का लेआउट यथासंभव बनाए रखा जाता है। हालाँकि, रूपांतरण के बाद जटिल फ़ॉर्मेटिंग के लिए कुछ मैन्युअल समायोजन की आवश्यकता हो सकती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

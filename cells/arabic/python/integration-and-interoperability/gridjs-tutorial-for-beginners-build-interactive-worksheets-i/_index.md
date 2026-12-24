@@ -31,10 +31,6 @@ title: دليل gridjs للمبتدئين – إنشاء أوراق عمل تف�
 url: /ar/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل gridjs للمبتدئين – بناء أوراق عمل تفاعلية في بايثون
 
 هل تساءلت يوماً كيف تحول ورقة عمل بسيطة على نمط Excel إلى شبكة ويب أنيقة دون كتابة سطر واحد من جافاسكريبت؟ **gridjs tutorial for beginners** يغطي ذلك. في هذا الدليل سننشئ مثيلًا لـ `GridJs`، نربط ورقة عمل، نفعّل ميزة شرح الصيغ، نضبط تأخير أداة التلميح، وأخيرًا نستخرج تكوين JSON للعميل لتصحيح الأخطاء أو تضمينه.
@@ -237,7 +233,6 @@ if __name__ == "__main__":
 
 هل لديك أسئلة أو حالة استخدام مميزة تريد مشاركتها؟ اترك تعليقًا أدناه، ولنستمر في النقاش. برمجة سعيدة!
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
@@ -245,8 +240,3 @@ if __name__ == "__main__":
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

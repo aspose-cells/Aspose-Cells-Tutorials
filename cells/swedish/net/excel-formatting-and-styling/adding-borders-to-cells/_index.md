@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till ramar till celler i Excel
 
 ## Introduktion
@@ -118,11 +112,3 @@ För support kan du besöka Aspose.Cells [supportforum](https://forum.aspose.com
 Ja, du kan ansöka om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 ### Kan jag anpassa mer än bara ramar med Aspose.Cells?
 Absolut! Du kan ändra cellfärger, teckensnitt, formler och mycket mer. Möjligheterna är oändliga.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

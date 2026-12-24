@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te İçerik Belgesi Özelliğine Bağlantıyı Yapılandırma
 
 ## giriiş
@@ -152,11 +146,3 @@ Evet, ancak ücretsiz sürümün sınırlamaları var. Bir tane alabilirsiniz [g
 
 ### Bu özelliği CSV gibi diğer belge formatlarıyla da kullanabilir miyim?
 Hayır, bu özellik özellikle Excel dosyaları içindir; çünkü CSV dosyaları özel belge özelliklerini desteklemez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

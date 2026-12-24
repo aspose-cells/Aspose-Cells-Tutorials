@@ -24,10 +24,6 @@ title: Como Carregar o Modelo e Criar Relatório Excel com SmartMarker
 url: /pt/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Carregar Modelo e Criar Relatório Excel com SmartMarker
 
 Já se perguntou **como carregar modelo** e transformá‑lo em um relatório Excel refinado em apenas algumas linhas de C#? Você não é o único—muitos desenvolvedores encontram esse obstáculo ao tentar automatizar relatórios. A boa notícia é que, com Aspose.Cells SmartMarker, você pode **processar modelo excel** arquivos, renomear planilhas automaticamente quando necessário e gerar uma pasta de trabalho final sem nunca abrir o Excel.
@@ -233,8 +229,3 @@ Pronto para o próximo desafio? Experimente alimentar o processador com um `Data
 Tem perguntas ou encontrou um caso de borda complicado? Deixe um comentário abaixo—vamos manter a conversa fluindo. Boa codificação!
 
 ![Como carregar modelo no Excel usando SmartMarker](/images/how-to-load-template-excel.png "como carregar modelo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

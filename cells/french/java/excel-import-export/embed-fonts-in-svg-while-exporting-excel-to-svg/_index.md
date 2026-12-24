@@ -54,10 +54,6 @@ title: Intégrer les polices dans le SVG lors de l'exportation d'Excel vers SVG
 url: /fr/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer les polices dans SVG lors de l'exportation d'Excel vers SVG
 
 Si vous devez **intégrer les polices dans SVG lors de l'exportation d'Excel vers SVG**, ce tutoriel vous montre exactement comment le faire avec Aspose.Cells for Java. Nous couvrirons également comment **définir la zone d'impression**, **configurer les options d'impression**, et **utiliser la fonction WRAPCOLS** pour formater les données sans perdre la mise en page.
@@ -226,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

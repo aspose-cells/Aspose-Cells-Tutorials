@@ -72,10 +72,6 @@ url: /zh-hant/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells Java 自訂 Excel 圖表的主題顏色
 
 ## 介紹
@@ -272,11 +268,3 @@ A7：可以——透過 `chart.getTitle()` 取得圖表標題，並使用 `Theme
 - [如何在 Excel 中使用 Aspose.Cells Java 套用圖表系列主題](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 變更 Excel 主題顏色：完整指南](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)
 - [精通 Aspose.Cells Java 的 Excel：活頁簿建立與圖表自訂](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

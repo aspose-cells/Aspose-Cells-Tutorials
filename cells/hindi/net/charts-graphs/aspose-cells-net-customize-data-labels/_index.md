@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel डेटा लेबल को अनुकूलित करें
 
 Aspose.Cells for .NET के साथ डेटा लेबल अनुकूलन में महारत हासिल करके अपने एक्सेल चार्ट की पूरी क्षमता को अनलॉक करें। यह ट्यूटोरियल आपको वर्कबुक लोड करने, वर्कशीट और चार्ट तक पहुँचने और डेटा प्रस्तुति को बेहतर बनाने के लिए रिच टेक्स्ट के साथ डेटा लेबल को बढ़ाने के बारे में मार्गदर्शन करता है।
@@ -167,11 +160,3 @@ A5: आधिकारिक दस्तावेज यहाँ उपलब�
 - **मुफ्त परीक्षण**: [Aspose.Cells निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

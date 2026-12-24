@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 实现和验证自定义数字格式
 
 ## 介绍
@@ -184,12 +177,3 @@ cell.SetStyle(style);
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/cells/9) 
 
 实施 Aspose.Cells for .NET 不仅增强了您的 Excel 文件处理能力，还能确保对自定义数字格式进行可靠的验证，从而打造更可靠的应用程序。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

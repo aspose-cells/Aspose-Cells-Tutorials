@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar fontes para renderização da pasta de trabalho
 
 ## Introdução
@@ -99,11 +93,3 @@ Geralmente sim! Você pode usar qualquer fonte instalada no seu sistema ou inclu
 Se você não especificar a pasta da fonte ou se a pasta estiver incorreta, o PDF de saída poderá não renderizar as fontes desejadas corretamente.
 ### Como posso obter suporte para o Aspose.Cells?  
 Você pode acessar o suporte ou fazer perguntas no [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

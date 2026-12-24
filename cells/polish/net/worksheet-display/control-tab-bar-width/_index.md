@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sterowanie szerokością paska kart w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -86,12 +80,3 @@ Aspose.Cells jest przeznaczony głównie dla języków .NET, ale posiada podobne
 Ustawienie `ShowTabs` wartość false spowoduje ukrycie wszystkich kart arkuszy w skoroszycie, co może poprawić układ wizualny, jeśli nie są potrzebne.
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz szukać wsparcia odwiedzając stronę [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

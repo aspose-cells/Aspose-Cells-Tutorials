@@ -7,12 +7,6 @@ weight: 15
 url: /net/worksheet-display/implement-freeze-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Freeze Panes in Worksheet
 
 ## Introduction
@@ -102,11 +96,3 @@ Absolutely! Just call the `FreezePanes` method again with new parameters to upda
 Yes, freeze panes will be preserved in most Excel formats (e.g., XLS, XLSX) supported by Aspose.Cells.
 ### Can I unfreeze the panes?
 To remove freeze panes, simply call `UnfreezePanes()` on the worksheet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

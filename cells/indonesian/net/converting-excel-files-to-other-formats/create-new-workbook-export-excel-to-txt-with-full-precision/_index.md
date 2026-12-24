@@ -24,10 +24,6 @@ title: Buat buku kerja baru – Ekspor Excel ke TXT dengan Presisi Penuh
 url: /id/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat workbook baru – Ekspor Excel ke TXT dengan Presisi Penuh
 
 Pernahkah Anda perlu **create new workbook** di C# hanya untuk menuliskan beberapa data ke file teks biasa? Mungkin Anda menarik laporan dari sistem legacy dan alat hilir hanya menerima umpan `.txt`. Kabar baiknya? Anda tidak perlu mengorbankan presisi numerik, dan tentu saja tidak perlu membuat string CSV secara manual.
@@ -203,8 +199,3 @@ Masing‑masing topik ini dibangun di atas pola yang sama `Workbook` → `Worksh
 Jika Anda telah mengikuti langkah‑langkah di atas, kini Anda tahu persis cara **create new workbook**, mengisinya, dan **save worksheet as txt** sambil mempertahankan setiap digit desimal yang penting. Ini hanyalah potongan kode kecil, namun menyelesaikan masalah yang cukup umum ketika pipeline legacy menuntut input teks biasa.
 
 Cobalah, sesuaikan opsi‑opsinya, dan biarkan data mengalir persis seperti yang Anda inginkan. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

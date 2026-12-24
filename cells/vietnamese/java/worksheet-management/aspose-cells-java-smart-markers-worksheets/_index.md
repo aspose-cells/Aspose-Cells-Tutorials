@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Sử dụng Smart Marker cho Dữ liệu Động trong Bảng tính
 
 Chào mừng bạn đến với hướng dẫn xác đáng về cách khai thác sức mạnh của Aspose.Cells for Java để triển khai các điểm đánh dấu thông minh và truy cập các bảng tính một cách liền mạch. Trong hướng dẫn này, chúng ta sẽ khám phá cách bạn có thể tự động tạo tệp Excel với dữ liệu động bằng các tính năng mạnh mẽ của Aspose.Cells.
@@ -204,11 +197,3 @@ A5: Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) đ
 - **Dùng thử miễn phí**: [Tải xuống bản dùng thử](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

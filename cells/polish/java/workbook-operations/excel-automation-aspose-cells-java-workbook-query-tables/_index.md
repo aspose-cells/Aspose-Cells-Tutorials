@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel z Aspose.Cells Java: ładowanie skoroszytów i pobieranie wyników tabeli zapytań
 
 ## Wstęp
@@ -186,12 +179,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te rozwiązania w swoich projektach j
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Skorzystaj z mocy automatyzacji dzięki Aspose.Cells Java i zmień sposób interakcji z plikami Excel w swoich aplikacjach. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 使用 C# 创建 Excel 工作簿 – 读取单元格日期的完整指南
 url: /zh/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 C# – 读取单元格日期的完整指南
 
 是否曾经需要 **create Excel workbook C#**（创建 Excel 工作簿 C#），但不确定如何从单元格中提取日期？你并非唯一遇到这种情况的人。无论是导入遗留数据、构建报表工具，还是仅仅自动化电子表格，正确处理日期都可能是一个大难题——尤其是当源数据使用非公历日历时。
@@ -272,8 +268,3 @@ namespace ExcelDateDemo
 - [掌握 Aspose.Cells for Java 的 Excel 操作：工作簿操作与单元格样式教程](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel 操作 Aspose Cells Java 工作簿单元格迭代](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel 操作 Aspose Cells Java 工作簿加载单元格计数](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

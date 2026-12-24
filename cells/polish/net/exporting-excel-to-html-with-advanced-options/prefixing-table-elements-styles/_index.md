@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie prefiksu do stylów elementów tabeli za pomocą opcji zapisu HTML
 
 ## Wstęp
@@ -105,11 +99,3 @@ Tak! Możesz przejść przez zakres komórek i zastosować style podobnie jak zr
 Oczywiście! Możesz złapać [bezpłatna wersja próbna tutaj](https://releases.aspose.com/) aby przetestować bibliotekę.
 ### Czy mogę zadawać pytania dotyczące Aspose.Cells?  
 Tak, możesz uzyskać wsparcie społeczności, publikując swoje pytania na [Fora Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

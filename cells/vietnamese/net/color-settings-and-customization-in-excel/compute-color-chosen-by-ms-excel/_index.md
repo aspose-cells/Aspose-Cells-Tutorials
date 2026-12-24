@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính toán màu được chọn bởi MS Excel theo chương trình
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Có, Aspose.Cells có sẵn trên nhiều nền tảng khác nhau, bao gồm Jav
 Bạn có thể tải xuống bản dùng thử miễn phí của Aspose.Cells cho .NET từ [đây](https://releases.aspose.com/).
 ### Làm thế nào để xử lý các tệp Excel lớn bằng Aspose.Cells?
 Aspose.Cells được tối ưu hóa cho hiệu suất, ngay cả khi xử lý các tệp lớn. Bạn có thể sử dụng API phát trực tuyến để xử lý dữ liệu lớn một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

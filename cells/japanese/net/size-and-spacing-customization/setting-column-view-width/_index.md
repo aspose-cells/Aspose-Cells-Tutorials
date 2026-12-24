@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET で列ビューの幅をピクセル単位で設定する
 
 ## 導入
@@ -85,11 +79,3 @@ Aspose.Cellsは以下からダウンロードできます。 [ここ](https://re
 もちろんです！Aspose.Cellsの無料トライアルをご利用いただけます [ここ](https://releases。aspose.com/).
 ### ヘルプやサポートはどこで受けられますか?
 サポートについては、Aspose フォーラムをご覧ください。 [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

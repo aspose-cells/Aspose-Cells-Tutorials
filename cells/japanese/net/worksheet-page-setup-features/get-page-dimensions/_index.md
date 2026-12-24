@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートのページサイズを取得する
 
 ## 導入
@@ -85,11 +79,3 @@ Console.WriteLine("PaperLetter: " + sheet.PageSetup.PaperWidth + "x" + sheet.Pag
 Aspose.Cells ではグラフィカルなプレビューは提供されませんが、プログラムでレイアウトを設定し、Excel で印刷プレビューを使用することができます。
 ### Aspose.Cells for .NET をインストールするにはどうすればよいですか?  
 Aspose.CellsはVisual StudioのNuGetパッケージマネージャーを使用してインストールするか、DLLを [Aspose.Cells のダウンロードページ](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

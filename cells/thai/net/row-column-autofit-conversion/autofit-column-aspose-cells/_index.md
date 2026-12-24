@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับคอลัมน์ให้พอดีอัตโนมัติใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -100,11 +94,3 @@ Aspose.Cells เป็นไลบรารีที่ต้องชำระ�
 คุณสามารถค้นหาเอกสารรายละเอียดและตัวอย่างได้ที่ [หน้าเอกสาร Aspose.Cells](https://reference-aspose.com/cells/net/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?  
 หากคุณมีคำถามหรือต้องการความช่วยเหลือ คุณสามารถเยี่ยมชมได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

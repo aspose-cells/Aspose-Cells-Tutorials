@@ -20,10 +20,6 @@ title: 在 C# 中刷新 Excel 樞紐分析表 – 匯出為 PNG 圖像
 url: /zh-hant/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中重新整理 Excel 樞紐分析表 – 匯出為 PNG 圖像
 
 是否曾需要從 C# 應用程式 **refresh an Excel pivot table**，然後將其轉換為圖片？你並不是唯一對此感到困惑的人。在本教學中，我們將一步步說明如何 **refresh Excel pivot table**、**load Excel workbook C#**，以及最終 **export pivot as image**——全部以簡潔、可直接執行的程式碼示例呈現。
@@ -224,8 +220,3 @@ A: 若外部連線已嵌入檔案，Aspose.Cells 能夠重新整理，但你必�
 歡迎自行嘗試、挑戰，並在留言區提出問題——祝開發愉快！
 
 ![重新整理 Excel 樞紐分析表截圖](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

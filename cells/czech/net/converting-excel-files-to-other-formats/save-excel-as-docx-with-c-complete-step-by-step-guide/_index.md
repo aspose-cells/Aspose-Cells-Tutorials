@@ -23,10 +23,6 @@ title: Uložte Excel jako DOCX pomocí C# – Kompletní krok‑za‑krokem prů
 url: /cs/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Excelu jako Docx v C# – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **save Excel as Docx**, ale nebyli jste si jisti, kde začít? Nejste sami — mnoho vývojářů narazilo na stejný problém, když chtějí *convert Excel to Word* a zachovat grafy nedotčené. V tomto tutoriálu projdeme přesně kód, který potřebujete, vysvětlíme, proč je každý řádek důležitý, a ukážeme vám, jak vložit grafy z Excelu bez ztráty kvality.
@@ -243,8 +239,3 @@ Jste připraveni na další výzvu? Zkuste automatizovat hromadnou konverzi, int
 Máte otázky nebo obtížný sešit, který se odmítá konvertovat? Zanechte komentář a společně to vyřešíme. Šťastné kódování!  
 
 ![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

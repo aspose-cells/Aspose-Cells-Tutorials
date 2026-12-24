@@ -32,10 +32,6 @@ title: Supprimer plusieurs lignes Word – Guide complet pour supprimer les lign
 url: /fr/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer plusieurs lignes Word – Guide complet pour supprimer des lignes de tableau
 
 Vous avez déjà eu besoin de **supprimer plusieurs lignes word** dans des documents mais vous ne saviez pas quelle appel d’API utiliser ? Vous n’êtes pas seul — la plupart des développeurs rencontrent le même problème lorsqu’ils essaient de réduire un tableau tout en conservant l’en‑tête intacte.  
@@ -207,8 +203,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Supprimer plusieurs lignes dans Excel avec Aspose.Cells .NET : guide complet pour la manipulation de données](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Supprimer plusieurs lignes dans Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

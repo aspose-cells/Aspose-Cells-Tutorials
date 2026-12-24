@@ -22,10 +22,6 @@ title: Läs och skriv Excel C# – Komplett guide för att läsa och skriva Exce
 url: /sv/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs och skriv Excel C# – Komplett guide för att läsa och skriva Excel‑celler
 
 Har du någonsin försökt **read write Excel C#** och fått ett kryptiskt undantag eller ett felaktigt datum? Du är inte ensam. Många utvecklare stöter på problem när de måste hämta ett japanskt era‑datum från ett kalkylblad och sedan lagra ett korrekt `DateTime` tillbaka i samma cell.  
@@ -237,8 +233,3 @@ Du har just bemästrat **read write Excel C#** genom att lära dig hur du **read
 Vad blir nästa steg? Prova att utöka skriptet för att bearbeta en hel kolumn med era‑datum, eller utforska Aspose.Cells rika formateringsalternativ för att styla utdata‑cellerna. Du kan också experimentera med andra bibliotek som EPPlus eller ClosedXML—det mesta av logiken förblir densamma, bara API‑anropen skiljer sig.
 
 Har du frågor eller ett knepigt Excel‑scenario? lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

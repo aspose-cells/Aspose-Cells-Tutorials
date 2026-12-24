@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 주석을 구현하고 서식 지정하는 방법: 단계별 가이드
 
 Excel 파일을 프로그래밍 방식으로 관리하는 것은 어려울 수 있으며, 특히 기능적이고 시각적으로 매력적인 주석을 추가하는 경우에는 더욱 그렇습니다. Aspose.Cells for .NET을 사용하면 통합 문서를 쉽게 만들고, 워크시트를 추가하고, 주석을 정밀하게 관리할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel 주석을 구현하고 서식을 지정하는 과정을 안내합니다.
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/cells/net/)
 - **구매 및 체험**: 옵션을 탐색하세요 [구매 페이지](https://purchase.aspose.com/buy) 그리고 [무료 체험판 다운로드](https://releases.aspose.com/cells/net/).
 - **라이선스 관리**: 임시면허증을 받으세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

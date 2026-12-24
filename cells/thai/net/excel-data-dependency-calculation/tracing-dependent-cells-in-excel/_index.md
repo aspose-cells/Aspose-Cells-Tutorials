@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การติดตามเซลล์ที่ขึ้นต่อกันใน Excel
 
 ## การแนะนำ
@@ -148,11 +142,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 
 ### ฉันสามารถซื้อ Aspose.Cells ได้หรือไม่?
 ใช่! คุณสามารถซื้อ Aspose.Cells ผ่าน [หน้าซื้อ](https://purchase.aspose.com/buy) สำหรับตัวเลือกการออกใบอนุญาตแบบยืดหยุ่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

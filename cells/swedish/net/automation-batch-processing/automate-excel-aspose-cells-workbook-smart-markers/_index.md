@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel-arbetsböcker med Aspose.Cells .NET: Använd smarta markörer för effektiv databehandling
 ## Introduktion
 Trött på manuella, repetitiva Excel-uppgifter? Effektivisera ditt arbetsflöde med Aspose.Cells för .NET. Den här guiden guidar dig genom hur du konfigurerar och automatiserar arbetsböcker med hjälp av smarta markörer för att spara tid och minska fel.
@@ -142,11 +135,3 @@ A5: Även om den är mångsidig kan den ha begränsningar baserade på kompatibi
 - **Gratis provperiod**: [Kom igång med gratisversionen](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

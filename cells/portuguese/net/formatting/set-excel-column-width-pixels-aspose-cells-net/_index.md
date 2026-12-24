@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Definir larguras de colunas do Excel em pixels usando Aspose.Cells para .NET
 
 ## Introdução
@@ -185,12 +178,3 @@ Pronto para se aprofundar na automação do Excel? Experimente implementar estas
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial tenha sido informativo e ajude você a aproveitar o poder do Aspose.Cells para .NET em seus projetos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

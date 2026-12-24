@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo della tavolozza dei colori disponibili in Excel
 
 ## Introduzione
@@ -148,11 +142,3 @@ Certamente! Puoi modificare il `Style` dell'oggetto `BackgroundColor` proprietà
 
 ### Dove posso trovare altri esempi e documentazione?
 Visita la documentazione di Aspose.Cells per .NET ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) per informazioni dettagliate ed esempi di codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

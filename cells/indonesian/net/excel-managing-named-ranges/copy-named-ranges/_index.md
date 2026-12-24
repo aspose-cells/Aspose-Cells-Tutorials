@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyalin Rentang Bernama di Excel
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Aspose.Cells menawarkan berbagai versi untuk berbagai bahasa, termasuk Java dan 
 Meglátogathatod a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan atau mengajukan pertanyaan.
 ### Hol találom a dokumentációt?
 A [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) menyediakan informasi lengkap tentang semua kelas dan metode yang tersedia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Cách Định Dạng Excel – Nhập DataTable với Định Dạng Tùy
 url: /vi/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Dạng Excel – Nhập DataTable với Định Dạng Tùy Chỉnh trong Java
 
 Bạn đã bao giờ tự hỏi **cách định dạng Excel** một cách lập trình mà không cần mở file thủ công chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo báo cáo trong đó cột đầu tiên in đậm, cột thứ hai hiển thị ngày tháng, và phần còn lại có bố cục gọn gàng. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ hoàn chỉnh, có thể chạy được, **nhập một DataTable vào Excel**, áp dụng tiêu đề in đậm, định dạng cột ngày, và cuối cùng **xuất DataTable ra XLSX**.
@@ -221,8 +217,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [Cách Tạo & Định Dạng Ô Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Chi Tiết](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Cách Định Dạng Ô Excel và Thêm Liên Kết Siêu Văn Bản Sử Dụng Aspose.Cells cho Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells cho Java: Cách Tạo và Định Dạng Workbook Excel Một Cách Hiệu Quả](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

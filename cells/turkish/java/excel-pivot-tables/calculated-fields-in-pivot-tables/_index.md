@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tablolardaki Hesaplanan Alanlar
 
 ## giriiş
@@ -85,11 +79,3 @@ Tebrikler! Aspose.Cells for Java kullanarak Pivot Tablolarda hesaplanan alanlar�
 
 ### Aspose.Cells for Java hakkında daha fazla kaynağı nerede bulabilirim?
    API belgelerini şu adreste inceleyebilirsiniz: [Java için Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

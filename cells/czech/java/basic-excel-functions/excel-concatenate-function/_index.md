@@ -85,12 +85,6 @@ url: /cs/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinování textových řetězců v Excelu pomocí Aspose.Cells pro Java
 
 V tomto tutoriálu se naučíte, jak **kombinovat textové řetězce v Excelu** pomocí výkonné knihovny **Aspose.Cells pro Java**. Provedeme vás vytvořením sešitu Excel v Javě, zápisem vzorce `CONCATENATE`, aplikací funkce, přepočítáním vzorců a nakonec uložením souboru. Na konci budete mít znovupoužitelný úryvek, který můžete vložit do jakéhokoli projektu v Javě, který potřebuje manipulovat s textem v Excelu.
@@ -211,11 +205,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Tutoriály k Excelovým vzorcům a funkcím pro Aspose.Cells Java](/cells/java/formulas-functions/)
 - [Výpočet Excelových vzorců v Javě: optimalizace s Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Vytvoření Excelového sešitu pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

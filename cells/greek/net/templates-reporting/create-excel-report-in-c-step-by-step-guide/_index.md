@@ -24,10 +24,6 @@ title: Δημιουργία αναφοράς Excel σε C# – Οδηγός βή
 url: /el/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Αναφοράς Excel σε C# – Οδηγός Βήμα‑βήμα
 
 Χρειάζεστε **δημιουργία αναφοράς excel** από ζωντανά δεδομένα; Δεν είστε ο μόνος που αναρωτιέται πώς. Σε αυτό το tutorial θα δούμε **πώς να γεμίσουμε excel** χρησιμοποιώντας ένα πρότυπο με ενεργοποιημένο SmartMarker, και στη συνέχεια **να εξάγουμε δεδομένα σε excel** ως ένα επαγγελματικό βιβλίο εργασίας που μπορείτε να παραδώσετε στα ενδιαφερόμενα.
@@ -235,8 +231,3 @@ You now have a complete, copy‑and‑paste‑ready guide to **create excel repo
 Give it a spin, tweak the data source, and watch the report regenerate in seconds. Next, you might explore adding charts, conditional formatting, or even generating PDFs directly from the workbook—each a natural extension of the concepts you just mastered.
 
 Got questions or a tricky scenario? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

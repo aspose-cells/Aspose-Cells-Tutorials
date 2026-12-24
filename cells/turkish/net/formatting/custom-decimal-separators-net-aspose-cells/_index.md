@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile .NET Excel'de Özel Ondalık ve Grup Ayırıcılarında Ustalaşma
 
 ## giriiş
@@ -148,11 +141,3 @@ Aspose.Cells for .NET kullanarak ondalık ve grup ayırıcılarını özelleşti
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/net/)
 
 Bu kapsamlı kılavuz, Aspose.Cells for .NET kullanarak Excel dosyalarındaki ondalık ve grup ayırıcılarını etkili bir şekilde özelleştirmenize ve veri yönetimi yeteneklerinizi geliştirmenize olanak sağlamalıdır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

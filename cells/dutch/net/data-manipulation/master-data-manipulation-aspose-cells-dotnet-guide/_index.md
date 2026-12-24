@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uitgebreide handleiding: gegevensmanipulatie met Aspose.Cells .NET
 
 ## Invoering
@@ -226,11 +219,3 @@ Wilt u de mogelijkheden van Aspose.Cells verder verkennen? Overweeg dan het volg
 
 4. **Kan ik de uitvoeropmaak van mijn rapporten aanpassen?**
    - Absoluut! Aspose.Cells biedt uitgebreide opmaakopties om uw rapporten naar wens aan te passen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un rango de celdas con nombre en Excel
 
 ## Introducción
@@ -153,11 +147,3 @@ Aspose.Cells admite principalmente lenguajes .NET como C#, VB.NET y más.
 
 ### ¿Dónde puedo encontrar documentación adicional para Aspose.Cells?
 Puede encontrar amplia documentación y ejemplos en [Página de documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

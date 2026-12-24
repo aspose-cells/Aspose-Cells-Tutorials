@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel automatikus szűrő és érvényesítés
 
 ## Bevezetés
@@ -55,10 +51,3 @@ Ismerje meg, hogyan adhat hozzá táblázatot Excel fájlhoz C#-ban, törölheti
 ### [Hogyan távolítsuk el az autofiltert Excel táblázatokból C#-ban](./how-to-remove-autofilter-from-excel-tables-using-c/)
 ### [AutoFilter eltávolítása Excelben C#-val – teljes útmutató](./remove-autofilter-from-excel-in-c-complete-guide/)
 Ismerje meg, hogyan távolíthatja el az AutoFilter gombot Excelben C# használatával, részletes lépésekkel és példákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

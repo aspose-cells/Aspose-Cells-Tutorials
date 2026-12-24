@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS ファイル内のセル検証を取得する
 
 ## 導入
@@ -85,12 +79,3 @@ Aspose.Cells は主に C# や VB.NET などの .NET 言語をサポートして�
 コミュニティフォーラムでサポートを見つけることができます [ここ](https://forum。aspose.com/c/cells/9).
 ### ODS ファイルでセル検証を適用するにはどうすればよいですか?
 検証を適用するには、 `Validation` の財産 `Cell` Aspose.Cells ライブラリのクラス。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

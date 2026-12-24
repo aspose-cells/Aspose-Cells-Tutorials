@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar y guardar un libro .NET para imprimirlo con Aspose.Cells: Guía de FitToPages
 
 ## Introducción
@@ -179,11 +172,3 @@ A5: El foro de soporte de Aspose está disponible en [Foro de Aspose](https://fo
 - **Compra**:Para acceso completo, visite [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**:Comience con una prueba o solicite una licencia temporal en [Página de licencia temporal](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**¿Necesitas ayuda? Únete a la discusión de la comunidad en [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

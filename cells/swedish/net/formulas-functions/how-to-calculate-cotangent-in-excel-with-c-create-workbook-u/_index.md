@@ -23,10 +23,6 @@ title: Hur man beräknar cotangens i Excel med C# – Skapa arbetsbok, använd E
 url: /sv/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man beräknar cotangent i Excel med C# – Komplett guide
 
 Har du någonsin undrat **hur man beräknar cotangent** direkt i en Excel‑fil som genereras av C#? Kanske bygger du en finansiell modell, en vetenskaplig rapport, eller bara automatiserar en tråkig kalkylbladsuppgift. Den goda nyheten? Du kan göra det på några rader kod—ingen manuell formel, ingen copy‑paste‑gymnastik.
@@ -194,8 +190,3 @@ Vi har gått igenom **how to calculate cotangent** i ett Excel‑ark genererat a
 Nästa steg? Prova att byta ut vinkeln i `COT`‑formeln mot en referenscell (`=COT(PI()*A1/180)`) så att användare kan ange grader. Eller utforska andra matematiska funktioner som `SIN`, `COS` och `ATAN2`—de fungerar alla på samma sätt i en genererad arbetsbok.
 
 Lycklig kodning, och må dina kalkylblad förbli felfria! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: كيفية استخدام WRAPCOLS – دليل كامل لأتمتة Exc
 url: /ar/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS – دليل كامل لأتمتة Excel باستخدام C#
 
 هل تساءلت يومًا **كيف تستخدم WRAPCOLS** عندما تحتاج إلى تحويل قائمة مسطحة إلى جدول منظم داخل ملف Excel يتم إنشاؤه من C#؟ لست وحدك. سواء كنت تبني محرك تقارير، أو تصدر نتائج استبيان، أو مجرد تجربة مع البيانات، فإن دالة WRAPCOLS يمكنها إعادة تشكيل مصفوفة إلى عدد الأعمدة الذي تحدده على الفور.  
@@ -342,8 +338,3 @@ namespace WrapColsDemo
 - [Aspose.Cells .NET: كيفية إنشاء وتنسيق مصنفات Excel برمجياً](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [كيفية إنشاء وحفظ مصنف Excel بصيغة ODS باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

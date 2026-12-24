@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo bảng Pivot trong tệp ODS bằng Aspose.Cells .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -175,12 +168,3 @@ Bước tiếp theo? Hãy thử tích hợp Aspose.Cells với các hệ thống
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có các công cụ và kiến thức, hãy bắt đầu tạo bảng trục động trong tệp ODS bằng Aspose.Cells cho .NET ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

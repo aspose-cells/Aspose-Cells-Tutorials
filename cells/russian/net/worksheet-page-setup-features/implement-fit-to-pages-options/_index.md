@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать параметры «Подогнать под страницы» на рабочем листе
 
 ## Введение
@@ -86,12 +80,3 @@ The [документация](https://reference.aspose.com/cells/net/) пред
 Конечно! Вы можете найти варианты покупки [здесь](https://purchase.aspose.com/buy).
 ### Что делать, если у меня возникли проблемы при использовании Aspose.Cells?
 Если вам нужна помощь, вы можете разместить свои вопросы на Aspose [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

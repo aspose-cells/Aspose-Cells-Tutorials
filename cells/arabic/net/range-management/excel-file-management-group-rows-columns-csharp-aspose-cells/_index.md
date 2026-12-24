@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات Excel باستخدام Aspose.Cells .NET: تجميع الصفوف والأعمدة
 
 ## مقدمة
@@ -194,11 +187,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - **يدعم**:انضم إلى منتدى مجتمع Aspose للحصول على المساعدة.
 
 هل أنت مستعد للارتقاء بمهاراتك في إدارة ملفات Excel إلى مستوى أعلى؟ ابدأ بتطبيق هذه الميزات الفعّالة مع Aspose.Cells اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

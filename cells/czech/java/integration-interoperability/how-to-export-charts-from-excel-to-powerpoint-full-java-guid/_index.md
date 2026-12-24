@@ -47,10 +47,6 @@ title: Jak exportovat grafy z Excelu do PowerPointu – Kompletní průvodce v J
 url: /cs/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat grafy z Excelu do PowerPointu – Kompletní Java průvodce
 
 Už jste se někdy zamýšleli **jak exportovat grafy** z sešitu Excel přímo do snímku PowerPoint? Nejste jediní — vývojáři často potřebují převést datové tabulky na prezentace bez manuálního kopírování a vkládání. V tomto tutoriálu vás provedeme čistým programovým řešením, které vám umožní **převést sešit na PowerPoint**, uložit výsledek jako PPTX a dokonce během běhu doladit zpracování grafů.
@@ -254,7 +250,6 @@ Další kroky? Zkuste kombinovat tuto konverzi s **Apache POI** pro programové 
 
 Máte otázky ohledně okrajových případů,
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -262,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a exportovat grafy v Javě pomocí Aspose.Cells : Kompletní průvodce](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Jak exportovat Excel grafy jako SVG pomocí Aspose.Cells Java pro škálovatelnou vektorovou grafiku](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel grafů do PDF pomocí Aspose.Cells pro Java : Průvodce vlastními velikostmi stránek](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

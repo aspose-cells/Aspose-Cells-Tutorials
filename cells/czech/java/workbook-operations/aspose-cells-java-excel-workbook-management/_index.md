@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Vytváření instancí a přístup k sešitům Excelu
 
 ## Zavedení
@@ -217,11 +210,3 @@ Jste připraveni ponořit se hlouběji? Zkuste tato řešení implementovat ve s
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

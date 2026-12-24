@@ -14,12 +14,6 @@ url: /fr/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un fichier Excel Java & mettre à jour les segments à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -251,11 +245,3 @@ A : Activez `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE
 **Dernière mise à jour** : 2026-02-27  
 **Testé avec** : Aspose.Cells for Java 25.3  
 **Auteur** : Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

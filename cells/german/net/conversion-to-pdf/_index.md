@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertierung in PDF
 
 ## Einführung
@@ -79,11 +73,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells Arbeitsmappen in C# einfach als PDF speic
 Erfahren Sie, wie Sie mit Aspose.Cells eine Excel-Arbeitsmappe als PDF speichern.
 ### [Schriftarten einbetten beim Exportieren von Excel nach PDF mit C#](./how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/)
 Erfahren Sie, wie Sie mit Aspose.Cells Schriftarten beim Exportieren von Excel nach PDF in C# einbetten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

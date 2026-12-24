@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come popolare le celle di Excel con Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -177,11 +170,3 @@ Ti invitiamo a implementare queste soluzioni nei tuoi progetti. Provale e scopri
 - **Prova gratuita**: [Prove gratuite di Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

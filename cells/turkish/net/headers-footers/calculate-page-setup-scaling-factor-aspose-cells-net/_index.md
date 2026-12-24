@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Sayfa Düzeni Ölçekleme Faktörünü Hesaplayın
 
 ## giriiş
@@ -163,11 +156,3 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak sayfa düzeni ölçekleme fakt�
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Sürümleri](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Uzun süreli testler için geçici bir lisans edinin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın ve destek alın [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

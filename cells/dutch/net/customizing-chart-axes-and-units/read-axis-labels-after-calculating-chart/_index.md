@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aslabels lezen na het berekenen van de grafiek
 
 ## Invoering
@@ -153,11 +147,3 @@ Voor ondersteuning kunt u het Aspose-forum bezoeken [hier](https://forum.aspose.
 
 ### Kan ik een tijdelijk rijbewijs krijgen?
 Ja! Aspose biedt een tijdelijke licentie aan die u kunt aanvragen bij [deze link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách Thay Thế Biến Trong JSON Bằng SmartMarker – Hướng Dẫn 
 url: /vi/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thay Thế Biến Trong JSON bằng SmartMarker – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách thay thế biến** bên trong một payload JSON mà không cần viết trình phân tích tùy chỉnh chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản tích hợp—như hoá đơn, công cụ định giá, hoặc tệp cấu hình động—bạn cần chèn các giá trị thời gian chạy, áp dụng các điều kiện đơn giản, và thậm chí thực hiện một phép nhân nhanh. Bài hướng dẫn này sẽ cho bạn thấy chính xác **cách thay thế biến** bằng thư viện SmartMarker, đồng thời giữ cho JSON sạch sẽ và dễ đọc.
@@ -247,8 +243,3 @@ Hãy thử nghiệm—điều chỉnh các biến, thêm nhiều điều kiện,
 - Khám phá các thư viện templating khác (ví dụ, Handlebars.NET) để so sánh, đặc biệt nếu bạn cần cú pháp phong phú hơn.
 
 Có câu hỏi hoặc một trường hợp sử dụng cụ thể mà bạn đang gặp khó khăn? Để lại bình luận bên dưới, và chúng ta sẽ cùng giải quyết. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

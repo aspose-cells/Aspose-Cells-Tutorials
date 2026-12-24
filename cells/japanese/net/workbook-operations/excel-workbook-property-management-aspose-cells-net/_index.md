@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用した Excel ブックのカスタム プロパティ管理の習得
 
 ## 導入
@@ -174,11 +167,3 @@ A5: Aspose.Cells は、従来の Excel 形式 (.xls) と最新の Excel 形式 (
 - **無料トライアル**Aspose.Cellsの無料トライアルをお試しください [このリンク](https://releases。aspose.com/cells/net/).
 - **一時ライセンス**フルアクセスのための一時ライセンスを取得する [Aspose の一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティに参加して助けを求めましょう [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

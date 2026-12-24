@@ -56,10 +56,6 @@ title: 在 Docker 中公開容器端口 – 完整 Dockerfile 指南
 url: /zh-hant/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Docker 中公開容器埠 – 完整 Dockerfile 指南
 
 有沒有想過在將 Python API 容器化時，如何 **expose container port**？你並不孤單。大多數開發者都會遇到同樣的問題：應用在本機可以正常執行，但一旦跑在 Docker 內部，外部就無法存取。本文將一步步示範完整的 Dockerfile，除了 **expose container port**，還會涵蓋 **set working directory docker**、**dockerfile copy app**、**copy source into container** 等所有讓你 **dockerize python api** 的關鍵步驟，讓你輕鬆上手。
@@ -292,8 +288,3 @@ docker run -d -p 5000:5000 -e SECRET_KEY=supersecret my-python-api
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

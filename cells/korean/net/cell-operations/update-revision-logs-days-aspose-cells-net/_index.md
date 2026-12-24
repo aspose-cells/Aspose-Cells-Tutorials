@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 공유 통합 문서의 수정 로그 기록을 보존하면서 날짜를 업데이트하는 방법
 
 ## 소개
@@ -173,11 +166,3 @@ wb.Save(outputDir + "outputShared_DaysPreservingHistory.xlsx");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Cells for .NET을 사용하여 공유 통합 문서의 수정 로그를 효과적으로 관리할 수 있게 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

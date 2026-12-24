@@ -77,10 +77,6 @@ title: Utwórz skoroszyt Excel z niestandardowym formatem – przewodnik C#
 url: /pl/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel z niestandardowym formatem – przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **create excel workbook** od podstaw, wstawić liczbę do komórki i następnie wysłać ten plik jako CSV? Nie jesteś jedyny. W wielu pipeline'ach raportowania cały sens generowania pliku Excel polega na przekazaniu go do innego systemu, który rozumie tylko CSV, a uzyskanie właściwego formatowania może być uciążliwe.  
@@ -222,8 +218,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells .NET](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Automatyzacja Excel – Utwórz skoroszyt i dodaj ListBox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

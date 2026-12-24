@@ -21,10 +21,6 @@ title: 在 C# 中导出 Excel 数据表 – 完整指南
 url: /zh/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出 Excel 数据表 – 完整 C# 演练
 
 需要将工作簿中的 **export excel data table** 导出为 .NET `DataTable` 吗？您来对地方了——本指南将准确演示如何实现此操作，保留列标题，限制小数位数，并仅提取前 100 行。  
@@ -204,8 +200,3 @@ class ExportExcelDemo
 |------|------|
 | **如果我的工作表有合并单元格怎么办？** | `ExportDataTable` 通过取左上角单元格的值来展平合并单元格。如果需要自定义处理，请先取消合并或读取原始 `Cell` 对象。 |
 | **我可以导出到 `DataSet` 吗？** | 可以——使用 `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

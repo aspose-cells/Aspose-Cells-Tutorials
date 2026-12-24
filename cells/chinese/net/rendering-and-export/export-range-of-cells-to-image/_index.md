@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 将单元格范围导出到图像
 
 ## 介绍
@@ -114,11 +108,3 @@ Console.WriteLine("ExportRangeOfCellsInWorksheetToImage executed successfully.\r
 当然！您可以将此代码集成到更大的应用程序或脚本中，以自动执行您的 Excel 任务。
 ### 我可以在哪里获得额外支持？
 如需进一步帮助，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

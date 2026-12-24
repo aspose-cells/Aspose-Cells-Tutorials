@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywna konwersja Excela do PDF z niestandardowymi formatami dat przy użyciu Aspose.Cells dla Java
 ## Wstęp
 Masz problemy z ręczną konwersją plików Excela do plików PDF, które zachowują niestandardowe formaty dat? Usprawnij ten proces bez wysiłku dzięki **Aspose.Cells dla Javy**. Ten przewodnik pokazuje, jak skutecznie zautomatyzować konwersję, zapewniając, że prezentacja danych pozostanie nienaruszona.
@@ -139,11 +132,3 @@ A5: Odwiedź fora Aspose, aby uzyskać pomoc społeczności, lub skontaktuj się
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 Dzięki temu przewodnikowi będziesz w stanie usprawnić proces konwersji dokumentów za pomocą Aspose.Cells for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

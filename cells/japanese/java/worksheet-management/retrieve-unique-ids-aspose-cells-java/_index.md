@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用してワークシートの一意の ID を取得する
 
 ## 導入
@@ -185,12 +178,3 @@ A5: クロスプラットフォームのサポートや広範なドキュメン�
 - **サポートフォーラム**： [Aspose Cells フォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells for Java を活用して、Excel のデータ操作機能を強化しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

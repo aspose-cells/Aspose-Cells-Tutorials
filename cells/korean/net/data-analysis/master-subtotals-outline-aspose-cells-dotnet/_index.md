@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용한 소계 적용 및 개요 제어 마스터하기
 
 ## 소개
@@ -171,12 +164,3 @@ workbook.Save(outputDir + "outputApplyingSubtotalChangeSummaryDirection.xlsx");
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 지금 바로 .NET 프로젝트에 Aspose.Cells를 구현하여 자동화된 Excel 데이터 관리의 이점을 경험해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

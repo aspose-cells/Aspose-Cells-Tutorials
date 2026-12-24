@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zapisać skoroszyt .NET jako ścisły format Open XML przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -174,11 +167,3 @@ Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać wsparci
 - **Bezpłatna wersja próbna**: [Wypróbuj darmową wersję](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Tạo Mảng Động trong Excel bằng Python – Hướng Dẫn Từng 
 url: /vi/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mảng Động trong Excel bằng Python – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create dynamic array** công thức trong Excel mà không rời khỏi script Python của mình chưa? Bạn không phải là người duy nhất. Dù bạn đang tự động hoá báo cáo hàng tháng hay xây dựng một engine dữ liệu nhẹ, việc có thể chèn công thức `SEQUENCE` vào workbook, tính lại, và lấy lại vùng spill về Python là một bước đột phá.
@@ -208,14 +204,8 @@ Có câu hỏi hay muốn chia sẻ cách bạn mở rộng mẫu này? Hãy đ�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ code hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Xử lý dữ liệu bằng hàm mảng trong Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Tạo Biểu Đồ Đường Động trong Excel bằng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Tạo Biểu Đồ Excel Động với Aspose.Cells Java: Hướng Dẫn Toàn Diện cho Nhà Phát Triển](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

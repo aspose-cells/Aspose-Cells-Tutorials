@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konfigurieren und speichern Sie eine .NET-Arbeitsmappe für den Druck mit Aspose.Cells: FitToPages-Handbuch
 
 ## Einführung
@@ -179,11 +172,3 @@ A5: Das Aspose-Supportforum ist verfügbar unter [Aspose Forum](https://forum.as
 - **Kaufen**: Für vollständigen Zugriff besuchen Sie [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Beginnen Sie mit einer Testversion oder fordern Sie eine temporäre Lizenz an unter [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Brauchen Sie Hilfe? Nehmen Sie an der Community-Diskussion teil auf [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

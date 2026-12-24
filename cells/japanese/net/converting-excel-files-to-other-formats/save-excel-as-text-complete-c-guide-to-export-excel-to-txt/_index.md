@@ -21,10 +21,6 @@ title: Excelをテキストとして保存 – ExcelをTXTにエクスポート�
 url: /ja/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel をテキストとして保存 – 完全 C# ガイド
 
 Ever needed to **save Excel as text** but weren’t sure which API call to use? You’re not alone. Many developers hit a wall when they try to **export Excel to txt** because the default interop libraries are clunky and slow.  
@@ -210,8 +206,3 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 区切り文字を変更したり、桁精度を調整したり、出力をネットワークソケットに直接ストリーミングしたりと、自由に試してみてください。API は柔軟で、基本をマスターすれば拡張は簡単です。
 
 ハッピーコーディング！問題が発生したら、下にコメントを残すか Aspose コミュニティフォーラムに問い合わせてください。皆で協力しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

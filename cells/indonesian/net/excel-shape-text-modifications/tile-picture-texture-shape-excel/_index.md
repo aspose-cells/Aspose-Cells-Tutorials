@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gambar Ubin sebagai Tekstur dalam Bentuk di Excel
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Tentu saja! Anda dapat mengulangi langkah-langkah untuk menerapkan tekstur yang 
 Anda dapat mencari bantuan dari forum dukungan Aspose untuk menyelesaikan masalah atau pertanyaan apa pun yang mungkin Anda miliki.
 ### Di mana saya dapat membeli lisensi Aspose.Cells?
 Licenc vásárlása közvetlenül a következő címen lehetséges: [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

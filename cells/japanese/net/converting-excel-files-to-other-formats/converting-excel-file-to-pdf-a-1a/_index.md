@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的に Excel ファイルを PDF に変換する (A-1a)
 
 ## 導入
@@ -85,11 +79,3 @@ Aspose.Cellsは有料のライブラリですが、 [無料試用版](https://re
 Aspose.Cells は、PDF/A-1a に加えて、A-1a ほど厳密ではないものの、ドキュメント アーカイブの別の標準である PDF/A-1b もサポートしています。
 ### Aspose.Cells を使用するには Microsoft Excel をインストールする必要がありますか?
 いいえ、Excel をインストールする必要はありません。Aspose.Cells は、Excel ファイルの操作や変換に Excel を必要としないスタンドアロンの .NET ライブラリです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

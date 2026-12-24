@@ -31,10 +31,6 @@ title: Crear libro de trabajo XLSB programáticamente – Guía completa de Java
 url: /es/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de trabajo XLSB programáticamente – Guía completa de Java
 
 ¿Alguna vez te has preguntado cómo **crear un libro de trabajo XLSB programáticamente** sin abrir Excel primero? No eres el único. Muchos desarrolladores se encuentran con un obstáculo cuando necesitan un archivo Excel binario que incluya metadatos adicionales—piense en IDs de proyecto, propietarios o cualquier bandera personalizada—manteniéndose completamente orientados al código.  
@@ -193,8 +189,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear libro de trabajo y establecer tamaño de papel personalizado usando Aspose.Cells para Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Agregar propiedades de tipo de contenido personalizadas a libros de trabajo Excel usando Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro de trabajo](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

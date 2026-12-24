@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Grafik Veri Etiketlerini Nasıl Değiştirirsiniz
 
 ## giriiş
@@ -202,11 +195,3 @@ Aspose.Cells tarafından sağlanan sıfırdan grafik oluşturma veya çalışma 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Java için Aspose.Cells'i kullanarak Excel ile ilgili iş akışlarınızı hassasiyet ve kolaylıkla otomatikleştirebilir ve geliştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ schemas:
       extensive examples for slicers, pivot tables, and chart automation.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Slicer to Pivot in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -209,17 +205,8 @@ Ready to implement these techniques in your own project? Give it a try today!
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [Master Aspose.Cells for Java: Efficiently Load and Access Pivot Tables in Excel](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Save Excel File Java & Update Slicers with Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Refresh Excel Slicer and Customize with Aspose.Cells for Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

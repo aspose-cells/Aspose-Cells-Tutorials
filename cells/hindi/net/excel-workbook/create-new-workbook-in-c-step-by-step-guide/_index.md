@@ -23,10 +23,6 @@ title: C# में नया वर्कबुक बनाएं – चर�
 url: /hi/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कबुक बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको C# में **नया वर्कबुक बनाना** पड़ा है लेकिन आप नहीं जानते थे कि पहले कौन से ऑब्जेक्ट्स को छूना है? आप अकेले नहीं हैं; कई डेवलपर्स को Excel फ़ाइलों को ऑटोमेट करते समय यही समस्या आती है। इस ट्यूटोरियल में हम एक नया वर्कबुक बनाना, एक टेबल डालना, ऑटो‑फ़िल्टर को टॉगल करना, और अंत में **वर्कबुक को xlsx के रूप में सहेजना**—सब कुछ स्पष्ट, चलाने योग्य कोड के साथ देखेंगे।
@@ -195,8 +191,3 @@ public class WorkbookDemo
 - **Read existing workbooks** – `new Workbook()` को `new Workbook("ExistingFile.xlsx")` से बदलें ताकि मौजूदा फ़ाइलों को ऑन‑द‑फ़्लाई संशोधित किया जा सके।
 
 इन विचारों के साथ प्रयोग करने में संकोच न करें, और यदि कुछ स्पष्ट नहीं है तो टिप्पणी छोड़ने में हिचकिचाएँ नहीं। कोडिंग का आनंद लें, और C# के साथ Excel ऑटोमेशन का मज़ा उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

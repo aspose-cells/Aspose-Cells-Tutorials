@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将 Excel 导出为 HTML（无需框架脚本）
 
 ## 介绍
@@ -160,12 +153,3 @@ Console.WriteLine("HtmlExportFrameScripts executed successfully.");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 有了这些资源，您就可以应对任何挑战，并充分利用 Aspose.Cells for .NET。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

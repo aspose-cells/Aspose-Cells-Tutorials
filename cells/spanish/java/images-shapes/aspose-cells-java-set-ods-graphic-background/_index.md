@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Establecer fondos gráficos en archivos ODS usando Aspose.Cells Java
 
 ## Introducción
@@ -192,11 +185,3 @@ A5: La prueba gratuita incluye marcas de agua de evaluación y límites de uso, 
 - **Foro de soporte:** [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Comience hoy mismo a crear archivos ODS visualmente impresionantes con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

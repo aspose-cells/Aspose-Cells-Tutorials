@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 빈 열을 삭제하는 방법
 
 오늘날의 데이터 중심 환경에서 스프레드시트를 효율적으로 관리하는 것은 기업과 개발자 모두에게 매우 중요합니다. 불필요한 빈 열을 제거하여 데이터를 정리하면 Excel 파일 정리를 크게 개선할 수 있습니다. 이 종합 가이드에서는 Aspose.Cells를 Java와 함께 사용하여 이러한 사용되지 않는 공백을 완벽하게 제거하는 방법을 보여줍니다.
@@ -161,12 +154,3 @@ workbook.save(dataDir + "DBlankColumns_out.xlsx");
 - **구매 및 라이센스:** 구매 옵션에 대해 자세히 알아보세요. [Aspose 구매](https://purchase.aspose.com/buy) 또는 임시 면허를 취득하세요 [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **무료 체험:** 무료 체험판을 통해 기능을 테스트해 보세요. [출시 페이지](https://releases.aspose.com/cells/java/)
 - **지원하다:** 커뮤니티 지원에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

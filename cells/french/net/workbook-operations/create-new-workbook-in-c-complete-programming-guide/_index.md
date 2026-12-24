@@ -23,10 +23,6 @@ title: Créer un nouveau classeur en C# – Guide complet de programmation
 url: /fr/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur en C# – Guide complet de programmation
 
 Vous avez déjà eu besoin de **créer un nouveau classeur** en C# mais vous ne saviez pas par où commencer ? Vous n'êtes pas le seul. Que vous automatisiez un pipeline de reporting ou que vous vous amusiez simplement avec les formules Excel dans le code, la capacité de créer un classeur, d'insérer des formules comme `EXPAND` ou `COT`, puis de **sauvegarder le classeur dans un fichier** est une compétence essentielle pour tout développeur .NET.
@@ -176,8 +172,3 @@ Vous savez maintenant **comment créer de nouveaux classeurs** en C#, exploiter 
 N’hésitez pas à expérimenter : changez les valeurs du tableau, ajustez l’angle, ou écrivez le résultat dans une autre feuille. Le ciel est la limite lorsque vous combinez C# avec le moteur de formules moderne d’Excel.
 
 Happy coding, and may your spreadsheets always calculate correctly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

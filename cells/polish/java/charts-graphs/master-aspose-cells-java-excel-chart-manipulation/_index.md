@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Uprość manipulację wykresami Excela dla programistów i analityków
 
 ## Wstęp
@@ -193,11 +186,3 @@ W celu dalszych informacji i uzyskania szczegółowych informacji:
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu samouczkowi będziesz na dobrej drodze do opanowania obsługi Aspose.Cells for Java, co ułatwi Ci manipulowanie wykresami w programie Excel w Twoich projektach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.Cells के साथ Excel को स्वचालित करें
 
 ## परिचय
@@ -189,11 +182,3 @@ Aspose.Cells इनवॉइस बनाने या वित्तीय द
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET के साथ अपनी समझ और क्षमताओं को और बढ़ाने के लिए इन संसाधनों का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

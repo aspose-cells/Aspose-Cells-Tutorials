@@ -24,10 +24,6 @@ title: Comment créer un tableau dans Excel avec C# – Guide étape par étape
 url: /fr/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un tableau dans Excel avec C# – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment créer un tableau** dans Excel avec C# sans passer des heures à fouiller la documentation ? Vous n'êtes pas seul. De nombreux développeurs se retrouvent bloqués lorsqu'ils ont besoin d'une plage dynamique, d'une valeur trigonométrique rapide, ou simplement d'un fichier XLSX propre enregistré sur le disque. Dans ce tutoriel, nous résoudrons ce problème immédiatement — en construisant un petit classeur qui écrit une formule de tableau extensible, insère un calcul de cotangente, et sauvegarde le tout en fichier XLSX.  
@@ -210,8 +206,3 @@ Voilà — **comment créer un tableau** dans Excel avec C# depuis zéro, gén
 4. Persister le résultat avec `SaveFormat.Xlsx` afin d’obtenir un fichier lisible partout.
 
 Prêt pour l’étape suivante ? Essayez de remplacer `COT(PI()/4)`  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

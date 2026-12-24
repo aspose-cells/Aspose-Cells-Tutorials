@@ -32,10 +32,6 @@ title: Dinamikus Excel-tábla létrehozása – Smart Marker útmutató
 url: /hu/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus Excel-tábla létrehozása – Smart Marker útmutató
 
 Szükséged volt már **dinamikus excel táblát** létrehozni, amely automatikusan kibővül az adathalmaz minden rekordjához? Nem vagy egyedül. Akár havi értékesítési irányítópultot, akár ügyfél‑specifikus számlacsomagot építesz, a **excel feltöltése json‑ból** képesség végtelen ciklusok írása nélkül órákat takaríthat meg.
@@ -226,8 +222,3 @@ Következő lépések? Próbálj meg diagramokat hozzáadni, amelyek a dinamikus
 - [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Dinamikus vonaldiagramok létrehozása Excelben az Aspose.Cells for .NET használatával: lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET használatával | Adatellenőrzési útmutató](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

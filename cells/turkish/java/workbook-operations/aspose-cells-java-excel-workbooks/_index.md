@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel Çalışma Kitaplarını Otomatikleştirme
 
 ## giriiş
@@ -214,11 +207,3 @@ Artık Aspose.Cells for Java kullanarak Excel çalışma kitapları oluşturma v
 
 3. **XLSX dışında diğer Excel dosya formatları için destek var mı?**
    - Kesinlikle! Aspose.Cells, XLS ve CSV dahil olmak üzere çeşitli formatları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

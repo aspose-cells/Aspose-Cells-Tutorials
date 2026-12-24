@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取工作表中主題評論的建立時間
 
 ## 介紹
@@ -92,11 +86,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員在 
 絕對地！您可以修改 `GetThreadedComments` 方法從任何單元格存取註釋。
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 如需支持，您可以訪問 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

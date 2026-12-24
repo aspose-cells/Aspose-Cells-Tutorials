@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel चार्ट में टेक्स्टबॉक्स को कैसे अनुकूलित करें
 
 ## परिचय
@@ -156,12 +149,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 इन चरणों को लागू करके, आप अनुकूलित टेक्स्टबॉक्स नियंत्रणों के साथ अपने एक्सेल चार्ट प्रस्तुतियों को बढ़ाने के लिए .NET के लिए Aspose.Cells का प्रभावी ढंग से उपयोग करने के अपने रास्ते पर अच्छी तरह से आगे बढ़ेंगे। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

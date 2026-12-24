@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中的文字方塊中以文字取代標籤
 
 ## 介紹
@@ -128,11 +122,3 @@ Aspose.Cells 主要處理文字。但是，如果需要，您可以單獨處理�
 您可以將其儲存為各種格式，包括 XLSX、PDF、CSV 等。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

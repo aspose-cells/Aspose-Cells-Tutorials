@@ -62,10 +62,6 @@ title: Como incorporar fontes em SVG a partir do Excel – Guia completo de Java
 url: /pt/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes em SVG a partir do Excel – Guia Completo em Java
 
 Incorporar fontes em SVG a partir de uma pasta de trabalho do Excel é uma pergunta frequente entre desenvolvedores que precisam de gráficos nítidos e escaláveis para a web. Seja transformando um painel de vendas em uma ilustração vetorial ou simplesmente querendo que seus gráficos baseados em Excel tenham a mesma aparência em um navegador, acertar as fontes é crucial. Neste tutorial vamos percorrer **export Excel to SVG** garantindo que cada glifo permaneça incorporado, de modo que o arquivo final seja realmente autocontido.
@@ -236,8 +232,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Converter Excel para SVG usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Converter Planilhas Excel para SVG usando Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Como Converter Gráficos do Excel para SVG Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

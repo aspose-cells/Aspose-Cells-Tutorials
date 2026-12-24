@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中讀取形狀發光效果：綜合指南
 
 在當今數據驅動的世界中，創建視覺上吸引人的簡報對於有效傳達訊息至關重要。以程式設計方式從 Excel 檔案中提取和操作形狀發光效果等視覺屬性可能具有挑戰性。本教學將指導您使用 Aspose.Cells for .NET 在 C# 中讀取形狀發光效果的顏色。最後，您將熟練地利用這個強大的程式庫來增強您的 Excel 自動化任務。
@@ -144,12 +137,3 @@ A5：是的，Aspose 論壇是尋求同儕和 Aspose 團隊幫助的絕佳資源
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells for .NET 掌握 Excel 自動化的旅程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

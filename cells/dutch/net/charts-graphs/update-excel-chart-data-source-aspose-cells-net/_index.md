@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevensbron van Excel-grafiek wijzigen met Aspose.Cells .NET
 
 ## Invoering
@@ -175,11 +168,3 @@ Klaar om toe te passen wat je hebt geleerd? Implementeer deze oplossingen vandaa
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om je begrip en toepassing van Aspose.Cells in je projecten te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

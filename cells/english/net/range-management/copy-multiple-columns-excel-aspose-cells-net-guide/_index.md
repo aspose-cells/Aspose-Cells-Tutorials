@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copying Multiple Columns in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -171,12 +164,3 @@ Consider exploring additional functionalities offered by Aspose.Cells, such as f
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and enhance your applications with Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 버튼 추가
 
 ## 소개
@@ -123,11 +117,3 @@ Aspose.Cells for .NET은 Excel 조작에 무한한 가능성을 제공하는 강
 물론입니다! 필요한 만큼 버튼을 추가하려면 다음을 호출하세요. `AddButton` 방법을 여러 번 반복합니다.
 ### 버튼 모양을 추가로 사용자 지정할 수 있나요?
 네, 배경색, 테두리 스타일 등 다양한 속성을 수정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

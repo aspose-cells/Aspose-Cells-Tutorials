@@ -46,10 +46,6 @@ title: สร้างคุณสมบัติกำหนดเอง Aspose
 url: /th/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Custom Property Aspose – คู่มือ Excel ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **สร้าง custom property aspose** สำหรับไฟล์ Excel workbook อย่างไรโดยไม่ต้องเขียน VBA? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในหลาย ๆ สถานการณ์ของการรายงาน คุณต้องการแท็กชีตด้วย *ReportId* หรือเมตาดาต้าบางอย่างที่อยู่ภายในไฟล์โดยตรง โชคดีที่ Aspose.Cells ทำให้เรื่องนี้ง่ายมาก และในบทแนะนำนี้คุณจะได้เห็นวิธีเพิ่ม custom property excel, ดึงค่าของ custom property, และแม้กระทั่งอ่าน excel file aspose ด้วยไม่กี่บรรทัดของ C#.
@@ -194,8 +190,3 @@ After reload – ReportId: 12345
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

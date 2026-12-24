@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizálja az XLSB fájltömörítést Java-ban az Aspose.Cells segítségével
 
 mai adatvezérelt környezetben a nagyméretű Excel-fájlok hatékony kezelése kulcsfontosságú mind a vállalkozások, mind a fejlesztők számára. Akár pénzügyi jelentéseket, akár kiterjedt adathalmazokat kezel, a fájlméret optimalizálása a teljesítmény feláldozása nélkül átalakító lehet. Ez az átfogó útmutató végigvezeti Önt a használatán. **Aspose.Cells Java-hoz** az XLSB (Excel bináris munkafüzet) fájlok tömörítési szintjének beállításához, ami gyorsabb feldolgozást és csökkentett tárhelyigényt biztosít.
@@ -193,11 +186,3 @@ Készen állsz kipróbálni? Látogass el ide: [Az Aspose hivatalos dokumentáci
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

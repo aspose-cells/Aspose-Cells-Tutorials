@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser l'utilisation de la mémoire dans les classeurs Excel .NET avec Aspose.Cells
 
 ## Introduction
@@ -160,11 +153,3 @@ Ce tutoriel explore l'optimisation de l'utilisation de la mémoire dans les clas
 - **Essai gratuit :** Téléchargez un essai gratuit à partir de [Sorties d'Aspose](https://releases.aspose.com/cells/net/).
 - **Licence temporaire :** Demander un permis temporaire via [Achat Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien:** Rejoignez la communauté et demandez de l'aide à [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการไฟล์ CSV
 
 ## การแนะนำ
@@ -26,7 +22,6 @@
 ลองนึกภาพว่าคุณกำลังจัดงานปาร์ตี้ คุณต้องรู้ว่าจะมีแขกมากี่คน ต้องเตรียมของว่างอะไร และต้องจัดที่นั่งอย่างไร ด้วย Aspose.Cells คุณจะเป็นเจ้าบ้านที่จัดการทุกอย่างอย่างมีประสิทธิภาพ รับรองว่า "งานปาร์ตี้ข้อมูล" ของคุณจะดำเนินไปอย่างราบรื่น! 
 
 หากต้องการข้อมูลเชิงลึกเพิ่มเติม โปรดดูบทช่วยสอนโดยละเอียดของเราได้ที่ [การเปิดไฟล์ CSV](./csv-file-opening-csv-files/) และ [ใช้ตัววิเคราะห์ที่ต้องการ](./csv-file-opening-csv-files-with-preferred-parser/)สนุกกับการเขียนโค้ด และหวังว่าการจัดการ CSV ของคุณจะมีประสิทธิผลยิ่งขึ้น!
-
 
 ## บทช่วยสอนการจัดการไฟล์ CSV
 ### [การเปิดไฟล์ CSV](./csv-file-opening-csv-files/)
@@ -46,14 +41,8 @@
 ### [วิธีสร้าง CSV จาก Excel ด้วย Aspose.Cells ใน C#](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 เรียนรู้วิธีแปลงไฟล์ Excel เป็น CSV ด้วย Aspose.Cells ใน C# อย่างง่ายและมีประสิทธิภาพ
 
-
-
-
 ### [ส่งออก Excel workbook เป็น CSV ด้วย Aspose.Cells ใน C#](./how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 เรียนรู้วิธีส่งออกเวิร์กบุ๊ก Excel เป็นไฟล์ CSV ด้วย Aspose.Cells สำหรับ .NET ใน C# อย่างง่ายดายและมีประสิทธิภาพ
-
-
-
 
 ### [ส่งออกตารางเป็น CSV – คู่มือ C# ฉบับสมบูรณ์พร้อมรูปแบบตัวเลขที่กำหนดเอง](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 เรียนรู้วิธีส่งออกตารางเป็นไฟล์ CSV ด้วย C# โดยใช้ Aspose.Cells พร้อมกำหนดรูปแบบตัวเลขที่กำหนดเองอย่างละเอียด
@@ -79,10 +68,3 @@
 เรียนรู้วิธีบันทึกไฟล์เวิร์กบุ๊กเป็น CSV ด้วย C# โดยใช้ Aspose.Cells สำหรับ .NET อย่างละเอียดและครบถ้วน
 ### [วิธีบันทึกเวิร์กบุ๊กเป็น CSV ด้วยการจัดรูปแบบที่กำหนดเองใน C#](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 เรียนรู้วิธีบันทึกเวิร์กบุ๊กเป็นไฟล์ CSV พร้อมการจัดรูปแบบที่กำหนดเองใน C# ด้วย Aspose.Cells สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

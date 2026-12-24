@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sortera data i en kolumn med anpassad sorteringslista i Excel
 
 ## Introduktion
@@ -144,11 +138,3 @@ Absolut! Du kan skaffa en tillfällig licens om du vill testa bibliotekets alla 
 
 ### Kan jag ladda ner exempel eller dokumentation för Aspose.Cells?
 Ja! Aspose tillhandahåller omfattande dokumentation och exempelprojekt som kan vara till stor hjälp för dig. Kolla in [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

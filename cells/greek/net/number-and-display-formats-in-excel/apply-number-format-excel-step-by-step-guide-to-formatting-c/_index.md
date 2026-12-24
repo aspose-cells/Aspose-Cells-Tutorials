@@ -27,10 +27,6 @@ title: Εφαρμογή μορφοποίησης αριθμών στο Excel –
 url: /el/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή μορφής αριθμού στο Excel – Πώς να μορφοποιήσετε στήλες Excel σε C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **apply number format excel** ενώ ήδη κάνετε επανάληψη σε ένα `DataTable`; Δεν είστε ο μόνος. Οι περισσότεροι προγραμματιστές συναντούν πρόβλημα όταν χρειάζονται μια κεφαλίδα με μπλε γραμματοσειρά *και* μια στήλη μορφοποιημένη ως νόμισμα στην ίδια λειτουργία εισαγωγής. Τα καλά νέα; Με λίγες γραμμές C# και τα σωστά αντικείμενα στυλ, μπορείτε να το κάνετε χωρίς μετα‑επεξεργασία του φύλλου.
@@ -271,8 +267,3 @@ class ExcelStyler
 - Δοκιμάστε **setting column number format** για ημερομηνίες, ποσοστά ή προσαρμοσμένη επιστημονική σημειογραφία.
 
 Έχετε μια παραλλαγή που δοκιμάσατε; Μοιραστείτε τη στα σχόλια—ας κρατήσουμε το
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

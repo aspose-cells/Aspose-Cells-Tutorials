@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree escenarios de Excel con Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -183,11 +176,3 @@ Asegúrese de modificar la hoja de cálculo correcta y de que su código agregue
 - **Documentación**:Explora guías detalladas en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Descargar**: Obtenga la última versión de [Descargas de Aspose](https://releases.aspose.com/cells/java/)
 - **Compra**:Compra una licencia directamente en [Compra de Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

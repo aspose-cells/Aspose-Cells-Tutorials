@@ -33,10 +33,6 @@ title: คัดลอก Pivot Table ระหว่างเวิร์กบ
 url: /th/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอก Pivot Table ระหว่าง Workbook – คู่มือ Java ฉบับสมบูรณ์
 
 เคยต้องการ **คัดลอก pivot table** จาก workbook หนึ่งไปยังอีก workbook หนึ่งและสงสัยว่าทำไมเทคนิคคัดลอก‑วางแบบเดิม ๆ ถึงทำให้รูปแบบเสียหายหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลาย ๆ กระบวนการรายงาน pivot จะอยู่ในไฟล์หลัก แต่กระบวนการต่อมาต้องการสำเนาที่เบา  
@@ -224,8 +220,3 @@ public class CopyPivotTableExample {
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

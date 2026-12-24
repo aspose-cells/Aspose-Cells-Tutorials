@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa řádků a sloupců
 
 ## Zavedení
@@ -108,10 +104,3 @@ Naučte se, jak pomocí Aspose.Cells pro .NET smazat řádky a zároveň zachova
 ### [Jak pomocí Aspose.Cells smazat řádky v tabulce Excel a zachovat hlavičku](./how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 ### [Jak smazat řádky z tabulky Excel pomocí C#](./how-to-delete-rows-from-excel-table-with-c/)
 Naučte se pomocí Aspose.Cells v C# odstranit řádky z Excel tabulky s jednoduchým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

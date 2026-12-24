@@ -50,10 +50,6 @@ title: Cách sao chép bảng tính và giữ nguyên bảng tổng hợp trong 
 url: /vi/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép worksheet và giữ nguyên bảng pivot trong Java
 
 Việc sao chép worksheet trong khi giữ nguyên bảng pivot là một nhu cầu thường gặp khi bạn tự động hoá báo cáo Excel. Hướng dẫn này chỉ cho bạn cách sao chép pivot sang một workbook mới bằng Aspose.Cells for Java, và cũng đề cập cách giữ nguyên pivot khi bạn tạo một workbook từ một sheet.
@@ -180,8 +176,6 @@ Bằng cách thêm worksheet vào một `Workbook` mới sau khi pivot đã đư
 
 Dưới đây là chương trình đầy đủ tích hợp tất cả các bước đã thảo luận. Lưu lại dưới tên `CopyPivotTable.java`, điều chỉnh các đường dẫn tệp, và chạy bằng IDE ưa thích hoặc qua `javac`/`java`.
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có thể chạy, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -189,8 +183,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo bảng Pivot trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cách cập nhật nguồn dữ liệu của bảng Pivot trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Cách triển khai Slicers trong bảng Pivot bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

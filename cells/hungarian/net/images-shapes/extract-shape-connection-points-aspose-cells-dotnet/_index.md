@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Alakzatcsatlakozási pontok kinyerése az Aspose.Cells for .NET segítségével
 ## Bevezetés
 Az Excel automatizálás világában az alakzat-csatlakozási pontok kinyerése kulcsfontosságú feladat a komplex diagramokon és folyamatábrákon dolgozó fejlesztők számára. Ez az oktatóanyag a hatékony Aspose.Cells for .NET könyvtárat használja ezen pontok hatékony kinyerésére C# használatával. Akár jelentéseket automatizál, akár adatvizualizációs eszközöket fejleszt, az alakzat-csatlakozási pontok elérésének megértése jelentősen javíthatja az alkalmazás funkcionalitását.
@@ -118,11 +111,3 @@ Megtanultad, hogyan lehet alakzatcsatlakozási pontokat kinyerni az Aspose.Cells
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中存取文檔屬性的值
 
 ## 介紹
@@ -91,11 +85,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，用於建立、操作和�
 文件屬性可以是多種類型，包括字串、數字、日期和布林值。
 ### Aspose.Cells 有免費試用版嗎？
 絕對地！您可以在以下位置找到免費試用選項 [此連結](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

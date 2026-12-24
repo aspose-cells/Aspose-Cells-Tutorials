@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a personalização do Excel com Aspose.Cells para .NET: aplicando preenchimentos de gradiente e mesclando células
 
 ## Introdução
@@ -226,12 +219,3 @@ Certifique-se de que as alturas das linhas e as larguras das colunas estejam aju
 - [Versão de teste gratuita](https://releases.aspose.com/cells/net/)
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

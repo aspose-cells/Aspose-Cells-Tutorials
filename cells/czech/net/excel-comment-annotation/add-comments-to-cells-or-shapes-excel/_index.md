@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání komentářů k buňkám nebo tvarům v Excelu
 
 ## Zavedení
@@ -114,11 +108,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro plné funkce si možn
 Podporu můžete získat návštěvou [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?
 Dočasné povolení lze získat od [Stránka s licencí Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètres du classeur
 
 ## Introduction
@@ -54,11 +48,3 @@ Découvrez comment gérer les formules de plages nommées en allemand avec Aspos
 Découvrez comment créer un classeur japonais en C# avec Aspose.Cells pour .NET grâce à notre guide complet étape par étape.
 ### [Activer l'analyse des ères japonaises en C# avec Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Apprenez à activer l’interprétation des ères japonaises en C# avec Aspose.Cells pour gérer correctement les dates historiques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

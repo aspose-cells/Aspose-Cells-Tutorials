@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra anpassade talseparatorer i Excel med Aspose.Cells för Java
 ## Introduktion
 När man arbetar med stora datamängder i Excel-filer är det viktigt att upprätthålla tydlighet – särskilt när man formaterar tal. Standardinställningarna använder ofta kommatecken som decimalseparatorer och punkter för tusental, vilket kan förvirra internationella användare som är vana vid olika format. Genom att behärska anpassade talseparatorer med Aspose.Cells för Java kan du skräddarsy dina Excel-filer för att sömlöst uppfylla olika regionala standarder.
@@ -125,12 +118,3 @@ För mer information kan du utforska dessa resurser:
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 Den här handledningen ger dig möjlighet att förbättra dina Excel-baserade applikationer med anpassad talformatering, vilket säkerställer att data presenteras på det tydligaste och mest relevanta sättet för alla målgrupper. Börja experimentera idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

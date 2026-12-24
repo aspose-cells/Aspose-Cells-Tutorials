@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une zone de validation aux cellules dans Excel
 
 ## Introduction
@@ -134,11 +128,3 @@ Aspose propose des bibliothèques pour divers langages de programmation, notamme
 
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez demander de l'aide par leur intermédiaire. [forum d'assistance](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

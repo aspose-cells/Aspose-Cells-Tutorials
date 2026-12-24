@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Java Excel Loading with Aspose.Cells: Implement Custom Worksheet Filters for Enhanced Performance
 
 ## Introduction
@@ -195,11 +188,3 @@ Ready to take your Java and Excel processing skills to the next level? Try imple
 - **Free Trial:** Start with a free trial from [Aspose's Release Page](https://releases.aspose.com/cells/java/).
 - **Temporary License:** Obtain a temporary license for testing at [Aspose's Temporary License Portal](https://purchase.aspose.com/temporary-license/).
 - **Support:** Get help and discuss issues on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

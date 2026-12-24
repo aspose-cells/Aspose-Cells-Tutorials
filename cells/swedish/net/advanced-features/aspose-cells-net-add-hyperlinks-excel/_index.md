@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET för att lägga till hyperlänkar i Excel-arbetsböcker
 
 ## Introduktion
@@ -158,11 +151,3 @@ Försök att implementera dessa lösningar i dina projekt för att se kraften ho
 - **Gratis provperiod:** [Få en gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose Forum - Celler](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

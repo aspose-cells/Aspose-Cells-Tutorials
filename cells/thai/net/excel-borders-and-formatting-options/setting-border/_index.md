@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าขอบตามโปรแกรมใน Excel
 
 ## การแนะนำ
@@ -157,11 +151,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### ฉันจะได้รับการสนับสนุนได้ที่ไหนหากประสบปัญหา?  
 คุณสามารถเยี่ยมชมฟอรั่มสนับสนุน Aspose หากมีคำถามหรือปัญหาใดๆ ที่คุณพบ: [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

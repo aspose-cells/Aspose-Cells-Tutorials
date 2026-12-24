@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integración de VBA en Excel con Aspose.Cells para Java: guía paso a paso
 
 ## Introducción
@@ -180,12 +173,3 @@ Ahora posee los conocimientos necesarios para agregar módulos VBA a archivos de
 - **Documentación**: Sumérjase en guías completas en [Referencia de Java de Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Descargar**:Acceda a la última versión de Aspose.Cells para Java en [Descargas](https://releases.aspose.com/cells/java/).
 - **Compra**:Compre una licencia para uso continuo y acceso a todas las funciones.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

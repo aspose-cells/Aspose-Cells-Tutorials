@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Kitabının Baskı Önizlemesi
 
 ## giriiş
@@ -93,11 +87,3 @@ Evet, ücretsiz denemeyle başlayabilirsiniz [Burada](https://releases.aspose.co
 Hayır, Aspose.Cells bağımsız olarak çalışır ve Excel'e ihtiyaç duymaz.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Destek şu adreste mevcuttur: [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

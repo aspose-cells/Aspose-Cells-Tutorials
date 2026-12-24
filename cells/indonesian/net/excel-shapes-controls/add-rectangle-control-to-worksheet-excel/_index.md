@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kontrol Persegi Panjang ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -108,11 +102,3 @@ Ya, Aspose.Cells mendukung .NET Core, serta .NET Framework dan platform berbasis
 Ya, Anda dapat menempatkan persegi panjang dalam baris dan kolom tertentu, atau menggunakan `PlacementType` untuk mengontrol bagaimana ia dijangkarkan.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?  
 Igen, kaphatsz egy [ingyenes próba](https://releases.aspose.com/) dari situs web untuk menguji fitur perpustakaan sebelum membeli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

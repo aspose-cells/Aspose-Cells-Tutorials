@@ -45,10 +45,6 @@ title: Wie man Excel-Metadaten hinzufügt – Vollständiger C#‑Arbeitsbuch‑
 url: /de/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel-Metadaten hinzufügt – Vollständiger C#‑Arbeitsbuch‑Guide
 
 Haben Sie sich jemals gefragt, **wie man Excel-Metadaten** zu einer Datei hinzufügt, ohne die Tabelle manuell zu öffnen? Sie sind nicht der Einzige, dem das Kopfzerbrechen bereitet. In vielen Business‑Apps müssen Sie ein Arbeitsbuch mit Dingen wie einer Projekt‑ID, einem Eigentümernamen oder einer Versionsnummer versehen, und das programmgesteuert zu tun spart Stunden wiederholter Arbeit.
@@ -211,7 +207,6 @@ Viel Spaß beim Coden und möge Ihre Tabellen immer die richtigen Metadaten enth
 
 ![Screenshot, der Excel-Dateieigenschaften mit benutzerdefinierten Metadaten zeigt – wie man Excel-Metadaten hinzufügt](/images/excel-metadata-screenshot.png "wie man excel metadaten hinzufügt")
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -219,8 +214,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsblatt zu bestehendem Arbeitsbuch hinzufügen C#‑Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Wie man ein Excel‑Arbeitsbuch als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Wie man ein Excel‑Arbeitsbuch als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

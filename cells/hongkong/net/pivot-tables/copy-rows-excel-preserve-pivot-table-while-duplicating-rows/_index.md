@@ -20,10 +20,6 @@ title: 複製 Excel 行 – 複製行時保留樞紐分析表
 url: /zh-hant/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – 在複製行時保留樞紐分析表
 
 Ever needed to **copy rows excel** while keeping the pivot table intact? In this tutorial we’ll walk through a complete, runnable solution that shows you **how to copy rows**, keep the **preserve pivot table** behavior alive, and even **duplicate rows with pivot** across sheets using Aspose.Cells for .NET.
@@ -192,8 +188,3 @@ A: `CopyRows` 無法直接做到。需對每個範圍迴圈處理，或先建立
 如果遇到任何問題，請在下方留言或在 GitHub 上私訊我。祝程式開發愉快，並享受因不必手動拖曳 Excel 而節省的時間！
 
 <img src="copy-rows-excel.png" alt="copy rows excel 圖解" style="max-width:100%; height:auto;" />
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

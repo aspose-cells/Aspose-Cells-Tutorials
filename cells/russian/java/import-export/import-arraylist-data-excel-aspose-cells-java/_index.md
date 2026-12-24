@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как импортировать данные из ArrayList в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -175,11 +168,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/IFromArrayList_out.xls");
 - **Временная лицензия:** Подайте заявку на расширенную оценку через [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Это руководство должно помочь вам эффективно использовать Aspose.Cells для Java в ваших проектах, улучшая обработку данных и производительность. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

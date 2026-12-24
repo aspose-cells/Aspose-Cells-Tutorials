@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiuj nazwane zakresy w programie Excel
 
 ## Wstęp
@@ -121,11 +115,3 @@ Aspose.Cells oferuje różne wersje dla różnych języków, w tym Java i Python
 Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Aby uzyskać pomoc lub zadać pytania.
 ### Gdzie mogę znaleźć dokumentację?
 Ten [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) zawiera kompleksowe informacje na temat wszystkich dostępnych klas i metod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

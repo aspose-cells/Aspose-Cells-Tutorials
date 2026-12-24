@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圧縮レベルを調整する
 
 ## 導入
@@ -155,11 +149,3 @@ Aspose.Cells は、レベル 1 (最小圧縮) からレベル 9 (最大圧縮) �
 
 ### Aspose.Cells のサポートはどこで見つかりますか?
 サポートを受けたり質問したりできます [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

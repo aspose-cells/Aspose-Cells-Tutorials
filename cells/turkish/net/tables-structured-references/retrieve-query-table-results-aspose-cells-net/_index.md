@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Sorgu Tablosu Sonuçları Nasıl Alınır: Adım Adım Kılavuz
 
 ## giriiş
@@ -161,11 +154,3 @@ Artık Aspose.Cells for .NET kullanarak sorgu tablosu sonuçlarını nasıl alac
 - **Geçici Lisans Başvurusu**: Geçici lisans için başvuruda bulunun [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells .NET ile yolculuğunuza başlayın ve Excel veri manipülasyonunda yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

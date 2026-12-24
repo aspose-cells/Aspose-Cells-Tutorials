@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إخفاء الصفوف والأعمدة في Excel باستخدام Aspose.Cells .NET
 
 مرحبًا بكم في هذا الدليل الشامل حول استخدام Aspose.Cells لـ .NET لإدارة عرض الصفوف والأعمدة في ورقة عمل Excel. إذا كنت ترغب في تحكم دقيق في عرض جدول بياناتك، فهذا البرنامج التعليمي مثالي لك. سنوضح لك كيفية التعامل بكفاءة مع ملفات Excel باستخدام Aspose.Cells.
@@ -172,11 +165,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

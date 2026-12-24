@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Digitale handtekeningen toevoegen aan Excel-bestanden met Aspose.Cells voor Java
 
 ## Invoering
@@ -189,11 +182,3 @@ Je hebt nu geleerd hoe je digitale handtekeningen toevoegt aan Excel-werkmappen 
 **Volgende stappen:**
 - Experimenteer met verschillende soorten certificaten
 - Ontdek de extra functies die Aspose.Cells biedt voor geavanceerdere spreadsheetmanipulatie
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

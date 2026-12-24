@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 更新 Excel 中的 Power Query 公式
 
 ### 介紹
@@ -189,11 +182,3 @@ Console.WriteLine("UpdatePowerQueryFormulaItem executed successfully.");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本教學課程，您現在可以利用 Aspose.Cells for .NET 的強大功能來更新 Power Query 公式。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

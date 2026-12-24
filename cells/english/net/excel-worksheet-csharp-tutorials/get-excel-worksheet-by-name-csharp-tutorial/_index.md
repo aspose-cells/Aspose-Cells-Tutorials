@@ -7,12 +7,6 @@ weight: 50
 url: /net/excel-worksheet-csharp-tutorials/get-excel-worksheet-by-name-csharp-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Excel Worksheet By Name C# Tutorial
 
 ## Introduction
@@ -127,11 +121,3 @@ While there's a [free trial](https://releases.aspose.com/) available, you'll eve
 
 ### Where can I find support for Aspose.Cells?
 You can get support through their [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

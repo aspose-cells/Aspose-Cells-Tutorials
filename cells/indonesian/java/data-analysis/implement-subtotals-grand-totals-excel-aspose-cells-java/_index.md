@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimplementasikan Subtotal dan Total Keseluruhan di Excel menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Untuk menjelajahi fitur Aspose.Cells lebih lanjut, lihat [Aspose dokumentáció]
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9) 
 
 Manfaatkan kekuatan Aspose.Cells untuk Java dan tingkatkan otomatisasi Excel Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

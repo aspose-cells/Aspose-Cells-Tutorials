@@ -53,10 +53,6 @@ title: Aspose.Cells Java를 사용하여 목록에서 워크시트 만들기 –
 url: /ko/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java를 사용하여 목록에서 워크시트 만들기 – 전체 가이드
 
 수백 줄의 보일러플레이트 코드를 작성하지 않고도 **create worksheets from list**(목록에서 워크시트 만들기)를 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 각 주문, 청구서 또는 데이터 행마다 새 시트가 필요할 때 수동으로 하는 것은 악몽과 같습니다. 좋은 소식은? Aspose.Cells for Java는 이를 식은 죽음처럼 쉽게 만들어 주며, 상황에 맞게 엔진이 **allow duplicate sheet names**(중복 시트 이름 허용)를 할 수도 있습니다.
@@ -276,8 +272,3 @@ public class DuplicateDetailSheetDemo {
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

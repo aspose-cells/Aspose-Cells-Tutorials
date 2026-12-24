@@ -38,10 +38,6 @@ title: Jak skopiować tabelę przestawną w Excelu przy użyciu C# i Aspose.Cell
 url: /pl/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować tabelę przestawną w Excelu przy użyciu C# i Aspose.Cells
 
 Jeśli potrzebujesz **skopiować tabelę przestawną** z jednego skoroszytu do drugiego, ten tutorial pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz dokładnie, jak wczytać plik źródłowy, określić zakres zawierający tabelę przestawną, skopiować wiersze (włącznie z definicją tabeli) i zapisać wynik. Niezależnie od tego, czy automatyzujesz pipeline raportowy, czy tworzysz narzędzie migracyjne, poniższe kroki pozwolą Ci zduplikować tabelę przestawną w kilku linijkach C#.
@@ -249,17 +245,10 @@ Gotowy na kolejny krok? Spróbuj dodać kod, który programowo odświeży skopio
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i poznać alternatywne podejścia w własnych projektach.
 
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

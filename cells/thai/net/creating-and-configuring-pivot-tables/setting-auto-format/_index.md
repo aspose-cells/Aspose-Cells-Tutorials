@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่ารูปแบบอัตโนมัติของตารางสรุปข้อมูลในโปรแกรม .NET
 
 ## การแนะนำ
@@ -99,11 +93,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ทรงพลั�
 ตรวจสอบให้แน่ใจว่ามีการอ้างอิงตารางสรุปข้อมูลอย่างถูกต้องและมีประเภทการจัดรูปแบบอัตโนมัติอยู่ มิฉะนั้น อาจกลับไปใช้การตั้งค่าเริ่มต้น
 ### ฉันสามารถทำให้กระบวนการนี้เป็นแบบอัตโนมัติด้วยงานที่กำหนดเวลาไว้ได้หรือไม่
 ใช่! ด้วยการรวมโค้ดนี้เข้าในงานที่กำหนดเวลาไว้ คุณสามารถสร้างรายงานและจัดรูปแบบโดยอัตโนมัติได้อย่างสม่ำเสมอ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

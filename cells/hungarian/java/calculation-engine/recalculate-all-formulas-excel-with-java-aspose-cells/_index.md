@@ -58,10 +58,6 @@ title: Minden képlet újraszámítása Excelben Java Aspose.Cells használatáv
 url: /hu/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Újraszámítás minden Excel képlet Java Aspose.Cells használatával
 
 Ha **újra kell számolni minden Excel képletet** egy munkafüzetben történt adatváltoztatás után, ez az útmutató pontosan megmutatja, hogyan teheted meg Java‑ban. Az Excel fájl betöltésével az Aspose.Cells‑ből, egyetlen metódus meghívásával és az eredmény mentésével néhány másodperc alatt frissítheted a dinamikus tömböket és minden függő számítást.
@@ -260,8 +256,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

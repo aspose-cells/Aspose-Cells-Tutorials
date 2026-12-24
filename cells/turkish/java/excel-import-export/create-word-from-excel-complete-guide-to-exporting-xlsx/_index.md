@@ -47,10 +47,6 @@ title: Excel'den Word Oluşturma – XLSX Dışa Aktarma İçin Tam Kılavuz
 url: /tr/java/excel-import-export/create-word-from-excel-complete-guide-to-exporting-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den Word Oluşturma – XLSX Dışa Aktarma Tam Kılavuzu
 
 Hiç **excel'den word oluşturma** ihtiyacı duydunuz ama bunu milyonlarca geçici çözüm olmadan yapabilecek bir kütüphanenin hangisi olduğunu bilmiyor muydunuz? Yalnız değilsiniz. Birçok geliştirici, raporlama veya dokümantasyon amacıyla **excel'i word'e dönüştürme** denediğinde aynı duvara çarpıyor.  
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edi
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Добавить таблицу в Excel с помощью C# – очи
 url: /ru/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить таблицу в Excel с C# – Очистить автофильтр и сохранить файл
 
 Когда‑то задумывались **как добавить таблицу в Excel** с помощью C# без потери волос? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда пытаются создать структурированную таблицу, добавить к ней AutoFilter, а затем понять, что нужно очистить фильтр перед сохранением. В этом руководстве мы пройдём весь процесс — добавление таблицы в Excel, применение **excel autofilter example c#**, очистка фильтра и, наконец, **save excel file c#** без лишних следов.
@@ -262,8 +258,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Как реализовать AutoFilter в Excel с помощью Aspose.Cells для .NET (Руководство по анализу данных)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Как добавить срезы к таблицам Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [Как добавить границы к ячейкам Excel с помощью Aspose.Cells для .NET: Пошаговое руководство](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

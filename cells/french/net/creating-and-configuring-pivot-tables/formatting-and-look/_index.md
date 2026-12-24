@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage et apparence des tableaux croisés dynamiques par programmation dans .NET
 
 ## Introduction
@@ -109,11 +103,3 @@ Aspose.Cells fournit divers styles prédéfinis, accessibles via `PivotTableStyl
 Vous pouvez créer un tableau croisé dynamique dans Excel en utilisant l'onglet « Insertion » dans la barre d'outils et en sélectionnant « Tableau croisé dynamique » dans les options.
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez trouver de l'aide sur le forum Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

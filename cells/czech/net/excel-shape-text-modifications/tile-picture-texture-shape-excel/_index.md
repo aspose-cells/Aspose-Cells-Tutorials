@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obrázek dlaždice jako textura ve tvaru v Excelu
 
 ## Zavedení
@@ -92,11 +86,3 @@ Rozhodně! Kroky můžete opakovat a aplikovat různé textury na různé tvary 
 případnými problémy nebo dotazy se můžete obrátit na fórum podpory Aspose.
 ### Kde si mohu zakoupit licenci pro Aspose.Cells?
 Licenci si můžete zakoupit přímo od [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

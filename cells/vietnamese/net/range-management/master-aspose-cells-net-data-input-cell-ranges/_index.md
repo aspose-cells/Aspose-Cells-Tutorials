@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nhập dữ liệu hiệu quả trong Excel với Aspose.Cells .NET
 ## Giới thiệu
 Bạn có gặp khó khăn khi nhập dữ liệu thủ công vào các bảng tính lớn không? Cho dù đó là nhập danh sách liên lạc, xử lý hồ sơ tài chính hay quản lý hàng tồn kho, nhập dữ liệu hiệu quả là chìa khóa cho năng suất. Với Aspose.Cells .NET, tự động hóa và hợp lý hóa quy trình này một cách dễ dàng. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells để nhập dữ liệu vào một phạm vi ô và tạo các phạm vi được đặt tên, tiết kiệm thời gian và giảm lỗi.
@@ -128,11 +121,3 @@ Sẵn sàng thử chưa? Hãy triển khai các kỹ thuật này ngay hôm nay 
 - Dùng thử miễn phí: [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/net/)
 - Giấy phép tạm thời: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để tận dụng các chức năng mạnh mẽ của Aspose.Cells for .NET trong các dự án của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

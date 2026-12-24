@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：使用正規表示式尋找單元格
 
 ### 介紹
@@ -159,11 +152,3 @@ cells.find("abc[\\s]*$", null, opt); // 在單元格內容末尾搜尋“abc”�
 - **免費試用：** 從以下網址下載即可開始免費試用 [Aspose 免費試用](https://releases。aspose.com/cells/java/).
 - **臨時執照：** 申請臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入 Aspose 社群論壇 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

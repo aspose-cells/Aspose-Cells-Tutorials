@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Επιλογές εκτύπωσης σχολίων Master Excel σε Java με Aspose.Cells: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ A5: Υποστηρίζει ένα ευρύ φάσμα μορφών, συμπερ
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να τελειοποιείτε την εκτύπωση σχολίων στο Excel με το Aspose.Cells Java σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

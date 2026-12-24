@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Samengevoegde cellen in Excel detecteren en ontkoppelen met Aspose.Cells voor .NET
 ## Gids voor bereikbeheer
 
@@ -149,11 +142,3 @@ Gebruik de bovenstaande logica voordat u gaat exporteren om ervoor te zorgen dat
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
 
 Verbeter uw Excel-bestandsbeheer met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

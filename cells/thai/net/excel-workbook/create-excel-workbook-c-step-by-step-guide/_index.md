@@ -22,10 +22,6 @@ title: สร้าง Excel Workbook ด้วย C# – คู่มือแ�
 url: /th/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook C# – คู่มือแบบขั้นตอน
 
 เคยต้องการ **สร้าง Excel workbook C#** ที่เขียนสูตรและบันทึกไฟล์ แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว ในบทเรียนนี้เราจะเดินผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบซึ่งแสดง **วิธีใช้ expand**, **วิธีคำนวณ cotangent**, และโดยตรง **วิธีเขียนสูตรลงในเซลล์** ด้วยไลบรารี Aspose.Cells ที่เป็นที่นิยม เมื่อเสร็จคุณจะได้ไฟล์ .xlsx ที่สามารถเปิดใน Excel และเห็นผลลัพธ์ได้ทันที
@@ -214,8 +210,3 @@ public class ExcelDemo
 * ส่งออกเวิร์กบุ๊กเป็น PDF หรือ CSV สำหรับสายงานรายงาน  
 
 ลองไอเดียเหล่านี้ ทดลองกับฟังก์ชัน Excel อื่น ๆ แล้วให้การอัตโนมัติทำงานหนักให้คุณ Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

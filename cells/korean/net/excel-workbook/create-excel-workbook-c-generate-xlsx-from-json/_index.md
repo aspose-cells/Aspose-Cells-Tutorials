@@ -23,10 +23,6 @@ title: C#로 Excel 워크북 만들기 – JSON에서 XLSX 생성
 url: /ko/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Generate XLSX from JSON
 
 JSON 페이로드에서 **create excel workbook c#** 를 만들어야 할 때, 과정이 번거롭게 느껴진 적 있나요? 당신만 그런 것이 아닙니다. 이번 튜토리얼에서는 **generates excel from json** 하고 몇 줄의 코드만으로 **save workbook as xlsx** 할 수 있는 깔끔한 엔드‑투‑엔드 솔루션을 단계별로 살펴보겠습니다.
@@ -207,8 +203,3 @@ Aspose.Cells는 데이터를 효율적으로 스트리밍하지만, 대용량 �
 다음 단계로 헤더 행을 추가하거나 셀 스타일을 적용하고, 미리 디자인된 템플릿을 로드해 출력물을 더욱 깔끔하게 꾸며 보세요. 또한 각 시트마다 배열을 포함하는 JSON 객체를 전달해 다중 워크시트를 내보내는 것도 좋은 연습이 됩니다—이는 **convert json to spreadsheet** 작업에서 마스터‑디테일 관계를 다룰 때 유용합니다.
 
 코드를 자유롭게 수정하고, 더 큰 데이터셋으로 실험해 보며 결과를 공유해 주세요. 즐거운 코딩 되시고, JSON을 아름다운 Excel 워크북으로 변환하는 경험을 만끽하시기 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

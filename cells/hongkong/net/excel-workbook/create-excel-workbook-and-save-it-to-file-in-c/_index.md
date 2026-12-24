@@ -51,10 +51,6 @@ title: 在 C# 中建立 Excel 工作簿並儲存為檔案
 url: /zh-hant/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 Excel 工作簿並儲存至檔案
 
 如果您需要從頭**建立 Excel 工作簿**，本教學將示範如何在 C# 使用 Aspose.Cells 完成。您將看到一個簡潔、端到端的範例，不僅能建立工作簿，還能**將工作簿儲存至檔案**，並展示如何**以程式方式建立 Excel 檔案**。
@@ -219,8 +215,3 @@ else
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [在 ASP.NET 中使用 Aspose.Cells 建立並儲存 Excel 工作簿為 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 工作簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

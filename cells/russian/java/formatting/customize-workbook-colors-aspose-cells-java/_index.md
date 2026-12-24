@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создайте SEO-урок: настройка цветов рабочей книги с помощью Aspose.Cells Java
 
 ## Введение
@@ -226,11 +219,3 @@ workbook.save("ColorsAndPalette_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9) 
 
 Начните свое путешествие с Aspose.Cells сегодня и измените свой способ обработки данных электронных таблиц!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

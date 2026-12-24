@@ -24,10 +24,6 @@ title: Vytvoření Excel sešitu v C# – Průvodce Lambda, SEQUENCE a EXPAND
 url: /cs/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu C# – Lambda, SEQUENCE a EXPAND průvodce
 
 Už jste někdy potřebovali **vytvořit Excel sešit C#** pro automatizovanou zprávu, ale nebyli jste si jisti, které API volání použít? Nejste v tom sami — mnoho vývojářů narazí na stejnou překážku, když poprvé vstoupí do programového generování Excelu. V tomto průvodci uvidíte kompletní, spustitelný příklad, který pokrývá vše od nové **SEQUENCE funkce Excel** po výkonnou **LAMBDA funkci Excel**, a dokonce i to, jak **expandovat pole Excel** výsledky.
@@ -206,8 +202,3 @@ A když otevřete *NewFunctions.xlsx*, uvidíte stejné čísla uspořádané v 
 
 - **Ukládání do proudu místo souboru?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

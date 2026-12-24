@@ -37,10 +37,6 @@ title: Cách lưu sổ làm việc dưới dạng CSV với định dạng tùy 
 url: /vi/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu workbook dưới dạng CSV với định dạng tùy chỉnh trong C#
 
 Nếu bạn cần **lưu workbook dưới dạng CSV** đồng thời kiểm soát độ chính xác thập phân, bao quanh giá trị bằng dấu ngoặc kép và xử lý ngày theo lịch Nhật‑era, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Cells cho .NET. Bạn sẽ học cách **xuất Excel sang CSV**, **đặt định dạng số Excel**, và **bao quanh giá trị CSV** để đầu ra đáp ứng các yêu cầu trao đổi dữ liệu thông thường.
@@ -196,8 +192,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Tạo Excel bằng lập trình trong Java – Hướng dẫn từng bư�
 url: /vi/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel bằng chương trình trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **create Excel programmatically** nhưng không chắc bắt đầu từ đâu? Theo kinh nghiệm của tôi, rào cản lớn nhất là làm sao *write numeric value* với độ chính xác chính xác mà bạn cần đồng thời vẫn có thể **save workbook Excel** file một cách suôn sẻ.  
@@ -224,8 +220,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Cách tạo và xuất Excel ra HTML bằng Aspose.Cells Java | Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cách tạo file Excel trong Java và định dạng nó với Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

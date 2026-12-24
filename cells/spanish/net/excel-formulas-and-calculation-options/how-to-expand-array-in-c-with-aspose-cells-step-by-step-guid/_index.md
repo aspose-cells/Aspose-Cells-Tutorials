@@ -24,10 +24,6 @@ title: Cómo ampliar un array en C# con Aspose.Cells – Guía paso a paso
 url: /es/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo expandir una matriz en C# con Aspose.Cells – Guía paso a paso
 
 ¿Alguna vez te has preguntado **cómo expandir una matriz** dentro de una hoja de Excel desde C# sin lidiar con bucles complicados? No eres el único. Muchos desarrolladores se topan con un obstáculo cuando necesitan convertir una pequeña matriz constante en una columna o fila más grande para cálculos posteriores. ¿La buena noticia? Aspose.Cells lo hace muy fácil, y puedes lograrlo con una sola fórmula de Excel.
@@ -218,8 +214,3 @@ Hemos cubierto **cómo expandir una matriz** dentro de una hoja de Excel usando 
 ¡Feliz codificación, y disfruta convirtiendo pequeñas matrices en poderosas columnas! 
 
 ![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

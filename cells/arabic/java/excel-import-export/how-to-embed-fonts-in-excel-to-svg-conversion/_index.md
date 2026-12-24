@@ -54,10 +54,6 @@ title: كيفية تضمين الخطوط في تحويل Excel إلى SVG
 url: /ar/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في تحويل Excel إلى SVG
 
 هل تساءلت يومًا **كيف يتم تضمين الخطوط** أثناء تحويل مصنف Excel إلى صورة SVG؟ لست وحدك—غالبًا ما يواجه المطورون مشكلة عندما يفقد SVG الناتج تنسيق الخط الأصلي أو يترك محددات التباين. الخبر السار هو أنه مع بضع أسطر من الشيفرة يمكنك الحفاظ على كل حرف كما يظهر في جدول البيانات.
@@ -172,8 +168,3 @@ imageOptions.setFontConfigs(fontConfigs);
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

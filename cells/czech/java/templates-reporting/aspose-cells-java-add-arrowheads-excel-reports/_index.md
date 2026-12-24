@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí excelových sestav: Přidávání šipek v Aspose.Cells pro Javu
 
 ## Zavedení
@@ -218,11 +211,3 @@ A: Přístup k nim pomocí `getWorksheets().get(index)` s požadovaným indexem.
 
 **Otázka: Existují při zpracování velkých sešitů určité aspekty výkonu?**
 A: Ano, optimalizujte kód minimalizací vytváření objektů v rámci smyček a monitorujte využití paměti, abyste zabránili únikům. Pro lepší výkon používejte efektivní datové struktury poskytované službou Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 將 docx 轉換為 svg – 完整指南：將 Word 另存為 SVG
 url: /zh-hant/net/conversion-and-rendering/convert-docx-to-svg-full-guide-for-saving-word-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert docx to svg – 完整逐步指南
 
 有沒有想過如何在不與第三方轉換工具糾纏的情況下 **convert docx to svg**？你並不孤單。許多開發人員需要將 Word 檔案轉換成乾淨、可伸縮的 SVG，以便在網頁上使用，而使用 Aspose.Words for .NET 的解決方案其實相當簡單。
@@ -260,7 +256,6 @@ Feel free to experiment—swap out `SvgSaveOptions` properties, hook into callba
 
 Got more questions about **how to embed fonts in SVG** or need help with large‑scale conversions? Drop a comment or check out the Aspose.Words documentation for deeper customization options. Happy coding!
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -268,8 +263,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

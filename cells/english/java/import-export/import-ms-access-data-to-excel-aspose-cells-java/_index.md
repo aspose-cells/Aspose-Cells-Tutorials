@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Import MS Access Data into Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -195,11 +188,3 @@ Ready to enhance your data handling capabilities? Implement the steps outlined a
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memproses Data Menggunakan Fungsi Bawaan di Excel
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Dokumentasi lengkap dapat ditemukan [itt](https://reference.aspose.com/cells/net
 Tidak, Aspose.Cells beroperasi secara independen dari Microsoft Excel.
 ### Bagaimana saya dapat mendukung pertanyaan mengenai Aspose.Cells?
 Anda dapat memposting pertanyaan Anda di [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

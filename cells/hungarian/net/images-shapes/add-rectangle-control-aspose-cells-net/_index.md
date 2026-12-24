@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá egy téglalap alakú vezérlőt az Aspose.Cells for .NET használatával
 
 mai gyors tempójú világban az Excelben automatizált feladatok időt takaríthatnak meg és jelentősen csökkenthetik a hibákat. Az interaktív elemek, például a téglalap alakú vezérlők hozzáadása javítja a felhasználói interakciót és a funkcionalitást. Ez az oktatóanyag végigvezeti Önt azon, hogyan integrálhat egy téglalap alakú vezérlőt .NET-alkalmazásaiba az Aspose.Cells használatával.
@@ -149,11 +142,3 @@ V5: Győződjön meg róla, hogy érvényes licencfájlt állított be a projekt
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Ezt az átfogó útmutatót követve felkészülhetsz arra, hogy hatékonyan integráld az Aspose.Cells téglalap-vezérlő funkcióit a .NET-alkalmazásaidba. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

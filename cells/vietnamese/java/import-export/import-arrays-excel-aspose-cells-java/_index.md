@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhập mảng hiệu quả vào sổ làm việc Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -191,11 +184,3 @@ A: Làm quen với các khái niệm Java cơ bản và thiết lập môi trư�
 - [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Thông tin về bản dùng thử miễn phí và giấy phép tạm thời](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

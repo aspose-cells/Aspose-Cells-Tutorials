@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie die Breite einer Spalte in Excel mit Aspose.Cells fest
 
 ## Einführung
@@ -77,12 +71,3 @@ Sie können die Spaltenbreite auf einen beliebigen Wert einstellen. Die Einheit 
 Um die Breite einer Zeile festzulegen, können Sie die `SetRowHeight` Methode anstelle der `SetColumnWidth` Verfahren.
 ### Gibt es eine Möglichkeit, mit Aspose.Cells eine Spalte in einer Excel-Datei auszublenden?
 Ja, Sie können eine Spalte ausblenden, indem Sie ihre Breite auf 0 setzen. Verwenden Sie dazu `SetColumnWidth` Verfahren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

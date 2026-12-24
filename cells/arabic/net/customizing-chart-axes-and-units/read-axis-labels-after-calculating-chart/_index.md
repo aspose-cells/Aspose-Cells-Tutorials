@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة تسميات المحور بعد حساب الرسم البياني
 
 ## مقدمة
@@ -153,11 +147,3 @@ Aspose.Cells مكتبة فعّالة لمعالجة ملفات Excel في .NET. 
 
 ### هل يمكنني الحصول على رخصة مؤقتة؟
 نعم! تقدم Aspose ترخيصًا مؤقتًا يمكنك طلبه من [هذا الرابط](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

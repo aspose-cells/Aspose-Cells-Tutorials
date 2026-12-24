@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ các cột trong bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -118,12 +112,3 @@ Chắc chắn rồi! Bạn có thể mở khóa các cột cụ thể bằng cá
 Có, bạn có thể truyền mật khẩu làm tham số cho `sheet.Protect("yourPassword")` để đảm bảo chỉ những người dùng được ủy quyền mới có thể bỏ bảo vệ trang tính.
 ### Có thể bảo vệ từng ô riêng lẻ thay vì toàn bộ cột không?  
 Có, bạn có thể khóa từng ô bằng cách truy cập kiểu của từng ô và áp dụng thuộc tính khóa cho chúng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

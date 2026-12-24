@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí formátování dat v Javě s Aspose.Cells
 
 Vítejte v komplexním průvodci, který vám pomůže využít sílu Aspose.Cells pro Javu a zaměřuje se na možnosti formátování dat. Ať už připravujete finanční reporty, generujete faktury nebo analyzujete datové sady, zvládnutí těchto technik zefektivní váš pracovní postup a zvýší produktivitu.
@@ -211,11 +204,3 @@ Aspose.Cells můžete transformovat způsob, jakým pracujete s daty Excelu v Ja
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k mistrovství v Excelu s Aspose.Cells pro Javu ještě dnes a zrevolucionizujte způsob, jakým spravujete data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

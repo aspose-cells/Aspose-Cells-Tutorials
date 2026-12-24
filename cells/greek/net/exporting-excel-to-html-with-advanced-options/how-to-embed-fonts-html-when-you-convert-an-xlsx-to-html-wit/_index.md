@@ -59,10 +59,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε HT
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές html όταν μετατρέπετε ένα XLSX σε HTML με το Aspose.Cells
 
 Αν χρειάζεστε **embed fonts html** κατά τη διάρκεια μιας **excel to html conversion**, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να **convert xlsx to html** και να διατηρήσετε κάθε προσαρμοσμένη γραμματοσειρά ορατή στο πρόγραμμα περιήγησης χωρίς επιπλέον τεχνάσματα CSS.
@@ -251,8 +247,3 @@ namespace ExcelToHtmlWithEmbeddedFonts
 - [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από Excel – Πλήρης Οδηγός](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από Excel – Πλήρης Οδηγός](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Μετατροπή Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

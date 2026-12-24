@@ -48,10 +48,6 @@ title: Cómo crear una matriz en Excel con C# – Guía paso a paso
 url: /es/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear una matriz en Excel con C# – Guía completa
 
 ¿Alguna vez te has preguntado **how to create array** dentro de una hoja de Excel sin abrir la UI? No eres el único—los desarrolladores preguntan constantemente *how to create array* programáticamente cuando necesitan datos masivos, informes con plantillas o paneles dinámicos. ¿La buena noticia? Con unas pocas líneas de C# puedes crear un libro de trabajo, insertar una fórmula que se expanda en una matriz, recalcular y guardar el archivo—todo sin tocar Excel manualmente.
@@ -228,8 +224,3 @@ Siéntete libre de experimentar, ajustar la fórmula o integrar este fragmento e
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

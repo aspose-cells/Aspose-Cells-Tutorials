@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使って Java でピボットテーブルをマスターする
 
 ## 導入
@@ -218,11 +211,3 @@ A: 必要なワークシートのみをロードするか、ストリーミン�
 
 **Q: Aspose.Cells を使用して Java でピボット テーブルを構成するときによくある落とし穴は何ですか?
 答え:** 計算エラーを回避するため、正しいインデックスと位置が設定されていることを確認してください。本番環境のワークブックに適用する前に、必ずサンプルデータで設定をテストしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

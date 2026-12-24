@@ -48,10 +48,6 @@ url: /ja/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ファイルを Aspose.Cells for Java でマージする方法
 
 Aspose.Cells for Java は、Microsoft Excel をインストールせずに **how to merge excel** ワークブックを迅速かつ確実に処理できます。このガイドでは、ライブラリの設定方法、新しいワークブックの作成、データの追加、書式設定の適用、そして組み込みの `Workbook.merge` API を使用して複数のファイルを単一の公開準備が整ったスプレッドシートに結合する方法を学びます。
@@ -211,10 +207,3 @@ A: `Validation` オブジェクトを作成し、`Type`、`Operator`、エラー
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Master Aspose.Cells Java: Instantiating Workbooks & Leveraging Smart Markers for Data Manipulation](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

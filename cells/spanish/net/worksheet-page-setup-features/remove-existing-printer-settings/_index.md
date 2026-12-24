@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar configuraciones de impresora existentes de las hojas de trabajo
 
 ## Introducción
@@ -114,11 +108,3 @@ Puedes empezar con una prueba gratuita, pero para un uso a largo plazo, necesita
 No, eliminar la configuración de la impresora no afecta los datos reales en sus hojas de trabajo.
 ### ¿Dónde puedo encontrar ayuda sobre Aspose.Cells?
 Puede encontrar apoyo y recursos comunitarios en [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

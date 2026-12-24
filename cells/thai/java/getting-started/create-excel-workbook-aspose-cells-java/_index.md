@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells ใน Java
 ## คู่มือทีละขั้นตอน
 
@@ -197,12 +190,3 @@ Aspose.Cells สามารถรวมเข้ากับระบบอื�
 - "Aspose.Cells สำหรับ Java"
 - "ระบบอัตโนมัติสมุดงาน Excel"
 - "การบูรณาการ Java Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

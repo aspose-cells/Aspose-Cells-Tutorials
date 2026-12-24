@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tab Tampilan Spreadsheet
 
 ## Bevezetés
@@ -101,11 +95,3 @@ Ya, Aspose.Cells mendukung konversi file Excel ke berbagai format seperti PDF, H
 
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?
 Ya, Anda dapat mengunduh [ingyenes próba itt](https://releases.aspose.com/) untuk menjelajahi fitur lengkap Aspose.Cells sebelum membeli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

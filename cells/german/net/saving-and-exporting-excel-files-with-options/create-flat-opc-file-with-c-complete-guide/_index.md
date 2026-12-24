@@ -46,10 +46,6 @@ title: Flache OPC-Datei mit C# erstellen – Komplettanleitung
 url: /de/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer flat OPC-Datei mit C# – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **flat OPC-Datei erstellen** kann, ohne sich manuell mit XML herumzuschlagen? Sie sind nicht allein. Egal, ob Sie eine leichtgewichtige Darstellung einer Excel‑Arbeitsmappe für Versionskontrolle, automatisierte Tests oder einfach aus reiner Neugier benötigen, das Flat OPC‑Format ist ein praktisches Werkzeug.  
@@ -245,8 +241,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Datei mit Aspose Cells .NET erstellen und speichern](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Excel-Datei mit Aspose Cells .NET erstellen und speichern](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Excel-Datei mit Aspose Cells .NET erstellen und speichern](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

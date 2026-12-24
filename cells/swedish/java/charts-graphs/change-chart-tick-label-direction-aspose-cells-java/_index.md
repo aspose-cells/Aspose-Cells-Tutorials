@@ -75,10 +75,6 @@ url: /sv/java/charts-graphs/change-chart-tick-label-direction-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så ändrar du diagrammets tick-riktning i Java med Aspose.Cells
 
 ## Introduktion
@@ -284,11 +280,3 @@ workbook.save(outputDir + "outputChangeTickLabelDirection.xlsx");
 - [Anpassa Excel-diagramdatapetiketter med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Behärska Aspose.Cells Java för Excel-diagramanpassning: En komplett guide](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Skapa och styla Excel-diagram med Aspose.Cells Java: En omfattande guide](/cells/java/charts-graphs/aspose-cells-java-excel-charts-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

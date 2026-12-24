@@ -56,10 +56,6 @@ title: Excel'den SVG'ye dönüşümde yazı tiplerini nasıl gömülür
 url: /tr/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'ten SVG'ye Dönüşümde Yazı Tiplerini Gömme
 
 Hiç **yazı tiplerini gömmeyi** bir Excel çalışma kitabını SVG görüntüsüne dönüştürürken merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sıklıkla ortaya çıkan SVG'nin orijinal yazı tipi stilini kaybetmesi veya varyasyon seçicilerini atması sorunuyla karşılaşır. İyi haber şu ki, birkaç satır kodla her glifi elektronik tabloda göründüğü gibi tam olarak koruyabilirsiniz.
@@ -167,17 +163,10 @@ Bu adımların hepsi aynı temel kavramlar üzerine kuruludur: `ImageOrPrintOpti
 
 Denemeler yapmaktan çekinmeyin—kaynak çalışma kitabını değiştirin, farklı yazı tipleri deneyin veya bu kodu daha büyük bir otomasyon hattına entegre edin. Sorun yaşarsanız, aşağıya bir yorum bırakın; mutlu kodlamalar!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

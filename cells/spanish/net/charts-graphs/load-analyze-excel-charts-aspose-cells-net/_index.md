@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cargar y analizar gráficos de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -169,11 +162,3 @@ Explore más integrando Aspose.Cells con otros sistemas o profundizando en su am
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje para dominar la manipulación de datos de Excel con Aspose.Cells para .NET y descubra nuevas posibilidades en el análisis y los informes de datos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

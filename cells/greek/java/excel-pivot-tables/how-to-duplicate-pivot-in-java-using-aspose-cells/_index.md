@@ -56,10 +56,6 @@ title: Πώς να αντιγράψετε έναν πίνακα Pivot σε Java 
 url: /el/java/excel-pivot-tables/how-to-duplicate-pivot-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε pivot σε Java χρησιμοποιώντας το Aspose.Cells
 
 Αν χρειάζεστε **πώς να αντιγράψετε pivot** σε μια εφαρμογή Java, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Φορτώνοντας ένα βιβλίο εργασίας Excel, ορίζοντας την περιοχή κελιών του pivot και αντιγράφοντας αυτήν την περιοχή σε ένα νέο βιβλίο εργασίας, μπορείτε να μετακινήσετε έναν πίνακα pivot χωρίς να χάσετε τον ορισμό ή τα δεδομένα του.
@@ -240,8 +236,3 @@ public class DuplicatePivotExample {
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Group Pivot Fields in Excel Workbooks Using Aspose.Cells for Java - Comprehensive Guide](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

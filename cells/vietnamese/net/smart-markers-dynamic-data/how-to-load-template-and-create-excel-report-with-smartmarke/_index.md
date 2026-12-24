@@ -22,10 +22,6 @@ title: Cách tải mẫu và tạo báo cáo Excel với SmartMarker
 url: /vi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải mẫu và tạo báo cáo Excel với SmartMarker
 
 Bạn đã bao giờ tự hỏi **cách tải mẫu** và biến nó thành một báo cáo Excel hoàn chỉnh chỉ trong vài dòng C# chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi lần đầu tiên tự động hoá báo cáo. Tin tốt là với Aspose.Cells SmartMarker, bạn có thể **xử lý file mẫu excel**, tự động đổi tên sheet khi cần, và tạo ra một workbook hoàn chỉnh mà không cần mở Excel.
@@ -243,8 +239,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử cung cấp cho processor m�
 Có câu hỏi, hoặc gặp trường hợp khó xử? Hãy để lại bình luận bên dưới—cùng nhau chia sẻ kiến thức. Chúc lập trình vui vẻ! 
 
 ![Cách tải mẫu trong Excel bằng SmartMarker](/images/how-to-load-template-excel.png "cách tải mẫu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # すでに署名された Excel ファイルにデジタル署名を追加する
 
 ## 導入
@@ -158,11 +152,3 @@ Aspose.Cellsは、次のようなさまざまな形式をサポートしてい�
 
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?
 一時ライセンスの申請は [Asposeの購入ページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

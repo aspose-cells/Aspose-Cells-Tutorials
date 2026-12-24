@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Borrar todos los saltos de página
 
 ## Introducción
@@ -113,11 +107,3 @@ Puede solicitar una licencia temporal para desbloquear todas las funciones de As
 
 ### ¿Qué formatos admite Aspose.Cells?
 Aspose.Cells admite varios formatos de hojas de cálculo, incluidos XLS, XLSX, CSV y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

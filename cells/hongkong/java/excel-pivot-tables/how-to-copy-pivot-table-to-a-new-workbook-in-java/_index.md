@@ -53,10 +53,6 @@ title: 如何在 Java 中將樞紐分析表複製到新活頁簿
 url: /zh-hant/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將樞紐分析表複製到新活頁簿
 
 如果您需要將 **copy pivot table** 從一個 Excel 檔案複製到另一個，本文指南會提供完整且可執行的解決方案。您將看到如何保留樞紐分析表的定義、保持所有格式，並避免在複製 Excel 範圍時常見的陷阱。
@@ -186,8 +182,3 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 - [在 Java 中建立新活頁簿 – 完整的 Copy Pivot Table 指南](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [在活頁簿之間 Copy Pivot Table – 步驟式 Java 指南](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [如何在 Java 中複製範圍並保留樞紐分析表](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

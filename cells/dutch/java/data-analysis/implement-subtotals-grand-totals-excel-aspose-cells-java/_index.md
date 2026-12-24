@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Subtotalen en eindtotalen implementeren in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -203,11 +196,3 @@ Om de functies van Aspose.Cells verder te verkennen, bekijk de [Aspose-documenta
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9) 
 
 Omarm de kracht van Aspose.Cells voor Java en til uw Excel-automatisering naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

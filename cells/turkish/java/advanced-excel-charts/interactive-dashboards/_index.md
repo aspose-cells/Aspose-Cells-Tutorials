@@ -50,12 +50,6 @@ url: /tr/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Butonlu Etkileşimli Excel Gösterge Tablosu Nasıl Oluşturulur
 
 Hızlı tempolu veri odaklı karar verme dünyasında, **etkileşimli bir gösterge tablosu excel oluşturma**, statik bir çalışma sayfasını kendi kendine hizmet raporlama merkezine dönüştürmenizi sağlar. Sayfaya bir buton ekleyerek, son kullanıcıya anında grafikleri yenileyen veya özel Java mantığını çalıştıran tanıdık bir tıklama‑çalıştır kontrolü sunarsınız—Excel'den çıkmadan. Bu adım‑adım öğretici, boş bir çalışma kitabı oluşturmayı, veri içe aktarmayı, bir sütun grafik oluşturmayı, yenile‑grafik butonu eklemeyi ve sonunda gösterge tablosunu Aspose.Cells for Java kullanarak PDF olarak dışa aktarmayı gösterir.
@@ -210,10 +204,3 @@ Artık **Excel'e buton ekleme**, dinamik bir sütun grafik oluşturma ve tamamla
 - [Aspose.Cells for Java ile Butonlu Excel Çalışma Kitabı Oluşturma: Kapsamlı Rehber](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel'de Onay Kutularıyla Etkileşimli Grafikler Oluşturma](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Aspose.Cells Java ile Dinamik Excel Grafikler Oluşturma: Geliştiriciler İçin Kapsamlı Rehber](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

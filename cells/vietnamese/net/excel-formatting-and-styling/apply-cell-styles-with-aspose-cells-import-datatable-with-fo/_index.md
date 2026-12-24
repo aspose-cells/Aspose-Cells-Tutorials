@@ -56,10 +56,6 @@ title: Áp dụng kiểu ô với Aspose.Cells – Nhập DataTable với địn
 url: /vi/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng kiểu ô với Aspose.Cells – Nhập DataTable với Định dạng
 
 Bạn đã bao giờ tự hỏi làm thế nào để **apply cell styles** khi bạn kéo một `DataTable` vào một sheet Excel chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo, bạn cần dữ liệu trông đẹp ngay từ đầu—không cần định dạng thủ công sau này. Tin tốt là Aspose.Cells giúp **import with formatting** một cách dễ dàng để các hàng của bạn có thể màu đỏ hoặc xanh, in đậm, hoặc bất kỳ gì bạn muốn.
@@ -275,8 +271,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách nhập DataTable vào Excel bằng Aspose.Cells cho .NET (Hướng dẫn từng bước)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Cách đặt kiểu phông chữ trong Excel bằng Aspose.Cells cho .NET (Hướng dẫn từng bước)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Cách áp dụng bóng văn bản trong Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man utformar Excel-celler och lägger till hyperlänkar med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -192,11 +185,3 @@ A: Ja, Aspose.Cells stöder ett brett utbud av Excel-funktioner, vilket gör att
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Nu när du har all information och resurser kan du börja skapa dynamiska Excel-filer med Aspose.Cells i Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

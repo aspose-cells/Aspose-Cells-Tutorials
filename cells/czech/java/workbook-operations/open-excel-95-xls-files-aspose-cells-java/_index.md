@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otevření souborů Excelu 95/5.0 v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -172,11 +165,3 @@ Otevírání souborů Excel 95/5.0 XLS pomocí Aspose.Cells Java je jednoduchý 
 - **Bezplatná zkušební verze**Vyzkoušejte Aspose.Cells s bezplatnou zkušební verzí [zde](https://releases.aspose.com/cells/java/).
 - **Dočasná licence**Získejte dočasnou licenci pro prodloužené testování [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se k komunitnímu fóru, kde můžete klást otázky a sdílet své poznatky. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

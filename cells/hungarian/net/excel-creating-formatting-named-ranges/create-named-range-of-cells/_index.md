@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elnevezett cellatartomány létrehozása Excelben
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Az Aspose.Cells elsősorban a .NET nyelveket támogatja, mint például a C#, a 
 
 ### Hol találok további dokumentációt az Aspose.Cells-hez?
 Bőséges dokumentációt és példákat találhat a következő címen: [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση της εφαρμογής μερικού συνόλου και του ελέγχου περιγράμματος με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -171,12 +164,3 @@ workbook.Save(outputDir + "outputApplyingSubtotalChangeSummaryDirection.xlsx");
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε σήμερα την εφαρμογή του Aspose.Cells στα έργα .NET σας και απολαύστε τα οφέλη της αυτοματοποιημένης διαχείρισης δεδομένων Excel. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

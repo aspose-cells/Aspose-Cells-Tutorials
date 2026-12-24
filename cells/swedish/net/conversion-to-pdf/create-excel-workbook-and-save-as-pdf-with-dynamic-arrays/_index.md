@@ -35,10 +35,6 @@ title: Skapa Excel-arbetsbok och spara som PDF med dynamiska arrayer
 url: /sv/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok och spara som PDF med dynamiska arrayer
 
 Om du behöver **create Excel workbook** programatiskt och sedan **save workbook as PDF**, visar den här guiden en komplett, end‑to‑end‑lösning i C#. Du får också se hur du **spill dynamic array**‑resultat genom att använda **EXPAND function**, vilket är det moderna sättet att generera arrayer utan VBA.  
@@ -214,8 +210,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa och spara Excel-arbetsbok som PDF i ASP.NET med Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hur man skapar och sparar en Excel-arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

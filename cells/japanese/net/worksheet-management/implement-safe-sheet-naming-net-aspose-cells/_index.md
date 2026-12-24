@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET で安全なシート命名を実装する方法
 
 ## 導入
@@ -146,11 +139,3 @@ A5: 重複する名前に一意の識別子を追加するための追加ロジ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 次のプロジェクトでこのソリューションを実装し、Aspose.Cells for .NET の可能性を最大限に活用してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

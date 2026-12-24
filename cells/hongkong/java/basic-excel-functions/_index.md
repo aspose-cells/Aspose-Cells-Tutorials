@@ -45,12 +45,6 @@ url: /zh-hant/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 基本 Excel 函數
 
 ## 基本 Excel 函數簡介
@@ -108,8 +102,6 @@ Unlock the secrets of Excel text functions with Aspose.Cells for Java. Learn to 
 ### [Excel 日期函數教學](./excel-date-functions-tutorial/)
 Learn Excel Date Functions using Aspose.Cells for Java. Explore step-by-step tutorials with source code.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 常見問題
 
 **Q: 我應該使用哪個基本 Excel 函數來加總一欄數字？**  
@@ -138,10 +130,3 @@ A: 不需要，Aspose.Cells 內建自己的公式引擎，所有基本 Excel 函
 - [使用 Aspose.Cells 的 Java 高效 Excel 工作簿操作](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Aspose.Cells Java 的 Excel 資料操作教學](/cells/java/data-manipulation/)
 - [Aspose.Cells Java 的 Excel 自動化與批次處理教學](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

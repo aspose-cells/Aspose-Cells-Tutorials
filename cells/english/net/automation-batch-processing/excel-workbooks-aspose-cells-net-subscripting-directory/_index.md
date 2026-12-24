@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Excel Workbooks with Aspose.Cells .NET: Subscripting Cells and Directory Management
 
 In today's data-driven world, automating the creation of Excel workbooks can significantly enhance productivity and ensure consistency in document formatting. If you're looking to harness these benefits using C# and Aspose.Cells for .NET, this comprehensive guide is here to help. This tutorial will walk you through creating an Excel workbook from scratch, configuring cell styles, and managing directories efficiently.
@@ -195,11 +188,3 @@ Ready to dive deeper? Try implementing these techniques in your projects today!
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 This guide has equipped you with the knowledge to master Excel workbook creation and manipulation using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

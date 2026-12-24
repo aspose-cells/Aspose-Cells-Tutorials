@@ -59,10 +59,6 @@ title: C#를 사용하여 Excel 차트를 PowerPoint로 내보내는 방법
 url: /ko/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel 차트를 PowerPoint로 내보내는 방법
 
 Excel 차트를 PowerPoint로 **내보내야** 할 경우, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 단계별로 안내합니다. 보고 대시보드를 만들든 슬라이드 데크를 자동화하든, 몇 줄의 C# 코드만으로 변환 후에도 차트 모양을 완전히 편집 가능하게 유지하는 방법을 확인할 수 있습니다.
@@ -220,8 +216,3 @@ namespace ExcelToPowerPointDemo
 - [C#로 Excel 차트를 PowerPoint로 내보내기 – 완전한 Aspose.Cells 가이드](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [C#로 Excel을 PowerPoint로 내보내는 방법 – 완전 가이드](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [Excel에서 PowerPoint로 도형 내보내기 – 완전 가이드](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

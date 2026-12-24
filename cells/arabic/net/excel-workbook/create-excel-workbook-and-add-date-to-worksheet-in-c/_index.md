@@ -33,10 +33,6 @@ title: إنشاء مصنف إكسل وإضافة التاريخ إلى ورقة 
 url: /ar/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف إكسل وإضافة تاريخ إلى ورقة العمل في C#
 
 إذا كنت بحاجة إلى **create excel workbook** برمجيًا، يوضح لك هذا الدليل كيفية **write date to excel** و**save excel file** كمصنف *.xlsx*. سترى مثالًا كاملًا قابلًا للتنفيذ يقوم بتحليل سلسلة تاريخ إمبراطوري ياباني ويخزن `DateTime` الناتج في الخلية A1.
@@ -237,8 +233,3 @@ The following tutorials cover closely related topics that build on the technique
 - [إنشاء مصنف إكسل C# – إضافة تعليق وحفظ كـ XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [إنشاء مصنف جديد في C# – إضافة صيغة وحفظ ملف إكسل](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [إنشاء مصنف إكسل – لف الأعمدة وحفظ كـ XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

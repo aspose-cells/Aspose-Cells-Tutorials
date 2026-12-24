@@ -7,12 +7,6 @@ weight: 29
 url: /net/creating-and-configuring-pivot-tables/pivot-table-custom-sort/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Table Custom Sort Programmatically in .NET
 
 ## Introduction
@@ -136,11 +130,3 @@ Yes! You can try it for free by visiting the [Free trial link](https://releases.
 Absolutely! You can add and sort multiple fields based on your requirements.
 ### Where can I find support for Aspose.Cells?
 The community is quite active, and you can ask questions on their forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

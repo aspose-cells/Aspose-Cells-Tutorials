@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listas desplegables dinámicas en Excel
-
 
 ## Introducción a las listas desplegables dinámicas en Excel
 
@@ -113,11 +106,3 @@ Sí, puede proteger la hoja de cálculo y, al mismo tiempo, permitir que los usu
 ### ¿Existe algún límite en la cantidad de elementos en la lista desplegable?
 
 El número de elementos en la lista desplegable está limitado por el tamaño máximo de la hoja de cálculo de Excel. Sin embargo, es recomendable mantener la lista concisa y relevante para el contexto para mejorar la experiencia del usuario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

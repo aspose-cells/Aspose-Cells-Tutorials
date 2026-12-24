@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل ملفات Excel بكفاءة باستخدام Aspose.Cells في .NET
 
 يمكن أن تكون ملفات Excel ضخمة، وتحتوي على مجموعة واسعة من أنواع البيانات وخيارات التنسيق التي تُبطئ أوقات التحميل. مع **Aspose.Cells لـ .NET**يمكنك التغلب على هذه المشكلة بتحميل الأجزاء الضرورية فقط من ملفك بشكل انتقائي، مثل أوراق أو بيانات خلايا محددة. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام خيارات LoadFilter لتحسين معالجة ملفات Excel في تطبيقات .NET.
@@ -153,11 +146,3 @@ Aspose.Cells هي مكتبة تسمح لك بالعمل مع ملفات Excel ف
 - **شراء الترخيص**:استكشف خيارات الشراء على [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية**:جرب ميزات Aspose.Cells باستخدام النسخة التجريبية المجانية على [إصدارات Aspose](https://releases.aspose.com/cells/net/).
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

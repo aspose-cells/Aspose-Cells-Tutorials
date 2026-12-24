@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Změna velikosti a umístění grafů v Excelu pomocí Aspose.Cells pro Javu
 ## Jak načíst, změnit velikost a přemístit grafy Excelu pomocí Aspose.Cells pro Javu
 ### Zavedení
@@ -148,11 +141,3 @@ Další kroky by mohly zahrnovat vytváření grafů od nuly nebo úpravu dalš�
 - **Nákup**Chcete-li si zakoupit licenci, navštivte [Stránka nákupu](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Vyzkoušejte si Aspose.Cells stažením bezplatné zkušební verze nebo získáním dočasné licence na příslušných odkazech.
 Ponořte se do těchto zdrojů a zvládněte manipulaci s grafy v souborech Excelu pomocí Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

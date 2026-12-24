@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความกว้างของมุมมองคอลัมน์เป็นพิกเซลด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -85,11 +79,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 แน่นอน! คุณสามารถรับ Aspose.Cells รุ่นทดลองใช้งานฟรีได้ [ที่นี่](https://releases-aspose.com/).
 ### ฉันสามารถขอความช่วยเหลือหรือการสนับสนุนได้ที่ไหน
 หากต้องการความช่วยเหลือ โปรดดูฟอรัม Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

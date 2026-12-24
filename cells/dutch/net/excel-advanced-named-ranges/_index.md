@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde bewerkingen met benoemde bereiken in Excel
 
 ## Invoering
@@ -46,11 +40,3 @@ Leer hoe u een Excel-werkmap maakt in C#, een benoemd bereik toevoegt en een tab
 Leer hoe u een naam aan een Excel-tabel toewijst en conflicten met bestaande namen voorkomt met Aspose.Cells voor .NET.
 ### [Hoe een Excel-naam te hernoemen in C# en tabelnaamconflicten te voorkomen](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Leer hoe u een Excel-naam wijzigt in C# en conflicten met tabelnamen voorkomt met Aspose.Cells voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแสดงช่วงของ Excel ใน Java โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -198,11 +191,3 @@ public class UsingDisplayRange {
 
 **คำถามที่ 4: จะเกิดอะไรขึ้นหากชุดข้อมูลของฉันมีขนาดใหญ่เกินไปสำหรับหน่วยความจำ JVM?**
 - พิจารณาใช้เทคนิคเช่นการสตรีมข้อมูลหรือเพิ่มประสิทธิภาพโค้ดของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

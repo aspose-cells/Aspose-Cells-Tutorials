@@ -64,10 +64,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με Έξυπ�
 url: /el/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook με Smart Markers – Οδηγός Java
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε Excel workbook** από το μηδέν αλλά δεν ήσασταν σίγουροι πώς να ενσωματώσετε δυναμικά δεδομένα χωρίς να γράφετε ατέλειωτο κώδικα κελί‑με‑κελί; Δεν είστε μόνοι. Σε πολλά εταιρικά έργα το ίδιο μοτίβο επαναλαμβάνεται: ένα πρότυπο βρίσκεται σε κοινόχρηστο δίσκο, μια λίστα αντικειμένων προέρχεται από μια υπηρεσία, και το τελικό αρχείο Excel πρέπει να είναι έτοιμο για λήψη σε δευτερόλεπτα.  
@@ -258,8 +254,3 @@ public class Main {
 - [Δημιουργία Excel Workbook χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε και Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

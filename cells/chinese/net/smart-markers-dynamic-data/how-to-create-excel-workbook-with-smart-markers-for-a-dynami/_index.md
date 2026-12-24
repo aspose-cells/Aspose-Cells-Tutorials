@@ -29,10 +29,6 @@ title: 如何使用智能标记创建用于动态 Excel 报告的工作簿
 url: /zh/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用智能标记创建动态 Excel 报表的 Excel 工作簿
 
 如果您需要以编程方式 **创建 Excel 工作簿**，本指南将准确展示如何操作。通过使用智能标记，您可以 **将数据插入 Excel**，而无需逐单元格编写代码，这使得生成 **动态 Excel 报表** 既快速又易于维护。
@@ -209,8 +205,3 @@ namespace ExcelSmartMarkerDemo
 - [使用智能标记以编程方式创建 Excel 工作簿](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [创建 Excel 工作簿 C# – 完整指南：将数组插入单元格](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [创建 Excel 工作簿并在 C# 中写入数据 – 完整分步指南](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

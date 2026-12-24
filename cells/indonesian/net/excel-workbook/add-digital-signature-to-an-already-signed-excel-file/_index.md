@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tanda Tangan Digital ke File Excel yang Sudah Ditandatangani
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Ellenőrizze a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Anda dapat meminta lisensi sementara dari [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

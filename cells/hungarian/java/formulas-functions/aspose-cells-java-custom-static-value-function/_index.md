@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozzunk létre egyéni statikus értékfüggvényt az Aspose.Cells Java-ban
 
 ## Bevezetés
@@ -179,12 +172,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet kiterjeszteni a `Abst
 ## GYIK szekció
 1. **Mi az Aspose.Cells Java-hoz?**
    - Egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, módosítását és konvertálását.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

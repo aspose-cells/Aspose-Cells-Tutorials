@@ -25,10 +25,6 @@ title: Jak vypočítat kotangens v Excelu pomocí C# – průvodce krok za kroke
 url: /cs/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat kotangens v Excelu pomocí C# – Kompletní tutoriál
 
 Už jste se někdy zamysleli nad **tím, jak vypočítat kotangens** přímo v listu Excelu z aplikace C#? Možná vytváříte finanční model, vědecký kalkulátor nebo jen automatizujete report a potřebujete kotangens úhlu, aniž byste data přenášeli do samostatného nástroje. Dobrá zpráva? Několika řádky kódu můžete **vytvořit Excel sešit**, vložit do buňky vzorec `COT` a nechat Excel provést výpočet za vás.
@@ -237,8 +233,3 @@ Každé z těchto témat přirozeně zahrnuje **vytvořit excel workbook**, **na
 Probrali jsme vše, co potřebujete vědět o **tom, jak vypočítat kotangens** v Excelu pomocí C#. Od **vytvořit excel workbook** po **jak použít expand**, od **nastavit vzorec v buňce** po **jak uložit excel**, kompletní spustitelný příklad je nyní na dosah ruky. Otevřete soubor, upravte vzorce a nechte Excel udělat těžkou práci.
 
 Pokud narazíte na nějaké potíže, zanechte komentář níže nebo si prohlédněte dokumentaci Aspose.Cells pro podrobnější informace o API. Šťastné programování a ať vám tabulky vždy vracejí správné hodnoty!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

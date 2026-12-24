@@ -62,10 +62,6 @@ title: Include Formulas Export in Java – Convert Excel Cells to Text
 url: /java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Include Formulas Export in Java – Convert Excel Cells to Text
 
 Ever needed to **include formulas export** when pulling data out of an Excel workbook? Maybe you’re building a reporting service that must preserve the original formulas while still delivering a tidy text blob. In that case, you’re in the right spot. This guide walks you through converting Excel cells to plain text—*including* any embedded formulas—using Aspose.Cells for Java.
@@ -267,17 +263,10 @@ If a formula points to another workbook, Aspose.Cells will keep the reference te
 
 - **Cache the workbook** if you’re reading the
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

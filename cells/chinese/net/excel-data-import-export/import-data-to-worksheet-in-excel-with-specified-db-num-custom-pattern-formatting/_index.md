@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用自定义数据库编号模式格式将数据导入 Excel
 
 ## 介绍
@@ -170,11 +164,3 @@ Aspose.Cells 支持多种格式，包括 XLSX、XLS、CSV、PDF 等。
 
 ### 我可以在哪里找到更多支持？  
 如果您需要帮助，请访问他们的 [支持论坛](https://forum.aspose.com/c/cells/9) 寻求社区和专家的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

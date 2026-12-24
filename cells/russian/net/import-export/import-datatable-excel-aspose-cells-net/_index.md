@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как импортировать DataTable в рабочий лист Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -184,12 +177,3 @@ workbook.Save(outputDir + "output.xls");
 - [Бесплатная пробная версия и временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Если у вас есть вопросы, обращайтесь по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9). Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

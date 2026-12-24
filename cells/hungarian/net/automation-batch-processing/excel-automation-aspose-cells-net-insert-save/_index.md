@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel beszúrásának és mentésének automatizálása az Aspose.Cells .NET segítségével: lépésről lépésre útmutató
 ## Bevezetés
 Az Excel-fájlok manuális kezelése unalmas és hibalehetőségekkel teli lehet. Automatizálja a feladatokat, például a sorok beszúrását vagy az adatok frissítését az Aspose.Cells for .NET segítségével, amely egy hatékony könyvtár, és leegyszerűsíti ezeket a folyamatokat. Ez az útmutató segít automatizálni a munkafüzetek kezelését a fájlok megnyitásával, sorok beszúrásával és a módosítások hatékony mentésével.
@@ -131,11 +124,3 @@ A teljesítmény az adathalmaz méretétől függően változhat; ajánlott az a
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Csatlakozz az Aspose fórumhoz](https://forum.aspose.com/c/cells/9)
 Készen állsz arra, hogy átvedd az irányítást az Excel automatizálása felett? Kezdd el bevezetni ezeket a technikákat még ma, és egyszerűsítsd az adatkezelési folyamataidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

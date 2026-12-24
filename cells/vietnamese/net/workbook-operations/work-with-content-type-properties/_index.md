@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Thuộc tính Kiểu Nội dung của Sổ làm việc
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Bạn có thể mua Aspose.Cells bằng cách truy cập [liên kết mua hàng 
 Chắc chắn rồi! Bạn có thể kiểm tra bản dùng thử miễn phí từ [liên kết này](https://releases.aspose.com/).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Đối với bất kỳ thắc mắc hỗ trợ nào, bạn có thể liên hệ qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

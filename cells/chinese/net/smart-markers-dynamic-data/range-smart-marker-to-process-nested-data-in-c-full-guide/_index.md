@@ -67,10 +67,6 @@ title: 使用 Range 智能标记处理 C# 中的嵌套数据 – 完整指南
 url: /zh/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中使用范围智能标记处理嵌套数据 – 完整教程  
 
 有没有想过如何 **使用范围智能标记处理嵌套数据** 而不必编写无尽的循环？你并不孤单。许多开发者在 Excel 模板需要展示层级对象（例如包含行项目的订单）时会卡住。  
@@ -286,17 +282,10 @@ class Program
 
 祝编码愉快，愿你的 Excel 自动化保持整洁且强大！
 
-
 ## 接下来你应该学习什么？
-
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均提供完整可运行的代码示例和逐步说明。
 
 - [使用 Aspose.Cells .NET 自动化 Excel 工作簿：利用智能标记实现高效数据处理](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [使用智能标记处理嵌套对象 Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [精通 Aspose.Cells .NET 智能标记与 DataTable 集成，实现 Excel 中高效数据管理](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

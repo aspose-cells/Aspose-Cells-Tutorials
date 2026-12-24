@@ -62,10 +62,6 @@ title: Egyedi értékek rendezése Excelben – Teljes Java útmutató a tömbk�
 url: /hu/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyedi értékek rendezése Excelben – Teljes Java útmutató a tömbképletek beállításához
 
 Gondolkodtál már azon, hogyan **rendezheted az egyedi értékeket Excelben** anélkül, hogy a képleteket húznád? Nem vagy egyedül. Sok jelentéskészítési helyzetben szükség van egy tiszta, ábécé sorrendbe rendezett listára a különböző bejegyzésekről, és a kézi megoldás fájdalmas.  
@@ -311,8 +307,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

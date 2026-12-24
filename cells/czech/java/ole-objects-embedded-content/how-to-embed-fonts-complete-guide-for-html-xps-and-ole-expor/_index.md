@@ -24,10 +24,6 @@ title: Jak vložit písma – Kompletní průvodce pro export HTML, XPS a OLE
 url: /cs/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma – Kompletní průvodce pro HTML, XPS a OLE export
 
 Už jste se někdy zamýšleli **jak vložit písma**, když převádíte sešit Excelu na webovou stránku nebo tisknutelný dokument? Nejste v tom sami. Mnoho vývojářů narazí na problém, kdy výstup vypadá na jejich počítači dobře, ale na jiném selže, protože požadovaná písma chybí.
@@ -215,8 +211,3 @@ Nový sešit (`smartMarkerResult.xlsx`), kde jsou zástupné symboly šablony na
 1. Otevřete `embeddedFonts.html` v Chrome/Firefox. Tabulka by měla být zobrazena pomocí vloženého písma (např. Arial), i když toto písmo není nainstalováno na počítači.  
 2. Otevřete `withVariations.xps` ve Windows XPS Viewer. Emoji jako 👍 by měly být vykresleny správně.  
 3. Otevřete `oleEditable.pptx` v PowerPointu. Dvojklikněte na OLE tvar;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

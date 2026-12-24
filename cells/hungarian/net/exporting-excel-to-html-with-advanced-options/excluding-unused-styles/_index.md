@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nem használt stílusok kizárása Excel HTML-be exportálása során
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Igen! Az Aspose.Cells támogatja az Excel fájlok különféle formátumokba kon
 Segítséget kérhetsz az Aspose.Cells közösségtől és a támogatói fórumtól. [itt](https://forum.aspose.com/c/cells/9).
 ### Szükség esetén lehetőség van fel nem használt stílusok hozzáadására?  
 Teljesen! Egyszerűen beállítva `opts.ExcludeUnusedStyles` hogy `false` hogy minden stílust tartalmazzon, akár használtat, akár nem használtat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

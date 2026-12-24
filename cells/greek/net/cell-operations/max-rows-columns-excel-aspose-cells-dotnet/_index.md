@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ανακαλύψτε τον μέγιστο αριθμό γραμμών και στηλών στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ Console.WriteLine("DiscoverMaxRowsColumns executed successfully.");
 ## Πόροι
 - **Απόδειξη με έγγραφα:** [Τεκμηρίωση Aspose.Cells για .NET](https://reference.aspose.com/cells/net/)
 - **Λήψη:** [Αποκτήστε την τελευταία έκδοση](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

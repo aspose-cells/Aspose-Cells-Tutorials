@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s Excelem: Kopírování výšek řádků pomocí Aspose.Cells pro .NET
 
 Excel je výkonný nástroj, který používají profesionálové po celém světě k efektivní správě dat. Udržování konzistentního formátování napříč více listy však může být náročné. Tento tutoriál vás provede jeho používáním. **Aspose.Cells pro .NET** bezproblémově kopírovat výšky řádků z jedné oblasti do druhé v Excelu, čímž zajišťuje jednotnost a vylepšuje váš pracovní postup.
@@ -198,11 +191,3 @@ Prozkoumejte další funkce Aspose.Cells pro další automatizaci a optimalizaci
 - **Bezplatná zkušební verze a dočasná licence**Vyhodnoťte produkt s bezplatnou zkušební verzí nebo dočasnou licencí [zde](https://releases.aspose.com/cells/net/).
 
 Vydejte se na cestu k mistrovství v Excelu ještě dnes a využijte sílu Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit a konfigurovat pivotní grafy v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -188,11 +181,3 @@ Jste připraveni uvést tyto znalosti do praxe? Zkuste implementovat řešení n
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Neváhejte si prohlédnout tyto zdroje, kde najdete podrobnější informace a podporu na vaší cestě s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

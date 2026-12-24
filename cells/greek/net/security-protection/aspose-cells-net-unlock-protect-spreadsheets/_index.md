@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ξεκλειδώσετε και να προστατεύσετε φύλλα εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET
 Ξεκλειδώστε όλες τις δυνατότητες των υπολογιστικών φύλλων του Excel σας, μαθαίνοντας πώς να ξεκλειδώνετε στήλες, να κλειδώνετε γραμμές και να προστατεύετε φύλλα εργασίας χρησιμοποιώντας το Aspose.Cells για .NET. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στην αποτελεσματική εφαρμογή αυτών των λειτουργιών, εξασφαλίζοντας τόσο ευελιξία όσο και ασφάλεια στις εργασίες διαχείρισης δεδομένων σας.
 
@@ -191,11 +184,3 @@ wb.Save(outputDir + "output.out.xls", SaveFormat.Excel97To2003);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον αυτοματισμό του Excel με το Aspose.Cells για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

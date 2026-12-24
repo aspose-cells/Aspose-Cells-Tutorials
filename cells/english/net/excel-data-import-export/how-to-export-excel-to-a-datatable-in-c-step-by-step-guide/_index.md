@@ -25,10 +25,6 @@ title: How to Export Excel to a DataTable in C# – Step‑by‑Step Guide
 url: /net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Excel to a DataTable in C# – Step‑by‑Step Guide
 
 Ever wondered **how to export Excel** data into a `DataTable` without losing formatting? You’re not the only one—developers constantly need to pull a slice of a spreadsheet into memory for reporting, validation, or bulk‑insert operations. The good news? With a few lines of C# you can export a precise range (say *A1:F11*), force every cell to be treated as a string, and even apply a custom number format.
@@ -291,8 +287,3 @@ Feel free to experiment: change the range, toggle `ExportAsString`, or pipe the 
 - **Formatting cells on export** – explore `ExportTableOptions` further for date formats, custom culture settings, and more.
 
 Got questions or a different use‑case? Drop a comment, and let’s keep the conversation rolling. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

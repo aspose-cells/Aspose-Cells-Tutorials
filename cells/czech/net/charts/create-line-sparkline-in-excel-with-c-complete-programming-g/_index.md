@@ -30,10 +30,6 @@ title: Vytvořte čárový sparkline v Excelu s C# – Kompletní programovací 
 url: /cs/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření čárového sparkline v Excelu pomocí C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit čárový sparkline** v souboru Excel pomocí C#? Nejste jediní — vývojáři se neustále ptají: „jak přidám sparkline do reportu, aniž bych otevíral Excel ručně?“ Dobrou zprávou je, že s několika řádky kódu můžete vygenerovat elegantní čárový sparkline přímo v sešitu, bez jakéhokoli UI.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

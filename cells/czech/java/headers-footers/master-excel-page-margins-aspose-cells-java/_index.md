@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit okraje stránky v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -173,11 +166,3 @@ Tato příručka vás vybavila znalostmi pro programově nastavitelné okraje st
    - Nabízí komplexní funkcionalitu s vysokým výkonem a podporou různých formátů Excelu, díky čemuž je všestranný pro různé potřeby.
 5. **Jak vyřeším chyby související s chybějícími závislostmi v mém projektu?**
    - Ujistěte se, že vaše konfigurace sestavení (Maven nebo Gradle) obsahuje správnou položku závislosti pro Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

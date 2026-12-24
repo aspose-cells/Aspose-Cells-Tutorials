@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中渲染连续页面
 
 ## 介绍
@@ -105,11 +99,3 @@ Aspose.Cells 支持多种格式，包括 JPEG、BMP、TIFF 和 GIF。只需更�
 是的， `ImageOrPrintOptions` 允许使用以下方式设置自定义分辨率的 DPI `HorizontalResolution` 和 `VerticalResolution`。
 ### 如果我只需要渲染页面的一部分怎么办？  
 您可以使用 `PrintArea` 财产 `PageSetup` 定义工作表上要渲染的特定区域。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

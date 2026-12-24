@@ -53,10 +53,6 @@ title: Сохранить рабочую книгу в формате XLSX с п
 url: /ru/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить рабочую книгу как XLSX с помощью Smart Marker – экспорт заказов в Excel
 
 Когда‑то вам нужно **сохранить рабочую книгу как xlsx**, но вы не знали, как превратить набор заказов в аккуратные листы Excel? Вы не одиноки. Во многих сценариях отчётности данные находятся в объектах, а вам нужен отшлифованный электронный лист без ручного создания строк и столбцов.  
@@ -326,8 +322,3 @@ Run the class, locate `
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

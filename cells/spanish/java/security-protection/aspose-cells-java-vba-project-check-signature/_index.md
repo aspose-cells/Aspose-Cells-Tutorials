@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo cargar y verificar la firma de un proyecto VBA en Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -171,12 +164,3 @@ R: Comience explorando la completa biblioteca de funcionalidades de Aspose.Cells
 - **Prueba gratuita**: [Obtenga una prueba gratuita de Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

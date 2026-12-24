@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obliczanie formuł jednorazowo programowo w programie Excel
 
 ## Wstęp
@@ -97,11 +91,3 @@ Tak, możesz obliczać konkretne formuły, wybierając konkretne komórki lub za
 Aspose.Cells obsługuje szeroką gamę formatów plików, w tym XLS, XLSX, CSV i wiele innych.
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz uzyskać wsparcie poprzez [Forum Aspose](https://forum.aspose.com/c/cells/9) gdzie możesz zadać pytania i znaleźć odpowiedzi od społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

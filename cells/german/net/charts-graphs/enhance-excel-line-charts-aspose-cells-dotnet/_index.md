@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verbessern von Excel-Liniendiagrammen mit Aspose.Cells für .NET
 
 Excel ist bekannt für seine leistungsstarken Datenvisualisierungsfunktionen, insbesondere für Diagrammtools, die Profis täglich nutzen. Für alle, die diese Diagramme in .NET-Anwendungen programmgesteuert verwalten und anpassen möchten, bietet Aspose.Cells für .NET beispiellose Flexibilität und Kontrolle. Dieser umfassende Leitfaden erläutert, wie Sie Liniendiagramme in Excel-Dateien mit Aspose.Cells für .NET optimieren.
@@ -141,11 +134,3 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie mit Aspose.Cells 
 - **Laden Sie Aspose.Cells herunter**: Holen Sie sich die neueste Version von [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/net/).
 - **Lizenz erwerben**: Für den Zugriff auf alle Funktionen erwerben Sie eine Lizenz über [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie die Funktionen mit einer kostenlosen Testversion oder erhalten Sie eine temporäre Lizenz von [Aspose-Studien](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

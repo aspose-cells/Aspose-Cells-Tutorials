@@ -63,10 +63,6 @@ title: C#를 사용하여 Excel 테이블에서 행 삭제하는 방법
 url: /ko/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 테이블 행 삭제 – 완전 프로그래밍 가이드
 
 .xlsx 파일에서 **Excel 테이블의 행을 삭제**해야 하는 경우, 이 튜토리얼에서는 C#를 사용하여 정확히 수행하는 방법을 보여줍니다. Excel 워크북을 로드하고, 첫 번째 테이블에서 특정 행을 제거한 뒤 결과를 저장하는 간결하고 실행 가능한 예제를 확인할 수 있습니다. 이 접근 방식은 널리 사용되는 Aspose.Cells 라이브러리와 함께 작동하며 다른 .NET Excel API에도 적용할 수 있습니다.
@@ -269,8 +265,3 @@ foreach (int rowIdx in rowsToRemove)
 - [Excel 파일 로드 C# – 행 삭제 및 특정 행 제거 방법](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [Aspose.Cells for .NET를 사용한 Excel 행 삽입 및 삭제 방법: 종합 가이드](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells .NET를 사용한 Excel 빈 행 삭제 방법 – 데이터 정리](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

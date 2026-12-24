@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：在 Excel 中使用形狀旋轉文字
 
 ## 介紹
@@ -199,11 +192,3 @@ wb.save(outDir + "/outputRotateTextWithShapeInsideWorksheet.xlsx");
 - 臨時執照： [Aspose 許可證](https://purchase.aspose.com/temporary-license/)
 
 試驗這些技術，並使用 Aspose.Cells for Java 將您的 Excel 文件操作提升到一個新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

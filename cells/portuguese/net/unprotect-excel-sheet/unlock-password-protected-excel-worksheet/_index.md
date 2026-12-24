@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desbloquear planilha do Excel protegida por senha
 
 ## Introdução
@@ -154,11 +148,3 @@ Você pode instalá-lo via NuGet ou baixá-lo diretamente de [aqui](https://rele
 
 ### Onde posso obter suporte para o Aspose.Cells?  
 Você pode encontrar suporte da comunidade em [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在 Aspose.Cells Java 中掌握紙張尺寸設定：輕鬆配置頁首和頁尾
 
 ## 如何使用 Aspose.Cells Java 設定紙張尺寸：開發人員指南
@@ -222,11 +215,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 **延伸閱讀：**
 - [Aspose.Cells文檔](https://docs.aspose.com/cells/java/)
 - [Java程式設計基礎](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

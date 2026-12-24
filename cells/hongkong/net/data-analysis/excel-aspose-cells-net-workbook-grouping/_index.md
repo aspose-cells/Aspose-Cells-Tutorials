@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 中工作簿的分組和匯總
 
 Excel 是資料分析不可或缺的工具，但管理大型資料集可能具有挑戰性。使用 Aspose.Cells for .NET，您可以毫不費力地初始化工作簿、分組行或列、設定摘要列以及高效地保存檔案。本指南將引導您了解這些功能，以增強您的 Excel 檔案管理。
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "/output.xls");
 ---
 
 遵循本指南，您可以順利掌握使用 Aspose.Cells for .NET 進行 Excel 檔案操作。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

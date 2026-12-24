@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して ActiveX コンボボックス コントロールを更新する方法
 Excel ファイル内の ActiveX コントロールをプログラムで更新するのに苦労していませんか? このステップバイステップ ガイドでは、Aspose.Cells for .NET を使用して ComboBox コントロールを更新し、アプリケーションが動的なデータを効率的に処理できるようにする方法を説明します。
 
@@ -172,11 +165,3 @@ A5: 汎用性は非常に高いですが、使用する予定のすべての機�
 - **無料試用版**： [Aspose 無料リリース](https://releases.aspose.com/cells/net/)
 - **一時ライセンス申請**： [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose サポートコミュニティ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

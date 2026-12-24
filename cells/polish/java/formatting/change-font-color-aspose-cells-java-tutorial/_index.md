@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zmienić kolor czcionki w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -184,12 +177,3 @@ Można używać szerokiej gamy kolorów udostępnianych przez klasę Color języ
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Spróbuj już dziś zastosować te techniki w swoich aplikacjach Java i zobacz, jak Aspose.Cells może usprawnić przetwarzanie danych w programie Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

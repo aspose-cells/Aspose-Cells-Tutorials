@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyesuaikan Rumus Sel dengan Aspose.Cells .NET
 Dalam dunia yang digerakkan oleh data saat ini, penyesuaian dan pelokalan rumus spreadsheet sangat penting bagi bisnis yang beroperasi di berbagai wilayah. Tutorial ini membahas cara memanfaatkan Aspose.Cells .NET untuk menyesuaikan pengaturan globalisasi rumus sel, fitur canggih bagi pengembang yang bekerja pada aplikasi multibahasa.
 
@@ -149,11 +142,3 @@ A5: Periksa dokumentasi resmi dan forum komunitas untuk wawasan tambahan dan con
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menerapkan dan memanfaatkan pengaturan globalisasi khusus di Aspose.Cells .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

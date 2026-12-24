@@ -36,10 +36,6 @@ title: สร้างไฟล์ Excel Workbook พร้อมคุณสม
 url: /th/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel workbook ด้วยคุณสมบัติกำหนดเองใน Java – คำแนะนำทีละขั้นตอน
 
 หากคุณต้องการ **create Excel workbook** อย่างโปรแกรมเมติก คู่มือฉบับนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เห็นวิธีการเพิ่มคุณสมบัติกำหนดเอง เช่น ผู้เขียน (author), บันทึกไฟล์เป็น workbook แบบ XLSB, และตรวจสอบว่าคุณสมบัตินั้นคงอยู่  
@@ -240,8 +236,3 @@ Loaded Author: Alice
 - [สร้าง Excel Workbook และเพิ่ม Labels ด้วย Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [วิธีเพิ่ม Worksheets ใน Excel ด้วย Aspose.Cells for Java&#58; คู่มือฉบับสมบูรณ์](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

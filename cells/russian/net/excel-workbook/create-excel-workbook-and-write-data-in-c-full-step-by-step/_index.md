@@ -51,10 +51,6 @@ title: Создание Excel‑книги и запись данных в C# 
 url: /ru/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook и запись данных в C# – Полное пошаговое руководство
 
 Когда‑нибудь задумывались, как **create excel workbook and write data** без открытия Excel? Вы не один — разработчикам постоянно нужно выгружать JSON, логи или вычисленные результаты прямо в таблицу. Хорошая новость? С несколькими строками C# можно создать файл Excel, поместить массив JSON в одну ячейку и сохранить файл где угодно.
@@ -263,8 +259,3 @@ using (MemoryStream ms = new MemoryStream())
 - [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Создание и сохранение Excel Workbook в PDF в ASP.NET с Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Создание и сохранение Excel Workbook с Aspose Cells для .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

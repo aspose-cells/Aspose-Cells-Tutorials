@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamiska rullgardinslistor i Excel
-
 
 ## Introduktion till dynamiska rullgardinslistor i Excel
 
@@ -113,11 +106,3 @@ Ja, du kan skydda kalkylbladet samtidigt som användarna kan interagera med dyna
 ### Finns det några begränsningar för antalet objekt i rullgardinsmenyn?
 
 Antalet objekt i rullgardinsmenyn begränsas av Excels maximala kalkylbladsstorlek. Det är dock en bra idé att hålla listan koncis och relevant för sammanhanget för att förbättra användarupplevelsen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Основные сводные таблицы в .NET с использованием Aspose.Cells: подробное руководство
 
 ## Введение
@@ -193,12 +186,3 @@ A: Используйте эффективные методы управлени
 ## Ресурсы
 - **Документация:** [Справочник Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Скачать:** [Aspose.Cells для .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

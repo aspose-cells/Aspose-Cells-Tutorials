@@ -23,10 +23,6 @@ title: Utwórz szablon rabatu w C# – Przewodnik krok po kroku
 url: /pl/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Discount Template – Full C# Walkthrough
 
 Kiedykolwiek potrzebowałeś **create discount template** dla raportu sprzedaży, ale nie wiedziałeś, jak automatycznie wprowadzić liczby do arkusza kalkulacyjnego? Nie jesteś sam. W tym samouczku pokażemy dokładnie, jak **create discount template**, następnie **apply discount in spreadsheet** w komórkach, **inject data into template** oraz nawet **define variable prefix** dla twoich smart markers — wszystko przy użyciu czystego kodu C#.
@@ -220,8 +216,3 @@ Gotowy na kolejny poziom? Spróbuj:
 Te rozszerzenia zachowują podstawową koncepcję, jednocześnie zwiększając użyteczność twojego szablonu rabatu.
 
 Masz pytania lub ciekawy przypadek użycia? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

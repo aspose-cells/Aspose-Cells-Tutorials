@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här säkrar du Excel-arbetsböcker med Aspose.Cells för .NET: En omfattande guide
 Lås upp kraften i att enkelt säkra delade Excel-arbetsböcker med Aspose.Cells för .NET. I den här guiden lär du dig hur du skyddar och avskyddar arbetsböcker, hanterar egenskaper och optimerar prestanda.
 
@@ -148,11 +141,3 @@ För att ytterligare förbättra din expertis:
 - **Ladda ner:** Få tillgång till de senaste versionerna av Aspose.Cells för .NET [här](https://releases.aspose.com/cells/net/).
 - **Köplicens:** Köp en fullständig licens för att låsa upp alla funktioner utan begränsningar.
 - **Gratis provperiod:** Börja med den kostnadsfria testversionen för att utvärdera Aspose.Cells funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

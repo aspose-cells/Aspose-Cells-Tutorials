@@ -34,10 +34,6 @@ title: Como expandir intervalo no Excel com Java
 url: /pt/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como expandir intervalo no Excel com Java
 
 Se você precisa **como expandir intervalo** em uma planilha do Excel a partir do Java, este guia fornece uma solução completa e executável. Você verá como **automate excel calculations**, **read excel file java**, e aplicar a função `EXPAND` sem sair do seu IDE.
@@ -179,8 +175,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 
 - [Como usar a função expand em processamento de Excel Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [Como usar Expand em Java – Guia completo de Excel](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

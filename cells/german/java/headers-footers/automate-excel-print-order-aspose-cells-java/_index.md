@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie den Excel-Druckauftrag mit Aspose.Cells für Java
 
 ## Einführung
@@ -179,12 +172,3 @@ Sie haben gelernt, wie Sie die Konfiguration von Druckaufträgen in Excel-Arbeit
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um mit der Implementierung von Aspose.Cells in Ihren Java-Projekten zu beginnen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

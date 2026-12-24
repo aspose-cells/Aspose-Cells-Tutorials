@@ -53,10 +53,6 @@ title: Αποθήκευση γεμισμένου βιβλίου εργασίας
 url: /el/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αποθήκευση γεμισμένου βιβλίου εργασίας προγραμματιστικά – Πλήρης Οδηγός C# 
 
 Έχετε αναρωτηθεί ποτέ πώς να **αποθηκεύσετε γεμισμένο βιβλίο εργασίας προγραμματιστικά** χωρίς να ανοίξετε το Excel χειροκίνητα; Δεν είστε μόνοι—πολλοί προγραμματιστές χρειάζονται έναν αξιόπιστο τρόπο για **δημιουργία αναφοράς Excel από πρότυπο** για τιμολόγια, πίνακες ελέγχου ή αρχεία ελέγχου.  
@@ -278,8 +274,3 @@ namespace ExcelReportDemo
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel ως PDF σε ASP.NET χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

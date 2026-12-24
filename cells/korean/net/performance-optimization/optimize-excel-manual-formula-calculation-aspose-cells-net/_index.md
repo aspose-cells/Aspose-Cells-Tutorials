@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 수동 수식 계산으로 Excel 최적화
 
 ## 소개
@@ -155,11 +148,3 @@ Aspose.Cells for .NET을 사용하여 Excel 통합 문서의 수식 계산 모�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼은 Aspose.Cells를 사용하여 Excel 통합 문서를 최적화하기 위한 견고한 기반을 제공하고, 이를 통해 애플리케이션의 성능과 기능을 향상시킬 수 있도록 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

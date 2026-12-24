@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء إشارات مرجعية في ملفات PDF بوجهات مُسمّاة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -183,11 +176,3 @@ A3: قم بتنفيذ كتل try-catch حول الكود الخاص بك لال�
 - **الشراء والتجربة المجانية:** ابدأ بفترة تجريبية مجانية أو قم بشراء التراخيص من [شراء Aspose](https://purchase.aspose.com/buy) و [التجارب المجانية](https://releases.aspose.com/cells/net/).
 - **طلب ترخيص مؤقت:** احصل على وصول مؤقت إلى الميزات الكاملة من خلال التقدم بطلب للحصول على ترخيص [هنا](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم:** التفاعل مع المجتمع أو طلب المساعدة [منتديات أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

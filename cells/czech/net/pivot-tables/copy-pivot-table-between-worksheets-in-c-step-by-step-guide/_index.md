@@ -34,10 +34,6 @@ title: Kopírování kontingenční tabulky mezi listy v C# – krok za krokem
 url: /cs/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování kontingenční tabulky mezi listy v C# – krok za krokem
 
 Pokud potřebujete **kopírovat kontingenční tabulku** z jednoho listu do druhého v souboru .xlsx, tento průvodce vám přesně ukáže, jak to provést v C#. Naučíte se, jak **načíst Excel sešit C#**, definovat odpovídající rozsahy a **kopírovat rozsah do listu** při zachování kontingenční tabulky. Řešení funguje s Aspose.Cells .NET, knihovnou, která během operací kopírování zachovává definice kontingenčních tabulek.
@@ -163,17 +159,10 @@ Nyní víte, jak **kopírovat kontingenční tabulku** mezi listy v C# pomocí A
 
 Šťastné programování!
 
-
 ## Co se naučíte dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich projektech.
 
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

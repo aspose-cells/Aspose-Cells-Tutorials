@@ -37,10 +37,6 @@ title: C# में DataTable से Excel शीट बनाएं – चर�
 url: /hi/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में DataTable से Excel शीट बनाना – चरण‑दर‑चरण गाइड
 
 यदि आपको C# में `DataTable` से **Excel शीट बनानी** है, तो यह गाइड आपको बिल्कुल वही दिखाएगा जो करने की जरूरत है। आप देखेंगे कि **डेटाटेबल को एक्सेल में एक्सपोर्ट** कैसे करें, पंक्तियाँ कैसे जोड़ें, डुप्लिकेट शीट नामों को कैसे संभालें, और अंत में **वर्कबुक को xlsx के रूप में सेव** करें।
@@ -246,8 +242,3 @@ Workbook saved to YOUR_DIRECTORY\DuplicateSheets.xlsx
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में बनाना और सहेजना](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में बनाना और सहेजना](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में एक्सपोर्ट करना | वर्कबुक ऑपरेशन्स गाइड](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

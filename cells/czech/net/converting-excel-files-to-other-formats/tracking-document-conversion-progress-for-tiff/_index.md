@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sledování průběhu konverze dokumentů pro TIFF programově v .NET
 
 ## Zavedení
@@ -114,11 +108,3 @@ I když si to můžete vyzkoušet zdarma, pro plnou funkčnost v produkčním pr
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) za pomoc od komunity a týmu Aspose.
 ### Jak mohu začít s Aspose.Cells?  
 Můžete si stáhnout knihovnu a prohlédnout si [dokumentace](https://reference.aspose.com/cells/net/) pro návody a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

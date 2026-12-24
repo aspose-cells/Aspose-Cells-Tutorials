@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีจัดอันดับข้อมูลใน PivotTables ของ .NET โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -194,11 +187,3 @@ Aspose.Cells รองรับไฟล์ Excel หลากหลายรู
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 นำแนวทางปฏิบัตินี้ไปใช้เพื่อใช้ประโยชน์จาก Aspose.Cells อย่างเต็มที่ในแอปพลิเคชัน .NET ของคุณ และปรับปรุงความสามารถในการจัดการข้อมูล Excel ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

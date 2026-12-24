@@ -49,10 +49,6 @@ title: Как безопасно удалить строку таблицы Exce
 url: /ru/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как безопасно удалить строку таблицы Excel с помощью Aspose.Cells
 
 Если вам нужно **how to delete Excel table row** без нарушения структуры таблицы, это руководство показывает надёжный подход с Aspose.Cells для Java. Вы увидите полный, готовый к запуску пример, который перехватывает исключение безопасности и сохраняет книгу после попытки удаления.
@@ -287,8 +283,3 @@ public class SafeTableDeletion {
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

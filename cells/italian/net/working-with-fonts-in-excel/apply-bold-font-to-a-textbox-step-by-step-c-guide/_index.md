@@ -25,10 +25,6 @@ title: Applica il carattere grassetto a una casella di testo – Guida passo pas
 url: /it/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica il Font Grassetto a una Textbox – Tutorial Completo C#
 
 Ti è mai capitato di dover **applicare il font grassetto** a una textbox ma non sapevi da dove cominciare? Non sei l'unico. In molti framework UI l'API sembra un po' sparsa, e la parola “bold” può nascondersi dietro proprietà come `Bold`, `Weight` o anche un enum separato `FontStyle`.
@@ -234,8 +230,3 @@ Sei pronto per la prossima sfida? Prova a combinare questa tecnica con:
 Sperimenta, itera e lascia che la tua UI parli più forte con testo in grassetto dove conta. Buon coding!  
 
 ![Screenshot di una finestra che mostra una textbox “Note” in grassetto – esempio di applicazione del font grassetto](https://example.com/images/bold-font-textbox.png "esempio di applicazione del font grassetto")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

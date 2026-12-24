@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des filigranes dans Excel avec Aspose.Cells .NET
 
 Dans le monde numérique d'aujourd'hui, la protection de vos données sensibles est cruciale lors du partage de documents tels que des feuilles de calcul. L'ajout de filigranes, un indice visuel subtil mais puissant, peut indiquer la confidentialité ou la propriété. Ce guide complet vous explique comment utiliser Aspose.Cells pour .NET pour ajouter et personnaliser des effets de filigrane dans des feuilles Excel.
@@ -171,12 +164,3 @@ Explorez d'autres options de personnalisation dans le [Documentation d'Aspose.Ce
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Maintenant que vous avez les connaissances, il est temps de mettre ces techniques en pratique et de sécuriser efficacement vos documents Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

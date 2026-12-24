@@ -37,10 +37,6 @@ title: Cách lưu workbook dưới dạng CSV và xuất Excel sang TXT với đ
 url: /vi/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu workbook dưới dạng CSV và xuất Excel sang TXT với định dạng tùy chỉnh trong C#
 
 Nếu bạn cần **save workbook as CSV** đồng thời xuất một worksheet dưới dạng plain‑text và áp dụng định dạng số tùy chỉnh, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ thấy cách giữ độ chính xác số, chuyển đổi mọi giá trị ô thành chữ hoa, và xử lý ngày theo thời kỳ Nhật Bản — tất cả với Aspose.Cells cho .NET.
@@ -259,8 +255,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

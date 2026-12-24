@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření dynamických grafů v .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -183,11 +176,3 @@ Ujistěte se, že máte oprávnění k zápisu do výstupního adresáře. Zkont
 - [Stáhnout Aspose.Cells pro .NET](https://releases.aspose.com/cells/net/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

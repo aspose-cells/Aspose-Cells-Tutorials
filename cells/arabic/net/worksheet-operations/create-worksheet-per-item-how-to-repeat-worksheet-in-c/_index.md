@@ -56,10 +56,6 @@ title: إنشاء ورقة عمل لكل عنصر – كيفية تكرار ور
 url: /ar/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ورقة عمل لكل عنصر – كيفية تكرار ورقة العمل في C#
 
 هل تساءلت يومًا كيف **إنشاء ورقة عمل لكل عنصر** عند تصدير قائمة الأشهر إلى Excel؟ لست وحدك. يواجه معظم المطورين صعوبة عندما يحاولون تكرار ورقة القالب لكل عنصر في مجموعة، وتصبح حلقات النسخ‑اللصق المعتادة كابوسًا صعب الصيانة.
@@ -238,8 +234,3 @@ foreach (var sheetInfo in data.Sheets)
 - [كيفية تقسيم أجزاء ورقة العمل في Excel باستخدام Aspose.Cells .NET لتحليل البيانات المتقدم](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [كيفية إنشاء وتنسيق ملفات Excel باستخدام Aspose.Cells for .NET (دليل 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [إنشاء صور مصغرة لأوراق Excel باستخدام Aspose.Cells for .NET | دليل خطوة بخطوة](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Hogyan alkalmazz számformátumot Excelben az Aspose.Cells segítségéve
 url: /hu/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzunk számformátumot Excelben az Aspose.Cells segítségével
 
 Ha **számformátumot kell alkalmazni Excelben** adatbetöltés közben egy `DataTable`‑ból, ez az útmutató pontosan megmutatja, hogyan. Emellett megtanulod, hogyan **állíts be dátumformátumot Excelben**, **állíts be pénznemformátumot Excelben**, és hogyan **őrizd meg a fejlécsort Excelben** az importálás során, így a kész munkalap professzionális megjelenést kap extra utófeldolgozás nélkül.
@@ -225,8 +221,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [apply number format excel – Step‑by‑Step Guide to Formatting Columns](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Set date format in Excel with C# – Full Import Formatting Guide](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

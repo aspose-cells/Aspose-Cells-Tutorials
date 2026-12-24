@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare il carattere latino e dell'Estremo Oriente in Excel
 
 ## Introduzione
@@ -107,11 +101,3 @@ Sì, Aspose offre una prova gratuita. Puoi [scaricalo qui](https://releases.aspo
 Puoi chiedere supporto e trovare risorse preziose su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
 ### Dove posso acquistare Aspose.Cells?
 Puoi acquistare Aspose.Cells direttamente da [Sito web di Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

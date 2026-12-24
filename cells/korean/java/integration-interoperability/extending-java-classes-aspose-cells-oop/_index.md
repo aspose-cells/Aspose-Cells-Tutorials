@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 활용한 Java 클래스 확장 마스터하기
 ## 소개
 복잡한 데이터를 다룰 때는 구조를 효율적으로 구성하는 것이 매우 중요합니다. 이 튜토리얼에서는 Java에서 객체 지향 프로그래밍(OOP)을 사용하여 클래스를 확장하는 방법을 보여줍니다. `Person` 응용 프로그램 내의 클래스 활용 **자바용 Aspose.Cells**OOP 원칙을 Aspose.Cells와 결합하면 데이터를 효과적으로 관리하고 조작할 수 있습니다.
@@ -143,11 +136,3 @@ A5: 무료 체험판으로 시작할 수 있지만 상업적으로 사용하려�
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

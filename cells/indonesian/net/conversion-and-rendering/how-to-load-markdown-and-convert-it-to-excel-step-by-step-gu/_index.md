@@ -23,10 +23,6 @@ title: Cara Memuat Markdown dan Mengonversinya ke Excel – Panduan Langkah demi
 url: /id/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Markdown dan Mengonversinya ke Excel – Panduan Langkah‑ demi‑ Langkah
 
 Pernah bertanya-tanya **bagaimana cara memuat markdown** dan langsung mendapatkan file Excel darinya? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan ketika mereka harus mengubah dokumentasi, laporan, atau bahkan catatan sederhana yang ditulis dalam Markdown menjadi spreadsheet yang dapat dimanipulasi oleh pengguna bisnis.  
@@ -239,8 +235,3 @@ Apa selanjutnya? Cobalah memperluas skrip untuk:
 Silakan bereksperimen, bagikan temuan Anda, atau ajukan pertanyaan di komentar. Selamat coding, dan nikmati mengubah markdown Anda menjadi spreadsheet yang kuat!  
 
 ![Diagram yang menunjukkan bagaimana file markdown mengalir melalui MarkdownLoadOptions ke dalam Workbook dan akhirnya menjadi file Excel – menggambarkan cara memuat markdown dan mengonversinya ke Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

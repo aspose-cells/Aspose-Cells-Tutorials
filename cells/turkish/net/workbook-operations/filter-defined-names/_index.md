@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını Yüklerken Tanımlı İsimleri Filtrele
 
 ## giriiş
@@ -89,12 +83,3 @@ Kesinlikle! Aspose.Cells, Excel dosyalarını programlı olarak oluşturmak, de�
 Evet! Aspose.Cells'i deneme sürümüyle ücretsiz deneyebilirsiniz [Burada](https://releases.aspose.com/).
 ### Aspose.Cells için desteği nereden bulabilirim?  
 Aspose forumunda destek bulabilir ve toplulukla etkileşim kurabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

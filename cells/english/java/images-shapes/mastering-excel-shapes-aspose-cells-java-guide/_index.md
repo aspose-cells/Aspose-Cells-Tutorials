@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Shapes in Java with Aspose.Cells: A Complete Guide
 
 ## Introduction
@@ -197,11 +190,3 @@ Explore further by diving into more advanced features of Aspose.Cells or experim
 - **Free Trial**: Start experimenting with a free trial today.
 - **Temporary License**: Apply for temporary full access to features.
 - **Support Forum**: Join discussions and seek help on the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

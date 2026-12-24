@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till sidbrytningar i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -80,12 +74,3 @@ Du kan ta bort en sidbrytning med hjälp av `HellerizontalPageBreaks.RemoveAt()`
 Aspose.Cells tillhandahåller inte en automatisk funktion för att lägga till sidbrytningar baserat på innehållsstorlek, men du kan programmatiskt beräkna var brytningar ska inträffa baserat på antalet rader/kolumner.
 ### Kan jag ange sidbrytningar baserat på ett specifikt cellområde?
 Ja, du kan ange sidbrytningar för valfri cell eller område genom att ange motsvarande cellreferens, till exempel "A1" eller "B15".
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

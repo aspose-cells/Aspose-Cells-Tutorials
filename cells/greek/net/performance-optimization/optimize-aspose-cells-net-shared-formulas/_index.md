@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποίηση λειτουργιών Excel σε .NET με Aspose.Cells: Εξοικείωση με κοινόχρηστους τύπους
 
 ## Εισαγωγή
@@ -169,12 +162,3 @@ wb.Save(outputDir + "outputApplySharedFormula.xlsx");
 - Φόρουμ υποστήριξης: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να εφαρμόζετε αυτές τις τεχνικές στο επόμενο έργο σας για να δείτε πώς το Aspose.Cells μπορεί να βελτιώσει τις δυνατότητες επεξεργασίας δεδομένων σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

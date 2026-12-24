@@ -66,10 +66,6 @@ title: Zapisz skoroszyt jako XLSX – Generuj XLSX z JSON
 url: /pl/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako XLSX – Generuj XLSX z JSON
 
 Czy kiedykolwiek potrzebowałeś **save workbook as xlsx**, ale miałeś tylko dane JSON pod ręką? Nie jesteś jedynym, który napotyka ten problem. Niezależnie od tego, czy pobierasz odpowiedzi API, czytasz plik konfiguracyjny, czy po prostu eksperymentujesz z raportami Excel opartymi na danych, przekształcenie JSON w uporządkowany arkusz kalkulacyjny jest częstym żądaniem.
@@ -240,8 +236,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak zapisać pliki XLSX przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [Jak zapisać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells dla Javy](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'impression Excel en .NET avec Aspose.Cells : du chargement au rendu
 
 Dans un monde où les données sont omniprésentes, gérer et imprimer efficacement des classeurs Excel est un défi courant pour les développeurs. Avec Aspose.Cells pour .NET, automatisez ces tâches sans effort et garantissez des impressions de haute qualité. Ce guide complet vous guidera du chargement d'un classeur Excel à la configuration des options de rendu de la feuille, en passant par l'impression, le tout avec Aspose.Cells pour .NET.
@@ -167,12 +160,3 @@ Essayez d’implémenter ces techniques dans vos projets et explorez les fonctio
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Commencez à expérimenter avec Aspose.Cells pour .NET dès aujourd'hui pour améliorer vos capacités de gestion Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

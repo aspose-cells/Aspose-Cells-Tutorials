@@ -59,10 +59,6 @@ title: Hogyan ágyazzunk be betűtípusokat HTML-be egy DOCX-ből – Teljes út
 url: /hu/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat HTML-be egy DOCX‑ből – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat**, miközben DOCX fájlt konvertálsz HTML‑re? Nem vagy egyedül. Sok fejlesztő szembesül azzal a problémával, hogy a kapott HTML a saját gépén rendben néz ki, de máshol összeomlik, mert a szükséges betűtípusok hiányoznak. A jó hír? Néhány kódsorral beágyazhatod az összes betűtípust közvetlenül a HTML‑be, így az pontosan úgy jelenik meg, mint az eredeti Word dokumentum – külső betűtárfájlok nélkül.
@@ -261,14 +257,8 @@ Boldog kódolást, és legyen a HTML‑ed mindig olyan csiszolt, mint a Word dok
 
 ## Mit érdemes még megtanulni?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

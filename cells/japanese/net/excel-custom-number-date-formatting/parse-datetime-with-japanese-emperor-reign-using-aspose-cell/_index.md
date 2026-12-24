@@ -54,10 +54,6 @@ title: Aspose.Cells を使用して日本の元号で DateTime を解析する
 url: /ja/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した日本の元号で DateTime を解析する
 
 .NET アプリケーションで **日本の元号で DateTime を解析** する必要がある場合、このガイドでは Aspose.Cells を使用した具体的な手順を示します。日本の元号カレンダーを有効にし、元号ベースの文字列を書き込み、結果として得られる `DateTime` 値を取得することで、手動で文字列を操作することなく、信頼性の高い文化対応の日付を得ることができます。
@@ -251,8 +247,3 @@ Parsed Gregorian date: 2021-05-10
 - [Excel で日本の元号日付を解析 – C# 開発者向け完全ガイド](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [C# で日本の日付を解析する方法 – 完全ガイド](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [Aspose.Cells を使用した .NET の日付検証実装方法 – 包括的ガイド](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

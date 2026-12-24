@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Insert a Row in Excel Using Aspose.Cells .NET: A Comprehensive Guide for C# Developers
 ## Introduction
 Are you looking to automate Excel file management with C#? Aspose.Cells for .NET is the powerful library that simplifies these tasks by offering comprehensive features. This guide will walk you through inserting rows into an Excel worksheet using Aspose.Cells for .NET.
@@ -124,11 +117,3 @@ You've now learned how to efficiently insert rows into an Excel worksheet using 
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to master Excel manipulation with Aspose.Cells for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

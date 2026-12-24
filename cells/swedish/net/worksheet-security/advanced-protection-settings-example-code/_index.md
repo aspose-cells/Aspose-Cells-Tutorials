@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera avancerade skyddsinställningar med exempelkod med Aspose.Cells
 
 ## Introduktion
@@ -137,12 +131,3 @@ Ja! Du kan få en [gratis provperiod](https://releases.aspose.com/) att utforska
 Aspose.Cells stöder en mängd olika format, inklusive XLS, XLSX, CSV och andra.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan få tillgång till stöd från samhället via [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

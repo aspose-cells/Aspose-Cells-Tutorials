@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้สไตล์ในไฟล์ Excel ด้วย Aspose.Cells Java
 ## การแนะนำ
 คุณกำลังมองหาวิธีเพิ่มความน่าสนใจให้กับไฟล์ Excel ของคุณโดยใช้ Java หรือไม่ ไม่ว่าคุณจะเป็นนักพัฒนาหรือผู้ดูแลระบบ การสร้างและปรับแต่งรูปแบบด้วยโปรแกรมสามารถเปลี่ยนแปลงทุกอย่างได้ บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการสร้างอ็อบเจ็กต์รูปแบบโดยใช้คลาส CellsFactory ใน Aspose.Cells สำหรับ Java ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนในการทำงานกับไฟล์ Excel
@@ -133,11 +126,3 @@ workbook.save(dataDir + "CreateStyleobject_out.xlsx");
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

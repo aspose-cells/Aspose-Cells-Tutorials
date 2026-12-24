@@ -31,10 +31,6 @@ title: Megjegyzés hozzáadása cellához C#-ban – Excel generálása adatokb�
 url: /hu/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add comment to cell in C# – Generate Excel from data
 
 Szükséged volt már **add comment to cell** funkcióra, miközben automatikusan építesz egy Excel fájlt C#‑ban? Nem vagy egyedül, aki adat‑vezérelt jelentésekkel birkózik, és szeretné, ha azok a kis megjegyzések a megfelelő helyen jelennek meg. A jó hír, hogy néhány sor kóddal egyszerre **generate Excel from data** és **save workbook as xlsx** is megvalósítható könnyedén.
@@ -181,8 +177,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

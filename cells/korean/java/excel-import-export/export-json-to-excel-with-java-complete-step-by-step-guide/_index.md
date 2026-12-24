@@ -52,10 +52,6 @@ title: Java로 JSON을 Excel로 내보내기 – 완전한 단계별 가이드
 url: /ko/java/excel-import-export/export-json-to-excel-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 JSON을 Excel로 내보내기 – 완전 단계별 가이드
 
 JSON을 **Excel로 내보내**는 방법을 손수 CSV 파서를 만들지 않고도 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 엔터프라이즈 애플리케이션에서 웹 서비스로부터 JSON 페이로드를 받아 보고용으로 깔끔하게 포맷된 스프레드시트가 필요합니다. 좋은 소식은? 몇 줄의 Java 코드와 Aspose.Cells의 Smart Marker 기능만으로 JSON 배열을 몇 초 만에 완전한 Excel 워크북으로 변환할 수 있다는 것입니다.
@@ -227,8 +223,3 @@ Java를 사용해 **JSON을 Excel로 내보내는** 깔끔하고 프로덕션 �
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

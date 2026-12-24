@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells для .NET: преобразование файлов Excel в PDF
 
 ## Введение
@@ -169,11 +162,3 @@ A: Проверьте исходные данные на наличие аном
 - **Скачать**: Получите последнюю версию Aspose.Cells с сайта [их страница релизов](https://releases.aspose.com/cells/net/).
 - **Покупка**: Приобретите лицензию, чтобы разблокировать все функции через [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Начните тестирование с [бесплатная пробная загрузка](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

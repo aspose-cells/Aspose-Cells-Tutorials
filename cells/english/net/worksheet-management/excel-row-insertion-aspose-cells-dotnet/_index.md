@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Insert and Populate Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide
 
 ## Introduction
@@ -180,12 +173,3 @@ By following this guide, you’ve learned how to efficiently manipulate Excel fi
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Dive into Aspose.Cells for .NET and unlock the full potential of Excel file manipulation in your projects!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

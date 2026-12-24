@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení okrajů stránky v Excelu pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -173,12 +166,3 @@ Proč to nezkusit? Začněte tato řešení implementovat ve svých vlastních a
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte používat Aspose.Cells pro .NET ještě dnes a vylepšete si své schopnosti práce s dokumenty v Excelu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

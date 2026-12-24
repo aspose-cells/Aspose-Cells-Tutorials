@@ -31,10 +31,6 @@ title: Schriftarten in HTML einbetten – Excel-Arbeitsmappe nach HTML exportier
 url: /de/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten in HTML einbetten – Excel-Arbeitsmappe mit Aspose.Cells nach HTML exportieren
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten in HTML einbettet**, wenn man ein Excel‑Blatt exportiert? Sie sind nicht allein. Viele Entwickler stoßen auf das Problem, dass das erzeugte HTML eine generische Sans‑Serif‑Schrift anstelle des ursprünglichen Excel‑Stils anzeigt. Die gute Nachricht? Mit ein paar Code‑Zeilen können Sie **die Arbeitsmappe als HTML speichern** und jede Schriftart intakt behalten.
@@ -175,17 +171,10 @@ Probieren Sie es aus – Schriftarten austauschen, Arbeitsblatt‑Auswahl änder
 
 Viel Spaß beim Coden, und möge Ihr HTML immer exakt wie das ursprüngliche Excel‑Blatt aussehen!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

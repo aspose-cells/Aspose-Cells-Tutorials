@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar autor al proteger contra escritura un libro usando Aspose.Cells
 
 ## Introducción
@@ -85,12 +79,3 @@ Puede solicitar una licencia temporal a través de [Sitio web de Aspose](https:/
 Sí, Aspose.Cells es compatible con varias aplicaciones .NET, incluidos proyectos de escritorio, web y orientados a servicios.
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells?
 La documentación completa está disponible en [Guía de referencia de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

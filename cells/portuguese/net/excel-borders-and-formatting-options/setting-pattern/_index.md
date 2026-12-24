@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definindo padrões programaticamente no Excel
 
 ## Introdução
@@ -102,11 +96,3 @@ Você pode criar e manipular vários formatos do Excel, incluindo XLS, XLSX, CSV
 Com certeza! Se tiver algum problema, você pode buscar ajuda na comunidade Aspose. [aqui](https://forum.aspose.com/c/cells/9).
 ### Como posso aplicar padrões diferentes a diferentes intervalos de células?
 Você pode definir vários `CellArea` objetos e aplique diferentes regras e estilos de formatação condicional a cada área, conforme necessário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

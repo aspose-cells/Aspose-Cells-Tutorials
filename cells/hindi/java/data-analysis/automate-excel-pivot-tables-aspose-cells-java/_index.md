@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # डेटा विश्लेषण के लिए Aspose.Cells Java का उपयोग करके Excel पिवट टेबल को स्वचालित करें
 
 ## परिचय
@@ -176,12 +169,3 @@ Aspose.Cells निम्नलिखित अनुप्रयोगों �
 - **खरीदना:** लाइसेंस खरीदें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** सुविधाओं का परीक्षण करें [निःशुल्क परीक्षण लाइसेंस](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** के माध्यम से अस्थायी पहुंच के लिए आवेदन करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

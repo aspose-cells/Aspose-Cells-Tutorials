@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Bir Hücreyi Programatik Olarak Aktif Hale Getirme
 
 ## giriiş
@@ -115,12 +109,3 @@ Kesinlikle! Aspose.Cells, büyük Excel dosyalarını verimli bir şekilde işle
 Hayır, Aspose.Cells Microsoft Excel'den bağımsız olarak çalışır ve Excel dosyalarını herhangi bir sunucu veya ortamda oluşturmanıza ve düzenlemenize olanak tanır.
 ### Aspose.Cells için nasıl destek alabilirim?
 Aspose.Cells desteğine şuradan erişebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9)Sorularınızı sorabileceğiniz ve deneyimlerinizi diğer kullanıcılarla paylaşabileceğiniz bir yer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

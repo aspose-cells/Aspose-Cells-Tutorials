@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xades 署名サポート
 
 ## 導入
@@ -131,11 +125,3 @@ Aspose.Cellsは.NET Frameworkのさまざまなバージョンをサポートし
 
 ### 問題が発生した場合、どこでサポートを受けることができますか?
 訪問することができます [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティのサポートと援助のため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

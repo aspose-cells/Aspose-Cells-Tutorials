@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة النطاق باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -164,11 +157,3 @@
 - **السماح بتحرير النطاقات**:تحديد مناطق محددة قابلة للتحرير في أوراق العمل المحمية
 
 من خلال إتقان تقنيات إدارة النطاق المتقدمة هذه، يمكنك إنشاء حلول أتمتة Excel أكثر كفاءة تعمل مع مجموعات منطقية من البيانات بدلاً من الخلايا الفردية، مما يقلل من تعقيد التعليمات البرمجية ويحسن الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

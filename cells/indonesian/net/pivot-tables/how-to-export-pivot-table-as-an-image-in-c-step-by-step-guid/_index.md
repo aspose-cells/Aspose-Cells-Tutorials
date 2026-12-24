@@ -25,10 +25,6 @@ title: Cara Mengekspor Pivot Table sebagai Gambar di C# – Panduan Langkah demi
 url: /id/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Pivot Table sebagai Gambar di C# – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara mengekspor pivot table sebagai gambar di C#** tanpa harus menggunakan alat screenshot pihak ketiga? Anda tidak sendirian—para pengembang sering membutuhkan gambar bersih dari pivot chart untuk disisipkan ke PDF, halaman web, atau laporan email. Kabar baiknya? Dengan beberapa baris kode Anda dapat mengambil pivot langsung dari file Excel dan menuliskannya ke PNG.
@@ -279,8 +275,3 @@ Semua ekstensi ini dibangun di atas konsep inti yang dibahas di sini, jadi silak
 Kami telah membahas semua yang perlu Anda ketahui tentang **cara mengekspor pivot table sebagai gambar di C#**: memuat workbook, mengekstrak rentang pivot, dan menyimpannya sebagai file gambar. Contoh lengkap yang dapat dijalankan di atas menunjukkan langkah‑langkah tepat, menjelaskan “mengapa” di balik setiap pemanggilan, dan menyoroti jebakan umum.
 
 Cobalah dengan file Excel Anda sendiri, ubah resolusi, atau loop melalui banyak pivot—masih banyak ruang untuk eksplorasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Tworzenie szablonu Excel z inteligentnymi znacznikami w C# – Kompletny 
 url: /pl/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz szablon Excela ze Smart Markerami w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **create excel template**, który może reagować na dane w locie? Nie jesteś sam — wielu programistów napotyka problem, gdy potrzebują wielokrotnego użytku arkusza kalkulacyjnego, który zmienia swoją zawartość w zależności od wartości wejściowych.  
@@ -233,7 +229,6 @@ Właśnie **created an excel template**, osadziliśmy **excel conditional expres
 
 Szczęśliwego kodowania! 🚀
 
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -241,8 +236,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Automatyzacja Excela: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Wypełnij Excel danymi przy użyciu Aspose.Cells i Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

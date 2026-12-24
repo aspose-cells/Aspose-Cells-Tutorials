@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowe wyłączanie wstążki tabeli przestawnej w .NET
 
 ## Wstęp
@@ -93,11 +87,3 @@ Oczywiście! Możesz zadawać pytania i otrzymywać porady na temat Aspose [foru
 Aspose.Cells obsługuje wiele formatów, w tym XLS, XLSX, ODS i wiele innych.
 ### W jaki sposób mogę nabyć tymczasową licencję na Aspose.Cells?
 Możesz uzyskać tymczasową licencję, odwiedzając stronę [tymczasowa strona licencji](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

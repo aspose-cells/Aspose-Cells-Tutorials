@@ -46,10 +46,6 @@ title: วิธีลบแถวตาราง Excel อย่างปลอ
 url: /th/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบแถวตาราง Excel อย่างปลอดภัยด้วย Aspose.Cells
 
 หากคุณต้องการ **how to delete Excel table row** โดยไม่ทำลายโครงสร้างของตาราง คู่มือนี้จะแสดงวิธีที่เชื่อถือได้ด้วย Aspose.Cells สำหรับ Java คุณจะได้เห็นตัวอย่างเต็มที่สามารถรันได้ซึ่งจับข้อยกเว้นความปลอดภัยและบันทึกเวิร์กบุ๊กหลังจากพยายามลบ
@@ -284,8 +280,3 @@ public class SafeTableDeletion {
 - [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบวงจร](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับการทำความสะอาดข้อมูล](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [วิธีลบคอลัมน์ใน Excel ด้วย Aspose.Cells .NET ใน C# - คู่มือครบวงจร](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

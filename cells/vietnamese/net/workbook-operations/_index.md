@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt động của sổ làm việc Aspose.Cells
 
 ## Giới thiệu
@@ -596,13 +590,3 @@ Tìm hiểu cách lưu tệp Excel theo chương trình bằng Aspose.Cells cho 
 
 ### [Thiết lập phiên bản tài liệu Excel với Aspose.Cells trong C#](./set-excel-document-version-aspose-csharp)
 Hướng dẫn mã cho Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

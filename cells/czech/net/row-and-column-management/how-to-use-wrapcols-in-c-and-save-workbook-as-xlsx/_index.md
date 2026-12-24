@@ -58,10 +58,6 @@ title: Jak použít WRAPCOLS v C# a uložit sešit jako XLSX
 url: /cs/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít WRAPCOLS v C# a uložit sešit jako XLSX
 
 Pokud potřebujete **jak použít WRAPCOLS** k reorganizaci dat v souboru Excel, tento průvodce vám ukáže kompletní, spustitelné řešení. Uvidíte **excel wrapcols příklad**, naučíte se **rozdělit oblast do řádků** pomocí WRAPROWS a zakončíte **uložením sešitu jako XLSX**—vše provedené **programaticky**.
@@ -227,8 +223,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [jak použít wrapcols v C# – Kompletní průvodce s Excel WRAPROWS a přepočítáním vzorců](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Jak použít WRAPCOLS v C# – Přetvořit pole na matici v Excelu](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [Jak použít WRAPCOLS – Kompletní průvodce pro automatizaci Excelu v C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

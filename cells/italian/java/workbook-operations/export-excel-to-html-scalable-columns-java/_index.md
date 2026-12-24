@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come esportare Excel in HTML con colonne scalabili utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -209,11 +202,3 @@ Per ulteriori approfondimenti e documentazione, visitare il [Documentazione di A
 - **Supporto**: https://forum.aspose.com/c/cells/9
 
 Intraprendi il tuo viaggio per padroneggiare la manipolazione dei file Excel con Aspose.Cells per Java e migliora subito la presentazione dei tuoi dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

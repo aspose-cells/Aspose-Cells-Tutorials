@@ -23,10 +23,6 @@ title: Simpan Excel sebagai HTML dengan Pane Beku – Panduan Lengkap C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Excel sebagai HTML – Panduan Lengkap C#
 
 Pernah perlu **menyimpan Excel sebagai HTML** tetapi khawatir baris atau kolom yang dibekukan akan hilang? Anda tidak sendirian. Dalam panduan ini kami akan menjelaskan **cara mengekspor Excel ke HTML** sambil mempertahankan pane beku yang berguna, menggunakan pustaka Aspose.Cells yang populer untuk .NET.
@@ -247,8 +243,3 @@ class FullExportDemo
 ```
 
 Jalankan program (`dotnet run`) dan Anda akan mendapatkan
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sembunyikan dan Tampilkan Lembar Kerja
 
 ## Bevezetés
@@ -150,11 +144,3 @@ Tentu saja! Anda dapat menerapkan logika kondisional dalam kode Anda untuk menen
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 A támogatást a következőn keresztül veheti igénybe: [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk pertanyaan atau masalah apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

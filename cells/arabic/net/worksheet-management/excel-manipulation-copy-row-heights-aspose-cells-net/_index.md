@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع Excel: نسخ ارتفاعات الصفوف باستخدام Aspose.Cells لـ .NET
 
 يُعدّ إكسل أداةً فعّالة يستخدمها المحترفون حول العالم لإدارة البيانات بكفاءة. ومع ذلك، قد يكون الحفاظ على تنسيق متسق عبر أوراق متعددة أمرًا صعبًا. سيرشدك هذا البرنامج التعليمي خلال استخدام **Aspose.Cells لـ .NET** لنسخ ارتفاعات الصفوف بسلاسة من نطاق إلى آخر في Excel، مما يضمن التوحيد ويعزز سير عملك.
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output_out.xlsx", SaveFormat.Xlsx);
 - **نسخة تجريبية مجانية وترخيص مؤقت**:قم بتقييم المنتج باستخدام نسخة تجريبية مجانية أو ترخيص مؤقت [هنا](https://releases.aspose.com/cells/net/).
 
 ابدأ رحلتك نحو إتقان Excel اليوم، مستفيدًا من قوة Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

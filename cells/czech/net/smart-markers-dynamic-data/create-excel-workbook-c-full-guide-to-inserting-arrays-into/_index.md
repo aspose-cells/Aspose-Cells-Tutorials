@@ -56,10 +56,6 @@ title: Vytvoření Excel sešitu v C# – Kompletní průvodce vkládáním pol�
 url: /cs/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v C# – Kompletní průvodce vkládáním polí do buněk
 
 Už jste někdy potřebovali **create excel workbook c#**, ale nebyli jste si jisti, jak dostat celé pole do jedné buňky v Excelu? Nejste v tom sami. V mnoha scénářích reportování máte seznam hodnot — například kódy produktů nebo značky — a chcete, aby se zobrazily jako `A, B, C` v jedné buňce místo rozložení do řádků. Dobrou zprávou je, že engine SmartMarker od Aspose.Cells to udělá hračkou.
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

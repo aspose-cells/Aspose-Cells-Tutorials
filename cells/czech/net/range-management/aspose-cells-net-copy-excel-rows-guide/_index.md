@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat kopírování řádků v Excelu pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -170,11 +163,3 @@ Nyní jste se naučili, jak efektivně kopírovat řádky v Excelu pomocí Aspos
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji a výše uvedenými kroky jste připraveni využít Aspose.Cells pro .NET k vylepšení vašich automatizovaných úkolů v Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

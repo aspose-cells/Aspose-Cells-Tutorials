@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Elimina gli spazi ridondanti dall'HTML con Aspose.Cells per .NET
 
 ## Come pulire l'importazione di dati HTML in Excel utilizzando Aspose.Cells per .NET
@@ -173,12 +166,3 @@ R: Assolutamente! Aspose.Cells supporta una varietà di formati, tra cui CSV, PD
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Con queste risorse, sarai pronto a padroneggiare l'importazione e la manipolazione dei dati con Aspose.Cells per .NET. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

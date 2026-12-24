@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों को HTML में कैसे परिवर्तित करें: ओवरलेड सामग्री को छिपाना
 
 आज की डेटा-संचालित दुनिया में, जटिल एक्सेल फ़ाइलों को HTML जैसे वेब-फ्रेंडली फ़ॉर्मेट में बदलना ज़रूरी है। यह ट्यूटोरियल .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइल लोड करने और उसे HTML के रूप में सहेजने पर ध्यान केंद्रित करता है, जबकि विशिष्ट तत्वों को छिपाकर ओवरलेड सामग्री का प्रबंधन करता है। आप सीखेंगे कि कॉन्फ़िगर कैसे करें `HtmlSaveOptions` इस कार्यक्षमता को प्राप्त करने के लिए, सुनिश्चित करें कि आपकी परिवर्तित फ़ाइलें देखने में आकर्षक और कार्यात्मक दोनों हों।
@@ -140,11 +133,3 @@ wb.Save(outputDir + "outputHidingOverlaidContentWithCrossHideRightWhileSavingToH
 - **मुफ्त परीक्षण:** [एस्पोज सेल्स निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

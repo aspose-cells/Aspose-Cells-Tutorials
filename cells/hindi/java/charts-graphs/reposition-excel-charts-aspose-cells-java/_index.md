@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel चार्ट को पुनः स्थानित करना
 
 ## परिचय
@@ -174,11 +167,3 @@ Aspose.Cells को अन्य Java अनुप्रयोगों या �
 - **प्रलेखन**: यहां पर गहन मार्गदर्शिकाएं देखें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/).
 - **डाउनलोड करना**: नवीनतम संस्करण तक पहुंचें [एस्पोज रिलीज](https://releases.aspose.com/cells/java/).
 - **खरीदें और निःशुल्क परीक्षण करें**: परीक्षण के साथ आरंभ करें या खरीद के माध्यम से [Aspose की वेबसाइट](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

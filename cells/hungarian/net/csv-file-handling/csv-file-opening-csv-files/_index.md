@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSV-fájlok megnyitása
 
 ## Bevezetés
@@ -76,11 +70,3 @@ Nincs szükség további szoftvertelepítésekre, de egy .NET fejlesztői körny
 Böngészhetsz bennük [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért vagy más felhasználókkal való kapcsolatfelvételhez. Nagyszerű közösséghez tartozni!
 ### Hol tudom megvásárolni az Aspose.Cells-t, ha úgy döntök, hogy használom?
 Az Aspose.Cells megvásárlásához egyszerűen látogasson el a következő oldalra: [ezt a linket](https://purchase.aspose.com/buy) a különböző licencelési lehetőségekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

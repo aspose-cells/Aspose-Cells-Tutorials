@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการยกเลิกการป้องกันเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 เบื่อกับการต้องจัดการกับไฟล์ Excel ที่ได้รับการป้องกันซึ่งบล็อกการแก้ไขหรือไม่ ไม่ว่าคุณจะกำลังอัปเดตไฟล์ที่แชร์หรือต้องการปรับแต่งข้อมูลบางส่วน การจัดการการตั้งค่าการป้องกันอาจเป็นเรื่องยุ่งยาก **Aspose.Cells สำหรับ Java** นำเสนอโซลูชันที่ราบรื่นสำหรับการยกเลิกการป้องกันเวิร์กชีต Excel และบูรณาการเข้ากับแอปพลิเคชันของคุณอย่างมีประสิทธิภาพ
@@ -186,11 +179,3 @@ A: แม้ว่า Aspose.Cells จะได้รับการเพิ่
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มใช้งานโซลูชั่นนี้วันนี้เพื่อปรับปรุงการจัดการไฟล์ Excel ของคุณด้วย Aspose.Cells สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

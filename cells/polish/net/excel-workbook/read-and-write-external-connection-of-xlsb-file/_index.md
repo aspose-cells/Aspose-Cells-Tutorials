@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt i zapis połączenia zewnętrznego pliku XLSB
 
 ## Wstęp
@@ -143,11 +137,3 @@ Oczywiście! Aspose.Cells obsługuje wiele formatów plików, w tym XLSX, CSV i 
 
 ### Gdzie mogę szukać pomocy, jeśli napotkam problemy?  
 Możesz uzyskać pomoc na forach Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

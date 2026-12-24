@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel: создание и управление формулами с помощью Aspose.Cells .NET
 
 ## Введение
@@ -203,11 +196,3 @@ Aspose.Cells для .NET предлагает различные реальны�
 - **Поддерживать:** Нужна помощь? Посмотрите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9). 
 
 Начните автоматизацию Excel уже сегодня с помощью Aspose.Cells и преобразуйте свой подход к обработке данных в более эффективный формат.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

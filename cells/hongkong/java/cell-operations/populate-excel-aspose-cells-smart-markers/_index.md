@@ -13,12 +13,6 @@ url: /zh-hant/java/cell-operations/populate-excel-aspose-cells-smart-markers/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Java 連接至 Access 資料庫並使用 Aspose.Cells 填充 Excel
 
 **簡介**
@@ -204,11 +198,3 @@ A: 使用有條件的 SQL 查詢、及時關閉 JDBC 物件，並考慮分批處
 **最後更新：** 2026-03-23  
 **測試環境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

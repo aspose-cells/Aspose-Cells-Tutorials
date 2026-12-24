@@ -22,10 +22,6 @@ title: Hogyan frissítsük a Pivot táblát C#-ban – Exportálás és képkén
 url: /hu/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan frissítsük a pivot táblát C#‑ban – Exportálás és kép beszúrása
 
 A **pivot frissítése C#‑ban** gyakori akadály, amikor Excel jelentéseket automatizálunk. Ebben az útmutatóban pontosan megmutatjuk, **hogyan frissítsük a pivot táblát**, exportáljuk PNG‑ként, és beillesztjük azt egy munkalap helyőrzőjébe – mindezt egyetlen, futtatható programmal.
@@ -256,8 +252,3 @@ Most már tudod, **hogyan frissítsd a pivot táblát C#‑ban**, exportáld a f
 Készen állsz a következő kihívásra? Próbáld ki a **how to export pivot** kombinálását több fájl kötegelt feldolgozásával, vagy fedezd fel a **refresh pivot table code**‑ot dinamikus adatforrásokhoz, például adatbázisokhoz vagy CSV‑feedekhez. A minta ugyanaz: betöltés, frissítés, export, beszúrás, mentés.
 
 Boldog kódolást, és legyenek az Excel automatizálásaid mindig friss és képpont‑tökéletesek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

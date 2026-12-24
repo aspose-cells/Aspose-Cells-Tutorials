@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มรูปภาพลงในความคิดเห็นของ Excel ด้วย Aspose.Cells สำหรับ Java: คำแนะนำฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/APToExcelComment_out.xlsx");
 - [การซื้อหรือใบอนุญาตทดลองใช้งาน](https://purchase.aspose.com/buy)
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

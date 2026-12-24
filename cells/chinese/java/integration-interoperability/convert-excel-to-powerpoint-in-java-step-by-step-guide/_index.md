@@ -51,10 +51,6 @@ title: 在 Java 中将 Excel 转换为 PowerPoint – 步骤指南
 url: /zh/java/integration-interoperability/convert-excel-to-powerpoint-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 转换为 PowerPoint（Java）—— 步骤指南
 
 如果您需要 **在 Java 中将 Excel 转换为 PowerPoint**，本指南将展示如何使用 Aspose.Cells 实现。无论是构建报表引擎还是自动化幻灯片制作，您都能学习到如何以编程方式 **从 Excel 文件创建 PowerPoint**，并将每个工作表导出为可编辑的 PPTX 幻灯片。
@@ -221,7 +217,6 @@ import com.aspose.slides.*;
 
 欢迎尝试不同设置并分享您的成果。祝编码愉快！
 
-
 ## 接下来您可以学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方案。每篇资源均提供完整可运行的代码示例和逐步说明。
@@ -229,8 +224,3 @@ import com.aspose.slides.*;
 - [使用 Aspose.Cells 在 Java 中将 Excel 转换为 PowerPoint](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 - [使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint 的完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [将 Excel 转换为 PowerPoint（Aspose Cells .NET）](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

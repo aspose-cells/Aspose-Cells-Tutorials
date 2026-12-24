@@ -51,10 +51,6 @@ title: Utwórz skoroszyt Excel i zapisz dane w C# – Pełny przewodnik krok po 
 url: /pl/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel i zapisywanie danych w C# – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **utworzyć skoroszyt Excel i zapisać w nim dane** bez otwierania samego Excela? Nie jesteś jedyny — programiści stale potrzebują zrzucać JSON, logi lub wyniki obliczeń bezpośrednio do arkusza kalkulacyjnego. Dobra wiadomość? Kilka linijek C# wystarczy, aby wygenerować plik Excel, wstawić tablicę JSON do jednej komórki i zapisać plik w wybranym miejscu.
@@ -263,8 +259,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Utwórz i zapisz skoroszyt Excel przy użyciu Aspose.Cells w .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

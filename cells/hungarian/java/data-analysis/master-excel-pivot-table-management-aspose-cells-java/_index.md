@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Pivot tábla kezelésének elsajátítása Aspose.Cells Java-val
 
 ## Bevezetés
@@ -210,11 +203,3 @@ Az útmutató követésével most már rendelkezik azokkal az eszközökkel, ame
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el felfedezni az Aspose.Cells for Java képességeit még ma, és emelje adatkezelési folyamatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

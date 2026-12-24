@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Modifikasi Bentuk Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -226,11 +219,3 @@ A5: Meskipun tidak ada batasan yang ketat, kinerja dapat bervariasi dengan sejum
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menyederhanakan modifikasi bentuk Excel hari ini dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

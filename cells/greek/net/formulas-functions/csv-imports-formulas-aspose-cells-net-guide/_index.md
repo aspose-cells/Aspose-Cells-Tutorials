@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματικές εισαγωγές CSV με τύπους χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -136,11 +129,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/outputImportCSVWithFormulas.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε σήμερα το ταξίδι σας για να βελτιστοποιήσετε τις εισαγωγές δεδομένων με το Aspose.Cells για .NET και ξεκλειδώστε όλες τις δυνατότητες των συνόλων δεδομένων CSV σας στο Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

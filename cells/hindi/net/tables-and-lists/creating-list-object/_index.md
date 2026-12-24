@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Excel में सूची ऑब्जेक्ट बनाएँ
 
 ## परिचय
@@ -140,11 +134,3 @@ Aspose.Cells C# सहित विभिन्न प्रोग्राम�
 
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?  
 अधिक जानकारी और गहन दस्तावेज़ीकरण के लिए, साइट पर जाएँ [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

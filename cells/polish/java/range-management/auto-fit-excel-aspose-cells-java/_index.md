@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyczne dopasowanie wierszy i kolumn w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Jak wdrożyć funkcje automatycznego dopasowywania plików Excela przy użyciu Aspose.Cells dla języka Java
@@ -180,12 +173,3 @@ Aby uzyskać dodatkowe informacje, zapoznaj się z dokumentem:
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/java/)
 
 Aby uzyskać pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9). Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

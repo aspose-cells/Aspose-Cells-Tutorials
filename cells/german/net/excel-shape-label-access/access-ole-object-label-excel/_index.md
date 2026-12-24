@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf OLE-Objektbeschriftung in Excel
 
 ## Einführung
@@ -131,11 +125,3 @@ Ja! Sie können es ausprobieren [Hier](https://releases.aspose.com/).
 Absolut! Sie können durchschleifen `ws.OleObjects` um auf alle eingebetteten OLE-Objekte in einem Arbeitsblatt zuzugreifen.
 ### Wie erwerbe ich eine Lizenz für Aspose.Cells?  
 Sie können eine Lizenz direkt kaufen bei [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

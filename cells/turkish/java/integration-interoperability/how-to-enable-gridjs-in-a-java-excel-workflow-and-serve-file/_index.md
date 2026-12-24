@@ -39,10 +39,6 @@ title: Java Excel iş akışında GridJS'i nasıl etkinleştirir ve dosyaları w
 url: /tr/java/integration-interoperability/how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Excel iş akışında GridJS'i etkinleştirme ve web için dosyaları sunma
 
 Bir tarayıcıda görüntülenecek bir elektronik tablo için **how to enable GridJS**'e ihtiyacınız varsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **load Excel workbook Java**'ı öğrenecek, GridJS işbirliği bayrağını açacak ve **save Excel for web**'i GridJS'in anında tüketebileceği bir formatta kaydedeceksiniz.
@@ -213,8 +209,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java Kullanarak Excel'i HTML'ye Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells Java Kullanarak Excel Dosyalarını Çeşitli Formatlarda Kaydetme](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Bir Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

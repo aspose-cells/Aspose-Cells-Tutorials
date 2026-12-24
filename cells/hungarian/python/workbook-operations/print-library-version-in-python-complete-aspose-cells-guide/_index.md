@@ -30,10 +30,6 @@ title: Könyvtár verziójának kiírása Pythonban – Teljes Aspose.Cells útm
 url: /hu/python/workbook-operations/print-library-version-in-python-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Könyvtár verzió kiírása Pythonban – Teljes Aspose.Cells útmutató
 
 Gondoltad már valaha, **hogyan lehet kiírni egy harmadik fél csomag könyvtár verzióját** anélkül, hogy a dokumentációban keresgélnél? Nem vagy egyedül. Sok projektben ellenőrizni kell, hogy a megfelelő Aspose.Cells build van‑e telepítve, különösen CI pipeline‑ok vagy több környezet esetén. Ez az útmutató pontosan megmutatja, hogyan **nyomtathatod ki a könyvtár verzióját** az Aspose.Cells számára Pythonban, és közben áttekintjük a **csomag verzió lekérésének módját**, a **retrieve version info python** lekérését, valamint a helyes **import aspose.cells python** módot.
@@ -226,8 +222,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan lehet lekérni az Aspose.Cells verzióját Java-ban: Lépésről lépésre útmutató](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
 - [Hogyan valósítsunk meg egy verzió ellenőrzőt az Aspose.Cells számára C#-ban – Teljesítményoptimalizálási útmutató](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
 - [Hogyan állítsuk be az Excel dokumentum verzióját az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

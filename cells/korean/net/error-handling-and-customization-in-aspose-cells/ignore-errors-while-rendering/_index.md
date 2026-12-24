@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 PDF로 렌더링할 때 오류 무시
 
 ## 소개
@@ -84,11 +78,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 예상치 못한 동작이 발생하는 경우, [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 지침이나 도움을 구합니다.
 ### Aspose.Cells의 무료 평가판이 있나요?
 네! Aspose.Cells를 무료로 다운로드하여 사용해 보세요. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

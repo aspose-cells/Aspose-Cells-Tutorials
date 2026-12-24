@@ -22,10 +22,6 @@ title: C#로 Excel에 행 삽입하기 – 단계별 가이드
 url: /ko/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel에 행 삽입 – 단계별 가이드
 
 Excel에 **행을 삽입**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—대부분의 개발자는 스프레드시트를 처음 자동화할 때 이 장벽에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드만으로 원하는 위치에 행을 삽입하고, 대량으로 행을 삽입하며, 성능 저하 없이 한 번에 500행까지 추가할 수 있다는 것입니다.
@@ -197,8 +193,3 @@ Aspose.Cells는 삽입을 수용하도록 워크시트를 자동으로 확장합
 관련 주제가 궁금하다면 **열 삽입 방법**, **코드로 조건부 서식 적용**, **Excel 데이터를 JSON으로 내보내기** 튜토리얼을 확인해 보세요. 모두 방금 익힌 원리를 기반으로 합니다.
 
 행복한 코딩 되시고, 스프레드시트가 깔끔하게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

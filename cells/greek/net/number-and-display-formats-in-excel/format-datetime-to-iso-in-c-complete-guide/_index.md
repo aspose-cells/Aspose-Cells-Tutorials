@@ -26,10 +26,6 @@ title: Μορφοποίηση datetime σε ISO σε C# – Πλήρης Οδη�
 url: /el/net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση datetime σε iso σε C# – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **format datetime to iso** αλλά η πηγή βρίσκεται μέσα σε ένα βιβλίο εργασίας Excel; Ίσως το κελί περιέχει μια ιαπωνική εποχή όπως “令和3年5月1日” και αναρωτιέστε πώς να το μετατρέψετε σε μια καθαρή συμβολοσειρά `2021‑05‑01`. Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα **extract date from excel**, θα αναλύσουμε την ιαπωνική εποχή, και στη συνέχεια θα **display iso date** στην κονσόλα—όλα με μερικές γραμμές C# και Aspose.Cells.
@@ -222,8 +218,3 @@ string isoDateTime = parsedValue.DateTimeValue.ToString("yyyy-MM-ddTHH:mm:ss");
 Μη διστάσετε να πειραματιστείτε με διαφορετικές μορφές ημερομηνίας, ζώνες ώρας, ή ακόμη και προσαρμοσμένα ημερολόγια. Η ευελιξία του Aspose.Cells σημαίνει ότι σπάνια θα συναντήσετε εμπόδια.
 
 Καλό προγραμματισμό, και εύχομαι όλες οι ημερομηνίες σας να είναι τέλεια συμβατές με ISO!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

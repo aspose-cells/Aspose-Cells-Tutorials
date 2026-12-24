@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównywanie tekstu w poziomie w komórkach programu Excel
 
 ## Wstęp
@@ -96,11 +90,3 @@ Oczywiście! Aspose.Cells oferuje rozbudowane opcje formatowania komórek, w tym
 Aspose.Cells obsługuje szeroką gamę formatów Excela, w tym XLS, XLSX i inne.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Pomoc można znaleźć na [Forum wsparcia Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

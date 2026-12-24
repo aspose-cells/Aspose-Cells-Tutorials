@@ -52,10 +52,6 @@ title: Sao chép bảng tổng hợp trong C# với Aspose.Cells – hướng d�
 url: /vi/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép bảng tổng hợp trong C# với Aspose.Cells – hướng dẫn đầy đủ
 
 Nếu bạn cần **copy pivot table** từ một vị trí sang vị trí khác trong một workbook Excel bằng C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một giải pháp ngắn gọn, toàn diện, tải workbook, sao chép bảng tổng hợp và giữ nguyên mọi chi tiết định dạng.
@@ -204,8 +200,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Workbook Excel Mới – Sao chép & Nhân bản Bảng Tổng hợp](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Tạo Bảng Tổng hợp trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Thay đổi Bố cục Bảng Tổng hợp Excel một cách Hiệu quả bằng Aspose.Cells cho .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

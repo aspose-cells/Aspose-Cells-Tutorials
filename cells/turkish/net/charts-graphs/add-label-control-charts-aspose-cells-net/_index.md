@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i Kullanarak Grafiklere Etiket Denetimi Ekleme
 
 ## giriiş
@@ -164,12 +157,3 @@ C5: Kesinlikle. Verilerin değerlerine veya ölçütlere göre etiketleri dinami
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile veri görselleştirmede ustalaşma yolculuğunuza başlayın ve verilerinizi sunma ve analiz etme şeklinizi bir üst seviyeye taşıyın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

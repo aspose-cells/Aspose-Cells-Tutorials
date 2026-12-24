@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan optimalizálhatjuk az Excel szeletelő tulajdonságait az Aspose.Cells .NET használatával dinamikus adatszűréshez
 
 ## Bevezetés
@@ -205,12 +198,3 @@ Ebben az oktatóanyagban megtanultad, hogyan optimalizálhatod az Excel szeletel
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Nyugodtan böngészd át ezeket az erőforrásokat, és fordulj az Aspose közösséghez, ha bármilyen kihívásba ütközöl. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

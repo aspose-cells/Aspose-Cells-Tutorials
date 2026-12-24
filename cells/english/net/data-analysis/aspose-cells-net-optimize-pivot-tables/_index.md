@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Pivot Table Optimization with Aspose.Cells .NET
 
 ## Introduction
@@ -163,11 +156,3 @@ Ready to enhance your data analysis capabilities? Implement the solution in your
 - **Purchase**: Get your license through [Aspose Purchase Portal](https://purchase.aspose.com/buy)
 - **Free Trial & Temporary License**: Start with a free trial or request a temporary license at their respective links.
 - **Support**: For any queries, visit the [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

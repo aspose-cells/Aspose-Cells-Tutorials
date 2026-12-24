@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leitura de números em planilhas programadas em .NET
 
 ## Introdução
@@ -89,11 +83,3 @@ O Aspose.Cells oferece um teste gratuito, mas você precisará de uma licença p
 Certifique-se de que está usando as opções de carregamento corretas e que o caminho do arquivo está correto. Para obter mais suporte, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
 ### Como posso obter uma licença temporária para o Aspose.Cells?  
 Você pode solicitar uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

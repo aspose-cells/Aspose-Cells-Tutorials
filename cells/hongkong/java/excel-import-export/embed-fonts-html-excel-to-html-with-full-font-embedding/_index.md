@@ -58,10 +58,6 @@ title: 嵌入字型 HTML – Excel 轉 HTML 完整字型嵌入
 url: /zh-hant/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 嵌入字型 HTML – 完整指南：將 Excel 活頁簿轉換為 HTML
 
 有沒有想過如何 **embed fonts HTML**，讓你的 Excel 工作表在瀏覽器中看起來完全相同？你並不孤單。當你從 Excel 產生 HTML 而未嵌入字型時，結果常常顯得鋸齒狀，尤其是原始活頁簿使用自訂或非系統字型時。
@@ -262,8 +258,3 @@ A: 嵌入受限制的字型可能違反其授權條款。此時，請取得適�
 - [使用 Aspose.Cells Java 轉換 Excel 為 HTML：逐步指南](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java：如何設定 HTML 轉換的圖片偏好設定](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [使用 Aspose.Cells Java 轉換 Excel 為 HTML 並加入工具提示：完整指南](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

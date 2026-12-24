@@ -46,10 +46,6 @@ title: Hur man sparar PPTX från Excel – Komplett guide för att exportera Exc
 url: /sv/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar PPTX från Excel – Komplett guide för att exportera Excel‑blad till PowerPoint
 
 Har du någonsin undrat **how to save pptx** direkt från en Excel‑arbetsbok utan att trassla med copy‑paste‑akrobatik? Du är inte ensam. Många utvecklare stöter på problem när de behöver omvandla ett data‑rikt kalkylblad till en presentationsklar deck, och den manuella vägen blir snabbt en tidsdränerare.
@@ -278,8 +274,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hur man sparar Excel‑filer i olika format med Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Hur man konverterar Excel till PDF i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

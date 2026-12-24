@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment masquer les en-têtes de ligne et de colonne dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -147,11 +140,3 @@ Pour poursuivre l'exploration d'Aspose.Cells, explorez d'autres fonctionnalités
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

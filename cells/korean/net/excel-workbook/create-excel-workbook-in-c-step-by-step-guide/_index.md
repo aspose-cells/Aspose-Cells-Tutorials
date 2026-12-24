@@ -22,10 +22,6 @@ title: C#에서 엑셀 워크북 만들기 – 단계별 가이드
 url: /ko/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북 만들기 – 단계별 가이드
 
 보고서 도구용으로 C#에서 **Excel 워크북 만들기**가 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 스프레드시트를 자동화하려고 처음 시도할 때 같은 장벽에 부딪힙니다. 좋은 소식은 몇 줄의 코드만으로 워크북을 생성하고, 숫자 표시 방식을 제어하며, 셀에 값을 쓰고, 파일을 디스크에 저장할 수 있다는 것입니다.  
@@ -195,8 +191,3 @@ Open the file in Excel to see the rounded value in A1.
 다음 단계가 준비되셨나요? Aspose.Cells 의존성을 EPPlus 로 교체해 API 차이를 확인하거나, 스타일링(폰트, 색상)을 실험해 생성된 스프레드시트를 프로덕션 수준으로 꾸며보세요. **c# generate excel file**의 세계는 방대하고, 여러분은 이제 가장 중요한 첫 걸음을 뗐습니다.
 
 행복한 코딩 되세요, 그리고 여러분의 스프레드시트가 언제나 정확하게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

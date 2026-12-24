@@ -58,10 +58,6 @@ title: चार्ट को PNG के रूप में निर्या�
 url: /hi/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट को PNG के रूप में निर्यात करें – Aspose.Cells के साथ Excel को HTML में बदलने की पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **export chart as PNG** को सीधे Excel वर्कबुक से कैसे निर्यात किया जाए और साथ ही पूरी शीट को साफ़, रिस्पॉन्सिव HTML में बदला जाए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें वेब‑रेडी रिपोर्ट चाहिए जिसमें चार्ट दिखें बिना अलग‑अलग इमेज फ़ाइलों के साथ जूझे। अच्छी खबर यह है कि Aspose.Cells इसे बहुत आसान बना देता है।
@@ -312,8 +308,3 @@ public static void ConvertExcelToHtmlWithPngCharts(string excelPath, string html
 - [Aspose.Cells for .NET का उपयोग करके Excel को HTML में निर्यात करना: एक पूर्ण गाइड](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके फ्रेम स्क्रिप्ट्स के बिना Excel को HTML में निर्यात करना](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [Aspose.Cells Java का उपयोग करके Excel वर्कशीट को PNG में निर्यात करना](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

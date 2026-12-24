@@ -5,17 +5,9 @@ weight: 12
 url: "/net/images-shapes/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Images & Shapes in Excel
 Visual elements transform Excel documents from mere data repositories into compelling, informative presentations. Aspose.Cells for .NET provides developers with powerful, flexible APIs to programmatically create, modify, and manage images, charts, SmartArt, and other graphical components. Whether you're generating reports, creating interactive dashboards, or enhancing data visualization, these tutorials will guide you through advanced image and shape manipulation techniques. From adding custom illustrations to applying sophisticated styling and rendering effects, you'll learn how to leverage Aspose.Cells to create professional, visually engaging spreadsheets with minimal coding effort.
     
-
 ## Images & Shapes Tutorials
 
 ### [How to Add Arc Shapes in Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Learn how to enhance your Excel documents by tiling images as textures inside sh
 
 ### [How to Automate Updating SmartArt Text in Excel Using Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 Learn how to automate updating SmartArt text in Excel workbooks with Aspose.Cells for .NET, saving time and reducing errors.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

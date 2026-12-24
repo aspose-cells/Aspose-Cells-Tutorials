@@ -73,10 +73,6 @@ url: /ja/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelにスライサーを追加する方法（Aspose.Cells for Java）
 
 ## はじめに
@@ -287,14 +283,6 @@ A: `worksheet.getSlicers().removeAt(index)` を使用します。`index` はコ�
 **テスト環境:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -372,11 +360,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Aspose.Cells for Java を使用した Excel ワークブックとスライサーの管理：包括的ガイド](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel のピボットテーブルマスター：データ分析の包括的ガイド](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java で Excel ワークブックをロードしながらデータを効率的にフィルタする方法](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

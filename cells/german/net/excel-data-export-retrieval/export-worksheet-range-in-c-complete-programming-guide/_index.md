@@ -24,10 +24,6 @@ title: Exportieren eines Arbeitsblattbereichs in C# – Vollständiger Programmi
 url: /de/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblattbereich in C# exportieren – Vollständiger Programmierleitfaden
 
 Haben Sie schon einmal **einen Arbeitsblattbereich exportieren** müssen, aber die Standardausgabe entsprach nicht Ihren Vorstellungen? Sie sind nicht allein – viele Entwickler stoßen an diese Grenze, wenn sie versuchen, einen Zellblock in eine CSV‑ oder JSON‑Datei zu schreiben. Die gute Nachricht? Mit wenigen Zeilen C# können Sie nicht nur **Excel‑Bereich exportieren**, sondern auch **den Zellenexport anpassen**, um jedes gewünschte Zielformat zu erreichen.
@@ -180,8 +176,3 @@ Wir haben gezeigt, **wie man einen Arbeitsblattbereich exportiert** und dabei di
 Nächste Schritte? Ersetzen Sie den Klammer‑Wrapper durch ein JSON‑freundliches Format oder experimentieren Sie mit bedingter Logik, die ausgeblendete Zeilen überspringt. Sie können auch das direkte Exportieren in einen `MemoryStream` für Web‑API‑Antworten ausprobieren – ohne temporäre Dateien.
 
 Wenn Sie dem Tutorial gefolgt sind, besitzen Sie nun ein solides, wiederverwendbares Muster, um jeden Arbeitsblattbereich exakt nach Ihren Bedürfnissen zu exportieren. Viel Spaß beim Coden, und hinterlassen Sie gern einen Kommentar, falls Sie auf ein Problem stoßen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

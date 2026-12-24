@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh vào bảng tính Excel
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Có! Bạn có thể dùng thử Aspose.Cells miễn phí trước khi mua. Ch�
 Đảm bảo đường dẫn hình ảnh là chính xác và tệp hình ảnh nằm trong thư mục đã chỉ định.
 ### Tôi có thể đặt hình ảnh lên nhiều ô không?
 Có! Bạn có thể định vị hình ảnh để bao phủ nhiều ô bằng cách chỉ định chỉ số hàng và cột mong muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

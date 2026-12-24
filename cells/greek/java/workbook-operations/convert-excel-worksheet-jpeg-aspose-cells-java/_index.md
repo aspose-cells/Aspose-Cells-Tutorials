@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή φύλλου εργασίας Excel σε JPEG σε Java χρησιμοποιώντας το Aspose.Cells: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -171,12 +164,3 @@ A4: Ναι, προσαρμόστε το επίπεδο συμπίεσης JPEG �
 A5: Μπορείτε να το βρείτε στο [Σελίδα λήψης Aspose](https://releases.aspose.com/cells/java/)Βεβαιωθείτε ότι έχετε έγκυρη άδεια ή δοκιμαστική έκδοση.
 
 Με αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να μετατρέψετε απρόσκοπτα τα δεδομένα του Excel σε εικόνες χρησιμοποιώντας το Aspose.Cells για Java. Ξεκινήστε την εξερεύνηση και την ενσωμάτωση αυτών των τεχνικών στα έργα σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

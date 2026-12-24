@@ -37,10 +37,6 @@ title: Crea un foglio Excel da una DataTable in C# – guida passo passo
 url: /it/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un foglio Excel da una DataTable in C# – guida passo‑passo
 
 Se hai bisogno di **creare un foglio excel** da una `DataTable` in C#, questa guida ti mostra esattamente come farlo. Vedrai come **esportare la datatable in excel**, aggiungere righe, gestire nomi di fogli duplicati e, infine, **salvare la cartella di lavoro come xlsx**.
@@ -244,8 +240,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida alle operazioni di cartella di lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

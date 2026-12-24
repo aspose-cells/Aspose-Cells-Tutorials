@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit záložky PDF s pojmenovanými cíli pomocí Aspose.Cells .NET: Podrobný návod
 
 ## Zavedení
@@ -183,11 +176,3 @@ A5: Rozhodně! Můžete procházet adresáře a zpracovávat každý soubor pomo
 - **Nákup a bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí nebo si zakupte licence na [Nákup Aspose](https://purchase.aspose.com/buy) a [Bezplatné zkušební verze](https://releases.aspose.com/cells/net/).
 - **Žádost o dočasnou licenci:** Získejte dočasný přístup k plným funkcím žádostí o licenci [zde](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory:** Zapojte se do komunity nebo vyhledejte pomoc [Fóra Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

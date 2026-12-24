@@ -55,10 +55,6 @@ title: Hoe een Excel-bereik exporteren als afbeelding in Java met Aspose.Cells
 url: /nl/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel‑bereik exporteren als afbeelding in Java met Aspose.Cells
 
 Als je een **Excel‑bereik als afbeelding wilt exporteren**, leidt deze tutorial je door een volledige Java‑oplossing met de Aspose.Cells‑bibliotheek. Je leert ook hoe je **geselecteerde cellen als afbeelding kunt exporteren** en hoe je **een Excel‑werkblad als afbeelding kunt opslaan** voor rapportage of documentatiedoeleinden.
@@ -256,8 +252,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Export Excel Workbook als afbeelding met Aspose.Cells voor Java: Een stap‑voor‑stap gids](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Hoe maak je een Excel‑grafiek met trendlijn en exporteer je deze naar afbeelding met Aspose.Cells voor Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel‑cellen naar afbeelding met Aspose.Cells .NET: Een stap‑voor‑stap gids](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

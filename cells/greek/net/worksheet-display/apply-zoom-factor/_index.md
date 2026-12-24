@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή συντελεστή ζουμ στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -137,13 +131,3 @@ fstream.Close();
 
 ### Πού μπορώ να βρω επιπλέον υποστήριξη;  
 Μπορείτε να βρείτε υποστήριξη στο φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Szám formázása elválasztóval C#-ban – Teljes Aspose.Cells útmutat
 url: /hu/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szám formázása elválasztóval C#-ban – Teljes Aspose.Cells útmutató
 
 Valaha szükséged volt **szám formázására elválasztóval** egy táblázatban, de nem tudtad, melyik API hívást kell használni? Nem vagy egyedül – a fejlesztők folyamatosan küzdenek az ezres elválasztókkal, tizedesjegyekkel és egyedi mintákkal az adatok exportálásakor.  
@@ -228,8 +224,3 @@ Következő lépésként érdemes lehet felfedezni:
 * A formázott karakterláncok integrálása PDF jelentésekbe az Aspose.Words segítségével.
 
 Próbáld ki őket, és hamarosan te leszel a csapatod első számú szakértője a táblázat formázásában. Boldog kódolást!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Formázott szám elválasztóval megjelenítve az Aspose.Cells kimenetében"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

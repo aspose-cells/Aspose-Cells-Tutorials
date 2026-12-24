@@ -32,10 +32,6 @@ title: Excel programmatically maken met Aspose.Cells Smart Markers
 url: /nl/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Programmeren met Aspose.Cells Smart Markers
 
 Heb je je ooit afgevraagd hoe je **Excel programmatically kunt maken** zonder te verdrinken in saaie cel‑voor‑cel code? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze *Excel‑bestand* inhoud moeten schrijven die moet aanpassen aan veranderende datasets. Het goede nieuws? De **smart markers** van Aspose.Cells laten je één formule definiëren en de bibliotheek vult de getallen voor je in.  
@@ -214,17 +210,10 @@ Probeer het, pas de data aan, voeg meer markers toe, en zie hoe snel je complexe
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

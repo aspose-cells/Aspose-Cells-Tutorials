@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Load and Iterate Excel Rows with Aspose.Cells in Java
 
 ## Introduction
@@ -177,12 +170,3 @@ You've successfully learned how to load and iterate over rows in an Excel file u
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By exploring these resources, you can deepen your understanding of Aspose.Cells and its capabilities. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

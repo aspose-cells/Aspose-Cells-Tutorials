@@ -50,10 +50,6 @@ title: Excel'den PPTX Nasıl Dışa Aktarılır – Tam Java Rehberi
 url: /tr/java/excel-import-export/how-to-export-pptx-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den PPTX Nasıl Dışa Aktarılır – Tam Java Rehberi
 
 Hiç **how to export pptx** işlemini, düzenlenebilirliği kaybetmeden doğrudan bir Excel çalışma kitabından yapmayı düşündünüz mü? Tek başınıza değilsiniz. Birçok geliştirici, özellikle grafikler ve şekiller düzenlenebilir kalmalıysa, elektronik tabloları anında sunum slaytlarına dönüştürmek zorunda kaldığında bir çıkmaza giriyor. Bu öğreticide, Aspose.Cells ve Aspose.Slides kullanarak **how to export pptx** işlemini orijinal düzeni koruyarak nasıl yapacağınızı adım adım göstereceğiz.
@@ -256,14 +252,8 @@ Daha fazlasını öğrenmek istiyorsanız, aşağıdaki yan konuları inceleyebi
 
 ## Sonra Ne Öğrenmeliyim?
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım kod örnekleri içerir.
 
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

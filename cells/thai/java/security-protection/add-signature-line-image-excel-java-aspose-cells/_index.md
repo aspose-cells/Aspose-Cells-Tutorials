@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มบรรทัดลายเซ็นลงในรูปภาพใน Excel โดยใช้ Java และ Aspose.Cells
 
 ## การแนะนำ
@@ -175,12 +168,3 @@ workbook.save(dataDir + "CSignatureLine_out.xlsx");
 - **เอกสารประกอบ:** สำรวจคำแนะนำโดยละเอียดได้ที่ [อ้างอิง Aspose](https://reference-aspose.com/cells/java/).
 - **ดาวน์โหลดห้องสมุด:** เข้าถึงเวอร์ชันล่าสุดได้จาก [หน้าเผยแพร่](https://releases-aspose.com/cells/java/).
 - **ซื้อใบอนุญาต:** เยี่ยม [ซื้อเซลล์ Aspose](https://purchase.aspose.com/buy) เพื่อรับใบอนุญาตถาวรของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

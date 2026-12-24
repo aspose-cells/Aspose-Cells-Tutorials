@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مخطط شلال في .NET باستخدام Aspose.Cells: دليل خطوة بخطوة
 
 ## مقدمة
@@ -174,11 +167,3 @@ workbook.Save("output_out.xlsx");
 
 **س: هل يمكنني استخدام Aspose.Cells لـ .NET في تطبيق ويب؟**
 ج: نعم، يُمكن دمج Aspose.Cells for .NET في أنواع مُختلفة من التطبيقات، بما في ذلك تطبيقات الويب. تأكد من إعداد الأذونات والتكوينات اللازمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

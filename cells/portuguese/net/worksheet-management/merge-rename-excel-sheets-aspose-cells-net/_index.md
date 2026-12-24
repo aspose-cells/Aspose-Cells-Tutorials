@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como mesclar e renomear planilhas do Excel usando Aspose.Cells para .NET: um guia passo a passo
 
 ## Introdução
@@ -176,11 +169,3 @@ Pronto para começar? Implemente esta solução no seu próximo projeto e compro
 - **Teste gratuito e licença temporária**: Acesse testes gratuitos e solicite licenças temporárias para testes em suas respectivas páginas.
 
 Seguindo este tutorial, você agora está preparado para lidar com operações complexas de arquivos do Excel com facilidade usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 将 Excel 单元格导出为图像
 
 ## 介绍
@@ -209,12 +202,3 @@ Aspose.Cells for Java 功能多样，可用于各种场景：
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 探索这些资源，增强您对 Aspose.Cells for Java 的理解和实践。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

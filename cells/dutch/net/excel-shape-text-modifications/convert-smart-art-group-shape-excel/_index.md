@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Art converteren naar groepsvorm in Excel
 
 ## Invoering
@@ -103,11 +97,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor voortgezet gebruik moe
 Ja, u kunt nuttige bronnen en ondersteuning vinden [hier](https://forum.aspose.com/c/cells/9).
 ### Kan ik Aspose.Cells downloaden als een NuGet-pakket?
 Ja, u kunt het eenvoudig toevoegen aan uw project via NuGet Package Manager.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

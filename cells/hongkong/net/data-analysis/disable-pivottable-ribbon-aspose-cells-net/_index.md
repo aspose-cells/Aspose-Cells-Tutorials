@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 停用資料透視表功能區
 
 ## 介紹
@@ -182,11 +175,3 @@ wb.Save("outputSamplePivotTableTest.xlsx");
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 我們希望本教學對您有所幫助。嘗試在您的專案中實施這些解決方案並使用 Aspose.Cells for .NET 進行進一步探索！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

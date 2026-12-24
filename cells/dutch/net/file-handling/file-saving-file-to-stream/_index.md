@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestand opslaan in stream
 
 ## Invoering
@@ -93,11 +87,3 @@ Ja, u kunt het met beperkingen gebruiken door u aan te melden voor een [gratis p
 U kunt hulp zoeken bij de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells verkrijgen?
 U kunt een aanvraag indienen voor een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) als u het nodig heeft voor evaluatiedoeleinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การปรับความสูงของแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 การนำเสนอข้อมูลอย่างชัดเจนใน Excel ถือเป็นสิ่งสำคัญสำหรับการจัดการข้อมูลอย่างมีประสิทธิภาพ สำหรับนักพัฒนาที่ทำงานกับ .NET การปรับความสูงของแถวใน Excel ด้วยโปรแกรมสามารถปรับปรุงทั้งความสามารถในการอ่านและความสม่ำเสมอของการจัดรูปแบบได้ คู่มือนี้มีบทช่วยสอนแบบทีละขั้นตอนเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อกำหนดความสูงของแถวใน Excel อย่างมีประสิทธิภาพ
@@ -162,12 +155,3 @@ A5: ใช่แล้ว มันเข้ากันได้อย่าง
 - **ทดลองใช้งานฟรี**- [เริ่มต้นใช้งาน Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

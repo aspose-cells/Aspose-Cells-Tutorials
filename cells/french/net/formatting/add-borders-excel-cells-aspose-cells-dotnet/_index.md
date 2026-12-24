@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des bordures aux cellules Excel avec Aspose.Cells pour .NET
 Dans un monde où les données sont omniprésentes, présenter l'information de manière claire et efficace est crucial. Que vous créiez des tableaux de bord, des états financiers ou des plans de projet, l'ajout de bordures peut améliorer considérablement l'attrait visuel de vos documents. Ce tutoriel vous guide dans l'utilisation d'Aspose.Cells pour .NET pour ajouter des bordures élégantes à vos cellules Excel en C#.
 
@@ -148,11 +141,3 @@ Ajouter des bordures aux cellules avec Aspose.Cells pour .NET est un processus s
 - **Essai gratuit**: Testez la bibliothèque avec un essai gratuit disponible [ici](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**:Demandez une licence temporaire pour un accès complet à toutes les fonctionnalités [ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**:Rejoignez les discussions ou posez des questions sur le [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

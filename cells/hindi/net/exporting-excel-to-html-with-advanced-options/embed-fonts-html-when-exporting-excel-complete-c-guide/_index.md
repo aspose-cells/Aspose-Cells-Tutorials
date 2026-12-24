@@ -25,10 +25,6 @@ title: Excel निर्यात करते समय HTML में फ़�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल निर्यात करते समय फ़ॉन्ट एम्बेड करें HTML – पूर्ण C# गाइड
 
 क्या आपको कभी **embed fonts html** की आवश्यकता पड़ी है जब आप एक Excel वर्कबुक को वेब‑तैयार पेज में बदल रहे हों? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है कि उत्पन्न HTML उनके मशीन पर ठीक दिखता है लेकिन दूसरे ब्राउज़र पर सटीक टाइपोग्राफी खो देता है। अच्छी खबर? कुछ ही C# लाइनों और Aspose.Cells के साथ आप **export excel html** कर सकते हैं जिसमें मूल फ़ॉन्ट फ़ाइल के भीतर ही एम्बेड होते हैं।
@@ -192,8 +188,3 @@ namespace ExcelToHtmlWithEmbeddedFonts
 अब आगे क्या? कई वर्कशीट्स को एक ही HTML पेज में निर्यात करने की कोशिश करें, विभिन्न इमेज हैंडलिंग विकल्पों (`HtmlSaveOptions.ImageFormat`) के साथ प्रयोग करें, या इसे PDF रूपांतरण के साथ मिलाकर वेब और प्रिंट दोनों फॉर्मेट प्रदान करें। संभावनाएँ असीमित हैं, और अब आपके पास मुख्य तकनीक आपके पास है।
 
 कोडिंग का आनंद लें, और यदि कोई समस्या आती है तो टिप्पणी छोड़ने में संकोच न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

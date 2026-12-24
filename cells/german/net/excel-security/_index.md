@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Sicherheit
 
 ## Einführung
@@ -35,18 +29,9 @@ Ihre Arbeitsmappe enthält möglicherweise vertrauliche Informationen, und es is
 
 Zusammenfassend lässt sich sagen, liebe Excel-Fans: Die Welt von Aspose.Cells für .NET steckt voller Potenziale, die nur darauf warten, erschlossen zu werden. Unsere sorgfältig erstellten Tutorials sind Ihr Schlüssel zur Beherrschung dieser Tools. Viel Spaß beim Lernen! Und vergessen Sie nicht, die Links für detailliertere Anleitungen zu besuchen!
 
-
 ## Anleitungen 
 | Titel | Beschreibung |
 | --- | --- |
 | [Erweiterte Schutzeinstellungen für Excel-Arbeitsblätter](./advanced-protection-settings-for-excel-worksheet/) Sichern Sie Ihre Excel-Daten mit erweiterten Schutzeinstellungen mithilfe von Aspose.Cells für .NET! Lernen Sie in diesem umfassenden Tutorial Schritt für Schritt, Steuerelemente zu implementieren. |  
 | [Zelle im Excel-Arbeitsblatt sperren](./lock-cell-in-excel-worksheet/) | Erfahren Sie, wie Sie Zellen in Excel-Arbeitsblättern mit Aspose.Cells für .NET sperren. Einfache Schritt-für-Schritt-Anleitung für sicheres Datenmanagement. |  
 | [Geben Sie den Autor an, während Sie die Excel-Arbeitsmappe schreibschützen](./specify-author-while-write-protecting-excel-workbook/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie Ihre Excel-Arbeitsmappe schreibschützen, während Sie mit Aspose.Cells für .NET einen Autor angeben. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

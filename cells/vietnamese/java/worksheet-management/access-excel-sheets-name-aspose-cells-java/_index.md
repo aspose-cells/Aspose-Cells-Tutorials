@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Truy cập hiệu quả vào các trang tính Excel theo tên bằng cách sử dụng Aspose.Cells trong Java
 
 ## Giới thiệu
@@ -151,11 +144,3 @@ Thử nghiệm các thao tác bảng tính khác nhau để nâng cao ứng dụ
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái khám phá những tài nguyên này khi bạn tiếp tục hành trình với Aspose.Cells và Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

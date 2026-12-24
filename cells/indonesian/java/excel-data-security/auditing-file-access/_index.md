@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audit Akses File
-
 
 ## Pengantar Audit Akses File
 
@@ -135,11 +128,3 @@ Anda dapat menerapkan logika penyaringan di `FileAccessLogger` kelas. Tambahkan 
 ### Tindakan apa lagi yang dapat saya catat selain membuka dan menyimpan file?
 
 Anda dapat memperpanjang `ExcelFileManager` kelas untuk mencatat tindakan lain seperti mengedit, menghapus, atau berbagi berkas, bergantung pada persyaratan aplikasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

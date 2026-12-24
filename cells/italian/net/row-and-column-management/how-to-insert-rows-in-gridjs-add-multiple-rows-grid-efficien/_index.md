@@ -25,10 +25,6 @@ title: Come inserire righe in GridJs – Aggiungi più righe alla griglia in mod
 url: /it/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come inserire righe in GridJs – Aggiungere più righe alla griglia in modo efficiente
 
 Ti sei mai chiesto **come inserire righe** in una tabella GridJs enorme senza bloccare l'interfaccia? Forse ti sei imbattuto in un ostacolo cercando di **aggiungere righe** una alla volta e le prestazioni sono crollate. La buona notizia è che GridJs offre un'API batch che ti permette di **add multiple rows grid** in un'unica chiamata, mantenendo tutto reattivo anche quando lavori con milioni di voci.
@@ -255,8 +251,3 @@ Abbiamo coperto **how to insert rows** in GridJs usando l'API batch, dimostrato 
 Successivamente, potresti voler esplorare **how to delete rows**, implementare **undo/redo** per modifiche batch, o integrare GridJs con un servizio back‑end che trasmette dati su richiesta. Tutti questi argomenti si basano direttamente sui concetti appena appresi.
 
 Sentiti libero di sperimentare—cambia la dimensione del batch, prova a inserire all'inizio della griglia, o combina più batch in un'unica transazione. Più giochi, più ti sentirai a tuo agio con grandi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

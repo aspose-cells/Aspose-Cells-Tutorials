@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Pivot Tablosunun Biçim Seçeneklerini Ayarlama
 
 ## giriiş
@@ -112,11 +106,3 @@ Evet, Aspose.Cells Pivot Tablolar oluşturmanıza, değiştirmenize ve yönetmen
 Aspose.Cells ücretli bir kütüphanedir ancak ücretsiz deneme sürümü mevcuttur.
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Şuna bir göz atın: [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

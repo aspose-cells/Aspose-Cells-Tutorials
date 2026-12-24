@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-filmanipulation med Aspose.Cells .NET: Rad- och kolumngruppering
 
 ## Introduktion
@@ -194,11 +187,3 @@ Genom att bemästra rad- och kolumngruppering i Aspose.Cells kan du avsevärt f�
 - **Stöd**Gå med i Aspose community forum för hjälp.
 
 Redo att ta dina kunskaper inom Excel-filhantering till nästa nivå? Börja implementera dessa kraftfulla funktioner med Aspose.Cells idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

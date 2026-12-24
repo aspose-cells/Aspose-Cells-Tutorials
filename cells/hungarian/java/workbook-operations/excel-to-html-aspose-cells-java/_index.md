@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása HTML-be Aspose.Cells Java használatával: lépésről lépésre útmutató
 
 Az Excel-táblázatok elengedhetetlenek az adatelemzéshez, de az információk megosztásához gyakran szükség van azok konvertálására egy könnyebben hozzáférhető formátumba, például HTML-be. Ez az útmutató bemutatja, hogyan használhatod az Aspose.Cells for Java-t egy Excel-fájl HTML-be konvertálásához, miközben megőrized a megjelenítési minőséget.
@@ -137,11 +130,3 @@ Készen állsz a saját táblázataid konvertálására? Kezdd azzal, hogy integ
 - **Letöltés**: [Aspose.Cells kiadások](https://releases.aspose.com/cells/java/)
 - **Vásárlás és licencelés**: [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Aspose.Cells ingyenes kiadás](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

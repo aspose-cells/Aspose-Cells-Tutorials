@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Checkbox in Excel using Aspose.Cells for Java: A Comprehensive Guide
 
 ## Introduction
@@ -228,11 +221,3 @@ We encourage you to implement these solutions in your projects. Happy coding!
 
 **Q4: How do I manage checkboxes in shared workbooks?**
 - Ensure proper permissions and consider locking specific cells to prevent unintended changes when using checkboxes in shared environments.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

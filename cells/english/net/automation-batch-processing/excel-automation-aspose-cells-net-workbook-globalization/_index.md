@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Automation with Aspose.Cells .NET: Master Workbook Operations & Globalization
 
 ## Introduction
@@ -191,12 +184,3 @@ Next steps could include integrating these automation tasks into larger workflow
 - Support: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to explore these resources and reach out for support if needed. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 18
 url: /net/creating-and-configuring-pivot-tables/setting-auto-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Auto Format of Pivot Table Programmatically in .NET
 
 ## Introduction
@@ -99,11 +93,3 @@ Absolutely! You can start with a free trial version available [here](https://rel
 Ensure that the pivot table is correctly referenced and the auto-format type exists—otherwise, it might fall back to default settings.
 ### Can I automate this process with scheduled tasks?
 Yes! By incorporating this code into a scheduled task, you can automate report generation and formatting regularly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

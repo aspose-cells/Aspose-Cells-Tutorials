@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel の特定のセルを保護する方法
 
 今日のデータドリブンな世界では、Excelファイル内の機密情報を保護することが不可欠です。財務記録や個人データを管理する場合でも、特定のセルを不正な変更から保護することで機密性を確保できます。このチュートリアルでは、Aspose.Cells for .NETを使用してワークシート内の特定のセルを効果的に保護する方法を説明します。
@@ -170,12 +163,3 @@ A: はい、パフォーマンスを重視して設計されており、適切�
 - **サポート**： [コミュニティフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドが、Excelファイルに堅牢なデータ保護を実装するお役に立てば幸いです。ぜひお試しいただき、Aspose.Cells for .NETの可能性を存分にご体験ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

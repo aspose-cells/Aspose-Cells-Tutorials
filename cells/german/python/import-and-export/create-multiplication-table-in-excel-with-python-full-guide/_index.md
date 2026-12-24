@@ -32,10 +32,6 @@ title: Multiplikationstabelle in Excel mit Python erstellen – Vollständige An
 url: /de/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Multiplikationstabelle in Excel mit Python erstellen – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, wie man **create multiplication table** in Excel erstellt, ohne jede Zelle manuell einzugeben? Sie sind nicht allein. In vielen Reporting‑Szenarien benötigen Sie ein schnelles 5×5‑Raster (oder größer) von Produkten, und das von Hand zu erledigen ist Zeitverschwendung.  
@@ -204,8 +200,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel-Arbeitsmappen mit Aspose.Cells .NET erstellt und konfiguriert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET Tutorial: Wie man Excel‑Arbeitsmappen einfach erstellt und ändert](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [Wie man benannte Bereiche in Excel mit Aspose.Cells .NET erstellt und gestaltet | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

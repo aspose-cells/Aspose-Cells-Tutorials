@@ -22,10 +22,6 @@ title: How to Create Workbook with Smart Markers – Aspose.Cells Guide
 url: /net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Workbook with Smart Markers – Aspose.Cells Guide
 
 Ever wondered **how to create workbook** that automatically fills data from a JSON source? You’re not the only one—developers constantly ask how to add markers that pull values from arrays, especially when working with Aspose.Cells. The good news? It’s pretty straightforward once you grasp the smart‑marker concept. In this tutorial we’ll walk through creating a workbook, adding markers, using a JSON array, and configuring smart markers in Aspose.Cells so you can generate Excel files on the fly.
@@ -202,8 +198,3 @@ We’ve walked through **how to create workbook** from scratch, **how to add mar
 Give the code a spin, tweak the JSON, and experiment with additional markers. When you master these building blocks, generating sophisticated Excel reports becomes a piece of cake. Got questions or want to share a cool use‑case? Drop a comment below—happy coding! 
 
 ![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

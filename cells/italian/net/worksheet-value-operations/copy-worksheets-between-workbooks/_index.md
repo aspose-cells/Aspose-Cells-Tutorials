@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia fogli di lavoro tra due cartelle di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -92,11 +86,3 @@ Sì, è possibile copiare un foglio di lavoro in una cartella di lavoro esistent
 Certo! Dopo aver copiato, usa `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` per rinominare il foglio di lavoro.
 ### Ho bisogno di una licenza per utilizzare Aspose.Cells?  
 Puoi provare Aspose.Cells con un [licenza temporanea gratuita](https://purchase.aspose.com/temporary-license/) oppure acquistare una licenza completa per un accesso illimitato.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να φορτώσετε Markdown και να το μετατρέψ
 url: /el/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Φορτώσετε Markdown και να το Μετατρέψετε σε Excel – Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να φορτώσετε markdown** και άμεσα να αποκτήσετε ένα αρχείο Excel; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να μετατρέψουν τεκμηρίωση, αναφορές ή ακόμη και απλές σημειώσεις γραμμένες σε Markdown σε ένα υπολογιστικό φύλλο που οι επιχειρησιακοί χρήστες μπορούν να επεξεργαστούν.  
@@ -241,8 +237,3 @@ foreach (Cell cell in wb.Worksheets[0].Cells)
 Μη διστάσετε να πειραματιστείτε, να μοιραστείτε τα ευρήματά σας ή να θέσετε ερωτήσεις στα σχόλια. Καλή προγραμματιστική και απολαύστε τη μετατροπή του markdown σας σε ισχυρά υπολογιστικά φύλλα!  
 
 ![Diagram showing how a markdown file flows through MarkdownLoadOptions into a Workbook and finally an Excel file – illustrating how to load markdown and convert it to Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

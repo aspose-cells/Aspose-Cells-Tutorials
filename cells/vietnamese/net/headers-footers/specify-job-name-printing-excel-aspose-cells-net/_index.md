@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chỉ định tên công việc khi in tệp Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -167,11 +160,3 @@ A5: Cân nhắc việc đọc và in theo từng phần hoặc sử dụng cấu
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách thành thạo các kỹ thuật này, bạn sẽ được trang bị tốt để xử lý các tác vụ in ấn phức tạp trong các ứng dụng .NET của mình bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Dynamische array maken in Excel met Python – Stapsgewijze handleiding
 url: /nl/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische Array maken in Excel met Python – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **dynamic array**‑formules in Excel kunt maken zonder je Python‑script te verlaten? Je bent niet de enige. Of je nu een maandelijkse rapport automatiseert of een lichtgewicht data‑engine bouwt, het kunnen invoegen van een `SEQUENCE`‑formule in een werkmap, opnieuw berekenen, en het spill‑bereik terughalen naar Python is een game‑changer.
@@ -215,8 +211,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Gegevens verwerken met Array‑functie in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Dynamische lijndiagrammen maken in Excel met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Dynamische Excel‑grafieken maken met Aspose.Cells Java: Een uitgebreide gids voor ontwikkelaars](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

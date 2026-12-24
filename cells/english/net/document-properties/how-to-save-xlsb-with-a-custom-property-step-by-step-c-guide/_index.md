@@ -23,10 +23,6 @@ title: How to Save XLSB with a Custom Property – Step‑by‑Step C# Guide
 url: /net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save XLSB with a Custom Property – Complete C# Tutorial
 
 Ever wondered **how to save XLSB** after you’ve attached a piece of metadata to the sheet? Maybe you’re building a finance dashboard and need to tag each worksheet with its department, or you simply want to embed extra information that isn’t part of the cell data. In short, you need to **open an XLSB file**, **create a custom property**, and then **save the workbook** without breaking the binary format.
@@ -238,11 +234,4 @@ Ready for the next challenge? Try enumerating all existing custom properties, or
 
 If you found this tutorial helpful, give it a thumbs‑up, share it with teammates, or drop a comment below with your own use‑case. Happy coding, and may your spreadsheets always be well‑annotated!  
 
-
-
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

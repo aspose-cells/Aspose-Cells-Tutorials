@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิวงกลม
 
 ## การแนะนำ
@@ -205,11 +199,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 
 ### ฉันสามารถสร้างแผนภูมิหลาย ๆ รายการแบบอัตโนมัติในสมุดงานเดียวได้หรือไม่
 ใช่ คุณสามารถสร้างและปรับแต่งแผนภูมิได้มากเท่าที่ต้องการภายในไฟล์ Excel เดียว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

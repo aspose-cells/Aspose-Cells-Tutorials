@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spalte automatisch anpassen in Aspose.Cells .NET
 
 ## Einführung
@@ -100,11 +94,3 @@ Aspose.Cells ist eine kostenpflichtige Bibliothek, bietet jedoch eine kostenlose
 Eine ausführliche Dokumentation und Beispiele finden Sie auf der [Aspose.Cells-Dokumentationsseite](https://reference.aspose.com/cells/net/).
 ### Wie erhalte ich Support für Aspose.Cells?  
 Wenn Sie Fragen haben oder Hilfe benötigen, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

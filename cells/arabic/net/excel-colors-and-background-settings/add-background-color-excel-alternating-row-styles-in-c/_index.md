@@ -23,10 +23,6 @@ title: إضافة لون خلفية في إكسل – أنماط الصفوف ا
 url: /ar/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة لون خلفية إكسل – أنماط الصفوف المتناوبة في C#
 
 هل احتجت يومًا إلى **إضافة لون خلفية إكسل** للصفوف لكنك لم تكن متأكدًا من كيفية القيام بذلك دون كتابة آلاف الأسطر المتشابكة من الشيفرة؟ لست وحدك—معظم المطورين يواجهون هذه المشكلة عندما يحاولون أول مرة جعل جداول البيانات تبدو أكثر من مجرد تجميع خام للبيانات.  
@@ -271,8 +267,3 @@ class Program
 ```
 
 شغّل البرنامج، افتح `Report.xlsx`، وسترى الخلفية المتناوبة بالضبط كما هو موضح.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

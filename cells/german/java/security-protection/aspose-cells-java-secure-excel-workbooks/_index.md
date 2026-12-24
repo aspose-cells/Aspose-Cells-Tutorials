@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sichern Sie Excel-Arbeitsmappen mit Aspose.Cells für Java: Kennwortschutz und Verschlüsselung
 
 ## Einführung
@@ -157,11 +150,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Ihre Excel-Arbeitsmappen mit Aspos
    - Stellen Sie sicher, dass alle Pfade korrekt angegeben sind und Sie über Schreibberechtigungen für Ihr Ausgabeverzeichnis verfügen.
 5. **Ist Aspose.Cells mit verschiedenen Versionen von Excel-Dateien kompatibel?**
    - Ja, Aspose.Cells unterstützt eine breite Palette von Excel-Dateiformaten, einschließlich älterer Versionen wie `.xls` und neuere wie `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

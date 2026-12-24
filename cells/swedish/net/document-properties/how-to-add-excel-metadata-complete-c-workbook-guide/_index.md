@@ -44,10 +44,6 @@ title: Hur man lägger till Excel-metadata – Komplett guide för C#‑arbetsbo
 url: /sv/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så lägger du till Excel‑metadata – Komplett C# Workbook‑guide
 
 Har du någonsin funderat **hur man lägger till Excel‑metadata** i en fil utan att öppna kalkylbladet manuellt? Du är inte ensam som kliar sig i huvudet över detta. I många affärsappar behöver du märka en arbetsbok med saker som ett projekt‑ID, ägarnamn eller versionsnummer, och att göra det programatiskt sparar timmar av repetitivt arbete.
@@ -222,17 +218,10 @@ Lycka till med kodandet, och må dina kalkylblad alltid bära rätt metadata!
 
 ![Screenshot showing Excel file properties with custom metadata – how to add excel metadata](/images/excel-metadata-screenshot.png "hur man lägger till excel‑metadata")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

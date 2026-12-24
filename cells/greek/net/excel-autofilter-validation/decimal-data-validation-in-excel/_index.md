@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση Δεκαδικών Δεδομένων στο Excel
 
 ## Εισαγωγή
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Σκεφτείτε ένα βιβλίο εργασίας ως έναν κενό καμβά για τα δεδομένα σας. Σε αυτό το σημείο, δεν έχει περιεχόμενο αλλά είναι έτοιμο για ζωγραφική.
 
 ## Βήμα 4: Δημιουργία και πρόσβαση στο φύλλο εργασίας
-
 
 Τώρα, ας δημιουργήσουμε ένα φύλλο εργασίας και ας αποκτήσουμε πρόσβαση στο πρώτο φύλλο του βιβλίου εργασίας:
 
@@ -218,11 +211,3 @@ workbook.Save(dataDir + "output.out.xls");
 
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να εξερευνήσετε την εκτενή τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

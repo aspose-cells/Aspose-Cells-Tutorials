@@ -50,10 +50,6 @@ title: Xóa các hàng trong bảng tính bằng Java – Hướng dẫn toàn d
 url: /vi/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa các hàng trong worksheet – Hướng dẫn Java đầy đủ
 
 Bạn đã bao giờ cần **delete rows in worksheet** nhưng gặp khó khăn vì tiêu đề bảng không cho phép di chuyển? Bạn không phải là người duy nhất. Trong nhiều kịch bản tự động hóa Excel, hàng đầu tiên thuộc về một bảng có cấu trúc, và một lời gọi `deleteRows` đơn giản sẽ ném ra ngoại lệ hoặc chỉ để lại tiêu đề không bị xóa.  
@@ -275,8 +271,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

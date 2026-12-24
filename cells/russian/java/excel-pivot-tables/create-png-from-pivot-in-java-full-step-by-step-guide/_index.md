@@ -46,10 +46,6 @@ title: Создание PNG из Pivot в Java – Полное пошагов�
 url: /ru/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PNG из сводной таблицы в Java – Полное пошаговое руководство
 
 Когда‑нибудь задумывались, как **создать PNG из сводной таблицы** без ручного открытия Excel? Возможно, вам нужно встроить диаграмму сводной таблицы в отчёт, или вы создаёте панель мониторинга, которая получает живые данные из файла .xlsx. Хорошая новость – не придётся возиться с COM‑объектами или скриншотами – Java справится с этим чисто.
@@ -213,8 +209,3 @@ Aspose предоставляет тонкую настройку выходно
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Customize Pivot Table Globalization & PDF Export in Java with Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

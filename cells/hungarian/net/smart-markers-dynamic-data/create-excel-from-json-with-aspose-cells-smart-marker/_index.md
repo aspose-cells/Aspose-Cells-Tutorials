@@ -78,10 +78,6 @@ title: Excel létrehozása JSON‑ból az Aspose.Cells Smart Marker segítségé
 url: /hu/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel létrehozása JSON-ból az Aspose.Cells Smart Marker segítségével
 
 Ha **Excel-t kell létrehozni JSON-ból**, ez a bemutató egy teljes, termelésre kész megoldást mutat be. Megmutatjuk, hogyan **töltsünk fel egy Excel sablont**, konfiguráljuk a **dinamikus munkalap elnevezést**, és **generáljunk több munkalapot** automatikusan az **Aspose.Cells Smart Marker** motorral.
@@ -284,8 +280,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markerek használatával](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Excel feltöltése adatokkal Aspose.Cells és Smart Markerek segítségével](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Excel munkafüzetek létrehozása és egyesítése Aspose.Cells for Java használatával | Teljes útmutató](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

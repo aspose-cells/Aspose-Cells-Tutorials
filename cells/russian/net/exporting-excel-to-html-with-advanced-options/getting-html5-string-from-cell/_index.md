@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получение строки HTML5 из ячейки в Excel программным способом
 
 ## Введение
@@ -92,11 +86,3 @@ Aspose.Cells поддерживает несколько языков прогр
 Aspose.Cells оптимизирован для повышения производительности и может эффективно обрабатывать большие электронные таблицы, что делает его пригодным для приложений корпоративного уровня.
 ### Где я могу найти больше примеров использования Aspose.Cells?  
 Вы можете обратиться к полному тексту [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения дополнительных примеров и подробных руководств.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

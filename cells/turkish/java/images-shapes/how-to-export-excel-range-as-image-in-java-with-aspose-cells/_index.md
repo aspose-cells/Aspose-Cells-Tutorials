@@ -55,10 +55,6 @@ title: Java'da Aspose.Cells kullanarak Excel aralığını resim olarak nasıl d
 url: /tr/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Aspose.Cells kullanarak Excel aralığını resim olarak dışa aktarma
 
 Eğer **Excel aralığını resim olarak dışa aktarmanız** gerekiyorsa, bu öğretici Aspose.Cells kütüphanesini kullanarak eksiksiz bir Java çözümünü adım adım gösterir. Ayrıca **seçili hücreleri resim olarak dışa aktarma** ve **Excel çalışma sayfasını resim olarak kaydetme** konularını da öğreneceksiniz.
@@ -249,17 +245,10 @@ Artık Java’da **Excel aralığını resim olarak dışa aktarma**, **seçili 
 
 Farklı görüntü formatlarını (`ImageFormat.JPEG`, `ImageFormat.BMP`) ve DPI ayarlarını projenizin görsel gereksinimlerine göre deneyin. İyi kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

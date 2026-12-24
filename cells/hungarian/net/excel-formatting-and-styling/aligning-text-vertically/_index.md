@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg függőleges igazítása az Excel cellákban
 
 ## Bevezetés
@@ -120,11 +114,3 @@ A dokumentáció megtalálható a következő címen: [ezt a linket](https://ref
 Abszolút! Az Aspose.Cells különféle .NET alkalmazásokban használható, beleértve a webes alkalmazásokat, asztali alkalmazásokat és szolgáltatásokat.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?  
 Ha kérdése van, vagy segítségre van szüksége, forduljon az Aspose támogatási fórumhoz [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

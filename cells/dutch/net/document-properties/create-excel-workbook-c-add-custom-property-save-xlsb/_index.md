@@ -23,10 +23,6 @@ title: Excel-werkmap maken in C# – Aangepaste eigenschap toevoegen en XLSB ops
 url: /nl/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap C# – Voeg aangepaste eigenschap toe & sla op als XLSB
 
 Moet je **een Excel-werkmap C#** maken en wat aangepaste metadata insluiten? In deze gids lopen we door het toevoegen van een aangepaste eigenschap, **het opslaan van de werkmap als XLSB**, en later **het ophalen van de waarde van de aangepaste eigenschap**—alles met beknopte, kant‑klaar code.  
@@ -198,8 +194,3 @@ Je weet nu hoe je **een Excel-werkmap C#** maakt, een aangepaste eigenschap insl
 Voel je vrij om het voorbeeld aan te passen, de numerieke ID te vervangen door een GUID, of te experimenteren met verschillende bestandsformaten. De API is eenvoudig; de echte kracht komt voort uit hoe je de verborgen metadata gebruikt in je bedrijfslogica.
 
 Veel plezier met coderen! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

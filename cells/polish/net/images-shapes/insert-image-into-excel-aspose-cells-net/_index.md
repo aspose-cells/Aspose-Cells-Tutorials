@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wstawiać obrazy do programu Excel za pomocą Aspose.Cells dla .NET
 
 W dzisiejszym świecie opartym na danych, wzbogacanie raportów i prezentacji obrazami jest powszechną koniecznością. Niezależnie od tego, czy tworzysz raporty sprzedaży, czy plany projektów w programie Excel, osadzanie obrazów może znacznie poprawić jakość dokumentów. Ten samouczek przeprowadzi Cię przez proces pobierania obrazu z adresu URL za pomocą języka Java i wstawiania go do skoroszytu programu Excel za pomocą Aspose.Cells dla .NET. Postępując zgodnie z tym przewodnikiem, nauczysz się efektywnie automatyzować dostosowywanie dokumentów.
@@ -164,11 +157,3 @@ A3: Oczywiście, Aspose.Cells umożliwia szczegółowe opcje rozmieszczania, w t
 
 **P4: Co zrobić, jeśli nie uda się pobrać lub wstawić obrazu?**
 A4: Zaimplementuj mechanizmy obsługi błędów w swoim kodzie. Sprawdź łączność sieciową pod kątem problemów z pobieraniem i sprawdź zgodność formatu obrazu przed wstawieniem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

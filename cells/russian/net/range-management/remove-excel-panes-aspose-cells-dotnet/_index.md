@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить панели в Excel с помощью Aspose.Cells для .NET (руководство по C#)
 
 ## Введение
@@ -173,12 +166,3 @@ book.Save(dataDir + "output.xls");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Используя возможности Aspose.Cells для .NET, вы можете поднять обработку файлов Excel на новый уровень. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

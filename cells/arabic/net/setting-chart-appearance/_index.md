@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد مظهر الرسم البياني
 
 ## مقدمة
@@ -52,11 +46,3 @@
 تعرف على كيفية تعيين العناوين والمحاور في المخططات باستخدام Aspose.Cells لـ .NET باستخدام هذا الدليل خطوة بخطوة، والذي يتضمن أمثلة التعليمات البرمجية والنصائح.
 ### [كيفية الحفاظ على المخططات – الحفاظ على تنسيق المخطط في PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 تعلم كيفية الحفاظ على تنسيق المخططات عند نقلها إلى عروض PowerPoint باستخدام C# و Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

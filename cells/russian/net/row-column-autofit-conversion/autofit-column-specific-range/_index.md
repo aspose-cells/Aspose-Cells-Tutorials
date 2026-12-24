@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматический подбор столбца в определенном диапазоне Aspose.Cells .NET
 
 ## Введение
@@ -105,12 +99,3 @@ Aspose.Cells для .NET — мощная библиотека, предназн
 Рекомендуется заключать код в блоки try-catch для обработки любых исключений, которые могут возникнуть при работе с файловыми потоками или операциями Excel.
 ### Куда я могу обратиться за помощью, если у меня возникнут проблемы?
 Aspose имеет обширный форум поддержки. Вы можете посетить его для устранения неполадок и запросов [здесь](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

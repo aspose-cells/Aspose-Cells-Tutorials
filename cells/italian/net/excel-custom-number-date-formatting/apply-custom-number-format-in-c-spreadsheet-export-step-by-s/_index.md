@@ -25,10 +25,6 @@ title: Applicare un formato numerico personalizzato nell'esportazione di fogli d
 url: /it/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica un formato numerico personalizzato in C# per l'esportazione di fogli di calcolo – Tutorial completo
 
 Hai mai dovuto **applicare un formato numerico personalizzato** a una cella e poi estrarre quella stringa formattata da un foglio di calcolo? Non sei il solo. Molti sviluppatori si trovano in difficoltà quando scoprono che viene restituito il valore grezzo invece della stringa formattata, bella da vedere e sensibile alla localizzazione, che si aspettavano. In questa guida ti mostreremo esattamente come formattare i numeri nelle celle di un foglio di calcolo e come esportare il valore della cella come stringa formattata usando una popolare libreria C# per fogli di calcolo.
@@ -209,8 +205,3 @@ Ora sai come **applicare un formato numerico personalizzato** a una cella di un 
 Pronto per la prossima sfida? Prova a combinare questa tecnica con **how to format numeric cell** per date, simboli di valuta o formattazione condizionale. Oppure esplora l'esportazione di più celle come CSV mantenendo il formato personalizzato di ciascuna. Il cielo è il limite, e con queste basi hai una solida fondazione.
 
 Buon coding, e non dimenticare di sperimentare—a volte le migliori soluzioni emergono quando si aggiusta un po' la stringa di formato!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

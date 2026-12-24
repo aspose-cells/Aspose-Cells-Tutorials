@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀의 합집합 범위 만들기
 
 ## 소개
@@ -88,11 +82,3 @@ Excel의 합집합 범위를 사용하면 인접하지 않은 셀 범위를 결�
 네! Aspose.Cells는 Java, Python 등 여러 언어로 제공됩니다. Aspose 설명서에서 원하는 언어에 대한 지원을 확인하실 수 있습니다.
 ### Aspose.Cells에 대한 임시 라이센스를 얻을 수 있는 방법이 있나요?
 네, 얻을 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 평가 목적으로.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

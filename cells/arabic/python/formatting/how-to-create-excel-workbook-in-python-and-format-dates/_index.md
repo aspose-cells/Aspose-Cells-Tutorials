@@ -50,10 +50,6 @@ title: كيفية إنشاء مصنف إكسل في بايثون وتنسيق ا
 url: /ar/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel في Python وتنسيق التواريخ
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel Python** وتطبيق إشارات بصرية بناءً على التواريخ، يوضح لك هذا الدليل الخطوات الدقيقة. ستتعرف على كيفية إدراج تواريخ في خلايا Excel، تنسيق تلك الخلايا بـ `mm/dd/yyyy`، تلوين الخلايا بناءً على التاريخ، وأخيرًا **حفظ المصنف بصيغة XLSX**.
@@ -230,8 +226,3 @@ def apply_yesterday_highlight(worksheet, address_range):
 - [Create Excel Workbook Python with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel कार्यपुस्तिकाओं को कैसे सुरक्षित करें: एक व्यापक गाइड
 Aspose.Cells for .NET का उपयोग करके आसानी से साझा की गई Excel कार्यपुस्तिकाओं को सुरक्षित करने की शक्ति अनलॉक करें। इस गाइड में, आप सीखेंगे कि कार्यपुस्तिकाओं को कैसे सुरक्षित और असुरक्षित किया जाए, गुणों का प्रबंधन कैसे किया जाए और प्रदर्शन को कैसे अनुकूलित किया जाए।
 
@@ -148,11 +141,3 @@ wb.Save(outputDir + "/WorkbookProperties.xlsx");
 - **डाउनलोड करना:** .NET के लिए Aspose.Cells के नवीनतम रिलीज़ तक पहुँचें [यहाँ](https://releases.aspose.com/cells/net/).
 - **क्रय लाइसेंस:** बिना किसी सीमा के सभी सुविधाओं को अनलॉक करने के लिए पूर्ण लाइसेंस खरीदें।
 - **मुफ्त परीक्षण:** Aspose.Cells क्षमताओं का मूल्यांकन करने के लिए निःशुल्क परीक्षण से शुरुआत करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

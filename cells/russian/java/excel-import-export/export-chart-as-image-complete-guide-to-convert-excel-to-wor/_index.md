@@ -55,10 +55,6 @@ title: Экспорт диаграммы как изображения – По�
 url: /ru/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт диаграммы как изображения – Полное руководство по конвертации Excel в Word
 
 Когда‑нибудь задавались вопросом, как экспортировать диаграмму как изображение из книги Excel и сразу вставить её в документ Word? Вы не одиноки — разработчики постоянно спрашивают: «Как экспортировать диаграмму из XLSX и встроить её в DOCX без потери качества?»
@@ -244,8 +240,3 @@ saveOptions.setImageOrPrintOptions(imgOptions);
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step‑by‑Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

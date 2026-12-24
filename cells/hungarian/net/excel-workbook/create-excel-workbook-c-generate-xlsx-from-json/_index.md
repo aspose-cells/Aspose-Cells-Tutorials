@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása C#‑ban – XLSX generálása JSON‑bó
 url: /hu/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – XLSX generálása JSON‑ból
 
 Valaha szükséged volt **excel workbook c#** létrehozására egy JSON payloadből, és azon tűnődtél, miért érződik a folyamat nehézkesnek? Nem vagy egyedül. Ebben az útmutatóban egy tiszta, vég‑től‑végig megoldást mutatunk be, amely **generates excel from json** és lehetővé teszi a **save workbook as xlsx** néhány kódsorral.
@@ -209,8 +205,3 @@ Most már tudod, hogyan **create excel workbook c#**, hogyan tápláld JSON‑na
 Következő lépésként próbálj meg hozzáadni egy fejlécsort, cellastílusokat alkalmazni, vagy betölteni egy előre megtervezett sablont, hogy a kimenet kifinomult legyen. Érdemes lehet több munkalap exportálását is kipróbálni úgy, hogy egy JSON objektumot adsz meg, amely minden laphoz tartalmaz tömböt – tökéletes a **convert json to spreadsheet** feladatokhoz, amelyek master‑detail kapcsolatokat tartalmaznak.
 
 Nyugodtan módosítsd a kódot, kísérletezz nagyobb adathalmazokkal, és oszd meg az eredményeidet. Jó kódolást, és élvezd a JSON‑ból szép Excel munkafüzetek készítését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

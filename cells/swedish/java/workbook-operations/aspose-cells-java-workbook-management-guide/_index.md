@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra arbetsbokshantering i Aspose.Cells för Java
 ## Introduktion
 Vill du effektivt hantera versioner och format av Excel-arbetsböcker i dina Java-applikationer? Den här guiden ger dig möjlighet att hämta versionsinformation, konfigurera strikt Open XML-efterlevnad och lägga till data sömlöst med hjälp av det kraftfulla Aspose.Cells-biblioteket. Oavsett om du är en erfaren utvecklare eller nybörjare på Java-baserade Excel-manipulationer, kommer den här handledningen att utrusta dig med grundläggande färdigheter för effektiv dokumenthantering.
@@ -172,12 +165,3 @@ A5: Besök den officiella dokumentationen på [Aspose-dokumentation](https://ref
 ## Resurser
 - **Dokumentation**Utforska omfattande guider och API-referenser på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
 - **Ladda ner**Få åtkomst till den senaste versionen av Aspose.Cells för Java från [Nedladdningssida](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

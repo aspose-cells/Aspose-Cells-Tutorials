@@ -31,10 +31,6 @@ title: 'Excel REDUCE Function Example: Compute Factorial with Python'
 url: /python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE Function Example: Compute Factorial with Python
 
 Ever wondered how to get a clean **Excel REDUCE function example** without wrestling with VBA macros? You’re not alone. In this guide we’ll walk through using the REDUCE function together with the SEQUENCE function to calculate a factorial—all from a Python script that talks to an Excel workbook.
@@ -152,17 +148,10 @@ Feel free to copy the code, tweak the `A1` value, or embed the snippet into a la
 
 Got questions or want to share your own variations? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

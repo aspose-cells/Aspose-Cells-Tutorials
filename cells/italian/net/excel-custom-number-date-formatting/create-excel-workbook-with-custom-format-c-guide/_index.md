@@ -79,10 +79,6 @@ title: Crea cartella di lavoro Excel con formato personalizzato – Guida C#
 url: /it/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Excel Workbook con Formato Personalizzato – Guida C#
 
 Ti è mai capitato di **create excel workbook** da zero, inserire un numero in una cella e poi inviare quel file come CSV? Non sei l'unico. In molte pipeline di reporting lo scopo di generare un file Excel è consegnarlo a un altro sistema che comprende solo CSV, e ottenere la formattazione corretta può essere un problema.  
@@ -224,8 +220,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Crea e Salva Excel Workbook Aspose Cells .NET](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Crea e Salva Excel Workbook PDF Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Automazione Excel: Crea Workbook e Aggiungi Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

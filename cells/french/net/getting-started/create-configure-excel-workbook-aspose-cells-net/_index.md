@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer et configurer un classeur Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -158,12 +151,3 @@ Vous avez appris à créer et configurer un classeur Excel avec Aspose.Cells dan
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Commencez à implémenter ces solutions dans vos projets et exploitez Aspose.Cells pour .NET pour rationaliser vos tâches de gestion de fichiers Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

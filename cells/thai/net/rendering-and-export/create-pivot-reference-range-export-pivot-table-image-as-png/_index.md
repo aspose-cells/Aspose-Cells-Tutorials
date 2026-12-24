@@ -22,10 +22,6 @@ title: สร้างช่วงอ้างอิงพีโivot – ส่�
 url: /th/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างช่วงอ้างอิง Pivot – ส่งออกภาพ Pivot Table เป็น PNG
 
 ต้องการ **สร้างช่วงอ้างอิง Pivot** ในไฟล์ Excel ด้วย C# หรือไม่? คุณยังสามารถ **ส่งออกภาพ Pivot Table** และ **บันทึกช่วงของ Excel เป็น png** ได้ด้วยเพียงไม่กี่บรรทัดของโค้ด ตามประสบการณ์ของผม การแปลง Pivot ที่ทำงานอยู่ให้เป็นภาพคงที่เป็นวิธีที่สะดวกในการฝังการวิเคราะห์ลงในรายงาน, อีเมล หรือแดชบอร์ดโดยไม่ต้องดึงไฟล์ workbook ทั้งหมดมาด้วย
@@ -228,8 +224,3 @@ doc.Save("YOUR_DIRECTORY/report.docx");
 จากจุดนี้คุณสามารถสำรวจการส่งออกเป็นชุด, รูปแบบภาพอื่น ๆ (SVG, JPEG) หรือแม้แต่ฝัง PNG ลงใน PDF หรือ Word ได้ ไม่จำกัดอะไรเมื่อคุณมี Pivot เป็นกราฟิกคงที่
 
 มีคำถามหรือกรณีที่ซับซ้อน? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 'Excel sang PPTX: Hướng dẫn Java toàn diện để xuất các hìn
 url: /vi/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Hướng Dẫn Java Đầy Đủ Để Xuất Hình Dạng Có Thể Chỉnh Sửa
 
 Bạn có bao giờ tự hỏi làm thế nào để **excel to pptx** mà không mất khả năng chỉnh sửa các hộp văn bản sau này? Có thể bạn đã tạo một workbook báo cáo trong Excel, thêm một vài biểu đồ, và bây giờ bạn cần những hình ảnh đó trong một bản trình chiếu PowerPoint mà nhóm của bạn có thể chỉnh sửa nhanh chóng. Tin tốt là gì? Bạn có thể thực hiện điều này một cách lập trình bằng Aspose Cells và Aspose Slides, và bạn sẽ giữ được các hộp văn bản có thể chỉnh sửa, chuyển đổi biểu đồ thành hình dạng, và thậm chí nhúng hình ảnh pptx trong quá trình.
@@ -219,17 +215,10 @@ From here you might explore:
 
 Feel free to experiment, break things, and then bring them back together— that’s how you truly own the **excel to pptx** process. Got questions or want to share a cool variation? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step‑By‑Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

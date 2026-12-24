@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja formuł programu Excel za pomocą propagacji formuł w Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -208,11 +201,3 @@ Nie wahaj się eksperymentować i odkrywać rozległe możliwości, jakie oferuj
 ## Sekcja FAQ
 1. **Czym jest formuła propagacyjna w programie Excel?**
    Formuła propagacyjna aktualizuje się automatycznie w miarę dodawania nowych wierszy danych, co gwarantuje stałą dokładność bez konieczności ręcznej interwencji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية الوصول إلى خلية Excel بالاسم باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -167,12 +160,3 @@ Cell cell = worksheet.Cells["C6"];
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 من خلال اتباع هذا الدليل، ستكون مجهزًا بشكل جيد لتنفيذ Aspose.Cells لـ .NET في مشاريعك، مما يعزز كيفية تفاعلك مع ملفات Excel برمجيًا.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

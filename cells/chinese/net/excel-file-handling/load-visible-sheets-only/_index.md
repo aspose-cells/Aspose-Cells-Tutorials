@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 仅从 Excel 文件加载可见工作表
 
 ## 介绍
@@ -111,12 +105,3 @@ Aspose.Cells 用于操作 Excel 文件，无需安装 Microsoft Excel，提供�
 这 [文档](https://reference.aspose.com/cells/net/) 提供有关所有功能的全面信息。
 ### 如何购买 Aspose.Cells？
 您可以轻松地 [购买 Aspose.Cells](https://purchase.aspose.com/buy) 从他们的购买页面。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

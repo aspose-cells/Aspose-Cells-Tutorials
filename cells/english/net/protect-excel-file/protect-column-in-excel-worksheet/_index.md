@@ -7,12 +7,6 @@ weight: 40
 url: /net/protect-excel-file/protect-column-in-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Column In Excel Worksheet
 
 ## Introduction
@@ -181,11 +175,3 @@ If you forget your protection password, you may not be able to access the locked
 
 ### Where can I find more documentation on Aspose.Cells?
 You can find comprehensive documentation on Aspose.Cells for .NET [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

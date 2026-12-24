@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين عرض العمود بالبكسل باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -90,12 +84,3 @@ Console.WriteLine("SetColumnWidthInPixels executed successfully.");
 تم تصميم Aspose.Cells في المقام الأول للغات .NET، ولكنه يحتوي أيضًا على إصدارات لـ Java وAndroid ومنصات أخرى.
 ### هل هناك طريقة لإرجاع التغييرات التي أجريتها؟
 إذا حفظت التغييرات على ملف جديد، فسيبقى الملف الأصلي دون تغيير. احتفظ دائمًا بنسخ احتياطية عند إجراء التعديلات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

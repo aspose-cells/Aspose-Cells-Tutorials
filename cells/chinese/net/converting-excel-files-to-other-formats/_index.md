@@ -7,10 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将Excel文件转换为其他格式
 
 ## 介绍
@@ -134,10 +130,3 @@
 
 ### [在 C# 中将字体嵌入 SVG 并将 Excel 导出为 PowerPoint](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
 本教程演示如何在 C# 使用 Aspose.Cells 将字体嵌入 SVG，并将 Excel 文件导出为 PowerPoint 演示文稿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

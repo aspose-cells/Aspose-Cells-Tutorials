@@ -24,10 +24,6 @@ title: Xóa giao diện lọc trong Excel bằng C# – Loại bỏ nút AutoFil
 url: /vi/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa giao diện bộ lọc trong Excel bằng C# – Loại bỏ nút AutoFilter
 
 Bạn đã bao giờ cần **xóa giao diện bộ lọc** trong một bảng Excel nhưng không chắc dòng mã nào thực sự ẩn mũi tên thả xuống nhỏ đó? Bạn không phải là người duy nhất. Nút bộ lọc có thể gây khó chịu khi bạn gửi báo cáo cho người dùng cuối không bao giờ cần thay đổi chế độ xem.  
@@ -227,8 +223,3 @@ Chạy `dotnet add package EPPlus --version 6.0.8` (hoặc phiên bản mới nh
 ## Kết luận
 
 Chúng tôi vừa cho bạn thấy **cách loại bỏ AutoFilter** và **xóa giao diện bộ lọc** trong một workbook Excel bằng C#. Ba dòng cốt lõi (`AutoFilter = null;`, `ShowHeader = true;`) thực hiện phần lớn công việc, trong khi phần khung bao quanh tạo nên giải pháp
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

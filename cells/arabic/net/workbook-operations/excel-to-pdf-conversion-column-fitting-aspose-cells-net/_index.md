@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحويل Excel إلى PDF: Aspose.Cells .NET لملاءمة الأعمدة بشكل مثالي
 
 ## مقدمة
@@ -143,11 +136,3 @@ book.Save(OutputDir + "/" + pdfFileName, saveOptions);
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية لاستكشاف الميزات [هنا](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:طلب ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى منتديات مجتمع Aspose للحصول على المساعدة والمناقشات على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

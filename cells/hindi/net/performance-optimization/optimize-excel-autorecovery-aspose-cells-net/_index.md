@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ कार्यपुस्तिका ऑटोरिकवरी सेटिंग्स को अनुकूलित करें
 
 ## परिचय
@@ -139,11 +132,3 @@ A5: विजिट करें [Aspose का समर्थन मंच](ht
 - **Aspose.Cells डाउनलोड करें:** नवीनतम संस्करण प्राप्त करें [एस्पोज का रिलीज़ पेज](https://releases.aspose.com/cells/net/).
 - **खरीद और लाइसेंसिंग:** पूर्ण पहुंच के लिए, यहां जाएं [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** निःशुल्क परीक्षण के साथ आरंभ करें या अस्थायी लाइसेंस प्राप्त करें [Aspose का लाइसेंसिंग पृष्ठ](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

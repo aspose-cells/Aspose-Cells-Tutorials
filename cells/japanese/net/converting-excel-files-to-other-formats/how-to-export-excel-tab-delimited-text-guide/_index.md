@@ -22,10 +22,6 @@ title: Excelのエクスポート方法 – タブ区切りテキストガイド
 url: /ja/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のエクスポート方法 – 完全 C# チュートリアル
 
 スプレッドシートの書式を失わずに **Excel のデータをプレーンテキストファイルにエクスポート** したいと思ったことはありませんか？データパイプライン用に TSV（タブ区切り値）がすぐに必要だったり、`.txt` のみを読み取るレガシーシステムにデータを供給したりするケースがあります。どちらにせよ、スプレッドシートからデータを外部に出す際に壁にぶつかる開発者は少なくありません。
@@ -221,8 +217,3 @@ namespace ExcelToTxtDemo
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

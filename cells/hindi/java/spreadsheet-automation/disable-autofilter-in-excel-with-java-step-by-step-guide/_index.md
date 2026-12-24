@@ -46,10 +46,6 @@ title: जावा के साथ एक्सेल में ऑटोफ�
 url: /hi/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ एक्सेल में ऑटोफ़िल्टर को निष्क्रिय करें – चरण‑दर‑चरण गाइड
 
 यदि आपको जावा का उपयोग करके **Excel में autofilter को निष्क्रिय** करना है, तो आप सही जगह पर हैं। चाहे आप वितरण के लिए रिपोर्ट को साफ़ कर रहे हों या सिर्फ अंतिम‑उपयोगकर्ताओं के लिए एक साफ़ UI चाहते हों, फ़िल्टर ड्रॉपडाउन को बंद करना एक छोटा बदलाव है जो बड़ा अंतर लाता है। इस ट्यूटोरियल में हम आपको यह भी दिखाएंगे कि **load excel workbook java** और **remove autofilter from excel table** कैसे किया जाए बिना फ़ाइल में किसी अन्य चीज़ को तोड़े।
@@ -218,8 +214,3 @@ table.setShowAutoFilter(true);
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

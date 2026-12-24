@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกคอลัมน์ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -99,11 +93,3 @@ fstream.Close();
 ข้อมูลในคอลัมน์ทางด้านขวาจะเลื่อนไปหนึ่งคอลัมน์ โดยข้อมูลที่มีอยู่ทั้งหมดจะยังคงอยู่
 ### Aspose.Cells เข้ากันได้กับ .NET Core ได้หรือไม่  
 ใช่ Aspose.Cells รองรับ .NET Core ทำให้มีความยืดหยุ่นสำหรับแอปพลิเคชัน .NET ที่แตกต่างกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

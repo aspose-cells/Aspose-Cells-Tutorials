@@ -23,10 +23,6 @@ title: Hur du skapar en pivottabell i C# – Fullständig guide med Aspose.Cells
 url: /sv/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du pivottabell i C# – Komplett Aspose.Cells-handledning
 
 Har du någonsin funderat **hur man skapar pivottabell** i C# utan att kämpa med COM-interoperabilitet? Du är inte ensam. I många datadrivna appar behöver vi ett snabbt sätt att omvandla råa försäljningssiffror till en snygg sammanfattning, och Aspose.Cells gör det till en barnlek.  
@@ -245,8 +241,3 @@ Spara filen, kör den och öppna den genererade **PivotRefresh.xlsx** – du har
 ## Avslutning
 
 Vi har gått igenom **hur man skapar pivottabeller** programatiskt, hur man **lägger till data**, hur man **aktiverar uppdatering**, och slutligen hur man **sparar arbetsbok som xlsx** med Aspose.Cells. Koden
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

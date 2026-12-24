@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ربط خلايا Excel ببيانات XML باستخدام Aspose.Cells .NET
 ## مقدمة
 قد يكون دمج البيانات الديناميكية من مصدر XML في جداول بيانات Excel أمرًا صعبًا، خاصةً عند الحاجة إلى تحديثات فورية. باستخدام Aspose.Cells لـ .NET، يمكنك بسهولة ربط خلايا Excel بعناصر خريطة XML، مما يُحسّن أتمتة سير عمل البيانات لديك. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لربط خلايا Excel ببيانات XML بفعالية.
@@ -127,11 +120,3 @@ Console.WriteLine("LinkCellsToXmlMapElements executed successfully.");
 - **رخصة مؤقتة**: [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose - دعم الخلايا](https://forum.aspose.com/c/cells/9)
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا لدمج Aspose.Cells في تطبيقات .NET لديك لتحسين أتمتة Excel. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

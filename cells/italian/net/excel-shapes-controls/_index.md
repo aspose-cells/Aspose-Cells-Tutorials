@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forme e controlli di Excel
 
 ## Introduzione
@@ -50,7 +44,6 @@ Immagina un tipico foglio di calcolo Excel. È funzionale, ma probabilmente un p
 Con Aspose.Cells, puoi fare molto di più di un semplice inserimento dati. Vuoi aggiungere un [Casella di gruppo](./add-group-box-to-worksheet-excel/) per mantenere insieme i controlli correlati o un [Casella di controllo](./add-checkbox-to-worksheet-excel/) per contrassegnare le attività come completate? Bastano poche righe di codice. E se devi creare moduli interattivi, [Pulsante di scelta](./add-radio-button-to-worksheet-excel/) Il tutorial ti mostrerà come aggiungere senza problemi opzioni a scelta singola.
 
 ## Semplificare l'interazione dei dati complessi
-
 
 IL [Barra di scorrimento](./add-scroll-bar-to-worksheet-excel/) La funzionalità è perfetta per set di dati di grandi dimensioni, in cui gli utenti devono navigare rapidamente senza perdere traccia della propria posizione. E con tutorial dettagliati su ogni controllo, dalle forme di base come [Frecce](./add-arrow-head-to-shape-excel/) a oggetti complessi come [Controlli rettangolo](./add-rectangle-control-to-worksheet-excel/)imparerai come migliorare ogni aspetto dei tuoi file Excel.
 
@@ -97,11 +90,3 @@ Scopri come aggiungere un controllo rettangolo a un foglio di lavoro Excel utili
 In questo tutorial completo imparerai ad aggiungere e personalizzare i controlli di linea nei fogli di lavoro di Excel utilizzando Aspose.Cells per .NET.
 ### [Aggiungi controllo arco con punti di connessione](./add-arc-control-with-connection-points/)
 Scopri come aggiungere controlli arco con punti di connessione utilizzando Aspose.Cells per .NET in questa guida dettagliata.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

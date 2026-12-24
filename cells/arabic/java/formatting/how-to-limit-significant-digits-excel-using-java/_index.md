@@ -35,10 +35,6 @@ title: كيفية تحديد عدد الأرقام المهمة في Excel با�
 url: /ar/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تحدد عدد الأرقام المهمة في Excel باستخدام Java
 
 إذا كنت بحاجة إلى **limit significant digits excel** لمجموعة بيانات كبيرة، فإن هذا الدليل يوضح لك حلاً كاملاً. ستتعرف على كيفية تقريب الأرقام إلى عدد ثابت من الأرقام المهمة، والحفاظ على أوراق العمل مرتبة، وتجنب أخطاء الحسابات اللاحقة.
@@ -237,8 +233,3 @@ System.out.println("Rounded value: " + testCell.getDoubleValue());
 - [كيفية فتح ملف Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [كيفية إضافة أوراق عمل في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση παραμέτρων εσοχής στο Excel
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Το Aspose.Cells υποστηρίζει μια ποικιλία μορφών Excel, συμπεριλαμβανομένων παλαιότερων εκδόσεων όπως το Excel 97-2003.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση στο [Σελίδα αναφοράς του Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

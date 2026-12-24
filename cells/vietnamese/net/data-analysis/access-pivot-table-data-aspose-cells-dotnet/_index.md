@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Truy cập nguồn dữ liệu ngoài của bảng Pivot trong .NET bằng Aspose.Cells
 
 ## Giới thiệu
@@ -142,12 +135,3 @@ A5: Kiểm tra đường dẫn tệp và quyền mạng của bạn. Tham khảo
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình làm chủ khả năng xử lý dữ liệu với Aspose.Cells cho .NET ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

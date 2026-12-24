@@ -22,10 +22,6 @@ title: c# สร้างไฟล์ Excel – คู่มือขั้น�
 url: /th/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Complete Tutorial with Conditional Logic
 
 เคยต้องการ **c# create excel file** ที่ทำการแท็กราคาว่า “High” หรือ “Low” โดยอัตโนมัติโดยไม่ต้องเขียนแมโครหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณอาจมีรายการตัวเลข แต่กฎธุรกิจ—price > 100 → “High”, otherwise “Low”—ต้องฝังไว้โดยตรงในสเปรดชีต  
@@ -195,8 +191,3 @@ Aspose มีเวอร์ชันประเมินฟรีพร้อ�
 - ผสาน Smart Markers กับแผนภูมิเพื่อสร้างแดชบอร์ดที่มีสีสัน
 
 ลองทำดู ปรับเงื่อนไขตามต้องการ แล้วคุณจะเห็นว่าการเปลี่ยนตัวเลขดิบให้กลายเป็นรายงาน Excel ที่สวยงามทำได้เร็วแค่ไหน หากเจอปัญหาใด ๆ คอมเมนต์ไว้ด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

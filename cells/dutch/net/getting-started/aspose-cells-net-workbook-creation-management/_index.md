@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen maken en beheren met Aspose.Cells .NET
 
 ## Invoering
@@ -191,11 +184,3 @@ Volgende stappen kunnen bestaan uit het verkennen van geavanceerde functies, zoa
 - **Gratis proefperiode**: Test functies met een gratis proefperiode op de [Proefversie downloaden](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan bij [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Neem deel aan discussies en zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

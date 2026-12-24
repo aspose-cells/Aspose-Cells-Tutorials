@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้การตรวจสอบทศนิยมในเซลล์ Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ bool isValidForThirty = cell.GetValidationValue(); // คาดว่า: เท
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มนำเทคนิคเหล่านี้ไปใช้ตั้งแต่วันนี้เพื่อปรับปรุงกระบวนการจัดการข้อมูล Excel ของคุณให้มีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

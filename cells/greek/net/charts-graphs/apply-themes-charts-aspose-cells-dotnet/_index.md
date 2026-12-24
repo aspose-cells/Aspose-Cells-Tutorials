@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε θέματα σε γραφήματα Excel με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -154,11 +147,3 @@ Console.WriteLine("ApplyingThemesInChart executed successfully.");
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Αγορά**: Εξασφαλίστε μια άδεια χρήσης για συνεχή χρήση μέσω [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Δοκιμάστε το Aspose.Cells με δωρεάν δοκιμαστική έκδοση ή προσωρινή άδεια χρήσης στη διεύθυνση [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/net/) και [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

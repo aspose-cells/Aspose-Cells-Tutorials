@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-automation med Aspose.Cells för Java
 
 ## Introduktion
@@ -228,11 +221,3 @@ den här guiden har du lärt dig hur du skapar och konfigurerar Excel-arbetsböc
    - Ja, du kan tillämpa stilar på intervall med hjälp av `StyleFlag` klass.
 3. **Vilka filformat stöder Aspose.Cells för Java?**
    - Den stöder olika Excel-format, inklusive XLSX och CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

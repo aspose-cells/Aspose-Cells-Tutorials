@@ -22,10 +22,6 @@ title: Buat koleksi penanda pintar – Panduan Lengkap C#
 url: /id/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat koleksi smart marker – Panduan Lengkap C#
 
 Pernahkah Anda perlu **membuat koleksi smart marker** dalam sebuah spreadsheet tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami kebingungan yang sama saat pertama kali menggunakan fitur SmartMarkers dari Aspose.Cells. Kabar baiknya? Ini cukup sederhana setelah Anda memahami pola tersebut, dan saya akan memandu Anda langkah demi langkah.
@@ -234,8 +230,3 @@ Jangan ragu meninggalkan komentar jika Anda mengalami kendala, atau bagikan baga
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

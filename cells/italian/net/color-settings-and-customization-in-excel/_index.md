@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazioni e personalizzazione del colore in Excel
 
 ## Introduzione
@@ -28,11 +22,3 @@ Una caratteristica affascinante di Excel è la formattazione condizionale. Excel
 ## Tutorial sulle impostazioni e la personalizzazione del colore in Excel
 ### [Calcola il colore scelto da MS Excel a livello di programmazione](./compute-color-chosen-by-ms-excel/)
 Scopri come calcolare il colore scelto da MS Excel utilizzando Aspose.Cells per .NET. Segui questa guida passo passo per accedere al colore di formattazione condizionale di Excel da codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komentarze i adnotacje w programie Excel
 
 ## Wstęp
@@ -46,16 +42,10 @@ Dowiedz się, jak dodać komentarz do komórki w programie Excel przy użyciu As
 ### [Dodaj komentarz do Excela w C# - Kompletny przewodnik krok po kroku](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Poznaj, jak dodać komentarz do arkusza Excel przy użyciu C# i Aspose.Cells dla .NET w pełnym przewodniku krok po kroku.
 
-
-
-
 ### [Wstaw komentarz do Excela w C# – przewodnik krok po kroku](./insert-comment-into-excel-with-c-step-by-step-guide/)
 Dowiedz się, jak w C# wstawić komentarz do pliku Excel, korzystając z Aspose.Cells, w prostym przewodniku krok po kroku.
 ### [Jak dodać komentarz do Excela przy użyciu inteligentnych znaczników Aspose.Cells](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 Dowiedz się, jak dodać komentarz do pliku Excel przy pomocy inteligentnych znaczników Aspose.Cells w .NET.
-
-
-
 
 ### [Utwórz skoroszyt Excel w C# – Dodaj komentarz i zapisz jako XLSX](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Dowiedz się, jak w C# utworzyć skoroszyt Excel, dodać komentarz i zapisać go jako plik XLSX przy użyciu Aspose.Cells.
@@ -74,10 +64,3 @@ Dowiedz się, jak wstawiać komentarze w Excelu przy użyciu C# i SmartMarker w 
 Dowiedz się, jak wstawiać komentarze w programie Excel przy użyciu Aspose.Cells dla platformy .NET.
 ### [Jak wstawić komentarz w Excelu przy użyciu znaczników inteligentnych Aspose.Cells](./how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 Dowiedz się, jak wstawiać komentarze w Excelu przy użyciu znaczników inteligentnych Aspose.Cells w C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

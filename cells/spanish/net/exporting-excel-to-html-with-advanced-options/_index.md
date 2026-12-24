@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Excel a HTML con opciones avanzadas
 
 ## Introducción
@@ -58,7 +52,6 @@ Aplicar estilo a los datos tabulares puede mejorar la legibilidad y el atractivo
 ## Configuración de nombres de pestañas de hojas individuales
 
 Por último, hablemos de los pequeños detalles que marcan la diferencia. Poder establecer un solo nombre de pestaña para cada hoja durante la exportación HTML puede aportar claridad a los usuarios que interactúan con los informes HTML. Esta pequeña modificación permite una mejor navegación, especialmente al trabajar con informes complejos que contienen varias hojas. Al fin y al cabo, ¿a quién no le gusta un poco de organización? [Aprenda a optimizar sus pestañas aquí](./setting-single-sheet-tab-name/).
-
 
 ## Tutoriales sobre cómo exportar Excel a HTML con opciones avanzadas
 ### [Excluir estilos no utilizados al exportar Excel a HTML](./excluding-unused-styles/)
@@ -172,11 +165,3 @@ Aprenda a usar la opción wrapcols e incrustar fuentes al exportar Excel a HTML 
 
 ### [Cómo incrustar fuentes en HTML al convertir un XLSX a HTML con Aspose.Cells](./how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/)
 Aprenda a incrustar fuentes en HTML al convertir archivos XLSX a HTML usando Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

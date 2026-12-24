@@ -67,10 +67,6 @@ title: 如何使用 Aspose.Cells 标记在 Java 中创建 Excel 工作簿
 url: /zh/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 标记在 Java 中创建 Excel 工作簿
 
 如果您需要 **在 Java 中创建 Excel 工作簿** 的代码，将 JSON 数组写入单元格，本教程将一步步演示。通过 Aspose.Cells 智能标记，您可以将整个数组视为一个值，避免手动循环和逐单元格写入。
@@ -230,8 +226,3 @@ workbook.save("JsonSingleValue.xlsx");
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

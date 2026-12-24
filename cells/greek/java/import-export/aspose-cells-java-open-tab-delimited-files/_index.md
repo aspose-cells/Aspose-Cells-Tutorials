@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java για αρχεία με διαχωρισμό Tab
 
 ## Εισαγωγή
@@ -134,11 +127,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **Δωρεάν δοκιμή:** Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμαστική περίοδο διαθέσιμη στο [σελίδα έκδοσης](https://releases.aspose.com/cells/java/).
 - **Προσωρινή Άδεια:** Υποβάλετε αίτηση για προσωρινή άδεια μέσω [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Για ερωτήσεις, επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

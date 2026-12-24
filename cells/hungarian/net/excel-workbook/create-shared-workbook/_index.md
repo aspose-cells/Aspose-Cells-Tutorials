@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megosztott munkafüzet létrehozása
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Támogatást találhatsz és kérdéseket tehetsz fel a következő címen: [Asp
 
 ### Hogyan kezdhetem el használni az Aspose.Cells-t?
 Kezd azzal, hogy letöltöd a könyvtárat a következő helyről: [Aspose.Cells letöltések](https://releases.aspose.com/cells/net/) oldalon, és kövesse az útmutatóban említett telepítési lépéseket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Skapa ny arbetsbok i C# – Bevara pivottabell
 url: /sv/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok i C# – Bevara pivottabell
 
 Har du någonsin behövt **create new workbook** i C# som innehåller en exakt kopia av en pivottabell från en annan fil? Du är inte ensam. I många rapporteringspipelines är pivottabellen hjärtat i analysen, och att förlora dess definition när du flyttar data är en mardröm.
@@ -187,8 +183,3 @@ Vi har just visat hur man **create new workbook** i C# och **copy pivot table** 
 Nästa steg? Prova att ändra det kopierade området så att det inkluderar diagram som refererar till samma pivottabell, eller experimentera med `PasteOptions` för att behålla formatering exakt. Samma mönster fungerar för andra Aspose.Cells‑objekt som tabeller och namngivna områden, så känn dig fri att utöka det.
 
 Har du en variant du kämpar med—kanske en pivottabell som hämtar data från en extern DB, eller en arbetsbok som ligger i molnet? Lämna en kommentar nedan, så tar vi itu med den tillsammans. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

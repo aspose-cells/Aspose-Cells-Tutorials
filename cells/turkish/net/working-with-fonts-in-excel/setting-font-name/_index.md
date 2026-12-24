@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yazı Tipi Adını Ayarlama
 
 ## giriiş
@@ -124,11 +118,3 @@ Aspose.Cells ticari bir üründür, ancak bir [ücretsiz deneme](https://release
 Kesinlikle! Tekrarlayabilirsiniz `workbook.Worksheets` aynı çalışma kitabındaki birden fazla çalışma sayfasına erişmek ve bunları değiştirmek için.
 ### Sorun yaşarsam nereden yardım alabilirim?  
 Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Karşılaştığınız herhangi bir soru veya sorunda yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

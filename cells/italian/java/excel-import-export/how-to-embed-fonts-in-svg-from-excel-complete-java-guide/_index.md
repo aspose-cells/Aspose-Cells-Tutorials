@@ -62,10 +62,6 @@ title: Come incorporare i font in SVG da Excel – Guida completa Java
 url: /it/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font in SVG da Excel – Guida completa Java
 
 Come incorporare i font in SVG da una cartella di lavoro Excel è una domanda frequente tra gli sviluppatori che hanno bisogno di grafiche nitide e scalabili per il web. Che tu stia trasformando un cruscotto di vendita in un'illustrazione vettoriale o semplicemente desideri che i grafici basati su Excel appaiano identici in un browser, ottenere i font corretti è fondamentale. In questo tutorial vedremo come **esportare Excel in SVG** assicurandoci che ogni glifo rimanga incorporato, così il file finale sarà davvero autonomo.
@@ -196,8 +192,6 @@ options.setSaveFormat(SaveFormat.EMF); // for EMF
 
 Di seguito trovi il programma Java completo, pronto per l'esecuzione, che incorpora tutti gli elementi discussi. Copia‑incolla, regola i percorsi e sei pronto.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -205,8 +199,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Converti Excel in SVG usando Aspose.Cells per .NET&#58; Guida passo‑passo](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Converti fogli Excel in SVG usando Aspose.Cells Java&#58; Guida completa](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Come convertire i grafici Excel in SVG usando Aspose.Cells per .NET (Guida passo‑passo)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

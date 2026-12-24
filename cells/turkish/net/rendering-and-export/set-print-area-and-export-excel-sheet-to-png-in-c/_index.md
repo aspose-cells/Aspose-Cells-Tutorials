@@ -36,10 +36,6 @@ title: Yazdırma alanını ayarla ve Excel sayfasını C#'ta PNG olarak dışa a
 url: /tr/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazdırma alanını ayarlama ve Excel sayfasını PNG olarak dışa aktarma C#'ta
 
 Eğer bir Excel sayfasını PNG olarak dışa aktarmadan önce **set print area** yapmanız gerekiyorsa, bu rehber nasıl yapılacağını gösterir. Görüntü dışa aktarma seçeneklerini yapılandıran, çalışma sayfasının yazdırma alanını ayarlayan ve sonucu bir görüntü olarak kaydeden tam bir C# örneği göreceksiniz.
@@ -202,8 +198,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel'i PNG olarak dışa aktarma – tam adım‑adım kılavuz](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [Excel aralığını C# ve Aspose.Cells ile görüntü olarak dışa aktarma](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel sayfasını png'ye – C#'ta bir Pivot Tabloyu PNG olarak dışa aktarma](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

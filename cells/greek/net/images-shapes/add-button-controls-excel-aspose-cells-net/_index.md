@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε στοιχεία ελέγχου κουμπιών στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η αυτοματοποίηση εργασιών σε υπολογιστικά φύλλα του Excel μπορεί να αυξήσει σημαντικά την παραγωγικότητα. Αυτό το σεμινάριο θα σας καθοδηγήσει στην ενσωμάτωση δυναμικών στοιχείων ελέγχου κουμπιών στα φύλλα του Excel χρησιμοποιώντας το Aspose.Cells για .NET με C#. Ακολουθώντας αυτά τα βήματα, θα μπορείτε να βελτιστοποιήσετε τις ροές εργασίας απευθείας μέσα στα αρχεία του Excel σας.
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

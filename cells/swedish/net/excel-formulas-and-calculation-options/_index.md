@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-formler och beräkningsalternativ
 
 ## Introduktion
@@ -112,11 +106,3 @@ Lär dig hur du skapar en Excel-arbetsbok i C# med EXPAND‑funktionen med Aspos
 Lär dig att skapa en Excel-arbetsbok i C# med en dynamisk arrayformel steg för steg.
 ### [Skapa Excel-arbetsbok i C# och ange formler](./how-to-create-excel-workbook-in-c-and-set-formulas/)
 Lär dig att skapa en Excel-arbetsbok i C# och sätta formler med Aspose.Cells för .NET i denna steg-för-steg-guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

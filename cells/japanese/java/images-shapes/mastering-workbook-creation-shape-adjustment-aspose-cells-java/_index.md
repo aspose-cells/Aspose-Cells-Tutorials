@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java でワークブックの作成と図形の調整をマスターする
 
 ## 導入
@@ -177,12 +170,3 @@ Aspose.Cells for Java は、さまざまな実際のシナリオに適用でき�
 - **無料トライアル**： [ここから始めましょう](https://releases.aspose.com/cells/java/)
 - **一時ライセンス**： [臨時免許証を取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

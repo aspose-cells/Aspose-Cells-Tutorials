@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como inserir imagens e adicionar linhas de assinatura no Excel usando Aspose.Cells para .NET
 
 Na era digital atual, automatizar fluxos de trabalho de documentos é crucial para desenvolvedores que buscam aumentar a produtividade. Seja gerando faturas, relatórios ou contratos, incorporar imagens e linhas de assinatura em planilhas do Excel pode otimizar significativamente seus processos. Este tutorial guiará você pelo uso do Aspose.Cells para .NET — uma biblioteca poderosa — para inserir uma imagem em uma planilha e adicionar uma linha de assinatura digital com eficiência.
@@ -153,11 +146,3 @@ R: Uma versão de teste está disponível, mas para funcionalidade completa, uma
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você deu o primeiro passo para dominar a automação de documentos com o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

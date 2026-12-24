@@ -48,10 +48,6 @@ title: Převod Excelu do PowerPointu pomocí Aspose.Cells v Javě
 url: /cs/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do PowerPointu pomocí Aspose.Cells v Javě
 
 Pokud potřebujete **převést Excel do PowerPointu**, tento návod vám ukáže stručný, připravený pro produkci způsob, jak to provést. Ukážeme si, jak exportovat graf do PPTX, zachovat editovatelnost textových polí a **uložit sešit jako PPTX** během pouhých tří řádků Java kódu.
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit Excel graf s trendovou čarou a exportovat jej jako obrázek pomocí Aspose.Cells pro Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Jak převést Excel grafy do SVG pomocí Aspose.Cells v Javě](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Jak převést Excel do PDF v Javě pomocí Aspose.Cells: krok za krokem](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

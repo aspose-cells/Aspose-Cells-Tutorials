@@ -30,10 +30,6 @@ title: Tạo Workbook XLSB bằng lập trình – Hướng dẫn Java toàn di�
 url: /vi/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ làm việc XLSB bằng Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm sao **tạo sổ làm việc XLSB bằng chương trình** mà không cần mở Excel không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một tệp Excel nhị phân chứa siêu dữ liệu bổ sung—ví dụ như ID dự án, người sở hữu, hoặc bất kỳ cờ tùy chỉnh nào—và vẫn muốn toàn bộ quá trình diễn ra bằng mã.
@@ -185,17 +181,10 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm một worksheet thứ
 
 Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm các ví dụ mã hoàn chỉnh và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-opmerkingen exporteren naar HTML met Aspose.Cells voor Java
 
 ## Invoering
@@ -202,11 +195,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing vandaag nog!
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze uitgebreide handleiding is bedoeld om u te helpen de functionaliteit voor het exporteren van opmerkingen effectief te implementeren. Zo zorgt u ervoor dat uw toepassingen een verbeterde gebruikerservaring bieden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

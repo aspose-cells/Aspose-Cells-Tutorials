@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 계산 후 축 레이블 읽기
 
 ## 소개
@@ -153,11 +147,3 @@ Aspose.Cells에 대한 라이센스는 다음을 통해 구매할 수 있습니�
 
 ### 임시면허를 받을 수 있나요?
 네! Aspose에서는 귀하가 요청할 수 있는 임시 라이선스를 제공합니다. [이 링크](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

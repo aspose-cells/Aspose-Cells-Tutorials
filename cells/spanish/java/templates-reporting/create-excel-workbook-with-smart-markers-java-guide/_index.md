@@ -64,10 +64,6 @@ title: Crear libro de Excel con marcadores inteligentes – Guía de Java
 url: /es/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel con Marcadores Inteligentes – Guía Java
 
 ¿Alguna vez necesitaste **crear libro de Excel** desde cero pero no sabías cómo inyectar datos dinámicos sin escribir código interminable celda por celda? No estás solo. En muchos proyectos empresariales se repite el mismo patrón: una plantilla vive en una unidad compartida, una lista de objetos proviene de un servicio y el archivo Excel final debe estar listo para descargar en segundos.  
@@ -270,8 +266,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

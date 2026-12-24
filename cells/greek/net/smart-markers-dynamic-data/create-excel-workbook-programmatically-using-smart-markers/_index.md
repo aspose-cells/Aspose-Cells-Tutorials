@@ -33,10 +33,6 @@ title: Δημιουργία βιβλίου εργασίας Excel προγραμ
 url: /el/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel προγραμματιστικά χρησιμοποιώντας Smart Markers
 
 Αν χρειάζεστε **να δημιουργήσετε προγραμματιστικά ένα βιβλίο εργασίας Excel**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells .NET. Θα ανακαλύψετε επίσης **πώς να δημιουργήσετε πολλαπλά φύλλα λεπτομερειών** από μια μοναδική πηγή δεδομένων και τελικά **να αποθηκεύσετε το βιβλίο εργασίας ως αρχείο xlsx** χωρίς κανένα χειροκίνητο βήμα.  
@@ -251,8 +247,3 @@ namespace ExcelSmartMarkerDemo
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

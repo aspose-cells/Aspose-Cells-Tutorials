@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie formatowania warunkowego w Aspose.Cells Java: kompletny przewodnik
 
 ## Wstęp
@@ -182,11 +175,3 @@ Tak, możesz odwoływać się do komórek w różnych arkuszach, korzystając ze
 
 **P4: Jak zapewnić zgodność ze starszymi wersjami programu Excel podczas zapisywania skoroszytów?**
 Określ pożądany format zapisu (np. XLS lub XLSX), aby zachować zgodność z różnymi wersjami programu Excel. Aspose.Cells obsługuje wiele formatów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

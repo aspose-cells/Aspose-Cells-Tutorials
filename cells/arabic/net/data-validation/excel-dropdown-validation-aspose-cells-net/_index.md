@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التحقق من صحة القائمة المنسدلة في Excel باستخدام Aspose.Cells .NET
 
 في عالم اتخاذ القرارات المستندة إلى البيانات، يُعد ضمان سلامة البيانات أمرًا بالغ الأهمية. ومن التحديات الشائعة التي يواجهها المطورون إدارة مدخلات المستخدم والتحقق منها في جداول بيانات Excel. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET للتحقق بكفاءة من صحة البيانات في قوائم Excel المنسدلة، مما يعزز موثوقية تطبيقاتك.
@@ -182,11 +175,3 @@ foreach (var name in cellNames)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 من خلال الاستفادة من Aspose.Cells لـ .NET، يمكنك ضمان التحقق القوي من القوائم المنسدلة في Excel، والحفاظ على جودة البيانات العالية وأداء التطبيق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

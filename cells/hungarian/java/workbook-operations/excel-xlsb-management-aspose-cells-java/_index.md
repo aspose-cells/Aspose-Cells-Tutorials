@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel XLSB fájlkezelés elsajátítása Aspose.Cells segítségével Java-ban
 Kezeld könnyedén Excel-fájljaidat az XLSB formátumú adatbázis-kapcsolatok betöltésének és módosításának elsajátításával az Aspose.Cells for Java segítségével.
 
@@ -162,12 +155,3 @@ Most már elsajátította az XLSB fájlok kezelését az Aspose.Cells for Java s
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/java/)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells for Java megértését. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

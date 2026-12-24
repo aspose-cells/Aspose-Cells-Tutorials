@@ -24,10 +24,6 @@ title: C#'ta yeni çalışma kitabı oluşturma – Tam Programlama Rehberi
 url: /tr/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta yeni çalışma kitabı oluşturma – Tam Programlama Rehberi
 
 Her zaman **yeni çalışma kitabı oluşturma** ihtiyacı duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Raporlama hattını otomatikleştiriyor olun ya da kod içinde Excel formülleriyle oynuyor olun, bir çalışma kitabı oluşturup `EXPAND` ya da `COT` gibi formüller ekleyebilmek ve ardından **çalışma kitabını dosyaya kaydetmek**, her .NET geliştiricisinin temel becerilerindendir.
@@ -177,8 +173,3 @@ Artık **yeni çalışma kitabı oluşturma** nesnelerini C# içinde nasıl yara
 Deney yapmaktan çekinmeyin: dizi değerlerini değiştirin, açıyı ayarlayın ya da sonucu farklı bir sayfaya yazın. C# ile Excel'in modern formül motorunu birleştirdiğinizde sınır yoktur.
 
 Kodlamanın tadını çıkarın, ve tablolarınız her zaman doğru hesaplasın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

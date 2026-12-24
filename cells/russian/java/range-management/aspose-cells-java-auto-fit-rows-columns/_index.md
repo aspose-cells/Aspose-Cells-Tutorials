@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматическая подгонка строк и столбцов в Excel с помощью Aspose.Cells Java: бесперебойное управление рабочими книгами
 
 ## Введение
@@ -170,12 +163,3 @@ workbook.save(outDir + "AutoFitRowsandColumns_out.xls");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 С этими инструментами и знаниями вы хорошо подготовлены к улучшению своих проектов, связанных с Excel, с помощью Aspose.Cells Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

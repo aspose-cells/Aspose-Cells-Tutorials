@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование таблиц Excel в диапазоны с помощью Aspose.Cells для .NET: подробное руководство
 
 **Раскройте потенциал обработки данных: освойте преобразование таблиц Excel с помощью Aspose.Cells для .NET**
@@ -192,12 +185,3 @@ Console.WriteLine("Output Directory: " + outputDir);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Это всеобъемлющее руководство должно снабдить вас знаниями для эффективной реализации преобразований таблиц Excel. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

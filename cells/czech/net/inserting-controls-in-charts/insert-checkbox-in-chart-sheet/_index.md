@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit zaškrtávací políčko do listu s grafem
 
 ## Zavedení
@@ -149,11 +143,3 @@ Aspose.Cells si můžete zakoupit od jejich [odkaz na nákup](https://purchase.a
 
 ### Jak mohu získat podporu, pokud narazím na problémy?  
 Aspose nabízí fórum podpory, kde můžete klást otázky a hledat řešení. Podívejte se na jejich [stránka podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come spostare un intervallo di celle in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -196,11 +189,3 @@ Esplora altre funzionalità di Aspose.Cells, come calcoli di formule, grafici e 
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, dovresti essere pronto a usare Aspose.Cells per .NET in modo efficace nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

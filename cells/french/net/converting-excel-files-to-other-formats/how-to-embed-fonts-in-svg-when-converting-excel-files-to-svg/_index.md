@@ -51,10 +51,6 @@ title: Comment intégrer des polices dans le SVG lors de la conversion de fichie
 url: /fr/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices dans SVG lors de la conversion de fichiers Excel en SVG et PowerPoint  
 
 Si vous devez **intégrer des polices dans SVG** lors de la conversion d’un classeur Excel, ce guide vous montre exactement comment le faire. Vous apprendrez également comment **exporter un graphique Excel vers PowerPoint**, et comment **convertir XLSX en SVG** ainsi que **convertir XLSX en PPTX** avec des graphiques éditables.  
@@ -279,17 +275,10 @@ Vous savez maintenant comment **intégrer des polices dans SVG** lorsque vous **
 
 Expérimentez avec les options, adaptez les extraits à votre projet, et profitez de conversions fiables d’Excel vers SVG/PPTX sans post‑traitement manuel. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestandsverwerking
 
 ## Invoering
@@ -40,11 +34,3 @@ Leer hoe u scheidingstekens voor lege rijen in Excel kunt behouden met Aspose.Ce
 Leer in deze stapsgewijze handleiding hoe u alleen zichtbare bladen uit Excel-bestanden kunt laden met Aspose.Cells voor .NET.
 ### [Excel-bestand programmatisch maken in C# – tutorial](./create-excel-file-programmatically-in-c-tutorial/)
 Leer hoe u met Aspose.Cells voor .NET een Excel-bestand maakt in C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

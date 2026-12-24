@@ -52,10 +52,6 @@ title: Jak osadzić czcionki przy eksportowaniu Excela do HTML – Kompletny prz
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki przy eksportowaniu Excela do HTML – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś, **jak osadzić czcionki** w HTML‑u generowanym z skoroszytu Excel? Być może tworzysz portal raportowy i potrzebujesz, aby wyeksportowane tabele wyglądały dokładnie tak, jak w oryginalnym arkuszu — aż po niestandardowe kroje pisma. W tym tutorialu przeprowadzimy Cię przez cały proces, od wczytania pliku `.xlsx` po zapisanie go jako strony HTML z każdą czcionką wbudowaną w kod. Bez zewnętrznych trików CSS, bez brakujących glifów.
@@ -224,8 +220,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

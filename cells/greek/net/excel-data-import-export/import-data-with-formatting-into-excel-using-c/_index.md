@@ -23,10 +23,6 @@ title: Εισαγωγή δεδομένων με μορφοποίηση στο Ex
 url: /el/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή Δεδομένων με Μορφοποίηση στο Excel χρησιμοποιώντας C#
 
 ## Τι Θα Μάθετε
@@ -287,8 +283,3 @@ class Program
 ## Συμπέρασμα
 
 Τώρα έχετε μια σταθερή, τελική
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

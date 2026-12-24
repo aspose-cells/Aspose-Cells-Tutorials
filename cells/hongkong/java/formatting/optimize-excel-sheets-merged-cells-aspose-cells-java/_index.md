@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 工作表合併儲存格最佳化
 
 ## 介紹
@@ -210,12 +203,3 @@ workbook.save(dataDir);
 - **免費試用**：試用 Aspose.Cells，可免費試用 [此連結](https://releases.aspose.com/cells/java/)
 - **臨時執照**：申請臨時許可證以探索進階功能 [這裡](https://purchase.aspose.com/temporary-license/)
 - **支援**：如有任何疑問，請訪問 [Aspose 論壇](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

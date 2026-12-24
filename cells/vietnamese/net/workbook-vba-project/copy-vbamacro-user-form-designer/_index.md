@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép VBAMacro User Form Designer Storage vào Workbook bằng Aspose.Cells
 
 ## Giới thiệu
@@ -136,11 +130,3 @@ Mặc dù được khuyến khích sử dụng vì các tính năng thân thiệ
 Bạn có thể khám phá [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết thêm ví dụ và giải thích chi tiết.
 ### Làm thế nào để giải quyết vấn đề khi sử dụng Aspose.Cells?
 Bạn nên ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và đội ngũ hỗ trợ của Aspose giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: नेस्टेड JSON को C# में पार्स करे�
 url: /hi/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Nested JSON C# – Create JSON Payload C#  
 
 क्या आपको **parse nested JSON C#** करने की ज़रूरत पड़ी है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं—कई डेवलपर्स को तब समस्या आती है जब उनके डेटा में ऑब्जेक्ट्स के अंदर एरेज़ होते हैं। अच्छी खबर यह है कि कुछ ही लाइनों के कोड से आप **create JSON payload C#** बना सकते हैं और SmartMarkers को नेस्टेड स्ट्रक्चर के माध्यम से चलने दे सकते हैं।  
@@ -181,8 +177,3 @@ Order Id: 2
 बिना झिझक प्रयोग करें—`Orders` एरे को कस्टमर्स, इनवॉइस या किसी भी हायरार्किकल डेटा से बदलें जिसे आप **parse nested json c#** करना चाहते हैं। पैटर्न वही रहता है।
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

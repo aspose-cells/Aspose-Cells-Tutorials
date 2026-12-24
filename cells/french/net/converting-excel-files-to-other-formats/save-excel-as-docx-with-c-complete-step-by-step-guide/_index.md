@@ -23,10 +23,6 @@ title: Enregistrer Excel au format Docx avec C# – Guide complet étape par �
 url: /fr/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Excel en Docx avec C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **save Excel as Docx** mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul — de nombreux développeurs rencontrent le même obstacle lorsqu’ils souhaitent *convertir Excel en Word* tout en conservant les graphiques. Dans ce tutoriel, nous passerons en revue le code exact dont vous avez besoin, expliquerons pourquoi chaque ligne est importante et vous montrerons comment intégrer les graphiques Excel sans perdre en qualité.
@@ -243,8 +239,3 @@ Prêt pour le prochain défi ? Essayez d’automatiser une conversion par lots
 Des questions ou un classeur récalcitrant qui refuse de se convertir ? Laissez un commentaire, et nous résoudrons le problème ensemble. Bon codage !  
 
 ![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

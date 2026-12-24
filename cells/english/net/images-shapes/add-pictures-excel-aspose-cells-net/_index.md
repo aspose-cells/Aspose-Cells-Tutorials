@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Images to Excel using Aspose.Cells .NET: A Comprehensive Guide
 
 ## Introduction
@@ -172,12 +165,3 @@ For further exploration:
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey today and harness the power of Aspose.Cells for .NET to elevate your Excel document handling. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

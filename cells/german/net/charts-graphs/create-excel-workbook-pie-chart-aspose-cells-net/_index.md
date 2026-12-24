@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie eine Excel-Arbeitsmappe mit einem Kreisdiagramm mit Aspose.Cells .NET
 
 ## Einführung
@@ -234,11 +227,3 @@ Das Erstellen von Excel-Arbeitsmappen mit Kreisdiagrammen mithilfe von Aspose.Ce
 - „Aspose.Cells für .NET“
 - "Excel-Arbeitsmappe erstellen"
 - "Excel-Kreisdiagramm"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

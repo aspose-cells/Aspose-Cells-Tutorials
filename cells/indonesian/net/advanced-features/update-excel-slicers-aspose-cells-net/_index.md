@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memperbarui Item Pemotong Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -204,12 +197,3 @@ Untuk lebih mengeksplorasi fitur Aspose.Cells atau mempelajari lebih dalam kemam
 - **Ingyenes próbaverzió**Uji coba fitur dengan uji coba gratis dengan mengunduh dari [Aspose letöltések](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Minta lisensi sementara untuk evaluasi di [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Akses dukungan melalui forum Aspose atau hubungi layanan pelanggan mereka.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

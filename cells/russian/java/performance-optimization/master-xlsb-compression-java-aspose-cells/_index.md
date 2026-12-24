@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте сжатие файлов XLSB в Java с помощью Aspose.Cells
 
 В сегодняшней среде, управляемой данными, эффективное управление большими файлами Excel имеет решающее значение как для бизнеса, так и для разработчиков. Независимо от того, работаете ли вы с финансовыми отчетами или обширными наборами данных, оптимизация размера файла без ущерба для производительности может быть преобразующей. Это всеобъемлющее руководство проведет вас через использование **Aspose.Cells для Java** для регулировки уровня сжатия файлов XLSB (двоичная рабочая книга Excel), обеспечивая более быструю обработку и снижение потребности в хранилище.
@@ -193,11 +186,3 @@ workbook.save(outDir + "/LargeSampleFile_level_9_out.xlsb", options);
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

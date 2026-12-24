@@ -24,10 +24,6 @@ title: Создать книгу Excel – перенести текст в с�
 url: /ru/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание книги Excel – Обернуть столбцы и сохранить как XLSX
 
 Когда‑нибудь вам нужно было **create Excel workbook** программно и вы задавались вопросом, как разместить данные в красивом многостолбцовом макете? Вы не одиноки. В этом руководстве мы пройдем процесс создания книги, применения формулы `WRAPCOLS` для **wrap columns in Excel**, принудим движок вычислить результат и, наконец, **save workbook as XLSX**, чтобы открыть её в любой программе для работы с таблицами.
@@ -207,8 +203,3 @@ class Program
 - Интегрировать эту логику в endpoint ASP.NET Core, чтобы пользователи могли скачать настроенный отчёт одним кликом.
 
 Не стесняйтесь менять количество столбцов, исходный диапазон или путь вывода, чтобы они соответствовали требованиям вашего проекта. Если возникнут проблемы, оставьте комментарий ниже — удачной разработки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

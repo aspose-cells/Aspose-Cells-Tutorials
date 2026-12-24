@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt thứ tự trang Excel
 
 ## Giới thiệu
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## Bước 2: Tạo một Workbook mới
 
-
 Tiếp theo, chúng ta cần tạo một đối tượng sổ làm việc mới. Đối tượng này sẽ đóng vai trò là canvas để bạn làm việc.
 
 Sau đây là cách bạn có thể tạo một bảng tính:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Dòng này khởi tạo một phiên bản mới của `Workbook` lớp, là thành phần cốt lõi để xử lý các tệp Excel trong Aspose.Cells.
 
 ## Bước 3: Truy cập Thiết lập Trang
-
 
 Bây giờ, chúng ta cần truy cập `PageSetup` thuộc tính của trang tính. Điều này sẽ cho phép bạn điều chỉnh cách in các trang.
 
@@ -85,7 +77,6 @@ PageSetup pageSetup = workbook.Worksheets[0].PageSetup;
 
 ## Bước 4: Thiết lập thứ tự in
 
-
 Với `PageSetup` đối tượng, đã đến lúc cho Excel biết bạn muốn in các trang như thế nào. Bạn có tùy chọn đặt thứ tự là "Trên rồi Xuống" hoặc "Dưới rồi Lên".
 
 Sau đây là mã để thiết lập thứ tự in:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 Trong ví dụ này, chọn `PrintOrderType.OverThenDown` có nghĩa là Excel sẽ in các trang bắt đầu từ trên xuống dưới cho mỗi cột trước khi chuyển sang cột tiếp theo. Bạn cũng có thể chọn `PrintOrderType.DownThenOver` nếu bạn thích cách sắp xếp khác.
 
 ## Bước 5: Lưu sổ làm việc
-
 
 Cuối cùng, đã đến lúc lưu công việc của bạn! Bước này đảm bảo rằng tất cả các tùy chỉnh của bạn được lưu trữ để sử dụng trong tương lai.
 
@@ -129,11 +119,3 @@ Bạn có thể chọn giữa "Trên rồi xuống" và "Dưới rồi lên" cho
 
 ### Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?
 Bạn có thể khám phá thêm các ví dụ và chức năng trong [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

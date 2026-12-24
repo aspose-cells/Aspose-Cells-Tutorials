@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Convert Excel Charts to SVG Using Aspose.Cells for .NET
 
 ## Introduction
@@ -172,12 +165,3 @@ You've learned how to convert an Excel chart into SVG using Aspose.Cells for .NE
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start converting your Excel charts to SVG today and take your data visualization skills to the next level!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

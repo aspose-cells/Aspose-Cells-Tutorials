@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers aangepaste nummerscheidingstekens in Excel met Aspose.Cells voor Java
 ## Invoering
 Bij het werken met grote datasets in Excel-bestanden is duidelijkheid essentieel, vooral bij het opmaken van getallen. De standaardinstellingen gebruiken vaak komma's als decimaalteken en punten voor duizendtallen, wat verwarrend kan zijn voor internationale gebruikers die gewend zijn aan verschillende notaties. Door aangepaste scheidingstekens voor getallen te gebruiken met Aspose.Cells voor Java, kunt u uw Excel-bestanden naadloos aanpassen aan verschillende regionale standaarden.
@@ -125,12 +118,3 @@ Voor meer informatie kunt u de volgende bronnen raadplegen:
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 Met deze tutorial kunt u uw Excel-applicaties uitbreiden met aangepaste getalnotatie, zodat gegevens voor elk publiek op de meest duidelijke en relevante manier worden gepresenteerd. Begin vandaag nog met experimenteren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

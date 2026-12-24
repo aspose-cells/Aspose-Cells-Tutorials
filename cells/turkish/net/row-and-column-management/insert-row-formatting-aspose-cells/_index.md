@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Biçimlendirmeli Satır Ekleme
 
 ## giriiş
@@ -105,12 +99,3 @@ Evet, akışta tutulan kaynakları serbest bırakmak ve bellek sızıntıların�
 Aspose.Cells, XLSX, CSV ve PDF dahil olmak üzere çeşitli formatları destekler.
 ### Aspose.Cells özellikleri hakkında daha fazla bilgi nasıl edinebilirim?
 Daha fazla özellik ve işlevi keşfetmek için şu adresi ziyaret edebilirsiniz: [belgeleme](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

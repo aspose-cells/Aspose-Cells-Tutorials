@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में PDF निर्माण समय सेट करना
 
 ## परिचय
@@ -82,11 +76,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 हां, आप फ़ाइलों की सूची में लूप कर सकते हैं और प्रत्येक पर समान रूपांतरण प्रक्रिया लागू कर सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप Aspose समुदाय से उनके यहां सहायता प्राप्त कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

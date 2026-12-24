@@ -50,10 +50,6 @@ title: Comment créer un classeur Excel en C# avec une formule de tableau dynami
 url: /fr/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel C# avec une formule de tableau dynamique
 
 Si vous devez **créer un classeur Excel C#** de façon programmatique, ce guide vous montre exactement comment le faire en utilisant Aspose.Cells. Vous obtiendrez également un **exemple de formule de tableau dynamique** qui illustre la meilleure façon de **écrire une formule Excel C#** pour les fonctions modernes d’Excel comme `SORT`.
@@ -274,14 +270,8 @@ Vous savez maintenant comment **créer un classeur Excel C#** avec Aspose.Cells,
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer un nouveau classeur en C# – Ajouter une formule et enregistrer le fichier Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Automatisation Excel avec Aspose.Cells .NET : Maîtriser les classeurs et le calcul des formules](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Créer un classeur Excel C# – Guide complet avec Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

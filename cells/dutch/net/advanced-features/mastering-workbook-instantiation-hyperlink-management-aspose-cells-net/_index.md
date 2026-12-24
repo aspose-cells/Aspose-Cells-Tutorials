@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekinstantiëring en hyperlinkbeheer onder de knie krijgen met Aspose.Cells .NET
 
 In de huidige datagedreven wereld is het efficiënt beheren en bewerken van Excel-bestanden via een programma een ware revolutie voor zowel bedrijven als ontwikkelaars. Met de kracht van Aspose.Cells voor .NET kunt u deze taken moeiteloos stroomlijnen. Deze uitgebreide handleiding begeleidt u bij het maken van werkmappen, het verkrijgen van verwijzingen naar werkbladen, het toevoegen van hyperlinks en het opslaan van uw werk met Aspose.Cells. Aan het einde van deze tutorial beheerst u essentiële functies die uw Excel-bestandsverwerking verbeteren.
@@ -167,11 +160,3 @@ Ontdek meer geavanceerde functionaliteiten in de [Aspose.Cells-documentatie](htt
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met Aspose.Cells voor .NET en ontgrendel het volledige potentieel van Excel-bestandsautomatisering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

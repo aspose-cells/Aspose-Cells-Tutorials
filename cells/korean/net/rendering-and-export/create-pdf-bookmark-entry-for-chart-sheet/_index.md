@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 차트 시트에 대한 PDF 북마크 만들기
 
 ## 소개
@@ -126,11 +120,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 실제 프로덕션 환경�
 물론입니다! 코드에서 비슷한 구조를 따르면 원하는 만큼 시트에 북마크를 만들 수 있습니다.
 ### 더 많은 도움은 어디에서 얻을 수 있나요?
 당신은 확인할 수 있습니다 [Aspose 커뮤니티 지원 포럼](https://forum.aspose.com/c/cells/9) 문제나 문의사항이 있으시면 연락주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

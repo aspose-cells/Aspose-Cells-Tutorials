@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyiapkan Direktori dan Membuat Buku Kerja Menggunakan Aspose.Cells .NET
 
 Dalam pengembangan perangkat lunak modern, mengelola direktori file secara efisien dan mengotomatiskan pembuatan buku kerja Excel merupakan keterampilan penting untuk tugas pemrosesan data. Tutorial ini memandu Anda membuat direktori secara terprogram dan menggunakan Aspose.Cells for .NET untuk membuat dan memanipulasi buku kerja Excel tanpa memerlukan instalasi Microsoft Office.
@@ -244,11 +237,3 @@ Jelajahi sumber daya ini untuk memperdalam pengetahuan Anda:
 - **Ingyenes próbaverzió**: [Aspose.Cells ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

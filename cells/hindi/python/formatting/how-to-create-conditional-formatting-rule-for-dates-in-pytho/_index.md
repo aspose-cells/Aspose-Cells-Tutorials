@@ -36,10 +36,6 @@ title: Python में तिथियों के लिए शर्ती�
 url: /hi/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में तिथियों के लिए conditional formatting rule कैसे बनाएं
 
 यदि आपको तिथियों पर प्रतिक्रिया देने वाला **create conditional formatting rule** बनाना है, तो यह गाइड आपको Aspose.Cells for Python के साथ इसे ठीक‑ठीक कैसे करना है दिखाता है। चाहे आप रिपोर्टिंग डैशबोर्ड बना रहे हों या स्वचालित स्प्रेडशीट, आप देखेंगे कि कैसे कल की तिथियों को हाइलाइट करें, कस्टम बैकग्राउंड रंग लागू करें, और **auto fit column** की चौड़ाई को समायोजित करें ताकि परिणाम परिष्कृत दिखे।
@@ -226,8 +222,3 @@ print(f"Workbook saved to {output_path}")
 - [Aspose.Cells .NET का उपयोग करके Excel में Conditional Formatting में महारत: एक व्यापक गाइड](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Aspose.Cells for .NET का उपयोग करके Conditional Formatting रंगों को निकालने का तरीका](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Aspose.Cells for .NET और C# के साथ Excel में कस्टम फ़ॉन्ट्स के साथ Conditional Formatting में महारत](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Tema Renklerini Alma ve Ayarlama
 
 ## giriiş
@@ -103,11 +97,3 @@ Evet, çalışma kitabındaki her bir sayfanın tema renklerini ayrı ayrı yük
 Evet, varsayılan tema renklerine geri dönmek istiyorsanız, aynı GetThemeColor ve SetThemeColor yöntemlerini kullanarak bunları alabilir ve sıfırlayabilirsiniz.
 ### Bu işlemi birden fazla çalışma kitabı için otomatikleştirebilir miyim?
 Kesinlikle! Aspose.Cells, birden fazla çalışma kitabına tema değişikliklerini toplu bir işlemle programlı olarak uygulamanıza olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: ワークブックをXLSX形式で保存 – データでExcelを生成�
 url: /ja/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook as XLSX – Complete Guide to Generate Excel with Data
 
 ワークブックを **XLSX として保存** したいが、実際にディスクに書き込む API 呼び出しがどれか分からないことはありませんか？同じ悩みを持つ人は多いです。レポート ダッシュボードを構築する場合でも、ワンクリックでエクスポートするボタンを作る場合でも、**データで Excel を生成** できることは .NET 開発者にとって必須スキルです。
@@ -194,8 +190,3 @@ Aspose.Cells のスマート マーカーを使って **データで Excel を�
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

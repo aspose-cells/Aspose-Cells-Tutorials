@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πρόσβαση σε κελιά του Excel ανά ευρετήριο γραμμών και στηλών χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -150,11 +143,3 @@ A5: Υποστηρίζει ένα ευρύ φάσμα μορφών, όπως XLS
 - **Δωρεάν δοκιμή**: Ξεκινήστε με την δοκιμαστική έκδοση από [Ενότητα Λήψεων](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: Κάντε αίτηση για αυτό [εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας ή κάντε ερωτήσεις στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

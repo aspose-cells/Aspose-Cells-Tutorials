@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le fichier au format PDF
 
 ## Introduction
@@ -90,11 +84,3 @@ Outre le format PDF, vous pouvez enregistrer des fichiers dans différents forma
 Vous pouvez les contacter via leur [forum d'assistance](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 ### Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?
 Le [Documentation Aspose](https://reference.aspose.com/cells/net/) est une excellente ressource pour divers exemples de code et tutoriels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

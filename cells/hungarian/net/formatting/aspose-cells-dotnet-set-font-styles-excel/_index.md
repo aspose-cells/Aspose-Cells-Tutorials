@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsunk be betűtípusokat Excelben az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Készen állsz Excel fájljaid fejlesztésére? Kísérletezz az Aspose.Cells-sz
 - **Ingyenes próbaverzió**: Korlátozások nélkül tesztelheti a funkciókat. [Kezdje itt](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: Hosszabbítsa meg a próbaidőszakot egy ideiglenes licenccel. [Jelentkezz most](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: Csatlakozz a közösséghez kérdésekért és beszélgetésekért. [Fórum felkeresése](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

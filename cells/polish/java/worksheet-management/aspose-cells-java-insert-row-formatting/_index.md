@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wstaw wiersz z formatowaniem za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -158,11 +151,3 @@ tym samouczku sprawdziliśmy, jak wstawić wiersz z formatowaniem do pliku Excel
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/cells/9)
 
 Gotowy do wdrożenia tego rozwiązania w swojej aplikacji Java? Wypróbuj je i zobacz, jak Aspose.Cells może usprawnić manipulacje plikami Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

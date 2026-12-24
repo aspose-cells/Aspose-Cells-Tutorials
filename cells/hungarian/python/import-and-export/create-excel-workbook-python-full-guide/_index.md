@@ -74,10 +74,6 @@ title: Excel munkafüzet létrehozása Pythonban – Teljes útmutató
 url: /hu/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Python‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **create excel workbook python**‑stílusban hozhatsz létre Excel fájlt anélkül, hogy magát az Excelt megnyitnád? Lehet, hogy egy Celsius‑fokok listáját szeretnéd Fahrenheit‑re konvertálni „on the fly”, és nem akarsz kézzel másolni‑beilleszteni képleteket. Ebben a tutorialban pontosan ezt oldjuk meg: megmutatjuk, hogyan hozhatsz létre egy Excel fájlt, helyezhetsz el benne egy Celsius adatos oszlopot, majd **convert celsius to fahrenheit** egyetlen elegáns képlettel, amely a **MAP function**‑t és egy **lambda**‑t használ.
@@ -215,8 +211,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hogyan hozzunk létre és exportáljunk Excel-t HTML‑be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutatója](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hogyan hozzunk létre és mentünk Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

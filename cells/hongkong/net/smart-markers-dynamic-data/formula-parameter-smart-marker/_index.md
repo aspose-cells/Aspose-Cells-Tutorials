@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在智慧標記欄位 Aspose.Cells 中使用公式參數
 
 ## 介紹
@@ -114,12 +108,3 @@ Aspose.Cells 是一個用於以程式設計方式處理 Excel 文件的 .NET 函
 您可以建立、操作和儲存各種 Excel 檔案格式，包括 XLSX、XLS、CSV 等。
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？  
 如需支持，請訪問 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tabloları Oluşturma ve Yapılandırma
 
 ## giriiş
@@ -93,11 +87,3 @@ Aspose.Cells kullanarak .NET'te Pivot Tablolarını programatik olarak nasıl s�
 Bu adım adım kılavuzla Aspose.Cells kullanarak .NET'te Pivot Table veri görüntüleme biçimi sıralamalarının nasıl oluşturulacağını ve yönetileceğini öğrenin.
 ### [C#'ta Pivot Oluşturma – Aspose.Cells ile Tam Kılavuz](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
 Aspose.Cells for .NET ile C#'ta pivot tablo oluşturmayı adım adım öğrenin ve tam kılavuzdan faydalanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

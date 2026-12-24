@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo Tổng phụ trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện
 
 Tạo tổng phụ trong sổ làm việc Excel là nhiệm vụ quan trọng để tóm tắt các tập dữ liệu lớn một cách hiệu quả. Với thư viện Aspose.Cells mạnh mẽ dành cho Java, bạn có thể tự động hóa quy trình này theo chương trình. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells để tạo tổng phụ trong các ứng dụng Java của bạn.
@@ -154,11 +147,3 @@ A: Có, nó hỗ trợ nhiều định dạng Excel bao gồm XLS và XLSX.
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã được trang bị đầy đủ để tích hợp các chức năng tổng phụ vào ứng dụng Java của mình bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

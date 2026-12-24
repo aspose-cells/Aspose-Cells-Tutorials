@@ -57,12 +57,6 @@ url: /vi/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ việc tạo Workbook và tùy chỉnh biểu đồ với Aspose.Cells Java
 
 ## Giới thiệu
@@ -236,17 +230,8 @@ A: Chắc chắn—các đối tượng chart cung cấp các thuộc tính cho 
 **Kiểm tra với:** Aspose.Cells 25.3 cho Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tạo Workbook Excel với Nút bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Lưu tệp Excel Java với Aspose.Cells – Làm chủ tự động hoá Workbook](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Tạo Workbook và Chart Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -54,10 +54,6 @@ title: Come creare Gridjs – Guida completa alla griglia JavaScript
 url: /it/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare Gridjs – Guida completa al grid JavaScript
 
 Ti sei mai chiesto **come creare gridjs** e vedere istantaneamente una tabella dati elegante sulla tua pagina? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando provano per la prima volta a configurare Gridjs, soprattutto per quanto riguarda l'oggetto di configurazione e la chiamata di render. La buona notizia? È davvero un gioco da ragazzi una volta che conosci i passaggi giusti.
@@ -271,8 +267,6 @@ Ogni grid funziona in modo indipendente, così puoi mescolare limiti di paginazi
 
 Di seguito trovi il file HTML completo che puoi salvare come `gridjs-demo.html` e aprire direttamente in un browser.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -280,8 +274,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Aspose.Cells per Java: Come creare e formattare cartelle di lavoro Excel in modo efficiente](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida alle operazioni su cartelle di lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Come creare e unire cartelle di lavoro Excel usando Aspose.Cells per Java | Guida completa](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에 행 삽입
 
 ## 소개
@@ -94,11 +88,3 @@ Aspose.Cells는 XLS, XLSX, CSV 등 다양한 Excel 파일 형식을 지원합니
 Aspose.Cells는 무료 체험판을 제공하지만, 실제 운영 환경에서 사용하려면 라이선스가 필요합니다. 라이선스를 구매하시면 됩니다. [여기](https://purchase.aspose.com/buy).
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 지원을 받고 질문을 할 수 있습니다. [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Crea Workbook C# – Esporta DataTable in Excel con formattazione
 url: /it/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare Workbook C# – Esportare DataTable in Excel con Formattazione
 
 Hai mai avuto bisogno di **create workbook C#** e di scaricare un `DataTable` in Excel con uno stile personalizzato? Non sei solo. In molte applicazioni line‑of‑business il requisito è generare un foglio di calcolo ben formattato che un utente non tecnico possa aprire e comprendere immediatamente.  
@@ -287,8 +283,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

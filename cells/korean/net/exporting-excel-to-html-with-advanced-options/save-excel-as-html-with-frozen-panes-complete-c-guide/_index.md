@@ -22,10 +22,6 @@ title: 동결된 창을 포함한 Excel을 HTML로 저장 – 완전한 C# 가�
 url: /ko/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 저장 – 완전한 C# 가이드
 
 Excel을 **HTML로 저장**해야 하는데 고정된 행이나 열이 사라질까 걱정되셨나요? 혼자가 아닙니다. 이 가이드에서는 인기 있는 Aspose.Cells for .NET 라이브러리를 사용해 **Excel HTML 내보내기** 방법을 단계별로 설명하고, 고정 창(freeze panes)을 그대로 유지하는 방법을 알려드립니다.
@@ -246,8 +242,3 @@ class FullExportDemo
 ```
 
 프로그램을 실행(`dotnet run`)하면 다음과 같은 결과가 생성됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

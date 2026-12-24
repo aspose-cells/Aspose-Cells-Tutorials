@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplett guide till manipulation av Excel-arbetsböcker med Aspose.Cells för .NET
 ## Introduktion
 I dagens datadrivna värld är det avgörande för företag och utvecklare att effektivt hantera och manipulera Excel-arbetsböcker. Att automatisera uppgifter som att bearbeta stora datamängder eller generera rapporter kan spara tid och minska fel.
@@ -144,11 +137,3 @@ A5: Spara alltid arbetsböcker i betrodda kataloger och använd kryptering eller
 - **Gratis provperiod**: [Aspose.Cells Gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

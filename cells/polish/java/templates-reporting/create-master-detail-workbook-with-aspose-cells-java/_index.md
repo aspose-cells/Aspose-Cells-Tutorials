@@ -31,10 +31,6 @@ title: Utwórz skoroszyt master‑detail przy użyciu Aspose.Cells (Java)
 url: /pl/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt master‑detail przy użyciu Aspose.Cells (Java)
 
 Jeśli potrzebujesz **utworzyć skoroszyt master‑detail** w Javie, trafiłeś we właściwe miejsce. Niezależnie od tego, czy budujesz pulpit sprzedażowy, generator faktur, czy jakiekolwiek narzędzie raportujące wymagające widoku master‑detail, ten przewodnik przeprowadzi Cię przez cały proces — bez zbędnych dodatków, tylko solidny, działający kod.
@@ -205,8 +201,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: Przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Zaawansowana manipulacja plikami Excel przy użyciu Aspose.Cells dla Java \| Przewodnik operacji na skoroszycie](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik operacji na skoroszycie](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cómo escribir una plantilla con marcadores inteligentes – Guía paso a
 url: /es/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo escribir una plantilla con Smart Markers – Tutorial completo  
 
 ¿Alguna vez te has preguntado **cómo escribir una plantilla** que se expanda automáticamente según tus datos? No estás solo—muchos desarrolladores se topan con un obstáculo cuando necesitan un informe dinámico de Excel pero no saben qué característica del API usar. ¿La buena noticia? Con Aspose.Cells Smart Markers puedes crear una plantilla en una sola celda, enlazar datos jerárquicos y dejar que la biblioteca repita filas por ti. En esta guía también cubriremos **cómo repetir filas**, **cómo enlazar datos**, e incluso **cómo generar informes** sin recorrer manualmente las hojas de cálculo.
@@ -288,8 +284,3 @@ Hemos respondido **cómo escribir una plantilla** usando Aspose.Cells Smart Ma
 Siéntete libre de experimentar—cambia la fuente de datos, agrega más niveles anidados o combínalo con fórmulas. La flexibilidad de Smart Markers significa que pasas menos tiempo codificando bucles y más tiempo entregando valor.
 
 *¡Feliz codificación! Si encuentras algún problema, deja un comentario abajo o envíame un mensaje en Stack Overflow con la etiqueta `aspose-cells`. Mantengamos la conversación en marcha.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

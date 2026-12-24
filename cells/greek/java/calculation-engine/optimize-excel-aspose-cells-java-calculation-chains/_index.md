@@ -65,10 +65,6 @@ url: /el/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εξάρτησης Maven Aspose.Cells για τύπους Excel σε Java
 
 Ο υπολογισμός τύπων Excel σε Java μπορεί να αποτελεί εμπόδιο στην απόδοση, ειδικά με μεγάλα βιβλία εργασίας που περιέχουν χιλιάδες αλληλοεξαρτώμενα κελιά. Προσθέτοντας την **aspose cells maven dependency**, αποκτάτε πρόσβαση στη δυνατό μηχανή υπολογισμού της Aspose.Cells, η οποία σας επιτρέπει να ενεργοποιήσετε αλυσίδες υπολογισμού, να εκτελέσετε μια κλήση αξιολόγησης τύπων και να ανανεώνετε αυτόματα τα εξαρτημένα κελιά. Αυτό το εκπαιδευτικό υλικό σας καθοδηγεί μέσω της πλήρους εγκατάστασης, παρουσιάζει τέσσερα βασικά χαρακτηριστικά και δείχνει πώς να διατηρήσετε το βιβλίο εργασίας σας γρήγορο και ακριβές. Για περισσότερες λεπτομέρειες, δείτε την [official documentation](https://reference.aspose.com/cells/java/).
@@ -264,11 +260,3 @@ A: Ενεργοποιήστε τις αλυσίδες υπολογισμού, ε
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/java/calculation-engine/)
 - [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: Custom Calculation Engine Guide](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

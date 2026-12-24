@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Excel munkafüzetek példányosítása és konfigurálása oldalbeállításhoz
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Készségeid további fejlesztéséhez érdemes lehet felfedezni az Aspose.Cells
 - **Letöltés:** Szerezd meg a legújabb verziót innen: [Az Aspose letöltési oldala](https://releases.aspose.com/cells/java/).
 - **Vásárlás:** Licencek beszerzése közvetlenül a [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Próbálja ki a funkciókat ingyenes próbaverzióval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

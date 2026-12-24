@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Výpočet barvy vybrané programem v MS Excel
 
 ## Zavedení
@@ -93,11 +87,3 @@ Ano, Aspose.Cells je k dispozici pro různé platformy, včetně Javy, C++ a And
 Zkušební verzi Aspose.Cells pro .NET si můžete stáhnout zdarma z [zde](https://releases.aspose.com/).
 ### Jak mohu zpracovat velké soubory aplikace Excel pomocí Aspose.Cells?
 Aspose.Cells je optimalizován pro výkon, a to i při práci s velkými soubory. Pro efektivní zpracování velkých dat můžete využít streamovací API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

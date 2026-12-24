@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengakses Lembar Kerja Excel secara Efisien berdasarkan Nama Menggunakan Aspose.Cells di Java
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Untuk informasi dan dokumentasi yang lebih rinci:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jangan ragu untuk menjelajahi sumber daya ini sembari melanjutkan perjalanan Anda dengan Aspose.Cells dan Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení grafu
 
 ## Zavedení
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Tyto jmenné prostory vám poskytnou přístup k funkcím nabízeným knihovnou Aspose.Cells, což vám umožní bezproblémově vytvářet a manipulovat s grafy.
-
 
 Nyní, když jsme si probrali předpoklady a importy, pojďme se ponořit do detailů vykreslování grafu! Rozdělíme si to do jasných a snadno zvládnutelných kroků.
 
@@ -187,11 +180,3 @@ Podporu a zdroje komunity najdete na [Fórum podpory Aspose](https://forum.aspos
 
 ### Potřebuji licenci k používání Aspose.Cells?
 Ano, pro další používání i po uplynutí zkušební doby je vyžadována licence, ale můžete požádat o dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

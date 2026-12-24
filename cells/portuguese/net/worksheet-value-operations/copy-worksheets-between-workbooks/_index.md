@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar planilhas entre duas pastas de trabalho usando Aspose.Cells
 
 ## Introdução
@@ -92,11 +86,3 @@ Sim, você pode copiar uma planilha para uma pasta de trabalho existente especif
 Claro! Depois de copiar, use `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` para renomear a planilha.
 ### Preciso de uma licença para usar o Aspose.Cells?  
 Você pode tentar Aspose.Cells com um [licença temporária gratuita](https://purchase.aspose.com/temporary-license/) ou compre uma licença completa para acesso irrestrito.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

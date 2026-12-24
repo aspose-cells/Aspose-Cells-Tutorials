@@ -69,10 +69,6 @@ title: How to embed fonts when saving Excel to HTML with Aspose.Cells for C#
 url: /net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts when saving Excel to HTML with C#
 
 How to embed fonts when saving an Excel workbook to HTML is a common requirement for preserving the exact look of your spreadsheets across browsers. If you need to export Excel to HTML while keeping the original typefaces, this guide shows you a complete, ready‑to‑run solution.
@@ -269,17 +265,10 @@ You now know **how to embed fonts when saving Excel to HTML** using C#. By confi
 
 Feel free to experiment with different fonts, larger worksheets, or multi‑sheet workbooks. The same `EmbedFonts` flag works across all supported output formats, giving you consistent control over font embedding wherever you need it. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to embed fonts when exporting Excel to HTML with C#]({{< relref "cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/" >}})
 - [How to embed fonts when exporting Excel to HTML – Complete C# Guide]({{< relref "cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/" >}})
 - [How to use wrapcols and embed fonts saving Excel to HTML]({{< relref "cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

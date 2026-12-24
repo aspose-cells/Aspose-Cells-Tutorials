@@ -64,10 +64,6 @@ title: Datumsformat in Excel mit C# festlegen – Vollständiger Leitfaden zur I
 url: /de/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datumformat in Excel mit C# – Vollständige Importformatierungsanleitung
 
 Haben Sie jemals **das Datumsformat** in einem aus C#‑Code generierten Excel‑Blatt festlegen müssen, wollten aber gleichzeitig, dass die Spalte einen benutzerdefinierten Hintergrund oder Textfarbe hat? Sie sind nicht allein. In vielen Reporting‑Szenarien holen Sie eine `DataTable` aus einer Datenbank, fügen sie in ein Arbeitsblatt ein und kämpfen dann darum, die Daten richtig darzustellen und die Spalten mit den richtigen Farben hervorzuheben.
@@ -257,7 +253,6 @@ foreach (DataRow row in dataTable.Rows)
 
 Dann passen Sie den Stil an, um ein benutzerdefiniertes Format anzuzeigen, das „N/A“ für den Sentinel‑Wert darstellt.
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -265,8 +260,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Schriftfarbe in Excel‑Zellen mit Aspose.Cells für .NET festlegen](/cells/english/net/formatting/setting-font-color/)
 - [Schriftfarbe in .NET‑Excel mit Aspose.Cells festlegen](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Excel‑Spaltenbreiten in Pixeln mit Aspose.Cells für .NET festlegen | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

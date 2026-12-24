@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的 ContentType 属性
 
 ## 介绍
@@ -168,11 +161,3 @@ namespace Aspose.Cells.Examples.CSharp._Workbook
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for .NET 来管理 ContentType 属性，不仅可以增强您的 Excel 工作簿，还能为您的应用程序增添灵活性和强大功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

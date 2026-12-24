@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'yı Kullanarak Excel'de Tek Bir Sütunu Verimli Şekilde Kopyalayın
 
 ## giriiş
@@ -144,12 +137,3 @@ Sonraki adımlar Aspose.Cells'in daha gelişmiş özelliklerini keşfetmeyi veya
 - Geçici Lisans: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells Java ile programatik Excel otomasyonunun dünyasına dalın ve veri işleme görevlerinizi daha önce hiç olmadığı kadar kolaylaştırın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

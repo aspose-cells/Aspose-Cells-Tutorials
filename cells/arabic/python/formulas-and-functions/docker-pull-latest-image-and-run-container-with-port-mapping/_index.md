@@ -30,10 +30,6 @@ title: سحب أحدث صورة Docker وتشغيل الحاوية مع ربط �
 url: /ar/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # سحب أحدث صورة Docker وتشغيل الحاوية مع تعيين المنفذ
 
 هل تساءلت يومًا كيف تقوم بـ **docker pull latest image** وتحصل فورًا على خدمة تستمع على جهازك؟ لست وحدك—فالعديد من المطورين يواجهون هذه المشكلة عندما يقومون بتشغيل حاوية لأول مرة. الخبر السار؟ الأمر سهل جدًا بمجرد أن تعرف الأوامر الدقيقة.
@@ -189,8 +185,3 @@ fi
 - [كيفية إضافة صورة إلى مخطط باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [تحويل Excel إلى صورة في Java: دليل خطوة بخطوة باستخدام Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [تصدير مصنف Excel كصورة باستخدام Aspose.Cells لـ Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

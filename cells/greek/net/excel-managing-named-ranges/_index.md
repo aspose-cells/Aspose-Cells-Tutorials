@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση ονομασμένων περιοχών στο Excel
 
 ## Εισαγωγή
@@ -32,11 +26,3 @@
 Μάθετε πώς να αντιγράφετε ονομασμένες περιοχές στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με τον λεπτομερή οδηγό μας βήμα προς βήμα. Ιδανικό για αρχάριους.
 ### [Κατάργηση ονομασμένης περιοχής στο Excel](./remove-named-range/)
 Μάθετε πώς να καταργείτε ονομασμένες περιοχές στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με λεπτομερείς οδηγίες βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

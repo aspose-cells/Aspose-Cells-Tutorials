@@ -23,10 +23,6 @@ title: C# में नया वर्कबुक बनाएं – पि�
 url: /hi/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कबुक बनाएं – पिवट टेबल को संरक्षित रखें
 
 क्या आपको कभी **create new workbook** C# में बनाना पड़ा है जिसमें किसी अन्य फ़ाइल से पिवट टेबल की बिल्कुल समान कॉपी हो? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में पिवट टेबल विश्लेषण का दिल होती है, और डेटा को स्थानांतरित करने पर उसकी परिभाषा खो जाना एक दुःस्वप्न है।
@@ -189,8 +185,3 @@ namespace PivotCopyDemo
 अगला कदम? कॉपी किए गए रेंज को बदलकर चार्ट शामिल करें जो उसी पिवट को रेफ़र करते हैं, या फ़ॉर्मेटिंग को बिल्कुल वैसा ही रखने के लिए `PasteOptions` के साथ प्रयोग करें। वही पैटर्न Aspose.Cells के अन्य ऑब्जेक्ट्स जैसे टेबल और नेम्ड रेंज के लिए भी काम करता है, इसलिए इसे विस्तारित करने में संकोच न करें।
 
 क्या आपके पास कोई ट्विस्ट है—शायद एक पिवट जो बाहरी DB से खींचता है, या एक वर्कबुक जो क्लाउड में रहता है? नीचे कमेंट करें, हम साथ मिलकर हल करेंगे। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

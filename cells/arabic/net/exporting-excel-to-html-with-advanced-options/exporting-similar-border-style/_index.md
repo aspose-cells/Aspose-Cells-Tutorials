@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير نمط حدود مماثل برمجيًا في Excel
 
 ## مقدمة
@@ -90,11 +84,3 @@ Aspose.Cells هي مكتبة .NET قوية لإدارة ملفات Excel، مم�
 الدعم متاح من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9) للمساعدة المجتمعية.
 ### كيف يمكنني تنزيل Aspose.Cells؟
 يمكنك تنزيله مباشرة من [صفحة إصدارات Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: كيفية إنشاء مصنف Excel باستخدام C# مع تنسيق 
 url: /ar/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel C# مع تنسيق مخصص وحفظه كملف XLSX
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel C#** يستورد البيانات، ويطبق تنسيق رقم مخصص، ويغير لون خط الخلية، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. ستحصل على مثال جاهز للتنفيذ ينتج ملف `StyleArrayImport.xlsx` منسق خلال ثوانٍ.
@@ -299,8 +295,3 @@ Workbook saved successfully to: C:\Users\<YourUser>\Desktop\StyleArrayImport.xls
 - [إنشاء مصنف Excel في C# – تطبيق تنسيق رقم مخصص](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [إنشاء مصنف Excel مع تنسيق مخصص – دليل C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [إنشاء مصنف Excel C# – دليل خطوة بخطوة لكتابة التواريخ وحفظه كملف XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

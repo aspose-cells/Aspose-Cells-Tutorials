@@ -36,10 +36,6 @@ title: حفظ المصنف كملف CSV – دليل كامل لتصدير Excel
 url: /ar/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ المصنف كملف CSV – دليل شامل لتصدير Excel إلى CSV مع التحكم في عدد الأرقام
 
 هل تساءلت يومًا **كيف يتم تقييد مخرجات CSV** عند تصدير مصنف Excel؟ ربما جربت **كتابة رقم في خلية** ولاحظت أن ملف CSV الناتج فوضوي، مليء بأماكن عشرية لا تحتاجها. الخبر السار هو أنه باستخدام Aspose.Cells يمكنك **حفظ المصنف كملف CSV** مع التحكم الدقيق في عدد الأرقام المهمة. في هذا الدرس سنستعرض كل خطوة، من إنشاء المصنف إلى تكوين `CsvSaveOptions` بحيث يحتوي الملف على البيانات التي تريدها بالضبط.
@@ -203,8 +199,3 @@ else
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

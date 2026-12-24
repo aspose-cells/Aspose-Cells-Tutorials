@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB fájl külső kapcsolatának olvasása és írása
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Igen! Csatlakozhatsz a [Aspose.Cells támogatói fórum](https://forum.aspose.co
 
 ### Kaphatok ideiglenes licencet az Aspose.Cells-hez?  
 Igen, az Aspose biztosítja a [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) azoknak a felhasználóknak, akik vásárlás előtt szeretnék kipróbálni a szoftvert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

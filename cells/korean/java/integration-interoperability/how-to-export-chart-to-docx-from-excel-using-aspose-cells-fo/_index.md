@@ -35,10 +35,6 @@ title: Aspose.Cells for Java를 사용하여 Excel에서 차트를 docx로 내�
 url: /ko/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 통합 문서에서 Java를 사용해 차트를 DOCX로 내보내기
 
 Excel 파일에서 **차트를 DOCX로 직접 내보내야** 할 때, 이 튜토리얼은 바로 실행 가능한 솔루션을 제공합니다. 가이드가 끝날 때쯤에는 **Excel 통합 문서를 DOCX로 변환**하면서 편집 가능한 차트를 유지하는 방법도 알게 되며, 결과 Word 문서는 품질 손실 없이 수정할 수 있습니다.
@@ -199,17 +195,10 @@ public class ExportEditableChartToDocx {
 
 Happy coding!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose.Cells for Java를 사용해 추세선이 포함된 Excel 차트를 만들고 이미지로 내보내는 방법](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells Java로 Excel 차트에 자동으로 접근하는 단계별 가이드](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 차트 데이터 레이블 맞춤 설정하기 단계별 가이드](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

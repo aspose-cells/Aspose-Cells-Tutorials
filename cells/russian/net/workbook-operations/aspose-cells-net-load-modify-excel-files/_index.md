@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная загрузка и изменение файлов Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -236,11 +229,3 @@ A4: Aspose.Cells поддерживает различные форматы фа
 
 **В5: Могу ли я создавать диаграммы с помощью Aspose.Cells для .NET?**
 A5: Да, Aspose.Cells предоставляет комплексные возможности построения диаграмм для эффективной визуализации данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

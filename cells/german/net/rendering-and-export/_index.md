@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern und Exportieren
 
 ## Einführung
@@ -72,11 +66,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET ein Pivot‑Diagramm als PNG‑
 Erfahren Sie, wie Sie in Aspose.Cells für .NET den Druckbereich definieren und das Ergebnis als PNG-Bild exportieren.
 ### [Druckbereich festlegen und Excel‑Blatt nach PNG in C# exportieren](./set-print-area-and-export-excel-sheet-to-png-in-c/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET den Druckbereich festlegen und ein Excel‑Blatt als PNG‑Bild in C# exportieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

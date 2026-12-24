@@ -69,10 +69,6 @@ title: Jak exportovat Excel do TXT s omezeným počtem významných číslic v J
 url: /cs/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat Excel do TXT s omezeným počtem významných číslic pomocí Javy
 
 Pokud potřebujete **exportovat Excel do TXT** a zároveň řídit počet významných číslic, tento návod poskytuje připravené řešení. Uvidíte, jak nastavit číslice, převést Excel na text a udržet výstup přehledný pomocí jediné změny konfigurace.
@@ -280,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést text na čísla v Excelu pomocí Aspose.Cells pro Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak exportovat vlastní vlastnosti Excelu do PDF pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

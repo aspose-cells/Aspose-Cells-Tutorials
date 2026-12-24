@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの用紙サイズが自動であるかどうかを確認する
 
 ## 導入
@@ -119,11 +113,3 @@ Aspose.Cells は、Excel をインストールしなくても Excel スプレッ
 
 ### Aspose.Cells の詳細情報はどこで入手できますか?
 包括的なドキュメントとチュートリアルが見つかります [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

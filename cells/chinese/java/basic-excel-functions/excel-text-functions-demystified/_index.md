@@ -70,12 +70,6 @@ url: /zh/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Excel 文本函数连接单元格
 
 在本教程中，您将了解 **如何连接单元格** 并使用 Aspose.Cells for Java API 处理其他关键的 Excel 文本函数。无论是合并姓名、构建动态 URL，还是清理导入的数据，掌握这些函数都能让您的电子表格更加强大，Java 代码更简洁。
@@ -271,12 +265,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [如何使用 Aspose.Cells for Java 将 Excel 文本转换为数字](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [掌握 Aspose.Cells for Java 工作簿单元格操作：Excel 自动化完整指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [使用 Aspose.Cells for Java 精通 Excel 加载项函数](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

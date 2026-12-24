@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo modificar las etiquetas de datos de gráficos de Excel con Aspose.Cells Java
 
 ## Introducción
@@ -202,11 +195,3 @@ Explore las funciones adicionales que ofrece Aspose.Cells, como la creación de 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al usar Aspose.Cells para Java, puede automatizar y optimizar sus flujos de trabajo de Excel con precisión y facilidad. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

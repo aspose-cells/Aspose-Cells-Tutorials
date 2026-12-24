@@ -33,10 +33,6 @@ title: Excel에서 배열을 확장하고 템플릿에 채우는 방법
 url: /ko/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 배열을 확장하고 템플릿을 채우는 방법
 
 Excel에서 사전 설계된 템플릿을 채우면서 **배열을 확장하는 방법**이 필요하다면, 이 가이드는 완전한 엔드‑투‑엔드 솔루션을 보여줍니다. `EXPAND` 함수와 Aspose.Cells의 Smart Markers를 함께 사용하면 단일 셀 참조를 5 × 5 범위로 전환하고 `{IsActive}`와 같은 마커를 실시간 데이터로 자동 교체할 수 있습니다.
@@ -194,8 +190,3 @@ Workbook saved successfully.
 - [C#에서 배열을 사용해 템플릿 채우기: Excel로 데이터 내보내기](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [C#로 Excel에서 배열 만들기 – 단계별 가이드](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Excel에서 배열 함수를 사용한 데이터 처리](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

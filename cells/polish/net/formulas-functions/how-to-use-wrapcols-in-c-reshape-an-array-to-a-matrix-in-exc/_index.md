@@ -50,10 +50,6 @@ title: Jak używać WRAPCOLS w C# – przekształć tablicę w macierz w Excelu
 url: /pl/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać WRAPCOLS w C# – Przekształcenie tablicy w macierz w Excelu
 
 Zastanawiałeś się kiedyś **jak używać WRAPCOLS**, aby zamienić płaską listę liczb w schludną tabelę w Excelu? Nie jesteś sam. Niezależnie od tego, czy tworzysz narzędzie raportujące, czy po prostu bawisz się danymi, przekształcenie tablicy w macierz może zaoszczędzić mnóstwo ręcznego kopiowania‑wklejania.
@@ -282,8 +278,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

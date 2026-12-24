@@ -21,10 +21,6 @@ title: C#でExcelのフィルタUIをクリア – AutoFilterボタンの削除
 url: /ja/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelのフィルタUIをクリア – AutoFilterボタンを削除
 
 Excelシートで**clear filter UI**が必要だったことはありませんか、でも実際にその小さなドロップダウン矢印を非表示にするコード行が分からなかった… あなただけではありません。レポートをエンドユーザーに配布する際、ビューを変更する必要がないユーザーにとってフィルタボタンは目障りになることがあります。
@@ -224,8 +220,3 @@ namespace ExcelFilterCleaner
 ## Conclusion
 
 C# を使って Excel ブックから **AutoFilter を削除**し、**clear filter UI** を実現する方法をご紹介しました。コアとなる 3 行（`AutoFilter = null;`、`ShowHeader = true;`）が主要な処理を担い、周辺のボイラープレートがソリューション全体を完成させます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

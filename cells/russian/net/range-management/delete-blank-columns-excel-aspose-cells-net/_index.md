@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить пустые столбцы в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -168,12 +161,3 @@ Aspose.Cells можно интегрировать с другими систе�
 - **Бесплатная пробная версия и временные лицензии**: [Получите бесплатную пробную версию или временную лицензию](https://releases.aspose.com/cells/net/)
 
 Изучите эти ресурсы, чтобы углубить свое понимание Aspose.Cells для .NET и в полной мере воспользоваться его возможностями. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

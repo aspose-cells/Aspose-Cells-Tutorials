@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить управление дугой с точками соединения
 
 ## Введение
@@ -115,11 +109,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Вы можете создавать и обрабатывать различные форматы Excel, включая XLS, XLSX, CSV и другие.
 ### Доступна ли техническая поддержка для Aspose.Cells?
 Конечно! Вы можете получить доступ к [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

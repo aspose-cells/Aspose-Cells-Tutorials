@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une ligne récapitulative ci-dessous avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -80,12 +74,3 @@ Absolument ! Vous pouvez regrouper autant de lignes que nécessaire. Il vous su
 Il prend en charge divers formats, notamment XLSX, XLS, CSV, etc.
 ### Où puis-je trouver plus d'informations sur Aspose.Cells ?  
 Vous pouvez visiter le [documentation](https://reference.aspose.com/cells/net/) pour des guides détaillés et des références API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

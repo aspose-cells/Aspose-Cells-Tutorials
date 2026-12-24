@@ -22,10 +22,6 @@ title: Jak zapisać plik XLSB w C# – Przewodnik krok po kroku
 url: /pl/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać XLSB w C# – Kompletny poradnik programistyczny
 
 Zastanawiałeś się kiedyś **jak zapisać XLSB w C#** bez walki z niskopoziomowymi strumieniami plików? Nie jesteś sam. W wielu aplikacjach korporacyjnych potrzebny jest kompaktowy, binarny skoroszyt, a najszybszym sposobem jest pozwolić bibliotece wykonać ciężką pracę.
@@ -158,8 +154,3 @@ Omówiliśmy wszystko, co musisz wiedzieć o **jak zapisać XLSB w C#**: tworzen
 Co dalej? Spróbuj dodać więcej arkuszy, wypełnić komórki danymi lub poeksperymentować z innymi typami właściwości (data, liczba, Boolean). Możesz także zgłębić techniki **write Excel C#** dla wykresów, formuł czy ochrony hasłem – wszystko oparte na tym samym obiekcie `Workbook`, którego użyliśmy tutaj.
 
 Masz więcej pytań o automatyzację Excel, albo chcesz zobaczyć, jak osadzić obrazy w XLSB? Zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

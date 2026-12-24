@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odblokuj chroniony hasłem arkusz kalkulacyjny za pomocą Aspose.Cells
 
 ## Wstęp
@@ -93,11 +87,3 @@ Oczywiście, odblokowanie arkusza kalkulacyjnego przy użyciu własnego hasła j
 Możesz odkryć całość [Dokumentacja tutaj](https://reference.aspose.com/cells/net/).
 ### Jak mogę kupić Aspose.Cells?
 Możesz kupić Aspose.Cells bezpośrednio na [ten link do zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

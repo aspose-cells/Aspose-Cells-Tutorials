@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تغيير معرفات أوراق Excel في .NET باستخدام Aspose.Cells
 
 تُعدّ إدارة ملفات Excel برمجيًا أمرًا بالغ الأهمية في بيئات البيانات الحالية. يُمكن لتغيير مُعرِّفات جداول بيانات Excel تحسين الاتساق عبر الأنظمة، مما يجعل هذا البرنامج التعليمي ضروريًا للمطورين الذين يُدمجون وظائف Excel في التطبيقات أو يُؤتمتون التقارير. سنستكشف هنا كيفية تغيير مُعرِّفات جداول بيانات Excel بكفاءة باستخدام Aspose.Cells لـ .NET.
@@ -138,12 +131,3 @@ workbook.Save(outputDir + "outputSheetId.xlsx");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/cells/net/)
 
 بفضل هذا الدليل الشامل، أصبحتَ الآن جاهزًا لإدارة مُعرِّفات جداول بيانات Excel بثقة باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

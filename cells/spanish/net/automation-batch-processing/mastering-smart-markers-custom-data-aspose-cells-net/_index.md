@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizar informes de Excel con marcadores inteligentes y Aspose.Cells para .NET
 
 ## Introducción
@@ -199,11 +192,3 @@ Domina el uso de marcadores inteligentes con una fuente de datos personalizada m
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, ya estás preparado para aprovechar al máximo el potencial de Aspose.Cells para .NET en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabında HTML Yüklenirken Sütunları ve Satırları Otomatik Olarak Sığdır
 
 ## giriiş
@@ -88,11 +82,3 @@ HTML'yi yükledikten sonra Aspose.Cells'in kapsamlı stil seçeneklerini kullana
 Evet, Aspose.Cells for .NET, .NET Framework 4.0 ve sonraki sürümlerini destekler.
 ### Aspose.Cells kullanarak Excel'e HTML dışında başka içerik türleri de yükleyebilir miyim?
 Evet, Aspose.Cells CSV, JSON ve XML gibi çeşitli formatların Excel'e yüklenmesini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,12 +36,6 @@ url: /tr/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java Kullanarak Excel'de Pivot'a Dilimleyici Ekle
 
 ## Giriş
@@ -213,16 +207,8 @@ Kendi projenizde bu teknikleri uygulamaya hazır mısınız? Bugün bir deneme y
 **Test Edilen Versiyon:** Aspose.Cells 25.3 for Java  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.Cells for Java'ı Ustalaştırın: Excel'de Pivot Tablolarını Verimli Şekilde Yükleyin ve Erişin](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Excel Dosyasını Java ile Kaydedin ve Aspose.Cells ile Dilimleyicileri Güncelleyin](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Excel Dilimleyicisini Yenileyin ve Aspose.Cells for Java ile Özelleştirin](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

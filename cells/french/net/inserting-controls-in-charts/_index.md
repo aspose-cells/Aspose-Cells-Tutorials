@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertion de contrôles dans les graphiques
 
 ## Introduction
@@ -48,11 +42,3 @@ Apprenez à ajouter facilement des images à vos graphiques Excel avec Aspose.Ce
 Apprenez à ajouter une zone de texte à vos graphiques Excel avec Aspose.Cells pour .NET. Améliorez la visualisation de vos données sans effort.
 ### [Insérer une case à cocher dans la feuille de graphique](./insert-checkbox-in-chart-sheet/)
 Apprenez à insérer facilement une case à cocher dans une feuille de graphique Excel à l'aide d'Aspose.Cells pour .NET avec ce didacticiel étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komunikaty o błędach walidacji danych
-
 
 ## Wprowadzenie do komunikatów o błędach walidacji danych: kompleksowy przewodnik
 
@@ -109,11 +102,3 @@ Tak, można zautomatyzować proces generowania komunikatów o błędach na podst
 ### Jak mogę sprawnie obsługiwać błędy walidacji w mojej aplikacji?
 
 Możesz wychwytywać błędy walidacji i wyświetlać użytkownikom dostosowane komunikaty o błędach, pomagające im skorygować wprowadzane dane.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

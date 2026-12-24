@@ -28,10 +28,6 @@ title: 如何将数据透视表导出为 PNG – 完整的 Java 指南
 url: /zh/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将数据透视表导出为 PNG – 完整的 Java 指南
 
 有没有想过 **如何导出数据透视** 数据而不失去其样式？也许你需要将数据透视图用于报告、电子邮件附件，或在仪表板上快速生成缩略图。在本教程中，我们将逐步演示使用 Aspose.Cells for Java **将范围另存为 PNG** 的确切步骤，并解释每行代码的意义。没有冗余，只提供一个可以直接复制粘贴的可运行解决方案。
@@ -220,8 +216,3 @@ public class ExportPivotAsPng {
 - [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像：一步步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [如何使用 Aspose.Cells for Java 在 Excel 中创建数据透视表：完整指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

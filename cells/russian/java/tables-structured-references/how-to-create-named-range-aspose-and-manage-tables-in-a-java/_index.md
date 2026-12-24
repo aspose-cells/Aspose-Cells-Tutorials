@@ -36,10 +36,6 @@ title: Как создать именованный диапазон в Aspose �
 url: /ru/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать именованный диапазон aspose и управлять таблицами в Java‑рабочей книге
 
 Если вам нужно **create named range aspose** при работе с файлами Excel в Java, этот учебник покажет готовое к запуску решение. Вы увидите, как добавить таблицу, задать таблице отображаемое имя, определить отдельный именованный диапазон, обработать конфликт имен и, наконец, **save workbook xlsx**. В конце у вас будет рабочий **aspose workbook example**, который вы сможете скопировать в свой проект.
@@ -193,8 +189,3 @@ public class DefineNameConflictDemo {
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 스레드 댓글 읽기
 
 ## 소개
@@ -92,12 +86,3 @@ Aspose.Cells는 다음에서 다운로드할 수 있습니다. [여기를 클릭
 물론입니다! 질문을 하거나 도움을 받을 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells는 어디서 구매할 수 있나요?
 Aspose.Cells를 구매하기로 결정했다면 다음을 수행할 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

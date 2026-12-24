@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie funkcji programu Excel .NET z Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -188,11 +181,3 @@ Dzięki temu przewodnikowi uzyskasz wgląd w konfigurowanie katalogów, tworzeni
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

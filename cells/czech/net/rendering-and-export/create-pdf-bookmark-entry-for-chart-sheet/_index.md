@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte záložku PDF pro graf v Aspose.Cells
 
 ## Zavedení
@@ -126,11 +120,3 @@ Ačkoli Aspose.Cells nabízí bezplatnou zkušební verzi, pro plnou funkčnost 
 Rozhodně! Záložky můžete vytvořit pro libovolný počet listů pomocí podobné struktury v kódu.
 ### Kde mohu najít další pomoc?
 Můžete se podívat na [Fórum podpory komunity Aspose](https://forum.aspose.com/c/cells/9) pro jakékoli problémy nebo dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

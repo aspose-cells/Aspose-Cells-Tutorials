@@ -24,10 +24,6 @@ title: Comment enregistrer un fichier XLSB en C# – Guide étape par étape
 url: /fr/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un fichier XLSB en C# – Tutoriel complet de programmation
 
 Vous êtes-vous déjà demandé **comment enregistrer un XLSB en C#** sans vous battre avec des flux de fichiers bas‑niveau ? Vous n’êtes pas seul. Dans de nombreuses applications d’entreprise, nous avons besoin d’un classeur binaire compact, et la façon la plus rapide est de laisser une bibliothèque gérer le travail lourd.
@@ -160,8 +156,3 @@ Nous avons couvert tout ce que vous devez savoir sur **comment enregistrer un XL
 Et après ? Essayez d’ajouter d’autres feuilles, de remplir des cellules avec des données, ou d’expérimenter d’autres types de propriétés (date, nombre, booléen). Vous pouvez également explorer les techniques **write Excel C#** pour les graphiques, les formules ou la protection par mot de passe — toutes basées sur le même objet `Workbook` que nous avons utilisé ici.
 
 Vous avez d’autres questions sur l’automatisation d’Excel, ou vous voulez voir comment intégrer des images dans un XLSB ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

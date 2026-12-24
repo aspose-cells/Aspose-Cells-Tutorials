@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách bảo mật các cột cụ thể trong bảng tính Excel bằng Aspose.Cells .NET
 
 Mở khóa sức mạnh quản lý dữ liệu an toàn trong các tệp Excel của bạn bằng cách tìm hiểu cách bảo vệ các cột bảng tính cụ thể bằng Aspose.Cells cho .NET. Thư viện mạnh mẽ này hoàn hảo cho việc thao tác bảng tính.
@@ -156,11 +149,3 @@ Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) �
 - **Dùng thử miễn phí**: [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

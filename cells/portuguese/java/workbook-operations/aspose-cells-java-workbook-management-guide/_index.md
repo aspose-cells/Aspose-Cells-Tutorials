@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de pastas de trabalho no Aspose.Cells para Java
 ## Introdução
 Deseja gerenciar com eficiência versões e formatos de pastas de trabalho do Excel em seus aplicativos Java? Este guia permitirá que você recupere informações de versão, configure a conformidade rigorosa com Open XML e adicione dados perfeitamente usando a poderosa biblioteca Aspose.Cells. Seja você um desenvolvedor experiente ou iniciante em manipulações do Excel baseadas em Java, este tutorial o equipará com habilidades essenciais para um gerenciamento eficaz de documentos.
@@ -172,12 +165,3 @@ A5: Visite a documentação oficial em [Documentação Aspose](https://reference
 ## Recursos
 - **Documentação**: Explore guias abrangentes e referências de API em [Documentação Aspose](https://reference.aspose.com/cells/java/).
 - **Download**: Acesse a versão mais recente do Aspose.Cells para Java em [Página de downloads](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

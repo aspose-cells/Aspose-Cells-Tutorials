@@ -23,10 +23,6 @@ title: Cómo guardar una tabla dinámica como imagen – Guía paso a paso
 url: /es/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar una tabla dinámica como imagen – Tutorial completo en C#
 
 ¿Alguna vez te has preguntado **cómo guardar una tabla dinámica** directamente desde una hoja de Excel sin abrir el archivo manualmente? No eres el único. En muchos flujos de informes la tabla dinámica es el visual final, y el siguiente paso — incrustarla en un PDF, enviarla por correo electrónico o colocarla en un panel — necesita una imagen estática. ¿La buena noticia? Con solo unas pocas llamadas a la API puedes **guardar una tabla dinámica** sin interacción de UI.
@@ -251,8 +247,3 @@ Hemos cubierto **cómo guardar una tabla dinámica** en C# de principio a fin, t
 ¿Tienes preguntas sobre casos límite, licencias o rendimiento? Deja un comentario abajo, ¡y feliz codificación! 
 
 ![cómo guardar una tabla dinámica](/images/pivot-save-example.png "cómo guardar una tabla dinámica")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

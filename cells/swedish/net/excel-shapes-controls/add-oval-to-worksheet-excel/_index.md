@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till oval till kalkylblad i Excel
 
 ## Introduktion
@@ -118,11 +112,3 @@ Aspose.Cells stöder flera format som XLSX, CSV och PDF, bland andra.
 Ja, du kan ändra ovalens linjefärg med hjälp av `Line.Color` egendom.
 ### Är det nödvändigt att ha en licens för Aspose.Cells?
 Även om du kan prova Aspose.Cells med en gratis provperiod, behöver du en [licens](https://purchase.aspose.com/buy) för långvarig användning eller för åtkomst till avancerade funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ändrar teckenfärg i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -184,12 +177,3 @@ Du kan använda ett brett utbud av färger som tillhandahålls av Javas Color-kl
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Försök att integrera dessa tekniker i dina Java-applikationer idag och se hur Aspose.Cells kan förbättra dina databehandlingsmöjligheter i Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Menyematkan Font di HTML Saat Mengekspor Excel – Panduan Lengkap
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font dalam HTML Saat Mengekspor Excel – Panduan Lengkap
 
 Pernah bertanya-tanya **how to embed fonts in HTML** saat mengubah workbook Excel menjadi halaman siap web? Anda bukan satu-satunya. Banyak pengembang mengalami kendala ketika HTML yang dihasilkan terlihat baik di mesin mereka tetapi menampilkan font fallback generik di browser. Kabar baiknya? Dengan beberapa baris C# dan opsi penyimpanan yang tepat, Anda dapat mengirimkan tipografi persis yang Anda rancang di Excel.
@@ -184,8 +180,3 @@ A: Tentu saja. Formula dievaluasi sebelum HTML dihasilkan, sehingga nilai yang d
 A: Ya. Atur `htmlOptions.ExportToSingleFile = false` dan Aspose.Cells akan membuat folder dengan file CSS dan font terpisah, yang beberapa tim lebih suka untuk kontrol versi.
 
 **Q: What if I need to embed
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

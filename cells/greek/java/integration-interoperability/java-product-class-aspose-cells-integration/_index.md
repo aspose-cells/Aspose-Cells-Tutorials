@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να Υλοποιήσετε μια Κλάση Προϊόντος Java με Ενσωμάτωση Aspose.Cells
 
 ## Εισαγωγή
@@ -209,11 +202,3 @@ class Product implements Serializable {
 
 **Ε4:** Πώς μπορώ να προσαρμόσω την έξοδο δεδομένων στο Excel χρησιμοποιώντας το Aspose.Cells;
 - **Α4:** Χρησιμοποιήστε τις επιλογές στυλ κελιών που παρέχονται από το Aspose.Cells για να μορφοποιήσετε αριθμούς, κείμενο και άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

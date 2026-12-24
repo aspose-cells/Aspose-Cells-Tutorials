@@ -34,10 +34,6 @@ title: كيفية إنشاء مصنف XLSB في جافا – دليل خطوة �
 url: /ar/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف XLSB في Java – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء مصنف XLSB في Java**، يوضح لك هذا الدليل الخطوات الدقيقة للقيام بذلك باستخدام Aspose.Cells. ستتعلم أيضًا كيفية **حفظ المصنف كـ XLSB** مع إضافة خصائص مخصصة للورقة، بحيث يكون الملف جاهزًا للمعالجة اللاحقة أو إعداد التقارير.
@@ -188,8 +184,3 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 - [كيفية حفظ ملفات xlsb مع خصائص مخصصة باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [إنشاء مصنف جديد Aspose – إضافة خاصية مخصصة إلى Excel وحفظه كـ XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [إنشاء مصنف Excel باستخدام Java و Aspose.Cells – دليل كامل](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

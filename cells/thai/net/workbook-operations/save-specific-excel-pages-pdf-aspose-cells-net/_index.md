@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการบันทึกหน้าเฉพาะของไฟล์ Excel เป็น PDF โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ Console.WriteLine("Excel document saved as PDF with specific pages.");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับขั้นตอนการแปลงหน้าเฉพาะจากเอกสาร Excel เป็น PDF โดยใช้ Aspose.Cells สำหรับ .NET ตอนนี้ ลงมือปฏิบัติและใช้ทักษะเหล่านี้ในโครงการของคุณได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

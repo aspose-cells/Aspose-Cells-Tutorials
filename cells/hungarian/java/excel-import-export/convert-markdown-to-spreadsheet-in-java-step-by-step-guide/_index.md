@@ -34,10 +34,6 @@ title: Markdown konvertálása táblázatba Java‑ban – lépésről‑lépés
 url: /hu/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown konvertálása táblázatba Java‑ban – lépésről‑lépésre útmutató
 
 Ha programozott módon **markdown konvertálása táblázatba** szükséges, ez az útmutató pontosan megmutatja, hogyan. Egy teljes Java példát láthatsz, amely egy Markdown fájlt közvetlenül egy Excel munkafüzetbe importál, majd az eredményt `.xlsx` fájlként menti.
@@ -259,17 +255,10 @@ A munkafolyamat elsajátításával bármely jelentéscsővezetéket egyszerűs�
 
 ---
 
-
 ## Mit tanulj meg legközelebb?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
 - [Hogyan töltsünk be Markdown‑t Excelbe – Markdown fájl importálása Aspose.Cells‑szel](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [Hogyan töltsünk be és mentsünk Excel‑t Markdown formátumba Aspose.Cells for Java‑val](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Excel munkafüzet létrehozása Aspose.Cells‑szel Java‑ban: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

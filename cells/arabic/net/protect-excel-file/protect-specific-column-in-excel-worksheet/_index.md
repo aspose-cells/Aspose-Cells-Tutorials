@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية عمود محدد في ورقة عمل Excel
 
 ## مقدمة
@@ -163,11 +157,3 @@ Aspose.Cells for .NET هي مكتبة قوية مصممة لإنشاء ملفا�
 
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك العثور على المساعدة والدعم المجتمعي في [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

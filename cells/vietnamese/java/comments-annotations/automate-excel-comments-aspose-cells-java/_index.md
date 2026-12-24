@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa các bình luận trong Excel bằng cách sử dụng Aspose.Cells Java
 
 ## Giới thiệu
@@ -194,11 +187,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao hơn c�
 - **Ủng hộ**: [Diễn đàn Aspose để được hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình làm chủ Aspose.Cells for Java ngay hôm nay và sắp xếp hợp lý quy trình làm việc Excel của bạn một cách dễ dàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

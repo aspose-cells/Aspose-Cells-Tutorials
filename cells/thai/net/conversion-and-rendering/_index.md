@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงและการเรนเดอร์
 
 ## การแนะนำ
@@ -57,13 +53,6 @@
 ### [วิธีแปลง Excel เป็น SVG ด้วย Aspose.Cells – คู่มือขั้นตอนโดยขั้นตอน](./how-to-convert-excel-to-svg-with-aspose-cells-step-by-step-g/)
 เรียนรู้วิธีแปลงไฟล์ Excel เป็น SVG อย่างละเอียดด้วย Aspose.Cells ใน .NET ผ่านขั้นตอนที่ชัดเจน
 
-
-
-
-
-
-
-
 ### [แปลงชีต Excel เป็น PNG – ส่งออก Pivot Table เป็น PNG ใน C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 เรียนรู้วิธีส่งออก Pivot Table จากไฟล์ Excel เป็นรูปภาพ PNG ด้วย Aspose.Cells ใน C# อย่างง่ายและรวดเร็ว
 
@@ -91,10 +80,3 @@
 
 ### [สร้าง Excel จาก Markdown ใน C# – คู่มือขั้นตอนโดยขั้นตอน](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 เรียนรู้วิธีสร้างไฟล์ Excel จาก Markdown ด้วย C# อย่างละเอียดและเป็นขั้นตอน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

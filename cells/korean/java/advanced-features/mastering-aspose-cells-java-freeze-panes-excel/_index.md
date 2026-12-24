@@ -33,12 +33,6 @@ url: /ko/java/advanced-features/mastering-aspose-cells-java-freeze-panes-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 고정 창(Freeze Panes) 적용하기 (Java)
 
 ## 소개
@@ -187,11 +181,3 @@ workbook.save(outDir + "FreezePanes_out.xls");
 - [Java에서 워크북 작업 마스터: Excel 파일 로드 및 명명된 범위 관리 with Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [Aspose.Cells로 Java에서 Excel 파일 저장 – 워크북 자동화 마스터](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Aspose.Cells for Java로 Excel에서 URL 추출 – 데이터 연결 로드](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

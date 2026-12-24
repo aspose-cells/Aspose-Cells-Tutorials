@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un marcador PDF para una hoja de gráficos en Aspose.Cells
 
 ## Introducción
@@ -126,11 +120,3 @@ Si bien Aspose.Cells ofrece una prueba gratuita, se requiere una licencia paga p
 ¡Por supuesto! Puedes crear marcadores para tantas hojas como quieras siguiendo una estructura similar en el código.
 ### ¿Dónde puedo encontrar más ayuda?
 Puedes consultar el [Foro de soporte de la comunidad Aspose](https://forum.aspose.com/c/cells/9) Para cualquier problema o consulta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

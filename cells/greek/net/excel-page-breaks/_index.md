@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγές σελίδας Excel
 
 ## Εισαγωγή
@@ -35,11 +29,3 @@
 | [Προσθήκη αλλαγών σελίδας στο Excel](./excel-add-page-breaks/) | Μάθετε πώς να προσθέτετε εύκολα αλλαγές σελίδας στο Excel χρησιμοποιώντας το Aspose.Cells για .NET σε αυτόν τον αναλυτικό οδηγό. Βελτιστοποιήστε τα υπολογιστικά σας φύλλα. |  
 | [Excel Εκκαθάριση όλων των αλλαγών σελίδας](./excel-clear-all-page-breaks/) | Ανακαλύψτε έναν απλό οδηγό για να διαγράψετε όλες τις αλλαγές σελίδας στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Ακολουθήστε τον αναλυτικό οδηγό μας για γρήγορα αποτελέσματα. |  
 | [Excel Κατάργηση συγκεκριμένης αλλαγής σελίδας](./excel-remove-specific-page-break/) | Μάθετε εύκολα πώς να καταργείτε συγκεκριμένες αλλαγές σελίδας από αρχεία Excel χρησιμοποιώντας το Aspose.Cells για .NET σε αυτόν τον ολοκληρωμένο, βήμα προς βήμα οδηγό. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

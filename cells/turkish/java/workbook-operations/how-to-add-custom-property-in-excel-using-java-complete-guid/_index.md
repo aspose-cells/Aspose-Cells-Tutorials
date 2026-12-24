@@ -63,10 +63,6 @@ title: Java Kullanarak Excel'de Özel Özellik Ekleme – Tam Kılavuz
 url: /tr/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Kullanarak Excel'e Özel Özellik Ekleme – Tam Kılavuz
 
 Hiç **how to add custom property** bir Excel çalışma kitabına Java’dan eklemeyi düşündünüz mü? Belki bir raporlama motoru geliştiriyorsunuz ve her dosyayı bir proje kimliği, sürüm numarası ya da sonraki süreçlerinizin okuyabileceği herhangi bir meta veriyle etiketlemeniz gerekiyor. İyi haber? Doğru kütüphaneye sahip olduğunuzda oldukça basit.
@@ -240,17 +236,10 @@ Bu kılavuzu faydalı bulduysanız, örnek kodun bulunduğu depoyu yıldızlamay
 
 ![Diagram showing how to add custom property to an Excel workbook using Java](/images/add-custom-property-diagram.png "How to add custom property example diagram")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini hâkim olmanıza ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

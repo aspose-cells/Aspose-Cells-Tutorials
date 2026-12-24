@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändringar av former och text i Excel
 
 ## Introduktion
@@ -72,11 +66,3 @@ Lär dig hur du uppdaterar OLE-objekt i Excel med hjälp av Aspose.Cells för .N
 Lär dig hur du gör texten i en textruta fet i Excel med Aspose.Cells för .NET och C#. En enkel steg‑för‑steg‑guide.
 ### [Ändra teckenstorlek i textrutan i Excel med C# – Komplett guide](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 Lär dig hur du ändrar teckenstorlek i textrutor i Excel med Aspose.Cells för .NET i en steg-för-steg-guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

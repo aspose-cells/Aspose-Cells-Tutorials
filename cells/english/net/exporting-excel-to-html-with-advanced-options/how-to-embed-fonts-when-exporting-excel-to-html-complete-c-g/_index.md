@@ -49,10 +49,6 @@ title: How to embed fonts when exporting Excel to HTML – Complete C# Guide
 url: /net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts when exporting Excel to HTML – Complete C# Guide
 
 Ever wondered **how to embed fonts** in the HTML you generate from an Excel workbook? Maybe you’re building a reporting portal and need the exported tables to look exactly like they do in the original spreadsheet—right down to the custom typefaces. In this tutorial we’ll walk through the whole process, from loading an `.xlsx` file to saving it as an HTML page with every font baked right in. No external CSS tricks, no missing glyphs.
@@ -214,17 +210,10 @@ You now also know how to **convert xlsx to html**, **create html from excel**, a
 
 Got questions about a particular Excel feature or a different deployment scenario? Drop a comment below, and I’ll gladly help you out. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

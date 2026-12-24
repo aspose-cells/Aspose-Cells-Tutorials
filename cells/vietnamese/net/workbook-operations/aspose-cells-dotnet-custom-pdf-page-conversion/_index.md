@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc chuyển đổi trang PDF tùy chỉnh với Aspose.Cells cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách sử dụng Aspose.Cells cho .NET để thực hiện lệnh gọi lại chuyển đổi trang PDF tùy chỉnh. Hoàn hảo cho những ai cần độ chính xác khi chuyển đổi tài liệu Excel thành PDF—đặc biệt là khi chọn lọc bao gồm hoặc loại trừ các trang—hướng dẫn này sẽ giúp bạn chuyển đổi các trang cụ thể từ sổ làm việc Excel sang tệp PDF bằng các tính năng mạnh mẽ của Aspose.Cells.
@@ -157,12 +150,3 @@ Thử nghiệm các tính năng khác như xuất biểu đồ hoặc tính toá
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Sẵn sàng áp dụng các kỹ năng mới của bạn? Hãy bắt đầu bằng cách triển khai hướng dẫn này trong dự án tiếp theo của bạn và khám phá Aspose.Cells để tận dụng hết tiềm năng của .NET. Chúc bạn lập trình vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

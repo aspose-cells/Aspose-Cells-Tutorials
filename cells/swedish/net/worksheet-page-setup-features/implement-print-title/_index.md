@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera Skriv ut titel i kalkylblad
 
 ## Introduktion
@@ -79,11 +73,3 @@ Du kan kontrollera dokumentationen [här](https://reference.aspose.com/cells/net
 Du kan ladda ner den från [den här länken](https://releases.aspose.com/cells/net/).
 ### Finns det något sätt att få support för Aspose.Cells?
 Ja, för support kan du besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

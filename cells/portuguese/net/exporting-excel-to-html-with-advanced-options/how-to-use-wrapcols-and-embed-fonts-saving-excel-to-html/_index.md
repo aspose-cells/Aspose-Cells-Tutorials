@@ -35,10 +35,6 @@ title: Como usar wrapcols e incorporar fontes ao salvar Excel para HTML
 url: /pt/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar wrapcols e incorporar fontes ao salvar Excel em HTML
 
 Se você precisa de **how to use wrapcols** em uma fórmula Aspose.Cells, este guia mostra os passos exatos. Você também aprenderá como **embed fonts in HTML** e **save Excel as HTML** para que a saída tenha a mesma aparência em todos os navegadores.  
@@ -136,7 +132,6 @@ Quando `EmbedFonts` está `true`, Aspose.Cells converte cada fonte TrueType/Open
 
 > **Caso extremo:** Se a pasta de trabalho de origem referenciar uma fonte que não está instalada no servidor, Aspose.Cells retornará a uma fonte padrão e emitirá um aviso. Certifique‑se de que as fontes necessárias estejam disponíveis
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -144,8 +139,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como usar WRAPCOLS em C# – Criar pasta de trabalho Excel com funções de wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Como incorporar fontes em HTML – Converter Excel para HTML com C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Como converter arquivos Excel para HTML usando Aspose.Cells para .NET: Ocultando conteúdo sobreposto](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

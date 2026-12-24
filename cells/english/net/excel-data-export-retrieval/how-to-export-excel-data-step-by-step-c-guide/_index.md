@@ -22,10 +22,6 @@ title: How to Export Excel Data – Step‑by‑Step C# Guide
 url: /net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Excel Data – Complete C# Guide
 
 Ever wondered **how to export Excel** data without opening the spreadsheet manually? Maybe you need to dump a table into a simple text file for a legacy system, or you want a quick CSV export for data‑analysis pipelines. In this tutorial we’ll walk through a practical, end‑to‑end solution that **writes a string to file** and shows you exactly how to **convert Excel table** data into a delimited text format using C#.
@@ -243,8 +239,3 @@ Feel free to experiment—swap the delimiter, include headers, or loop over mult
 Got more scenarios you’d like to tackle? Maybe you need to **write string to file** asynchronously, or you want to zip the output on the fly. Check out our next tutorials on *asynchronous file I/O in C#* and *zipping files with .NET* to keep the momentum going.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

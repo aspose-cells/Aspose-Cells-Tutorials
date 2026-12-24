@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tối ưu hóa kích thước tệp Excel thành PDF bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -171,11 +164,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu áp dụng những kỹ th
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

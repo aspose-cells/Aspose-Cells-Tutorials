@@ -22,10 +22,6 @@ title: C#에서 스마트 마커 컬렉션 만들기 – 완전 가이드
 url: /ko/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Marker Collection 만들기 – 전체 C# 튜토리얼
 
 스프레드시트에서 **create smart marker collection**을(를) 만들어야 할 때, 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 변수와 수식을 프로그래밍 방식으로 Excel 워크시트에 삽입하려 할 때 같은 장애물을 마주합니다.  
@@ -249,8 +245,3 @@ A: 마커 적용은 O(N)이며 N은 마커 수입니다. 수천 개의 항목이
 다음 단계가 준비되셨나요? 할인된 가격을 기준으로 조건부 서식을 추가하거나, JSON 설정 파일에서 할인율을 가져오는 등 다양한 변형을 시도해 보세요. 이러한 변형을 탐구하면 Aspose.Cells 스마트 마커에 대한 숙련도가 깊어지고 Excel 자동화가 더욱 유연해집니다.
 
 행복한 코딩 되시고, 자유롭게 실험해 보세요—스마트 마커로 자동화할 수 있는 범위에 제한은 없습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

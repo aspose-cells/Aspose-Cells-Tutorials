@@ -55,10 +55,6 @@ title: How to export data to Excel using a C# template – step‑by‑step guid
 url: /net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to export data to Excel using a C# template – step‑by‑step guide
 
 If you need to **export data to Excel** from a .NET application, this guide shows a complete solution that runs end‑to‑end. By loading an Excel template that already contains Smart Marker tags, you can **automate Excel generation** and produce a polished **employee report Excel** without writing any cell‑by‑cell code.
@@ -273,17 +269,10 @@ Running this program creates an **employee report Excel** file that can be email
 
 By mastering **export data to Excel** with a reusable template, you streamline reporting workflows and reduce the chance of manual errors. Feel free to experiment with additional collections, conditional formatting, or dynamic formulas to fit your project's needs. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Export Data to Excel – Complete Guide to Populate Excel Template with Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

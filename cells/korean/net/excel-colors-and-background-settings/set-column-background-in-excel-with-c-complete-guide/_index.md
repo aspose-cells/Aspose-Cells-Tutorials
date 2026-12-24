@@ -52,10 +52,6 @@ title: C#로 Excel에서 열 배경 설정 – 완전 가이드
 url: /ko/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 열 배경 설정 – 완전 가이드
 
 C#에서 Excel 워크시트의 **열 배경을 설정**해야 했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다—많은 개발자들이 프로그래밍으로 스프레드시트를 스타일링하려고 할 때 이 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 코드만으로 **특정 열을 스타일링**하고, **Excel 열의 배경 색상**을 변경하며, 심지어 **데이터테이블을 Excel에 가져오기**까지 한 번에 수행할 수 있다는 것입니다.
@@ -274,8 +270,3 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 - [Aspose.Cells .NET을 사용하여 Excel 열 너비를 픽셀 단위로 설정하는 방법 | 개발자를 위한 가이드](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 열 너비를 설정하는 방법 - 완전 가이드](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel 열 너비를 픽셀 단위로 설정하기 | 단계별 가이드](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Construir imagen Docker y ejecutar contenedor Docker – Guía completa
 url: /es/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construir Imagen Docker y Ejecutar Contenedor Docker – Guía Completa
 
 ¿Alguna vez te has preguntado cómo **build docker image** para una aplicación web simple y luego ponerla en marcha sin problemas? No estás solo—muchos desarrolladores se topan con la misma barrera cuando se introducen en la contenedorización. En este tutorial recorreremos todo el proceso, desde escribir un Dockerfile hasta exponer el puerto correcto y finalmente usar `docker run` para mapear ese puerto a tu host. Al final sabrás exactamente cómo **run docker container** con el mapeo de puertos adecuado, y verás por qué exponer un puerto en Docker es importante.
@@ -286,8 +282,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Domina el Renderizado de Imágenes en Excel Usando Aspose.Cells para .NET: Guía Completa](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [Cómo Añadir una Imagen a un Gráfico con Aspose.Cells para .NET: Guía Paso a Paso](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Cómo Añadir Hipervínculos de Imagen en Libros de Trabajo .NET Usando Aspose.Cells para Mayor Interactividad](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

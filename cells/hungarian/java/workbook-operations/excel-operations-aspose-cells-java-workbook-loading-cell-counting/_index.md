@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hatékony Excel-műveletek Java nyelven: Munkafüzet betöltése és cellaszámlálás Aspose.Cells segítségével
 
 ## Bevezetés
@@ -153,12 +146,3 @@ A további felfedezéshez érdemes lehet belemerülni a haladó funkciókba, min
 - **Vásárlás és licencelés**: Fedezze fel a licencelési lehetőségeket a következőn keresztül: [vásárlási oldal](https://purchase.aspose.com/buy).
 
 Kezdje el az Aspose.Cells segítségével a táblázatkezelés elsajátításának útját, és fejlessze Java alkalmazásait még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

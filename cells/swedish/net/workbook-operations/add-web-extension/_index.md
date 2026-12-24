@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till webbtillägg till arbetsbok med Aspose.Cells
 
 ## Introduktion
@@ -98,12 +92,3 @@ Absolut! Du kan lägga till flera webbtillägg genom att upprepa stegen för var
 Du kan söka hjälp från Aspose-communityn på deras [supportforum](https://forum.aspose.com/c/cells/9).
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?
 Du kan få tillgång till den fullständiga dokumentationen för Aspose.Cells [här](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Paginamarges in Excel instellen met Aspose.Cells in Java
 
 ## Invoering
@@ -173,11 +166,3 @@ Deze handleiding heeft u de kennis bijgebracht om paginamarges in Excel programm
    - Het biedt uitgebreide functionaliteit met hoge prestaties en ondersteuning voor verschillende Excel-indelingen, waardoor het veelzijdig is en aan verschillende behoeften voldoet.
 5. **Hoe los ik fouten op die verband houden met ontbrekende afhankelijkheden in mijn project?**
    - Zorg ervoor dat uw buildconfiguratie (Maven of Gradle) de juiste afhankelijkheidsinvoer voor Aspose.Cells bevat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

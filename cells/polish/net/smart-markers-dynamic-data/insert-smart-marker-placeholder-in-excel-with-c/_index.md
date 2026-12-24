@@ -36,10 +36,6 @@ title: Wstaw inteligentny znacznik w Excelu za pomocą C#
 url: /pl/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw znacznik inteligentny w Excelu przy użyciu C#
 
 Jeśli potrzebujesz **wstawić znacznik inteligentny** do arkusza Excel, ten samouczek pokazuje dokładne kroki przy użyciu C#. Niezależnie od tego, czy generujesz faktury, raporty, czy spersonalizowane arkusze kalkulacyjne, smart markers pozwalają powiązać dane z komórkami bez ręcznego pisania formuł. Użyjemy **Aspose.Cells** i **SmartMarkerProcessor**, aby przedstawić czyste, powtarzalne rozwiązanie.
@@ -233,8 +229,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak wstawić komentarz w Excelu przy użyciu smart markers Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [Jak wstawić obrazy do Excela przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Utwórz Excel z JSON przy użyciu Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

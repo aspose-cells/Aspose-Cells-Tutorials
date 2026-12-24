@@ -22,10 +22,6 @@ title: C# में रेंज से टेबल बनाना – पू�
 url: /hi/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में रेंज से टेबल बनाएं – पूर्ण Aspose.Cells ट्यूटोरियल
 
 क्या आपको कभी C# में **create table from range** बनाने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि साधारण डेटा ब्लॉक को पूरी तरह से फीचर वाली Excel टेबल में कैसे बदला जाए? आप अकेले नहीं हैं। चाहे आप रिपोर्ट्स को ऑटोमेट कर रहे हों, स्कोरकार्ड बना रहे हों, या सिर्फ डाउनस्ट्रीम विश्लेषण के लिए डेटा को साफ़ कर रहे हों, इस छोटे ट्रिक में महारत हासिल करने से आपका बहुत सारा मैन्युअल काम बच सकता है।
@@ -223,8 +219,3 @@ A: वही API काम करता है, लेकिन प्रदर�
 विभिन्न डेटा सेट, टेबल स्टाइल्स, या यहाँ तक कि कई वर्कशीट्स के साथ प्रयोग करने में संकोच न करें। API इतनी लचीली है कि वह छोटे स्कोरबोर्ड से लेकर बड़े वित्तीय लेज़र तक सब कुछ संभाल सकती है।
 
 कोई प्रश्न है या कोई समस्या आती है? नीचे टिप्पणी छोड़ें या GitHub पर मुझे पिंग करें। कोडिंग का आनंद लें, और कच्ची रेंज को पॉलिश्ड Excel टेबल में बदलने का मज़ा उठाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

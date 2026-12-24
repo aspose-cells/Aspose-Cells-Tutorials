@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo ajustar el ancho de la barra de pestañas de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -186,11 +179,3 @@ medida que explore más, considere integrar esta funcionalidad en proyectos más
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que esta guía te haya sido útil para ajustar el ancho de la barra de pestañas de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

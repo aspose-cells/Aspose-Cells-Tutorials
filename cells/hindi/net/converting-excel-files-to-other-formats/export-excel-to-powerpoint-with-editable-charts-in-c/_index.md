@@ -69,10 +69,6 @@ title: C# में संपादन योग्य चार्ट के �
 url: /hi/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PowerPoint में निर्यात करें संपादन योग्य चार्ट्स के साथ C# में
 
 Excel को PowerPoint में संपादन योग्य चार्ट्स के साथ निर्यात करना एक सामान्य आवश्यकता है जब आपको प्रस्तुतियों में स्प्रेडशीट विज़ुअल्स को पुन: उपयोग करना हो। यह गाइड आपको दिखाता है कि **export Excel to PowerPoint** कैसे किया जाए जबकि चार्ट की संपादन क्षमता को संरक्षित रखा जाए, Aspose.Cells for .NET का उपयोग करके।
@@ -221,8 +217,3 @@ namespace ExcelToPowerPointDemo
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का पता लगाने में मदद करेंगे।
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

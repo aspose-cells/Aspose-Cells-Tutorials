@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập tên tab trang tính đơn trong xuất HTML
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Có! Bạn có thể tải xuống bản dùng thử miễn phí để khám ph�
 Các [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) cung cấp hỗ trợ cộng đồng nơi bạn có thể đặt câu hỏi và tìm giải pháp.
 ### Có thể quản lý các trang tính ẩn trong xuất HTML không?  
 Chắc chắn rồi! Bằng cách thiết lập `options.ExportHiddenWorksheet = true;`, các trang tính ẩn được bao gồm trong bản xuất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

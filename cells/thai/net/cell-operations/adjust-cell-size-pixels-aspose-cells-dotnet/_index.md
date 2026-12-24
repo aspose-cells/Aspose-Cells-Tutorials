@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการปรับขนาดเซลล์ Excel เป็นพิกเซลโดยใช้ Aspose.Cells สำหรับ .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการปรับขนาดเซลล์เป็นพิกเซลด้วย Aspose.Cells สำหรับ .NET ปรับปรุงเค้าโครงสเปรดชีตของคุณให้สมบูรณ์แบบสำหรับการนำเสนอหรือรายงานโดยเชี่ยวชาญการปรับขนาดแบบไดนามิก
@@ -147,11 +140,3 @@ A: แม้ว่า Aspose.Cells จัดการข้อความขน
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/cells/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

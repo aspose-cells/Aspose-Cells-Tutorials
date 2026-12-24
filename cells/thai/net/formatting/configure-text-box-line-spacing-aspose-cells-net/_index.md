@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # กำหนดค่าระยะห่างบรรทัดของกล่องข้อความด้วย Aspose.Cells .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -157,11 +150,3 @@ wb.Save(outputDir + "/outputSetTextboxOrShapeParagraphLineSpacing.xlsx", SaveFor
 
 5. **ฉันจะจัดรูปแบบข้อความภายในรูปร่างได้อย่างไร?**
    - เข้าถึง `TextBody` คุณสมบัติของรูปร่างที่จะปรับเปลี่ยนคุณสมบัติของข้อความเช่นระยะห่างระหว่างบรรทัดตามที่แสดงในบทช่วยสอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zezwalaj użytkownikom na edycję zakresów w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -106,11 +100,3 @@ Absolutnie. Każdy `ProtectedRange` może mieć własne, unikalne hasło, co zap
 Jeśli nie zdefiniujesz zakresów edytowalnych, po włączeniu ochrony cały arkusz stanie się nieedytowalny.
 ### Czy zakres chroniony jest widoczny dla innych użytkowników?
 Nie, ochrona jest wewnętrzna. Użytkownicy będą proszeni o podanie hasła tylko wtedy, gdy spróbują edytować chroniony obszar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 페이지를 이미지로 렌더링
 오늘날 데이터 중심 사회에서는 시각적으로 매력적인 방식으로 정보를 표현하는 것이 매우 중요합니다. Excel 시트를 이미지로 변환하면 가독성과 접근성이 향상되어 보고서나 프레젠테이션을 공유하는 데 이상적입니다. 이 종합 가이드에서는 .NET용 Aspose.Cells 라이브러리를 사용하여 Excel 파일의 특정 페이지를 이미지로 렌더링하는 방법을 보여줍니다.
 
@@ -168,11 +161,3 @@ Aspose.Cells for .NET을 활용하여 Excel 시트를 이미지로 변환하는 
 - [무료 체험](https://releases.aspose.com/cells/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vlastní obslužné rutiny události DrawObject v Aspose.Cells .NET
 
 Vylepšete vykreslování dokumentů v Excelu implementací vlastní obslužné rutiny události DrawObject v Aspose.Cells pro .NET. Tento tutoriál vás provede vytvořením vlastní obslužné rutiny pro zpracování a přizpůsobení operací kreslení se zaměřením na buňky a obrázky.
@@ -170,11 +163,3 @@ A: Upravte `Draw` metodu pro zápis informací do souboru nebo jiného mechanism
 - [Získejte bezplatnou zkušební verzi](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

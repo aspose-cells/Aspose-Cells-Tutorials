@@ -51,10 +51,6 @@ title: Jak načíst JSON do Excelu pomocí Aspose.Cells pro Java
 url: /cs/java/excel-import-export/how-to-load-json-into-excel-with-aspose-cells-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení JSON do Excelu pomocí Aspose.Cells pro Java
 
 Pokud potřebujete **načíst JSON do Excelu**, tento tutoriál vám ukáže spolehlivý způsob, jak to provést pomocí Aspose.Cells pro Java. Uvidíte, jak generovat XLSX z JSON, naplnit Excel z JSON a nakonec **uložit sešit jako XLSX**—vše v jednom samostatném programu.
@@ -241,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit z JSON – Kompletní průvodce Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Vytvořit Excel sešit C# – Vložit JSON a uložit jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
 - [Uložit Excel sešit z JSON – Kompletní průvodce](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Přidat tabulku do Excelu pomocí C# – Vymazat automatický filtr a ulo
 url: /cs/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání tabulky do Excelu pomocí C# – Vymazání AutoFiltru a uložení souboru
 
 Už jste se někdy zamysleli, **jak přidat tabulku do Excelu** pomocí C# bez toho, abyste si trhali vlasy? Nejste jediní. Většina vývojářů narazí na problém, když se snaží vytvořit strukturovanou tabulku, přidat na ni AutoFilter a pak si uvědomí, že před uložením musí filtr vymazat. V tomto tutoriálu projdeme celý proces – přidání tabulky do Excelu, aplikaci **excel autofilter example c#**, vymazání filtru a nakonec **save excel file c#** bez zbytků.
@@ -261,8 +257,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak implementovat AutoFilter v Excelu pomocí Aspose.Cells pro .NET (Průvodce analýzou dat)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Jak přidat Slicery do Excel tabulek pomocí Aspose.Cells pro .NET: Komplexní průvodce](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [Jak přidat okraje do Excel buněk pomocí Aspose.Cells pro .NET: Krok za krokem průvodce](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

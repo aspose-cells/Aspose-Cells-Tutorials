@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange bredd på alla kolumner i kalkylbladet med Aspose.Cells
 
 ## Introduktion
@@ -90,12 +84,3 @@ Ja, Aspose erbjuder en [gratis provperiod](https://releases.aspose.com/) för As
 Du kan köpa Aspose.Cells för .NET direkt från [Aspose webbplats](https://purchase.aspose.com/buy).
 ### Var kan jag hitta mer information och support för Aspose.Cells för .NET?
 Du kan hitta [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) på Asposes webbplats, och om du behöver ytterligare hjälp kan du kontakta [Aspose.Cells supportteam](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

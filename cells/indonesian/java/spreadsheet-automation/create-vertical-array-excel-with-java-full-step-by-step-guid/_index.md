@@ -31,10 +31,6 @@ title: Membuat Array Vertikal di Excel dengan Java – Panduan Lengkap Langkah d
 url: /id/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat array vertikal Excel dengan Java – Panduan Langkah‑ demi‑ Langkah Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create vertical array Excel** langsung dari kode Java? Anda bukan satu‑satunya—banyak pengembang menemui kebuntuan ketika mereka membutuhkan daftar angka dinamis tanpa harus mengetiknya secara manual ke sel. Kabar baik? Dengan beberapa baris Java dan formula yang tepat, Anda dapat menghasilkan array tersebut dalam sekejap.
@@ -237,8 +233,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

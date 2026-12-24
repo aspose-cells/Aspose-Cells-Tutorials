@@ -57,10 +57,6 @@ title: 워크북을 CSV로 저장 – C#에서 Excel을 CSV로 내보내는 완�
 url: /ko/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북을 CSV로 저장 – C#에서 Excel을 CSV로 내보내는 완전 가이드
 
 정밀도를 잃지 않고 **워크북을 CSV로 저장**하는 방법이 궁금했나요? Excel 파일을 텍스트 편집기로 끌어다 놓아 숫자가 뒤섞인 경험이 있을지도 모릅니다. 특히 하위 분석을 위해 과학적 표기법을 유지해야 할 때 그 좌절감은 실감 나죠. 이 튜토리얼에서는 C#을 사용해 **Excel을 CSV로 내보내는** 정확한 단계들을 살펴보고, 숫자가 다섯 자리 유효숫자를 유지하도록 출력 옵션을 설정하며, “Excel을 CSV로 저장하는 방법” 질문에 최종 답을 제공합니다.
@@ -270,8 +266,3 @@ using (var ms = new MemoryStream())
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

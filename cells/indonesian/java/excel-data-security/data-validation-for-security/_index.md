@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validasi Data untuk Keamanan
-
 
 ## Bevezetés
 
@@ -154,11 +147,3 @@ Ya, Anda dapat membuat aturan validasi data khusus menggunakan Aspose.Cells untu
 ### Apa sajakah teknik validasi data tingkat lanjut?
 
 Teknik tingkat lanjut mencakup pembuatan daftar drop-down dan penggunaan rumus untuk validasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

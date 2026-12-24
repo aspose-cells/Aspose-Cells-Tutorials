@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して四角形コントロールを追加する方法
 
 今日のめまぐるしく変化する世界では、Excel内でのタスクを自動化することで、時間を節約し、エラーを大幅に削減できます。四角形コントロールなどのインタラクティブな要素を追加することで、ユーザーインタラクションと機能性が向上します。このチュートリアルでは、Aspose.Cellsを使用して四角形コントロールを.NETアプリケーションに統合する方法を説明します。
@@ -149,11 +142,3 @@ A5: 制限を回避するために、プロジェクトに有効なライセン�
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドに従うことで、Aspose.Cells の四角形コントロール機能を .NET アプリケーションに効果的に統合できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

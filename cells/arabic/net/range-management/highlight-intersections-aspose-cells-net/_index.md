@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تمييز النطاقات المتقاطعة في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -166,11 +159,3 @@ workbook.Save("outputIntersectionOfRanges.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 الآن، حان دورك لتنفيذ هذا الحل والارتقاء بإدارة جداول بيانات Excel لديك باستخدام Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

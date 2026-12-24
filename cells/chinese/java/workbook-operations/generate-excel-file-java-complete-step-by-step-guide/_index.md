@@ -65,10 +65,6 @@ title: Java生成Excel文件——完整的逐步指南
 url: /zh/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成 Excel 文件 Java – 完整分步指南
 
 有没有想过如何 **generate Excel file Java** 而不必与底层 POI API 斗争？你并不孤单。许多开发者在需要创建 Excel 工作簿、应用新函数并将其导出为 *.xlsx* 时会卡住，想要一次性完成整个清晰的流程。
@@ -247,17 +243,10 @@ public class NewFunctionsDemo {
 
 动手试一试，修改公式，感受在任何 Java 应用中快速自动化 Excel 工作流的威力。如果遇到问题，欢迎在下方留言——祝编码愉快！
 
-
 ## What Should You Learn Next?
-
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

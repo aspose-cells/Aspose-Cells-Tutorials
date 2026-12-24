@@ -27,10 +27,6 @@ title: 如何在 Excel（Java）中新增自訂屬性 – 取得值並儲存為 
 url: /zh-hant/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel（Java）中新增自訂屬性 – 取得值並儲存為 XLSB
 
 在 Excel 中使用 Java 新增自訂屬性是想要為工作表加上中繼資料的常見需求。本教學同時示範如何取得自訂屬性的值，並 **將活頁簿儲存為 XLSB**，讓你得到一個完整、端對端的解決方案，直接套用於任何專案。
@@ -219,8 +215,3 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 - [Excel 活頁簿自訂屬性管理（Aspose.Cells .NET）](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [使用 Aspose.Cells for Java 將自訂 Excel 屬性匯出為 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells for .NET 讀取 Excel 自訂文件屬性](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

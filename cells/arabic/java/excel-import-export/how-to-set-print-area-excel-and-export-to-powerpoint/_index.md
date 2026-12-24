@@ -35,10 +35,6 @@ title: كيفية تحديد منطقة الطباعة في إكسل وتصدي�
 url: /ar/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين منطقة الطباعة في Excel وتصديرها إلى PowerPoint
 
 إذا كنت بحاجة إلى **set print area excel** قبل مشاركة البيانات في عرض شرائح، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. سترى كيفية تكوين منطقة الطباعة، ثم **export excel to pptx** مع الحفاظ على صناديق النص قابلة للتحرير، بحيث يكون PowerPoint الناتج جاهزًا للمزيد من التعديل.
@@ -167,8 +163,3 @@ public class ExportEditableShapesToPptx {
 - [كيفية تعيين منطقة طباعة في Excel باستخدام Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [تعيين منطقة طباعة Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [تعيين منطقة طباعة Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

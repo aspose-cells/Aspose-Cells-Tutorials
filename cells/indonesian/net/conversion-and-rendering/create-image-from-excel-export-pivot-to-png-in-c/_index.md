@@ -24,10 +24,6 @@ title: Buat Gambar dari Excel – Ekspor Pivot ke PNG dalam C#
 url: /id/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Gambar dari Excel – Ekspor Pivot ke PNG dalam C#
 
 Pernah perlu **membuat gambar dari Excel** tetapi tidak yakin API mana yang harus dipanggil? Anda tidak sendirian—banyak pengembang mengalami kebuntuan saat mencoba mengubah pivot table yang aktif menjadi PNG yang dapat dibagikan.  
@@ -249,8 +245,3 @@ Anda kini memiliki resep lengkap, ujung‑ke‑ujung untuk **membuat gambar dari
 Langkah selanjutnya? Coba rangkaian exporter ini dengan layanan email untuk mengirim PNG secara otomatis, atau bereksperimen dengan `ImageOrPrintOptions` untuk menghasilkan PDF alih‑alih PNG. Pola yang sama berlaku untuk tugas **mengonversi excel ke gambar** di banyak format.
 
 Ada pertanyaan lain? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

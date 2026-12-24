@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การส่งออก Excel เป็น HTML โดยใช้ Aspose.Cells Java
 ## การดำเนินการสมุดงาน
 
@@ -168,12 +161,3 @@ workbook.save(outDir + "/out.html", options);
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ตอนนี้คุณมีข้อมูลทั้งหมดแล้ว ถึงเวลาที่จะนำทักษะเหล่านี้ไปใช้ในทางปฏิบัติและดูว่า Aspose.Cells สามารถเปลี่ยนความสามารถในการจัดการข้อมูลของคุณได้อย่างไร!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

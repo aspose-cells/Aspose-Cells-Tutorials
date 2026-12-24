@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động điều chỉnh hàng và cột trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -87,11 +81,3 @@ Chắc chắn rồi! Bạn có thể bắt đầu dùng thử Aspose.Cells miễ
 Bạn có thể khám phá tất cả các chức năng của Aspose.Cells một cách chi tiết trên [trang tài liệu](https://reference.aspose.com/cells/net/).
 ### Tôi phải làm sao nếu gặp bất kỳ vấn đề nào khi sử dụng Aspose.Cells?
 Đối với bất kỳ thắc mắc hoặc vấn đề nào, bạn có thể nhận được hỗ trợ từ diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มวงรีลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -118,11 +112,3 @@ Aspose.Cells รองรับหลายรูปแบบ เช่น XLSX,
 ใช่ คุณสามารถเปลี่ยนสีเส้นวงรีได้โดยใช้ `Line.Color` คุณสมบัติ.
 ### จำเป็นต้องมีใบอนุญาตสำหรับ Aspose.Cells หรือไม่?
 ในขณะที่คุณสามารถทดลองใช้ Aspose.Cells ได้ด้วยการทดลองใช้ฟรี คุณจะต้องมี [ใบอนุญาต](https://purchase.aspose.com/buy) เพื่อการใช้งานในระยะยาวหรือสำหรับการเข้าถึงคุณสมบัติขั้นสูง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

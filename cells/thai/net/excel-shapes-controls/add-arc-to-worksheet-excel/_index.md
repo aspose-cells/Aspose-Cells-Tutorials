@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม Arc ลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -121,11 +115,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 Aspose.Cells รองรับหลายภาษา รวมถึง C#, VB.NET และอื่นๆ อีกมากมาย
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถรับการสนับสนุนได้ผ่านทาง [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

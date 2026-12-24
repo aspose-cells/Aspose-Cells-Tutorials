@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-arbetsblad C#-handledningar
 
 ## Introduktion
@@ -40,11 +34,3 @@ Att komma åt specifika arbetsblad med namn eller index kan ibland kännas som a
 | [Hämta Excel-arbetsblad efter namn C#-handledning](./get-excel-worksheet-by-name-csharp-tutorial/) | Få åtkomst till Excel-kalkylblad efter namn i C# med steg-för-steg-vägledning, med Aspose.Cells för .NET för bättre kodeffektivitet. |  
 | [Skapa nytt kalkylblad i C# – Komplett guide till dynamiska array-formler](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Lär dig hur du skapar ett nytt kalkylblad i C# och använder dynamiska array-formler med Aspose.Cells. |  
 | [Skapa arbetsblad från lista – C# Excel-mallguide](./create-worksheets-from-list-c-excel-template-guide/) | Skapa flera Excel-arbetsblad från en lista med C# och Aspose.Cells i en enkel mallguide. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lọc tên được xác định trong khi tải sổ làm việc
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Có, bạn có thể dùng thử Aspose.Cells miễn phí để kiểm tra khả
 
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện và nhiều ví dụ hơn trên trang tham khảo Aspose.Cells [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

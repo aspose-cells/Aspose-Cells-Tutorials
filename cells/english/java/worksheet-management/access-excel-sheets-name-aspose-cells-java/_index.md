@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Accessing Excel Worksheets by Name Using Aspose.Cells in Java
 
 ## Introduction
@@ -156,11 +149,3 @@ For more detailed information and documentation:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to explore these resources as you continue your journey with Aspose.Cells and Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

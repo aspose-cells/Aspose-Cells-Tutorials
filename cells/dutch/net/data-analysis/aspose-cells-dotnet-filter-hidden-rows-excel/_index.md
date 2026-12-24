@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: verborgen rij-indices filteren en ophalen
 
 In de huidige datagedreven wereld is efficiënt werken met Excel-bestanden cruciaal voor zowel bedrijven als ontwikkelaars. Of u nu rapporten automatiseert of datasets analyseert, de mogelijkheid om Excel-spreadsheets programmatisch te bewerken kan u talloze uren besparen. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells .NET om filters toe te passen en verborgen rij-indices op een efficiënte manier op te halen.
@@ -172,11 +165,3 @@ Klaar om verder te gaan? Ontdek meer functies van Aspose.Cells door je erin te v
 - **Aankoop & Proefperiode**: Voor licenties, bezoek [Aspose Aankoop](https://purchase.aspose.com/buy) en probeer met een [Gratis proeflicentie](https://releases.aspose.com/cells/net/)
 
 Begin vandaag nog met het beheersen van Excel-gegevensmanipulatie met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

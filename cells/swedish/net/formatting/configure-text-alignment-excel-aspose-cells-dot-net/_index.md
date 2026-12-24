@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in textjustering i Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -165,11 +158,3 @@ A: Utforska [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för
 - **Supportforum:** [Aspose Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Nu när du är utrustad med kunskap om textjustering i Excel med Aspose.Cells för .NET, kan du tillämpa dessa färdigheter i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

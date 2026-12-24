@@ -71,10 +71,6 @@ title: Akıllı işaretçi verileri nasıl oluşturulur ve Excel şablon veriler
 url: /tr/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı işaretçi verileri oluşturma ve Excel şablon verilerini doldurma
 
 Bir Excel çalışma kitabı için **smart marker verileri oluşturmanız** gerekiyorsa, Aspose.Cells akıllı işaretçileri bunu zahmetsiz hale getirir. Bu öğreticide, birkaç satır C# kodu kullanarak **Excel şablon verilerini doldurmayı** nasıl yapacağınızı gösteriyoruz.
@@ -271,8 +267,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET ile Excel Çalışma Kitaplarını Otomatikleştirme: Verimli Veri İşleme için Smart Marker Kullanımı](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Aspose.Cells .NET Smart Marker'ları ve DataTable Entegrasyonunu Excel'de Verimli Veri Yönetimi için Ustalıkla Kullanma](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [C#'ta Excel veri birleştirme – Tam Smart Marker Rehberi](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

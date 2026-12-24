@@ -24,10 +24,6 @@ title: Jak exportovat Excel do HTML – zachovat zmražené panely v C#
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel do HTML – zachovat zmražené panely v C#
 
 Už jste se někdy zamysleli **jak exportovat Excel** do web‑přátelského formátu, aniž byste ztratili ty praktické zmražené řádky nebo sloupce? Nejste v tom sami. Když potřebujete sdílet tabulku na webu, poslední, co chcete, je rozbitý pohled, kde se hlavička při posouvání ztratí.  
@@ -255,8 +251,3 @@ Nyní můžete vkládat tabulky do svého intranetového portálu, sdílet zprá
 **Další kroky:** experimentujte s vlastním CSS, zkuste exportovat jen konkrétní listy, nebo integrujte tuto logiku do ASP.NET Core API, aby uživatelé mohli nahrát XLSX a okamžitě získat upravený HTML náhled.  
 
 Máte otázky ohledně *exportu zmražených panelů* nebo jiných Excel‑to‑HTML zvláštností? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khóa ô trong bảng tính Excel
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Chắc chắn rồi! Bạn có thể mở khóa các ô bằng cách thiết l�
 
 ### Aspose.Cells có miễn phí sử dụng không?
 Aspose.Cells cung cấp bản dùng thử miễn phí cho người dùng. Tuy nhiên, để sử dụng liên tục, bạn cần mua giấy phép. Truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy) để biết thêm chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

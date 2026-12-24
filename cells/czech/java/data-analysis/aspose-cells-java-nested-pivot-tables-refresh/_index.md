@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce aktualizací a výpočtem vnořených kontingenčních tabulek pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -201,11 +194,3 @@ V této příručce jste se naučili, jak efektivně spravovat vnořené konting
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto komplexního průvodce budete dobře vybaveni k řešení složitých úkolů správy dat v Excelu pomocí Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Vytvořit nový sešit – Exportovat Excel do TXT s plnou přesností
 url: /cs/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit nový sešit – Exportovat Excel do TXT s plnou přesností
 
 Už jste někdy potřebovali **create new workbook** v C# jen proto, abyste vypsali nějaká data do prostého textového souboru? Možná taháte report ze starého systému a následný nástroj přijímá jen vstup ve formátu `.txt`. Dobrá zpráva? Nemusíte obětovat číselnou přesnost a rozhodně nemusíte ručně skládat řetězce CSV.
@@ -183,8 +179,3 @@ Každý z nich staví na stejném vzoru `Workbook` → `Worksheet` → `TxtSaveO
 Pokud jste šli krok za krokem, nyní přesně víte, jak **create new workbook**, naplnit jej a **save worksheet as txt**, přičemž zachováte každou desetinnou číslici, na které vám záleží. Je to malý úsek kódu, ale řeší překvapivě častý problém, když staré pipeline vyžadují vstupy v prostém textu.
 
 Vyzkoušejte to, pohrávejte si s nastavením a nechte data proudit přesně tak, jak potřebujete. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

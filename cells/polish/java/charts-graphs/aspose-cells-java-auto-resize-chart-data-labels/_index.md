@@ -13,12 +13,6 @@ url: /pl/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić rozmiar etykiet w wykresach Excel przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -225,11 +219,3 @@ A: Oczywiście. Zastosuj to samo wywołanie `setResizeShapeToFitText(true)` po w
 **Ostatnia aktualizacja:** 2026-03-31  
 **Testowano z:** Aspose.Cells 25.3 dla Javy  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

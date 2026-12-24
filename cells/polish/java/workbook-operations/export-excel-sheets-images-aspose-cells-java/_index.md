@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportuj arkusze Excela do obrazów za pomocą Aspose.Cells dla Java
 ## Kompleksowy przewodnik
 ### Wstęp
@@ -151,11 +144,3 @@ Gotowy do wdrożenia tych rozwiązań w swoich projektach? Wypróbuj dostarczone
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 Poznaj bliżej Aspose.Cells i zacznij eksportować arkusze Excela jako obrazy już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스프레드시트의 표시 탭
 
 ## 소개
@@ -101,11 +95,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells 무료 체험판이 있나요?
 네, 다운로드할 수 있습니다 [무료 체험은 여기를 클릭하세요](https://releases.aspose.com/) 구매하기 전에 Aspose.Cells의 모든 기능을 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

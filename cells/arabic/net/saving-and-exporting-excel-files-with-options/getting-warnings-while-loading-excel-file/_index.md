@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على تحذيرات أثناء تحميل ملف Excel في .NET
 
 ## مقدمة
@@ -92,11 +86,3 @@ Aspose.Cells هي مكتبة .NET قوية لإنشاء ملفات Excel ومع�
 يمكنك التعامل مع تحذيرات مختلفة مثل الأسماء المكررة المحددة وتحذيرات الصيغة وتحذيرات الأسلوب باستخدام `WarningCallback`.
 ### أين يمكنني العثور على وثائق حول Aspose.Cells؟
 يمكنك الاطلاع على الدليل الشامل [التوثيق هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

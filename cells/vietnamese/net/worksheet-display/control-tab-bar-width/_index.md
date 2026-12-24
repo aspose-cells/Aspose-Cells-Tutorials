@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm soát độ rộng thanh tab trong trang tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -86,12 +80,3 @@ Aspose.Cells chủ yếu nhắm vào các ngôn ngữ .NET nhưng cũng có các
 Cài đặt `ShowTabs` thành false sẽ ẩn tất cả các tab trang tính trong sổ làm việc, điều này có thể cải thiện bố cục trực quan nếu bạn không cần chúng.
 ### Làm thế nào để tôi nhận được hỗ trợ kỹ thuật cho Aspose.Cells?
 Bạn có thể tìm kiếm sự hỗ trợ bằng cách truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

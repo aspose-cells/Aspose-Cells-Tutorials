@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีปลดล็อกและป้องกันแถวเวิร์กชีตใน Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ A5: การทดลองใช้ฟรีช่วยให้เข้า�
 - **ดาวน์โหลด**: เวอร์ชันล่าสุดจาก [หน้าดาวน์โหลดของ Aspose](https://releases-aspose.com/cells/java/).
 - **ซื้อ**:ซื้อลิขสิทธิ์โดยตรงผ่าน [พอร์ทัลการซื้อของ Aspose](https://purchase.aspose.com/buy) เพื่อการเข้าถึงแบบไม่หยุดชะงัก
 - **สนับสนุน**: เยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) หากมีคำถามใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

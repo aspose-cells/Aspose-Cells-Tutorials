@@ -25,10 +25,6 @@ title: Munkafüzet mentése CSV-ként C#-ban – Excel exportálása CSV-be
 url: /hu/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet mentése CSV‑ként C#‑ban – Excel exportálása CSV‑be
 
 Szükséged volt már **munkafüzet mentésére CSV‑ként**, de nem tudtad, hogyan tartsd rendben a számokat? Nem vagy egyedül. Sok adatcsővezeték‑szituációban **Excel exportálása CSV‑be** szükséges, miközben egy meghatározott számú jelentős számjegyet megőrzünk, és az Aspose.Cells könyvtár ezt gyerekjátékká teszi.
@@ -250,8 +246,3 @@ Most már van egy szilárd, termelés‑kész recept a **munkafüzet CSV‑ként
 - Fedezd fel az Aspose.Cells `CsvLoadOptions`‑át, ha valaha CSV‑t kell visszaolvasnod egy munkafüzetbe.
 
 Nyugodtan finomítsd a pontosságot, adj hozzá egyedi fejléceket, vagy csatlakoztasd az exportert
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

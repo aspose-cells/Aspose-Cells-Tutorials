@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать Excel в HTML с масштабируемыми столбцами с помощью Aspose.Cells для Java
 
 ## Введение
@@ -209,11 +202,3 @@ public class ExcelToHtmlConverter {
 - **Поддерживать**: https://forum.aspose.com/c/cells/9
 
 Начните свой путь к освоению работы с файлами Excel с помощью Aspose.Cells для Java и улучшите представление данных уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

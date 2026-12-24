@@ -35,10 +35,6 @@ title: Hogyan bővítsük a tartományt Excelben Java-val
 url: /hu/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan bővítsük a tartományt Excelben Java-val
 
 Ha **hogyan bővítsük a tartományt** egy Excel munkalapon Java-ból, ez az útmutató egy teljes, futtatható megoldást nyújt. Megmutatjuk, hogyan automatizálhatja az Excel számításokat, hogyan olvashat be egy Excel fájlt Java-val, és hogyan alkalmazhatja az `EXPAND` függvényt anélkül, hogy elhagyná az IDE-jét.
@@ -180,8 +176,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 
 - [How to use expand function in Java Excel processing](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [How to Use Expand in Java – Complete Excel Guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

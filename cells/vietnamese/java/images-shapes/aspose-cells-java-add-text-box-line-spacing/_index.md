@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm hộp văn bản và thiết lập khoảng cách dòng trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -280,12 +273,3 @@ Bạn đã học thành công cách thêm hộp văn bản và đặt khoảng c
 - "Thiết lập khoảng cách dòng trong Excel"
 - "Sổ làm việc Excel có văn bản được định dạng"
 - "Java và Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

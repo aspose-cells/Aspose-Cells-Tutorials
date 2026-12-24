@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como modificar estilos do Excel usando Aspose.Cells no .NET
 
 ## Introdução
@@ -177,12 +170,3 @@ Pronto para levar suas habilidades de gerenciamento do Excel para o próximo ní
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para explorar estes recursos para obter informações e suporte mais aprofundados. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

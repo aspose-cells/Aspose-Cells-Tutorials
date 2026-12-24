@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopszélesség beállítása Excelben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -77,12 +71,3 @@ Az oszlopszélességet bármilyen értékre beállíthatja, és a mértékegysé
 A sor szélességének beállításához használhatja a `SetRowHeight` módszer helyett `SetColumnWidth` módszer.
 ### Van mód arra, hogy elrejtsek egy oszlopot egy Excel fájlban az Aspose.Cells használatával?
 Igen, elrejthet egy oszlopot úgy, hogy a szélességét 0-ra állítja a `SetColumnWidth` módszer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

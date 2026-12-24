@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 批量数据导入Excel
-
 
 在本指南中，我们将引导您使用强大的 Aspose.Cells for Java API 从 Excel 批量导入数据。无论您是要处理大型数据集，还是只想简化数据处理，本指南都包含源代码示例，循序渐进地帮助您高效地实现目标。
 
@@ -101,11 +94,3 @@ Aspose.Cells for Java 提供了丰富的格式化选项和工具，用于处理�
 是的，请查看 Aspose 网站上的许可信息，了解有关许可和定价的详细信息。
 
 欢迎进一步探索并调整代码示例以满足您的特定需求。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

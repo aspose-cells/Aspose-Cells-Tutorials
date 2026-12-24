@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw szerokość kolumny w programie Excel za pomocą Aspose.Cells
 
 ## Wstęp
@@ -77,12 +71,3 @@ Możesz ustawić szerokość kolumny na dowolną wartość, a jednostka jest w z
 Aby ustawić szerokość wiersza, możesz użyć `SetRowHeight` metoda zamiast `SetColumnWidth` metoda.
 ### Czy istnieje sposób na ukrycie kolumny w pliku Excel za pomocą Aspose.Cells?
 Tak, możesz ukryć kolumnę, ustawiając jej szerokość na 0 za pomocą `SetColumnWidth` metoda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

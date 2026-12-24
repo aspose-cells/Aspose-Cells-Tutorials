@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Menata Rentang Bernama di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -177,12 +170,3 @@ Anda kini telah menguasai pembuatan dan penataan rentang bernama di Excel menggu
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kami harap panduan ini membantu Anda mengelola dan menata data Excel secara efisien menggunakan Aspose.Cells .NET. Jika Anda memiliki pertanyaan, jangan ragu untuk menghubungi forum dukungan atau menjelajahi dokumentasi lebih lanjut yang disediakan oleh Aspose. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

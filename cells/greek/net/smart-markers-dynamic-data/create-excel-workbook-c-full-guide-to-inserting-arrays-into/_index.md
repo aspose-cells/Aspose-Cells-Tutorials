@@ -58,10 +58,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Πλή�
 url: /el/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel C# – Πλήρης οδηγός για την εισαγωγή πινάκων σε κελιά
 
 Έχετε ποτέ χρειαστεί να **create excel workbook c#** αλλά δεν ήσασταν σίγουροι πώς να τοποθετήσετε ολόκληρο έναν πίνακα σε ένα μόνο κελί του Excel; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς έχετε μια λίστα τιμών—π.χ. κωδικούς προϊόντων ή ετικέτες—και θέλετε να εμφανίζονται ως `A, B, C` μέσα σε ένα κελί αντί να διασπείρονται σε γραμμές. Τα καλά νέα είναι ότι η μηχανή SmartMarker της Aspose.Cells κάνει αυτό εύκολο.
@@ -259,8 +255,3 @@ worksheet.Cells["B2"].PutValue(joined);
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel ως PDF σε ASP.NET χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel με Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

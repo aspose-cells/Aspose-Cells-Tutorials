@@ -32,10 +32,6 @@ title: Jak stylovat Excel – importovat DataTable s vlastním formátováním v
 url: /cs/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stylovat Excel – Import DataTable s vlastním formátováním v Javě
 
 Už jste se někdy zamýšleli **jak stylovat Excel** listy programově, aniž byste soubor otevírali ručně? Nejste sami. Mnoho vývojářů potřebuje generovat zprávy, kde je první sloupec tučný, druhý zobrazuje data a zbytek má čisté rozvržení. V tomto průvodci projdeme kompletním, spustitelným příkladem, který **importuje DataTable do Excelu**, aplikuje tučný záhlaví, formátuje sloupec s daty a nakonec **exportuje DataTable do XLSX**.  
@@ -223,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells for Java: Průvodce krok za krokem](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Jak stylovat buňky Excel a přidávat hypertextové odkazy pomocí Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: Jak efektivně vytvářet a formátovat sešity Excel](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

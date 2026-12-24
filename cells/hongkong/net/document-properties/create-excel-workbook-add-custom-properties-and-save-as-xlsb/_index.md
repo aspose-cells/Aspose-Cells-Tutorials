@@ -20,10 +20,6 @@ title: 建立 Excel 活頁簿 – 新增自訂屬性並儲存為 XLSB
 url: /zh-hant/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 – 新增自訂屬性並儲存為 XLSB
 
 在程式中**建立 Excel 工作簿**時，是否也需要保留一些相關的中繼資料？也許你正在開發報表引擎，需要為每個檔案加上報表 ID、作者名稱或版本號。若是如此，學習如何**新增自訂屬性**、**設定工作表名稱**，最後**儲存為 XLSB**，即可省下大量手動後處理的時間。
@@ -236,8 +232,3 @@ namespace ExcelDemo
 ---  
 
 ![建立 Excel 工作簿截圖](image.png){alt="建立 Excel 工作簿並包含自訂屬性"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

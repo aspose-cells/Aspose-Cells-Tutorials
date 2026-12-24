@@ -56,10 +56,6 @@ title: Apply Cell Styles with Aspose.Cells – Import DataTable with Formatting
 url: /net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Cell Styles with Aspose.Cells – Import DataTable with Formatting
 
 Ever wondered how to **apply cell styles** when you pull a `DataTable` into an Excel sheet? You're not the only one. In many reporting scenarios you need the data to look good right out of the box—no manual formatting later. The good news is that Aspose.Cells makes it painless to **import with formatting** so your rows can be red or blue, bold, or anything you like.
@@ -268,17 +264,10 @@ Ready to level up? Here are a few ideas that build on what you just learned:
 
 If you run into any snags, drop a comment or check Aspose’s official documentation on `ImportDataTable`. Happy coding, and enjoy those beautifully styled Excel files!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Apply Text Shadow in Excel Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

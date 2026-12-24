@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vymazat všechny konce stránek z listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -75,12 +69,3 @@ Pro plnou funkčnost bez omezení budete potřebovat licenci. Můžete [získejt
 Rozhodně! Aspose.Cells vám umožňuje přidávat zalomení stránek, kdykoli je to potřeba, pomocí metod jako `AddHorizontalPageBreak` a `AddVerticalPageBreak`.
 ### Podporuje Aspose.Cells i jiné změny formátování?  
 Ano, Aspose.Cells poskytuje robustní API pro manipulaci s Excelovými soubory, včetně stylování, formátování a práce se složitými vzorci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /vi/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Xây dựng Bảng điều khiển KPI trong Excel – Biểu tượng Đèn giao thông với Aspose.Cells Java  
 
 Excel vẫn là công cụ ưu tiên cho các bảng điều khiển KPI, nhưng việc thêm biểu tượng đèn giao thông thủ công, điều chỉnh độ rộng cột và duy trì hiệu suất tệp là một cơn đau đầu. Trong hướng dẫn này, bạn sẽ **xây dựng bảng điều khiển KPI trong Excel** từ đầu bằng Aspose.Cells cho Java, học cách cấu hình độ rộng cột một cách động, áp dụng biểu tượng định dạng có điều kiện và xử lý các tệp Excel lớn một cách hiệu quả. Khi hoàn thành, bạn sẽ có một workbook sẵn sàng cho sản xuất và có thể lưu chỉ bằng một dòng mã Java.  
@@ -225,11 +219,3 @@ A5: Duyệt qua các ô của mỗi cột, tính độ dài ký tự tối đa v
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

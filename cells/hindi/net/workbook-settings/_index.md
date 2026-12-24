@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका सेटिंग्स
 
 ## परिचय
@@ -55,11 +49,3 @@ Aspose.Cells for .NET का उपयोग करके C# में जाप
 
 ### [C# में जापानी कार्यपुस्तिका बनाएं – पूर्ण चरण-दर-चरण गाइड](./create-japanese-workbook-in-c-complete-step-by-step-guide/)
 Aspose.Cells for .NET का उपयोग करके C# में जापानी भाषा की कार्यपुस्तिका बनाने की पूरी प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

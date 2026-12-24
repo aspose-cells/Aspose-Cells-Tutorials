@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pozíciókép (abszolút) Excelben
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Az Aspose.Cells egy kereskedelmi termék, de kipróbálhatod egy ingyenes próba
 Ideiglenes engedélyt igényelhet a következő címen: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) az Aspose biztosítja.
 ### Hol találok további példákat és dokumentációt?
 A [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) kiterjedt erőforrásokat tartalmaz, beleértve a kódpéldákat és részletesebb funkciókat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

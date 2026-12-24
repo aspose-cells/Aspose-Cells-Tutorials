@@ -63,10 +63,6 @@ title: Hogyan készítsünk PNG-t egy tartományból Java-ban az Aspose.Cells se
 url: /hu/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre PNG-t tartományból Java-ban az Aspose.Cells segítségével
 
 Ha **PNG-t szeretne létrehozni egy tartományból** egy Excel munkafüzetben, ez a bemutató pontosan megmutatja, hogyan teheti meg. A útmutató végére képes lesz **adatok PNG-ként exportálására**, egy Excel tartomány képének mentésére, és a fájl újrahasználatára jelentésekben vagy weboldalakon.
@@ -270,7 +266,6 @@ Most már tudja, hogyan **hozzon létre PNG‑t tartományból** Java‑ban az A
 
 Nyugodtan alkalmazza ezt a mintát diagramokhoz, táblázatokhoz vagy akár teljes munkalapokhoz is. Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatokat tartalmaz, hogy segítsen további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
@@ -278,8 +273,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Create Union Range in Excel using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

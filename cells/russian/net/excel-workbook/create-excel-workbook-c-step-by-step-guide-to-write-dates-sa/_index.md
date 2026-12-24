@@ -24,10 +24,6 @@ title: Создание Excel‑книги в C# – пошаговое рук�
 url: /ru/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook C# – Запись дат и сохранение в XLSX
 
 Когда‑то вам нужно было **создать Excel workbook C#** с нуля и вы не знали, как правильно записать значение даты в ячейку? Вы не одиноки. Во многих бизнес‑приложениях первое, что делается — это выгрузка таблицы, а как только пытаешься вставить дату в японском календаре, API бросает ошибку.  
@@ -235,8 +231,3 @@ class Program
 Готовы к следующему шагу? Попробуйте экспортировать целую таблицу, добавить формулы или построить графики — всё это доступно тем же API Aspose.Cells. Если столкнётесь с нюансами, сообщество Aspose активно, а официальная документация предлагает более глубокие материалы по стилям, сводным таблицам и прочему.
 
 Счастливого кодинга, и пусть ваши таблицы всегда открываются без единого предупреждения «We found a problem»! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

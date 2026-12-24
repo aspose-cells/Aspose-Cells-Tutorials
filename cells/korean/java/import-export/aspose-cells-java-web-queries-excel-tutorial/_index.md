@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel에서 웹 쿼리를 위한 Aspose.Cells Java 마스터하기
 
 ## 소개
@@ -177,11 +170,3 @@ Aspose.Cells for Java를 마스터하면 통합 문서를 효과적으로 열고
 - **무료 체험:** [시도해 보세요](https://releases.aspose.com/cells/java/)
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [커뮤니티에 가입하세요](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

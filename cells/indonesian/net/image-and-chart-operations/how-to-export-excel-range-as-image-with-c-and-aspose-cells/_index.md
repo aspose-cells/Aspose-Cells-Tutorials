@@ -47,10 +47,6 @@ title: Cara mengekspor rentang Excel sebagai gambar dengan C# dan Aspose.Cells
 url: /id/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor rentang Excel sebagai gambar dengan C# dan Aspose.Cells
 
 Jika Anda perlu **mengekspor rentang excel sebagai gambar** dalam aplikasi .NET, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Baik Anda mempublikasikan dasbor, menyematkan tabel pivot di halaman web, atau menghasilkan thumbnail laporan, Anda dapat mengubah area lembar kerja apa pun menjadi PNG (atau JPEG) dengan hanya beberapa baris kode C#.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

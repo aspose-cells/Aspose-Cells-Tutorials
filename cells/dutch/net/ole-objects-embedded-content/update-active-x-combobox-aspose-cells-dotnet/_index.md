@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een ActiveX ComboBox-besturingselement bijwerken met Aspose.Cells voor .NET
 Heb je moeite met het programmatisch bijwerken van ActiveX-besturingselementen in Excel-bestanden? Deze stapsgewijze handleiding laat je zien hoe je een ComboBox-besturingselement bijwerkt met Aspose.Cells voor .NET, zodat je applicatie dynamische gegevens efficiënt kan verwerken.
 
@@ -172,11 +165,3 @@ A5: Hoewel Excel zeer veelzijdig is, moet u ervoor zorgen dat uw versie alle fun
 - **Gratis proefversie**: [Aspose gratis release](https://releases.aspose.com/cells/net/)
 - **Aanvraag tijdelijke licentie**: [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

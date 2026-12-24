@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε γραφήματα πίτας στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 ## Εισαγωγή
 Η δημιουργία ελκυστικών και ενημερωτικών γραφημάτων πίτας στο Excel μπορεί να μετατρέψει τα ακατέργαστα δεδομένα σε ισχυρές πληροφορίες, επιτρέποντάς σας να λαμβάνετε γρήγορα τεκμηριωμένες επιχειρηματικές αποφάσεις. Δυσκολεύεστε με τις ενσωματωμένες λειτουργίες του Microsoft Excel ή αναζητάτε μια επεκτάσιμη λύση που ενσωματώνεται άψογα με τις εφαρμογές Java σας; Το Aspose.Cells για Java είναι εδώ για να σας βοηθήσει.
@@ -178,11 +171,3 @@ workbook.save(outDir + "/HTCPChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
    - Απολύτως! Μπορείτε να δημιουργήσετε γραφήματα ράβδων, γραφήματα γραμμών και πολλά άλλα προσαρμόζοντας το `ChartType`.
 3. **Πώς μπορώ να χειριστώ μεγάλα σύνολα δεδομένων στο Excel με Java;**
    - Χρησιμοποιήστε αποτελεσματικές τεχνικές φόρτωσης δεδομένων και εξετάστε το ενδεχόμενο ροής για πολύ μεγάλα αρχεία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

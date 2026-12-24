@@ -61,12 +61,6 @@ url: /th/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญ Aspose.Cells Java: ตั้งโหมดการคำนวณสูตรเป็นแบบแมนนวล
 
 ## บทนำ
@@ -214,17 +208,8 @@ workbook.save("SFCalculationMode_out.xlsx", SaveFormat.XLSX);
 **ทดสอบกับ:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [Aspose.Cells Java: คู่มือเอนจินการคำนวณแบบกำหนดเอง](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [เชี่ยวชาญ Aspose.Cells Java: วิธีขัดจังหวะการคำนวณสูตรในเวิร์กบุ๊ก Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [วิธีทำการคำนวณเซลล์แบบเรียกซ้ำใน Aspose.Cells Java เพื่อการอัตโนมัติของ Excel ที่เพิ่มขึ้น](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

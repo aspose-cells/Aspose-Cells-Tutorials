@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in kategoridata
 
 ## Introduktion
@@ -190,11 +184,3 @@ Du kan lägga till diagram genom att skapa ett nytt diagramobjekt och länka det
 
 ### Var kan jag hitta fler exempel på hur man använder Aspose.Cells?
 Du kan utforska fler exempel och detaljerad dokumentation på [Dokumentationssida för Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

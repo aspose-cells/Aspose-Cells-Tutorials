@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekstvakken maken en configureren in Excel met Aspose.Cells Java
 
 ## Invoering
@@ -147,11 +140,3 @@ Voor meer informatie en onderzoek:
 - **Ondersteuningsgemeenschap:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Als u deze handleiding volgt, bent u goed toegerust om Aspose.Cells Java te integreren in uw projecten voor uitgebreidere automatisering en opmaakmogelijkheden in Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

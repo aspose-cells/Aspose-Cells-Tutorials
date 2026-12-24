@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir o alinhamento de texto no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -165,11 +158,3 @@ A: Explore o [Documentação Aspose](https://reference.aspose.com/cells/net/) pa
 - **Fórum de suporte:** [Fórum Aspose Cells](https://forum.aspose.com/c/cells/9)
 
 Agora que você está equipado com o conhecimento de alinhamento de texto no Excel usando o Aspose.Cells para .NET, aplique essas habilidades aos seus projetos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

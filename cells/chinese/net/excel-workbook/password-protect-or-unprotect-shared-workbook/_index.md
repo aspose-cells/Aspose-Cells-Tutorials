@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 密码保护或取消保护共享工作簿
 
 ## 介绍
@@ -126,11 +120,3 @@ Aspose.Cells 主要支持 .NET，但也提供 Java 和其他语言的库。更�
 
 ### 如何获得 Aspose.Cells 的支持？
 您可以通过他们的支持论坛寻求帮助： [Aspose 支持](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين نص أسطورة الرسم البياني في Aspose.Cells Java
 ## المخططات والرسوم البيانية
 
@@ -150,11 +143,3 @@ public class Feature_SetTextOfChartLegend {
 - **شراء**:شراء ترخيص للاستخدام الإنتاجي في [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:قم بتقييم الميزات باستخدام نسخة تجريبية مجانية أو ترخيص مؤقت.
 - **يدعم**:للحصول على المساعدة، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

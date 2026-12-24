@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai PivotTable Excel dengan Aspose.Cells di Java: Panduan Lengkap untuk Analisis Data
 
 ## Bevezetés
@@ -188,11 +181,3 @@ A5: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk b
 - **Vásárlás**: Dapatkan lisensi penuh untuk membuka semua fitur di [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Uji Aspose.Cells dengan [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**:Amankan akses sementara untuk pengujian komprehensif di [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

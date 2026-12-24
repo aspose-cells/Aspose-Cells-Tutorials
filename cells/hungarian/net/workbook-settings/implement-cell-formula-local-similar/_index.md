@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellaképlet Lokális implementálása Hasonlóan a Tartományképlet Lokálishoz
 
 ## Bevezetés
@@ -89,12 +83,3 @@ Igen, a függvényneveket visszaállíthatod az egyéni nevek eltávolításáva
 Nem, a `GlobalizationSettings` Az osztály célja a beépített Excel-függvények viselkedésének felülbírálása, nem pedig egyéni függvények létrehozása. Ha egyéni függvényeket kell létrehoznia, használhatja a `UserDefinedFunction` osztály az Aspose.Cells-ben.
 ### Ez a funkció az Aspose.Cells for .NET összes verziójában elérhető?
 Igen, a `GlobalizationSettings` osztály és a függvénynevek testreszabásának lehetősége az Aspose.Cells for .NET összes verziójában elérhető.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

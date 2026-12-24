@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでハイパーリンクを操作する
 
 ## 導入
@@ -35,11 +29,3 @@ Excelスプレッドシートをもっとインタラクティブにしたいと
 Aspose.Cells for .NET を使用して、Excel シートのセルに内部リンクを追加する方法を学びます。スプレッドシート内のナビゲーションを簡単に強化できます。
 ### [ExcelでURLにリンクを追加する](./add-link-to-url/)
 この詳細なチュートリアルでは、Aspose.Cells for .NET を使用して Excel に URL ハイパーリンクを簡単に追加する方法を学びます。スプレッドシートを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

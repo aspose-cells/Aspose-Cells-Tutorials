@@ -31,10 +31,6 @@ title: Jak zkopírovat kontingenční tabulku v Javě pomocí Aspose.Cells
 url: /cs/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat kontingenční tabulku v Javě pomocí Aspose.Cells
 
 Už jste se někdy zamysleli nad **jak zkopírovat pivot** tabulky v souboru Excel, aniž byste ručně otevírali sešit? Nejste v tom sami. V mnoha reportovacích pipelinech potřebujete **duplikovat Excel pivot** tabulky za běhu — možná pro vytvoření snímku, přesunutí na nový list nebo vytvoření šablony pro následné uživatele.
@@ -214,8 +210,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

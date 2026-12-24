@@ -31,10 +31,6 @@ title: Schriftarten in XPS mit C# einbetten – Vollständiger Programmierleitfa
 url: /de/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten in XPS mit C# einbetten – Vollständiger Programmierleitfaden
 
 Haben Sie schon einmal **Schriftarten in XPS einbetten** müssen, waren sich aber nicht sicher, welche API‑Flags gesetzt werden müssen? Sie sind nicht allein – vielen Entwicklern begegnet dieses Problem beim Exportieren von PDFs oder anderen Dokumenten ins XPS‑Format. Die gute Nachricht: Mit ein paar Zeilen C# und den richtigen Optionen können Sie die Schriftarten fest in die XPS‑Datei packen und überall eine konsistente Darstellung garantieren.
@@ -214,14 +210,8 @@ Haben Sie Fragen zu Lizenzierung, Subsetting oder Performance? Hinterlassen Sie 
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

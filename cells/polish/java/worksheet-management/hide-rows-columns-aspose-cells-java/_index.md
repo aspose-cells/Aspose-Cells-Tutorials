@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ukryć wiersze i kolumny w programie Excel za pomocą Aspose.Cells dla języka Java
 
 W dynamicznym świecie biznesu efektywne zarządzanie arkuszami kalkulacyjnymi ma kluczowe znaczenie. Niezależnie od tego, czy generujesz raporty, czy organizujesz dane, ukrywanie określonych wierszy lub kolumn może znacznie poprawić czytelność i usprawnić procesy. Ten kompleksowy przewodnik przeprowadzi Cię przez korzystanie z biblioteki Aspose.Cells z Javą, aby bezproblemowo ukrywać wiersze i kolumny w plikach Excela.
@@ -147,11 +140,3 @@ Nauczyłeś się, jak używać Aspose.Cells z Javą, aby ukryć określone wiers
 - [Kup licencję lub uzyskaj bezpłatną wersję próbną](https://purchase.aspose.com/buy)
 
 Gotowy na ulepszenie zarządzania plikami Excel? Wdróż te rozwiązania w swoich projektach już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

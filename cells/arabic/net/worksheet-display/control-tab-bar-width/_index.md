@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في عرض شريط علامات التبويب في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -86,12 +80,3 @@ Aspose.Cells هي مكتبة قوية مصممة لمطوري .NET والتي ت
 جلسة `ShowTabs` سيؤدي تعيين "false" إلى إخفاء جميع علامات تبويب الأوراق في المصنف، مما قد يعزز التخطيط المرئي إذا لم تكن بحاجة إليها.
 ### كيف أحصل على الدعم الفني لـ Aspose.Cells؟
 يمكنك طلب الدعم من خلال زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

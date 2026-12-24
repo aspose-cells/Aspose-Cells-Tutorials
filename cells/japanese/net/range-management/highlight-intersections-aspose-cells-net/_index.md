@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel で交差する範囲を強調表示する
 
 ## 導入
@@ -166,11 +159,3 @@ Aspose.Cells for .NET を使用して、交差する範囲を検出してハイ�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今度は、このソリューションを実装し、Aspose.Cells を使用して Excel スプレッドシートの管理を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

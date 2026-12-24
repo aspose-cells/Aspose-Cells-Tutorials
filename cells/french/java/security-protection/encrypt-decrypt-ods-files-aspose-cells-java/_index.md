@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chiffrer et déchiffrer des fichiers ODS avec Aspose.Cells pour Java
 
 Dans un monde où les données sont omniprésentes, la sécurisation des informations sensibles est primordiale. Qu'il s'agisse de rapports financiers ou de données personnelles, la protection de vos fichiers est cruciale. Ce guide complet vous guidera pas à pas dans le chiffrement et le déchiffrement de fichiers ODS à l'aide d'Aspose.Cells pour Java, une bibliothèque robuste qui simplifie ces tâches.
@@ -172,11 +165,3 @@ Vous savez maintenant comment chiffrer et déchiffrer des fichiers ODS avec Aspo
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez parfaitement équipé pour implémenter le chiffrement et le déchiffrement de fichiers dans vos applications Java avec Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

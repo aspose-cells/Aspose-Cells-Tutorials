@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde beveiligingsinstellingen voor Excel-werkbladen
 
 ## Invoering
@@ -166,11 +160,3 @@ Als u het wachtwoord voor het werkblad weet, moet u de juiste methode gebruiken 
 
 ### Is er een ondersteuningsforum voor Aspose.Cells?
 Absoluut! Je kunt community-ondersteuning en -bronnen vinden op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

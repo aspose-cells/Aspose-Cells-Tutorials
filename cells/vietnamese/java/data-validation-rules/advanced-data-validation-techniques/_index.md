@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kỹ thuật xác thực dữ liệu nâng cao
-
 
 ## Giới thiệu
 
@@ -111,11 +104,3 @@ Có, bạn có thể xác định danh sách thả xuống với các tùy chọ
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells cho Java ở đâu?
 
 Bạn có thể tìm thấy tài liệu chi tiết và tài liệu tham khảo tại [Tài liệu tham khảo API Aspose.Cells cho Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Formulas with Propagating Formulas in Aspose.Cells for Java
 
 ## Introduction
@@ -213,11 +206,3 @@ Don't hesitate to experiment and explore the extensive capabilities that Aspose.
 ## FAQ Section
 1. **What is a propagating formula in Excel?**
    A propagating formula automatically updates as new data rows are added, ensuring continuous accuracy without manual intervention.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

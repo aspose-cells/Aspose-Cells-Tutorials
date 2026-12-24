@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε ένα βιβλίο εργασίας Excel χρησιμοποιώντας το Aspose.Cells σε Java
 ## Ένας οδηγός βήμα προς βήμα
 
@@ -197,12 +190,3 @@ saver.saveWorkbook(wb);
 - "Aspose.Cells για Java"
 - "Αυτοματοποίηση βιβλίου εργασίας Excel"
 - "Ενσωμάτωση Java Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

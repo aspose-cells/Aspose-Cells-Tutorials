@@ -25,10 +25,6 @@ title: Hoe Japanse datums te parsen in C# – Complete gids
 url: /nl/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Japanse datums te parseren in C# – Complete gids
 
 Heb je je ooit afgevraagd **how to parse japanese** datumstrings binnen een .NET‑applicatie? Misschien werk je aan een financieel systeem dat datums ontvangt zoals “令和3年5月12日” van een Japanse klant, en je moet die omzetten naar een reguliere `DateTime`. Je bent niet de enige—lokalisatiehoofdpijn komt voortdurend voor.  
@@ -309,8 +305,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

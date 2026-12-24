@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้วิธีพิมพ์ความคิดเห็นใน Excel ด้วย Aspose.Cells ใน Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ A5: รองรับรูปแบบต่างๆ มากมาย ร�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเรียนรู้การพิมพ์ความคิดเห็นใน Excel ด้วย Aspose.Cells Java วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

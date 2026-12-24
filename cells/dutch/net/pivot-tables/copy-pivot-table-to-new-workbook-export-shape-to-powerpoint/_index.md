@@ -68,10 +68,6 @@ title: Kopieer draaitabel naar nieuw werkboek, exporteer vorm naar PowerPoint
 url: /nl/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer draaitabel naar nieuw werkboek, exporteer vorm naar PowerPoint
 
 Als je een **draaitabel kunt kopiëren naar nieuw werkboek** moet uitvoeren terwijl je de functionaliteit behoudt, laat deze gids je precies zien hoe je dit doet met Aspose.Cells. Je ziet ook de snelste manier om een **bewerkbare vorm te exporteren naar PowerPoint**, zodat het tekstvak bewerkbaar blijft na de conversie.
@@ -232,8 +228,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Nieuw Werkboek maken – Hoe een werkblad met een draaitabel kopiëren](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Draaitabel kopiëren en Excel exporteren naar PPTX met Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Nieuw Werkboek maken in C# – Draaitabel kopiëren](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

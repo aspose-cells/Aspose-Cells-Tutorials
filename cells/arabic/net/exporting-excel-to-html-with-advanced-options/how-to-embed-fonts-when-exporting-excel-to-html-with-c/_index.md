@@ -38,10 +38,6 @@ title: كيفية تضمين الخطوط عند تصدير Excel إلى HTML ب
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند تصدير Excel إلى HTML باستخدام C#
 
 إذا كنت بحاجة إلى **how to embed fonts** في ملف HTML تم إنشاؤه من مصنف Excel، فإن هذا البرنامج التعليمي يوضح الخطوات الدقيقة. غالبًا ما يزيل تصدير Excel إلى HTML الخطوط المخصصة، مما يفسد الدقة البصرية للجدول الأصلي. من خلال تكوين الخيارات الصحيحة يمكنك الحفاظ على كل نوع خط مباشرةً في مخرجات HTML.
@@ -225,8 +221,3 @@ class Program
 - [كيفية تصدير Excel إلى HTML – دليل برمجة كامل](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [كيفية تصدير Excel إلى HTML – دليل خطوة بخطوة](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [كيفية تضمين الخطوط عند تحويل Excel إلى PDF – دليل كامل](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

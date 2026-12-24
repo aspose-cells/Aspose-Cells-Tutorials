@@ -36,10 +36,6 @@ title: บันทึกเวิร์กบุ๊กเป็น CSV – ค�
 url: /th/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Workbook เป็น CSV – คู่มือฉบับสมบูรณ์สำหรับการส่งออก Excel เป็น CSV พร้อมการควบคุมจำนวนหลัก
 
 เคยสงสัย **วิธีจำกัดผลลัพธ์ CSV** เมื่อคุณส่งออก workbook ของ Excel หรือไม่? บางทีคุณอาจเคย **เขียนตัวเลขลงในเซลล์** แล้วไฟล์ CSV ที่ได้ดูรกด้วยทศนิยมที่ไม่ต้องการ ข่าวดีคือด้วย Aspose.Cells คุณสามารถ **บันทึก workbook เป็น CSV** พร้อมควบคุมจำนวนหลักสำคัญได้อย่างแม่นยำ ในบทแนะนำนี้เราจะพาคุณผ่านทุกขั้นตอน ตั้งแต่การสร้าง workbook ไปจนถึงการกำหนดค่า `CsvSaveOptions` เพื่อให้ไฟล์มีข้อมูลตรงตามที่ต้องการ
@@ -203,8 +199,3 @@ else
 - [โหลดและบันทึก Excel CSV ด้วย Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [โหลดและบันทึก Excel CSV ด้วย Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [โหลดและบันทึก Excel CSV ด้วย Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

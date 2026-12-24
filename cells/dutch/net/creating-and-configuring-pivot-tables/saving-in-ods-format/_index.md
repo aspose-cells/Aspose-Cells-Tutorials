@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draaitabel in ODS-formaat programmatisch opslaan in .NET
 
 ## Invoering
@@ -133,11 +127,3 @@ Het ondersteunt talloze formaten, waaronder XLSX, XLS, ODS, PDF en vele andere.
 kunt hulp vinden op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Is er een tijdelijke licentie beschikbaar?
 Ja, u kunt via de Aspose-site een tijdelijke licentie aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

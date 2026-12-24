@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criando e salvando uma pasta de trabalho do Excel com Aspose.Cells para .NET
 
 Criar e gerenciar pastas de trabalho do Excel programaticamente é crucial para desenvolvedores que lidam com tarefas de gerenciamento de dados. **Aspose.Cells para .NET** simplifica esse processo, permitindo automatizar a criação e a manipulação de pastas de trabalho com facilidade. Este tutorial guiará você pelo uso do Aspose.Cells para criar uma nova pasta de trabalho, adicionar controles de rótulo, configurar propriedades e salvar seu documento com eficiência.
@@ -161,11 +154,3 @@ Para aprimorar ainda mais suas habilidades, explore recursos adicionais do Aspos
 - [Obtenha um teste gratuito](https://releases.aspose.com/cells/net/)
 - [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

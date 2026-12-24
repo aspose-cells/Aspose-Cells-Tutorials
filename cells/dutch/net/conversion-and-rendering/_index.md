@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversie en rendering
 
 ## Invoering
@@ -61,13 +57,6 @@ Leer hoe u lettertypen in HTML insluit met Aspose.Cells voor .NET in deze stapsg
 ### [Hoe JSON naar Excel te converteren in C# met één komma‑gescheiden cel](./how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/)
 Leer hoe je JSON-gegevens omzet naar een Excel-bestand in C#, waarbij één cel meerdere waarden bevat, gescheiden door komma's.
 
-
-
-
-
-
-
-
 ### [Excel-werkblad naar PNG – Exporteer een draaitabel als PNG in C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Leer hoe u met Aspose.Cells een draaitabel uit een Excel-werkblad exporteert als PNG-afbeelding in C#.
 
@@ -87,10 +76,3 @@ Leer hoe u een PNG-afbeelding van een Excel-pivot‑tabel kunt exporteren met As
 Leer hoe u lettertypen insluit bij het converteren van DOCX naar HTML met volledige ondersteuning, met Aspose.Words in .NET.
 ### [Hoe lettertypen in HTML insluiten vanuit een DOCX – Complete gids](./how-to-embed-fonts-in-html-from-a-docx-complete-guide/)
 Leer hoe u lettertypen uit een DOCX-document in HTML kunt insluiten met Aspose.Words voor .NET. Volg de stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

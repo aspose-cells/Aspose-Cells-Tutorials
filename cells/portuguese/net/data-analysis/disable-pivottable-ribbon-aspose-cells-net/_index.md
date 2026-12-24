@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como desabilitar a faixa de opções da tabela dinâmica com Aspose.Cells para .NET
 
 ## Introdução
@@ -182,11 +175,3 @@ R: Desabilitar elementos da interface do usuário pode melhorar um pouco o desem
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial tenha sido útil. Experimente implementar essas soluções em seus projetos e explore mais com o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

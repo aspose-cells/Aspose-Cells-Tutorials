@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الخصائص المخصصة إلى PDF من Excel
 
 ## مقدمة
@@ -100,11 +94,3 @@ Console.WriteLine("ExportCustomPropertiesToPDF executed successfully.");
 يمكنك العثور على دعم المجتمع وطرح الأسئلة في منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
 ### هل يمكنني تخصيص إخراج PDF المحفوظ؟
 بالتأكيد! `PdfSaveOptions` توفر الفئة خصائص مختلفة تسمح بالتخصيص التفصيلي لإخراج PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

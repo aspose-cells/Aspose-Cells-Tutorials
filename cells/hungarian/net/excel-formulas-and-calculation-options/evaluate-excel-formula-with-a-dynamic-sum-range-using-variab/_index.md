@@ -54,10 +54,6 @@ title: Excel képlet kiértékelése dinamikus összegzési tartománnyal válto
 url: /hu/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel képlet kiértékelése dinamikus összegzési tartománnyal változók használatával
 
 Ha **Excel képletet kell kiértékelni**, amely alkalmazkodik a változó adatokhoz, ez az útmutató megmutatja, hogyan teheti ezt **dinamikus összegzési tartomány** használatával. A **képletben lévő változók** használatával **automatikusan létrehozhatja az összegzési képletet** anélkül, hogy cellacímeket kódolna be, így a táblázatok könnyebben karbantarthatók, és a kód újrahasznosítható.
@@ -228,17 +224,10 @@ Nyugodtan kísérletezzen:
 
 * Módosítsa a `StartRow` és `EndRow` értékeket
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

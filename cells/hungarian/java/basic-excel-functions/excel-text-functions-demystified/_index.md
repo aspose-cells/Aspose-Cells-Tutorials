@@ -72,12 +72,6 @@ url: /hu/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan fűzzünk össze cellákat az Excel szövegfüggvényeivel Java-ban
 
 Ebben az oktatóanyagban megtudja, **hogyan fűzzünk össze cellákat**, és más alapvető Excel szövegfüggvényekkel dolgozhat az Aspose.Cells for Java API használatával. Akár neveket kell egyesíteni, dinamikus URL-eket építeni, vagy importált adatokat tisztítani, ezen függvények elsajátítása sokkal erőteljesebbé teszi a táblázatokat, és tisztábbá a Java kódot.
@@ -287,11 +281,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Hogyan konvertáljunk szöveget számokká Excelben az Aspose.Cells for Java használatával](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Mesteri munkafüzet cella manipuláció Aspose.Cells Java-val: Teljes útmutató az Excel automatizáláshoz](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Mesteri Excel kiegészítő függvények az Aspose.Cells for Java-val](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

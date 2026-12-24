@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Özellikleri
 
 ## giriiş
@@ -40,22 +36,8 @@ Aspose.Cells for .NET kullanarak C# ile özel özellikli bir XLSB dosyasını na
 ### [Excel Çalışma Kitabına Özel Özellikler Ekleme](./how-to-add-custom-properties-to-an-excel-workbook/)
 Aspose.Cells for .NET kullanarak bir Excel çalışma kitabına özel özellikler eklemeyi adım adım öğrenin.
 
-
-
-
-
-
-
-
 ### [XLSB Kaydetme – C#'ta Özel Özellik Ekleme](./how-to-save-xlsb-add-custom-property-in-c/)
 Aspose.Cells for .NET kullanarak C# ile XLSB dosyasını kaydederken özel bir özellik eklemeyi öğrenin.
-
-
-
-
-
-
-
 
 ### [XLSB'yi Özel Bir Özellik ile Kaydetme – Adım Adım C# Kılavuzu](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Aspose.Cells for .NET ile XLSB dosyasını özel bir özellik ekleyerek adım adım nasıl kaydedeceğinizi öğrenin.
@@ -71,10 +53,3 @@ Aspose.Cells for .NET ile Excel dosyalarınıza özel özellik eklemeyi adım ad
 Aspose.Cells for .NET kullanarak XLSB dosyasını kaydedin ve özel belge özelliklerini ekleyerek Excel dosyanızı özelleştirin.
 ### [C# ile Excel özel özelliklerini yönetme – adım adım öğretici](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 C# ile Excel özel özelliklerini ekleme, güncelleme ve silme sürecini adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

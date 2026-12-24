@@ -45,10 +45,6 @@ title: C#에서 배열 수식 작성 – 완전 프로그래밍 가이드
 url: /ko/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 배열 수식 작성하기 – 완전 프로그래밍 가이드
 
 Excel이 깔끔하게 포맷된 목록을 출력하도록 **배열 수식**을 **C#**에서 **작성**해야 하는 상황, 겪어보신 적 있나요? 혼자만 그런 것이 아닙니다. 많은 개발자들이 UI를 열지 않고 *Excel 배열* 결과를 생성하려다 막히곤 합니다. 이번 튜토리얼에서는 **배열 수식**을 **작성하고**, **Excel 셀을 계산**하며, **목록을 열로 감싸** **2열 배열**을 만들고 저장·검증하는 전체 과정을 간결하게 살펴보겠습니다.
@@ -219,14 +215,8 @@ range.Calculate();
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하고, 프로젝트에 적용할 수 있는 추가 API 기능과 대체 구현 방법을 단계별 예제와 함께 제공합니다.
 
 - [Aspose.Cells Java 로 Excel 배열 수식 마스터하기: 계산 및 서식 최적화](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Aspose.Cells .NET 로 Excel 리스트 객체 만들기: 단계별 가이드](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Aspose.Cells Java 로 다차원 배열 Excel 가져오기](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

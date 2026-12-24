@@ -58,10 +58,6 @@ title: Buat Workbook Baru Java – Panduan Lengkap
 url: /id/java/workbook-operations/create-new-workbook-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Java Baru – Panduan Lengkap
 
 Pernah membutuhkan **create new workbook java** untuk modul pelaporan tetapi tidak yakin harus mulai dari mana? Dalam tutorial ini kami akan memandu Anda langkah demi langkah cara membuat workbook java baru dan kemudian **save workbook as xlsb** menggunakan pustaka Aspose.Cells yang kuat. Pada akhir tutorial Anda juga akan memahami cara **save Excel binary format** dengan andal, bahkan ketika Anda menambahkan properti lembar kerja khusus.
@@ -278,8 +274,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Buat Simpan Workbook Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Buat Simpan Workbook Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

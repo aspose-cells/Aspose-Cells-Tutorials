@@ -59,10 +59,6 @@ title: Cách di chuyển bảng pivot sang bảng tính khác trong C# bằng As
 url: /vi/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách di chuyển bảng tổng hợp sang sheet khác trong C# bằng Aspose.Cells
 
 Nếu bạn cần **di chuyển bảng tổng hợp sang sheet khác** trong một tệp .xlsx, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn cũng sẽ học cách **tải workbook Excel C#** bằng Aspose.Cells, sao chép bảng tổng hợp liên quan, và lưu kết quả mà không mất bất kỳ kết nối dữ liệu nào.
@@ -285,8 +281,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Sao chép Bảng Tổng hợp sang Sheet Khác – Hướng dẫn C# đầy đủ](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [Cách sao chép bảng tổng hợp trong Excel bằng C# và Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Tạo Bảng Tổng hợp trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

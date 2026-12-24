@@ -47,10 +47,6 @@ title: C#에서 SmartMarker를 사용해 JSON으로부터 Excel 만들기
 url: /ko/net/smart-markers-dynamic-data/create-excel-from-json-with-smartmarker-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 SmartMarker를 사용하여 JSON으로부터 Excel 만들기
 
 .NET 프로젝트에서 **JSON으로부터 Excel을 만들** 필요가 있다면, 이 가이드는 완전하고 실행 가능한 솔루션을 보여줍니다. Aspose.Cells의 Smart Marker 프로세서를 사용하면 **JSON을 Excel로 변환**하고, JSON 문자열을 셀에 직접 삽입하며, **워크북을 xlsx로 저장**할 수 있습니다. 수동 파싱 코드를 작성할 필요가 없습니다.
@@ -254,8 +250,3 @@ JSON 문자열은 원본 `Orders` 배열을 압축한 형태이며, downstream E
 - [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Save Excel Workbook from JSON – Complete Guide](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

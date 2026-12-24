@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bagan Render
 
 ## Bevezetés
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Ruang nama ini akan memberi Anda akses ke fungsionalitas yang ditawarkan oleh pustaka Aspose.Cells, yang memungkinkan Anda membuat dan memanipulasi bagan dengan mudah.
-
 
 Sekarang setelah kita membahas prasyarat dan impor, mari selami seluk-beluk pembuatan bagan! Kita akan menguraikannya menjadi langkah-langkah yang jelas dan mudah dikelola.
 
@@ -187,11 +180,3 @@ Közösségi támogatást és forrásokat találhatsz a következő címen: [Asp
 
 ### Szükségem van licencre az Aspose.Cells használatához?
 Ya, lisensi diperlukan untuk penggunaan lanjutan setelah masa uji coba, tetapi Anda dapat mengajukan lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

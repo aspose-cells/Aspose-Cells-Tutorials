@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa nhiều hàng trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -98,11 +92,3 @@ Có, nhưng bạn sẽ cần phải xóa chúng riêng lẻ hoặc trong nhiều
 Có, bạn cần giấy phép hợp lệ để sử dụng thương mại. Bạn có thể mua một giấy phép hoặc thử một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) nếu bạn đang đánh giá thư viện.
 ### Làm thế nào để hoàn tác thao tác xóa nếu tôi vô tình xóa nhầm hàng?  
 Không có chức năng hoàn tác tích hợp trong Aspose.Cells. Tốt nhất là bạn nên sao lưu tệp gốc trước khi thực hiện bất kỳ sửa đổi nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

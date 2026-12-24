@@ -32,10 +32,6 @@ title: Excel‑Arbeitsmappe mit Java erstellen – Vollständige Schritt‑für�
 url: /de/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit Java erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man **Excel-Arbeitsmappe mit Java** Anwendungen erstellt, ohne sich mit Low‑Level‑Dateistreams herumzuschlagen? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie Tabellenkalkulationen on the fly erzeugen müssen, besonders wenn Formeln wie `WRAPCOLS` beteiligt sind.
@@ -269,8 +265,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel-Arbeitsmappe als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel-Arbeitsmappe mit Aspose Cells Java erstellen und speichern](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel-Arbeitsmappe mit Aspose Cells Java erstellen und speichern](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

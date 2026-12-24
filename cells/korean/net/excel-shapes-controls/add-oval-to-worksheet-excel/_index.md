@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 타원 추가
 
 ## 소개
@@ -118,11 +112,3 @@ Aspose.Cells는 XLSX, CSV, PDF 등 다양한 형식을 지원합니다.
 예, 다음을 사용하여 타원의 선 색상을 변경할 수 있습니다. `Line.Color` 재산.
 ### Aspose.Cells를 사용하려면 라이센스가 필요합니까?
 무료 평가판을 통해 Aspose.Cells를 사용해 볼 수 있지만 다음이 필요합니다. [특허](https://purchase.aspose.com/buy) 장기 사용이나 고급 기능에 대한 액세스를 위해서입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

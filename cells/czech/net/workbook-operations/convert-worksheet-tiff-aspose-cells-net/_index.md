@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod listu aplikace Excel do formátu TIFF pomocí Aspose.Cells pro .NET
 ## Zavedení
 Převod excelových listů do obrázků je nezbytný pro sdílení dat napříč různými platformami a zároveň pro zachování konzistence formátování. Tento tutoriál ukazuje, jak pomocí Aspose.Cells for .NET převést excelový list do vysoce kvalitního obrázku TIFF.
@@ -147,11 +140,3 @@ Zkuste implementovat toto řešení ve svém dalším projektu a uvidíte, jak v
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

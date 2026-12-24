@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Altere com eficiência os layouts da tabela dinâmica do Excel usando Aspose.Cells para .NET
 
 No mundo atual, impulsionado por dados, gerenciar e apresentar conjuntos de dados complexos de forma eficaz é crucial. Seja você um analista de negócios ou desenvolvedor de software, dominar a manipulação programática de arquivos do Excel pode ser um divisor de águas. Este tutorial o guiará pela alteração de layouts de Tabela Dinâmica usando o Aspose.Cells para .NET em C#. Ao utilizar esta poderosa biblioteca, você otimizará seus fluxos de trabalho de análise de dados.
@@ -177,11 +170,3 @@ Para leitura adicional e recursos:
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/cells/9)
 
 Com este guia, você está pronto para aprimorar suas apresentações de Tabela Dinâmica usando o Aspose.Cells .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

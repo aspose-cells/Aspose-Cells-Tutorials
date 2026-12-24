@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vzorce a možnosti výpočtů v Excelu
 
 ## Zavedení
@@ -114,11 +108,3 @@ Naučte se, jak pomocí Aspose.Cells pro .NET v C# vytvořit Excel sešit a nast
 
 ### [Vyhodnocení Excelového vzorce s dynamickým rozsahem součtu pomocí proměnných](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
 Ukazuje, jak pomocí Aspose.Cells pro .NET vyhodnotit vzorec s dynamickým rozsahem součtu pomocí proměnných.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

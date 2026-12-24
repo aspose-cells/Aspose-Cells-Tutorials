@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerad dataanalys i Excel
-
 
 ## Introduktion
 
@@ -208,11 +201,3 @@ Ja, du kan automatisera Excel-uppgifter, inklusive att köra makron, med hjälp 
 ### Till vilka format kan jag exportera mina analysresultat?
 
 Aspose.Cells för Java stöder export av analysresultat till olika format, inklusive PDF och CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: repetir dados no Excel – Preencher modelo com SmartMarker
 url: /pt/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # repetir dados no excel – Preencher modelo com SmartMarker
 
 Já precisou **repetir dados no Excel** mas não sabia como evitar copiar‑colar manualmente? Você não está sozinho. Em muitos cenários de relatórios você tem uma lista de itens que deve se expandir em linhas automaticamente, e fazer isso manualmente é uma receita para erros.
@@ -209,8 +205,3 @@ class Program
 ## Conclusão
 
 Agora você sabe como **repetir dados no excel** de forma eficiente usando o SmartMarkerProcessor. Definindo um objeto de dados simples, carregando um modelo de pasta de trabalho e chamando `Process`, você pode **preencher modelo excel**, **repetir linhas no excel**, e geralmente **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

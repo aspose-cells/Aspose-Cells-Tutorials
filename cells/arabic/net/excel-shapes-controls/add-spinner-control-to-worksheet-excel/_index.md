@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عنصر التحكم الدوار إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -128,11 +122,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 للحصول على الدعم، قم بزيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9) حيث يمكنك طرح الأسئلة والعثور على الإجابات.
 ### هل من الممكن إضافة عدة غزالات إلى نفس ورقة العمل؟
 بالتأكيد! يمكنك إضافة أي عدد من الدوارات باتباع نفس الخطوات لكل عنصر تحكم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

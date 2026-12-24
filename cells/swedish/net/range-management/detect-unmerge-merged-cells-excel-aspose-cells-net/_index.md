@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Identifiera och dela upp sammanslagna celler i Excel med Aspose.Cells för .NET
 ## Guide till hantering av fält
 
@@ -149,11 +142,3 @@ Innan exporten, använd logiken ovan för att säkerställa att alla nödvändig
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Förbättra din Excel-filhantering med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

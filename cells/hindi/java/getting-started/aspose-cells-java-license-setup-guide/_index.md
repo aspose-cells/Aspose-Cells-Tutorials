@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells जावा लाइसेंस को कैसे लागू और सत्यापित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -196,11 +189,3 @@ Aspose.Cells के साथ काम करते समय प्रदर�
 - **खरीदना**खरीद विकल्प और उन्नयन पथ का पता लगाएं [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: निःशुल्क परीक्षण के साथ आरंभ करें या दिए गए लिंक के माध्यम से अस्थायी लाइसेंस का अनुरोध करें।
 - **सहायता**: मदद चाहिए? [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) आपका जाने-माने संसाधन है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

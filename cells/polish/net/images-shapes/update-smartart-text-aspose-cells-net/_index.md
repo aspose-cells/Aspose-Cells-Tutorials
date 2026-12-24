@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zautomatyzować aktualizację tekstu SmartArt w skoroszytach programu Excel przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -165,12 +158,3 @@ Kolejne kroki obejmują eksplorację większej liczby funkcji pakietu Aspose.Cel
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby pogłębić zrozumienie i implementację Aspose.Cells dla .NET w swoich projektach. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

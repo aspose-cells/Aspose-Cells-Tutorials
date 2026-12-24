@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление листа Excel по индексу Учебник C#
 
 ## Введение
@@ -135,11 +129,3 @@ Aspose.Cells — это библиотека .NET, которая предост
 
 ### Где я могу найти более подробную документацию по Aspose.Cells?
 Вы можете проверить документацию [здесь](https://reference.aspose.com/cells/net/) для получения подробных руководств и дополнительных функций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ báo cáo Excel động với các biểu đồ và điểm đánh dấu thông minh bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ A3: Thách thức bao gồm tiêu thụ bộ nhớ và hiệu suất chậm. T�
 - **Ủng hộ**: Đối với các câu hỏi, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 Bây giờ bạn đã được trang bị kiến thức này, hãy triển khai các tính năng này vào dự án của bạn để hợp lý hóa việc báo cáo dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hogyan generáljunk Excel-t sablonból C# és Aspose.Cells használatáva
 url: /hu/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel generálása sablonból C#‑ban – teljes lépésről‑lépésre útmutató
 
 Ha **Excel-t szeretne generálni sablonból** egy .NET projektben, ez az útmutató egy kész‑a‑futtatáshoz megoldást mutat be. Az Aspose.Cells Smart Markers használatával kitöltheti az előre megtervezett munkafüzetet mester‑részlet adatokkal, és egy kifinomult jelentést hozhat létre anélkül, hogy saját Excel‑specifikus képleteket írna.
@@ -297,8 +293,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan generáljunk Excel jelentést egy Excel sablon Smart Markerekkel való egyesítésével](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [Hogyan generáljunk Excel jelentést C#‑ban – Teljes útmutató SmartMarker használatával](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: Excel generálása modellből C#‑ban](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

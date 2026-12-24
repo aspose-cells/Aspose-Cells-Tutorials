@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 고급 옵션을 사용하여 Excel을 HTML로 내보내기
 
 ## 소개
@@ -83,7 +77,6 @@ Aspose.Cells for .NET을 사용하여 C#으로 Excel을 HTML로 저장하면서 
 ### [Excel을 HTML로 저장 – 코드 샘플이 포함된 완전 가이드](./save-excel-as-html-complete-guide-with-code-samples/)
 Aspose.Cells for .NET을 사용하여 Excel 파일을 HTML로 저장하는 전체 과정과 코드 예제를 단계별로 안내합니다.
 
-
 ### [C#에서 HTML 저장 옵션 만들기 – 전체 가이드](./create-html-save-options-in-c-full-guide/)
 
 ### [Excel을 HTML로 저장 – Excel 파일 내보내기 및 변환에 대한 전체 가이드](./save-excel-as-html-full-guide-to-exporting-and-converting-ex/)
@@ -134,11 +127,3 @@ Aspose.Cells for .NET을 사용하여 wrapcols를 적용하고 글꼴을 포함�
 ### [XLSX를 HTML로 변환할 때 글꼴을 HTML에 포함하는 방법](./how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/)
 
 ### [C#에서 전체 서식을 유지하며 Excel을 HTML로 변환하는 방법](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

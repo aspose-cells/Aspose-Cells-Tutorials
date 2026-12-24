@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में साझा कार्यपुस्तिकाओं में महारत हासिल करना
 
 ## परिचय
@@ -148,11 +141,3 @@ A5: हां, यह स्प्रिंग और हाइबरनेट �
 - **मुफ्त परीक्षण**: [एस्पोज सेल्स निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस**: [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

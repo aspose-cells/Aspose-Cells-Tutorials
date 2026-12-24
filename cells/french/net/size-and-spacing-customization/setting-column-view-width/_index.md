@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la largeur de la vue des colonnes en pixels avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -85,11 +79,3 @@ Oui ! Aspose.Cells est conçu pour gérer efficacement les fichiers Excel volumi
 Absolument ! Vous pouvez obtenir un essai gratuit d'Aspose.Cells. [ici](https://releases.aspose.com/).
 ### Où puis-je trouver de l’aide ou du soutien ?
 Pour obtenir de l'aide, consultez le forum Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

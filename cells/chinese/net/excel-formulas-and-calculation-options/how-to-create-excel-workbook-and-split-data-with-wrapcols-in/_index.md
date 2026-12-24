@@ -53,10 +53,6 @@ title: 如何在 C# 中创建 Excel 工作簿并使用 WRAPCOLS 拆分数据
 url: /zh/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中创建 Excel 工作簿并使用 WRAPCOLS 拆分数据
 
 如果您需要**以编程方式创建 Excel 工作簿**，本指南将一步步演示如何实现，并说明如何使用 `WRAPCOLS` 函数将**数组数据**拆分到多列中。您将获得一个完整、可运行的示例，生成的 `.xlsx` 文件会将数据分布到三列。
@@ -246,7 +242,6 @@ class ExcelWrapColsDemo
 
 尝试不同的数组来源、列数以及额外公式，进一步扩展此基础。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，进一步深化所示技术。每篇资源均提供完整可运行的代码示例和逐步解释，帮助您掌握更多 API 功能并探索在项目中的替代实现方式。
@@ -254,8 +249,3 @@ class ExcelWrapColsDemo
 - [如何在 C# 中使用 WRAPCOLS – 使用包装函数创建 Excel 工作簿](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [创建 Excel 工作簿 – 使用 WRAPCOLS 将数组转换为矩阵](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [C# 创建 Excel 工作簿 – 步骤指南](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

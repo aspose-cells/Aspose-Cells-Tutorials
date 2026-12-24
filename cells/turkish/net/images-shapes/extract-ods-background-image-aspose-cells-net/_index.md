@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak ODS Arkaplan Görüntüsünü Çıkarma: Adım Adım Kılavuz
 
 ## giriiş
@@ -151,12 +144,3 @@ Denemeye hazır mısınız? Belgelere göz atın ve uygulamaya başlayın!
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/net/)
 
 Ek destek için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/cells/9). Keyifli kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

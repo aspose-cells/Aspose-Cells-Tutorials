@@ -56,10 +56,6 @@ title: Wie man eine xlsb-Datei mit benutzerdefinierten Arbeitsblatteigenschaften
 url: /de/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine xlsb-Datei mit benutzerdefinierten Arbeitsblatt‑Eigenschaften in C# erstellt
 
 Wenn Sie programmgesteuert **eine xlsb-Datei erstellen** müssen, bietet dieser Leitfaden eine vollständige Lösung. Sie sehen genau **wie man Eigenschaften** zu einem Excel‑Arbeitsblatt hinzufügt und dann **die Arbeitsmappe als xlsb speichert** mit Aspose.Cells. Die Schritte funktionieren mit .NET 6 und höher und erfordern keine manuelle Excel‑Installation.
@@ -185,8 +181,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

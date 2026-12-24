@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中隐藏网格线
 
 ## 介绍
@@ -151,12 +143,3 @@ using Aspose.Cells;
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始尝试使用 Aspose.Cells，将您的 Excel 文件处理提升到新的水平！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

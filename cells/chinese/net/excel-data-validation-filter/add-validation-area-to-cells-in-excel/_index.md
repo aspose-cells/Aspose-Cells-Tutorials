@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中向单元格添加验证区域
 
 ## 介绍
@@ -134,11 +128,3 @@ Aspose 提供各种编程语言的库，包括 C#、Java、Python 等。
 
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 您可以通过他们的寻求帮助 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

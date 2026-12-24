@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel képletek és számítási lehetőségek
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Ismerje meg, hogyan használhatja az EXPAND függvényt Excel munkafüzet létre
 Ismerje meg, hogyan hozhat létre Excel munkafüzetet C#‑ban dinamikus tömbképletekkel az Aspose.Cells for .NET segítségével.
 
 ### [Hogyan hozzunk létre Excel munkafüzetet C#‑ban és állítsunk be képleteket](./how-to-create-excel-workbook-in-c-and-set-formulas/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

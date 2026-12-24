@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ kim tự tháp
 
 ## Giới thiệu
@@ -178,11 +172,3 @@ Bạn có thể tạo nhiều loại biểu đồ khác nhau, bao gồm biểu �
 
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbindungspunkte einer Form in Excel abrufen
 
 ## Einführung
@@ -107,11 +101,3 @@ Um eine vorhandene Datei zu laden, übergeben Sie den Dateipfad an die `Workbook
 ```csharp
 Workbook workbook = new Workbook("path_to_file.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

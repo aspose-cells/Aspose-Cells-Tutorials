@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất vùng in sang Html trong Excel theo chương trình
 
 ## Giới thiệu
@@ -104,11 +98,3 @@ Mặc dù Aspose.Cells cung cấp bản dùng thử miễn phí nhưng bạn v�
 Chắc chắn rồi! Aspose.Cells cung cấp khả năng tự động hóa mạnh mẽ cho nhiều hoạt động Excel khác nhau.
 ### Tôi có thể tìm thêm trợ giúp hoặc tài liệu ở đâu?
 Kiểm tra các [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) hoặc ghé thăm [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

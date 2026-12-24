@@ -24,10 +24,6 @@ title: Utwórz obiekt danych podstawowych – Przewodnik krok po kroku do genero
 url: /pl/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obiekt danych głównych – Pełny samouczek
 
 Ever needed to **create master data object** for an Excel worksheet but weren’t sure how to hook it up to a SmartMarker detail sheet? You’re not alone. In many reporting scenarios the master object drives a dynamic detail sheet, and getting the wiring right can feel like assembling a puzzle without the picture.  
@@ -212,8 +208,3 @@ Od tego momentu możesz eksplorować:
 - Eksportowanie wygenerowanego skoroszytu do PDF przy użyciu `workbook.SaveAsPdf(...)`
 
 Śmiało eksperymentuj, psuj rzeczy, a potem je naprawiaj. To najszybszy sposób, aby opanować automatyzację arkuszy. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

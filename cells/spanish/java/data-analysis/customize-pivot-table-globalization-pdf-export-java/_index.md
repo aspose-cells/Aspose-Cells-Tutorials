@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalice la globalización de tablas dinámicas y la exportación a PDF en Java con Aspose.Cells
 
 ## Introducción
@@ -188,12 +181,3 @@ Ya domina la personalización de la globalización de tablas dinámicas y su exp
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Da el siguiente paso en tu recorrido de gestión de datos con Aspose.Cells para Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

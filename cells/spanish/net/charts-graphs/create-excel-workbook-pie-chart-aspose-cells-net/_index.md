@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree un libro de Excel con un gráfico circular usando Aspose.Cells .NET
 
 ## Introducción
@@ -234,11 +227,3 @@ Crear libros de Excel con gráficos circulares con Aspose.Cells para .NET es una
 - Aspose.Cells para .NET
 - "Crear un libro de Excel"
 - "Gráfico circular de Excel"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

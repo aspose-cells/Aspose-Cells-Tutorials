@@ -36,10 +36,6 @@ title: Cara membungkus sel dan mengonversi Excel ke PowerPoint menggunakan C#
 url: /id/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membungkus sel dan mengonversi Excel ke PowerPoint dengan C#
 
 Jika Anda perlu **cara membungkus sel** dalam lembar Excel dan kemudian mengubah lembar tersebut menjadi presentasi PowerPoint, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Pada dua kalimat pertama Anda akan mengetahui panggilan API mana yang melakukan pembungkus dan metode mana yang menyimpan file sebagai PPTX.
@@ -196,8 +192,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cara Membungkus Teks di Excel Menggunakan Aspose.Cells untuk .NET | Tutorial Pemformatan](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

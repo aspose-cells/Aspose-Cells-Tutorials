@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके चार्ट अक्ष लेबल कैसे पढ़ें
 
 ## परिचय
@@ -164,11 +157,3 @@ Aspose.Cells के साथ कुशल .NET मेमोरी प्रब�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज Aspose.Cells के साथ अपनी यात्रा शुरू करें, और .NET में Excel फ़ाइल हेरफेर की क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

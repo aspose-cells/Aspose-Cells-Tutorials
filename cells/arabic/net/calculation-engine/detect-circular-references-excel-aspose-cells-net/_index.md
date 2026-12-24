@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # اكتشاف المراجع الدائرية في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -196,11 +189,3 @@ public static class CircularReferenceDetector
 
 **س4: ما هي الحسابات التكرارية في Aspose.Cells؟**
 تسمح الحسابات التكرارية بتقييم الصيغ التي تعتمد على خلايا محسوبة أخرى بشكل متكرر حتى تصبح النتيجة مستقرة أو يتم الوصول إلى الحد الأقصى لعدد التكرارات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion des avertissements de substitution de polices dans Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -171,11 +164,3 @@ Les prochaines étapes pourraient inclure l’exploration d’autres types d’a
 - **Documentation:** Explorez les références API détaillées sur [Documentation des cellules Aspose](https://reference.aspose.com/cells/java/).
 - **Télécharger la bibliothèque :** Accédez aux dernières versions d'Aspose.Cells depuis [Sorties d'Aspose](https://releases.aspose.com/cells/java/).
 - **Achat et licence :** Obtenez votre licence ou essayez l'essai gratuit via [Achat Aspose](https://purchase.aspose.com/buy) ou [Essai gratuit d'Aspose](https://releases.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange formelfält vid import av data till Excel-ark
 
 ## Introduktion
@@ -186,12 +180,3 @@ Ytterligare exempel och dokumentation finns på [Aspose-dokumentationssida](http
 
 ### Vad händer om jag stöter på problem när jag använder Aspose?
 Du kan söka hjälp från Aspose supportforum [här](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Efek Isian Gradien di Excel
 
 ## Bevezetés
@@ -137,11 +131,3 @@ Hozzáférhetsz a támogatási fórumhoz [itt](https://forum.aspose.com/c/cells/
 Uji coba gratis memiliki batasan tertentu, termasuk tanda air pada berkas keluaran. Pertimbangkan untuk membeli lisensi agar dapat berfungsi penuh.
 ### Hol találom az Aspose.Cells dokumentációját?
 Anda dapat menemukan dokumentasi yang lengkap [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة الصفوف المخفية وتكرار البيانات في Excel
 
 ## مقدمة
@@ -36,11 +30,3 @@
 اكتشف كيفية استرداد فهارس الصفوف المخفية بعد تحديث التصفية التلقائية في Excel باستخدام Aspose.Cells لـ .NET. بسّط إدارة بياناتك.
 ### [إعادة تسمية الأعمدة المكررة تلقائيًا عند تصدير بيانات Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 أعد تسمية الأعمدة المكررة تلقائيًا في Excel باستخدام Aspose.Cells لـ .NET! اتبع دليلنا خطوة بخطوة لتبسيط تصدير بياناتك بسهولة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

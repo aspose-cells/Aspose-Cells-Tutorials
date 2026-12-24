@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pestaña de visualización en la hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -80,11 +74,3 @@ Puede comprar una licencia directamente desde [Página de compra de Aspose](http
 No, Aspose.Cells está diseñado para funcionar independientemente de Microsoft Excel.
 ### ¿Dónde puedo encontrar soporte adicional para Aspose.Cells?
 Puede obtener ayuda o hacer preguntas en el [Foros de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

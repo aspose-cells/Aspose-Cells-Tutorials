@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إخفاء الصفوف والأعمدة في Excel باستخدام Aspose.Cells لـ Java
 
 في عالم الأعمال المتغير باستمرار، تُعدّ إدارة جداول البيانات بكفاءة أمرًا بالغ الأهمية. سواء كنت تُنشئ تقارير أو تُنظّم بيانات، فإن إخفاء صفوف أو أعمدة مُحدّدة يُحسّن بشكل كبير من سهولة القراءة ويُبسّط العمليات. يُرشدك هذا الدليل الشامل إلى كيفية استخدام مكتبة Aspose.Cells مع Java لإخفاء الصفوف والأعمدة في ملفات Excel بسلاسة.
@@ -147,11 +140,3 @@ workbook.save(outDir + "/HidingRowsandColumns_out.xls");
 - [شراء ترخيص أو الحصول على نسخة تجريبية مجانية](https://purchase.aspose.com/buy)
 
 هل أنت مستعد لتحسين إدارة ملفات Excel لديك؟ طبّق هذه الحلول في مشاريعك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

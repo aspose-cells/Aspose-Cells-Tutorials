@@ -32,10 +32,6 @@ title: 在 Java 中使用 Aspose.Cells 拆分列 – 步骤指南
 url: /zh/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 在 Java 中拆分列 – 步骤指南
 
 如果您需要以编程方式在 Excel 工作表中 **拆分列**，本指南将展示使用 Aspose.Cells for Java 的完整过程。您还将学习如何 **将字符串拆分为列**、**自动化 Excel 公式** 计算，以及使用简洁、可投入生产的代码 **将公式写入单元格**。
@@ -218,8 +214,3 @@ public class SplitColumnsExample {
 - [aspose cells java – 将名称拆分为列](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [使用 Aspose.Cells 在 Java 中自动调整 Excel 列宽](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [如何使用 Aspose.Cells Java 删除空白列：完整指南](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine separadores numéricos personalizados no Excel com Aspose.Cells para Java
 ## Introdução
 Ao trabalhar com grandes conjuntos de dados em arquivos do Excel, manter a clareza é essencial, principalmente ao formatar números. As configurações padrão costumam usar vírgulas como separadores decimais e pontos para milhares, o que pode confundir usuários internacionais acostumados a formatos diferentes. Ao dominar separadores de números personalizados usando o Aspose.Cells para Java, você pode adaptar seus arquivos do Excel para atender a vários padrões regionais sem problemas.
@@ -125,12 +118,3 @@ Para mais informações, você pode explorar estes recursos:
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Suporte à Comunidade Aspose](https://forum.aspose.com/c/cells/9)
 Este tutorial permite que você aprimore seus aplicativos baseados em Excel com formatação numérica personalizada, garantindo que os dados sejam apresentados da maneira mais clara e relevante para qualquer público. Comece a experimentar hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

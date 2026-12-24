@@ -23,10 +23,6 @@ title: Maak Excel-werkmap – Voeg aangepaste eigenschappen toe en sla op als XL
 url: /nl/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken – Aangepaste eigenschappen toevoegen en opslaan als XLSB
 
 Heb je ooit **een Excel-werkmap** programmatisch moeten **maken** en tegelijkertijd metadata willen behouden? Misschien bouw je een rapportage‑engine die elk bestand van een rapport‑ID, auteursnaam of versienummer voorziet. In dat geval bespaart het leren hoe je **aangepaste eigenschappen** kunt **toevoegen**, de **werkbladnaam** kunt **instellen** en uiteindelijk **opslaan als XLSB** je veel handmatige nabewerking.
@@ -239,8 +235,3 @@ Laat gerust een reactie achter als je ergens vastloopt, of deel hoe je dit patro
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Create Excel workbook with custom properties"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

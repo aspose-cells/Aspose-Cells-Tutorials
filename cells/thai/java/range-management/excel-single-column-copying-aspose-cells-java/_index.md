@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คัดลอกคอลัมน์เดียวใน Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -144,12 +137,3 @@ workbook.save(outDir + "CSingleColumn_out.xlsx");
 - ใบอนุญาตชั่วคราว: [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 
 ก้าวสู่โลกของระบบอัตโนมัติ Excel แบบโปรแกรมด้วย Aspose.Cells Java และปรับปรุงงานการจัดการข้อมูลของคุณอย่างที่ไม่เคยมีมาก่อน!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

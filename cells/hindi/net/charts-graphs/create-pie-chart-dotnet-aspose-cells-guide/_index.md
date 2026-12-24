@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में पाई चार्ट कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -264,11 +257,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, अब आप Aspose.Cells का उपयोग करके .NET अनुप्रयोगों में आकर्षक पाई चार्ट बनाने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить выравнивание текста в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -165,11 +158,3 @@ A: Оптимизируйте данные, обрабатывая их по ч�
 - **Форум поддержки:** [Форум Aspose Cells](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда вы обладаете знаниями о выравнивании текста в Excel с помощью Aspose.Cells для .NET, примените эти навыки в своих проектах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

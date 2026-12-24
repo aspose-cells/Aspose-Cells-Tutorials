@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET
 
 ## Introduction
@@ -212,12 +205,3 @@ Ready to dive deeper? Try implementing these concepts in your next project!
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to master Excel automation with Aspose.Cells for .NET today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

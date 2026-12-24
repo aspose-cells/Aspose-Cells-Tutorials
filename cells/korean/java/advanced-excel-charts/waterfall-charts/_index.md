@@ -73,10 +73,6 @@ url: /ko/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워터폴 차트
 
 ## Aspose.Cells for Java를 사용한 워터폴 차트 소개
@@ -169,14 +165,6 @@ A: 예. 셀 값을 수정한 후 워크북을 다시 저장하면 차트가 자�
 **테스트 환경:** Aspose.Cells for Java (최신)  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -221,11 +209,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Aspose.Cells for Java를 사용한 Excel 차트 데이터 레이블 사용자 정의: 단계별 가이드](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel 차트에 데이터 레이블 추가](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Aspose.Cells를 사용한 Java 차트 생성 및 내보내기: 완전 가이드](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

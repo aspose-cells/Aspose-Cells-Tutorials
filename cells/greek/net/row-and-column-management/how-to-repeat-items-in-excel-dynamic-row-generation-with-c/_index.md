@@ -22,10 +22,6 @@ title: Πώς να επαναλάβετε στοιχεία στο Excel – Δυ
 url: /el/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Επαναλάβετε Στοιχεία στο Excel – Δυναμική Δημιουργία Γραμμών με C#
 
 Έχετε αναρωτηθεί **πώς να επαναλάβετε στοιχεία στο Excel** χωρίς να αντιγράφετε χειροκίνητα γραμμές; Ίσως έχετε μια λίστα παραγγελιών, καθεμία με πολλά στοιχεία, και χρειάζεστε ένα καθαρό φύλλο εργασίας που να επεκτείνεται αυτόματα. Σε αυτό το tutorial θα δείτε ακριβώς αυτό: θα δημιουργήσουμε δυναμικά γραμμές στο Excel και θα **συμπληρώσουμε ένα πρότυπο Excel με C#** χρησιμοποιώντας τη δυνατότητα Smart Marker του Aspose.Cells.
@@ -231,8 +227,3 @@ new { Name = "Banana", Price = 0.59M }
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο, δώστε του αστέρι στο GitHub, μοιραστείτε τον με συναδέλφους, ή αφήστε ένα σχόλιο παρακάτω. Καλό coding, και απολαύστε τη δύναμη της αυτοματοποιημένης δημιουργίας Excel!
 
 ![Screenshot of generated Excel rows showing how to repeat items in Excel](/images/repeat-items-excel.png "πώς να επαναλάβετε στοιχεία στο Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

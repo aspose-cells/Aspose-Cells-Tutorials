@@ -45,10 +45,6 @@ title: Comment ajouter des métadonnées Excel – Guide complet du classeur C#
 url: /fr/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter des métadonnées Excel – Guide complet du classeur C#
 
 Vous vous êtes déjà demandé **comment ajouter des métadonnées Excel** à un fichier sans ouvrir la feuille de calcul manuellement ? Vous n'êtes pas le seul à vous poser la question. Dans de nombreuses applications métier, il faut étiqueter un classeur avec des informations comme un ID de projet, le nom du propriétaire ou le numéro de version, et le faire de façon programmatique fait gagner des heures de travail répétitif.
@@ -223,17 +219,10 @@ Bon codage, et que vos classeurs portent toujours les bonnes métadonnées !
 
 ![Capture d'écran montrant les propriétés du fichier Excel avec des métadonnées personnalisées – comment ajouter des métadonnées Excel](/images/excel-metadata-screenshot.png "comment ajouter des métadonnées excel")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Ajouter une feuille Excel à un classeur existant – Tutoriel C#](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Comment exporter un tableau Excel – Guide complet étape par étape
 url: /fr/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter une table Excel – Guide complet étape par étape
 
 Vous vous êtes déjà demandé **comment exporter une table Excel** sans charger tout le classeur en mémoire ? Vous n'êtes pas le seul. Dans de nombreux travaux d’automatisation, le système en aval n’accepte qu’un simple fichier `.txt`, il faut donc **enregistrer une table Excel dans un fichier .txt** rapidement et de façon fiable.  
@@ -230,17 +226,10 @@ Nous avons couvert tout ce qu’il faut savoir **how to export Excel table** ave
 
 Des questions ou un problème ? Laissez un commentaire, et bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Export Excel Files in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

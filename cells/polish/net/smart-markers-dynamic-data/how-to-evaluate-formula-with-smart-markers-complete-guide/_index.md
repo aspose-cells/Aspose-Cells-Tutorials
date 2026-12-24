@@ -45,10 +45,6 @@ title: Jak ocenić formułę przy użyciu inteligentnych znaczników – Komplet
 url: /pl/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ocenić formułę przy użyciu inteligentnych znaczników – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak ocenić formułę** w szablonie Excel bez ręcznego otwierania pliku? Nie jesteś sam. W wielu scenariuszach raportowania potrzebujemy, aby arkusz kalkulacyjny przetwarzał liczby w locie, a najprostszym sposobem jest pozwolić Aspose.Cells obsłużyć obliczenia przy użyciu inteligentnych znaczników.  
@@ -201,8 +197,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zaimplementować inteligentne znaczniki Aspose.Cells w C# dla dynamicznego raportowania Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Używanie dynamicznych formuł w inteligentnych znacznikach Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Ocena IsBlank przy użyciu inteligentnych znaczników w Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Найти имя корневого элемента карты XML с помощью Aspose.Cells
 
 ## Введение
@@ -79,11 +73,3 @@ Root Element Name Of XML Map: [Root Element Name]
 Нет, имя корневого элемента определяется схемой XML и не может быть изменено напрямую через Aspose.Cells.
 ### Существует ли бесплатная версия Aspose.Cells для тестирования?
 Да, Aspose предлагает [бесплатная пробная версия](https://releases.aspose.com/) чтобы вы могли попробовать Aspose.Cells перед покупкой лицензии.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

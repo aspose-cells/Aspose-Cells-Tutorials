@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vylepšení spojnicových grafů v Excelu pomocí Aspose.Cells pro .NET
 
 Excel je známý svými robustními možnostmi vizualizace dat, zejména prostřednictvím nástrojů pro tvorbu grafů, které profesionálové denně používají. Pro ty, kteří chtějí programově spravovat a upravovat tyto grafy v aplikacích .NET, nabízí Aspose.Cells for .NET bezkonkurenční flexibilitu a kontrolu. Tato komplexní příručka se zabývá tím, jak vylepšit spojnicové grafy v souborech Excelu pomocí Aspose.Cells for .NET.
@@ -141,11 +134,3 @@ Nyní byste měli mít solidní znalosti o tom, jak přidávat a upravovat datov
 - **Stáhnout Aspose.Cells**Získejte nejnovější verzi z [Stránka s vydáními](https://releases.aspose.com/cells/net/).
 - **Zakoupit licenci**Pro přístup k plným funkcím si zakupte licenci prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Vyzkoušejte si funkce s bezplatnou zkušební verzí nebo si získejte dočasnou licenci od [Aspose Trials](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

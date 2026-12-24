@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование рабочего листа в SVG в .NET
 
 ## Введение
@@ -133,11 +127,3 @@ SVG (масштабируемая векторная графика) — это 
 
 ### Могу ли я настроить вывод SVG?
 Да, вы можете настроить `ImageOrPrintOptions` для настройки различных аспектов вывода SVG, таких как разрешение и масштабирование.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

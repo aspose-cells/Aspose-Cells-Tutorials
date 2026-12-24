@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le cartelle di lavoro di Excel e l'iterazione delle celle con Aspose.Cells Java: una guida per sviluppatori
 
 ## Introduzione
@@ -191,11 +184,3 @@ Ti invitiamo a provare a implementare queste soluzioni nei tuoi progetti!
 - [Download di prova gratuito](https://releases.aspose.com/cells/java/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

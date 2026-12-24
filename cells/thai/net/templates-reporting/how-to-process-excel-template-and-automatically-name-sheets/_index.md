@@ -54,10 +54,6 @@ title: วิธีประมวลผลเทมเพลต Excel และ
 url: /th/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีประมวลผลเทมเพลต Excel และตั้งชื่อแผ่นงานโดยอัตโนมัติใน C#
 
 หากคุณต้องการ **process Excel template** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงวิธีที่เชื่อถือได้ในการสร้างเวิร์กบุ๊กและ **automatically name sheets** โดยใช้ `SmartMarkerProcessor` ของ GroupDocs.Parser คุณสามารถผูกข้อมูลกับเทมเพลต สร้างแผ่นงานรายละเอียดแบบไดนามิก และทำให้เวิร์กบุ๊กเป็นระเบียบโดยไม่ต้องตั้งชื่อด้วยตนเอง
@@ -297,8 +293,3 @@ class ExcelTemplateProcessor
 - [สร้าง Excel จากเทมเพลต – คู่มือขั้นตอนโดยละเอียดสำหรับนักพัฒนา .NET](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [วิธีรวมและเปลี่ยนชื่อแผ่นงาน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [วิธีเชื่อมโยงแผ่นงานใน Excel ด้วย SmartMarker – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

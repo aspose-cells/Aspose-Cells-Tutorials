@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отслеживание зависимых ячеек в Excel
 
 ## Введение
@@ -148,11 +142,3 @@ Aspose.Cells — мощная библиотека для обработки ф�
 
 ### Могу ли я купить Aspose.Cells?
 Да! Вы можете приобрести Aspose.Cells через их [купить страницу](https://purchase.aspose.com/buy) для гибких вариантов лицензирования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

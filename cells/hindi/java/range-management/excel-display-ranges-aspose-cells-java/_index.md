@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में Excel डिस्प्ले रेंज में महारत हासिल करना
 
 ## परिचय
@@ -198,11 +191,3 @@ The `MaxDisplayRange` इस सुविधा के अनेक व्या
 
 **प्रश्न 4: यदि मेरा डेटासेट JVM मेमोरी के लिए बहुत बड़ा है तो क्या होगा?**
 - डेटा स्ट्रीमिंग या अपने कोड को अनुकूलित करने जैसी तकनीकों का उपयोग करने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

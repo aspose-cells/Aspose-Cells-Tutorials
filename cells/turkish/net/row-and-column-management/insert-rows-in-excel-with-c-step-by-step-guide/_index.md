@@ -22,10 +22,6 @@ title: C# ile Excel'e Satır Ekleme – Adım Adım Rehber
 url: /tr/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel'de Satır Ekleme – Adım Adım Rehber
 
 Ever needed to **Excel'de satır ekleme** but weren’t sure where to start? You’re not the only one—most developers hit that wall when they first automate spreadsheets. The good news is that with a few lines of C# you can insert rows at any position, bulk‑insert rows, and even add 500 rows in one shot without a performance hit.
@@ -197,8 +193,3 @@ Give it a spin—modify the `startRow` and `rowsToInsert` variables, experiment 
 If you’re curious about related topics, check out tutorials on **sütun ekleme**, **kod ile koşullu biçimlendirme uygulama**, or **Excel verisini JSON'a aktarma**. Each builds on the same principles you just mastered.
 
 Kodlamaktan keyif alın, ve elektronik tablolarınız düzenli kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

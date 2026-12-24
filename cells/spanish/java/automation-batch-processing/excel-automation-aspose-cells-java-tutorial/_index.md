@@ -53,12 +53,6 @@ url: /es/java/automation-batch-processing/excel-automation-aspose-cells-java-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Excel a ODS con Aspose.Cells para Java – Guía completa
 
 Automatizar flujos de trabajo de Excel es una realidad diaria para muchos desarrolladores Java, y **convertir Excel a ODS** suele ser el primer paso hacia la compatibilidad multiplataforma. En este tutorial descubrirá cómo obtener la versión de Aspose.Cells, leer tablas de un libro de Excel y, finalmente, **convertir Excel a ODS** usando Aspose.Cells para Java. También cubriremos consejos de licenciamiento, mejores prácticas de rendimiento y escenarios del mundo real para que pueda aplicar estas técnicas con confianza en producción.
@@ -213,15 +207,7 @@ R: Más de 70 formatos, incluidos XLS, XLSX, CSV, ODS y HTML, son totalmente com
 - **Comprar licencias:** Obtenga su licencia comercial a través de [Aspose Purchase](https://purchase.aspose.com/buy)  
 - **Prueba gratuita y licencia temporal:** Comience con una prueba gratuita o solicite una licencia temporal para acceso completo.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 - [Convertir Excel a HTML de manera eficiente usando Aspose.Cells para Java: Guía completa](/cells/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Convertir hojas de Excel a imágenes con Aspose.Cells en Java: Guía completa](/cells/java/workbook-operations/convert-excel-sheets-to-images-aspose-cells-java/)
 - [Guía: Licencia de Aspose.Cells Java y tareas de Excel](/cells/java/getting-started/aspose-cells-java-license-excel-operations-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

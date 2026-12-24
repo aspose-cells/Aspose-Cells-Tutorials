@@ -65,10 +65,6 @@ title: Lưu sổ làm việc dưới dạng XLSX – Tạo XLSX từ JSON
 url: /vi/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng XLSX – Tạo XLSX từ JSON
 
 Bạn đã bao giờ cần **save workbook as xlsx** nhưng chỉ có dữ liệu JSON trong tay? Bạn không phải là người duy nhất gặp khó khăn này. Dù bạn đang lấy phản hồi API, đọc tệp cấu hình, hay chỉ thử nghiệm các báo cáo Excel dựa trên dữ liệu, việc chuyển JSON thành một bảng tính gọn gàng là một yêu cầu thường gặp.
@@ -243,8 +239,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách lưu tệp XLSX bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [Cách lưu Workbook Excel trong Java bằng Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

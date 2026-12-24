@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表要素のスタイルにHTML保存オプションをプレフィックスとして追加する
 
 ## 導入
@@ -105,11 +99,3 @@ Aspose.Cellsは、以下のサイトから簡単にダウンロードできま�
 もちろんです！ [無料トライアルはこちら](https://releases.aspose.com/) ライブラリをテストします。
 ### Aspose.Cells に関する質問を投稿できますか?  
 はい、質問を投稿することでコミュニティのサポートを受けることができます。 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีส่งออก Excel – คู่มือฉบับ�
 url: /th/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก Excel – คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา C#
 
 เคยสงสัย **how to export Excel** จากแอปพลิเคชัน C# โดยไม่ต้องต่อสู้กับ COM interop หรือการ hack CSV ที่ยุ่งยากหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนมักเจออุปสรรคเมื่อจำเป็นต้องสร้างสเปรดชีตที่ดูเป็นมืออาชีพแบบเรียลไทม์ โดยเฉพาะเมื่อผลลัพธ์ต้องตรงกับเทมเพลตที่ออกแบบไว้ล่วงหน้า  
@@ -260,8 +256,3 @@ A: Smart Marker engine จะปล่อยบล็อก detail ว่าง�
 --- 
 
 ![how to export excel example](excel-export.png){alt="ตัวอย่างการส่งออก Excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

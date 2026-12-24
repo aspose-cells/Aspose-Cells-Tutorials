@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie wiersza w Aspose.Cells .NET
 
 ## Wstęp
@@ -94,11 +88,3 @@ Aspose.Cells obsługuje różne formaty plików Excel, w tym XLS, XLSX, CSV i in
 Aspose.Cells oferuje bezpłatną wersję próbną, ale do użytku produkcyjnego wymagana jest licencja. Możesz ją uzyskać [Tutaj](https://purchase.aspose.com/buy).
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Możesz uzyskać wsparcie i zadać pytania w [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

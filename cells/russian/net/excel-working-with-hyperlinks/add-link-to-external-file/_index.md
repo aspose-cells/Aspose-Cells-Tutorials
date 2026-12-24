@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить ссылку на внешний файл в Excel
 
 ## Введение
@@ -94,11 +88,3 @@ Aspose.Cells — это библиотека .NET, используемая дл
 Подробные руководства и примеры можно найти в документации. [здесь](https://reference.aspose.com/cells/net/).
 ### Доступна ли техническая поддержка для пользователей Aspose.Cells?
 Да, вы можете обратиться за помощью на форум поддержки Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

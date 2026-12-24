@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的級聯下拉式選單
-
 
 ## Excel 中級聯下拉式選單的介紹
 
@@ -128,11 +121,3 @@ countrySheet.getCells().setCellObserver(new ICellObserver() {
 ### 在哪裡可以找到有關 Aspose.Cells for Java 的更多資源和文件？
 
 您可以在以下位置存取 Aspose.Cells for Java 的綜合文件和資源 [這裡](https://reference。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

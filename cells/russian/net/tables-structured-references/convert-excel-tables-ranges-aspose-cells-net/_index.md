@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение таблиц Excel: преобразование в диапазоны с помощью Aspose.Cells .NET
 
 В мире управления данными преобразование таблиц Excel в диапазоны может стать переломным моментом, когда вам нужна большая гибкость или определенная функциональность, которую не предлагают стандартные функции таблиц. Это всеобъемлющее руководство проведет вас через использование Aspose.Cells для .NET для бесшовного преобразования таблицы Excel в диапазон. Независимо от того, автоматизируете ли вы отчеты, интегрируете с другими системами или просто совершенствуете свои навыки манипулирования данными в C#, это руководство создано специально для вас.
@@ -160,11 +153,3 @@ workbook.Save(dataDir + "output.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells для .NET уже сегодня и раскройте весь потенциал обработки данных Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

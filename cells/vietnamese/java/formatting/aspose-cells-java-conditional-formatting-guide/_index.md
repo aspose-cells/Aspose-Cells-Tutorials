@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Định dạng có điều kiện trong Aspose.Cells Java: Hướng dẫn đầy đủ
 Mở khóa sức mạnh của việc trình bày dữ liệu bằng cách thành thạo định dạng có điều kiện trong Excel bằng Aspose.Cells for Java. Hướng dẫn này sẽ hướng dẫn bạn những điều cần thiết, cho phép bạn cải thiện bảng tính của mình bằng các định dạng động và hấp dẫn về mặt trực quan.
 
@@ -216,11 +209,3 @@ public class SetBorderStyle {
 - **Bảng thông tin hiệu suất**: Làm nổi bật các chỉ số hiệu suất chính theo thời gian thực.
 
 Việc tích hợp Aspose.Cells với các hệ thống khác như cơ sở dữ liệu hoặc dịch vụ đám mây có thể nâng cao hơn nữa chức năng của nó, cho phép bạn tạo ra các giải pháp dữ liệu toàn diện và tự động hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

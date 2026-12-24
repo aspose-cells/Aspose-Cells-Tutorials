@@ -37,10 +37,6 @@ title: Névvel ellátott tartomány definiálása Excelben C#‑val – munkafü
 url: /hu/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nevesített tartomány definiálása Excelben C#‑vel – munkafüzet létrehozása
 
 Ha **nevesített tartományt szeretne definiálni Excelben** C# kódból, ez a tutorial pontosan megmutatja, hogyan kell ezt megtenni. Emellett láthatja, hogyan **adhat hozzá egy táblázatot egy munkalaphoz**, hogyan hozza létre a munkafüzetet **programozott módon**, és végül hogyan **mentse a munkafüzetet fájlba** anélkül, hogy elhagyná az IDE‑t.
@@ -225,8 +221,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Nevesített cellatartomány létrehozása Excelben](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [Hogyan valósítsuk meg a nevesített tartomány képleteket .NET‑ben az Aspose.Cells for Excel Automation segítségével](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Hogyan hozzunk létre munkafüzet‑szintű nevesített tartományokat Excelben az Aspose.Cells .NET használatával](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

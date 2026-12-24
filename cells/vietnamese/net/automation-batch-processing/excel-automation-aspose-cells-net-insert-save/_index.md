@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động chèn và lưu Excel với Aspose.Cells .NET: Hướng dẫn từng bước
 ## Giới thiệu
 Quản lý tệp Excel theo cách thủ công có thể rất tẻ nhạt và dễ xảy ra lỗi. Tự động hóa các tác vụ như chèn hàng hoặc cập nhật dữ liệu bằng Aspose.Cells for .NET, một thư viện mạnh mẽ giúp đơn giản hóa các quy trình này. Hướng dẫn này sẽ giúp bạn tự động hóa thao tác sổ làm việc bằng cách mở tệp, chèn hàng và lưu các thay đổi một cách hiệu quả.
@@ -131,11 +124,3 @@ Hiệu suất có thể thay đổi tùy theo kích thước tập dữ liệu; 
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Tham gia Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 Bạn đã sẵn sàng kiểm soát quá trình tự động hóa Excel của mình chưa? Hãy bắt đầu triển khai các kỹ thuật này ngay hôm nay và hợp lý hóa quy trình quản lý dữ liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

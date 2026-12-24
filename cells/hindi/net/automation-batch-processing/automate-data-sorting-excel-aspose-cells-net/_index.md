@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में डेटा सॉर्टिंग में महारत हासिल करें
 
 ## परिचय
@@ -177,11 +170,3 @@ sorter.Sort(workbook.Worksheets[0].Cells, ca);
 - **सहयता मंच:** [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप अपने Excel-संबंधित प्रोजेक्ट में .NET के लिए Aspose.Cells की पूरी क्षमता का उपयोग करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

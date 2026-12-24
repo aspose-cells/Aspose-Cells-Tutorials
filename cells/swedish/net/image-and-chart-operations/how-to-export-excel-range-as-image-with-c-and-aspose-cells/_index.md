@@ -46,10 +46,6 @@ title: Hur man exporterar Excel-område som bild med C# och Aspose.Cells
 url: /sv/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar ett Excel‑intervall som bild med C# och Aspose.Cells
 
 Om du behöver **exportera ett Excel‑intervall som bild** i en .NET‑applikation visar den här guiden en komplett, färdig‑att‑köra lösning. Oavsett om du publicerar en instrumentpanel, bäddar in en pivottabell på en webbsida eller genererar en rapport‑miniatyrbild, kan du omvandla vilket arbetsblad‑område som helst till en PNG (eller JPEG) med bara några rader C#‑kod.
@@ -269,8 +265,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Exportera Excel‑celler till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Hur man exporterar ett Excel‑arbetsblad till PNG med Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Čtení data z Excelu v Javě s Aspose.Cells – úplný průvodce
 url: /cs/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Číst datum z Excelu v Javě s Aspose.Cells – kompletní průvodce
 
 Pokud potřebujete **číst datum z Excelu** v tabulkách, které obsahují řetězce japonských éry, jste na správném místě. V mnoha starších účetních nebo vládních tabulkách je datum uloženo jako „令和3年5月10日“ a jeho převod na standardní gregoriánské `LocalDateTime` může být náchylný k chybám. Tento tutoriál vám krok za krokem ukáže, jak povolit parsování s ohledem na éry, přečíst hodnotu buňky a **extrahovat datum a čas z Excelu** pomocí Aspose.Cells pro Javu.
@@ -278,11 +274,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Parsování japonského data z Excelu v Javě – kompletní průvodce](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Čtení souboru Excel v Javě s Aspose.Cells – kompletní průvodce](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Uložení sešitu Excel s Aspose.Cells pro Java – kompletní průvodce](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

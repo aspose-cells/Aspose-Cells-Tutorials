@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi tệp Excel thành tệp PDF có thể truy cập được trong Java bằng Aspose.Cells
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

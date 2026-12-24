@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập hình dạng không nguyên thủy trong Excel
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Có, bạn có thể dùng thử miễn phí trên trang web của họ để kh
 Aspose.Cells cung cấp các tính năng mạnh mẽ để thao tác bảng tính Excel theo chương trình mà không cần cài đặt Excel trên máy của bạn.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được sự trợ giúp và hỗ trợ từ diễn đàn cộng đồng Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

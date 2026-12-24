@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملحقات Office في Excel إلى PDF باستخدام Aspose.Cells
 
 ## مقدمة
@@ -80,11 +74,3 @@ Console.WriteLine("RenderOfficeAdd_InsWhileConvertingExcelToPdf executed success
 تحقق من إمكانية استيراد مساحة اسم Aspose.Cells دون أخطاء. يمكنك أيضًا الرجوع إلى [التوثيق](https://reference.aspose.com/cells/net/) لمزيد من التفاصيل.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على المساعدة من مجتمع Aspose ومنتدى الدعم الموجود [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

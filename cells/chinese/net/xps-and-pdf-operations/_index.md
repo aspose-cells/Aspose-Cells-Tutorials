@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS 和 PDF 操作
 
 ## 介绍
@@ -56,11 +50,3 @@
 
 ### [在将 Excel 转换为 XPS 时启用字体 – 完整指南](./how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/)
 了解如何在将 Excel 文件转换为 XPS 时启用所需字体，确保文档外观一致。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

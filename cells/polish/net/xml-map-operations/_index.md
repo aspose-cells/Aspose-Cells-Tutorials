@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operacje na mapie XML
 
 ## Wstęp
@@ -38,11 +32,3 @@ W tym samouczku krok po kroku dowiesz się, jak łatwo znaleźć i wyświetlić 
 Dowiedz się, jak uzyskać ścieżkę XML z tabeli obiektów listy w programie Excel przy użyciu Aspose.Cells dla .NET. Przewodnik krok po kroku dla programistów .NET.
 ### [Zapytanie o obszary komórek mapowane na ścieżkę mapy XML przy użyciu Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Dowiedz się, jak wyszukiwać obszary komórek mapowane na XML w programie Excel przy użyciu Aspose.Cells dla .NET. Ten przewodnik krok po kroku pomoże Ci bezproblemowo wyodrębnić ustrukturyzowane dane XML.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

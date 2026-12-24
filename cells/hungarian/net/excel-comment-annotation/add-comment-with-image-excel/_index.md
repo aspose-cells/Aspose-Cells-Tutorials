@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képes megjegyzés hozzáadása az Excelben
 
 ## Bevezetés
@@ -118,11 +112,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a teljes funkcionalitás el�
 Igen, testreszabhatod a megjegyzés szövegének betűtípusát, méretét és színét, valamint magának a megjegyzésnek az alakját és méretét is megváltoztathatod.
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Átfogó dokumentációt az Aspose.Cells oldalon talál. [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

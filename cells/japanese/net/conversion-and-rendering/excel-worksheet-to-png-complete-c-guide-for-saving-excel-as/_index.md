@@ -30,10 +30,6 @@ title: ExcelワークシートをPNGに変換 – Excelを画像として保存�
 url: /ja/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークシートを PNG に変換 – Excel を画像として保存する完全 C# ガイド
 
 スクリーンショットを撮らずに **excel worksheet to png** を変換する方法を考えたことはありますか？ あなただけではありません。多くの開発者がレポートやメール添付、API のレスポンスのために **save excel as image** が必要で、C# でプログラム的に行う方がクリップボードをいじるよりはるかにクリーンです。
@@ -221,8 +217,3 @@ for (int i = 0; i < pageCount; i++)
 - [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose Cells Net で Excel ワークシート画像をレンダリング](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Aspose Cells Net で Excel ワークシート画像をレンダリング](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

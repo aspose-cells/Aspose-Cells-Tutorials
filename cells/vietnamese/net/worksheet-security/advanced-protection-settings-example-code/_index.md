@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Cài đặt Bảo vệ Nâng cao với Mã Ví dụ bằng Aspose.Cells
 
 ## Giới thiệu
@@ -137,12 +131,3 @@ Vâng! Bạn có thể có được một [dùng thử miễn phí](https://rele
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX, CSV và nhiều định dạng khác.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể truy cập hỗ trợ cộng đồng thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

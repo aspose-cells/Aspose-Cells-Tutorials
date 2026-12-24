@@ -24,10 +24,6 @@ title: C# में नया वर्कबुक बनाएं – स्�
 url: /hi/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया वर्कबुक C# बनाएं – पूर्ण प्रोग्रामिंग walkthrough
 
 क्या आपने कभी सोचा है कि **create new workbook C#** को COM interop के साथ झगड़े बिना कैसे बनाया जाए? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में आपको तुरंत एक Excel फ़ाइल बनानी होती है, उसमें एक डायनेमिक एरे फ़ॉर्मूला डालना होता है, और सब कुछ स्वतः रीफ़्रेश होना चाहिए।  
@@ -190,8 +186,3 @@ All of these build on the same **C# workbook calculation** foundation we just co
 ---  
 
 *यदि आपको यह ट्यूटोरियल उपयोगी लगा, तो रिपॉज़िटरी को स्टार दें, टीम के साथ शेयर करें, या नीचे टिप्पणी छोड़ें। आपका फीडबैक भविष्य के गाइड्स को प्रेरित करता है!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

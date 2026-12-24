@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-ole-picture-objects/extract-ole-object-from-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract OLE Object from Excel
 
 ## Introduction
@@ -120,11 +114,3 @@ Yes, Aspose.Cells can manage various OLE objects, including Word documents, Exce
 You can install Aspose.Cells by downloading it from their [release page](https://releases.aspose.com/cells/net/).
 ### Where can I find support for Aspose.Cells?
 You can get support for Aspose.Cells on their [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

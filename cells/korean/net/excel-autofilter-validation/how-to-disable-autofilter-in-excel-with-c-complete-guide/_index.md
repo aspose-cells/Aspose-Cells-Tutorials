@@ -46,10 +46,6 @@ title: C#를 사용하여 Excel에서 자동 필터를 비활성화하는 방법
 url: /ko/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 자동 필터 비활성화하는 방법 – 완전 가이드
 
 Excel에서 **자동 필터를 비활성화**해야 하는 경우, 이 가이드는 C#에서 정확히 수행하는 방법을 보여줍니다. 보고서를 게시하기 전에 정리하거나 데이터 내보내기 파이프라인을 자동화하든, 필터를 제거하면 워크시트가 모든 행을 표시합니다. 또한 **Excel 테이블에서 자동 필터를 제거**하는 방법을 한 번의 신뢰할 수 있는 호출로 배울 수 있습니다.
@@ -230,8 +226,3 @@ foreach (var tbl in worksheet.Tables)
 - [C#를 사용하여 Excel 테이블에서 자동 필터 제거 방법](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [C#로 Excel에서 필터 UI 지우기 – 자동 필터 버튼 제거](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [C# Excel 자동화에서 AutoFilter 사용 방법 – 전체 단계별 가이드](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

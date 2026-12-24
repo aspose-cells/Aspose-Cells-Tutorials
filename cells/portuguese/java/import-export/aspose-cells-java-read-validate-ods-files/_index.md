@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Java Aspose.Cells: Como ler e validar arquivos ODS com eficiência
 
 No acelerado ambiente de negócios atual, o processamento eficiente de dados de planilhas é crucial para a tomada de decisões e a geração de relatórios. Arquivos de Planilha OpenDocument (ODS) podem ser complexos de gerenciar sem as ferramentas certas. Este tutorial guiará você pelo uso do Aspose.Cells para Java para ler e validar arquivos ODS sem problemas.
@@ -192,11 +185,3 @@ Explore recursos mais avançados do Aspose.Cells mergulhando em seu abrangente [
 - **Teste gratuito:** [Teste grátis do Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

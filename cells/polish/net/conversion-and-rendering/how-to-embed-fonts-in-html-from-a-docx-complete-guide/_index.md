@@ -58,10 +58,6 @@ title: Jak osadzić czcionki w HTML z pliku DOCX – Kompletny przewodnik
 url: /pl/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w HTML z pliku DOCX – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki** podczas konwersji pliku DOCX do HTML? Nie jesteś sam. Wielu programistów napotyka problem, gdy wygenerowany HTML wygląda dobrze na ich komputerze, ale psuje się na innym, ponieważ brak wymaganych czcionek. Dobra wiadomość? Kilka linijek kodu pozwoli Ci osadzić każdą czcionkę bezpośrednio w HTML, tak aby renderował się dokładnie tak jak oryginalny dokument Word — bez potrzeby zewnętrznych plików czcionek.
@@ -260,14 +256,8 @@ Miłego kodowania i niech Twój HTML zawsze wygląda tak dopracowanie, jak dokum
 
 ## Co warto się nauczyć dalej?
 
-
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia w własnych projektach.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Excel 頁面順序
 
 ## 介紹
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## 步驟 2：建立新工作簿
 
-
 接下來，我們需要建立一個新的工作簿物件。該物件將作為您使用的畫布。
 
 建立工作簿的方法如下：
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 這行初始化了 `Workbook` 類，它是 Aspose.Cells 中處理 Excel 檔案的核心元素。
 
 ## 步驟 3：訪問頁面設置
-
 
 現在，我們需要訪問 `PageSetup` 工作表的屬性。這將允許您調整頁面的列印方式。
 
@@ -85,7 +77,6 @@ PageSetup pageSetup = workbook.Worksheets[0].PageSetup;
 
 ## 步驟4：設定列印順序
 
-
 隨著 `PageSetup` 對象，現在是時候告訴 Excel 您希望如何列印頁面了。您可以選擇將順序設定為“先上後下”或“先下後上”。
 
 以下是設定列印順序的代碼：
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 在此範例中，選擇 `PrintOrderType.OverThenDown` 意味著 Excel 將從上到下列印每一列的頁面，然後再移至下一列。您也可以選擇 `PrintOrderType.DownThenOver` 如果您喜歡不同的安排。
 
 ## 步驟 5：儲存工作簿
-
 
 最後，是時候保存您的工作了！此步驟可確保儲存所有自訂設定以供日後使用。
 
@@ -129,11 +119,3 @@ Aspose.Cells 是一個 .NET 函式庫，提供操作 Microsoft Excel 電子表�
 
 ### 在哪裡可以找到更多使用 Aspose.Cells 的範例？
 您可以在 [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

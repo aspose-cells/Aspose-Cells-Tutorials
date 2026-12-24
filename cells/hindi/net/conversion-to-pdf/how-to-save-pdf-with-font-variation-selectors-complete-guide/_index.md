@@ -44,10 +44,6 @@ title: फ़ॉन्ट वैरिएशन सिलेक्टर्स �
 url: /hi/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे PDF को फ़ॉन्ट वैरिएशन सिलेक्टर्स के साथ सेव करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **कैसे PDF को सेव किया जाए** जबकि हर छोटी टाइपोग्राफ़िक डिटेल को बरकरार रखा जाए? इस ट्यूटोरियल में हम आपको **PDF को सेव करने** के सटीक कदम दिखाएंगे Aspose.Words का उपयोग करके, *फ़ॉन्ट वैरिएशन सिलेक्टर्स* को ऑन करके ताकि एक्सपोर्ट किया गया PDF पिक्सेल‑परफ़ेक्ट दिखे।  
@@ -230,8 +226,3 @@ foreach (var file in files)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

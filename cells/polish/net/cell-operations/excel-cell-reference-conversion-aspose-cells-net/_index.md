@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie konwersji odniesień do komórek w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -156,11 +149,3 @@ Więcej informacji i narzędzi związanych z Aspose.Cells dla platformy .NET zna
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś przygodę z doskonaleniem operacji w programie Excel dzięki Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

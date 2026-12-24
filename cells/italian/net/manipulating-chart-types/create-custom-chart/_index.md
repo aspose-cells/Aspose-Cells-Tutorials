@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea grafico personalizzato
 
 ## Introduzione
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Questa riga accede al primo foglio di lavoro (indice 0). Aspose.Cells consente di avere più fogli di lavoro, in modo da poter scegliere di conseguenza.
 
 ## Passaggio 4: aggiunta di dati campione al foglio di lavoro
-
 
 Con il foglio di lavoro pronto, è il momento di aggiungere alcuni dati di esempio alle celle. Un semplice set di dati ci aiuterà a visualizzare i dati attraverso i grafici in modo più efficace.
 
@@ -173,11 +166,3 @@ Sì, puoi ottenere una licenza temporanea da [questo collegamento](https://purch
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Puoi esplorare la documentazione completa [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

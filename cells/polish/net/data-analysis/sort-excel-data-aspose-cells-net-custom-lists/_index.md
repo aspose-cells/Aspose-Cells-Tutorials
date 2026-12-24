@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tytuł: Sortowanie danych programu Excel za pomocą list niestandardowych przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -193,11 +186,3 @@ Poznaj więcej funkcji Aspose.Cells, aby zwiększyć możliwości przetwarzania 
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać te rozwiązania już dziś i usprawnij zarządzanie danymi w programie Excel dzięki Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

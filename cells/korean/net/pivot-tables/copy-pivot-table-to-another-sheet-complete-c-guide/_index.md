@@ -29,10 +29,6 @@ title: 피벗 테이블을 다른 시트에 복사 – 완전 C# 가이드
 url: /ko/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 테이블을 다른 시트로 복사 – 완전한 C# 가이드
 
 다른 시트로 **피벗 테이블을 복사**해야 할 때, 슬라이서, 계산된 필드 또는 서식을 잃을까 걱정한 적이 있나요? 혼자가 아닙니다. 많은 개발자들이 Excel 보고서를 자동화할 때 이 문제에 부딪히며, 그 좌절감은 실감합니다. 이 가이드에서는 **피벗 테이블을 그대로 유지**하면서 깔끔하고 엔드‑투‑엔드 솔루션을 단계별로 안내합니다.
@@ -196,8 +192,3 @@ class Program
 - [Aspose.Cells for .NET를 사용하여 피벗 테이블 소스 데이터를 변경하는 방법 | 데이터 분석 가이드](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [.NET에서 Aspose.Cells를 사용한 피벗 테이블 서식 마스터하기](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [.NET에서 Aspose.Cells를 사용하여 피벗 테이블 외부 데이터 소스에 액세스하기](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

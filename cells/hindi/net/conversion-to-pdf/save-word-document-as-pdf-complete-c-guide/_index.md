@@ -57,10 +57,6 @@ title: Word दस्तावेज़ को PDF के रूप में �
 url: /hi/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word दस्तावेज़ को PDF के रूप में सहेजें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि **Word दस्तावेज़ को PDF के रूप में सहेजें** बिना Microsoft Word खोले? आप अकेले नहीं हैं। कई ऑटोमेशन पाइपलाइन में आपको एक भरोसेमंद, हेड‑लेस तरीका चाहिए जिससे `.docx` फ़ाइल को PDF में बदला जा सके, और C# में यह काम बहुत आसान है जब आपके पास सही लाइब्रेरी हो।
@@ -320,8 +316,3 @@ PDF को Adobe Reader, Edge, या किसी भी आधुनिक व
 - [Aspose.Cells for .NET का उपयोग करके Excel फ़ाइल के विशिष्ट पृष्ठों को PDF के रूप में सहेजने का तरीका](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके कस्टम फ़ॉन्ट्स के साथ Excel वर्कबुक को PDF के रूप में सहेजें](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells का उपयोग करके ASP.NET में Excel वर्कबुक को PDF के रूप में बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Définir la zone d’impression dans Excel et exporter vers PowerPoint �
 url: /fr/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la zone d'impression dans Excel et exporter vers PowerPoint – Tutoriel complet de programmation
 
 Vous avez déjà eu besoin de **set print area** dans une feuille de calcul Excel puis de transformer cette partie en diapositive PowerPoint ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, les mêmes données qui s'impriment bien doivent également apparaître dans une présentation, souvent avec la première ligne répétée comme titre. La bonne nouvelle ? En quelques lignes de C#, vous pouvez **convert excel to powerpoint**, garder toutes les zones de texte éditables, et même **repeat title row** automatiquement.
@@ -178,8 +174,3 @@ Nous avons vu comment **set print area** dans une feuille de calcul Excel, rép�
 Prêt pour l’étape suivante ? Essayez d’automatiser une conversion par lots de dizaines de rapports, ou ajoutez des mises en page de diapositives personnalisées en utilisant le PowerPoint SDK après l’exportation. Le ciel est la limite—expérimentez, cassez des choses, et profitez de la puissance de la génération programmatique de documents.
 
 Si vous avez trouvé ce tutoriel utile, partagez‑le, laissez un commentaire avec vos propres ajustements, ou explorez nos autres guides sur **export excel to pptx** et les sujets d’automatisation associés. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar controles ActiveX a Excel con Aspose.Cells Java: una guía completa
 
 ## Introducción
@@ -199,11 +192,3 @@ R: Aunque está optimizado para el rendimiento, numerosas formas y controles com
 - **Compra**:Comprar una licencia a través de [Sitio de compras de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**:Comience con acceso gratuito o temporal a través de los enlaces proporcionados.
 - **Apoyo**:Únase a las discusiones o haga preguntas en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

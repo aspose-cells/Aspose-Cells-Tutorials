@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estrazione di percorsi XML da Excel ListObjects con Aspose.Cells .NET
 
 ## Introduzione
@@ -157,12 +150,3 @@ Pronti a mettere in pratica le vostre nuove competenze? Provate a implementare q
 - **Forum di supporto**: [Comunità di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio con Aspose.Cells e semplifica in modo efficiente le tue attività di gestione dei dati!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

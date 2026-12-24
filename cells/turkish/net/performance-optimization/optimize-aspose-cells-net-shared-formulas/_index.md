@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile .NET'te Excel İşlemlerini Optimize Edin: Paylaşılan Formüllerde Ustalaşma
 
 ## giriiş
@@ -169,12 +162,3 @@ wb.Save(outputDir + "outputApplySharedFormula.xlsx");
 - Destek Forumu: [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
 
 Bir sonraki projenizde bu teknikleri uygulamaya başlayın ve Aspose.Cells'in veri işleme yeteneklerinizi nasıl geliştirebileceğini görün!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

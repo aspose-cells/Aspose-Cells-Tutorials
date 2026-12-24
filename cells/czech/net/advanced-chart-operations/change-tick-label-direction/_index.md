@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změnit směr popisku zaškrtnutí
 
 ## Zavedení
@@ -148,11 +142,3 @@ Neváhejte a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/cell
 
 ### Mohu získat dočasnou licenci?  
 Ano, můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Aspose.Cells eine Weberweiterung zur Arbeitsmappe hinzu
 
 ## Einführung
@@ -98,12 +92,3 @@ Absolut! Sie können mehrere Web-Erweiterungen hinzufügen, indem Sie die Schrit
 Sie können Hilfe von der Aspose-Community auf deren [Support-Forum](https://forum.aspose.com/c/cells/9).
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells?
 Sie können auf die vollständige Dokumentation von Aspose.Cells zugreifen [Hier](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

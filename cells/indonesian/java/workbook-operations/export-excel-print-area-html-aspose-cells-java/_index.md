@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Memuat dan Mengekspor Area Cetak Excel ke HTML
 
 ## Bevezetés
@@ -228,11 +221,3 @@ Siap untuk menerapkan solusi ini? Pelajari dokumentasi yang disediakan oleh [Asp
 - **Ingyenes próbaverzió:** Akses lisensi uji coba untuk menguji fitur di [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** Igényeljen ideiglenes engedélyt meghosszabbított értékelésre a következő címen: [Halaman Lisensi](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Dapatkan bantuan dari komunitas atau tim dukungan Aspose di [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

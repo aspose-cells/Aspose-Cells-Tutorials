@@ -75,10 +75,6 @@ title: Python を使用して Excel の期間条件付き書式を適用する�
 url: /ja/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python を使用して Excel で期間条件付き書式を適用する方法
 
 Excel ファイルで **期間条件付き書式** が必要な場合、このチュートリアルでは Python での実装手順を詳しく解説します。ワークブックを作成し、昨日の日付をハイライトし、数行のコードだけで **save workbook as XLSX** する完全な実行可能サンプルをご覧いただけます。
@@ -251,8 +247,3 @@ def apply_yesterday_highlight(worksheet, address):
 - [Aspose.Cells .NET を使用した Excel の条件付き書式マスターガイド](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Aspose.Cells .NET で Excel の交互行に条件付き書式を適用する方法](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Aspose.Cells for .NET と C# を使用したカスタムフォントによる条件付き書式のマスター](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

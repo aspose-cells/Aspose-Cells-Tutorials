@@ -55,12 +55,6 @@ url: /vi/java/charts-graphs/automate-chart-axis-units-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất biểu đồ sang PDF và Tự động Đơn vị Trục trong Java
 
 ## Giới thiệu
@@ -220,9 +214,3 @@ A: Gọi `chart.getCategoryAxis().setMajorUnit(10.0)` (hoặc `setMinorUnit`) đ
 - [Xuất biểu đồ Excel sang PDF bằng Aspose.Cells cho Java: Hướng dẫn kích thước trang tùy chỉnh](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Cách tạo và xuất biểu đồ trong Java bằng Aspose.Cells: Hướng dẫn toàn diện](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Trích xuất nhãn trục biểu đồ Excel bằng Aspose.Cells Java: Hướng dẫn chi tiết](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

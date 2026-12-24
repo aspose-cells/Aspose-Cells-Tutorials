@@ -33,10 +33,6 @@ title: C#에서 전체 서식을 유지하며 Excel을 HTML로 변환하는 방�
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 전체 서식을 유지하면서 Excel을 HTML로 변환하는 방법
 
 Excel을 **HTML로 변환**하면서 셀 스타일, 고정 창, 수식을 그대로 유지해야 한다면, 이 가이드는 완전한 솔루션을 제공합니다. 신뢰할 수 있는 Excel 자동화 라이브러리인 Aspose.Cells를 사용하여 **워크북을 HTML로 저장**하는 방법을 배울 수 있습니다.
@@ -199,8 +195,3 @@ Excel 파일의 스크린샷과 렌더링된 HTML 페이지를 비교하여 결�
 - [C#에서 고정 창을 유지하면서 Excel을 HTML로 내보내는 방법](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel을 HTML로 저장 – 서식 포함 전체 가이드](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북 및 워크시트 속성을 HTML로 내보내기](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

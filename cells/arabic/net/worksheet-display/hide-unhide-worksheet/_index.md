@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء وإظهار ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -93,11 +87,3 @@ Aspose.Cells for .NET هي مكتبة مصممة لتسهيل التعامل م�
 يمكنك ببساطة التحقق من `IsVisible` خاصية ورقة العمل. إذا أرجعت `false`، ورقة العمل مخفية.
 ### أين يمكنني الحصول على الدعم لمشاكل Aspose.Cells؟
 لأي مشاكل أو أسئلة، يمكنك زيارة [منتدى دعم Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

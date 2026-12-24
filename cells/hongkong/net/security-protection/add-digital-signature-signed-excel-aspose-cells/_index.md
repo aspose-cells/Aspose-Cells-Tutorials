@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 為已簽署的 Excel 檔案新增數位簽名
 
 ## 介紹
@@ -164,12 +157,3 @@ workbook.Save(outputDir + "outputDigitallySignedByCells.xlsx");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 有了這些資源，您就可以開始使用 Aspose.Cells for .NET 將數位簽章整合到您的 Excel 檔案中。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

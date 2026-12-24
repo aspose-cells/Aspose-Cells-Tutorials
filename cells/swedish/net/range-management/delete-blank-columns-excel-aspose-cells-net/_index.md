@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort tomma kolumner i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -168,12 +161,3 @@ För mer detaljerad information, besök dessa resurser:
 - **Gratis provperiod och tillfälliga licenser**: [Skaffa en gratis provperiod eller tillfällig licens](https://releases.aspose.com/cells/net/)
 
 Utforska dessa resurser för att fördjupa din förståelse av Aspose.Cells för .NET och dra full nytta av dess funktioner. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

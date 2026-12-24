@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ عناصر التحكم في مربع المجموعة وأزرار الراديو في Excel باستخدام Aspose.Cells لـ .NET
 
 يُمكن لإنشاء نماذج تفاعلية في Excel أن يُحسّن كفاءة إدخال البيانات بشكل ملحوظ من خلال تمكين المستخدمين من إدخال البيانات بشكل منظم. باستخدام Aspose.Cells لـ .NET، يُمكنك بسهولة إضافة عناصر تحكم مربعات المجموعات وأزرار الاختيار إلى جداول بيانات Excel. سيُرشدك هذا الدليل الشامل خلال العملية باستخدام C#.
@@ -146,11 +139,3 @@ excelbook.Save(outputDir + "/GroupedShapes.xls");
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

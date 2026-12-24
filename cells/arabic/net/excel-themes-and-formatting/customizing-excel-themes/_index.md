@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص سمات Excel برمجيًا
 
 ## مقدمة
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 يمكنك حفظه بتنسيقات مختلفة مثل XLSX، XLS، CSV، والمزيد!
 ### أين يمكنني العثور على وثائق حول Aspose.Cells؟  
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

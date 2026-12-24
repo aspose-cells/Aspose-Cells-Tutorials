@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 檔案操作
 
 ## 介紹
@@ -157,11 +150,3 @@ A5：訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 獲得社區支�
 - **購買：** 要購買許可證，請訪問 [Aspose 購買門戶](https://purchase.aspose.com/buy)
 - **免費試用：** 開始免費試用 [Aspose 免費試用](https://releases.aspose.com/cells/net/)
 - **臨時執照：** 從 [臨時執照頁面](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

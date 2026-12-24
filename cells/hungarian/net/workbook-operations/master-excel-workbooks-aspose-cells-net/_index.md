@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzetek elsajátítása Aspose.Cells .NET segítségével
 ## Excel munkafüzetek létrehozása és kezelése az Aspose.Cells .NET használatával
 ### Bevezetés
@@ -147,12 +140,3 @@ Készen áll a következő lépésre? Próbálja ki ezeket a megoldásokat az al
    - Az XLSX mellett számos formátumot támogat, beleértve a CSV-t, PDF-et és egyebeket, így rugalmas kimeneti lehetőségeket biztosít.
 5. **Hogyan oldhatom meg a képletek helytelen kiszámításával kapcsolatos problémákat?**
    - Győződjön meg arról, hogy minden hivatkozás helyes, használja `book.CalculateFormula()` az újraszámítás kikényszerítéséhez és a képletszintaxis hibáinak ellenőrzéséhez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

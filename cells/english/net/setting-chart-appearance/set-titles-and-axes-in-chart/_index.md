@@ -7,12 +7,6 @@ weight: 15
 url: /net/setting-chart-appearance/set-titles-and-axes-in-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Titles and Axes in Chart
 
 ## Introduction
@@ -221,11 +215,3 @@ You can find comprehensive documentation at the [Aspose.Cells reference page](ht
 
 ### How do I get support for Aspose.Cells?
 You can get community support at the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

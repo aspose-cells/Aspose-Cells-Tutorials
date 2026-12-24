@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके स्वरूपण के साथ पंक्ति सम्मिलित करें
 
 ## परिचय
@@ -158,11 +151,3 @@ Aspose.Cells का उपयोग करके Excel में फ़ॉर्
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9)
 
 अपने जावा एप्लीकेशन में इस समाधान को लागू करने के लिए तैयार हैं? इसे आज़माएँ और देखें कि Aspose.Cells आपके एक्सेल फ़ाइल मैनिपुलेशन को कैसे सरल बना सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

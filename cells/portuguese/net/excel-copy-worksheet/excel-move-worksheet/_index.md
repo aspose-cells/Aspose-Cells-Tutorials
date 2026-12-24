@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Planilha de movimentação do Excel
 
 ## Introdução
@@ -136,11 +130,3 @@ Você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells
 
 ### Posso gerar relatórios do Excel com o Aspose.Cells?
 Sim! O Aspose.Cells oferece funcionalidades poderosas para criar e gerar relatórios complexos do Excel sem complicações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

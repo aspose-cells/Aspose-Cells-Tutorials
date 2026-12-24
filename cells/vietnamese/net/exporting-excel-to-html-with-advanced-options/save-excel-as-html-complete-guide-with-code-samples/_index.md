@@ -57,10 +57,6 @@ title: Lưu Excel dưới dạng HTML – Hướng dẫn đầy đủ kèm mẫu
 url: /vi/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Excel dưới dạng HTML – Hướng dẫn đầy đủ kèm mẫu mã
 
 Bạn đã bao giờ tự hỏi **cách lưu Excel dưới dạng HTML** mà không mất định dạng chưa? Có thể bạn đã thử sao chép‑dán từ Excel sang một trang web và kết quả là một mớ bảng bị hỏng. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể xuất một workbook *.xlsx* trực tiếp thành HTML sạch sẽ, giữ nguyên các hàng cố định, kiểu dáng và công thức.
@@ -288,8 +284,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Export Excel to HTML Using Aspose.Cells for .NET: Hướng dẫn đầy đủ](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Cách Export Excel to HTML với Đường viền Lưới bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Cách Export Kiểu viền Tương tự từ Excel sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

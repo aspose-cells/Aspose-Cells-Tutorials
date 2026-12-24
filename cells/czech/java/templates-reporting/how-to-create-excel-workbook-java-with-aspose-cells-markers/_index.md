@@ -69,10 +69,6 @@ title: Jak vytvořit Excel sešit v Javě se značkami Aspose.Cells
 url: /cs/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit v Javě pomocí značek Aspose.Cells
 
 Pokud potřebujete **vytvořit Excel sešit v Javě** kód, který zapíše JSON pole do jedné buňky, tento tutoriál vám přesně ukáže, jak na to. Pomocí inteligentních značek Aspose.Cells můžete zacházet s celým polem jako s jednou hodnotou, čímž se vyhnete ručním smyčkám a zápisům buňka po buňce.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Export Excel sešitu jako obrázku pomocí Aspose.Cells for Java: Krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Επαναϋπολογισμός όλων των τύπων στο Excel 
 url: /el/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαναϋπολογισμός όλων των τύπων excel με Java Aspose.Cells
 
 Αν χρειάζεται να **επαναϋπολογίσετε όλους τους τύπους excel** μετά από αλλαγή δεδομένων σε ένα βιβλίο εργασίας, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε Java. Φορτώνοντας το αρχείο Excel με το Aspose.Cells, καλώντας μία μόνο μέθοδο και αποθηκεύοντας το αποτέλεσμα, μπορείτε να ανανεώσετε δυναμικούς πίνακες και οποιουσδήποτε εξαρτημένους υπολογισμούς σε δευτερόλεπτα.
@@ -260,8 +256,3 @@ public class ExcelFormulaRefresher {
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

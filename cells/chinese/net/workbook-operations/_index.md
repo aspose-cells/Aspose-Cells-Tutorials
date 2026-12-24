@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 工作簿操作
 
 ## 介绍
@@ -599,13 +593,3 @@ Aspose.Cells Net 代码教程
 
 ### [在 C# 中创建新工作簿 – 完整编程指南](./create-new-workbook-in-c-complete-programming-guide/)
 本教程提供在 C# 中使用 Aspose.Cells 创建全新 Excel 工作簿的完整步骤和代码示例。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

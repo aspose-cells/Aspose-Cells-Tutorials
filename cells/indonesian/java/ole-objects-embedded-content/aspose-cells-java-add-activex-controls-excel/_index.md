@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Kontrol ActiveX ke Excel Menggunakan Aspose.Cells Java: Panduan Lengkap
 
 ## Bevezetés
@@ -199,11 +192,3 @@ A: Meskipun dioptimalkan untuk performa, banyak bentuk dan kontrol yang rumit da
 - **Vásárlás**: Beli lisensi melalui [Situs pembelian Aspose](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Mulailah dengan akses gratis atau sementara melalui tautan yang disediakan.
 - **Támogatás**Bergabunglah dalam diskusi atau ajukan pertanyaan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

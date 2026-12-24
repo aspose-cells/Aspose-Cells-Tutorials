@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listaadatok érvényesítése Excelben
-
 
 ## Bevezetés a listaadatok érvényesítésébe Excelben
 
@@ -136,11 +129,3 @@ Igen, az Aspose.Cells for Java sokoldalú, és képes kezelni mind az egyszerű,
 ### Testreszabhatom a hibaüzenetek megjelenését az Excelben?
 
 Igen, testreszabhatja a felhasználók által érvénytelen adatok megadásakor megjelenő hibaüzeneteket. Az Aspose.Cells for Java lehetővé teszi egyéni hibaüzenetek beállítását, hogy egyértelmű utasításokat adjon a felhasználóknak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

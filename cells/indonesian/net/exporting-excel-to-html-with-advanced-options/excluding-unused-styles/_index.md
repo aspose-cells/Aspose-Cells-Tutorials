@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengecualikan Gaya yang Tidak Digunakan saat Mengekspor Excel ke HTML
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Ya! Aspose.Cells mendukung konversi file Excel ke berbagai format, termasuk PDF,
 Anda bisa mendapatkan bantuan dari komunitas Aspose.Cells dan forum dukungan [itt](https://forum.aspose.com/c/cells/9).
 ### Apakah mungkin untuk menyertakan gaya yang tidak digunakan jika saya membutuhkannya?  
 Tentu saja! Cukup atur `opts.ExcludeUnusedStyles` hogy `false` untuk menyertakan semua gaya, baik yang digunakan maupun yang belum digunakan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

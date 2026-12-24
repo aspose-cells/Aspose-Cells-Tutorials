@@ -25,10 +25,6 @@ title: एक्सेल से पावरपॉइंट बनाएं –
 url: /hi/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से PowerPoint बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **Excel से PowerPoint बनाना** पड़ा है लेकिन आप नहीं जानते थे कि कौन सा API उपयोग करें? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब वे डेटा‑समृद्ध वर्कशीट को एक परिष्कृत स्लाइड डेक में बदलना चाहते हैं, विशेष रूप से जब उन्हें रूपांतरण के बाद टेक्स्ट बॉक्स को संपादन योग्य रखना होता है।  
@@ -217,8 +213,3 @@ class Program
 अगली चुनौती के लिए तैयार हैं? इस दृष्टिकोण को **Aspose.Slides** के साथ मिलाकर प्रोग्रामेटिकली ट्रांज़िशन, स्पीकर नोट्स जोड़ें, या उत्पन्न स्लाइड्स को बड़े प्रेज़ेंटेशन में एम्बेड करें। या पूरे वर्कबुक को मल्टी‑स्लाइड डेक में बदलने का प्रयोग करें—स्वचालित रिपोर्टिंग पाइपलाइन के लिए एकदम उपयुक्त।  
 
 कोई प्रश्न हैं, या कोई चतुर बदलाव पाया? नीचे टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

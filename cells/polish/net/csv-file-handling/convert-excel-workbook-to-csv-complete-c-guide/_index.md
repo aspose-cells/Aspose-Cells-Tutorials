@@ -44,10 +44,6 @@ title: Konwertuj skoroszyt Excel do CSV – Kompletny przewodnik C#
 url: /pl/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie skoroszytu Excel do CSV – Kompletny przewodnik C#
 
 Zastanawiałeś się kiedyś, jak **convert Excel workbook to CSV** bez utraty potrzebnej precyzji? Nie jesteś jedyny. Wielu programistów napotyka problemy, gdy próbują *write Excel data to CSV file* i kończą z zniekształconymi liczbami lub zepsutymi separatorami.
@@ -236,8 +232,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertowanie Excel do CSV przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Jak konwertować pliki Excel do MHTML przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [Jak konwertować arkusze Excel na obrazy przy użyciu Aspose.Cells .NET (Przewodnik krok po kroku)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

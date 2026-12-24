@@ -23,10 +23,6 @@ title: C#에서 워크북 저장 방법 – 완벽한 엑셀 자동화 가이드
 url: /ko/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북 저장하는 방법 – 완전한 Excel 자동화 가이드
 
 데이터를 처리한 후 C#에서 **워크북을 저장하는 방법**이 궁금하셨나요? 혼자가 아닙니다. 대부분의 개발자는 화면에서는 보고서가 완벽해 보이지만 디스크에 저장되지 않을 때 난관에 부딪힙니다. 이 튜토리얼에서는 **워크북을 저장하는 방법**을 보여줄 뿐만 아니라 **Excel을 로드하는 방법**, **시트를 생성하는 방법**, **시트를 재사용하는 방법**, **보고서를 생성하는 방법**까지 Aspose.Cells를 사용해 전체 예제로 안내합니다.
@@ -189,8 +185,3 @@ namespace ExcelReportDemo
 다음 도전 과제가 준비되셨나요? 주문 수량을 시각화하는 차트를 추가하거나, 출력 형식을 CSV로 바꿔서 후속 처리에 활용해 보세요. 로드, 처리, 저장이라는 동일한 원칙이 적용되므로 많은 보고 작업에서 이 패턴을 재사용하게 될 것입니다.
 
 문제가 발생하거나 확장 아이디어가 있으면 자유롭게 댓글을 남겨 주세요. 즐거운 코딩 되시고, **워크북을 원하는 대로 저장**하는 부드러운 경험을 만끽하시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

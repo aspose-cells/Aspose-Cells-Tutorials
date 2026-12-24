@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Autofilter Not Contains'i Nasıl Kullanabilirim?
 
 ## giriiş
@@ -175,11 +168,3 @@ C: Evet, Aspose.Cells, verileri dinamik olarak vurgulamak veya biçimlendirmek i
 - **Destek**: Tartışmalara katılın ve yardım isteyin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
 
 Bu kılavuzu takip ederek artık Aspose.Cells kullanarak Excel veri işleme görevlerinizi geliştirmek için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

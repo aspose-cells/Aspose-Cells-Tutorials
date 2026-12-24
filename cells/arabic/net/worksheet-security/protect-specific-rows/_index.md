@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية صفوف محددة في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -119,11 +113,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 نعم، يمكنك حماية ورقة العمل بأكملها عن طريق تطبيق الحماية على جميع الخلايا وعدم ترك أي خلايا غير مقفلة.
 ### كيف يمكنني إلغاء حماية ورقة العمل؟  
 يمكنك إزالة الحماية عن طريق الاتصال بـ `Unprotect` الطريقة الموجودة في ورقة العمل وتوفير كلمة مرور الحماية (إذا تم تعيين واحدة).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

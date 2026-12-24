@@ -31,10 +31,6 @@ title: Ajouter un commentaire à une cellule en C# – Générer Excel à partir
 url: /fr/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un commentaire à une cellule en C# – Générer Excel à partir de données
 
 Vous avez déjà eu besoin d'**ajouter un commentaire à une cellule** tout en générant automatiquement un fichier Excel en C# ? Vous n'êtes pas le seul à jongler avec des rapports basés sur les données et à vouloir que ces petites notes apparaissent exactement où elles doivent être. La bonne nouvelle, c'est qu'avec quelques lignes de code, vous pouvez à la fois **générer Excel à partir de données** et **enregistrer le classeur au format xlsx** sans effort.
@@ -181,8 +177,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Ajouter une feuille Excel à un classeur existant – Tutoriel C#](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Créer un classeur Excel avec des graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET en utilisant Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

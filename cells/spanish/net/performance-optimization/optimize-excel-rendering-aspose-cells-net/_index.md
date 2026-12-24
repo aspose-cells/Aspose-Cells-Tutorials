@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimice la representación de Excel con Aspose.Cells .NET: domine la alineación y precisión del texto
 
 ## Introducción
@@ -206,11 +199,3 @@ Visita el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/ne
 - **Prueba gratuita**:Explora Aspose.Cells gratis con un [versión de prueba](https://releases.aspose.com/cells/net/).
 - **Licencia temporal**:Obtener una licencia temporal de [Licencias temporales de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Interactúe con la comunidad y obtenga ayuda en [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 60
 url: /net/excel-page-setup/insert-image-in-header-footer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Image In Header Footer
 
 ## Introduction
@@ -157,11 +151,3 @@ Ensure the image path is correct and the file exists. Check the image format com
 
 ### Where can I find additional documentation for Aspose.Cells?
 You can find detailed documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: C# में Excel वर्कबुक बनाएं और डेट
 url: /hi/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel Workbook बनाएं और डेटा लिखें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **Excel को खुद नहीं खोलते हुए excel workbook बनाएं और डेटा लिखें**? आप अकेले नहीं हैं—डेवलपर्स को अक्सर JSON, लॉग्स, या गणना किए गए परिणाम सीधे एक स्प्रेडशीट में डालने की जरूरत पड़ती है। अच्छी खबर? कुछ ही पंक्तियों के C# कोड से आप एक Excel फ़ाइल बना सकते हैं, एक JSON एरे को एक ही सेल में डाल सकते हैं, और फ़ाइल को जहाँ चाहें सहेज सकते हैं।
@@ -256,7 +252,6 @@ using (MemoryStream ms = new MemoryStream())
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है या एक्सटेंशन के आइडिया हैं, तो नीचे कमेंट करें—आइए बातचीत जारी रखें।*
 
-
 ## अगला क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -264,8 +259,3 @@ using (MemoryStream ms = new MemoryStream())
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: Как создать данные Smart Marker и заполнить ш�
 url: /ru/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать данные smart marker и заполнить шаблон Excel
 
 Если вам нужно **создать данные smart marker** для рабочей книги Excel, smart markers в Aspose.Cells делают это без усилий. В этом руководстве показано, как **заполнить шаблон Excel** с помощью smart markers всего в несколько строк кода C#.
@@ -264,17 +260,10 @@ namespace SmartMarkerDemo
 
 Счастливого кодинга и наслаждайтесь экономией времени благодаря автоматизации ваших Excel‑процессов!
 
-
 ## Что следует изучить дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [excel data merging in C# – Complete Smart Marker Guide](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Thêm Bản đồ XML và Lưu dưới dạng XLSX
 
 Trong thế giới dữ liệu ngày nay, việc quản lý và chuyển đổi dữ liệu hiệu quả là rất quan trọng đối với các doanh nghiệp ở mọi quy mô. Cho dù bạn là một doanh nghiệp đang tìm cách hợp lý hóa hoạt động của mình hay là một nhà phát triển đang làm việc trên các dự án tích hợp dữ liệu phức tạp, việc thành thạo nghệ thuật thao tác các tệp Excel theo chương trình có thể nâng cao đáng kể năng suất. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells Java để thêm bản đồ XML vào sổ làm việc và lưu chúng dưới dạng tệp XLSX, mở khóa các khả năng xử lý dữ liệu mạnh mẽ.
@@ -139,11 +132,3 @@ Bây giờ bạn đã thành thạo các chức năng chính của Aspose.Cells 
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

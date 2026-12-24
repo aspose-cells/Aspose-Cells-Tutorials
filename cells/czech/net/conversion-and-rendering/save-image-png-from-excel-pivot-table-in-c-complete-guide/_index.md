@@ -45,10 +45,6 @@ title: Uložení PNG obrázku z kontingenční tabulky Excel v C# – kompletní
 url: /cs/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení obrázku PNG z kontingenční tabulky Excel v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **uložit obrázek PNG** přímo z kontingenční tabulky Excel pomocí C#? Nejste jediní – vývojáři se neustále ptají, *jak exportovat pivot* data do přenosného formátu obrázku. V tomto tutoriálu vás provedeme načtením souboru XLSX, nalezením první kontingenční tabulky, jejím vykreslením a nakonec **uložením obrázku PNG** na disk. Žádné zbytečnosti, jen jasné, spustitelné řešení.
@@ -247,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

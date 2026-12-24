@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menonaktifkan Pemeriksa Kompatibilitas Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -175,12 +168,3 @@ A5: Periksa izin direktori, pastikan jalur yang benar telah ditentukan, dan veri
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menyederhanakan manajemen file Excel dengan Aspose.Cells untuk .NET hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

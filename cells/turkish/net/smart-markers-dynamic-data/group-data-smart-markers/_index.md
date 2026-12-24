@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Akıllı İşaretleyicilerle Grup Verileri
 
 ## giriiş
@@ -132,11 +126,3 @@ Belgelere erişebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 Kesinlikle! Ücretsiz deneme sürümünü indirebilirsiniz [Burada](https://releases.aspose.com/).
 ### Aspose.Cells için nasıl destek alabilirim?
 Herhangi bir soru veya sorun için destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

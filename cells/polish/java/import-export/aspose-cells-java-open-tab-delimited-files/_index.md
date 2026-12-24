@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java dla plików rozdzielonych tabulatorami
 
 ## Wstęp
@@ -134,11 +127,3 @@ Kolejne kroki obejmują eksplorację bardziej zaawansowanych funkcji pakietu Asp
 - **Bezpłatna wersja próbna:** Wypróbuj funkcje dzięki bezpłatnej wersji próbnej dostępnej na ich stronie [strona wydania](https://releases.aspose.com/cells/java/).
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję za pośrednictwem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** W przypadku pytań odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

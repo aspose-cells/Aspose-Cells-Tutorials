@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie die horizontale Textausrichtung in Excel mit Aspose.Cells für Java fest
 
 ## Einführung
@@ -190,11 +183,3 @@ Bereit, einen Schritt weiterzugehen? Implementieren Sie diese Techniken in Ihrem
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihre Excel-Kenntnisse in Java-Anwendungen zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

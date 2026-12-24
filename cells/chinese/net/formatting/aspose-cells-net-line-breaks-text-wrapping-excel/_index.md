@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中实现换行和文本换行
 
 ## 介绍
@@ -163,11 +156,3 @@ Console.WriteLine("Workbook saved successfully.");
 - **购买许可证：** 探索其许可选项 [购买页面](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证：** 无需承诺即可试用功能 [Aspose 的临时许可证部分](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入社区论坛，获取有关 Aspose.Cells 的支持和讨论 [论坛页面](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

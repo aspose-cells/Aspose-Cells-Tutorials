@@ -25,10 +25,6 @@ title: Come incorporare i font in PDF – Salva la cartella di lavoro come PDF i
 url: /it/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font in PDF – Salvare una cartella di lavoro come PDF in C#
 
 Ti sei mai chiesto **come incorporare i font** quando esporti un foglio di calcolo Excel in PDF? Non sei l'unico. Molti sviluppatori incontrano l'odiosa avvertenza “font mancante” dopo aver salvato una cartella di lavoro come PDF, solo per scoprire che il file finale appare errato su un altro computer.  
@@ -222,8 +218,3 @@ Salva questo come `Program.cs`, compila il progetto ed eseguilo. Il PDF appare e
 Abbiamo trattato **come incorporare i font** quando **salvi una cartella di lavoro come pdf** usando Aspose.Cells, esaminato ogni riga di codice e spiegato perché l'incorporamento è importante per un flusso di lavoro **convert excel to pdf** affidabile. Ora sai come **export spreadsheet to pdf**, verificare l'incorporamento e gestire casi limite tipici come font personalizzati o cartelle di lavoro grandi.  
 
 Next, you might explore adding headers/footers, protecting the PDF with a password, or batching multiple workbooks in a single run. Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

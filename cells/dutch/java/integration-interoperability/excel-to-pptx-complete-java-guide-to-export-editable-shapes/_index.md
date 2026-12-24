@@ -55,10 +55,6 @@ title: 'excel naar pptx: Complete Java-gids voor het exporteren van bewerkbare v
 url: /nl/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Complete Java Guide to Export Editable Shapes
 
 Heb je je ooit afgevraagd hoe je **excel to pptx** kunt doen zonder later de mogelijkheid om tekstvakken te bewerken te verliezen? Misschien heb je een rapportage‑werkmap in Excel gebouwd, een paar grafieken toegevoegd, en nu heb je die visuals nodig in een PowerPoint‑presentatie die je team ter plekke kan aanpassen. Het goede nieuws? Je kunt dit programmatisch doen met Aspose Cells en Aspose Slides, en je behoudt bewerkbare tekstvakken, converteert grafiek‑vormen, en zelfs ingesloten afbeeldingen pptx onderweg.
@@ -220,17 +216,10 @@ From here you might explore:
 
 Feel free to experiment, break things, and then bring them back together— that’s how you truly own the **excel to pptx** process. Got questions or want to share a cool variation? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step‑By‑Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

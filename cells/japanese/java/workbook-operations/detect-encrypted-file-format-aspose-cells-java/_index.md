@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して暗号化されたファイルのファイル形式を検出する方法
 
 ## 導入
@@ -201,11 +194,3 @@ Aspose.Cells for Java で暗号化されたファイルのファイル形式を�
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 
 このガイドに従うことで、JavaでAspose.Cellsを使用して暗号化されたファイルのファイル形式検出を実装できるようになります。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

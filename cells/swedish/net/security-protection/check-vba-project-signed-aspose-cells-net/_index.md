@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man verifierar VBA-projektsignatur i Excel-filer med Aspose.Cells .NET för förbättrad säkerhet
 
 ## Introduktion
@@ -170,12 +163,3 @@ Aspose.Cells är funktionsrikt, men granska licensvillkoren för specifika anvä
 - **Supportforum:** [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här handledningen ger dig möjlighet att förbättra dina Excel-filhanteringsfunktioner med Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

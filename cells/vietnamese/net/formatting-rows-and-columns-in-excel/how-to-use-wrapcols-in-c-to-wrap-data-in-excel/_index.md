@@ -35,10 +35,6 @@ title: Cách sử dụng wrapcols trong C# để gói dữ liệu trong Excel
 url: /vi/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng wrapcols trong C# để gói dữ liệu trong Excel
 
 Nếu bạn cần **how to use wrapcols** để tổ chức lại một danh sách dọc thành nhiều cột, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn cũng sẽ học cách **calculate Excel formulas** để kết quả được lưu trong tệp bạn lưu.
@@ -200,8 +196,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách sử dụng WRAPCOLS trong C# cho mảng Excel và lưu workbook](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [Cách tạo workbook Excel và chia dữ liệu với WRAPCOLS trong C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

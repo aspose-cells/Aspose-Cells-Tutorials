@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare cartelle di lavoro Excel dinamiche con Aspose.Cells .NET: intervalli denominati e formule complesse
 
 ## Introduzione
@@ -170,11 +163,3 @@ I prossimi passi prevedono l'esplorazione di ulteriori funzionalità di Aspose.C
 - **Forum di supporto:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire la tua comprensione e l'implementazione di Aspose.Cells per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

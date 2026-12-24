@@ -23,10 +23,6 @@ title: Làm cho văn bản trong TextBox in đậm trong Excel bằng C# – Hư
 url: /vi/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm cho văn bản TextBox in đậm trong Excel bằng C# – Hướng dẫn chi tiết
 
 Cần **làm cho văn bản TextBox in đậm** trong một tệp Excel bằng C#? Trong tutorial này chúng tôi sẽ chỉ cho bạn cách *tải một workbook Excel*, **thay đổi kích thước phông chữ TextBox**, và định dạng văn bản hình dạng bằng Aspose.Cells.  
@@ -212,8 +208,3 @@ Tiếp theo bạn muốn gì? Hãy thử lặp qua mọi worksheet để in đ�
 Có ý tưởng nào muốn chia sẻ, hoặc gặp lỗi bất ngờ? Hãy để lại bình luận, và chúng ta cùng thảo luận. Chúc lập trình vui! 
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

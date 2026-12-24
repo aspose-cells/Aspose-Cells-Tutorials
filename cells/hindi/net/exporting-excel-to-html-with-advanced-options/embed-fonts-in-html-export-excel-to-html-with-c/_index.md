@@ -59,10 +59,6 @@ title: HTML में फ़ॉन्ट एम्बेड करें – C# 
 url: /hi/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में फ़ॉन्ट एम्बेड करें – C# के साथ Excel को HTML में एक्सपोर्ट करें
 
 क्या आप कभी सोचते थे कि Excel वर्कबुक को एक्सपोर्ट करते समय **HTML में फ़ॉन्ट एम्बेड** कैसे किया जाए? आप अकेले नहीं हैं। जब आप एक स्प्रेडशीट को वेब पेज के रूप में शेयर करते हैं, तो गायब फ़ॉन्ट एक परिष्कृत रिपोर्ट को गड़बड़ mess में बदल सकते हैं—विशेषकर यदि दर्शक के पास मूल टाइपफ़ेस इंस्टॉल नहीं है।  
@@ -244,8 +240,3 @@ Aspose.Cells केवल उन फ़ॉन्ट्स को एम्बे
 - [Aspose.Cells का उपयोग करके Java में Excel को HTML में कनवर्ट करें: चरण‑दर‑चरण गाइड](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में एक्सपोर्ट करें: चरण‑दर‑चरण गाइड](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके टूलटिप्स के साथ Excel को HTML में कनवर्ट करें: व्यापक गाइड](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

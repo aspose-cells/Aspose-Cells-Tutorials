@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 署名された Excel ファイルにデジタル署名を追加する
 
 ## 導入
@@ -111,12 +105,3 @@ Console.WriteLine("AddDigitalSignatureToAnAlreadySignedExcelFile executed succes
 まだ署名されていない文書にデジタル署名を追加しようとすると、問題なく機能しますが、元の署名は存在しなくなります。
 ### Aspose.Cells の詳細情報はどこで入手できますか?
 確認するには [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

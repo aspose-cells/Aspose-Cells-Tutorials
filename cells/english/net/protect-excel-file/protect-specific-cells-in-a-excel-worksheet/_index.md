@@ -7,12 +7,6 @@ weight: 70
 url: /net/protect-excel-file/protect-specific-cells-in-a-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Specific Cells In A Excel Worksheet
 
 ## Introduction
@@ -158,11 +152,3 @@ You can save your Excel file in various formats, including XLSX, XLS, CSV, and m
 
 ### Where can I find more detailed documentation on Aspose.Cells?  
 You can explore more about Aspose.Cells for .NET in the documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

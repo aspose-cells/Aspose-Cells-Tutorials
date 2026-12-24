@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-autofilter-validation/autofilter-begins-with-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autofilter Begins With in Excel
 
 ## Introduction
@@ -155,11 +149,3 @@ You can filter data by value, condition (like begins with or ends with), and cus
 
 ### Where can I find more information on Aspose.Cells for .NET?  
 You can check the documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

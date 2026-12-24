@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odświeżać obiekty OLE w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -168,11 +161,3 @@ Gotowy, aby wdrożyć to rozwiązanie? Spróbuj wdrożyć je w swoim kolejnym pr
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do zarządzania i odświeżania obiektów OLE w skoroszytach programu Excel w sposób wydajny. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

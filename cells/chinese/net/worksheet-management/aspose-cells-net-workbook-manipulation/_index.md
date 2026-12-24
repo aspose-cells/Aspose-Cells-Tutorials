@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握工作簿和工作表操作
 
 使用强大的 Aspose.Cells 库，高效地处理 .NET 应用程序中的 Excel 工作簿。本指南将指导您如何创建新工作簿、访问工作表、管理单元格区域、插入值、应用文本换行、自动调整行距以及保存工作簿。
@@ -192,11 +185,3 @@ Aspose.Cells支持各种电子表格格式，如CSV，ODS等。
 - **免费试用：** [获取免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose.Cells社区论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

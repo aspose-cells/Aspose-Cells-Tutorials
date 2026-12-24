@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: эффективная вставка и удаление строк Excel
 
 ## Введение
@@ -167,11 +160,3 @@ Aspose.Cells для .NET можно интегрировать в различн
 - **Лицензия на покупку:** Для коммерческого использования рассмотрите возможность приобретения лицензии. [здесь](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия:** Начните с бесплатной пробной версии или запросите временную лицензию [здесь](https://releases.aspose.com/cells/net/) и [здесь](https://purchase.aspose.com/temporary-license/), соответственно.
 - **Поддерживать:** Для получения помощи посетите форум Aspose по адресу [Поддержка Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

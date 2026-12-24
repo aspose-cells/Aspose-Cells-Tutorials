@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie pliku do strumieniowania
 
 ## Wstęp
@@ -93,11 +87,3 @@ Tak, możesz z niego korzystać z ograniczeniami, rejestrując się na [bezpłat
 Możesz szukać pomocy u [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Cells?
 Możesz złożyć wniosek o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) jeśli potrzebujesz ich w celach ewaluacyjnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

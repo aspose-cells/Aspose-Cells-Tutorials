@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь встроенный файл Mol
 
 ## Введение
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Это инициализирует рабочую книгу с использованием файла Excel, содержащего встроенные файлы MOL.
-
 
 Давайте разберем процесс извлечения на простые шаги.
 
@@ -147,11 +140,3 @@ Aspose.Cells для .NET — мощная библиотека, предназн
 
 ### Где я могу найти поддержку Aspose.Cells?  
 Вы можете получить доступ [Форумы поддержки Aspose](https://forum.aspose.com/c/cells/9) для получения рекомендаций и устранения неполадок.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

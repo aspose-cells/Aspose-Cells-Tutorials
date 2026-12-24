@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel oldalbeállítás elsajátítása Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -233,12 +226,3 @@ Készen áll a megoldás megvalósítására? Próbáljon ki egy Excel fájl kon
 - Ideiglenes engedély: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells for Java ismereteit és bővítsd a képességeidet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

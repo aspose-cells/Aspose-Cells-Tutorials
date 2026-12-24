@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して境界線スタイルを保持したまま Excel を HTML にエクスポートする
 
 ## 導入
@@ -208,11 +201,3 @@ Aspose.Cells for Javaを使って、Excelファイルを一貫した境界線ス
 - **ドキュメント**詳細なガイドをご覧ください [Aspose のリファレンスサイト](https://reference。aspose.com/cells/java/).
 - **ダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/cells/java/).
 - **購入**ライセンスを購入する [Aspose 購入ページ](https://purchase.aspose.com/temporary-license/) 長期使用に適しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

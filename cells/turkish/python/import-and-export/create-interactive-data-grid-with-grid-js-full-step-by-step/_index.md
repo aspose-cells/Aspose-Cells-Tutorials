@@ -44,10 +44,6 @@ title: Grid.js ile Etkileşimli Veri Izgarası Oluşturun – Tam Adım Adım K�
 url: /tr/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grid.js ile Etkileşimli Veri Izgarası Oluşturma – Tam Adım‑Adım Kılavuz
 
 Hiç **etkileşimli veri ızgarası** oluşturup kullanıcıların sıralama, arama ve sayfalama yapabildiği bir tabloyu backend yazmadan hayal ettiniz mi? Yalnız değilsiniz. Birçok gösterge tablosunda en büyük sıkıntı, statik bir JSON dökümünü pürüzsüz, aranabilir bir tabloya dönüştürmek—bir elektronik tablo kadar akıcı ama tamamen tarayıcıda çalışan bir şey—olmaktadır.
@@ -273,7 +269,6 @@ Aşağıda `index.html` olarak kaydedebileceğiniz tam HTML dosyası yer alıyor
 </html
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -281,8 +276,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

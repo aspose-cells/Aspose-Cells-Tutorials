@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppieren Sie Daten mit Smart Markers in Aspose.Cells .NET
 
 ## Einführung
@@ -132,11 +126,3 @@ Sie können auf die Dokumentation zugreifen [Hier](https://reference.aspose.com/
 Absolut! Sie können die kostenlose Testversion herunterladen [Hier](https://releases.aspose.com/).
 ### Wie erhalte ich Support für Aspose.Cells?
 Bei Fragen oder Problemen können Sie das Support-Forum besuchen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

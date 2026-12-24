@@ -7,18 +7,10 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 데이터 보안
-
 
 ## 소개
 데이터가 핵심인 시대에 Excel 스프레드시트의 보안을 유지하는 것은 무엇보다 중요합니다. 민감한 재무 데이터, 기밀 비즈니스 보고서 또는 기타 중요한 정보를 다루는 경우, Excel 파일을 무단 액세스 및 변조로부터 보호하는 것이 매우 중요합니다. Aspose.Cells for Java는 Excel 데이터 보안을 강화하는 강력한 도구를 제공하며, 이 튜토리얼에서는 귀중한 데이터를 보호하는 필수 단계를 안내해 드립니다.
-
 
 ## 비밀번호 보호
 비밀번호 보호는 최전선의 방어선입니다. Aspose.Cells for Java를 사용하면 Excel 파일을 열 때 사용하는 비밀번호와 수정할 때 사용하는 비밀번호를 모두 설정할 수 있습니다. 이러한 이중 보안을 통해 권한이 있는 사용자만 스프레드시트에 접근하고 변경할 수 있습니다. 이 보안 조치를 원활하게 구현할 수 있는 코드 예제를 제공해 드립니다.
@@ -42,11 +34,3 @@ Aspose.Cells for Java를 사용하여 효과적인 데이터 마스킹 기법을
 Aspose.Cells for Java API를 사용하여 파일 접근을 감사하는 방법을 알아보세요. 소스 코드와 FAQ가 포함된 단계별 가이드입니다.
 ### [보안을 위한 데이터 검증](./data-validation-for-security/)
 Aspose.Cells for Java를 사용하여 데이터 보안을 강화하세요. 포괄적인 데이터 검증 기술을 살펴보고, 강력한 검증 및 보호 기능을 구현하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsを使用してパスワード保護されたExcelファイルを読み込み、検証する方法
 
 ## 導入
@@ -138,11 +131,3 @@ A5: ライセンス ファイルへのパスが正しいこと、およびアプ
 - **無料トライアル**： [Aspose.Cellsを無料でお試しください](https://releases.aspose.com/cells/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose フォーラム サポート](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

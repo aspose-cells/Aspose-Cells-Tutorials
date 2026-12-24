@@ -75,10 +75,6 @@ title: Colori alternati delle colonne in Excel – Importa DataTable con formatt
 url: /it/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Colori Alternati delle Colonne in Excel – Importare DataTable con Formattazione
 
 Ti sei mai chiesto come dare al tuo esportazione Excel un tocco di rifinitura visiva senza uscire dal codice? **Alternating column colors** è un modo rapido per rendere le tabelle grandi leggibili, e puoi farlo mentre **import datatable to excel**. In questo tutorial percorreremo una soluzione Java completa che non solo porta i tuoi dati in un foglio di lavoro ma applica anche un modello di carattere blu‑verde colonna per colonna.
@@ -266,8 +262,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

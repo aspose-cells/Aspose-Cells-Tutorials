@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สมุดงานโครงการ VBA
 
 ## การแนะนำ
@@ -44,11 +38,3 @@
 เรียนรู้วิธีการตรวจสอบสถานะการป้องกันโครงการ VBA ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ตั้งแต่การสร้างจนถึงการตรวจสอบ คำแนะนำง่ายๆ พร้อมตัวอย่างโค้ด
 ### [ป้องกันโครงการ VBA ของสมุดงาน Excel ด้วยรหัสผ่านโดยใช้ Aspose.Cells](./password-protect-vba-project/)
 ป้องกันโปรเจ็กต์ VBA ของคุณใน Excel ด้วยรหัสผ่านได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนนี้เพื่อความปลอดภัยที่เพิ่มมากขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

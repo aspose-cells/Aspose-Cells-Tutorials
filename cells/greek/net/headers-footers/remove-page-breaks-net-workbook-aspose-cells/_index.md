@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να καταργήσετε συγκεκριμένες αλλαγές σελίδας σε ένα βιβλίο εργασίας .NET χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -174,11 +167,3 @@ A5: Δείτε την ολοκληρωμένη τους [απόδειξη με �
 - **Δωρεάν δοκιμή:** [Ξεκινήστε](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

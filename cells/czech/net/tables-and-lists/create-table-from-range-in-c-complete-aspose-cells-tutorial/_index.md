@@ -22,10 +22,6 @@ title: Vytvořit tabulku z rozsahu v C# – kompletní tutoriál Aspose.Cells
 url: /cs/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření tabulky z rozsahu v C# – Kompletní tutoriál Aspose.Cells
 
 Už jste někdy potřebovali **create table from range** v C#, ale nebyli jste si jisti, jak převést obyčejný blok dat na plně vybavenou Excel tabulku? Nejste v tom jediní. Ať už automatizujete reporty, vytváříte skórovací karty nebo jen čistíte data pro následnou analýzu, zvládnutí tohoto malého triku vám může ušetřit spoustu ruční práce.
@@ -223,8 +219,3 @@ Dále můžete zkusit:
 Neváhejte experimentovat s různými datovými sadami, styly tabulek nebo i s více listy. API je dostatečně flexibilní, aby zvládlo cokoli od malé skórovací tabulky po obrovskou finanční účetní knihu.
 
 Máte otázky nebo narazili na problém? Zanechte komentář níže nebo mě kontaktujte na GitHubu. Šťastné kódování a užívejte si převod surových rozsahů na vylepšené Excel tabulky!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

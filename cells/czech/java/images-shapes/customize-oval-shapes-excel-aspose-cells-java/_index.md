@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání a úprava oválných tvarů v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -179,11 +172,3 @@ A: Zkontrolujte vzorce využití paměti a optimalizujte svůj kód pro efektivn
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu jste nyní vybaveni k vylepšení svých excelových tabulek o vlastní tvary pomocí Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

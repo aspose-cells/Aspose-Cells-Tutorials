@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Pivot-Tabellen
 
 Excel-Pivot-Tabellen sind leistungsstarke Tools für Datenanalyse und Reporting. Mit Aspose.Cells für Java können Sie ihr volles Potenzial entfalten und zum Pivot-Tabellen-Experten werden. In diesem Tutorial führen wir Sie durch die wesentlichen Konzepte und Operationen.
@@ -96,11 +90,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für Java ein Excel-Arbeitsblatt duplizie
 Erfahren Sie, wie Sie mit Aspose.Cells für Java eine Pivot‑Tabelle in ein neues Arbeitsbuch kopieren und dabei alle Einstellungen beibehalten.
 ### [Wie man Pivot-Tabellen in Java mit Aspose.Cells kopiert](./how-to-copy-pivot-table-in-java-with-aspose-cells/)
 Erfahren Sie, wie Sie Pivot-Tabellen in Java mit Aspose.Cells kopieren und in Ihre Anwendungen integrieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

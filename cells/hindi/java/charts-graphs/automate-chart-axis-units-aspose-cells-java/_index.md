@@ -55,12 +55,6 @@ url: /hi/java/charts-graphs/automate-chart-axis-units-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में चार्ट को PDF में निर्यात करें और अक्ष इकाइयों को स्वचालित करें
 
 ## परिचय
@@ -213,8 +207,3 @@ A: एक निश्चित अंतराल निर्धारित �
 - [Aspose.Cells for Java का उपयोग करके Excel चार्ट्स को PDF में निर्यात करें: कस्टम पेज साइज गाइड](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Aspose.Cells का उपयोग करके जावा में चार्ट बनाना और निर्यात करना: एक पूर्ण गाइड](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Aspose.Cells Java का उपयोग करके Excel चार्ट अक्ष लेबल निकालना: एक व्यापक गाइड](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní správa komentářů s vlákny v Excelu pomocí Aspose.Cells Java API
 
 ## Zavedení
@@ -165,11 +158,3 @@ A1: Je to knihovna, která umožňuje vývojářům programově vytvářet, upra
 A2: Použijte závislosti Maven nebo Gradle, jak je ukázáno dříve, a ujistěte se, že máte odpovídající nastavení JDK.
 **Q3: Mohu pro komentáře přidat více autorů?**
 A3: Ano, můžete přidat více autorů pro správu různých komentátorů v sešitu aplikace Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

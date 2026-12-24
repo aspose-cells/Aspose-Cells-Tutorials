@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Kopiuj arkusze kalkulacyjne między skoroszytami
 
 ## Wstęp
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Ta prosta linijka kodu importuje bibliotekę Aspose.Cells, która jest bramą do całej magii programu Excel, nad którą zaraz będziemy pracować.
-
 
 Teraz, gdy wszystko jest już skonfigurowane, przejdźmy przez proces kopiowania arkuszy kalkulacyjnych między skoroszytami programu Excel. Każdy krok jest podzielony dla łatwego zrozumienia. Więc nawet jeśli jesteś nowy w Aspose.Cells, będziesz w stanie śledzić.
 
@@ -127,11 +120,3 @@ Tak! Aspose.Cells w pełni obsługuje kopiowanie arkuszy zawierających wykresy,
 ### Jak skopiować arkusz kalkulacyjny do określonej pozycji w nowym skoroszycie?
 
 Możesz określić indeks, pod którym ma zostać umieszczony skopiowany arkusz, używając `Worksheets.AddCopy` metoda ta pozwala na większą kontrolę nad tym, gdzie trafia arkusz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

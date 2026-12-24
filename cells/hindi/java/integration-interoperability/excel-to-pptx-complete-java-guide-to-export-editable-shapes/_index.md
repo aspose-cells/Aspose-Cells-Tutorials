@@ -56,10 +56,6 @@ title: 'एक्सेल से पीपीटीएक्स: संपा�
 url: /hi/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Editable Shapes के साथ Java में पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **excel to pptx** कैसे किया जाए बिना बाद में टेक्स्ट बॉक्स को एडिट करने की क्षमता खोए? शायद आपने Excel में एक रिपोर्टिंग वर्कबुक बनाई है, कुछ चार्ट जोड़े हैं, और अब आपको उन विज़ुअल्स को PowerPoint डेक में चाहिए जहाँ आपकी टीम तुरंत उन्हें संशोधित कर सके। अच्छी खबर? आप इसे प्रोग्रामेटिकली Aspose Cells और Aspose Slides के साथ कर सकते हैं, और आप एडिटेबल टेक्स्ट बॉक्स, चार्ट को शैप में बदलना, और यहाँ‑तक कि इमेजेज pptx को एम्बेड करना भी रखेंगे।
@@ -228,8 +224,3 @@ public class ExportEditableShapes {
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step‑By‑Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

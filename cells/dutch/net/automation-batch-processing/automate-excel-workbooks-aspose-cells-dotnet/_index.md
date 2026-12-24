@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-werkmappen efficiënt met Aspose.Cells voor .NET
 
 ## Invoering
@@ -200,11 +193,3 @@ A5: Verkennen [Aspose's documentatie](https://reference.aspose.com/cells/net/) o
 - **Ondersteuningsforum**: [Word lid van het Aspose Community Forum](https://forum.aspose.com/c/cells/9)
 
 Begin uw reis met Aspose.Cells voor .NET en verbeter vandaag nog uw Excel-automatiseringsmogelijkheden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

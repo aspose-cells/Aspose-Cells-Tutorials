@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Chèn và xóa hàng Excel hiệu quả
 
 ## Giới thiệu
@@ -167,11 +160,3 @@ Bây giờ bạn đã thành thạo việc chèn và xóa hàng trong sổ làm 
 - **Mua giấy phép:** Đối với mục đích thương mại, hãy cân nhắc mua giấy phép [đây](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời [đây](https://releases.aspose.com/cells/net/) Và [đây](https://purchase.aspose.com/temporary-license/), tương ứng.
 - **Ủng hộ:** Để được hỗ trợ, hãy truy cập diễn đàn Aspose tại [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

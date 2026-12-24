@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Скрыть несколько строк и столбцов в Aspose.Cells .NET
 
 ## Введение
@@ -109,11 +103,3 @@ fstream.Close();
 Aspose.Cells поддерживает различные форматы файлов, включая XLS, XLSX, CSV и другие. Проверьте [документация](https://reference.aspose.com/cells/net/) для полного списка.
 ### Как можно попробовать Aspose.Cells бесплатно?  
 Вы можете скачать [бесплатная пробная версия](https://releases.aspose.com/) или подать заявку на [временная лицензия](https://purchase.aspose.com/temporary-license/) для Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

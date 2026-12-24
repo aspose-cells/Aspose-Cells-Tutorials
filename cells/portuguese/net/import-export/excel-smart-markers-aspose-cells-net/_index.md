@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementando marcadores inteligentes do Excel com Aspose.Cells para .NET
 
 Descubra como inicializar facilmente uma nova pasta de trabalho do Excel e processar marcadores inteligentes usando o Aspose.Cells para .NET. Este tutorial guiará você pela configuração, fornecimento de dados e salvamento de arquivos processados do Excel.
@@ -182,11 +175,3 @@ Pronto para automatizar suas tarefas do Excel? Implemente o Aspose.Cells em seus
 - [Download de teste gratuito](https://releases.aspose.com/cells/net/)
 - [Informações sobre licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte à Comunidade](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Datumformaat instellen in Excel met C# – Volledige gids voor importopma
 url: /nl/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datumopmaak instellen in Excel met C# – Complete Gids voor Importopmaak
 
 Heb je ooit **datumopmaak** moeten **instellen** in een Excel‑blad dat vanuit C#‑code wordt gegenereerd, maar ook de kolom een aangepaste achtergrond‑ of tekstkleur wilt geven? Je bent niet de enige. In veel rapportagescenario’s haal je een `DataTable` uit een database, zet die in een werkblad, en scramble je vervolgens om de datums er goed uit te laten zien en de kolommen te laten opvallen met de juiste kleuren.  
@@ -274,8 +270,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
 - [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

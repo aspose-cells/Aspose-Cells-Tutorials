@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tích hợp VBA trong Excel với Aspose.Cells cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -180,12 +173,3 @@ Bây giờ bạn đã có kiến thức để thêm các mô-đun VBA vào các 
 - **Tài liệu**: Khám phá hướng dẫn toàn diện tại [Tài liệu tham khảo Java Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Tải về**: Truy cập phiên bản mới nhất của Aspose.Cells cho Java tại [Tải xuống](https://releases.aspose.com/cells/java/).
 - **Mua**: Mua giấy phép để sử dụng liên tục và truy cập đầy đủ tính năng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

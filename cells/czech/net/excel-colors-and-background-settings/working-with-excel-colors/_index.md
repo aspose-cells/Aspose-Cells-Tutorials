@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s barvami v Excelu programově
 
 ## Zavedení
@@ -158,11 +152,3 @@ Rozhodně! Podporu můžete získat na fóru Aspose, ke kterému máte přístup
 
 ### Mohu získat dočasnou licenci pro Aspose.Cells?
 Ano, Aspose vám umožňuje získat dočasnou licenci pro účely hodnocení. Najdete ji [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

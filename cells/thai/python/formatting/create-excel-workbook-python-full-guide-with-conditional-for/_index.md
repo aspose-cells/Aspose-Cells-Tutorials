@@ -35,10 +35,6 @@ title: สร้างสมุดงาน Excel ด้วย Python – คู
 url: /th/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook Python – คู่มือเต็มพร้อมการจัดรูปแบบตามเงื่อนไข
 
 เคยสงสัยไหมว่า **create excel workbook python** สคริปต์ที่ดูเป็นมืออาชีพโดยไม่ต้องเปิด Excel ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว ในหลายโครงการที่ขับเคลื่อนด้วยข้อมูล เราต้องสร้างสเปรดชีต, ทำสีเซลล์, และแม้กระทั่งทำเครื่องหมายวันที่อยู่ในช่วงที่กำหนด—ทั้งหมดจากโค้ด Python ธรรมดา
@@ -210,8 +206,3 @@ print(f"Workbook saved to: {output_path}")
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

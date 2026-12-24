@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 檔案處理
 
 ## 介紹
@@ -40,11 +34,3 @@ Aspose.Cells for .NET 最方便的功能之一是能夠將自訂屬性從 Excel 
 在本逐步指南中了解如何使用 Aspose.Cells for .NET 從 Excel 檔案中僅載入可見工作表。
 ### [在 C# 中程式化建立 Excel 檔案 – 教學](./create-excel-file-programmatically-in-c-tutorial/)
 本教學示範如何使用 C# 程式碼動態建立 Excel 檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

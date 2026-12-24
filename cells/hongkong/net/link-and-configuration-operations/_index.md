@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 連結和配置操作
 
 ## 介紹
@@ -31,11 +25,3 @@ Aspose.Cells for .NET 提供了大量功能，可以改變您處理 Excel 檔案
 
 ### [建立 GridJsOptions 實例 – 配置 Grid Options JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 說明如何在 JavaScript 中建立 GridJsOptions 實例並設定 Grid 的各項選項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

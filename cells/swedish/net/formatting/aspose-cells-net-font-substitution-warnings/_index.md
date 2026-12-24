@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar varningar om teckensnittsersättning med Aspose.Cells för .NET
 
 ## Introduktion
@@ -159,12 +152,3 @@ Redo att börja? Försök att implementera den här lösningen i ditt nästa pro
 - **Gratis provperiod:** Utforska funktioner med en [gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** Skaffa en [tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** Få hjälp på [Aspose-forumet](https://forum.aspose.com/c/cells/) för ytterligare hjälp och diskussioner.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

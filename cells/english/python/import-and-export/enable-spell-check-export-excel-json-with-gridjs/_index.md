@@ -30,10 +30,6 @@ title: Enable Spell Check & Export Excel JSON with GridJs
 url: /python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enable Spell Check & Export Excel JSON with GridJs
 
 Ever needed to **enable spell check** in a web‑based spreadsheet UI and wondered how to get the data out as JSON at the same time? You're not alone. Many developers hit the same wall when they try to **export Excel JSON** from a workbook while keeping advanced features like formula validation alive.
@@ -261,17 +257,10 @@ Got more questions or a tricky workbook you’re wrestling with? Drop a comment 
 
 ![Enable spell check in GridJs](/images/enable-spell-check-gridjs.png "Screenshot showing spell check enabled in GridJs UI")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel to JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

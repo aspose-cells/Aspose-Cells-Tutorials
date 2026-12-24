@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 목록 개체에 주석을 설정하는 방법
 
 데이터 관리 분야에서 스프레드시트에 효과적으로 주석을 추가하는 것은 명확성과 협업을 위해 필수적입니다. Java를 사용하여 Excel 통합 문서의 특정 개체에 직접 주석을 추가하는 데 어려움을 겪었다면 이 가이드가 도움이 될 것입니다. 고급 Excel 조작을 위한 종합 솔루션인 Aspose.Cells for Java를 사용하여 Excel 워크시트의 테이블 또는 목록 개체에 주석을 설정하는 방법을 살펴보겠습니다.
@@ -171,11 +164,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면 다음 팁을 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java를 사용하면서 다음 리소스를 탐색해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

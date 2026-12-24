@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan Bersyarat Excel
 
 ## Bevezetés
@@ -25,8 +19,6 @@ Dengan Aspose.Cells untuk .NET, menerapkan pemformatan bersyarat sangatlah mudah
 
 Ingin menjelajahi lebih banyak contoh? Pelajari lebih lanjut [menerapkan pemformatan bersyarat saat runtime di Excel](./applying-conditional-formatting-at-runtime/) panduan untuk menguasai fitur ini.
 
-
-
 ## Tutorial Pemformatan Bersyarat Excel
 ### [Menerapkan Pemformatan Bersyarat saat Runtime di Excel](./applying-conditional-formatting-at-runtime/)
 Pelajari cara menerapkan pemformatan bersyarat saat runtime di Excel dengan Aspose.Cells untuk .NET dalam panduan langkah demi langkah yang komprehensif ini.
@@ -34,11 +26,3 @@ Pelajari cara menerapkan pemformatan bersyarat saat runtime di Excel dengan Aspo
 Pelajari cara membuat workbook Excel menggunakan C# dengan pemformatan bersyarat dalam panduan langkah demi langkah.
 ### [Buat Pemformatan Bersyarat di Excel dengan Aspose.Cells – Panduan Langkah demi Langkah](./create-conditional-formatting-in-excel-with-aspose-cells-ste/)
 Pelajari cara membuat pemformatan bersyarat di Excel dengan Aspose.Cells dalam panduan langkah demi langkah yang lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

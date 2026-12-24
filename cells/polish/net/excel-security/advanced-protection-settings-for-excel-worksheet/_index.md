@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowane ustawienia ochrony dla arkusza kalkulacyjnego programu Excel
 
 ## Wstęp
@@ -166,11 +160,3 @@ Jeśli znasz hasło ustawione dla arkusza kalkulacyjnego, będziesz musiał uży
 
 ### Czy istnieje forum wsparcia dla Aspose.Cells?
 Oczywiście! Możesz znaleźć wsparcie społeczności i zasoby na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

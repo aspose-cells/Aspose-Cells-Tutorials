@@ -35,10 +35,6 @@ title: ตั้งค่าตัวคั่นเซลล์แบบกำ�
 url: /th/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าตัวคั่นเซลล์แบบกำหนดเอง – ส่งออกตาราง Excel เป็น TXT
 
 การตั้งค่าตัวคั่นเซลล์แบบกำหนดเองเป็นสูตรลับที่คุณต้องการเมื่ออยากได้การดึงข้อมูลเป็นข้อความที่เป็นระเบียบจากแผ่น Excel เคยสงสัยไหมว่าจะ **export excel table to txt** อย่างไรโดยไม่ต้องเจอข้อความที่เต็มไปด้วยเครื่องหมายจุลภาคและการขึ้นบรรทัดใหม่? ในบทแนะนำนี้เราจะเดินผ่านกระบวนการทั้งหมดโดยใช้ Aspose.Cells for Java ตั้งแต่การโหลดเวิร์กบุ๊กจนถึง **save worksheet as txt file** ด้วยตัวคั่นที่คุณเลือก
@@ -173,8 +169,3 @@ Banana|5|0.30|1.50
 - [บันทึก Excel เป็นไฟล์ข้อความด้วยตัวคั่นแบบกำหนดเองโดยใช้ Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [บันทึกข้อความ Excel ตัวคั่นแบบกำหนดเอง Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [บันทึกข้อความ Excel ตัวคั่นแบบกำหนดเอง Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Név hozzárendelése cellához Excelben Java használatával – Teljes 
 url: /hu/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Név hozzárendelése cellához Excelben Java használatával – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **nevet adni egy cellához** egy Excel munkalapon anélkül, hogy megnyitnád a felhasználói felületet? Nem vagy egyedül. Sok fejlesztőnek programozott módra van szüksége egyetlen cella megcímkézésére, hogy a képletek és más kódok barátságos azonosítóval hivatkozhassanak rá. Ebben az útmutatóban egy tiszta Java megoldáson keresztül mutatjuk be, hogyan **named range Excel hozzáadása**, **nevesített cella létrehozása**, és végül **workbook mentése XLSX formátumban**.
@@ -218,8 +214,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan konvertáljuk az Excel cellaneveket indexekre Aspose.Cells for Java használatával: Lépésről lépésre útmutató](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Mesteri munkafüzet cella manipuláció Aspose.Cells Java-val: Teljes útmutató az Excel automatizáláshoz](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Excel munkafüzet és cella iteráció Aspose.Cells Java-val: Fejlesztői útmutató](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

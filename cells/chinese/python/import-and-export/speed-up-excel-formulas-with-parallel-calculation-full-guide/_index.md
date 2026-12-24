@@ -52,10 +52,6 @@ title: 使用并行计算加速 Excel 公式 – 完整指南
 url: /zh/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用并行计算加速 Excel 公式 – 完整指南
 
 **加速 Excel 公式** 通过在 Aspose.Cells 中开启并行计算。在本教程中，你将看到 **如何启用并行** 处理，**重新计算所有公式**，以及最终 **提升大型工作簿的 Excel 计算速度**。
@@ -243,8 +239,3 @@ if __name__ == "__main__":
 - [Excel 公式和计算选项](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel 公式和计算选项（德语）](/cells/german/net/excel-formulas-and-calculation-options/)
 - [使用 Aspose.Cells for .NET 在 Excel 中进行直接计算公式：综合指南](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

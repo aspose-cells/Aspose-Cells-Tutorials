@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment mettre à jour la source d'un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -201,11 +194,3 @@ Dans ce guide, vous avez appris à modifier les données sources d'un tableau cr
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ces ressources et à ce guide complet, vous êtes désormais équipé pour gérer efficacement les modifications des données sources des tableaux croisés dynamiques avec Aspose.Cells en Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

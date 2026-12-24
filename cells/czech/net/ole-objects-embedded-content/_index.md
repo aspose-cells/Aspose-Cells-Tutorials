@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Objekty OLE v Excelu a vložený obsah v Aspose.Cells .NET
 
 Práce s objekty OLE (Object Linking and Embedding) a vloženým obsahem je nezbytná pro vytváření bohatých a interaktivních dokumentů aplikace Excel. Aspose.Cells pro .NET poskytuje výkonné funkce pro programovou správu těchto prvků s přesností a flexibilitou. Tyto tutoriály vás provedou vkládáním různých typů souborů, extrakcí objektů OLE, správou vlastních částí XML a manipulací s ovládacími prvky ActiveX v sešitech aplikace Excel.
@@ -19,7 +12,6 @@ Práce s objekty OLE (Object Linking and Embedding) a vloženým obsahem je nezb
 Technologie OLE umožňuje začlenit různé typy obsahu – například zvukové soubory, dokumenty nebo aplikace – přímo do tabulek a zároveň zachovat jejich původní funkčnost. Zvládnutím těchto technik vytvoříte dynamičtější a interaktivnější dokumenty aplikace Excel, vylepšíte prezentaci dat a zefektivníte pracovní postupy s dokumenty. Ať už potřebujete vkládat soubory WAV, extrahovat vložené objekty nebo manipulovat s vlastními částmi XML, Aspose.Cells pro .NET nabízí komplexní řešení pro automatizaci těchto procesů bez nutnosti instalace aplikace Microsoft Excel.
 
 Postupujte podle těchto podrobných návodů a naučte se, jak bezproblémově pracovat s objekty OLE, vloženým obsahem, propojenými soubory a přílohami ve vašich aplikacích .NET.
-
 
 ## Kurzy k objektům OLE a vloženému obsahu
 
@@ -55,13 +47,3 @@ Naučte se, jak snadno odstranit ovládací prvky ActiveX z Excelu pomocí Aspos
 
 ### [Aktualizace ActiveX ComboBoxu v Excelu pomocí Aspose.Cells pro .NET - Podrobný návod](./update-active-x-combobox-aspose-cells-dotnet)
 Naučte se v tomto komplexním průvodci, jak aktualizovat ovládací prvek ActiveX ComboBox v Excelu pomocí Aspose.Cells pro .NET. Ideální pro vývojáře, kteří potřebují řešení pro dynamická data.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

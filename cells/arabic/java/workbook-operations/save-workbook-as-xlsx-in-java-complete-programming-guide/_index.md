@@ -44,10 +44,6 @@ title: حفظ دفتر العمل بصيغة XLSX في جافا – دليل ب�
 url: /ar/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مصنف Excel بصيغة XLSX في Java – دليل برمجي شامل
 
 هل احتجت يوماً إلى **حفظ مصنف بصيغة XLSX** من تطبيق Java لكن لم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يحاولون أول مرة أتمتة تقارير Excel.  
@@ -256,8 +252,3 @@ public class ExcelSmartMarkerDemo {
 - [كيفية حفظ مصنف Excel في Java باستخدام Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [إنشاء وحفظ مصنف Excel Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

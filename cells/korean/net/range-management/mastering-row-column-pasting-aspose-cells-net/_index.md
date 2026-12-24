@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Excel 데이터 관리에 .NET에서 행 및 열 붙여넣기 마스터하기
 
 .NET 애플리케이션에서 효율적인 Excel 데이터 관리에 어려움을 겪고 계신가요? Aspose.Cells for .NET을 사용하여 행과 열을 매끄럽게 붙여넣는 방법을 알아보세요. 이 튜토리얼에서는 다음과 같은 고급 옵션을 다룹니다. `PasteOptions` 최적의 데이터 처리를 위해.
@@ -169,11 +162,3 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 - **구입**: 라이센스를 구매하세요 [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: 다운로드 및 기능 테스트 [무료 체험](https://releases.aspose.com/cells/net/)
 - **임시 면허**: 확장 테스트를 위해 다음을 얻으십시오. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

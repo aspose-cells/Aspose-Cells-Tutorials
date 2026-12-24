@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中尋找和刷新巢狀或子資料透視表
 
 ## 介紹
@@ -94,11 +88,3 @@ Aspose.Cells for .NET 是一個功能強大的 Excel 檔案管理庫，可讓您
 C# 或 .NET 的基本知識有助於有效利用 Aspose.Cells。
 ### 如果我遇到問題，如何獲得協助？
 您可以檢查 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區的幫助或支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

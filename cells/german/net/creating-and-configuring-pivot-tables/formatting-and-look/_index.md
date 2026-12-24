@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatierung und Aussehen von Pivot-Tabellen programmgesteuert in .NET
 
 ## Einführung
@@ -109,11 +103,3 @@ Aspose.Cells bietet verschiedene vordefinierte Stile, auf die über zugegriffen 
 Sie können eine Pivot-Tabelle in Excel erstellen, indem Sie in der Symbolleiste auf die Registerkarte „Einfügen“ klicken und in den Optionen „PivotTable“ auswählen.
 ### Wo erhalte ich Support für Aspose.Cells?
 Hilfe finden Sie im Aspose-Forum [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

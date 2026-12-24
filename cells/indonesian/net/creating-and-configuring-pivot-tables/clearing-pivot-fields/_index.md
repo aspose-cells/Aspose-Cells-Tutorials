@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghapus Bidang Pivot Secara Terprogram di .NET
 
 ## Bevezetés
@@ -156,11 +150,3 @@ Anda dapat bekerja dengan berbagai format Excel seperti XLS, XLSX, CSV, dan masi
 
 ### Apakah ada komunitas yang bisa membantu dengan Aspose.Cells?
 Tentu saja! Dukungan komunitas Aspose dapat ditemukan [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

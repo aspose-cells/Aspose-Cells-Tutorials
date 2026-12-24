@@ -50,10 +50,6 @@ title: Cambiar el tamaño de fuente del cuadro de texto en Excel con C# – Guí
 url: /es/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el tamaño de fuente del cuadro de texto en Excel con C# – Guía completa
 
 ¿Necesitas **cambiar el tamaño de fuente del cuadro de texto** en una hoja de Excel desde C#? Estás en el lugar correcto. Ya sea que estés generando informes, construyendo un panel de control o simplemente ajustando una plantilla, modificar la apariencia de un cuadro de texto puede hacer que tu hoja de cálculo se vea mucho más profesional.
@@ -252,8 +248,3 @@ Si prefieres una pista visual rápida, imagina el siguiente diagrama:
 - [Changing Font Size in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

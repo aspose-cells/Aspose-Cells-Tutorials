@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在資料透視表中分組數據
-
 
 資料透視表是分析和匯總電子表格中的資料的強大工具。它們允許您對資料進行分組和分類以獲得有價值的見解。在本文中，我們將探討如何使用 Aspose.Cells for Java 有效地將資料透視表中的資料分組，並提供原始程式碼範例。
 
@@ -110,11 +103,3 @@ Excel 中的資料透視表用於匯總和分析大型資料集。它們允許�
 ### 3. 我可以使用 Aspose.Cells for Java 自動建立資料透視表嗎？
 
 是的，您可以使用 Aspose.Cells for Java 自動在 Excel 中建立資料透視表，如提供的原始程式碼範例所示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

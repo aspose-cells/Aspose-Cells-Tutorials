@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET voor voorwaardelijke opmaak in Excel onder de knie krijgen
 
 ## Invoering
@@ -180,12 +173,3 @@ Gefeliciteerd! Je hebt geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om k
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells en stroomlijn uw Excel-gegevensverwerkingsprocessen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

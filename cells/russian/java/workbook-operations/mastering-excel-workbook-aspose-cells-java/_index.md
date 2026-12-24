@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и стилизация рабочих книг Excel на Java с помощью Aspose.Cells
 
 ## Введение
@@ -254,12 +247,3 @@ Aspose.Cells для Java открывает целый мир возможнос
 - Основное ключевое слово: «Aspose.Cells Java»
 - Вторичное ключевое слово 1: «Создание книги Excel»
 - Вторичное ключевое слово 2: «стиль ячеек Excel с помощью Java»
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

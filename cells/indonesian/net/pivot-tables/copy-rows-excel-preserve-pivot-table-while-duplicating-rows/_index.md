@@ -23,10 +23,6 @@ title: Menyalin Baris Excel – Pertahankan Tabel Pivot Saat Menggandakan Baris
 url: /id/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # menyalin baris excel – Mempertahankan Pivot Table Saat Menggandakan Baris
 
 Pernah perlu **menyalin baris excel** sambil menjaga pivot table tetap utuh? Pada tutorial ini kami akan membahas solusi lengkap yang dapat dijalankan, menunjukkan **cara menyalin baris**, mempertahankan perilaku **preserve pivot table**, dan bahkan **menggandakan baris dengan pivot** antar lembar menggunakan Aspose.Cells untuk .NET.
@@ -217,8 +213,3 @@ Jika mengalami kendala, tinggalkan komentar di bawah atau hubungi saya di GitHub
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

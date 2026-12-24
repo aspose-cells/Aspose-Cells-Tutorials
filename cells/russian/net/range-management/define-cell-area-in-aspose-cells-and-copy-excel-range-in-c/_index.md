@@ -50,10 +50,6 @@ title: Определить область ячеек в Aspose.Cells и ско�
 url: /ru/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определить область ячеек в Aspose.Cells и скопировать диапазон Excel на C#
 
 Если вам нужно **define cell area** для диапазона, а затем скопировать этот диапазон на том же листе, это руководство покажет, как сделать это с помощью Aspose.Cells для .NET. Независимо от того, перемещаете ли вы отчет, основанный на сводной таблице, или дублируете блок данных, вы изучите полный процесс за несколько шагов.
@@ -216,8 +212,3 @@ class Program
 - [Excel Aspose Cells .NET Копировать диапазон данных](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Копировать диапазон данных](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Копировать диапазон данных](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

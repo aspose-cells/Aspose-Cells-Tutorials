@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ustaw obraz tła w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -163,12 +156,3 @@ W tym samouczku sprawdziliśmy, jak ustawić obraz tła dla arkusza kalkulacyjne
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) 
 
 Poznaj Aspose.Cells Java i już dziś skorzystaj z potężnych możliwości edycji arkuszy kalkulacyjnych!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

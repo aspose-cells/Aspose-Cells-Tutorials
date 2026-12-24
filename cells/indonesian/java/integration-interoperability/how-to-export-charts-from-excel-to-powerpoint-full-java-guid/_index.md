@@ -47,10 +47,6 @@ title: Cara Mengekspor Grafik dari Excel ke PowerPoint – Panduan Java Lengkap
 url: /id/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Grafik dari Excel ke PowerPoint – Panduan Lengkap Java
 
 Pernah bertanya-tanya **bagaimana cara mengekspor grafik** dari sebuah workbook Excel langsung ke slide PowerPoint? Anda tidak sendirian—para pengembang sering perlu mengubah spreadsheet berbasis data menjadi deck siap presentasi tanpa harus menyalin‑tempel secara manual yang merepotkan. Dalam tutorial ini kami akan membahas solusi bersih dan programatis yang memungkinkan Anda **mengonversi spreadsheet ke PowerPoint**, menyimpan hasilnya sebagai PPTX, dan bahkan menyesuaikan penanganan grafik secara langsung.
@@ -259,8 +255,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membuat dan Mengekspor Grafik di Java Menggunakan Aspose.Cells: Panduan Lengkap](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Cara Mengekspor Grafik Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Grafik Vektor Skalabel](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Mengekspor Grafik Excel ke PDF Menggunakan Aspose.Cells untuk Java: Panduan Ukuran Halaman Kustom](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

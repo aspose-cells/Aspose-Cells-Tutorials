@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에 이미지를 통합하는 방법: 단계별 가이드
 
 ## 소개
@@ -204,12 +197,3 @@ A5: JPEG, PNG, BMP와 같은 일반적인 이미지 형식은 Aspose.Cells로 �
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 살펴보면 Aspose.Cells for .NET을 사용하여 더 깊이 이해하고 구현을 개선할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottenere e impostare i colori del tema in Excel
 
 ## Introduzione
@@ -103,11 +97,3 @@ Sì, puoi manipolare i colori del tema dei singoli fogli all'interno della carte
 Sì, se vuoi ripristinare i colori predefiniti del tema, puoi recuperarli e reimpostarli utilizzando gli stessi metodi GetThemeColor e SetThemeColor.
 ### Posso automatizzare questo processo per più cartelle di lavoro?
 Assolutamente! Aspose.Cells consente di applicare modifiche al tema a più cartelle di lavoro in batch, tramite programmazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

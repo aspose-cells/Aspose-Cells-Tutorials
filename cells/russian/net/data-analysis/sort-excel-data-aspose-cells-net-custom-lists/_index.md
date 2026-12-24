@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Название: Мастер сортировки данных Excel с помощью пользовательских списков с использованием Aspose.Cells .NET
 
 ## Введение
@@ -193,11 +186,3 @@ Aspose.Cells для .NET универсален, и сортировка с по
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните внедрять эти решения уже сегодня и оптимизируйте задачи по управлению данными Excel с помощью Aspose.Cells для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,10 +88,6 @@ url: /hu/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram exportálása PNG formátumba és adat sorozatok hozzáadása kombinált diagramhoz
 
 Ebben az oktatóanyagban **adat sorozatokat** adsz hozzá egy Excel munkafüzethez, **összevonod** a vonal- és oszlopdiagram elemeket, és megtanulod, hogyan **exportálj diagramot PNG‑be** az Aspose.Cells for Java segítségével. Lépésről lépésre végigvezetünk – a munkafüzet beállításától, a diagram hozzáadásán a munkalaphoz, a jelmagyarázat testreszabásáig, egészen a **munkafüzet mentéséig XLSX‑ként** és a diagram PNG képének generálásáig. A végére egy kész, használatra kész kombinált diagramod lesz, amelyet beágyazhatsz jelentésekbe vagy műszerfalakba.
@@ -239,11 +235,3 @@ A: Átfogó dokumentáció és további példák érhetők el az Aspose referenc
 - [Hogyan adjunk címkéket az Excel diagramokhoz az Aspose.Cells for Java használatával](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Hogyan hozzunk létre Excel diagramot trendvonallal és exportáljuk képként az Aspose.Cells for Java használatával](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Excel diagramok exportálása PDF‑be az Aspose.Cells for Java használatával: egyedi oldalméretek útmutató](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

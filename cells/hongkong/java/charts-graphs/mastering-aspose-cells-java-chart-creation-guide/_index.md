@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java：建立和格式化圖表的綜合指南
 
 ## 介紹
@@ -243,12 +236,3 @@ public class SavingTheWorkbook {
 
 ## 結論
 現在您已經了解如何設定 Aspose.Cells for Java、建立和操作 Excel 工作簿、將資料輸入儲存格、新增圖表、配置圖表系列、格式化繪圖區域和圖例以及儲存工作簿。這些技能將幫助您在 Java 應用程式中有效地產生動態且資訊豐富的視覺化效果。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

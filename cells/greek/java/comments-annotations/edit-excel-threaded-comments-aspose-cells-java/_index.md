@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Επεξεργασία σχολίων σε νήματα του Excel χρησιμοποιώντας το Aspose.Cells σε Java
 
 Το Excel είναι απαραίτητο για τη συνεργασία και τη διαχείριση δεδομένων, αλλά η επεξεργασία σχολίων με νήματα μέσω προγραμματισμού μπορεί να είναι δύσκολη. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση της βιβλιοθήκης Aspose.Cells για την αποτελεσματική επεξεργασία σχολίων με νήματα σε ένα αρχείο Excel με Java.
@@ -161,12 +154,3 @@ workbook.save(filePath); // Αποθήκευση αλλαγών πίσω στο 
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Cells δωρεάν](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

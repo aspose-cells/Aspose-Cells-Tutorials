@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة صورة إلى الرسم البياني
 
 ## مقدمة
@@ -166,11 +160,3 @@ Console.WriteLine("AddingPictureInChart executed successfully.");
 
 ### أين يمكنني العثور على المزيد من الأمثلة؟
 تحقق من [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) لمزيد من الأمثلة والوظائف التفصيلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

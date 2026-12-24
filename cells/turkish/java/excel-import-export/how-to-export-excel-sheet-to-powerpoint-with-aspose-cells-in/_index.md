@@ -36,10 +36,6 @@ title: Aspose.Cells ile Java'da Excel sayfasını PowerPoint'e nasıl dışa akt
 url: /tr/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel sayfasını PowerPoint'e Aspose.Cells ile Java'da nasıl dışa aktarılır
 
 Excel sayfasını PowerPoint'e **Excel sayfasını PowerPoint'e dışa aktarma** öğrenmek istiyorsanız, bu öğretici size eksiksiz, doğrudan çalıştırılabilir bir çözüm sunar. Düzenlenebilir metin kutularını ve temel biçimlendirmeyi koruyarak **Excel çalışma kitabını PowerPoint sunumuna dönüştürme** tam olarak göreceksiniz.
@@ -196,8 +192,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel'i PowerPoint'e Dışa Aktarma – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Java'da Aspose.Cells Kullanarak Excel'i PDF'e Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG'ye Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

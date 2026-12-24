@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 通知とデータを結合するための Aspose.Cells Java の実装方法
 
 ## 導入
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## 結論
 
 このガイドでは、Aspose.Cells for Java を効果的に使用して、リアルタイム通知を受け取りながら Excel テンプレートにデータをマージする方法を学習しました。この機能は、各ステップを監視しながら動的なコンテンツ更新を行う必要があるシナリオで非常に役立ちます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

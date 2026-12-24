@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحسين جداول بيانات Excel باستخدام الخلايا المدمجة باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -210,12 +203,3 @@ workbook.save(dataDir);
 - **نسخة تجريبية مجانية**:جرب Aspose.Cells مع النسخة التجريبية المجانية المتوفرة على [هذا الرابط](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت لاستكشاف الميزات المتقدمة [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

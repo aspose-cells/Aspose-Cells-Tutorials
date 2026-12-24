@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 HTML 导出中设置单个工作表选项卡名称
 
 ## 介绍
@@ -115,11 +109,3 @@ Aspose.Cells for .NET 是一个功能强大的库，它使开发人员能够在 
 这 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 提供社区支持，您可以在那里提出问题并找到解决方案。
 ### 是否可以在 HTML 导出中管理隐藏的工作表？  
 当然！通过设置 `options.ExportHiddenWorksheet = true;`，隐藏的工作表将包含在导出中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

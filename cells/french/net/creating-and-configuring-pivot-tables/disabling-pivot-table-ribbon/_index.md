@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Désactiver le ruban du tableau croisé dynamique par programmation dans .NET
 
 ## Introduction
@@ -93,11 +87,3 @@ Absolument ! Vous pouvez poser des questions et obtenir des conseils sur Aspose
 Aspose.Cells prend en charge une multitude de formats, notamment XLS, XLSX, ODS et bien d'autres.
 ### Comment puis-je acquérir une licence temporaire pour Aspose.Cells ?
 Vous pouvez obtenir un permis temporaire en visitant le [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

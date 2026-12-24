@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية قفل الخلايا وحماية الأوراق في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -147,11 +140,3 @@ workbook.Save(outputDir + "/output.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 قم بتنفيذ هذه الميزات اليوم وقم بتعزيز أمان مصنفات Excel الخاصة بك باستخدام Aspose.Cells لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

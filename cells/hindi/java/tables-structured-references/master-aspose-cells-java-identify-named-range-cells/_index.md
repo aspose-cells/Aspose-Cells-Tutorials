@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ट्यूटोरियल: नामित श्रेणी में कोशिकाओं की पहचान करने के लिए Aspose.Cells Java में महारत हासिल करना
 
 ## परिचय
@@ -198,11 +191,3 @@ public class IdentifyRangeCells {
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ अपनी यात्रा शुरू करें और अपने जावा अनुप्रयोगों को नई ऊंचाइयों तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

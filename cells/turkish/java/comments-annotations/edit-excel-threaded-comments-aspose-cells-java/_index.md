@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells Kullanarak Excel Konulu Yorumları Düzenleme
 
 Excel, işbirliği ve veri yönetimi için olmazsa olmazdır, ancak iş parçacıklı yorumları programatik olarak düzenlemek zor olabilir. Bu eğitim, Java ile bir Excel dosyasında iş parçacıklı yorumları verimli bir şekilde düzenlemek için Aspose.Cells kitaplığını kullanmanızda size rehberlik eder.
@@ -161,12 +154,3 @@ Bu öğreticiyi yararlı bulduysanız, bu teknikleri projelerinizde uygulamaya �
 - **Ücretsiz Deneme**: [Aspose.Cells'i Ücretsiz Deneyin](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

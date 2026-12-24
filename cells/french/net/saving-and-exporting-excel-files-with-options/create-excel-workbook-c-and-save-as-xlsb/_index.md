@@ -53,10 +53,6 @@ title: Créer un classeur Excel en C# et l’enregistrer au format XLSB
 url: /fr/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# et l’enregistrer au format XLSB
 
 Si vous devez **create Excel workbook C#** pour une routine de reporting, vous souhaitez probablement également que le fichier conserve des métadonnées supplémentaires telles que le propriétaire du rapport. Ce tutoriel vous montre comment **set worksheet custom property** puis **save workbook as XLSB** dans un flux de travail unique et reproductible.
@@ -224,8 +220,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel C# – Ajouter une propriété personnalisée & enregistrer en XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Créer un classeur Excel – Ajouter des propriétés personnalisées et enregistrer en XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Comment créer un classeur Excel C# avec un formatage personnalisé et l’enregistrer en XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

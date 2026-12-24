@@ -23,10 +23,6 @@ title: इनवॉइस जनरेशन को स्वचालित क
 url: /hi/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ऑटोमेट इनवॉइस जेनरेशन – डायनामिक वर्कशीट नेमिंग & रिपीटिंग इन C#
 
 क्या आपने कभी सोचा है कि **ऑटोमेट इनवॉइस जेनरेशन** कैसे किया जाए बिना प्रत्येक ऑर्डर के लिए शीट्स को मैन्युअली कॉपी किए? आप अकेले नहीं हैं। कई डेवलपर्स को तब दिक्कत होती है जब उन्हें प्रत्येक इनवॉइस के लिए अलग वर्कशीट चाहिए होती है और साथ ही शीट का नाम ऑर्डर नंबर को दर्शाए। इस ट्यूटोरियल में हम इस समस्या को SmartMarker के `SmartMarkerProcessor` का उपयोग करके हल करेंगे और आपको **वर्कशीट्स को डायनामिकली नेम करने** का तरीका दिखाएंगे, साथ ही **हर रिकॉर्ड के लिए वर्कशीट को रिपीट** करने को भी कवर करेंगे। अंत तक आपके पास एक रेडी‑टू‑रन C# सैंपल होगा जो एक वर्कबुक बनाता है जहाँ प्रत्येक इनवॉइस अपना खुद का, सुंदर‑नाम वाला टैब रखता है।
@@ -293,8 +289,3 @@ namespace InvoiceAutomation
 डेटा पुल करने, टेम्प्लेट सेट अप करने, `SmartMarkerOptions` कॉन्फ़िगर करने, और एज केस हैंडल करने से लेकर एक पूरी‑रन करने योग्य सॉल्यूशन तक, अब आपके पास सब कुछ है। अगला कदम—लाइन‑आइटम टेबल्स जोड़ें, कंडीशनल फॉर्मेटिंग लागू करें, या वही डेटा PDF में एक्सपोर्ट करके एक पूरी‑ऑटोमेटेड बिलिंग पाइपलाइन बनाएं।
 
 लेवल अप करने के लिए तैयार हैं? “bulk Excel export with Aspose.Cells”, “PDF conversion of worksheets”, या “emailing generated invoices directly from C#” जैसे संबंधित टॉपिक्स एक्सप्लोर करें। संभावनाएँ अनंत हैं—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

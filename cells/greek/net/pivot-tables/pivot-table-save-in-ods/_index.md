@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Συγκεντρωτικού Πίνακα ως ODS στο Aspose.Cells για .NET 
 
 Το Aspose.Cells για .NET παρέχει ισχυρές δυνατότητες για αυτοματοποίηση υπολογιστικών φύλλων, συμπεριλαμβανομένων των Συγκεντρωτικών Πινάκων. Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία ενός Συγκεντρωτικού Πίνακα σε ένα βιβλίο εργασίας, στην προσθήκη δεδομένων, στη διαμόρφωση των ρυθμίσεων του Συγκεντρωτικού Πίνακα και στην αποθήκευσή του ως αρχείο ODS. Με μια απλή υλοποίηση C#, θα μπορείτε να δημιουργείτε δυναμικές αναφορές χωρίς κόπο. Είτε επεξεργάζεστε οικονομικά δεδομένα, αναφορές πωλήσεων είτε οποιεσδήποτε πληροφορίες σε μορφή πίνακα, αυτός ο οδηγός διασφαλίζει την απρόσκοπτη δημιουργία και εξαγωγή Συγκεντρωτικού Πίνακα σε μορφή ODS.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/pivot-table-save-in-ods" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 Για να ξεκινήσετε με το Aspose.Cells για .NET, ακολουθήστε τα εξής βήματα:  
 
@@ -42,11 +31,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

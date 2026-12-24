@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में HTML के लिए छवि प्राथमिकताएँ सेट करना
 
 ## परिचय
@@ -159,11 +153,3 @@ Aspose.Cells निर्यात के लिए PNG, JPEG, और BMP सह
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 
 सहायता के लिए आप यहां जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) जहां समुदाय और सहायता टीमें आपकी सहायता कर सकती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

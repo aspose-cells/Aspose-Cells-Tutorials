@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoja de cálculo de movimiento de Excel
 
 ## Introducción
@@ -136,11 +130,3 @@ Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9
 
 ### ¿Puedo generar informes de Excel con Aspose.Cells?
 ¡Sí! Aspose.Cells ofrece potentes funciones para crear y generar informes complejos de Excel sin problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

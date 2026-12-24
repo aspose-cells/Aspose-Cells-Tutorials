@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra utsnittsegenskaper i Aspose.Cells .NET
 
 ## Introduktion
@@ -167,11 +161,3 @@ Absolut! Du kan kontakta oss på [supportforum](https://forum.aspose.com/c/cells
 
 ### Kan jag använda Aspose.Cells för att skapa diagram också?
 Ja! Aspose.Cells har omfattande funktioner för att skapa och manipulera diagram, utöver utsnitt och datatabeller.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

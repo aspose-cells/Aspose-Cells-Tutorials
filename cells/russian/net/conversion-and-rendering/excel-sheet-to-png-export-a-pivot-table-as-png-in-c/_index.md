@@ -24,10 +24,6 @@ title: Excel лист в PNG – экспорт сводной таблицы в
 url: /ru/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Экспорт сводной таблицы в PNG в C#
 
 Когда‑то вам нужно было превратить **excel sheet to png**, но вы не знали, как захватить только сводную таблицу? Вы не одиноки. Во многих конвейерах отчетности визуализация свода — звезда, а экспорт её в PNG позволяет вставлять её в письма, дашборды или документацию без необходимости включать всю книгу.
@@ -224,8 +220,3 @@ namespace PivotToPngDemo
 Есть свои находки? Оставляйте комментарий или переходите к следующему уроку, где мы разберём **export worksheet to image** для снимков всего листа, включая диаграммы и условное форматирование. Приятного кодинга!  
 
 <img src="pivot.png" alt="пример excel sheet to png экспорта сводной таблицы">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

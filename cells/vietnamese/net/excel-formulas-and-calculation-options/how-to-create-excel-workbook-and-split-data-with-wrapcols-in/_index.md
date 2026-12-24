@@ -55,10 +55,6 @@ title: Cách tạo workbook Excel và chia dữ liệu bằng WRAPCOLS trong C#
 url: /vi/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo workbook Excel và chia dữ liệu bằng WRAPCOLS trong C#
 
 Nếu bạn cần **tạo workbook Excel** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện và cách **chia dữ liệu mảng** thành các cột bằng hàm `WRAPCOLS`. Bạn sẽ có một ví dụ hoàn chỉnh, có thể chạy được, tạo ra tệp `.xlsx` với dữ liệu được phân phối vào ba cột.
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách sử dụng WRAPCOLS trong C# – Tạo Excel Workbook với các hàm Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Tạo Excel Workbook – Chuyển Mảng thành Ma trận với WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Tạo Excel Workbook C# – Hướng dẫn từng bước](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

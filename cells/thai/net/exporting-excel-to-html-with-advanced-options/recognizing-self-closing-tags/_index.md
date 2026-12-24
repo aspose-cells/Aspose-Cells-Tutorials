@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจดจำแท็กปิดตัวเองโดยโปรแกรมใน Excel
 
 ## การแนะนำ
@@ -83,11 +77,3 @@ Console.WriteLine("RecognizeSelfClosingTags executed successfully.\r\n");
 ใช่ Aspose.Cells มีความเข้ากันได้กับ .NET หลายเวอร์ชัน รวมถึง .NET Core
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Cells ได้อย่างไร?  
 คุณสามารถทำได้ [ซื้อใบอนุญาตที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

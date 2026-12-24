@@ -37,10 +37,6 @@ title: Как удалить автофильтр из Excel с помощью A
 url: /ru/java/data-manipulation/how-to-remove-autofilter-from-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить автофильтр из Excel с помощью Aspose.Cells Java
 
 Если вам нужно удалить автофильтр из Excel, это руководство покажет точные шаги, которые можно выполнить с Aspose.Cells для Java. Вы увидите, как очистить автофильтр в рабочей книге, удалить фильтр, прикреплённый к таблице Excel, и сохранить результат без потери данных.
@@ -216,8 +212,3 @@ System.out.println("Filter present? " + hasFilter); // should print false
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [Implement AutoFilter 'Begins With' in Excel using Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

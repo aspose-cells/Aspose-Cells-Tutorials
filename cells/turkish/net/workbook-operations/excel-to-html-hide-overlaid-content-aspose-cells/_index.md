@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel Dosyaları HTML'ye Nasıl Dönüştürülür: Üst Üste Yerleştirilen İçeriğin Gizlenmesi
 
 Günümüzün veri odaklı dünyasında, karmaşık Excel dosyalarını HTML gibi web dostu biçimlere dönüştürmek esastır. Bu eğitim, belirli öğeleri gizleyerek üst üste binen içeriği yönetirken bir Excel dosyasını yüklemek ve HTML olarak kaydetmek için Aspose.Cells for .NET'i kullanmaya odaklanır. `HtmlSaveOptions` Bu işlevselliği elde etmek için dönüştürülen dosyalarınızın hem görsel olarak çekici hem de işlevsel olduğundan emin olmalısınız.
@@ -140,11 +133,3 @@ A: Proje ortamınızda Aspose.Cells lisansını kurmak ve uygulamak için satın
 - **Ücretsiz Deneme:** [Aspose Hücreleri Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

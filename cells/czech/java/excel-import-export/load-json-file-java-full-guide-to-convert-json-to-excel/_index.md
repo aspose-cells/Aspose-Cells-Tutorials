@@ -32,10 +32,6 @@ title: Načtení JSON souboru v Javě – Kompletní průvodce převodem JSON do
 url: /cs/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení JSON souboru v Javě – Kompletní průvodce převodem JSON do Excelu
 
 Už jste někdy potřebovali **load JSON file Java** a kouzelně vidět tato data v tabulce? V mnoha projektech—řídicích panelech, nástrojích pro migraci dat nebo jednoduchých admin skriptech—se vám bude přát jedním kliknutím převést JSON do úhledného souboru Excel.  
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Import JSON dat do Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import JSON dat do Excelu Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import JSON dat do Excelu Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

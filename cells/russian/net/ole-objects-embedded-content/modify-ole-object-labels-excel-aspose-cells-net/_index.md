@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как получить доступ и изменить метку объекта OLE с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -142,12 +135,3 @@ Console.WriteLine("Ole Object Label - After: " + oleObject.Label);
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните внедрять эти методы уже сегодня, чтобы раскрыть весь потенциал автоматизации Excel с помощью Aspose.Cells для .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

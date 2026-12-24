@@ -37,10 +37,6 @@ title: Hur du använder Aspose.Cells för att ta bort rader i en Excel‑tabell 
 url: /sv/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose.Cells för att ta bort rader i en Excel‑tabell samtidigt som rubriken behålls
 
 Om du behöver **aspose cells delete rows** från en tabell men behålla rubrikraden, visar den här guiden en komplett, körbar lösning. Du kommer att se varför ett direkt anrop till `ListObject.DeleteRows` misslyckas när tabellen är skyddad, och hur du kan kringgå den begränsningen utan att äventyra dataintegriteten.
@@ -273,8 +269,3 @@ De följande handledningarna täcker nära besläktade ämnen som bygger på tek
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

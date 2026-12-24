@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة تحذيرات استبدال الخطوط في Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -171,11 +164,3 @@ public class FontSubstitutionHandler {
 - **التوثيق:** استكشف مراجع API التفصيلية في [توثيق خلايا Aspose](https://reference.aspose.com/cells/java/).
 - **تنزيل المكتبة:** قم بالوصول إلى أحدث إصدارات Aspose.Cells من [إصدارات Aspose](https://releases.aspose.com/cells/java/).
 - **الشراء والترخيص:** احصل على ترخيصك أو جرب النسخة التجريبية المجانية عبر [شراء Aspose](https://purchase.aspose.com/buy) أو [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

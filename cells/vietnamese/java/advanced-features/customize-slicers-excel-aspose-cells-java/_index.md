@@ -80,10 +80,6 @@ url: /vi/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ tùy chỉnh slicer trong Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -324,11 +320,3 @@ Khởi đầu hành trình làm chủ việc tùy chỉnh slicer trong Excel v�
 - [Lưu tệp Excel Java & Cập nhật Slicer bằng Aspose.Cells cho Java](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Cách làm mới Workbook Excel trong Java bằng Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [Cách sử dụng Aspose.Cells cho Java – Thêm nút vào Excel](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 變更 Excel 儲存格對齊方式而不遺失格式
 
 ## 介紹
@@ -184,11 +178,3 @@ Aspose.Cells 主要透過各自的函式庫支援.NET、Java 和其他幾種語�
 
 ### 我可以同時套用多種風格嗎？
 是的，您可以建立多個 Style 物件並根據需要按順序或有條件地套用它們。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

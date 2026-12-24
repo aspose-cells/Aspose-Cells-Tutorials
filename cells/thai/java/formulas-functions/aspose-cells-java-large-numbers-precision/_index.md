@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # รักษาความแม่นยำสำหรับตัวเลขขนาดใหญ่โดยใช้ Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -151,11 +144,3 @@ workbook.save(outputPath, SaveFormat.XLSX);
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells วันนี้และมั่นใจกับความแม่นยำเชิงตัวเลขในทุกโครงการของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

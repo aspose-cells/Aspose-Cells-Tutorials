@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Font Styles in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -178,11 +171,3 @@ Ready to elevate your Excel files? Start experimenting with Aspose.Cells today!
 - **Free Trial**: Test out features without limitations. [Start Here](https://releases.aspose.com/cells/net/)
 - **Temporary License**: Extend your trial period with a temporary license. [Apply Now](https://purchase.aspose.com/temporary-license/)
 - **Support**: Join the community for questions and discussions. [Visit Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menggunakan Font Kustom di Kotak Teks Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -183,12 +176,3 @@ Untuk eksplorasi dan pemecahan masalah lebih lanjut:
 - **Támogatási fórum**:Berinteraksi dengan komunitas di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kami harap tutorial ini informatif dan membantu Anda menggunakan Aspose.Cells secara efektif dalam proyek Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

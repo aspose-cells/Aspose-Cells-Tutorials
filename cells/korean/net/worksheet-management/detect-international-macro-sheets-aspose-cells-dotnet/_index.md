@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 국제 매크로 시트를 감지하는 방법
 
 ## 소개
@@ -184,12 +177,3 @@ Aspose.Cells를 사용하는 동안 성능을 최적화하려면:
 - [지원 및 커뮤니티 포럼](https://forum.aspose.com/c/cells/9)
 
 이 종합 가이드를 따라 하면 Aspose.Cells를 사용하여 .NET 애플리케이션에서 국제 매크로 시트 감지를 구현할 수 있는 준비가 완료됩니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

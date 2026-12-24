@@ -22,10 +22,6 @@ title: 'WRAPCOLS का उपयोग कैसे करें: C# में 
 url: /hi/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WRAPCOLS का उपयोग कैसे करें: C# में दो‑कॉलम लेआउट बनाएं
 
 क्या आप कभी सोचते रहे हैं **WRAPCOLS का उपयोग कैसे करें** जब आपको Excel‑स्टाइल वर्कशीट में जल्दी से दो‑कॉलम दृश्य चाहिए? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब वे उत्पन्न सूची को साफ़ कॉलम में बाँटने की कोशिश करते हैं बिना प्रत्येक सेल के लिए लूप लिखे। अच्छी खबर? `WRAPCOLS` फ़ंक्शन के साथ आप एक ही फ़ॉर्मूला `A1` में डाल सकते हैं और Excel (या कोई संगत इंजन) बाकी काम कर देगा।
@@ -213,8 +209,3 @@ namespace WrapColsDemo
 - लेआउट बन जाने के बाद CSV में एक्सपोर्ट करना, ताकि आगे की प्रोसेसिंग हो सके।  
 
 इसे आज़माएँ, कॉलम काउंट को बदलें, और देखें कि आप कितनी जल्दी जटिल स्प्रेडशीट्स का प्रोटोटाइप बना सकते हैं। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

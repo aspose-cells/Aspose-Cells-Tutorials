@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'impression Excel avec Aspose.Cells pour .NET : un guide complet
 
 ## Introduction
@@ -171,11 +164,3 @@ Vous savez désormais imprimer des pages spécifiques de classeurs et feuilles d
 - **Achat**: Acquérir une licence via [Portail d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit**: Testez les fonctionnalités avec un essai gratuit disponible sur leur [page de téléchargement](https://releases.aspose.com/cells/net/).
 - **Permis temporaire**:Postulez-en un via le [page des licences temporaires](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

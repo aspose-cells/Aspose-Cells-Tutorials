@@ -23,10 +23,6 @@ title: تصدير المخطط إلى PowerPoint باستخدام C# – دلي�
 url: /ar/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير المخطط إلى PowerPoint – دليل برمجي كامل
 
 هل تساءلت يومًا كيف **تصدير المخطط إلى PowerPoint** دون فقدان قابلية التحرير؟ في العديد من سيناريوهات التقارير تحتاج إلى مخطط حي داخل مجموعة شرائح، ومع ذلك النسخ واللصق يدويًا أمر مؤلم. الخبر السار هو أنك يمكنك القيام بذلك برمجيًا ببضع أسطر من C#.
@@ -230,8 +226,3 @@ class ExportChartDemo
 - جرّب تصدير **مخططات المحور** أو **المخططات ثلاثية الأبعاد**—تنطبق نفس الخيارات، لكن قد تحتاج إلى تعديل تنسيق المحاور بعد ذلك.
 
 إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو راجع الوثائق الرسمية لـ Aspose.Cells لأحدث تغييرات API. برمجة سعيدة، واستمتع بتحويل تلك المخططات من Excel إلى عروض PowerPoint مصقولة ببضع أسطر من C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

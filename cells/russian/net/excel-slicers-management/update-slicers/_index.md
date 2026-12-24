@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление срезов в Aspose.Cells .NET
 
 ## Введение
@@ -111,11 +105,3 @@ Console.WriteLine("UpdatingSlicer executed successfully.");
 Да, вы можете найти поддержку и связаться с сообществом через [Форум Aspose](https://forum.aspose.com/c/cells/9).
 ### В каких форматах я могу сохранить свою рабочую книгу?
 Aspose.Cells поддерживает различные форматы, включая XLS, XLSX, CSV и другие!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

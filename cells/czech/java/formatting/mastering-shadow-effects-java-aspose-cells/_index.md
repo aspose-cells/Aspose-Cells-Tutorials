@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aplikovat efekty stínů v Javě pomocí Aspose.Cells
 
 Vylepšete své grafy a tvary v Excelu aplikací profesionálních stínových efektů pomocí Aspose.Cells pro Javu. Tato komplexní příručka vás provede kroky potřebnými k přeměně dat na poutavé vizuální příběhy.
@@ -163,12 +156,3 @@ Nyní víte, jak aplikovat stínové efekty pomocí Aspose.Cells pro Javu, což 
 - **Fórum podpory**Zapojte se do komunity na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato příručka vám umožní kreativně a efektivně vylepšit vaše dokumenty v Excelu pomocí Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

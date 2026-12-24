@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compilazione automatica dei dati tra i fogli in Aspose.Cells
 
 ## Introduzione
@@ -125,11 +119,3 @@ Sì, Aspose.Cells offre funzionalità come il caricamento differito e il chunkin
 Assolutamente! Aspose.Cells può funzionare con una varietà di fonti dati, inclusi i database. Puoi usare `DataTableReader` o il `DataReader` classe per connettersi al database e utilizzare i dati per il popolamento automatico.
 ### Esiste un modo per automatizzare l'intero processo di inserimento automatico dei dati nei fogli?
 Sì, puoi creare un componente o un metodo riutilizzabile che incapsula i passaggi trattati in questo tutorial. In questo modo, puoi integrare facilmente la logica di autopopolamento nella tua applicazione o script, rendendolo un processo fluido e automatizzato.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

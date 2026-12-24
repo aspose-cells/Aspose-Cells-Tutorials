@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用した Excel の図形操作の習得
 
 ## 導入
@@ -177,11 +170,3 @@ Excel ドキュメントのビジュアルをコントロールする準備は�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従えば、Aspose.Cells for .NET を使った Excel ドキュメントの操作をマスターできるでしょう。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

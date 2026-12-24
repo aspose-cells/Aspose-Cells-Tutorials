@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo sổ làm việc Excel động với Aspose.Cells .NET: Phạm vi được đặt tên và công thức phức tạp
 
 ## Giới thiệu
@@ -170,11 +163,3 @@ Các bước tiếp theo bao gồm khám phá thêm các tính năng của Aspos
 - **Diễn đàn hỗ trợ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và triển khai Aspose.Cells cho .NET trong các dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

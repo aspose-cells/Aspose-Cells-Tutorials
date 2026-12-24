@@ -49,10 +49,6 @@ title: كيفية تطبيق تنسيق رقم مخصص في Excel باستخد�
 url: /ar/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق تنسيق رقم مخصص في Excel باستخدام C#
 
 إذا كنت بحاجة إلى **custom number format excel** يُظهر عددًا محددًا من الأرقام ذات الدلالة، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك في C#. سترى كيفية تعيين الأرقام ذات الدلالة، وإنشاء مصنف Excel، وحفظ المصنف كملف XLSX—كل ذلك بضع أسطر من الشيفرة.
@@ -204,8 +200,3 @@ ws.Cells["E1"].SetStyle(negStyle);
 - [تنسيق رقم مخصص في Excel باستخدام C# – دليل كامل](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [إنشاء مصنف Excel C# – تحديد حد للأرقام ذات الدلالة في Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [كيفية تطبيق تنسيق رقم Excel باستخدام Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

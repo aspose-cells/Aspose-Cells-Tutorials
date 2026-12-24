@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงแผนภูมิเป็น PDF ใน .NET
 
 ## การแนะนำ
@@ -104,11 +98,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 ใช่ นอกจาก XLS/XLSX แล้ว Aspose.Cells ยังรองรับรูปแบบต่างๆ เช่น CSV, PDF, HTML และอื่นๆ อีกมากมาย
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Cells ได้หรือไม่?
 แน่นอน! คุณทำได้ [ซื้อใบอนุญาต](https://purchase.aspose.com/buy) บนเว็บไซต์ Aspose เพื่อดูสิทธิประโยชน์ของเวอร์ชันเต็ม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

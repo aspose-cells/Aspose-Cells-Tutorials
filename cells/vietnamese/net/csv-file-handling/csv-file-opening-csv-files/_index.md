@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở tệp CSV
 
 ## Giới thiệu
@@ -76,11 +70,3 @@ Không cần cài đặt thêm phần mềm nào, nhưng có môi trường phá
 Bạn có thể duyệt qua chúng [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được hỗ trợ hoặc kết nối với những người dùng khác. Đây là một cộng đồng tuyệt vời để trở thành một phần!
 ### Tôi có thể mua Aspose.Cells ở đâu nếu tôi quyết định sử dụng nó?
 Để mua Aspose.Cells, chỉ cần truy cập [liên kết này](https://purchase.aspose.com/buy) để có nhiều lựa chọn cấp phép khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tạo Sổ làm việc Excel từ JSON – Hướng dẫn đầy đủ As
 url: /vi/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel từ JSON – Hướng Dẫn Đầy Đủ Aspose.Cells
 
 Bạn đã bao giờ cần **tạo workbook Excel** từ một đoạn JSON nhưng không biết bắt đầu từ đâu? Bạn không đơn độc. Nhiều nhà phát triển gặp khó khăn khi có một payload JSON và cần một bảng tính gọn gàng để báo cáo hoặc trao đổi dữ liệu.  
@@ -251,8 +247,3 @@ Sẵn sàng cho bước tiếp theo? Hãy thử đưa vào một mảng JSON l�
 Nếu có câu hỏi hoặc gặp khó khăn, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và tận hưởng việc biến JSON thành các bảng tính đẹp mắt! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

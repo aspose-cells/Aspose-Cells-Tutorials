@@ -53,10 +53,6 @@ title: Cara membuat workbook Excel C# dengan format angka khusus
 url: /id/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat Excel workbook C# dengan format angka khusus
 
 Jika Anda perlu **create excel workbook c#** yang menampilkan angka persis seperti yang Anda inginkan, panduan ini menunjukkan cara melakukannya dalam beberapa langkah jelas. Anda akan belajar menerapkan custom number format, mengatur cell decimal places, dan akhirnya **save workbook as xlsx** untuk konsumsi lebih lanjut.
@@ -280,8 +276,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Excel Workbook C# – Terapkan Format Mata Uang dan Impor DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Buat Excel Workbook C# – Panduan Langkah‑per‑Langkah dengan Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Buat Excel Workbook C# – Tambahkan Komentar & Simpan sebagai XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

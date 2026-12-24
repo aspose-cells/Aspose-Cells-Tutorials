@@ -59,10 +59,6 @@ title: แปลงวันที่ด้วย Locale ใน Java – คู�
 url: /th/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงวันที่ด้วย Locale ใน Java – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **parse date with locale** ใน Java แต่ไม่แน่ใจว่าจะใช้คลาสใดหรือไม่? คุณไม่ได้อยู่คนเดียว—การจัดการกับปฏิทินที่ไม่ใช่ Gregorian หรือรูปแบบตามภูมิภาคอาจรู้สึกเหมือนการถอดรหัสภาษาลับ ในบทเรียนนี้เราจะอธิบายตัวอย่างจริง: แปลงสตริงยุคญี่ปุ่นเช่น `R5/04/01` ให้เป็นอ็อบเจ็กต์ `Date` Gregorian มาตรฐาน `2023‑04‑01` เมื่อจบคุณจะได้รูปแบบที่นำกลับมาใช้ใหม่ได้สำหรับรูปแบบวันที่ตาม locale ใดก็ได้
@@ -240,8 +236,3 @@ DateTimeFormatter thaiFormatter = new DateTimeFormatterBuilder()
 - [เชี่ยวชาญการนำเสนอข้อมูลใน Excel: การจัดรูปแบบตัวเลขและวันที่แบบกำหนดเองด้วย Aspose.Cells สำหรับ Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [แปลง Excel เป็น PDF อย่างมีประสิทธิภาพด้วยรูปแบบวันที่กำหนดเองโดยใช้ Aspose.Cells สำหรับ Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [เชี่ยวชาญระบบวันที่ 1904 ใน Excel ด้วย Aspose.Cells Java เพื่อการดำเนินการเซลล์ที่มีประสิทธิภาพ](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

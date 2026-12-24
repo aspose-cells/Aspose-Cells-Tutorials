@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 원본 워크시트에서 대상 워크시트로 페이지 설정 설정을 복사하는 방법
 
 ## 소개
@@ -201,12 +194,3 @@ Console.WriteLine($"After Paper Size: {TestSheet2.PageSetup.PaperSize}");
 - **라이센스 구매:** [지금 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험:** [시작하기](https://releases.aspose.com/cells/net/)
 - **임시 면허:** [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

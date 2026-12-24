@@ -58,10 +58,6 @@ title: Supprimer des lignes d'un tableau Word – Guide complet C#
 url: /fr/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer des lignes d'un tableau Word – Guide complet C#
 
 Vous avez déjà eu besoin de **delete rows word table** mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils nettoient des rapports générés ou réduisent des tableaux alimentés par des données. Bonne nouvelle ? En quelques lignes de C# et Aspose.Words, vous pouvez facilement supprimer les lignes indésirables, qu'il s'agisse d'une seule ligne ou d'un lot. Dans ce guide, nous allons parcourir *how to delete rows* et même couvrir le cas plus difficile de **delete multiple rows word** en une seule fois.
@@ -235,8 +231,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment supprimer des lignes dans Excel avec Aspose.Cells pour Java | Guide & Tutoriel](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Comment supprimer les lignes vides dans Excel avec Aspose.Cells .NET pour le nettoyage de données](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET&#58; Guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

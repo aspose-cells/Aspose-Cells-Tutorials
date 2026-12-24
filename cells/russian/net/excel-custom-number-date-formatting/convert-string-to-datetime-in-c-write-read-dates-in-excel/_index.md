@@ -23,10 +23,6 @@ title: Преобразование строки в DateTime в C# — запи
 url: /ru/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование строки в DateTime – запись и чтение дат в Excel с C#
 
 Когда‑нибудь нужно было **преобразовать строку в DateTime** при работе с файлами Excel в C#? Возможно, вы получили дату в формате `"R3/04/01"` из внешней системы и не знаете, как превратить её в корректный объект `DateTime`. Хорошая новость в том, что решение довольно простое — всего несколько строк кода и небольшая хитрость «принудительного вычисления формул».
@@ -182,8 +178,3 @@ class ExcelDateDemo
 Не бойтесь экспериментировать: меняйте входную строку, пробуйте разные локали или расширяйте логику на целый столбец. Овладев этими базовыми приёмами, работа с датами в Excel станет простой задачей.
 
 **Следующие шаги** – изучите связанные темы, такие как **форматирование ячеек как даты**, **использование пользовательских числовых форматов** или **экспорт рабочей книги в поток для веб‑API**. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

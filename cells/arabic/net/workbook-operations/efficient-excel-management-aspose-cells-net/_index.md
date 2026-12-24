@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة Excel فعّالة باستخدام Aspose.Cells .NET
 ## مقدمة
 قد تكون إدارة مصنفات Excel برمجيًا مهمةً صعبة، خاصةً عند التعامل مع متطلبات معالجة البيانات وأتمتتها المعقدة. مع Aspose.Cells لـ .NET، يمكنك تبسيط عملية إنشاء ملفات Excel وتعديلها وإدارتها في تطبيقاتك بسلاسة. سواءً كنت تُطوّر نماذج مالية أو تُؤتمت إنشاء التقارير، تُوفر هذه المكتبة وظائف فعّالة لتعزيز الإنتاجية.
@@ -123,11 +116,3 @@ workbook.Save("outputDir/CutAndPasteCells.xlsx");
 - **نسخة تجريبية مجانية:** [جرب النسخة المجانية](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

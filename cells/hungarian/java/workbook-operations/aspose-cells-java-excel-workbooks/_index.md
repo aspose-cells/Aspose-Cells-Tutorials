@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Excel munkafüzetek automatizálása
 
 ## Bevezetés
@@ -214,11 +207,3 @@ Most már elsajátítottad az Excel-munkafüzetek létrehozását és kezelésé
 
 3. **Az XLSX-en kívül más Excel fájlformátumok is támogatottak?**
    - Abszolút! Az Aspose.Cells számos formátumot támogat, beleértve az XLS-t és a CSV-t is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

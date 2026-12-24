@@ -22,10 +22,6 @@ title: Markdown を読み込んで Excel に変換する方法 – ステップ�
 url: /ja/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown をロードして Excel に変換する方法 – ステップバイステップガイド
 
 Ever wondered **Markdown をロードする方法** and instantly get an Excel file out of it? You're not the only one. Many developers hit a wall when they need to turn documentation, reports, or even simple notes written in Markdown into a spreadsheet that business users can manipulate.  
@@ -222,8 +218,3 @@ foreach (Cell cell in wb.Worksheets[0].Cells)
 自由に実験し、結果を共有したり、コメントで質問したりしてください。コーディングを楽しみ、Markdown を強力なスプレッドシートに変換する喜びを味わってください！
 
 ![Markdown ファイルが MarkdownLoadOptions を通って Workbook に流れ、最終的に Excel ファイルになる様子を示す図 – Markdown をロードして Excel に変換する方法を示す]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

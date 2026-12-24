@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخراج صفحة فارغة إذا لم يكن هناك شيء للطباعة في Aspose.Cells
 
 ## مقدمة
@@ -87,11 +81,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية للتعامل مع ملف
 نعم، يمكنك الحصول على ترخيص مؤقت لـ Aspose.Cells [هنا](https://purchase.aspose.com/temporary-license/).
 ### ماذا يجب أن أفعل إذا واجهت مشاكل؟  
 التحقق من [منتدى الدعم](https://forum.aspose.com/c/cells/9) للحصول على مساعدة المجتمع أو الاتصال بدعم Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

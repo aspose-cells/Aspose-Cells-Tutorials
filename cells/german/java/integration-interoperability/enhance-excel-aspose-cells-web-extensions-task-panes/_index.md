@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verbessern Sie Ihre Excel-Arbeitsmappen mit Aspose.Cells Java: Hinzufügen einer Weberweiterung und eines Aufgabenbereichs
 
 ## Einführung
@@ -206,12 +199,3 @@ Ja, Sie können den Andockstatus einstellen mit `setDockState("left", "right", "
 - **Kostenlose Testversion und temporäre Lizenz**: Evaluieren und testen Sie mit Lizenzen verfügbar auf [Aspose Downloads](https://releases.aspose.com/cells/java/) Und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 
 Mit diesem Handbuch können Sie leistungsstarke Weberweiterungen und Aufgabenbereiche in Ihre Excel-Arbeitsmappen integrieren und so die Funktionalität und Arbeitsablaufeffizienz mit Aspose.Cells für Java verbessern.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: كيفية نسخ النطاق في جافا – نسخ جدول محور
 url: /ar/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ نطاق في Java – نسخ جدول محوري باستخدام Aspose.Cells
 
 هل تساءلت يومًا **عن كيفية نسخ نطاق** من مصنف Excel إلى آخر دون فقدان سلامة الجدول المحوري؟ لست وحدك. في العديد من خطوط تقارير البيانات تحتاج إلى *تكرار نطاق Excel* مع الحفاظ على منطق الجدول المحوري يوميًا. لحسن الحظ، تجعل Aspose.Cells for Java هذا الأمر سهلًا، وفي هذا الدرس سنستعرض مثالًا كاملاً قابلًا للتنفيذ يوضح لك أيضًا **كيفية تحميل مصنف Excel**، نسخ جدول محوري، وحفظ النتيجة.
@@ -250,7 +246,6 @@ public class CopyPivotDemo {
 
 ![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -258,8 +253,3 @@ public class CopyPivotDemo {
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

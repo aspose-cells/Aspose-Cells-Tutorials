@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить список на рабочий лист в Excel
 
 ## Введение
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Да, просто измените `LinkedCell` свойство в любую другую ячейку, в которой вы хотите отобразить выбранное значение.
 ### Как добавить больше элементов в список?  
 Просто обновите диапазон ввода, вставив больше значений в указанные ячейки, и список автоматически обновится.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

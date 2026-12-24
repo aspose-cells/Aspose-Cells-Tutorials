@@ -24,10 +24,6 @@ title: Appliquer une police en gras à une zone de texte – Guide C# étape par
 url: /fr/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer une police en gras à une zone de texte – Tutoriel complet C#
 
 Vous avez déjà eu besoin d'**appliquer une police en gras** à une zone de texte mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. Dans de nombreux frameworks UI, l'API semble un peu dispersée, et le terme « gras » peut être caché derrière des propriétés comme `Bold`, `Weight` ou même une énumération `FontStyle` séparée.  
@@ -233,8 +229,3 @@ Prêt pour le prochain défi ? Essayez de combiner cette technique avec :
 Expérimentez, itérez, et laissez votre UI parler plus fort avec du texte en gras là où cela compte. Bon codage !  
 
 ![Capture d’écran d’une fenêtre affichant une zone de texte « Note » en gras – exemple d’application de police en gras](https://example.com/images/bold-font-textbox.png "exemple d’application de police en gras")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

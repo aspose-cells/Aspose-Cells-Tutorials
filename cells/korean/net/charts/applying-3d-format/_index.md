@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 3D 차트 만들기 및 서식 지정 
 
 Aspose.Cells for .NET은 개발자가 Excel 파일을 프로그래밍 방식으로 생성, 조작 및 서식 지정할 수 있는 강력한 라이브러리입니다. 이 예제에서는 새 Excel 통합 문서를 만들고, 워크시트에 데이터를 삽입하고, 차트를 추가하고, 차트 시리즈에 3D 서식을 적용하는 방법을 보여줍니다. 이 가이드를 따라 하면 C#을 사용하여 범주 데이터를 설정하고, 차트 속성을 구성하고, 3D 효과를 사용하여 시각화를 향상시키는 방법을 배우게 됩니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 .NET에서 Aspose.Cells를 사용하려면 다음 단계를 따르세요.  
 
@@ -47,11 +36,3 @@ Aspose.Cells for .NET은 개발자가 Excel 파일을 프로그래밍 방식으�
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 차트를 이미지로 변환하는 방법
 
 ## 소개
@@ -155,11 +148,3 @@ chart.ToImage("outputConvertingColumnChartToImage.jpeg", System.Drawing.Imaging.
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼을 따라 하면 이제 Aspose.Cells for .NET을 사용하여 Excel 차트를 이미지로 원활하게 변환할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

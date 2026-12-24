@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera diagram till PDF i .NET
 
 ## Introduktion
@@ -104,11 +98,3 @@ Om du stöter på några problem kan du besöka [Aspose supportforum](https://fo
 Ja, förutom XLS/XLSX stöder Aspose.Cells en mängd olika format, inklusive CSV, PDF, HTML och mer.
 ### Kan jag köpa en licens för Aspose.Cells?
 Absolut! Det kan du [köpa en licens](https://purchase.aspose.com/buy) på Asposes webbplats för fördelarna med den fullständiga versionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

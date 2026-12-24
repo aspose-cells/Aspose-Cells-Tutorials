@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 透過索引存取 Excel 儲存格
 
 歡迎閱讀本綜合指南，了解如何使用 Aspose.Cells for .NET 透過行和列索引存取 Excel 儲存格。如果您希望以程式方式操作或從 Excel 文件中提取數據，本教學課程將為您提供必要的工具和技術。
@@ -131,11 +124,3 @@ Console.WriteLine("Cell Name: " + cell.Name + " Value: " + cell.StringValue);
 - **支援論壇：** 如有任何疑問，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
 
 立即踏上 Aspose.Cells for .NET 之旅，徹底改變您在應用程式中處理 Excel 檔案的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

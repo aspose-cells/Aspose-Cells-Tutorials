@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して HTML から余分なスペースを削除する
 
 ## Aspose.Cells for .NET を使用して HTML データを Excel にインポートし、クレンジングする方法
@@ -173,12 +166,3 @@ A: もちろんです! Aspose.Cells は、CSV、PDF など、さまざまな形�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのリソースを活用することで、Aspose.Cells for .NET を使ったデータのインポートと操作をマスターできます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

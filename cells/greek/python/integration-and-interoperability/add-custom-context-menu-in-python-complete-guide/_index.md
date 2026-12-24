@@ -34,10 +34,6 @@ title: Προσθήκη Προσαρμοσμένου Μενού Περιβάλλ
 url: /el/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Προσαρμοσμένου Μενού Περιβάλλοντος σε Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **προσθέσετε προσαρμοσμένα στοιχεία μενού περιβάλλοντος** σε ένα πλέγμα υπολογιστικού φύλλου που εξυπηρετείτε από Python; Ίσως χρειάζεστε ένα γρήγορο κουμπί “Σήμανση ως Ελεγμένο” που εμφανίζεται όταν ο χρήστης κάνει δεξί‑κλικ σε ένα κελί, γράφει μια τιμή στο κελί του Excel και στη συνέχεια αποθηκεύει το ενημερωμένο βιβλίο εργασίας—όλα χωρίς να εγκαταλείψετε το web UI.  
@@ -274,8 +270,3 @@ if __name__ == "__main__":
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

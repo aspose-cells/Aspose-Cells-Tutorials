@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Düğme Ekleme
 
 ## giriiş
@@ -123,11 +117,3 @@ Kullanın `PlacementType.Move` Düğmenin hücrelerle birlikte yeniden boyutland
 Kesinlikle! İhtiyacınız olan kadar düğmeyi, çağrı yaparak ekleyebilirsiniz. `AddButton` yöntemi birden fazla kez deneyin.
 ### Düğmenin görünümünü daha fazla özelleştirebilir miyim?
 Evet, arka plan rengi, kenarlık stili ve daha fazlası dahil olmak üzere birçok özelliği değiştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

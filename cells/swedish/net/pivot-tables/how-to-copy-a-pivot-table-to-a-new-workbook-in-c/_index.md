@@ -74,10 +74,6 @@ title: Hur man kopierar en pivottabell till en ny arbetsbok i C#
 url: /sv/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kopierar en pivottabell till en ny arbetsbok i C#
 
 Om du behöver **how to copy pivot table** från en Excel‑fil till en ny arbetsbok, visar den här guiden de exakta stegen. Du får lära dig hur du **load excel workbook c#**, definierar källområdet och **copy range to new workbook** samtidigt som pivottabellen förblir intakt.
@@ -278,17 +274,10 @@ Du vet nu **how to copy pivot table** från en Excel‑fil till en annan med C#.
 
 Känn dig fri att experimentera med olika områden, lägga till anpassad formatering eller bädda in logiken i en större databehandlings‑tjänst. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Добавить цвет фона в Excel — чередующиес�
 url: /ru/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить цвет фона в Excel – чередующиеся стили строк в C#
 
 Когда‑нибудь вам нужно было **add background color excel** строки, но вы не знали, как сделать это без тысячи строк сложного кода? Вы не одиноки — большинство разработчиков сталкиваются с этим, когда впервые пытаются сделать свои таблицы более чем просто сырым набором данных.  
@@ -287,8 +283,3 @@ class Program
 ```
 
 Запустите программу, откройте `Report.xlsx`, и вы увидите чередующийся фон точно как описано.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

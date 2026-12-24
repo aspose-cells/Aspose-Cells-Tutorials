@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Excel과 같은 차트 축의 자동 단위 처리
 
 ## 소개
@@ -160,11 +154,3 @@ Aspose.Cells는 Excel 파일을 만들고, 조작하고, 변환하기 위한 강
 
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 Aspose 커뮤니티에서 도움을 요청할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

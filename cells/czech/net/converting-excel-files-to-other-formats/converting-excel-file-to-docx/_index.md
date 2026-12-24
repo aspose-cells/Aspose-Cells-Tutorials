@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programový převod souboru Excel do DOCX v .NET
 
 ## Zavedení
@@ -125,11 +119,3 @@ Ano, výstup můžete uložit do streamu místo ukládání jako souboru. To je 
 
 ### Ovlivňuje rozvržení souboru Excel převod DOCX?
 Rozvržení souboru Excel je během převodu zachováno v maximální možné míře. Složité formátování však může po převodu vyžadovat ruční úpravy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

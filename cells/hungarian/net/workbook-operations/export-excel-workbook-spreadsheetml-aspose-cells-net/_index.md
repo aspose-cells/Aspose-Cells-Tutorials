@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek exportálása SpreadsheetML-be Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -143,11 +136,3 @@ Gyakori problémák lehetnek a helytelen fájlelérési utak és az engedélyez�
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ha bármilyen problémába ütközöl, vagy további kérdéseid vannak, nyugodtan keress minket a támogatói fórumon. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Excel'ten tarihi çıkar ve yyyy‑mm‑dd formatında çıktı al – Ta
 url: /tr/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den Tarih Çıkarma – yyyy‑mm‑dd Formatında ISO Tarih Nasıl Çıktılanır
 
 Excel'den **tarih çıkarmak** gerektiğinde, Japon dönem tarihlerini nasıl ele alacağınızdan veya temiz bir `yyyy‑mm‑dd` dizesi elde etmekten emin olmadığınız oldu mu? Yalnız değilsiniz. Birçok veri taşıma projesinde kaynak çalışma kitabı tarihleri Japon İmparator takvimini kullanarak saklar ve sonraki sistem ISO‑uyumlu bir tarih, örneğin `2024-04-01` bekler.  
@@ -224,8 +220,3 @@ Aşağıda, Excel hücresinden ISO dizesine veri akışını gösteren hızlı b
 **Excel'den tarih çıkarmak**, Japon dönem değerlerini işlemek ve **tarihi yyyy‑mm‑dd** olarak **display date iso format**’ına dönüştürmek için ihtiyaç duyduğunuz her şeyi ele aldık. Çözüm bağımsız, Aspose.Cells'i destekleyen herhangi bir .NET sürümüyle çalışır ve tek bir satır değişikliğiyle diğer takvimlere de genişletilebilir.
 
 Farklı bir takvim mi aklınızda? Ya da birden fazla sütundan tarih mi çekiyorsunuz? `ExtractIsoDate` yardımcı metodunu istediğiniz gibi uyarlayın ya da aşağıya yorum bırakın. Kodlamanız keyifli olsun ve tarihleriniz her zaman mükemmel ISO senkronizasyonunda kalsın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

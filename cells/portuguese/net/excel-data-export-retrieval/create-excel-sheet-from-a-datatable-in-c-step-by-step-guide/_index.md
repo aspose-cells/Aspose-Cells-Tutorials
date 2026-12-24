@@ -37,10 +37,6 @@ title: Criar planilha Excel a partir de um DataTable em C# – guia passo a pass
 url: /pt/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar planilha excel a partir de um DataTable em C# – guia passo a passo
 
 Se você precisa **criar planilha excel** a partir de um `DataTable` em C#, este guia mostra exatamente como fazer isso. Você verá como **exportar datatable para excel**, adicionar linhas, lidar com nomes de planilhas duplicados e, finalmente, **salvar a pasta de trabalho como xlsx**.
@@ -244,8 +240,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Como criar e salvar uma pasta de trabalho Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Como criar e salvar uma pasta de trabalho Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

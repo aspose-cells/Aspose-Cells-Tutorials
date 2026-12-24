@@ -22,10 +22,6 @@ title: Cách viết mẫu với các dấu thông minh – Hướng dẫn từng
 url: /vi/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách viết mẫu với Smart Markers – Hướng dẫn đầy đủ  
 
 Bạn đã bao giờ tự hỏi **cách viết mẫu** mà tự động mở rộng dựa trên dữ liệu của mình chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần một báo cáo Excel động nhưng không biết tính năng API nào cần sử dụng. Tin tốt? Với Aspose.Cells Smart Markers, bạn có thể tạo một mẫu trong một ô duy nhất, ràng buộc dữ liệu phân cấp, và để thư viện tự lặp lại các hàng cho bạn. Trong hướng dẫn này, chúng tôi cũng sẽ đề cập đến **cách lặp lại các hàng**, **cách ràng buộc dữ liệu**, và thậm chí **cách tạo báo cáo** mà không cần tự viết vòng lặp qua các worksheet.
@@ -288,8 +284,3 @@ Chúng tôi đã trả lời **cách viết mẫu** bằng cách sử dụng Asp
 Hãy thoải mái thử nghiệm—đổi nguồn dữ liệu, thêm các cấp lồng nhau, hoặc kết hợp với công thức. Tính linh hoạt của Smart Markers có nghĩa là bạn dành ít thời gian viết vòng lặp hơn và nhiều thời gian hơn để mang lại giá trị.
 
 *Chúc lập trình vui vẻ! Nếu bạn gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc nhắn tin cho tôi trên Stack Overflow với thẻ `aspose-cells`. Hãy tiếp tục trao đổi nhé.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

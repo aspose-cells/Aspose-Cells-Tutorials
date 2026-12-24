@@ -22,10 +22,6 @@ title: 새 워크북 만들기 – 전체 정밀도로 Excel을 TXT로 내보내
 url: /ko/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 워크북 만들기 – 전체 정밀도로 Excel을 TXT로 내보내기
 
 C#에서 **새 워크북 만들기**만으로 데이터를 일반 텍스트 파일에 덤프해야 했던 적 있나요? 레거시 시스템에서 보고서를 추출하고, 다운스트림 도구가 `.txt` 피드만 받는 경우가 있을 수 있습니다. 좋은 소식은? 숫자 정밀도를 희생할 필요도 없고, CSV 문자열을 직접 만들 필요도 없습니다.
@@ -201,8 +197,3 @@ txtSaveOptions.EnableCache = true; // writes data in chunks to reduce memory foo
 이 튜토리얼을 따라했다면 **새 워크북 만들기**, 데이터를 채우기, 그리고 **워크시트를 txt로 저장**하면서 모든 소수점을 보존하는 방법을 정확히 알게 되었습니다. 작은 코드 조각이지만 레거시 파이프라인이 일반 텍스트 입력을 요구할 때 흔히 겪는 골칫거리를 해결합니다.
 
 코드를 실행해 보고 옵션을 조정해 보세요. 데이터가 원하는 대로 흐를 것입니다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

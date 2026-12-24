@@ -37,10 +37,6 @@ title: Cara menggunakan Aspose.Cells untuk menghapus baris dalam tabel Excel sam
 url: /id/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan Aspose.Cells untuk menghapus baris dalam tabel Excel sambil mempertahankan header
 
 Jika Anda perlu **aspose cells delete rows** dari sebuah tabel tetapi tetap mempertahankan baris header, panduan ini menunjukkan solusi lengkap yang dapat dijalankan. Anda akan melihat mengapa pemanggilan langsung ke `ListObject.DeleteRows` gagal ketika tabel dilindungi, dan bagaimana mengatasi keterbatasan tersebut tanpa mengorbankan integritas data.
@@ -273,8 +269,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun pada teknik ya
 - [Aspose Cells Delete Rows – Lindungi Baris Header di Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Cara Menyisipkan dan Menghapus Baris di Excel dengan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Cara Menghapus Baris Kosong di Excel Menggunakan Aspose.Cells .NET untuk Pembersihan Data](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

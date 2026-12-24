@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo aplicar estilo a celdas de Excel y agregar hipervínculos con Aspose.Cells para Java
 
 ## Introducción
@@ -192,11 +185,3 @@ R: Sí, Aspose.Cells admite una amplia gama de funciones de Excel, lo que le per
 - **Foro de soporte**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Ahora que tienes toda la información y los recursos, sigue adelante y comienza a crear archivos dinámicos de Excel con Aspose.Cells en Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Odstranění AutoFiltru v Excelu pomocí C# – průvodce krok za krokem
 url: /cs/net/excel-autofilter-validation/remove-autofilter-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání AutoFilter v Excelu pomocí C# – krok za krokem průvodce
 
 Pokud potřebujete **odebrat AutoFilter v Excelu**, tento průvodce vám ukáže, jak pomocí C# smazat filtr. Také se naučíte, jak vymazat filtr tabulky v Excelu, uložit Excel po filtru a načíst sešit Excel v C# bez ztráty dat. Řešení funguje s knihovnou Aspose.Cells pro .NET, která poskytuje bohaté API pro manipulaci s Excelem.
@@ -262,8 +258,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vymazat UI filtru v Excelu s C# – Odstranit tlačítko AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Odstranit AutoFilter z Excelu – Kompletní průvodce C#](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
 - [Přidat tabulku do Excelu s C# – Vymazat AutoFilter a uložit soubor](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Limpar interface de filtro no Excel com C# – Remover botão AutoFilter
 url: /pt/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interface de filtro limpa no Excel com C# – Remover o botão AutoFilter
 
 Já precisou **limpar a interface de filtro** em uma planilha Excel, mas não sabia qual linha de código realmente oculta aquela pequena seta suspensa? Você não está sozinho. O botão de filtro pode ser incômodo quando você entrega um relatório para usuários finais que nunca precisam mudar a visualização.  
@@ -227,8 +223,3 @@ Execute `dotnet add package EPPlus --version 6.0.8` (ou a versão mais recente) 
 ## Conclusão
 
 Acabamos de **mostrar como remover o AutoFilter** e **limpar a interface de filtro** em uma pasta de trabalho Excel usando C#. O núcleo de três linhas (`AutoFilter = null;`, `ShowHeader = true;`) faz o trabalho pesado, enquanto a estrutura ao redor torna a solução
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

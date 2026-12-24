@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei fogli di lavoro Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -157,11 +151,3 @@ Scopri come usare SmartMarkerProcessor per rinominare un foglio esistente in un 
 
 ### [Come creare più fogli in un file Excel utilizzando C#](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 Scopri come generare più fogli di lavoro in un file Excel tramite codice C# con Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

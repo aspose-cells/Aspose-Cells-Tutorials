@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как защитить определенные столбцы на листе Excel с помощью Aspose.Cells .NET
 
 Откройте для себя возможности безопасного управления данными в файлах Excel, узнав, как защитить определенные столбцы листа с помощью Aspose.Cells для .NET. Эта надежная библиотека идеально подходит для работы с электронными таблицами.
@@ -156,11 +149,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 - **Бесплатная пробная версия**: [Попробуйте бесплатно](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

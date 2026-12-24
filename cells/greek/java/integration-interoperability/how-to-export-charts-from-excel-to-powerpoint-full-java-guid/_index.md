@@ -47,10 +47,6 @@ title: Πώς να εξάγετε διαγράμματα από το Excel στ�
 url: /el/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Διαγράμματα από το Excel στο PowerPoint – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε διαγράμματα** από ένα βιβλίο εργασίας του Excel απευθείας σε μια διαφάνεια του PowerPoint; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά χρειάζονται να μετατρέψουν τα δεδομένα‑οδηγούμενα υπολογιστικά φύλλα σε παρουσιάσεις έτοιμες για προβολή χωρίς το εφιάλτη της χειροκίνητης αντιγραφής‑επικόλλησης. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια καθαρή, προγραμματιστική λύση που σας επιτρέπει να **μετατρέψετε το spreadsheet σε PowerPoint**, να αποθηκεύσετε το αποτέλεσμα ως PPTX και ακόμη να ρυθμίσετε λεπτομερώς τη διαχείριση των διαγραμμάτων σε πραγματικό χρόνο.
@@ -259,8 +255,3 @@ public class FullExample {
 - [Πώς να Δημιουργήσετε και να Εξάγετε Διαγράμματα σε Java Χρησιμοποιώντας Aspose.Cells: Πλήρης Οδηγός](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Πώς να Εξάγετε Διαγράμματα Excel ως SVG Χρησιμοποιώντας Aspose.Cells Java για Κλιμακώσιμα Διανυσματικά Γραφικά](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Εξαγωγή Διαγραμμάτων Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Προσαρμοσμένων Μεγεθών Σελίδας](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

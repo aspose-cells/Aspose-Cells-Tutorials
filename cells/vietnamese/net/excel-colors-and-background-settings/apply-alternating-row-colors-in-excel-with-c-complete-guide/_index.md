@@ -57,10 +57,6 @@ title: Áp dụng màu nền xen kẽ cho các hàng trong Excel bằng C# – H
 url: /vi/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp Dụng Màu Nền Xen Kẽ Cho Các Hàng Trong Excel Bằng C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ cần **áp dụng màu nền xen kẽ cho các hàng** khi xuất một `DataTable` C# ra Excel chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn hỏi làm sao để các bảng tính trông chuyên nghiệp mà không phải chỉnh sửa thủ công trong Excel sau này. Tin tốt là gì? Bạn có thể làm điều này một cách lập trình chỉ với vài dòng code.
@@ -295,17 +291,10 @@ Bước tiếp theo? Hãy thử hoán đổi hai style để tạo theme tùy ch
 
 Got a twist
 
-
 ## What Should You Learn Next?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ và các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

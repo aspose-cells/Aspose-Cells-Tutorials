@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea un tutorial ricco di SEO: personalizzazione dei colori della cartella di lavoro con Aspose.Cells Java
 
 ## Introduzione
@@ -226,11 +219,3 @@ Prova a implementare queste personalizzazioni nei tuoi progetti e scopri come mi
 - [Forum di supporto](https://forum.aspose.com/c/cells/9) 
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells e trasforma il modo in cui gestisci i dati dei fogli di calcolo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

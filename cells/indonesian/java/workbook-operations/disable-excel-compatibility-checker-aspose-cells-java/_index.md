@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menonaktifkan Pemeriksa Kompatibilitas di File Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -134,11 +127,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menonaktifkan pemeriks
 - [Ingyenes próbaverzió igénylése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

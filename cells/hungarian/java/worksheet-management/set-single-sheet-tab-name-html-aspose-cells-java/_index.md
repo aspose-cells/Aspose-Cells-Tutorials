@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsunk be egyetlen lapfül nevét HTML-ben az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -176,11 +169,3 @@ Fontold meg ennek a megoldásnak a kipróbálását, hogy lásd, hogyan egyszer�
 - **Licenc vásárlása:** Teljes körű engedély beszerzése [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** Kezdje ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a következő címen: [Aspose licencek](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** Csatlakozzon a beszélgetésekhez és kérjen segítséget a témában [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

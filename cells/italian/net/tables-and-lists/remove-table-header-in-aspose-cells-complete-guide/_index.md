@@ -25,10 +25,6 @@ title: Rimuovere l'intestazione della tabella in Aspose.Cells – Guida completa
 url: /it/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # rimuovere l'intestazione della tabella in Aspose.Cells – Guida completa
 
 Hai bisogno di **rimuovere l'intestazione della tabella** in un foglio Excel usando Aspose.Cells? Non sei solo. Molti sviluppatori inciampano quando provano a **come eliminare righe** da un ListObject e finiscono con un `InvalidOperationException`.  
@@ -186,8 +182,3 @@ Abbiamo coperto tutto ciò di cui hai bisogno per **rimuovere l'intestazione del
 Cosa fare dopo? Prova a combinare queste tecniche con script di automazione **delete rows excel table** che elaborano più fogli, o esplora `ListObject.Clear()` per un'operazione di cancellazione in una sola riga. Potresti anche approfondire **how to delete rows** basati su una condizione (ad esempio, elimina le righe dove il valore di una colonna è nullo) – gli stessi principi si applicano.
 
 Hai una variante di questo problema? Lascia un commento e continuiamo la conversazione. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

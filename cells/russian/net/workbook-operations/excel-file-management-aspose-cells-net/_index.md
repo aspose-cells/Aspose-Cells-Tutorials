@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер управления файлами Excel с помощью Aspose.Cells для .NET: подробное руководство
 
 Эффективное управление файлами Excel — это распространенная проблема, с которой сталкиваются разработчики, работающие с приложениями, управляемыми данными. Благодаря надежным возможностям **Aspose.Cells для .NET**вы можете легко создавать, изменять и сохранять документы Excel в своих проектах C#. Это руководство проведет вас через использование Aspose.Cells для управления рабочими книгами Excel, добавления пользовательских частей XML и эффективного сохранения этих файлов.
@@ -159,12 +152,3 @@ Aspose.Cells можно интегрировать в различные реа�
 - **Бесплатная пробная версия и временная лицензия**: [Попробуйте функции](https://releases.aspose.com/cells/net/)
 
 Следуя этому руководству, вы будете хорошо подготовлены к уверенному управлению файлами Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

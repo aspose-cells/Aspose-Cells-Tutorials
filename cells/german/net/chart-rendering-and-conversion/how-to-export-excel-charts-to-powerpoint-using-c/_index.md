@@ -60,10 +60,6 @@ title: Wie man Excel‑Diagramme mit C# nach PowerPoint exportiert
 url: /de/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So exportieren Sie Excel-Diagramme nach PowerPoint mit C#
 
 Wenn Sie **Excel-Diagramme nach PowerPoint exportieren** müssen, führt Sie diese Anleitung Schritt für Schritt durch eine vollständige, sofort einsatzbereite Lösung. Egal, ob Sie ein Reporting‑Dashboard erstellen oder Folienpräsentationen automatisieren, Sie werden sehen, wie ein paar Zeilen C#‑Code Ihre Diagrammformen nach der Konvertierung vollständig editierbar halten.
@@ -227,8 +223,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Diagramm nach PowerPoint mit C# exportieren – vollständige Aspose.Cells‑Anleitung](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [Wie man Excel nach PowerPoint mit C# exportiert – vollständige Anleitung](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [Wie man Formen von Excel nach PowerPoint exportiert – vollständige Anleitung](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

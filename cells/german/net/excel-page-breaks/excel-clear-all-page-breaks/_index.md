@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Alle Seitenumbrüche löschen
 
 ## Einführung
@@ -113,11 +107,3 @@ Sie können eine temporäre Lizenz beantragen, um alle Funktionen von Aspose.Cel
 
 ### Welche Formate unterstützt Aspose.Cells?
 Aspose.Cells unterstützt verschiedene Tabellenkalkulationsformate, darunter XLS, XLSX, CSV und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

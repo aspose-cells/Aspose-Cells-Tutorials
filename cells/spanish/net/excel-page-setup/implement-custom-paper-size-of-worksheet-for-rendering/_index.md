@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar tamaño de papel personalizado de hoja de cálculo para renderizado
 
 ## Introducción
@@ -145,11 +139,3 @@ Puede comunicarse con nosotros a través del foro de soporte de Aspose. [aquí](
 
 ### ¿Puedo personalizar otros aspectos de la hoja de trabajo con Aspose.Cells?
 ¡Por supuesto! Aspose.Cells ofrece un completo conjunto de funciones para personalizar hojas de cálculo, incluyendo estilos, fórmulas y mucho más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

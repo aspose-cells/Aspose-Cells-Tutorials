@@ -20,10 +20,6 @@ title: Создание Excel‑файла программно на C# – по
 url: /ru/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel‑файла программно на C# – Полный учебник
 
 Когда‑то вам нужно **создать Excel‑файл программно**, но вы не знали, с чего начать? Вы не одиноки. Будь то построение движка отчётности, экспорт данных из веб‑API или простая автоматизация ежедневной таблицы — освоение этой задачи может сэкономить часы ручной работы.
@@ -209,8 +205,3 @@ sheet.Cells["C3"].PutValue(12345);
 Экспериментируйте — меняйте строку, меняйте адрес ячейки или пробуйте другой формат сохранения (CSV, PDF и т.д.). Основной шаблон остаётся тем же, а с Aspose.Cells у вас в руках мощный набор инструментов.
 
 Счастливого кодинга, и пусть ваши таблицы всегда остаются упорядоченными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中取消合并单元格
 
 ## 介绍
@@ -156,11 +149,3 @@ wbk.Save(outputDir + "/outputUnMergingtheMergedCells.xlsx");
 - **免费试用**： [开始](https://releases.aspose.com/cells/net/)
 - **临时执照**： [在此申请](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

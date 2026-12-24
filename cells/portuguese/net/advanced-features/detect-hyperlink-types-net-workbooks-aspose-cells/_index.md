@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detectando e gerenciando tipos de hiperlink em pastas de trabalho do Excel .NET com Aspose.Cells
 
 ## Introdução
@@ -164,12 +157,3 @@ A5: Use o `LinkType` propriedade para diferenciar e processar cada hiperlink ade
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells hoje mesmo e transforme a maneira como você lida com arquivos do Excel no .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

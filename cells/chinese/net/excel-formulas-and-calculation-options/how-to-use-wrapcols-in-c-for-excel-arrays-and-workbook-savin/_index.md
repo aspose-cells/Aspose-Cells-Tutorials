@@ -45,10 +45,6 @@ title: 如何在 C# 中使用 WRAPCOLS 处理 Excel 数组并保存工作簿
 url: /zh/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 WRAPCOLS – 添加公式、强制计算并保存 Excel
 
 如果您需要在 C# 项目中 **how to use WRAPCOLS**，本指南将准确展示如何操作以及其重要性。您还将学习如何 **force formula calculation**、**write Excel file C#**，以及使用 Aspose.Cells 库 **save workbook to file**。
@@ -239,8 +235,3 @@ class Program
 - [在 C# 中创建新工作簿 – 添加公式并保存 Excel 文件](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [如何在 Excel 中使用 C# 计算余切 – 创建工作簿，使用 EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

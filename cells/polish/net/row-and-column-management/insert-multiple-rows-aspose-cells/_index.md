@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie wielu wierszy w Aspose.Cells .NET
 
 ## Wstęp
@@ -86,11 +80,3 @@ Aspose.Cells to produkt komercyjny, ale możesz wypróbować go bezpłatnie, kor
 Możesz zakupić licencję od [Kup stronę](https://purchase.aspose.com/buy) lub poproś o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 ### Gdzie mogę znaleźć więcej informacji i pomoc?
 Szczegółową dokumentację można znaleźć [Tutaj](https://reference.aspose.com/cells/net/) i zadawaj pytania na forum wsparcia [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

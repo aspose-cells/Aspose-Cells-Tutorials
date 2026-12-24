@@ -66,10 +66,6 @@ title: 用数据填充 Excel 模板 – 从模板生成 Excel 报告
 url: /zh/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用数据填充 Excel 模板 – 从模板创建 Excel 报表
 
 是否曾经需要 **填充 Excel 模板数据**，却不确定哪个库能够胜任繁重的工作？你并不是唯一的困惑者。当你在构建月度仪表盘、发票或任何数据驱动的电子表格时，手工操作很快就会变成噩梦。
@@ -302,8 +298,3 @@ Smart Markers 会遵循单元格的格式设置。如果在模板中预先将单
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

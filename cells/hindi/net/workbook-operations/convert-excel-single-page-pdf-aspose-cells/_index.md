@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel को एकल-पृष्ठ PDF में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -160,11 +153,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **मुफ्त परीक्षण**निःशुल्क परीक्षण के साथ सुविधाओं का परीक्षण करें [Aspose डाउनलोड](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस**: पूर्ण पहुँच के लिए यहां से एक प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

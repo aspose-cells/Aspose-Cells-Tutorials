@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Steuern externer Ressourcen mithilfe der Arbeitsmappeneinstellungen
 
 ## Einführung
@@ -118,12 +112,3 @@ Ja! Sie können eine kostenlose Testversion von Aspose.Cells über deren [Veröf
 Aspose.Cells unterstützt verschiedene Excel-Formate, darunter XLS, XLSX, CSV und mehr.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie können das Aspose-Supportforum unter besuchen [Aspose Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

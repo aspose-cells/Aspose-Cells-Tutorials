@@ -55,10 +55,6 @@ title: Hur man skapar en Excel‑rapportlista med Aspose.Cells smartmarkörer
 url: /sv/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du skapar en excel‑rapportlista med Aspose.Cells smart markers
 
 Om du behöver **skapa en excel‑rapportlista** från nästlad orderdata, ger den här handledningen dig en färdig‑att‑köra‑lösning. Du kommer att se hur du **exporterar order till excel** genom att utnyttja Aspose.Cells smart markers, så hela processen avslutas med ett enda metodanrop.
@@ -288,8 +284,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Excel‑listobjekt med Aspose.Cells .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Hur man skapar och formaterar Excel‑tabeller med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Hur man exporterar synliga Excel‑rader med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

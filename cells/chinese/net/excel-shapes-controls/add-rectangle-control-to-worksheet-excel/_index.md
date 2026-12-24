@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中向工作表添加矩形控件
 
 ## 介绍
@@ -108,11 +102,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 是的，您可以将矩形放置在特定的行和列中，或者使用 `PlacementType` 来控制它的锚定方式。
 ### Aspose.Cells 有免费试用版吗？  
 是的，你可以得到 [免费试用](https://releases.aspose.com/) 从网站上测试图书馆的功能，然后再购买。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

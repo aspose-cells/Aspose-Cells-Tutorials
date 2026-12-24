@@ -38,10 +38,6 @@ title: Skapa arbetsbok SmartMarker – Fyll i Excel‑arbetsbok
 url: /sv/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Workbook SmartMarker – Fyll i Excel-arbetsbok
 
 Har du någonsin behövt **create workbook smartmarker**‑logik men inte vetat var du ska börja? Du är inte ensam—många utvecklare stöter på detta hinder när de försöker generera Excel‑filer i farten. Den goda nyheten? Det är faktiskt ganska enkelt när du förstår de två grundidéerna: initiera en SmartMarker‑aktiverad arbetsbok och sedan mata in data så att du kan *populate Excel workbook*‑celler automatiskt.
@@ -174,8 +170,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

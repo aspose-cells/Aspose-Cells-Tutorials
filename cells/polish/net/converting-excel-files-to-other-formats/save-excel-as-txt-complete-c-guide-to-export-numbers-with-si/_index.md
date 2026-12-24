@@ -23,10 +23,6 @@ title: Zapisz Excel jako txt – Kompletny przewodnik C# po eksporcie liczb ze z
 url: /pl/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Excel jako txt – Kompletny przewodnik C# do eksportu liczb z cyframi znaczącymi
 
 Czy kiedykolwiek musiałeś **zapisz Excel jako txt**, ale obawiałeś się, że liczby stracą precyzję? Nie jesteś sam. Wielu programistów napotyka problem przy eksporcie Excel do txt i kończy z albo zbyt wieloma miejscami po przecinku, albo z zaokrąglonymi danymi.  
@@ -260,8 +256,3 @@ Wypróbuj, zmień `SignificantDigits` na 2 lub 6 i zobacz, jak zmienia się wyni
 
 *Obraz: Zrzut ekranu wygenerowanego pliku `Numbers.txt` pokazujący zaokrąglone wartości.*  
 *Alt text: „Plik Numbers.txt wyświetlający 12350, 0.0001235 i -98800 po zapisaniu Excel jako txt z 4 cyframi znaczącymi.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

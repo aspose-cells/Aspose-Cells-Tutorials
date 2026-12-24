@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中取消合併 Excel 儲存格：逐步指南
 
 ## 介紹
@@ -172,11 +165,3 @@ workbook.save("path/to/your/output/file.xlsx");
 - **免費試用：** 開始試用試用版 [Aspose 免費試用](https://releases。aspose.com/cells/java/).
 - **臨時執照：** 通過申請延長測試 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支持：** 參與社區活動並獲得協助 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

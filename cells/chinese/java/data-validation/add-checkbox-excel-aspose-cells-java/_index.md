@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中添加复选框：综合指南
 
 ## 介绍
@@ -223,11 +216,3 @@ public class Main {
 
 **Q4：如何管理共享工作簿中的复选框？**
 - 确保适当的权限并考虑锁定特定单元格以防止在共享环境中使用复选框时发生意外更改。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

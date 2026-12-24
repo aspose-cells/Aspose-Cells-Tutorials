@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить размер шрифта в ячейках Excel с помощью Aspose.Cells .NET | Полное руководство
 ## Введение
 Хотите улучшить читаемость и визуальную привлекательность файлов Excel, программно настроив размеры шрифтов? Независимо от того, являетесь ли вы разработчиком или офисным специалистом, изучение того, как устанавливать определенные размеры шрифтов в ячейках Excel с помощью Aspose.Cells для .NET, может оптимизировать ваш рабочий процесс. В этом руководстве рассматривается распространенная проблема управления эстетикой документа напрямую через код. 
@@ -131,11 +124,3 @@ if (!IsExists)
 - [Информация о временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 Следуя этому руководству, вы сможете эффективно и действенно улучшить свои файлы Excel с помощью Aspose.Cells for .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Cách sử dụng Excel cho Mail Merge – Hướng dẫn đầy đủ C#
 url: /vi/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Excel cho Mail Merge – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ tự hỏi **cách sử dụng Excel cho mail merge** mà không cần mở Excel thủ công mỗi lần chưa? Bạn không phải là người duy nhất. Trong nhiều bảng điều khiển doanh nghiệp, chúng ta cần rải dữ liệu vào một bảng tính đã được định dạng sẵn, sau đó gửi kết quả cho khách hàng hoặc hệ thống báo cáo. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể biến một workbook trống thành mẫu mail‑merge đầy đủ tính năng và để engine thực hiện phần công việc nặng.
@@ -258,8 +254,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Esporta Excel in HTML con Java – guida completa passo passo
 url: /it/java/excel-import-export/export-excel-to-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML in Java – guida completa passo‑passo
 
 Se hai bisogno di **export Excel to HTML** da un'applicazione Java, questo tutorial ti guida attraverso l'intero processo. Vedrai come **save workbook as HTML**, preservare le righe congelate e persino **load Excel workbook Java** con opzioni smart‑marker per la creazione di modelli dinamici.
@@ -290,8 +286,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

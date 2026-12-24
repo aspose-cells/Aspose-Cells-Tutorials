@@ -57,10 +57,6 @@ title: Come creare fogli da una lista in Java usando Smart Markers
 url: /it/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare fogli da una lista in Java usando Smart Markers
 
 Se devi **creare fogli da una lista** in un'applicazione Java, questa guida ti mostra una soluzione completa, pronta all'uso. Utilizzando gli Smart Markers di Aspose.Cells puoi **ripetere i modelli di foglio** per ogni oggetto in una collezione, **automatizzare la creazione dei fogli** e **popolare una cartella di lavoro Excel** senza cicli manuali.
@@ -289,8 +285,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea fogli di dettaglio in Java con gli Smart Markers di Aspose.Cells](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Crea più fogli in Excel con Java – Guida completa basata su template](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Crea una cartella di lavoro Excel con Smart Markers – Guida Java](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

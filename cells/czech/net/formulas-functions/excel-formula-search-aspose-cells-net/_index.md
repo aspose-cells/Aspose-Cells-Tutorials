@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace vyhledávání vzorců v souborech Excelu pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -152,11 +145,3 @@ Dalšími kroky jsou experimentování se složitějšími vyhledávacími dotaz
 - **Fórum podpory**: [Komunita Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji jste dobře vybaveni k vylepšení svých schopností práce s Excelem pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

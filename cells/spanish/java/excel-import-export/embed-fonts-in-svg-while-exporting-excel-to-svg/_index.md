@@ -53,10 +53,6 @@ title: Incrustar fuentes en SVG al exportar Excel a SVG
 url: /es/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en SVG al exportar Excel a SVG
 
 Si necesita **incrustar fuentes en SVG al exportar Excel a SVG**, este tutorial le muestra exactamente cómo hacerlo con Aspose.Cells for Java. También cubriremos cómo **establecer el área de impresión**, **establecer opciones de impresión** y **usar la función WRAPCOLS** para formatear datos sin perder el diseño.
@@ -225,8 +221,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo establecer un área de impresión en Excel usando Aspose.Cells para .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Establecer área de impresión Excel Aspose Cells .NET](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Establecer área de impresión Excel Aspose Cells .NET](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

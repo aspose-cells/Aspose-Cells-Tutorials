@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सेल्स की रेंज पर बॉर्डर लगाना
 
 ## परिचय
@@ -96,11 +90,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 Aspose.Cells विभिन्न एक्सेल प्रारूपों के साथ काम कर सकता है, जिसमें XLS, XLSX, ODS, आदि शामिल हैं।
 ### मैं Aspose.Cells समस्याओं के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप यहां जाकर सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

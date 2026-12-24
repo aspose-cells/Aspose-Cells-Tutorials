@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser la taille des fichiers Excel avec les niveaux de compression Aspose.Cells .NET
 
 ## Introduction
@@ -184,12 +177,3 @@ A5 : Absolument, utilisez des scripts ou intégrez-les facilement à vos flux d
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Optimisez la gestion de vos fichiers Excel avec Aspose.Cells .NET et profitez de performances fluides et optimisées. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

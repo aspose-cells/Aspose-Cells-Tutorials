@@ -29,10 +29,6 @@ title: 如何在Excel中使用C#计算余切——完整指南
 url: /zh/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 计算余切 – 完整指南
 
 有没有想过 **如何在 Excel 表格中通过 C# 代码计算余切**？你并不是唯一遇到这个问题的人——开发报告工具或科学计算器的开发者经常会碰到这个难题。在本教程中，我们将通过一个动手示例，展示余切的计算过程，同时演示如何 **创建 Excel 工作簿**、**设置单元格公式**、**写入数组公式**，以及最后 **获取单元格值**——全部使用 Aspose.Cells。
@@ -175,7 +171,6 @@ Cotangent of π/4: 1
 
 ---
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步发挥 API 的功能，并提供完整可运行的代码示例和逐步说明。
@@ -183,8 +178,3 @@ Cotangent of π/4: 1
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Maak een nieuw werkboek in C# – Complete gids voor het exporteren van E
 url: /nl/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe Werkmap Maken in C# – Volledige Gids voor Exporteren van Excel naar CSV
 
 Heb je ooit **een nieuwe werkmap moeten maken** in C# maar wist je niet hoe je een klein getal in een cel krijgt en het vervolgens als een schone CSV kunt exporteren? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst Excel‑automatisering en gegevens‑uitwisselingsformaten combineren.
@@ -190,8 +186,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel-werkmap maken met grafieken met Aspose.Cells .NET \| Stapsgewijze gids](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel-werkmap maken en opslaan met Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

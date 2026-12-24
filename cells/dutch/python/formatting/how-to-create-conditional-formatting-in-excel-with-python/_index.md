@@ -37,10 +37,6 @@ title: Hoe maak je voorwaardelijke opmaak in Excel met Python
 url: /nl/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je voorwaardelijke opmaak in Excel met Python
 
 Als je **voorwaardelijke opmaak** in een Excel‑bestand moet maken terwijl je in Python werkt, laat deze gids je precies zien hoe je dat doet. Je leert **create excel workbook python**‑style, een opmaakbereik te definiëren en datums te markeren zonder de IDE te verlaten.
@@ -209,8 +205,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel-werkmap maken Python datum voorwaardelijke opmaak](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [Hoe tijdsperiode voorwaardelijke opmaak toe te passen in Excel met Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Excel-werkmap maken Python – Volledige gids voor styling & voorwaardelijke opmaak](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

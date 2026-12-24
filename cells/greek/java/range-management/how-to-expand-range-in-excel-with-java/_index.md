@@ -36,10 +36,6 @@ title: Πώς να επεκτείνετε το εύρος στο Excel με Java
 url: /el/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεκτείνετε την περιοχή στο Excel με Java
 
 Αν χρειάζεστε **πώς να επεκτείνετε την περιοχή** σε ένα φύλλο εργασίας του Excel από τη Java, αυτός ο οδηγός σας παρέχει μια πλήρη, εκτελέσιμη λύση. Θα δείτε πώς να αυτοματοποιήσετε τους υπολογισμούς του Excel, να διαβάσετε ένα αρχείο Excel με Java, και να εφαρμόσετε τη λειτουργία `EXPAND` χωρίς να αφήσετε το IDE σας.
@@ -181,8 +177,3 @@ public class ExpandRangeDemo {
 
 - [Πώς να χρησιμοποιήσετε τη συνάρτηση expand σε επεξεργασία Excel με Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [Πώς να χρησιμοποιήσετε το Expand στη Java – Πλήρης Οδηγός Excel](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

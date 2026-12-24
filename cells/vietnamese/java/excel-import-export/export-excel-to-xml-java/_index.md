@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang XML Java
-
 
 Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình xuất dữ liệu Excel sang XML bằng Aspose.Cells for Java. Với các giải thích chi tiết và ví dụ về mã nguồn, bạn sẽ thành thạo nhiệm vụ thiết yếu này trong thời gian ngắn.
 
@@ -124,11 +117,3 @@ Xin chúc mừng! Bạn đã học thành công cách xuất dữ liệu Excel s
 
 ### 5. Có yêu cầu cấp phép nào khi sử dụng Aspose.Cells cho Java không?
    Có, bạn sẽ cần phải có giấy phép hợp lệ từ Aspose để sử dụng thư viện trong môi trường sản xuất. Truy cập trang web của họ để biết thông tin chi tiết về giấy phép.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

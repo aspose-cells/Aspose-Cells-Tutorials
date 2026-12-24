@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot een specifiek benoemd bereik in Excel
 
 ## Invoering
@@ -67,11 +61,3 @@ Ja, u kunt toegang krijgen tot meerdere benoemde bereiken door `GetRangeByName` 
 Ja, Aspose.Cells ondersteunt verschillende formaten, waaronder .xls, .xlsx en meer.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?  
 Ondersteuning voor Aspose.Cells vindt u in de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

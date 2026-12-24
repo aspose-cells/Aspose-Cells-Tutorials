@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với các kiểu và định dạng đối tượng
 
 ## Giới thiệu
@@ -233,11 +227,3 @@ Bạn có thể áp dụng nhiều kiểu khác nhau, bao gồm cài đặt phô
 
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể nhận được hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nếu bạn gặp bất kỳ vấn đề hoặc có thắc mắc nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

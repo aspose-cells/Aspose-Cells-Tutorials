@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ النمط باستخدام العلامة الذكية في Aspose.Cells .NET
 
 ## مقدمة
@@ -101,12 +95,3 @@ workbook.Save(dataDir + "output.xlsx", SaveFormat.Xlsx);
 نعم، يمكنك استخدام كتل try-catch لمعالجة أي استثناءات قد تحدث أثناء العملية. يوفر Aspose.Cells لـ .NET رسائل استثناءات مفصلة تساعدك في استكشاف أي مشاكل وإصلاحها.
 ### هل يمكنني استخدام Aspose.Cells لـ .NET في بيئة الإنتاج؟
 نعم، Aspose.Cells for .NET منتج تجاري يُستخدم على نطاق واسع في بيئات الإنتاج. يوفر حلاً قويًا وموثوقًا للعمل مع ملفات Excel برمجيًا. يمكنك شراء [رخصة](https://purchase.aspose.com/buy) أو جرب [نسخة تجريبية مجانية](https://releases.aspose.com/) لتقييم قدرات المنتج.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

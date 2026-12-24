@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποιήστε το μέγεθος αρχείου Excel με τα επίπεδα συμπίεσης Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -184,12 +177,3 @@ A5: Απολύτως, χρησιμοποιήστε σενάρια ή ενσωμ�
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ανεβάστε το επίπεδο διαχείρισης αρχείων Excel με το Aspose.Cells .NET και απολαύστε απρόσκοπτη, βελτιστοποιημένη απόδοση. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

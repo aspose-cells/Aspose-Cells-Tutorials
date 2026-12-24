@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přístup k buňkám v Excelu pomocí indexu pomocí Aspose.Cells pro Javu
 
 V oblasti manipulace s daty je programově přístup k určitým buňkám v souboru Excelu nezbytný pro úkoly, jako je automatizace sestav nebo integrace dat z různých zdrojů. Tento tutoriál vás provede používáním Aspose.Cells pro Javu pro efektivní přístup k buňkám podle indexů řádků a sloupců. Na konci budete zběhlí v používání Aspose.Cells ve vašich Java aplikacích.
@@ -176,12 +169,3 @@ Nyní jste se naučili, jak přistupovat k buňkám podle indexů řádků a slo
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto tutoriálu jste na dobré cestě k zvládnutí Aspose.Cells pro Javu. Přeji vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

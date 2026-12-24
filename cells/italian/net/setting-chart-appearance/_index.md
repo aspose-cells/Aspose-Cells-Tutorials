@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione dell'aspetto del grafico
 
 ## Introduzione
@@ -52,11 +46,3 @@ Scopri come personalizzare le linee dei grafici in Excel utilizzando Aspose.Cell
 Scopri come impostare titoli e assi nei grafici utilizzando Aspose.Cells per .NET con questa guida dettagliata, completa di esempi di codice e suggerimenti.
 ### [Come preservare i grafici – preservare la formattazione dei grafici in PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Scopri come mantenere la formattazione dei grafici quando li trasferisci in PowerPoint usando Aspose.Slides per .NET con C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

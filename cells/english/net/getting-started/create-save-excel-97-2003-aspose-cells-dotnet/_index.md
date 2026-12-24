@@ -15,13 +15,6 @@ keywords:
 - Excel file generation
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Save a Workbook in Excel 97-2003 Format Using Aspose.Cells .NET
 
 ## Introduction
@@ -251,11 +244,3 @@ Explore these resources to deepen your understanding of Aspose.Cells:
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you're well-equipped to handle Excel file creation and manipulation with Aspose.Cells in your .NET applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

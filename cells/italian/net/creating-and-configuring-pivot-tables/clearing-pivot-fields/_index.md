@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cancellazione dei campi pivot a livello di programmazione in .NET
 
 ## Introduzione
@@ -156,11 +150,3 @@ Puoi lavorare con vari formati Excel come XLS, XLSX, CSV e molti altri.
 
 ### Esiste una community che fornisce supporto per Aspose.Cells?
 Assolutamente! Il supporto della community Aspose può essere trovato [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

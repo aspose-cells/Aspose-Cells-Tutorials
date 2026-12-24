@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajuster le niveau de compression
 
 ## Introduction
@@ -155,11 +149,3 @@ Aspose.Cells prend en charge plusieurs niveaux de compression allant du niveau 1
 
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide et poser des questions sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

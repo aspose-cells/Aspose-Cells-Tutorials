@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # โหลดแผ่นงานที่มองเห็นได้จากไฟล์ Excel เท่านั้น
 
 ## การแนะนำ
@@ -111,12 +105,3 @@ Aspose.Cells ใช้สำหรับจัดการไฟล์ Excel โ
 การ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) ให้ข้อมูลที่ครอบคลุมเกี่ยวกับคุณสมบัติทั้งหมด
 ### ฉันจะซื้อ Aspose.Cells ได้อย่างไร?
 คุณสามารถทำได้ง่ายๆ [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy) จากหน้าการซื้อของพวกเขา
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

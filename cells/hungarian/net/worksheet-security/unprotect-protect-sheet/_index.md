@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védett lap eltávolítása az Aspose.Cells használatával
 
 ## Bevezetés
@@ -96,12 +90,3 @@ Abszolút! Az Aspose.Cells kompatibilis a VB.NET, F# és más .NET nyelvekkel. E
 Ha a jelszó helytelen, kivétel keletkezik, megakadályozva a jogosulatlan hozzáférést. Győződjön meg arról, hogy a megadott jelszó megegyezik a munkalap védelmére használt jelszóval.
 ### Az Aspose.Cells kompatibilis a különböző Excel fájlformátumokkal?  
 Igen, az Aspose.Cells számos Excel formátumot támogat, beleértve az XLSX, XLS és XLSM formátumokat, így rugalmasan kezelheti a különböző fájltípusokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

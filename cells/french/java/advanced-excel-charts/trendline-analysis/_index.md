@@ -76,10 +76,6 @@ url: /fr/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une droite de tendance au graphique et l'exporter en image
 
 Dans ce tutoriel, vous apprendrez comment **ajouter une droite de tendance au graphique**, afficher la valeur R‑carré, et exporter le visuel en fichier PNG ou JPEG en utilisant Aspose.Cells for Java. Vous verrez pourquoi les droites de tendance sont importantes, comment préparer le classeur, et les étapes exactes pour générer une image haute résolution pouvant être intégrée dans des rapports, des e‑mails ou des pages Web.
@@ -202,11 +198,3 @@ R : Oui. Vous pouvez spécifier le DPI lors de l’appel à `chart.toImage()` 
 - [Ajouter des étiquettes de données au graphique Excel avec Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Comment exporter des graphiques Excel au format SVG en utilisant Aspose.Cells Java pour les graphiques vectoriels évolutifs](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Exporter des graphiques Excel en PDF en utilisant Aspose.Cells for Java : Guide des tailles de page personnalisées](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

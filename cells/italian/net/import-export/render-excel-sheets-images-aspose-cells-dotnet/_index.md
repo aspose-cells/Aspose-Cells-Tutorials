@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come visualizzare i fogli Excel come immagini utilizzando Aspose.Cells .NET per una visualizzazione dati fluida
 
 Nell'attuale mondo basato sui dati, comunicare efficacemente informazioni ottenute da dataset complessi è fondamentale. Le rappresentazioni visive dei dati, come grafici e immagini, semplificano la comunicazione dei risultati. Se lavori con file Excel in applicazioni .NET e hai bisogno di un modo semplice per convertire i fogli di lavoro in immagini, questo tutorial fa al caso tuo. Qui esploreremo come utilizzare Aspose.Cells per .NET per visualizzare i fogli Excel come immagini con opzioni personalizzabili.
@@ -216,11 +209,3 @@ A: Sì, impostando il `OnlyArea` opzione nella configurazione del rendering dell
 - **Prova gratuita:** [Prove gratuite di Aspose](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose per .Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

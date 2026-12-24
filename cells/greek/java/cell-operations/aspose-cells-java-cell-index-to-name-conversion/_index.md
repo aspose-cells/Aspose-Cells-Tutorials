@@ -73,10 +73,6 @@ url: /el/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή δεικτών κελιών σε ονόματα χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -260,12 +256,3 @@ public class IndexToName {
 - [Πρόσβαση σε κελιά Excel κατά δείκτη στο Aspose.Cells για Java : Ολοκληρωμένος Οδηγός](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [Μετατροπή δεικτών γραμμής/στήλης κελιού Excel με Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Μετατροπή CSV σε Excel με Aspose.Cells για Java – Οδηγός Εργασιών Workbook & Cell](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

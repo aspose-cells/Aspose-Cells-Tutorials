@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Thuộc tính Kiểu Sao chép trong Aspose.Cells Smart Markers
 
 ## Giới thiệu
@@ -96,12 +90,3 @@ Aspose.Cells cung cấp nhiều tùy chọn tùy chỉnh, cho phép bạn kiểm
 Có, Aspose.Cells được thiết kế để tương thích với nhiều phiên bản Excel, từ Excel 97 đến các phiên bản mới nhất. API có thể đọc, ghi và thao tác các tệp Excel ở nhiều định dạng khác nhau, bao gồm XLS, XLSX, CSV, v.v.
 ### Tôi có thể sử dụng Aspose.Cells trong môi trường sản xuất không?
 Chắc chắn rồi! Aspose.Cells là một API trưởng thành và được thiết lập tốt được các nhà phát triển trên toàn thế giới sử dụng trong môi trường sản xuất. Nó được biết đến với độ tin cậy, hiệu suất và bộ tính năng mạnh mẽ, khiến nó trở thành lựa chọn đáng tin cậy cho các ứng dụng quan trọng.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

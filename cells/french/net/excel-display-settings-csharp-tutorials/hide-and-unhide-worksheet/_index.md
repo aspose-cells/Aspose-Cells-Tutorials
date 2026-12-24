@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feuille de travail Masquer et afficher
 
 ## Introduction
@@ -150,11 +144,3 @@ Absolument ! Vous pouvez implémenter une logique conditionnelle dans votre cod
 
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez accéder au support via le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour toute question ou problème.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

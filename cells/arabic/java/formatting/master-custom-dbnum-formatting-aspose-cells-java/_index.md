@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق الأرقام العشرية المخصصة باستخدام Aspose.Cells في Java
 استخدم Aspose.Cells لإطلاق العنان لقوة تنسيق الأرقام بأسلوب Excel في تطبيقات Java. سيرشدك هذا الدليل الشامل إلى كيفية تطبيق تنسيق الأرقام العشرية المخصصة (DBNum)، مما يجعل عرض بياناتك دقيقًا واحترافيًا.
 
@@ -179,11 +172,3 @@ public class Main {
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells اليوم وقم بتحسين الطريقة التي تتعامل بها مع بيانات Excel في Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

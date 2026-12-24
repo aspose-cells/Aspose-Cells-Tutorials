@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So finden Sie den Stammelementnamen einer XML-Zuordnung in Excel mit Aspose.Cells für .NET
 
 In der heutigen datengetriebenen Welt ist die effiziente Verwaltung und Bearbeitung von Tabellenkalkulationsdaten entscheidend. Häufig müssen Sie mit XML-Maps in Excel-Dateien arbeiten – etwa um diese in andere Systeme zu integrieren oder einfach ihre Struktur zu analysieren. Wenn Sie wissen, wie Sie bestimmte Details aus diesen XML-Maps extrahieren, wie z. B. den Namen des Stammelements, können Sie Zeit sparen und Ihre Datenverarbeitungs-Workflows verbessern. Diese Anleitung führt Sie durch die Verwendung von Aspose.Cells für .NET, um den Namen des Stammelements einer XML-Map in Excel-Dateien zu finden – ein leistungsstarkes Tool, das komplexe Tabellenkalkulationsaufgaben vereinfacht.
@@ -170,11 +163,3 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET effektiv den Stammelementn
 - **Unterstützung**: Weitere Hilfe erhalten Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Implementieren Sie diese Lösung noch heute in Ihren Projekten, um leistungsstarke Funktionen für die Excel-Dateiverwaltung mit Aspose.Cells für .NET freizuschalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak detekovat formáty souborů šifrovaných souborů aplikace Excel pomocí Aspose.Cells pro .NET
 ## Zavedení
 dnešním světě plném dat je bezpečná manipulace se šifrovanými soubory běžnou výzvou, které čelí vývojáři a IT profesionálové. Ať už jde o zajištění důvěrnosti citlivých informací nebo o ověření kompatibility formátu šifrovaného dokumentu s jiným softwarem, tyto úkoly mohou být složité. Aspose.Cells pro .NET tyto procesy zjednodušuje.
@@ -146,11 +139,3 @@ Prozkoumali jsme, jak detekovat formát šifrovaných souborů aplikace Excel po
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

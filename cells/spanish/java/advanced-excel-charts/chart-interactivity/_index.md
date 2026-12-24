@@ -49,12 +49,6 @@ url: /es/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar etiquetas de datos al gráfico de Excel y cambiar el tipo de gráfico – Aspose.Cells Java
 
 Los gráficos interactivos brindan a sus informes de Excel un nuevo nivel de información, y **cómo agregar tooltips** hace que la información sea instantáneamente legible. En este tutorial aprenderá a **agregar etiquetas de datos al gráfico de Excel**, **cambiar el tipo de gráfico**, y crear soluciones interactivas en Java con Aspose.Cells. También le mostraremos cómo agregar tooltips y un hipervínculo de profundización simple para que su audiencia pueda explorar los datos en profundidad.
@@ -211,11 +205,3 @@ Ahora sabe cómo **agregar etiquetas de datos a un gráfico de Excel**, **cambia
 - [Cómo modificar gráficos de Excel y etiquetas de datos usando Aspose.Cells para Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extraer etiquetas de eje de gráficos de Excel usando Aspose.Cells Java: Guía completa](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Crear gráficos de burbujas en Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

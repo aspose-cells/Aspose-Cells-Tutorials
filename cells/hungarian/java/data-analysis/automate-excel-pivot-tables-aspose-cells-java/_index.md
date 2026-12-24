@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Pivot táblák automatizálása az Aspose.Cells Java használatával adatelemzéshez
 
 ## Bevezetés
@@ -176,12 +169,3 @@ Készen állsz kipróbálni? Merülj el a [Aspose.Cells dokumentáció](https://
 - **Vásárlás:** Vásároljon licencet itt: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** Tesztelje a funkciókat egy [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** Ideiglenes hozzáférést igényeljen a következőn keresztül: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

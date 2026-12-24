@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý công thức phạm vi được đặt tên bằng ngôn ngữ Đức với Aspose.Cells Java
 
 ## Giới thiệu
@@ -163,11 +156,3 @@ Hướng dẫn này đã hướng dẫn bạn cách thiết lập Aspose.Cells c
 - **Mua**: Hãy cân nhắc việc mua giấy phép đầy đủ để sử dụng rộng rãi tại [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Kiểm tra các tính năng với một [dùng thử miễn phí](https://releases.aspose.com/cells/java/) hoặc có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia cộng đồng và nhận hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Cách tạo tên sheet động trong Excel bằng Java
 url: /vi/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tên sheet động trong Excel bằng Java
 
 Nếu bạn cần **tên sheet động** khi điền dữ liệu vào mẫu Excel trong Java, hướng dẫn này sẽ chỉ cho bạn quy trình hoàn chỉnh. Bạn sẽ thấy cách *tạo nhiều sheet* từ một bộ sưu tập dữ liệu, và cách mỗi sheet tự động nhận một tên duy nhất. Khi hoàn thành, bạn sẽ có một ví dụ có thể chạy được, tạo các sheet từ dữ liệu và lưu kết quả với quy tắc đặt tên mong muốn.
@@ -216,8 +212,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Hướng dẫn toàn diện về Bảng tính Excel động trong Java với Aspose.Cells](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmerking van tabel of lijst in Excel instellen
 
 ## Invoering
@@ -86,12 +80,3 @@ Als u Aspose.Cells buiten de proefperiode wilt gebruiken, moet u een licentie aa
 Absoluut! Je kunt hulp zoeken op hun supportforum. [hier](https://forum.aspose.com/c/cells/9).
 ### Waar kan ik meer informatie vinden over de functies van Aspose.Cells?  
 Voor uitgebreide documentatie, ga naar de [Aspose.Cells documentatiepagina](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

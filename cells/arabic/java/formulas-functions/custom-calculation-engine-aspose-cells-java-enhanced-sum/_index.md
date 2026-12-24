@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # العنوان: تنفيذ محرك حسابي مخصص في Aspose.Cells Java: تحسين وظيفة SUM
 
 ## مقدمة
@@ -219,11 +212,3 @@ public class CustomCalculationEngineDemo {
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 الآن بعد أن أتقنت تنفيذ محرك حساب مخصص في Aspose.Cells Java، اختبر مهاراتك وابدأ في تحسين جداول البيانات الخاصة بك كما لم يحدث من قبل!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

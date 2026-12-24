@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la manipulación de hojas de cálculo de Excel con Aspose.Cells .NET: copiar y mover hojas de cálculo dentro y entre libros
 
 ## Introducción
@@ -196,12 +189,3 @@ Explore más características de Aspose.Cells, como capacidades de manipulación
 ## Recursos
 - [Documentación](https://reference.aspose.com/cells/net/)
 - [Descargas](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

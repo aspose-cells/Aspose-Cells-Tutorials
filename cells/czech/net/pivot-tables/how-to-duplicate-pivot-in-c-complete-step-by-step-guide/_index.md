@@ -23,10 +23,6 @@ title: Jak duplikovat Pivot v C# – Kompletní průvodce krok za krokem
 url: /cs/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak duplikovat kontingenční tabulku v C# – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli **jak duplikovat kontingenční tabulky** programově, aniž byste je museli ručně přetahovat v Excelu? Nejste v tom sami. V mnoha reportovacích pipelinech je potřeba stejný rozvrh kontingenční tabulky na novém souboru řádků a ruční provedení je ztráta času.  
@@ -200,8 +196,3 @@ Další kroky? Zkuste upravit skript tak, aby:
 - Integroval kód do ASP.NET Core API, aby uživatelé mohli nahrát soubor a okamžitě získat verzi s duplikovanou kontingenční tabulkou.
 
 Šťastné programování a ať je vaše automatizace Excelu vždy plynulá!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

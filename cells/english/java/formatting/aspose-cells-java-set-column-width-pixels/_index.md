@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Set Column Width in Pixels
 
 ## Introduction
@@ -182,12 +175,3 @@ Ready to implement these techniques? Dive into your projects with confidence!
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embrace the power of Aspose.Cells for Java and transform your Excel document handling today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

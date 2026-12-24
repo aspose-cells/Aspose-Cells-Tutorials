@@ -25,10 +25,6 @@ title: Como criar uma planilha com marcadores inteligentes – Saída alta baixa
 url: /pt/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Workbook com Smart Markers – Output High Low
 
 Já se perguntou **como criar workbook** que decide automaticamente se um valor é “High” ou “Low”? Talvez você esteja construindo um painel financeiro e precise dessa lógica incorporada diretamente ao arquivo Excel. Neste tutorial vamos percorrer exatamente isso—usando smart markers do Aspose.Cells para **output high low**, **create Excel programmatically**, e finalmente **save workbook xlsx** para distribuição.
@@ -184,8 +180,3 @@ Agora você tem um padrão sólido e reutilizável para geração dinâmica de E
 - **Adicione estilos** – use objetos `Style` para colorir células “High” de vermelho e “Low” de verde.  
 
 Sinta‑se à vontade para experimentar, quebrar coisas e voltar com dúvidas. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

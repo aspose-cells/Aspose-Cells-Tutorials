@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recibir advertencias al cargar un archivo de Excel en .NET
 
 ## Introducción
@@ -92,11 +86,3 @@ Puedes comprar Aspose.Cells directamente desde su [página de compra](https://pu
 Puede gestionar diversas advertencias, como nombres definidos duplicados, advertencias de fórmulas y advertencias de estilo, utilizando el `WarningCallback`.
 ### ¿Dónde puedo encontrar documentación sobre Aspose.Cells?
 Puede consultar la información completa [documentación aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

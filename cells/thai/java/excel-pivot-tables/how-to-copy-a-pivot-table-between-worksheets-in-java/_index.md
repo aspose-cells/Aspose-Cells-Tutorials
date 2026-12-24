@@ -51,10 +51,6 @@ title: วิธีคัดลอกตาราง Pivot ระหว่าง
 url: /th/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอก Pivot Table ระหว่าง Worksheet ใน Java
 
 หากคุณต้องการ **how to copy pivot table** จากแผ่นงานหนึ่งไปยังอีกแผ่นงานในเวิร์กบุ๊กเดียวกัน คู่มือนี้จะให้วิธีแก้ที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เห็นวิธีคัดลอกช่วงต้นฉบับที่มี Pivot Table, รักษาฟังก์ชันการทำงานของมัน, และตรวจสอบผลลัพธ์—ทั้งหมดโดยใช้ Aspose.Cells for Java
@@ -236,8 +232,3 @@ Pivot table copied successfully.
 - [วิธีคัดลอกช่วงใน Java – คัดลอก Pivot Table ด้วย Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [วิธีคัดลอก Pivot Table ใน Java – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [คัดลอก Pivot Table Excel – คู่มือขั้นตอนโดยใช้ Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

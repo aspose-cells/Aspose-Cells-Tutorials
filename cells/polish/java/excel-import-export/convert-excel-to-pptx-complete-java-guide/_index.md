@@ -44,10 +44,6 @@ title: 'Konwertuj Excel na PPTX: Kompletny przewodnik Java'
 url: /pl/java/excel-import-export/convert-excel-to-pptx-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie Excel do PPTX: Kompletny przewodnik Java
 
 Kiedykolwiek potrzebowałeś **konwertować Excel do PPTX**, ale nie byłeś pewien, która biblioteka zachowa twoje pola tekstowe i kształty jako edytowalne? Nie jesteś sam. W tym samouczku przeprowadzimy Cię przez praktyczne rozwiązanie z użyciem **Aspose.Cells for Java**, które nie tylko przekształca skoroszyt w prezentację PowerPoint, ale także zachowuje edytowalne obiekty, abyś mógł je później modyfikować.
@@ -224,17 +220,10 @@ Eksperymentuj z różnymi ustawieniami `PptxSaveOptions` — dostępne są takż
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Convert Excel Worksheet to JPEG in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

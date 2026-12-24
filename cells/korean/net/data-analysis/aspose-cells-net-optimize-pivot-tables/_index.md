@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 피벗 테이블 최적화 마스터하기
 
 ## 소개
@@ -158,11 +151,3 @@ Aspose.Cells 및 대용량 데이터 세트를 사용하는 경우:
 - **구입**: 면허증을 받으세요 [Aspose 구매 포털](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스**: 무료 체험판을 시작하거나 해당 링크에서 임시 라이센스를 요청하세요.
 - **지원하다**: 문의사항은 다음 웹사이트를 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

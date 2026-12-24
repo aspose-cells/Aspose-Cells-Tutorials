@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan menthetünk Excel fájlokat különböző formátumokban az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -174,11 +167,3 @@ Készen állsz arra, hogy munkafüzeteidet különböző formátumokban mentsd? 
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az utazásra az Aspose.Cells Java segítségével, és alakítsd át az Excel fájlok kezelését különböző formátumokban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: كيفية تطبيق الأنماط عند تحويل DataTable إلى E
 url: /ar/java/formatting/how-to-apply-styles-when-converting-datatable-to-excel-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق الأنماط عند تحويل DataTable إلى Excel – دليل Java كامل
 
 هل تساءلت يومًا **كيف يتم تطبيق الأنماط** عندما تحتاج إلى **تحويل DataTable إلى Excel**؟ أنت لست الوحيد. في العديد من الأدوات الداخلية نسحب البيانات من قواعد البيانات، نضعها في `DataTable`، ثم نتوقع جدول بيانات جميل المظهر دون أي جهد إضافي. الحقيقة: عليك إخبار المكتبة *بالضبط* ما يعنيه “جميل”.
@@ -269,8 +265,3 @@ fc.getStyle().setBackgroundColor(Color.getLightGreen());
 - [كيفية تطبيق الأنماط على خلايا Excel باستخدام Aspose.Cells for Java - دليل كامل](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [دمج الخلايا وتطبيق الأنماط في Excel باستخدام Aspose.Cells for Java - دليل كامل](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [كيفية استيراد DataTable إلى Excel باستخدام Aspose.Cells for .NET (دليل خطوة بخطوة)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके स्केलेबल कॉलम के साथ Excel को HTML में कैसे निर्यात करें
 
 ## परिचय
@@ -209,11 +202,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **सहायता**: https://forum.aspose.com/c/cells/9
 
 Aspose.Cells for Java के साथ Excel फ़ाइल हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और आज ही अपनी डेटा प्रस्तुति को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

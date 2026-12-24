@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimera inställningar för automatisk återställning av arbetsböcker med Aspose.Cells för .NET
 
 ## Introduktion
@@ -139,11 +132,3 @@ A5: Besök [Asposes supportforum](https://forum.aspose.com/c/cells/9) för samh�
 - **Ladda ner Aspose.Cells:** Hämta den senaste versionen från [Asposes lanseringssida](https://releases.aspose.com/cells/net/).
 - **Köp och licensiering:** För fullständig åtkomst, besök [Asposes köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens:** Börja med en gratis provperiod eller skaffa en tillfällig licens på [Asposes licenssida](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

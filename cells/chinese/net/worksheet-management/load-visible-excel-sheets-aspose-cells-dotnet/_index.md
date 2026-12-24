@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中仅加载可见工作表
 ## 介绍
 如果您不需要所有数据，处理大型 Excel 工作簿可能会很麻烦。仅加载可见的工作表可以显著提高性能和效率。本教程将指导您使用 **Aspose.Cells for .NET** 为了实现这一点，一个强大的库允许在.NET 环境中与 Excel 文件无缝交互。
@@ -130,11 +123,3 @@ Aspose.Cells 与任何 .NET 支持的平台兼容，包括 Windows、Linux 和 m
 - [免费试用](https://releases.aspose.com/cells/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tablolarda Verileri Gruplandırma
-
 
 Pivot tablolar, elektronik tablolardaki verileri analiz etmek ve özetlemek için güçlü bir araçtır. Değerli içgörüler elde etmek için verileri gruplandırmanıza ve kategorilere ayırmanıza olanak tanır. Bu makalede, Java için Aspose.Cells'i kullanarak pivot tablolardaki verileri etkili bir şekilde nasıl gruplandıracağınızı ve kaynak kod örneklerini inceleyeceğiz.
 
@@ -110,11 +103,3 @@ Pivot tablodaki verilerin gruplandırılmasını, şunu kullanarak özelleştire
 ### 3. Java için Aspose.Cells'i kullanarak pivot tabloların oluşturulmasını otomatikleştirebilir miyim?
 
 Evet, sağlanan kaynak kod örneklerinde gösterildiği gibi, Java için Aspose.Cells'i kullanarak Excel'de pivot tabloların oluşturulmasını otomatikleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

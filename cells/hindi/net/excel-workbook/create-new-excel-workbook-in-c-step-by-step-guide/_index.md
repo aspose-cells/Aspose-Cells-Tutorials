@@ -23,10 +23,6 @@ title: C# में नया Excel वर्कबुक बनाएं – �
 url: /hi/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया Excel वर्कबुक बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी कोड से **नया Excel वर्कबुक** बनाना पड़ा और आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं; कई डेवलपर्स रिपोर्ट ऑटोमेट करते समय या डेटा पाइपलाइन बनाते समय इस समस्या का सामना करते हैं। इस ट्यूटोरियल में हम आपको दिखाएंगे कि बिल्कुल कैसे नया Excel वर्कबुक बनाएं, कुछ शानदार फ़ॉर्मूले लिखें, और फिर **वर्कबुक को फ़ाइल में सहेजें** ताकि बाद में जांच सकें।
@@ -198,8 +194,3 @@ worksheet.Cells["F1"].Formula = "=EXPAND(D1:D10,4,4)";
 ---
 
 *हैप्पी कोडिंग! यदि आपको कोई समस्या आती है, तो नीचे कमेंट करें या मुझे Twitter @YourHandle पर पिंग करें। मैं मदद करने में खुशी महसूस करूंगा।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

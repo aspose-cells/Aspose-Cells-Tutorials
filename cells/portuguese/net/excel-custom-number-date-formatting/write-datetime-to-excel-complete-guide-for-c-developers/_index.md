@@ -23,10 +23,6 @@ title: Escreva data e hora no Excel – Guia completo para desenvolvedores C#
 url: /pt/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Escrevendo datetime no Excel – Guia Completo para Desenvolvedores C#
 
 Já precisou **escrever datetime no Excel** mas não tinha certeza de qual chamada de API realmente armazena uma data correta do Excel? Você não está sozinho. Em muitas ferramentas corporativas precisamos inserir um `DateTime` C# em uma planilha, e o resultado deve se comportar como uma verdadeira data do Excel—ordenável, filtrável e pronta para tabelas dinâmicas.  
@@ -180,8 +176,3 @@ Com essas quatro etapas você pode **inserir data na planilha** com segurança, 
 Sinta‑se à vontade para experimentar—trocar a era japonesa pelo calendário gregoriano, mudar a célula de destino ou exportar para um formato de arquivo diferente (CSV, ODS). A ideia central permanece a mesma: analisar, converter e **escrever datetime no Excel** com confiança.
 
 Boa codificação, e que suas planilhas sempre ordenem corretamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

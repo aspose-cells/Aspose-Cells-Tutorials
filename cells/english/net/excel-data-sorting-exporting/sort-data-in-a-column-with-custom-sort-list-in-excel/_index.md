@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-data-sorting-exporting/sort-data-in-a-column-with-custom-sort-list-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sort Data in a Column with Custom Sort List in Excel
 
 ## Introduction
@@ -144,11 +138,3 @@ Absolutely! You can acquire a temporary license if you want to test the full fea
 
 ### Can I download examples or documentation for Aspose.Cells?
 Yes! Aspose provides extensive documentation and sample projects which can greatly assist you. Check out the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

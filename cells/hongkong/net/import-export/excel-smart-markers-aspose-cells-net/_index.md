@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 實作 Excel 智慧標記
 
 了解如何使用 Aspose.Cells for .NET 輕鬆初始化新的 Excel 工作簿並處理智慧標記。本教學將指導您設定、提供資料和儲存處理後的 Excel 檔案。
@@ -182,11 +175,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - [免費試用版下載](https://releases.aspose.com/cells/net/)
 - [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
 - [社群支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /java/basic-excel-functions/understanding-excel-max-function/
 date: 2026-03-07
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Understanding Excel MAX Function
 
 ## Introduction: find max value excel
@@ -122,11 +116,3 @@ You can refer to the Aspose.Cells for Java documentation at [here](https://refer
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.Cells for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

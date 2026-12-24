@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana sloupců v listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -118,12 +112,3 @@ Chcete-li ochranu odstranit, jednoduše zavolejte `sheet.Unprotect()`Můžete za
 Ano, heslo můžete předat jako parametr `sheet.Protect("yourPassword")` aby ochranu listu mohli odemknout pouze oprávnění uživatelé.
 ### Je možné chránit jednotlivé buňky místo celých sloupců?  
 Ano, jednotlivé buňky můžete uzamknout tak, že na ně otevřete styl každé buňky a použijete na ně vlastnost lock.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

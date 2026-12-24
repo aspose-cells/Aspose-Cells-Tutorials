@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar el valor de la cadena HTML de celdas a DataTable en Excel
 
 ## Introducción
@@ -142,11 +136,3 @@ Sí, Aspose.Cells puede manejar fórmulas y, al exportarlas, se evaluarán segú
 
 ### ¿Dónde puedo encontrar documentación más detallada sobre Aspose.Cells?  
 Puede encontrar documentación extensa [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Criar Pasta de Trabalho do Excel a partir de JSON – Guia passo a passo
 url: /pt/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel a partir de JSON – Tutorial Completo em C#
 
 Já precisou **criar excel workbook** a partir de um payload JSON mas não sabia por onde começar? Você não está sozinho; muitos desenvolvedores se deparam com esse obstáculo ao tentar transformar dados de API em uma planilha organizada. A boa notícia? Com algumas linhas de C# e Aspose.Cells você pode **export json to xlsx**, **generate excel from json**, e **populate excel from json** sem lidar com conversores de terceiros.
@@ -238,8 +234,3 @@ Agora você sabe **como criar excel workbook** a partir de uma string JSON, **ex
 Próximos passos? Experimente substituir o JSON estático por uma chamada de API, adicionar formatação condicional baseada nas pontuações, ou gerar múltiplas planilhas para diferentes domínios de dados. O mesmo padrão funciona para CSV, XML ou até mesmo conjuntos de resultados de banco de dados — basta mudar a string de origem e ajustar o token SmartMarker.
 
 Feliz codificação, e que suas planilhas estejam sempre organizadas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

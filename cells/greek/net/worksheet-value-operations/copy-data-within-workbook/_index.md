@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή δεδομένων εντός βιβλίου εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -80,11 +74,3 @@ wb.Save(dataDir + "CopyWithinWorkbook_out.xls");
 Ο `AddCopy` Η μέθοδος διατηρεί όλο το περιεχόμενο και τη μορφοποίηση, επομένως το αντιγραμμένο φύλλο σας θα μοιάζει ακριβώς με το πρωτότυπο.
 ### Τι γίνεται αν θέλω να αντιγράψω ένα φύλλο εργασίας σε διαφορετικό βιβλίο εργασίας;
 Μπορείτε να χρησιμοποιήσετε το `Copy` μέθοδος με αναφορά σε ένα άλλο βιβλίο εργασίας, όπως `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı Sanatı Excel'de Grup Şekline Dönüştürme
 
 ## giriiş
@@ -103,11 +97,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak sürekli kullanım için bir lisans 
 Evet, yararlı kaynaklar ve destek bulabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells'i NuGet paketi olarak indirebilir miyim?
 Evet, NuGet Paket Yöneticisi aracılığıyla projenize kolayca ekleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

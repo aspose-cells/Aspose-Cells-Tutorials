@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ränder für Kommentare oder Formen in Excel festlegen
 
 ## Einführung
@@ -114,11 +108,3 @@ Sie können eine Aspose.Cells-Lizenz erwerben, indem Sie diese Seite besuchen [K
 Absolut! Aspose.Cells lässt sich problemlos in .NET-Projekte integrieren und seine API ist unkompliziert.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie erhalten Unterstützung durch das Aspose [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Menyisipkan baris di Excel dengan C# – Panduan langkah demi langkah
 url: /id/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan baris di Excel dengan C# – Panduan langkah demi langkah
 
 Pernah butuh **insert rows in Excel** tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama saat pertama kali mengotomatiskan spreadsheet. Kabar baiknya, dengan beberapa baris C# Anda dapat menyisipkan baris di posisi mana pun, melakukan bulk‑insert baris, bahkan menambahkan 500 baris sekaligus tanpa menurunkan performa.
@@ -199,8 +195,3 @@ Cobalah—ubah variabel `startRow` dan `rowsToInsert`, bereksperimen dengan set 
 Jika Anda penasaran dengan topik terkait, lihat tutorial tentang **how to insert columns**, **apply conditional formatting via code**, atau **export Excel data to JSON**. Masing‑masing membangun pada prinsip yang sama yang baru saja Anda kuasai.
 
 Selamat coding, dan semoga spreadsheet Anda tetap rapi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

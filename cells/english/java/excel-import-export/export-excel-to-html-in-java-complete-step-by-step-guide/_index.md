@@ -66,10 +66,6 @@ title: Export Excel to HTML in Java – complete step‑by‑step guide
 url: /java/excel-import-export/export-excel-to-html-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML in Java – complete step‑by‑step guide
 
 If you need to **export Excel to HTML** from a Java application, this tutorial walks you through the entire process. You’ll see how to **save workbook as HTML**, preserve frozen rows, and even **load Excel workbook Java** with smart‑marker options for dynamic templating.
@@ -248,17 +244,10 @@ Set `htmlOptions.setExportImagesAsBase64(true)` to embed images directly, or `ht
 
 By mastering **export Excel to HTML**, **save workbook as HTML**, and **load Excel workbook Java** with smart‑marker support, you now have a versatile toolkit for building web‑ready reporting solutions in Java. Feel free to experiment with the options above and adapt the code to your specific business requirements.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

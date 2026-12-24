@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение дизайна рабочей книги с использованием SmartMarkers в Aspose.Cells .NET
 
 ## Введение
@@ -205,11 +198,3 @@ SmartMarkers позволяют напрямую связывать ячейки
 
 **В3: Могу ли я использовать SmartMarkers для форматов файлов, отличных от Excel?**
 Aspose.Cells в первую очередь предназначен для файлов Excel; однако перед применением SmartMarkers можно преобразовать другие форматы файлов в Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

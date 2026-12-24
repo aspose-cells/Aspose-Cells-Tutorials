@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurando o formato do campo de página programaticamente no .NET
 
 ## Introdução
@@ -116,11 +110,3 @@ Sim, o Aspose.Cells é uma biblioteca autônoma que não requer a instalação d
 Você pode acessar suporte detalhado e fóruns em [Suporte Aspose](https://forum.aspose.com/c/cells/9).
 ### Como posso obter uma licença temporária?
 Você pode adquirir uma licença temporária em [aqui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

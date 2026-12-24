@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 檔案操作：流建立和行插入
 
 在當今數據驅動的世界中，以程式設計方式處理 Excel 檔案是許多開發人員遇到的常見任務。無論您是自動化報告還是整合系統，如果沒有合適的工具，有效管理 Excel 文件都會很困難。本教學將引導您利用強大的 Aspose.Cells for .NET 程式庫建立檔案流程並在 Excel 檔案中插入具有格式化選項的行。
@@ -208,12 +201,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/InsertingARowWithFormatting.out.xls");
 - **購買和試用**：透過以下方式存取不同的授權選項 [Aspose 購買](https://purchase.aspose.com/buy) 和 [免費試用](https://releases。aspose.com/cells/net/).
 
 如需進一步支持，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9)。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

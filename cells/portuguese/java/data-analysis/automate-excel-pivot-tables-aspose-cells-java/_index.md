@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize tabelas dinâmicas do Excel usando Aspose.Cells Java para análise de dados
 
 ## Introdução
@@ -176,12 +169,3 @@ Pronto para experimentar? Mergulhe no [Documentação do Aspose.Cells](https://r
 - **Comprar:** Compre uma licença em [Página de compra da Aspose](https://purchase.aspose.com/buy)
 - **Teste gratuito:** Teste os recursos com um [Licença de teste gratuita](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** Solicite acesso temporário através do [Página de Licença Temporária](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

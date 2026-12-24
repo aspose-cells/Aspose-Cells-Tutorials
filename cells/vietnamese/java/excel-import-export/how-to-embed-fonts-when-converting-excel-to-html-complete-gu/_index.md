@@ -48,10 +48,6 @@ title: Cách nhúng phông chữ khi chuyển đổi Excel sang HTML – Hướn
 url: /vi/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ khi chuyển đổi Excel sang HTML – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** để HTML được tạo từ Excel trông chính xác như bảng tính gốc chưa? Bạn không phải là người duy nhất. Khi bạn chuyển đổi một tệp Excel sang HTML, hành vi mặc định thường loại bỏ các phông chữ tùy chỉnh, khiến trang của bạn trông nhợt nhạt và không khớp. Tin tốt là gì? Chỉ với vài dòng Java, bạn có thể giữ lại các phông chữ đó, làm cho đầu ra HTML trông hoàn hảo từng pixel.
@@ -208,8 +204,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

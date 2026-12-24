@@ -23,10 +23,6 @@ title: Jak nahradit proměnné v JSON pomocí SmartMarker – kompletní průvod
 url: /cs/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nahradit proměnné v JSON pomocí SmartMarker – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak nahradit proměnné** uvnitř JSON payloadu, aniž byste museli psát vlastní parser? Nejste v tom sami. V mnoha integračních scénářích—například faktury, cenové enginy nebo dynamické konfigurační soubory—musíte vkládat runtime hodnoty, použít jednoduché podmínky a možná i rychle vynásobit. Tento tutoriál vám přesně ukáže **jak nahradit proměnné** pomocí knihovny SmartMarker, a to vše při zachování čistého a čitelného JSON.
@@ -248,8 +244,3 @@ Vyzkoušejte to—pohrabujte s proměnnými, přidávejte další podmínky nebo
 - Prozkoumejte další templating knihovny (např. Handlebars.NET) pro srovnání, zejména pokud potřebujete bohatší syntaxi.
 
 Máte otázky nebo konkrétní případ, se kterým bojujete? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

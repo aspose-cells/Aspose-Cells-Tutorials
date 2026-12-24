@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesclar e desfazer mesclagem de células no Excel
 
 ## Introdução
@@ -28,11 +22,3 @@ Em nosso tutorial sobre [desfazendo a mesclagem de células mescladas no Excel](
 ## Tutoriais sobre como mesclar e desfazer mesclagem de células no Excel
 ### [Desfazer mesclagem de células mescladas no Excel](./unmerge-merged-cells/)
 Desfaça facilmente a mesclagem de células mescladas no Excel usando o Aspose.Cells para .NET. Siga nosso guia passo a passo para criar planilhas melhores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

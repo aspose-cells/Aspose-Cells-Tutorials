@@ -51,10 +51,6 @@ title: How to Use WRAPCOLS – Complete Guide for C# Excel Automation
 url: /net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use WRAPCOLS – Complete Guide for C# Excel Automation
 
 Ever wondered **how to use WRAPCOLS** when you need to turn a flat list into a neat table inside an Excel file generated from C#? You're not the only one. Whether you're building a reporting engine, exporting survey results, or just playing with data, the WRAPCOLS function can instantly reshape an array into the number of columns you specify.  
@@ -335,17 +331,10 @@ If you’re hungry for more:
 - **Styling the output:** apply fonts, borders, or conditional formatting via Aspose.Cells after the calculation.
 - **Combining with other functions:** nest WRAPCOLS inside `LET` or `FILTER`
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose.Cells .NET&#58; How to Create & Style Excel Workbooks Programmatically](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

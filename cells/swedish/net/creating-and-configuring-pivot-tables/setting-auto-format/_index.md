@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in automatisk formatering av pivottabell programmatiskt i .NET
 
 ## Introduktion
@@ -99,11 +93,3 @@ Absolut! Du kan börja med en gratis testversion tillgänglig [här](https://rel
 Se till att pivottabellen är korrekt refererad och att autoformattypen finns – annars kan den återgå till standardinställningarna.
 ### Kan jag automatisera den här processen med schemalagda uppgifter?
 Ja! Genom att införliva den här koden i en schemalagd uppgift kan du automatisera generering och formatering av rapporter regelbundet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

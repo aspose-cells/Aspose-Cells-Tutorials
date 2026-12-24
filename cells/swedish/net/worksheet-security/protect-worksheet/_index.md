@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda hela kalkylbladet med Aspose.Cells
 
 ## Introduktion
@@ -90,11 +84,3 @@ Absolut! Du kan tillämpa olika typer av skydd (som att inaktivera redigering, f
 Du kan loopa igenom kalkylbladen i din arbetsbok och tillämpa skydd på vart och ett individuellt.
 ### Hur testar jag om ett kalkylblad är skyddat?  
 Du kan kontrollera om ett kalkylblad är skyddat med hjälp av `IsProtected` egendomen tillhörande `Worksheet` klass.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

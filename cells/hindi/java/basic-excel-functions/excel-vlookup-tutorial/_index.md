@@ -61,12 +61,6 @@ url: /hi/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java के साथ vlookup कैसे करें
 
 ## परिचय
@@ -185,17 +179,8 @@ A: जबकि VLOOKUP पहला मैच लौटाता है, आप
 **परीक्षण किया गया:** Aspose.Cells for Java 23.12  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Cells Java का उपयोग करके Excel सेल्स से डेटा पुनः प्राप्त करने का तरीका: एक व्यापक गाइड](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Aspose.Cells के साथ Java में Excel डेटा सॉर्टिंग को स्वचालित करें: एक व्यापक गाइड](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel से URL निकालें – डेटा कनेक्शन लोड करें](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

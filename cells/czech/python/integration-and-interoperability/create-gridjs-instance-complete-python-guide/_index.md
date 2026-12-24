@@ -31,10 +31,6 @@ title: Vytvořte instanci GridJs – Kompletní průvodce Pythonem
 url: /cs/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření instance GridJs – Kompletní průvodce v Pythonu
 
 Už jste se někdy zamýšleli, jak **create gridjs instance** z Pythonu, aniž byste si trhali vlasy? Nejste v tom sami. Ať už budujete administrativní dashboard, katalog produktů nebo rychlý náhled tabulky, nastavení GridJs jako první překážka.  
@@ -251,8 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a konfigurovat Excel sešity pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Vytvoření PDF s vlastním grafem velikosti pomocí Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [Jak vytvořit vlastní statickou hodnotovou funkci v Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

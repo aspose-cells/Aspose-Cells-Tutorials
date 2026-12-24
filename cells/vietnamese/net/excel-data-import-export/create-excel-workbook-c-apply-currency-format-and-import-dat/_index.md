@@ -23,10 +23,6 @@ title: Tạo Workbook Excel bằng C# – Áp dụng định dạng tiền tệ 
 url: /vi/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel C# – Áp Dụng Định Dạng Tiền Tệ và Nhập DataTable
 
 Ever needed to **create Excel workbook C#** that already looks like a polished report? Maybe you’re pulling sales numbers from a database and you want the price column to show as dollars without fiddling with Excel manually. Sound familiar? You’re not alone—most developers hit this snag when they first automate Excel exports.
@@ -276,8 +272,3 @@ Từ đây bạn có thể khám phá:
 Hãy thử những điều trên, và bạn sẽ nhanh chóng trở thành người được mọi người nhờ tới cho báo cáo Excel trong đội. Có cách tiếp cận nào bạn muốn chia sẻ? Để lại bình luận bên dưới — chúc lập trình vui!
 
 ![ảnh chụp màn hình tạo workbook Excel C#](image.png "tạo workbook excel c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

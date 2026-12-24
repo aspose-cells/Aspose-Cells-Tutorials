@@ -24,10 +24,6 @@ title: Hur man exporterar CSV med Java – Ställ in signifikanta siffror och ex
 url: /sv/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar CSV med Java – Ställ in signifikanta siffror & exportera område till CSV
 
 Har du någonsin undrat **hur man exporterar csv** från en Java-arbetsbok utan att förlora numerisk precision? Kanske har du provat en snabb `toString()` och hamnat i en röra av avrundningsfel. Det är ett vanligt problem, särskilt när du behöver **ställa in signifikanta siffror** för finansiella data eller vetenskapliga resultat.  
@@ -262,8 +258,3 @@ Du hittar också `output/pivot.png` (om en pivottabell fanns) och `output/commen
 
 - **Vad händer om mitt blad använder en annan lokal för siffror?**  
   Sätt `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` innan export; detta kommer att byta
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में मास्टर पेपर साइज़ सेटअप: हेडर और फ़ुटर आसानी से कॉन्फ़िगर करें
 
 ## Aspose.Cells Java का उपयोग करके पेपर का आकार कैसे सेट करें: एक डेवलपर गाइड
@@ -222,11 +215,3 @@ A2 को सेट करने के समान, यह सुविधा 
 **अग्रिम पठन:**
 - [Aspose.Cells दस्तावेज़ीकरण](https://docs.aspose.com/cells/java/)
 - [जावा प्रोग्रामिंग मूल बातें](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

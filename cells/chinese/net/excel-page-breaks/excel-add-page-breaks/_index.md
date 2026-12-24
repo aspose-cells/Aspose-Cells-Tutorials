@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 添加分页符
 
 ## 介绍
@@ -127,11 +121,3 @@ Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中创建�
 ### 是否有 Aspose 支持社区？
 
 当然！您可以访问 Aspose 社区论坛获取支持和讨论 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

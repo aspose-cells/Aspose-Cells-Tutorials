@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام Aspose.Cells .NET لإضافة ارتباطات تشعبية في مصنفات Excel
 
 ## مقدمة
@@ -158,11 +151,3 @@ workbook.Save(Path.Combine(outputDir, "outputAddingLinkToOtherSheetCell.xlsx"));
 - **نسخة تجريبية مجانية:** [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى Aspose - الخلايا](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

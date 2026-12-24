@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de segmentaciones de datos en Aspose.Cells .NET
 
 ## Introducción
@@ -114,11 +108,3 @@ Puedes comprar una licencia [aquí](https://purchase.aspose.com/buy) o obtener u
 ¡Por supuesto! Las segmentaciones de datos permiten filtrar y explorar datos de forma interactiva en los archivos de Excel.
 ### ¿En qué formatos puedo guardar mi libro de trabajo?  
 Aspose.Cells admite varios formatos como XLSX, XLS y CSV, entre otros.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

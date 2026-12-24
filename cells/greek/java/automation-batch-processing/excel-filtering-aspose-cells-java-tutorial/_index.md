@@ -65,12 +65,6 @@ url: /el/java/automation-batch-processing/excel-filtering-aspose-cells-java-tuto
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Φιλτράρετε το Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -247,11 +241,3 @@ A: Το Aspose.Cells υποστηρίζει JDK 8 έως JDK 21· πάντα
 - [Αποκτήστε τον έλεγχο του Aspose.Cells για Java: Φόρτωση και Τροποποίηση Βιβλίων Εργασίας Excel Αποδοτικά](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Αυτοματοποίηση Excel με Aspose.Cells Java: Πλήρης Οδηγός για τη Διαχείριση Βιβλίων Εργασίας](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [Βελτιστοποίηση Φόρτωσης Java Excel με Aspose.Cells: Υλοποίηση Προσαρμοσμένων Φίλτρων Φύλλων Εργασίας για Βελτιωμένη Απόδοση](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

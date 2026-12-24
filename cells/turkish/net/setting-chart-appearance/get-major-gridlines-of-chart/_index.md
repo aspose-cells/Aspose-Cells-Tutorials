@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiğin Ana Izgaralarını Alın
 
 ## giriiş
@@ -173,11 +167,3 @@ Kapsamlı belgeleri şu adreste bulabilirsiniz: [Aspose'un referans sayfası](ht
 
 ### Aspose.Cells için ücretsiz deneme sürümü mevcut mu?
 Evet! Bunu şu adresten indirerek deneyebilirsiniz: [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

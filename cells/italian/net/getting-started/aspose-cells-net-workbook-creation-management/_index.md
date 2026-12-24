@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione e la gestione di cartelle di lavoro Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -191,11 +184,3 @@ I passaggi successivi potrebbero includere l'esplorazione di funzionalità avanz
 - **Prova gratuita**: Prova le funzionalità con una prova gratuita su [Scarica la versione di prova](https://releases.aspose.com/cells/net/).
 - **Licenza temporanea**: Ottieni una licenza temporanea da [Qui](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Partecipa alle discussioni e chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

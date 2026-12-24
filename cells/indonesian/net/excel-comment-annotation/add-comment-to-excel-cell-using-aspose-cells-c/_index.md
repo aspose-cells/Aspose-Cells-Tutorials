@@ -53,10 +53,6 @@ title: Menambahkan Komentar ke Sel Excel menggunakan Aspose.Cells C#
 url: /id/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Komentar ke Sel Excel menggunakan Aspose.Cells C#
 
 Pernah bertanya-tanya bagaimana cara **menambahkan komentar ke sel Excel** tanpa membuka file secara manual? Anda tidak sendirian—banyak pengembang mengalami kendala ini saat mengotomatiskan pembuatan laporan atau lembar pemeriksaan kualitas. Kabar baiknya? Dengan mesin Smart Marker Aspose.Cells Anda dapat menambahkan komentar ke sel mana pun dalam satu baris kode C#.
@@ -219,8 +215,3 @@ Punya skenario lain yang ingin Anda ketahui—seperti menambahkan gambar ke kome
 - [Tambahkan Gambar ke Komentar Excel dengan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Tambahkan Gambar Komentar Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Tambahkan Gambar Komentar Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

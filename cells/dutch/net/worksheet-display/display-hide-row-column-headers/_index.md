@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rij- en kolomkoppen in werkblad weergeven of verbergen
 
 ## Invoering
@@ -140,11 +134,3 @@ U kunt meer details en methoden met betrekking tot Aspose.Cells verkennen op de 
 
 ### Wat moet ik doen als ik problemen of bugs tegenkom?
 Als u problemen ondervindt bij het gebruik van Aspose.Cells, kunt u om hulp vragen in hun speciale [Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

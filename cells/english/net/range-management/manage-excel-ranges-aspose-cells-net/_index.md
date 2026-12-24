@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Create and Manage Excel Ranges with Aspose.Cells for .NET
 
 ## Introduction
@@ -183,11 +176,3 @@ Ready to take the next step? Try implementing these solutions in your projects t
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Leverage these resources to dive deeper into Aspose.Cells for .NET and enhance your Excel automation skills. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

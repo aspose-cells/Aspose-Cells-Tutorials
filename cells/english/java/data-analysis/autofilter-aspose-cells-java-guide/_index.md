@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Autofilter in Aspose.Cells for Java: A Complete Guide
 
 ## Introduction
@@ -205,12 +198,3 @@ By following this guide, you've learned how to harness the power of autofilters 
 - **Support:** [Aspose Forums](https://forum.aspose.com/c/cells/9)
 
 With these resources, you're well-equipped to continue your journey with Aspose.Cells for Java and unlock its full potential. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Как экспортировать Excel в HTML — сохранить 
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel в HTML – Сохранить замороженные области в C#
 
 Когда‑нибудь задавались вопросом **как экспортировать Excel** в веб‑дружественный формат, не теряя удобные замороженные строки или столбцы? Вы не одиноки. Когда нужно поделиться таблицей на сайте, последнее, чего вы хотите, — это сломанный вид, где заголовок исчезает при прокрутке.  
@@ -255,8 +251,3 @@ namespace ExcelToHtmlExporter
 **Следующие шаги:** поэкспериментировать с пользовательским CSS, попробовать экспортировать только определённые листы или интегрировать эту логику в API ASP.NET Core, чтобы пользователи могли загружать XLSX и мгновенно получать отшлифованный HTML‑превью.  
 
 Есть вопросы о *freeze panes export* или других особенностях Excel‑to‑HTML? Оставьте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

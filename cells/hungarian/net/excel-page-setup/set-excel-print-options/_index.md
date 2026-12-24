@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel nyomtatási beállításainak megadása
 
 ## Bevezetés
@@ -164,11 +158,3 @@ Látogassa meg az Aspose fórumot támogatásért [itt](https://forum.aspose.com
 
 ### Alkalmas az Aspose.Cells nagyméretű Excel fájlokhoz?  
 Abszolút! Az Aspose.Cells-t úgy tervezték, hogy hatékonyan kezelje a nagyméretű Excel fájlokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

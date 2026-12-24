@@ -35,10 +35,6 @@ title: บันทึกเวิร์กบุ๊กใหม่ใน Java �
 url: /th/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเวิร์กบุ๊กใหม่ใน Java – คัดลอกช่วงระหว่างเวิร์กบุ๊ก Tutorial
 
 เคยต้องการ **save new workbook** หลังจากย้ายข้อมูลจากไฟล์ Excel หนึ่งไปยังอีกไฟล์หนึ่ง แต่ไม่แน่ใจว่าจะรักษาการจัดรูปแบบเดิมไว้ได้อย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันระดับองค์กร เราต้อง **transfer Excel range** จากเทมเพลตไปยังไฟล์ที่ผู้ใช้สร้างขึ้น และเคล็ดลับคือการทำให้การจัดรูปแบบคงอยู่ตลอดกระบวนการ
@@ -210,8 +206,3 @@ Destination workbook saved successfully.
 - [วิธีการสร้าง Named Range ด้วย Workbook Scope ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดีขึ้น](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [บันทึก Excel Workbook ด้วย Aspose.Cells for Java – คู่มือฉบับสมบูรณ์](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [บันทึกไฟล์ Excel ด้วย Java และ Aspose.Cells – การทำ Automation ของ Workbook อย่างเชี่ยวชาญ](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

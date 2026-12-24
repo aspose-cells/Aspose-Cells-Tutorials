@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mendeteksi Format File dari File Terenkripsi Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai jenis file, menginteg
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan ini, Anda kini siap menerapkan deteksi format file untuk file terenkripsi menggunakan Aspose.Cells di Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: C# Excel 자동화에서 AutoFilter 사용 방법 – 전체 단계별 �
 url: /ko/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Excel 자동화에서 AutoFilter 사용 방법 – 완전 가이드
 
 C# 코드로 Excel 파일을 생성할 때 **AutoFilter를 어떻게 사용하는지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—특정 기준에 맞지 않는 행을 숨겨야 할 때 많은 개발자들이 이 문제에 부딪힙니다.  
@@ -294,8 +290,3 @@ A: 물론 가능합니다. `worksheet.AutoFilter.Range = "A1:C5";` 후 `workshee
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

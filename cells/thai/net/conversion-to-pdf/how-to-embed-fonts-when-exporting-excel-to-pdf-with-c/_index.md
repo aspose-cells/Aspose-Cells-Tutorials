@@ -60,10 +60,6 @@ title: วิธีฝังฟอนต์เมื่อส่งออก Exc
 url: /th/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อส่งออก Excel เป็น PDF ด้วย C#
 
 หากคุณต้องการ **how to embed fonts** ขณะส่งออกเวิร์กบุ๊ก Excel เป็น PDF คู่มือนี้จะแสดงขั้นตอนทั้งหมด คุณจะได้เรียนรู้วิธี **export Excel to PDF** พร้อมฝังฟอนต์เพื่อให้ไฟล์ที่ได้แสดงผลอย่างถูกต้องบนอุปกรณ์ใดก็ได้
@@ -188,8 +184,3 @@ workbook.Save(@"C:\Data\output.pdf", pdfOptions);
 - [วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF – คู่มือเต็ม](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF – คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [วิธีส่งออก PDF จาก Excel – คู่มือเต็มเพื่อบันทึกเวิร์กบุ๊กเป็น PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

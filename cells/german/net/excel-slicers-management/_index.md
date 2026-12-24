@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwaltung von Excel-Slicern
 
 ## Einführung
@@ -51,11 +45,3 @@ Erfahren Sie in unserer ausführlichen Schritt-für-Schritt-Anleitung, wie Sie m
 Meistern Sie das Rendern von Slicern mit Aspose.Cells für .NET. Folgen Sie unserer ausführlichen Anleitung und erstellen Sie mühelos optisch ansprechende Excel-Präsentationen.
 ### [Aktualisieren Sie Slicer in Aspose.Cells .NET](./update-slicers/)
 Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie Slicer in Excel mit Aspose.Cells für .NET aktualisieren und Ihre Datenanalysefähigkeiten verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

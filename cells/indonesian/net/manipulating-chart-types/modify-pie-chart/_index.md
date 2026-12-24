@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Diagram Lingkaran
 
 ## Bevezetés
@@ -183,11 +177,3 @@ Anda dapat menemukan dukungan di forum Aspose, tempat anggota komunitas dan staf
 
 ### Apakah saya perlu menginstal Microsoft Excel untuk menggunakan Aspose.Cells?  
 Tidak, Aspose.Cells bekerja secara independen dari Microsoft Excel. Anda tidak perlu menginstalnya di sistem Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Techniki maskowania danych
-
 
 ## Wstęp
 
@@ -131,11 +124,3 @@ Wpływ maskowania danych na wydajność w dużej mierze zależy od złożoności
 ### Jak mogę dowiedzieć się więcej o najlepszych praktykach maskowania danych?
 
 Aby poznać najlepsze praktyki dotyczące maskowania danych i ich bezpieczeństwa, warto zapoznać się z wytycznymi branżowymi i skonsultować się z ekspertami w dziedzinie bezpieczeństwa danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datumvalidering i kalkylblad
-
 
 ## Introduktion
 
@@ -115,11 +108,3 @@ Ja, Aspose.Cells för Java erbjuder ett brett utbud av funktioner för att arbet
 ### Var kan jag hitta fler resurser och exempel för Aspose.Cells för Java?
 
 Du kan hänvisa till [Aspose.Cells för Java API-referens](https://reference.aspose.com/cells/java/) för omfattande dokumentation och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

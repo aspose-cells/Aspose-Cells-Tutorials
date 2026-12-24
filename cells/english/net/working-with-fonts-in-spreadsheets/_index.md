@@ -7,12 +7,6 @@ weight: 20
 url: /net/working-with-fonts-in-spreadsheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Fonts in Spreadsheets
 
 ## Introduction
@@ -40,11 +34,3 @@ Learn how to set default fonts for PDF save options using Aspose.Cells for .NET,
 Learn how to specify custom fonts for workbook rendering using Aspose.Cells for .NET. A step-by-step guide to ensure perfect PDF output.
 ### [Change Textbox Font in a Grid – Complete Step‑by‑Step Guide](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Learn how to change the font of a textbox in a grid using Aspose.Cells for .NET with a complete step‑by‑step guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

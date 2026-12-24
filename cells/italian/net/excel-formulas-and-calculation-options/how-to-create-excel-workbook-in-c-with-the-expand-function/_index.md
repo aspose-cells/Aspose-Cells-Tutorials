@@ -38,10 +38,6 @@ title: Come creare una cartella di lavoro Excel in C# con la funzione EXPAND
 url: /it/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel in C# con la funzione EXPAND
 
 Se hai bisogno di **creare una cartella di lavoro Excel** programmaticamente, questa guida ti mostra una soluzione completa, pronta‑all'uso. Vedrai come **popolare una colonna con numeri**, applicare la funzione **EXPAND** per distribuire i dati orizzontalmente, **forzare il calcolo delle formule**, e infine **salvare la cartella di lavoro come XLSX**.  
@@ -211,8 +207,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come calcolare la cotangente in Excel con C# – Creare cartella di lavoro, usare EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Come usare WRAPCOLS in C# – Creare cartella di lavoro Excel con funzioni Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

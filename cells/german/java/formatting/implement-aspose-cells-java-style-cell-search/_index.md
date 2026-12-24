@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren Sie Aspose.Cells für Java: Beherrschen Sie die stilbasierte Zellensuche in Excel
 
 ## Einführung
@@ -191,12 +184,3 @@ A4: Stellen Sie sicher, dass die Zellenformate exakt übereinstimmen und das Arb
 A5: Verwenden Sie die `save()` Methode auf einem `Workbook` Objekt, das den Ausgabepfad angibt.
 
 Weitere Ressourcen finden Sie unter [Offizielle Dokumentation von Aspose](https://reference.aspose.com/cells/java/), oder wenn Sie spezielle Fragen haben, wenden Sie sich an deren [Support-Forum](https://forum.aspose.com/c/cells/9). Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /nl/java/advanced-features/modify-vba-modules-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe VBA‑modules te laden en te wijzigen in een Excel‑werkmap met Aspose.Cells voor Java
 
 ## Inleiding
@@ -212,14 +206,6 @@ We hebben laten zien hoe **aspose cells vba** je in staat stelt een Excel‑werk
 - [Free Trial Version](https://releases.aspose.com/cells/java/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

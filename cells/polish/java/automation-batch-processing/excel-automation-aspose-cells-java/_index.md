@@ -84,12 +84,6 @@ url: /pl/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie automatyzacji Excel: Tworzenie skoroszytu Excel i dodawanie wykresów przy użyciu Aspose.Cells Java
 
 ## Wprowadzenie
@@ -336,11 +330,3 @@ A: Kup licencję wieczystą, subskrypcję lub poproś o rozszerzoną licencję t
 - [Utwórz skoroszyt i dodaj wykresy przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Tworzenie i zapisywanie skoroszytów Excel – Przewodnik krok po kroku](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Automatyzacja Excel i przetwarzanie wsadowe – Samouczki dla Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

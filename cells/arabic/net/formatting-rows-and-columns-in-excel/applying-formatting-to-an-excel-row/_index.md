@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق التنسيق على صف Excel برمجيًا
 
 ## مقدمة
@@ -123,12 +117,3 @@ workbook.Save(dataDir + "book1.out.xls");
 نعم، على غرار الصفوف، يمكنك الوصول إلى الأعمدة باستخدام `Columns` جمعها وتطبيق الأنماط عليها.
 ### هل يمكنني استخدام Aspose.Cells مع تطبيقات .NET Core؟  
 نعم، Aspose.Cells متوافق تمامًا مع .NET Core، مما يسمح لك باستخدامه عبر منصات مختلفة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

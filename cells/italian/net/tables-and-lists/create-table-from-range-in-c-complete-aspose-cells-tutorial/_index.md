@@ -23,10 +23,6 @@ title: Crea tabella da intervallo in C# – Tutorial completo di Aspose.Cells
 url: /it/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare una tabella da un intervallo in C# – Tutorial completo su Aspose.Cells
 
 Ti è mai capitato di dover **create table from range** in C# ma non sapevi come trasformare un semplice blocco di dati in una tabella Excel completa? Non sei l’unico. Che tu stia automatizzando report, generando schede punteggio o semplicemente pulendo i dati per analisi successive, padroneggiare questo piccolo trucco può farti risparmiare molto lavoro manuale.
@@ -224,8 +220,3 @@ Successivamente, potresti voler esplorare:
 Sentiti libero di sperimentare con diversi set di dati, stili di tabella o anche più fogli di lavoro. L’API è sufficientemente flessibile da gestire qualsiasi cosa, da una piccola classifica a un enorme registro finanziario.
 
 Hai domande o incontri un problema? Lascia un commento qui sotto o contattami su GitHub. Buona programmazione e divertiti a trasformare intervalli grezzi in tabelle Excel rifinite!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

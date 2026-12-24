@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Decimale validatie implementeren in Excel-cellen met Aspose.Cells .NET
 
 ## Invoering
@@ -172,11 +165,3 @@ Volgende stappen kunnen bestaan uit het verkennen van geavanceerdere functies va
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het implementeren van deze technieken om uw Excel-gegevensbeheerprocessen te stroomlijnen met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

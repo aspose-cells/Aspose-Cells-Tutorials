@@ -22,10 +22,6 @@ title: Vytvořit nový sešit a exportovat Excel do TXT s přesností
 url: /cs/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu – Export Excel do TXT s přesným číselným formátováním
 
 Už jste se někdy zamýšleli, jak **vytvořit nový sešit** (new workbook) v C# a okamžitě jej uložit do prostého textového souboru? Nejste jediní. V mnoha scénářích datových pipeline potřebujeme **exportovat Excel do TXT**, přičemž čísla musí zůstat čitelná, což znamená omezit počet číslic za desetinnou čárkou.
@@ -216,8 +212,3 @@ Nebojte se experimentovat – změňte hodnotu `SignificantDigits`, přidejte da
 ---
 
 ![Vytvoření nového sešitu – příklad](/images/create-new-workbook.png "Snímek obrazovky ukazující C# IDE s kódem pro vytvoření nového sešitu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

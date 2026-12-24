@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells: Tải Excel & Thiết lập thời gian tạo PDF
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Khám phá thêm các chức năng của Aspose.Cells bằng cách tìm hiểu c
 - **Mua:** Có được giấy phép thông qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Hãy dùng thử Aspose.Cells miễn phí tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/net/) và yêu cầu giấy phép tạm thời từ [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** Tham gia cộng đồng trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

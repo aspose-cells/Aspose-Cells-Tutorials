@@ -45,10 +45,6 @@ title: PNG-Bild aus einer Excel-Pivot‑Tabelle in C# speichern – Vollständig
 url: /de/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG-Bild aus Excel-Pivot-Tabelle in C# speichern – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man **save image PNG** direkt aus einer Excel-Pivot-Tabelle mit C# **speichert**? Sie sind nicht der Einzige – Entwickler fragen ständig, *wie man Pivot* Daten in ein tragbares Bildformat exportiert. In diesem Tutorial führen wir Sie durch das Lesen einer XLSX-Datei, das Auffinden der ersten Pivot, das Rendern und schließlich das **save image PNG** auf die Festplatte. Kein Schnickschnack, nur eine klare, ausführbare Lösung.
@@ -247,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Kompatibilität von Excel-Pivot-Tabellen mit Aspose.Cells für .NET verwaltet | Datenanalyse‑Leitfaden](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Wie man bestimmte Seiten einer Excel-Datei als PDF mit Aspose.Cells für .NET speichert](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Excel mit Aspose.Cells für Java in PNG konvertieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Пересчитать все формулы в C# — Обновить
 url: /ru/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пересчитать все формулы в C# – Обновить Excel
 
 Когда‑нибудь задумывались, как **пересчитать все формулы** в книге Excel, не открывая её вручную? Вы не одиноки — разработчикам постоянно нужен способ поддерживать динамические массивы и другие вычисления в актуальном состоянии из кода. В этом руководстве мы пройдём именно через это: загрузим файл Excel, принудительно обновим все формулы и затем сохраним или откроем книгу снова.  
@@ -244,8 +240,3 @@ A1 after recalculation: 12345
 <img src="placeholder.png" alt="Пересчитать все формулы в книге Excel с помощью C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

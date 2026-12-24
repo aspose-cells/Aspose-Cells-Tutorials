@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง Excel เป็น HTML และซ่อนความคิดเห็นโดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -159,12 +152,3 @@ wb.save(outDir + "/outputDisableDownlevelRevealedComments_true.html", opts);
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [หน้าเผยแพร่](https://releases.aspose.com/cells/java/)
 - **การซื้อและทดลองใช้**:สำรวจราคาและรับใบอนุญาตทดลองใช้งานบน [หน้าการซื้อของ Aspose](https://purchase.aspose.com/buy) หรือ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:ร่วมพูดคุยกันได้ใน [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

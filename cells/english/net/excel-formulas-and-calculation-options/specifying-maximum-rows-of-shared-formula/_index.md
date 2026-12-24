@@ -7,12 +7,6 @@ weight: 21
 url: /net/excel-formulas-and-calculation-options/specifying-maximum-rows-of-shared-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifying Maximum Rows of Shared Formula in Excel
 
 ## Introduction
@@ -105,11 +99,3 @@ Aspose.Cells offers a free trial, but for continued use, you’ll need to purcha
 Aspose.Cells allows for seamless manipulation of Excel files, including creating, modifying, and converting files without requiring Microsoft Excel to be installed.
 ### Where can I find more documentation for Aspose.Cells?
 You can explore comprehensive documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

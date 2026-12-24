@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Custom PDF Page Conversion with Aspose.Cells for .NET
 
 Welcome to this comprehensive guide on utilizing Aspose.Cells for .NET to execute custom PDF page conversion callbacks. Perfect for those needing precision in converting Excel documents into PDFs—especially when selectively including or excluding pages—this tutorial will empower you to convert specific pages from an Excel workbook to a PDF file using Aspose.Cells' robust features.
@@ -162,12 +155,3 @@ Experiment with other features such as chart exporting or formula calculation du
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Ready to apply your new skills? Start by implementing this guide in your next project and explore Aspose.Cells for .NET's full potential. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

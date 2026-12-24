@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で印刷領域をプログラム的に HTML にエクスポートする
 
 ## 導入
@@ -104,11 +98,3 @@ Aspose.Cells は無料試用版を提供していますが、試用期間後も�
 もちろんです！Aspose.Cells は、さまざまな Excel 操作を強力に自動化する機能を提供します。
 ### さらに詳しいヘルプやドキュメントはどこで見つかりますか?
 チェックしてください [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) または、 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

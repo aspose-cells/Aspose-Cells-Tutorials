@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # OLE objektumok frissítése Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -168,11 +161,3 @@ Készen állsz a megoldás gyakorlatba ültetésére? Próbáld ki a következő
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével hatékonyan kezelheted és frissítheted az Excel-munkafüzeteidben található OLE-objektumokat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

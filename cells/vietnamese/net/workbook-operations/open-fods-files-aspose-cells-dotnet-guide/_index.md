@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Quản lý Tệp FODS trong .NET với Aspose.Cells: Hướng dẫn Toàn diện
 ## Giới thiệu
 Xử lý các tệp Flat OPC Document Structure (FODS) có thể là một thách thức trong các ứng dụng .NET, đặc biệt là với nhu cầu ngày càng tăng về tự động hóa công nghiệp. Hướng dẫn này cung cấp hướng dẫn chi tiết về cách sử dụng Aspose.Cells cho .NET để mở và quản lý các tệp FODS một cách hiệu quả.
@@ -105,11 +98,3 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể mở và quản lý các tệp FODS một cách hiệu quả bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

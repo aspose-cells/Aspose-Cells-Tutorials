@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение оптимизации сводных таблиц с помощью Aspose.Cells .NET
 
 ## Введение
@@ -158,11 +151,3 @@ Console.WriteLine("Pivot table options set successfully.");
 - **Покупка**: Получите лицензию через [Портал покупок Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия**: Начните с бесплатной пробной версии или запросите временную лицензию по соответствующим ссылкам.
 - **Поддерживать**: По любым вопросам посетите [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

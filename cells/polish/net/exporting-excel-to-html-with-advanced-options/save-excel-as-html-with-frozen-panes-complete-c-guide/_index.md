@@ -23,10 +23,6 @@ title: Zapisz Excel jako HTML z zamrożonymi okienkami – Kompletny przewodnik 
 url: /pl/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz Excel jako HTML – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **zapisania Excela jako HTML**, ale obawiałeś się, że zamrożone wiersze lub kolumny znikną? Nie jesteś sam. W tym przewodniku pokażemy, **jak wyeksportować Excel do HTML** zachowując zamrożone okienka, korzystając z popularnej biblioteki Aspose.Cells dla .NET.
@@ -247,8 +243,3 @@ class FullExportDemo
 ```
 
 Uruchom program (`dotnet run`), a otrzymasz
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

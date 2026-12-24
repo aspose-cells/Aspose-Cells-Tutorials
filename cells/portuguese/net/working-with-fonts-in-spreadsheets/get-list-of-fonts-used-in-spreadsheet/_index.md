@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha a lista de fontes usadas na planilha
 
 ## Introdução
@@ -75,12 +69,3 @@ Sim, você pode obter uma avaliação gratuita do [link para download](https://r
 Se precisar de ajuda, o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) é um ótimo recurso.
 ### O Aspose.Cells é compatível com o .NET Core?
 Sim, o Aspose.Cells também é compatível com projetos .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

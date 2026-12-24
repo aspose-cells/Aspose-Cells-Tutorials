@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ HTML निर्यात के दौरान फ़्रेम स्क्रिप्ट और दस्तावेज़ गुणों को अक्षम कैसे करें
 
 ## परिचय
@@ -156,11 +149,3 @@ Aspose.Cells की अधिक सुविधाओं का पता ल�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 आज Aspose.Cells के साथ अपनी यात्रा शुरू करें और Excel डेटा को सहजता से संभाल कर अपने Java अनुप्रयोगों को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

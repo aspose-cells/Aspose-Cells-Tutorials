@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 實作按單元格顏色排序
 
 ## 介紹
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputsampleBackGroundFile.xlsx");
 - **臨時執照：** 獲得臨時許可證以延長測試和開發時間。
 
 透過利用這些資源，您將擁有開始使用 Aspose.Cells for .NET 所需的一切。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

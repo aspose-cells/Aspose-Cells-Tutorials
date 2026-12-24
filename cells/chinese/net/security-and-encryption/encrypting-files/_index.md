@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中加密文件
 
 ## 介绍
@@ -90,11 +84,3 @@ Aspose.Cells 是一个功能强大的.NET 库，用于管理和处理 Excel 文�
 您可以通过 Aspose 论坛获取支持 [Aspose 支持](https://forum。aspose.com/c/cells/9).
 ### 如何购买 Aspose.Cells？
 您可以从 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

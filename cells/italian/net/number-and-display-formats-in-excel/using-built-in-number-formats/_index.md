@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo di formati numerici predefiniti in Excel a livello di programmazione
 
 ## Introduzione
@@ -124,12 +118,3 @@ Assolutamente! Puoi applicare stili a intere righe o colonne utilizzando `Rows` 
 Puoi usare il `Range` oggetto per selezionare più celle e applicare stili a tutte contemporaneamente.
 ### Per utilizzare Aspose.Cells è necessario avere installato Microsoft Excel?
 No, Aspose.Cells funziona indipendentemente da Microsoft Excel, quindi non è necessario che Excel sia installato sul computer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

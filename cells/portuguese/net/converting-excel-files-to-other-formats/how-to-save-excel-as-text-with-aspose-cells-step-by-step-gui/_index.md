@@ -62,10 +62,6 @@ title: Como salvar Excel como texto com Aspose.Cells – guia passo a passo
 url: /pt/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar Excel como texto com Aspose.Cells – guia passo a passo
 
 Se você precisa **salvar Excel como texto** rapidamente, este tutorial mostra exatamente como fazer isso em C# com Aspose.Cells. Você verá como **converter Excel para txt**, controlar a precisão numérica e lidar com casos de borda comuns — tudo em um único exemplo executável.
@@ -269,8 +265,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Salvar Excel como Arquivo de Texto com Separador Personalizado usando Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Salvar Excel como txt – Guia Completo em C# para Exportar Números com Dígitos Significativos](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Como Salvar Arquivos Excel em Múltiplos Formatos Usando Aspose.Cells .NET (Guia 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

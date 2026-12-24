@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zweryfikować hasło zaszyfrowanego pliku Excela za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -201,11 +194,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć rozwiązanie i odkryj ogromne
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być teraz dobrze wyposażony do obsługi zaszyfrowanych plików Excel w swoich aplikacjach .NET przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodawać hiperłącza do obrazów w skoroszytach .NET przy użyciu Aspose.Cells w celu zwiększenia interaktywności
 
 ## Wstęp
@@ -216,12 +209,3 @@ W celu dalszych eksploracji:
 - **Fora wsparcia:** [Forum społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten kompleksowy przewodnik dostarcza Ci narzędzi potrzebnych do efektywnego wykorzystania Aspose.Cells dla .NET w Twoich aplikacjach. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

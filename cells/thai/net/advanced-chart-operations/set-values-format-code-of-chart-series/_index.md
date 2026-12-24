@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปแบบรหัสชุดค่าของแผนภูมิ
 
 ## การแนะนำ
@@ -157,11 +151,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### รูปแบบใดบ้างที่ได้รับการสนับสนุนเมื่อบันทึกไฟล์ Excel?
 Aspose.Cells รองรับรูปแบบต่างๆ มากมาย รวมถึง XLSX, XLS, CSV, PDF และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 이름으로 워크시트에 액세스
 
 ## 소개
@@ -82,12 +76,3 @@ Aspose.Cells for .NET을 사용하면 이름으로 워크시트에 쉽게 액세
 물론입니다! Aspose.Cells는 .NET Core, .NET Framework, .NET Standard를 지원합니다.
 ### Aspose.Cells를 사용하여 셀 서식을 편집할 수 있나요?
 네, Aspose.Cells는 글꼴 스타일, 색상, 테두리 등 셀 서식을 지정하는 데 필요한 광범위한 옵션을 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

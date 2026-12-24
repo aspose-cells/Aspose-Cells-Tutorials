@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel: tworzenie skoroszytu i dodawanie pola listy za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -207,12 +200,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te koncepcje w swoim kolejnym
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś przygodę z automatyzacją programu Excel dzięki Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

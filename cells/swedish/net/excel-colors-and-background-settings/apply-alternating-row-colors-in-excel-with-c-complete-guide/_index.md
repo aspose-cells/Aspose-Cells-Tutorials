@@ -56,10 +56,6 @@ title: Applicera alternerande radfärger i Excel med C# – Komplett guide
 url: /sv/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicera alternerande radfärger i Excel med C# – Komplett guide
 
 Har du någonsin behövt **apply alternating row colors** när du exporterar en C# `DataTable` till Excel? Du är inte ensam—utvecklare frågar ständigt hur man får kalkylbladen att se polerade ut utan att manuellt pilla i Excel i efterhand. Den goda nyheten? Du kan göra det programatiskt på bara några rader kod.
@@ -301,8 +297,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man importerar DataTable till Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Applicera färger och bakgrunder i Excel med Aspose.Cells för .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automatisera Excel‑temafärger med Aspose.Cells .NET för effektiv formatering](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

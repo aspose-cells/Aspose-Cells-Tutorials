@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İşleme ve Dışa Aktarma
 
 ## giriiş
@@ -72,11 +66,3 @@ Aspose.Cells for .NET ile Excel'de sıralı sayfaları işlemeyi öğrenin. Bu a
 Aspose.Cells for .NET kullanarak pivot referans aralığı oluşturmayı ve pivot tablo görüntüsünü PNG olarak dışa aktarmayı öğrenin.
 ### [Aspose.Cells'de C# ile PNG Pivot Görüntüsü Oluşturma – Tam Adım Adım Kılavuz](./create-png-pivot-image-in-c-full-step-by-step-guide/)
 Aspose.Cells for .NET kullanarak C# içinde PNG pivot görüntüsü oluşturmayı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

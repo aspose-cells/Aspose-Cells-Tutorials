@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 為 Excel 表新增註解：逐步指南
 
 提高 Excel 電子表格的清晰度對於有效的資料管理和報告至關重要。本教學將引導您使用 Aspose.Cells .NET 為 Excel 檔案中的表格或清單物件新增註釋，確保您的資料呈現清晰且資訊豐富。
@@ -135,11 +128,3 @@ workbook.Save(dataDir + "SetCommentOfTableOrListObject_out.xlsx", SaveFormat.Xls
 - [免費試用版](https://releases.aspose.com/cells/net/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

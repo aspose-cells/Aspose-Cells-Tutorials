@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET Excel Çalışma Kitaplarını Rusça'da Küreselleştirin
 
 ## giriiş
@@ -205,11 +198,3 @@ Uygulamaya hazır mısınız? Bu çözümü bir sonraki projenizde deneyin ve ku
 
 5. **Aspose.Cells ile ilgili sorunlarla karşılaşırsam nereden destek alabilirim?**
    Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Ortak zorluklar konusunda topluluk ve profesyonel destek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

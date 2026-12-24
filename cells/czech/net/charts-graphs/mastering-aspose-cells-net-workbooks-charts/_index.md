@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Vytváření a úprava sešitů a spojnicových grafů
 
 Chcete si vylepšit dovednosti automatizace Excelu pomocí C#? Ať už vyvíjíte obchodní aplikace, automatizujete reporty nebo zkoumáte možnosti vizualizace dat, zvládnutí Aspose.Cells pro .NET může výrazně zefektivnit váš pracovní postup. Tento tutoriál vás provede vytvořením sešitu a přidáním přizpůsobitelných spojnicových grafů do vašich listů pomocí Aspose.Cells pro .NET.
@@ -220,12 +213,3 @@ Jako další krok zvažte prozkoumání pokročilejších typů grafů, práci s
 
 5. **Kde najdu další zdroje pro výuku Aspose.Cells?**
    - Navštivte [oficiální dokumentace](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

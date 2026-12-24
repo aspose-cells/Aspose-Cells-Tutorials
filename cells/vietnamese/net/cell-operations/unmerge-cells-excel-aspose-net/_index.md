@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gỡ bỏ các ô đã hợp nhất trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells cho .
 - **Dùng thử miễn phí**: [Bắt đầu](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

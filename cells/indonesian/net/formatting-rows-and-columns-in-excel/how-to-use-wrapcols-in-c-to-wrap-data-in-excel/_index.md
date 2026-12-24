@@ -35,10 +35,6 @@ title: Cara menggunakan wrapcols di C# untuk membungkus data di Excel
 url: /id/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan wrapcols di C# untuk membungkus data di Excel
 
 Jika Anda perlu **how to use wrapcols** untuk mengatur ulang daftar vertikal menjadi beberapa kolom, panduan ini menunjukkan langkah‑langkah tepatnya. Anda juga akan belajar cara **calculate Excel formulas** sehingga hasilnya disimpan dalam file yang Anda simpan.
@@ -200,8 +196,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara menggunakan WRAPCOLS di C# untuk array Excel dan penyimpanan workbook](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [Cara membuat workbook Excel dan membagi data dengan WRAPCOLS di C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

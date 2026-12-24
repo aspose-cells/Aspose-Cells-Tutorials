@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าระยะขอบของ Excel
 
 ## การแนะนำ
@@ -147,11 +141,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 
 ### ฉันสามารถบันทึกไฟล์ Excel ของฉันในรูปแบบใดได้บ้าง
 Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLS, XLSX, CSV และ PDF
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

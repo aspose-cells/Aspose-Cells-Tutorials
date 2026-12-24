@@ -24,10 +24,6 @@ title: Excel-Arbeitsmappe mit C# erstellen – XLSX aus JSON generieren
 url: /de/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit C# erstellen – XLSX aus JSON generieren
 
 Haben Sie jemals **create excel workbook c#** aus einer JSON‑Payload erstellen müssen und sich gefragt, warum der Prozess umständlich ist? Sie sind nicht allein. In diesem Tutorial führen wir Sie durch eine saubere, End‑to‑End‑Lösung, die **generates excel from json** und Ihnen ermöglicht, **save workbook as xlsx** mit nur wenigen Codezeilen.
@@ -208,8 +204,3 @@ Sie wissen jetzt, wie man **create excel workbook c#** erstellt, es mit JSON fü
 Als Nächstes versuchen Sie, eine Kopfzeile hinzuzufügen, Zellstile anzuwenden oder eine vorgefertigte Vorlage zu laden, um das Ergebnis zu verfeinern. Sie können auch das Exportieren mehrerer Arbeitsblätter erkunden, indem Sie ein JSON‑Objekt übergeben, das für jedes Blatt ein Array enthält – perfekt für **convert json to spreadsheet** Aufgaben, die Master‑Detail‑Beziehungen beinhalten.
 
 Passen Sie den Code gerne an, experimentieren Sie mit größeren Datensätzen und teilen Sie Ihre Ergebnisse. Viel Spaß beim Programmieren und beim Umwandeln von JSON in schöne Excel‑Arbeitsmappen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

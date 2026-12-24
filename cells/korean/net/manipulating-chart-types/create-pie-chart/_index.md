@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이 차트 만들기
 
 ## 소개
@@ -205,11 +199,3 @@ Aspose.Cells for .NET을 사용하면 원형 차트를 만드는 과정이 간�
 
 ### 하나의 통합 문서에서 여러 차트 생성을 자동화할 수 있나요?
 네, 하나의 Excel 파일 내에서 필요한 만큼 많은 차트를 만들고 사용자 지정할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

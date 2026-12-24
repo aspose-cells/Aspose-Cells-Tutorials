@@ -25,10 +25,6 @@ title: AutoFilter eltávolítása az Excelből – Teljes C# útmutató
 url: /hu/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AutoFilter eltávolítása az Excelből – Teljes C# útmutató
 
 Valaha is szükséged volt **AutoFilter eltávolítására az Excelből**, de nem tudtad, melyik API‑hívás kapcsolja ki ténylegesen? Nem vagy egyedül. Sok jelentéskészítő folyamatban a szűrő felhasználói felülete akadályozza a további feldolgozást, ezért a tiszta állapot gyakori követelmény. Ebben az útmutatóban egy tömör, termelés‑kész megoldáson keresztül mutatjuk be, hogyan **töröljük az AutoFiltert**, valamint hogyan **kapcsoljuk ki az AutoFilter Excel** stílusú szűrőket, és hogyan **töröljük teljesen az Excel táblázat szűrőjét**.
@@ -225,8 +221,3 @@ Van kérdésed, vagy találtál egy olyan esetet, amit nem fedtünk le? Írj kom
 ---
 
 ![Screenshot showing an Excel sheet without any filter dropdowns – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

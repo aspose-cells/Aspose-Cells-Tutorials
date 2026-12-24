@@ -61,10 +61,6 @@ title: วิธีสร้าง PNG จากช่วงใน Java ด้�
 url: /th/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง PNG จากช่วงใน Java ด้วย Aspose.Cells
 
 หากคุณต้องการ **สร้าง PNG จากช่วง** ในเวิร์กบุ๊ก Excel, บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด เมื่อจบคู่มือคุณจะสามารถ **ส่งออกข้อมูลเป็น PNG**, บันทึกภาพช่วงของ Excel, และนำไฟล์ไปใช้ซ้ำในรายงานหรือหน้าเว็บได้
@@ -275,8 +271,3 @@ public class PivotRangeToPng {
 - [วิธีส่งออก Worksheet ของ Excel เป็น PNG ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [แปลง Excel เป็น PNG ด้วย Aspose.Cells for Java: คู่มือแบบขั้นตอน](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [สร้าง Union Range ใน Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ve LightCells API'sini Kullanarak Büyük Excel Dosyalarını Zahmetsizce Yönetin
 
 ## giriiş
@@ -218,11 +211,3 @@ A5: Şuna bir göz atın: [Aspose belgeleri](https://reference.aspose.com/cells/
 - **Ücretsiz Deneme**: [Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

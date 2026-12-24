@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podziały stron w programie Excel
 
 ## Wstęp
@@ -35,11 +29,3 @@ Co jeśli chcesz usunąć tylko niektóre podziały stron? To właśnie tutaj na
 | [Excel Dodaj podziały stron](./excel-add-page-breaks/) | Dowiedz się, jak łatwo dodawać podziały stron w programie Excel za pomocą Aspose.Cells dla .NET w tym przewodniku krok po kroku. Usprawnij swoje arkusze kalkulacyjne. |  
 | [Excel Wyczyść wszystkie podziały stron](./excel-clear-all-page-breaks/) | Odkryj prosty przewodnik, jak wyczyścić wszystkie podziały stron w programie Excel za pomocą Aspose.Cells dla .NET. Postępuj zgodnie z naszym samouczkiem krok po kroku, aby uzyskać szybkie rezultaty. |  
 | [Excel Usuń określony podział strony](./excel-remove-specific-page-break/) | W tym kompleksowym przewodniku krok po kroku nauczysz się, jak usuwać określone podziały stron z plików programu Excel za pomocą narzędzia Aspose.Cells dla platformy .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

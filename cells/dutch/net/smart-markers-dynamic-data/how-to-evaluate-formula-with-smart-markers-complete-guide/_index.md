@@ -43,10 +43,6 @@ title: Hoe formule te evalueren met slimme markers – Complete gids
 url: /nl/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Formules Evalueren met Smart Markers – Complete Gids
 
 Heb je je ooit afgevraagd **hoe je een formule** binnen een Excel‑sjabloon kunt evalueren zonder het bestand handmatig te openen? Je bent niet de enige. In veel rapportagescenario's moeten we dat spreadsheet de cijfers direct laten berekenen, en de eenvoudigste manier is om Aspose.Cells de berekening via smart markers te laten afhandelen.  
@@ -201,8 +197,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Aspose.Cells Smart Markers te Implementeren in C# voor Dynamische Excel‑Rapportage](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Dynamische Formules Gebruiken in Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [IsBlank Evalueren met Smart Markers in Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

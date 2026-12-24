@@ -37,10 +37,6 @@ title: Kopírování rozsahu mezi sešity v Javě – průvodce krok po kroku
 url: /cs/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování rozsahu mezi sešity v Javě – krok za krokem
 
 Pokud potřebujete **copy range between workbooks** v Javě, Aspose.Cells poskytuje čisté API, které zpracovává složité objekty, jako jsou kontingenční tabulky a obrázky. Tento tutoriál ukazuje, jak **copy pivot table workbook**, **export picture to PowerPoint** a **remove AutoFilter from Excel table**, přičemž kód zůstává snadno čitelný a udržovatelný.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Kopírování obrázků mezi listy v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Kopírování nastavení rozvržení stránky mezi listy v Excelu pomocí Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Kopírování listů Excelu mezi sešity](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

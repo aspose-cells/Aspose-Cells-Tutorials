@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して GlobalizationSettings で Excel の数式をカスタマイズする
 ## 導入
 今日のグローバル化した世界では、ソフトウェアは異なる言語や地域にシームレスに適応する必要があります。JavaでAspose.Cellsを使用してスプレッドシートを操作する場合、ローカライズ要件に合わせて数式名を一致させる必要がある場合があります。このチュートリアルでは、Excelの数式をカスタマイズする方法を説明します。 `GlobalizationSettings` Aspose.Cells for Java で。
@@ -147,11 +140,3 @@ public class WorkbookFormulaLocalization {
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 これらのリソースを活用して、Aspose.Cells for Java の理解と実装スキルをさらに高めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

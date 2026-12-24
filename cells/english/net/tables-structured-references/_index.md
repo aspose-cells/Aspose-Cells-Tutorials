@@ -5,12 +5,6 @@ weight: 11
 url: "/net/tables-structured-references/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tables & Structured References in Excel
 
 Tables and structured references are powerful Excel features that transform raw data into organized, dynamic, and easily manageable information. Aspose.Cells for .NET empowers developers to automate complex table operations, create dynamic named ranges, and implement sophisticated data management strategies. These tutorials will guide you through leveraging structured references to enhance data analysis, reporting, and business intelligence workflows. Learn how to programmatically create, style, and manipulate Excel tables, implement custom data ranges, and unlock the full potential of Excel's data organization capabilities with minimal coding effort.    
@@ -40,13 +34,3 @@ Learn how to implement and optimize custom data tables in Excel using Aspose.Cel
 
 ### [How to Retrieve Query Table Results Using Aspose.Cells for .NET&#58; A Comprehensive Guide](./retrieve-query-table-results-aspose-cells-net)
 Learn how to efficiently retrieve query table results from Excel files using Aspose.Cells for .NET with this comprehensive guide.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

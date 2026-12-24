@@ -22,10 +22,6 @@ title: Javaでピボットテーブルをコピー – そのまま保存し、P
 url: /ja/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでピボットテーブルをコピー – 保持し、PPTXへエクスポート
 
 ワークブック間で **ピボットテーブルをコピー** し、基になるピボット定義を失わないようにしたことはありますか？ 同じことで頭を抱えているのはあなただけではありません。実務プロジェクトではデータを移動する機会が多く、実行時にエラーを投げる壊れたピボットは最後に避けたいものです。  
@@ -194,8 +190,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер книг Excel с Aspose.Cells .NET
 ## Как создавать и управлять книгами Excel с помощью Aspose.Cells .NET
 ### Введение
@@ -147,12 +140,3 @@ Aspose.Cells для .NET обеспечивает огромную гибкос�
    - Помимо XLSX, он поддерживает различные форматы, включая CSV, PDF и другие, обеспечивая гибкость в параметрах вывода.
 5. **Как устранить неполадки, связанные с некорректными расчетами формул?**
    - Убедитесь, что все ссылки верны, используйте `book.CalculateFormula()` для принудительного пересчета и проверки синтаксиса формулы на наличие ошибок.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

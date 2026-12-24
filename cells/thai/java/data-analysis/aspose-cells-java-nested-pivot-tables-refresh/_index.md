@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คู่มือครอบคลุมสำหรับการรีเฟรชและการคำนวณตารางสรุปแบบซ้อนโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -201,11 +194,3 @@ for (int idx = 0; idx < ptChildren.length; idx++) {
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณจะพร้อมรับมือกับงานจัดการข้อมูล Excel ที่ซับซ้อนโดยใช้ Aspose.Cells สำหรับ Java สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajuster la hauteur des lignes Excel avec Aspose.Cells pour .NET
 
 Présenter clairement les informations dans Excel est essentiel pour une gestion efficace des données. Pour les développeurs travaillant avec .NET, ajuster la hauteur des lignes Excel par programmation peut améliorer la lisibilité et la cohérence de la mise en forme. Ce guide propose un tutoriel étape par étape sur l'utilisation d'Aspose.Cells pour .NET pour définir efficacement la hauteur des lignes dans Excel.
@@ -162,12 +155,3 @@ A5 : Oui, il est entièrement compatible avec les applications ASP.NET et peut 
 - **Essai gratuit**: [Démarrer avec Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

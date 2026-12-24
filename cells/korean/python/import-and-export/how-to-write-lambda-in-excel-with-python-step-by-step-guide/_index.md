@@ -47,10 +47,6 @@ title: Python으로 Excel에서 람다 작성 방법 – 단계별 가이드
 url: /ko/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Write Lambda in Excel with Python – Step‑by‑Step Guide
 
 Excel 수식을 Python으로 자동화할 때 **람다를 어떻게 작성하는지** 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 Excel의 최신 동적 배열 함수와 Python 기반 워크플로를 결합하려다 막히곤 합니다. 이 튜토리얼에서는 완전하고 실행 가능한 예제를 통해 정확히 어떻게 하는지 단계별로 보여드리며, **create excel workbook python**, **how to read cells**, 그리고 편리한 **how to use byrow** 패턴도 함께 다룹니다.
@@ -215,8 +211,3 @@ Python에서 Excel BYROW 수식에 **람다를 어떻게 작성하는지**를 �
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

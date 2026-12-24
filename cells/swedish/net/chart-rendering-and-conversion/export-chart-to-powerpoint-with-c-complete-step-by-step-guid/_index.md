@@ -23,10 +23,6 @@ title: Exportera diagram till PowerPoint med C# – Komplett steg‑för‑steg�
 url: /sv/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera diagram till PowerPoint – Komplett programmeringshandledning
 
 Har du någonsin undrat hur man **exporterar diagram till PowerPoint** utan att förlora redigerbarheten? I många rapporteringsscenarier behöver du ett levande diagram i en bildspelspresentation, men att kopiera och klistra in manuellt är besvärligt. Den goda nyheten är att du kan göra det programatiskt med några få rader C#.
@@ -232,8 +228,3 @@ Vi har gått igenom hur man **exporterar diagram till PowerPoint** med C#, demon
 Om du stöter på problem, lämna en kommentar nedan eller kolla den officiella Aspose.Cells‑dokumentationen för de senaste API‑ändringarna. Lycka till med kodandet, och njut av att förvandla dina Excel‑diagram till polerade PowerPoint‑presentationer med bara några rader C#!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

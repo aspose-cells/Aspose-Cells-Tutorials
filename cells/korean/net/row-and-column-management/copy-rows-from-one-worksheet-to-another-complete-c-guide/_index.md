@@ -50,10 +50,6 @@ title: 한 워크시트에서 다른 워크시트로 행 복사 – 완전한 C#
 url: /ko/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 한 워크시트에서 다른 워크시트로 행 복사 – 완전한 C# 가이드
 
 **한 워크시트에서 다른 워크시트로 행을 복사**해야 했지만, 수식과 피벗 테이블을 그대로 유지하는 방법을 몰라 고민한 적이 있나요? 여러분만 그런 것이 아닙니다. 많은 보고 파이프라인에서 마스터 시트의 일부 데이터를 추출해 새로운 워크북에 넣어 다운스트림 처리를 해야 합니다. 좋은 소식은? Aspose.Cells를 사용하면 프로그래밍으로 간단히 구현할 수 있으며, 전체 작업은 몇 줄의 코드만으로 끝납니다.
@@ -217,7 +213,6 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 
 자유롭게 실험해 보고, 문제가 생기면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색하는 데 도움이 됩니다.
@@ -225,8 +220,3 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

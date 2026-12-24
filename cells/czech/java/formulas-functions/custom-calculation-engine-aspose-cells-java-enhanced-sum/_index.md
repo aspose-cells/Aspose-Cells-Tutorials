@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Název: Implementace vlastního výpočetního enginu v Aspose.Cells v Javě: Vylepšete svou funkcionalitu SUM
 
 ## Zavedení
@@ -219,11 +212,3 @@ Jako další kroky zvažte prozkoumání pokročilejších funkcí Aspose.Cells 
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Nyní, když jste zvládli implementaci vlastního výpočetního enginu v Aspose.Cells v Javě, otestujte si své dovednosti a začněte optimalizovat své tabulky jako nikdy předtím!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

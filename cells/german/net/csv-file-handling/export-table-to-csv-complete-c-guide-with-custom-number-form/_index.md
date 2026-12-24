@@ -25,10 +25,6 @@ title: Tabelle in CSV exportieren – Vollständiger C#‑Leitfaden mit benutzer
 url: /de/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle in CSV exportieren – Vollständiger C#‑Leitfaden mit benutzerdefinierten Zahlenformaten
 
 Haben Sie jemals **export table to CSV** benötigt, waren sich aber nicht sicher, wie Sie Ihre Zahlen ordentlich formatieren können? Sie sind nicht allein. In vielen Daten‑Export‑Szenarien möchten Sie die Zahlen schön formatiert, das CSV auf die Festplatte geschrieben und die Arbeitsmappe synchron mit allen Formeln halten. Dieses Tutorial zeigt Ihnen genau, **how to export table to CSV**, wie Sie **set custom number format**, wie Sie **write CSV to file**, und wie Sie **enable automatic calculation** aktivieren, damit alles frisch bleibt.
@@ -271,8 +267,3 @@ A: Nein. Aspose.Cells 23.9+ richtet sich an .NET Standard 2.0+, sodass es 
 ## Zusammenfassung
 
 Wir haben behandelt, wie man **export table to csv** durchführt, während ein **custom number format** beibehalten wird, wie man **write csv to file** macht und wie man **enable automatic calculation** aktiviert, sodass Ihre Arbeitsmappe synchron bleibt. Wir haben außerdem eine kurze Demo zum Parsen eines japanischen‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

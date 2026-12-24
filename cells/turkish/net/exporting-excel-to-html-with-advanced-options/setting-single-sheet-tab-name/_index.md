@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Dışa Aktarmada Tek Sayfa Sekme Adı Ayarlama
 
 ## giriiş
@@ -115,11 +109,3 @@ Kapsamlı belgeler için şu adresi ziyaret edin: [Aspose.Cells belgeleri](https
 The [Aspose forumları](https://forum.aspose.com/c/cells/9) Soru sorabileceğiniz ve çözümler bulabileceğiniz topluluk desteği sağlayın.
 ### HTML dışa aktarımında gizli sayfaları yönetmek mümkün müdür?  
 Kesinlikle! Ayarlayarak `options.ExportHiddenWorksheet = true;`, gizli sayfalar da ihracata dahil edilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

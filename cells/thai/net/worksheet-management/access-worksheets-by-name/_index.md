@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงเวิร์กชีตตามชื่อโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -82,12 +76,3 @@ Console.WriteLine(cell.Value);
 แน่นอน! Aspose.Cells รองรับ .NET Core, .NET Framework และ .NET Standard
 ### ฉันสามารถแก้ไขการจัดรูปแบบเซลล์ด้วย Aspose.Cells ได้หรือไม่
 ใช่ Aspose.Cells มีตัวเลือกมากมายในการจัดรูปแบบเซลล์ รวมถึงสไตล์แบบอักษร สี ขอบ และอื่นๆ อีกมากมาย
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

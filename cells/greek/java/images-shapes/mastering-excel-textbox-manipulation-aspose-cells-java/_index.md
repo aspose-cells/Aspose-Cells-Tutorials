@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό πλαισίου κειμένου στο Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -190,12 +183,3 @@ workbook.save("path/to/your/output/file.xls");
 
 ## Πόροι
 - **Απόδειξη με έγγραφα**Εξερευνήστε λεπτομερείς οδηγούς και 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

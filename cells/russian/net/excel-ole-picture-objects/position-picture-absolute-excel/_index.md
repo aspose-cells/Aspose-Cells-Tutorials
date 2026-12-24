@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Положение изображения (абсолютное) в Excel
 
 ## Введение
@@ -95,11 +89,3 @@ Aspose.Cells — это коммерческий продукт, но вы мо�
 Вы можете подать заявление на получение временной лицензии через [временная страница лицензии](https://purchase.aspose.com/temporary-license/) предоставлено Aspose.
 ### Где я могу найти больше примеров и документации?
 The [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) содержит обширные ресурсы, включая примеры кода и более подробные функции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Hur man kopierar ett område med CopyOptions i Aspose.Cells
 url: /sv/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kopierar område med CopyOptions i Aspose.Cells
 
 Om du behöver **copy range using CopyOptions** i Aspose.Cells, visar den här guiden exakt hur du duplicerar ett block med celler samtidigt som all formatering och inbäddade pivottabeller behålls. Många utvecklare har problem med att bevara stil när data flyttas mellan kalkylblad, och `CopyOptions`‑klassen löser det utan extra manuella steg.
@@ -266,8 +262,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

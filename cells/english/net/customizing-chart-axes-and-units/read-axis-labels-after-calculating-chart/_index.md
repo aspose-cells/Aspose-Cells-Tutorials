@@ -7,12 +7,6 @@ weight: 11
 url: /net/customizing-chart-axes-and-units/read-axis-labels-after-calculating-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Axis Labels after Calculating Chart
 
 ## Introduction
@@ -153,11 +147,3 @@ You can visit the Aspose forum for support [here](https://forum.aspose.com/c/cel
 
 ### Can I get a temporary license?
 Yes! Aspose offers a temporary license that you can request from [this link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

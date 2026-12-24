@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 通过索引删除工作表
 
 ## 介绍
@@ -87,12 +81,3 @@ fstream.Close();
 是的，Aspose.Cells 可以处理多种文件格式，包括 XLSX、CSV 和 PDF。
 ### 如何获得 Aspose.Cells 的临时许可证？  
 您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 用于评估，在有限的时间内提供完整的功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

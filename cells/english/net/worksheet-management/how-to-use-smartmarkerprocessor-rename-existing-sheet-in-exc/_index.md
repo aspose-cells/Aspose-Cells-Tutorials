@@ -47,10 +47,6 @@ title: How to Use SmartMarkerProcessor – Rename Existing Sheet in Excel
 url: /net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use SmartMarkerProcessor – Rename Existing Sheet in Excel
 
 Ever wondered **how to use SmartMarkerProcessor** to rename an existing sheet while you’re populating data? You’re not the only one. Many developers hit a wall when their template already contains a “Detail” worksheet and the SmartMarker engine tries to create another one with the same name. The good news? With a few lines of code you can **automate Excel sheet rename** without breaking your workflow.
@@ -285,14 +281,8 @@ Feel free to experiment—maybe you’ll create a “Report_2024_Q1” sheet tha
 
 Happy coding, and may your Excel files always stay organized!
 
-
 ## What Should You Learn Next?
 
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Change Excel Sheet IDs in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

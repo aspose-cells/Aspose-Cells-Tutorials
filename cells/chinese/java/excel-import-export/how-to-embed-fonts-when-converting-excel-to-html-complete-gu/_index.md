@@ -45,10 +45,6 @@ title: 将Excel转换为HTML时如何嵌入字体——完整指南
 url: /zh/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将字体嵌入 Excel 转 HTML 的完整指南
 
 是否曾想过 **如何嵌入字体**，让从 Excel 导出的 HTML 与原始电子表格完全一致？你并不是唯一有此困惑的人。当你将 Excel 文件转换为 HTML 时，默认行为往往会丢失自定义字体，使页面显得单调且不匹配。好消息是，只需几行 Java 代码，就能保留这些字体，使生成的 HTML 达到像素级完美。
@@ -205,8 +201,3 @@ import java.io.IOException;
 - [如何使用 Aspose.Cells Java 加载并提取 Excel 文件中的字体：完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [使用 Aspose.Cells Java 将 Excel 转换为 HTML：一步步教程](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java：如何为 Excel 文件的 HTML 转换设置图像首选项](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

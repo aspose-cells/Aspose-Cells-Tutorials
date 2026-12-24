@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαχειριστείτε τη συμβατότητα του Συγκεντρωτικού Πίνακα του Excel με το Aspose.Cells για .NET
 ## Εισαγωγή
 Η εργασία με αρχεία Excel συχνά περιλαμβάνει την αντιμετώπιση ζητημάτων συμβατότητας κατά τον χειρισμό συγκεντρωτικών πινάκων σε διάφορες εκδόσεις ή πλατφόρμες του Excel. Οι διαφορές στον χειρισμό δεδομένων μεταξύ παλαιότερων εκδόσεων όπως το Excel 2003 και νεότερων μπορούν να προκαλέσουν επιπλοκές. Αυτός ο οδηγός θα σας δείξει πώς να διαχειριστείτε αυτές τις προκλήσεις χρησιμοποιώντας το Aspose.Cells για .NET.
@@ -163,12 +156,3 @@ wb.Save("SpecifyCompatibility_out.xlsx", SaveFormat.Xlsx);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να εξοικειώνεστε με τη διαχείριση αρχείων Excel με το Aspose.Cells για .NET σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

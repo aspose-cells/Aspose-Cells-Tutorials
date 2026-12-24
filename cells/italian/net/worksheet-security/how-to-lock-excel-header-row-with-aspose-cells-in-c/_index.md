@@ -50,10 +50,6 @@ title: Come bloccare la riga di intestazione di Excel con Aspose.Cells in C#
 url: /it/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come bloccare la riga di intestazione di Excel con Aspose.Cells in C#
 
 Se hai bisogno di **bloccare la riga di intestazione di Excel** in modo che gli utenti non possano modificare i titoli delle colonne, questa guida ti mostra i passaggi esatti. Vedrai come proteggere l'intestazione di una tabella, verificare la protezione e **salvare la cartella di lavoro protetta** senza configurazioni aggiuntive.
@@ -206,8 +202,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Aspose Cells Elimina Righe – Proteggi la Riga di Intestazione in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [come eliminare righe in Excel con C# – proteggi l'intestazione della tabella](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Come bloccare le celle e proteggere i fogli in Excel usando Aspose.Cells per .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

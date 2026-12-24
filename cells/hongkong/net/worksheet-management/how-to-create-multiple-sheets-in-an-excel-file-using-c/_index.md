@@ -49,10 +49,6 @@ title: 如何使用 C# 在 Excel 檔案中建立多個工作表
 url: /zh-hant/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 在 Excel 檔案中建立多個工作表
 
 如果您需要在 C# 中 **建立多個工作表** 到 Excel 活頁簿，本教學提供一個可直接執行的解決方案。完成本指南後，您將擁有一個程式，能產生主工作表、透過 Smart Markers 建立明細工作表，並將結果儲存為 **XLSX** 檔，同時安全處理 **重複的工作表名稱**。
@@ -245,8 +241,3 @@ namespace ExcelMultipleSheetsDemo
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

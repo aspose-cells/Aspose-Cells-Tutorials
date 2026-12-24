@@ -32,10 +32,6 @@ title: Excel-Arbeitsblatt in PNG – Vollständiger C#‑Leitfaden zum Speichern
 url: /de/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblatt zu PNG – Vollständiger C#‑Leitfaden zum Speichern von Excel als Bild
 
 Haben Sie sich schon einmal gefragt, wie man ein **excel worksheet to png** erzeugt, ohne einen Screenshot zu machen? Sie sind nicht allein. Viele Entwickler müssen **save excel as image** für Berichte, E‑Mail‑Anhänge oder API‑Antworten, und das programmgesteuert in C# zu erledigen ist viel sauberer als mit der Zwischenablage zu hantieren.
@@ -233,8 +229,3 @@ Fragen oder Sonderfälle? Hinterlassen Sie einen Kommentar unten – happy codin
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

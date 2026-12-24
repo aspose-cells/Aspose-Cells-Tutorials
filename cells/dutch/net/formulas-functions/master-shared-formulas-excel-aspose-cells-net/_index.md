@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gedeelde formules in Excel onder de knie krijgen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -174,11 +167,3 @@ Klaar om je vaardigheden te verbeteren? Implementeer deze technieken vandaag nog
 - **Gratis proefperiode:** [Aspose.Cells-downloads](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

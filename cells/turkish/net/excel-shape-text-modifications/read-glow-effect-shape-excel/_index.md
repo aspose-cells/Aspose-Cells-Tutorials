@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Şeklin Parıltı Efektini Oku
 
 ## giriiş
@@ -91,11 +85,3 @@ Daha ayrıntılı belgeler şu adreste bulunabilir: [Aspose referans sayfası](h
 Aspose destek forumunda yardım isteyebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici lisans almanın bir yolu var mı?  
 Evet! Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

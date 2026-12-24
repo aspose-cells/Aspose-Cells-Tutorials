@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne dopasowywanie kolumn i wierszy podczas ładowania kodu HTML w skoroszycie
 
 ## Wstęp
@@ -88,11 +82,3 @@ Możesz stosować style, korzystając z rozbudowanych opcji stylów Aspose.Cells
 Tak, Aspose.Cells for .NET obsługuje .NET Framework 4.0 i nowsze wersje.
 ### Czy mogę załadować do programu Excel inne typy treści niż HTML za pomocą Aspose.Cells?
 Tak, Aspose.Cells obsługuje ładowanie różnych formatów, takich jak CSV, JSON i XML do programu Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

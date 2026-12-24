@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avskydda lösenordsskyddat arbetsblad med Aspose.Cells
 
 ## Introduktion
@@ -93,11 +87,3 @@ Absolut, det är säkert att avaktivera skyddet av ditt arbetsblad med ditt eget
 Du kan utforska hela [Dokumentation här](https://reference.aspose.com/cells/net/).
 ### Hur kan jag köpa Aspose.Cells?
 Du kan köpa Aspose.Cells direkt hos [den här köplänken](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

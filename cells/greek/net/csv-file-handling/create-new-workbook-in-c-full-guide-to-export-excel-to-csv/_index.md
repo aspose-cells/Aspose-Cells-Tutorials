@@ -31,10 +31,6 @@ title: Δημιουργία νέου βιβλίου εργασίας σε C# –
 url: /el/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Workbook σε C# – Πλήρης Οδηγός για Εξαγωγή Excel σε CSV
 
 Έχετε ποτέ χρειαστεί να **create new workbook** σε C# αλλά δεν ήσασταν σίγουροι πώς να βάλετε έναν μικρό αριθμό σε ένα κελί και μετά να τον εξάγετε ως καθαρό CSV; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν ασχολούνται για πρώτη φορά με αυτοματοποίηση Excel και μορφές ανταλλαγής δεδομένων.
@@ -189,8 +185,3 @@ class Program
 - [Δημιουργία Excel Workbook με Διαγράμματα χρησιμοποιώντας Aspose.Cells .NET | Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Δημιουργία και Αποθήκευση Excel Workbook με Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터링: Excel 인쇄 영역을 HTML로 로드하고 내보내기
 
 ## 소개
@@ -228,11 +221,3 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 - **무료 체험:** 기능을 테스트하기 위해 평가판 라이선스에 액세스하세요. [Aspose 무료 체험판](https://releases.aspose.com/cells/java/)
 - **임시 면허:** 확장 평가를 위한 임시 라이센스를 요청하세요. [라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 커뮤니티 또는 Aspose 지원팀으로부터 도움을 받으세요. [법정](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#로 Excel을 XPS로 변환하기 - 완전 가이드
 url: /ko/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel을 XPS로 변환하기 – 완전 가이드
 
 Excel을 XPS로 **변환**해야 하는데 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—보고서를 인쇄 가능하고 장치에 독립적인 형식으로 만들고자 할 때 많은 개발자들이 이 문제에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드와 적절한 라이브러리만 있으면 `.xlsx`를 `.xps`로 바꾸는 것이 꽤 간단합니다.
@@ -222,8 +218,3 @@ A: 64비트 프로세스에서 로드하고, `LoadOptions`의 `MemoryUsage` 옵�
 *문서 워크플로우 자동화가 필요하신가요? 아래에 댓글을 남기시거나 사용 사례를 공유하고, 사이드바에 있는 GitHub gist를 포크해 보세요. 즐거운 코딩 되세요!*
 
 ![Excel을 XPS로 변환하는 흐름도](placeholder-image.png "Excel → XPS 변환 흐름을 보여주는 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

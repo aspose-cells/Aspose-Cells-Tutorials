@@ -19,10 +19,6 @@ title: C# スプレッドシートエクスポートでカスタム数値書式�
 url: /ja/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# スプレッドシートエクスポートでカスタム数値書式を適用する – 完全チュートリアル
 
 セルに **カスタム数値書式** を適用し、その書式化された文字列をスプレッドシートから取得したことがありますか？ あなただけではありません。多くの開発者が、生の数値が返ってきて、期待していた見栄えの良いロケール対応の文字列が得られない壁にぶつかります。このガイドでは、スプレッドシートのセルで数値を書式設定する方法と、人気のある C# スプレッドシートライブラリを使ってセルの値を書式化された文字列としてエクスポートする方法を正確に示します。
@@ -203,8 +199,3 @@ worksheet.Calculate();   // forces evaluation
 次のチャレンジは？ **日付や通貨記号、条件付き書式** 用の数値書式を組み合わせてみましょう。また、複数セルを CSV としてエクスポートしつつ、各セルのカスタム書式を保持する方法も探ってみてください。可能性は無限大です。この基礎があれば、どんな要件にも対応できるはずです。
 
 コーディングを楽しんで、書式文字列を少しだけ変えてみる実験も忘れずに！最高の答えは、ちょっとした調整から生まれることが多いです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

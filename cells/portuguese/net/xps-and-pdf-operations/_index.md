@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operações XPS e PDF
 
 ## Introdução
@@ -54,11 +48,3 @@ Aprenda a converter arquivos Excel para XPS usando C# com um guia detalhado pass
 Aprenda a habilitar fontes ao converter planilhas Excel para XPS usando Aspose.Cells, garantindo que o documento mantenha a formatação correta.
 ### [Como converter Excel para XPS em C# usando Aspose.Cells](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Aprenda a converter arquivos Excel para XPS em C# com Aspose.Cells, seguindo um guia passo a passo com exemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

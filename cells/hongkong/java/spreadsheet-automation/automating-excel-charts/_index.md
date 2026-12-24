@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自動化 Excel 圖表
-
 
 Excel 圖表是視覺化資料的強大工具，自動建立和自訂圖表可以顯著提高工作效率。在本教學中，我們將向您展示如何使用 Aspose.Cells for Java（用於處理 Excel 檔案的多功能 Java API）自動執行 Excel 圖表任務。
 
@@ -119,11 +112,3 @@ chart.getValueAxis().getTitle().setText("Sales (USD)");
    探索 API 文件 [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) 以獲得深入的資訊和範例。
 
 使用 Aspose.Cells for Java 輕鬆自動化您的 Excel 圖表任務並提升您的資料視覺化能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

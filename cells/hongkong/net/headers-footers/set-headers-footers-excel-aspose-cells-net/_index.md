@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中設定頁首和頁尾：逐步指南
 
 ## 介紹
@@ -163,11 +156,3 @@ excel.Save(outputDir + "SetHeadersAndFooters_out.xls");
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源可以加深您的理解並增強使用 Aspose.Cells 進行 Excel 自動化的技能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

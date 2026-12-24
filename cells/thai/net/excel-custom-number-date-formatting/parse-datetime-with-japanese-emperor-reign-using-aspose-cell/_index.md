@@ -57,10 +57,6 @@ title: แปลง DateTime ด้วยรัชกาลของจักร
 url: /th/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง DateTime ด้วยรัชกาลของจักรพรรดิญี่ปุ่นโดยใช้ Aspose.Cells
 
 หากคุณต้องการ **แปลง DateTime ด้วยรัชกาลของจักรพรรดิญี่ปุ่น** ในแอปพลิเคชัน .NET คู่มือนี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.Cells โดยการเปิดใช้งานปฏิทินยุคจักรพรรดิญี่ปุ่น, เขียนสตริงที่อิงรัชกาล, และอ่านค่า `DateTime` ที่ได้ คุณจะได้วันที่ที่เชื่อถือได้และรับรู้วัฒนธรรมโดยไม่ต้องทำการจัดการสตริงด้วยตนเอง
@@ -254,8 +250,3 @@ Parsed Gregorian date: 2021-05-10
 - [แปลงวันที่ตามยุคญี่ปุ่นใน Excel – คู่มือเต็มสำหรับนักพัฒนา C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [วิธีแปลงวันที่ญี่ปุ่นใน C# – คู่มือครบถ้วน](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [วิธีทำการตรวจสอบความถูกต้องของวันที่ใน .NET ด้วย Aspose.Cells: คู่มือเชิงลึก](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

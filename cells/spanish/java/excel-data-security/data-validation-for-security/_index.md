@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validación de datos para seguridad
-
 
 ## Introducción
 
@@ -154,11 +147,3 @@ Sí, puede crear reglas de validación de datos personalizadas utilizando Aspose
 ### ¿Cuáles son algunas técnicas avanzadas de validación de datos?
 
 Las técnicas avanzadas incluyen listas desplegables en cascada y el uso de fórmulas para la validación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

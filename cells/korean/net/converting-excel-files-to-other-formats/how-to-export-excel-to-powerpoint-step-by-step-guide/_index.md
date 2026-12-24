@@ -22,10 +22,6 @@ title: Excel을 PowerPoint로 내보내는 방법 – 단계별 가이드
 url: /ko/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PowerPoint로 내보내는 방법 – 전체 튜토리얼
 
 아름다운 차트를 정적인 이미지로 바꾸지 않고 **Excel을 PowerPoint로 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 **Excel을 PowerPoint로 변환**해야 하는 경우가 매일 발생하며, 일반적인 복사‑붙여넣기 방법은 레이아웃을 깨뜨리거나 차트 데이터를 잠그는 경우가 많습니다.  
@@ -180,8 +176,3 @@ pres.Save(@"YOUR_DIRECTORY\FinalPresentation.pptx", SaveFormat.Pptx);
 ---
 
 *코딩 즐겁게! **Excel을 PowerPoint로 저장**하는 중 문제가 발생하면 아래에 댓글을 남기거나 최신 업데이트를 위해 Aspose.Cells 문서를 확인하세요.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

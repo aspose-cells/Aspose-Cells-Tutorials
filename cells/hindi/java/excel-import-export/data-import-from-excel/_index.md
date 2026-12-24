@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल से डेटा आयात करें
-
 
 इस व्यापक गाइड में, हम आपको शक्तिशाली Aspose.Cells for Java लाइब्रेरी का उपयोग करके Excel फ़ाइलों से डेटा आयात करने की प्रक्रिया से परिचित कराएँगे। चाहे आप डेटा विश्लेषण, रिपोर्टिंग या किसी भी Java एप्लिकेशन पर काम कर रहे हों, जिसके लिए Excel डेटा एकीकरण की आवश्यकता होती है, Aspose.Cells कार्य को सरल बनाता है। चलिए शुरू करते हैं।
 
@@ -79,7 +72,6 @@ public class ExcelDataImport {
 
 अब आप सीख चुके हैं कि जावा के लिए Aspose.Cells का उपयोग करके Excel से डेटा कैसे आयात करें। यह लाइब्रेरी आपके जावा अनुप्रयोगों में Excel फ़ाइलों के साथ काम करने के लिए व्यापक क्षमताएँ प्रदान करती है, जिससे डेटा एकीकरण आसान हो जाता है।
 
-
 ## पूछे जाने वाले प्रश्न
 
 ### 1. क्या मैं विशिष्ट एक्सेल शीट से डेटा आयात कर सकता हूँ?
@@ -98,11 +90,3 @@ public class ExcelDataImport {
    Aspose.Cells दस्तावेज़ देखें [यहाँ](https://reference.aspose.com/cells/java/) गहन संसाधनों और उदाहरणों के लिए.
 
 आगे की खोज करने और अपनी विशिष्ट डेटा आयात आवश्यकताओं के अनुरूप इस कोड को अनुकूलित करने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

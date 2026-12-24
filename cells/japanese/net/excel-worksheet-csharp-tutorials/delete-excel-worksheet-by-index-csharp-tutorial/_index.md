@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # インデックスで Excel ワークシートを削除する C# チュートリアル
 
 ## 導入
@@ -135,11 +129,3 @@ Aspose.Cellsは、開発者にExcelファイルを操作するための幅広い
 
 ### Aspose.Cells のより詳細なドキュメントはどこで入手できますか?
 ドキュメントを確認してください [ここ](https://reference.aspose.com/cells/net/) 包括的なガイドと追加機能については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

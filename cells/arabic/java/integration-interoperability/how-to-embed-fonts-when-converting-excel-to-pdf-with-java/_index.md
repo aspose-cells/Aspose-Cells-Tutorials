@@ -31,10 +31,6 @@ title: كيفية تضمين الخطوط عند تحويل Excel إلى PDF ب�
 url: /ar/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند تحويل Excel إلى PDF باستخدام Java
 
 هل تساءلت يوماً **كيف يتم تضمين الخطوط** بحيث يبدو ملف PDF الخاص بك مطابقاً تماماً لورقة Excel الأصلية على أي جهاز كمبيوتر؟ لست وحدك—العديد من المطورين يواجهون المشكلة التي يتحول فيها PDF المُولد إلى الخطوط الافتراضية، مما يفسد التخطيط. الخبر السار هو أنه ببضع أسطر من كود Aspose.Cells Java يمكنك **تحويل Excel إلى PDF** مع الحفاظ على جميع الخطوط.
@@ -229,8 +225,3 @@ PDF created successfully with embedded fonts at: C:/Documents/varPdf.pdf
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

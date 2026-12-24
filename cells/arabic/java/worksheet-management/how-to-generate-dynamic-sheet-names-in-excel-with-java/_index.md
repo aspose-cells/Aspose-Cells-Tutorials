@@ -51,10 +51,6 @@ title: كيفية إنشاء أسماء أوراق ديناميكية في Excel
 url: /ar/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أسماء أوراق ديناميكية في Excel باستخدام Java
 
 إذا كنت بحاجة إلى **أسماء أوراق ديناميكية** عند ملء قالب Excel في Java، فإن هذا الدليل يشرح العملية بالكامل. ستتعرف على كيفية *إنشاء أوراق متعددة* من مجموعة من البيانات، وكيف يحصل كل ورق على اسم فريد تلقائيًا. في النهاية ستحصل على مثال قابل للتنفيذ ينشئ أوراقًا من البيانات ويحفظ النتيجة باستخدام نمط التسمية المطلوب.
@@ -216,8 +212,3 @@ public class DynamicSheetNamesExample {
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

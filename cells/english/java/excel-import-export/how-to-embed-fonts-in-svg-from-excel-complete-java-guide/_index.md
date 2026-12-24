@@ -60,10 +60,6 @@ title: How to Embed Fonts in SVG from Excel – Complete Java Guide
 url: /java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Embed Fonts in SVG from Excel – Complete Java Guide
 
 How to embed fonts in SVG from an Excel workbook is a frequent question among developers who need crisp, scalable graphics for the web. Whether you’re turning a sales dashboard into a vector illustration or you simply want your Excel‑based charts to look identical in a browser, getting the fonts right is crucial. In this tutorial we’ll walk through **export Excel to SVG** while making sure every glyph stays embedded, so the final file is truly self‑contained.
@@ -229,14 +225,8 @@ public class ExcelToSvg {
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

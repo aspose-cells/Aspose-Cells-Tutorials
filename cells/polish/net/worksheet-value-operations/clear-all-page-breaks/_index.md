@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyczyść wszystkie podziały stron w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -75,12 +69,3 @@ Aby uzyskać pełną funkcjonalność bez ograniczeń, potrzebujesz licencji. Mo
 Oczywiście! Aspose.Cells pozwala na dodawanie podziałów stron z powrotem, kiedy tylko jest to potrzebne, za pomocą metod takich jak `AddHorizontalPageBreak` I `AddVerticalPageBreak`.
 ### Czy Aspose.Cells obsługuje inne zmiany formatowania?  
 Tak, Aspose.Cells udostępnia rozbudowany interfejs API do edycji plików Excel, obejmujący stylizację, formatowanie i pracę ze złożonymi formułami.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

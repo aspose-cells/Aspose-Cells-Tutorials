@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 효율적인 Excel 데이터 관리: ODS 파일의 데이터 로드, 액세스 및 검증
 
 ## 소개
@@ -149,11 +142,3 @@ Aspose.Cells의 기능을 더 자세히 알아보려면 다음을 살펴보세�
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 
 이 가이드를 따라 하면 Aspose.Cells for .NET을 활용한 Excel 데이터 관리 기술을 완벽하게 익힐 수 있을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

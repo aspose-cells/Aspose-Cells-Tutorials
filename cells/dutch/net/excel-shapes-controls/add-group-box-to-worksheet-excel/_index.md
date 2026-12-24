@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Groepsvak toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -151,11 +145,3 @@ Absoluut! Aspose.Cells biedt uitgebreide opties voor het stylen van vormen, waar
 Ja! Je kunt het gratis uitproberen door naar [Aspose gratis proefperiode](https://releases.aspose.com/).
 ### Waar kan ik meer bronnen of ondersteuning voor Aspose.Cells vinden?
 De [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) is een uitstekende plek om hulp te zoeken en kennis te delen met de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

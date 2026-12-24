@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel másolási munkalap
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Igen, a vízjelek elkerülése és a könyvtár teljes potenciáljának kiaknáz
 
 ### Futtathatom az Aspose.Cells-t .NET Core-on?
 Igen, az Aspose.Cells teljes mértékben kompatibilis mind a .NET Framework, mind a .NET Core rendszerrel, így sokoldalúan használható platformfüggetlen alkalmazásokhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisch herstel van Java-werkmappen: Excel-bestanden beheren met Aspose.Cells
 
 **Invoering**
@@ -180,11 +173,3 @@ Klaar om de controle over uw Excel-bestanden te nemen? Probeer deze oplossing ee
 - **Gratis proefperiode**: Begin met een proefperiode van 30 dagen met volledige functionaliteit via [Aspose gratis proefperiode](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie**: Vraag er een aan voor evaluatie [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Doe mee aan de discussie en zoek hulp in de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

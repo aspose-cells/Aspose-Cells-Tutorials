@@ -73,10 +73,6 @@ title: Inteligentny znacznik zakresu do przetwarzania zagnieżdżonych danych w 
 url: /pl/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zakresowy smart marker do przetwarzania zagnieżdżonych danych w C# – Kompletny samouczek  
 
 Zastanawiałeś się kiedyś, jak **zakresowy smart marker do przetwarzania zagnieżdżonych danych** działa bez pisania niekończących się pętli? Nie jesteś sam. Wielu programistów napotyka problem, gdy ich szablony Excel muszą odzwierciedlać hierarchiczne obiekty, takie jak zamówienia z pozycjami.  
@@ -294,14 +290,8 @@ Miłego kodowania i niech Twoje automatyzacje Excel pozostaną schludne i potę�
 
 ## Co powinieneś nauczyć się dalej?
 
-
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

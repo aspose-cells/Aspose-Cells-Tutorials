@@ -24,10 +24,6 @@ title: जावा में पिवट टेबल कॉपी करे�
 url: /hi/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में पिवट टेबल कॉपी करें – इसे संरक्षित रखें, PPTX में निर्यात करें
 
 क्या आपको कभी **पिवट टेबल कॉपी** करने की ज़रूरत पड़ी है एक वर्कबुक से दूसरे में बिना मूल पिवट परिभाषा खोए? आप अकेले नहीं हैं जो इस पर सिर खुजा रहे हैं। कई वास्तविक‑दुनिया प्रोजेक्ट्स में आपको डेटा इधर‑उधर ले जाना पड़ेगा, और आखिरी चीज़ जो आप चाहते हैं वह है एक टूटा हुआ पिवट जो रन‑टाइम पर त्रुटियाँ फेंके।  
@@ -196,8 +192,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

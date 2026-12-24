@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet hatékonyan betölteni Excel fájlokat diagramok nélkül az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -155,12 +148,3 @@ Készen állsz az indulásra? Próbáld ki ezt a megoldást a következő Java p
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Használja ki az Aspose.Cells for Java erejét, hogy még ma egyszerűsítse Excel fájlfeldolgozási feladatait!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

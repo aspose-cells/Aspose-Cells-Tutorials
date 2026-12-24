@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells kullanarak .NET'te Pivot Tablo Biçimlendirmesinde Ustalaşma
 
 ## giriiş
@@ -161,12 +154,3 @@ Bunu uygulamaya koymaya hazır mısınız? Deneyin ve Excel tabanlı uygulamalar
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells'i kullanarak .NET uygulamanızın Excel manipülasyon yeteneklerini bir üst seviyeye taşıyabilirsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

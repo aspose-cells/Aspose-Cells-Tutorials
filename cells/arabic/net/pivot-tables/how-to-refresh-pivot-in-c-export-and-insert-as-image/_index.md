@@ -22,10 +22,6 @@ title: كيفية تحديث Pivot في C# – التصدير والإدراج �
 url: /ar/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديث Pivot في C# – التصدير والإدراج كصورة
 
 كيفية تحديث Pivot في C# هي عقبة شائعة عندما تقوم بأتمتة تقارير Excel. في هذا الدليل ستتعرف بالضبط **على كيفية تحديث Pivot**، وتصديره كملف PNG، وإدراج تلك الصورة في عنصر نائب داخل ورقة العمل — كل ذلك ببرنامج واحد قابل للتنفيذ.
@@ -256,8 +252,3 @@ class Program
 مستعد للتحدي التالي؟ جرّب دمج **how to export pivot** مع معالجة دفعات من الملفات المتعددة، أو استكشف **refresh pivot table code** لمصادر بيانات ديناميكية مثل قواعد البيانات أو ملفات CSV. النمط نفسه ينطبق: تحميل، تحديث، تصدير، إدراج، حفظ.
 
 برمجة سعيدة، ولتظل أتمتة Excel لديك دائمًا محدثة ومثالية بصريًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

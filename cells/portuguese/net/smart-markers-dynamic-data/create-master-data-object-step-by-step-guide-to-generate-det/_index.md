@@ -23,10 +23,6 @@ title: Criar Objeto de Dados Mestre – Guia passo a passo para gerar a ficha de
 url: /pt/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Objeto de Dados Mestre – Tutorial Completo
 
 Já precisou **criar objeto de dados mestre** para uma planilha Excel, mas não sabia como vinculá‑lo a uma planilha de detalhes SmartMarker? Você não está sozinho. Em muitos cenários de relatórios o objeto mestre controla uma planilha de detalhes dinâmica, e acertar a conexão pode parecer montar um quebra‑cabeça sem a imagem.
@@ -210,8 +206,3 @@ A partir daqui você pode explorar:
 - Exportar a pasta de trabalho gerada para PDF com `workbook.SaveAsPdf(...)`
 
 Sinta‑se à vontade para experimentar, quebrar coisas e depois juntá‑las novamente. Essa é a maneira mais rápida de dominar a automação de planilhas. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

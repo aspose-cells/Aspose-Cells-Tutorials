@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisis Data di Excel
 
 Analisis data merupakan landasan pengambilan keputusan yang matang, dan Excel menyediakan berbagai alat yang tangguh untuk mengubah data mentah menjadi wawasan yang bermakna. Aspose.Cells for .NET menawarkan kepada para pengembang serangkaian API yang komprehensif untuk mengotomatiskan dan menyempurnakan alur kerja analisis data. Tutorial ini akan mengajarkan Anda cara memanfaatkan fitur-fitur canggih seperti PivotTable, pemfilteran yang canggih, penyortiran khusus, manajemen skenario, dan teknik pengelompokan data yang kompleks. Baik Anda mengerjakan pelaporan keuangan, intelijen bisnis, atau penelitian ilmiah, Anda akan mempelajari cara mengekstrak, memanipulasi, dan memvisualisasikan data secara terprogram dengan efisiensi dan presisi yang belum pernah ada sebelumnya.    
@@ -145,13 +139,3 @@ Kód oktatóanyag az Aspose.Cells Nethez
 
 ### [Mendesain Tabel Pivot dengan Aspose.Cells untuk .NET](./styling-pivot-tables-aspose-cells-dotnet)
 Kód oktatóanyag az Aspose.Cells Nethez
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

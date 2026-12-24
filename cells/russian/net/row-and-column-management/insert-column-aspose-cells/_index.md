@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить столбец в Aspose.Cells .NET
 
 ## Введение
@@ -99,11 +93,3 @@ fstream.Close();
 Данные в столбцах справа сместятся на один столбец, сохранив все существующие данные.
 ### Совместим ли Aspose.Cells с .NET Core?  
 Да, Aspose.Cells поддерживает .NET Core, что делает его универсальным для различных приложений .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

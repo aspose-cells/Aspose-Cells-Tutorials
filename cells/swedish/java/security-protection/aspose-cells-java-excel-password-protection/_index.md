@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man laddar och validerar lösenordsskyddade Excel-filer med hjälp av Aspose.Cells i Java
 
 ## Introduktion
@@ -138,11 +131,3 @@ A5: Se till att sökvägen till din licensfil är korrekt och att den är tillg�
 - **Gratis provperiod**: [Prova Aspose.Cells gratis](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Forum Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

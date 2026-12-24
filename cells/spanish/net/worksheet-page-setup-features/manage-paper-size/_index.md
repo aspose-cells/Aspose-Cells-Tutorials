@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Administrar el tamaño del papel de la hoja de cálculo
 
 ## Introducción
@@ -82,12 +76,3 @@ Solo reemplázalo `.Save(dataDir + "ManagePaperSize_out.xls")` con `.Save(dataDi
 Sí, Aspose.Cells le permite ajustar muchas configuraciones como la orientación, la escala, los márgenes y los encabezados/pies de página a través de `worksheet.PageSetup`.
 ### ¿Cómo puedo obtener una prueba gratuita de Aspose.Cells?
 Puede descargar una versión de prueba gratuita desde [Página de descarga de Aspose.Cells](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

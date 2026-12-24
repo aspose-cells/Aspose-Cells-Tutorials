@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Jenis Bentuk Label Data dalam Bagan Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Cobalah menerapkan solusi ini hari ini untuk mengubah presentasi data Anda!
 - **Ingyenes próbaverzió**: Mulailah dengan uji coba gratis hari ini di [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Evaluasi Aspose.Cells sepenuhnya dengan memperoleh lisensi sementara dari [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Bergabunglah dalam diskusi atau cari bantuan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

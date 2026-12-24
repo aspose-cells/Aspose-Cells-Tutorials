@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar guias da planilha
 
 ## Introdução
@@ -123,11 +117,3 @@ Não, ocultar guias é específico para formatos de arquivo do Excel como `.xls`
 
 ### O Aspose.Cells é a melhor ferramenta para manipular arquivos do Excel programaticamente?  
 Aspose.Cells é uma das bibliotecas mais poderosas para manipular arquivos do Excel em .NET. Ela oferece uma ampla gama de recursos e funciona sem a necessidade de ter o Microsoft Excel instalado na máquina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

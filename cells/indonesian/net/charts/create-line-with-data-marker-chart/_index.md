@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Bagan Garis dengan Penanda Data di Aspose.Cells
 
 Tutorial ini menunjukkan cara membuat diagram garis dengan penanda data dalam buku kerja Excel menggunakan Aspose.Cells untuk .NET. Anda akan mempelajari cara membuat data acak, memasukkannya ke dalam lembar kerja, dan mengonfigurasi diagram yang menarik secara visual dengan gaya yang dapat disesuaikan. Panduan ini mencakup semuanya mulai dari menyiapkan buku kerja hingga menyimpan file akhir. Baik Anda mengotomatiskan laporan Excel atau menyempurnakan visualisasi data, contoh langkah demi langkah ini akan membantu Anda menerapkan diagram garis dengan mudah menggunakan C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások:  
 
 Untuk menggunakan Aspose.Cells for .NET di proyek Anda, ikuti langkah-langkah berikut:  
@@ -54,11 +43,3 @@ Untuk uji coba gratis, kunjungi [Aspose ingyenes próbaverzió](https://releases
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

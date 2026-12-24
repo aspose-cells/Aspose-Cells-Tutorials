@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτόματη μορφοποίηση Συγκεντρωτικών Πινάκων στο Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -130,11 +123,3 @@ PM> NuGet\Install-Package Aspose.Cells
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Πειραματιστείτε με αυτούς τους πόρους για να εμβαθύνετε την κατανόηση και τις δυνατότητές σας στον χειρισμό αρχείων Excel μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Cells για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

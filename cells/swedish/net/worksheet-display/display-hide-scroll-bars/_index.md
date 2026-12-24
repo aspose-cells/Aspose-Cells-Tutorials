@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa eller dölj rullningslister i kalkylblad
 
 ## Introduktion
@@ -95,11 +89,3 @@ Ja! Du kan selektivt dölja antingen den vertikala eller horisontella rullningsl
 Biblioteket stöder en mängd olika funktioner som att läsa, skriva, formatera kalkylblad och utföra komplexa beräkningar.
 ### Var kan jag hitta mer dokumentation?  
 Du hittar omfattande dokumentation om alla funktioner och funktioner i Aspose.Cells. [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

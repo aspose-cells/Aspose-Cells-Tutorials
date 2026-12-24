@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแถวให้พอดีโดยอัตโนมัติสำหรับเซลล์ที่ผสานกัน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -146,11 +140,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 Aspose.Cells ได้รับการออกแบบมาโดยเฉพาะสำหรับ .NET และสามารถใช้ร่วมกับภาษาอื่นๆ ที่เข้ากันได้กับ .NET เช่น C# และ VB.NET ได้อีกด้วย
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถค้นหาความช่วยเหลือและทรัพยากรได้จากฟอรัม Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

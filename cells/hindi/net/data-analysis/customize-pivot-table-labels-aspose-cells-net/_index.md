@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में पिवट टेबल लेबल को अनुकूलित करें
 
 ## परिचय
@@ -207,11 +200,3 @@ A5: अद्यतन विकल्पों का पता लगाने
 - **डाउनलोड करना:** [Aspose.Cells डाउनलोड](https://releases.aspose.com/cells/net/)
 - **खरीदना:** [Aspose.Cells खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [निःशुल्क परीक्षण शुरू करें](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

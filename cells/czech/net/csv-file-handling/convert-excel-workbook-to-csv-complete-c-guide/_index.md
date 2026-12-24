@@ -44,10 +44,6 @@ title: Převod sešitu Excel do CSV – Kompletní průvodce C#
 url: /cs/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod sešitu Excel do CSV – Kompletní průvodce v C#
 
 Už jste se někdy zamýšleli, jak **převést sešit Excel do CSV** bez ztráty potřebné přesnosti? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se pokusí *zapsat data z Excelu do CSV souboru* a skončí s poškozenými čísly nebo nesprávnými oddělovači.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod Excelu do CSV pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Jak převést soubory Excel do MHTML pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (průvodce krok za krokem)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

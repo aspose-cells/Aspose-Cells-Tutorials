@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce cyklických odkazů v Excelu programově
 
 ## Zavedení
@@ -125,11 +119,3 @@ Potřebujete mít nainstalované Visual Studio, .NET Framework a knihovnu Aspose
 Ano, Aspose.Cells nabízí bezplatnou zkušební verzi, kterou můžete využít k prozkoumání jeho funkcí.
 ### Kde najdu více informací o Aspose.Cells?
 Můžete navštívit [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro podrobné informace a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

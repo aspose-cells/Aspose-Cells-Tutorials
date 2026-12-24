@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 데이터 분석 Excel 차트
-
 
 ## 소개
 
@@ -121,11 +114,3 @@ Aspose.Cells for Java는 막대형 차트, 선형 차트, 원형 차트 등 다�
 ### Aspose.Cells for Java에 대한 더 많은 리소스와 튜토리얼은 어디에서 찾을 수 있나요?
 
 Java용 Aspose.Cells에 대한 추가 리소스와 튜토리얼은 다음 문서를 참조하세요. [여기](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

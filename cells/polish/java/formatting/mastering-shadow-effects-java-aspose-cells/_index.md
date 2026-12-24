@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stosować efekty cienia w Javie za pomocą Aspose.Cells
 
 Ulepsz swoje wykresy i kształty w programie Excel, stosując profesjonalne efekty cienia za pomocą Aspose.Cells for Java. Ten kompleksowy przewodnik przeprowadzi Cię przez kroki potrzebne do przekształcenia danych w atrakcyjne historie wizualne.
@@ -163,12 +156,3 @@ Teraz wiesz, jak stosować efekty cienia za pomocą Aspose.Cells dla Java, co po
 - **Forum wsparcia**:Współpracuj ze społecznością na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten przewodnik pomoże Ci kreatywnie i skutecznie udoskonalić dokumenty Excela za pomocą Aspose.Cells dla Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

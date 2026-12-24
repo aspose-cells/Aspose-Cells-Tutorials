@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisis Data Excel Pivot
-
 
 ## Pengantar Aspose.Cells untuk Java
 
@@ -118,11 +111,3 @@ Tentu saja! Aspose.Cells untuk Java memungkinkan Anda mengotomatiskan tugas anal
 ### Apakah ada persyaratan lisensi untuk Aspose.Cells untuk Java?
 
 Ya, Aspose.Cells untuk Java adalah pustaka komersial, dan Anda memerlukan lisensi yang valid untuk menggunakannya dalam proyek Anda. Kunjungi situs web Aspose untuk mengetahui detail lisensi dan informasi harga.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

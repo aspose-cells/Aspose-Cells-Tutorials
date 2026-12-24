@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel draaitabellen
 
 Excel-draaitabellen zijn krachtige tools voor data-analyse en rapportage. Met Aspose.Cells voor Java kunt u hun volledige potentieel benutten en een expert worden in draaitabellen. In deze tutorial leiden we u door de essentiële concepten en bewerkingen.
@@ -92,11 +86,3 @@ Leer hoe u een draaitabel kopieert met Aspose.Cells voor Java.
 Leer hoe u een bestaande draaitabel kunt dupliceren met Aspose.Cells voor Java, stap voor stap met voorbeeldcode.
 ### [Hoe draaitabellen dupliceren met Aspose.Cells voor Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 Leer hoe u draaitabellen kunt dupliceren met Aspose.Cells voor Java, inclusief voorbeeldcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /sv/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar Excel‑fil i Java & uppdaterar slicers med Aspose.Cells för Java
 
 ## Introduction
@@ -253,11 +247,3 @@ A: Enable `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)` t
 **Last Updated:** 2026-02-27  
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

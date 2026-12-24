@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में कुशल Excel पंक्ति और स्तंभ समूहीकरण
 
 ## परिचय
@@ -181,12 +174,3 @@ Aspose.Cells को Java अनुप्रयोगों के साथ ए�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ अपनी यात्रा शुरू करें और अपने अनुप्रयोगों में Excel डेटा को प्रबंधित करने के तरीके को बदलें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

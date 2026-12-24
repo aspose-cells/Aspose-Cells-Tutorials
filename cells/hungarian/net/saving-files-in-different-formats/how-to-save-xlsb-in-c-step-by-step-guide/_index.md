@@ -24,10 +24,6 @@ title: Hogyan menthetünk XLSB-t C#‑ban – Lépésről lépésre útmutató
 url: /hu/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az XLSB-t C#‑ban – Teljes programozási útmutató
 
 Valaha is elgondolkodtál **hogyan mentse el az XLSB-t C#‑ban** anélkül, hogy alacsony szintű fájlfolyamokkal küzdenél? Nem vagy egyedül. Sok vállalati alkalmazásban egy kompakt bináris munkafüzetre van szükség, és a leggyorsabb módja, ha egy könyvtárra bízzuk a nehéz munkát.
@@ -160,8 +156,3 @@ Mindezt lefedtük, amit a **hogyan mentse el az XLSB-t C#‑ban** témában tudn
 Következő lépések? Próbálj meg több munkalapot hozzáadni, cellákat adatokal feltölteni, vagy kísérletezni más típusú tulajdonságokkal (dátum, szám, Boolean). Érdemes lehet **write Excel C#** technikákat is felfedezni diagramok, képletek vagy jelszóvédelem esetén – mindez ugyanazon a `Workbook` objektumon alapul, amelyet itt használtunk.
 
 Van még kérdésed az Excel automatizálásról, vagy szeretnéd látni, hogyan ágyazhatók be képek egy XLSB‑be? Hagyj megjegyzést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

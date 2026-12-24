@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Create and Manage Named Ranges in Excel Files
 
 ## Introduction
@@ -219,12 +212,3 @@ You've now mastered creating, copying, and removing named ranges using Aspose.Ce
 
 5. **Where can I find more resources or community help?**
    - Visit the [Aspose.Cells documentation](https://docs.aspose.com/cells/java/) and join their [community forums](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

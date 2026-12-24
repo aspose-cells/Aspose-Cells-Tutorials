@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi File Excel ke PDF (A-1a) Secara Terprogram di .NET
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Aspose.Cells adalah pustaka berbayar, tetapi Anda dapat mencobanya dengan [versi
 Selain PDF/A-1a, Aspose.Cells juga mendukung PDF/A-1b, yang merupakan standar lain untuk pengarsipan dokumen, meskipun kurang ketat dibandingkan A-1a.
 ### Telepítenem kell a Microsoft Excelt az Aspose.Cells használatához?
 Tidak, Anda tidak perlu menginstal Excel. Aspose.Cells adalah pustaka .NET mandiri yang tidak bergantung pada Excel untuk memanipulasi atau mengonversi file Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

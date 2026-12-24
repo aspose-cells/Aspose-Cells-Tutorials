@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behalten Sie Trennzeichen für leere Zeilen in Excel bei
 
 ## Einführung
@@ -83,11 +77,3 @@ Aspose.Cells unterstützt verschiedene Formate, darunter CSV, XLSX, PDF und mehr
 Sie können sich auf die umfassende [Dokumentation](https://reference.aspose.com/cells/net/) und Community-Supportforum [Hier](https://forum.aspose.com/c/cells/9).
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?
 Sie können eine temporäre Lizenz zu Evaluierungszwecken erhalten [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαβάστε το εφέ λάμψης του σχήματος στο Excel
 
 ## Εισαγωγή
@@ -91,11 +85,3 @@ Console.WriteLine("Type: " + clr.Type);
 Μπορείτε να ζητήσετε βοήθεια στο φόρουμ υποστήριξης του Aspose [εδώ](https://forum.aspose.com/c/cells/9).
 ### Υπάρχει τρόπος να αποκτήσω προσωρινή άδεια χρήσης για το Aspose.Cells;  
 Ναι! Μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

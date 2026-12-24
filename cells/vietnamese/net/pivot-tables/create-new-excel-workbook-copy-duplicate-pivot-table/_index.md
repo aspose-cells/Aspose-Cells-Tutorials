@@ -25,10 +25,6 @@ title: Tạo sổ làm việc Excel mới – Sao chép & Nhân bản bảng Piv
 url: /vi/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Làm Việc Excel Mới – Sao Chép & Nhân Đôi Bảng Pivot
 
 Bạn đã bao giờ cần **create new Excel workbook** mà chuyển tiếp một bảng pivot phức tạp từ một tệp hiện có chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp phải rào cản này khi tự động hoá các pipeline báo cáo. Tin tốt là với vài dòng C# và thư viện Aspose.Cells, bạn có thể **how to copy pivot** nhanh chóng, **duplicate pivot table**, và **save workbook as new** mà không cần mở Excel thủ công.
@@ -200,8 +196,3 @@ Tiếp theo, bạn có thể khám phá:
 * Xuất sổ làm việc ra PDF hoặc CSV cho các hệ thống downstream.
 
 Hãy thử, điều chỉnh phạm vi, và để tự động hoá giảm bớt công việc nặng nhọc trong quy trình báo cáo của bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

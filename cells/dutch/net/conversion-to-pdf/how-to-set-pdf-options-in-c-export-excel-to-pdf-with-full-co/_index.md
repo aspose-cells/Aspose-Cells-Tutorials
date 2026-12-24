@@ -26,10 +26,6 @@ title: Hoe PDF‑opties in C# in te stellen – Exporteer Excel naar PDF met vol
 url: /nl/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF‑opties in te stellen in C# – Excel exporteren naar PDF
 
 Heb je je ooit afgevraagd **hoe PDF**‑parameters in te stellen wanneer je een Excel‑werkmap vanuit C# moet exporteren? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de standaard PDF‑uitvoer er goed uitziet, maar niet voldoet aan compliance‑controles of opmaaknuances mist.  
@@ -277,8 +273,3 @@ Volgende stappen die je kunt verkennen:
 - Batch‑conversies automatiseren voor volledige mappen met Excel‑bestanden
 
 Voel je vrij om met de opties te experimenteren, en laat ons in de reacties weten welke variant je de meeste tijd heeft bespaard. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

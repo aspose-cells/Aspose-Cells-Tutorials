@@ -21,10 +21,6 @@ title: 如何从 Word 导出图表 – 完整 C# 指南
 url: /zh/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Word 导出图表 – 完整 C# 指南
 
 是否曾经需要 **how to export charts** 从 Word 文档，但不确定从何开始？你并不孤单；许多开发者在自动化报告时都会遇到这个问题。在本教程中，我们将一步步演示一个实用的端到端解决方案，不仅向你展示 **how to export charts**，还解释 **how to include charts** 在导出文件中的方式。完成后，你只需几行 C# 代码即可从 Word 导出图表。
@@ -153,8 +149,3 @@ A: Aspose.Words 是商业库。评估时可以使用临时许可证；生产环�
 接下来可以尝试仅提取选定的图表，将其转换为 PNG 以供网页使用，或自动化批处理，遍历文件夹中的 Word 文件并一次性导出它们的图表。这些扩展都基于你刚刚掌握的核心技术。
 
 如果遇到任何问题，欢迎留言，或分享你在项目中如何改编此模式。祝编码愉快，愿你的图表始终完美呈现！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalizzazione dei subtotali con Aspose.Cells per Java
 
 ## Introduzione
@@ -156,11 +149,3 @@ Prova a implementare queste soluzioni nel tuo prossimo progetto per vedere come 
 - **Prova gratuita**: https://releases.aspose.com/cells/java/
 - **Licenza temporanea**: https://purchase.aspose.com/temporary-license/
 - **Supporto**: https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

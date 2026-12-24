@@ -31,10 +31,6 @@ title: Δημιουργία βιβλίου εργασίας XLSB προγραμ�
 url: /el/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας XLSB προγραμματιστικά – Πλήρης οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε βιβλίο εργασίας XLSB προγραμματιστικά** χωρίς να ανοίξετε πρώτα το Excel; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν χρειάζονται ένα δυαδικό αρχείο Excel που περιέχει επιπλέον μεταδεδομένα — όπως IDs έργου, ιδιοκτήτες ή οποιαδήποτε προσαρμοσμένη σημαία — παραμένοντας εξ ολοκλήρου κώδικας‑πρώτο.  
@@ -193,8 +189,3 @@ public class XlsbCreator {
 - [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

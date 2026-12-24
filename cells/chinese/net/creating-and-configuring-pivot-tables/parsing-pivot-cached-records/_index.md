@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中加载 Excel 文件时解析数据透视表缓存记录
 
 ## 介绍
@@ -131,11 +125,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于以编程方式管理和�
 您可以找到详细的文档 [这里](https://reference。aspose.com/cells/net/).
 ### 如何获得 Aspose.Cells 的支持？
 如需支持，您可以访问 Aspose 论坛寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

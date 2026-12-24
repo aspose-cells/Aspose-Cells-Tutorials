@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ डेटा हेरफेर में महारत हासिल करना: फ़ॉर्मेटिंग के साथ वर्कबुक और डेटाटेबल निर्यात
 
 ## परिचय
@@ -248,11 +241,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 
 - **प्रलेखन**: [Aspose.Cells .NET दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/)
 - **डाउनलोड करना**: [Aspose.Cells विज्ञप्ति](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

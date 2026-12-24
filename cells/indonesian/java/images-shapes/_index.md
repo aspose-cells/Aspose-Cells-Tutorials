@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Gambar dan Bentuk Excel untuk Aspose.Cells Java
 
 Tutorial gambar dan bentuk kami menunjukkan kepada Anda cara menyempurnakan lembar kerja Excel dengan elemen visual menggunakan Aspose.Cells di Java. Panduan praktis ini membahas cara menyisipkan dan memformat gambar, membuat bentuk khusus, menerapkan diagram, dan mengelola objek gambar dalam lembar kerja. Setiap tutorial menyertakan contoh kode Java terperinci untuk skenario penyempurnaan visual umum, membantu Anda membangun aplikasi lembar kerja yang lebih menarik yang secara efektif menggabungkan data dengan elemen grafis.
@@ -22,7 +15,6 @@ Tutorial gambar dan bentuk kami menunjukkan kepada Anda cara menyempurnakan lemb
 - Implementasi langkah demi langkah dengan contoh kode lengkap
 - Praktik terbaik dan teknik pengoptimalan
 - Solusi untuk tantangan umum dalam gambar & bentuk
-
 
 ## Tutorial yang Tersedia
 
@@ -144,12 +136,3 @@ Pelajari cara mengekspor bentuk dari workbook Excel menggunakan ShapeExportOptio
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc khởi tạo sổ làm việc và quản lý siêu liên kết với Aspose.Cells .NET
 
 Trong thế giới dữ liệu ngày nay, việc quản lý và thao tác hiệu quả các tệp Excel theo chương trình là một bước ngoặt đối với cả doanh nghiệp và nhà phát triển. Với sức mạnh của Aspose.Cells dành cho .NET, bạn có thể sắp xếp hợp lý các tác vụ này một cách dễ dàng. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tạo sổ làm việc, lấy tham chiếu bảng tính, thêm siêu liên kết và lưu công việc của bạn bằng Aspose.Cells. Đến cuối hướng dẫn này, bạn sẽ nắm vững các tính năng thiết yếu giúp nâng cao khả năng xử lý tệp Excel của mình.
@@ -167,11 +160,3 @@ Khám phá các chức năng nâng cao hơn trong [Tài liệu Aspose.Cells](htt
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells cho .NET ngay hôm nay và khai thác toàn bộ tiềm năng của tính năng tự động hóa tệp Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

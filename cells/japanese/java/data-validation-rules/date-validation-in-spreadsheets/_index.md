@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スプレッドシートでの日付検証
-
 
 ## 導入
 
@@ -115,11 +108,3 @@ Aspose.Cells for Java ライブラリを Aspose Web サイトからダウンロ�
 ### Aspose.Cells for Java のその他のリソースや例はどこで入手できますか?
 
 参照するには [Aspose.Cells for Java API リファレンス](https://reference.aspose.com/cells/java/) 包括的なドキュメントと例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

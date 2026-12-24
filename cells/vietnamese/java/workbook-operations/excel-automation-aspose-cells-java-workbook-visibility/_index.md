@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa Excel với Aspose.Cells Java: Tạo sổ làm việc chính và khả năng hiển thị cột/hàng
 
 ## Giới thiệu
@@ -225,12 +218,3 @@ Bây giờ, bạn đã có hiểu biết vững chắc về cách tạo và thao
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bây giờ bạn đã có đủ tài nguyên và kiến thức, hãy bắt đầu tối ưu hóa quy trình làm việc Excel của mình với Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

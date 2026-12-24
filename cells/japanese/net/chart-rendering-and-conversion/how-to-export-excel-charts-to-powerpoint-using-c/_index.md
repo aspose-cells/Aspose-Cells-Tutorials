@@ -57,10 +57,6 @@ title: C# を使用して Excel のチャートを PowerPoint にエクスポー
 url: /ja/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Excel のチャートを PowerPoint にエクスポートする方法
 
 Excel のチャートを **PowerPoint にエクスポート** する必要がある場合、このガイドでは、完全で実行可能なソリューションをステップバイステップで紹介します。レポート ダッシュボードを作成する場合でも、スライド デッキを自動化する場合でも、数行の C# コードで変換後もチャートの形状が完全に編集可能であることが確認できます。
@@ -224,8 +220,3 @@ namespace ExcelToPowerPointDemo
 - [C# で Excel チャートを PowerPoint にエクスポート – 完全な Aspose.Cells ガイド](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [C# で Excel を PowerPoint にエクスポートする方法 – 完全ガイド](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [Excel から PowerPoint へシェイプをエクスポートする方法 – 完全ガイド](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

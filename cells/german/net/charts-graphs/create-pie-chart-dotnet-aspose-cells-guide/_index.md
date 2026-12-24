@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie ein Kreisdiagramm in .NET mit Aspose.Cells: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -264,11 +257,3 @@ Sind Sie bereit, Ihre Datenvisualisierungsfähigkeiten auf die nächste Stufe zu
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung können Sie nun mit Aspose.Cells optisch ansprechende Kreisdiagramme in .NET-Anwendungen erstellen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

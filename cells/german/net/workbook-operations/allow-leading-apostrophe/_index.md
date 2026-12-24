@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Führende Apostrophe in Arbeitsmappen mit Aspose.Cells zulassen
 
 ## Einführung
@@ -120,11 +114,3 @@ Absolut! Sie können mit einer kostenlosen Testversion beginnen [Hier](https://r
 A `WorkbookDesigner` ist eine Klasse in Aspose.Cells, die zum Arbeiten mit Excel-Vorlagendateien verwendet wird, die intelligente Markierungen für die Datenbindung enthalten.
 ### Wo finde ich Unterstützung, wenn ich Fragen habe?  
 Sie können das Aspose-Supportforum besuchen [Hier](https://forum.aspose.com/c/cells/9) für Hilfe bei Fragen oder Problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

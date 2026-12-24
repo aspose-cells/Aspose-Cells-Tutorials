@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 删除 Excel 行：综合指南
 
 ## 介绍
@@ -194,11 +187,3 @@ workbook.Save(outputPath);
 - **下载**：从获取最新版本 [发布页面](https://releases。aspose.com/cells/net/).
 - **购买和许可**： 访问 [Aspose 购买页面](https://purchase.aspose.com/buy) 了解更多信息。
 - **免费试用和临时许可证**：开始免费试用或获取临时许可证 [临时许可证页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

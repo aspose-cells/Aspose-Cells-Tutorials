@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان ScaleCrop وLinksUpToDate في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -161,12 +154,3 @@ Console.WriteLine("SettingScaleCropAndLinksUpToDateProperties executed successfu
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان Aspose.Cells .NET اليوم وأحدث ثورة في كيفية التعامل مع ملفات Excel برمجيًا!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

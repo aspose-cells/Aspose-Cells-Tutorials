@@ -51,10 +51,6 @@ title: Como Recalcular a Pasta de Trabalho no Python – Guia de Automação do 
 url: /pt/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Recalcular Workbook no Python – Guia de Automação do Excel
 
 Já se perguntou **how to recalculate workbook** depois de inserir uma fórmula em uma planilha? Você não está sozinho. Em muitos projetos do mundo real, você envia dados do Python, espalha uma combinação sofisticada de MAP/LAMBDA no Excel e então fica olhando para uma planilha estática porque o motor nunca executou o cálculo.  
@@ -220,8 +216,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

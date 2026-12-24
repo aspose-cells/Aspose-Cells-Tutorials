@@ -48,12 +48,6 @@ url: /zh/java/basic-excel-functions/countif-function-in-excel/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 excel 文件 java – 在 Excel 中使用 COUNTIF 函数
 
 ## 使用 Aspose.Cells for Java 的 Excel 中 COUNTIF 函数简介
@@ -220,11 +214,3 @@ A: 您可以在 [here](https://reference.aspose.com/cells/java/) 找到 Aspose.C
 - [Aspose.Cells for Java：高效创建和格式化 Excel 工作簿](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [如何使用 Aspose.Cells for Java 在 Excel 中创建超链接 - 步骤指南](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [精通 Aspose.Cells for Java：高效创建 Excel 工作簿和数据透视表](/cells/java/data-analysis/aspose-cells-java-excel-pivottables/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Java ile Excel'i PDF'ye dönüştürürken yazı tiplerini nasıl gömeri
 url: /tr/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Java ile PDF'e dönüştürürken yazı tiplerini nasıl gömmek gerekir
 
 Hiç **yazı tiplerini gömmek** gerektiğini ve PDF'inizin orijinal Excel sayfası gibi her bilgisayarda aynı görünmesini merak ettiniz mi? Tek değilsiniz—birçok geliştirici, oluşturulan PDF'in varsayılan yazı tiplerine geri dönmesi ve düzenin bozulması sorunuyla karşılaşıyor. İyi haber şu ki, birkaç satır Aspose.Cells Java kodu ile **Excel'i PDF'e dönüştürebilir** ve tüm tipografiyi koruyabilirsiniz.
@@ -222,17 +218,10 @@ Sorularınız varsa yorum bırakın ya da kodu kendi projelerinizde nasıl uyarl
 
 ![Excel'i Java ile PDF'e dönüştürürken yazı tiplerini gömmeyi gösteren akış diyagramı](https://example.com/images/how-to-embed-fonts-flow.png "yazı tiplerini gömme akış diyagramı")
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

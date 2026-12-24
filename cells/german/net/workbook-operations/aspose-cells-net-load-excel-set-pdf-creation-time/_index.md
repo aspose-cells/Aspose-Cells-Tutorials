@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells meistern: Excel laden und PDF-Erstellungszeit festlegen
 
 ## Einführung
@@ -172,11 +165,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie Diagrammoptionen un
 - **Kaufen:** Erwerben Sie eine Lizenz über [Aspose-Kaufseite](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** Testen Sie Aspose.Cells kostenlos unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/cells/net/) und fordern Sie eine temporäre Lizenz an von [Aspose Temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** Treten Sie der Community bei auf [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

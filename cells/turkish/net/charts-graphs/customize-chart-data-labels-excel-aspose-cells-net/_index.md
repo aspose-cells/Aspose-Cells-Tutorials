@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Grafiklerdeki Veri Etiketlerinin Şekil Türü Nasıl Ayarlanır
 
 ## giriiş
@@ -151,11 +144,3 @@ Veri sunumlarınızı dönüştürmek için bu çözümü bugün uygulamaya çal
 - **Ücretsiz Deneme**: Bugün ücretsiz denemeye başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Geçici bir lisans edinerek Aspose.Cells'i tam olarak değerlendirin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

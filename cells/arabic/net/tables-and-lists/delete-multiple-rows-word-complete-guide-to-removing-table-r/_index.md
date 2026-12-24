@@ -29,10 +29,6 @@ title: حذف عدة صفوف في Word – دليل كامل لإزالة صف�
 url: /ar/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف عدة صفوف في Word – دليل كامل لإزالة صفوف الجدول
 
 هل احتجت يوماً إلى **حذف عدة صفوف في مستندات Word** لكن لم تكن متأكدًا من أي استدعاء API تستخدمه؟ لست وحدك—معظم المطورين يواجهون نفس المشكلة عند محاولة تقليل حجم جدول مع الحفاظ على الرأس.
@@ -204,8 +200,3 @@ class Program
 - [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [حذف عدة صفوف في Excel باستخدام Aspose.Cells .NET: دليل شامل لمعالجة البيانات](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [حذف عدة صفوف في Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

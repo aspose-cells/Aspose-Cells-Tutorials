@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les marges Excel
 
 ## Introduction
@@ -147,11 +141,3 @@ Malheureusement, les paramètres de marge s'appliquent généralement à l'ensem
 
 ### Dans quels formats puis-je enregistrer mon fichier Excel ?
 Aspose.Cells prend en charge divers formats, notamment XLS, XLSX, CSV et PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

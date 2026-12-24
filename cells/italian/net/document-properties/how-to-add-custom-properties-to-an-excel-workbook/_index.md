@@ -48,10 +48,6 @@ title: Come aggiungere proprietà personalizzate a una cartella di lavoro Excel
 url: /it/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere proprietà personalizzate a una cartella di lavoro Excel
 
 Se hai bisogno di **aggiungere proprietà personalizzate** a una cartella di lavoro Excel, questa guida ti mostra esattamente come farlo con Aspose.Cells per .NET. Imparerai anche come aggiungere un ID progetto, impostare il nome di un revisore e, successivamente, **leggere le proprietà personalizzate** dal file.
@@ -274,8 +270,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea cartella di lavoro Excel – Aggiungi proprietà personalizzate e salva come XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Come accedere alle proprietà personalizzate del documento in Excel usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Padroneggia le proprietà personalizzate di Excel usando Aspose.Cells .NET per una gestione dati avanzata](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

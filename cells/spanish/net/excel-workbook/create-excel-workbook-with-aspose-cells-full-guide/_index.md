@@ -32,10 +32,6 @@ title: Crear libro de Excel con Aspose.Cells – Guía completa
 url: /es/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel – Tutorial Completo de Aspose.Cells
 
 ¿Alguna vez intentaste **create excel workbook** programáticamente y te encontraste con un problema cuando la salida se veía simple o el PDF perdía sus fuentes? No eres el único. En muchos proyectos del mundo real —piensa en informes de ventas mensuales o paneles financieros automatizados—necesitas una hoja de cálculo pulida **y** un PDF que respete la identidad corporativa.  
@@ -235,8 +231,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear y Guardar Libro de Excel como PDF en ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Crear Guardar Libro de Excel Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Crear Guardar Libro de Excel Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

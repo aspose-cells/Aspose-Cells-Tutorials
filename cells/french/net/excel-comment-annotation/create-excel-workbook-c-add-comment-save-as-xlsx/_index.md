@@ -26,10 +26,6 @@ title: Créer un classeur Excel en C# – Ajouter un commentaire et enregistrer 
 url: /fr/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Ajouter un commentaire et enregistrer en XLSX
 
 Vous avez déjà eu besoin de **create Excel workbook C#** et d'insérer une note dans une cellule, mais vous ne saviez pas par où commencer ? Vous n'êtes pas le seul – les développeurs demandent constamment *how to add comment* sans ouvrir Excel manuellement.  
@@ -195,8 +191,3 @@ Si vous êtes curieux concernant **add excel comment** de façon programmatique 
 Ajouter un commentaire à un fichier Excel depuis C# ne doit pas être une corvée. En tirant parti du moteur Smart Marker d'Aspose.Cells, vous obtenez une méthode concise et pilotée par les données pour **add excel comment**, **generate excel comment**, et **save workbook as xlsx** avec un minimum de code boilerplate.  
 
 Essayez, modifiez le JSON, et voyez à quelle vitesse vous pouvez transformer des données brutes en une feuille de calcul soignée et riche en commentaires. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

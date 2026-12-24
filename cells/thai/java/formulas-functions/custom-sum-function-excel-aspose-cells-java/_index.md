@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ฟังก์ชัน SUM ที่กำหนดเองใน Excel โดยใช้ Aspose.Cells Java: เพิ่มประสิทธิภาพการคำนวณของคุณ
 
 ## การแนะนำ
@@ -139,11 +132,3 @@ license.setLicense("path/to/your/license/file");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มทดลองใช้ Aspose.Cells สำหรับ Java วันนี้และปลดล็อกศักยภาพใหม่ๆ ในงานประมวลผลข้อมูลของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

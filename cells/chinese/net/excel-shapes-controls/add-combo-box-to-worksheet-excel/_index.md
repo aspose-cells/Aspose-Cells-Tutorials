@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将组合框添加到工作表
 
 ## 介绍
@@ -146,11 +140,3 @@ Aspose.Cells 支持以多种格式保存文件，如 XLSX、XLS、CSV、PDF 等�
 不，没有严格的限制；您可以根据项目需要添加任意数量的组合框。
 ### 如何获得 Aspose.Cells 的支持？
 您可以从 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamické sešity Excelu s Aspose.Cells .NET
 
 ## Zavedení
@@ -182,11 +175,3 @@ Tento tutoriál poskytl komplexního průvodce vytvářením dynamických sešit
    - Výkonná knihovna, která umožňuje vývojářům pracovat s tabulkami aplikace Excel v prostředí .NET a nabízí funkce, jako je vytváření sešitů, manipulace s daty a výpočty vzorců.
 2. **Jak nainstaluji Aspose.Cells pro .NET?**
    - Použijte výše uvedené příkazy rozhraní .NET CLI nebo konzoly Správce balíčků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

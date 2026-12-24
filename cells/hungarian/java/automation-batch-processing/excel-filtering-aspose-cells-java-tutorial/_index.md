@@ -65,12 +65,6 @@ url: /hu/java/automation-batch-processing/excel-filtering-aspose-cells-java-tuto
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szűrjünk Excel-t az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -262,11 +256,3 @@ Kezdje el kihasználni az Aspose.Cells for Java erejét, hogy ma javítsa az Exc
 - [Mesteri Aspose.Cells for Java: Excel munkafüzetek hatékony betöltése és módosítása](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Excel automatizálás Aspose.Cells Java-val: Átfogó útmutató a munkafüzet manipulációhoz](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [Java Excel betöltés optimalizálása Aspose.Cells-szel: Egyéni munkalap szűrők megvalósítása a teljesítmény javításához](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

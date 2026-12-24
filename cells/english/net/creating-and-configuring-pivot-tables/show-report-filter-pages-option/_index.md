@@ -7,12 +7,6 @@ weight: 22
 url: /net/creating-and-configuring-pivot-tables/show-report-filter-pages-option/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Show Report Filter Pages Option in .NET
 
 ## Introduction
@@ -110,11 +104,3 @@ Yes, you can try Aspose.Cells with a free trial. Find it [here](https://releases
 You can get support through the [Aspose support forum](https://forum.aspose.com/c/cells/9).
 ### Where can I purchase Aspose.Cells?
 You can purchase a license directly on their [website](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

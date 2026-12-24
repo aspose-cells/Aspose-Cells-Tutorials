@@ -7,12 +7,6 @@ weight: 13
 url: /net/creating-and-configuring-pivot-tables/creating-new-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create a New Pivot Table Programmatically in .NET
 
 ## Introduction
@@ -137,11 +131,3 @@ You can check the [documentation](https://reference.aspose.com/cells/net/) for c
 
 ### How do I get support for Aspose.Cells?
 You can get support through the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

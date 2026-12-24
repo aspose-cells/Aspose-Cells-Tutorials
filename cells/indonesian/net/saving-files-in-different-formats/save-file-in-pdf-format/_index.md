@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan File dalam Format PDF
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Selain PDF, Anda dapat menyimpan file dalam berbagai format seperti XLSX, CSV, d
 Anda dapat menghubungi mereka melalui [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért.
 ### Hol találok további példákat az Aspose.Cells használatára?
 A [Aspose dokumentáció](https://reference.aspose.com/cells/net/) adalah sumber yang sangat baik untuk berbagai contoh kode dan tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

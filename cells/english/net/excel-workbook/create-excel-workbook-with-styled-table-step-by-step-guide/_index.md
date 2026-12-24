@@ -22,10 +22,6 @@ title: Create Excel Workbook with Styled Table – Step‑by‑Step Guide
 url: /net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook – Complete Programming Tutorial
 
 Ever needed to **create excel workbook** that looks polished straight out of code? Maybe you’re pulling data from a database, and you want the dates to show up in proper format without fiddling in Excel later. That’s a common pain point—especially when the output lands in a client’s inbox and they expect everything to be ready to use.
@@ -260,8 +256,3 @@ workbook.CalculateFormula();
 You now have a complete, end‑to‑end recipe to **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel**, and **format excel cells date**—all in under a dozen lines of C# code. The approach is fast, reliable, and keeps formatting concerns inside the code, so the final spreadsheet is ready for business users the moment they open it.
 
 Ready for the next challenge? Try adding conditional formatting, inserting charts, or converting the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

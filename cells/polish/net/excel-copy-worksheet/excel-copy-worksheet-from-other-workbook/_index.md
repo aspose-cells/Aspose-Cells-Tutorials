@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Kopiuj arkusz kalkulacyjny z innego skoroszytu
 
 ## Wstęp
@@ -149,11 +143,3 @@ Szczegółową dokumentację można znaleźć [Tutaj](https://reference.aspose.c
 
 ### Czy istnieje jakiekolwiek wsparcie dla użytkowników Aspose.Cells?  
 Oczywiście! Możesz uzyskać wsparcie poprzez [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

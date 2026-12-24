@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение запросов XML-карт в Excel с помощью Aspose.Cells для .NET
 
 В сегодняшнем ландшафте, управляемом данными, эффективная обработка и запрос XML-данных в электронных таблицах Excel имеет решающее значение как для предприятий, так и для разработчиков. Библиотека Aspose.Cells предлагает надежное решение для бесшовной интеграции и запроса XML-карт в ваших .NET-приложениях с использованием C#. Это всеобъемлющее руководство проведет вас через процесс реализации XML-запросов карт с помощью Aspose.Cells для .NET, что позволит вам разблокировать мощные возможности в управлении данными.
@@ -152,11 +145,3 @@ foreach (var item in results)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 С этим всеобъемлющим руководством вы теперь готовы использовать Aspose.Cells для .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

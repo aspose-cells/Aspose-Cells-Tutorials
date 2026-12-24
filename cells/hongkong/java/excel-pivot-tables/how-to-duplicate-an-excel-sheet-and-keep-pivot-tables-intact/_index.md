@@ -55,10 +55,6 @@ title: 如何在 Java 中複製 Excel 工作表並保持樞紐分析表完整
 url: /zh-hant/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中複製 Excel 工作表並保持樞紐分析表完整
 
 如果您需要 **duplicate Excel sheet** 同時保持每個樞紐分析表仍然有效，本指南將精確說明操作步驟。您將看到一個簡潔的解決方案，能複製工作表、複製特定範圍，甚至將樞紐分析表複製到另一個活頁簿——全部使用純 Java 及 Aspose.Cells。
@@ -209,8 +205,3 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 - [如何在 Java 中複製工作表並保留樞紐分析表](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [如何在 Java 中複製樞紐分析表 – 完整 Aspose.Cells 指南](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [如何在 Java 中複製範圍並保留樞紐分析表](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

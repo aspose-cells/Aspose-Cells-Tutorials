@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Aspose.Cells Java: Periksa Perlindungan Proyek VBA
 
 ## Bevezetés
@@ -175,11 +168,3 @@ Ambil tindakan sekarang dan coba terapkan solusi ini dalam proyek Anda!
 - **Támogatás:** [Dukungan Forum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells dan buka potensi penuh pemrosesan Excel di Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

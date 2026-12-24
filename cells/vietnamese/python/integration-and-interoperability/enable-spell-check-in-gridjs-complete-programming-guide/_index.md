@@ -62,10 +62,6 @@ title: Bật Kiểm Tra Chính Tả trong GridJs – Hướng Dẫn Lập Trình
 url: /vi/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bật Kiểm Tra Chính Tả trong GridJs – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách bật kiểm tra chính tả** cho một worksheet của GridJs mà không phải lục lọi vô số tài liệu chưa? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ đi qua từng bước cụ thể để bật spell‑check, kích hoạt kiểm tra cú pháp, đặt ngôn ngữ cho spell‑checking, và cuối cùng lấy JSON cấu hình client để bạn có thể kiểm tra hoặc lưu lại các thiết lập.
@@ -285,17 +281,10 @@ Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng mở rộng 
 
 ![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Bật kiểm tra chính tả trong bảng cài đặt GridJs")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

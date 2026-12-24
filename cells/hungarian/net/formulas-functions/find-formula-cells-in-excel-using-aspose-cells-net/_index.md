@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képletcellák keresése és kezelése Excelben az Aspose.Cells for .NET használatával
 
 Üdvözöljük az Aspose.Cells .NET-hez való használatáról szóló átfogó útmutatónkban. Fedezze fel, hogyan segíthet ez a hatékony könyvtár az Excel-fájlok programozott kezelésében, különösen nagy adathalmazok és összetett képletek kezelésekor.
@@ -119,11 +112,3 @@ További kutatáshoz:
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) 
 
 Kezdje el egyszerűsíteni Excel fájljainak kezelését az Aspose.Cells for .NET segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

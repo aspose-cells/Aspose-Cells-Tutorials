@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเข้าถึงเซลล์ Excel โดยใช้ดัชนีโดยใช้ Aspose.Cells สำหรับ Java
 
 ในขอบเขตของการจัดการข้อมูล การเข้าถึงเซลล์เฉพาะในไฟล์ Excel ด้วยโปรแกรมถือเป็นสิ่งสำคัญสำหรับงานต่างๆ เช่น การสร้างรายงานอัตโนมัติหรือการรวมข้อมูลจากแหล่งต่างๆ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java เพื่อเข้าถึงเซลล์ตามดัชนีแถวและคอลัมน์อย่างมีประสิทธิภาพ เมื่ออ่านจบ คุณจะเชี่ยวชาญในการใช้ Aspose.Cells ในแอปพลิเคชัน Java ของคุณ
@@ -176,12 +169,3 @@ public class UsingRowAndColumnIndexOfCell {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามบทช่วยสอนนี้ คุณก็พร้อมที่จะเรียนรู้ Aspose.Cells สำหรับ Java แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

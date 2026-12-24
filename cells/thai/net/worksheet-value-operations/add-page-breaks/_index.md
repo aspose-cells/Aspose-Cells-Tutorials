@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตัวแบ่งหน้าในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -80,12 +74,3 @@ workbook.Save(dataDir + "AddingPageBreaks_out.xls");
 Aspose.Cells ไม่มีคุณลักษณะอัตโนมัติในการเพิ่มตัวแบ่งหน้าตามขนาดเนื้อหา แต่คุณสามารถคำนวณโดยอัตโนมัติว่าตัวแบ่งหน้าควรเกิดขึ้นที่ใดโดยอิงจากจำนวนแถว/คอลัมน์
 ### ฉันสามารถตั้งค่าตัวแบ่งหน้าตามช่วงเซลล์ที่เจาะจงได้หรือไม่
 ใช่ คุณสามารถระบุตัวแบ่งหน้าสำหรับเซลล์หรือช่วงใดๆ ได้โดยการระบุการอ้างอิงเซลล์ที่สอดคล้องกัน เช่น "A1" หรือ "B15"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

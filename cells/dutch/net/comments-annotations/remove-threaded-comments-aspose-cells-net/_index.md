@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Geneste opmerkingen uit Excel-werkmappen verwijderen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -181,11 +174,3 @@ Klaar om het uit te proberen? Implementeer de oplossing in uw projecten en ontde
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het beheersen van Excel-bestandsmanipulatie met Aspose.Cells voor .NET en verhoog uw productiviteit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

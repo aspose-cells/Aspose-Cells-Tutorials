@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells में महारत हासिल करना: एक्सेल फ़ाइलों को कुशलतापूर्वक लोड और सेव करना
 
 ## परिचय
@@ -224,13 +217,3 @@ Aspose.Cells की क्षमताओं को और अधिक जा�
    - JDK 8 या बाद के संस्करण की अनुशंसा की जाती है।
 2. **क्या मैं Aspose.Cells का उपयोग करके Excel फ़ाइल को विभिन्न प्रारूपों में सहेज सकता हूँ?**
    - हां, Aspose.Cells XLSX, PDF, CSV, आदि सहित कई आउटपुट प्रारूपों का समर्थन करता है।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

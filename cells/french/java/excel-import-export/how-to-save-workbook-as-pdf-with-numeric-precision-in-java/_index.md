@@ -34,10 +34,6 @@ title: Comment enregistrer un classeur au format PDF avec précision numérique 
 url: /fr/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur au format PDF avec précision numérique en Java
 
 Si vous devez **save workbook as PDF** tout en conservant le format numérique exact, ce guide vous montre exactement comment procéder. Vous apprendrez à **export Excel to PDF**, à contrôler le nombre de chiffres significatifs, et à garantir que le PDF résultant correspond à la précision de votre feuille de calcul.
@@ -161,8 +157,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment exporter un PDF depuis Excel – Guide complet pour enregistrer un classeur au format PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [Comment définir les options PDF en C# – Export Excel to PDF avec contrôle total](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Enregistrer un classeur au format PDF en C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

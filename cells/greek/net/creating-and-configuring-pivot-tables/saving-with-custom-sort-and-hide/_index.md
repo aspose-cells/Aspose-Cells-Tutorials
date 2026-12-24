@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Συγκεντρωτικών Πινάκων με Προσαρμοσμένη Ταξινόμηση και Απόκρυψη στο .NET
 
 ## Εισαγωγή
@@ -116,11 +110,3 @@ Console.WriteLine("PivotTableSortAndHide executed successfully.");
 Για οποιαδήποτε ερώτηση ή πρόβλημα, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9), όπου θα βρείτε υποστήριξη από την κοινότητα και την ομάδα Aspose.
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;
 Ναι! Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Cells για να δοκιμάσετε τις δυνατότητές του πριν κάνετε μια αγορά. Επισκεφθείτε το [σελίδα δωρεάν δοκιμής](https://releases.aspose.com/) για να ξεκινήσετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

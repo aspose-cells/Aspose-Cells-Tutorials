@@ -7,12 +7,6 @@ weight: 15
 url: /net/worksheet-management/remove-worksheets-by-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Worksheets by Name using Aspose.Cells
 
 ## Introduction
@@ -85,11 +79,3 @@ Once a worksheet is deleted and saved, you cannot retrieve it from the same file
 ### How do I get a temporary license for Aspose.Cells?
 You can obtain a temporary license from the [Aspose purchase page](https://purchase.aspose.com/temporary-license/).
 With Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

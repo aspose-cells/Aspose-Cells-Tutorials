@@ -24,10 +24,6 @@ title: Cara Menyalin Worksheet di C# dengan Aspose.Cells – Panduan Lengkap
 url: /id/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyalin Worksheet di C# dengan Aspose.Cells – Panduan Lengkap
 
 Pernah bertanya-tanya **how to copy worksheet** di C# tanpa kehilangan satu pun pivot table atau formula? Anda tidak sendirian—banyak pengembang mengalami kebuntuan ketika harus menduplikasi sebuah sheet sambil menjaga semua elemen tetap utuh. Dalam tutorial ini kami akan membahas solusi praktis, end‑to‑end yang tidak hanya menyalin data tetapi juga mempertahankan **copy worksheet pivot table**, menangani **copy cell range**, dan menunjukkan **add new worksheet code** yang Anda perlukan.
@@ -261,8 +257,3 @@ class Program
 
 **Q: Apakah ini bekerja dengan file .xlsx yang dibuat oleh Excel 2019?**  
 A: Tentu saja. Aspose.Cells mendukung semua format Excel modern, jadi kode yang sama bekerja untuk file `.xlsx`, `.xlsm`, dan bahkan file `.xls` yang lebih lama
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

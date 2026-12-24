@@ -58,10 +58,6 @@ title: GridJsでスペルチェックを有効にする – 完全プログラ�
 url: /ja/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJsでスペルチェックを有効にする – 完全プログラミングガイド
 
 GridJs のワークシートで **スペルチェックを有効にする方法** を、膨大なドキュメントを探さずに知りたくありませんか？ あなたは一人ではありません。このチュートリアルでは、スペルチェックをオンにし、構文チェックを有効にし、スペルチェックの言語を設定し、最後にクライアント設定の JSON を取得して確認または永続化できる手順をすべて解説します。
@@ -281,7 +277,6 @@ python gridjs_helpers.py
 
 ![Spell check が有効になった GridJs 設定パネルのスクリーンショット](https://example.com/images/enable-spell-check.png "Enable spell check in GridJs settings")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、独自の実装アプローチを探求したりするのに役立ちます。
@@ -289,8 +284,3 @@ python gridjs_helpers.py
 - [Aspose.Cells .NET を使用して Excel ファイルの言語を設定し、多言語サポートを実現する方法](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET で Excel のワークシートパスワード保護をチェックする方法](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Aspose.Cells for .NET で Excel ファイルの VBA プロジェクトロックをチェックする方法](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation d'Excel avec Aspose.Cells .NET : Définition des couleurs des onglets des feuilles de calcul
 
 ## Introduction
@@ -165,12 +158,3 @@ Vous avez appris à ouvrir, consulter et modifier des classeurs Excel avec Aspos
 - **Forum d'assistance :** [Rejoignez la discussion](https://forum.aspose.com/c/cells/9)
 
 Bon codage et laissez vos fichiers Excel briller par leur clarté et leur organisation !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

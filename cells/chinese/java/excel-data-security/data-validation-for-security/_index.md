@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 安全数据验证
-
 
 ## 介绍
 
@@ -154,11 +147,3 @@ workbook.protect(ProtectionType.ALL);
 ### 有哪些高级数据验证技术？
 
 高级技术包括级联下拉列表和使用公式进行验证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

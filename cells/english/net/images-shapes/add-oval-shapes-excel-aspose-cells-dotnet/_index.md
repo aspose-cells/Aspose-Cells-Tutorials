@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Oval Shapes to Excel Worksheets Using Aspose.Cells for .NET
 
 ## Introduction
@@ -241,12 +234,3 @@ In this tutorial, we explored how to add and configure oval shapes in Excel work
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

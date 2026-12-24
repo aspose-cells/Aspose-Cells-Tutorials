@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir títulos e eixos no gráfico
 
 ## Introdução
@@ -221,11 +215,3 @@ Você pode encontrar documentação completa em [Página de referência do Aspos
 
 ### Como obtenho suporte para o Aspose.Cells?
 Você pode obter suporte da comunidade em [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

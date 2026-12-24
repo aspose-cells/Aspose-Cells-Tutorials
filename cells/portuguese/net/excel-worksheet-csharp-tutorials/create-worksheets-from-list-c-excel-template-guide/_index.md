@@ -44,10 +44,6 @@ title: Criar planilhas a partir de lista – Guia de modelo Excel em C#
 url: /pt/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar planilhas a partir de lista – Guia de modelo Excel em C#
 
 Já precisou **criar planilhas a partir de lista** mas não sabia como transformar uma coleção simples em um arquivo Excel completo? Você não está sozinho. Em muitos cenários de relatórios ou RH você começa com um único modelo, fornece uma lista de departamentos e espera uma nova planilha para cada entrada — tudo sem copiar planilhas manualmente.
@@ -279,8 +275,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Criar objetos de lista Excel usando Aspose.Cells .NET&#58; Um guia passo a passo](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Como mesclar planilhas no Excel usando Aspose.Cells para .NET&#58; Um guia abrangente](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [Como desbloquear e proteger planilhas Excel usando Aspose.Cells para .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zakresów wyświetlania programu Excel w Javie przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -198,11 +191,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawa
 
 **P4: Co się stanie, jeśli mój zestaw danych będzie za duży dla pamięci JVM?**
 - Rozważ wykorzystanie takich technik, jak przesyłanie strumieniowe danych lub optymalizacja kodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-grafieken opnieuw positioneren met Aspose.Cells Java
 
 ## Invoering
@@ -174,11 +167,3 @@ In deze tutorial hebben we uitgelegd hoe je grafieken in een Excel-werkmap kunt 
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/java/).
 - **Download**: Krijg toegang tot de nieuwste versies van [Aspose-releases](https://releases.aspose.com/cells/java/).
 - **Aankoop & gratis proefperiode**: Begin met een proefperiode of koop via [De website van Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

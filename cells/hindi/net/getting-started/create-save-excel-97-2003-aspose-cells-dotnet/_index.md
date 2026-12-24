@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel 97-2003 प्रारूप में कार्यपुस्तिका कैसे बनाएं और सहेजें
 
 ## परिचय
@@ -242,11 +235,3 @@ Aspose.Cells की अपनी समझ को गहरा करने क�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप अपने .NET अनुप्रयोगों में Aspose.Cells के साथ Excel फ़ाइल निर्माण और हेरफेर को संभालने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

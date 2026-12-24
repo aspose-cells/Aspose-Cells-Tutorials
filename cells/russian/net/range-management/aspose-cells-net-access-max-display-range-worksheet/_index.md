@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Доступ к максимальному диапазону отображения в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -175,12 +168,3 @@ A5: Используйте расширенный API Aspose.Cells для экс
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните изучать возможности Aspose.Cells для .NET уже сегодня и выведите автоматизацию Excel на новый уровень!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

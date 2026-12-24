@@ -68,10 +68,6 @@ title: Python에서 Excel 워크북을 생성하고 셀 배경을 설정하기
 url: /ko/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Excel 워크북 만들고 셀 배경 설정하기
 
 Python에서 Excel 워크북을 만들고 몇 줄의 코드만으로 조건부 서식을 적용합니다. 이 튜토리얼에서는 **excel** 파일을 프로그래밍 방식으로 생성하고, 셀 배경 색을 지정하고, Excel 열을 자동 맞춤하며, Aspose.Cells 라이브러리를 사용해 Excel에 날짜를 채우는 방법을 보여줍니다.
@@ -233,8 +229,3 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [Python으로 Excel 워크북 만들기 – 전체 가이드](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Python으로 Excel 워크북 만들기 – 완전 단계별 가이드](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Python으로 Excel 워크북 만들기 – 람다와 함께하는 완전 가이드](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

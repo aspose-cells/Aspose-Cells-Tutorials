@@ -81,10 +81,6 @@ url: /ru/java/advanced-excel-charts/custom-chart-templates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательские шаблоны диаграмм
 
 В современных приложениях, управляемых данными, **динамическое создание диаграмм** является ключом к превращению сырых цифр в убедительные визуальные истории. **Пример столбчатой диаграммы aspose.cells** точно показывает, как можно автоматизировать этот процесс на Java. Aspose.Cells for Java предоставляет полнофункциональный API для создания, стилизации и повторного использования пользовательских шаблонов диаграмм непосредственно из кода, позволяя **генерировать диаграмму Excel из данных** «на лету» для любого сценария отчетности.
@@ -224,10 +220,3 @@ workbook.save("CustomChartTemplate.xlsx");
 - [Освойте Excel с Aspose.Cells Java: создание книги и настройка диаграмм](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Создание динамических диаграмм Excel с Aspose.Cells Java: полное руководство для разработчиков](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [aspose cells java – создание диаграммы Excel с аннотациями](/cells/java/advanced-excel-charts/chart-annotations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

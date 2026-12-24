@@ -31,10 +31,6 @@ title: كيفية نسخ جدول محوري في جافا باستخدام Aspo
 url: /ar/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري في Java باستخدام Aspose.Cells
 
 هل تساءلت يومًا **كيفية نسخ الجداول المحورية** داخل ملف Excel دون فتح المصنف يدويًا؟ لست وحدك. في العديد من خطوط تقارير البيانات تحتاج إلى **تكرار جداول Excel المحورية** بسرعة—ربما لإنشاء لقطة، أو لنقلها إلى ورقة جديدة، أو لإنشاء قالب للمستخدمين اللاحقين.
@@ -213,8 +209,3 @@ public class ExportPivotTableExample {
 - [كيفية إنشاء جداول محورية في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [معالجة جداول محورية في Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [كيفية تحديث مصدر جدول محوري في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

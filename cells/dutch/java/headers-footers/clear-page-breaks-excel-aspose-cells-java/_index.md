@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina-einden in Excel wissen met Aspose.Cells voor Java
 
 ## Invoering
@@ -194,11 +187,3 @@ In deze handleiding hebben we besproken hoe je horizontale en verticale pagina-e
 **Volgende stappen:**
 - Experimenteer met verschillende werkbladen en werkboeken om deze technieken te oefenen.
 - Ontdek de extra functies van Aspose.Cells voor Java om uw mogelijkheden voor Excel-documentverwerking verder te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

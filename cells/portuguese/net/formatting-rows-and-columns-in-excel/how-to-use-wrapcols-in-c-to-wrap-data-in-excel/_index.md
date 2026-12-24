@@ -35,10 +35,6 @@ title: Como usar wrapcols em C# para envolver dados no Excel
 url: /pt/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar wrapcols em C# para envolver dados no Excel
 
 Se você precisa **how to use wrapcols** para reorganizar uma lista vertical em várias colunas, este guia mostra os passos exatos. Você também aprenderá como **calculate Excel formulas** para que o resultado seja armazenado no arquivo que você salvar.
@@ -196,16 +192,9 @@ Sinta‑se à vontade para experimentar diferentes intervalos de origem, contage
 
 *Image: ![Screenshot of wrapped data in Excel](/images/wrapcols-example.png){.align-center alt="Captura de tela mostrando dados envolvidos em uma planilha Excel após aplicar WRAPCOLS"}*
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [How to use WRAPCOLS in C# for Excel arrays and workbook saving](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [How to create Excel workbook and split data with WRAPCOLS in C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

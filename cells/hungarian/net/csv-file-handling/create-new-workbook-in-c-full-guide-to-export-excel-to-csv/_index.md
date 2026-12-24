@@ -31,10 +31,6 @@ title: Új munkafüzet létrehozása C#-ban – Teljes útmutató az Excel CSV-b
 url: /hu/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Teljes útmutató az Excel CSV‑be exportálásához
 
 Volt már szükséged **új munkafüzet létrehozására** C#‑ban, de nem tudtad, hogyan helyezz el egy apró számot egy cellában, majd exportáld azt tiszta CSV‑ként? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával, amikor először próbálkozik az Excel automatizálásával és az adatcserélő formátumokkal.
@@ -189,8 +185,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet létrehozása diagramokkal az Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells .NET‑ben](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

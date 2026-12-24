@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener las dimensiones de la página de la hoja de trabajo
 
 ## Introducción
@@ -85,11 +79,3 @@ El tamaño de papel predeterminado suele ser A4. Sin embargo, esto puede depende
 Si bien Aspose.Cells no ofrece una vista previa gráfica, puede configurar diseños mediante programación y usar vistas previas de impresión en Excel.
 ### ¿Cómo instalo Aspose.Cells para .NET?  
 Puede instalar Aspose.Cells mediante el Administrador de paquetes NuGet en Visual Studio o descargar la DLL desde [Página de descarga de Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

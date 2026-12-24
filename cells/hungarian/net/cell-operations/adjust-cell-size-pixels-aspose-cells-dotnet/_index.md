@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsuk be az Excel cellaméretét pixelben az Aspose.Cells for .NET használatával
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja a cellaméret képpontokban történő módosítását az Aspose.Cells for .NET segítségével. Tökéletesítse táblázatelrendezését prezentációkhoz vagy jelentésekhez a dinamikus átméretezés elsajátításával.
@@ -147,11 +140,3 @@ V: Míg az Aspose.Cells hatékonyan kezeli a nagy szövegeket, a rendkívül hos
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

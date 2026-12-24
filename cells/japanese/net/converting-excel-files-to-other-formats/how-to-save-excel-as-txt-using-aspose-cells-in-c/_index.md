@@ -48,10 +48,6 @@ title: C#でAspose.Cellsを使用してExcelをTXTとして保存する方法
 url: /ja/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した C# で Excel を TXT として保存する方法
 
 Excel を **save Excel as TXT** したい場合、このチュートリアルでは 5 分未満で完了する全工程を示します。**export Excel to TXT**、**write value to cell**、そして **set significant digits** を設定して、テキストファイルに期待通りのデータが正確に含まれるようにします。
@@ -213,8 +209,3 @@ A: `txtOptions.ExportFormattedValues = true` を使用します。これによ�
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Create New Workbook and Export Excel to TXT with Precision](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
 - [Create new workbook – Export Excel to TXT with Full Precision](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

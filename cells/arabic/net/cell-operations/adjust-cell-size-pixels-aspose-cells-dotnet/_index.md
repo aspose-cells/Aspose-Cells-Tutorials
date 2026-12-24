@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ضبط حجم خلايا Excel بالبكسل باستخدام Aspose.Cells لـ .NET
 
 مرحبًا بكم في هذا الدليل الشامل لضبط حجم الخلية بالبكسل باستخدام Aspose.Cells لـ .NET. حسّن تصميم جدول بياناتك للعروض التقديمية أو التقارير بإتقان تغيير الحجم الديناميكي.
@@ -147,11 +140,3 @@ workbook.Save(OutputDir + "output_out.xlsx");
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

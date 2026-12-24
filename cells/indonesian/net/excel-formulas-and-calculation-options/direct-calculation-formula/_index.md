@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rumus Perhitungan Langsung di Excel Secara Terprogram
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Meskipun membantu, hal ini tidak sepenuhnya diperlukan. Menggunakan Aspose.Cells
 Anda dapat menemukan dokumentasi yang lengkap [itt](https://reference.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Untuk dukungan, jangan ragu untuk menghubungi mereka di [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

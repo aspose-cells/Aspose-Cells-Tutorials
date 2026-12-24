@@ -7,12 +7,6 @@ weight: 24
 url: /net/chart-rendering-and-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chart Rendering and Conversion
 
 ## Introduction
@@ -70,11 +64,3 @@ Learn how to export Excel charts as PNG images and convert workbooks to HTML usi
 Learn how to export Excel charts to PowerPoint using C# with Aspose.Cells in this comprehensive step-by-step guide.
 ### [How to add chart to Word with Aspose – embed Excel chart](how-to-add-chart-to-word-with-aspose-embed-excel-chart/)
 ### [How to export Excel charts to PowerPoint using C#](how-to-export-excel-charts-to-powerpoint-using-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

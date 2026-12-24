@@ -25,10 +25,6 @@ title: Exporter le classeur en PDF – Guide complet C#
 url: /fr/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter un classeur au format PDF – Guide complet C#
 
 Exporter un classeur au format PDF est une exigence courante lorsque vous devez partager des rapports avec des parties prenantes qui n’ont peut‑être pas Excel installé. Dans ce tutoriel, nous vous montrerons également comment **exporter des graphiques vers PowerPoint**, copier une **feuille de tableau croisé dynamique**, et incorporer les polices afin que le PDF ressemble exactement à votre conception à l’écran.  
@@ -223,8 +219,3 @@ L’opération de copie inclut le cache, pas la connexion externe. Le tableau fo
 
 - **Sources de données dynamiques** – Apprenez comment alimenter les Smart Markers avec du JSON ou un DataTable pour des rapports en temps réel.  
 - **Styling avancé de PDF** – Explorez `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

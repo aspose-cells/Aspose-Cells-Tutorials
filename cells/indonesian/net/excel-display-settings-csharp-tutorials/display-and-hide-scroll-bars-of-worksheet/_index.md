@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menampilkan dan Menyembunyikan Bilah Gulir Lembar Kerja
 
 ## Bevezetés
@@ -48,7 +42,6 @@ Sekarang, mari kita uraikan tugas ini menjadi langkah-langkah yang mudah dicerna
 
 Di sinilah Anda menentukan jalur ke berkas Excel yang ingin Anda kerjakan.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Csere `YOUR DOCUMENT DIRECTORY` dengan jalur sebenarnya tempat file Excel Anda d
 ## 2. lépés: Fájlfolyam létrehozása
 
 Di sini, Anda membuat aliran berkas untuk membaca berkas Excel.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ A `FileStream` class memungkinkan Anda membaca dan menulis ke file. Dalam kasus 
 
 Ezután létre kell hoznia egy `Workbook` objek yang mewakili berkas Excel Anda dalam kode.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Ez `Workbook` Objek tersebut kini memuat semua data dan pengaturan berkas Excel 
 ## Langkah 4: Sembunyikan Bilah Gulir Vertikal
 
 Sekarang tibalah bagian yang menyenangkan! Anda dapat menyembunyikan bilah gulir vertikal untuk menciptakan antarmuka yang lebih bersih.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Beállítással `IsVScrollBarVisible` hogy `false`, bilah gulir vertikal disembu
 
 Sama seperti gulir vertikal, Anda juga dapat menyembunyikan bilah gulir horizontal.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Di sini, kita juga membuat bilah gulir horizontal tidak terlihat. Ini memberi An
 
 Setelah mengubah pengaturan visibilitas, Anda perlu menyimpan perubahan Anda. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Kode ini menyimpan buku kerja yang dimodifikasi dengan nama baru (`output.xls`).
 ## 7. lépés: Zárja be a fájlfolyamot
 
 Terakhir, selalu ingat untuk menutup aliran berkas Anda untuk mengosongkan sumber daya sistem.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Ellenőrizze a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/
 
 ### Mi van, ha problémákba ütközöm az Aspose.Cells használata közben?  
 Anda dapat mencari bantuan atau melaporkan masalah di forum dukungan Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Criar Pasta de Trabalho Excel em Java – Guia Completo Passo a Passo
 url: /pt/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel em Java – Guia Completo Passo‑a‑Passo
 
 Já precisou **criar uma pasta de trabalho Excel** do zero em Java, mas não sabia por onde começar? Você não está sozinho. Muitos desenvolvedores se deparam com a primeira exigência de “exibir valor da célula” depois de aplicar uma fórmula complexa. Neste tutorial vamos percorrer um exemplo real que mostra exatamente como **definir fórmula Excel**, transformar um **array em intervalo Excel**, e finalmente **exibir valor da célula** usando a poderosa função `WRAPROWS`.
@@ -226,14 +222,8 @@ Feliz codificação, e sinta‑se à vontade para deixar um comentário se algo 
 
 ## O que Você Deve Aprender a Seguir?
 
-
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

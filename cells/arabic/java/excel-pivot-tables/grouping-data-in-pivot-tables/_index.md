@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميع البيانات في جداول محورية
-
 
 تُعد الجداول المحورية أداة فعّالة لتحليل البيانات وتلخيصها في جداول البيانات. فهي تتيح لك تجميع البيانات وتصنيفها للحصول على رؤى قيّمة. في هذه المقالة، سنستكشف كيفية تجميع البيانات بفعالية في الجداول المحورية باستخدام Aspose.Cells لجافا، بالإضافة إلى أمثلة على الكود المصدري.
 
@@ -110,11 +103,3 @@ workbook.save("output_custom_grouping.xlsx");
 ### 3. هل يمكنني أتمتة إنشاء الجداول المحورية باستخدام Aspose.Cells لـ Java؟
 
 نعم، يمكنك أتمتة إنشاء جداول البيانات المحورية في Excel باستخدام Aspose.Cells for Java، كما هو موضح في أمثلة التعليمات البرمجية المصدر المقدمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

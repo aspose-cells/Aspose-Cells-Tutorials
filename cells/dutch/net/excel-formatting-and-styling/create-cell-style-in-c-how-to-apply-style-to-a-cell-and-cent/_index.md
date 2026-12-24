@@ -23,10 +23,6 @@ title: Celstijl maken in C# – Hoe een stijl toepassen op een cel en tekst cent
 url: /nl/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Celstijl maken in C# – Complete gids voor het toepassen van stijlen en het centreren van tekst
 
 Heb je ooit moeten **create cell style** in een Excel-werkblad, maar wist je niet waar te beginnen? Je bent niet de enige. In veel automatiseringsprojecten is de mogelijkheid om **apply style to cell** objecten te gebruiken het verschil tussen een saai spreadsheet en een gepolijst rapport.  
@@ -244,8 +240,3 @@ Als je nieuwsgierig bent naar de volgende stappen, probeer dan:
 Onthoud, stijlen gaat net zo veel over leesbaarheid als over esthetiek. Experimenteer, itereer, en al snel zien je spreadsheets er net zo professioneel uit als je code.
 
 *Veel plezier met coderen!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

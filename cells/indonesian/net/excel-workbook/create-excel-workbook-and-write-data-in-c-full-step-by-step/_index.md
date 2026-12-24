@@ -51,10 +51,6 @@ title: Buat Workbook Excel dan Tulis Data di C# – Panduan Langkah demi Langkah
 url: /id/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel dan Tulis Data di C# – Panduan Langkah‑per‑Langkah Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membuat workbook excel dan menulis data** tanpa harus membuka Excel secara manual? Anda tidak sendirian—para pengembang terus‑menerus perlu mengekspor JSON, log, atau hasil perhitungan langsung ke spreadsheet. Kabar baiknya? Dengan beberapa baris C# Anda dapat membuat file Excel, menaruh array JSON ke dalam satu sel, dan menyimpan file di mana saja yang Anda inginkan.
@@ -256,17 +252,10 @@ Masing‑masing topik ini dibangun langsung di atas fondasi yang baru saja kita 
 
 *Selamat coding! Jika Anda menemukan kendala atau memiliki ide untuk ekstensi, tinggalkan komentar di bawah—mari teruskan diskusi.*
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang berhubungan erat dan memperluas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

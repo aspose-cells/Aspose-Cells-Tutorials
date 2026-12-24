@@ -50,10 +50,6 @@ title: Hoe een werkblad te herhalen in Excel met SmartMarkerProcessor
 url: /nl/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een werkblad te herhalen in Excel met SmartMarkerProcessor
 
 Als je **how to repeat worksheet** moet uitvoeren bij het genereren van Excel‑rapporten, laat deze gids je een complete, uitvoerbare oplossing zien. Aan het einde van de tutorial kun je **populate Excel with array**‑gegevens, **generate multiple worksheets**, en **populate worksheet from list** gebruiken met de SmartMarkerProcessor‑bibliotheek.
@@ -267,8 +263,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe werkbladen te herhalen – Complete gids voor Excel‑automatisering](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Werkblad per item maken – Hoe werkblad te herhalen in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Hoe een array uit te breiden in Excel en een sjabloon te vullen](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

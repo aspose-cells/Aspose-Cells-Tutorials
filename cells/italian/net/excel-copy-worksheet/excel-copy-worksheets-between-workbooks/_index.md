@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia fogli di lavoro Excel tra cartelle di lavoro
 
 ## Introduzione
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Questa semplice riga di codice importa la libreria Aspose.Cells, che rappresenta la porta di accesso a tutta la magia di Excel su cui stiamo per lavorare.
-
 
 Ora che hai impostato tutto, vediamo come copiare i fogli di lavoro tra le cartelle di lavoro di Excel. Ogni passaggio è suddiviso per una facile comprensione. Quindi, anche se non hai familiarità con Aspose.Cells, sarai in grado di seguirlo.
 
@@ -127,11 +120,3 @@ Sì! Aspose.Cells supporta pienamente la copia di fogli di lavoro contenenti gra
 ### Come faccio a copiare un foglio di lavoro in una posizione specifica nella nuova cartella di lavoro?
 
 È possibile specificare l'indice in cui deve essere posizionato il foglio di lavoro copiato utilizzando `Worksheets.AddCopy` metodo, consentendo un maggiore controllo sulla posizione del foglio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

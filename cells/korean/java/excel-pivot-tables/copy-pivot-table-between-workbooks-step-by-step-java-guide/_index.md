@@ -33,10 +33,6 @@ title: 워크북 간 피벗 테이블 복사 – 단계별 Java 가이드
 url: /ko/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북 간 피벗 테이블 복사 – 완전 Java 튜토리얼
 
 워크북 간에 **copy pivot table**가 필요했지만 일반적인 복사‑붙여넣기 방법이 레이아웃을 깨뜨리는 경우가 왜 생기는지 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 피벗은 마스터 파일에 존재하지만, 하위 프로세스는 가벼운 복사를 요구합니다.  
@@ -224,8 +220,3 @@ public class CopyPivotTableExample {
 - [Excel 피벗 테이블 조작 with Aspose.Cells Java: 종합 가이드](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 피벗 테이블 소스 업데이트 방법: 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 피벗 테이블 스타일링 및 저장 자동화: 종합 가이드](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C# Excelエクスポートでフォントを埋め込む方法 – 完全
 url: /ja/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Excel エクスポートでフォントを埋め込む方法 – 完全ガイド
 
 Excel のエクスポートで **how to embed fonts** したら、どのマシンでも出力がまったく同じに見えるか気になったことはありませんか？ あなただけではありません。クライアントの PC に同じフォントがインストールされていない場合、特に特殊な Unicode 記号が含まれていると、ドキュメントが文字化けしてしまうことがあります。このチュートリアルでは、**how to embed fonts** を実演するだけでなく、**export excel to svg**、**how to write unicode**、そして **how to export xps** を Aspose.Cells を使って行うハンズオンの解決策を紹介します。
@@ -171,8 +167,3 @@ namespace FontEmbeddingDemo
 次のステップに挑戦してみませんか？ サーバーにインストールされていないカスタム TrueType フォントを埋め込んでみる、あるいは PDF へエクスポートしつつ埋め込みフォントを保持する、といった応用も同じ原理で実装可能です。
 
 Happy coding, and may your exported documents always look pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

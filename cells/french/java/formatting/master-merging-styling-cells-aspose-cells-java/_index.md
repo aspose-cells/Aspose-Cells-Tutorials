@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment fusionner et styliser des cellules dans Excel avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -171,12 +164,3 @@ Dans ce guide, nous avons expliqué comment fusionner et styliser efficacement d
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Bénéficiez de la puissance d'Aspose.Cells pour Java dans votre prochain projet Excel et transformez facilement votre façon de gérer les données !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

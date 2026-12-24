@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áthúzott effektus létrehozása szövegre Excelben
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Az Aspose.Cells licencét a weboldalukon keresztül vásárolhatja meg. [Vásár
 Igen, rengeteg példát és kódrészletet találhatsz a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Közösségi támogatást és segítséget kaphatsz a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

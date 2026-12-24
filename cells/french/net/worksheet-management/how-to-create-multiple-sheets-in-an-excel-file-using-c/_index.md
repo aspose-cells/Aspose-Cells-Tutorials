@@ -54,10 +54,6 @@ title: Comment créer plusieurs feuilles dans un fichier Excel avec C#
 url: /fr/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer plusieurs feuilles dans un fichier Excel avec C#
 
 Si vous devez **créer plusieurs feuilles** dans un classeur Excel depuis C#, ce tutoriel vous fournit une solution prête à l’emploi. À la fin du guide, vous disposerez d’un programme qui génère une feuille maître, crée des feuilles de détail via des smart markers, et enregistre le résultat sous forme de fichier **XLSX**—tout en gérant correctement les **noms de feuilles en double**.
@@ -250,8 +246,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

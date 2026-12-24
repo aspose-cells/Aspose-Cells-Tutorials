@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheer van aangepaste eigenschappen in Excel-werkmappen met Aspose.Cells .NET
 
 ## Invoering
@@ -174,11 +167,3 @@ A5: Aspose.Cells ondersteunt naadloos zowel oudere (.xls) als moderne (.xlsx) Ex
 - **Gratis proefperiode**: Probeer Aspose.Cells met een gratis proefperiode via [deze link](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**Verkrijg een tijdelijke licentie voor volledige toegang van [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Sluit je aan bij de community en zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

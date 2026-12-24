@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός τίτλου εκτύπωσης Excel
 
 ## Εισαγωγή
@@ -141,11 +135,3 @@ workbook.Save(dataDir + "SetPrintTitle_out.xls");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες;
 Μπορείτε να εξερευνήσετε την τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

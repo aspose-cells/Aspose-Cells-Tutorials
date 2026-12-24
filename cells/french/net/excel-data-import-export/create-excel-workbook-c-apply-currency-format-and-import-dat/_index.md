@@ -25,10 +25,6 @@ title: Créer un classeur Excel en C# – Appliquer le format monétaire et impo
 url: /fr/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Appliquer le format monétaire et importer un DataTable
 
 Vous avez déjà eu besoin de **créer un classeur Excel C#** qui ressemble déjà à un rapport soigné ? Peut‑être récupérez‑vous des chiffres de ventes depuis une base de données et vous voulez que la colonne prix s’affiche en dollars sans devoir bidouiller Excel manuellement. Ça vous parle ? Vous n’êtes pas seul — la plupart des développeurs rencontrent ce problème lorsqu’ils automatisent leurs exportations Excel pour la première fois.
@@ -279,8 +275,3 @@ Nous venons de **créer un classeur Excel C#**, d’importer un `DataTable`, et 
 Essayez ces pistes, et vous deviendrez rapidement la référence Excel de votre équipe. Vous avez une variante à partager ? Laissez un commentaire ci‑dessous—bon codage !  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

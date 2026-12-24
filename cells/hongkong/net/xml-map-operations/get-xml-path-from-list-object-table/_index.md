@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 從清單物件表取得 XML 路徑
 
 ## 介紹
@@ -84,11 +78,3 @@ Console.WriteLine(url);
 是的，Aspose.Cells 與 .NET Core、.NET Framework 和其他各種平台完全相容，使其適用於不同的專案。
 ### 我需要許可證才能使用 Aspose.Cells for .NET 嗎？
 是的，Aspose.Cells 需要生產使用許可證。您可以獲得 [臨時執照](https://purchase.aspose.com/temporary-license/) 或從購買完整許可證 [Aspose購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

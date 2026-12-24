@@ -20,10 +20,6 @@ title: 创建数据透视表参考范围 – 导出数据透视表图像为 PNG
 url: /zh/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建透视参考范围 – 将透视表图像导出为 PNG
 
 需要在 Excel 工作簿中使用 C# **创建透视参考范围** 吗？您还可以仅用几行代码 **导出透视表图像** 并 **将 Excel 区域保存为 png**。根据我的经验，将实时透视表转换为静态图像是将分析嵌入报告、电子邮件或仪表板的便捷方式，而无需携带整个工作簿。
@@ -226,8 +222,3 @@ doc.Save("YOUR_DIRECTORY/report.docx");
 接下来，您可以探索批量导出、不同图像格式（SVG、JPEG）或将 PNG 嵌入 PDF、Word 等文档的更多可能性。一旦将透视表捕获为静态图形，创意的空间几乎无限。
 
 有任何问题或特殊场景需要讨论？欢迎在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

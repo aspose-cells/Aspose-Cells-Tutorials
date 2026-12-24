@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 표에 주석 추가: 단계별 가이드
 
 Excel 스프레드시트의 명확성을 높이는 것은 효과적인 데이터 관리 및 보고에 매우 중요합니다. 이 튜토리얼에서는 Aspose.Cells .NET을 사용하여 Excel 파일의 표나 목록 객체에 주석을 추가하는 방법을 안내합니다. 이를 통해 데이터를 명확하고 유익하게 표현할 수 있습니다.
@@ -135,11 +128,3 @@ Excel 개체에 주석을 추가하는 것은 다음과 같은 경우에 유용�
 - [무료 체험판](https://releases.aspose.com/cells/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

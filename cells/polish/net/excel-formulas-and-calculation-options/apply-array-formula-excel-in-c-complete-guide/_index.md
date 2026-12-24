@@ -51,10 +51,6 @@ title: Zastosowanie formuły tablicowej Excel w C# – Kompletny przewodnik
 url: /pl/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosowanie formuły tablicowej Excel w C# – Kompletny samouczek programistyczny
 
 Kiedykolwiek potrzebowałeś **apply array formula excel**, ale nie wiedziałeś, jak to zrobić w kodzie C#? Nie jesteś sam. Wielu programistów napotyka trudności, gdy próbują wygenerować arkusz kalkulacyjny zawierający dynamiczne formuły tablicowe, takie jak `EXPAND` czy `COT`.  
@@ -250,7 +246,6 @@ Zaczęliśmy od **apply array formula excel** w nowym skoroszycie, następnie **
 
 Miłego kodowania! 🚀
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z krok po kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -258,8 +253,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz i zapisz plik Excel Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Jak zapisać wybrane strony pliku Excel jako PDF używając Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS używając Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करें: Excel वर्कशीट में शीर्षकों को स्वचालित रूप से प्रिंट करें
 
 ## परिचय
@@ -168,12 +161,3 @@ workbook.Save(outputDir + "/SetPrintTitle_out.xls");
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 अब जब आप इस ज्ञान से लैस हैं, तो क्यों न इस सुविधा को लागू करें और देखें कि यह आपके एक्सेल दस्तावेज़ प्रबंधन को कैसे बदल सकता है? हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

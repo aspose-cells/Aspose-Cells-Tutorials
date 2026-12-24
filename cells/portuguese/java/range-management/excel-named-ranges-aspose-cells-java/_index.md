@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando intervalos nomeados no Excel com Aspose.Cells para Java
 
 Libere o poder dos intervalos nomeados no Excel usando o Aspose.Cells para Java para otimizar suas tarefas de gerenciamento de dados.
@@ -192,11 +185,3 @@ Agora você domina a criação e o uso de intervalos nomeados com o Aspose.Cells
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará bem equipado para aproveitar o poder dos intervalos nomeados com o Aspose.Cells para Java em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

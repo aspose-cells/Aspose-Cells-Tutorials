@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.Cells का उपयोग करके Excel उप-योगों को स्वचालित करें
 
 ## परिचय
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.out.xls");
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9) 
 
 इन संसाधनों की खोज करके, आप अपनी समझ को गहरा कर सकते हैं और अधिक जटिल डेटा प्रोसेसिंग आवश्यकताओं को पूरा करने के लिए Aspose.Cells की कार्यक्षमता का विस्तार कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

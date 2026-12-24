@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stijlen toepassen op Excel-cellen met Aspose.Cells voor Java
 
 ## Invoering
@@ -204,12 +197,3 @@ Om uw vaardigheden te blijven verbeteren, kunt u aanvullende functionaliteiten i
 - **Ondersteuningsforum:** [Aspose.Cells-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 We hopen dat deze tutorial informatief en nuttig is geweest. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

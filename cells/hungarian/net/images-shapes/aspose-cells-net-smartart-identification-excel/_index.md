@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan azonosítsuk a SmartArt-ot Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -156,12 +149,3 @@ Javasoljuk, hogy alkalmazza ezt a megoldást, és nézze meg, hogyan optimalizá
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la conversión de Excel a imagen con Aspose.Cells .NET
 
 ¿Buscas una forma eficiente de convertir páginas específicas de una hoja de Excel en imágenes? Descubre cómo. **Aspose.Cells .NET** ¡Transforma tu flujo de trabajo de visualización de datos a la perfección! Esta guía te guiará en la implementación de una solución robusta para renderizar hojas de Excel como imágenes con precisión.
@@ -153,12 +146,3 @@ Explore más funciones de Aspose.Cells como la manipulación de gráficos y los 
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para profundizar tu comprensión y aprovechar al máximo el potencial de Aspose.Cells en tus aplicaciones .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

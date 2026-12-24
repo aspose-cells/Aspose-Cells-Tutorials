@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός πλάτους στήλης σε pixel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -90,12 +84,3 @@ Console.WriteLine("SetColumnWidthInPixels executed successfully.");
 Το Aspose.Cells έχει σχεδιαστεί κυρίως για γλώσσες προγραμματισμού .NET, αλλά διαθέτει επίσης εκδόσεις για Java, Android και άλλες πλατφόρμες.
 ### Υπάρχει τρόπος να επαναφέρω τις αλλαγές που έχω κάνει;
 Εάν αποθηκεύσετε τις αλλαγές σε ένα νέο αρχείο, το αρχικό αρχείο θα παραμείνει αμετάβλητο. Να διατηρείτε πάντα αντίγραφα ασφαλείας όταν εκτελείτε τροποποιήσεις.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

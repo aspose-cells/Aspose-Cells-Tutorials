@@ -65,10 +65,6 @@ title: Java에서 ShapeExportOptions를 사용하여 도형 내보내는 방법
 url: /ko/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 ShapeExportOptions를 사용하여 도형 내보내기
 
 Excel 워크북에서 **ShapeExportOptions를 사용하여 도형을 내보내야** 할 경우, 이 가이드는 정확한 단계들을 보여줍니다. PPTX 파일로 변환할 때 도형을 편집 가능하게 유지하는 방법을 확인할 수 있으며, 이는 PowerPoint에서의 후속 편집에 필수적입니다.
@@ -255,8 +251,3 @@ public class ExportShapeExample {
 - [How to Adjust Shape Margins in Excel Using Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [How to Apply 3D Shape Formatting in Excel Using Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java Workbook Shape Copying Guide](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

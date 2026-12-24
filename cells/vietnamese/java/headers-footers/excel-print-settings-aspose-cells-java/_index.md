@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ cài đặt in Excel với Aspose.Cells Java
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Bằng cách thành thạo các tính năng thiết lập in này bằng Aspose.
    - Kiểm tra cấu hình thiết lập in của bạn, chẳng hạn như kích thước trang, hướng và lề, để đảm bảo chúng phù hợp với mong đợi của bạn.
 4. **Aspose.Cells có phù hợp để xử lý Excel quy mô lớn không?**
    - Chắc chắn rồi! Nó được thiết kế để xử lý các tập dữ liệu lớn một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

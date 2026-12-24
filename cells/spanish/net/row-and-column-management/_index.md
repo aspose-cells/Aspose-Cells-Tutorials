@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestión de filas y columnas
 
 ## Introducción
@@ -114,10 +110,3 @@ Aprenda a dividir una fila en varias columnas usando WRAPCOLS en C# con Aspose.C
 Aprenda a mover celdas hacia arriba en Excel usando C# con Aspose.Cells, paso a paso y ejemplos claros.
 ### [Cómo eliminar filas en Excel con C# – proteger encabezado de tabla](./how-to-delete-rows-in-excel-with-c-protect-table-header/)
 Aprenda a eliminar filas manteniendo protegido el encabezado de la tabla en Excel usando C# y Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

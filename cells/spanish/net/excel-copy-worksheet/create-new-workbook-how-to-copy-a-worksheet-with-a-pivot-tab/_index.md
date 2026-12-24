@@ -25,10 +25,6 @@ title: Crear nuevo libro de trabajo – Cómo copiar una hoja de cálculo con un
 url: /es/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo libro de trabajo – Copiar hoja de cálculo y tabla dinámica en C#
 
 ¿Alguna vez necesitaste **create new workbook** que contenga una tabla dinámica lista sin reconstruirla desde cero? No eres el único. En muchos escenarios de informes tienes un archivo maestro (`src.xlsx`) con una tabla dinámica compleja, y deseas enviar una copia limpia (`dest.xlsx`) a un cliente u otro sistema. ¿La buena noticia? Puedes hacerlo en solo dos líneas de C#—y esta guía te mostrará exactamente cómo.
@@ -254,8 +250,3 @@ Ahora sabes cómo **create new workbook** copiando una hoja de cálculo que cont
 - Profundiza en `WorkbookDesigner` de Aspose.Cells para generación de informes basada en plantillas.
 
 Pruébalo, ajusta las rutas, y verás lo fácil que es enviar libros de trabajo limpios y listos para tablas dinámicas. ¿Tienes preguntas sobre casos límite o licencias? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

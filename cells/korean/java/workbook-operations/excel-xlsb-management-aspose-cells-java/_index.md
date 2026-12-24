@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel XLSB 파일 관리 마스터하기
 Aspose.Cells for Java를 사용하여 XLSB 형식의 데이터베이스 연결을 로드하고 수정하는 방법을 배우면 Excel 파일을 손쉽게 관리할 수 있습니다.
 
@@ -162,12 +155,3 @@ Excel 파일 처리 역량을 강화하기 위해 차트 조작이나 수식 계
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/cells/java/)
 
 다음 리소스를 탐색하여 Aspose.Cells for Java에 대한 이해를 높여 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

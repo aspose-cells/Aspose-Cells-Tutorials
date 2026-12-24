@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा मार्कर चार्ट के साथ लाइन बनाएं
 
 ## परिचय
@@ -204,11 +198,3 @@ Excel में प्रोग्रामेटिक रूप से चा�
 
 ### क्या Aspose.Cells 3D चार्ट का समर्थन करता है?  
 हां, Aspose.Cells 3D चार्ट सहित चार्ट प्रकारों की एक विस्तृत श्रृंखला का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

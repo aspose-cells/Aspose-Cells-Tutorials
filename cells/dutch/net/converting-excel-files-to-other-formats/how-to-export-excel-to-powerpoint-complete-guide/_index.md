@@ -41,10 +41,6 @@ title: Hoe Excel naar PowerPoint exporteren – Complete gids
 url: /nl/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel naar PowerPoint exporteren – Complete gids
 
 Heb je je ooit afgevraagd **hoe je excel**-gegevens direct naar een PowerPoint‑presentatie kunt exporteren zonder de bewerkbaarheid te verliezen? Je bent niet de enige. In deze tutorial laten we je een praktische manier zien om **PowerPoint vanuit Excel te maken** terwijl tekstvakken en vormen volledig bewerkbaar blijven.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een complete gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hoe tekstvakken toe te voegen en te benaderen in Excel met Aspose.Cells .NET | Stapsgewijze gids](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Hoe Excel‑bestanden te exporteren in .NET met Aspose.Cells: Een uitgebreide gids](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

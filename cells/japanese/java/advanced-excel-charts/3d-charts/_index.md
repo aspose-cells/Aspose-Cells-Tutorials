@@ -57,10 +57,6 @@ url: /ja/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelチャートを画像として保存し、Javaで3D円グラフを作成する方法
 
 ## 3Dチャートの紹介
@@ -183,13 +179,6 @@ A: はい。`chart.toImage("chart.pdf", ImageFormat.getPdf())` を使用する�
 - [aspose cells java – アノテーション付き Excel チャート作成](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Aspose.Cells Java で Excel チャートにデータ ラベルを追加](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -234,10 +223,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل البيانات المتقدم في إكسل
-
 
 ## مقدمة
 
@@ -208,11 +201,3 @@ workbook.save("data.csv", SaveFormat.CSV);
 ### ما هي التنسيقات التي يمكنني تصدير نتائج التحليل إليها؟
 
 يدعم Aspose.Cells for Java تصدير نتائج التحليل إلى تنسيقات مختلفة، بما في ذلك PDF وCSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

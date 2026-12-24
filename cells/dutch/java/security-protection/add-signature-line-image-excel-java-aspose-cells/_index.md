@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een handtekeningregel toevoegen aan een afbeelding in Excel met behulp van Java en Aspose.Cells
 
 ## Invoering
@@ -175,12 +168,3 @@ We raden u aan deze oplossingen te implementeren en te zien hoe ze uw workflows 
 - **Documentatie:** Ontdek gedetailleerde gidsen op [Aspose-referentie](https://reference.aspose.com/cells/java/).
 - **Downloadbibliotheek:** Krijg toegang tot de nieuwste versies van [Releases-pagina](https://releases.aspose.com/cells/java/).
 - **Licentie kopen:** Bezoek [Koop Aspose-cellen](https://purchase.aspose.com/buy) om uw permanente rijbewijs te halen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

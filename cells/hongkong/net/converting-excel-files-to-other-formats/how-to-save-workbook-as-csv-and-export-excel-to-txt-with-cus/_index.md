@@ -32,10 +32,6 @@ title: 如何在 C# 中將工作簿另存為 CSV 並以自訂格式匯出 Excel 
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將工作簿另存為 CSV 並以自訂格式匯出 Excel 為 TXT（C#）
 
 如果您需要 **將工作簿另存為 CSV**，同時將工作表匯出為純文字並套用自訂數字格式，本教學提供完整、可直接執行的解決方案。您將學會如何保留數值精度、將所有儲存格值轉為大寫，以及處理日本元號日期——全部使用 Aspose.Cells for .NET。
@@ -247,7 +243,6 @@ Japanese era date formatted: 4/1/2021
 
 ---
 
-
 ## 接下來可以學什麼？
 
 以下教學與本篇內容緊密相關，能進一步擴充您所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您熟悉更多 API 功能，並在專案中探索替代實作方式。
@@ -255,8 +250,3 @@ Japanese era date formatted: 4/1/2021
 - [將工作簿另存為文字 CSV 格式](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [將工作簿另存為文字 CSV 格式](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [將工作簿另存為文字 CSV 格式](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

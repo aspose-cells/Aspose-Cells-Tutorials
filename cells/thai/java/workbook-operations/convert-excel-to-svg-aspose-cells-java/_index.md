@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแผ่นงาน Excel เป็น SVG ด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -185,12 +178,3 @@ for (int i = 0; i < sheetCount; i++) {
    - นอกจาก SVG แล้ว ยังรองรับรูปแบบภาพอื่นๆ อีกมากมาย เช่น PNG, JPEG และ PDF
 5. **ฉันจะจัดการไฟล์ Excel ขนาดใหญ่ในการใช้งาน Java ได้อย่างไร**
    - เพิ่มประสิทธิภาพการจัดการหน่วยความจำและพิจารณาการประมวลผลแบบแบตช์เพื่อจัดการไฟล์ขนาดใหญ่อย่างมีประสิทธิภาพ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

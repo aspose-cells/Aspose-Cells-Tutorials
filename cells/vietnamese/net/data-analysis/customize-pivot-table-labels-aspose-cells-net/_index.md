@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh nhãn bảng Pivot trong .NET bằng Aspose.Cells
 
 ## Giới thiệu
@@ -207,11 +200,3 @@ A5: Liên hệ với bộ phận hỗ trợ của Aspose và cung cấp thông t
 - **Tải xuống:** [Tải xuống Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Mua:** [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bắt đầu dùng thử miễn phí](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

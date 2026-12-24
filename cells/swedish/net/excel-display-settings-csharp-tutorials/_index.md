@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-visningsinställningar
 
 ## Introduktion
@@ -69,11 +63,3 @@ Att hitta den metod som fungerar bäst för dig är nyckeln. Dyk ner i handledni
 | [Sidbrytningsförhandsvisning av kalkylblad](./page-break-preview-of-worksheet/) | Lär dig använda Aspose.Cells för .NET för att aktivera förhandsvisning av sidbrytningar i Excel-kalkylblad genom en enkel steg-för-steg-handledning. |  
 | [Ta bort rutor i arbetsblad](./remove-panes-of-worksheet/) Upptäck hur du enkelt tar bort rutor från ett Excel-ark med hjälp av Aspose.Cells för .NET med vår steg-för-steg-guide. |  
 | [Dela upp paneler i arbetsblad](./split-panes-of-worksheet/) | Lär dig hur du delar upp kalkylbladsrutor i Aspose.Cells för .NET med vår steg-för-steg-guide. Förbättra navigeringen i Excel-filer med den här enkla handledningen. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

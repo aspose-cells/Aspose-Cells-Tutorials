@@ -58,10 +58,6 @@ title: Datum und Uhrzeit mit japanischer Kaiserherrschaft mithilfe von Aspose.Ce
 url: /de/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DateTime mit japanischer Kaiserherrschaft mit Aspose.Cells parsen
 
 Wenn Sie **DateTime mit japanischer Kaiserherrschaft** in einer .NET-Anwendung parsen müssen, zeigt Ihnen dieses Handbuch genau, wie Sie dies mit Aspose.Cells tun. Durch Aktivieren des japanischen Ära‑Kalenders, Schreiben eines ära‑basierten Strings und Auslesen des resultierenden `DateTime`‑Werts erhalten Sie zuverlässige, kultursensible Daten ohne manuelle String‑Manipulation.
@@ -255,8 +251,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

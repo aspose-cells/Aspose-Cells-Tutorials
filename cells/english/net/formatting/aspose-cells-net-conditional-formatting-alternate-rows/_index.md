@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Apply Conditional Formatting to Alternate Rows
 
 ## Introduction
@@ -196,12 +189,3 @@ Experiment with different styles and conditions to further customize your data p
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With this guide, you're well on your way to mastering conditional formatting with Aspose.Cells. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#でExcelのカスタム数値書式 – 完全ガイド
 url: /ja/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム数値形式 Excel – フルスタック C# チュートリアル
 
 C# から直接 **custom number format excel** スタイルを適用したことはありますか？DataTable をスプレッドシートにダンプしたら、数字はそのままで色も通貨書式も付いていない…という経験はありませんか。これは特にステークホルダー向けに洗練されたレポートが必要なときに痛いポイントです。
@@ -286,8 +282,3 @@ Aspose は `columnStyles` 配列に対応するエントリがない列に対し
 ## Conclusion
 
 C# から **custom number format excel** ファイルを作成するために必要なすべてを網羅しました：`DataTable` からデータ取得、**import datatable to excel**、**set column background color**、**format column as currency**、そして最終的に **save workbook as x**（続きはコード例をご参照ください）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

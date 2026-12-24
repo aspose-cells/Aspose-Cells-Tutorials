@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come caricare solo i fogli visibili in Excel utilizzando Aspose.Cells per .NET
 ## Introduzione
 Gestire cartelle di lavoro Excel di grandi dimensioni può essere complicato quando non sono necessari tutti i dati. Caricare solo i fogli visibili migliora significativamente le prestazioni e l'efficienza. Questo tutorial vi guiderà nell'utilizzo di **Aspose.Cells per .NET** per raggiungere questo obiettivo, una potente libreria che consente un'interazione fluida con i file Excel negli ambienti .NET.
@@ -130,11 +123,3 @@ Visita [Pagina della licenza temporanea di Aspose](https://purchase.aspose.com/t
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

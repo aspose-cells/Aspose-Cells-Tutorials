@@ -20,10 +20,6 @@ title: 為 Excel 加上密碼 – 完整工作表保護指南
 url: /zh-hant/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中新增密碼 – 完整工作表保護指南
 
 有沒有想過如何在不抓狂的情況下 **add password to Excel** 檔案？你並不是唯一的——許多開發者在需要鎖定試算表中的敏感資料時會卡住。好消息是，只要幾行 C# 及 Aspose.Cells 程式碼，就能啟用工作表保護，挑選所需的 excel sheet protection 選項，甚至允許選取未鎖定的儲存格，提供更順暢的使用者體驗。
@@ -210,8 +206,3 @@ Feel free to experiment—maybe you’ll lock down an entire reporting suite or 
 ---
 
 *Happy coding! If this guide helped you add password to Excel, let us know in the comments or share your own tweaks. The more we learn together, the more secure our spreadsheets become.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

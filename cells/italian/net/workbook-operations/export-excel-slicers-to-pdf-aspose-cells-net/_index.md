@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come esportare i filtri Excel in PDF utilizzando Aspose.Cells per .NET
 ## Introduzione
 Hai difficoltà a esportare in modo efficiente i filtri Excel in formato PDF? Questa guida ti aiuterà! Con la libreria Aspose.Cells in .NET, esportare i filtri Excel in PDF è semplicissimo. In questo tutorial, esploreremo come utilizzare Aspose.Cells per .NET per semplificare il processo di conversione dei documenti.
@@ -100,11 +93,3 @@ Pronti a iniziare l'implementazione? Provate la soluzione oggi stesso e scoprite
 - **Prova gratuita**: [Prova Aspose.Cells gratuitamente](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

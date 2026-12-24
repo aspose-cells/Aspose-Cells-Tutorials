@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java لتحسين جداول البيانات المحورية
 
 في عالم البيانات الحديث، تُعدّ إدارة البيانات بفعالية أمرًا بالغ الأهمية. سواء كنت محلل بيانات أو مطور برامج، فإن إتقان جداول البيانات المحورية يُمكّنك من تحويل البيانات الخام إلى رؤى عملية بسرعة. يُرشدك هذا البرنامج التعليمي خلال عملية تحسين جداول البيانات المحورية باستخدام مكتبة Aspose.Cells في جافا، مع التركيز على ميزات التحديث والفرز.
@@ -194,11 +187,3 @@ workbook.save(outDir + "/PivotTableHideAndSort_out.xlsx");
 - **شراء:** للحصول على الوصول الكامل، قم بشراء ترخيص من [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** اختبار الميزات مع نسخة تجريبية مجانية متاحة على [تجارب أسبوس](https://releases.aspose.com/cells/java/).
 - **رخصة مؤقتة:** استكشف جميع الإمكانيات من خلال الحصول على ترخيص مؤقت من [أسبوزي](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

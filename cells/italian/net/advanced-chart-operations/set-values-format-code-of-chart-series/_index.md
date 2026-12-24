@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il codice di formato dei valori della serie di grafici
 
 ## Introduzione
@@ -157,11 +151,3 @@ Puoi accedere al [Documentazione di Aspose.Cells](https://reference.aspose.com/c
 
 ### Quali formati sono supportati per il salvataggio dei file Excel?
 Aspose.Cells supporta un'ampia gamma di formati, tra cui XLSX, XLS, CSV, PDF e altri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

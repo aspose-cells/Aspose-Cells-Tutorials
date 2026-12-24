@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operaciones de mapas XML
 
 ## Introducción
@@ -38,11 +32,3 @@ Encuentre y muestre fácilmente el nombre del elemento raíz de un mapa XML en E
 Aprenda a obtener la ruta XML de una tabla de objetos de lista en Excel con Aspose.Cells para .NET. Guía paso a paso para desarrolladores de .NET.
 ### [Consultar áreas de celdas asignadas a la ruta del mapa XML mediante Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Aprenda a consultar áreas de celdas asignadas a XML en Excel con Aspose.Cells para .NET. Esta guía paso a paso le ayuda a extraer datos XML estructurados sin problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как открыть и очистить CSV-файлы с помощью Aspose.Cells для .NET (обработка данных)
 
 ## Введение
@@ -166,11 +159,3 @@ Aspose.Cells делает открытие CSV-файлов бесшовным. 
 - **Бесплатная пробная версия:** [Начать](https://releases.aspose.com/cells/net/)
 - **Временная лицензия:** [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Задавайте вопросы](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

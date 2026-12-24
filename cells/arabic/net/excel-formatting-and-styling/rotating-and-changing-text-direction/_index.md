@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدوير النص وتغيير اتجاهه في Excel
 
 ## مقدمة
@@ -127,11 +121,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 كل ما تحتاج إلى إضافته إلى مشروعك هو مكتبة Aspose.Cells.
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟  
 يمكنك التحقق من [التوثيق](https://reference.aspose.com/cells/net/) للحصول على أدلة شاملة ومراجع API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

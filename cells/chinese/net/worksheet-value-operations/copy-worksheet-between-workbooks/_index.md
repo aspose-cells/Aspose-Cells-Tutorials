@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 将工作表从一个工作簿复制到另一个工作簿
 
 ## 介绍
@@ -120,12 +114,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetFromWorkbookToOther_out.xls");
 如果您希望排除格式，则可以使用自定义代码逐个单元格地复制值。
 ### 我可以在没有许可证的情况下测试此功能吗？  
 是的，Aspose 提供 [免费试用](https://releases.aspose.com/) 不受限制地探索其功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

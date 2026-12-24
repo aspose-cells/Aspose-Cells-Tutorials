@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comparativo de Carregamento de Arquivos Grandes do Excel Usando Aspose.Cells .NET
 
 ## Introdução
@@ -192,12 +185,3 @@ Explore recursos adicionais do Aspose.Cells para aprimorar ainda mais as capacid
 - **Fórum de suporte:** [Visite o Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Agora que você está equipado com o conhecimento para comparar arquivos grandes do Excel usando o Aspose.Cells para .NET, experimente e veja como ele pode agilizar suas tarefas de processamento de dados!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

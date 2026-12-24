@@ -56,10 +56,6 @@ title: Crea opzioni di salvataggio HTML in C# – Guida completa
 url: /it/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea opzioni di salvataggio HTML in C# – Tutorial completo
 
 Ti sei mai chiesto come **creare opzioni di salvataggio HTML** che mantengano ogni carattere esattamente come appare in Excel? Non sei solo. Molti sviluppatori incontrano un ostacolo quando l'HTML esportato elimina i caratteri personalizzati, lasciando la pagina dall'aspetto piatto. La buona notizia? Con un paio di righe di C# puoi **incorporare tutti i caratteri in HTML** e **salvare la cartella di lavoro come HTML** senza problemi.
@@ -230,8 +226,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Prefissare gli stili degli elementi della tabella con le opzioni di salvataggio HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Imposta il carattere predefinito nella conversione da Excel a HTML con Aspose.Cells per .NET \| Guida alle operazioni sulla cartella di lavoro](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Esporta le proprietà della cartella di lavoro e del foglio di lavoro Excel in HTML usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

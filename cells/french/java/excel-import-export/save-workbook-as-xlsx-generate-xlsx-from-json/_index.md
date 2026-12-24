@@ -67,10 +67,6 @@ title: Enregistrer le classeur au format XLSX – Générer un XLSX à partir de
 url: /fr/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le classeur au format XLSX – Générer un XLSX à partir de JSON
 
 Vous avez déjà eu besoin de **save workbook as xlsx** mais vous ne disposiez que de données JSON ? Vous n'êtes pas le seul à rencontrer ce problème. Que vous récupériez des réponses d'API, lisiez un fichier de configuration, ou que vous expérimentiez simplement des rapports Excel pilotés par des données, transformer du JSON en une feuille de calcul propre est une demande fréquente.
@@ -241,8 +237,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment enregistrer des fichiers XLSX avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [Comment enregistrer un classeur Excel en Java avec Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

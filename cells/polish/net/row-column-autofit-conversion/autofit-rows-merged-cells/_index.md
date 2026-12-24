@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne dopasowywanie wierszy do połączonych komórek Aspose.Cells .NET
 
 ## Wstęp
@@ -146,11 +140,3 @@ Można go łatwo zainstalować za pomocą NuGet w programie Visual Studio za pom
 Aspose.Cells zostało zaprojektowane głównie dla platformy .NET, jednak można je także używać z innymi językami zgodnymi z platformą .NET, takimi jak C# i VB.NET.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Pomoc i zasoby znajdziesz na forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

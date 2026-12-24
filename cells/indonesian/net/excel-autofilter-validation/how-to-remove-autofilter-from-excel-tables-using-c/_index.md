@@ -35,10 +35,6 @@ title: Cara menghapus autofilter dari tabel Excel menggunakan C#
 url: /id/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus autofilter dari tabel Excel menggunakan C#
 
 Jika Anda perlu **menghapus autofilter dari Excel**, panduan ini menunjukkan cara melakukannya secara programatis dengan C#. Anda akan belajar cara menyembunyikan panah filter di Excel dan menonaktifkan filter tabel sehingga lembar kerja terlihat bersih.
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [menyembunyikan panah filter excel dengan C# – Panduan Lengkap](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Cara Menggunakan AutoFilter dalam Otomasi Excel C# – Panduan Langkah‑per‑Langkah Lengkap](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

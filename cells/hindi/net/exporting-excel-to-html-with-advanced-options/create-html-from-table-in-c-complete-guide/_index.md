@@ -49,10 +49,6 @@ title: C# में तालिका से HTML बनाएं – पूर
 url: /hi/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में टेबल से HTML बनाना – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **टेबल** डेटा जो Excel वर्कबुक में रहता है, से **HTML कैसे बनाएं**? शायद आपको वेब पेज पर स्प्रेडशीट‑स्टाइल टेबल एम्बेड करनी है, या आप केवल एक रीड‑ओनली व्यू को जल्दी से शेयर करना चाहते हैं बिना भारी Excel फ़ाइल के। इस ट्यूटोरियल में हम एक व्यावहारिक, एंड‑टू‑एंड समाधान पर चलेंगे जो **excel table html एक्सपोर्ट** करता है, **excel table html को कनवर्ट** करता है, और अंत में **excel table html को डिस्क पर फ़ाइल के रूप में सेव** करता है—सिर्फ कुछ ही C# लाइनों के साथ।
@@ -226,8 +222,3 @@ class Program
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Manipulation with Aspose.Cells for .NET: Excel Tag Replacement and PDF Export
 
 ## Introduction
@@ -208,12 +201,3 @@ For further exploration of Aspose.Cells:
 - **Support Forum:** [Aspose Support](https://forum.aspose.com/c/cells/9) 
 
 Embark on your journey with Aspose.Cells for .NET today, and unlock powerful Excel manipulation capabilities in your applications!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

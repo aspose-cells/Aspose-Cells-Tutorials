@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan menthetünk el egy Excel fájl egyes oldalait PDF formátumban az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Pr
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az átfogó útmutató végigvezetett azon, hogyan konvertálhatsz bizonyos oldalakat egy Excel dokumentumból PDF formátumba az Aspose.Cells for .NET használatával. Most pedig alkalmazd ezeket a készségeket a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

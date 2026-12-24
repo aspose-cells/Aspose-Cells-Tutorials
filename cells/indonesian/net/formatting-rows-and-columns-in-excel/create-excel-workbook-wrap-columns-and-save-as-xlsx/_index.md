@@ -23,10 +23,6 @@ title: Buat Buku Kerja Excel – Bungkus Kolom dan Simpan sebagai XLSX
 url: /id/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook – Wrap Columns and Save as XLSX
 
 Pernah perlu **create Excel workbook** secara programatis dan bertanya-tanya bagaimana membuat data cocok dengan rapi dalam tata letak multi‑kolom? Anda tidak sendirian. Dalam tutorial ini kami akan membahas cara membuat workbook, menerapkan formula `WRAPCOLS` untuk **wrap columns in Excel**, memaksa engine menghitung hasilnya, dan akhirnya **save workbook as XLSX** sehingga Anda dapat membukanya di program spreadsheet apa pun.
@@ -206,8 +202,3 @@ Anda kini tahu **how to create Excel workbook** objek di C#, menerapkan fungsi k
 - Integrasikan logika ini ke endpoint ASP.NET Core sehingga pengguna dapat mengunduh laporan yang disesuaikan dengan satu klik.
 
 Silakan sesuaikan jumlah kolom, rentang sumber, atau jalur output agar sesuai dengan kebutuhan proyek Anda. Jika Anda mengalami kendala, tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق جداول Excel باستخدام Aspose.Cells لـ Java
 
 في عصرنا الحديث، تُعدّ إدارة البيانات وعرضها بكفاءة أمرًا بالغ الأهمية للمهنيين في مختلف المجالات. سواء كنت محللًا أو مطورًا، فإن إنشاء جداول منظمة وجذابة بصريًا في Excel يُحسّن وضوح تقاريرك بشكل كبير. سيرشدك هذا البرنامج التعليمي إلى كيفية تنسيق ListObjects في Excel باستخدام مكتبة Aspose.Cells القوية للغة Java. بإتقان هذه التقنيات، ستتمكن من أتمتة مهام إنشاء الجداول وتنسيقها بسهولة.
@@ -218,11 +211,3 @@ workbook.save("FormataListObject_out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتطبيق هذه التقنيات في مشاريعك وشاهد كيف يمكن لـ Aspose.Cells تحويل مهام إدارة بيانات Excel الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

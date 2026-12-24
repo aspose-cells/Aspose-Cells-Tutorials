@@ -55,10 +55,6 @@ title: Excel Çalışma Kitabından HTML'ye Yazı Tipi Gömme – Java
 url: /tr/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabından HTML'ye Yazı Tipi Gömme – Java
 
 Ever wondered **how to embed fonts** in HTML when you’re converting an Excel workbook with Java? You’re not alone—many developers hit a snag when the generated HTML falls back to generic fonts, breaking the design they painstakingly crafted in Excel.  
@@ -197,8 +193,6 @@ Now the **load excel workbook java** step also doubles as a way to guarantee **e
 
 Below is a complete, self‑contained Java class you can compile and run. It demonstrates **how to embed fonts**, **enable font embedding**, **embed fonts html**, **convert workbook html**, and **load excel workbook java**—all in one place.
 
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -206,8 +200,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells Java ile Excel Dosyalarından Yazı Tiplerini Yükleme ve Çıkarma: Tam Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Aspose.Cells Java ile Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java ile Excel Verilerini HTML5'e Dışa Aktarma](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

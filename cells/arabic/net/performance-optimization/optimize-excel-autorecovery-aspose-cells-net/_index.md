@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين إعدادات الاسترداد التلقائي للمصنف باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -139,11 +132,3 @@ A1: يمنع المصنف من إنشاء ملفات استرداد تلقائي
 - **تنزيل Aspose.Cells:** احصل على أحدث إصدار من [صفحة إصدار Aspose](https://releases.aspose.com/cells/net/).
 - **الشراء والترخيص:** للحصول على الوصول الكامل، قم بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **النسخة التجريبية المجانية والترخيص المؤقت:** ابدأ بفترة تجريبية مجانية أو احصل على ترخيص مؤقت من [صفحة ترخيص Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

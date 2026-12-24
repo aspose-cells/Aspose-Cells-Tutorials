@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gérer les formules de plage nommée en allemand avec Aspose.Cells Java
 
 ## Introduction
@@ -163,11 +156,3 @@ Pour approfondir vos compétences, explorez les fonctionnalités plus avancées 
 - **Achat**:Envisagez d'acquérir une licence complète pour une utilisation intensive à [Achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**: Testez les fonctionnalités avec un [essai gratuit](https://releases.aspose.com/cells/java/) ou obtenir un [permis temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez la communauté et obtenez de l'aide sur [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

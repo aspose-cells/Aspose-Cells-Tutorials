@@ -31,10 +31,6 @@ title: Créer un classeur maître‑détail avec Aspose.Cells (Java)
 url: /fr/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur maître‑détail avec Aspose.Cells (Java)
 
 Si vous devez **créer un classeur maître‑détail** en Java, vous êtes au bon endroit. Que vous construisiez un tableau de bord commercial, un générateur de factures, ou tout outil de reporting nécessitant une vue maître‑détail, ce guide vous accompagnera à travers tout le processus—sans fioritures, juste du code solide et exécutable.
@@ -203,8 +199,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Manipulation de fichiers Excel maîtres avec Aspose.Cells pour Java \| Guide des opérations de classeur](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java \| Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

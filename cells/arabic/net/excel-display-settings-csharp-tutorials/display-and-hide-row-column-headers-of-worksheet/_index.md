@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إظهار وإخفاء رؤوس الصفوف والأعمدة في ورقة العمل
 
 ## مقدمة
@@ -133,11 +127,3 @@ Aspose.Cells هي مكتبة .NET قوية لإدارة جداول بيانات 
 
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟  
 يمكنك التقدم بطلب للحصول على ترخيص مؤقت لأغراض التقييم في [هذا الرابط](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

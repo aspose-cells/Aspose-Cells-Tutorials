@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfasındaki Satırları Koruyun
 
 ## giriiş
@@ -112,11 +106,3 @@ Evet! Sütunların kilidini açmak yerine, stil özelliklerini değiştirerek te
 Bir satır korunduğunda, sayfanın korumasını kaldırmadığınız sürece Excel kilitli hücrelerde herhangi bir düzenleme yapılmasını engeller.
 ### Belirli aralıkları bir satırda koruyabilir miyim?  
 Evet! Tek tek aralıkları bir satırda, şunu ayarlayarak kilitleyebilirsiniz: `IsLocked` Aralıktaki belirli hücrelere ait özellik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

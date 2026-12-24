@@ -58,10 +58,6 @@ title: Bädda in teckensnitt i PDF – Komplett C#‑guide för att exportera Ex
 url: /sv/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inbädda teckensnitt i PDF – Komplett C#-guide för att exportera Excel till PDF
 
 Har du någonsin undrat hur man **embed fonts in PDF** när du omvandlar ett Excel‑ark till en PDF från C#? Du är inte ensam. Många utvecklare stöter på problem när den genererade PDF‑filen faller tillbaka till standardteckensnitt, vilket förstör layouten de har jobbat så hårt med.  
@@ -245,8 +241,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Spara Excel-arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Spara Excel-arbetsbok PDF anpassade teckensnitt Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Spara Excel-arbetsbok PDF anpassade teckensnitt Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

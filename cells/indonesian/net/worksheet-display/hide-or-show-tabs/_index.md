@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabulátorok elrejtése vagy megjelenítése a munkalapon az Aspose.Cells használatával
 
 ## Bevezetés
@@ -129,11 +123,3 @@ Abszolút! Hozzáférhet egy [ingyenes próba](https://releases.aspose.com/) hog
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?
 Segítséget kérhetsz a dedikált támogatási fórumon, amely megtalálható [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

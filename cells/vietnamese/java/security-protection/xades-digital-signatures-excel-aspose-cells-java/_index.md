@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai chữ ký số XAdES trong Excel bằng Aspose.Cells cho Java
 
 Trong thời đại kỹ thuật số ngày nay, việc đảm bảo tính xác thực và toàn vẹn của tài liệu là rất quan trọng. Cho dù bạn là nhà phát triển hay tổ chức xử lý dữ liệu nhạy cảm, việc thêm chữ ký số có thể cung cấp lớp bảo mật bổ sung đó. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách triển khai chữ ký số XAdES (Chữ ký điện tử nâng cao XML) trong các tệp Excel bằng Aspose.Cells for Java.
@@ -179,12 +172,3 @@ Sẵn sàng nâng cao tính bảo mật cho tài liệu của bạn? Hãy bắt 
 - Giấy phép tạm thời: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn đã trang bị cho mình kiến thức để nâng cao tính bảo mật và độ tin cậy của ứng dụng Java bằng cách sử dụng chữ ký số trong tệp Excel. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

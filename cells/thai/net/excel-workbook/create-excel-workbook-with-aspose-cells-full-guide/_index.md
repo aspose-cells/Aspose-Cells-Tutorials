@@ -30,10 +30,6 @@ title: สร้างสมุดงาน Excel ด้วย Aspose.Cells – 
 url: /th/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook – คู่มือ Aspose.Cells ฉบับสมบูรณ์
 
 เคยพยายาม **create excel workbook** ด้วยโปรแกรมแล้วเจอปัญหาไฟล์ออกมาดูธรรมดาหรือ PDF สูญเสียฟอนต์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง—เช่น รายงานยอดขายรายเดือนหรือแดชบอร์ดการเงินอัตโนมัติ—คุณต้องการสเปรดชีตที่ดูดี **และ** PDF ที่รักษาแบรนด์ของบริษัทไว้
@@ -235,8 +231,3 @@ void CreateWorkbook()
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

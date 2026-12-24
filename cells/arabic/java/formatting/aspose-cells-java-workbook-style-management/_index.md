@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ Aspose.Cells في Java: إدارة المصنفات والأنماط
 
 ## مقدمة
@@ -270,11 +263,3 @@ A5: يقوم كائن HtmlSaveOptions بتكوين كيفية حفظ ملفات 
 - **يدعم:** [منتدى Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا البرنامج التعليمي، ستكون جاهزًا تمامًا لاستخدام Aspose.Cells لـ Java في مشاريعك، مما يُحسّن الإنتاجية والكفاءة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

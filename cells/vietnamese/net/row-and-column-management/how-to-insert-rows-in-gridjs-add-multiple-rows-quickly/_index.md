@@ -22,10 +22,6 @@ title: Cách chèn hàng trong GridJs – Thêm nhiều hàng nhanh chóng
 url: /vi/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chèn Hàng trong GridJs – Thêm Nhiều Hàng Nhanh Chóng
 
 Bạn đã bao giờ tự hỏi **cách chèn hàng** vào một lưới dữ liệu GridJs mà không phải viết một vòng lặp kéo dài mãi không? Bạn không phải là người duy nhất. Trong nhiều ứng dụng doanh nghiệp, bạn sẽ gặp phải trường hợp cần tạo không gian cho việc nhập khẩu hàng loạt, một mẫu, hoặc chỉ đơn giản là một chỗ giữ chỗ cho dữ liệu tương lai. Tin tốt là gì? GridJs cung cấp cho bạn một phương thức duy nhất thực hiện công việc nặng cho bạn.
@@ -203,8 +199,3 @@ Chúng ta đã đi qua một giải pháp rõ ràng, từ đầu đến cuối c
 Bước tiếp theo? Hãy thử kết hợp kỹ thuật này với việc nhập khẩu dữ liệu hàng loạt từ file CSV, hoặc thử nghiệm tạo hàng có điều kiện dựa trên đầu vào người dùng. Nếu bạn muốn tìm hiểu về xóa hàng, sắp xếp, hoặc áp dụng định dạng có điều kiện, đó là những mở rộng tự nhiên của cùng một API.
 
 Chúc lập trình vui vẻ, và hy vọng lưới của bạn luôn có kích thước hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

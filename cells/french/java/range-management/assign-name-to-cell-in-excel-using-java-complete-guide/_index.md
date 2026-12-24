@@ -46,10 +46,6 @@ title: Attribuer un nom à une cellule dans Excel avec Java – Guide complet
 url: /fr/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Attribuer un nom à une cellule dans Excel avec Java – Guide complet
 
 Vous êtes‑vous déjà demandé comment **assign name to cell** dans une feuille de calcul Excel sans ouvrir l’interface utilisateur ? Vous n’êtes pas seul. De nombreux développeurs ont besoin d’une méthode programmatique pour marquer une cellule unique afin que les formules et autre code puissent y faire référence avec un identifiant convivial. Dans ce tutoriel, nous parcourrons une solution Java propre qui non seulement attribue un nom à une cellule mais montre également comment **add named range Excel**, **create named cell**, et enfin **save workbook as XLSX**.
@@ -217,8 +213,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Excel Workbook and Cell Iteration with Aspose.Cells Java: A Developer's Guide](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

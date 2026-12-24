@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取工作表中带有外部链接的范围
 
 ## 介绍
@@ -103,12 +97,3 @@ Aspose.Cells 是一个强大的库，用于在 .NET 应用程序中创建、操�
 是的，您可以使用 `GetReferredAreas` 方法来访问链接到命名范围的外部引用。
 ### Aspose.Cells 有免费试用版吗？
 是的，你可以从 [点击此处免费试用](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

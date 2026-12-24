@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel にテキスト ボックスを追加し、行間隔を設定する
 
 ## 導入
@@ -280,12 +273,3 @@ Aspose.Cells for Javaを使用して、Excelブックにテキストボックス
 - 「Excelで行間隔を設定する」
 - 「スタイル付きテキストを含む Excel ワークブック」
 - 「Java と Aspose.Cells」
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

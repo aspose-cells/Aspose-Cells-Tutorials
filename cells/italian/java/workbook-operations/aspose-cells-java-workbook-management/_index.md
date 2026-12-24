@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida completa alla gestione delle cartelle di lavoro con Aspose.Cells Java
 
 ## Introduzione
@@ -150,12 +143,3 @@ A5: Controlla i registri degli errori per eventuali eccezioni, assicurati di ave
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Speriamo che questa guida ti sia stata utile. Immergiti nel mondo dell'automazione di Excel con Aspose.Cells per Java e sfrutta tutto il suo potenziale!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

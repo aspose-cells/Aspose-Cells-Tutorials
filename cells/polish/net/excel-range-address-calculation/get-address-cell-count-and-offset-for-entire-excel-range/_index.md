@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz adres, liczbę komórek i przesunięcie dla całego zakresu programu Excel
 
 ## Wstęp
@@ -130,11 +124,3 @@ Tak, istnieją alternatywne biblioteki, takie jak EPPlus i ClosedXML, ale Aspose
 Możesz sprawdzić [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?  
 Aby uzyskać pomoc lub zadać pytania, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9) gdzie możesz znaleźć pomoc od społeczności i zespołu wsparcia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

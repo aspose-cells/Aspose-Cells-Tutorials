@@ -51,10 +51,6 @@ title: Java ile Excel'de Dizi Genişletme – Adım Adım Kılavuz
 url: /tr/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Excel'de Dizi Genişletme – Tam Programlama Kılavuzu
 
 Hiç **Excel'de diziyi genişletmeyi** hücreleri manuel olarak sürüklemeden nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, özellikle yeni Excel `EXPAND` işlevi henüz yeni olduğunda, dinamik bir aralığı programlı olarak oluşturmak zorunda kaldıklarında bir çıkmaza giriyor. Bu rehberde **EXPAND** işlevinin **nasıl kullanılacağını**, formülü bir çalışma sayfasına nasıl ekleyeceğinizi ve sonucun istediğiniz satırlara nasıl yayılacağını adım adım göstereceğiz. Sonuna geldiğinizde **Java kodu ile tek satırda dizi satırlara genişletmeyi** başarabileceksiniz.
@@ -275,17 +271,10 @@ Sırada ne var? Statik diziyi başka bir sayfadan çekilen dinamik bir aralıkla
 
 Sorularınız mı var ya da ilginç bir kullanım senaryosu paylaşmak mı istiyorsunuz? Bırakın bir yorum bırakın.
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki tutoriallar, bu rehberde gösterilen tekniklere dayalı olarak yakın konuları kapsar ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

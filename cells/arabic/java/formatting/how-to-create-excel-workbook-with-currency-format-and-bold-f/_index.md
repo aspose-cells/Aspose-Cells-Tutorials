@@ -59,10 +59,6 @@ title: كيفية إنشاء مصنف إكسل بتنسيق العملة وخط 
 url: /ar/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف إكسل بتنسيق عملة وخط عريض في جافا
 
 إذا كنت بحاجة إلى **create excel workbook** برمجيًا، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سنستعرض بناء مصنف، تطبيق تنسيق عملة، إضافة خط عريض، واستخدام ميزة **how to import style** في Aspose.Cells بحيث يبدو كل خلية مستوردة متسقة.
@@ -252,8 +248,3 @@ public class StyleArrayImportTutorial {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách vô hiệu hóa Ribbon Pivot Table với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -182,11 +175,3 @@ A: Việc vô hiệu hóa các thành phần UI có thể cải thiện hiệu s
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Hãy thử triển khai các giải pháp này trong dự án của bạn và khám phá thêm với Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

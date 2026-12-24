@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisation des graphiques Excel
-
 
 Les graphiques Excel sont des outils puissants pour visualiser les données. Automatiser leur création et leur personnalisation peut considérablement améliorer la productivité. Dans ce tutoriel, nous vous montrerons comment automatiser les tâches de création de graphiques Excel grâce à Aspose.Cells pour Java, une API Java polyvalente pour travailler avec des fichiers Excel.
 
@@ -119,11 +112,3 @@ L'automatisation des graphiques Excel avec Aspose.Cells pour Java simplifie la c
    Explorez la documentation de l'API sur [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) pour des informations détaillées et des exemples.
 
 Automatisez facilement vos tâches de création de graphiques Excel à l'aide d'Aspose.Cells pour Java et améliorez vos capacités de visualisation de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

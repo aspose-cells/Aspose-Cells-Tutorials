@@ -22,10 +22,6 @@ title: Utwórz nowy skoroszyt w C# – Przewodnik krok po kroku
 url: /pl/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt w C# – Przewodnik krok po kroku
 
 Chcesz **create new workbook in C#** bez tracenia włosów? W tym samouczku przeprowadzimy Cię przez cały proces, od **adding a header row** po **logging an error message**, gdy coś pójdzie nie tak. Niezależnie od tego, czy automatyzujesz pipeline raportowy, czy po prostu potrzebujesz szybkiego arkusza kalkulacyjnego do jednorazowego zadania, poniższe kroki szybko Cię tam doprowadzą.
@@ -188,8 +184,3 @@ Właśnie pokazaliśmy Ci, jak **create new workbook** w C#, **add header row**,
 Wypróbuj kod, zmodyfikuj nazwy nagłówków lub dodaj więcej arkuszy — cokolwiek pasuje do Twojego scenariusza. Następnie możesz zgłębić formatowanie komórek, wstawianie formuł lub eksport do CSV. Te tematy naturalnie wynikają z tego, co tutaj omówiliśmy, więc śmiało zagłębiaj się dalej.
 
 Masz pytania dotyczące konkretnej biblioteki lub potrzebujesz pomocy w dostosowaniu tego do .NET 6? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

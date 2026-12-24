@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích bản ghi đệm Pivot trong khi tải tệp Excel trong .NET
 
 ## Giới thiệu
@@ -131,11 +125,3 @@ Có! Aspose cung cấp một [dùng thử miễn phí](https://releases.aspose.c
 Bạn có thể tìm thấy tài liệu chi tiết [đây](https://reference.aspose.com/cells/net/).
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Để được hỗ trợ, bạn có thể truy cập diễn đàn Aspose để được trợ giúp [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

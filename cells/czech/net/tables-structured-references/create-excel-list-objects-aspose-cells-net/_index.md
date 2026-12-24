@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření objektů seznamu v Excelu pomocí Aspose.Cells .NET
 
 Vytváření dynamických a interaktivních listů v Excelu je nezbytné pro efektivní analýzu dat, tvorbu sestav a automatizaci úloh. S Aspose.Cells pro .NET můžete programově efektivně přidávat objekty seznamu, jako jsou tabulky se součty a filtry, do souborů Excelu. Tato podrobná příručka vám ukáže, jak používat Aspose.Cells k vytváření a manipulaci s objekty seznamu v Excelu.
@@ -167,12 +160,3 @@ V tomto tutoriálu jste se naučili, jak vytvářet a konfigurovat objekty sezna
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/net/)
 
 Prozkoumejte tyto zdroje a dále si prohloubete znalosti a schopnosti s Aspose.Cells. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

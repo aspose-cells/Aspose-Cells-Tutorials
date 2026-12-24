@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manejo de advertencias de Excel en .NET con devoluciones de llamadas Aspose.Cells
 
 ## Introducción
@@ -179,12 +172,3 @@ Siguiendo este tutorial, aprendió a implementar un mecanismo de devolución de 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al aprovechar Aspose.Cells para .NET, puede mejorar significativamente sus capacidades de gestión de archivos de Excel con una gestión eficaz de advertencias. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

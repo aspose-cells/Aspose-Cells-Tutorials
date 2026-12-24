@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET による効率的な図形の読み込み
 
 ## 導入
@@ -135,11 +128,3 @@ A: Aspose フォーラムを利用するか、カスタマー サービスに問
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのテクニックを習得することで、.NET アプリケーションでの Excel ファイル処理機能を大幅に強化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

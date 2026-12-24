@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में कक्षों को लॉक करें
 Aspose.Cells for Java का उपयोग करके Excel कार्यपुस्तिका में सेल लॉक करना सीखकर सुरक्षित डेटा प्रबंधन की क्षमता को अनलॉक करें। यह व्यापक गाइड आपके वातावरण को सेट करने से लेकर सेल सुरक्षा को लागू करने तक सब कुछ कवर करती है।
 
@@ -161,12 +154,3 @@ A5: मेमोरी उपयोग को प्रभावी ढंग �
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ अपने डेटा प्रबंधन यात्रा में अगला कदम उठाएं और आज ही इन शक्तिशाली सुविधाओं को लागू करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

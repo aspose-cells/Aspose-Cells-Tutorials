@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come esportare proprietà personalizzate da Excel a PDF utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -207,11 +200,3 @@ Pronti a portare le vostre competenze al livello successivo? Provate a implement
 - **Scaricamento**: Accedi ad Aspose.Cells da [Pagina delle versioni](https://releases.aspose.com/cells/net/)
 - **Acquisto e prova**: Ottieni una prova gratuita o acquista le licenze tramite [Link per l'acquisto](https://purchase.aspose.com/buy)
 - **Supporto**: Hai bisogno di aiuto? Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

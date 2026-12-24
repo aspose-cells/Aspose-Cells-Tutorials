@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して Java で Excel ファイルをアクセス可能な PDF に変換する方法
 
 ## 導入
@@ -173,12 +166,3 @@ Aspose.Cells for Javaを使ってExcelファイルをアクセシブルなPDFに
 - [無料トライアルダウンロード](https://releases.aspose.com/cells/java/)
 - [一時ライセンス情報](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste getalnotaties implementeren en valideren met Aspose.Cells .NET
 
 ## Invoering
@@ -184,12 +177,3 @@ Voor meer informatie kunt u de volgende links raadplegen:
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9) 
 
 De implementatie van Aspose.Cells voor .NET verbetert niet alleen de verwerkingsmogelijkheden van uw Excel-bestanden, maar zorgt ook voor een robuuste validatie van aangepaste getalnotaties, wat leidt tot betrouwbaardere toepassingen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

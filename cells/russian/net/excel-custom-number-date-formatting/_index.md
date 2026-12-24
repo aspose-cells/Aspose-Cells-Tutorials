@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пользовательское форматирование чисел и дат в Excel
 
 ## Введение
@@ -57,9 +53,6 @@
 ### [Как создать книгу Excel и разобрать японские даты в C#](./how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
 Узнайте, как создать книгу Excel и разобрать японские даты в C# с помощью Aspose.Cells.
 
-
-
-
 ### [Разбор DateTime с японской императорской эпохой с помощью Aspose.Cells](./parse-datetime-with-japanese-emperor-reign-using-aspose-cell/)
 Узнайте, как распарсить даты и время, учитывая японские императорские эпохи, используя Aspose.Cells для .NET.
 ### [Как преобразовать дату японской эры в григорианскую в C#](./how-to-convert-japanese-era-date-to-gregorian-in-c/)
@@ -69,13 +62,6 @@
 
 ### [Установить пользовательский формат ячейки в C# – Полное руководство по записи и чтению дат в Excel](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 Узнайте, как установить пользовательский формат ячейки и работать с датами в Excel с помощью Aspose.Cells для .NET в этом полном руководстве.
-
-
-
-
-
-
-
 
 ### [Преобразование строки в DateTime в C# – запись и чтение дат в Excel](./convert-string-to-datetime-in-c-write-read-dates-in-excel/)
 Узнайте, как преобразовать строку в DateTime и работать с датами в Excel с помощью Aspose.Cells для .NET в этом руководстве.
@@ -101,10 +87,3 @@
 Узнайте, как применить пользовательский числовой формат в Excel с помощью Aspose.Cells для .NET на C#.
 ### [Установить формат валюты при импорте данных в Excel с помощью C#](./set-currency-format-while-importing-data-into-excel-using-c/)
 Узнайте, как установить формат валюты при импорте данных в Excel с помощью Aspose.Cells для .NET на C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

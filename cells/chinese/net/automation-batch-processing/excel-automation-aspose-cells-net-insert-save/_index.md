@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自动插入和保存 Excel 文件：分步指南
 ## 介绍
 手动管理 Excel 文件可能非常繁琐且容易出错。使用 Aspose.Cells for .NET 这个强大的库，可以自动执行插入行或更新数据等任务，从而简化这些流程。本指南将帮助您高效地打开文件、插入行并保存更改，从而实现工作簿操作的自动化。
@@ -131,11 +124,3 @@ Aspose.Cells for .NET 可用于各种实际场景：
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [加入 Aspose 论坛](https://forum.aspose.com/c/cells/9)
 准备好掌控你的 Excel 自动化了吗？立即开始实施这些技术，简化你的数据管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

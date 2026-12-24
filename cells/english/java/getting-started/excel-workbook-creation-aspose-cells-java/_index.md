@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Workbook Creation and Styling with Aspose.Cells for Java
 In today's data-driven world, managing spreadsheets efficiently is crucial. If you're looking to automate or enhance your Excel tasks using Java, "Aspose.Cells for Java" provides a powerful toolkit. This tutorial will guide you through creating and styling Excel workbooks by adding and configuring text boxes with preset WordArt styles.
 
@@ -173,11 +166,3 @@ To further explore, consider integrating these techniques into larger applicatio
 - **Free Trial**: [Try Aspose.Cells for Free](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thay đổi kích thước và vị trí biểu đồ Excel bằng Aspose.Cells cho Java
 ## Cách tải, thay đổi kích thước và định vị lại biểu đồ Excel bằng Aspose.Cells cho Java
 ### Giới thiệu
@@ -148,11 +141,3 @@ Các bước tiếp theo có thể bao gồm việc tạo biểu đồ từ đ�
 - **Mua**: Để mua giấy phép, hãy truy cập [Trang mua hàng](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Hãy dùng thử Aspose.Cells bằng cách tải xuống bản dùng thử miễn phí hoặc mua giấy phép tạm thời tại các liên kết tương ứng.
 Khám phá các tài nguyên này để thành thạo thao tác biểu đồ trong tệp Excel với Aspose.Cells for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

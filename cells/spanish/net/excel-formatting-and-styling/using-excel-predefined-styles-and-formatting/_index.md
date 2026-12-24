@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de estilos y formatos predefinidos de Excel
 
 ## Introducción
@@ -106,11 +100,3 @@ La versión de prueba puede limitar ciertas funciones, pero es una excelente man
 Puede diseñar fuentes, colores, bordes y mucho más, lo que permite una amplia personalización de sus hojas de cálculo.
 ### ¿Dónde puedo encontrar documentación más detallada?
 Consulte la información completa [documentación](https://reference.aspose.com/cells/net/) para más ejemplos y características.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man laddar och öppnar Excel-arbetsböcker med Aspose.Cells för .NET: En komplett guide
 
 I dagens datadrivna värld är det avgörande för både företag och utvecklare att hantera och bearbeta Excel-filer effektivt. Om du vill automatisera inläsning och åtkomst av Excel-arbetsböcker i dina .NET-applikationer kommer den här guiden att guida dig genom hur du använder **Aspose.Cells för .NET** för att uppnå just det. Du lär dig hur du laddar en Excel-arbetsbok från en katalog, öppnar dess arbetsblad och hämtar unika identifierare.
@@ -161,11 +154,3 @@ Du har nu lärt dig hur du laddar en Excel-arbetsbok, öppnar dess kalkylblad oc
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du på god väg att bemästra Aspose.Cells för .NET i dina databehandlingsprojekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

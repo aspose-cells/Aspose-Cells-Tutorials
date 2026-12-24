@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกแผนภูมิ Excel ไปยัง PDF โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -153,12 +146,3 @@ Console.WriteLine("ChartToPdf executed successfully.");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อทำความเข้าใจอย่างลึกซึ้งยิ่งขึ้นและปรับปรุงกระบวนการใช้งานของคุณ สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스프레드시트 자동화
-
 
 스프레드시트 자동화 튜토리얼에서 Aspose.Cells for Java의 강력한 기능을 확인해 보세요. 데이터 작업을 간소화하고, 스프레드시트를 조작하고, 보고서를 손쉽게 생성하는 방법을 배우세요.
 
@@ -66,11 +59,3 @@ Aspose.Cells for Java를 사용하여 Excel 테이블 헤더를 삭제하는 방
 ### [Aspose.Cells 사용 방법: 사용자 정의 속성 추가 및 XLSB 저장](./how-to-use-aspose-cells-add-custom-property-save-xlsb/)
 Aspose.Cells를 사용해 사용자 정의 속성을 추가하고 XLSB 형식으로 저장하는 방법을 단계별로 안내합니다.
 ### [Java에서 스마트 마커를 사용해 목록으로 시트 만들기](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

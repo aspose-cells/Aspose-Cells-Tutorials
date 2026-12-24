@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление размером бумаги Excel
 
 ## Введение
@@ -128,11 +122,3 @@ Aspose.Cells — это коммерческая библиотека, одна�
 
 ### Где я могу найти дополнительные ресурсы и поддержку для Aspose.Cells?
 Более подробную информацию вы можете найти в [документация](https://reference.aspose.com/cells/net/) или посетите [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

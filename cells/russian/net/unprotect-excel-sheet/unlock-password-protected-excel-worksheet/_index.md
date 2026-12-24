@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разблокировать защищенный паролем лист Excel
 
 ## Введение
@@ -154,11 +148,3 @@ Aspose.Cells поддерживает различные форматы Excel, �
 
 ### Где я могу получить поддержку по Aspose.Cells?  
 Вы можете найти поддержку сообщества на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

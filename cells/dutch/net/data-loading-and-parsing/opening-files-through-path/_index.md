@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestanden openen via pad
 
 ## Invoering
@@ -86,11 +80,3 @@ Absoluut! Je kunt er meerdere maken `Workbook` objecten voor verschillende besta
 Aspose.Cells kan .xls, .xlsx, .csv en andere Excel-formaten openen.
 ### Waar kan ik de Aspose.Cells-documentatie vinden?
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

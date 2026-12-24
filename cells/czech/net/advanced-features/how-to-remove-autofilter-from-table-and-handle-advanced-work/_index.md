@@ -37,10 +37,6 @@ title: Jak odstranit automatický filtr z tabulky a řešit pokročilé úkoly s
 url: /cs/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit automatický filtr z tabulky a řešit pokročilé úkoly se sešitem v C#
 
 Pokud potřebujete **odstranit automatický filtr z tabulky** v souboru Excel, tento návod ukazuje přesné kroky pomocí Aspose.Cells pro .NET. Také uvidíte, jak **kopírovat oblast do sešitu**, **exportovat grafy do PowerPointu** a **uložit sešit jako pptx**, přičemž zachováte editovatelnost tvarů. Kompletní spustitelný kód je zahrnut, takže jej můžete vložit do svého projektu a okamžitě vidět výsledky.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak odstranit automatický filtr z tabulky v Excelu pomocí Javy](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Jak kopírovat oblast z Excelu a exportovat ji do PowerPointu pomocí Javy](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Jak uložit PPTX z Excelu – Kompletní průvodce exportem listu Excel do PowerPointu](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

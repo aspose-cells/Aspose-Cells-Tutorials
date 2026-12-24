@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus Excel-jelentések
-
 
 A dinamikus Excel-jelentések hatékony módjai az adatok bemutatásának, amelyek alkalmazkodnak és frissülnek az adatok változásával. Ebben az útmutatóban megvizsgáljuk, hogyan hozhat létre dinamikus Excel-jelentéseket az Aspose.Cells for Java API használatával. 
 
@@ -88,7 +81,6 @@ A dinamikus Excel-jelentések értékes eszközök azoknak a vállalkozásoknak,
 
 Most már megvannak az alapjai ahhoz, hogy az Ön igényeire szabott dinamikus jelentéseket hozzon létre. Kísérletezzen a különböző funkciókkal, és máris úton lesz a hatékony, adatvezérelt Excel-jelentések készítése felé.
 
-
 ## GYIK
 
 ### 1. Mi az előnye az Aspose.Cells használatának Java-ban?
@@ -110,12 +102,3 @@ A dinamikus jelentések méretét korlátozhatja a rendelkezésre álló memóri
 ### 5. Exportálhatok dinamikus jelentéseket más formátumokba?
 
 Igen, az Aspose.Cells for Java lehetővé teszi dinamikus Excel-jelentések exportálását különféle formátumokba, beleértve a PDF-et, HTML-t és egyebeket, az egyszerű megosztás és terjesztés érdekében.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

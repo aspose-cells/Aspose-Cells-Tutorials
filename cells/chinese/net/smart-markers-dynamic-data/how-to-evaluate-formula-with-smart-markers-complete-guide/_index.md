@@ -41,10 +41,6 @@ title: 如何使用智能标记评估公式——完整指南
 url: /zh/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用智能标记评估公式 – 完整指南
 
 是否曾想过 **如何在 Excel 模板中评估公式** 而无需手动打开文件？你并不孤单。在许多报表场景中，我们需要电子表格即时计算，而最简单的方式就是让 Aspose.Cells 通过智能标记来完成计算。
@@ -201,8 +197,3 @@ namespace SmartMarkerFormulaDemo
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Use Dynamic Formulas in Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Evaluate IsBlank with Smart Markers in Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

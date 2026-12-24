@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Sayfalarını Resim Olarak Nasıl Oluşturursunuz
 ## giriiş
 Java uygulamalarınızda Excel verilerini görselleştirmekte zorluk mu çekiyorsunuz? Bu kılavuz, güçlü Aspose.Cells for Java kütüphanesini kullanarak Excel sayfalarını görsellere nasıl dönüştüreceğinizi öğretecektir. İster raporlama işlevlerini geliştiren bir geliştirici olun, ister Excel görsellerini sorunsuz bir şekilde entegre etmek isteyin, bu eğitim sizi her adımda yönlendirecektir.
@@ -145,11 +138,3 @@ Java'da Aspose.Cells kullanarak Excel sayfalarını resim olarak nasıl oluştur
 - **Ücretsiz Deneme:** [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 Bu araçlar ve ipuçlarıyla, Aspose.Cells ile Java'da Excel sayfa oluşturma konusunda ustalaşma yolunda hızla ilerliyorsunuz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

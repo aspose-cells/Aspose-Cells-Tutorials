@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Phông chữ trong Excel
 
 ## Giới thiệu
@@ -74,11 +68,3 @@ Tìm hiểu cách nhúng phông chữ trong các tệp Excel xuất bằng C# b�
 Hướng dẫn chi tiết cách sao chép định dạng phông chữ từ ô Excel sang TextBox bằng Aspose.Cells cho .NET.
 ### [Áp dụng phông chữ đậm cho hộp văn bản – Hướng dẫn từng bước C#](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Tìm hiểu cách áp dụng phông chữ đậm cho hộp văn bản trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Excel Dosyasını C# ile Yükleme – Satırları Silme ve Belirli Satır
 url: /tr/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını C# ile Yükleme – Satırları Silme ve Belirli Satırları Kaldırma
 
 Hiç **load Excel file C#** yapıp ihtiyacınız olmayan satırları temizlemek zorunda kaldınız mı? Belki bir veri dökümünü temizliyorsunuzdur ya da bir şablonunuz var ve belirli satırların, çalışma kitabını müşteriye göndermeden önce kaybolması gerekiyor. Hangi durumda olursanız olun, sorun aynı: diskte bir `.xlsx` dosyanız var, bunu .NET içinde açmak istiyorsunuz ve **delete rows** yaparken gizli tabloları veya liste nesnelerini bozmamanız gerekiyor.
@@ -215,8 +211,3 @@ Pratik bir **load excel file c#** senaryosunu ele aldık, **how to delete rows**
 Gerçek bir veri seti üzerinde deneyin—belki bir satış raporunu temizleyin ya da bir şablondan test satırlarını çıkarın. Rahat olduğunuzda, koşullu silmeler ve tablo‑bilinçli işlemlerle deneyler yapın. API, hem basit betikler hem de kurumsal‑düzey toplu işlemciler için yeterince sağlamdır.
 
 Kodlamanın tadını çıkarın, ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Java में Excel कॉलम को स्ट्रिंग मे�
 url: /hi/java/cell-operations/convert-cell-to-string-in-java-complete-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में एक्सेल कॉलम को स्ट्रिंग में बदलें – निर्यात गाइड
 
 क्या आपको जावा में एक्सेल फ़ाइलों के साथ काम करते समय **convert excel column to string** करने की ज़रूरत पड़ी है? यह एक आम समस्या है—विशेषकर जब स्रोत डेटा में ऐसे नंबर हों जिन्हें आप बिल्कुल वैसे ही रखना चाहते हैं, जैसे आईडी या वैज्ञानिक मान। इस ट्यूटोरियल में हम एक व्यावहारिक समाधान पर चर्चा करेंगे जो न केवल सेल के मान को स्ट्रिंग के रूप में सहेजता है, बल्कि **how to export excel cell as text** को भी कस्टम सेटिंग्स जैसे वैज्ञानिक नोटेशन के साथ दिखाता है।
@@ -281,10 +277,3 @@ Happy coding!
 - [Aspose.Cells Java के साथ Excel सेल रो कॉलम इंडेक्स को बदलें](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel को टेक्स्ट में बदलें: एक व्यापक गाइड](/cells/java/workbook-operations/convert-excel-text-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ इंडेक्स को सेल नामों में बदलें](/cells/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

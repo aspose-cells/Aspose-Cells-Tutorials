@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation Excel avec Aspose.Cells Java : créer et modifier efficacement des classeurs
 
 ## Introduction
@@ -195,11 +188,3 @@ Vous disposez désormais de bases solides pour automatiser les tâches Excel ave
 - [Forum de soutien communautaire](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide complet, vous serez sur la bonne voie pour maîtriser l'automatisation d'Excel avec Aspose.Cells pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

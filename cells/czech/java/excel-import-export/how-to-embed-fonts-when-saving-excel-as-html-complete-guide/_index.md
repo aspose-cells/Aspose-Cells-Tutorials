@@ -54,10 +54,6 @@ title: Jak vložit písma při ukládání Excelu jako HTML – kompletní prův
 url: /cs/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při ukládání Excelu jako HTML – kompletní průvodce
 
 Pokud potřebujete **vložit písma** při exportu sešitu Excel do HTML, tento návod vám ukáže přesné kroky. Vložení písem zaručuje, že vygenerovaný HTML soubor zobrazí stejnou typografii jako původní sešit, i na systémech, které požadovaná písma nemají. Navíc se dozvíte, jak **povolit vkládání písem** pomocí Aspose.Cells pro Java, spolehlivého způsobu **uložení Excelu do HTML** s plnou vizuální věrností.
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit písma při ukládání Excelu do HTML s Aspose.Cells pro C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Jak použít wrapcols a vložit písma při ukládání Excelu do HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Jak vložit písma do HTML při ukládání sešitu](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

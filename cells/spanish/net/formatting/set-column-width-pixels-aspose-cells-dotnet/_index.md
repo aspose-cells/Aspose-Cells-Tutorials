@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo establecer el ancho de columna en píxeles usando Aspose.Cells .NET
 
 ## Introducción
@@ -173,11 +166,3 @@ En esta guía, aprendió a establecer el ancho de las columnas en píxeles usand
 - **Apoyo**Únase al foro de la comunidad para obtener ayuda y participar en debates.
 
 Siguiendo esta guía completa, podrá configurar con seguridad el ancho de las columnas en píxeles en sus archivos de Excel usando Aspose.Cells .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

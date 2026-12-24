@@ -7,12 +7,6 @@ weight: 19
 url: /net/converting-excel-files-to-other-formats/saving-workbook-to-strict-open-xml-spreadsheet-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saving Workbook to Strict Open XML Spreadsheet Format in .NET
 
 ## Introduction
@@ -94,11 +88,3 @@ You can check the documentation for detailed guides and API references [here](ht
 If you have questions or need assistance, you can visit the support forum [here](https://forum.aspose.com/c/cells/9).
 ### Can I save the workbook in different formats?
 Absolutely! Aspose.Cells allows you to save your workbook in various formats like PDF, CSV, and more, depending on your needs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: كيفية حذف الصفوف من جدول Excel باستخدام C#
 url: /ar/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف الصفوف من جدول Excel في C# – دليل برمجي كامل
 
 إذا كنت بحاجة إلى **حذف الصفوف من جدول Excel** في ملف .xlsx، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك باستخدام C#. سترى مثالًا مختصرًا وقابلًا للتنفيذ يقوم بتحميل مصنف Excel، وإزالة صفوف محددة من الجدول الأول، وحفظ النتيجة. يعمل النهج مع مكتبة Aspose.Cells الشهيرة ويمكن تكييفه مع مكتبات Excel الأخرى في .NET.
@@ -269,8 +265,3 @@ foreach (int rowIdx in rowsToRemove)
 - [تحميل ملف Excel C# – كيفية حذف الصفوف وإزالة صفوف محددة](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

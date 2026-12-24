@@ -43,10 +43,6 @@ title: Crie uma Grade de Dados Interativa com Grid.js – Guia Completo Passo a 
 url: /pt/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Grade de Dados Interativa com Grid.js – Guia Completo Passo a Passo
 
 Já se perguntou como **criar uma grade de dados interativa** que permite aos usuários ordenar, buscar e paginar linhas sem escrever um backend? Você não está sozinho. Em muitos painéis, o maior ponto doloroso é transformar um dump JSON estático em uma tabela elegante e pesquisável — algo que parece tão suave quanto uma planilha, mas que roda inteiramente no navegador.
@@ -207,8 +203,6 @@ Abordar essas questões cedo economiza horas de depuração depois.
 
 A seguir está o arquivo HTML completo que você pode salvar como `index.html`. Abra-o em um navegador e verá uma demonstração totalmente funcional de **criar grade de dados interativa** que **exibe tabela de dados JSON** com ordenação, busca e um botão de ajuda.
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -216,8 +210,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Criar uma Lista de Validação de Dados no Excel com Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Como Criar Caixas de Seleção no Excel usando Aspose.Cells para .NET | Tutorial de Validação de Dados](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Criar e Importar Dados XML no Excel Usando Aspose.Cells para Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importation et exportation de données Excel
 
 ## Introduction
@@ -64,11 +58,3 @@ Apprenez à convertir des fichiers JSON en feuilles Excel en utilisant Aspose.Ce
 Apprenez à convertir des fichiers JSON en classeur XLSX avec C# en suivant un guide complet étape par étape.
 ### [Comment importer un DataTable dans une feuille de calcul Excel en C#](./how-to-import-datatable-into-an-excel-worksheet-using-c/)
 Apprenez à importer un DataTable dans une feuille de calcul Excel en C# avec Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

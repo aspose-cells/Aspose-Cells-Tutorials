@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение текстового файла с пользовательским разделителем
 
 ## Введение
@@ -87,11 +81,3 @@ wb.Save(dataDir + "output.csv", options);
 Проверьте пути к файлам и убедитесь, что ваши файлы Excel не открыты в другой программе. Если проблемы сохраняются, вы можете обратиться за помощью на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 ### Могу ли я сохранять в форматах, отличных от CSV?
 Конечно! Aspose.Cells поддерживает различные форматы, включая XLSX, XLS и даже PDF. Вам просто нужно изменить расширение файла соответствующим образом при сохранении.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensvalidatieregels
-
 
 ## Gegevensvalidatieregels begrijpen
 Gegevensvalidatieregels zijn een cruciaal aspect bij het maken en beheren van Excel-sheets. Met Aspose.Cells voor Java kunt u uw Excel-vaardigheden verbeteren en moeiteloos de nauwkeurigheid van uw gegevens garanderen. In deze tutorialserie duiken we diep in de wereld van gegevensvalidatieregels en begeleiden we u door elke stap van het proces.
@@ -44,11 +37,3 @@ Leer gegevensvalidatie in Excel met Aspose.Cells voor Java. Implementeer regels,
 Leer hoe u voorwaardelijke gegevensvalidatie implementeert met Aspose.Cells voor Java. Stapsgewijze handleiding met broncode voor nauwkeurige gegevensverwerking in Excel-spreadsheets.
 ### [Invoerbericht bij gegevensvalidatie](./input-message-in-data-validation/)
 Leer hoe u de gegevensvalidatie in Excel kunt verbeteren met Aspose.Cells voor Java. Stapsgewijze handleiding met codevoorbeelden om de nauwkeurigheid van de gegevens en de gebruikersondersteuning te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

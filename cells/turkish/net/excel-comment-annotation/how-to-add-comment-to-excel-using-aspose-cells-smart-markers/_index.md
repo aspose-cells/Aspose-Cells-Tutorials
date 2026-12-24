@@ -50,10 +50,6 @@ title: Aspose.Cells akıllı işaretçileriyle Excel'e yorum ekleme
 url: /tr/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells akıllı işaretçileri kullanarak Excel'e yorum ekleme
 
 Programatik olarak **Excel'e yorum eklemeniz** gerektiğinde, bu kılavuz Aspose.Cells akıllı işaretçileriyle üretim‑hazır, özlü bir yöntem gösterir. Raporlar oluşturuyor, verileri açıklıyor ya da denetim izi kuruyorsanız, hücreye manuel düzenleme yapmadan nasıl yorum ekleyeceğinizi adım adım göreceksiniz.
@@ -217,14 +213,8 @@ Bundan sonra tek tek satırları toplu işleyebilir, stil ekleyebilir veya bu ak
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini öğrenebilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

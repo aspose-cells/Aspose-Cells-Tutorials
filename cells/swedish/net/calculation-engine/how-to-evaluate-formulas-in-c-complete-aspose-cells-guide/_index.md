@@ -46,10 +46,6 @@ title: Hur man utvärderar formler i C# – Komplett Aspose.Cells-guide
 url: /sv/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så utvärderar du formler i C# – Komplett Aspose.Cells-guide
 
 Har du någonsin funderat **hur man utvärderar formler** i ett kalkylblad utan att öppna Excel? Kanske behöver du generera en rapport på en server, eller så bygger du en datapipeline som spottar ut Excel‑filer i farten. Kort sagt, du behöver ett pålitligt sätt att beräkna celler programmässigt.  
@@ -311,8 +307,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man implementerar namngivna område‑formler i .NET med Aspose.Cells för Excel‑automatisering](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Hur man skapar och formaterar namngivna områden i Excel med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

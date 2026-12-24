@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Formatierungsmethoden und -Optionen
 
 ## Einführung 
@@ -26,11 +20,3 @@ Eines der herausragendsten Tools ist die Kopiermethode, die sich hervorragend zu
 ## Tutorials zu Excel-Formatierungsmethoden und -Optionen
 ### [Programmgesteuertes Verwenden der Kopiermethode in Excel](./using-copy-method/)
 Erfahren Sie, wie Sie die Kopiermethode in Aspose.Cells für .NET verwenden, um Excel-Dateien effizient zu bearbeiten. Schritt-für-Schritt-Anleitung inklusive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gizle ve Göster Çalışma Sayfası
 
 ## giriiş
@@ -150,11 +144,3 @@ Kesinlikle! Kriterlerinize göre bir çalışma sayfasının gizlenip gizlenmeye
 
 ### Aspose.Cells için desteği nasıl alabilirim?
 Desteğe şu şekilde erişebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9) Herhangi bir soru veya sorununuz için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

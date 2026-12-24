@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmap- en werkbladeigenschappen exporteren naar HTML met Aspose.Cells voor .NET
 
 ## Invoering
@@ -176,12 +169,3 @@ Klaar om het uit te proberen? Implementeer de oplossing vandaag nog in uw projec
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Met Aspose.Cells voor .NET kunt u Excel-naar-HTML-exporten nauwkeurig en efficiënt verwerken. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java Çalışma Kitabı Otomatik Kurtarma: Aspose.Cells ile Excel Dosyalarını Yönetme
 
 **giriiş**
@@ -180,11 +173,3 @@ Excel dosyalarınızın kontrolünü ele geçirmeye hazır mısınız? Bu çöz�
 - **Ücretsiz Deneme**: 30 günlük tam özellikli denemeyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/java/).
 - **Geçici Lisans**: Değerlendirme için bir tane edinin [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmaya katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-oriëntatie implementeren in werkblad
 
 ## Invoering
@@ -83,12 +77,3 @@ Aspose.Cells ondersteunt meerdere versies van .NET, waaronder .NET Framework, .N
 Voor ondersteuning kunt u terecht op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) waar de community en het team u kunnen helpen.
 ### Waar kan ik de volledige documentatie vinden?
 U kunt uitgebreide documentatie voor Aspose.Cells vinden [hier](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

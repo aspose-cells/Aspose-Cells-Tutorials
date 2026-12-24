@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع الارتباطات التشعبية في Excel
 
 ## مقدمة
@@ -35,11 +29,3 @@
 تعلّم كيفية إضافة روابط داخلية إلى الخلايا في جداول بيانات Excel باستخدام Aspose.Cells لـ .NET. حسّن عملية التنقل في جداول بياناتك بسهولة.
 ### [إضافة رابط إلى عنوان URL في Excel](./add-link-to-url/)
 اكتشف كيفية إضافة رابط URL بسهولة في Excel باستخدام Aspose.Cells لـ .NET من خلال هذا البرنامج التعليمي المفصل. حسّن أداء جداول بياناتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

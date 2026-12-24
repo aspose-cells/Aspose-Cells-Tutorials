@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการคัดลอกแผ่นงานภายในเวิร์กบุ๊กโดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 คุณกำลังมองหาวิธีที่จะทำให้การดำเนินการ Excel เป็นแบบอัตโนมัติและคล่องตัวใน C# หรือไม่ ไม่ว่าจะจัดการชุดข้อมูลขนาดใหญ่หรือสร้างรายงานแบบอัตโนมัติ ความสามารถในการคัดลอกแผ่นงานภายในเวิร์กบุ๊กสามารถเพิ่มประสิทธิภาพการทำงานได้อย่างมาก ฟังก์ชันนี้มีความสำคัญเมื่อจำเป็นต้องจำลองและจัดระเบียบข้อมูลโดยไม่ต้องแก้ไขสเปรดชีตด้วยตนเอง ในคู่มือนี้ เราจะมาสำรวจว่า Aspose.Cells สำหรับ .NET ช่วยให้สามารถคัดลอกแผ่นงานตามโค้ดได้อย่างมีประสิทธิภาพได้อย่างไร
@@ -127,11 +120,3 @@ wb.Save(dataDir + "CopyWithinWorkbook_out.xls");
 - **สั่งซื้อและทดลองใช้ฟรี**:เริ่มต้นด้วยการทดลองใช้หรือซื้อใบอนุญาตได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ทดลองใช้งานฟรี](https://releases-aspose.com/cells/net/).
 - **สนับสนุน**: เข้าร่วมชุมชนบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) หากมีคำถามใดๆ
 เริ่มต้นการเดินทางของคุณเพื่อปรับปรุงการดำเนินงาน Excel ให้มีประสิทธิภาพด้วย Aspose.Cells วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

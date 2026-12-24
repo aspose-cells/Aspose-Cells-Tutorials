@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzászólások menetének eltávolítása a munkalapról
 
 ## Bevezetés
@@ -92,12 +86,3 @@ Az Aspose.Cells támogatja a menetes megjegyzéseket és a normál megjegyzések
 Igen, az Aspose.Cells kompatibilis az Excel összes verziójával, beleértve a régebbi formátumokat, mint például az XLS és az újabb XLSX.
 ### Támogatja a könyvtár a többszálú feldolgozást?
 Az Aspose.Cells nagyrészt egyszálú használatra készült; azonban szükség esetén a szálkezelést is megvalósíthatja az alkalmazáslogikájában.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

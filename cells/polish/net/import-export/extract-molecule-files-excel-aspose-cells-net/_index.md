@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić osadzone pliki cząsteczek z programu Excel przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -171,12 +164,3 @@ Oczywiście! Aspose.Cells dla .NET jest wysoce kompatybilny z różnymi framewor
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten przewodnik był pomocny. Spróbuj wdrożyć rozwiązanie i zbadaj dalej, aby zwiększyć możliwości przetwarzania danych za pomocą Aspose.Cells dla .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

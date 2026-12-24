@@ -7,12 +7,6 @@ weight: 10
 url: /net/manipulating-chart-types/create-custom-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Custom Chart
 
 ## Introduction
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 This line accesses the first worksheet (index 0). Aspose.Cells allows you to have multiple worksheets, so you can choose accordingly.
 
 ## Step 4: Adding Sample Data to the Worksheet
-
 
 With the worksheet ready, now it’s time to add some sample data to your cells. A simple dataset will help us visualize through charts more effectively.
 
@@ -173,11 +166,3 @@ Yes, you can obtain a temporary license from [this link](https://purchase.aspose
 
 ### Where can I find more documentation on Aspose.Cells?
 You can explore the full documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

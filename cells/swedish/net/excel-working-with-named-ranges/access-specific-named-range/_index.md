@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till specifikt namngivet område i Excel
 
 ## Introduktion
@@ -67,11 +61,3 @@ Ja, du kan komma åt flera namngivna områden genom att anropa `GetRangeByName` 
 Ja, Aspose.Cells stöder olika format, inklusive .xls, .xlsx och fler.
 ### Var kan jag få support för Aspose.Cells?  
 Du kan hitta stöd för Aspose.Cells i [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

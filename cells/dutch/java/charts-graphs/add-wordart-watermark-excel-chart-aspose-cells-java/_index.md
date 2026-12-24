@@ -12,12 +12,6 @@ url: /nl/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een vertrouwelijk watermerk toe te voegen aan een Excel-grafiek met Aspose.Cells voor Java
 
 ## Inleiding
@@ -188,11 +182,3 @@ A: Zoek de vorm op basis van naam of index in `chart.getShapes()` en roep `shape
 **Laatst bijgewerkt:** 2026-03-28  
 **Getest met:** Aspose.Cells 25.3 for Java  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

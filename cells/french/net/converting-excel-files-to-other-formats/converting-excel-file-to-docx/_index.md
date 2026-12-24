@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion d'un fichier Excel en DOCX par programmation dans .NET
 
 ## Introduction
@@ -125,11 +119,3 @@ Oui, vous pouvez enregistrer la sortie dans un flux plutôt que dans un fichier.
 
 ### La mise en page du fichier Excel affecte-t-elle la conversion DOCX ?
 La mise en page du fichier Excel est conservée autant que possible lors de la conversion. Cependant, une mise en forme complexe peut nécessiter quelques ajustements manuels après la conversion.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

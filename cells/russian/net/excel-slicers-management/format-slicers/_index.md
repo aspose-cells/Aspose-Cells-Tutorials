@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование срезов в Aspose.Cells .NET
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Конечно! Срезы позволяют пользователям интерактивно фильтровать и исследовать данные в файлах Excel.
 ### В каких форматах я могу сохранить свою рабочую книгу?  
 Aspose.Cells поддерживает различные форматы, такие как XLSX, XLS и CSV, а также другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

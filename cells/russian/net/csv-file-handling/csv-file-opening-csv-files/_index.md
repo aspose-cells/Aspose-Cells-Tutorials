@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие CSV-файлов
 
 ## Введение
@@ -76,11 +70,3 @@ Aspose.Cells может работать с несколькими формат�
 Вы можете просмотреть их [форум поддержки](https://forum.aspose.com/c/cells/9) для помощи или для связи с другими пользователями. Это замечательное сообщество, частью которого стоит стать!
 ### Где я могу купить Aspose.Cells, если решу его использовать?
 Чтобы приобрести Aspose.Cells, просто посетите [эта ссылка](https://purchase.aspose.com/buy) для различных вариантов лицензирования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

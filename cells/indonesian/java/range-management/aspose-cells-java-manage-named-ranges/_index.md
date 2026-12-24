@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Membuat dan Mengelola Rentang Bernama dalam File Excel
 
 ## Bevezetés
@@ -214,12 +207,3 @@ Anda kini telah menguasai pembuatan, penyalinan, dan penghapusan rentang bernama
 
 5. **Di mana saya dapat menemukan lebih banyak sumber daya atau bantuan komunitas?**
    - Látogassa meg a [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/java/) dan bergabung dengan mereka [forum komunitas](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

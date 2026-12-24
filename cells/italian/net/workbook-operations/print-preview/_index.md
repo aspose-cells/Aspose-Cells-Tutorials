@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anteprima di stampa della cartella di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -93,11 +87,3 @@ Sì, puoi iniziare con una prova gratuita disponibile [Qui](https://releases.asp
 No, Aspose.Cells funziona in modo indipendente e non richiede Excel.
 ### Dove posso trovare supporto per Aspose.Cells?
 Il supporto è disponibile sul loro [foro](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

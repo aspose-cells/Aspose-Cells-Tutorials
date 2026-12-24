@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nem szekvenált tartományok létrehozása az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -195,11 +188,3 @@ További olvasmányokért és forrásokért:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezzel az oktatóanyaggal jó úton haladsz a nem sorozatos tartományok hatékony kezeléséhez és kihasználásához Excelben az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

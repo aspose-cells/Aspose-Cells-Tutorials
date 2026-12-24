@@ -22,10 +22,6 @@ title: Создание новой рабочей книги в C# – Полн
 url: /ru/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги в C# – Полное руководство по программированию
 
 Ever needed to **create new workbook** in C# but weren’t sure where to start? You’re not the only one. Whether you’re automating a reporting pipeline or just playing with Excel formulas in code, the ability to spin up a workbook, drop in formulas like `EXPAND` or `COT`, and then **save workbook to file** is a core skill for any .NET developer.
@@ -175,8 +171,3 @@ Excel уже умеет выполнять тригонометрическое 
 Не стесняйтесь экспериментировать: меняйте значения массива, корректируйте угол или записывайте результат на другой лист. Возможности безграничны, когда вы сочетаете C# с современным движком формул Excel.
 
 Удачной разработки, и пусть ваши таблицы всегда вычисляются правильно!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Properti Dokumen di .NET
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Meskipun Anda bisa mendapatkan uji coba gratis, lisensi yang valid diperlukan un
 Ya, Anda dapat mengakses sumber daya dukungan yang luas, termasuk forum dan dokumentasi, yang tersedia [itt](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Anda dapat mengajukan lisensi sementara untuk mengevaluasi produk dengan mengunjungi [ezt a linket](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

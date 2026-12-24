@@ -25,10 +25,6 @@ title: Cómo incrustar fuentes al convertir Excel a PDF – Guía completa
 url: /es/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Embed Fonts When Converting Excel to PDF – Complete Guide
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes** para que tu conversión de Excel a PDF se vea exactamente igual en cualquier máquina? No eres el único. Las fuentes faltantes son los culpables silenciosos que convierten una hoja de cálculo perfectamente diseñada en un desastre confuso una vez que se abre en un visor de PDF.  
@@ -223,8 +219,3 @@ Give it a spin: try embedding a custom corporate font, experiment with subset em
 - Look into **PDF/A compliance** if you need archival‑grade PDFs.  
 
 Got more questions or a tricky edge case? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

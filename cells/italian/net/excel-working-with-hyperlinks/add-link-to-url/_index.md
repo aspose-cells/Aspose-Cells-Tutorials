@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi collegamento all'URL in Excel
 
 ## Introduzione
@@ -107,11 +101,3 @@ Aspose.Cells offre un solido set di funzionalità per la creazione, la manipolaz
 Assolutamente! Puoi impostare le proprietà di formattazione delle celle per cambiare carattere, colore o stile utilizzando la libreria Aspose.Cells.
 ### Esiste un supporto della community per Aspose.Cells?  
 Sì! Dai un'occhiata al loro [forum di supporto](https://forum.aspose.com/c/cells/9) per ricevere aiuto e consigli dalla comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

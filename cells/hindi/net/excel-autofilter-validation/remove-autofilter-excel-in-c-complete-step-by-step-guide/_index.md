@@ -24,10 +24,6 @@ title: Excel में ऑटोफ़िल्टर हटाएँ C# मे�
 url: /hi/net/excel-autofilter-validation/remove-autofilter-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में autofilter excel हटाएँ – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपको कभी किसी तालिका से **remove autofilter excel** हटाने की ज़रूरत पड़ी लेकिन नहीं पता था कि कौन सा API कॉल इस्तेमाल करें? आप अकेले नहीं हैं—कई डेवलपर्स रिपोर्ट ऑटोमेट करते समय इस समस्या का सामना करते हैं। अच्छी खबर यह है कि कुछ ही पंक्तियों के C# कोड से आप फ़िल्टर साफ़ कर सकते हैं, दृश्य रीसेट कर सकते हैं, और अपनी वर्कबुक को व्यवस्थित रख सकते हैं।
@@ -222,8 +218,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 बिना झिझक प्रयोग करें: कई तालिकाओं पर फ़िल्टर साफ़ करने की कोशिश करें, पासवर्ड‑प्रोटेक्टेड फ़ाइलों को हैंडल करें, या उपयोगकर्ता इनपुट के आधार पर फ़िल्टर को ऑन‑द‑फ्लाई टॉगल करें। पैटर्न वही रहता है, और परिणामस्वरूप Excel ऑटोमेशन अधिक सुगम और पूर्वानुमेय बन जाता है।
 
 Happy coding, and may your Excel tables stay filter‑free when you need them to be!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

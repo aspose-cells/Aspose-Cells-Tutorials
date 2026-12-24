@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Kültüre Özgü Tarihlerle Excel Çalışma Kitaplarını Yükleme
 
 ## giriiş
@@ -184,11 +177,3 @@ Sonraki adımlar arasında Aspose.Cells'in daha fazla özelliğini keşfetmek ve
 
 5. **Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?**
    - Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) kapsamlı kılavuzlar ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

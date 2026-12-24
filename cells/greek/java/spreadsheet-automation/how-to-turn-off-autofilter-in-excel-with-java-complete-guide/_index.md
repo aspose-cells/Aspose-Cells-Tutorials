@@ -49,10 +49,6 @@ title: Πώς να απενεργοποιήσετε το AutoFilter στο Excel
 url: /el/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Απενεργοποιήσετε το AutoFilter στο Excel με Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί **πώς να απενεργοποιήσετε το AutoFilter στο Excel** όταν αυτοματοποιείτε λογιστικά φύλλα από τη Java; Ίσως έχετε εισάγει ένα βιβλίο εργασίας και να βλέπετε το ενοχλητικό κουμπί φίλτρου σε κάθε πίνακα, και προτιμάτε το φύλλο να φαίνεται καθαρό για τους τελικούς χρήστες. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από την αφαίρεση του κουμπιού φίλτρου από έναν πίνακα Excel, ενώ ταυτόχρονα θα δείξουμε τον καλύτερο τρόπο **φόρτωσης βιβλίου εργασίας Excel χρησιμοποιώντας Java**. Χωρίς περιττές πληροφορίες, μόνο μια πρακτική, εκτελέσιμη λύση.
@@ -255,17 +251,10 @@ Workbook largeWb = new Workbook(inputPath, opts);
 
 ![πώς να απενεργοποιήσετε το autofilter στο excel](/images/turn-off-autofilter.png "Εικονογράφηση ενός φύλλου Excel χωρίς κουμπιά φίλτρου")
 
-
 ## Τι Θα Μάθετε Στη Στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

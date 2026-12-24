@@ -32,10 +32,6 @@ title: Maak Excel-sjabloon met Smart Markers in C# – Complete gids
 url: /nl/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Excel-sjabloon met Smart Markers in C# – Complete gids
 
 Heb je je ooit afgevraagd hoe je **excel-sjabloon maken** die dynamisch kan reageren op gegevens? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze een herbruikbare spreadsheet nodig hebben die zijn inhoud wijzigt op basis van invoerwaarden.  
@@ -240,8 +236,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel Automation&#58; Maak een werkmap en voeg een ListBox toe met Aspose.Cells voor .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Maak en sla een Excel‑werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Vul Excel met gegevens met Aspose.Cells en Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

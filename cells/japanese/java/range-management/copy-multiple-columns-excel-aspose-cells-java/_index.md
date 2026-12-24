@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel ワークシート内の複数の列をコピーする方法
 ## 導入
 Aspose.Cells for Java を使って、Excel のデータを効率的に並べ替えましょう。この包括的なガイドでは、ワークシート内の複数の列のコピーを自動化し、時間を節約し、エラーを減らす方法を説明します。
@@ -126,11 +119,3 @@ Aspose.Cells Java を使用する際に最適なパフォーマンスを確保�
 - [無料トライアルダウンロード](https://releases.aspose.com/cells/java/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

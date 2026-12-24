@@ -61,10 +61,6 @@ title: Hogyan lehet lekérni egy egyéni tulajdonságot Java-ban az Aspose.Cells
 url: /hu/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet get custom property java-t használni az Aspose.Cells-szel
 
 Ha **get custom property java**-ra van szükséged egy XLSB munkafüzethez, ez a tutorial egy teljes megoldást mutat be. Lépésről lépésre bemutatjuk, hogyan **retrieve custom property value**-t olvashatsz ki egy munkalapról az Aspose.Cells for Java segítségével.
@@ -234,8 +230,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan exportáljuk az egyedi Excel tulajdonságokat PDF-be az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Excel munkafüzet egyedi property kezelése az Aspose.Cells .NET használatával](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Hogyan hozzunk létre egy egyedi statikus érték függvényt az Aspose.Cells Java-ban](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

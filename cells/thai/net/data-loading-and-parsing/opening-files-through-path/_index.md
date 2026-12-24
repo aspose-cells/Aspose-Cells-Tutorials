@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปิดไฟล์ผ่านเส้นทาง
 
 ## การแนะนำ
@@ -86,11 +80,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารี .NET ท�
 Aspose.Cells สามารถเปิดไฟล์ .xls, .xlsx, .csv และรูปแบบ Excel อื่นๆ ได้
 ### ฉันสามารถค้นหาเอกสาร Aspose.Cells ได้ที่ไหน
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

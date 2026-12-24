@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पंक्ति और स्तंभ स्वतः-फिट
 
 ## परिचय
@@ -50,11 +44,3 @@
 Aspose.Cells for .NET का उपयोग करके मर्ज किए गए कक्षों के लिए पंक्तियों को स्वचालित रूप से फिट करने का तरीका जानें और अपने Excel स्वचालन कौशल को बढ़ाएं।
 ### [Aspose.Cells .NET में टेक्स्ट को कॉलम में बदलें](./convert-text-to-columns/)
 इस विस्तृत चरण-दर-चरण ट्यूटोरियल में जानें कि .NET के लिए Aspose.Cells का उपयोग करके आसानी से टेक्स्ट को कॉलम में कैसे परिवर्तित किया जाए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: วิธีเพิ่มคุณสมบัติกำหนดเ�
 url: /th/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม Custom Property ใน Excel ด้วย Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีเพิ่ม custom property** ให้กับไฟล์ Excel workbook จาก Java หรือไม่? บางทีคุณอาจกำลังสร้าง engine สำหรับการรายงานและต้องการแท็กไฟล์แต่ละไฟล์ด้วยตัวระบุโครงการ (project identifier), หมายเลขเวอร์ชัน, หรือเมตาดาต้าอื่น ๆ ที่กระบวนการต่อไปของคุณสามารถอ่านได้ในภายหลัง ข่าวดีคือ? มันค่อนข้างตรงไปตรงมาถ้าคุณมีไลบรารีที่เหมาะสม
@@ -246,8 +242,3 @@ ProjectId = 12345
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

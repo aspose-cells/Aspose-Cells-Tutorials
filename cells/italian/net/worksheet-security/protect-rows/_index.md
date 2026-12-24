@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi le righe nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -112,11 +106,3 @@ Sì! Invece di sbloccare le colonne, puoi sbloccare le singole celle modificando
 Quando una riga è protetta, Excel impedirà che vengano apportate modifiche alle celle bloccate, a meno che non si sblocchi la protezione del foglio.
 ### Posso proteggere intervalli specifici di seguito?  
 Sì! Puoi bloccare intervalli individuali in una riga impostando `IsLocked` proprietà per celle specifiche all'interno dell'intervallo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

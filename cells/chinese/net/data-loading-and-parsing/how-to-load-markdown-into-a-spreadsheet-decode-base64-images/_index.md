@@ -19,10 +19,6 @@ title: 如何将 Markdown 加载到电子表格中 – 解码 Base64 图像
 url: /zh/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Markdown 加载到电子表格 – 解码 Base64 图像
 
 **如何将 markdown 加载到电子表格** 是在需要将文档转化为可分析、可过滤或可与非技术利益相关者共享的数据时常见的难点。如果你的 markdown 包含以 Base64 字符串存储的嵌入图片，你需要在导入时解码这些 Base64 图像，这样工作簿才能显示实际图片而不是乱码。
@@ -179,8 +175,3 @@ foreach (Picture pic in workbook.Worksheets[0].Pictures)
 准备好下一步了吗？尝试为生成的工作表添加自定义样式，实验不同的标题层级，或探索将工作簿导出为 CSV 以供下游数据管道使用。你刚刚掌握的概念——加载 markdown、处理 Base64 图像以及计数工作表——是众多自动化场景的基石。
 
 祝编码愉快，如有任何问题欢迎留言交流！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

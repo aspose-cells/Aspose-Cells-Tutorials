@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Impostare la dimensione del carattere in Excel utilizzando Aspose.Cells Java: una guida completa
 
 ## Introduzione
@@ -189,12 +182,3 @@ Pronti a portare le vostre competenze al livello successivo? Provate a implement
 - **Scaricamento:** Accedi all'ultima versione di Aspose.Cells per Java da [pagina di rilascio](https://releases.aspose.com/cells/java/).
 - **Acquistare:** Acquista una licenza direttamente dal [pagina di acquisto](https://purchase.aspose.com/buy) se hai bisogno di accesso completo.
 - **Prova gratuita:** Inizia con una prova gratuita scaricando
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

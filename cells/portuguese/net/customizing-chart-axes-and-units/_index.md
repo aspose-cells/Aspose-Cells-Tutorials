@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizando eixos e unidades do gráfico
 
 ## Introdução
@@ -33,11 +27,3 @@ Agora que você domina o manuseio das unidades automáticas, é hora de abordar 
 Aprenda a lidar com unidades automáticas de eixo de gráfico no Excel como um profissional usando o Aspose.Cells para .NET! Tutorial passo a passo incluído.
 ### [Ler rótulos de eixos após calcular o gráfico](./read-axis-labels-after-calculating-chart/)
 Libere seu potencial com o Aspose.Cells para .NET. Aprenda a ler rótulos de eixos de gráficos facilmente em nosso guia passo a passo detalhado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

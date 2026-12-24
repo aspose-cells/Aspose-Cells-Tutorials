@@ -25,10 +25,6 @@ title: Πώς να εξάγετε έναν Πίνακα Pivot ως εικόνα 
 url: /el/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Πίνακα Pivot ως Εικόνα σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε έναν πίνακα pivot ως εικόνα σε C#** χωρίς να χρησιμοποιείτε εργαλεία τρίτων για στιγμιότυπα οθόνης; Δεν είστε μόνοι—οι προγραμματιστές συχνά χρειάζονται μια καθαρή εικόνα ενός διαγράμματος pivot για να την ενσωματώσουν σε PDF, ιστοσελίδες ή αναφορές μέσω email. Τα καλά νέα; Με λίγες γραμμές κώδικα μπορείτε να εξάγετε το pivot απευθείας από ένα αρχείο Excel και να το γράψετε σε PNG.
@@ -279,8 +275,3 @@ namespace PivotExportDemo
 Καλύψαμε όλα όσα χρειάζεστε για το **πώς να εξάγετε έναν πίνακα pivot ως εικόνα σε C#**: φόρτωση του workbook, εξαγωγή του εύρους του pivot και αποθήκευση του ως αρχείο εικόνας. Το πλήρες, εκτελέσιμο παράδειγμα παραπάνω δείχνει τα ακριβή βήματα, εξηγεί το «γιατί» πίσω από κάθε κλήση και επισημαίνει κοινές παγίδες.
 
 Δοκιμάστε το με τα δικά σας αρχεία Excel, προσαρμόστε την ανάλυση ή κάντε βρόχο πάνω σε πολλαπλά pivots—υπάρχει άφθονος χώρος για προσαρμογές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

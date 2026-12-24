@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplacer une expression régulière dans un classeur à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -136,11 +130,3 @@ Aspose.Cells est conçu pour .NET ; cependant, vous pouvez exécuter des applic
 
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide en visitant le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide et des questions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

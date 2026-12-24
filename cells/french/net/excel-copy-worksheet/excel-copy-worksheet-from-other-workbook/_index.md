@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier une feuille de calcul Excel à partir d'un autre classeur
 
 ## Introduction
@@ -149,11 +143,3 @@ Vous pouvez trouver une documentation détaillée [ici](https://reference.aspose
 
 ### Existe-t-il un support disponible pour les utilisateurs d'Aspose.Cells ?  
 Absolument ! Vous pouvez obtenir de l'aide via le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menandatangani dan Memvalidasi File Excel Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -156,12 +149,3 @@ A5: Meskipun Aspose.Cells tidak secara langsung mendukung penghapusan tanda tang
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Cells ingyenes verzióját](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

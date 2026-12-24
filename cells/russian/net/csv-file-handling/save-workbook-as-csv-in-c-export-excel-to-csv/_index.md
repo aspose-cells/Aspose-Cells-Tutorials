@@ -25,10 +25,6 @@ title: Сохранить рабочую книгу в CSV в C# – экспо
 url: /ru/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить книгу как CSV в C# – Экспорт Excel в CSV
 
 Когда‑нибудь вам нужно было **save workbook as CSV**, но вы не были уверены, как сохранить числа аккуратными? Вы не одиноки. Во многих сценариях конвейеров данных нам приходится **export Excel to CSV**, сохраняя определённое количество значимых цифр, и библиотека Aspose.Cells делает это проще простого.
@@ -250,8 +246,3 @@ class CsvExporter
 - Исследуйте `CsvLoadOptions` из Aspose.Cells, если когда‑нибудь понадобится читать CSV обратно в книгу.  
 
 Не стесняйтесь менять точность, добавлять пользовательские заголовки или подключать экспортер
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

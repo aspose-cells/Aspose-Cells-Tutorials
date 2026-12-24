@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的位置图片（比例）
 
 ## 介绍
@@ -111,11 +105,3 @@ Aspose.Cells 是一个强大的 .NET 库，用户无需安装 Microsoft Excel �
 Aspose.Cells 支持各种格式，包括 JPEG、PNG、BMP、GIF 和 TIFF。
 ### 我如何获得 Aspose.Cells 的支持？
 如有任何疑问，欢迎访问 [支持论坛](https://forum.aspose.com/c/cells/9) 您可以在那里提出问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

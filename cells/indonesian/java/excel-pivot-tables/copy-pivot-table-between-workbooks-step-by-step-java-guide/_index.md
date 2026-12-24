@@ -33,10 +33,6 @@ title: Menyalin Tabel Pivot Antara Buku Kerja – Panduan Java Langkah demi Lang
 url: /id/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Tabel Pivot Antara Workbook – Tutorial Java Lengkap
 
 Pernahkah Anda perlu **copy pivot table** dari satu workbook ke workbook lain dan bertanya-tanya mengapa trik copy‑paste biasa terus merusak tata letaknya? Anda tidak sendirian. Dalam banyak alur pelaporan pivot berada di file master, tetapi proses hilir memerlukan salinan yang ringan.  
@@ -224,8 +220,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

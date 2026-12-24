@@ -55,10 +55,6 @@ title: ใช้สไตล์เซลล์กับ Aspose.Cells – นำ�
 url: /th/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้สไตล์เซลล์กับ Aspose.Cells – นำเข้า DataTable พร้อมการจัดรูปแบบ
 
 เคยสงสัยไหมว่า **จะใช้สไตล์เซลล์** อย่างไรเมื่อดึง `DataTable` เข้าไปในแผ่น Excel? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณต้องการให้ข้อมูลดูดีตั้งแต่แรก—ไม่ต้องทำการจัดรูปแบบด้วยตนเองภายหลัง ข่าวดีคือ Aspose.Cells ทำให้การ **นำเข้าพร้อมการจัดรูปแบบ** เป็นเรื่องง่าย ทำให้แถวของคุณเป็นสีแดงหรือสีน้ำเงิน, ตัวหนา, หรืออะไรก็ได้ที่คุณต้องการ
@@ -274,8 +270,3 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 - [วิธีนำเข้า DataTable ไปยัง Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [วิธีตั้งค่าสไตล์ฟอนต์ใน Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [วิธีใช้เงาข้อความใน Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอน](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

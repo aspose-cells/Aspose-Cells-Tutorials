@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Downlevel Revealed Comments uitschakelen tijdens het opslaan naar HTML
 
 ## Invoering
@@ -87,11 +81,3 @@ U kunt eenvoudig een tijdelijke vergunning aanvragen door naar de website te gaa
 Nee, het uitschakelen van downlevel-onthulde opmerkingen heeft geen invloed op de visuele weergave van de HTML-uitvoer. Het voorkomt alleen de weergave van extra informatie die bedoeld is voor oudere browsers.
 ### Kan ik de werkmap in andere formaten dan HTML opslaan?
 Ja, Aspose.Cells ondersteunt diverse uitvoerformaten, zoals PDF, CSV en TXT. U kunt meer opties bekijken in de [documentatie](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

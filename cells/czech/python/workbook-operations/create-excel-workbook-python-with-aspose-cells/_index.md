@@ -31,10 +31,6 @@ title: Vytvořte Excel sešit v Pythonu s Aspose.Cells
 url: /cs/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Pythonu s Aspose.Cells
 
 Už jste se někdy zamýšleli, jak **vytvořit Excel sešit python** stylově, aniž byste se museli potýkat s COM objekty nebo hackovat CSV? Nejste v tom sami. V mnoha projektech s velkým objemem dat potřebujete čistý, programovatelný způsob, jak vytvořit tabulku, nahrát řádky čísel a nechat Excel udělat těžkou práci — například sečíst sloupce jedním vzorcem.
@@ -202,8 +198,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

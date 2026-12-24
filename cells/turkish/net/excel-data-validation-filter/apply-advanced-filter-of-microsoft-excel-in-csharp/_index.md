@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Excel'in Gelişmiş Filtresini C#'ta Uygulayın
 
 ## giriiş
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Bunu yaptıktan sonra kodlamaya başlamaya hazırsınız.
-
 
 ## Adım 1: Kaynak Çalışma Kitabınızı Yükleyin
 
@@ -112,11 +105,3 @@ Kesinlikle! Topluluk desteği alabilirsiniz [Aspose forumu](https://forum.aspose
 
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Satın alma sayfalarından geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

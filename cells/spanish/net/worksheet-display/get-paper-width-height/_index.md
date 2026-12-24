@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener el ancho y la altura del papel para la impresión de hojas de trabajo
 
 ## Introducción
@@ -91,12 +85,3 @@ Aspose.Cells ofrece una versión de prueba para explorar sus funciones. Para un 
 Aspose.Cells admite varios tamaños de papel, incluidos A2, A3, A4, Carta y muchos otros.
 ### ¿Dónde puedo encontrar más recursos o soporte para Aspose.Cells?
 Puedes comprobarlo [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para ayuda de la comunidad y la [documentación](https://reference.aspose.com/cells/net/) Para tutoriales y materiales de referencia.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa namngivet cellområde i Excel
 
 ## Introduktion
@@ -153,11 +147,3 @@ Aspose.Cells stöder främst .NET-språk som C#, VB.NET och fler.
 
 ### Var kan jag hitta ytterligare dokumentation för Aspose.Cells?
 Du kan hitta omfattande dokumentation och exempel på [Dokumentationssida för Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

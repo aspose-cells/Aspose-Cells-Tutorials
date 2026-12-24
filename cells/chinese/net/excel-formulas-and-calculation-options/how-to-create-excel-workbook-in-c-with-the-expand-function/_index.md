@@ -34,10 +34,6 @@ title: 如何在 C# 中使用 EXPAND 函数创建 Excel 工作簿
 url: /zh/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 EXPAND 函数创建 Excel 工作簿
 
 如果您需要以编程方式**创建 Excel 工作簿**，本指南提供了一个完整、可直接运行的解决方案。您将看到如何**用数字填充列**，应用**EXPAND**函数水平展开数据，**强制公式计算**，以及最终**将工作簿保存为 XLSX**。  
@@ -207,8 +203,3 @@ class Program
 - [如何在 Excel 中使用 C# 计算余切 – 创建工作簿，使用 EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [如何在 C# 中使用 WRAPCOLS – 创建带有包装函数的 Excel 工作簿](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [如何使用 Aspose.Cells for .NET 创建并保存为 ODS 的 Excel 工作簿](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

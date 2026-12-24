@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบแถว Excel โดยใช้ Aspose.Cells .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -194,11 +187,3 @@ workbook.Save(outputPath);
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [หน้าเผยแพร่](https://releases-aspose.com/cells/net/).
 - **การจัดซื้อและการออกใบอนุญาต**: เยี่ยม [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy) สำหรับข้อมูลเพิ่มเติม
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:เริ่มต้นด้วยการทดลองใช้ฟรีหรือรับใบอนุญาตชั่วคราวได้ที่ [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

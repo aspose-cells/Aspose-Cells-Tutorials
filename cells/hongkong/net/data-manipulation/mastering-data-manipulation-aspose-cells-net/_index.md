@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells .NET 進行資料操作：工作簿與資料表匯出及格式化
 
 ## 介紹
@@ -248,11 +241,3 @@ DataTable dtWithoutStyle = worksheet.Cells.ExportDataTable(0, 0, 1, 1, opts);
 
 - **文件**： [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)
 - **下載**： [Aspose.Cells 發布](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

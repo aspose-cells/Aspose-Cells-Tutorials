@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sostituzione Regex
 
 ## Introduzione
@@ -141,11 +135,3 @@ Sì, è possibile creare modelli di espressioni regolari più complessi per abbi
 
 ### Dove posso trovare altri esempi e documentazione per Aspose.Cells?  
 Puoi trovare una documentazione completa [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

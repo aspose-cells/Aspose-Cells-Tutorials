@@ -21,10 +21,6 @@ title: Verschachteltes JSON in C# parsen – JSON‑Payload in C# erstellen
 url: /de/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Nested JSON C# – Create JSON Payload C#  
 
 Haben Sie schon einmal **nested JSON C#** parsen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – vielen Entwicklern kommt es an die Wand, wenn ihre Daten Arrays innerhalb von Objekten enthalten. Die gute Nachricht: Mit nur wenigen Codezeilen können Sie sowohl **JSON‑Payload C#** erstellen als auch SmartMarkers die verschachtelte Struktur für Sie durchlaufen lassen.  
@@ -182,8 +178,3 @@ Wir haben ein vollständiges **parse nested json c#**‑Beispiel durchlaufen, vo
 Probieren Sie es aus – tauschen Sie das `Orders`‑Array gegen Kunden, Rechnungen oder beliebige hierarchische Daten aus, die Sie **parse nested json c#** müssen. Das Muster bleibt gleich.
 
 Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

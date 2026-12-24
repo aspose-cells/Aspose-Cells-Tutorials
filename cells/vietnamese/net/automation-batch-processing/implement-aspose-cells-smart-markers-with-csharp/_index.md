@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Aspose.Cells Smart Markers bằng C# để tạo báo cáo Excel động
 
 ## Giới thiệu
@@ -160,11 +153,3 @@ A5: Hoàn toàn được. Bạn có thể sử dụng nhiều tính năng khác 
 - **Ủng hộ**: [Diễn đàn Aspose - Mục Cells](https://forum.aspose.com/c/cells/9)
 
 Hãy khám phá Aspose.Cells .NET và bắt đầu thay đổi cách bạn xử lý tài liệu Excel ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

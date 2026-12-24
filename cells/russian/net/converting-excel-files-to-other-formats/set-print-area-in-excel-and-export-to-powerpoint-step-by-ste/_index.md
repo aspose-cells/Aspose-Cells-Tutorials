@@ -26,10 +26,6 @@ title: Установить область печати в Excel и экспор
 url: /ru/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить область печати в Excel и экспортировать в PowerPoint – Полный программный учебник
 
 Когда‑нибудь вам нужно было **set print area** в листе Excel, а затем превратить этот фрагмент в слайд PowerPoint? Вы не одиноки. Во многих конвейерах отчетности те же данные, которые красиво печатаются, также должны появляться в презентации, часто с повторением первой строки в качестве заголовка. Хорошие новости? С несколькими строками C# вы можете **convert excel to powerpoint**, сохранить все текстовые поля редактируемыми и даже **repeat title row** автоматически.
@@ -178,8 +174,3 @@ namespace ExcelToPowerPointDemo
 Готовы к следующему шагу? Попробуйте автоматизировать пакетную конвертацию десятков отчётов или добавить пользовательские макеты слайдов с помощью PowerPoint SDK после экспорта. Возможности безграничны — экспериментируйте, ломайте вещи и наслаждайтесь мощью программной генерации документов.
 
 Если этот учебник оказался полезным, поделитесь им, оставьте комментарий со своими доработками или изучите наши другие руководства по **export excel to pptx** и смежным темам автоматизации. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

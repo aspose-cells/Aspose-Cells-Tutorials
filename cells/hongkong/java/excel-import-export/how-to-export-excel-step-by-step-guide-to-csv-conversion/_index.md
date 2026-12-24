@@ -28,10 +28,6 @@ title: 如何匯出 Excel：CSV 轉換逐步指南
 url: /zh-hant/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出 Excel：完整 CSV 轉換教學
 
 有沒有想過 **how to export Excel** 資料而不需要手動開啟試算表？你並不孤單——許多開發者需要一種快速、程式化的方式，將 *.xlsx* 活頁簿轉換成純文字 CSV 檔案。在本指南中，我們將逐步說明如何將 Excel 活頁簿轉換為 CSV、匯出特定範圍，最後將該 CSV 字串寫入檔案。完成後，你將擁有一段完整的 Java 程式碼，正好能做到這一切。
@@ -188,8 +184,3 @@ public class ExcelToCsvExporter {
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

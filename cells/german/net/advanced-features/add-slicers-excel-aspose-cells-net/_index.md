@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie Slicer zu Excel-Tabellen mit Aspose.Cells für .NET hinzu
 ## Einführung
 Optimieren Sie Ihre Excel-Berichte durch dynamische Datenfilter mithilfe von Slicern. Diese umfassende Anleitung zeigt Ihnen, wie Sie Slicer programmgesteuert zu Excel-Tabellen hinzufügen mit **Aspose.Cells für .NET**, wodurch statische Tabellen in interaktive Dashboards umgewandelt werden.
@@ -140,11 +133,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie eine Excel-Datei laden, auf besti
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

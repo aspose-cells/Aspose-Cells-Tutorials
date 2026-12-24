@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.Cells Lisansı Nasıl Kurulur ve Doğrulanır
 
 ## giriiş
@@ -180,11 +173,3 @@ A: Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk des
 - **Geçici Lisans:** [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 
 Bu kaynakları keşfetmekten ve Aspose.Cells'i projelerinizde uygulamaya başlamaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

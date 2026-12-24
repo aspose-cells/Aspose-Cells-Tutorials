@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-gegevensvalidatielijst maken met Aspose.Cells voor Java
 
 ## Invoering
@@ -203,11 +196,3 @@ Deze handleiding heeft je geholpen bij het maken van een gegevensvalidatielijst 
 - **Aankoop:** Verkrijg een licentie via [Aspose Aankoopportaal](https://purchase.aspose.com/buy).
 - **Gratis proefperiode:** Test functies met een gratis proefversie op de site van Aspose.
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan voor uitgebreide evaluatie bij de [Licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

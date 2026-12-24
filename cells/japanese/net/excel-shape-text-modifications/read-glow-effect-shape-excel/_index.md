@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで図形のグロー効果を読み取る
 
 ## 導入
@@ -91,11 +85,3 @@ Aspose.Cells for .NET は、開発者が .NET アプリケーション内で Exc
 Asposeサポートフォーラムでサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells の一時ライセンスを取得する方法はありますか?  
 はい！臨時免許証を取得できます [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

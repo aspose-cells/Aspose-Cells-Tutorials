@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Déverrouiller et protéger des feuilles Excel avec Aspose.Cells en C# : guide complet
 
 ## Introduction
@@ -200,11 +193,3 @@ Dans les prochaines étapes, explorez des fonctionnalités plus avancées d’As
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Offre d'essai gratuite](https://releases.aspose.com/cells/net/)
 - [Demander une licence temporaire](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

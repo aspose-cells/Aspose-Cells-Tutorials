@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizujte nahrazování textu v Excelu pomocí Aspose.Cells v Javě
 ## Zavedení
 Už vás nebaví ručně vyhledávat a nahrazovat text ve velkých tabulkách? Automatizace tohoto úkolu vám může ušetřit čas a snížit počet chyb, zejména při zaměření na konkrétní oblasti buněk. Tento tutoriál vás provede používáním výkonných nástrojů... `Aspose.Cells for Java` knihovna pro efektivní vyhledávání a nahrazování textu v definovaných oblastech v listu aplikace Excel.
@@ -124,11 +117,3 @@ Pro další zkoumání:
 - [Možnosti nákupu](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a licence](https://purchase.aspose.com/temporary-license/)
 V případě jakýchkoli dotazů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

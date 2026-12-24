@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Çalışma Sayfaları Arasında Şekil Kopyalama Nasıl Uygulanır
 
 ## giriiş
@@ -226,11 +219,3 @@ Daha fazla araştırma için, belgelerini ziyaret edin [resmi web sitesi](https:
 4. **Aspose.Cells resim ve grafik gibi karmaşık şekilleri işleyebilir mi?**
    
    Evet, resimler, grafikler ve metin kutuları dahil olmak üzere çok çeşitli şekillerin kopyalanmasını destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

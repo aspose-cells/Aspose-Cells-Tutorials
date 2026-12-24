@@ -56,10 +56,6 @@ title: Excel 파일을 HTML로 변환 – 폰트 임베딩을 포함한 완전 �
 url: /ko/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일을 HTML로 변환 – 폰트 임베딩 포함 완전 가이드
 
 Excel 파일을 **HTML로 변환**하고 싶지만 브라우저에서 폰트가 깨질까 걱정되셨나요? 혼자가 아닙니다. 많은 보고서 시나리오에서 레이아웃은 Excel에서 완벽하지만, HTML 출력은 일반 폰트로 표시되어 디자인이 깨집니다.  
@@ -270,8 +266,3 @@ A: 변환 로직을 루프에 넣고 `HtmlSaveOptions` 인스턴스를 재사용
 - [Aspose.Cells Java를 사용한 Excel → HTML 변환: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Aspose.Cells for .NET을 사용한 Excel → HTML 변환 (툴팁 포함): 단계별 가이드](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Excel 파일을 HTML로 저장하면서 주석 내보내기](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

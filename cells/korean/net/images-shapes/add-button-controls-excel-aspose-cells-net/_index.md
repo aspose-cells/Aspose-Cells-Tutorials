@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에 단추 컨트롤을 추가하는 방법
 
 오늘날 데이터 중심 환경에서 Excel 스프레드시트 내 작업을 자동화하면 생산성을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for .NET과 C#을 사용하여 Excel 시트에 동적 단추 컨트롤을 통합하는 방법을 안내합니다. 다음 단계를 따라 하면 Excel 파일 내에서 직접 워크플로를 간소화할 수 있습니다.
@@ -165,11 +158,3 @@ Aspose.Cells 애플리케이션을 최적화하는 데는 다음이 포함됩니
 - [무료 체험](https://releases.aspose.com/cells/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

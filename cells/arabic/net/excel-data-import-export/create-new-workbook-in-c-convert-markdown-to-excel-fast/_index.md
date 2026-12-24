@@ -47,10 +47,6 @@ title: إنشاء دفتر عمل جديد في C# – تحويل Markdown إل�
 url: /ar/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد في C# – تحويل Markdown إلى Excel بسرعة
 
 هل تساءلت يوماً كيف **تنشئ دفتر عمل جديد** من مصدر Markdown دون أن تفقد أعصابك؟ لست وحدك. تحويل ملف `.md` بسيط إلى ورقة Excel كاملة هو حاجة شائعة بشكل مفاجئ—فكر في التقارير الأسبوعية، النشرات المدفوعة بالبيانات، أو حتى متتبع ميزانية سريع.  
@@ -292,15 +288,8 @@ class MarkdownToExcel
 
 **الناتج المتوقع** (في وحدة التحكم):
 
-
-
 ## دروس ذات صلة
 
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Convert Excel to Markdown with Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyembunyikan Baris dan Kolom di Excel Menggunakan Aspose.Cells .NET
 
 Selamat datang di panduan lengkap tentang penggunaan Aspose.Cells untuk .NET guna mengelola visibilitas baris dan kolom dalam lembar kerja Excel. Jika Anda memerlukan kontrol yang tepat atas tampilan lembar kerja Anda, tutorial ini sangat cocok untuk Anda. Kami akan menunjukkan cara memanipulasi file Excel secara efisien dengan Aspose.Cells.
@@ -172,11 +165,3 @@ Siap untuk melangkah ke tahap berikutnya? Terapkan solusi ini dalam proyek Anda 
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

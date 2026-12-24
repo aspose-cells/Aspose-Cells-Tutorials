@@ -83,12 +83,6 @@ url: /ar/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان أتمتة Excel: إنشاء مصنف Excel وإضافة مخططات باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -337,11 +331,3 @@ workbook.save(outDir + "CreateChart_out.xls");
 - [إنشاء مصنف وإضافة مخططات باستخدام Aspose.Cells لـ Java: دليل شامل](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)  
 - [Aspose.Cells Java: إنشاء وحفظ مصنفات Excel - دليل خطوة بخطوة](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)  
 - [أتمتة Excel ومعالجة الدُفعات باستخدام Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

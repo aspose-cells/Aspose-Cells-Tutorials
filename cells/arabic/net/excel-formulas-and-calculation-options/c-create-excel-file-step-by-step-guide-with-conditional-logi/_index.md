@@ -22,10 +22,6 @@ title: c# إنشاء ملف إكسل – دليل خطوة بخطوة مع ال�
 url: /ar/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# إنشاء ملف إكسل – دليل كامل مع المنطق الشرطي
 
 هل احتجت يوماً إلى **c# إنشاء ملف إكسل** يقوم تلقائيًا بوضع علامة على الأسعار كـ “High” أو “Low” دون كتابة ماكرو؟ لست وحدك. في العديد من سيناريوهات التقارير لديك قائمة من الأرقام، لكن قاعدة العمل — السعر > 100 → “High”، وإلا “Low” — يجب أن تُدمج مباشرة في جدول البيانات.  
@@ -195,8 +191,3 @@ Aspose يقدم نسخة تقييم مجانية مع علامة مائية. ل�
 - دمج Smart Markers مع الرسوم البيانية لإنشاء لوحات معلومات أغنى.
 
 جرّبه، عدّل الشروط، وشاهد كيف يمكنك بسرعة تحويل الأرقام الخام إلى تقرير إكسل مصقول. إذا واجهت أي صعوبات، اترك تعليقًا أدناه—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

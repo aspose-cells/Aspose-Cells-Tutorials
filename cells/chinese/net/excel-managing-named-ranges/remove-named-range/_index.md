@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中删除命名范围
 
 ## 介绍
@@ -222,11 +216,3 @@ Aspose.Cells 是一个旨在以编程方式操作 Excel 文件的 .NET 库。
 
 ### 如果我遇到问题，我可以在哪里寻求支持？
 您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 以获得任何疑问的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

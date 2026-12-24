@@ -22,10 +22,6 @@ title: إنشاء مصنف جديد C# – دليل خطوة بخطوة مع ا�
 url: /ar/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد C# – دليل برمجة كامل
 
 هل تساءلت يومًا كيف **create new workbook C#** دون التعامل مع COM interop؟ لست وحدك. في كثير من المشاريع تحتاج إلى إنشاء ملف Excel في الوقت الفعلي، وإدراج صيغة مصفوفة ديناميكية، وجعل كل شيء يتجدد تلقائيًا.  
@@ -188,8 +184,3 @@ namespace WorkbookDemo
 ---  
 
 *إذا وجدت هذا الدليل مفيدًا، فكر في وضع نجمة للمستودع، مشاركته مع الزملاء، أو ترك تعليق أدناه. ملاحظاتك تغذي الأدلة المستقبلية!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

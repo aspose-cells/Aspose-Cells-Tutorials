@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как вставлять и заполнять строки в Excel с помощью Aspose.Cells .NET: подробное руководство
 
 ## Введение
@@ -175,12 +168,3 @@ Aspose.Cells для .NET универсален и может использов
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Погрузитесь в Aspose.Cells для .NET и раскройте весь потенциал обработки файлов Excel в своих проектах!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

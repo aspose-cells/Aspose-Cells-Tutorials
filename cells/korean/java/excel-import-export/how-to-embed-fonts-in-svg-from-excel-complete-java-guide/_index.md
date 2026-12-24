@@ -60,10 +60,6 @@ title: Excel에서 SVG에 글꼴을 삽입하는 방법 – 완전한 Java 가�
 url: /ko/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 SVG에 글꼴 삽입 방법 – 완전한 Java 가이드
 
 Excel 워크북에서 SVG에 글꼴을 삽입하는 방법은 웹용으로 선명하고 확장 가능한 그래픽이 필요한 개발자들 사이에서 자주 묻는 질문입니다. 판매 대시보드를 벡터 일러스트레이션으로 변환하든, Excel 기반 차트를 브라우저에서 동일하게 보이게 하든, 글꼴을 정확히 처리하는 것이 핵심입니다. 이 튜토리얼에서는 **Excel을 SVG로 내보내기**하면서 모든 글리프가 삽입되도록 단계별로 진행하므로 최종 파일이 완전히 독립적입니다.
@@ -229,14 +225,8 @@ public class ExcelToSvg {
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하여 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ title: Πώς να αποθηκεύσετε το φύλλο Excel ως εικό�
 url: /el/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε φύλλο Excel ως εικόνα – Πλήρης οδηγός C#  
 
 Αν ποτέ αναρωτηθήκατε **πώς να αποθηκεύσετε φύλλο excel ως εικόνα**, βρίσκεστε στο σωστό μέρος. Είτε χρειάζεστε μια γρήγορη λήψη για μια αναφορά είτε θέλετε να ενσωματώσετε ένα γράφημα σε μια ιστοσελίδα, η μετατροπή ενός φύλλου Excel σε PNG είναι εκπληκτικά εύκολη με τη σωστή βιβλιοθήκη. Σε αυτό το tutorial θα καλύψουμε επίσης πώς να **εξάγετε πίνακα pivot ως εικόνα**, πώς να **αποθηκεύσετε το βιβλίο εργασίας ως png**, και ακόμη πώς να **μετατρέψετε εύρος excel σε εικόνα** για εκείνα τα σενάρια άκρων.
@@ -289,8 +285,3 @@ class Program
 - [Πώς να δημιουργήσετε γράφημα Excel με γραμμή τάσης και να το εξάγετε ως εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

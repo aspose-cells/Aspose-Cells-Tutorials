@@ -62,10 +62,6 @@ title: Çalışma kitabını CSV olarak kaydetme ve hücreleri biçimlendirme
 url: /tr/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma kitabını CSV olarak kaydetme ve hücreleri biçimlendirme
 
 Sayısal hassasiyeti koruyarak **workbook as CSV kaydetmek** gerekiyorsa, bu rehber tam olarak nasıl yapılacağını gösterir. Ayrıca **cell değerlerinin başına tek tırnak eklemek** ve Japon dönem tarihleri için **CultureInfo ja-JP ayarlamak** Aspose.Cells .NET ile nasıl yapılacağını da göstereceğiz.
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

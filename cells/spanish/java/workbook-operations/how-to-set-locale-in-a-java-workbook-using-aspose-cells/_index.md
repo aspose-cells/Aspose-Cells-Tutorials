@@ -48,10 +48,6 @@ title: Cómo establecer la configuración regional en un libro de trabajo Java u
 url: /es/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer la configuración regional en un libro de Java usando Aspose.Cells
 
 Establecer la configuración regional en un libro de Java es un requisito común cuando necesita adaptar su hoja de cálculo a diferentes regiones. En esta guía aprenderá cómo establecer la configuración regional, cambiar el idioma del libro y establecer el calendario a japonés usando la API de Aspose.Cells.
@@ -250,8 +246,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Formato de fecha de Aspose Cells: Cómo establecer un formato de fecha personalizado en Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [Cómo establecer el idioma en archivos de Excel usando Aspose.Cells .NET para soporte multilingüe](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Cómo establecer el formato numérico de celda y convertir fechas japonesas en C# usando Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

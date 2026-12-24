@@ -21,10 +21,6 @@ title: 如何导出带格式的Excel – 保留数字格式
 url: /zh/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出 Excel 并保留格式 – 保持数字格式
 
 是否曾想过 **如何导出 Excel** 数据，同时保持每个单元格的外观与工作簿中看到的一模一样？也许您需要将报告发送给客户、填充网格控件，或仅仅将数值存入数据库。通常遇到的问题是数字格式丢失或公式变成原始字符串。  
@@ -244,8 +240,3 @@ Press any key to exit...
 欢迎尝试不同的格式（货币、百分比）以及更大的数据块。如果遇到任何异常，请回顾 **常见陷阱** 表格——它涵盖了在 **导出带格式的 Excel** 时最常见的问题。
 
 祝编码愉快，愿您导出的电子表格始终如原始文件般精致！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

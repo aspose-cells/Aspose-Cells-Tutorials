@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cho phép người dùng chỉnh sửa phạm vi trong bảng tính Excel
 
 ## Giới thiệu
@@ -150,11 +144,3 @@ Có, Aspose cung cấp bản dùng thử miễn phí mà bạn có thể sử d�
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?
 Bạn có thể kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để có hướng dẫn và tài liệu tham khảo chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

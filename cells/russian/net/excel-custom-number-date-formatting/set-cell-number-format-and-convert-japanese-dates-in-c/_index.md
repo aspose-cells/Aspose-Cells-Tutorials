@@ -61,10 +61,6 @@ title: Установить числовой формат ячейки и пре
 url: /ru/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить числовой формат ячейки и преобразовать японские даты в C#
 
 Если вам необходимо **установить числовой формат ячейки** в проекте автоматизации Excel на C#, это руководство покажет, как **применить формат даты Excel** и выполнить **преобразование даты Excel в C#** для дат японских эпох. Вы получите полностью готовый пример, который преобразует строку эпохи Рэйва (например, `R3/04/01`) в григорианскую дату `2021‑04‑01`.
@@ -243,8 +239,3 @@ wb.CalculateFormula();
 - [установить формат даты Excel в C# – Полное пошаговое руководство](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Как применить числовой формат в Excel с помощью Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [Как применить пользовательский числовой формат в Excel на C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

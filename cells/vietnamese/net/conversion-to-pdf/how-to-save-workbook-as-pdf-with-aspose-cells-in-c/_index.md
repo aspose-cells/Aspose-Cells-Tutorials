@@ -37,10 +37,6 @@ title: Cách lưu sổ làm việc dưới dạng PDF bằng Aspose.Cells trong 
 url: /vi/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu workbook dưới dạng PDF với Aspose.Cells trong C#
 
 Nếu bạn cần **lưu workbook dưới dạng PDF** nhanh chóng, hướng dẫn này sẽ cho bạn thấy mã chính xác và lý do cho từng bước. Dù bạn đang xây dựng một dịch vụ báo cáo, một tính năng xuất dữ liệu cho ứng dụng web, hay một công việc batch tự động, bạn sẽ học cách chuyển đổi Excel sang PDF một cách đáng tin cậy với Aspose.Cells.
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ và mở rộng các kỹ 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Workbook as PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

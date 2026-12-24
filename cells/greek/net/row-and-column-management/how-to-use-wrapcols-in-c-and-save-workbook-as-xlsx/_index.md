@@ -61,10 +61,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# και �
 url: /el/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# και να αποθηκεύσετε το βιβλίο εργασίας ως XLSX
 
 Αν χρειάζεστε **how to use WRAPCOLS** για να αναδιοργανώσετε δεδομένα σε ένα αρχείο Excel, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Θα δείτε ένα **excel wrapcols example**, θα μάθετε πώς να **split range into rows** με WRAPROWS, και θα ολοκληρώσετε με **save workbook as XLSX**—όλα γίνονται **programmatically**.
@@ -230,8 +226,3 @@ workbook.Save("output.csv", SaveFormat.Csv);   // Export to CSV
 - [πώς να χρησιμοποιήσετε wrapcols σε C# – Πλήρης Οδηγός με Excel WRAPROWS & Επαναϋπολογισμό Τύπων](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Πώς να χρησιμοποιήσετε WRAPCOLS σε C# – Μετασχηματισμός Πίνακα σε Μήτρα στο Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [Πώς να χρησιμοποιήσετε WRAPCOLS – Πλήρης Οδηγός για Αυτοματοποίηση Excel με C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

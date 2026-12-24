@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cancellare le interruzioni di pagina in Excel utilizzando Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -149,11 +142,3 @@ Vi invitiamo a provare questa soluzione ed esplorare le ampie potenzialità di A
 - **Forum di supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Utilizzando Aspose.Cells per .NET, puoi migliorare la gestione dei file Excel e garantire una presentazione dei dati impeccabile nei tuoi progetti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้คุณสมบัติการพิมพ์ของ Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -236,11 +229,3 @@ workbook.Save(OutputDir + "/PrintCellErrorsAsNA_out.xls");
 4. **สื่อการเรียนรู้**:การผลิตสื่อสิ่งพิมพ์ที่ชัดเจนเพื่อการใช้ในการศึกษา
 
 การเชี่ยวชาญคุณลักษณะเหล่านี้จะช่วยให้คุณปรับปรุงคุณภาพและประสิทธิภาพการนำเสนอเอกสาร Excel ได้ดีขึ้นอย่างมีนัยสำคัญ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

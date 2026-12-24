@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: Odbezpieczanie i zapisywanie skoroszytów programu Excel
 
 ## Wstęp
@@ -172,11 +165,3 @@ Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji, takich j
 - **Licencja tymczasowa:** Poproś o tymczasową licencję, aby uzyskać dostęp do pełnego zakresu funkcji [Tutaj](https://purchase.aspose.com/temporary-license/)
 
 Dzięki temu przewodnikowi jesteś teraz wyposażony, aby obsługiwać pliki Excela z pewnością siebie, używając Aspose.Cells dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение реализации класса Java Teacher с интеграцией Aspose.Cells
 
 ## Введение
@@ -148,12 +141,3 @@ public void exportStudentData() {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Освоив эти концепции и используя Aspose.Cells, вы будете хорошо подготовлены к решению сложных задач управления данными в приложениях Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit soubor XLS
 
 ## Zavedení
@@ -104,11 +98,3 @@ I když můžete Aspose.Cells používat s bezplatnou zkušební verzí, pro dal
 Ano, Aspose.Cells je optimalizován pro výkon a dokáže efektivně zpracovávat velké datové sady.
 ### Kde najdu podrobnější dokumentaci?
 Můžete se odvolat na dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

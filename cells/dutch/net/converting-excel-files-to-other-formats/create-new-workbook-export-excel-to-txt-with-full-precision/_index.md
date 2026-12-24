@@ -24,10 +24,6 @@ title: Nieuw werkboek aanmaken – Excel exporteren naar TXT met volledige preci
 url: /nl/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuw werkboek maken – Export Excel naar TXT met volledige precisie
 
 Heb je ooit **create new workbook** in C# nodig gehad alleen om wat gegevens in een platte‑tekstbestand te dumpen? Misschien haal je een rapport uit een legacy‑systeem en accepteert de downstream‑tool alleen een `.txt`‑feed. Het goede nieuws? Je hoeft geen numerieke precisie op te offeren, en je hoeft zeker geen CSV‑strings handmatig te maken.
@@ -181,8 +177,3 @@ Elk van deze bouwt voort op hetzelfde `Workbook` → `Worksheet` → `TxtSaveOpt
 Als je hebt gevolgd, weet je nu precies hoe je **create new workbook**, het kunt vullen, en **save worksheet as txt** terwijl je elke decimale cijfer behoudt die je nodig hebt. Het is een klein stukje code, maar het lost een verrassend veelvoorkomend probleem op wanneer legacy‑pijplijnen platte‑tekst invoer eisen.
 
 Probeer het, pas de opties aan, en laat de data precies op de gewenste manier stromen. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # قفل الخلايا في Excel باستخدام Aspose.Cells لـ Java
 أطلق العنان لإمكانيات إدارة البيانات الآمنة بتعلم كيفية قفل الخلايا في مصنف Excel باستخدام Aspose.Cells لـ Java. يغطي هذا الدليل الشامل كل شيء، بدءًا من إعداد بيئتك ووصولًا إلى تطبيق حماية الخلايا.
 
@@ -161,12 +154,3 @@ A3: يدعم تنسيقات مختلفة بما في ذلك XLSX وCSV وPDF و�
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 اتخذ الخطوة التالية في رحلة إدارة البيانات الخاصة بك مع Aspose.Cells for Java وابدأ في تنفيذ هذه الميزات القوية اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

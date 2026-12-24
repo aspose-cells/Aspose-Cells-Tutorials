@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como abrir e recuperar nomes de arquivos XLSX usando Aspose.Cells em Java
 ## Introdução
 Manipular arquivos do Microsoft Excel em aplicativos Java pode ser desafiador, especialmente ao lidar com formatos complexos como XLSX. Este tutorial apresenta a poderosa biblioteca Aspose.Cells para Java, guiando você na abertura de um arquivo do Excel 2007 (XLSX) e na recuperação do seu nome.
@@ -133,11 +126,3 @@ Pronto para ir mais longe? Experimente diferentes recursos do Aspose.Cells e vej
 - [Versão de teste gratuita](https://releases.aspose.com/cells/java/)
 - [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

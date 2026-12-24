@@ -24,10 +24,6 @@ title: Criar Nova Pasta de Trabalho – Converter Markdown para Excel em C#
 url: /pt/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho – Converter Markdown para Excel em C#
 
 Já precisou **criar nova pasta de trabalho** a partir de uma fonte de texto simples e se perguntou como levar esses dados para o Excel sem copiar e colar? Você não está sozinho. Em muitos projetos—geradores de relatórios, scripts de migração de dados ou ferramentas simples de tomada de notas—temos um arquivo Markdown por aí e queremos um arquivo `.xlsx` organizado como entrega final.  
@@ -199,8 +195,3 @@ Pronto para o próximo passo? Experimente encadear esta rotina com um monitor de
 Tem uma variação que gostaria de compartilhar ou encontrou algum problema? Deixe um comentário abaixo e vamos continuar a conversa. Feliz codificação!  
 
 ![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

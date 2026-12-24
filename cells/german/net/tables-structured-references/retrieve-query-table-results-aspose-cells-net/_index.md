@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So rufen Sie Abfragetabellenergebnisse mit Aspose.Cells für .NET ab: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -161,11 +154,3 @@ Bereit, das Gelernte umzusetzen? Versuchen Sie, ein kleines Projekt zu erstellen
 - **Antrag auf eine vorübergehende Lizenz**: Beantragen Sie eine vorläufige Lizenz bei [Aspose Temporäre Lizenzseite](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich mit Aspose.Cells .NET auf Ihre Reise und entdecken Sie neue Möglichkeiten der Excel-Datenmanipulation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

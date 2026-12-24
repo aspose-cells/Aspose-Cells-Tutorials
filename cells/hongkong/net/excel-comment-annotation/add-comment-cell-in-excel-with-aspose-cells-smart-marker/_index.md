@@ -56,10 +56,6 @@ title: 使用 Aspose.Cells 智能標記在 Excel 中新增註解儲存格
 url: /zh-hant/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Aspose.Cells Smart Marker 新增註解儲存格
 
 是否曾需要 **程式化新增註解儲存格** 內容，卻不知道如何讓註解文字保持彈性？你並不孤單——許多開發者在產生需要審閱者備註或稽核軌跡的報表時，都會遇到這個問題。好消息是，Aspose.Cells 的 **Smart Marker** 功能讓 **即時填入 Excel 註解** 變得輕而易舉。
@@ -224,8 +220,3 @@ workbook.Save("dynamicComment.xlsx");
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

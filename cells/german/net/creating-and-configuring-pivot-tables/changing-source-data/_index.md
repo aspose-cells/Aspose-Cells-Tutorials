@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quelldaten der Pivot-Tabelle programmgesteuert in .NET ändern
 
 ## Einführung
@@ -113,11 +107,3 @@ Nein! Aspose.Cells ist eine eigenständige Bibliothek. Das bedeutet, dass Sie Mi
 Aspose.Cells bietet eine kostenlose Testversion an, für den vollen Funktionsumfang ist jedoch eine Lizenz erforderlich. Details finden Sie hier. [Hier](https://purchase.aspose.com/buy).
 ### Wo finde ich weitere Beispiele und Unterstützung?
 Weitere Beispiele und Unterstützung finden Sie im [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) und ihr Community-Forum [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

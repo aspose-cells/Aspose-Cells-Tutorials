@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 过滤 Excel 中的空白单元格：完整指南
 
 ## 介绍
@@ -192,12 +185,3 @@ workbook.save(outDir + "FilteredBlank.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南，您可以自信地使用 Aspose.Cells 在 Java 应用程序中实现空白单元格过滤。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

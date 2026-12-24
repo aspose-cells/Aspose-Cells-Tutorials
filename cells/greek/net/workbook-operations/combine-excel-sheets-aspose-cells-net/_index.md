@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να συνδυάσετε φύλλα Excel σε ένα μόνο αρχείο κειμένου χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -188,12 +181,3 @@ A5: Απολύτως. Μπορείτε να ορίσετε `opts.Separator` σε
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Πειραματιστείτε με αυτά τα εργαλεία και τις τεχνικές για να κατακτήσετε τη διαχείριση δεδομένων Excel σε εφαρμογές .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

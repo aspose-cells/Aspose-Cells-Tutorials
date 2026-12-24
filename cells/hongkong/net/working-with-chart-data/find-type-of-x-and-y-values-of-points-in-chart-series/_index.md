@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 尋找圖表系列中點的 X 和 Y 值的類型
 
 ## 介紹
@@ -143,11 +137,3 @@ Aspose.Cells 支援各種類型的圖表，包括長條圖、長條圖、折線�
 
 ### Aspose.Cells 有臨時許可證嗎？
 是的，您可以申請 [臨時執照](https://purchase.aspose.com/temporary-license/) 自由評價產品。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

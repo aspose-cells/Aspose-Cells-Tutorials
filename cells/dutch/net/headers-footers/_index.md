@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-kopteksten en -voetteksten in Aspose.Cells voor .NET
 
 Professionele Excel-documenten vereisen nauwgezette aandacht voor pagina-indeling en afdrukinstellingen. Aspose.Cells voor .NET biedt krachtige mogelijkheden om kopteksten, voetteksten, marges en andere pagina-instellingen programmatisch te configureren en zo de presentatie van uw document te verbeteren. Deze tutorials begeleiden u bij het implementeren van uitgebreide oplossingen voor pagina-indeling, zodat uw spreadsheets er verzorgd uitzien, zowel op het scherm als in de afdruk.
@@ -19,7 +12,6 @@ Professionele Excel-documenten vereisen nauwgezette aandacht voor pagina-indelin
 U leert technieken voor het maken van aangepaste kop- en voetteksten met tekst, afbeeldingen en dynamische velden, het aanpassen van paginamarges voor een optimale weergave van de inhoud, het instellen van afdrukgebieden om te focussen op relevante gegevens, het configureren van papierformaten voor verschillende uitvoervereisten en het beheren van pagina-einden voor logische scheiding van de inhoud. Deze functies voor pagina-instelling zijn essentieel voor het genereren van professionele rapporten, officiële documenten en afdrukbare spreadsheets die een consistente weergave behouden in verschillende weergaveomgevingen.
 
 Of u nu bedrijfsrapporten met merkheaders wilt maken, financiële overzichten wilt voorbereiden met consistente pagina-indelingen of gegevens wilt exporteren met de juiste afdrukinstellingen, deze tutorials bieden de praktische begeleiding die u nodig hebt om de pagina-instellingsmogelijkheden van Excel programmatisch onder de knie te krijgen met Aspose.Cells voor .NET.
-
 
 ## Kop- en voetteksthandleidingen
 
@@ -109,13 +101,3 @@ Leer hoe u taaknamen opgeeft bij het afdrukken van Excel-bestanden met Aspose.Ce
 
 ### [Hoe u het papierformaat in .NET Excel instelt met Aspose.Cells voor nauwkeurig afdrukken](./tutorial-set-paper-size-net-excel-aspose-cells)
 Leer hoe u de instellingen voor het papierformaat in .NET Excel-documenten kunt aanpassen met Aspose.Cells, zodat u nauwkeurige afdrukformaten zoals A4 of Letter krijgt.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在工作表中新增分頁符
 
 ## 介紹
@@ -80,12 +74,3 @@ workbook.Save(dataDir + "AddingPageBreaks_out.xls");
 Aspose.Cells 不提供根據內容大小自動添加分頁符號的功能，但您可以根據行/列數以程式設計方式計算分頁符號應發生的位置。
 ### 我可以根據特定範圍的儲存格設定分頁符號嗎？
 是的，您可以透過提供相應的儲存格參考（例如“A1”或“B15”）為任何儲存格或範圍指定分頁符號。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

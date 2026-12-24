@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη Ρύθμιση Σελίδας Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -233,12 +226,3 @@ public class SetupWorkbook {
 - Προσωρινή Άδεια: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να επεκτείνετε τις δυνατότητές σας με το Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA-makrók kizárása az Excel-munkafüzetekből az Aspose.Cells for Java használatával: Biztonsági útmutató
 
 ## Bevezetés
@@ -198,11 +191,3 @@ Készen áll a megoldás bevezetésére? Kezdje el egy ingyenes próbaverzióval
 
 3. **Mi van, ha a munkafüzetem a szűrés után is tartalmaz VBA-t?**
    - Győződjön meg a fájl elérési útjáról, és ellenőrizze, hogy `LoadOptions` megfelelően vannak konfigurálva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slimme markeringen in Aspose.Cells voor dynamische gegevens
 
 ## Invoering
@@ -143,10 +139,3 @@ Leer hoe u JSON-gegevens omzet naar een Excel-bestand met Aspose.Cells en Smart 
 ### [Smart marker-plaatshouder invoegen in Excel met C#](./insert-smart-marker-placeholder-in-excel-with-c/)
 Leer hoe u een placeholder voor een Smart Marker in een Excel-werkblad kunt plaatsen met C#.
 ### [Werkblad uitbreiden met slimme markeringen in C# voor Excel-sjablonen](./expand-worksheet-smart-markers-in-c-for-excel-templates/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

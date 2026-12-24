@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfalarına Sığdırma Seçenekleri
 
 ## giriiş
@@ -115,11 +109,3 @@ Aspose, destek alabileceğiniz ve diğer kullanıcılarla sorunları tartışabi
 
 ### Aspose.Cells için geçici lisans alabilir miyim?
 Evet, Aspose talep edebileceğiniz geçici bir lisans seçeneği sunar [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

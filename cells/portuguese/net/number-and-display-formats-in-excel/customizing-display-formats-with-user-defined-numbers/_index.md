@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizando formatos de exibição com números definidos pelo usuário
 
 ## Introdução
@@ -126,12 +120,3 @@ O Aspose.Cells suporta diversos formatos, incluindo XLSX, CSV e PDF. Basta alter
 Com certeza! Você pode usar formatos numéricos personalizados para exibir números negativos com cores ou símbolos diferentes.
 ### O Aspose.Cells para .NET é gratuito?
 O Aspose.Cells oferece um teste gratuito, mas para funcionalidade completa, você precisará de uma licença válida. Você pode obter uma [licença temporária aqui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

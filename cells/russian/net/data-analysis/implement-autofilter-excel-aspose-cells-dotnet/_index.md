@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать автофильтр в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "/outSourceSampleCountryNames.xlsx");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Поэкспериментируйте с этими концепциями и изучите весь потенциал Aspose.Cells для .NET в своих проектах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

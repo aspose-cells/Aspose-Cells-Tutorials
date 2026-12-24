@@ -30,10 +30,6 @@ title: ดึงอิมเมจล่าสุดของ Docker และ�
 url: /th/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงภาพ Docker ล่าสุดและรันคอนเทนเนอร์พร้อมการแมปพอร์ต
 
 เคยสงสัยไหมว่าทำอย่างไรถึงจะ **docker pull latest image** และมีบริการที่รอรับคำขอบนเครื่องของคุณทันที? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคนี้เมื่อพวกเขาเริ่มต้นรันคอนเทนเนอร์ครั้งแรก ข่าวดีคือ? มันง่ายมากเมื่อคุณรู้คำสั่งที่ถูกต้อง
@@ -188,8 +184,3 @@ fi
 - [วิธีเพิ่มรูปภาพลงในแผนภูมิด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [การแปลง Excel เป็นรูปภาพใน Java: คู่มือขั้นตอนโดยละเอียดโดยใช้ Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [ส่งออกเวิร์กบุ๊ก Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

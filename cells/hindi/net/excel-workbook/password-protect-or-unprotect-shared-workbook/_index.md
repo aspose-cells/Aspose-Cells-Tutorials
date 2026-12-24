@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # साझा कार्यपुस्तिका को पासवर्ड से सुरक्षित करें या असुरक्षित करें
 
 ## परिचय
@@ -126,11 +120,3 @@ Aspose.Cells मुख्य रूप से .NET का समर्थन क
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप उनके सहायता मंच के माध्यम से सहायता प्राप्त कर सकते हैं: [Aspose समर्थन](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

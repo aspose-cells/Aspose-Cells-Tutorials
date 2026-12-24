@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie pastas de trabalho dinâmicas do Excel com Aspose.Cells .NET: intervalos nomeados e fórmulas complexas
 
 ## Introdução
@@ -170,11 +163,3 @@ Os próximos passos incluem explorar mais recursos do Aspose.Cells, como criaç�
 - **Fórum de suporte:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para aprofundar seu conhecimento e implementação do Aspose.Cells para .NET em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

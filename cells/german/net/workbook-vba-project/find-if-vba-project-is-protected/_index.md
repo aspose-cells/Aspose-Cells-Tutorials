@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Finden Sie heraus, ob das VBA-Projekt mit Aspose.Cells geschützt ist
 
 ## Einführung
@@ -81,11 +75,3 @@ Nein, zum Schutz eines VBA-Projekts ist ein Kennwort erforderlich. Wählen Sie e
 Aspose.Cells bietet eine kostenlose Testversion an, für die langfristige Nutzung muss jedoch eine Lizenz erworben werden. Sie können die [Preisoptionen hier](https://purchase.aspose.com/buy).
 ### Wo finde ich weitere Unterstützung?  
 Sie können sich an die Support-Community für Aspose.Cells wenden [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

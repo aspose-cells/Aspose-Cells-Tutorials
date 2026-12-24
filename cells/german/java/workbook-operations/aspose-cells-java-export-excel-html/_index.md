@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Arbeitsblätter nach HTML exportieren
 
 ## Einführung
@@ -178,11 +171,3 @@ Wir ermutigen Sie, diese Lösung in Ihren Projekten auszuprobieren und Ihre Erfa
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um Aspose.Cells für Java beim Exportieren von Excel-Arbeitsblättern als HTML zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

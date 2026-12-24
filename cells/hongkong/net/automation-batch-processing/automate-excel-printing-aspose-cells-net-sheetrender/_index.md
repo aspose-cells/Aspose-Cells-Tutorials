@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells.NET 和 SheetRender 列印 Excel 工作表
 
 ## 介紹
@@ -202,11 +195,3 @@ A5：雖然 `SheetRender` 是為 Excel 表設計的，您可以探索在渲染�
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 我們希望本指南能協助您使用 Aspose.Cells for .NET。編碼和列印愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

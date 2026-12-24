@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 다양한 형식으로 파일 저장
 
 ## 소개
@@ -68,11 +62,3 @@ Aspose.Cells for .NET을 사용하여 XLS 파일을 쉽게 저장하는 방법�
 이 단계별 가이드를 통해 Aspose.Cells for .NET을 사용하여 XLSX 파일을 저장하는 방법을 알아보세요. Excel 관리를 더욱 간편하게 만들어 보세요.
 ### [C#에서 Aspose.Cells로 플랫 OPC 튜토리얼 완료하기](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 Aspose.Cells for .NET을 사용하여 C#에서 플랫 OPC 파일을 완성하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

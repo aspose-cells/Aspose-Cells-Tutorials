@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # اكتشاف الخلايا المدمجة وإلغاء دمجها في Excel باستخدام Aspose.Cells لـ .NET
 ## دليل إدارة النطاق
 
@@ -149,11 +142,3 @@ Console.WriteLine("Successfully detected and unmerged merged cells.");
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 قم بترقية إدارة ملفات Excel لديك باستخدام Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

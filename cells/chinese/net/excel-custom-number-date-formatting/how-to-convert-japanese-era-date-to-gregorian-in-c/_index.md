@@ -49,10 +49,6 @@ title: 如何在 C# 中将日本元号日期转换为公历
 url: /zh/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将日本纪元日期转换为公历
 
 如果您需要 **将日本纪元日期** 字符串转换为 C# 中的公历日期，本指南将手把手教您完成。无论是处理遗留数据、读取用户输入，还是生成报表，Aspose.Cells 库都能让转换变得轻松。此外，您还将了解在处理电子表格时 **如何转换日本日历** 值的最佳方法。
@@ -227,8 +223,3 @@ InvalidEra 1/01/01 → conversion failed
 - [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [How to create workbook and convert string to date in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

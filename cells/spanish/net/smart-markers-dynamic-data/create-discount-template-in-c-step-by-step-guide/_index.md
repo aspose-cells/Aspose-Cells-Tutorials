@@ -23,10 +23,6 @@ title: Crear plantilla de descuento en C# – Guía paso a paso
 url: /es/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear plantilla de descuento – Guía completa en C#
 
 ¿Alguna vez necesitaste **crear plantilla de descuento** para un informe de ventas pero no estabas seguro de cómo introducir los números en una hoja de cálculo automáticamente? No estás solo. En este tutorial te mostraremos exactamente cómo **crear plantilla de descuento**, luego **aplicar descuento en la hoja de cálculo** en celdas, **inyectar datos en la plantilla**, e incluso **definir prefijo de variable** para tus marcadores inteligentes, todo con código C# limpio.
@@ -232,8 +228,3 @@ Ahora sabes cómo **crear plantilla de descuento**, **aplicar descuento en la ho
 Estas extensiones mantienen la idea central intacta mientras amplían la utilidad de tu plantilla de descuento.
 
 ¿Tienes preguntas o un caso de uso interesante? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

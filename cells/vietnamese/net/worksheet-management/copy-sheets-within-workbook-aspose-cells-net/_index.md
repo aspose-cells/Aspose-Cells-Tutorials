@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sao chép các trang tính trong sổ làm việc bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Bạn có muốn tự động hóa và hợp lý hóa các hoạt động của Excel trong C# không? Cho dù quản lý các tập dữ liệu lớn hay tự động hóa các báo cáo, khả năng sao chép các trang tính trong một sổ làm việc có thể cải thiện đáng kể năng suất. Chức năng này rất quan trọng khi cần sao chép và sắp xếp dữ liệu mà không cần chỉnh sửa bảng tính thủ công. Trong hướng dẫn này, chúng ta sẽ khám phá cách Aspose.Cells for .NET cho phép sao chép trang tính dựa trên mã hiệu quả.
@@ -127,11 +120,3 @@ Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Cells cho .
 - **Mua & Dùng thử miễn phí**Bắt đầu bằng bản dùng thử hoặc mua giấy phép tại [Mua Aspose](https://purchase.aspose.com/buy) Và [Dùng thử miễn phí](https://releases.aspose.com/cells/net/).
 - **Ủng hộ**: Tham gia cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nếu có bất kỳ câu hỏi nào.
 Hãy bắt đầu hành trình đơn giản hóa hoạt động của Excel với Aspose.Cells ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

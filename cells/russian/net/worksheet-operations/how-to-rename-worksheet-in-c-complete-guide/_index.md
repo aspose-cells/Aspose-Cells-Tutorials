@@ -31,10 +31,6 @@ title: Как переименовать рабочий лист в C# – По�
 url: /ru/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как переименовать лист в C# – Полное руководство
 
 Когда‑то задавались вопросом **как переименовать лист** программно, не открывая Excel? Вы не одиноки. Многим разработчикам нужно генерировать отчёты «на лету», и первым их запросом обычно является: как переименовать лист в нечто осмысленное, например «Report». В этом руководстве мы пройдём через полностью рабочий пример, показывающий, как переименовать лист, а также несколько дополнительных приёмов, таких как создание книги Excel, установка имени листа и даже создание листа отчёта, который можно будет переиспользовать позже.
@@ -228,8 +224,3 @@ namespace WorksheetDemo
 - [Как разделить области листа в Excel с помощью Aspose.Cells .NET для улучшенного анализа данных](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Установка цветов вкладок листа в Excel с помощью Aspose.Cells .NET — Полное руководство](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Как проверить защиту листа паролем в Excel с помощью Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione di cartelle di lavoro e tabelle pivot con Aspose.Cells Java
 
 ## Introduzione
@@ -208,12 +201,3 @@ Pronti ad approfondire? Visitate il [Documentazione di Aspose](https://reference
    - Assolutamente! Si integra bene con vari ambienti e framework Java.
 
 Scopri di più su [Risorse ufficiali di Aspose](https://releases.aspose.com/cells/java/) e se hai bisogno di aiuto, non esitare a chiedere alla comunità su [forum di supporto](https://forum.aspose.com/c/cells/9)Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

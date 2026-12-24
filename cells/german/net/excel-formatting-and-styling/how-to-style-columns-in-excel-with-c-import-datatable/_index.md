@@ -24,10 +24,6 @@ title: Wie man Spalten in Excel mit C# formatiert – DataTable importieren
 url: /de/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Spalten in Excel mit C# formatiert – DataTable importieren
 
 Haben Sie sich jemals gefragt, **wie man Spalten** in einem Excel-Arbeitsblatt formatiert, während man Daten direkt aus einer `DataTable` zieht? Sie sind nicht der Einzige. Viele Entwickler stoßen an Grenzen, wenn sie schnell Farbe hinzufügen wollen – vielleicht Rot für die erste Spalte, Blau für die zweite – ohne nach dem Import jede Zelle manuell zu bearbeiten.  
@@ -258,8 +254,3 @@ Der Ansatz skaliert: Fügen Sie weitere `Style`‑Objekte für zusätzliche Spal
 - Verwenden Sie **conditional formatting**, um Werte dynamisch hervorzuheben (bezieht sich auf „color second column excel“).  
 - Exportieren Sie mehrere Arbeitsblätter aus einem einzigen `DataTable`‑Set (ideal für monatliche Dashboards).  
 - Kombinieren Sie dies mit **CSV → DataTable**‑Konvertierung, um eine End‑zu‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

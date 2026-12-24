@@ -36,10 +36,6 @@ title: Geler les deux premières lignes dans Excel avec Java – Guide complet
 url: /fr/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geler les deux premières lignes dans Excel avec Java – Guide complet
 
 Vous avez déjà eu besoin de **geler les deux premières lignes** dans une feuille Excel tout en générant des rapports de façon programmatique ? Vous n'êtes pas seul—rien n'est plus frustrant que de faire défiler au-delà d'une ligne d'en‑tête et de perdre le contexte. La bonne nouvelle, c'est qu'avec Aspose.Cells for Java, vous pouvez verrouiller ces lignes supérieures en place et même **enregistrer le classeur au format HTML** afin que l'état gelé survive dans une vue web.
@@ -205,8 +201,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment geler les volets dans Excel avec Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations sur le classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Convertir Excel en HTML avec Aspose.Cells Java&#58; Guide étape par étape](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

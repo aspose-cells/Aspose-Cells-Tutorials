@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Şekli Öne veya Arkaya Gönder
 
 ## giriiş
@@ -117,11 +111,3 @@ Dikdörtgenler, daireler, çizgiler ve resimler gibi çeşitli şekilleri işley
 Herhangi bir destek veya soru için topluluk forumlarını ziyaret edebilirsiniz. [Burada](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici bir lisans mevcut mu?  
 Evet, geçici lisans talebinde bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

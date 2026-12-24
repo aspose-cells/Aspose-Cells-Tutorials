@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Exportar hojas de cálculo a HTML
 
 ## Introducción
@@ -178,11 +171,3 @@ Explore más funciones de Aspose.Cells, como opciones de estilo y formato para s
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, estará bien preparado para aprovechar Aspose.Cells para Java al exportar hojas de cálculo de Excel como HTML. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

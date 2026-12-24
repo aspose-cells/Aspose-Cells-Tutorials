@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappeneinstellungen
 
 ## Einführung
@@ -54,11 +48,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Formeln für benannte Bereiche 
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine japanische Excel-Arbeitsmappe in C# erstellen und lokalisieren.
 ### [Aktivieren des japanischen Ära-Parsings in C# mit Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Erfahren Sie, wie Sie das Parsen japanischer Ära-Daten in C# mit Aspose.Cells aktivieren und verarbeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

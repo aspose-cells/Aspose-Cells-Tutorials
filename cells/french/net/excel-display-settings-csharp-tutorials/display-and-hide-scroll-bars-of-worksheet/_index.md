@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher et masquer les barres de défilement de la feuille de calcul
 
 ## Introduction
@@ -48,7 +42,6 @@ Maintenant, décomposons la tâche en étapes digestes.
 
 C'est ici que vous spécifiez le chemin d'accès au fichier Excel avec lequel vous souhaitez travailler.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Remplacer `YOUR DOCUMENT DIRECTORY` avec le chemin d'accès réel à votre fichi
 ## Étape 2 : Créer un flux de fichiers
 
 Ici, vous créez un flux de fichiers pour lire le fichier Excel.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ Le `FileStream` La classe vous permet de lire et d'écrire dans des fichiers. Da
 
 Ensuite, vous devez créer un `Workbook` objet qui représente votre fichier Excel dans le code.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Ce `Workbook` L'objet contient désormais toutes les données et tous les param�
 ## Étape 4 : masquer la barre de défilement verticale
 
 Et maintenant, place au fun ! Vous pouvez masquer la barre de défilement verticale pour une interface plus épurée.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ En définissant `IsVScrollBarVisible` à `false`La barre de défilement vertical
 
 Tout comme avec le défilement vertical, vous pouvez également masquer la barre de défilement horizontale.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Ici, nous rendons également la barre de défilement horizontale invisible. Cela
 
 Après avoir modifié les paramètres de visibilité, vous devez enregistrer vos modifications. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Ce code enregistre le classeur modifié sous un nouveau nom (`output.xls`). Il e
 ## Étape 7 : Fermer le flux de fichiers
 
 Enfin, n’oubliez jamais de fermer vos flux de fichiers pour libérer des ressources système.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Vérifiez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/n
 
 ### Que faire si je rencontre des problèmes lors de l’utilisation d’Aspose.Cells ?  
 Vous pouvez demander de l'aide ou signaler des problèmes dans le forum d'assistance Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

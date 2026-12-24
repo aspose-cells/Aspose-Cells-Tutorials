@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportieren versteckter Arbeitsblätter nach HTML mit Aspose.Cells für .NET
 
 ## Einführung
@@ -164,11 +157,3 @@ A5: Stellen Sie sicher, dass Ihre Lizenzkonfiguration korrekt ist und dass Sie e
 - **Kostenlose Testversion:** [Versuchen Sie Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Hier bewerben](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fejlécek és láblécek beállítása Excelben az Aspose.Cells .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -163,11 +156,3 @@ V: Teljesen biztos! Az Aspose.Cells támogatja a .NET Standardot, így kompatibi
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells segítségével szerzett ismereteidet és fejleszd az Excel automatizálásával kapcsolatos készségeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

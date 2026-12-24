@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET for Excel Web Extensions
 
 ## Introduction
@@ -184,11 +177,3 @@ Ready to enhance your Excel applications? Try implementing this solution today!
 - **Free Trial**: Start with a free trial at [Aspose Free Trials](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Request a temporary license on [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join discussions and get support on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

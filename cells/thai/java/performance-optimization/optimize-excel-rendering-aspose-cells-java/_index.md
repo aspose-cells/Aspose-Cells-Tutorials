@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพการเรนเดอร์ Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -220,12 +213,3 @@ public class RenderToImage {
 - ทดลองใช้งานฟรี: [ลิงค์ทดลองใช้ฟรี](https://releases.aspose.com/cells/java/)
 - ใบอนุญาตชั่วคราว: [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - สนับสนุน: [ฟอรั่ม Aspose.Cells](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

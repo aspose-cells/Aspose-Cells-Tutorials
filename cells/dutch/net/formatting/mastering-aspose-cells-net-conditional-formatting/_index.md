@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Leer voorwaardelijke opmaak in Excel met Aspose.Cells .NET
 ## Invoering
 Wilt u kritieke datapunten in uw Excel-spreadsheets visueel markeren met C#? Deze uitgebreide handleiding laat zien hoe u moeiteloos dynamische voorwaardelijke opmaak toepast met Aspose.Cells voor .NET. Door de krachtige mogelijkheden te benutten, kunt u aanpasbare opmaak implementeren die zowel de data-analyse als de presentatie verbetert.
@@ -156,11 +149,3 @@ Bezoek de [Aspose.Cells GitHub-repository](https://github.com/aspose-cells) voor
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 Door deze handleiding te volgen, bent u goed toegerust om het volledige potentieel van Aspose.Cells voor .NET te benutten in uw Excel-projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

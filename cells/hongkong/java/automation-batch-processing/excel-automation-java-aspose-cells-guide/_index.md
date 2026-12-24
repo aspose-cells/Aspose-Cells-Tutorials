@@ -36,12 +36,6 @@ url: /zh-hant/java/automation-batch-processing/excel-automation-java-aspose-cell
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 的 Java Excel 檔案寫入
 
 如果您需要在 Java 應用程式中 **write Excel file Java**（寫入 Excel 檔案）而不安裝 Microsoft Office，Aspose.Cells for Java 提供乾淨、全受管理的 API。在本指南中，我們將逐步說明如何加入 Maven 相依性、載入活頁簿、對 **filter Excel data**（篩選 Excel 資料）套用 AutoFilter，最後 **saving the Excel workbook**（儲存 Excel 活頁簿）回磁碟。您還會看到 **handling large Excel**（處理大型 Excel）檔案的技巧，以及關於 **Aspose.Cells license**（Aspose.Cells 授權）需求的簡短說明。
@@ -218,17 +212,8 @@ workbook.save(outDir + "/AFData_out.xls");
 // Explanation: The save method writes the modified workbook to a specified directory.
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Load and Save Excel as PDF Using Aspose.Cells Java – A Comprehensive Guide](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-pdf/)
 - [Mastering Excel Automation with Aspose.Cells for Java: A Comprehensive Guide](/cells/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

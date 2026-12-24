@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменения формы и текста Excel
 
 ## Введение
@@ -72,11 +66,3 @@
 Узнайте, как сделать текст в TextBox полужирным в Excel с помощью Aspose.Cells для .NET, следуя пошаговому руководству.
 ### [Изменение размера шрифта в текстовом поле в Excel с C# – Полное руководство](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 Узнайте, как изменить размер шрифта в текстовом поле Excel с помощью Aspose.Cells для .NET и C#. Пошаговое руководство.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

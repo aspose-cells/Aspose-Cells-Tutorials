@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή κύριων γραμμών πλέγματος στο γράφημα
 
 ## Εισαγωγή
@@ -199,11 +193,3 @@ Console.WriteLine("Changing Major Gridlines in Chart executed successfully.");
 
 ### Πού μπορώ να βρω τεκμηρίωση για το Aspose.Cells;  
 Μπορείτε να ανατρέξετε στην λεπτομερή τεκμηρίωση στη διεύθυνση [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

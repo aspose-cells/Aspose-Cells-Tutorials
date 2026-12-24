@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zelle im Excel-Arbeitsblatt sperren
 
 ## Einführung
@@ -121,11 +115,3 @@ Absolut! Sie können Zellen entsperren, indem Sie die `IsLocked` Eigentum zu `fa
 
 ### Ist die Nutzung von Aspose.Cells kostenlos?
 Aspose.Cells bietet eine kostenlose Testversion an. Für die dauerhafte Nutzung ist jedoch eine Lizenz erforderlich. Besuchen Sie die [Aspose-Kaufseite](https://purchase.aspose.com/buy) für weitere Details.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปกป้องคอลัมน์เฉพาะในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -109,12 +103,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 ใช่ คุณสามารถวนซ้ำผ่านช่วงของเซลล์หรือคอลัมน์และปลดล็อกได้ในลักษณะเดียวกับที่เราปลดล็อกคอลัมน์ทั้งหมดในเวิร์กชีต
 ### ฉันสามารถใช้การตั้งค่าการป้องกันที่แตกต่างกันกับคอลัมน์ที่แตกต่างกันได้หรือไม่
 ใช่ คุณสามารถใช้การตั้งค่าการป้องกันที่แตกต่างกันกับคอลัมน์หรือเซลล์ที่แตกต่างกันได้โดยใช้การผสมผสานสไตล์และแฟล็กการป้องกัน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

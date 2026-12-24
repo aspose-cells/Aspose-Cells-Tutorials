@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot-Tabellen in Java mit Aspose.Cells meistern
 
 ## Einführung
@@ -218,11 +211,3 @@ A: Laden Sie nur die erforderlichen Arbeitsblätter oder verwenden Sie Streaming
 
 **F: Welche häufigen Fallstricke gibt es beim Konfigurieren von Pivot-Tabellen in Java mit Aspose.Cells?
 A:** Stellen Sie sicher, dass die richtigen Indizes und Positionen festgelegt sind, um Berechnungsfehler zu vermeiden. Testen Sie Ihre Konfigurationen stets mit Beispieldaten, bevor Sie sie in Produktionsarbeitsmappen anwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

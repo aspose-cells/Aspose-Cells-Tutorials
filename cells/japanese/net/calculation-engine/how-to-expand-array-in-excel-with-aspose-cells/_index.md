@@ -45,10 +45,6 @@ title: Aspose.Cells を使用して Excel で配列を拡張する方法
 url: /ja/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用した Excel で配列を拡張する方法
 
 C# から Excel ワークシートで **配列を拡張する方法** が必要な場合、本チュートリアルでは正確な手順を示します。Excel ブックを作成し、`EXPAND` や `REDUCE` といった動的配列関数を使用し、**lambda** アキュムレータを適用し、最後に **Excel ファイルを書き込む** 方法を紹介します。この手法は Aspose.Cells 23.10 以降で動作し、手動での Excel インストールは不要です。
@@ -191,8 +187,3 @@ Aspose.Cells は数式を設定しただけでは自動的に評価しません�
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

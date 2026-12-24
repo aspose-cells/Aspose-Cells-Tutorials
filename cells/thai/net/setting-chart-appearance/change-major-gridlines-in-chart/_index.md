@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนเส้นตารางหลักในแผนภูมิ
 
 ## การแนะนำ
@@ -199,11 +193,3 @@ Aspose.Cells รองรับรูปแบบไฟล์หลายรู�
 
 ### ฉันสามารถหาเอกสารสำหรับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถดูเอกสารรายละเอียดได้ที่ [เอกสารประกอบ Aspose.Cells](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

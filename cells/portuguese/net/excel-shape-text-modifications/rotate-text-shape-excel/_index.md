@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Girar texto com forma no Excel
 
 ## Introdução
@@ -116,11 +110,3 @@ Sim, a funcionalidade pode ser aplicada a formatos mais antigos suportados pelo 
 Você pode explorar o abrangente [documentação](https://reference.aspose.com/cells/net/) para mais informações.
 ### Como obtenho suporte para o Aspose.Cells?
 Você pode solicitar suporte visitando o [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

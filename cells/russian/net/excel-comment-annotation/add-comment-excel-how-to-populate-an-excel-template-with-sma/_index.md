@@ -27,10 +27,6 @@ title: Добавить комментарий в Excel – Как заполн
 url: /ru/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление комментариев в Excel – Полное руководство по заполнению шаблона Excel с помощью C#
 
 Когда‑нибудь вам нужно было **add comment Excel** файлы «на лету», но вы не знали, как вставить пользовательский текст в заранее спроектированный лист? Вы не одиноки. Во многих процессах отчётности или контроля качества самое простое решение — добавить комментарий в ячейку без ручного открытия Excel.  
@@ -217,8 +213,3 @@ foreach (Comment c in wb.Worksheets[0].Comments)
 Что дальше? Попробуйте связать несколько маркеров — комментарии, значения ячеек, изображения — в одном шаблоне, либо интегрировать эту процедуру в фоновый сервис, генерирующий ежедневные QA‑отчёты. Паттерн масштабируем, и те же принципы работают независимо от сложности вашей книги.
 
 Есть сценарий, который здесь не покрыт? Оставьте комментарий, и мы разберём его вместе. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

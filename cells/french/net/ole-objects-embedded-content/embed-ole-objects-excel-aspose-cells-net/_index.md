@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment insérer des objets OLE avec Aspose.Cells .NET : guide complet
 
 ## Introduction
@@ -198,11 +191,3 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet pou
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce tutoriel a été conçu pour vous guider dans les subtilités de l'insertion d'objets OLE avec Aspose.Cells pour .NET, en vous offrant à la fois des connaissances techniques approfondies et des conseils pratiques. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

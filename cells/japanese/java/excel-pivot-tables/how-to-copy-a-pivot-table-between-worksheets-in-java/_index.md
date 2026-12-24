@@ -51,10 +51,6 @@ title: Javaでワークシート間のピボットテーブルをコピーする
 url: /ja/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシート間でピボットテーブルをコピーする方法（Java）
 
 同じブック内でシート間で **ピボットテーブルをコピーする方法** が必要な場合、このガイドは完全な、すぐに実行できるソリューションを提供します。ピボットテーブルを含むソース範囲のコピー方法、機能を保持する方法、結果の検証方法を、すべて Aspose.Cells for Java を使用して確認できます。
@@ -234,8 +230,3 @@ Pivot table copied successfully.
 - [Java で範囲をコピーする方法 – Aspose.Cells を使用したピボットテーブルのコピー](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Java でピボットテーブルをコピーする方法 – 完全な Aspose.Cells ガイド](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Excel のピボットテーブルコピー – Java を使用したステップバイステップガイド](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

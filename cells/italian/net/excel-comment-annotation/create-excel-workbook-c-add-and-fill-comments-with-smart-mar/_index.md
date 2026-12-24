@@ -25,10 +25,6 @@ title: Creare una cartella di lavoro Excel in C# – Aggiungere e compilare comm
 url: /it/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un workbook Excel con C# – Aggiungere e compilare commenti con Smart Markers
 
 Ti è mai capitato di **creare un workbook Excel con C#** e di chiederti come inserire un commento che si aggiorna automaticamente? Non sei l'unico. In molti scenari di reporting si desidera un commento di cella che dica *“Created by Alice on 2024‑07‑15”* senza dover codificare manualmente nome e data ogni volta.  
@@ -245,8 +241,3 @@ Sperimenta con gli snippet, sostituisci la fonte dati e padroneggerai rapidament
 Abbiamo appena percorso l’intero processo di **creare un workbook Excel con C#**, **aggiungere un commento a Excel** e **compilare il commento Excel** usando gli Smart Markers. La soluzione è compatta, riutilizzabile e pronta per la produzione.  
 
 Provala, modifica i segnaposto e lascia che la libreria gestisca il lavoro pesante. Se incontri difficoltà, lascia un commento qui sotto—buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

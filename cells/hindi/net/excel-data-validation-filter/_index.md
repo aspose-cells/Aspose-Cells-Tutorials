@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल डेटा सत्यापन और फ़िल्टर
 
 ## परिचय
@@ -32,11 +26,3 @@
 C# और Aspose.Cells का उपयोग करके Excel में उन्नत फ़िल्टर लागू करना सीखें। आसान कार्यान्वयन के लिए चरण-दर-चरण मार्गदर्शिका शामिल है।
 ### [Excel में कक्षों में सत्यापन क्षेत्र जोड़ें](./add-validation-area-to-cells-in-excel/)
 हमारे चरण-दर-चरण गाइड के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में सत्यापन क्षेत्र जोड़ना सीखें। अपनी डेटा अखंडता को बढ़ाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

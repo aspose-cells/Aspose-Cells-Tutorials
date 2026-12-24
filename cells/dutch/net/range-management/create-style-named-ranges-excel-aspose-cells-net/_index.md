@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benoemde bereiken maken en opmaken in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -177,12 +170,3 @@ Je beheerst nu het maken en stylen van benoemde bereiken in Excel met Aspose.Cel
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 We hopen dat deze handleiding je helpt bij het efficiënt beheren en stylen van je Excel-gegevens met Aspose.Cells .NET. Heb je vragen? Neem dan gerust contact op via het supportforum of bekijk de verdere documentatie van Aspose. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

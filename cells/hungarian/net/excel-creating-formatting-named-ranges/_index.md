@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elnevezett tartományok létrehozása és formázása Excelben
 
 ## Bevezetés
@@ -44,11 +38,3 @@ Azok számára, akik szeretnék megtanulni, hogyan formázhatják hatékonyan a 
 Tanuld meg, hogyan hozhatsz létre egyszerűen elnevezett cellatartományt Excelben az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Egyszerűsítsd az adatkezelést.
 ### [Formázási tartományok az Excelben](./format-ranges/)
 Sajátítsd el a tartományok formázásának művészetét Excelben az Aspose.Cells for .NET segítségével átfogó, lépésről lépésre haladó útmutatónkkal. Emeld magasabb szintre az adatprezentációdat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

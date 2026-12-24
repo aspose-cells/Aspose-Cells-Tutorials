@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عنصر تحكم مربع النص إلى الرسم البياني
 
 ## مقدمة
@@ -166,11 +160,3 @@ Aspose.Cells هي مكتبة مدفوعة، ولكن يمكنك تنزيل نس�
 
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك طلب المساعدة من خلال منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

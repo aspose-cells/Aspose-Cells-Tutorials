@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET Excel에서 사용자 정의 소수점 및 그룹 구분 기호 사용
 
 ## 소개
@@ -148,11 +141,3 @@ Aspose.Cells for .NET을 사용하여 소수점 및 그룹 구분 기호를 사�
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/cells/net/)
 
 이 포괄적인 가이드는 Aspose.Cells for .NET을 사용하여 Excel 파일에서 소수점 및 그룹 구분 기호를 효과적으로 사용자 지정하고 데이터 관리 역량을 향상시키는 데 도움이 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

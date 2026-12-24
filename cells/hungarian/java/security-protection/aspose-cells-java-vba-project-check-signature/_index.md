@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA projekt aláírásának betöltése és ellenőrzése Excelben az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -171,12 +164,3 @@ V: Kezdjük az Aspose.Cells átfogó funkciókönyvtárának felfedezésével, k
 - **Ingyenes próbaverzió**: [Szerezd meg az Aspose.Cells ingyenes próbaverzióját](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

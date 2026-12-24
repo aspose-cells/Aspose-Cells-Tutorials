@@ -25,10 +25,6 @@ title: Excel'den PowerPoint Oluşturma – Adım Adım Rehber
 url: /tr/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den PowerPoint Oluşturma – Tam Programlama Rehberi
 
 Hiç **Excel'den PowerPoint oluşturma** ihtiyacı duydunuz ama hangi API'yi çağıracağınızdan emin değildiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, elektronik tabloları manuel kopyala‑yapıştır yapmadan slayt destelerine dönüştürmek istediğinde bir duvara çarpar.  
@@ -202,8 +198,3 @@ Bundan sonra şunları keşfedebilirsiniz:
 - Kodu bir ASP.NET Core API'ye entegre ederek kullanıcıların Excel dosyası yükleyip anında PPTX almasını sağlama.
 
 Deneyin, slayt boyutunu ayarlayın, özel bir başlık ekleyin—çıktıyı tamamen size göre şekillendirecek çok alan var. Sorularınız mı var ya da bir sorunla mı karşılaştınız? Aşağıya yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

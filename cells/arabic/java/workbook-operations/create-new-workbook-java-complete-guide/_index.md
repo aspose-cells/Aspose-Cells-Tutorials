@@ -57,10 +57,6 @@ title: إنشاء دفتر عمل جديد في جافا – دليل كامل
 url: /ar/java/workbook-operations/create-new-workbook-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد Java – دليل كامل
 
 هل احتجت يومًا إلى **create new workbook java** لوحدة تقارير ولكن لم تكن متأكدًا من أين تبدأ؟ في هذا الدرس سنرشدك خطوة بخطوة إلى كيفية إنشاء دفتر عمل جديد Java ثم **save workbook as xlsb** باستخدام مكتبة Aspose.Cells القوية. في النهاية ستفهم أيضًا كيفية **save Excel binary format** بشكل موثوق، حتى عندما تضيف خصائص مخصصة للورقة.
@@ -268,7 +264,6 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 - ورقة باسم **Report**  
 - صفين من بيانات الفواكه
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -276,8 +271,3 @@ Workbook saved successfully to C:/temp/ReportWithProps.xlsb
 - [كيفية إنشاء وحفظ دفتر عمل Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [إنشاء وحفظ دفتر عمل Excel باستخدام Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [إنشاء وحفظ دفتر عمل Excel باستخدام Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

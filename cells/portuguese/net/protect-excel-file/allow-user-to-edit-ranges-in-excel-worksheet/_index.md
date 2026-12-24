@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Permitir que o usuário edite intervalos na planilha do Excel
 
 ## Introdução
@@ -150,11 +144,3 @@ Sim, o Aspose oferece um teste gratuito que você pode utilizar para explorar os
 
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?
 Você pode verificar o [documentação](https://reference.aspose.com/cells/net/) para guias e referências detalhados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

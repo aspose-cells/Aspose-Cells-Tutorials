@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Laad en herhaal Excel-rijen met Aspose.Cells in Java
 
 ## Invoering
@@ -172,12 +165,3 @@ Je hebt succesvol geleerd hoe je rijen in een Excel-bestand kunt laden en erover
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze bronnen te verkennen, kunt u uw begrip van Aspose.Cells en de mogelijkheden ervan verdiepen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

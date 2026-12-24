@@ -22,10 +22,6 @@ title: Add password to Excel – Complete Sheet Protection Guide
 url: /net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add password to Excel – Complete Sheet Protection Guide
 
 Ever wondered how to **add password to Excel** files without pulling your hair out? You’re not the only one—many developers hit a wall when they need to lock down sensitive data in spreadsheets. The good news? With a few lines of C# and Aspose.Cells you can enable sheet protection, pick the exact excel sheet protection options you need, and even allow select unlocked cells for a smoother user experience.
@@ -212,8 +208,3 @@ Feel free to experiment—maybe you’ll lock down an entire reporting suite or 
 ---
 
 *Happy coding! If this guide helped you add password to Excel, let us know in the comments or share your own tweaks. The more we learn together, the more secure our spreadsheets become.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

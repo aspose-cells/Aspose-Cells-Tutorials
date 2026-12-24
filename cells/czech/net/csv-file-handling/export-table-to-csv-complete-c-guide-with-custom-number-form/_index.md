@@ -23,10 +23,6 @@ title: Export tabulky do CSV – Kompletní C# průvodce s vlastními formáty �
 url: /cs/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export tabulky do CSV – Kompletní průvodce C# s vlastními formáty čísel
 
 Už jste někdy potřebovali **exportovat tabulku do CSV**, ale nebyli jste si jisti, jak udržet čísla v pořádku? Nejste v tom sami. V mnoha scénářích exportu dat chcete, aby čísla byla hezky naformátovaná, CSV zapsané na disk a sešit zůstal synchronizovaný s jakýmikoli vzorci. Tento tutoriál vám přesně ukáže **jak exportovat tabulku do CSV**, jak **nastavit vlastní formát čísel**, jak **zapsat CSV do souboru** a jak **povolit automatický výpočet**, aby vše zůstalo aktuální.
@@ -268,8 +264,3 @@ class Program
 ## Shrnutí
 
 Probrali jsme, jak **exportovat tabulku do CSV** při zachování **vlastního formátu čísel**, jak **zapsat CSV do souboru** a jak **povolit automatický výpočet**, aby váš sešit zůstal synchronizovaný. Také jsme přidali rychlou ukázku parsování japonské‑ 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

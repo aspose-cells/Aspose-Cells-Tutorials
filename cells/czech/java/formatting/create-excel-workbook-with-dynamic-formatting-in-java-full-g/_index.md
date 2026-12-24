@@ -29,10 +29,6 @@ title: Vytvořte Excel sešit s dynamickým formátováním v Javě – kompletn
 url: /cs/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu s dynamickým formátováním v Javě – kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit excel workbook** programově a zároveň použít *podmíněné* číselné formáty? Možná stavíte reportingový engine, který musí zvýraznit ceny nad určitou hranicí, nebo prostě potřebujete generovat faktury bez ručního ladění. Dobrá zpráva? Několika řádky Java a Aspose.Cells to zvládnete – bez nutnosti UI Excelu.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

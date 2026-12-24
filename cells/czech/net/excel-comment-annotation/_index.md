@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komentáře a anotace v Excelu
 
 ## Zavedení
@@ -43,16 +39,10 @@ Naučte se, jak přidat komentář do buňky v Excelu pomocí Aspose.Cells pro .
 ### [Přidání komentáře do Excelu pomocí C# – Kompletní průvodce krok za krokem](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Naučte se, jak pomocí Aspose.Cells pro .NET přidat komentář do Excelu v C# s podrobným krok za krokem návodem.
 
-
-
-
 ### [Vložení komentáře do Excelu pomocí C# – krok za krokem](./insert-comment-into-excel-with-c-step-by-step-guide/)
 Naučte se krok za krokem, jak vložit komentář do Excelu pomocí C# s Aspose.Cells pro .NET.
 ### [Jak přidat komentář do Excelu pomocí Aspose.Cells Smart Markerů](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 Naučte se, jak pomocí Aspose.Cells pro .NET přidat komentář do Excelu pomocí Smart Markerů.
-
-
-
 
 ### [Vytvořte Excel sešitu v C# – Přidejte komentář a uložte jako XLSX](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Naučte se, jak vytvořit sešit Excel v C#, přidat komentář a uložit jej jako soubor XLSX pomocí Aspose.Cells pro .NET.
@@ -72,10 +62,3 @@ Naučte se, jak vložit komentář do buňky v Excelu pomocí Aspose.Cells pro .
 
 ### [Jak vložit komentář v Excelu pomocí Aspose.Cells Smart Markerů](./how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 Naučte se, jak pomocí Aspose.Cells Smart Markerů vložit komentář do Excelu v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

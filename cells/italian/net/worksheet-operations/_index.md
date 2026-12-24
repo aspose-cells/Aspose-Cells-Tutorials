@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operazioni del foglio di lavoro
 
 ## Introduzione
@@ -78,11 +72,3 @@ Scopri come creare fogli di lavoro dinamici in Excel passo dopo passo con Aspose
 Scopri come rinominare un foglio di lavoro Excel in C# con Aspose.Cells per .NET, passo dopo passo con esempi di codice.
 ### [Crea foglio di lavoro per elemento – Come ripetere il foglio di lavoro in C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Scopri come creare un foglio di lavoro per ogni elemento e ripetere il foglio in C# con Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

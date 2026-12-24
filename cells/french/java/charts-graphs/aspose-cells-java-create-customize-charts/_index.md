@@ -15,12 +15,6 @@ url: /fr/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer un diagramme à colonnes avec Aspose.Cells Java
 
 Dans les applications d'aujourd'hui axées sur les données, **générer un diagramme à colonnes** rapidement et de façon programmatique peut transformer des nombres bruts en informations visuelles claires. Que vous construisiez un tableau de bord de reporting, un outil d'analyse ou une simple fonctionnalité d'exportation, Aspose.Cells for Java vous offre une API fluide pour **create chart java** projets sans passer par l'interface Excel. Dans ce tutoriel, vous apprendrez comment configurer la bibliothèque, **populate Excel cells**, ajouter une **chart sheet**, personnaliser le **chart title**, et enfin **export workbook excel** vers un fichier.
@@ -244,11 +238,3 @@ R : Remplissez les cellules avec `cells.importArray()` et minimisez les rafra�
 - [Essai gratuit](https://releases.aspose.com/cells/java/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum de support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

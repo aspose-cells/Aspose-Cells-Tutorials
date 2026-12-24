@@ -23,10 +23,6 @@ title: วิธีส่งออก Excel ไปยัง PowerPoint – ค�
 url: /th/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก Excel ไปยัง PowerPoint – บทเรียนเต็ม
 
 เคยสงสัยไหมว่า **how to export Excel** ไปยัง PowerPoint โดยไม่ทำให้แผนภูมิที่สวยงามของคุณกลายเป็นภาพคงที่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ กระบวนการรายงาน ความต้องการ **convert Excel to PowerPoint** ปรากฏทุกวัน และเทคนิคคัดลอก‑วางทั่วไปมักทำให้รูปแบบเสียหายหรือทำให้ข้อมูลแผนภูมิติดขัด  
@@ -181,8 +177,3 @@ pres.Save(@"YOUR_DIRECTORY\FinalPresentation.pptx", SaveFormat.Pptx);
 ปรับเปลี่ยนเส้นทาง, ปรับตัวเลือกการส่งออก, หรือฝังตรรกะนี้เข้าไปในบริการรายงานขนาดใหญ่ได้ตามต้องการ ขีดจำกัดเดียวคือความคิดสร้างสรรค์ของคุณกับการแสดงผลข้อมูล
 
 *Happy coding! หากคุณเจออุปสรรคใด ๆ ขณะพยายาม **save Excel as PowerPoint**, ฝากคอมเมนต์ด้านล่างหรือดูเอกสาร Aspose.Cells สำหรับอัปเดตล่าสุด.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

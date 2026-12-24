@@ -23,10 +23,6 @@ title: Cách Lưu XLSB với Thuộc Tính Tùy Chỉnh trong C# – Hướng D�
 url: /vi/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu XLSB với Thuộc Tính Tùy Chỉnh trong C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách lưu XLSB** trong khi vẫn giữ các siêu dữ liệu bổ sung gắn vào một worksheet chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản doanh nghiệp, bạn cần một tệp Excel nhị phân vẫn chứa các cặp key/value của riêng bạn — ví dụ như ID hợp đồng, cờ xử lý, hoặc thẻ phiên bản.  
@@ -225,8 +221,3 @@ Từ đây bạn có thể khám phá:
 Hãy thử các ý tưởng trên, và bạn sẽ nhanh chóng trở thành người chuyên trách tự động hoá Excel trong đội ngũ. Có câu hỏi hoặc tình huống khó khăn? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!  
 
 ![How to save XLSB with custom property](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

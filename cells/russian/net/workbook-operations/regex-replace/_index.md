@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Замена регулярных выражений в рабочей книге с использованием Aspose.Cells
 
 ## Введение
@@ -136,11 +130,3 @@ Aspose.Cells создан для .NET; однако вы можете запус
 
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете получить поддержку, посетив [Форум Aspose](https://forum.aspose.com/c/cells/9) за помощь и вопросы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

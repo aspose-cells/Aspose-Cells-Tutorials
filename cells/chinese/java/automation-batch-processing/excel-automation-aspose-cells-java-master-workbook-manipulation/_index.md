@@ -53,12 +53,6 @@ url: /zh/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Java 创建 Excel 工作簿 – 完整指南
 
 ## 介绍
@@ -239,11 +233,3 @@ A: 您可以选择临时评估许可证、永久许可证或基于订阅的模�
 - [使用 Aspose.Cells for Java 完整指南：工作簿单元格操作](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)  
 - [使用 Aspose.Cells Java 完整指南：工作簿样式化](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)  
 - [Aspose.Cells Java Excel 自动化与批处理教程](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

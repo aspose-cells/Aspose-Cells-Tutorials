@@ -25,10 +25,6 @@ title: 使用 C# 建立 Excel 工作簿 – 限制有效位數
 url: /zh-hant/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – 限制 Excel 有效位數
 
 有沒有曾經需要 **create excel workbook c#**，卻不確定如何讓數字保持整潔？你並非唯一遇到這個問題的人。當你把原始的 double 值寫入儲存格時，Excel 會顯示所有小數位——對科學家來說很棒，對商業報表卻不太適合。  
@@ -148,8 +144,3 @@ class Program
 - 在 ASP.NET 中使用 Aspose.Cells 建立並儲存 Excel 工作簿為 PDF [/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/]( /cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/ )
 - 如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS [/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/]( /cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/ )
 - 使用 Aspose.Cells .NET 建立含圖表的 Excel 工作簿 | 步驟指南 [/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/]( /cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/ )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

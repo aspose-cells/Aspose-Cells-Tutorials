@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة ملفات Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -236,11 +229,3 @@ class SaveWorkbookFeature
 
 1. **كيف أتعامل مع ملفات Excel الكبيرة؟**
    - استخدم معالجة الدفعات والطرق غير المتزامنة لإدارة مجموعات البيانات الكبيرة بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

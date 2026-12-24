@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn Java Aspose.Cells: Làm chủ thao tác bảng tính Excel
 
 ## Giới thiệu
@@ -225,11 +218,3 @@ Sau đây là một số tình huống thực tế mà Aspose.Cells tỏ ra hi�
 Bằng cách làm theo hướng dẫn này, bạn đã học được các kỹ thuật thiết yếu để thao tác tệp Excel bằng Aspose.Cells trong Java. Các kỹ năng này giúp bạn tự động hóa và hợp lý hóa các quy trình quản lý dữ liệu của mình một cách hiệu quả.
 
 Để tiếp tục khám phá các khả năng của Aspose.Cells, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao như tạo biểu đồ, xác thực dữ liệu, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

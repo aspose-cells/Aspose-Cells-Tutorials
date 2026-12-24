@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图片添加到图表
 
 ## 介绍
@@ -166,11 +160,3 @@ Aspose.Cells 提供免费试用，但要使用完整功能，需要许可证。�
 
 ### 在哪里可以找到更多示例？
 查看 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以获得更详细的示例和功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में कॉम्बो बॉक्स जोड़ें
 
 ## परिचय
@@ -146,11 +140,3 @@ Aspose.Cells XLSX, XLS, CSV, PDF, आदि जैसे कई प्रार�
 नहीं, इसमें कोई सख्त सीमा नहीं है; आप अपनी परियोजना की आवश्यकतानुसार उतने कॉम्बो बॉक्स जोड़ सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप यहाँ से सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

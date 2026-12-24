@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπολογισμός τύπων στο Excel μέσω προγραμματισμού
 
 ## Εισαγωγή
@@ -118,11 +112,3 @@ workbook.Save(dataDir + "output.xls");
 Ναι, το Aspose.Cells σάς επιτρέπει να φορτώνετε υπάρχοντα αρχεία Excel και να τα τροποποιείτε όπως απαιτείται.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells για .NET;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

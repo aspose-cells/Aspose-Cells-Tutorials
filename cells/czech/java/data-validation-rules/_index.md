@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pravidla pro ověření dat
-
 
 ## Pochopení pravidel ověřování dat
 Pravidla pro ověřování dat jsou klíčovým aspektem vytváření a správy excelových listů. S Aspose.Cells pro Javu si můžete vylepšit své dovednosti v Excelu a bez námahy zajistit přesnost dat. V této sérii tutoriálů se ponoříme hlouběji do světa pravidel pro ověřování dat a provedeme vás každým krokem procesu.
@@ -44,11 +37,3 @@ Naučte se validaci dat v Excelu pomocí Aspose.Cells pro Javu. Implementujte pr
 Naučte se, jak implementovat podmíněné ověřování dat pomocí Aspose.Cells pro Javu. Podrobný návod se zdrojovým kódem pro přesné zpracování dat v tabulkách Excelu.
 ### [Vstupní zpráva při ověření dat](./input-message-in-data-validation/)
 Naučte se, jak vylepšit ověřování dat v Excelu pomocí Aspose.Cells pro Javu. Podrobný návod s příklady kódu pro zlepšení přesnosti dat a pokyny pro uživatele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells en Java: Visualizar la versión y crear un libro de trabajo compartido
 
 ¿Desea aprovechar al máximo el potencial de los archivos de Excel en sus aplicaciones Java? ¿Tiene dificultades para controlar las versiones de la biblioteca o administrar libros compartidos de forma eficiente? Este tutorial le guiará en el uso de Aspose.Cells para Java para mostrar su versión y crear un libro compartido, asegurándose de que pueda aprovechar al máximo esta potente herramienta.
@@ -175,11 +168,3 @@ A: Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obtener a
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Siguiendo esta guía, ya está preparado para integrar y utilizar Aspose.Cells para Java de forma eficiente en sus proyectos. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Đặt chiều rộng cột theo pixel
 
 ## Giới thiệu
@@ -177,12 +170,3 @@ Bạn đã sẵn sàng áp dụng những kỹ thuật này chưa? Hãy tự tin
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy tận dụng sức mạnh của Aspose.Cells for Java và chuyển đổi cách xử lý tài liệu Excel của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

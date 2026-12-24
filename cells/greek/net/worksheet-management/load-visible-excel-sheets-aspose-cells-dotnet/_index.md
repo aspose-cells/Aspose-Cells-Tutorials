@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να φορτώσετε μόνο ορατά φύλλα στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 ## Εισαγωγή
 Η διαχείριση μεγάλων βιβλίων εργασίας του Excel μπορεί να είναι περίπλοκη όταν δεν χρειάζεστε όλα τα δεδομένα. Η φόρτωση μόνο των ορατών φύλλων βελτιώνει σημαντικά την απόδοση και την αποδοτικότητα. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση **Aspose.Cells για .NET** Για να επιτευχθεί αυτό, χρησιμοποιήθηκε μια ισχυρή βιβλιοθήκη που επιτρέπει την απρόσκοπτη αλληλεπίδραση με αρχεία Excel σε περιβάλλοντα .NET.
@@ -130,11 +123,3 @@ Console.WriteLine("Sheet2: A1: {0}", loadWorkbook.Worksheets["Sheet2"].Cells["A1
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB文件的外部连接读写
 
 ## 介绍
@@ -143,11 +137,3 @@ XLSB文件是一种二进制Excel文件格式，以二进制格式存储电子�
 
 ### 如果我遇到问题，可以去哪里寻求帮助？  
 您可以从 Aspose 论坛获得支持 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Cara mengekspor lembar Excel ke PowerPoint dengan Aspose.Cells di Java
 url: /id/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor lembar Excel ke PowerPoint dengan Aspose.Cells di Java
 
 Jika Anda perlu **cara mengekspor lembar Excel ke PowerPoint**, tutorial ini memberikan solusi lengkap yang siap dijalankan. Anda akan melihat secara tepat cara **mengonversi workbook Excel ke presentasi PowerPoint** sambil mempertahankan kotak teks yang dapat diedit dan pemformatan dasar.
@@ -196,8 +192,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [How to Export Excel to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

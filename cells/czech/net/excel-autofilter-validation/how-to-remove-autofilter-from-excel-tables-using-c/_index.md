@@ -36,10 +36,6 @@ title: Jak odstranit automatický filtr z tabulek Excel pomocí C#
 url: /cs/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odstranit automatický filtr z tabulek Excel pomocí C#
 
 Pokud potřebujete **odstranit automatický filtr z Excelu**, tento průvodce vám ukáže, jak to provést programově pomocí C#. Naučíte se, jak skrýt šipky filtru v Excelu a zakázat filtr tabulky, aby list vypadal čistě.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [skrýt šipky filtru v Excelu s C# – Kompletní průvodce](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [Vymazat UI filtru v Excelu s C# – Odstranit tlačítko AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Jak použít AutoFilter v C# Excel automatizaci – Kompletní krok‑za‑krokem průvodce](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

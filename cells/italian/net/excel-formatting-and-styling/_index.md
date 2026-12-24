@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione e stile di Excel
 
 ## Introduzione
@@ -82,11 +76,3 @@ Scopri come applicare stili di cella durante l'importazione di un DataTable con 
 Scopri come creare una cartella di lavoro Excel in C# con formattazione personalizzata e salvarla come file XLSX usando Aspose.Cells per .NET.
 ### [Creare file Excel in C# – formattare le celle e impostare il formato valuta](./create-excel-file-c-style-cells-and-set-currency-format/)
 Scopri come creare un file Excel in C# con Aspose.Cells, formattare le celle e impostare il formato valuta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

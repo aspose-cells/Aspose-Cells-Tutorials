@@ -54,10 +54,6 @@ title: إنشاء قيمة خلية شرطية باستخدام العلامة �
 url: /ar/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء قيمة خلية شرطية باستخدام Aspose.Cells Smart Marker
 
 هل تساءلت يومًا كيف **تنشئ قيمة خلية شرطية** في ملف Excel دون كتابة ملايين السطور من VBA؟ لست وحدك. يحتاج العديد من المطورين إلى ملء القوالب بناءً على قواعد العمل—مثل التسعير “Premium” مقابل “Standard”—مع الحفاظ على مصنف Excel نظيفًا وسهل الصيانة.
@@ -254,8 +250,3 @@ namespace ConditionalCellDemo
 - [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [ملء Excel بالبيانات باستخدام Aspose.Cells وSmart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [كيفية الوصول إلى خلية Excel بالاسم باستخدام Aspose.Cells لـ .NET&#58; دليل خطوة بخطوة](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

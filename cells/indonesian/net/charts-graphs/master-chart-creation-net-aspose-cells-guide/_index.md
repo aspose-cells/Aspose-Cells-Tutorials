@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan Bagan di .NET dengan Aspose.Cells: Panduan Lengkap
 
 ## Bevezetés
@@ -210,11 +203,3 @@ Langkah selanjutnya termasuk menjelajahi fitur yang lebih canggih seperti pemfor
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan lengkap ini, Anda siap untuk menyempurnakan aplikasi berbasis Excel dengan kemampuan pembuatan bagan yang canggih menggunakan Aspose.Cells. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

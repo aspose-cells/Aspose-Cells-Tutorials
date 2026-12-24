@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 3D effektusok alkalmazása Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -191,11 +184,3 @@ Készen állsz kipróbálni? Töltsd le az Aspose.Cells legújabb verzióját, �
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Ezzel az átfogó útmutatóval felkészült leszel arra, hogy az Aspose.Cells for .NET segítségével 3D effektusokat alkalmazz az Excelben, javítva ezzel az adatprezentációs és vizualizációs képességeidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

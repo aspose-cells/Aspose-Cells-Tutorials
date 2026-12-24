@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestione di directory master e cartelle di lavoro in .NET utilizzando Aspose.Cells per l'automazione di Excel
 
 ## Introduzione
@@ -196,11 +189,3 @@ Dai un'occhiata al [Documentazione di Aspose](https://reference.aspose.com/cells
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida, ora sei pronto a creare e gestire directory e personalizzare cartelle di lavoro di Excel utilizzando Aspose.Cells in .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

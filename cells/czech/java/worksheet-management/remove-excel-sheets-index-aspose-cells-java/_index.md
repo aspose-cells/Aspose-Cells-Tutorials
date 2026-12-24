@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní odstraňování excelových listů pomocí indexu s Aspose.Cells pro Javu
 ## Zavedení
 Programová správa sešitů aplikace Excel může být náročná, zejména pokud potřebujete efektivně odstranit nepotřebné listy. Tento tutoriál ukazuje, jak je používat **Aspose.Cells pro Javu** rychle a efektivně odstranit pracovní listy podle jejich indexu.
@@ -135,11 +128,3 @@ Pro podrobnější návody a dokumentaci:
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
 Doufáme, že vám tento tutoriál umožní využít plný potenciál Aspose.Cells pro Javu při vašich úkolech správy dat. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,12 +58,6 @@ url: /zh/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 图表示例：精通 Java 中的透视图表
 
 在当今数据驱动的世界，将原始数字转化为清晰的可视化洞察至关重要。本教程向您展示构建 Java 中 Excel 动态透视图表所需的 **aspose cells chart example**。完成本指南后，您将能够加载工作簿、添加专用图表工作表、绑定透视表并导出结果——仅需几行代码。
@@ -309,11 +303,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [使用 Aspose.Cells for Java 精通 Excel 透视表：数据分析综合指南](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [使用 Aspose.Cells for Java 创建工作簿并添加图表：综合指南](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Java 中的 Excel 图表自定义：精通 Aspose.Cells 实现无缝数据可视化](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نقل ورقة عمل Excel
 
 ## مقدمة
@@ -136,11 +130,3 @@ Aspose.Cells for .NET هي مكتبة تستخدم للتعامل مع جداو�
 
 ### هل يمكنني إنشاء تقارير Excel باستخدام Aspose.Cells؟
 نعم! يوفر Aspose.Cells وظائف فعّالة لإنشاء وتوليد تقارير Excel المعقدة بسلاسة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

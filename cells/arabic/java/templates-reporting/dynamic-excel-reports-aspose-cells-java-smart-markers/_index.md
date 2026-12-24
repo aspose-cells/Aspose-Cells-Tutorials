@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells Java وSmart Markers
 
 ## مقدمة
@@ -235,11 +228,3 @@ workbook.save(outDir + "/UsingGenericList_out.xlsx");
 
 **س: ما هي خيارات الترخيص لـ Aspose.Cells؟**
 ج: تشمل الخيارات فترة تجريبية مجانية، وترخيصًا مؤقتًا، وشراءً كاملاً. تفضل بزيارة [موقع Aspose](https://purchase.aspose.com/buy) لمزيد من المعلومات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка цвета шрифта в Excel
 
 ## Введение
@@ -122,11 +116,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Документация содержит множество примеров и руководств. Вы можете ознакомиться с ней [здесь](https://reference.aspose.com/cells/net/).
 ### Что делать, если мне нужна поддержка?  
 Если у вас возникли проблемы, вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

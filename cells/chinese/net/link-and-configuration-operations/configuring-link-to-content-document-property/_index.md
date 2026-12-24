@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中配置链接到内容文档属性
 
 ## 介绍
@@ -152,11 +146,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 
 ### 我可以将此功能与其他文档格式（如 CSV）一起使用吗？
 不，此功能专门用于 Excel 文件，因为 CSV 文件不支持自定义文档属性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

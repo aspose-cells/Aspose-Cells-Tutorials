@@ -40,10 +40,6 @@ title: ExcelをPowerPointにエクスポートする方法 – 完全ガイド
 url: /ja/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PowerPoint にエクスポートする方法 – 完全ガイド
 
 Ever wondered **Excel をエクスポートする方法** data directly into a PowerPoint deck without losing editability? You’re not alone. In this tutorial we’ll show you a practical way to **create PowerPoint from Excel** while keeping text boxes and shapes fully editable.
@@ -219,8 +215,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法：完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells .NET を使用して Excel にテキストボックスを追加・アクセスする方法 | ステップバイステップガイド](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Aspose.Cells を使用して .NET で Excel ファイルをエクスポートする方法：包括的ガイド](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

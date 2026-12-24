@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Copy Excel Row với Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -170,11 +163,3 @@ Bây giờ bạn đã biết cách sao chép hiệu quả các hàng trong Excel
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Với các tài nguyên này và các bước nêu trên, bạn đã sẵn sàng tận dụng Aspose.Cells cho .NET để nâng cao các tác vụ tự động hóa Excel của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

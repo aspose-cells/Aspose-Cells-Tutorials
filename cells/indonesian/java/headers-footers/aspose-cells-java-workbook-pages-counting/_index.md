@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hitung Halaman Buku Kerja dan Lembar Kerja dengan Aspose.Cells Java
 
 Dalam dunia digital yang serba cepat saat ini, mengelola dokumen secara efisien sangatlah penting. Baik Anda seorang pengembang atau analis data, mengetahui berapa banyak halaman yang dapat dimuat dalam buku kerja atau lembar kerja Anda bisa sangat berharga. Dengan kekuatan Aspose.Cells untuk Java, penghitungan jumlah halaman menjadi mudah, memungkinkan Anda untuk mengoptimalkan penanganan dan penyajian dokumen. Tutorial ini memandu Anda dalam menerapkan fitur yang menghitung dan mencetak jumlah total halaman dalam buku kerja dan lembar kerjanya menggunakan Aspose.Cells Java.
@@ -195,11 +188,3 @@ A5: Ya, Aspose.Cells dapat dengan mudah diintegrasikan ke dalam proyek menggunak
 - **Ingyenes próbaverzió**: [Mulailah dengan Uji Coba Gratis](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

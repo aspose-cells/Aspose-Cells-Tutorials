@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pencetakan Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -171,11 +164,3 @@ Kini Anda memiliki keterampilan untuk mencetak halaman tertentu dari buku kerja 
 - **Vásárlás**: Dapatkan lisensi melalui [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Uji fitur dengan uji coba gratis yang tersedia di [letöltési oldal](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Ajukan permohonan melalui [ideiglenes licencek oldala](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

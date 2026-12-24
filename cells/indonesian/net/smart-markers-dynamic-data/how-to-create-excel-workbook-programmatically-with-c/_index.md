@@ -33,10 +33,6 @@ title: Cara membuat workbook Excel secara programatis dengan C#
 url: /id/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat workbook Excel secara programatis dengan C#
 
 Jika Anda perlu **membuat workbook Excel secara programatis**, tutorial ini menunjukkan solusi lengkap menggunakan smart markers Aspose.Cells dan objek data bergaya JSON. Anda akan melihat cara menyisipkan marker, mengikat array JSON, memproses marker, dan menyimpan hasilnya—semua dalam satu aplikasi konsol C# yang dapat dijalankan.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Buat workbook Excel secara programatis menggunakan Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Buat Excel Workbook dari JSON – Panduan Lengkap Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Cara Membuat Workbook dengan Smart Markers – Panduan Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: slimme markeringen gebruiken voor dynamische gegevens in werkbladen
 
 Welkom bij de ultieme gids over het benutten van de kracht van Aspose.Cells voor Java om slimme markeringen te implementeren en werkbladen naadloos te openen. In deze tutorial onderzoeken we hoe je de generatie van Excel-bestanden met dynamische gegevens kunt automatiseren met behulp van de robuuste functies van Aspose.Cells.
@@ -204,11 +197,3 @@ A5: Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) vo
 - **Gratis proefperiode**: [Proefversies downloaden](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

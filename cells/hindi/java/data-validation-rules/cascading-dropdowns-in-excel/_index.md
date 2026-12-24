@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में कैस्केडिंग ड्रॉपडाउन
-
 
 ## एक्सेल में कैस्केडिंग ड्रॉपडाउन का परिचय
 
@@ -128,11 +121,3 @@ countrySheet.getCells().setCellObserver(new ICellObserver() {
 ### मैं Aspose.Cells for Java के लिए और अधिक संसाधन और दस्तावेज़ कहां पा सकता हूं?
 
 आप Aspose.Cells for Java के लिए व्यापक दस्तावेज़ और संसाधनों तक पहुँच सकते हैं [यहाँ](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

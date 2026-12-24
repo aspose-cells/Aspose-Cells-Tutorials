@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie optymalizacji arkusza Excela za pomocą połączonych komórek przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -210,12 +203,3 @@ Poznaj więcej funkcji pakietu Aspose.Cells, zapoznając się z jego obszerną d
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.Cells dzięki bezpłatnej wersji próbnej dostępnej pod adresem [ten link](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję, aby zapoznać się z zaawansowanymi funkcjami [Tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:W razie pytań odwiedź stronę [Forum Aspose](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć pola wyboru w programie Excel za pomocą Aspose.Cells dla platformy .NET
 ## Samouczek dotyczący walidacji danych
 
@@ -138,11 +131,3 @@ tym przewodniku przyjrzeliśmy się sposobom ulepszania plików Excela za pomoc�
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

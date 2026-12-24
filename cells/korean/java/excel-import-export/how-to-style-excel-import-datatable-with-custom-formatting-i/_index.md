@@ -30,10 +30,6 @@ title: Excel 스타일링 방법 – Java에서 사용자 정의 서식으로 Da
 url: /ko/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 스타일링 방법 – Java에서 DataTable을 사용자 지정 형식으로 가져오기
 
 파일을 수동으로 열지 않고도 **how to style Excel** 시트를 프로그래밍 방식으로 스타일링하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 첫 번째 열은 굵게, 두 번째 열은 날짜 형식으로, 나머지는 깔끔한 레이아웃을 갖춘 보고서를 생성해야 합니다. 이 가이드에서는 **imports a DataTable into Excel** 예제를 단계별로 살펴보고, 굵은 헤더를 적용하고, 날짜 열을 포맷한 뒤, 최종적으로 **exports DataTable to XLSX** 하는 전체 흐름을 보여드립니다.  
@@ -214,7 +210,6 @@ System.out.println("Header bold? " + isBold);
 
 *Image alt text: “Styled Excel worksheet created using Java and Aspose.Cells, showing bold header and formatted date column.”*
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 추가 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
@@ -222,8 +217,3 @@ System.out.println("Header bold? " + isBold);
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

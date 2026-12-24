@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel 주석 자동화
 
 ## 소개
@@ -194,11 +187,3 @@ Aspose.Cells for Java를 사용하여 Excel 파일에 주석을 추가하는 방
 - **지원하다**: [Aspose 포럼에서 도움을 받으세요](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for Java를 마스터하는 여정을 시작하고 Excel 워크플로를 손쉽게 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

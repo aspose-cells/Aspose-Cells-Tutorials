@@ -23,10 +23,6 @@ title: Jak obliczyć cotangens w Excelu przy użyciu C# – Utwórz skoroszyt, u
 url: /pl/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obliczyć cotangens w Excelu przy użyciu C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak obliczyć cotangens** bezpośrednio w pliku Excel generowanym przez C#? Być może tworzysz model finansowy, raport naukowy lub po prostu automatyzujesz nudne zadanie w arkuszu kalkulacyjnym. Dobra wiadomość? Można to zrobić w kilku linijkach kodu — bez ręcznych formuł, bez kopiowania‑wklejania.
@@ -209,8 +205,3 @@ Omówiliśmy **jak obliczyć cotangens** w arkuszu Excel generowanym przez C#, p
 Co dalej? Spróbuj zamienić kąt w formule `COT` na odwołanie do komórki (`=COT(PI()*A1/180)`), aby użytkownicy mogli wprowadzać stopnie. Albo eksploruj inne funkcje matematyczne, takie jak `SIN`, `COS` i `ATAN2` — działają w ten sam sposób w wygenerowanym skoroszycie.
 
 Miłego kodowania i niech Twoje arkusze będą wolne od błędów! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtrer les noms définis lors du chargement du classeur
 
 ## Introduction
@@ -89,12 +83,3 @@ Absolument ! Aspose.Cells est idéal pour créer, modifier, convertir et travail
 Oui ! Vous pouvez essayer Aspose.Cells gratuitement grâce à sa version d'essai. [ici](https://releases.aspose.com/).
 ### Où puis-je trouver du support pour Aspose.Cells ?  
 Vous pouvez trouver du soutien et interagir avec la communauté sur le forum Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

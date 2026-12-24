@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Behärska Excel-visningsområden i Java med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -198,11 +191,3 @@ För vidare utforskning kan du överväga att dyka ner i mer avancerade funktion
 
 **F4: Vad händer om min datauppsättning är för stor för JVM-minnet?**
 - Överväg att använda tekniker som att strömma data eller optimera din kod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

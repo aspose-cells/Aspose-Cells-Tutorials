@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la formattazione delle tabelle pivot in .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -161,12 +154,3 @@ Pronti a metterlo in pratica? Provatelo e scoprite come può trasformare le vost
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Sfruttando Aspose.Cells, puoi portare le capacità di manipolazione di Excel della tua applicazione .NET a un livello superiore. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

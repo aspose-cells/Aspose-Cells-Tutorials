@@ -53,10 +53,6 @@ url: /cs/java/automation-batch-processing/automate-excel-aspose-cells-java-guide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komplexní průvodce: automatizace Excelu pomocí Javy s Aspose.Cells
 
 ## Úvod
@@ -242,11 +238,3 @@ Postupováním podle tohoto průvodce nyní máte nástroje pro **excel automati
 - [Automatizace Excelu s Aspose.Cells Java: Vytváření a úprava sešitů bez námahy](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [Automatizace Excelu s Aspose.Cells pro Java: Průvodce stylováním sešitů a buněk](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Zpracování velkých souborů Excel s Aspose.Cells pro Java](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

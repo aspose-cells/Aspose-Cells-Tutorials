@@ -47,10 +47,6 @@ title: Jak rozšířit pole v Excelu pomocí Aspose.Cells
 url: /cs/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozšířit pole v Excelu pomocí Aspose.Cells
 
 Pokud potřebujete **how to expand array** v listu Excelu z C#, tento tutoriál ukazuje přesné kroky. Vytvoříte Excel sešit, použijete funkce dynamických polí jako `EXPAND` a `REDUCE`, aplikujete **lambda** akumulátor a nakonec **write Excel file** na disk. Přístup funguje s Aspose.Cells 23.10 nebo novějším a nevyžaduje žádnou ruční instalaci Excelu.
@@ -193,8 +189,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

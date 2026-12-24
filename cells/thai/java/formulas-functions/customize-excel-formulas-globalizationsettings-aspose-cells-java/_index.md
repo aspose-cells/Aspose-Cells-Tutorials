@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับแต่งสูตร Excel ด้วย GlobalizationSettings โดยใช้ Aspose.Cells สำหรับ Java
 ## การแนะนำ
 ในโลกยุคโลกาภิวัตน์ในปัจจุบัน ซอฟต์แวร์ต้องปรับตัวให้เข้ากับภาษาและภูมิภาคต่างๆ ได้อย่างราบรื่น เมื่อทำงานกับสเปรดชีตใน Java โดยใช้ Aspose.Cells คุณอาจพบว่าจำเป็นต้องจับคู่ชื่อสูตรกับข้อกำหนดการแปลภาษา บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการปรับแต่งสูตร Excel โดยการนำ `GlobalizationSettings` ใน Aspose.Cells สำหรับ Java
@@ -147,11 +140,3 @@ public class WorkbookFormulaLocalization {
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 ใช้ประโยชน์จากทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและทักษะการใช้งาน Aspose.Cells สำหรับ Java ของคุณ เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट का पेपर आकार प्रबंधित करें
 
 ## परिचय
@@ -82,12 +76,3 @@ Aspose.Cells के साथ, आप सिर्फ A4 तक सीमित 
 हां, Aspose.Cells आपको ओरिएंटेशन, स्केलिंग, मार्जिन और हेडर/फुटर जैसी कई सेटिंग्स को समायोजित करने की अनुमति देता है `worksheet.PageSetup`.
 ### मैं Aspose.Cells का निःशुल्क परीक्षण कैसे प्राप्त कर सकता हूँ?
 आप यहां से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [Aspose.Cells डाउनलोड पृष्ठ](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

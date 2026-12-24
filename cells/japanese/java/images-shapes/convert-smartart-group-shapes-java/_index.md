@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java をマスターする: SmartArt をグループ図形に変換する
 
 ## 導入
@@ -222,11 +215,3 @@ Aspose.Cells for Javaは、Excelの自動化タスクを強化するための幅
 - さまざまな環境でパフォーマンスをテストし、安定性と速度を確認します。
 
 このガイドに従うことで、JavaとAspose.Cellsを使用してExcelのSmartArtグラフィックを効果的に管理および変換できるようになります。このスキルは、Excelドキュメント内で複雑なタスクを自動化する能力を大幅に向上させます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

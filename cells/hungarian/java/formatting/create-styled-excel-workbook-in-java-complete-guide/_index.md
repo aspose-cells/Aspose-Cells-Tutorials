@@ -36,10 +36,6 @@ title: Stílusos Excel munkafüzet létrehozása Java-ban – Teljes útmutató
 url: /hu/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stílusos Excel munkafüzet létrehozása Java-ban – Teljes útmutató
 
 Valaha szükséged volt **create styled excel workbook** Java-ból, de a formázási részletek miatt elakadtál? Nem vagy egyedül. Akár adatot húzol egy adatbázisból, akár jelentést exportálsz, a megfelelő megjelenés – pénznemjelek, dátumminták, félkövér fejlécek – olyan feladat lehet, mint egy házimunka.  
@@ -246,8 +242,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hogyan hozzunk létre excel munkafüzetet Aspose.Cells for Java-val – Címke alakzat hozzáadása](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Excel munkafüzet létrehozása gombbal Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

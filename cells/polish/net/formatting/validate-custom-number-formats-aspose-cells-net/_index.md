@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć i sprawdzić poprawność niestandardowych formatów liczbowych za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -184,12 +177,3 @@ Więcej informacji znajdziesz pod poniższymi linkami:
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9) 
 
 Implementacja Aspose.Cells dla .NET nie tylko zwiększa możliwości obsługi plików Excel, ale także zapewnia solidną walidację niestandardowych formatów liczb, co prowadzi do bardziej niezawodnych aplikacji. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 创建 Excel 工作簿并使用动态数组保存为 PDF
 url: /zh/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿并使用动态数组保存为 PDF
 
 如果您需要以编程方式 **创建 Excel 工作簿**，随后 **将工作簿保存为 PDF**，本指南将在 C# 中为您展示完整的端到端解决方案。您还将看到如何通过 **EXPAND 函数** **溢出动态数组**，这是一种无需 VBA 即可生成数组的现代方式。
@@ -205,7 +201,6 @@ PDF 版本保留相同的数字溢出，因为工作表状态在智能标记处�
 
 **摘要** – 本教程展示了如何 **创建 Excel 工作簿**，使用 **EXPAND 函数** **溢出动态数组**，嵌入能够处理嵌套数据源的 **智能标记**，并在 **保存为 PDF** 时保留高级字体特性。完整、可运行的示例可复制到任意 C# 项目并根据自己的数据结构进行适配。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -213,8 +208,3 @@ PDF 版本保留相同的数字溢出，因为工作表状态在智能标记处�
 - [使用 Aspose.Cells 在 ASP.NET 中创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [使用 Aspose.Cells for .NET 将 Excel 工作簿创建并保存为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में लिंक टू कंटेंट डॉक्यूमेंट प्रॉपर्टी को कॉन्फ़िगर करना
 
 ## परिचय
@@ -152,11 +146,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 
 ### क्या मैं इस सुविधा का उपयोग CSV जैसे अन्य दस्तावेज़ प्रारूपों के साथ कर सकता हूँ?
 नहीं, यह सुविधा विशेष रूप से Excel फ़ाइलों के लिए है, क्योंकि CSV फ़ाइलें कस्टम दस्तावेज़ गुणों का समर्थन नहीं करती हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

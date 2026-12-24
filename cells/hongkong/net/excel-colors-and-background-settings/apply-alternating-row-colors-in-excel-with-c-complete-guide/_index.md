@@ -54,10 +54,6 @@ title: 使用 C# 在 Excel 中套用交錯列顏色 – 完整指南
 url: /zh-hant/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 套用交錯列顏色 – 完整指南
 
 是否曾需要在將 C# `DataTable` 匯出至 Excel 時 **套用交錯列顏色**？你並非唯一有此需求的開發者——大家常常詢問如何讓試算表看起來更精緻，而不必在匯出後手動調整 Excel。好消息是？只需幾行程式碼，就能以程式方式完成。
@@ -297,8 +293,3 @@ class Program
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

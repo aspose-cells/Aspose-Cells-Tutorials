@@ -22,10 +22,6 @@ title: Vytvořit sešit C# – Export DataTable do Excelu s formátováním
 url: /cs/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sešitu C# – Export DataTable do Excelu s formátováním
 
 Už jste někdy potřebovali **vytvořit sešit C#** a uložit `DataTable` do Excelu s vlastním stylováním? Nejste v tom sami. V mnoha podnikových aplikacích je požadavek vyprodukovat hezky naformátovaný tabulkový soubor, který ne‑technický uživatel otevře a okamžitě pochopí.
@@ -287,8 +283,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

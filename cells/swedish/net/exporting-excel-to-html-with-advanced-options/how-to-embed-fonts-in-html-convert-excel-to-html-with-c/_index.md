@@ -23,10 +23,6 @@ title: Hur man bäddar in teckensnitt i HTML – Konvertera Excel till HTML med 
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in typsnitt i HTML – Konvertera Excel till HTML med C#
 
 Har du någonsin undrat **how to embed fonts in HTML** så att din Excel‑till‑HTML‑konvertering ser pixel‑perfekt ut? Du är inte ensam. När du exporterar en arbetsbok till HTML är standardbeteendet att referera till systemtypsnitten, vilket kan förstöra layouten på maskiner som inte har dessa typsnitt installerade.  
@@ -201,8 +197,3 @@ Nästa steg kan vara att utforska **create HTML from Excel** för flera kalkylbl
 Prova det, justera alternativen, och låt de inbäddade typsnitten göra det tunga arbetet. Om du stöter på problem, lämna en kommentar—lycklig kodning!  
 
 ![Exempel på hur man bäddar in typsnitt i HTML](https://example.com/images/embed-fonts.png "Exempel på hur man bäddar in typsnitt i HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

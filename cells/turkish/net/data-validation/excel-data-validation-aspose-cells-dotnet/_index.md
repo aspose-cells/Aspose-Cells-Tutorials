@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel'de Veri Doğrulaması
 
 ## giriiş
@@ -239,11 +232,3 @@ Bu teknikleri projelerinizde denemenizi öneririz!
 
 2. **Veri değişikliklerine göre doğrulamalar dinamik olarak uygulanabilir mi?**
    Evet, dinamik veri değişikliği işleme için olay işleyicilerini kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

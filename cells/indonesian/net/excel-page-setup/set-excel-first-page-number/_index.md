@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Nomor Halaman Pertama Excel
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Untuk pertanyaan terkait dukungan, Anda dapat mengunjungi [Aspose fórum](https:
 
 ### Használhatom az Aspose.Cells-t felhőalapú környezetben?
 Ya, Aspose.Cells dapat diintegrasikan ke dalam aplikasi .NET apa pun, termasuk pengaturan berbasis cloud, selama .NET runtime didukung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

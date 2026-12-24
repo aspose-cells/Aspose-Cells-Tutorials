@@ -34,12 +34,6 @@ url: /hu/java/advanced-features/mastering-aspose-cells-java-freeze-panes-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose.Cells-et a panelek rögzítéséhez Excelben (Java)
 
 ## Bevezetés
@@ -187,12 +181,3 @@ További mélyebb témák – például diagramkészítés, adatellenőrzés vag
 - [Munkafüzet műveletek elsajátítása Java-ban: Excel fájlok betöltése és névvel ellátott tartományok kezelése az Aspose.Cells segítségével](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [Excel fájl mentése Java-val az Aspose.Cells segítségével – Munkafüzet automatizálás elsajátítása](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [URL kinyerése Excelből az Aspose.Cells for Java segítségével – Adatkapcsolatok betöltése](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

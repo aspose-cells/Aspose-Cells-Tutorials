@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 빈 행에 구분 기호 유지
 
 ## 소개
@@ -83,11 +77,3 @@ Aspose.Cells는 CSV, XLSX, PDF 등 다양한 형식을 지원합니다.
 포괄적인 내용을 참조할 수 있습니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 및 커뮤니티 지원 포럼 [여기](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?
 평가 목적으로 임시 라이센스를 얻을 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Criar Imagem Pivot PNG em C# – Guia Completo Passo a Passo
 url: /pt/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Imagem PNG de Tabela Dinâmica em C# – Guia Completo Passo a Passo
 
 Quer **criar imagem PNG de tabela dinâmica** diretamente de uma pasta de trabalho Excel usando C#? Neste tutorial vamos mostrar como **exportar imagem de tabela dinâmica**, renderizar uma **tabela dinâmica para PNG**, e **salvar imagem da tabela dinâmica** em apenas três linhas de código.  
@@ -254,8 +250,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

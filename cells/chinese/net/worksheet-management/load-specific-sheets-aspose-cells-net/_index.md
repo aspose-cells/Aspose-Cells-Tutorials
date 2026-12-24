@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 加载特定工作表
 
 ## 介绍
@@ -175,12 +168,3 @@ workbook.Save(outputDir + "outputLoadSpecificSheets.xlsx");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上掌握 Aspose.Cells for .NET 的旅程，并在您的应用程序中充分发挥 Excel 数据操作的潜力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 发光效果：分步指南
 
 ## 介绍
@@ -175,12 +168,3 @@ Aspose.Cells for .NET 可用于多种实际场景：
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 有了本指南，您就可以使用 Aspose.Cells for .NET 增强您的 Excel 文件。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz plik Excel w formacie 97-2003
 
 ## Wstęp
@@ -81,11 +75,3 @@ Tak, możesz wypróbować bezpłatną wersję próbną [Tutaj](https://releases.
 Pliki Excela można zapisywać w różnych formatach, takich jak XLS, XLSX, CSV, PDF i innych.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

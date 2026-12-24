@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer et personnaliser des classeurs Excel avec Aspose.Cells Java : guide étape par étape
 
 ## Introduction
@@ -184,12 +177,3 @@ Prêt à mettre en œuvre votre solution ? Obtenez dès aujourd'hui un essai gr
 - **Essai gratuit**: [Commencez votre essai gratuit](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

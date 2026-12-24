@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man öppnar SpreadsheetML-filer med Aspose.Cells för .NET
 
 ## Introduktion
@@ -142,11 +135,3 @@ Testa att implementera den här lösningen i dina projekt idag och lås upp nya 
 - **Gratis provperiod**: [Aspose Gratis Testperioder](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Ställ frågor på Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Crea cartella di lavoro Excel con Python e Aspose.Cells
 url: /it/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel con Python e Aspose.Cells
 
 Ti sei mai chiesto come **creare una cartella di lavoro Excel con Python** senza dover combattere con oggetti COM o improvvisare con CSV? Non sei solo. In molti progetti ricchi di dati è necessario un modo pulito e programmatico per generare un foglio di calcolo, inserire righe di numeri e lasciare che Excel faccia il lavoro pesante — ad esempio sommare colonne con una singola formula.  
@@ -198,14 +194,8 @@ Hai domande o un trucco interessante che hai provato? Condividilo nei commenti; 
 
 ## Cosa Dovresti Imparare Dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

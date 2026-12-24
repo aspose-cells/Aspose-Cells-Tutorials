@@ -60,10 +60,6 @@ title: Exporter un tableau croisé dynamique en image avec C# – Guide complet
 url: /fr/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Pivot Table as Image with C# – Guide complet
 
 Vous vous êtes déjà demandé comment **export pivot table as image** directement depuis un classeur Excel sans faire de capture d'écran ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting—pensez aux tableaux de bord automatisés ou aux pièces jointes d'e‑mail—disposer d'une image nette d'un tableau croisé dynamique est bien plus pratique qu'un fichier `.xlsx` brut.  
@@ -262,8 +258,3 @@ Vous avez d'autres questions ou un scénario difficile ? Laissez un commentair
 - [Créer un tableau croisé dynamique dans Excel avec Aspose.Cells pour .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Comment modifier les données source d'un tableau croisé dynamique avec Aspose.Cells pour .NET | Guide d'analyse de données](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Maîtriser le formatage des tableaux croisés dynamiques en .NET avec Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

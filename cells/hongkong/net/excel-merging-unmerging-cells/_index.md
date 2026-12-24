@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的合併與取消合併儲存格
 
 ## 介紹
@@ -28,11 +22,3 @@
 ## Excel 教學：合併與取消合併儲存格
 ### [在 Excel 中取消合併儲存格](./unmerge-merged-cells/)
 使用 Aspose.Cells for .NET 輕鬆取消合併 Excel 中的儲存格。按照我們的逐步指南創建更好的電子表格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

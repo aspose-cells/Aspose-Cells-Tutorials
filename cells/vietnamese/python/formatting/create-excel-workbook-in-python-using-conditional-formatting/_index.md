@@ -35,10 +35,6 @@ title: Tạo sổ làm việc Excel trong Python bằng định dạng có đi�
 url: /vi/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel trong Python bằng định dạng có điều kiện
 
 Nếu bạn cần **tạo workbook Excel python** các script tự động làm nổi bật ngày tháng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy cách **đặt màu nền cho ô**, thêm quy tắc “Yesterday”, và lưu file — tất cả đều với Aspose.Cells cho Python.
@@ -252,8 +248,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Làm chủ định dạng ô Excel và quản lý workbook với Aspose.Cells cho .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Tự động hoá Excel với Aspose.Cells .NET: Tạo Workbook & Đặt liên kết bên ngoài](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Cách tạo Named Ranges có phạm vi Workbook trong Excel bằng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

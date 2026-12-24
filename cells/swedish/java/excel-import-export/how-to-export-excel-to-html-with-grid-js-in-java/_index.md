@@ -63,10 +63,6 @@ title: Hur man exporterar Excel till HTML med Grid.js i Java
 url: /sv/java/excel-import-export/how-to-export-excel-to-html-with-grid-js-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du exporterar Excel till HTML med Grid.js i Java
 
 Om du behöver **exportera Excel till HTML** för en webb‑klar, interaktiv vy, visar den här guiden exakt hur du gör det med Java. Genom att använda Aspose.Cells‑biblioteket tillsammans med Grid.js‑renderingsalternativ kan du omvandla en standard `.xlsx`‑arbetsbok till en fullt funktionell HTML‑sida som stödjer sortering, paginering och samarbetsredigering.
@@ -260,8 +256,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Exportera Excel till HTML med bevarade kantstilar med Aspose.Cells för Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [Exportera Excel till HTML med IStreamProvider & Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
 - [Hur du exporterar Excel‑data till HTML5 med Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

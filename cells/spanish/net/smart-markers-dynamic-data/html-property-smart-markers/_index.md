@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar propiedad HTML en marcadores inteligentes Aspose.Cells .NET
 
 ## Introducción
@@ -91,11 +85,3 @@ Sí, siempre que formatee correctamente los marcadores inteligentes, podrá usar
 Funciona principalmente con formatos de Excel como XLS, XLSX y CSV.
 ### ¿Hay soporte al cliente disponible para Aspose.Cells?
 Sí, puedes acceder al soporte de la [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

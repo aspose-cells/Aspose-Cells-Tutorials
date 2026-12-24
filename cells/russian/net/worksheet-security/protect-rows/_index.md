@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защита строк на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Если строка защищена, Excel не позволит вносить какие-либо изменения в заблокированные ячейки, пока вы не снимете защиту листа.
 ### Могу ли я защитить определенные диапазоны подряд?  
 Да! Вы можете заблокировать отдельные диапазоны в строке, установив `IsLocked` свойство для определенных ячеек в диапазоне.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

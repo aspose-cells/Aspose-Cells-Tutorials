@@ -25,10 +25,6 @@ title: Afwisselende rijkleuren toepassen in C# – Stapsgewijze handleiding
 url: /nl/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toepassen van afwisselende rijkleuren in C# – Complete tutorial
 
 Heb je ooit **afwisselende rijkleuren** moeten toepassen op een data‑gedreven werkblad, maar wist je niet waar te beginnen? Je bent niet de enige — de meeste ontwikkelaars lopen tegen dit probleem aan wanneer ze voor het eerst proberen tabellen er wat vriendelijker uit te laten zien. Het goede nieuws? Met slechts een paar regels C# kun je **rijachtergrondkleur instellen**, een **lichte gele achtergrond toevoegen**, en eindigen met een gepolijste raster die de leesbaarheid onmiddellijk verbetert.
@@ -244,8 +240,3 @@ A: Ja. Als je bibliotheek voorwaardelijke regels ondersteunt, kun je dezelfde lo
 
 **Q: Wat als ik **rijen afwisselend kleuren** in een PDF‑tabel nodig heb in plaats van een Excel‑blad?**  
 A: De meeste PDF‑tabelgeneratoren (bijv. iTextSharp, PdfSharp) laten je een `BackgroundColor` per rij instellen. Dezelfde modulo‑berekening is van toepassing—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

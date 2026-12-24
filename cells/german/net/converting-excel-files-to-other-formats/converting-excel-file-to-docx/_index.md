@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Konvertieren einer Excel-Datei in DOCX in .NET
 
 ## Einführung
@@ -125,11 +119,3 @@ Ja, Sie können die Ausgabe in einem Stream speichern, anstatt sie als Datei zu 
 
 ### Beeinflusst das Excel-Dateilayout die DOCX-Konvertierung?
 Das Layout der Excel-Datei bleibt bei der Konvertierung weitestgehend erhalten. Komplexe Formatierungen können jedoch nach der Konvertierung manuelle Anpassungen erfordern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

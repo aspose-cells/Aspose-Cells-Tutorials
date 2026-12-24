@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Apakah Ukuran Kertas Lembar Kerja Otomatis
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Seperti yang ditampilkan dalam panduan, Anda dapat memeriksa `IsAutomaticPaperSi
 
 ### Hol találok több információt az Aspose.Cells-ről?
 Anda dapat menemukan dokumentasi dan tutorial yang lengkap [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

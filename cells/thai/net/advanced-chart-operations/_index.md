@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การดำเนินการแผนภูมิขั้นสูง
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ Sparklines คือแผนภูมิขนาดเล็กและน้
 เรียนรู้วิธีตั้งค่าโค้ดรูปแบบค่าของชุดแผนภูมิใน Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนแบบทีละขั้นตอนโดยละเอียดนี้ เหมาะสำหรับผู้เริ่มต้น
 ### [การใช้ Sparklines](./using-sparklines/)
 เรียนรู้วิธีใช้ Sparkline ใน Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอนเพื่อประสบการณ์การใช้งานที่ราบรื่น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

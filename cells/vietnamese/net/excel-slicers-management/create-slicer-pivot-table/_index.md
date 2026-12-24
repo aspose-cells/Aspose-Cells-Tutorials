@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Slicer cho Pivot Table trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -107,11 +101,3 @@ Aspose.Cells là một thư viện trả phí, nhưng bạn có thể dùng th�
 Bạn có thể kiểm tra [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết thêm chi tiết.
 ### Có cách nào để nhận được hỗ trợ cho Aspose.Cells không?
 Chắc chắn rồi! Bạn có thể liên hệ để được hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

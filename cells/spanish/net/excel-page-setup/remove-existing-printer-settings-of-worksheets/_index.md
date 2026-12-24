@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar la configuración de impresora existente de las hojas de cálculo
 
 ## Introducción
@@ -167,11 +161,3 @@ Puedes visitar el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para obte
 
 ### ¿Existe una licencia temporal disponible?  
 ¡Por supuesto! Puedes solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/) para acceder a todas las funciones sin limitaciones por tiempo limitado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

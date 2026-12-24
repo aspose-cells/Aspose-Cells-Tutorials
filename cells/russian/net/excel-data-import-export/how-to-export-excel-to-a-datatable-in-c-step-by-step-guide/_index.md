@@ -25,10 +25,6 @@ title: Как экспортировать Excel в DataTable в C# – поша
 url: /ru/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel в DataTable на C# – пошаговое руководство
 
 Когда‑нибудь задумывались **как экспортировать Excel**‑данные в `DataTable`, не теряя форматирование? Вы не одиноки — разработчикам постоянно нужно вытаскивать часть таблицы в память для отчётности, валидации или массовых вставок. Хорошая новость: всего несколькими строками C# можно экспортировать точный диапазон (например *A1:F11*), заставить каждую ячейку рассматриваться как строка и даже применить пользовательский числовой формат.
@@ -289,8 +285,3 @@ Aspose.Cells не поддерживает раздельные диапазон
 - **Formatting cells on export** — изучите `ExportTableOptions` подробнее: форматы дат, пользовательские настройки культуры и многое другое.
 
 Есть вопросы или другой сценарий использования? Оставьте комментарий, и давайте продолжать обсуждение. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизация памяти для мастер-книги с помощью Aspose.Cells для Java
 
 Эффективное управление большими наборами данных в электронных таблицах — это распространенная проблема, с которой сталкиваются разработчики. С помощью Aspose.Cells для Java вы можете точно настроить использование памяти вашей рабочей книги для бесперебойной обработки обширных операций с данными. Это руководство проведет вас через создание и настройку рабочих книг с помощью API Aspose.Cells Java, уделив особое внимание оптимизации настроек памяти.
@@ -137,11 +130,3 @@ Workbook wb = new Workbook();
 - **Бесплатная пробная версия:** Экспериментируйте с функциями, используя бесплатную пробную версию от [Релизы Aspose](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** Получите временный доступ к полным функциям по адресу [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** Взаимодействуйте с сообществом для получения помощи [Форумы Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

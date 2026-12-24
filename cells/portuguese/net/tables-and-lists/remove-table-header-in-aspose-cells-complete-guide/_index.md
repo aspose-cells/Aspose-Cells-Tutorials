@@ -25,10 +25,6 @@ title: remover cabeçalho da tabela no Aspose.Cells – Guia Completo
 url: /pt/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # remover cabeçalho da tabela no Aspose.Cells – Guia Completo
 
 Precisa **remover o cabeçalho da tabela** em uma planilha Excel usando Aspose.Cells? Você não está sozinho. Muitos desenvolvedores se atrapalham ao tentar **como excluir linhas** de um ListObject e acabam com um `InvalidOperationException`.  
@@ -186,8 +182,3 @@ Cobremos tudo o que você precisa para **remover o cabeçalho da tabela** no Asp
 Qual o próximo passo? Experimente combinar essas técnicas com scripts de automação **delete rows excel table** que processam várias planilhas, ou explore `ListObject.Clear()` para uma operação de limpeza em uma única linha. Você também pode investigar **como excluir linhas** com base em uma condição (por exemplo, excluir linhas onde o valor de uma coluna é nulo) — os mesmos princípios se aplicam.
 
 Tem uma variação desse problema? Deixe um comentário, e vamos continuar a conversa. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

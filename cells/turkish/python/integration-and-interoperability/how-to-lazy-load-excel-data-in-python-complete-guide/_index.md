@@ -52,10 +52,6 @@ title: Python’da Excel Verilerini Tembel Yükleme – Tam Rehber
 url: /tr/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python’da Excel Verilerini Lazy Load Etme – Tam Kılavuz
 
 Python’da büyük Excel çalışma kitaplarını lazy load etmek, gigabaytlarca satırla uğraşan herkes için yaygın bir zorluktur. Hiç bir elektronik tablo açıp betiğinizin durduğunu gördünüz mü? Bu öğreticide **lazy load nasıl yapılır**ı verimli bir şekilde keşfedecek, **worksheet nasıl bağlanır**, **sütunlar nasıl sınırlanır** ve istemci‑tarafı GridJs bileşeni için **konfigürasyon nasıl alınır**ı öğreneceksiniz — tüm bunlar basit `load excel workbook python` iş akışıyla.
@@ -253,14 +249,8 @@ Sırada ne var? REST uç noktasını bir GraphQL sarmalayıcıyla değiştirin, 
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan örnek kodlar ve adım‑adım açıklamalar içerir.
 
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

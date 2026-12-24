@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide to Managing OLE Objects in Excel with Aspose.Cells for .NET
 
 ## How to Get and Set the Class Identifier of Embedded OLE Objects Using Aspose.Cells for .NET
@@ -163,11 +156,3 @@ By following this guide, you've learned how to efficiently manage embedded OLE o
 - **Free Trial**: Download trial versions to test Aspose.Cells features [here](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Request a temporary license for evaluation purposes [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: For further help, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

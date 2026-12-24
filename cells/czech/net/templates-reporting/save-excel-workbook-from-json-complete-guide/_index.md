@@ -22,10 +22,6 @@ title: Uložení Excel sešitu z JSON – Kompletní průvodce
 url: /cs/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Excel sešitu z JSON – Kompletní průvodce
 
 Už jste někdy potřebovali **uložit Excel sešit**, který je napájen dynamickými JSON daty? Nejste v tom sami. V mnoha scénářích reportování data žijí ve webové službě, ale obchodní uživatelé stále chtějí vylepšený Excel soubor — s šablonovým rozvržením a samostatným listem s podrobnostmi pro každý záznam.
@@ -227,8 +223,3 @@ Máte otázky nebo chcete sdílet vlastní varianty? Zanechte komentář níže�
 ![Diagram workflowu SmartMarker ukazující JSON → Processor → Číslované listy (uložit excel sešit)](image-placeholder.png){alt="příklad uložení excel sešitu"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,12 +47,6 @@ url: /nl/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Basis Excel-functies
 
 ## Inleiding tot basis Excel-functies
@@ -95,8 +89,6 @@ Deze koppen en alinea's bieden een duidelijke en boeiende introductie tot het on
 ### [Excel-tekstfuncties ontcijferd](./excel-text-functions-demystified/)
 ### [Excel-datumfuncties tutorial](./excel-date-functions-tutorial/)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Veelgestelde vragen
 
 **Q: Welke basis Excel-functie moet ik gebruiken om een kolom met getallen op te tellen?**  
@@ -125,10 +117,3 @@ A: Nee, Aspose.Cells implementeert een eigen formule‑engine, dus alle basis Ex
 - [Efficiënte Excel-werkboekmanipulatie in Java met Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Excel-gegevensmanipulatie tutorials voor Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Excel-automatisering en batchverwerking tutorials voor Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

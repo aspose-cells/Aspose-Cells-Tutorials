@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ottimizza le impostazioni di ripristino automatico della cartella di lavoro con Aspose.Cells per .NET
 
 ## Introduzione
@@ -139,11 +132,3 @@ A5: Visita [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per
 - **Scarica Aspose.Cells:** Ottieni l'ultima versione da [Pagina di rilascio di Aspose](https://releases.aspose.com/cells/net/).
 - **Acquisto e licenza:** Per l'accesso completo, visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea:** Inizia con una prova gratuita o ottieni una licenza temporanea su [Pagina delle licenze di Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells Java: โหลด บันทึกเวิร์กบุ๊ก Excel และเข้าถึงรูปร่างเวิร์กชีต
 
 ## การแนะนำ
@@ -196,11 +189,3 @@ Aspose.Cells Java ช่วยให้สามารถใช้งานแ�
 - **สนับสนุน**: เข้าร่วมชุมชนและถามคำถามใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
 
 พร้อมที่จะนำโซลูชันของคุณไปใช้หรือยัง ทำตามขั้นตอนเหล่านี้ สำรวจทรัพยากรที่จัดเตรียมไว้ และเริ่มปรับปรุงแอปพลิเคชัน Java ของคุณด้วย Aspose.Cells วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

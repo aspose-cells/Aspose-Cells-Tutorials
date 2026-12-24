@@ -29,10 +29,6 @@ title: Python के साथ Excel वर्कबुक बनाना – �
 url: /hi/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook Python – लैम्ब्डा के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि कैसे **create Excel workbook Python** स्क्रिप्ट्स बनाएं जो उबाऊ नंबर‑क्रंचिंग को स्वचालित करें? आप अकेले नहीं हैं—बहुत से डेवलपर्स को तब समस्या आती है जब उन्हें शीट बनानी होती है, फ़ॉर्मूला डालना होता है, और परिणाम को कोड में वापस लाना होता है।  
@@ -212,17 +208,10 @@ for r_idx, row in enumerate(matrix, start=1):
 # 3️⃣ Insert BYROW + Lambda formula
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose.Cells Java के साथ Excel वर्कबुक बनाएं - पूर्ण गाइड](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Aspose.Cells के साथ Excel वर्कबुक बनाएं और रिपोर्ट्स को ऑटोमेट करें](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में बनाना और सहेजना](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

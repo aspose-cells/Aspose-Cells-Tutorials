@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट में विशिष्ट कॉलम को सुरक्षित करें
 
 ## परिचय
@@ -163,11 +157,3 @@ Aspose.Cells XLSX, XLS, CSV, आदि सहित विभिन्न प्
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप सहायता और सामुदायिक समर्थन यहां पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

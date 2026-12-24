@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyesuaikan Margin Bentuk di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -209,12 +202,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Cells 
 - **Dokumentáció**Részletes útmutatók itt: [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Letöltés**:Dapatkan versi terbaru dari [Aspose kiadások](https://releases.aspose.com/cells/java/)
 - **Vásárlás**: Untuk membeli lisensi, kunjungi situs web resmi Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

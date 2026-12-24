@@ -57,10 +57,6 @@ title: Jak vypnout automatický filtr v Excelu pomocí Javy – kompletní prův
 url: /cs/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypnout automatický filtr v Excelu pomocí Javy – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vypnout automatický filtr** v sešitu Excelu, aniž byste soubor ručně otevírali? Nejste v tom sami. V mnoha automatizačních pipelinech potřebujeme *odstranit automatické filtry v Excelu*, vyčistit šipky v rozbalovacích nabídkách nebo jednoduše dodat čistou kopii zprávy. Dobrá zpráva? Několika řádky Javy můžete zakázat filtr na libovolné tabulce a výsledek bude upravený sešit připravený k distribuci.
@@ -246,8 +242,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak filtrovat prázdné buňky v Excelu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Jak efektivně filtrovat data při načítání sešitů Excel pomocí Aspose.Cells v Javě](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Získání indexů skrytých řádků po obnovení automatického filtru v Excelu](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

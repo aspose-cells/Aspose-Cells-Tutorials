@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 儲存格中擷取數據
 
 ## 介紹
@@ -46,7 +40,6 @@ using System;
 
 第一步是定義 Excel 檔案所在的文件目錄的路徑。這很關鍵，因為它告訴應用程式在哪裡可以找到您想要使用的檔案。
 
-
 ```csharp
 // 文檔目錄的路徑。
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ string dataDir = "Your Document Directory";
 ## 步驟 2：開啟現有工作簿
 
 現在您已經設定了文件目錄，下一步是開啟您想要使用的工作簿（Excel 檔案）。
-
 
 ```csharp
 // 開啟現有工作簿
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 開啟工作簿後，您將需要存取要從中擷取資料的特定工作表。在這種情況下，我們將存取第一個工作表。
 
-
 ```csharp
 // 訪問第一個工作表
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 ## 步驟 4：循環遍歷單元格
 
 現在您有了工作表，是時候循環遍歷每個單元格來檢索資料了。這就是奇蹟發生的地方！
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓開發人員建立、操作和轉�
 
 ### 有臨時執照嗎？  
 是的，Aspose 提供臨時許可證以供評估。您可以找到更多信息 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

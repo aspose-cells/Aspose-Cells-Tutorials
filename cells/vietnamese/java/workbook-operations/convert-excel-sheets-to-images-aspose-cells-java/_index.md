@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi bảng tính Excel thành hình ảnh bằng Aspose.Cells trong Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -219,12 +212,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai giải pháp 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu sử dụng Aspose.Cells for Java ngay hôm nay để hợp lý hóa quy trình chuyển đổi Excel sang hình ảnh của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

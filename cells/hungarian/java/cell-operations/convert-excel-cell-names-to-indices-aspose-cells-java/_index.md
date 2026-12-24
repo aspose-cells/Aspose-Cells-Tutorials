@@ -13,12 +13,6 @@ url: /hu/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel cella sor és oszlop indexek konvertálása Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -198,11 +192,3 @@ Most már van egy tiszta, termelésre kész módja annak, hogy bármely Excel ce
 - [Ingyenes próba](https://releases.aspose.com/cells/java/)  
 - [Ideiglenes licenc](https://purchase.aspose.com/temporary-license/)  
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

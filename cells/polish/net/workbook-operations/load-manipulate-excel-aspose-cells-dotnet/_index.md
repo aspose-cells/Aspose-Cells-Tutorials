@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania plikami Excela za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -236,11 +229,3 @@ Poznaj więcej możliwości Aspose.Cells, sprawdzając [dokumentacja](https://re
 
 1. **Jak radzić sobie z dużymi plikami Excela?**
    - Wykorzystuj przetwarzanie wsadowe i metody asynchroniczne w celu wydajnego zarządzania dużymi zbiorami danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

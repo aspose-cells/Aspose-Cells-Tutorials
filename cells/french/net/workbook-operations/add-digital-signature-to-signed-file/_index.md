@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une signature numérique au fichier Excel signé
 
 ## Introduction
@@ -111,12 +105,3 @@ Absolument ! Vous pouvez créer un certificat auto-signé à des fins de dével
 Si vous essayez d'ajouter une signature numérique à un document qui n'est pas déjà signé, cela fonctionnera sans problème, mais la signature d'origine ne sera pas présente.
 ### Où puis-je trouver plus d'informations sur Aspose.Cells ?
 Vous pouvez vérifier le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides détaillés et des références API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

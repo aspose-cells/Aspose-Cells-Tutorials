@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegfájl mentése egyéni elválasztóval
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Igen! Létrehozhat, módosíthat és menthet meglévő Excel-fájlokat az Aspose
 Ellenőrizd a fájlelérési utakat, és győződj meg arról, hogy az Excel-fájlok nincsenek megnyitva egy másik programban. Ha a problémák továbbra is fennállnak, kérhetsz segítséget a következő címen: [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Menthetek CSV-n kívül más formátumban is?
 Abszolút! Az Aspose.Cells számos formátumot támogat, beleértve az XLSX-et, XLS-t és még a PDF-et is. Csak a fájlkiterjesztést kell ennek megfelelően módosítani mentéskor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Convert Excel to PowerPoint – Step‑by‑Step C# Guide
 url: /net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Excel to PowerPoint – Step‑by‑Step C# Guide
 
 Ever needed to **convert Excel to PowerPoint** but weren’t sure where to start? You’re not alone—many developers hit this wall when they try to turn data‑rich spreadsheets into presentation‑ready decks.  
@@ -252,8 +248,3 @@ Run the program, and you’ll have a brand‑new `.pptx` ready for your next cli
 ## Conclusion
 
 You now know **how to convert Excel to PowerPoint** using C# and Aspose.Cells. The core steps—load the workbook, set `PresentationSaveOptions`, and call `Save`—are straightforward, yet the tutorial also covered **generate PowerPoint from Excel** nuances like memory handling,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

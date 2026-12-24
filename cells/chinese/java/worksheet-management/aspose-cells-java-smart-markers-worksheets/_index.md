@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：利用智能标记获取工作表中的动态数据
 
 欢迎阅读 Aspose.Cells for Java 的权威指南，了解如何利用 Aspose.Cells for Java 的强大功能实现智能标记并无缝访问工作表。在本教程中，我们将探索如何使用 Aspose.Cells 强大的功能自动生成包含动态数据的 Excel 文件。
@@ -204,11 +197,3 @@ A5：访问 [Aspose 文档](https://reference.aspose.com/cells/java/) 以获得�
 - **免费试用**： [试用版下载](https://releases.aspose.com/cells/java/)
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

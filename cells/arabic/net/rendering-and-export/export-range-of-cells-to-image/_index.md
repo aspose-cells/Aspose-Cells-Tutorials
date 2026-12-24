@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير نطاق من الخلايا إلى صورة باستخدام Aspose.Cells
 
 ## مقدمة
@@ -114,11 +108,3 @@ Console.WriteLine("ExportRangeOfCellsInWorksheetToImage executed successfully.\r
 بالتأكيد! يمكنك دمج هذا الكود في تطبيقات أو نصوص برمجية أكبر لأتمتة مهام Excel.
 ### أين يمكنني الحصول على الدعم الإضافي؟
 لمزيد من المساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

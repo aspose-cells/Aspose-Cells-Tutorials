@@ -38,10 +38,6 @@ title: Hur man kopierar ett område från Excel och exporterar det till PowerPoi
 url: /sv/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så kopierar du ett område från Excel och exporterar det till PowerPoint med Java
 
 Om du behöver **how to copy range** från en Excel-arbetsbok och sedan **export excel to PowerPoint**, ger den här guiden dig en komplett, färdig‑att‑köra lösning. Du kommer att se exakt hur du kopierar ett område som innehåller en pivottabell, skapar ett nytt kalkylblad för kopian och slutligen **convert Excel to PPTX** med ett enda metodanrop.
@@ -230,8 +226,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man exporterar Excel till PowerPoint – Steg‑för‑steg‑guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Hur man kopierar flera kolumner i Excel med Aspose.Cells Java&#58; En komplett guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET&#58; En komplett guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

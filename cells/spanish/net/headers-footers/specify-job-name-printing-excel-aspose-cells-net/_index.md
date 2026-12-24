@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo especificar un nombre de trabajo al imprimir archivos de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -167,11 +160,3 @@ A5: Considere leer e imprimir en fragmentos o usar estructuras de datos que util
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al dominar estas técnicas, estará bien preparado para gestionar tareas de impresión complejas en sus aplicaciones .NET con Aspose.Cells. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

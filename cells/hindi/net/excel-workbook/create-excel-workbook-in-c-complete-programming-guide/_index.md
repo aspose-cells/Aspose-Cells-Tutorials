@@ -50,10 +50,6 @@ title: C# में Excel वर्कबुक बनाएं – पूर्
 url: /hi/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel Workbook बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि C# में **Excel workbook बनाना** कैसे हो बिना COM interop या गंदे CSV ट्रिक्स के झंझट के? आप अकेले नहीं हैं। कई डेवलपर्स को एक साफ़, .NET‑नेटिव तरीका चाहिए जिससे .xlsx फ़ाइल बनाई जा सके, एक सेल में संख्या डाली जा सके, और फिर उस मान को एक सुन्दर फ़ॉर्मेटेड स्ट्रिंग के रूप में एक्सपोर्ट किया जा सके।  
@@ -274,8 +270,3 @@ Excel ऑटोमेशन के बारे में और प्रश्
 - [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

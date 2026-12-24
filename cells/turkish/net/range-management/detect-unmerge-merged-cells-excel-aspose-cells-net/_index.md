@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de Birleştirilmiş Hücreleri Algılayın ve Birleştirmeyi Kaldırın
 ## Menzil Yönetim Rehberi
 
@@ -149,11 +142,3 @@ Dışa aktarmadan önce, yukarıdaki mantığı kullanarak tüm gerekli hücrele
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel dosya yönetiminizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

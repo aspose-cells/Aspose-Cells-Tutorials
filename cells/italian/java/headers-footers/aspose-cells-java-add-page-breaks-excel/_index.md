@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aggiungere interruzioni di pagina in Excel utilizzando Aspose.Cells per Java: una guida completa
 
 Nell'ambito della gestione dei dati e del reporting, presentare le informazioni in modo chiaro è fondamentale. Spesso, i fogli di calcolo lunghi possono diventare poco maneggevoli se non formattati correttamente. Questo tutorial affronta questa sfida mostrando come utilizzare Aspose.Cells per Java per aggiungere interruzioni di pagina orizzontali e verticali nei file Excel in modo efficiente.
@@ -181,12 +174,3 @@ Padroneggiando le funzionalità di interruzione di pagina di Aspose.Cells per Ja
 - [Supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida completa, sarai sulla buona strada per sfruttare al meglio la potenza di Aspose.Cells per Java nei tuoi progetti Excel. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φύλλο εργασίας μετακίνησης Excel
 
 ## Εισαγωγή
@@ -136,11 +130,3 @@ wb.Save(dataDir + "MoveWorksheet_out.xls");
 
 ### Μπορώ να δημιουργήσω αναφορές Excel με το Aspose.Cells;
 Ναι! Το Aspose.Cells παρέχει ισχυρές λειτουργίες για την απρόσκοπτη δημιουργία και παραγωγή σύνθετων αναφορών Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

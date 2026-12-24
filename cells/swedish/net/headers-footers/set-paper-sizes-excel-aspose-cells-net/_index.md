@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ställer in och anpassar pappersstorlekar i Excel med hjälp av Aspose.Cells .NET
 
 dagens digitala landskap är det viktigt att skräddarsy utskriftslayouter för professionella dokument som rapporter, fakturor eller datamängda presentationer. Den här handledningen visar hur du ställer in och anpassar pappersstorlekar i Excel med hjälp av Aspose.Cells för .NET – ett kraftfullt bibliotek för kalkylbladshantering.
@@ -202,11 +195,3 @@ den här handledningen har du lärt dig hur du ställer in och visar olika pappe
 - **Gratis provperiod**: [Prova Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

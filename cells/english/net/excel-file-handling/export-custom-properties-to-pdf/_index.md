@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-file-handling/export-custom-properties-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Custom Properties to PDF from Excel
 
 ## Introduction
@@ -100,11 +94,3 @@ A license is required for commercial use, but you can also try the product for f
 You can find community support and ask questions in the Aspose forum [here](https://forum.aspose.com/c/cells/9).
 ### Can I customize the saved PDF output?
 Absolutely! The `PdfSaveOptions` class provides various properties that allow for detailed customization of the PDF output.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

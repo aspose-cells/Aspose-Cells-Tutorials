@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση εικόνας φόντου ODS
 
 ## Εισαγωγή
@@ -98,11 +92,3 @@ Console.WriteLine("ReadODSBackground executed successfully.");
 Απολύτως! Το Aspose.Cells υποστηρίζει πολλές μορφές όπως XLS, XLSX, CSV και άλλες.
 ### Πού μπορώ να βρω βοήθεια αν κολλήσω;
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια από την κοινότητα και τους προγραμματιστές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

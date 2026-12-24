@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy metadat sešitů v Javě s Aspose.Cells
 
 ## Zavedení
@@ -179,11 +172,3 @@ A5: Návštěva [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) za k
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí a otestujte si funkce Aspose.Cells.
 - **Dočasná licence:** Požádejte o dočasnou licenci pro hloubkové posouzení.
 - **Podpora:** Získejte přístup k komunitní a profesionální podpoře prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

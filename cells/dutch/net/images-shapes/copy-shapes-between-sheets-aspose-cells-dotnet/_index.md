@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vormen kopiëren tussen Excel-bladen met Aspose.Cells voor .NET: een complete handleiding
 
 ## Invoering
@@ -146,11 +139,3 @@ Klaar om toe te passen wat je hebt geleerd? Probeer deze technieken eens in je v
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Ontdek deze bronnen voor meer geavanceerde functionaliteiten en ondersteuning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyszerű Excel-tábla védelmének feloldása
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Igen, letöltheti az Aspose.Cells ingyenes próbaverzióját. [itt](https://rele
 
 ### Hol találok további információt az Aspose.Cells használatáról?
 Hivatkozhat a [dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

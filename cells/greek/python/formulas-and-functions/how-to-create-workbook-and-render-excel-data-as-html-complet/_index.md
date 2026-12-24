@@ -74,10 +74,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας κα
 url: /el/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας και να αποδώσετε δεδομένα Excel ως HTML – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε βιβλίο εργασίας** προγραμματιστικά και στη συνέχεια να εμφανίσετε αυτό το φύλλο εργασίας σε έναν περιηγητή χωρίς ένα βαρύ πρόσθετο Excel; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να *μετατρέψουν το Excel σε HTML* άμεσα, ειδικά όταν δημιουργούν πίνακες ελέγχου ή πύλες αναφορών. Σε αυτό το tutorial θα περάσουμε από τη δημιουργία ενός βιβλίου εργασίας, **συμπλήρωση φύλλου εργασίας με δεδομένα**, και τελικά **εμφάνιση δεδομένων Excel φιλικών για το web** χρησιμοποιώντας έναν renderer GridJs με lazy‑loading.
@@ -264,8 +260,3 @@ A: Ο renderer εμφανίζει τις *υπολογισμένες* τιμές
 - [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να Εξάγετε Δεδομένα Excel σε HTML5 Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Excel Workbooks Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

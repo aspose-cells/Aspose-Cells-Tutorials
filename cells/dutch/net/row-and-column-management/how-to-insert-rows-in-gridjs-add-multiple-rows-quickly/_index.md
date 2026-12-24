@@ -24,10 +24,6 @@ title: Hoe rijen invoegen in GridJs – Voeg snel meerdere rijen toe
 url: /nl/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe rijen in te voegen in GridJs – Voeg meerdere rijen snel toe
 
 Heb je je ooit afgevraagd **hoe je rijen kunt invoegen** in een GridJs data‑grid zonder een eindeloze lus te schrijven? Je bent niet de enige. In veel enterprise‑applicaties kom je op een moment waar je ruimte moet maken voor een bulk‑import, een sjabloon, of gewoon een tijdelijke aanduiding voor toekomstige gegevens. Het goede nieuws? GridJs biedt je één methode die het zware werk voor je doet.
@@ -203,8 +199,3 @@ We hebben een duidelijke, end‑to‑end‑oplossing doorlopen voor **hoe je rij
 Volgende stappen? Probeer deze techniek te combineren met bulk‑data‑importen vanuit CSV‑bestanden, of experimenteer met conditionele rij‑creatie op basis van gebruikersinvoer. Als je nieuwsgierig bent naar het verwijderen van rijen, sorteren, of het toepassen van conditionele opmaak, zijn dat natuurlijke uitbreidingen van dezelfde API‑surface.
 
 Veel plezier met coderen, en moge je grids altijd perfect van grootte blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

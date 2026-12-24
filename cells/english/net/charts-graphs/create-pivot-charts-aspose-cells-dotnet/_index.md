@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Configure Pivot Charts in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -196,11 +189,3 @@ Ready to put this knowledge into practice? Try implementing a custom solution ta
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to explore these resources for more detailed information and support on your journey with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

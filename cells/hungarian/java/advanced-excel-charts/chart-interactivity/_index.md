@@ -49,12 +49,6 @@ url: /hu/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adjon adatcímkéket az Excel diagramhoz és módosítsa a diagram típusát – Aspose.Cells Java
 
 Az interaktív diagramok új szintre emelik az Excel jelentéseket, és **how to add tooltips** teszi az információt azonnal olvashatóvá. Ebben az oktatóanyagról megtanulja, hogyan **add data labels to Excel chart**, **change the chart type**, és interaktív Java megoldásokat hozhat létre az Aspose.Cells segítségével. Bemutatjuk továbbá, hogyan adhat hozzá tooltips-et és egy egyszerű drill‑down hiperhivatkozást, hogy a közönség mélyebben felfedezhesse az adatokat.
@@ -211,12 +205,3 @@ Most már tudja, hogyan **add data labels to Excel chart**, **change Excel chart
 - [Hogyan módosítsuk az Excel diagramokat és adatcímkéket az Aspose.Cells for Java használatával](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Excel diagram tengelycímkék kinyerése Aspose.Cells Java segítségével: átfogó útmutató](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Buborékdiagramok létrehozása Excelben az Aspose.Cells for Java használatával: lépésről‑lépésre útmutató](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý cảnh báo thay thế phông chữ trong Aspose.Cells cho Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -171,11 +164,3 @@ Các bước tiếp theo có thể bao gồm khám phá các loại cảnh báo 
 - **Tài liệu:** Khám phá các tham chiếu API chi tiết tại [Tài liệu về Aspose Cells](https://reference.aspose.com/cells/java/).
 - **Tải xuống thư viện:** Truy cập phiên bản mới nhất của Aspose.Cells từ [Aspose phát hành](https://releases.aspose.com/cells/java/).
 - **Mua và cấp phép:** Nhận giấy phép của bạn hoặc dùng thử miễn phí qua [Mua Aspose](https://purchase.aspose.com/buy) hoặc [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

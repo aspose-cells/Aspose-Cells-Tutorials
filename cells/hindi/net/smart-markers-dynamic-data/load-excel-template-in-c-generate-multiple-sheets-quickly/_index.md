@@ -52,10 +52,6 @@ title: C# में Excel टेम्पलेट लोड करें – �
 url: /hi/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel टेम्पलेट लोड करें – कई शीट्स जल्दी बनाएं
 
 क्या आपने कभी सोचा है कि C# में **load excel template** कैसे किया जाए और तुरंत हर कर्मचारी, ग्राहक, या लेन‑देन के लिए एक शीट के साथ वर्कबुक तैयार की जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आप एक सुंदर फ़ॉर्मेटेड टेम्पलेट से शुरू करते हैं, फिर आपको **fill excel with data** और **generate multiple sheets** की आवश्यकता होती है बिना वह लूप लिखे जो वर्कशीट्स को मैन्युअली क्लोन करे।
@@ -212,8 +208,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 ## पूर्ण कार्यशील उदाहरण (कॉपी‑पेस्ट तैयार)
 
-
-
 ## अब आप आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -221,8 +215,3 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 - [Aspose.Cells for .NET का उपयोग करके Excel शीट्स को मर्ज और रीनेम कैसे करें : एक चरण‑दर‑चरण गाइड](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells .NET का उपयोग करके Excel शीट्स को इमेजेज़ में कैसे कनवर्ट करें (चरण‑दर‑चरण गाइड)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET के साथ Excel में XML डेटा कैसे इम्पोर्ट करें : एक चरण‑दर‑चरण गाइड](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία PowerPoint από Excel – Οδηγός C# βήμα
 url: /el/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PowerPoint από Excel – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε PowerPoint από Excel** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να διατηρήσει τα διαγράμματα σας επεξεργάσιμα; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς θα θέλετε να μετατρέψετε ένα λογιστικό φύλλο σε μια παρουσίαση χωρίς να χάσετε τη δυνατότητα να προσαρμόσετε τα πλαίσια κειμένου αργότερα. Αυτός ο οδηγός σας δείχνει ακριβώς πώς να **μετατρέψετε το Excel σε PowerPoint** χρησιμοποιώντας Aspose.Cells και Aspose.Slides, καλύπτοντας επίσης πώς να **εξάγετε το φύλλο εργασίας ως εικόνα** και τελικά **αποθηκεύσετε την παρουσίαση ως PPTX**.
@@ -247,8 +243,3 @@ namespace ExcelToPowerPointDemo
 - **Προηγμένη μορφοποίηση:** Εφαρμόστε προσαρμοσμένα φόντα διαφάνειας, μεταβάσεις ή animation μέσω του Aspose.Slides.
 
 Μη διστάσετε να πειραματιστείτε — αλλάξτε το DPI, αντικαταστήστε το `ShapeType.Ellipse` με ένα κυκλικό picture frame, ή ακόμη ενσωματώστε πολλαπλές εικόνες ανά διαφάνεια. Ο ουρανός είναι το όριο όταν έχετε προγραμματιστικό έλεγχο πάνω σε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Lettertypen insluiten in HTML – Exporteer Excel-werkmap naar HTML met A
 url: /nl/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in HTML – Excel‑werkmap exporteren naar HTML met Aspose.Cells
 
 Heb je je ooit afgevraagd hoe je **lettertypen in HTML** kunt insluiten wanneer je een Excel‑blad exporteert? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de gegenereerde HTML een generiek sans‑serif toont in plaats van de oorspronkelijke Excel‑opmaak. Het goede nieuws? Met een paar regels code kun je **werkmap opslaan als HTML** en elk lettertype intact houden.
@@ -181,8 +177,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel te maken en exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Standaardlettertype instellen bij Excel‑naar‑HTML conversie met Aspose.Cells voor .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Hoe Excel te exporteren naar HTML met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

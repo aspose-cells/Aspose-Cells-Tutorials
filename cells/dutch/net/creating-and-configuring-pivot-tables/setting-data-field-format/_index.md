@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het instellen van de opmaak van gegevensvelden via een programma in .NET
 
 ## Invoering
@@ -119,11 +113,3 @@ Het ondersteunt verschillende formaten, waaronder XLS, XLSX, CSV en meer.
 Je hebt een paar opties! Je kunt een licentie kopen op de [Kooppagina](https://purchase.aspose.com/buy)Als alternatief kan een [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) is ook beschikbaar.
 ### Waar kan ik ondersteuning vinden als ik problemen heb?
 kunt ondersteuning vinden op hun [Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Come arrotondare i numeri di Excel in C# – guida completa di programmaz
 url: /it/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come arrotondare i numeri di Excel in C# – guida completa di programmazione
 
 Se hai bisogno di **come arrotondare i numeri di Excel** in un flusso di lavoro automatizzato, questa guida ti mostra i passaggi esatti. Usando Aspose.Cells per .NET puoi **caricare un workbook Excel C#**, definire il numero di **cifre significative che Excel** deve conservare, e poi **esportare Excel con precisione** in un nuovo file.  
@@ -262,8 +258,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come caricare HTML in Excel con Aspose.Cells per .NET: Guida di precisione](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Come caricare un workbook Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Come caricare un workbook Excel senza nomi definiti usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

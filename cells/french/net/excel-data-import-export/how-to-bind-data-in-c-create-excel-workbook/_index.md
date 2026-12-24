@@ -24,10 +24,6 @@ title: Comment lier des données en C# – Créer un classeur Excel
 url: /fr/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lier des données en C# – Créer un classeur Excel
 
 Vous vous êtes déjà demandé **comment lier des données** à un graphique en C# sans perdre patience ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent générer programmétiquement des fichiers Excel qui ressemblent réellement à ceux qu'ils créeraient manuellement.  
@@ -190,8 +186,3 @@ Vous disposez maintenant d’un exemple complet, de bout en bout, qui montre **c
 Prêt pour l’étape suivante ? Essayez d’ajouter plusieurs séries, expérimentez les graphiques empilés, ou automatisez la génération de rapports mensuels à envoyer par e‑mail aux parties prenantes. Le ciel est la limite une fois que vous avez maîtrisé les bases de l’automatisation Excel avec Aspose.Cells.
 
 Bon codage, et que vos feuilles de calcul s’affichent toujours parfaitement !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

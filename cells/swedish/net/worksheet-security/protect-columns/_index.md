@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda kolumner i kalkylblad med Aspose.Cells
 
 ## Introduktion
@@ -118,12 +112,3 @@ För att ta bort skyddet, ring helt enkelt `sheet.Unprotect()`Du kan ange ett l�
 Ja, du kan skicka ett lösenord som parameter till `sheet.Protect("yourPassword")` för att säkerställa att endast behöriga användare kan avaktivera skyddet för arket.
 ### Är det möjligt att skydda enskilda celler istället för hela kolumner?  
 Ja, du kan låsa enskilda celler genom att komma åt varje cells formatering och tillämpa låsegenskapen på dem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

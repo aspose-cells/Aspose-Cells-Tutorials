@@ -6,12 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматизируйте Excel с помощью Java — создавайте таблицы и интерактивные диаграммы с помощью Aspose.Cells
 
 **Откройте для себя возможности Java для автоматизации задач Excel!** Это всеобъемлющее руководство проведет вас через использование Aspose.Cells для Java для программного создания профессиональных таблиц Excel и генерации динамических интерактивных диаграмм из ваших данных. Узнайте, как оптимизировать ваши рабочие процессы и улучшить ваши возможности визуализации данных.
@@ -286,12 +280,3 @@ public class CreatingExcelTables {
 * **Документация по Aspose.Cells для Java:** [https://docs.aspose.com/cells/java/](https://docs.aspose.com/cells/java/)
 * **Ссылка на API Aspose.Cells для Java:** [https://reference.aspose.com/cells/java](https://reference.aspose.com/cells/java)
 * **Примеры Aspose.Cells для Java на GitHub:** [https://github.com/aspose-cells/Aspose.Cells-for-Java](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

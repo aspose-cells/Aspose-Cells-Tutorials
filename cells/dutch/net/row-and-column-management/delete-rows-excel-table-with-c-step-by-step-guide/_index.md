@@ -24,10 +24,6 @@ title: Rijen verwijderen uit Excel‑tabel met C# – Stapsgewijze handleiding
 url: /nl/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder rijen uit Excel-tabel met C# – Complete programmeertutorial
 
 Heb je ooit **delete rows excel table** uit een werkmap moeten verwijderen, maar wist je niet welke API‑aanroep je moest gebruiken? Je bent niet de enige—de meeste ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst proberen een tabel programmatisch te verkleinen.  
@@ -238,8 +234,3 @@ De volledige oplossing staat in de code‑snippet hierboven—kopieer, plak en v
 * Automatiseer bulk‑updates over tientallen werkmappen met een eenvoudige `foreach (var file in Directory.GetFiles(...))`‑lus.
 
 Heb je meer vragen over Excel‑automatisering in C#? Laat een reactie achter, en laten we het gesprek voortzetten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

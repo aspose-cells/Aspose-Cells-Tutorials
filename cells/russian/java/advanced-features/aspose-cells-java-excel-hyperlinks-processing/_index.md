@@ -51,10 +51,6 @@ url: /ru/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как извлечь гиперссылки из excel – расширенное управление
 
 В современном мире, управляемом данными, **как извлечь гиперссылки из Excel** быстро и надёжно является основной потребностью для всех, кто автоматизирует отчётность в Excel. Независимо от того, создаёте ли вы финансовую панель мониторинга, инструмент миграции данных или сервис генерации документов, работа с книгами, наполненными гиперссылками, может стать распространённой проблемой. В этом руководстве вы узнаете, как загрузить книгу Excel, получить доступ к её листам и **извлечь гиперссылки из Excel** с помощью Aspose.Cells для Java. К концу вы будете готовы интегрировать обработку гиперссылок в свои приложения и даже **пакетно обрабатывать файлы Excel** для масштабных сценариев.
@@ -262,11 +258,3 @@ public class FeatureRetrieveAndProcessHyperlinks {
 - [Как добавить гиперссылку в Excel с помощью Aspose.Cells для Java – пошаговое руководство](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Обработка больших файлов Excel: управление гиперссылками через Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Как найти скрытые внешние ссылки в книгах Excel с помощью Aspose.Cells для Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

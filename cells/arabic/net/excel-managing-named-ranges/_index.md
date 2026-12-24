@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة النطاقات المسماة في Excel
 
 ## مقدمة
@@ -32,11 +26,3 @@
 تعلّم كيفية نسخ النطاقات المُسمّاة في Excel باستخدام Aspose.Cells لـ .NET من خلال دليلنا المُفصّل خطوة بخطوة. مثالي للمبتدئين.
 ### [إزالة النطاق المسمى في Excel](./remove-named-range/)
 تعرف على كيفية إزالة النطاقات المسماة في Excel باستخدام Aspose.Cells لـ .NET مع تعليمات مفصلة خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

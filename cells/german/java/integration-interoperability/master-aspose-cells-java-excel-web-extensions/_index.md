@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java beherrschen: Zugriff auf und Verwaltung von Excel-Weberweiterungen
 
 ## Einführung
@@ -193,11 +186,3 @@ Sind Sie bereit, Ihre Excel-Automatisierungskenntnisse auf die nächste Stufe zu
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.co)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit šířku sloupce v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -160,12 +153,3 @@ Pro další čtení a další zdroje:
 - [Podpora komunity](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto komplexního průvodce jste nyní vybaveni k efektivní správě dokumentů aplikace Excel, abyste mohli plně využít potenciál Aspose.Cells pro .NET. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

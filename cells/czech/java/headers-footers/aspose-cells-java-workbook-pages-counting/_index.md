@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výpočet stránek sešitu a listu pomocí Aspose.Cells v Javě
 
 V dnešním rychle se měnícím digitálním světě je efektivní správa dokumentů klíčová. Ať už jste vývojář nebo datový analytik, znalost počtu stránek vašeho sešitu nebo listu může být neocenitelná. Díky síle Aspose.Cells pro Javu je výpočet počtu stránek bezproblémový a umožňuje vám optimalizovat práci s dokumenty a jejich prezentaci. Tento tutoriál vás provede implementací funkce, která vypočítá a vytiskne celkový počet stránek v sešitu a jeho listech pomocí Aspose.Cells v Javě.
@@ -195,11 +188,3 @@ A5: Ano, Aspose.Cells lze snadno integrovat do projektů pomocí Mavenu nebo Gra
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

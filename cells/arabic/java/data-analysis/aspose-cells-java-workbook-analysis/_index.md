@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحليل المصنفات وأوراق العمل في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -207,11 +200,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 **س2: كيف أتعامل مع المصنفات الكبيرة بكفاءة؟**
 فكر في استخدام واجهات برمجة التطبيقات المتدفقة وتقسيم المعالجة إلى مهام أصغر لإدارة استخدام الذاكرة بشكل فعال.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Osadzanie czcionek w HTML – Excel do HTML z pełnym osadzaniem czcionek
 url: /pl/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Fonts HTML – Kompletny przewodnik konwersji skoroszytów Excel do HTML
 
 Zastanawiałeś się kiedyś, jak **embed fonts HTML**, aby Twój arkusz Excel wyglądał dokładnie tak samo w przeglądarce? Nie jesteś sam. Gdy generujesz HTML z Excela bez osadzania krojów pisma, wynik często wygląda poszarpanie, szczególnie jeśli oryginalny skoroszyt używa niestandardowych lub nie‑systemowych czcionek.  
@@ -265,8 +261,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Konwertowanie Excela do HTML przy użyciu Aspose.Cells Java : Przewodnik krok po kroku](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : Jak ustawić preferencje obrazów przy konwersji plików Excel do HTML](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Konwertowanie Excela do HTML z podpowiedziami przy użyciu Aspose.Cells Java : Kompletny przewodnik](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

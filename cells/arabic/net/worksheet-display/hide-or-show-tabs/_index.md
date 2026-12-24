@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء أو إظهار علامات التبويب في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -129,11 +123,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك طلب المساعدة من منتدى الدعم المخصص الموجود [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

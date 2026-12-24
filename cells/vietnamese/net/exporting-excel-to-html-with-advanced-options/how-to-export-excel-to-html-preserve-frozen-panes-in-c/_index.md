@@ -24,10 +24,6 @@ title: Cách xuất Excel sang HTML – Giữ nguyên các pane cố định tro
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel sang HTML – Giữ nguyên các vùng cố định (Frozen Panes) trong C#
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel** sang định dạng thân thiện với web mà không mất các hàng hoặc cột cố định hữu ích chưa? Bạn không phải là người duy nhất. Khi bạn cần chia sẻ một bảng tính trên website, điều cuối cùng bạn muốn là một giao diện bị hỏng khiến tiêu đề biến mất khi cuộn.  
@@ -257,8 +253,3 @@ Bây giờ bạn có thể nhúng bảng tính vào cổng nội bộ, chia sẻ
 **Bước tiếp theo:** thử nghiệm với CSS tùy chỉnh, xuất chỉ những worksheet cụ thể, hoặc tích hợp logic này vào một API ASP.NET Core để người dùng có thể tải lên file XLSX và ngay lập tức nhận được bản preview HTML hoàn chỉnh.  
 
 Có câu hỏi về *freeze panes export* hoặc các vấn đề khác khi chuyển Excel sang HTML? Để lại bình luận bên dưới, chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

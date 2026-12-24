@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق التنسيق الشرطي في وقت التشغيل في Excel
 
 ## مقدمة
@@ -159,12 +153,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Cells؟
 نعم، يلزم الحصول على ترخيص للاستخدام التجاري، ولكن يمكنك طلب ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

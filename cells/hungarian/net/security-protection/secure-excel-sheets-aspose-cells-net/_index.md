@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkalapok védelme az Aspose.Cells for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -196,11 +189,3 @@ További információkért és az Aspose.Cells részletes dokumentációjáért:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az útmutató segít abban, hogy robusztus biztonsági intézkedéseket vezess be Excel-fájljaidhoz az Aspose.Cells használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

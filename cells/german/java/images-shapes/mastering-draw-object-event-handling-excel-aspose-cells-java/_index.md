@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Ereignisbehandlung von Zeichenobjekten in Excel mit Aspose.Cells Java
 
 ## Einführung
@@ -190,12 +183,3 @@ A: Eine temporäre Lizenz ermöglicht den vollen Zugriff auf die Funktionen von 
 - **Support-Forum:** [Fragen stellen](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Implementierung dieser Funktionen und erleben Sie die Transformation Ihrer Excel-Verarbeitungsfähigkeiten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

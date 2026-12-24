@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Danh sách chung trong Smart Markers Aspose.Cells
 
 ## Giới thiệu
@@ -170,12 +164,3 @@ Bạn có thể bắt đầu với bản dùng thử miễn phí từ [đây](ht
 Smart Marker là trình giữ chỗ trong các mẫu Excel được thay thế bằng dữ liệu thực tế khi được Aspose.Cells xử lý.
 ### Aspose.Cells có phù hợp với các tập dữ liệu lớn không?
 Chắc chắn rồi! Aspose.Cells được tối ưu hóa về hiệu suất, giúp nó có khả năng xử lý các tập dữ liệu lớn một cách hiệu quả.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

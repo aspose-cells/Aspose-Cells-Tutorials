@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'te Özel Hesaplamaları Uygulama: Adım Adım Kılavuz
 
 ## giriiş
@@ -170,11 +163,3 @@ Aspose.Cells for .NET ile özel bir hesaplama motoru uygulayarak, elektronik tab
 - **İndirmek:** Kopyanızı şuradan alın: [bu bağlantı](https://releases.aspose.com/cells/net/).
 - **Satın almak:** Tam lisanslar için şu adresi ziyaret edin: [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme & Geçici Lisans:** Deneme ve geçici lisanslama seçeneklerine erişin [indirme sayfası](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

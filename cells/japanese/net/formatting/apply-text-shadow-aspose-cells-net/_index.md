@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel でテキストに影を付ける方法
 
 ## 導入
@@ -142,11 +135,3 @@ A: 訪問 [Aspose ドキュメント](https://reference.aspose.com/cells/net/) �
 - **無料トライアル**Aspose.Cells を評価するには、まず無料トライアルをお試しください。
 - **一時ライセンス**拡張アクセスが必要な場合はリクエストしてください。
 - **サポート**手を差し伸べる [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

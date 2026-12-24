@@ -24,10 +24,6 @@ title: Jak sformatować walutę w kolumnie siatki – przewodnik krok po kroku
 url: /pl/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak sformatować walutę w kolumnie siatki – kompletny samouczek programistyczny
 
 Zastanawiałeś się kiedyś **jak sformatować walutę** w kolumnie siatki, nie tracąc włosów? Nie jesteś jedyny. Kiedy patrzysz na zwykłą liczbę taką jak `1234.5` i chciałbyś, aby magicznie pojawiła się jako `$1,234.50`, odpowiedź zazwyczaj sprowadza się do kilku linii konfiguracji.  
@@ -228,8 +224,3 @@ Jeśli chcesz pójść dalej, wypróbuj:
 
 - **Dynamiczne kultury** – zmień ciąg formatu w zależności od lokalizacji użytkownika.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

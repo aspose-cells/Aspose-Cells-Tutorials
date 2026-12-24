@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot táblák elsajátítása .NET-ben az Aspose.Cells segítségével: Átfogó útmutató
 
 Az összetett adathalmazok és a dinamikus jelentéskészítési igények kezelése az Excelben kihívást jelenthet, különösen a kimutatástáblák használatakor. Az Aspose.Cells for .NET azonban robusztus funkciókat kínál ezen feladatok egyszerűsítésére. Ebben az átfogó útmutatóban megtudhatja, hogyan tölthet be egy Excel-fájlt, hogyan érheti el és konfigurálhatja a kimutatástábla tulajdonságait, hogyan állíthat be jelentésszűrő oldalakat index és név alapján, valamint hogyan mentheti hatékonyan a módosításokat az Aspose.Cells segítségével.
@@ -151,11 +144,3 @@ V: Igen, az Aspose.Cells több formátumot is támogat, például CSV-t, ODS-t �
 - [Ingyenes próbaverziók letöltése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

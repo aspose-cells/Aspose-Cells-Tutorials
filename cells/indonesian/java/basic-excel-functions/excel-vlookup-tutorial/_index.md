@@ -60,12 +60,6 @@ url: /id/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara melakukan vlookup dengan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -190,17 +184,8 @@ A: Meskipun VLOOKUP mengembalikan kecocokan pertama, Anda dapat menggabungkan `C
 **Diuji Dengan:** Aspose.Cells for Java 23.12  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Mengambil Data dari Sel Excel Menggunakan Aspose.Cells Java: Panduan Komprehensif](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Mengotomatiskan Penyortiran Data Excel di Java dengan Aspose.Cells: Panduan Komprehensif](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [Ekstrak URL dari Excel dengan Aspose.Cells untuk Java – Memuat Koneksi Data](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

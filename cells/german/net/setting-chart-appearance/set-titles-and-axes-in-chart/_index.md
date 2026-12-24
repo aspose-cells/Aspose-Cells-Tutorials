@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Titel und Achsen im Diagramm festlegen
 
 ## Einführung
@@ -221,11 +215,3 @@ Eine umfassende Dokumentation finden Sie unter [Aspose.Cells-Referenzseite](http
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Community-Unterstützung erhalten Sie bei der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

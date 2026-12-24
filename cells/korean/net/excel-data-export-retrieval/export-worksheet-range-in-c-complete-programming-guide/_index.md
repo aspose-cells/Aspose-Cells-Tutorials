@@ -22,10 +22,6 @@ title: C#에서 워크시트 범위 내보내기 – 완전 프로그래밍 가�
 url: /ko/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크시트 범위 내보내기 – 완전 프로그래밍 가이드
 
 워크시트 범위를 **export worksheet range** 해야 했지만 기본 출력이 원하는 대로 나오지 않았던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 셀 블록을 CSV 혹은 JSON 파일로 추출하려 할 때 이 장벽에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **export excel range** 뿐만 아니라 **customize cell export**도 수행하여 원하는 하위 형식에 맞출 수 있다는 것입니다.
@@ -178,8 +174,3 @@ exportOptions.CsvSeparator = '\t'; // Tab‑delimited
 다음 단계는? 대괄호 대신 JSON 친화적인 포맷으로 바꾸어 보거나, 숨겨진 행을 건너뛰는 조건 로직을 실험해 보세요. 웹 API 응답을 위해 `MemoryStream`으로 직접 내보내면 임시 파일 없이도 처리할 수 있습니다.
 
 이 튜토리얼을 따라오셨다면 이제 어떤 워크시트 범위든 정확히 원하는 형태로 내보낼 수 있는 견고하고 재사용 가능한 패턴을 갖추게 되었습니다. 코딩을 즐기시고, 문제가 생기면 언제든 댓글로 알려 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

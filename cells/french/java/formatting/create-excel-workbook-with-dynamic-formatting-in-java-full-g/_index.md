@@ -30,10 +30,6 @@ title: Créer un classeur Excel avec un formatage dynamique en Java – Guide co
 url: /fr/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec un formatage dynamique en Java – Guide complet
 
 Vous êtes‑vous déjà demandé comment **créer un classeur Excel** de façon programmatique tout en appliquant des formats numériques *conditionnels* ? Peut‑être construisez‑vous un moteur de reporting qui doit mettre en évidence les prix au‑dessus d’un certain seuil, ou vous avez simplement besoin de générer des factures sans ajustement manuel. Bonne nouvelle : avec quelques lignes de Java et Aspose.Cells, vous pouvez faire exactement cela—sans aucune interface Excel.
@@ -222,8 +218,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Créer et enregistrer un classeur Excel avec Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Créer et enregistrer un classeur Excel avec Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

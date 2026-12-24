@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel को HTML में निर्यात करें
 ## कार्यपुस्तिका संचालन
 
@@ -168,12 +161,3 @@ workbook.save(outDir + "/out.html", options);
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 अब जब आपके पास सारी जानकारी है, तो इन कौशलों को व्यवहार में लाने का समय आ गया है और देखें कि Aspose.Cells आपकी डेटा हैंडलिंग क्षमताओं को कैसे बदल सकता है!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

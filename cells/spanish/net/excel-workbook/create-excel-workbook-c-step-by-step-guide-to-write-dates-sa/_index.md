@@ -25,10 +25,6 @@ title: Crear libro de Excel en C# – Guía paso a paso para escribir fechas y g
 url: /es/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel Workbook C# – Escribir Fechas y Guardar como XLSX
 
 ¿Alguna vez necesitaste **create Excel workbook C#** desde cero y no estabas seguro de cómo obtener un valor de fecha correcto en una celda? No estás solo. En muchas aplicaciones empresariales lo primero que haces es generar una hoja de cálculo, y en el momento en que intentas insertar una fecha de era japonesa la API lanza una excepción inesperada.  
@@ -236,8 +232,3 @@ Hemos recorrido un escenario completo de **create Excel workbook C#**: inicializ
 ¿Listo para el siguiente paso? Intenta exportar una tabla completa de datos, agregar fórmulas o generar gráficos, todo con la misma API de Aspose.Cells. Si encuentras alguna peculiaridad, la comunidad de Aspose está activa y la documentación oficial ofrece análisis más profundos sobre estilos, tablas dinámicas y más.
 
 ¡Feliz codificación, y que tus hojas de cálculo siempre se abran sin una sola advertencia de “Se encontró un problema”! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

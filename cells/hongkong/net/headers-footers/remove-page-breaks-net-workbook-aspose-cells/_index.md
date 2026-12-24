@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 刪除 .NET 工作簿中的特定分頁符
 
 ## 介紹
@@ -174,11 +167,3 @@ A5：看看他們的綜合 [文件](https://reference.aspose.com/cells/net/) 以
 - **免費試用：** [開始](https://releases.aspose.com/cells/net/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose.Cells 支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

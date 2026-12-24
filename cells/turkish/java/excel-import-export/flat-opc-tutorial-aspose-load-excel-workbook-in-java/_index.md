@@ -48,10 +48,6 @@ title: 'Düz OPC Öğreticisi Aspose: Java''da Excel Çalışma Kitabı Yükleme
 url: /tr/java/excel-import-export/flat-opc-tutorial-aspose-load-excel-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flat OPC Öğreticisi Aspose – Java’da Excel Çalışma Kitabı Yükleme
 
 Excel dosyalarınızı zip arşivleriyle uğraşmadan **flat opc tutorial aspose** nasıl yapacağınızı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok Java geliştiricisi, sürüm kontrolü veya otomatik fark karşılaştırması için bir elektronik tablonun temiz, yalnızca XML temsiline ihtiyaç duyar ve Aspose Cells bunu çok kolay hâle getirir.
@@ -200,8 +196,3 @@ Bu öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili
 - [Java’da Aspose.Cells ile Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java ile Excel'i HTML Olarak Oluşturma ve Dışa Aktarma | Çalışma Kitabı İşlemleri Kılavuzu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

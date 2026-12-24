@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование динамических формул в интеллектуальных маркерах Aspose.Cells
 
 ## Введение 
@@ -82,11 +76,3 @@ designer.Process();
 Да! Вы можете скачать бесплатную пробную версию с сайта [Страница загрузки Aspose.Cells](https://releases.aspose.com/).
 ### Что делать, если у меня возникли проблемы при использовании Aspose.Cells?  
 Вы можете обратиться за поддержкой через [Форум Aspose](https://forum.aspose.com/c/cells/9) для помощи в решении любых проблем или вопросов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

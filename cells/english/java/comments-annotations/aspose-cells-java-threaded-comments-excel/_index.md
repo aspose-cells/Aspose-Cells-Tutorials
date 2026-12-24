@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Managing Threaded Comments in Excel with Aspose.Cells Java API
 
 ## Introduction
@@ -170,11 +163,3 @@ A1: It's a library that allows developers to create, modify, and manage Excel fi
 A2: Use Maven or Gradle dependencies as shown earlier, and ensure you have the appropriate JDK setup.
 **Q3: Can I add multiple authors for comments?**
 A3: Yes, you can add multiple authors to handle various commenters in your Excel workbook.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

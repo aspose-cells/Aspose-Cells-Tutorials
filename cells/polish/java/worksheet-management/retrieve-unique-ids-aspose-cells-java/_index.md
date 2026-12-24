@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pobieranie unikalnych identyfikatorów arkusza kalkulacyjnego za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -185,12 +178,3 @@ Więcej szczegółowych informacji:
 - **Forum wsparcia**: [Forum komórek Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś korzystać z Aspose.Cells for Java, aby zwiększyć możliwości manipulowania danymi w programie Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

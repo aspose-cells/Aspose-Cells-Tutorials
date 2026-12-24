@@ -25,10 +25,6 @@ title: Hintergrundfarbe zu Excel hinzufügen – Alternierende Zeilenstile in C#
 url: /de/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hintergrundfarbe zu Excel hinzufügen – Wechselnde Zeilenstile in C#
 
 Haben Sie jemals **add background color excel** Zeilen hinzufügen müssen, waren sich aber nicht sicher, wie das ohne tausend Zeilen umständlichen Code geht? Sie sind nicht allein — die meisten Entwickler stoßen an diese Grenze, wenn sie zum ersten Mal versuchen, ihre Tabellenkalkulationen mehr als nur einen rohen Datenabwurf aussehen zu lassen.  
@@ -287,8 +283,3 @@ class Program
 ```
 
 Führen Sie das Programm aus, öffnen Sie `Report.xlsx`, und Sie sehen den wechselnden Hintergrund genau wie beschrieben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

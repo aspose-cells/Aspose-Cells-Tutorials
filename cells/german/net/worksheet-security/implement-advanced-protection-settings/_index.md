@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren Sie erweiterte Schutzeinstellungen im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -105,12 +99,3 @@ Aspose.Cells unterstützt eine Vielzahl von Formaten, darunter XLS, XLSX, CSV un
 Ja, mit Aspose.Cells können Sie Zellen nach Bedarf selektiv sperren und entsperren.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9) für Community-Support und Anfragen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

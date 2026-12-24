@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sichern Sie Excel VBA-Projekte mit Aspose.Cells für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -165,11 +158,3 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET auf VBA-Projekte in Excel-
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Crear nuevo libro de trabajo y copiar tabla dinámica en Java – Guía c
 url: /es/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un nuevo libro de trabajo y copiar tabla dinámica en Java – Guía completa paso a paso
 
 ¿Alguna vez te has preguntado cómo **crear un nuevo libro de trabajo** conservando una tabla dinámica compleja de un archivo existente? Si alguna vez has mirado una hoja de Excel, pensado “Necesito esta tabla dinámica en otro libro de trabajo”, y luego te has rascado la cabeza, no estás solo. La buena noticia es que con Aspose.Cells for Java puedes duplicar una tabla dinámica con solo unas pocas líneas.
@@ -274,8 +270,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cómo actualizar la fuente de la tabla dinámica de Excel con Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipulación de tablas dinámicas de Excel con Aspose.Cells Java: Guía completa](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

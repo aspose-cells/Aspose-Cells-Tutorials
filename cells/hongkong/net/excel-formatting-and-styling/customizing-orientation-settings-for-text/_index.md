@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂 Excel 中的文字方向設置
 
 ## 介紹
@@ -159,11 +153,3 @@ Aspose.Cells for .NET 是一個強大的函式庫，可讓開發人員在 .NET �
 
 ### 如何取得 Aspose.Cells 的臨時授權？
 您可以在 Aspose 購買頁面申請臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

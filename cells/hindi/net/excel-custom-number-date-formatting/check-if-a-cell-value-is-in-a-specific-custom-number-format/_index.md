@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जाँचें कि क्या सेल मान किसी विशिष्ट कस्टम संख्या प्रारूप में है
 
 ## परिचय
@@ -147,11 +141,3 @@ Aspose.Cells मुख्यतः .NET भाषाओं जैसे C# औ�
 
 ### मैं किसी समस्या की रिपोर्ट कैसे कर सकता हूँ या सहायता कैसे प्राप्त कर सकता हूँ?
 आप प्रश्न पूछ सकते हैं या समस्याओं की रिपोर्ट कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

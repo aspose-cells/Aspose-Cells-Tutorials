@@ -67,10 +67,6 @@ title: كيفية نسخ جدول محوري في C# – دليل برمجي ك�
 url: /ar/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري في C# – دليل برمجة كامل
 
 هل تساءلت يومًا **how to copy pivot table** من ملف Excel إلى آخر دون فقدان نموذج البيانات الأساسي؟ لست الوحيد. في العديد من خطوط تقارير البيانات تحتاج إلى تكرار جدول محوري، إرساله إلى عميل، أو تخزينه في أرشيف—بشكل أساسي أي سيناريو حيث يعيش التحليل نفسه في دفتر عمل مختلف.  
@@ -261,8 +257,3 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 - [كيفية تغيير مصدر بيانات الجدول المحوري باستخدام Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [كيفية إدارة توافق الجداول المحورية في Excel مع Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [إنشاء جدول محوري في Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

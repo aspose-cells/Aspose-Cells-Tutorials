@@ -47,10 +47,6 @@ title: كيفية إنشاء مصفوفة في إكسل باستخدام C# – 
 url: /ar/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصفوفة في Excel باستخدام C# – دليل شامل
 
 هل تساءلت يومًا **كيف تنشئ مصفوفة** داخل ورقة Excel دون فتح الواجهة الرسومية؟ لست وحدك—المطورون يسألون باستمرار *كيف ينشئون مصفوفة* برمجيًا عندما يحتاجون إلى بيانات ضخمة، تقارير نمطية، أو لوحات تحكم ديناميكية. الخبر السار؟ ببضع أسطر من C# يمكنك إنشاء مصنف، وضع صيغة تتوسع إلى مصفوفة، إعادة حسابها، وحفظ الملف—كل ذلك دون لمس Excel يدويًا.
@@ -229,8 +225,3 @@ class Program
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

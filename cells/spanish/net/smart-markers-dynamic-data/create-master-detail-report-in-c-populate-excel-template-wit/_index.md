@@ -25,10 +25,6 @@ title: Crear informe maestro‑detalle en C# – Rellenar plantilla de Excel con
 url: /es/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear informe maestro‑detalle en C# – Poblar plantilla de Excel con SmartMarker
 
 ¿Alguna vez necesitaste **crear informe maestro‑detalle** en C# pero no estabas seguro de cómo obtener los datos en un archivo Excel? No estás solo. En esta guía recorreremos los pasos exactos para **poblar plantilla de Excel**, **fusionar datos en Excel** y **cargar libro de Excel C#**‑style para que termines con un informe maestro‑detalle pulido listo para distribuir.
@@ -271,8 +267,3 @@ Ejecuta el programa, abre `output.xlsx` y verás los datos maestro‑detalle her
 ## Conclusión
 
 Ahora sabes **cómo crear informe maestro‑detalle** en C# usando Aspose.Cells SmartMarker, desde construir la fuente de datos hasta **cargar libro de Excel C#**, **poblar plantilla de Excel**, y finalmente
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

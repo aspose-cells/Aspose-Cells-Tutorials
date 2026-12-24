@@ -52,10 +52,6 @@ title: Copier une feuille de calcul avec tableau croisé dynamique en C# en util
 url: /fr/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier une feuille de calcul avec tableau croisé dynamique en C# avec Aspose.Cells
 
 Si vous devez **copier une feuille de calcul avec pivot** d’un fichier Excel à un autre, ce guide fournit une solution complète. Vous verrez comment **copier le pivot vers un nouveau classeur**, charger le fichier source et préserver toutes les données du pivot sans recréation manuelle.
@@ -241,17 +237,10 @@ Ces extensions vous permettent de créer des pipelines d’automatisation Excel 
 
 *Vous savez maintenant comment copier une feuille contenant un tableau croisé dynamique, comment **load excel file aspose.cells**, et pourquoi la méthode `Copy` préserve le cache du pivot. Appliquez ce modèle à vos projets et adaptez‑le pour des classeurs multi‑feuilles ou des charges de travail cloud.*
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ quản lý sổ làm việc Excel với Aspose.Cells cho .NET
 ## Hướng dẫn từng bước
 ### Giới thiệu
@@ -153,11 +146,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng quản lý Excel của mình chưa? 
 - **Mua giấy phép:** [Mua giấy phép](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời:** [Bắt đầu với Aspose.Cells](https://releases.aspose.com/cells/net/)
 Khám phá các tài nguyên này để hiểu sâu hơn về Aspose.Cells cho .NET và nâng cao kỹ năng quản lý bảng tính Excel của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

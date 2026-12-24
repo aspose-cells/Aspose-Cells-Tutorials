@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : un guide complet de gestion des classeurs et des feuilles de calcul
 
 ## Introduction
@@ -213,12 +206,3 @@ Explorez davantage en plongeant dans les vastes fonctionnalités d'Aspose.Cells 
    - Les rapports financiers, l’exportation de données et la génération de modèles dynamiques sont des applications populaires.
 5. **Comment puis-je résoudre les problèmes avec Aspose.Cells ?**
    - Consultez le [documentation officielle](https://reference.aspose.com/cells/java/) ou recherchez du soutien sur les forums communautaires.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

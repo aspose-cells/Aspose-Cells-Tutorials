@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importación eficiente de CSV con fórmulas mediante Aspose.Cells .NET
 
 ## Introducción
@@ -136,11 +129,3 @@ A estas alturas, ya deberías tener una sólida comprensión de cómo importar a
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje para optimizar las importaciones de datos con Aspose.Cells para .NET y descubra todo el potencial de sus conjuntos de datos CSV en Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

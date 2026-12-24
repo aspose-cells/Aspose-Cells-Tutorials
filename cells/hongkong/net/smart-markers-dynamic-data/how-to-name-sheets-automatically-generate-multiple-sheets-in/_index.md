@@ -20,10 +20,6 @@ title: 如何自動命名工作表 – 在 C# 中生成多個工作表
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何自動命名工作表 – 在 C# 中產生多個工作表
 
 有沒有想過 **如何命名工作表** 在 Excel 活頁簿中，而不必每次手動點擊「重新命名」？你並不孤單。在許多報表情境下，你會得到數十個明細工作表，需要系統化的名稱，手動處理簡直是噩夢。  
@@ -232,8 +228,3 @@ class Program
 接下來可以做什麼？嘗試將資料來源換成資料庫查詢、實驗自訂後綴格式，或串接多個 SmartMarker 群組打造完整的報表引擎。只要讓函式庫處理重複的命名工作，想像空間無限。
 
 如果你覺得本指南對你有幫助，請在 GitHub 上給予星標、與同事分享，或在下方留言分享你的命名技巧。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

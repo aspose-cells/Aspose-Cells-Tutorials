@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So optimieren Sie Excel Slicer-Eigenschaften mit Aspose.Cells .NET für die dynamische Datenfilterung
 
 ## Einführung
@@ -205,12 +198,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Slicer-Eigenschaften mit Asp
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen und wenden Sie sich bei Problemen an die Aspose-Community. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

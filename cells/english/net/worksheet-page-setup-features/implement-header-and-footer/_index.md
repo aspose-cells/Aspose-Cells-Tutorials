@@ -7,12 +7,6 @@ weight: 22
 url: /net/worksheet-page-setup-features/implement-header-and-footer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Header and Footer in Worksheet
 
 ## Introduction
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Here, we’ve created a `Workbook` object, which represents our Excel file. The `PageSetup` of the worksheet is where we can modify header and footer options.
 
-
 ## Step 2: Access the Worksheet and PageSetup Properties
 
 In Aspose.Cells, each worksheet has a `PageSetup` property that controls layout features, including headers and footers. Let’s get the `PageSetup` object for our worksheet.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 With this, `pageSetup` now holds all the settings needed to customize headers and footers.
 
-
 ## Step 3: Set the Left Section of the Header
 
 Headers in Excel are divided into three sections: left, center, and right. Let’s start by setting the left section to display the worksheet name.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Using `&A` allows you to dynamically display the worksheet name. This is particularly helpful if you have multiple sheets in a workbook and want each header to reflect its sheet title.
-
 
 ## Step 4: Add Date and Time to the Center of the Header
 
@@ -96,7 +87,6 @@ In this code:
 - `&T` inserts the current time.
 - `"Times New Roman,Bold"` applies Times New Roman in bold to these elements.
 
-
 ## Step 5: Display File Name in the Right Section of the Header
 
 To complete the header, let’s show the file name on the right side, along with a font adjustment.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` represents the file name, making it clear which file the printed pages belong to.
 - `&12` changes the font size to 12 for this section.
 
-
 ## Step 6: Add Text with Custom Font to the Left Footer Section
 
 Moving on to footers! We’ll start by setting up the left footer section with custom text and a specified font style.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 The `&\"Courier New\"&14` setting in the above code applies "Courier New" font with size 14 to the specified text (`123`). The rest of the text remains in the default footer font.
-
 
 ## Step 7: Insert Page Number in the Center of the Footer
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Here, `&P` adds the current page number to the footer’s center section. It’s a small detail, but crucial for professional-looking documents.
 
-
 ## Step 8: Show Total Page Count in the Right Footer Section
 
 Finally, let’s complete the footer by displaying the total page count in the right section.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` provides the total page count, letting readers know how long the document is.
 
-
 ## Step 9: Save the Workbook
 
 Once you’ve set up your headers and footers, it’s time to save the workbook. This is the final step to generate an Excel file with fully customized headers and footers.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 This line saves the file to your designated directory with the custom headers and footers in place.
-
 
 ## Conclusion
 
@@ -178,11 +163,3 @@ Yes, you can use various dynamic codes (like `&D` for date or `&P` for page numb
 
 ### How can I adjust the header or footer height?  
 Aspose.Cells provides options within the `PageSetup` class to adjust header and footer margins, giving you control over spacing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

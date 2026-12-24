@@ -55,10 +55,6 @@ title: Как экспортировать диапазон Excel в виде и
 url: /ru/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать диапазон Excel в виде изображения в Java с Aspose.Cells
 
 Если вам нужно **export Excel range as image**, этот учебник проведёт вас через полное решение на Java с использованием библиотеки Aspose.Cells. Вы также узнаете, как **export selected cells as image** и как **save Excel worksheet as picture** для отчётов или документации.
@@ -254,8 +250,3 @@ System.out.println("Image height: " + img.getHeight() + " px");
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

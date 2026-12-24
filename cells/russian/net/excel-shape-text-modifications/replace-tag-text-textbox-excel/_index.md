@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заменить тег текстом в текстовом поле в Excel
 
 ## Введение
@@ -128,11 +122,3 @@ Aspose.Cells в первую очередь работает с текстом. 
 Вы можете сохранить его в различных форматах, включая XLSX, PDF, CSV и т. д.
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете найти поддержку и задать вопросы на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

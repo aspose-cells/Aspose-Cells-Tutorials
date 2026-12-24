@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้สูตรเซลล์แบบ Local คล้ายกับสูตรช่วงแบบ Local
 
 ## การแนะนำ
@@ -89,12 +83,3 @@ Console.WriteLine("Formula Local: " + cell.FormulaLocal);
 ไม่, `GlobalizationSettings` คลาสนี้ได้รับการออกแบบมาเพื่อแทนที่พฤติกรรมของฟังก์ชันในตัวของ Excel ไม่ใช่เพื่อสร้างฟังก์ชันที่กำหนดเอง หากคุณจำเป็นต้องสร้างฟังก์ชันที่กำหนดเอง คุณสามารถใช้ `UserDefinedFunction` คลาสใน Aspose.Cells
 ### ฟีเจอร์นี้มีอยู่ใน Aspose.Cells ทุกเวอร์ชันสำหรับ .NET หรือไม่
 ใช่ครับ `GlobalizationSettings` คลาสและความสามารถในการปรับแต่งชื่อฟังก์ชันนั้นมีอยู่ใน Aspose.Cells ทุกเวอร์ชันสำหรับ .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

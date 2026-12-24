@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le cartelle di lavoro condivise in Java con Aspose.Cells
 
 ## Introduzione
@@ -148,11 +141,3 @@ A5: Sì, si integra bene con framework popolari come Spring e Hibernate.
 - **Prova gratuita**: [Prova gratuita di Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

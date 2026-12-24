@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Bir Resmi Şekillerin İçinde Doku Olarak Nasıl Döşersiniz
 
 ## giriiş
@@ -150,11 +143,3 @@ Bu eğitimde, Excel'de şekillerin içine bir resmi doku olarak döşemek için 
 - **Lisans Satın Al:** [Aspose.Cells'i satın alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisans:** [Ücretsiz deneyin veya Geçici Lisans Alın](https://releases.aspose.com/cells/net/)
 - **Destek Forumu:** [Aspose.Cells Topluluk Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

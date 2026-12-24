@@ -35,10 +35,6 @@ title: Cách sử dụng wrapcols và nhúng phông chữ khi lưu Excel sang HT
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng wrapcols và nhúng phông chữ khi lưu Excel thành HTML
 
 Nếu bạn cần **cách sử dụng wrapcols** trong một công thức Aspose.Cells, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn cũng sẽ học cách **nhúng phông chữ trong HTML** và **lưu Excel dưới dạng HTML** để kết quả hiển thị giống hệt trên mọi trình duyệt.  
@@ -136,7 +132,6 @@ Khi `EmbedFonts` được đặt là `true`, Aspose.Cells chuyển đổi mỗi 
 
 > **Trường hợp đặc biệt:** Nếu workbook nguồn tham chiếu một phông chữ không được cài đặt trên máy chủ, Aspose.Cells sẽ chuyển sang phông mặc định và đưa ra cảnh báo. Đảm bảo các phông chữ cần thiết có sẵn
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -144,8 +139,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách sử dụng WRAPCOLS trong C# – Tạo Excel Workbook với các hàm Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Cách nhúng phông chữ trong HTML – Chuyển Excel sang HTML với C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells cho .NET: Ẩn nội dung chồng lên](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

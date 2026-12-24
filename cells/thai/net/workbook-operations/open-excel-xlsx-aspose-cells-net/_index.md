@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเปิดและจัดการไฟล์ XLSX ของ Microsoft Excel 2007 โดยใช้ Aspose.Cells สำหรับ .NET
 
 **การแนะนำ**
@@ -170,11 +163,3 @@ Aspose.Cells สำหรับ .NET ไม่ใช่แค่เพียง�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells สำหรับ .NET วันนี้ และปลดล็อกศักยภาพทั้งหมดของการจัดการไฟล์ Excel ในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

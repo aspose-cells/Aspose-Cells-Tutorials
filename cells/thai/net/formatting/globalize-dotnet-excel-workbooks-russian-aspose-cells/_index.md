@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ใช้ Aspose.Cells เพื่อเผยแพร่เวิร์กบุ๊ก Excel ของ .NET เป็นภาษารัสเซีย
 
 ## การแนะนำ
@@ -205,11 +198,3 @@ public class ApplyGlobalizationSettingsToWorkbook
 
 5. **ฉันจะได้รับการสนับสนุนได้ที่ไหนหากพบปัญหาเกี่ยวกับ Aspose.Cells?**
    เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อการสนับสนุนชุมชนและมืออาชีพเกี่ยวกับความท้าทายทั่วไป
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 값 연산
 
 ## 소개
@@ -48,11 +42,3 @@ Aspose.Cells for .NET을 사용하여 Excel 통합 문서 간에 워크시트를
 이 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel 통합 문서에서 워크시트를 이동하는 방법을 알아보세요. Excel 파일 관리 기능을 향상시켜 보세요.
 ### [Aspose.Cells를 사용하여 워크시트에서 특정 페이지 나누기 제거](./remove-specific-page-break/)
 이 자세한 단계별 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel 워크시트에서 특정 페이지 나누기를 제거하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

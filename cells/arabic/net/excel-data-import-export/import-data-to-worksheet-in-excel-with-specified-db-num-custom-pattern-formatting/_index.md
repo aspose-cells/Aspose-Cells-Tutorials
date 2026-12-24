@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد البيانات إلى Excel باستخدام تنسيق نمط أرقام قاعدة البيانات المخصص
 
 ## مقدمة
@@ -170,11 +164,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح للمطورين بإن
 
 ### أين يمكنني العثور على مزيد من الدعم؟  
 إذا كنت بحاجة إلى المساعدة، قم بزيارة موقعهم [منتدى الدعم](https://forum.aspose.com/c/cells/9) للحصول على المساعدة من المجتمع والخبراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

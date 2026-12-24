@@ -62,10 +62,6 @@ title: Ställ in datumformat i Excel med C# – Fullständig guide för importfo
 url: /sv/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in datumformat i Excel med C# – Fullständig guide för importformatering
 
 Har du någonsin behövt **set date format** i ett Excel‑blad som genererats från C#‑kod, men också vilja att kolumnen ska ha en anpassad bakgrund eller textfärg? Du är inte ensam. I många rapporteringsscenarier hämtar du en `DataTable` från en databas, lägger den i ett kalkylblad och kämpar sedan för att få datumen att se rätt ut och kolumnerna att sticka ut med rätt färger.  
@@ -255,7 +251,6 @@ foreach (DataRow row in dataTable.Rows)
 
 Justera sedan stilen för att visa ett anpassat format som visar “N/A” för sentinel‑värdet.
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -263,8 +258,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
 - [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

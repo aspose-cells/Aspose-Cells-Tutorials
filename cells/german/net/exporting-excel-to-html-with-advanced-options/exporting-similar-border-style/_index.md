@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ähnliche Rahmenstile programmgesteuert in Excel exportieren
 
 ## Einführung
@@ -90,11 +84,3 @@ Ja! Aspose.Cells unterstützt mehrere Formate wie XLSX, CSV, PDF und mehr.
 Unterstützung erhalten Sie über die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung der Gemeinschaft.
 ### Wie lade ich Aspose.Cells herunter?
 Sie können es direkt herunterladen von der [Aspose.Cells Releases-Seite](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

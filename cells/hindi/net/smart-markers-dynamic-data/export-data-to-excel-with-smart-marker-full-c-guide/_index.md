@@ -56,10 +56,6 @@ title: स्मार्ट मार्कर के साथ डेटा �
 url: /hi/net/smart-markers-dynamic-data/export-data-to-excel-with-smart-marker-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Marker के साथ Excel में डेटा निर्यात – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि **Excel में डेटा निर्यात** कैसे किया जाए बिना COM इंटरऑप या अनंत लूप्स से जूझे? आप अकेले नहीं हैं। कई व्यावसायिक ऐप्स में सबसे बड़ी समस्या वस्तुओं के संग्रह को एक परिष्कृत स्प्रेडशीट में बदलना है—जैसे इनवॉइस, इन्वेंटरी सूची, या बिक्री डैशबोर्ड।  
@@ -209,8 +205,3 @@ return File(ms.ToArray(), "application/vnd.openxmlformats-officedocument.spreads
 - [Aspose.Cells Java का उपयोग करके Excel डेटा को HTML5 में कैसे निर्यात करें](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Java में Aspose.Cells का उपयोग करके Excel से XML डेटा निर्यात: चरण‑दर‑चरण गाइड](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel कोशिकाओं से डेटा पुनः प्राप्त करने का व्यापक गाइड](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

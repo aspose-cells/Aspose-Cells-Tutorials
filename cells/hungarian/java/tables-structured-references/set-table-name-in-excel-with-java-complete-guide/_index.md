@@ -45,10 +45,6 @@ title: Táblanév beállítása Excelben Java-val – Teljes útmutató
 url: /hu/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblanév beállítása Excelben Java-val – Teljes útmutató
 
 Szeretnél **táblanév beállítása** egy Excel munkafüzetben Java-val? A megfelelő helyen vagy. Akár jelentéskészítő motoron dolgozol, akár csak egy rendezett táblázatra van szükséged, a *hogyan hozzunk létre táblát* struktúrák és a *nevesített tartomány hozzáadása* hivatkozások ismerete sokkal karbantarthatóbbá teszi a kódod.
@@ -213,8 +209,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan valósítsunk meg egy nevesített tartományt munkafüzet szinttel az Aspose.Cells Java-ban a fejlett Excel adatkezeléshez](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Hogyan állítsunk be megjegyzéseket az Excel listaobjektumokon az Aspose.Cells for Java segítségével | Lépésről lépésre útmutató](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

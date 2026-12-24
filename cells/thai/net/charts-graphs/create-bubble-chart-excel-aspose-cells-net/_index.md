@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างแผนภูมิฟองสบู่ใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -182,12 +175,3 @@ Workbook workbook = new Workbook();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะสร้างและจัดการแผนภูมิฟองใน Excel โดยใช้ Aspose.Cells สำหรับ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

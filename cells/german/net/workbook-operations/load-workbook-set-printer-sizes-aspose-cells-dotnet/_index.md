@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So laden Sie eine Excel-Arbeitsmappe und legen Druckergrößen mit Aspose.Cells für .NET fest
 ## Einführung
 Möchten Sie Berichte aus Excel-Daten erstellen und diese direkt in Ihrer .NET-Anwendung an spezifische Druckanforderungen anpassen? Dieser umfassende Leitfaden führt Sie durch die Verwendung des leistungsstarken **Aspose.Cells für .NET** Bibliothek. Sie erfahren, wie Sie Arbeitsmappen aus Speicherströmen laden, benutzerdefinierte Druckergrößen wie A3 oder A5 einstellen und sie in das PDF-Format exportieren – alles, ohne Ihre Entwicklungsumgebung zu verlassen.
@@ -141,11 +134,3 @@ A: Aspose.Cells verarbeitet große Arbeitsmappen effizient, stellen Sie jedoch s
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung können Sie die Leistungsfähigkeit von Aspose.Cells nutzen, um Excel-Daten mit benutzerdefinierten Einstellungen in Ihren .NET-Anwendungen effizient zu verwalten und zu drucken. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

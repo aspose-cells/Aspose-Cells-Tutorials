@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка внешнего вида диаграммы
 
 ## Введение
@@ -52,11 +46,3 @@
 Узнайте, как задать заголовки и оси в диаграммах с помощью Aspose.Cells для .NET, с помощью этого пошагового руководства, дополненного примерами кода и советами.
 ### [Как сохранить диаграммы – сохранение форматирования диаграмм в PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Узнайте, как сохранять форматирование диаграмм в PowerPoint с помощью C# и Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

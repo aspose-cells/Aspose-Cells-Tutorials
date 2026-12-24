@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une étiquette à une feuille de calcul dans Excel
 
 ## Introduction
@@ -104,11 +98,3 @@ Oui, vous pouvez essayer Aspose.Cells gratuitement, avec certaines restrictions,
 Oui, vous pouvez personnaliser la police, la taille et la couleur du texte de l'étiquette, ainsi que ses styles d'arrière-plan et de bordure.
 ### Comment gérer les erreurs lors de l’enregistrement du classeur ?
 Assurez-vous que le répertoire dans lequel vous enregistrez existe et que vous disposez des droits d'écriture. Vous pouvez également gérer les exceptions dans votre code pour détecter d'éventuels problèmes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

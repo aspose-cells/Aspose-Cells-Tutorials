@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh kích thước và khoảng cách
 
 ## Giới thiệu
@@ -62,11 +56,3 @@ Mở khóa sức mạnh của Aspose.Cells cho .NET và tìm hiểu cách thiế
 Tìm hiểu cách thiết lập chiều rộng của một cột trong tệp Excel bằng thư viện Aspose.Cells cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để dễ dàng kết hợp chức năng này vào ứng dụng của bạn.
 ### [Thiết lập chiều rộng của tất cả các cột với Aspose.Cells cho .NET](./setting-width-of-all-columns/)
 Tìm hiểu cách thiết lập chiều rộng của tất cả các cột trong trang tính Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước của chúng tôi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

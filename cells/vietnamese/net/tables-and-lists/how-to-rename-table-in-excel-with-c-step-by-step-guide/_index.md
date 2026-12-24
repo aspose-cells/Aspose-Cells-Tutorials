@@ -25,10 +25,6 @@ title: Cách Đổi Tên Bảng trong Excel bằng C# – Hướng Dẫn Từng 
 url: /vi/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đổi Tên Bảng trong Excel bằng C# – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách đổi tên bảng** trong một workbook Excel một cách lập trình chưa? Có thể bạn đang tự động hoá báo cáo hàng tháng và tên mặc định “Table1” không còn phù hợp. Tin tốt là gì? Đổi tên bảng trở nên vô cùng dễ dàng khi sử dụng C# và thư viện Aspose.Cells.  
@@ -252,8 +248,3 @@ Chúng ta đã đi qua **cách đổi tên bảng** trong Excel bằng C# từ �
 Hãy thử áp dụng vào các báo cáo của bạn—có thể đổi tên bảng “RawData” thành một tên thân thiện hơn với doanh nghiệp, hoặc tạo tên động dựa trên tháng hiện tại. Mẫu này có thể mở rộng, dù bạn chỉ xử lý một sheet hay toàn bộ bộ sưu tập workbook.
 
 Nếu hướng dẫn này hữu ích, hãy khám phá các chủ đề liên quan như **cách thêm bảng mới**, **cách xóa bảng**, hoặc **cách định dạng kiểu bảng bằng lập trình**. Tiếp tục thử nghiệm, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

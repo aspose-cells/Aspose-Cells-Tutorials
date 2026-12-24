@@ -74,10 +74,6 @@ url: /vi/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm slicer vào Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -276,14 +272,6 @@ A: Dùng `worksheet.getSlicers().removeAt(index)`, trong đó `index` là vị t
 **Kiểm tra với:** Aspose.Cells 25.3 for Java  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -361,11 +349,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Quản lý Workbook Excel và Slicer với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Thành thạo Pivot Tables trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện về Phân tích Dữ liệu](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Cách lọc dữ liệu hiệu quả khi tải Workbook Excel bằng Aspose.Cells trong Java](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

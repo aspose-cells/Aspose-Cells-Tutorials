@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el ancho de todas las columnas con Aspose.Cells para .NET
 
 ## Introducción
@@ -89,11 +83,3 @@ Puede descargar Aspose.Cells para .NET desde [enlace de descarga](https://releas
 ¡Por supuesto! Puedes probar la versión de prueba gratuita aquí. [este enlace](https://releases.aspose.com/).
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede solicitar ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9), donde una comunidad y un equipo útiles están listos para ayudar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

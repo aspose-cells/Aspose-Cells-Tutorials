@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz hiperłącza w zakresie w .NET
 
 ## Wstęp
@@ -113,11 +107,3 @@ Wersja próbna może mieć pewne ograniczenia funkcjonalne, takie jak znaki wodn
 Aby efektywnie wykorzystać tę bibliotekę, zalecana jest podstawowa znajomość programowania w języku C# lub .NET.
 ### Gdzie mogę uzyskać pomoc, jeśli mam problemy z Aspose.Cells?
 Możesz uzyskać dostęp do forum wsparcia [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

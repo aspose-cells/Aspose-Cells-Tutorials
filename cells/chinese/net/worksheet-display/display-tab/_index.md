@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在工作表中显示选项卡
 
 ## 介绍
@@ -80,11 +74,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于创建、操作和格式�
 不，Aspose.Cells 的设计目的是独立于 Microsoft Excel 运行。
 ### 在哪里可以找到对 Aspose.Cells 的额外支持？
 您可以在 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Ta bort autofilter i Excel med Java – Komplett guide
 url: /sv/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort autofilter från Excel med Java – Komplett guide
 
 Har du någonsin funderat på hur man **tar bort autofilter från Excel** utan att manuellt klicka i UI:t? Du är inte ensam. Oavsett om du rensar upp en rapportmall eller förbereder en arbetsbok för distribution, sparar det tid och undviker användarfel att **inaktivera Excel tabellfilter** programatiskt.
@@ -172,17 +168,10 @@ Om du är redo att gå vidare, överväg att:
 
 Känn dig fri att experimentera, och låt oss veta i kommentarerna om du stöter på problem. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker nära besläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Implement AutoFilter 'Begins With' in Excel using Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des classeurs en Java avec Aspose.Cells
 
 ## Introduction
@@ -190,11 +183,3 @@ Prêt à approfondir le sujet ? Essayez d'intégrer ces fonctionnalités à vot
 - [Forum de soutien communautaire](https://forum.aspose.com/c/cells/9)
 
 Embarquez pour votre voyage avec Aspose.Cells et explorez tout le potentiel de l'automatisation Excel en Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

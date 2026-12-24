@@ -25,10 +25,6 @@ title: Criar Pasta de Trabalho Excel C# – Adicionar Propriedade Personalizada 
 url: /pt/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Add Custom Property & Save XLSB
 
 Precisa **criar uma planilha Excel em C#** e incorporar alguns metadados personalizados? Neste guia vamos percorrer a adição de uma propriedade customizada, **salvar a planilha como XLSB**, e depois **recuperar o valor da propriedade customizada** — tudo com código conciso e pronto‑para‑executar.  
@@ -200,8 +196,3 @@ Agora você sabe como **create Excel workbook C#**, incorporar uma propriedade c
 Sinta‑se à vontade para ajustar o exemplo, trocar o ID numérico por um GUID, ou experimentar diferentes formatos de arquivo. A API é direta; o verdadeiro poder vem de como você usa os metadados ocultos na sua lógica de negócio.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Veri Sıralanırken Sıralama Uyarısı Belirtin
 
 ## giriiş
@@ -153,11 +147,3 @@ Kesinlikle! Ücretsiz denemeyi kontrol edebilirsiniz [Burada](https://releases.a
 
 ### Aspose.Cells için nasıl destek alabilirim?  
 Yardım alabilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

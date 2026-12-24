@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestanden laden en wijzigen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -170,12 +163,3 @@ Het beheersen van Aspose.Cells voor .NET opent een wereld aan mogelijkheden voor
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Nu u over de nodige kennis en hulpmiddelen beschikt, kunt u deze oplossingen in uw projecten implementeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

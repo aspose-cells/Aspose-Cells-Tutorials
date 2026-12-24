@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 숨기기 및 숨기기 해제 워크시트
 
 ## 소개
@@ -150,11 +144,3 @@ Aspose.Cells는 XLS, XLSX, CSV 등 다양한 형식을 지원합니다. 전체 �
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 다음을 통해 지원에 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 질문이나 문제점이 있으시면 언제든지 문의해 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

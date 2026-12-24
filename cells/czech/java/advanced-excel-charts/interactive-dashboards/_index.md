@@ -50,12 +50,6 @@ url: /cs/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit interaktivní dashboard v Excelu s tlačítkem
 
 V rychle se rozvíjejícím světě rozhodování založeného na datech **vytváření interaktivního dashboardu v Excelu** vám umožní proměnit statický list na samoobslužný reportingový uzel. Přidáním tlačítka do listu poskytnete koncovým uživatelům známé ovládání klikni‑a‑spusť, které okamžitě obnoví grafy nebo spustí vlastní Java logiku — vše bez opuštění Excelu. Tento krok‑za‑krokem tutoriál vám ukáže, jak nastavit prázdný sešit, importovat data, vytvořit sloupcový graf, připojit tlačítko pro obnovení grafu a nakonec exportovat dashboard do PDF pomocí Aspose.Cells for Java.
@@ -206,11 +200,3 @@ Nyní jste se naučili, jak **přidat tlačítko do Excelu**, vytvořit dynamick
 - [Vytvořit Excel sešit s tlačítkem pomocí Aspose.Cells for Java: Kompletní průvodce](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Vytvořit interaktivní grafy v Excelu s zaškrtávacími políčky pomocí Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Vytvořit dynamické Excel grafy s Aspose.Cells Java: Kompletní průvodce pro vývojáře](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

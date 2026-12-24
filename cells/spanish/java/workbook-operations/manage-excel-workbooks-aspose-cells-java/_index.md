@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Administre libros de trabajo y segmentaciones de datos de Excel con Aspose.Cells para Java
 ## Introducción
 ¿Cansado de gestionar manualmente complejos libros de Excel repletos de segmentaciones de datos? Ya seas analista de datos, profesional o desarrollador de software, automatizar estas tareas puede ahorrarte incontables horas. Esta guía completa te mostrará cómo usar la potente biblioteca Aspose.Cells para Java para gestionar tus archivos de Excel mediante programación.
@@ -185,11 +178,3 @@ Próximos pasos: Implemente un pequeño proyecto utilizando estas funcionalidade
    - Una segmentación de datos proporciona una forma interactiva de filtrar datos y visualizarlos dentro de tablas dinámicas.
 3. **¿Puedo utilizar Aspose.Cells sin una licencia?**
    - Sí, pero con limitaciones. Considere solicitar una licencia temporal o permanente para disfrutar de todas las funciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

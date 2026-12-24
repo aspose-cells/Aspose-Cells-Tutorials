@@ -35,10 +35,6 @@ title: Create Excel workbook and save as PDF with dynamic arrays
 url: /net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel workbook and save as PDF with dynamic arrays
 
 If you need to **create Excel workbook** programmatically and then **save workbook as PDF**, this guide shows you a complete, end‑to‑end solution in C#. You’ll also see how to **spill dynamic array** results by using the **EXPAND function**, which is the modern way to generate arrays without VBA.  
@@ -207,17 +203,10 @@ Now that you know how to **create Excel workbook**, **spill dynamic array**, and
 
 **Summary** – This tutorial showed you how to **create Excel workbook**, use the **EXPAND function** to **spill dynamic array**, embed a **Smart Marker** that works with a nested data source, and finally **save workbook as PDF** while preserving advanced font features. The complete, runnable example can be copied into any C# project and adapted to your own data structures. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

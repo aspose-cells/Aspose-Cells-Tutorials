@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-databeroende och beräkning
-
 
 ## Introduktion
 En av de viktigaste aspekterna av Excel-automation är att förstå databeroenden – hur en cells värde kan påverkas av andras. Aspose.Cells för .NET erbjuder utmärkt funktionalitet för att hantera dessa scenarier. Oavsett om du arbetar med enkla beräkningar eller komplexa datadrivna beroenden kan dessa handledningar hjälpa dig.
@@ -26,11 +19,3 @@ Har du någonsin undrat hur man spårar vilka celler som är beroende av en viss
 ## Handledningar för databeroende och beräkning i Excel
 ### [Spåra beroende celler i Excel](./tracing-dependent-cells-in-excel/)
 Lär dig hur du spårar beroende celler i Excel med hjälp av Aspose.Cells för .NET med den här lättförståeliga handledningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

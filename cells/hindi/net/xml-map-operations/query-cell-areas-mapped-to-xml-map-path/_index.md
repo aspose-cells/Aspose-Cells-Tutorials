@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके XML मानचित्र पथ पर मैप किए गए सेल क्षेत्रों की क्वेरी करें
 
 ## परिचय
@@ -104,11 +98,3 @@ for (int i = 0; i < ret.Count; i++)
 बिल्कुल! आप क्वेरी किए गए डेटा को निकाल सकते हैं और इसे किसी अन्य Excel फ़ाइल या Aspose.Cells द्वारा समर्थित किसी अन्य प्रारूप में लिख सकते हैं।
 ### क्या एक्सेल (.xlsx) के अलावा अन्य प्रारूपों में XML मानचित्रों को क्वेरी करना संभव है?  
 XML मैपिंग .xlsx फ़ाइलों में समर्थित है। अन्य प्रारूपों के लिए, कार्यक्षमता सीमित या असमर्थित हो सकती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

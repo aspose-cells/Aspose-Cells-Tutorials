@@ -19,10 +19,6 @@ title: 使用 C# 建立 Excel 活頁簿 – 新增自訂屬性並儲存為 XLSB
 url: /zh-hant/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – 新增自訂屬性並儲存為 XLSB
 
 需要 **create Excel workbook C#** 並嵌入一些自訂中繼資料嗎？在本指南中，我們將逐步說明如何新增自訂屬性、**將工作簿儲存為 XLSB**，以及稍後 **取得自訂屬性值**——全部以簡潔、可直接執行的程式碼示範。
@@ -194,8 +190,3 @@ A: 在儲存前呼叫 `CustomProperties.Remove("ProjectId")` 即可。
 歡迎自行調整範例，將數值 ID 換成 GUID，或嘗試不同的檔案格式。API 本身相當直觀，真正的威力來自於你如何在業務邏輯中運用這些隱藏的中繼資料。
 
 祝編程愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

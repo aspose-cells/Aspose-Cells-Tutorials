@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกไฟล์ Mol ที่ฝังไว้
 
 ## การแนะนำ
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 การดำเนินการนี้จะเริ่มต้นเวิร์กบุ๊กโดยใช้ไฟล์ Excel ที่มีไฟล์ MOL ที่คุณฝังไว้
-
 
 มาแบ่งกระบวนการสกัดออกเป็นขั้นตอนที่ทำตามได้ง่าย ๆ กัน
 
@@ -147,11 +140,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถเข้าถึง [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอคำแนะนำและการแก้ไขปัญหา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menu a discesa a cascata in Excel
-
 
 ## Introduzione ai menu a discesa a cascata in Excel
 
@@ -128,11 +121,3 @@ Sebbene una conoscenza di base di Java sia utile, Aspose.Cells per Java offre un
 ### Dove posso trovare ulteriori risorse e documentazione per Aspose.Cells per Java?
 
 È possibile accedere alla documentazione completa e alle risorse per Aspose.Cells per Java su [Qui](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

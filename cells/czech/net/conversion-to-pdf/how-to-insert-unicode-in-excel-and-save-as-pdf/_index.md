@@ -44,10 +44,6 @@ title: Jak vložit Unicode do Excelu a uložit jako PDF
 url: /cs/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit Unicode v Excelu a uložit jako PDF
 
 Už jste se někdy zamysleli, **jak vložit unicode** do listu Excelu, aniž by výsledek byl poškozený text? Nejste v tom sami — vývojáři často narazí na problém, když potřebují uložit vzácné znaky jako emoji nebo historické glyfy. Dobrá zpráva? Několik řádků C# vám umožní jak **jak vložit unicode**, tak **save excel as pdf** v jednom čistém pracovním postupu.
@@ -215,8 +211,3 @@ Vyzkoušejte to, upravte velikost písma, přidejte obrázek a sledujte, jak vá
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une case à cocher dans la feuille de graphique
 
 ## Introduction
@@ -149,11 +143,3 @@ Vous pouvez acheter Aspose.Cells auprès de leur [lien d'achat](https://purchase
 
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?  
 Aspose propose un forum d'assistance où vous pouvez poser vos questions et trouver des solutions. Consultez leur [page d'assistance](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

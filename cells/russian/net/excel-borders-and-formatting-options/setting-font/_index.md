@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программная настройка шрифта в Excel
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Cells — это коммерческий продукт, но вы мо�
 Да! Вы можете задать форматирование для всей строки или столбца на основе значения определенной ячейки, используя условное форматирование.
 ### Где я могу найти более подробную информацию об Aspose.Cells?  
 Вы можете найти обширную документацию и ресурсы на [Страница документации Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

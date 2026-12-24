@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 在 Excel 中新增和設定形狀樣式
 
 ## 介紹
@@ -176,11 +169,3 @@ excelBook.save(outDir + "/StyledRectangle_out.xls");
 - **下載：** 造訪 Aspose.Cells 版本 [這裡](https://releases。aspose.com/cells/java/).
 - **購買：** 如需完整功能，請考慮購買許可證 [這裡](https://purchase。aspose.com/buy).
 - **支持：** 尋求協助 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

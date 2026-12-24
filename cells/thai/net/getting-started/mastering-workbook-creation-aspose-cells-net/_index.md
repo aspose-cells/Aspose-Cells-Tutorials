@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างและจัดรูปแบบสมุดงานด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -234,11 +227,3 @@ Aspose.Cells สำหรับ .NET มีกรณีการใช้งา�
 - **ดาวน์โหลด**: เข้าถึงเวอร์ชั่นล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/cells/net/).
 - **การซื้อและใบอนุญาตทดลองใช้งาน**:สำรวจตัวเลือกการซื้อและใบอนุญาตทดลองใช้งานบน [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) หน้า
 - **ฟอรั่มสนับสนุน**:เข้าร่วมการสนทนาหรือถามคำถามใน [ชุมชนสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

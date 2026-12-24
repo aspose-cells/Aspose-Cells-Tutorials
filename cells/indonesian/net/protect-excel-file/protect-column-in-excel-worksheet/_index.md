@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melindungi Kolom di Lembar Kerja Excel
 
 ## Bevezetés
@@ -181,11 +175,3 @@ Jika Anda lupa kata sandi perlindungan, Anda mungkin tidak dapat mengakses konte
 
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Anda dapat menemukan dokumentasi lengkap di Aspose.Cells untuk .NET [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

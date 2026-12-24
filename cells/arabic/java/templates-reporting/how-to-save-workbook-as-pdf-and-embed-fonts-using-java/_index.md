@@ -36,10 +36,6 @@ title: كيفية حفظ المصنف كملف PDF وتضمين الخطوط ب�
 url: /ar/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المصنف كملف PDF وتضمين الخطوط باستخدام Java
 
 إذا كنت بحاجة إلى **حفظ المصنف كملف PDF** وضمان أن الملف الناتج يعرض نفس الخطوط على أي جهاز، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. تضمين الخطوط يمنع مشاكل الأحرف المفقودة عندما يتم فتح ملف PDF على نظام لا يحتوي على الخطوط الأصلية المثبتة. في هذا الدليل ستتعلم أيضًا **كيفية تضمين الخطوط في PDF** أثناء **تحويل مصنف Excel إلى PDF** باستخدام ثلاث أسطر من الشيفرة فقط.
@@ -243,8 +239,3 @@ public class SaveWorkbookAsPdf {
 - [كيفية تضمين الخطوط في PDF – حفظ المصنف كملف PDF في C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [كيفية تضمين الخطوط عند تحويل Excel إلى PDF باستخدام Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [كيفية تصدير PDF من Excel – دليل كامل لحفظ المصنف كملف PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

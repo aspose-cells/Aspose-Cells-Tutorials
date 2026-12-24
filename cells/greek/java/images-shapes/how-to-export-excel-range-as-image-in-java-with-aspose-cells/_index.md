@@ -54,10 +54,6 @@ title: Πώς να εξάγετε ένα εύρος Excel ως εικόνα σε
 url: /el/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε ένα εύρος Excel ως εικόνα σε Java με Aspose.Cells
 
 Αν χρειάζεστε να **εξάγετε ένα εύρος Excel ως εικόνα**, αυτό το σεμινάριο σας καθοδηγεί βήμα‑βήμα σε μια πλήρη λύση Java χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells. Θα μάθετε επίσης πώς να **εξάγετε επιλεγμένα κελιά ως εικόνα** και πώς να **αποθηκεύσετε ένα φύλλο εργασίας Excel ως εικόνα** για σκοπούς αναφοράς ή τεκμηρίωσης.
@@ -255,8 +251,3 @@ System.out.println("Image height: " + img.getHeight() + " px");
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Πώς να δημιουργήσετε γράφημα Excel με γραμμή τάσης και να το εξάγετε ως εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Εξαγωγή κελιών Excel ως εικόνα χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα‑βήμα](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

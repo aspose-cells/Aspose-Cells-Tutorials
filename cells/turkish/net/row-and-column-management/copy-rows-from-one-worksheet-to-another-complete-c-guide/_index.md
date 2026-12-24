@@ -53,10 +53,6 @@ title: Bir çalışma sayfasından diğerine satırları kopyala – Tam C# Rehb
 url: /tr/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir çalışma sayfasından diğerine satırları kopyalama – Tam C# Rehberi
 
 Hiç **bir çalışma sayfasından diğerine satırları kopyalamak** zorunda kaldınız mı, ancak formülleri ve pivot tablolarını bozulmadan tutmanın nasıl olduğunu bilmiyor muydunuz? Yalnız değilsiniz. Birçok raporlama hattında, ana sayfadan bir veri dilimini alıp, sonraki işleme için yeni bir çalışma kitabına yerleştirmemiz gerekir. İyi haber? Aspose.Cells ile bunu programlı olarak yapabilirsiniz ve tüm işlem sadece birkaç satır kodla gerçekleşir.
@@ -227,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step‑by‑Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

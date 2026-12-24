@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Ασφαλής φόρτωση και επαλήθευση κωδικών πρόσβασης σε φύλλα Excel
 
 ## Εισαγωγή
@@ -158,12 +151,3 @@ import com.aspose.cells.Workbook;
 - **Δωρεάν δοκιμή:** [Αποκτήστε μια δωρεάν άδεια χρήσης](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

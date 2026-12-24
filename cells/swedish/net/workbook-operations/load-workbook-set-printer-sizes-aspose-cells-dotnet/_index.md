@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man laddar en Excel-arbetsbok och ställer in skrivarstorlekar med Aspose.Cells för .NET
 ## Introduktion
 Vill du generera rapporter från Excel-data och anpassa dem för specifika utskriftsbehov direkt i din .NET-applikation? Den här omfattande guiden guidar dig genom hur du använder den kraftfulla **Aspose.Cells för .NET** bibliotek. Du lär dig hur du laddar arbetsböcker från minnesströmmar, ställer in anpassade skrivarstorlekar som A3 eller A5 och exporterar dem till PDF-format – allt utan att lämna din utvecklingsmiljö.
@@ -141,11 +134,3 @@ A: Aspose.Cells hanterar stora arbetsböcker effektivt, men se till att ditt sys
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden kan du utnyttja kraften i Aspose.Cells för att effektivt hantera och skriva ut Excel-data med anpassade inställningar i dina .NET-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

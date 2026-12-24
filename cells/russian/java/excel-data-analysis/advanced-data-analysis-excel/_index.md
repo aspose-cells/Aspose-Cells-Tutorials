@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенный анализ данных Excel
-
 
 ## Введение
 
@@ -208,11 +201,3 @@ workbook.save("data.csv", SaveFormat.CSV);
 ### В какие форматы я могу экспортировать результаты анализа?
 
 Aspose.Cells для Java поддерживает экспорт результатов анализа в различные форматы, включая PDF и CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

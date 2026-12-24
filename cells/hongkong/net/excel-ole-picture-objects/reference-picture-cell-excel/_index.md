@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的參考圖片儲存格
 
 ## 介紹
@@ -112,11 +106,3 @@ Aspose.Cells 是一個用於管理 Excel 文件的 .NET 程式庫，可讓開發
 Aspose.Cells 支援各種格式，包括 XLSX、XLS、CSV、PDF 等。
 ### 如果遇到問題，我該如何尋求支持？
 您可以透過 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)，社區和 Aspose 員工可以在這裡幫助您解答疑問。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

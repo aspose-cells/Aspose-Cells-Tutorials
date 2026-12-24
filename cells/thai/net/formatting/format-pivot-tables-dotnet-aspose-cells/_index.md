@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดรูปแบบตารางสรุปข้อมูลใน .NET โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -161,12 +154,3 @@ workbook.Save(dataDir + "output.xls");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 การใช้ประโยชน์จาก Aspose.Cells ช่วยให้คุณสามารถพัฒนาความสามารถในการจัดการ Excel ของแอปพลิเคชัน .NET ไปสู่อีกระดับ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

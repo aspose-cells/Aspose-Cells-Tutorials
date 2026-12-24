@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga celler i namngivet område i Excel
 
 ## Introduktion
@@ -185,11 +179,3 @@ Nej, ett sammanslaget område fungerar som en enda cell, så du kan inte tilläm
 
 ### Hur kommer jag åt en sammanslagen cell efter sammanslagning?  
 Efter sammanslagningen kan du fortfarande komma åt den sammanslagna cellen med hjälp av koordinaterna i dess övre vänstra hörn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

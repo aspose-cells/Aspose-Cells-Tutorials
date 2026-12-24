@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cấu hình khoảng cách dòng hộp văn bản với Aspose.Cells .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -157,11 +150,3 @@ Các bước tiếp theo có thể bao gồm tích hợp các kỹ thuật này 
 
 5. **Làm thế nào để định dạng văn bản trong hình dạng?**
    - Truy cập vào `TextBody` thuộc tính của hình dạng để sửa đổi các thuộc tính văn bản như khoảng cách dòng, như được trình bày trong hướng dẫn này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

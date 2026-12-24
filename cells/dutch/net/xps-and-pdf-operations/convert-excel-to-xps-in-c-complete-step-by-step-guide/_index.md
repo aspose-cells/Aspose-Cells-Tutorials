@@ -49,10 +49,6 @@ title: Excel naar XPS converteren in C# – Complete stapsgewijze handleiding
 url: /nl/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel naar XPS converteren in C# – Complete stapsgewijze gids
 
 Heb je ooit moeten **Excel naar XPS converteren in C#** maar wist je niet waar te beginnen? Je bent niet de enige. Of je nu een rapportage‑engine bouwt, spreadsheets archiveert voor compliance, of gewoon een afdrukbare snapshot wilt, een `.xlsx` omzetten naar een `.xps`‑bestand is een handige truc.
@@ -214,8 +210,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑bladen naar XPS‑formaat converteren met Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Excel naar XPS-formaat converteren met Aspose.Cells voor Java&#58; Een stapsgewijze gids](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
 - [Excel naar XPS converteren met Aspose.Cells voor Java&#58; Een stapsgewijze gids](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

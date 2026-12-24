@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear y aplicar estilo a rangos con nombre en Excel usando Aspose.Cells .NET
 
 ## Introducción
@@ -177,12 +170,3 @@ Ya domina la creación y el estilo de rangos con nombre en Excel con Aspose.Cell
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Esperamos que esta guía le ayude a administrar y aplicar estilos de forma eficiente a sus datos de Excel con Aspose.Cells .NET. Si tiene alguna pregunta, no dude en contactarnos en el foro de soporte o consultar la documentación adicional de Aspose. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

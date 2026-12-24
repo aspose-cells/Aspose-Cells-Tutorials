@@ -68,10 +68,6 @@ title: Πώς να αντιγράψετε έναν Πίνακα Pivot σε C# �
 url: /el/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αντιγράψετε Pivot Table σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να αντιγράψετε pivot table** από ένα αρχείο Excel σε ένα άλλο χωρίς να χάσετε το υποκείμενο μοντέλο δεδομένων; Δεν είστε μόνοι. Σε πολλές αλυσίδες αναφορών χρειάζεται να διπλασιάσετε έναν pivot table, να τον στείλετε σε πελάτη, ή να τον αποθηκεύσετε σε αρχείο—βασικά οποιοδήποτε σενάριο όπου η ίδια ανάλυση βρίσκεται σε διαφορετικό βιβλίο εργασίας.  
@@ -260,8 +256,3 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 - [Πώς να Αλλάξετε τα Δεδομένα Πηγής του Pivot Table Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Πώς να Διαχειριστείτε τη Συμβατότητα του Excel Pivot Table με Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Δημιουργία Pivot Table στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

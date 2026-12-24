@@ -55,10 +55,6 @@ title: Hoe een rapport te genereren met Excel Smart Markers – volledige Java-g
 url: /nl/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Rapport te Genereren met Excel Smart Markers – Volledige Java Gids
 
 Heb je je ooit afgevraagd **hoe je een rapport kunt genereren** vanuit een Excel‑sjabloon zonder een miljoen regels lussen‑code te schrijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze gegevens uit een database moeten halen, deze in een master‑detail werkmap moeten plaatsen, en toch de lay-out er gepolijst uit moet zien.  
@@ -291,8 +287,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel Smart Markers te Automatiseren met Aspose.Cells voor Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Excel Vullen met Gegevens met Aspose.Cells en Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hoe Pivot‑Tabellen te Maken in Excel met Aspose.Cells voor Java: Een Uitgebreide Gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

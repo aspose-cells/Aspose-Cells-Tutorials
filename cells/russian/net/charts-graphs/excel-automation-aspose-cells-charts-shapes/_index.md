@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel: создание диаграмм и фигур в книгах Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -171,12 +164,3 @@ Aspose.Cells также может обеспечить бесшовную ин�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы теперь готовы создавать сложные книги Excel с помощью Aspose.Cells для .NET. Начните изучать и расширять свои возможности автоматизации уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

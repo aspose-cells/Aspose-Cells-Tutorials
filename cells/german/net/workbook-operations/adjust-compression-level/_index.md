@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprimierungsstufe in der Arbeitsmappe anpassen
 
 ## Einführung
@@ -104,11 +98,3 @@ Aspose.Cells unterstützt mehrere Komprimierungsstufen von Stufe 1 (niedrigste K
 Ja! Sie können eine kostenlose Testversion von Aspose.Cells erhalten [Hier](https://releases.aspose.com/).
 ### Wo finde ich Unterstützung für Aspose.Cells?  
 Bei Fragen oder Support können Sie das Aspose-Supportforum besuchen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

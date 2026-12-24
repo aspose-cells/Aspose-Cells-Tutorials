@@ -41,10 +41,6 @@ title: 'กำหนดความแม่นยำของการส่ง
 url: /th/java/excel-import-export/set-numeric-export-precision-in-java-set-significant-digits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความแม่นยำของการส่งออกตัวเลขใน Java: กำหนดจำนวนหลักสำคัญ
 
 เคยสงสัยไหมว่าต้องตั้งค่าความแม่นยำของการส่งออกตัวเลขอย่างไรเมื่อคุณสร้างสเปรดชีตจาก Java? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหาเมื่อตัวเลขถูกปัดเศษในแบบที่ไม่คาดคิด ข่าวดีคือการปรับความแม่นยำนั้นทำได้ง่ายมากเมื่อคุณรู้ว่าจะต้องแก้ไขการตั้งค่าใด
@@ -205,8 +201,3 @@ public class ExportPrecisionDemo {
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

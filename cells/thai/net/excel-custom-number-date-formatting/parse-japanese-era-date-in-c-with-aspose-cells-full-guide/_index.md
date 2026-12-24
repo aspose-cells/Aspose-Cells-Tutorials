@@ -58,10 +58,6 @@ title: แปลงวันที่ยุคญี่ปุ่นใน C# ด
 url: /th/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลวันที่ยุคญี่ปุ่นใน C# ด้วย Aspose.Cells – คู่มือเต็ม
 
 เคยต้อง **parse japanese era date** จากสตริงในไฟล์ Excel หรือไม่? บางทีคุณอาจดึงข้อมูลจากระบบเก่าที่ยังใช้ “令和3年5月12日” และต้องการ `DateTime` ที่สะอาดเพื่อทำรายงาน ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างที่พร้อมรันเต็มรูปแบบ ที่จะแปลงสตริงรูปแบบยุคเหล่านั้นให้เป็นวันที่ C# ที่ถูกต้อง—ไม่มีการคาดเดาใด ๆ
@@ -271,8 +267,3 @@ The following tutorials cover closely related topics that build on the technique
 - [วิธีทำการตรวจสอบวันที่ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [เปลี่ยนระบบวันที่ของ Excel เป็น 1904 ด้วย Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [แปลง Excel เป็น PDF อย่างมีประสิทธิภาพพร้อมรูปแบบวันที่กำหนดเองโดยใช้ Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

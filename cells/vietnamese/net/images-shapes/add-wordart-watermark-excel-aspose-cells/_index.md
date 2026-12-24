@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm hình mờ WordArt vào bảng tính Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ A: Không có giới hạn rõ ràng, nhưng hiệu suất có thể giảm khi 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thực hiện bước tiếp theo trong hành trình tự động hóa Excel của bạn với Aspose.Cells for .NET và khám phá các khả năng toàn diện của nó. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

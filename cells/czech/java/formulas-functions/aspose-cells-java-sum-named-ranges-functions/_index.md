@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sčítání hodnot s pojmenovanými rozsahy v Aspose.Cells v Javě: Komplexní tutoriál
 
 ## Zavedení
@@ -179,11 +172,3 @@ Tento tutoriál ukázal, jak používat pojmenované oblasti s funkcemi SUM v As
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tento tutoriál vám nabízí komplexní pochopení implementace pojmenovaných rozsahů a funkcí sum pomocí Aspose.Cells pro Javu. Vyzkoušejte si ho a plně využijte potenciál automatizace Excelu ve svých aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tecniche avanzate di convalida dei dati
-
 
 ## Introduzione
 
@@ -111,11 +104,3 @@ Sì, è possibile definire elenchi a discesa con opzioni predefinite per la conv
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells per Java?
 
 Potete trovare documentazione dettagliata e riferimenti su [Riferimenti API di Aspose.Cells per Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

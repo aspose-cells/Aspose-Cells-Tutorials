@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí nastavení stránky v Excelu s Aspose.Cells .NET
 
 dnešním světě založeném na datech je efektivní prezentace informací klíčová. Ať už vytváříte zprávy nebo připravujete dokumenty k tisku, nastavení správných možností stránky může výrazně zlepšit čitelnost a profesionalitu. S Aspose.Cells pro .NET získáte výkonné funkce pro úpravu orientace stránky vašeho listu, umístění obsahu na více stránek, nastavení vlastních velikostí papíru a další. V tomto tutoriálu se podíváme na to, jak tyto funkce využít k optimalizaci vašich dokumentů aplikace Excel pomocí Aspose.Cells v prostředí .NET.
@@ -175,11 +168,3 @@ A: Ne, Aspose.Cells nabízí rozsáhlé možnosti přizpůsobení pro různé ti
 - [Informace o bezplatné zkušební verzi a dočasné licenci](https://releases.aspose.com/cells/net/)
 
 Pomocí tohoto návodu můžete vylepšit své dokumenty aplikace Excel pomocí výkonných funkcí pro nastavení stránek v Aspose.Cells pro .NET. Prozkoumejte tyto možnosti a zefektivnite proces přípravy dokumentů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

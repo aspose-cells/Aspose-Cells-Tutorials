@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-security/lock-cell-in-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lock Cell In Excel Worksheet
 
 ## Introduction
@@ -121,11 +115,3 @@ Absolutely! You can unlock cells by setting the `IsLocked` property to `false` a
 
 ### Is Aspose.Cells free to use?
 Aspose.Cells offers a free trial for users. However, for continuous use, you need to purchase a license. Visit the [Aspose purchase page](https://purchase.aspose.com/buy) for more details.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

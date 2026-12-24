@@ -28,10 +28,6 @@ title: 從範本建立 Excel – 加入資料、圖片，儲存為 XLSX
 url: /zh-hant/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從範本建立 Excel – 完整 C# 指南
 
 需要在 C# 中 **create Excel from template** 嗎？你並不孤單——許多開發者在自動化報告、發票或儀表板時都會遇到這個問題。在本教學中，我們將手把手、端到端地示範如何載入範本、**add data to Excel**、將 **image into Excel** 插入，最後 **save workbook as XLSX**，讓你可以將檔案發送給使用者或下游系統。
@@ -95,15 +91,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 活頁簿已載入記憶體後，接下來的合理步驟是 **add data to Excel**。假設你有一份銷售數據清單，要放入從儲存格 `A2` 開始的表格。以下是一個簡潔的寫法：
 
-
-
 ## 相關教學
 
 - [如何使用 Aspose.Cells for .NET 在 Excel 中插入圖片：逐步指南](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 建立含圖表的 Excel 活頁簿 | 逐步指南](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [在 ASP.NET 中使用 Aspose.Cells 建立並儲存 Excel 活頁簿為 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

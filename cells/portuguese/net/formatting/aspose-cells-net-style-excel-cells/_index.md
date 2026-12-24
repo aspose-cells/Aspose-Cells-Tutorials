@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Estilize células do Excel facilmente com Aspose.Cells .NET: um guia completo para desenvolvedores C#
 
 Descubra como simplificar o processo de estilização de células do Excel com o Aspose.Cells para .NET, melhorando a aparência e a funcionalidade de suas planilhas.
@@ -190,11 +183,3 @@ Agora você aprendeu a criar e estilizar um intervalo de células usando o Aspos
 - **Apoiar**: Interaja com a comunidade ou busque ajuda no fórum Aspose. 
 
 Comece a transformar seus arquivos do Excel hoje mesmo com o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

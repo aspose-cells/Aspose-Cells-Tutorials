@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập kiểu phông chữ trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ Sẵn sàng nâng cao tệp Excel của bạn? Hãy bắt đầu thử nghiệm 
 - **Dùng thử miễn phí**: Kiểm tra các tính năng không giới hạn. [Bắt đầu tại đây](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: Kéo dài thời gian dùng thử bằng giấy phép tạm thời. [Nộp đơn ngay](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**:Tham gia cộng đồng để đặt câu hỏi và thảo luận. [Ghé thăm diễn đàn](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

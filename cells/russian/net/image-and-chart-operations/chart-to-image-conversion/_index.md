@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование диаграммы в изображение в .NET
 
 ## Введение
@@ -127,11 +121,3 @@ System.Console.WriteLine("Image generated successfully.");
 Да, вы можете просмотреть несколько диаграмм в рабочей книге и преобразовать их все в изображения всего за несколько строк кода.
 ### Есть ли ограничение на количество диаграмм, которые я могу конвертировать?
 Aspose.Cells не накладывает никаких ограничений, но обработка больших объемов данных может зависеть от памяти и производительности вашей системы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

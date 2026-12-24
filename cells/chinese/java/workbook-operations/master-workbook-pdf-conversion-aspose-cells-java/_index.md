@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 将工作簿转换为 PDF 的综合指南
 
 ## 介绍
@@ -194,11 +187,3 @@ class TestPageSavingCallback implements IPageSavingCallback {
 - **下载：** 访问最新版本 [Aspose 下载页面](https://releases.aspose.com/cells/java)
 - **购买许可证：** 可直接购买 [Aspose 购买](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证：** 通过免费试用探索功能或申请临时许可证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

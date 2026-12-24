@@ -24,10 +24,6 @@ title: Hur man skapar en arbetsbok och infogar JSON i Excel
 url: /sv/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar arbetsbok och infogar JSON i Excel
 
 Har du någonsin undrat **how to create workbook** som redan innehåller den data du behöver, utan att manuellt kopiera‑klistra rader? Kanske har du en JSON‑payload från en webbtjänst och du vill se den i ett Excel‑ark direkt. I den här handledningen går vi igenom exakt det—**how to create workbook**, ladda JSON i Excel, och till och med justera SmartMarker‑alternativ så att arrayer beter sig som du förväntar dig.
@@ -210,8 +206,3 @@ Redo för nästa utmaning? Försök hämta JSON från en live‑REST‑endpoint,
 Har du frågor eller ett coolt användningsfall du vill dela? Lämna en kommentar nedan, så fortsätter vi samtalet. Lycka till med kodandet!  
 
 ![how to create workbook illustration](workbook-json.png){alt="exempel på hur man skapar arbetsbok"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

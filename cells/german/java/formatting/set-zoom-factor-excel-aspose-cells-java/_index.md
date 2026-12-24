@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie den Zoomfaktor eines Arbeitsblatts mit Aspose.Cells für Java fest
 
 ## Einführung
@@ -146,12 +139,3 @@ Zu den nächsten Schritten könnte die Untersuchung komplexerer Excel-Manipulati
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Verbesserung Ihrer Excel-Dateiverwaltung, indem Sie die leistungsstarken Funktionen von Aspose.Cells für Java nutzen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

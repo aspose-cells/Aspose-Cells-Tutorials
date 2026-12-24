@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vlastností dokumentů Excelu pomocí Aspose.Cells pro .NET
 
 dnešním světě založeném na datech může správa vlastností dokumentů v Excelu výrazně zlepšit organizaci a přístupnost. Tento tutoriál vás naučí, jak přidávat a načítat vlastní vlastnosti dokumentů pomocí **Aspose.Cells pro .NET**—výkonná knihovna navržená pro vylepšení vašich možností správy souborů v Excelu.
@@ -176,11 +169,3 @@ A5: Ačkoli se tato příručka zaměřuje na uživatelské vlastnosti, použijt
 - **Podpora**Připojte se k [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro podporu a vedení komunity.
 
 Zvládnutím těchto schopností budete dobře vybaveni pro zvládání pokročilých úloh správy souborů v Excelu pomocí Aspose.Cells s .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

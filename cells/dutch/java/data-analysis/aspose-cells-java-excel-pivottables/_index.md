@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekcreatie en draaitabelimplementatie onder de knie krijgen met Aspose.Cells voor Java
 
 ## Invoering
@@ -176,11 +169,3 @@ Verken vervolgens de verdere functionaliteiten van Aspose.Cells, zoals het maken
 ## Bronnen
 - **Documentatie:** [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)
 - **Downloaden:** Download de nieuwste versie van Aspose.Cells voor Java vanaf hun officiële site.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: كيفية استخدام wrapcols في جافا – إعادة تشكي�
 url: /ar/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS في Java – إعادة تشكيل المصفوفة في Excel
 
 إذا كنت بحاجة إلى **كيفية استخدام WRAPCOLS** لتحويل قائمة مسطحة من القيم إلى نطاق متعدد الصفوف، فإن هذا الدليل يوضح لك الخطوات الدقيقة. سترى **مثال Excel WRAPCOLS** يعيد تشكيل مصفوفة أحادية البعد إلى كتلة 3 صفوف × 2 أعمدة، وستتعلم كيفية **حفظ المصنف إلى ملف** باستخدام Aspose.Cells.
@@ -242,8 +238,3 @@ public class WrapColsDemo {
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

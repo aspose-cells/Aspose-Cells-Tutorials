@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة البيانات باستخدام الوظائف المضمنة في Excel
 
 ## مقدمة
@@ -115,11 +109,3 @@ Aspose.Cells for .NET هي مكتبة شاملة تسمح للمطورين بإ�
 لا، يعمل Aspose.Cells بشكل مستقل عن Microsoft Excel.
 ### كيف يمكنني دعم الاستعلام المتعلق بـ Aspose.Cells؟
 يمكنك نشر أسئلتك في [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

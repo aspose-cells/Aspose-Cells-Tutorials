@@ -24,10 +24,6 @@ title: Định dạng số với dấu phân cách trong C# – Hướng dẫn �
 url: /vi/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng số có dấu phân cách trong C# – Hướng dẫn đầy đủ Aspose.Cells
 
 Bạn đã bao giờ cần **format number with separator** trong một bảng tính nhưng không chắc nên gọi API nào không? Bạn không phải là người duy nhất—các nhà phát triển luôn phải vật lộn với dấu phân cách hàng nghìn, số thập phân và các mẫu tùy chỉnh khi xuất dữ liệu.  
@@ -230,8 +226,3 @@ Tiếp theo, bạn có thể khám phá:
 Hãy thử những điều trên, và bạn sẽ nhanh chóng trở thành người được tin cậy cho việc định dạng bảng tính trong nhóm của mình. Chúc lập trình vui vẻ!  
 
 ![Ảnh chụp màn hình hiển thị số đã định dạng có dấu phân cách trong Aspose.Cells](image-placeholder.png){alt="Số đã định dạng có dấu phân cách hiển thị trong đầu ra của Aspose.Cells"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

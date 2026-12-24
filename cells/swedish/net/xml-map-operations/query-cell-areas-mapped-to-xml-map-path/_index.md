@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fråga cellområden mappade till XML-mappningssökväg med Aspose.Cells
 
 ## Introduktion
@@ -104,11 +98,3 @@ Ja, en licens krävs för full funktionalitet. Du kan prova en [gratis provperio
 Absolut! Du kan extrahera efterfrågad data och skriva den till en annan Excel-fil eller något annat format som stöds av Aspose.Cells.
 ### Är det möjligt att fråga XML-kartor i andra format än Excel (.xlsx)?  
 XML-mappning stöds i .xlsx-filer. För andra format kan funktionaliteten vara begränsad eller inte stöds.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

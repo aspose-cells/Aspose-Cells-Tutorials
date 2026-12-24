@@ -32,10 +32,6 @@ title: Helyesírás-ellenőrzés engedélyezése és Excel JSON exportálása a 
 url: /hu/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helyesírás-ellenőrzés engedélyezése és Excel JSON exportálása GridJs-szel
 
 Valaha is szükséged volt **helyesírás-ellenőrzés engedélyezésére** egy web‑alapú táblázatkezelő felhasználói felületen, és azon tűnődtél, hogyan lehet egyszerre JSON‑ként kinyerni az adatokat? Nem vagy egyedül. Sok fejlesztő ugyanazon a problémán akadt el, amikor **Excel JSON‑t exportálni** próbál egy munkafüzetből, miközben az olyan fejlett funkciók, mint a képletvalidáció, megmaradnak.
@@ -248,8 +244,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Exportálj Excel-t JSON-ba](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [JSON adatok importálása Excel-be Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Hogyan szűrd hatékonyan az adatokat Excel munkafüzetek betöltésekor Aspose.Cells Java használatával](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

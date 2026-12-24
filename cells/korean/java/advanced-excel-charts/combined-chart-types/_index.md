@@ -86,10 +86,6 @@ url: /ko/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNG로 차트 내보내기 및 결합 차트를 위한 데이터 시리즈 추가
 
 이 튜토리얼에서는 Excel 워크북에 **데이터 시리즈 추가**하고, **라인 및 컬럼 차트 결합** 요소를 사용하며, Aspose.Cells for Java를 사용하여 **차트를 PNG로 내보내기** 방법을 배웁니다. 워크북 설정, 워크시트에 차트 추가, 범례 사용자 지정, **워크북을 XLSX로 저장** 및 차트의 PNG 이미지 생성까지 모든 단계를 안내합니다. 최종적으로 보고서나 대시보드에 삽입할 수 있는 사용 준비가 된 결합 차트를 얻게 됩니다.
@@ -235,11 +231,3 @@ A: 포괄적인 문서와 추가 샘플은 Aspose 레퍼런스 사이트에서 �
 - [Aspose.Cells for Java를 사용하여 Excel 차트에 레이블 추가 방법](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java를 사용하여 추세선이 포함된 Excel 차트 만들기 및 이미지로 내보내기](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells for Java를 사용하여 Excel 차트를 PDF로 내보내기: 사용자 지정 페이지 크기 안내](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen von Diagrammdaten
 
 ## Einführung
@@ -166,11 +160,3 @@ Absolut! Sie können auf eine kostenlose Testversion zugreifen [Hier](https://re
 
 ### Wie erhalte ich technischen Support für Aspose.Cells?  
 Für Unterstützung besuchen Sie bitte die [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

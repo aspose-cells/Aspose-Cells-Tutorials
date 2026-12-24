@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作表值運算
 
 ## 介紹
@@ -48,11 +42,3 @@
 透過本逐步教學學習使用 Aspose.Cells for .NET 在 Excel 工作簿中移動工作表。增強您的 Excel 文件管理。
 ### [使用 Aspose.Cells 從工作表中刪除特定分頁符](./remove-specific-page-break/)
 透過本詳細的逐步指南，學習如何使用 Aspose.Cells for .NET 刪除 Excel 工作表中的特定分頁符號。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

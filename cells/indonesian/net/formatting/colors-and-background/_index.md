@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Terapkan Warna & Latar Belakang di Excel menggunakan Aspose.Cells
   
 Aspose.Cells untuk .NET memungkinkan pengembang untuk memformat lembar kerja Excel secara terprogram dengan menerapkan warna dan gaya latar belakang ke sel. Contoh ini menunjukkan cara membuat buku kerja Excel, menambahkan lembar kerja, menyesuaikan gaya sel dengan warna latar depan dan latar belakang yang berbeda, dan menyimpan file dalam format Excel 97-2003. Dengan memanfaatkan Aspose.Cells, pengembang dapat dengan mudah meningkatkan estetika spreadsheet dan meningkatkan keterbacaan data.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/colors-and-background" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 Untuk memulai Aspose.Cells untuk .NET, ikuti langkah-langkah berikut:  
 
@@ -48,11 +37,3 @@ Untuk memulai Aspose.Cells untuk .NET, ikuti langkah-langkah berikut:
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

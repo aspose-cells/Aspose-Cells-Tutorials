@@ -54,10 +54,6 @@ url: /ko/java/advanced-excel-charts/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 차트에 Java로 애니메이션 추가하는 방법
 
 오늘날 데이터 중심 환경에서 Java로 **add animation to excel** 차트를 배우면 정적인 스프레드시트를 매력적인 스토리텔링 시각 자료로 바꿀 수 있는 힘을 얻습니다. Aspose.Cells for Java를 사용하면 파일을 Microsoft Office에서 열지 않고도 프로그래밍 방식으로 Excel 워크북을 생성, 스타일링 및 **add animation to Excel** 할 수 있습니다. 이 튜토리얼은 이해관계자를 감동시키고 보고서 생성을 자동화하는 **create animated Excel charts** 를 만들기 위해 필요한 개념, 이점 및 단계별 구현 과정을 안내합니다.
@@ -169,11 +165,3 @@ A: Aspose.Cells가 애니메이션 속성을 설정할 수는 있지만, 런타�
 - [Aspose.Cells for Java를 사용한 Excel 워크북 및 차트 만들기: 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [Aspose.Cells Java로 동적 Excel 차트 만들기: 개발자를 위한 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells for Java를 사용하여 Excel 차트에 레이블 추가하는 방법](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

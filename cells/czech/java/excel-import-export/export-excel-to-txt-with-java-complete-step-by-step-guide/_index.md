@@ -69,10 +69,6 @@ title: Export Excel do TXT v Javě – Kompletní krok‑za‑krokem průvodce
 url: /cs/java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel do TXT pomocí Javy – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli **jak exportovat Excel do TXT** bez ztráty číselné přesnosti? Možná potřebujete prostý textový výpis pro starý systém, nebo předáváte data do vědeckého pipeline, který očekává konkrétní počet významných číslic. V tomto tutoriálu projdeme **plným, spustitelným Java příkladem**, který přesně ukazuje, jak na to — plus **jak nastavit významné číslice**, **uložit Excel jako textový soubor** a **uložit sešit jako txt** pomocí Aspose.Cells.
@@ -307,8 +303,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit Excel soubory v různých formátech pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java : Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

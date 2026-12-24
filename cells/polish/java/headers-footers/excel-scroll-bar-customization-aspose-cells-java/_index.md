@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostosowywanie pasków przewijania w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -168,12 +161,3 @@ Wykorzystując Aspose.Cells dla Java, możesz łatwo dostosować ustawienia pask
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/cells/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Wsparcie społeczności](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

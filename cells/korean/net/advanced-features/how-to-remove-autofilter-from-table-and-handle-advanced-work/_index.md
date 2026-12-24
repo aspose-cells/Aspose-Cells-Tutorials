@@ -34,10 +34,6 @@ title: C#에서 테이블의 자동 필터를 제거하고 고급 워크북 작�
 url: /ko/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 테이블의 자동 필터 제거 및 고급 워크북 작업 처리 방법
 
 Excel 파일에서 **테이블의 자동 필터를 제거**해야 하는 경우, 이 가이드는 Aspose.Cells for .NET을 사용한 정확한 단계들을 보여줍니다. 또한 **범위를 워크북에 복사**, **차트를 PowerPoint로 내보내기**, 그리고 **워크북을 pptx로 저장**하면서 도형을 편집 가능하게 유지하는 방법도 확인할 수 있습니다. 완전한 실행 가능한 코드가 포함되어 있어 프로젝트에 바로 넣고 결과를 즉시 확인할 수 있습니다.
@@ -241,8 +237,3 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 - [Java를 사용하여 Excel에서 테이블의 자동 필터 제거 방법](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Java를 사용하여 Excel에서 범위를 복사하고 PowerPoint로 내보내는 방법](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Excel에서 PPTX 저장 – Excel 시트를 PowerPoint로 내보내는 완전 가이드](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

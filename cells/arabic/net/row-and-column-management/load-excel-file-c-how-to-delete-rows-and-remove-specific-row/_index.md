@@ -22,10 +22,6 @@ title: تحميل ملف Excel C# – كيفية حذف الصفوف وإزال�
 url: /ar/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملف Excel C# – كيفية حذف الصفوف وإزالة صفوف محددة
 
 هل احتجت يوماً إلى **load Excel file C#** ثم حذف الصفوف التي لا تحتاجها؟ ربما تقوم بتنظيف تفريغ بيانات، أو لديك قالب يجب أن تختفي منه بعض الصفوف قبل أن ترسل المصنف للعميل. على أي حال، المشكلة هي نفسها: لديك ملف `.xlsx` موجود على القرص، تريد فتحه في .NET، وتحتاج إلى **delete rows** دون إتلاف أي جداول مخفية أو كائنات قائمة.
@@ -211,8 +207,3 @@ namespace ExcelRowDeletionDemo
 جرّبه على مجموعة بيانات حقيقية—ربما تنظيف تقرير مبيعات أو إزالة صفوف اختبار من قالب. بمجرد أن تشعر بالراحة، جرب الحذف الشرطي والعمليات المت aware للجداول. الـ API قوي بما يكفي للسكربتات البسيطة ومعالجات الدُفعات على مستوى المؤسسات.
 
 برمجة سعيدة، ولا تتردد في ترك تعليق إذا واجهت أي صعوبات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

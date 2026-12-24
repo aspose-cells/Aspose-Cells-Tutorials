@@ -25,10 +25,6 @@ title: Hogyan ágyazzunk be betűtípusokat C# Excel exportokba – Teljes útmu
 url: /hu/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat C# Excel exportokba – Teljes útmutató
 
 Valaha is elgondolkodtál **how to embed fonts** egy Excel exportban, hogy a kimenet minden gépen pontosan ugyanúgy nézzen ki? Nem vagy egyedül. Ha egy munkalapot küldesz egy ügyfélnek, akinek nincs telepítve ugyanaz a betűkészlet, a dokumentum torzulhat, különösen, ha speciális Unicode szimbólumokat tartalmaz. Ebben a tutorialban egy gyakorlati megoldáson keresztül mutatjuk be, hogyan **how to embed fonts**, valamint bemutatjuk a **export excel to svg**, **how to write unicode**, és **how to export xps** használatát az Aspose.Cells segítségével.
@@ -174,8 +170,3 @@ We’ve covered **how to embed fonts** in both XPS and SVG exports, demonstrated
 Ready for the next challenge? Try embedding a custom TrueType font that isn’t installed on the server, or experiment with exporting to PDF while preserving embedded fonts. Both paths build on the same principles we explored here.
 
 Happy coding, and may your exported documents always look pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

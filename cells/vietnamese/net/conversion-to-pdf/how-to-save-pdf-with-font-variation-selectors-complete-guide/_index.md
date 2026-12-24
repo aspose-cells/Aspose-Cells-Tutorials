@@ -43,10 +43,6 @@ title: cách lưu PDF với bộ chọn biến thể phông chữ – hướng d
 url: /vi/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách lưu pdf với bộ chọn biến thể phông chữ – hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách lưu pdf** trong khi giữ nguyên mọi chi tiết kiểu chữ nhỏ nhất? Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn từng bước **lưu pdf** bằng Aspose.Words, với *font variation selectors* được bật để tài liệu xuất ra pdf trông hoàn hảo từng pixel.  
@@ -229,8 +225,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách lưu các trang cụ thể của tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Lưu Workbook Excel dưới dạng PDF với phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Tạo và lưu Workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel في Java باستخدام Aspose.Cells: دليل كامل
 
 ## مقدمة
@@ -225,11 +218,3 @@
 ## موارد
 - [توثيق Aspose.Cells](https://reference.aspose.com/cells/java)
 - [Aspose.Cells لـ Java مستودع GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

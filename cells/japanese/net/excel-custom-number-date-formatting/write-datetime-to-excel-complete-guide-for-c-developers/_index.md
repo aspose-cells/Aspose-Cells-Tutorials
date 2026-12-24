@@ -19,10 +19,6 @@ title: Excelへ日時を書き込む – C#開発者のための完全ガイド
 url: /ja/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel に日時を書き込む – C# 開発者向け完全ガイド
 
 Excel に **日時を書き込む** 必要があったけれど、どの API 呼び出しが正しい Excel の日付として保存されるのか分からなかったことはありませんか？ あなただけではありません。多くの社内ツールでは C# の `DateTime` をスプレッドシートに投入する必要があり、その結果は本物の Excel 日付のようにソート可能で、フィルタリングでき、ピボットテーブルでも使用できる必要があります。  
@@ -174,8 +170,3 @@ C# から **write datetime to Excel** するために必要なすべてをカバ
 自由に試してみてください—日本の元号をグレゴリオ暦に置き換えたり、対象セルを変更したり、別のファイル形式（CSV、ODS）に出力したりできます。基本的な考え方は変わりません：解析、変換、そして **write datetime to Excel** を自信を持って行うことです。
 
 コーディングを楽しんで、スプレッドシートが常に正しくソートされますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

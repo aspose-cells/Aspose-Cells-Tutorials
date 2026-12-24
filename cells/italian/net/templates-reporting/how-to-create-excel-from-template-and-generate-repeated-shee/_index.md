@@ -35,10 +35,6 @@ title: Come creare un Excel da modello e generare fogli ripetuti
 url: /it/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare Excel da modello e generare fogli ripetuti
 
 Se hai bisogno di **creare Excel da modello** e duplicare automaticamente un foglio di lavoro per ogni riga in un `DataSet`, questo tutorial ti mostra esattamente come fare. Utilizzando i marker intelligenti di Aspose.Cells puoi **esportare dataset su fogli**, ripetere il foglio di lavoro e ottenere una cartella di lavoro che contiene **più fogli di lavoro** senza scrivere alcun codice di looping.
@@ -229,8 +225,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

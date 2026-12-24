@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić szerokość kolumny w pikselach za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -173,11 +166,3 @@ tym przewodniku nauczyłeś się, jak ustawić szerokość kolumn w pikselach za
 - **Wsparcie**:Dołącz do forum społeczności, aby uzyskać wsparcie i wziąć udział w dyskusji.
 
 Postępując zgodnie z tym kompleksowym przewodnikiem, możesz pewnie ustawić szerokości kolumn w pikselach w plikach Excela, używając Aspose.Cells .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

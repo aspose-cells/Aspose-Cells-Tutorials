@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम चार्ट बनाएं
 
 ## परिचय
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 यह लाइन पहली वर्कशीट (इंडेक्स 0) तक पहुँचती है। Aspose.Cells आपको कई वर्कशीट रखने की अनुमति देता है, ताकि आप तदनुसार चुन सकें।
 
 ## चरण 4: वर्कशीट में नमूना डेटा जोड़ना
-
 
 वर्कशीट तैयार होने के बाद, अब आपके सेल में कुछ सैंपल डेटा जोड़ने का समय आ गया है। एक सरल डेटासेट हमें चार्ट के माध्यम से अधिक प्रभावी ढंग से विज़ुअलाइज़ करने में मदद करेगा।
 
@@ -173,11 +166,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 
 ### मैं Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप पूरा दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie stylów skoroszytów i eksportu HTML za pomocą Aspose.Cells dla języka Java
 W świecie rozwoju oprogramowania programowe zarządzanie plikami Excela może być złożonym zadaniem. Niezależnie od tego, czy generujesz raporty, czy zajmujesz się analizą danych, posiadanie odpowiednich narzędzi jest kluczowe. Wprowadź **Aspose.Cells dla Javy**—potężna biblioteka zaprojektowana w celu uproszczenia manipulacji plikami Excela w aplikacjach Java. Ten samouczek przeprowadzi Cię przez pobieranie informacji o wersji, stylizowanie skoroszytów i eksportowanie arkuszy jako HTML z oddzielonymi stylami CSS. Pod koniec tego przewodnika będziesz mieć solidne pojęcie o tych funkcjach, co umożliwi Ci integrację zaawansowanych funkcjonalności Excela z projektami Java.
 
@@ -189,11 +182,3 @@ W tym samouczku dowiedziałeś się, jak wykorzystać moc Aspose.Cells for Java 
 ### Następne kroki
 - Eksperymentuj z dodatkowymi funkcjami oferowanymi przez Aspose.Cells.
 - Poznaj praktyczne zastosowania w swoich projektach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

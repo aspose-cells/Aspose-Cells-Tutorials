@@ -61,10 +61,6 @@ title: Ανάλυση ημερομηνίας με Locale στη Java – Πλή�
 url: /el/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση Ημερομηνίας με Locale στην Java – Πλήρης Οδηγός Βήμα‑βήμα
 
 Κάποτε χρειάστηκε να **αναλύσετε ημερομηνία με locale** στην Java αλλά δεν ήσασταν σίγουροι ποια κλάση να χρησιμοποιήσετε; Δεν είστε μόνοι—η διαχείριση μη‑Γρηγοριανών ημερολογίων ή τοπικών μορφών μπορεί να μοιάζει με αποκρυπτογράφηση μυστικού κώδικα. Σε αυτό το tutorial θα περάσουμε από ένα πραγματικό παράδειγμα: μετατροπή μιας ιαπωνικής συμβολοσειράς εποχής όπως `R5/04/01` σε μια τυπική Γρηγοριανή ημερομηνία `2023‑04‑01` τύπου `Date`. Στο τέλος θα έχετε ένα επαναχρησιμοποιήσιμο μοτίβο για οποιαδήποτε μορφή ημερομηνίας εξειδικευμένης περιοχής.
@@ -252,8 +248,3 @@ DateTimeFormatter thaiFormatter = new DateTimeFormatterBuilder()
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: 在 C# 中从 Excel 数据透视表保存 PNG 图像 – 完整指南
 url: /zh/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 数据透视表在 C# 中保存 PNG 图像 – 完整指南
 
 是否曾想过如何 **直接从 Excel 数据透视表保存 PNG 图像**？你并不是唯一有此需求的开发者——大家经常询问 *如何将数据透视表导出为可移植的图像格式*。在本教程中，我们将逐步演示读取 XLSX 文件、定位第一个数据透视表、渲染它，最后 **保存 PNG 图像** 到磁盘。没有冗余，只提供清晰、可运行的解决方案。
@@ -245,8 +241,3 @@ namespace PivotToPngDemo
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

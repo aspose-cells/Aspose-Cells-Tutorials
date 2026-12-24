@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल शीट में डेटा आयात करते समय फ़ॉर्मूला फ़ील्ड निर्दिष्ट करें
 
 ## परिचय
@@ -186,12 +180,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसे प्�
 
 ### यदि मुझे Aspose का उपयोग करते समय कोई समस्या आती है तो क्या होगा?
 आप Aspose सहायता फ़ोरम से सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

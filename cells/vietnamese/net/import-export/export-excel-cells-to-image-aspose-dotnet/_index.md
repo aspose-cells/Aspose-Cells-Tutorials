@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất các ô Excel sang hình ảnh bằng Aspose.Cells .NET
 
 ## Cách xuất một phạm vi ô từ bảng tính Excel sang hình ảnh bằng Aspose.Cells .NET
@@ -194,12 +187,3 @@ Khám phá [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để b
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách thành thạo kỹ thuật này, giờ đây bạn đã có thể xử lý các tác vụ xuất dữ liệu Excel chuyên biệt một cách dễ dàng và chính xác. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

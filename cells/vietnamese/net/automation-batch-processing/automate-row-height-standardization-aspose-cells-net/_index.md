@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập chiều cao của tất cả các hàng trong một bảng tính bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -157,12 +150,3 @@ A5: Được thiết kế để quản lý hiệu quả các tập dữ liệu l
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để tìm hiểu sâu hơn về Aspose.Cells và nâng cao khả năng quản lý tệp Excel của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

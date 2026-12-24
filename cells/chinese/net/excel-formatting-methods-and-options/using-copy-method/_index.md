@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以编程方式使用复制方法
 
 ## 介绍
@@ -114,11 +108,3 @@ Aspose.Cells 提供免费试用，但如需继续使用，则需购买许可证�
 您可以通过 Aspose 支持论坛寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
 ### 我可以在哪里下载 Aspose.Cells 库？
 您可以从发布页面下载该库 [这里](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

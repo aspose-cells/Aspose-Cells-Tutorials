@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menata Tabel Excel dalam HTML Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -133,11 +126,3 @@ Tutorial ini menunjukkan cara menggunakan Aspose.Cells for .NET untuk menata tab
 - Uji coba gratis: [Próbáld ki az Aspose Cells-t](https://releases.aspose.com/cells/net/)
 - Lisensi sementara: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

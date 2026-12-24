@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź, czy projekt VBA jest chroniony i zablokowany do przeglądania
 
 ## Wstęp
@@ -72,12 +66,3 @@ Aspose.Cells obsługuje wiele języków programowania, w tym C#, VB.NET i inne w
 Możesz kupić Aspose.Cells odwiedzając stronę [strona zakupu](https://purchase.aspose.com/buy).
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 W przypadku pytań lub problemów odwiedź stronę [Fora Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać profesjonalną pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

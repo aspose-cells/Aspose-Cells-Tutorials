@@ -71,12 +71,6 @@ url: /ar/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية دمج الخلايا باستخدام دوال النص في Excel في Java
 
 في هذا البرنامج التعليمي ستكتشف **كيفية دمج الخلايا** والعمل مع وظائف النص الأساسية في Excel باستخدام Aspose.Cells for Java API. سواء كنت بحاجة إلى دمج الأسماء، أو بناء عناوين URL ديناميكية، أو تنظيف البيانات المستوردة، فإن إتقان هذه الدوال سيجعل جداول البيانات الخاصة بك أكثر قوة ويساعد على جعل شفرة Java الخاصة بك أنظف.
@@ -267,12 +261,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [كيفية تحويل النص إلى أرقام في Excel باستخدام Aspose.Cells for Java](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [إتقان تعديل خلايا المصنف باستخدام Aspose.Cells في Java: دليل كامل لأتمتة Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [إتقان وظائف إضافات Excel باستخدام Aspose.Cells for Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man använder Aspose.Cells för .NET för att kontrollera VBA-projektlås i Excel-filer
 
 ## Introduktion
@@ -153,11 +146,3 @@ För mer detaljerad information:
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser när du börjar din resa med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -84,12 +84,6 @@ url: /cs/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání automatizace Excelu: Vytvoření sešitu Excel a přidání grafů pomocí Aspose.Cells Java
 
 ## Úvod
@@ -336,11 +330,3 @@ A: Zakupte trvalou licenci, předplatné nebo požádejte o rozšířenou dočas
 - [Vytvořit sešit a přidat grafy s Aspose.Cells pro Java: Komplexní průvodce](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Vytvořit a uložit Excel sešity – krok za krokem](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Automatizace Excelu a dávkové zpracování tutoriály pro Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

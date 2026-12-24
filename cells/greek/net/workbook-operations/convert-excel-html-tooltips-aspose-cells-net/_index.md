@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή αρχείων Excel σε διαδραστική HTML με Tooltips χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 - **Δωρεάν δοκιμή**: Δοκιμή λειτουργιών με περιορισμένες δυνατότητες στο [Δοκιμές Άσπο](https://releases.aspose.com/cells/net/).
 - **Αίτηση Προσωρινής Άδειας**: Υποβάλετε αίτηση για προσωρινή πρόσβαση σε όλες τις λειτουργίες.
 - **Φόρουμ Υποστήριξης**: Συμμετέχετε σε συζητήσεις και λάβετε βοήθεια από την κοινότητα στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

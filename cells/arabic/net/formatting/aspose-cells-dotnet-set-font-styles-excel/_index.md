@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين أنماط الخطوط في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -173,11 +166,3 @@ workbook.Save(outputPath, SaveFormat.Excel97To2003);
 - **نسخة تجريبية مجانية**:اختبار الميزات دون قيود. [ابدأ هنا](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**:قم بتمديد فترة تجربتك باستخدام ترخيص مؤقت. [تقدم الآن](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المجتمع لطرح الأسئلة والمناقشات. [زيارة المنتدى](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

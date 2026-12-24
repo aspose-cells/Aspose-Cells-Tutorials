@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रेंडर चार्ट
 
 ## परिचय
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 ये नामस्थान आपको Aspose.Cells लाइब्रेरी द्वारा प्रदान की गई कार्यक्षमता तक पहुंच प्रदान करेंगे, जिससे आप अपने चार्ट को सहजता से बना और उसमें बदलाव कर सकेंगे।
-
 
 अब जबकि हमने पूर्वापेक्षाएँ और आयातों को कवर कर लिया है, तो चलिए चार्ट रेंडर करने की बारीकियों पर चलते हैं! हम इसे स्पष्ट, प्रबंधनीय चरणों में विभाजित करेंगे।
 
@@ -187,11 +180,3 @@ chart.ToPdf(outputDir + "outputChartRendering.pdf");
 
 ### क्या मुझे Aspose.Cells का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 हां, परीक्षण के बाद भी इसका उपयोग जारी रखने के लिए लाइसेंस की आवश्यकता होती है, लेकिन आप अस्थायी लाइसेंस के लिए आवेदन कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Neues Arbeitsbuch in C# erstellen – Schritt‑für‑Schritt‑Anleitun
 url: /de/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neue Arbeitsmappe in C# – Schritt‑für‑Schritt‑Anleitung
 
 Möchten Sie **eine neue Arbeitsmappe in C#** erstellen, ohne sich die Haare zu raufen? In diesem Tutorial führen wir Sie durch den gesamten Prozess, vom **Hinzufügen einer Kopfzeile** bis zum **Protokollieren einer Fehlermeldung**, wenn etwas schiefgeht. Egal, ob Sie eine Reporting‑Pipeline automatisieren oder nur schnell eine Tabellenkalkulation für eine einmalige Aufgabe benötigen, die nachfolgenden Schritte bringen Sie schnell ans Ziel.
@@ -191,8 +187,3 @@ Wir haben Ihnen gerade gezeigt, wie man **eine neue Arbeitsmappe** in C# **eine 
 Probieren Sie den Code aus, passen Sie die Kopfzeilennamen an oder fügen Sie weitere Blätter hinzu – ganz nach Ihrem Szenario. Als Nächstes könnten Sie das Formatieren von Zellen, das Einfügen von Formeln oder das Exportieren nach CSV erkunden. Diese Themen bauen natürlich auf dem hier behandelten auf, also fühlen Sie sich frei, tiefer einzusteigen.
 
 Haben Sie Fragen zu einer bestimmten Bibliothek oder benötigen Hilfe bei der Anpassung an .NET 6? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

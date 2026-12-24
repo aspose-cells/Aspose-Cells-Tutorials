@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta lo sfondo grafico nel file ODS
 
 ## Introduzione
@@ -162,12 +156,3 @@ Assolutamente! Puoi ripetere i passaggi per ogni foglio di lavoro della tua cart
 
 ### Esiste supporto disponibile per Aspose.Cells?
 Sì, puoi trovare supporto su [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

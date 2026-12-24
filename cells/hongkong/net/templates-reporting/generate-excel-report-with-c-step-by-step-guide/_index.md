@@ -52,10 +52,6 @@ title: 使用 C# 生成 Excel 報表 – 步驟指南
 url: /zh-hant/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 產生 Excel 報表 – 完整 C# 教學
 
 是否曾需要從訂單清單 **產生 Excel 報表**，卻不知從何下手？你並不孤單。在許多業務應用程式中，最大的痛點就是把原始物件轉換成一份格式良好的試算表，讓非技術使用者只要點一下就能開啟。
@@ -326,8 +322,3 @@ detail.Cells["A1"].PutValue("Order Summary");
 - [如何在 Excel 中使用 Aspose.Cells for .NET 建立核取方塊 | 資料驗證教學](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET 填充 Excel 資料](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 活頁簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie kolumny w Aspose.Cells .NET
 
 ## Wstęp
@@ -91,11 +85,3 @@ Nie ma wbudowanej funkcji cofania zmian, ale przed wprowadzeniem zmian można ut
 Usunięcie kolumny powoduje przesunięcie pozostałych kolumn w lewo, co może mieć wpływ na odwołania lub formuły.
 ### Czy można usuwać wiersze zamiast kolumn?  
 Oczywiście! Użyj `DeleteRow()` aby usunąć wiersze w podobny sposób.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

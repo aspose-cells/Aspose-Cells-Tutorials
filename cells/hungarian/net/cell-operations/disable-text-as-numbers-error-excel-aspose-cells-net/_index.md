@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # A „Szöveg számként” hibaellenőrzés letiltása Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -175,12 +168,3 @@ A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cel
 - **Ingyenes próbaverzió**Próbáld ki egy [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 
 Kezdje el az Aspose.Cells for .NET bevezetését még ma, hogy egyszerűsítse Excel automatizálási feladatait!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

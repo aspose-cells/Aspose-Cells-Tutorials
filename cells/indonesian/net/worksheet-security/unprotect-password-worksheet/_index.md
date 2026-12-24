@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóval védett munkalap védelemének feloldása az Aspose.Cells használatával
 
 ## Bevezetés
@@ -93,11 +87,3 @@ A munkalap védelmének feloldása saját jelszóval természetesen biztonságos
 Felfedezheted a teljes [Dokumentáció itt](https://reference.aspose.com/cells/net/).
 ### Hogyan vásárolhatom meg az Aspose.Cells-t?
 Az Aspose.Cells-t közvetlenül a következő címen vásárolhatja meg: [ez a vásárlási link](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

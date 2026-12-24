@@ -13,12 +13,6 @@ url: /hu/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá bizalmas vízjelet Excel diagramhoz az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -189,11 +183,3 @@ A: Keresse meg az alakzatot a neve vagy indexe alapján a `chart.getShapes()`‑
 **Utoljára frissítve:** 2026-03-28  
 **Tesztelve ezzel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

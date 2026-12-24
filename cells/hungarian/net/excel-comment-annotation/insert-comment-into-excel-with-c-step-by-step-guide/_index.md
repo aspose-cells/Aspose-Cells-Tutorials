@@ -76,10 +76,6 @@ title: Megjegyzés beszúrása Excelbe C#‑val – lépésről lépésre útmut
 url: /hu/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjegyzés beszúrása Excelbe C#‑val – lépésről‑lépésre útmutató
 
 Ha szükséged van **insert comment into Excel**‑re egy C# alkalmazásból, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Újrahasználható munkafüzet sablon használatával **populate Excel template** cellákat tölthetsz fel, hozzáadhatsz egy megjegyzést egy smart markerrel, és végül **save Excel file C#**‑stílusban mentheted a fájlt manuális szerkesztés nélkül.
@@ -301,8 +297,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Megjegyzés hozzáadása Excelhez – Hogyan töltsünk fel egy Excel sablont Smart Markerekkel](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Hogyan szúrjunk be képeket Excelbe az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Hogyan szúrjunk be egy összekapcsolt képet Excelbe az Aspose.Cells .NET használatával](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

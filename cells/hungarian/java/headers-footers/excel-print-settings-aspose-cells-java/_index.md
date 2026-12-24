@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel nyomtatási beállítások elsajátítása Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Az Aspose.Cells Java ezen nyomtatási beállítási funkcióinak elsajátítás�
    - Ellenőrizze a nyomtatási beállításokat, például az oldalméretet, a tájolást és a margókat, hogy azok megfeleljenek az elvárásainak.
 4. **Alkalmas az Aspose.Cells nagyméretű Excel-feldolgozásra?**
    - Abszolút! Úgy tervezték, hogy hatékonyan kezelje a nagy adathalmazokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

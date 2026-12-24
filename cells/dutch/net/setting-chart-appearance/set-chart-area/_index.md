@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekgebied instellen
 
 ## Invoering
@@ -183,11 +177,3 @@ U kunt hulp en ondersteuning zoeken bij de Aspose.Cells-community en beschikbare
 
 ### Hoe kan ik een licentie aanschaffen?
 U kunt een licentie rechtstreeks via de Aspose-website aanschaffen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

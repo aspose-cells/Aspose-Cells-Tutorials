@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meerdere rijen invoegen in Aspose.Cells .NET
 
 ## Invoering
@@ -86,11 +80,3 @@ Aspose.Cells is een commercieel product, maar u kunt het gratis uitproberen met 
 U kunt een licentie kopen bij de [Kooppagina](https://purchase.aspose.com/buy) of vraag een tijdelijke licentie aan [hier](https://purchase.aspose.com/temporary-license/).
 ### Waar kan ik meer informatie en ondersteuning vinden?
 Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/cells/net/) en stel vragen in het ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

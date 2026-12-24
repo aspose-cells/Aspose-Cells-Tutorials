@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Introdução ao Aspose.Cells para .NET
 
 ## Introdução
@@ -65,12 +58,3 @@ Descubra técnicas especializadas para inicializar pastas de trabalho do Excel e
 
 ### [Configurar diretórios e criar pastas de trabalho com Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Aprenda a estruturar corretamente os diretórios do seu projeto e a criar pastas de trabalho do Excel programaticamente usando o Aspose.Cells para .NET. Este tutorial demonstra as melhores práticas para organização de arquivos e gerenciamento de pastas de trabalho em aplicativos .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

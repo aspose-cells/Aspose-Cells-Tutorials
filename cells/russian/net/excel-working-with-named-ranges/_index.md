@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа с именованными диапазонами в Excel
 
 ## Введение
@@ -38,11 +32,3 @@
 Узнайте, как получить доступ к определенным именованным диапазонам в Excel с помощью Aspose.Cells для .NET с помощью этого подробного пошагового руководства и примера кода.
 ### [Определить именованный диапазон в Excel с C# – создать книгу](./define-named-range-in-excel-with-c-create-workbook/)
 Узнайте, как с помощью Aspose.Cells for .NET создать рабочую книгу и определить именованный диапазон в Excel на C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

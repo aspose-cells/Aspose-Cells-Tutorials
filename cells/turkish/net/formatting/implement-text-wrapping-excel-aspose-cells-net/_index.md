@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de Metin Kaydırma'yı Uygulayın
 
 ## giriiş
@@ -220,11 +213,3 @@ C5: Topluluk üyeleri ve uzmanların yardım sağladığı Aspose forumundan yar
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Artık tüm araçlara ve bilgiye sahip olduğunuza göre, Aspose.Cells for .NET ile Excel projelerinize metin kaydırmayı uygulamayı deneyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

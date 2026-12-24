@@ -73,10 +73,6 @@ url: /zh-hant/java/automation-batch-processing/master-aspose-cells-java-excel-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 與 Java 批次處理 Excel 檔案
 
 在現代資料管線中，**批次處理 Excel 檔案**是一項常見需求——無論是需要產生每月報告、遷移舊版活頁簿，或是對成千上萬的試算表套用相同的 VBA 巨集。Aspose.Cells for Java 讓您無需安裝 Microsoft Office 即可自動化每個步驟，從簡單的主控台應用程式到雲端原生微服務皆可全面掌控。在本教學中，您將看到如何顯示函式庫版本、從頭建立活頁簿、載入包含 VBA 巨集與使用者表單的檔案、複製工作表、複製 VBA 專案元素、轉移 VBA 模組，最後儲存更新後的檔案。所有這些皆可在支援 Java 8+ 的任何作業系統上執行。
@@ -301,12 +297,6 @@ A: 單一授權即可覆蓋所有使用該函式庫的環境，只要遵守 Aspo
 **測試環境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
-
 ```java
    // Load the Aspose.Cells for Java library
    import com.aspose.cells.*;
@@ -329,11 +319,3 @@ A: 單一授權即可覆蓋所有使用該函式庫的環境，只要遵守 Aspo
 - [處理多個 Excel 檔案 – 使用 Aspose.Cells Java 編輯超連結](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [精通 Aspose.Cells for Java 的 Excel 自動化：完整指南](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [精通 Aspose.Cells Java 的 Excel 活頁簿最佳化：效能與 VBA 強化](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

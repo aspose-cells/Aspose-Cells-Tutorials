@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Χειρισμός και αντιγραφή σχήματος σε κύριο βιβλίο εργασίας με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -183,11 +176,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 Όταν εργάζεστε με μεγάλα βιβλία εργασίας ή σύνθετα σχήματα:
 - Βελτιστοποιήστε τη χρήση μνήμης αξιοποιώντας τα API ροής του Aspose.Cells για αποτελεσματική διαχείριση μεγάλων αρχείων.
 - Ελαχιστοποιήστε τον αριθμό των λειτουργιών διαμόρφωσης ομαδοποιώντας τες όπου είναι δυνατόν, μειώνοντας τον χρόνο επεξεργασίας και την κατανάλωση πόρων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

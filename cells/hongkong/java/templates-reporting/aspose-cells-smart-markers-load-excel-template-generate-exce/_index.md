@@ -28,10 +28,6 @@ title: Aspose Cells 智能標記：載入 Excel 範本並從範本生成 Excel
 url: /zh-hant/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 智能標記：載入 Excel 範本並從範本產生 Excel
 
 有沒有想過如何 **載入 Excel 範本** 並即時填入資料，而不必編寫雜亂的迴圈？你並非唯一有此疑問的人。使用 **Aspose Cells Smart Markers**，你可以將靜態活頁簿綁定至資料來源，讓函式庫自動展開列、重新計算公式，並產生全新的檔案——只需幾行程式碼。
@@ -210,8 +206,3 @@ class DataFactory {
 - [精通 Aspose.Cells Java&#58; 實作智能標記與公式以自動化 Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [如何使用 Aspose.Cells for Java 自動化 Excel 智能標記](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [使用 Aspose.Cells Java 與智能標記建立動態 Excel 報表](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

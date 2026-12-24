@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une case à cocher à une feuille de calcul dans Excel
 
 ## Introduction
@@ -109,11 +103,3 @@ Bien que la version d'essai soit gratuite, une licence payante est requise pour 
 La documentation complète est disponible [ici](https://reference.aspose.com/cells/net/).
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Si vous avez des questions ou avez besoin d'aide, vous pouvez visiter le forum d'assistance Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: एक्सेल डेटा को निर्यात कैसे
 url: /hi/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel डेटा निर्यात करने का तरीका – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **how to export Excel** डेटा को मैन्युअली स्प्रेडशीट खोले बिना? शायद आपको एक लेगेसी सिस्टम के लिए टेबल को साधारण टेक्स्ट फ़ाइल में डंप करना पड़े, या आप डेटा‑एनालिसिस पाइपलाइन के लिए तेज़ CSV निर्यात चाहते हैं। इस ट्यूटोरियल में हम एक व्यावहारिक, एंड‑टू‑एंड समाधान पर चलेंगे जो **writes a string to file** करता है और आपको बिल्कुल दिखाएगा कि **convert Excel table** डेटा को C# का उपयोग करके डिलीमिटेड टेक्स्ट फॉर्मेट में कैसे बदलें।
@@ -229,8 +225,3 @@ using (StreamWriter writer = new StreamWriter(outputPath))
 क्या आपके पास और परिदृश्य हैं जिन्हें आप हल करना चाहते हैं? शायद आपको **write string to file** असिंक्रोनस रूप से चाहिए, या आप आउटपुट को तुरंत ज़िप करना चाहते हैं। हमारे अगले ट्यूटोरियल देखें *asynchronous file I/O in C#* और *zipping files with .NET* ताकि गति बनी रहे।
 
 कोडिंग का आनंद लें! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

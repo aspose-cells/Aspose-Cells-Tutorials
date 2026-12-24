@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ quản lý thư mục và Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ Khám phá các tính năng nâng cao của Aspose.Cells như tạo biểu đồ
 - **Tải xuống:** [Nhận Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/)
 - **Mua và dùng thử:** Khám phá các tùy chọn mua hàng hoặc tải xuống bản dùng thử miễn phí tại [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Giấy phép tạm thời:** Nộp đơn xin giấy phép tạm thời trên [Trang web của Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

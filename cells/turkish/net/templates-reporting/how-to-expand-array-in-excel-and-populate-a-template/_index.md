@@ -33,10 +33,6 @@ title: Excel'de dizi nasıl genişletilir ve şablon nasıl doldurulur
 url: /tr/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Dizi Nasıl Genişletilir ve Şablon Nasıl Doldurulur
 
 Eğer önceden tasarlanmış bir şablonu doldururken Excel'de **dizi nasıl genişletilir** sorusuna yanıt arıyorsanız, bu kılavuz size uçtan uca bir çözüm sunar. `EXPAND` işlevini Aspose.Cells’ın Smart Markers özelliğiyle birlikte kullanarak tek bir hücre referansını 5 × 5 bir aralığa dönüştürebilir ve `{IsActive}` gibi işaretçileri canlı verilerle otomatik olarak değiştirebilirsiniz.
@@ -187,17 +183,10 @@ Artık `EXPAND` işleviyle Excel’de **dizi nasıl genişletilir**, Smart Marke
 
 Farklı kaynak dizileri, işaretçi adları ve çalışma kitabı düzenleriyle denemeler yapmaktan çekinmeyin. İyi kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [How to create array in Excel with C# – Step-by-Step Guide](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

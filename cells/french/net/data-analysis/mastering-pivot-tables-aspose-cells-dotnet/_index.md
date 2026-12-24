@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les tableaux croisés dynamiques dans .NET avec Aspose.Cells : un guide complet
 
 Gérer des ensembles de données complexes et des rapports dynamiques dans Excel peut s'avérer complexe, notamment avec des tableaux croisés dynamiques. Cependant, Aspose.Cells pour .NET offre des fonctionnalités performantes pour simplifier ces tâches. Dans ce guide complet, vous apprendrez à charger un fichier Excel, à accéder aux propriétés des tableaux croisés dynamiques et à les configurer, à définir des pages de filtre de rapport par index et par nom, et à enregistrer efficacement vos modifications avec Aspose.Cells.
@@ -151,11 +144,3 @@ R : Oui, Aspose.Cells prend en charge plusieurs formats tels que CSV, ODS, etc.
 - [Téléchargements d'essai gratuits](https://releases.aspose.com/cells/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

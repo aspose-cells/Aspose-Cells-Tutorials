@@ -35,10 +35,6 @@ title: كيفية تصدير المخطط إلى ملف docx من Excel باس
 url: /ar/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير المخطط إلى docx من مصنف Excel باستخدام Java
 
 إذا كنت بحاجة إلى **export chart to docx** مباشرةً من ملف Excel، فإن هذا الدليل يوضح لك حلاً جاهزًا للتنفيذ. في نهاية الدليل ستعرف أيضًا كيفية **convert Excel workbook to docx** مع الحفاظ على مخطط قابل للتحرير، بحيث يمكن تعديل مستند Word الناتج دون فقدان الدقة.
@@ -206,8 +202,3 @@ public class ExportEditableChartToDocx {
 - [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [أتمتة الوصول إلى مخططات Excel باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [تخصيص تسميات بيانات مخطط Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een tekstvak toevoegen en regelafstand instellen in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -280,12 +273,3 @@ Je hebt met succes geleerd hoe je een tekstvak toevoegt en de regelafstand inste
 - "Regelafstand instellen in Excel"
 - "Excel-werkmap met opgemaakte tekst"
 - "Java en Aspose.Cellen"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

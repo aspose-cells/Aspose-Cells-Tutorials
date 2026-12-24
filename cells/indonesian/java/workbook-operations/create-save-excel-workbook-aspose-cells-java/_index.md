@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Panduan Membuat dan Menyimpan Buku Kerja Excel Menggunakan Aspose.Cells di Java
 ## Bevezetés
 Mengelola file Excel secara terprogram dapat menjadi tugas yang rumit, terutama saat menangani manipulasi data yang rumit. Pustaka Aspose.Cells menyederhanakan operasi ini secara signifikan bagi pengembang Java. Baik Anda mengotomatiskan laporan atau memproses kumpulan data besar, menguasai Aspose.Cells akan meningkatkan produktivitas Anda.
@@ -134,11 +127,3 @@ Langkah selanjutnya dapat melibatkan pengintegrasian fungsi-fungsi ini ke dalam 
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

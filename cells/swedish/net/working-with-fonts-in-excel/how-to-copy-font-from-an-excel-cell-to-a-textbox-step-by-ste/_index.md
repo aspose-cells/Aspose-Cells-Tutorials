@@ -25,10 +25,6 @@ title: så här kopierar du teckensnittet från en Excel‑cell till en textruta
 url: /sv/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur att kopiera teckensnitt från en Excel‑cell till en TextBox – Komplett C#‑handledning
 
 Har du någonsin behövt **kopiera teckensnitt** från en kalkylarkscell och få en UI‑textbox att se exakt likadan ut? Du är inte ensam. I många rapporteringsverktyg eller anpassade instrumentpaneler hamnar du ofta med att hämta data från Excel och sedan försöka behålla den visuella integriteten—teckensnittsfamilj, storlek och färg—oförändrad.  
@@ -278,8 +274,3 @@ Har du fler frågor? Lämna en kommentar eller utforska relaterade ämnen som �
 ---
 
 ![exempel på att kopiera teckensnitt](placeholder-image.jpg "hur man kopierar teckensnitt från Excel‑cell till TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

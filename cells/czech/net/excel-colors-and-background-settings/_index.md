@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení barev a pozadí v Excelu
 
 ## Zavedení
@@ -44,11 +38,3 @@ Naučte se, jak pomocí Aspose.Cells pro .NET nastavit střídavé barvy sloupc�
 Naučte se, jak pomocí Aspose.Cells pro .NET nastavit střídavé barvy řádků v Excelových listech a zlepšit čitelnost tabulek.
 ### [Aplikace střídavých barev řádků v Excelu pomocí C# – Kompletní průvodce](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Naučte se, jak pomocí Aspose.Cells pro .NET aplikovat střídavé barvy řádků v Excelu a zvýšit čitelnost a vizuální přitažlivost tabulek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

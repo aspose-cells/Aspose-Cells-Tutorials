@@ -29,10 +29,6 @@ title: เพิ่มคอมเมนต์ให้กับเซลล์�
 url: /th/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคอมเมนต์ให้เซลล์ใน C# – สร้าง Excel จากข้อมูล
 
 เคยต้อง **เพิ่มคอมเมนต์ให้เซลล์** ขณะสร้างไฟล์ Excel อัตโนมัติด้วย C# หรือไม่? คุณไม่ได้เป็นคนเดียวที่ต้องจัดการรายงานที่ขับเคลื่อนด้วยข้อมูลและต้องการให้โน้ตเล็ก ๆ ปรากฏตรงที่ต้องการ ข่าวดีคือด้วยไม่กี่บรรทัดของโค้ด คุณสามารถ **สร้าง Excel จากข้อมูล** และ **บันทึกเวิร์กบุ๊กเป็น xlsx** ได้โดยไม่ต้องเสียแรง
@@ -179,8 +175,3 @@ class Program
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

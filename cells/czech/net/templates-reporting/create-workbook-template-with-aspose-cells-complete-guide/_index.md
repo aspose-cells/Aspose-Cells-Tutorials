@@ -29,10 +29,6 @@ title: Vytvořte šablonu sešitu pomocí Aspose.Cells – Kompletní průvodce
 url: /cs/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření šablony sešitu s Aspose.Cells – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit šablonu sešitu**, která se může magicky rozšířit pro každé oddělení, region nebo produktovou řadu? Nejste v tom sami. V mnoha scénářích reportování potřebujete jediný soubor Excel, který opakuje list pro každý řádek dat – například měsíční prodejní listy nebo personální seznamy.  
@@ -239,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

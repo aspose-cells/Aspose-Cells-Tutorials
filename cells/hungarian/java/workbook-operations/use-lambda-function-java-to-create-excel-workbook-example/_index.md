@@ -38,10 +38,6 @@ title: Lambda függvény Java használata Excel munkafüzet létrehozásához �
 url: /hu/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lambda függvény Java használata Excel munkafüzet létrehozásához példa
 
 Szeretnél **use lambda function java**-t használni Excel munkafüzet létrehozásához? Ebben az oktatóanyagban egy teljes példán keresztül vezetünk végig az Aspose.Cells használatával, amely nemcsak felépíti a fájlt, hanem megmutatja, hogyan **use expand function excel**, **use reduce function excel**, és **calculate array functions excel** egyetlen, könnyen követhető szkriptben.
@@ -183,8 +179,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk az Aspose Cells-et – Excel Engine oktatóanyagok Java-hoz](/cells/english/java/calculation-engine/)
 - [Egyéni SUM függvény Excelben Aspose.Cells Java használatával&#58; Fejleszd a számításaidat](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Hogyan használjuk az Aspose.Cells-et Excel szeletelő automatizáláshoz Java-ban](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

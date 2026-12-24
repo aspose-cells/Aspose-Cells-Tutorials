@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 打印 Excel 文件时指定作业名称
 
 ## 介绍
@@ -167,11 +160,3 @@ A5：考虑分块读取和打印或使用内存高效的数据结构来处理大
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 掌握这些技巧后，您将能够使用 Aspose.Cells 在 .NET 应用程序中处理复杂的打印任务。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: توسيع العلامات الذكية في ورقة العمل باس�
 url: /ar/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توسيع العلامات الذكية للورقة في C# لقوالب Excel
 
 إذا كنت بحاجة إلى **توسيع العلامات الذكية للورقة** في تطبيق C#، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم **تكرار أوراق Excel** ومجموعات **ملء قالب Excel C#** دون كتابة حلقات يدوية أو شفرة خلية بخلية.
@@ -246,8 +242,3 @@ public class SheetInfo
 - [أتمتة دفاتر Excel باستخدام Aspose.Cells .NET: الاستفادة من العلامات الذكية لمعالجة البيانات بكفاءة](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [إنشاء قالب Excel مع العلامات الذكية في C# – دليل كامل](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [كيفية إنشاء بيانات علامة ذكية وتعبئة بيانات قالب Excel](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So deaktivieren Sie das PivotTable-Menüband in Excel mit Aspose.Cells für Java
 
 In der heutigen datengetriebenen Welt ist die Verwaltung und Analyse großer Datensätze unerlässlich. Oftmals arbeitet man dabei mit Excel-Dateien, die PivotTables enthalten – ein leistungsstarkes Tool zum Zusammenfassen komplexer Informationen. Manchmal möchten Sie Ihre Excel-Oberfläche jedoch optimieren, indem Sie das PivotTable-Menüband mit Aspose.Cells für Java deaktivieren. Dieses Tutorial führt Sie durch den Prozess.
@@ -163,12 +156,3 @@ A5: Besuch [Offizielle Dokumentation von Aspose](https://reference.aspose.com/ce
 - **Kostenlose Testversion:** [Kostenlose Testversion von Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Foren:** [Stellen Sie Fragen im Aspose-Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

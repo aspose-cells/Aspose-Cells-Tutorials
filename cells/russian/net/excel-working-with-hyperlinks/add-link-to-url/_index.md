@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить ссылку на URL в Excel
 
 ## Введение
@@ -107,11 +101,3 @@ Aspose.Cells предлагает надежный набор функций д�
 Конечно! Вы можете задать свойства форматирования ячеек, чтобы изменить шрифт, цвет или стили, используя библиотеку Aspose.Cells.
 ### Есть ли поддержка сообщества для Aspose.Cells?  
 Да! Посмотрите их [форум поддержки](https://forum.aspose.com/c/cells/9) за помощь и советы сообществу.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

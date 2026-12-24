@@ -31,10 +31,6 @@ title: cómo incrustar fuentes al convertir Excel a PDF con Java
 url: /es/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo incrustar fuentes al convertir Excel a PDF con Java
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes** para que tu PDF se vea exactamente como la hoja de Excel original en cualquier computadora? No estás solo: muchos desarrolladores se topan con el problema de que el PDF generado recurre a fuentes predeterminadas, rompiendo el diseño. La buena noticia es que con unas pocas líneas de código Aspose.Cells para Java puedes **convertir Excel a PDF** y mantener cada tipografía intacta.
@@ -222,17 +218,10 @@ No dudes en dejar un comentario si tienes preguntas, o compartir cómo adaptaste
 
 ![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "how to embed fonts flow diagram")
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

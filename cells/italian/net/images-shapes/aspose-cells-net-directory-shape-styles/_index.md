@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione di directory e lo stile delle forme in Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -222,11 +215,3 @@ In questo tutorial, abbiamo esplorato come Java possa essere efficacemente integ
 
 3. **Posso personalizzare lo stile del trattino oltre alle opzioni predefinite in Aspose.Cells?**
    - Sebbene esistano stili standard come continuo o tratteggiato, le personalizzazioni potrebbero richiedere una logica aggiuntiva esterna ai metodi integrati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

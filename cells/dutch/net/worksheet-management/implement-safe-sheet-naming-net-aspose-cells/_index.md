@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Veilige bladnaamgeving implementeren in .NET met behulp van Aspose.Cells
 
 ## Invoering
@@ -146,11 +139,3 @@ A5: Implementeer aanvullende logica om unieke identificatiegegevens toe te voege
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Implementeer deze oplossing in uw volgende project en ontdek het volledige potentieel van Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

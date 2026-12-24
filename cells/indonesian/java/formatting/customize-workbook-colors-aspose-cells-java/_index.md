@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat Tutorial SEO yang Kaya: Menyesuaikan Warna Buku Kerja dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -226,11 +219,3 @@ Cobalah menerapkan penyesuaian ini dalam proyek Anda dan lihat bagaimana penyesu
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9) 
 
 Mulailah perjalanan Anda dengan Aspose.Cells hari ini dan ubah cara Anda menangani data spreadsheet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

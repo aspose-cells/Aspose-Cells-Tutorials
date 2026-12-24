@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการไฟล์
 
 ## การแนะนำ
@@ -36,11 +30,3 @@
 เรียนรู้วิธีบันทึกไฟล์ Excel ลงในสตรีมโดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือทีละขั้นตอนพร้อมตัวอย่างมากมาย
 ### [การบันทึกไฟล์ข้อความด้วยตัวคั่นแบบกำหนดเอง](./file-saving-text-file-with-custom-separator/)
 เรียนรู้วิธีบันทึกไฟล์ข้อความด้วยตัวคั่นแบบกำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET มีคำแนะนำและเคล็ดลับแบบทีละขั้นตอนรวมอยู่ด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Java ile Excel'de özel sayı biçimini nasıl uygularsınız
 url: /tr/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Excel'de özel sayı biçimi uygulama
 
 Eğer bir Excel çalışma sayfasındaki bir sütunu **custom number format** ile biçimlendirmeniz gerekiyorsa, bu rehber Java kullanarak bunu tam olarak nasıl yapacağınızı gösterir. Finansal raporlar oluşturuyor ya da muhasebe verilerini dışa aktarıyor olun, ilk sütunu para birimi olarak biçimlendirmek çıktıyı anında okunabilir kılar.
@@ -273,8 +269,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java'da Excel Sayı Biçimini Ayarlama – Tam Kılavuz](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Java'da Excel Sayı Biçimini Uygulama – Tam Aspose.Cells Kılavuzu](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Java'da Para Birimi Biçimi ve Kalın Yazı Tipi ile Excel Çalışma Kitabı Oluşturma](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

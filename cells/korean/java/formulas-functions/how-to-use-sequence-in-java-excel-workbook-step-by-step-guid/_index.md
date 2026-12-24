@@ -43,10 +43,6 @@ title: Java Excel 워크북에서 SEQUENCE 사용 방법 – 단계별 가이드
 url: /ko/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Excel Workbook에서 SEQUENCE 사용 방법 – 단계별 가이드
 
 루프를 작성하지 않고 셀 범위를 채우는 방법에 대해 **시퀀스 사용 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 최신 Excel에서 `SEQUENCE` 함수는 숫자의 spill‑range를 생성하며, Java를 사용하면 그 기능을 바로 워크북에 적용할 수 있습니다.  
@@ -218,8 +214,3 @@ public class SequenceDemo {
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

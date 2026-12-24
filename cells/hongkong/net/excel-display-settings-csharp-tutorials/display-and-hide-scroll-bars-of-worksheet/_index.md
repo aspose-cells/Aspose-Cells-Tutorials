@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 顯示和隱藏工作表的捲軸
 
 ## 介紹
@@ -48,7 +42,6 @@ using Aspose.Cells;
 
 您可以在此指定要使用的 Excel 檔案的路徑。
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 ## 步驟2：建立檔案流
 
 在這裡，您建立一個檔案流來讀取 Excel 檔案。
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 
 接下來，您需要建立一個 `Workbook` 在程式碼中代表您的 Excel 檔案的物件。
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Workbook workbook = new Workbook(fstream);
 ## 步驟4：隱藏垂直捲軸
 
 現在到了有趣的部分！您可以隱藏垂直捲軸以創建更簡潔的介面。
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ workbook.Settings.IsVScrollBarVisible = false;
 
 與垂直滾動一樣，您也可以隱藏水平捲軸。
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ workbook.Settings.IsHScrollBarVisible = false;
 
 更改可見性設定後，您需要儲存變更。 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ workbook.Save(dataDir + "output.xls");
 ## 步驟 7：關閉文件流
 
 最後，請務必記得關閉文件流以釋放系統資源。
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Aspose.Cells 並非完全免費，但您可以在限定時間內免費試用，�
 
 ### 如果我在使用 Aspose.Cells 時遇到問題怎麼辦？  
 您可以在 Aspose 支援論壇尋求協助或回報問題 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetlanie i ukrywanie nagłówków wierszy i kolumn arkusza kalkulacyjnego
 
 ## Wstęp
@@ -133,11 +127,3 @@ Tak, Aspose zapewnia wsparcie za pośrednictwem swoich forów, do których może
 
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Cells?  
 Możesz złożyć wniosek o tymczasową licencję do celów ewaluacyjnych pod adresem [ten link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

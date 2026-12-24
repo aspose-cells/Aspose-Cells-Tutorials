@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pas draaitabellabels aan in .NET met Aspose.Cells
 
 ## Invoering
@@ -207,11 +200,3 @@ A5: Neem contact op met de Aspose-ondersteuning en geef uw huidige licentiegegev
 - **Downloaden:** [Aspose.Cells-downloads](https://releases.aspose.com/cells/net/)
 - **Aankoop:** [Koop Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Start een gratis proefperiode](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells pro Javu: Převod SmartArt na seskupené tvary
 
 ## Zavedení
@@ -222,11 +215,3 @@ Při práci s velkými soubory aplikace Excel nebo s více konverzemi:
 - Otestujte výkon v různých prostředích, abyste zajistili stabilitu a rychlost.
 
 Dodržováním tohoto návodu můžete efektivně spravovat a převádět grafiku SmartArt v Excelu pomocí Javy s Aspose.Cells. Tato dovednost výrazně zlepší vaši schopnost automatizovat složité úkoly v dokumentech Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

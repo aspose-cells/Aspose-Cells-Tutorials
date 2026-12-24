@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile .NET'te Excel Otomasyonunda Ustalaşma: Dosya Akışı ve Çalışma Sayfası Koruması
 
 **giriiş**
@@ -158,11 +151,3 @@ Bu eğitimde, Aspose.Cells for .NET'in FileStream oluşturma ve çalışma sayfa
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

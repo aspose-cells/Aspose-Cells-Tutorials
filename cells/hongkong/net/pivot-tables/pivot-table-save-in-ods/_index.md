@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells for .NET 中將資料透視表儲存為 ODS 
 
 Aspose.Cells for .NET 為電子表格自動化提供了強大的功能，包括資料透視表。本教學將引導您在工作簿中建立資料透視表、新增資料、配置資料透視表設定並將其儲存為 ODS 檔案。透過簡單的 C# 實現，您將能夠毫不費力地產生動態報告。無論您處理的是財務資料、銷售報告或任何表格訊息，本指南都能確保無縫建立資料透視表並以 ODS 格式匯出。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/pivot-table-save-in-ods" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 若要開始使用 Aspose.Cells for .NET，請依照下列步驟操作：  
 
@@ -42,11 +31,3 @@ Aspose.Cells for .NET 為電子表格自動化提供了強大的功能，包括�
 要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).  
 如需完整文檔，請訪問 [Aspose.Cells for .NET文檔](https://docs。aspose.com/cells/net/).  
 若要探索完整的 API 參考，請查看 [Aspose.Cells for .NET API參考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

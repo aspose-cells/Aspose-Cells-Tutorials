@@ -53,10 +53,6 @@ title: Cách Thêm Bình Luận trong Excel bằng Java – Hướng Dẫn Toàn
 url: /vi/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Bình Luận vào Excel bằng Java – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách thêm bình luận** vào một bảng Excel một cách lập trình chưa? Có thể bạn cần ghi chú vào mỗi hàng, hoặc bạn đang tự động hoá một báo cáo phải bao gồm nhận xét của người duyệt. Dù sao đi nữa, bạn đang ở đúng nơi. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để **cách sử dụng markers**, tạo một bình luận trong Excel, và cuối cùng **lưu Excel với các bình luận**—tất cả bằng mã Java sạch sẽ, có thể chạy được.
@@ -237,8 +233,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Thêm Hình Ảnh vào Bình Luận Excel với Aspose.Cells cho Java: Hướng Dẫn Đầy Đủ](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Cách Thêm Dòng Chữ Ký vào Hình Ảnh trong Excel Sử Dụng Java và Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [Cách Thêm Văn Bản Định Dạng HTML trong Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Đầy Đủ](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

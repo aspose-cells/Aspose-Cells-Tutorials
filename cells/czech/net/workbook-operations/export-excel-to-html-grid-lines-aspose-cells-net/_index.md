@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat Excel do HTML s mřížkou pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -181,12 +174,3 @@ Pro další zkoumání Aspose.Cells .NET zvažte tyto zdroje:
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
 
 Přeji vám šťastné programování a užijte si sílu Aspose.Cells pro .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

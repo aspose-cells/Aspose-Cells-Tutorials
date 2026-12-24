@@ -75,10 +75,6 @@ title: 如何在 Excel 中使用 Python 套用時間段條件格式
 url: /zh-hant/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Python 套用時間區間條件格式化
 
 如果您需要在 Excel 檔案中使用 **time period conditional formatting**，本教學將完整示範如何使用 Python 來實作。您將看到一個完整且可執行的範例，會建立工作簿、標示昨天的日期，並在幾行程式碼內 **save workbook as XLSX**。
@@ -251,8 +247,3 @@ def apply_yesterday_highlight(worksheet, address):
 - [精通使用 Aspose.Cells .NET 於 Excel 進行條件格式化：完整指南](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [精通 Aspose.Cells .NET：在 Excel 中對交錯列套用條件格式化](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [精通使用 Aspose.Cells for .NET 與 C# 在 Excel 中以自訂字型套用條件格式化](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

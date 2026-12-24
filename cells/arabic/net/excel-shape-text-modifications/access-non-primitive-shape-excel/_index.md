@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى الأشكال غير البدائية في Excel
 
 ## مقدمة
@@ -128,11 +122,3 @@ foreach (ShapePathPoint pathPoint in segmentPoints)
 يوفر Aspose.Cells ميزات قوية للتعامل مع جداول بيانات Excel برمجيًا دون الحاجة إلى تثبيت Excel على جهازك.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على المساعدة والدعم من منتدى مجتمع Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

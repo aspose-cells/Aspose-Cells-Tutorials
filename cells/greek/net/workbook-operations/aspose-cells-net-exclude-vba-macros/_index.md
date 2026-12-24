@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Φόρτωση αρχείων Excel χωρίς μακροεντολές VBA χρησιμοποιώντας το Aspose.Cells για .NET | Οδηγός λειτουργιών βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -169,12 +162,3 @@ using Aspose.Cells;
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 
 Αλληλεπιδράστε με την κοινότητα και υποστηρίξτε την μέσω της [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) Για οποιεσδήποτε ερωτήσεις ή για να μοιραστείτε τις εμπειρίες σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

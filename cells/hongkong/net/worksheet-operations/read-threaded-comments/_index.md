@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 閱讀工作表中的線索評論
 
 ## 介紹
@@ -92,12 +86,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 絕對地！您可以在 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
 ### 哪裡可以買到 Aspose.Cells？
 如果您決定購買 Aspose.Cells，您可以這樣做 [這裡](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

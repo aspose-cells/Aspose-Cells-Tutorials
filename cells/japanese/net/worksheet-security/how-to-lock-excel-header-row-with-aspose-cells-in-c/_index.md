@@ -47,10 +47,6 @@ title: C#でAspose.Cellsを使用してExcelのヘッダー行をロックする
 url: /ja/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して C# で Excel ヘッダー行をロックする方法
 
 ユーザーが列のタイトルを編集できないように **Excel のヘッダー行をロック** する必要がある場合、このガイドでは正確な手順を示します。テーブルのヘッダーを保護する方法、保護を検証する方法、そして **保護されたブックを保存** する方法を、余分な設定なしで確認できます。
@@ -203,8 +199,3 @@ foreach (Table tbl in ws.Tables)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

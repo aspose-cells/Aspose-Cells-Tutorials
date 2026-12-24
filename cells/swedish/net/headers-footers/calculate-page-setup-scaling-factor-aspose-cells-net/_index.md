@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beräkna skalningsfaktorn för sidinställningar med Aspose.Cells .NET
 
 ## Introduktion
@@ -163,11 +156,3 @@ Försök att implementera lösningen själv och se hur den förbättrar dina dok
 - **Gratis provperiod**Börja med en gratis provperiod på [Aspose-utgåvor](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Erhåll en tillfällig licens för utökad provning från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i gemenskapen och få stöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

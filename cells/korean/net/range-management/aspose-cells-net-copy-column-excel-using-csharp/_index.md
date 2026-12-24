@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C#과 Aspose.Cells .NET을 사용하여 Excel에서 단일 열을 복사하는 방법
 
 ## 소개
@@ -152,12 +145,3 @@ workbook.Save(outputDir + "outputCopyingSingleColumn.xlsx");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 활용하여 실력을 키우면서 이 자료들을 마음껏 활용해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

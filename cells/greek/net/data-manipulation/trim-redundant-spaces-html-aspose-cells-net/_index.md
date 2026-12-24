@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποκοπή πλεοναζόντων κενών από HTML με το Aspose.Cells για .NET
 
 ## Πώς να καθαρίσετε την εισαγωγή δεδομένων HTML στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
@@ -173,12 +166,3 @@ workbook.Save(outputDir + "output.xlsx", SaveFormat.Xlsx);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Με αυτούς τους πόρους, είστε άρτια εξοπλισμένοι για να κατακτήσετε την εισαγωγή και τον χειρισμό δεδομένων χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

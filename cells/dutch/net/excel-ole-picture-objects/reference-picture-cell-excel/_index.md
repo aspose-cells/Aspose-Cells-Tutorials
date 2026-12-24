@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Referentie-afbeeldingcel in Excel
 
 ## Invoering
@@ -112,11 +106,3 @@ Absoluut! Je kunt een gratis proefversie krijgen van de [Aspose gratis proefpagi
 Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS, CSV, PDF en meer.
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?
 U kunt ondersteuning krijgen via de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9), waar de community en het Aspose-personeel u kunnen helpen met uw vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

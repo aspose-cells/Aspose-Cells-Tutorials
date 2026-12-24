@@ -22,10 +22,6 @@ title: วิธีคำนวณ Workbook ใน C# – คู่มือก�
 url: /th/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณ Workbook ใน C# – คำแนะนำการจัดเรียงและสูตร
 
 เคยสงสัยไหมว่า **how to calculate workbook** ค่าต่าง ๆ ทำงานได้แบบเรียลไทม์โดยไม่ต้องเปิด Excel? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์อัตโนมัติคุณต้องสร้างไฟล์ Excel ใส่ตัวเลขบางอย่าง, จัดเรียง, แล้วดึงผลลัพธ์กลับไปยังแอป .NET ของคุณ—ทั้งหมดโดยโปรแกรม  
@@ -212,8 +208,3 @@ public class WorkbookSorter
 อย่าลังเลที่จะทดลอง—เปลี่ยนตัวเลข, ปรับช่วง, หรือเชื่อมต่อหลายสูตรเข้าด้วยกัน การอัตโนมัติคือการทำซ้ำอย่างรวดเร็ว, และตอนนี้คุณมีพื้นฐานที่มั่นคงสำหรับการต่อยอด.
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้ workbook ของคุณคำนวณได้อย่างแม่นยำตามที่คาดหวัง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

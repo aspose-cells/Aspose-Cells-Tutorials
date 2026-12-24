@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Range Manipulation with Aspose.Cells .NET
 ## Introduction
 Harness the power of Microsoft Excel programmatically within your .NET applications using Aspose.Cells for .NET—a robust library designed to streamline complex Excel operations. Whether you're automating data processing tasks or building a dynamic reporting tool, understanding how to manipulate Excel ranges is crucial.
@@ -154,11 +147,3 @@ Try implementing the solution in your projects today! For more resources and sup
 - **Purchase and Free Trial**: [Buy and Try Aspose.Cells](https://purchase.aspose.com/buy)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

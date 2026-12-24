@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stijlen in Excel-bestanden beheersen met Aspose.Cells Java
 ## Invoering
 Wilt u de visuele aantrekkingskracht van uw Excel-bestanden verbeteren met Java? Of u nu ontwikkelaar of beheerder bent, het programmatisch creëren en aanpassen van stijlen kan een revolutie teweegbrengen. Deze tutorial begeleidt u bij het maken van een stijlobject met behulp van de klasse CellsFactory in Aspose.Cells voor Java – een krachtige bibliotheek die het werken met Excel-bestanden vereenvoudigt.
@@ -133,11 +126,3 @@ De volgende stappen omvatten het verkennen van andere functies van Aspose.Cells 
 - [Gratis proefperiode](https://releases.aspose.com/cells/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

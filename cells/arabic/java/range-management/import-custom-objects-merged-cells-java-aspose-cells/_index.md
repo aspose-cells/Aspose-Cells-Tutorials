@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استيراد كائنات مخصصة إلى خلايا Excel المدمجة باستخدام Aspose.Cells لـ Java
 ## مقدمة
 هل واجهتَ يومًا صعوبةً في استيراد البيانات بكفاءة إلى ملفات Excel، خاصةً عند التعامل مع الخلايا المدمجة؟ قد تكون هذه المهمة شاقةً بدون الأدوات المناسبة. لحسن الحظ، مع Aspose.Cells لجافا، يمكنك تبسيط هذه العملية بسهولة. يرشدك هذا الدليل الشامل خلال عملية استيراد الكائنات المخصصة إلى المساحات المدمجة في جداول بيانات Excel باستخدام Aspose.Cells. بإتقان هذه الوظيفة، ستُحسّن قدراتك على معالجة البيانات في تطبيقات جافا.
@@ -164,12 +157,3 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 الآن بعد أن أصبحت مجهزًا بالمعرفة والأدوات، انغمس في مشاريعك وشاهد كيف يمكن لـ Aspose.Cells تحويل قدراتك على التعامل مع البيانات!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

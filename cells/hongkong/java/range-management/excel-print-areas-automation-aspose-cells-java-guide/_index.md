@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 自動化 Excel 列印區域：綜合指南
 
 ## 介紹
@@ -186,11 +179,3 @@ System.out.println("Workbook saved with updated print area.");
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
 
 踏上使用 Aspose.Cells 自動化 Excel 處理的旅程，並改變您處理資料的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

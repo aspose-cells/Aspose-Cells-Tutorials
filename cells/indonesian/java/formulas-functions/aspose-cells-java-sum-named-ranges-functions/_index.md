@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menjumlahkan Nilai dengan Rentang Bernama di Aspose.Cells Java: Tutorial Lengkap
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Tutorial ini menunjukkan cara menggunakan rentang bernama dengan fungsi SUM di A
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Tutorial ini menawarkan pemahaman menyeluruh tentang penerapan rentang bernama dan fungsi penjumlahan menggunakan Aspose.Cells untuk Java. Cobalah untuk memanfaatkan potensi penuh otomatisasi Excel dalam aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET でページ設定のスケール係数を計算する
 
 ## 導入
@@ -163,11 +156,3 @@ Console.WriteLine($"Scaling Factor: {strPageScale}");
 - **無料トライアル**無料トライアルから始めましょう [Aspose リリース](https://releases。aspose.com/cells/net/).
 - **一時ライセンス**延長テストのための一時ライセンスを取得する [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティに参加してサポートを受ける [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

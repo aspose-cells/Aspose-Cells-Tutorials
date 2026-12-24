@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ausblenden oder Anzeigen von Registerkarten in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -176,11 +169,3 @@ A5: Überprüfen Sie die [offizielle Dokumentation](https://reference.aspose.com
 - **Kostenlose Testversion**: [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose.Cells-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

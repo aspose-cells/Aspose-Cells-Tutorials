@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dataanalysfunktioner i Excel
-
 
 ## Introduktion till dataanalysfunktioner i Excel med Aspose.Cells för Java
 
@@ -115,11 +108,3 @@ Du kan anpassa utseendet på din pivottabell genom att ändra olika egenskaper o
 ### Var kan jag hitta mer avancerade exempel och resurser?
 
 För mer avancerade exempel, handledningar och resurser om Aspose.Cells för Java, besök [Aspose.Cells för Java-dokumentation](https://reference.aspose.com/cells/java/)Du hittar en mängd information som hjälper dig att bemästra Excel-dataanalys med Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

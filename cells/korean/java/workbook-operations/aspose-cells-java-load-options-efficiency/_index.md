@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java에서 효율적인 통합 문서 로딩: 사용자 정의 로드 옵션 마스터하기
 
 ## 소개
@@ -135,11 +128,3 @@ Aspose.Cells의 더욱 고급 기능을 살펴보거나 프로젝트에 통합�
 - [무료 체험판 액세스](https://releases.aspose.com/cells/java/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

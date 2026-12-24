@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δυναμικοί Συγκεντρωτικοί Πίνακες
-
 
 Οι συγκεντρωτικοί πίνακες είναι ένα ισχυρό εργαλείο στην ανάλυση δεδομένων, επιτρέποντάς σας να συνοψίζετε και να χειρίζεστε δεδομένα σε ένα υπολογιστικό φύλλο. Σε αυτό το σεμινάριο, θα εξερευνήσουμε πώς να δημιουργείτε δυναμικούς συγκεντρωτικούς πίνακες χρησιμοποιώντας το Aspose.Cells για Java API.
 
@@ -109,11 +102,3 @@ pivotTable.calculateData();
 ### Ε5: Υποστηρίζει το Aspose.Cells τις προηγμένες δυνατότητες του Συγκεντρωτικού Πίνακα του Excel;
 
 Ναι, το Aspose.Cells παρέχει εκτεταμένη υποστήριξη για τις προηγμένες λειτουργίες του συγκεντρωτικού πίνακα του Excel, επιτρέποντάς σας να δημιουργείτε σύνθετους συγκεντρωτικούς πίνακες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Crea più fogli in Excel con Java – Guida completa basata su template
 url: /it/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea più fogli in Excel con Java – Guida completa basata su template
 
 Hai mai dovuto **creare più fogli** in una cartella di lavoro Excel da un'applicazione Java ma non sapevi da dove cominciare? Non sei solo. Che tu stia costruendo un motore di reporting, un'utilità di esportazione dati o semplicemente cercando di automatizzare un noioso compito su foglio di calcolo, padroneggiare come *esportare dati su fogli* può farti risparmiare ore di lavoro manuale.
@@ -280,8 +276,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

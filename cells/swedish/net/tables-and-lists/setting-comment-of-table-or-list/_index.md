@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange kommentar för tabell eller lista i Excel
 
 ## Introduktion
@@ -86,12 +80,3 @@ Om du vill använda Aspose.Cells utöver testperiodens begränsningar måste du 
 Absolut! Du kan söka hjälp på deras supportforum [här](https://forum.aspose.com/c/cells/9).
 ### Var kan jag hitta mer information om Aspose.Cells funktioner?  
 För omfattande dokumentation, gå till [Aspose.Cells dokumentationssida](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

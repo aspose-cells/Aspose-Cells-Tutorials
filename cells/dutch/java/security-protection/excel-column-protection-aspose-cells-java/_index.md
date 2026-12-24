@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-kolombeveiliging onder de knie krijgen met Aspose.Cells voor Java
 
 Benut het volledige potentieel van uw Excel-werkmappen door de functies voor kolombeveiliging met Aspose.Cells voor Java onder de knie te krijgen. Deze uitgebreide handleiding begeleidt u bij het ontgrendelen en vergrendelen van kolommen en het beveiligen van complete werkbladen.
@@ -223,11 +216,3 @@ Door Aspose.Cells voor Java onder de knie te krijgen, heb je geleerd hoe je kolo
 - [Download nieuwste versie](https://releases.aspose.com/cells/java/)
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefpakket](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

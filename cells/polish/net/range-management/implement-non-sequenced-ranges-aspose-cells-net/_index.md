@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie zakresów niesekwencyjnych przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -195,11 +188,3 @@ Dalsze informacje i zasoby:
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym samouczkiem, jesteś na dobrej drodze do wydajnego zarządzania i wykorzystywania niesekwencjonowanych zakresów w programie Excel przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

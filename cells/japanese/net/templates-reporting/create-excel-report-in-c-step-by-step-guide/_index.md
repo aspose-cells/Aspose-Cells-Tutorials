@@ -20,10 +20,6 @@ title: C#でExcelレポートを作成する – ステップバイステップ�
 url: /ja/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel レポートを作成する – ステップバイステップ ガイド
 
 ライブデータから **excel レポートを作成** したいですか？ 同じことで頭を抱えているのはあなただけではありません。このチュートリアルでは、SmartMarker 対応テンプレートを使用して **excel にデータを入力** する方法と、**excel にデータをエクスポート** してステークホルダーに渡せる完成したブックにする手順を解説します。  
@@ -231,8 +227,3 @@ namespace ExcelReportDemo
 実際に動かしてデータソースを変更すれば、数秒でレポートが再生成されます。次のステップとして、チャートや条件付き書式の追加、あるいはワークブックから直接 PDF を生成することも検討してみてください—いずれもここで学んだ概念の自然な拡張です。
 
 質問や難しいシナリオがあればコメントで教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

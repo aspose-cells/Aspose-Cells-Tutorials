@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok és oszlopok formázása Excelben
 
 ## Bevezetés
@@ -27,7 +21,6 @@ Képzeld el, hogy egy értékesítési adatokkal teli Excel-táblázattal dolgoz
 
 Most, hogy az oszlopaid élesek, ne feledkezzünk meg a sorokról sem! A sorok formázása életre keltheti az adatait, segítve a trendek vagy a fontos mutatók kiemelését. Az Aspose.Cells segítségével az Excel-sorok programozott formázása gyerekjáték – mindössze néhány sornyi kóddal lenyűgöző eredményeket érhet el. Oktatóanyagunk a következőről: [Formázás alkalmazása egy Excel sorra programozottan](./applying-formatting-to-an-excel-row/) úgy tervezték, hogy zökkenőmentesen végigvezesse Önt ezen a folyamaton. 
 
-
 ## Sorok és oszlopok formázása Excelben - Oktatóanyagok
 ### [Oszlop formátumbeállításainak testreszabása](./customizing-a-column/)
 Tanuld meg, hogyan szabhatod testre egy oszlop formátumát Excelben az Aspose.Cells for .NET használatával ebből a lépésről lépésre szóló útmutatóból. Tökéletes az Excel-feladatokat automatizáló fejlesztők számára.
@@ -39,11 +32,3 @@ Ismerd meg, hogyan hozhatsz létre Excel munkafüzetet, tördelheted az oszlopok
 Ismerd meg, hogyan formázhatod az Excel oszlopokat C#-ban az Aspose.Cells for .NET segítségével ebben a részletes, lépésről lépésre útmutatóban.
 ### [Hogyan használjuk a wrapcols-ot C#-ban az adatok Excelben történő tördeléséhez](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Ismerd meg, hogyan használhatod a wrapcols funkciót C#-ban az Excel adatok tördeléséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

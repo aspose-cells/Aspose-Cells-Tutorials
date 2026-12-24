@@ -54,10 +54,6 @@ title: Cara mengekspor xlsx ke html dengan panel beku di C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor xlsx ke html dengan frozen panes di C#
 
 Jika Anda perlu **mengekspor xlsx ke html** sambil mempertahankan frozen pane asli, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat mengapa menjaga frozen pane penting, cara mengonfigurasi opsi penyimpanan, dan seperti apa HTML yang dihasilkan.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara Mengekspor Excel ke HTML – Pertahankan Frozen Panes di C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Cara Mengekspor Excel ke HTML dengan Garis Grid Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Ekspor Excel ke HTML Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

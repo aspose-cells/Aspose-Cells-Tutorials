@@ -7,12 +7,6 @@ weight: 17
 url: /net/row-and-column-management/hide-rows-columns-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide Rows and Columns in Aspose.Cells .NET
 
 ## Introduction
@@ -102,11 +96,3 @@ No, hiding rows or columns only makes them invisible. The data remains intact an
 Yes, by looping through the `Worksheets` collection in the workbook, you can apply hiding and unhiding actions to multiple sheets.
 ### Do I need a license to use Aspose.Cells for .NET?  
 Aspose offers a temporary license option [here](https://purchase.aspose.com/temporary-license/) if you want to try it out. For a full license, check the [pricing details](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

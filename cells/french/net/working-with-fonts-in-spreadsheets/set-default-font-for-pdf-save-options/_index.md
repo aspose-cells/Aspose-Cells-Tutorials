@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la police par défaut pour les options d'enregistrement PDF
 
 ## Introduction
@@ -110,11 +104,3 @@ Absolument ! Aspose.Cells vous permet de convertir des fichiers Excel en diffé
 Aspose.Cells est un produit commercial, mais vous pouvez l'essayer gratuitement grâce à une version d'essai limitée. Pour bénéficier de toutes les fonctionnalités, vous devrez acheter une licence.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez trouver de l'aide pour Aspose.Cells en visitant le [Forum Aspose](https://forum.aspose.com/c/cells/9), où vous pouvez poser des questions et partager des idées avec d'autres utilisateurs et développeurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

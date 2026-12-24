@@ -39,10 +39,6 @@ title: Comment copier un tableau croisé dynamique en C# avec Aspose.Cells
 url: /fr/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier un tableau croisé dynamique en C# avec Aspose.Cells
 
 Si vous devez **copier un tableau croisé dynamique** d’une feuille de calcul à une autre, apprendre **comment copier un tableau croisé dynamique** en C# avec Aspose.Cells peut vous faire gagner des heures de travail manuel. Cette approche vous permet également de **copier des lignes avec mise en forme**, de conserver le cache du tableau croisé dynamique intact, et même de **exporter le tableau croisé dynamique vers un nouveau classeur** lorsque vous avez besoin d’un fichier autonome.
@@ -256,8 +252,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un nouveau classeur – Comment copier une feuille de calcul avec un tableau croisé dynamique](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copier un tableau croisé dynamique en C# – Guide complet étape par étape](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Comment copier une plage avec des tableaux croisés dynamiques en C# – Guide complet](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

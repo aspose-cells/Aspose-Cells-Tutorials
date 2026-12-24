@@ -25,10 +25,6 @@ title: Αφαίρεση του autofilter στο Excel με C# – Πλήρης 
 url: /el/net/excel-autofilter-validation/remove-autofilter-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αφαίρεση autofilter excel σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Κάποτε χρειάστηκε να **remove autofilter excel** από έναν πίνακα αλλά δεν ήξερες ποιο API call να χρησιμοποιήσεις; Δεν είσαι μόνος σου—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αυτοματοποιούν αναφορές. Τα καλά νέα είναι ότι με λίγες γραμμές C# μπορείς να καθαρίσεις το φίλτρο, να επαναφέρεις την προβολή και να διατηρήσεις το βιβλίο εργασίας σου τακτοποιημένο.
@@ -225,8 +221,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 Νιώσε ελεύθερος/η να πειραματιστείς: δοκίμασε να καθαρίζεις φίλτρα σε πολλαπλούς πίνακες, να διαχειρίζεσαι αρχεία με κωδικό πρόσβασης ή ακόμη και να εναλλάσσεις φίλτρα σε πραγματικό χρόνο βάσει εισόδου χρήστη. Το μοτίβο παραμένει το ίδιο, και το αποτέλεσμα είναι μια πιο ομαλή, προβλέψιμη αυτοματοποίηση Excel.
 
 Happy coding, and may your Excel tables stay filter‑free when you need them to be!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

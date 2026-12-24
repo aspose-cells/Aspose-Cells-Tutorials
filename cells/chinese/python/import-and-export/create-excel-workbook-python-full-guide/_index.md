@@ -70,10 +70,6 @@ title: 使用 Python 创建 Excel 工作簿 – 完整指南
 url: /zh/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 Python – 完整指南
 
 你是否曾想过如何在不打开 Excel 本身的情况下以 **create Excel workbook python**‑style 的方式创建 Excel 工作簿？也许你需要实时将一系列摄氏温度转换为华氏温度，并且不想手动复制粘贴公式。在本教程中我们将正好解决这个问题：你将看到如何生成一个 Excel 文件，放入一列摄氏数据，然后使用 **convert celsius to fahrenheit** 的单个优雅公式，利用 **MAP function** 和 **lambda**。
@@ -211,8 +207,3 @@ print(fahrenheit)
 - [如何使用 Aspose.Cells for Java 创建并保存 Excel 工作簿为 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 将 Excel 创建并导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

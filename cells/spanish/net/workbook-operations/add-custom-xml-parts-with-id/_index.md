@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar partes XML personalizadas con ID al libro de trabajo
 
 ## Introducción
@@ -113,12 +107,3 @@ Aspose.Cells es una sólida biblioteca .NET que permite a los desarrolladores cr
 Si no conoce los identificadores, puede recorrerlos `CustomXmlParts` colección para ver las piezas disponibles y sus ID, facilitando su identificación y acceso.
 ### ¿Dónde puedo encontrar más recursos o soporte para Aspose.Cells?  
 Puedes consultar el [documentación](https://reference.aspose.com/cells/net/) Para obtener orientación detallada, o visite el [foro de soporte](https://forum.aspose.com/c/cells/9) para ayuda de la comunidad.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

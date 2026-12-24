@@ -33,10 +33,6 @@ title: 如何在 C# 中使用 wrapcols 将数据换行到 Excel
 url: /zh/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 wrapcols 将数据在 Excel 中换列
 
 如果您需要 **how to use wrapcols** 将垂直列表重新组织为多列，本指南将向您展示具体步骤。您还将学习如何 **calculate Excel formulas**，以便将结果存储在保存的文件中。
@@ -198,8 +194,3 @@ for (int row = 0; row < 3; row++)
 
 - [如何在 C# 中使用 WRAPCOLS 进行 Excel 数组和工作簿保存](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [如何在 C# 中创建 Excel 工作簿并使用 WRAPCOLS 拆分数据](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

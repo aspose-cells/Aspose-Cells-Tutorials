@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for .NET 中的单元格合并和样式：开发人员指南
 
 ## 介绍
@@ -224,11 +217,3 @@ A4：虽然无法直接预览，但您可以在开发过程中保存并打开中
 
 **问题5：如何使用 Aspose.Cells 高效处理大型数据集？**
 A5：为了在处理大型数据集时获得最佳性能，请考虑使用流数据处理等内存高效的技术。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

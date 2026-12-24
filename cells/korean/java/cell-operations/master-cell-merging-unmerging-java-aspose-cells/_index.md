@@ -11,12 +11,6 @@ url: /ko/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 병합된 헤더 Excel 만들기
 
 ## 소개
@@ -236,11 +230,3 @@ A: 병합 후 왼쪽 상단 셀을 가져와 `Style` 속성을 수정합니다(�
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

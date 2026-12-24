@@ -23,10 +23,6 @@ title: Membuat Teks TextBox Tebal di Excel dengan C# – Panduan Langkah demi La
 url: /id/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Teks TextBox Tebal di Excel dengan C# – Panduan Langkah‑per‑Langkah
 
 Perlu **menjadikan teks TextBox tebal** dalam file Excel menggunakan C#? Pada tutorial ini kami akan menunjukkan secara tepat cara *memuat workbook Excel*, **mengubah ukuran font TextBox**, dan memformat teks shape dengan Aspose.Cells.  
@@ -212,8 +208,3 @@ Selanjutnya? Cobalah melakukan loop melalui setiap lembar kerja untuk menebalkan
 Ada trik yang ingin Anda bagikan, atau mengalami error yang tidak terduga? Tinggalkan komentar, dan mari teruskan diskusi. Selamat coding! 
 
 ![menjadikan teks textbox tebal di Excel menggunakan C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 Excel 缩放因子
 
 ## 介绍
@@ -134,11 +128,3 @@ Aspose.Cells for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 
 ### 如何获得 Aspose.Cells 的技术支持？  
 您可以通过以下方式寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

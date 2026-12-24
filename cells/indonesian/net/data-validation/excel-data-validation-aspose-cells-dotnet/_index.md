@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Validasi Data di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -239,11 +232,3 @@ Kami mendorong Anda untuk mencoba teknik ini dalam proyek Anda!
 
 2. **Bisakah validasi diterapkan secara dinamis berdasarkan perubahan data?**
    Ya, gunakan pengendali peristiwa untuk penanganan perubahan data dinamis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

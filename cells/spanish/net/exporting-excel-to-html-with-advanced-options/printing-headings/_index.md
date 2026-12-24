@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impresión de encabezados mediante programación en Excel
 
 ## Introducción
@@ -79,11 +73,3 @@ Aunque puede usar Aspose.Cells con una prueba gratuita, se requiere una licencia
 Puedes acceder al foro de soporte [aquí](https://forum.aspose.com/c/cells/9) Para todas sus consultas y necesidades de solución de problemas.
 ### ¿Se puede utilizar Aspose.Cells con otros lenguajes de programación?  
 Sí, Aspose.Cells cuenta con versiones para Java, Python y otros lenguajes, lo que permite un desarrollo versátil en distintas plataformas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

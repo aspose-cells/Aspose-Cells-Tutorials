@@ -59,10 +59,6 @@ title: C#로 피벗 테이블을 이미지로 내보내기 – 완전 가이드
 url: /ko/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 로 피벗 테이블을 이미지로 내보내기 – 완전 가이드
 
 Excel 워크북에서 스크린샷을 찍지 않고 **피벗 테이블을 이미지로 내보내기**가 가능할까 궁금하지 않으셨나요? 여러분만 그런 것이 아닙니다. 자동화된 대시보드나 이메일 첨부 파일과 같은 많은 보고 시나리오에서, 피벗 테이블의 선명한 사진은 원본 `.xlsx` 파일보다 훨씬 편리합니다.  
@@ -261,8 +257,3 @@ C# 과 Aspose.Cells 를 사용해 **피벗 테이블을 이미지로 내보내�
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

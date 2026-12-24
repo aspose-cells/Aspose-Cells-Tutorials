@@ -64,10 +64,6 @@ title: Skapa Excel-arbetsbok med Smart Markers – Java‑guide
 url: /sv/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok med Smart Markers – Java Guide
 
 Har du någonsin behövt **skapa Excel-arbetsbok** från början men varit osäker på hur du injicerar dynamiska data utan att skriva oändlig cell‑för‑cell‑kod? Du är inte ensam. I många företagsprojekt upprepas samma mönster: en mall ligger på en gemensam enhet, en lista med objekt kommer från en tjänst, och den slutliga Excel-filen måste vara klar för nedladdning på sekunder.  
@@ -268,8 +264,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa en Excel-arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hur man skapar och sparar en Excel-arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

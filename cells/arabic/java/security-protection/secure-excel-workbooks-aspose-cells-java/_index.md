@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تأمين مصنفات Excel الخاصة بك باستخدام Aspose.Cells في Java
 
 ## كيفية إنشاء مصنف وحمايته ضد الكتابة باستخدام Aspose.Cells Java
@@ -134,11 +127,3 @@ wb.save(outDir + "/outputSpecifyAuthorWhileWriteProtectingWorkbook.xlsx");
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

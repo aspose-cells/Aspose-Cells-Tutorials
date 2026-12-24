@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Xml Haritasının Kök Eleman Adını Bulun
 
 ## giriiş
@@ -79,11 +73,3 @@ Aspose.Cells, XML'i bir şemaya göre doğrulamazken, Excel dosyalarına XML har
 Hayır, kök öğe adı XML şeması tarafından belirlenir ve Aspose.Cells aracılığıyla doğrudan değiştirilemez.
 ### Aspose.Cells'in test için ücretsiz bir sürümü var mı?
 Evet, Aspose bir [ücretsiz deneme](https://releases.aspose.com/) Lisans satın almadan önce Aspose.Cells'i denemeniz için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

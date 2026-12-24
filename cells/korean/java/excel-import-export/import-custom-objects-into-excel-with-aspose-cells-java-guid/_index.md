@@ -34,10 +34,6 @@ title: Aspose.Cells를 사용하여 사용자 정의 객체를 Excel에 가져�
 url: /ko/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용한 Excel에 사용자 정의 객체 가져오기 – Java 가이드
 
 Excel 워크시트에 **사용자 정의 객체**를 가져와야 하는 경우, 이 가이드는 Aspose.Cells for Java를 사용한 전체 과정을 안내합니다. **Excel에 데이터 가져오기**, 굵은 헤더 스타일 적용, 그리고 공유 준비가 된 `.xlsx` 파일 생성 방법을 확인할 수 있습니다.
@@ -207,8 +203,3 @@ Happy coding, and enjoy the simplicity of moving Java objects directly into a st
 - [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

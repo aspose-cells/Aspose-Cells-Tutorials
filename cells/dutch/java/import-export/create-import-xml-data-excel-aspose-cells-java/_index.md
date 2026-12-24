@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XML-gegevens maken en importeren in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -171,12 +164,3 @@ Volgende stappen kunnen zijn het verkennen van aanvullende functies van Aspose.C
 - Bezoek de [Aspose-documentatie](https://reference.aspose.com/cells/java/) voor uitgebreide handleidingen en API-referenties.
 
 Duik in het creëren van robuuste Excel-toepassingen met **Aspose.Cells voor Java** Vandaag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

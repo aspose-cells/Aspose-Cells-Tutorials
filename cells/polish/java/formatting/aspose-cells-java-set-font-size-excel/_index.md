@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ustaw rozmiar czcionki w programie Excel za pomocą Aspose.Cells Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -189,12 +182,3 @@ Gotowy, aby przenieść swoje umiejętności na wyższy poziom? Spróbuj wdroży
 - **Pobierać:** Uzyskaj dostęp do najnowszej wersji Aspose.Cells dla Java z [strona wydania](https://releases.aspose.com/cells/java/).
 - **Zakup:** Kup licencję bezpośrednio od [strona zakupu](https://purchase.aspose.com/buy) jeśli potrzebujesz pełnego dostępu.
 - **Bezpłatna wersja próbna:** Rozpocznij bezpłatny okres próbny, pobierając
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

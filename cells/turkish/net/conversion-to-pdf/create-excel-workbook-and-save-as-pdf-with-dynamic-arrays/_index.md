@@ -35,10 +35,6 @@ title: Excel çalışma kitabı oluştur ve dinamik dizilerle PDF olarak kaydet
 url: /tr/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel çalışma kitabı oluşturun ve dinamik dizileri PDF olarak kaydedin
 
 Programlı olarak **Excel çalışma kitabı oluşturmanız** ve ardından **çalışma kitabını PDF olarak kaydetmeniz** gerektiğinde, bu kılavuz C# içinde tam bir uçtan‑uca çözüm gösterir. Ayrıca **EXPAND işlevi**ni kullanarak **dinamik dizi sonuçlarını yayma** (spill) nasıl yapılır, VBA olmadan diziler oluşturmanın modern yolunu da göreceksiniz.  
@@ -207,17 +203,10 @@ Artık **Excel çalışma kitabı oluşturmayı**, **dinamik dizi yaymayı** ve 
 
 **Özet** – Bu öğreticide **Excel çalışma kitabı oluşturmayı**, **EXPAND işlevi**yle **dinamik dizi yaymayı**, iç içe veri kaynağıyla çalışan bir **Smart Marker** eklemeyi ve son olarak gelişmiş yazı tipi özelliklerini koruyarak **çalışma kitabını PDF olarak kaydetmeyi** gösterdik. Tam, çalıştırılabilir örnek herhangi bir C# projesine kopyalanıp kendi veri yapılarınıza uyarlanabilir. Kodlamanın tadını çıkarın!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

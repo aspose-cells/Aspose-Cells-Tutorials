@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar comentarios en objetos de lista de Excel usando Aspose.Cells para Java
 
 En la gestión de datos, anotar eficazmente en hojas de cálculo es esencial para la claridad y la colaboración. Si ha tenido dificultades para agregar comentarios directamente a objetos específicos dentro de un libro de Excel con Java, esta guía le será útil. Exploraremos cómo configurar comentarios para objetos de tabla o lista en una hoja de cálculo de Excel con Aspose.Cells para Java, su solución integral para manipulaciones avanzadas de Excel.
@@ -171,11 +164,3 @@ Para garantizar un rendimiento óptimo al utilizar Aspose.Cells, tenga en cuenta
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Explore estos recursos mientras continúa su viaje con Aspose.Cells para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

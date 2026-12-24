@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-formatering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -38,23 +31,6 @@ Med dessa handledningar lär du dig hur du:
 - Optimera formateringen för bättre prestanda
 
 ## Populära formateringshandledningar
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Lägga till kantlinjer till ett område i Excel med hjälp av Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Använd färger och bakgrunder i Excel med Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Sammanfoga celler i Excel med Aspose.Cells för .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Ställ in teckenfärg i Excel-celler med Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Ställa in teckensnittsnamn i Excel med Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Ställ in teckenstorlek i Excel med hjälp av Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Horisontell textjustering i Excel med Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Radbryt text i Excel-celler med hjälp av Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Alla formateringshandledningar
 
@@ -273,11 +249,3 @@ Lär dig hur du implementerar och validerar anpassade talformat med Aspose.Cells
 
 ### [Hur man radbryter text i Excel med Aspose.Cells för .NET | Formateringshandledning](./wrap-text-excel-aspose-cells-net)
 Lär dig hur du radbryter text i Excel-filer med Aspose.Cells för .NET, vilket säkerställer professionell formatering och förbättrad läsbarhet genom att hålla cellinnehållet synligt utan att utöka kolumnbredden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

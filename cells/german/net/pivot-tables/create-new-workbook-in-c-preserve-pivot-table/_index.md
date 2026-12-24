@@ -23,10 +23,6 @@ title: Neues Arbeitsbuch in C# erstellen – Pivot‑Tabelle beibehalten
 url: /de/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Arbeitsbuch in C# erstellen – Pivot‑Tabelle erhalten
 
 Haben Sie jemals **neues Arbeitsbuch erstellen** in C# benötigt, das eine exakte Kopie einer Pivot‑Tabelle aus einer anderen Datei enthält? Sie sind nicht der Einzige. In vielen Reporting‑Pipelines ist die Pivot‑Tabelle das Herzstück der Analyse, und das Verlieren ihrer Definition beim Verschieben von Daten ist ein Albtraum.
@@ -176,8 +172,3 @@ Wir haben gerade gezeigt, wie man **neues Arbeitsbuch erstellen** in C# und **Pi
 Nächste Schritte? Versuchen Sie, den kopierten Bereich zu ändern, um Diagramme einzuschließen, die dieselbe Pivot‑Tabelle referenzieren, oder experimentieren Sie mit `PasteOptions`, um die Formatierung exakt beizubehalten. Das gleiche Muster funktioniert für andere Aspose.Cells‑Objekte wie Tabellen und benannte Bereiche, also fühlen Sie sich frei, es zu erweitern.
 
 Haben Sie ein Problem, mit dem Sie kämpfen – vielleicht eine Pivot‑Tabelle, die Daten aus einer externen Datenbank zieht, oder ein Arbeitsbuch, das in der Cloud liegt? Hinterlassen Sie unten einen Kommentar, und wir werden es gemeinsam angehen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

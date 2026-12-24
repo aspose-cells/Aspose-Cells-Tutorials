@@ -21,10 +21,6 @@ title: 如何在 C# 中生成 Excel 報表 – 使用 SmartMarker 的完整指�
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中產生 Excel 報表 – 使用 SmartMarker 的完整指南
 
 有沒有想過 **如何在 C# 中產生 Excel 報表**，而不必寫無盡的逐格程式碼？你並不是唯一有此疑問的人。大多數開發者在需要一份精緻、具多工作表且呈現主從關係的報表時（例如訂單與明細項目），常會卡關，卻又不想每次都重新發明輪子。
@@ -255,8 +251,3 @@ smartMarkerOptions.EndTag = ">>";
 - 自動化 **c# excel automation** 工作流程，從 API 或資料庫取得資料。
 
 試試看，微調範本，便能快速將原始資料轉換為精緻的 Excel 報表。有任何問題或酷炫的使用案例嗎？在下方留下評論吧——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

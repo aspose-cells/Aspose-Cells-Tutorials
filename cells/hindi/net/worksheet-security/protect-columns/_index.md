@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में कॉलम सुरक्षित करें
 
 ## परिचय
@@ -118,12 +112,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 हां, आप पासवर्ड को पैरामीटर के रूप में पास कर सकते हैं `sheet.Protect("yourPassword")` यह सुनिश्चित करने के लिए कि केवल अधिकृत उपयोगकर्ता ही शीट को असंरक्षित कर सकें।
 ### क्या संपूर्ण कॉलम के बजाय व्यक्तिगत कक्षों को सुरक्षित रखना संभव है?  
 हां, आप प्रत्येक सेल की शैली तक पहुंचकर और उन पर लॉक गुण लागू करके अलग-अलग सेल को लॉक कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

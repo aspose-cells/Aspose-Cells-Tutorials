@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 ICellsDataTableDataSource 作为工作簿设计器
 
 ## 介绍
@@ -141,11 +135,3 @@ Aspose.Cells 提供免费试用，但完整访问权限需要付费许可证。�
 当然！只需填写 `CustomerList` 在运行程序之前添加附加条目。
 ### 如果我遇到困难，可以去哪里寻求帮助？  
 Aspose 有一个 [支持论坛](https://forum.aspose.com/c/cells/9) 用户可以在这里提出问题并获得社区和 Aspose 团队的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

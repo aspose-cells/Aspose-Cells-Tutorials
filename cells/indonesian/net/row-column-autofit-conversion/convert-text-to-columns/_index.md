@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Teks ke Kolom di Aspose.Cells .NET
 
 ## Bevezetés
@@ -100,12 +94,3 @@ Untuk pertanyaan atau permasalahan apa pun, Anda dapat mengunjungi [Aspose támo
 Tentu saja! Dengan contoh-contoh yang mudah dipahami dan dokumentasi yang lengkap, bahkan pemula pun dapat memahaminya dengan cepat.
 ### Fitur apa lagi yang ditawarkan Aspose.Cells?
 Selain manipulasi teks, Aspose.Cells mendukung pembuatan bagan, validasi data, perhitungan rumus, dan banyak lagi!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gedeelde werkboeken in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -148,11 +141,3 @@ A5: Ja, het integreert goed met populaire frameworks zoals Spring en Hibernate.
 - **Gratis proefperiode**: [Aspose Cells gratis proefperiode](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie**: [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

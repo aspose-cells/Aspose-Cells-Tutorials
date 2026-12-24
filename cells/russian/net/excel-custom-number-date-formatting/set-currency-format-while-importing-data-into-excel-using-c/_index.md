@@ -50,10 +50,6 @@ title: Установить формат валюты при импорте да
 url: /ru/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить формат валюты при импорте данных в Excel с помощью C#
 
 Если вам нужно **установить формат валюты** в листе Excel, это руководство покажет, как **задать числовой формат** и оформить столбцы во время **импорта листа Excel**. Вы увидите полностью готовый, исполняемый пример, который присваивает правильный числовой формат каждому столбцу `DataTable` и импортирует данные с требуемым оформлением.
@@ -214,8 +210,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Полный, исполняемый пример
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
@@ -223,8 +217,3 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 - [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

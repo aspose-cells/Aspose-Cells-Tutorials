@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah String Menjadi Angka di Excel Menggunakan Aspose.Cells .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -147,11 +140,3 @@ A5: Aspose.Cells mendukung berbagai lokal; pastikan pengaturan yang tepat untuk 
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda kini siap menangani konversi string ke angka secara efisien menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

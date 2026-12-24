@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan Sel di Excel menggunakan Aspose.Cells untuk .NET
   
 Aspose.Cells untuk .NET adalah pustaka yang hebat untuk bekerja dengan file Excel secara terprogram. Dalam tutorial ini, Anda akan mempelajari cara menggabungkan sel dalam lembar kerja Excel menggunakan C#. Kita mulai dengan membuat buku kerja baru, mengakses lembar kerja, dan menggabungkan sel tertentu untuk memformat dokumen secara efisien. Panduan langkah demi langkah ini akan membantu Anda menyederhanakan manipulasi spreadsheet menggunakan Aspose.Cells untuk .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 Untuk menggunakan Aspose.Cells for .NET di proyek Anda, ikuti langkah-langkah berikut:  
 
@@ -49,11 +38,3 @@ Untuk menggunakan Aspose.Cells for .NET di proyek Anda, ikuti langkah-langkah be
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

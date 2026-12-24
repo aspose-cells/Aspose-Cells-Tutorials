@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte směr textu komentářů v Excelu pomocí Aspose.Cells pro Javu
 
 Ve správě dat je prezentace klíčová. Změna směru textu v komentářích v Excelu může zlepšit čitelnost a zajistit srozumitelnost napříč různými jazykovými prostředími. Tento tutoriál vás provede používáním Aspose.Cells pro Javu k úpravě směru textu komentářů s podporou jazyků s psaním zprava doleva, jako je arabština nebo hebrejština.
@@ -154,12 +147,3 @@ Pro podrobnější informace navštivte oficiální dokumentaci k Aspose a prozk
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte experimentovat s Aspose.Cells pro Javu ještě dnes a transformujte způsob, jakým pracujete s dokumenty Excel ve svých aplikacích!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

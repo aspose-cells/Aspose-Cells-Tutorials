@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Papierformaat van werkblad beheren
 
 ## Invoering
@@ -82,12 +76,3 @@ Gewoon vervangen `.Save(dataDir + "ManagePaperSize_out.xls")` met `.Save(dataDir
 Ja, met Aspose.Cells kunt u veel instellingen aanpassen, zoals de oriëntatie, schaal, marges en kop- en voetteksten via `worksheet.PageSetup`.
 ### Hoe krijg ik een gratis proefversie van Aspose.Cells?
 U kunt een gratis proefversie downloaden van de [Aspose.Cells downloadpagina](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

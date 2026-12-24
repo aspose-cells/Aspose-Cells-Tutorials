@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Druckbogen mit zusätzlichen Einstellungen
 
 ## Einführung
@@ -97,11 +91,3 @@ Aspose.Cells bietet eine kostenlose Testversion an. Für den Zugriff auf alle Fu
 Sie können Druckeinstellungen und Optionen über das `ImageOrPrintOptions` Und `PrinterSettings` Klassen entsprechend Ihren Anforderungen.
 ### Wo finde ich Unterstützung für Aspose.Cells?  
 Sie können Hilfe von der Aspose-Community anfordern, indem Sie deren [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

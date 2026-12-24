@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET 피벗 테이블에서 데이터 순위를 매기는 방법
 
 ## 소개
@@ -194,11 +187,3 @@ Aspose.Cells는 .xls 및 .xlsx를 포함한 다양한 Excel 파일 형식을 지
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 방법을 구현하여 .NET 애플리케이션에서 Aspose.Cells를 최대한 활용하고 Excel 데이터 관리 기능을 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

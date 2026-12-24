@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة التعليقات المترابطة من ورقة العمل
 
 ## مقدمة
@@ -92,12 +86,3 @@ Aspose.Cells هي مكتبة مدفوعة الأجر، ولكن يمكنك ال�
 نعم، Aspose.Cells متوافق مع جميع إصدارات Excel، بما في ذلك التنسيقات القديمة مثل XLS وXLSX الأحدث.
 ### هل تدعم المكتبة تعدد الخيوط؟
 تم تصميم Aspose.Cells بشكل أساسي للاستخدام في خيط واحد؛ ومع ذلك، يمكنك تنفيذ الخيط في منطق التطبيق الخاص بك إذا لزم الأمر.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

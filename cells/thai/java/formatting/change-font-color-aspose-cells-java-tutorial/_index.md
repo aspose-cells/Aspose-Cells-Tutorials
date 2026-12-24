@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเปลี่ยนสีแบบอักษรใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -184,12 +177,3 @@ Aspose.Cells รองรับรูปแบบ Excel ต่างๆ (เช�
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ลองนำเทคนิคเหล่านี้ไปใช้ในแอปพลิเคชัน Java ของคุณวันนี้แล้วดูว่า Aspose.Cells สามารถปรับปรุงความสามารถในการประมวลผลข้อมูล Excel ของคุณได้อย่างไร!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

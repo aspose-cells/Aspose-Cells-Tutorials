@@ -23,10 +23,6 @@ title: كيفية تصدير الجدول المحوري كصورة في C# – 
 url: /ar/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير جدول محوري كصورة في C# – دليل شامل
 
 هل تساءلت يومًا **كيف تصدر جدولًا محوريًا كصورة في C#** دون الحاجة إلى أدوات لقطة شاشة من طرف ثالث؟ لست وحدك—غالبًا ما يحتاج المطورون إلى صورة واضحة للمخطط المحوري لتضمينها في ملفات PDF أو صفحات الويب أو تقارير البريد الإلكتروني. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك استخراج الجدول المحوري مباشرةً من ملف Excel وكتابته كملف PNG.
@@ -277,8 +273,3 @@ namespace PivotExportDemo
 غطينا كل ما تحتاج معرفته حول **كيفية تصدير جدول محوري كصورة في C#**: تحميل المصنف، استخراج نطاق الجدول المحوري، وحفظه كملف صورة. المثال الكامل القابل للتنفيذ أعلاه يوضح الخطوات الدقيقة، يشرح “لماذا” وراء كل استدعاء، ويشير إلى الأخطاء الشائعة.
 
 جرّبه مع ملفات Excel الخاصة بك، عدّل الدقة، أو كرّر العملية على عدة جداول محورية—هناك مساحة واسعة للابتكار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

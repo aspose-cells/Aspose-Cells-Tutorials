@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat ohraničení do buněk v Excelu pomocí Aspose.Cells pro .NET
 dnešním světě založeném na datech je jasné a efektivní prezentování informací klíčové. Ať už vytváříte dashboardy, finanční výkazy nebo projektové plány, přidání ohraničení může výrazně zlepšit vizuální atraktivitu vašich dokumentů. Tento tutoriál vás provede používáním Aspose.Cells pro .NET k přidání stylových ohraničení do buněk Excelu pomocí C#.
 
@@ -148,11 +141,3 @@ Přidání ohraničení k buňkám pomocí Aspose.Cells pro .NET je jednoduchý 
 - **Bezplatná zkušební verze**Vyzkoušejte si knihovnu s bezplatnou zkušební verzí [zde](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**Požádejte o dočasnou licenci pro plný přístup ke všem funkcím [zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**Zapojte se do diskusí nebo se zeptejte na otázky [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

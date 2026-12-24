@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga en rad i Aspose.Cells .NET
 
 ## Introduktion
@@ -94,11 +88,3 @@ Aspose.Cells stöder olika Excel-filformat, inklusive XLS, XLSX, CSV och fler.
 Aspose.Cells erbjuder en gratis provperiod, men för produktionsanvändning krävs en licens. Du kan skaffa en. [här](https://purchase.aspose.com/buy).
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan få stöd och ställa frågor i [Aspose.Cells-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

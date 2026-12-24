@@ -35,10 +35,6 @@ title: 'Aspose.Cells का उपयोग कैसे करें: कस्
 url: /hi/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग कैसे करें – कस्टम प्रॉपर्टी जोड़ें और XLSB सहेजें
 
 क्या आप कभी सोचते रहे हैं **how to use Aspose.Cells** कि कैसे अपने स्प्रेडशीट्स में थोड़ा मेटाडेटा जोड़ें और फिर उन्हें एक कॉम्पैक्ट बाइनरी फ़ाइल के रूप में भेजें? आप अकेले नहीं हैं। कई एंटरप्राइज़ परिदृश्यों में हमें वर्कबुक को प्रोजेक्ट पहचानकर्ता से टैग करना पड़ता है, फिर उसे एक डाउनस्ट्रीम सिस्टम को सौंपना होता है जो केवल XLSB फ़ॉर्मेट को समझता है।  
@@ -211,8 +207,3 @@ ProjectId read from file: 12345
 - [Aspose.Cells for Java का उपयोग करके Excel Workbook को SVG के रूप में बनाना और सहेजना](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में बनाना और एक्सपोर्ट करना | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells का उपयोग करके Java में Excel Workbook सहेजना](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके Excel परिदृश्य बनाएँ: एक व्यापक गाइड
 
 ## परिचय
@@ -183,11 +176,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **प्रलेखन**: विस्तृत गाइड यहां देखें [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [Aspose डाउनलोड](https://releases.aspose.com/cells/java/)
 - **खरीदना**: सीधे लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

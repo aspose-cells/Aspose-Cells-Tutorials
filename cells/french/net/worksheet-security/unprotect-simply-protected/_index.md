@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déprotéger une feuille de calcul Simply Protected avec Aspose.Cells
 
 ## Introduction
@@ -82,12 +76,3 @@ Non, Aspose.Cells fonctionne indépendamment de Microsoft Excel, vous n'avez don
 Oui, c'est possible. Aspose.Cells prend en charge plusieurs formats, notamment `XLSX`. Modifiez simplement le format de sauvegarde en conséquence dans le `Save` méthode.
 ### Aspose.Cells est-il disponible pour d’autres plateformes que .NET ?
 Oui, Aspose.Cells a des versions pour Java et d'autres plates-formes, permettant des fonctionnalités similaires dans différents environnements de programmation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

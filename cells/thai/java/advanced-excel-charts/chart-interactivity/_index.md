@@ -47,12 +47,6 @@ url: /th/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มป้ายข้อมูลในแผนภูมิ Excel และเปลี่ยนประเภทแผนภูมิ – Aspose.Cells Java
 
 แผนภูมิแบบโต้ตอบช่วยให้รายงาน Excel ของคุณมีระดับความเข้าใจใหม่, และ **วิธีเพิ่ม tooltip** ทำให้ข้อมูลอ่านได้ทันที ในบทเรียนนี้คุณจะได้เรียนรู้วิธี **เพิ่มป้ายข้อมูลในแผนภูมิ Excel**, **เปลี่ยนประเภทแผนภูมิ**, และสร้างโซลูชัน Java แบบโต้ตอบด้วย Aspose.Cells เราจะยังแสดงวิธีเพิ่ม tooltip และไฮเปอร์ลิงก์ drill‑down อย่างง่ายเพื่อให้ผู้ชมของคุณสำรวจข้อมูลได้อย่างละเอียด
@@ -209,12 +203,3 @@ A: เยี่ยมชม [Aspose.Cells Java API Reference](https://reference.
 - [วิธีแก้ไขแผนภูมิ Excel และป้ายข้อมูลโดยใช้ Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [สกัดป้ายแกนแผนภูมิ Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [สร้างแผนภูมิบับเบิลใน Excel ด้วย Aspose.Cells for Java: คู่มือทีละขั้นตอน](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

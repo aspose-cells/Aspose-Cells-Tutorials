@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como encontrar e atualizar tabelas dinâmicas aninhadas ou filhas no .NET
 
 ## Introdução
@@ -94,11 +88,3 @@ Com certeza! Além de tabelas dinâmicas, você pode manipular gráficos, fórmu
 Conhecimento básico de C# ou .NET é benéfico para utilizar o Aspose.Cells de forma eficaz.
 ### Como obtenho ajuda se tiver problemas?
 Você pode verificar o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência ou apoio da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ url: /zh-hant/java/calculation-engine/optimize-excel-aspose-cells-java-calculati
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 為 Java 中的 Excel 公式添加 Aspose.Cells Maven 依賴
 
 在 Java 中計算 Excel 公式可能成為效能瓶頸，尤其是包含數千個相互依賴儲存格的大型活頁簿。透過添加 **aspose cells maven dependency**，您即可使用 Aspose.Cells 強大的計算引擎，讓您能啟用計算鏈、執行單次公式評估，並自動刷新受影響的儲存格。本教學將帶您完成完整設定，示範四項關鍵功能，並說明如何保持活頁簿的高速與準確。欲了解更多資訊，請參閱[官方文件](https://reference.aspose.com/cells/java/)。
@@ -263,10 +259,3 @@ A: 啟用計算鏈、逐一處理工作表，並視需要增加 JVM 堆積大小
 - [如何使用 Aspose Cells – Java Excel 引擎教學](/cells/java/calculation-engine/)
 - [精通 Aspose.Cells Java：如何中斷 Excel 活頁簿的公式計算](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java：自訂計算引擎指南](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

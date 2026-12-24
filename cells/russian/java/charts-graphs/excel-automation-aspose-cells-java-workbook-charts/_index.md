@@ -60,10 +60,6 @@ url: /ru/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение автоматизации Excel: создание книг и диаграмм с помощью Aspose.Cells Java
 
 ## Введение
@@ -325,11 +321,3 @@ workbook.save(dataDir + "/HTCLChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - [Aspose.Cells Java: создание и сохранение книг Excel — пошаговое руководство](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Как изменить подписи данных диаграммы и модифицировать диаграммы Excel с помощью Aspose.Cells для Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Автоматизация Excel с Aspose.Cells Java: загрузка и поиск данных в книгах](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

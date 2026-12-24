@@ -60,10 +60,6 @@ title: 設定 Excel 日期格式（使用 C#）– 完整匯入格式化指南
 url: /zh-hant/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 設定日期格式 – 完整匯入格式化指南
 
 是否曾經需要在由 C# 程式產生的 Excel 工作表中 **設定日期格式**，同時又想為欄位設定自訂的背景或文字顏色？你並不是唯一的需求者。在許多報表情境下，我們會從資料庫取得 `DataTable`，直接放入工作表，然後急忙調整日期顯示與欄位顏色，使其看起來更佳。
@@ -270,8 +266,3 @@ foreach (DataRow row in dataTable.Rows)
 - [在 Aspose.Cells for .NET 中設定 Excel 儲存格字體顏色](/cells/english/net/formatting/setting-font-color/)
 - [使用 Aspose.Cells 在 .NET Excel 中設定字體顏色](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [使用 Aspose.Cells for .NET 以像素設定 Excel 欄寬 – 步驟指南](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

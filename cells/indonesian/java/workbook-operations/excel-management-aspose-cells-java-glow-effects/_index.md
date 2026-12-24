@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manajemen Buku Kerja dan Lembar Kerja Excel dengan Aspose.Cells untuk Java
 ## Bevezetés
 Mengelola buku kerja Excel yang rumit dapat menjadi tantangan, terutama saat menerapkan efek visual yang rumit seperti cahaya pada bentuk dalam lembar kerja. **Aspose.Cells untuk Java** menyederhanakan tugas-tugas ini melalui API-nya yang tangguh. Baik untuk meningkatkan penyajian file Excel Anda atau mengotomatisasi manipulasi buku kerja dalam aplikasi Java, Aspose.Cells menawarkan solusi yang lancar.
@@ -127,11 +120,3 @@ A3: Ya, Aspose.Cells mendukung berbagai format seperti CSV, ODS, dan lainnya mel
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi file Excel dengan Aspose.Cells untuk Java dan tingkatkan aplikasi berbasis data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Excel로 데이터 내보내기 – 스마트 마커로 Excel 템플릿�
 url: /ko/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel로 데이터 내보내기 – 스마트 마커 전체 워크스루
 
 수백 줄의 보일러플레이트 코드를 작성하지 않고 **Excel로 데이터 내보내기**가 가능한 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 계층형 데이터를 기존 스프레드시트 템플릿에 채워야 할 때 벽에 부딪히곤 합니다—예를 들어 마스터‑디테일 보고서, 청구서, 주문 요약 등. 좋은 소식은? Aspose.Cells의 스마트 마커를 사용하면 **Excel 템플릿 채우기**를 한 번의 호출로 수행하고, 자동으로 **세부 시트 추가**를 하며, 최종적으로 **워크북 xlsx 저장**을 손쉽게 할 수 있다는 것입니다.
@@ -209,8 +205,3 @@ A: 가능합니다. `Save` 대신 `workbook.Save(stream, SaveFormat.Xlsx)`를 �
 - [Aspose.Cells와 스마트 마커를 사용하여 데이터로 Excel 채우기](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Aspose.Cells .NET으로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Excel에서 데이터 통합을 위한 Aspose.Cells .NET 스마트 마커 마스터](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

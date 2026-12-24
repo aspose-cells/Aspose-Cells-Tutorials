@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εφέ Κειμένου Κύρια Σκιές στο Excel με Aspose.Cells Java
 
 ## Μορφοποίηση παρουσιάσεων Excel: Προσθήκη δυναμικών σκιών σε σχήματα και πλαίσια κειμένου
@@ -201,11 +194,3 @@ A5: Ναι, η αποτελεσματική διαχείριση της μνήμ
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

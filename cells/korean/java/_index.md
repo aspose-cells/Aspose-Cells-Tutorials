@@ -48,10 +48,6 @@ url: /ko/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용한 Excel 파일 병합 방법
 
 Aspose.Cells for Java는 Microsoft Excel을 설치하지 않고도 **how to merge excel** 워크북을 빠르고 안정적으로 병합할 수 있게 해줍니다. 이 가이드에서는 라이브러리를 설정하고, 새 워크북을 만들고, 데이터를 추가하고, 서식을 적용하며, 내장된 `Workbook.merge` API를 사용하여 여러 파일을 하나의 게시 준비가 된 스프레드시트로 결합하는 방법을 배웁니다.
@@ -244,10 +240,3 @@ A: `Validation` 객체를 생성하고, `Type`, `Operator`, 오류 메시지를 
 - [Aspose.Cells for Java를 사용한 Excel 시트 생성 및 액세스, PDF 북마크 추가](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Aspose.Cells for Java로 워크북 셀 조작 마스터: Excel 자동화 완전 가이드](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells Java 마스터: 워크북 인스턴스화 및 스마트 마커를 활용한 데이터 조작](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

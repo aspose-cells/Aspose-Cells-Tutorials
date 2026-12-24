@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Định dạng Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -38,23 +31,6 @@ Với các hướng dẫn này, bạn sẽ học cách:
 - Tối ưu hóa định dạng để có hiệu suất tốt hơn
 
 ## Hướng dẫn định dạng phổ biến
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Thêm Đường viền vào một Phạm vi trong Excel bằng Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Áp dụng Màu sắc & Nền trong Excel bằng Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Gộp các ô trong Excel bằng Aspose.Cells cho .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Đặt màu chữ trong ô Excel bằng Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Thiết lập tên phông chữ trong Excel bằng Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Thiết lập kích thước phông chữ trong Excel bằng Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Căn chỉnh văn bản theo chiều ngang trong Excel với Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Bao quanh văn bản trong ô Excel bằng Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Tất cả các hướng dẫn định dạng
 
@@ -273,11 +249,3 @@ Tìm hiểu cách triển khai và xác thực định dạng số tùy chỉnh 
 
 ### [Cách ngắt dòng văn bản trong Excel bằng Aspose.Cells cho .NET | Hướng dẫn định dạng](./wrap-text-excel-aspose-cells-net)
 Tìm hiểu cách ngắt dòng văn bản trong tệp Excel bằng Aspose.Cells cho .NET, đảm bảo định dạng chuyên nghiệp và khả năng đọc tốt hơn bằng cách giữ cho nội dung ô hiển thị mà không cần mở rộng chiều rộng cột.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

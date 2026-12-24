@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi các Gradient Fills của Excel sang HTML bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -146,11 +139,3 @@ A5: Bản dùng thử miễn phí hoặc giấy phép tạm thời đủ để �
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu xuất các tệp Excel có hiệu ứng đổ màu sang HTML bằng Aspose.Cells cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

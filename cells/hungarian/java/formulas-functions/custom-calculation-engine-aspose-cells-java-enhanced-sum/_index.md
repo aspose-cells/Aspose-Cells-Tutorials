@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cím: Egyéni számítási motor implementálása Aspose.Cells Java-ban: A SUM funkcionalitás fejlesztése
 
 ## Bevezetés
@@ -219,11 +212,3 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Cells fejlettebb f
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Most, hogy elsajátítottad az egyéni számítási motorok megvalósítását Aspose.Cells Java-ban, tedd próbára a képességeidet, és kezdd el optimalizálni a táblázataidat úgy, mint még soha!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

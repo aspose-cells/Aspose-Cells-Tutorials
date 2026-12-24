@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 대화 상자 시트를 식별하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -162,11 +155,3 @@ Console.WriteLine("FindIfWorksheetIsDialogSheet executed successfully.");
 - **무료 체험판 및 임시 라이센스**: 무료 체험판을 시작하거나 제공된 각 링크에서 임시 라이센스를 요청하세요.
 
 이 포괄적인 가이드를 통해 Aspose.Cells .NET을 프로젝트에 효과적으로 통합하고 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

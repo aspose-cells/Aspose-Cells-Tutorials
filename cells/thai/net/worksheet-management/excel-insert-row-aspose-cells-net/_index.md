@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แทรกแถวใน Excel โดยใช้ Aspose.Cells .NET: คู่มือครอบคลุมสำหรับนักพัฒนา C#
 ## การแนะนำ
 คุณกำลังมองหาวิธีจัดการไฟล์ Excel โดยอัตโนมัติด้วย C# หรือไม่ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนของงานเหล่านี้ด้วยฟีเจอร์ที่ครอบคลุม คู่มือนี้จะแนะนำคุณเกี่ยวกับการแทรกแถวลงในเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET
@@ -119,11 +112,3 @@ fstream.Close();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการ Excel ด้วย Aspose.Cells สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

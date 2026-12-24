@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa Excel-listobjekt med Aspose.Cells .NET
 
 Att skapa dynamiska och interaktiva Excel-kalkylblad är avgörande för effektiv dataanalys, rapportering och automatiseringsuppgifter. Med Aspose.Cells för .NET kan du programmatiskt lägga till listobjekt som tabeller med summor och filter till dina Excel-filer effektivt. Den här steg-för-steg-guiden visar hur du använder Aspose.Cells för att skapa och manipulera listobjekt i Excel.
@@ -167,12 +160,3 @@ I den här handledningen har du lärt dig hur du skapar och konfigurerar Excel-l
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/net/)
 
 Utforska dessa resurser för att ytterligare förbättra din förståelse och dina förmågor med Aspose.Cells. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

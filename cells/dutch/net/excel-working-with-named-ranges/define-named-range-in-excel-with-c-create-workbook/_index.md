@@ -37,10 +37,6 @@ title: Definieer een benoemd bereik in Excel met C# – werkmap maken
 url: /nl/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definieer een named range in Excel met C# – werkmap maken
 
 Als je een **named range in Excel** vanuit C#-code moet definiëren, laat deze tutorial je precies zien hoe je dat doet. Je ziet ook hoe je een **tabel aan een werkblad toevoegt**, de werkmap **programmatically** maakt, en uiteindelijk de **save workbook to file** opslaat zonder de IDE te verlaten.
@@ -225,8 +221,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een benoemd bereik van cellen in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [Hoe Named Range‑formules te implementeren in .NET met Aspose.Cells voor Excel‑automatisering](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Hoe Workbook‑scoped Named Ranges te maken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

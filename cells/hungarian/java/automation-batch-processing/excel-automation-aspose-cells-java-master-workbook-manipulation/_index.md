@@ -54,12 +54,6 @@ url: /hu/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Aspose.Cells Java segítségével – Teljes útmutató
 
 ## Bevezetés
@@ -242,11 +236,3 @@ A: Választhat ideiglenes értékelési licencet, örökös licencet vagy előfi
 - [Mesteri munkafüzet cella manipuláció Aspose.Cells Java‑val: Teljes útmutató az Excel automatizáláshoz](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Mesteri munkafüzet stílusok Excelben Aspose.Cells Java‑val: Átfogó útmutató fejlesztőknek](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)
 - [Excel automatizálás és kötegelt feldolgozás oktatóanyagok Aspose.Cells Java számára](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

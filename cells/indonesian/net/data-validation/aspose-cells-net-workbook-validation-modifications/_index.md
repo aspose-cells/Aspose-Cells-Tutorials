@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Modifikasi Validasi Buku Kerja di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -164,12 +157,3 @@ Jelajahi lebih jauh dengan sumber daya berharga ini:
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan Aspose.Cells untuk .NET, Anda dapat mencapai manipulasi file Excel dan manajemen validasi yang lancar dalam aplikasi Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

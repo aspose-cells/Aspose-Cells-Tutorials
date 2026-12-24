@@ -36,10 +36,6 @@ title: Wie man eine Excel‑Arbeitsmappe in C# erstellt und Formeln setzt
 url: /de/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Excel‑Arbeitsmappe in C# erstellt und Formeln festlegt
 
 Wenn Sie **Excel‑Arbeitsmappe C#**‑Code benötigen, der eine Formel in eine Zelle schreibt, zeigt Ihnen diese Anleitung genau, wie das geht. Sie sehen, wie man eine Formel in einem Arbeitsblatt setzt, die eingebaute PI‑Funktion verwendet und den Kotangens eines Winkels berechnet – alles mit Aspose.Cells.
@@ -174,14 +170,8 @@ Experimentieren Sie gern mit verschiedenen Winkeln, Funktionen und Arbeitsblatt�
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Wie man den Kotangens in Excel mit C# berechnet – Arbeitsmappe erstellen, EXPAND verwenden](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Wie man WRAPCOLS in C# verwendet – Excel‑Arbeitsmappe mit Wrap‑Funktionen erstellen](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Wie man arbeitsmappen‑lokale benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

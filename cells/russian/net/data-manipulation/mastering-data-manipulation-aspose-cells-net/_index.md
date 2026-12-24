@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляции данными с помощью Aspose.Cells .NET: экспорт рабочей книги и таблицы данных с форматированием
 
 ## Введение
@@ -248,11 +241,3 @@ DataTable dtWithoutStyle = worksheet.Cells.ExportDataTable(0, 0, 1, 1, opts);
 
 - **Документация**: [Документация Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Скачать**: [Релизы Aspose.Cells](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

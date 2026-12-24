@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementa il formato carta personalizzato nel foglio di lavoro per il rendering
 
 ## Introduzione
@@ -95,11 +89,3 @@ Puoi salvare la tua cartella di lavoro in vari formati, tra cui XLSX, XLS e PDF,
 Aspose.Cells offre una prova gratuita; tuttavia, è necessario acquistare una licenza per continuare a utilizzare il servizio oltre il periodo di prova. Puoi scoprire di più. [Qui](https://purchase.aspose.com/buy).
 ### Dove posso ottenere supporto se riscontro problemi?
 Puoi ottenere supporto e interagire con la comunità su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

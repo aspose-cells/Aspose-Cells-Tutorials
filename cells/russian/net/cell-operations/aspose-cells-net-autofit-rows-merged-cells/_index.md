@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер автоподбора строк в объединенных ячейках с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -209,11 +202,3 @@ Aspose.Cells эффективно обрабатывает большие наб
 - **Бесплатная пробная версия**: Протестируйте функции, загрузив бесплатную пробную версию.
 - **Временная лицензия**: Подайте заявку на расширенные возможности тестирования.
 - **Поддерживать**: Присоединяйтесь к обсуждениям или обратитесь за помощью на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

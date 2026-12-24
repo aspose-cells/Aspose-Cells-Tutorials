@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belirtilen Sayfa Boyutuyla Excel Tablosundan PDF Oluşturun
 
 Excel'den PDF dosyasına hassas bir sayfa düzeniyle grafikleri aktarmak, raporlama ve veri görselleştirme için önemli bir gerekliliktir. Bu eğitim, sayfa boyutunu ve hizalamayı belirterek bir Excel grafiğinden PDF oluşturmak için Aspose.Cells for .NET'in nasıl kullanılacağını gösterir. Bir Excel dosyasını nasıl yükleyeceğinizi, bir çalışma sayfasına ve grafiğine nasıl erişeceğinizi ve bunu iyi biçimlendirilmiş bir PDF dosyasına nasıl dönüştüreceğinizi öğreneceksiniz.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-chart-pdf-with-desired-page-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:  
 
@@ -45,11 +34,3 @@ Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:
 Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).  
 Tam dokümantasyon için şu adresi ziyaret edin: [Aspose.Cells for .NET Belgeleri](https://docs.aspose.com/cells/net/).  
 Tam API referansını keşfetmek için şuraya göz atın: [Aspose.Cells for .NET API Başvurusu](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

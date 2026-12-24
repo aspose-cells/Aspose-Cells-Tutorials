@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como personalizar uma caixa de texto em gráficos do Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -156,12 +149,3 @@ Para mais exploração:
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao implementar essas etapas, você estará no caminho certo para usar o Aspose.Cells para .NET com eficiência para aprimorar suas apresentações de gráficos do Excel com controles de caixa de texto personalizados. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

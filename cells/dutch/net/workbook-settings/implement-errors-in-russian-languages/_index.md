@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementatiefouten en Booleaanse waarden in het Russisch of andere talen
 
 ## Invoering
@@ -110,12 +104,3 @@ Om de `RussianGlobalization` klasse om meer foutwaarden en Booleaanse waarden te
 Ja, de `GlobalizationSettings` De klasse is een gemeenschappelijke functie in verschillende Aspose-producten, waaronder Aspose.Cells voor .NET, Aspose.Cells voor .NET en Aspose.PDF voor .NET. U kunt een vergelijkbare klasse met aangepaste globalisatie-instellingen maken en deze gebruiken met andere Aspose-producten om een consistente taalervaring in al uw applicaties te garanderen.
 ### Waar kan ik meer informatie en bronnen vinden over Aspose.Cells voor .NET?
 Meer informatie en bronnen over Aspose.Cells voor .NET vindt u op de [Aspose documentatie website](https://reference.aspose.com/cells/net/)Hier vindt u gedetailleerde API-referenties, gebruikershandleidingen, voorbeelden en andere nuttige bronnen die u kunnen helpen bij uw ontwikkeling.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

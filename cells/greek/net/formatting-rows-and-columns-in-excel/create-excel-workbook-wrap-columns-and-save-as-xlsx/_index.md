@@ -25,10 +25,6 @@ title: Δημιουργία βιβλίου εργασίας Excel – Αναδί
 url: /el/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook – Αναδίπλωση Στηλών και Αποθήκευση ως XLSX
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε Excel workbook** προγραμματιστικά και να αναρωτηθήκατε πώς να κάνετε τα δεδομένα να ταιριάζουν όμορφα σε μια διάταξη πολλαπλών στηλών; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από τη δημιουργία του workbook, την εφαρμογή του τύπου `WRAPCOLS` για **αναδίπλωση στηλών στο Excel**, την εξαναγκασμένη εκτέλεση του τύπου, και τέλος την **αποθήκευση του workbook ως XLSX** ώστε να μπορείτε να το ανοίξετε σε οποιοδήποτε πρόγραμμα λογιστικών φύλλων.
@@ -208,8 +204,3 @@ class Program
 - Ενσωματώστε αυτή τη λογική σε ένα endpoint ASP.NET Core ώστε οι χρήστες να μπορούν να κατεβάσουν μια προσαρμοσμένη αναφορά με ένα κλικ.
 
 Νιώστε ελεύθεροι να προσαρμόσετε τον αριθμό στηλών, την πηγή περιοχής ή τη διαδρομή εξόδου ώστε να ταιριάζει στις ανάγκες του έργου σας. Αν συναντήσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

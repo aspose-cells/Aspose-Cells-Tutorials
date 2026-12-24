@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan tilthatjuk le a keretszkripteket és a dokumentumtulajdonságokat HTML exportálás során az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Fedezze fel az Aspose.Cells további funkcióit a következő ellenőrzéssel: [
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje útját még ma az Aspose.Cells segítségével, és fejlessze Java alkalmazásait az Excel-adatok zökkenőmentes kezelésével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Αποκτήστε τον Πρώτο Πίνακα από το Βιβλί�
 url: /el/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη του Πρώτου Πίνακα από Βιβλίο Εργασίας Excel σε C# – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **λάβετε τον πρώτο πίνακα** από ένα βιβλίο εργασίας Excel σε C# αλλά δεν ήξερατε πώς να αφαιρέσετε εκείνη τη ενοχλητική γραμμή AutoFilter; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν εισάγουν υπολογιστικά φύλλα για αναφορές ή εργασίες μετεγκατάστασης δεδομένων.  
@@ -299,8 +295,3 @@ package.SaveAs(new FileInfo(outputPath));
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

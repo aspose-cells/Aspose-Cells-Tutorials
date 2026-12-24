@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok rendezése cellaszín szerint az Aspose.Cells Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -180,11 +173,3 @@ Fedezze fel az Aspose.Cells további funkcióit, például az adatszűrést és 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells segítségével még ma, és alakítsd át az Excel fájlok kezelését Java nyelven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

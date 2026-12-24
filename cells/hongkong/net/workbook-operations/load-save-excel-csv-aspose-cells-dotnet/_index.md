@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將 Excel 轉換為 CSV
 ## 介紹
 難以在 Excel 中管理大型資料集？將它們轉換為 CSV 可以簡化資料處理和整合。 **Aspose.Cells for .NET** 透過允許您載入 Excel 工作簿、將其轉換為 CSV 格式以及修剪不必要的空白行或列，可以使此任務高效。
@@ -131,11 +124,3 @@ license.SetLicense("path_to_your_license_file");
 - [免費試用](https://releases.aspose.com/cells/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

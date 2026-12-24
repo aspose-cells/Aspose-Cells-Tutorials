@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Dosyalarını Araç İpuçlarıyla Etkileşimli HTML'ye Dönüştürün
 
 ## giriiş
@@ -149,11 +142,3 @@ Bu çözümü projelerinize uygulayarak Excel veri sunumlarınızı nasıl dön�
 - **Ücretsiz Deneme**: Sınırlı yeteneklere sahip test özellikleri [Aspose Denemeleri](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans Başvurusu**: Tam özelliklere geçici erişim için başvurun.
 - **Destek Forumu**: Tartışmalara katılın ve topluluktan yardım alın [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

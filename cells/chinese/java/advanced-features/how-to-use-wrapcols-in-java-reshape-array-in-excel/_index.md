@@ -33,10 +33,6 @@ title: 如何在 Java 中使用 wrapcols —— 在 Excel 中重塑数组
 url: /zh/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 wrapcols – 在 Excel 中重塑数组
 
 如果您需要 **how to use wrapcols** 将平面值列表转换为多行范围，本指南将向您展示具体步骤。您将看到一个 **excel wrapcols example**，它将一维数组重塑为 3 行 × 2 列的块，并学习如何使用 Aspose.Cells **save workbook to file**。
@@ -240,8 +236,3 @@ public class WrapColsDemo {
 - [如何使用 Aspose.Cells for Java 打开 Excel 文件：完整指南](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [如何使用 Aspose.Cells for Java 创建和合并 Excel 工作簿 | 完整指南](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 将 Excel 工作表渲染为图像（工作簿操作）](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

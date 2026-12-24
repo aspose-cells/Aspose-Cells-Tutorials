@@ -31,10 +31,6 @@ title: Bädda in teckensnitt i XPS med C# – Komplett programmeringsguide
 url: /sv/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in teckensnitt i XPS med C# – Komplett programmeringsguide
 
 Har du någonsin behövt **bädda in teckensnitt i XPS** men varit osäker på vilka API‑flaggor som ska sättas? Du är inte ensam – många utvecklare stöter på detta när de exporterar PDF‑ eller andra dokument till XPS‑format. Den goda nyheten? Med några rader C# och rätt alternativ kan du låsa teckensnitten i XPS‑filen och garantera konsekvent rendering överallt.
@@ -219,8 +215,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Exportera Excel till XPS med Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Hur du extraherar teckensnitt från Excel‑filer med Aspose.Cells för .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Rendera Excel till PNG, TIFF, PDF med anpassade teckensnitt i .NET med Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

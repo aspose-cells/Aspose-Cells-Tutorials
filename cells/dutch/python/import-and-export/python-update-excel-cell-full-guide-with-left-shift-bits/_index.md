@@ -27,10 +27,6 @@ title: 'Python Excel-cel bijwerken: volledige gids met linksverschuiving van bit
 url: /nl/python/import-and-export/python-update-excel-cell-full-guide-with-left-shift-bits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python Excel‑cel bijwerken – Complete stapsgewijze tutorial
 
 Heb je ooit **python update excel cell** waarden vanuit een script moeten bijwerken, maar wist je niet waar te beginnen? Je bent niet de enige. Of je nu een data‑pipeline bouwt of gewoon een klein rapport automatiseert, het kunnen schrijven naar Excel en een **left shift bits excel** formule toepassen kan je veel handmatig werk besparen.
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑cel op naam benaderen met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Excel‑celreferentieconversie met Aspose.Cells .NET: Een uitgebreide gids](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [Master Workbook Cell Manipulation met Aspose.Cells in Java: Een complete gids voor Excel‑automatisering](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

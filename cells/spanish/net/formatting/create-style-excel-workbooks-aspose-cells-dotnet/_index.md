@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear y aplicar estilo a libros de Excel con Aspose.Cells para .NET (Guía 2023)
 
 ## Introducción
@@ -215,11 +208,3 @@ A5: El [Repositorio de GitHub de Aspose.Cells](https://github.com/aspose-cells) 
 - **Descargar**: Obtenga la última versión de [Lanzamientos de Aspose](https://releases.aspose.com/cells/net/)
 - **Compra**Compre una licencia u obtenga una prueba en [Compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita**:Comienza con una prueba gratuita en [Descargas de Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

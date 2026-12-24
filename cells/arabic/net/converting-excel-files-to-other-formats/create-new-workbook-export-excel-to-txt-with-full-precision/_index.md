@@ -22,10 +22,6 @@ title: إنشاء مصنف جديد – تصدير إكسل إلى TXT بدقة 
 url: /ar/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد – تصدير Excel إلى TXT بدقة كاملة
 
 هل احتجت يومًا إلى **create new workbook** في C# فقط لتفريغ بعض البيانات في ملف نصي عادي؟ ربما تقوم بسحب تقرير من نظام قديم والأداة اللاحقة لا تقبل سوى تغذية `.txt`. الخبر السار؟ لا تحتاج إلى التضحية بدقة الأرقام، وبالتأكيد لا تحتاج إلى إنشاء سلاسل CSV يدوياً.
@@ -179,8 +175,3 @@ txtSaveOptions.EnableCache = true; // writes data in chunks to reduce memory foo
 إذا تابعت الخطوات، فأنت الآن تعرف بالضبط كيف **create new workbook**، وتملأه، و**save worksheet as txt** مع الحفاظ على كل رقم عشري يهمك. إنها قطعة صغيرة من الكود، لكنها تحل مشكلة شائعة بشكل مفاجئ عندما تتطلب خطوط الأنابيب القديمة مدخلات نصية عادية.
 
 جرّبها، عدّل الخيارات، ودع البيانات تتدفق بالضبط كما تحتاج. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

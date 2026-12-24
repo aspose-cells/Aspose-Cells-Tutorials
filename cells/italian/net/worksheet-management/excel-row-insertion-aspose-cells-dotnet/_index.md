@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come inserire e popolare righe in Excel con Aspose.Cells .NET: una guida completa
 
 ## Introduzione
@@ -175,12 +168,3 @@ Seguendo questa guida, hai imparato a manipolare in modo efficiente i file Excel
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Scopri Aspose.Cells per .NET e sfrutta appieno il potenziale della manipolazione dei file Excel nei tuoi progetti!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

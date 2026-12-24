@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création de classeurs et la consolidation de tableaux croisés dynamiques avec Aspose.Cells .NET pour l'analyse de données
 
 Exploitez le potentiel d'Aspose.Cells .NET en créant des classeurs à partir de fichiers Excel existants et en appliquant de puissantes fonctions de consolidation comme Average et DistinctCount. Ce guide complet vous guidera pas à pas pour améliorer vos compétences en manipulation de données dans un environnement .NET.
@@ -196,11 +189,3 @@ Prêt à passer à la vitesse supérieure en matière d'automatisation Excel ? 
 - **Télécharger:** [Aspose.Cells publie](https://releases.aspose.com/cells/net/)
 - **Acheter une licence :** [Acheter Aspose.Cells](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire :** [Essai gratuit d'Aspose](https://releases.aspose.com/cells/net/), [Permis temporaire](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

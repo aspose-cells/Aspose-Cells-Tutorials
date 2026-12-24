@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить файл в формате SpreadsheetML
 
 ## Введение
@@ -75,11 +69,3 @@ SpreadsheetML — это основанный на XML формат файла, 
 Aspose.Cells в первую очередь поддерживает языки .NET, включая C# и VB.NET.
 ### Где я могу найти дополнительные ресурсы и поддержку?
 Вы можете получить доступ к полной версии [документация](https://reference.aspose.com/cells/net/), или обратитесь за помощью в [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

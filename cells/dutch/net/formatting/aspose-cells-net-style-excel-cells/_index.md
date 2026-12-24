@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stijl Excel-cellen eenvoudig met Aspose.Cells .NET: een complete gids voor C#-ontwikkelaars
 
 Ontdek hoe u het proces van het stylen van Excel-cellen kunt stroomlijnen met Aspose.Cells voor .NET, waarmee u zowel het uiterlijk als de functionaliteit van uw spreadsheets kunt verbeteren.
@@ -190,11 +183,3 @@ Je hebt nu geleerd hoe je een celbereik kunt maken en opmaken met Aspose.Cells v
 - **Steun**: Neem deel aan de community of zoek hulp op het Aspose-forum. 
 
 Begin vandaag nog met het transformeren van uw Excel-bestanden met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

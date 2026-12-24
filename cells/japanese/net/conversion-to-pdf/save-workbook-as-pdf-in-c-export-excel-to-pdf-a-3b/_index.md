@@ -22,10 +22,6 @@ title: C#でブックをPDFとして保存 – ExcelをPDF/A‑3bにエクスポ
 url: /ja/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でブックを PDF として保存 – Excel を PDF/A‑3b にエクスポート
 
 C# アプリケーションから **save workbook as PDF** が必要ですか？ここが正解です。レポートエンジンの構築、請求システムの実装、あるいは `.xlsx` ファイルをきれいな PDF に変換したいだけの場合でも、このチュートリアルで全工程を解説します。
@@ -238,8 +234,3 @@ class PdfAExportDemo
 ## 結論
 
 C# を使って **save workbook as PDF** する方法を実演しました。基本的な **convert xlsx to pdf** の流れから、PDF/A‑3b 準拠のための高度な **embed XMP metadata pdf** シナリオまで網羅しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

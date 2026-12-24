@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feltételes formázás alkalmazása futásidejű Excelben
 
 ## Bevezetés
@@ -159,12 +153,3 @@ Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose támogató
 
 ### Szükségem van licencre az Aspose.Cells használatához?
 Igen, kereskedelmi célú felhasználáshoz engedély szükséges, de ideiglenes engedélyt is kérhet. [itt](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

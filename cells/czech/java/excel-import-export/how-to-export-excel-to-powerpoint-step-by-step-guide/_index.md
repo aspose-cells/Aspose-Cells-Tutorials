@@ -56,10 +56,6 @@ title: Jak exportovat Excel do PowerPointu – průvodce krok za krokem
 url: /cs/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel do PowerPointu – krok za krokem průvodce
 
 Pokud potřebujete **jak exportovat Excel** do editovatelné prezentace PowerPoint, tento průvodce poskytuje kompletní řešení. Uvidíte, jak převést Excel na PPTX, nastavit oblast tisku a vytvořit sadu snímků, kterou můžete upravovat přímo v PowerPointu.
@@ -204,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit oblast tisku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET&#58; Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Jak zkopírovat kontingenční tabulku v C# – převést Excel na PPTX, kopírovat rozsah a vytvořit textové pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

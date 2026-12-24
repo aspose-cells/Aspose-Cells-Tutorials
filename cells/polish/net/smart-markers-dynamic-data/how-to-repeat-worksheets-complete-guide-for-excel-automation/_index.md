@@ -77,10 +77,6 @@ title: Jak powielać arkusze – Kompletny przewodnik po automatyzacji Excela
 url: /pl/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak powielać arkusze – Kompletny przewodnik po automatyzacji Excel
 
 Zastanawiałeś się kiedyś **jak powielać arkusze** w pliku Excel bez ręcznego kopiowania ich jeden po drugim? Nie jesteś jedyny. W wielu scenariuszach raportowania masz arkusz szablonu, który musisz powielić dla każdego miesiąca, działu lub innego fragmentu danych. Dobra wiadomość? Kilka linii C# pozwala **generować dynamiczne arkusze Excel** automatycznie, pozwalając skoroszytowi rosnąć wraz z danymi.
@@ -248,8 +244,3 @@ Poniższe tutoriale dotyczą blisko powiązanych tematów, które rozwijają tec
 - [Generowanie dynamicznych raportów Excel przy użyciu Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Jak scalać i zmieniać nazwy arkuszy Excel przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak scalać arkusze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

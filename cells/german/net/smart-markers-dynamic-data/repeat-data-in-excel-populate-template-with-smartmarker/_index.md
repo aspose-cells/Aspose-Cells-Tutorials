@@ -23,10 +23,6 @@ title: Daten in Excel wiederholen – Vorlage mit SmartMarker füllen
 url: /de/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daten in Excel wiederholen – Vorlage mit SmartMarker füllen
 
 Haben Sie jemals **Daten in Excel wiederholen** müssen, wussten aber nicht, wie Sie manuelles Kopieren‑Einfügen vermeiden können? Sie sind nicht allein. In vielen Reporting‑Szenarien haben Sie eine Liste von Elementen, die automatisch in Zeilen erweitert werden muss, und das manuell zu erledigen ist ein Rezept für Fehler.
@@ -209,8 +205,3 @@ class Program
 ## Fazit
 
 Sie wissen jetzt, wie Sie **Daten in Excel** effizient wiederholen können, indem Sie den SmartMarkerProcessor nutzen. Durch das Definieren eines einfachen Datenobjekts, das Laden einer Vorlagenarbeitsmappe und den Aufruf von `Process` können Sie **Excel‑Vorlage befüllen**, **Zeilen in Excel wiederholen** und im Allgemeinen **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

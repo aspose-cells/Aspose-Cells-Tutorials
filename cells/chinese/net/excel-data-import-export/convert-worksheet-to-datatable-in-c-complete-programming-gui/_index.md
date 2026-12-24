@@ -28,10 +28,6 @@ title: 在 C# 中将工作表转换为 DataTable – 完整编程指南
 url: /zh/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将工作表转换为 C# 中的 DataTable – 完整编程指南
 
 是否曾需要 **将工作表转换为 DataTable**，却不确定该调用哪个 API？你并不是唯一遇到这个难题的开发者——在自动化报表或将 Excel 数据写入数据库时，很多人都会卡在这里。好消息是，只需几行 C# 代码，就可以将 Excel 文件读取到 `DataTable`，随后即可执行 LINQ 查询、批量插入或其他操作。
@@ -232,8 +228,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 - [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 Excel 数据导出为 DataTable 的完整指南](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 HTML 字符串从 Excel 导出到 DataTable 的分步指南](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: WRAPCOLS 사용 방법 – C# Excel 자동화를 위한 완전 가이드
 url: /ko/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WRAPCOLS 사용 방법 – C# Excel 자동화 완전 가이드
 
 C#로 생성된 Excel 파일 안에서 평면 리스트를 깔끔한 표로 바꾸어야 할 때 **WRAPCOLS 사용 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 보고 엔진을 구축하거나, 설문 결과를 내보내거나, 데이터를 가지고 놀 때, WRAPCOLS 함수는 배열을 지정한 열 수로 즉시 재배열할 수 있습니다.
@@ -322,8 +318,3 @@ namespace WrapColsDemo
 - [Aspose.Cells .NET&#58; How to Create & Style Excel Workbooks Programmatically](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

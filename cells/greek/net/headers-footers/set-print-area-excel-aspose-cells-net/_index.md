@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε μια περιοχή εκτύπωσης στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -153,11 +146,3 @@ workbook.Save(dataDir + "SetPrintArea_out.xls");
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9)
 
 Αξιοποιώντας το Aspose.Cells για .NET, μπορείτε να διαχειριστείτε αποτελεσματικά τις περιοχές εκτύπωσης σε βιβλία εργασίας του Excel και να βελτιώσετε τις ροές εργασίας επεξεργασίας εγγράφων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

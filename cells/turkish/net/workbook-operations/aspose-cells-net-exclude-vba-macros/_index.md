@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak VBA Makroları Olmadan Excel Dosyalarını Yükleme | Çalışma Kitabı İşlemleri Kılavuzu
 
 ## giriiş
@@ -169,12 +162,3 @@ Daha fazla bilgi ve araçlar için şu bağlantıları inceleyin:
 - **Ücretsiz Deneme ve Geçici Lisans:** [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Toplulukla etkileşim kurun ve destekleyin [Aspose Forum](https://forum.aspose.com/c/cells/9) Herhangi bir sorunuz veya deneyimlerinizi paylaşmak için. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

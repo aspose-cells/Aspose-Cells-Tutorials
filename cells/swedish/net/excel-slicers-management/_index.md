@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantering av Excel-utsnitt
 
 ## Introduktion
@@ -51,11 +45,3 @@ Lär dig hur du enkelt tar bort utslicers från Excel-filer med hjälp av Aspose
 Bemästra renderingsverktyg med Aspose.Cells för .NET. Följ vår detaljerade guide och skapa visuellt tilltalande Excel-presentationer utan ansträngning.
 ### [Uppdatera utsnitt i Aspose.Cells .NET](./update-slicers/)
 Lär dig hur du uppdaterar utslicers i Excel med Aspose.Cells för .NET med den här steg-för-steg-guiden och förbättra dina dataanalysfärdigheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

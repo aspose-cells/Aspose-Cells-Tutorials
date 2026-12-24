@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een aangepast papierformaat instellen in Aspose.Cells .NET voor PDF-rendering
 ## Invoering
 Heb je moeite met de standaard papierformaten bij het renderen van werkbladen naar PDF met behulp van .NET-bibliotheken? Met Aspose.Cells voor .NET kun je de papierafmetingen aanpassen aan specifieke bedrijfs- of afdrukvereisten. Deze tutorial begeleidt je bij het instellen van een aangepast papierformaat voor het renderen van werkbladen.
@@ -144,11 +137,3 @@ Klaar om het zelf te proberen? Begin vandaag nog met het implementeren van uw aa
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 Neem de controle over het renderen van uw documenten met Aspose.Cells en begin vandaag nog met het optimaliseren van uw workflow!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

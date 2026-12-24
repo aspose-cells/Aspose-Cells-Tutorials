@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Χρήση προσαρμοσμένων γραμματοσειρών σε πλαίσια κειμένου Excel με Aspose.Cells για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -183,12 +176,3 @@ wb.Save("outputSpecifyFarEastAndLatinNameOfFontInTextOptionsOfShape.xlsx", SaveF
 - **Φόρουμ Υποστήριξης**: Αλληλεπιδράστε με την κοινότητα στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ελπίζουμε ότι αυτό το σεμινάριο ήταν κατατοπιστικό και σας έδωσε τη δυνατότητα να χρησιμοποιείτε αποτελεσματικά το Aspose.Cells στα έργα σας. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

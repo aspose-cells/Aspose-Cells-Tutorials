@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε την επικύρωση δεδομένων χρόνου χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -181,11 +174,3 @@ A5: Απολύτως. Επαναλάβετε κάθε φύλλο εργασία�
 - **Υποστήριξη**: [Φόρουμ Κοινότητας](https://forum.aspose.com/c/cells/9)
 
 Αυτός ο ολοκληρωμένος οδηγός σας εξοπλίζει με τις γνώσεις και τα εργαλεία για να εφαρμόσετε την επικύρωση δεδομένων χρόνου στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

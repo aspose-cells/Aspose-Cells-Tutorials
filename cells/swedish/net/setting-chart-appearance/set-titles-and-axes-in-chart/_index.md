@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange titlar och axlar i diagrammet
 
 ## Introduktion
@@ -221,11 +215,3 @@ Du hittar omfattande dokumentation på [Aspose.Cells referenssida](https://refer
 
 ### Hur får jag support för Aspose.Cells?
 Du kan få stöd från samhället på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

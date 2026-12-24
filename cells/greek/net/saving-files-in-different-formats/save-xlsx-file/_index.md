@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου XLSX
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ if (Respose != null)
 Εάν δεν βρίσκεστε σε περιβάλλον ιστού, μπορείτε απλώς να αποθηκεύσετε το βιβλίο εργασίας σε μια διαδρομή αρχείου χωρίς να χρησιμοποιήσετε το `HttpResponse`.
 ### Πού μπορώ να βρω επιπλέον υποστήριξη;
 Μπορείτε να αποκτήσετε πρόσβαση στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για τυχόν ερωτήσεις ή προβλήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

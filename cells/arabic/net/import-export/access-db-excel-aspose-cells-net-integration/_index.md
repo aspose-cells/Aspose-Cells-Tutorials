@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دمج قاعدة بيانات Access مع Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -199,12 +192,3 @@ wd.Workbook.Save(outputDir + "output.xlsx");
 
 - **التوثيق**: [توثيق Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **تحميل**: [إصدارات Aspose.Cells](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

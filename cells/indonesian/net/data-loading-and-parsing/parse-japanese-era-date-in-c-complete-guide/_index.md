@@ -47,10 +47,6 @@ title: Mengurai tanggal era Jepang di C# – Panduan Lengkap
 url: /id/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurai tanggal era Jepang di C# – Panduan Lengkap
 
 Pernah perlu **mengurai tanggal era Jepang** dalam aplikasi .NET dan bertanya-tanya mengapa hasilnya terlihat salah? Anda tidak sendirian. Di banyak sistem warisan, tanggal muncul dalam gaya “R3‑04‑01”, dan Anda perlu mengubahnya menjadi string **format datetime yyyy-mm-dd** yang bersih untuk API atau basis data.  
@@ -239,8 +235,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [How to Implement and Format Excel Comments Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

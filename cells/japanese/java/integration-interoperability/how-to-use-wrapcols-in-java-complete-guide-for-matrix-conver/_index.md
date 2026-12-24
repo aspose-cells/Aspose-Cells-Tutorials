@@ -27,10 +27,6 @@ title: JavaでWRAPCOLSの使い方 – 行列変換の完全ガイド
 url: /ja/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでWRAPCOLSを使用する方法 – 行列変換の完全ガイド
 
 フラットな値のリストをきれいな表に変換する必要があるとき、**WRAPCOLSの使い方**を疑問に思ったことはありませんか？ 手作業で数式を書こうとして、恐ろしい “#VALUE!” エラーで詰まったことがあるかもしれません。このチュートリアルでは、数式をセルに書き込む手順、数式計算を強制する方法、そして最終的に文字列結果を読み取る手順を、すべて Aspose.Cells for Java を使用して詳しく解説します。
@@ -176,8 +172,3 @@ Java で **how to use WRAPCOLS** に関して知っておくべきすべてを�
 - [Aspose.Cells for Java を使用した Excel セル名をインデックスに変換する方法：ステップバイステップガイド](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel でセル範囲を選択する方法（2023 ガイド）](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [Aspose.Cells for Java を使用した Excel でアクティブセルを設定する方法：完全ガイド](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

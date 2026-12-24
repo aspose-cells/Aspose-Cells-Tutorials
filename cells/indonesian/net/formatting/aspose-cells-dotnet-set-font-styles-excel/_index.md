@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Siap untuk meningkatkan file Excel Anda? Mulailah bereksperimen dengan Aspose.Ce
 - **Ingyenes próbaverzió**: Uji fitur tanpa batasan. [Kezdje itt](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: Perpanjang masa uji coba Anda dengan lisensi sementara. [Daftar Sekarang](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: Bergabunglah dengan komunitas untuk pertanyaan dan diskusi. [Kunjungi Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

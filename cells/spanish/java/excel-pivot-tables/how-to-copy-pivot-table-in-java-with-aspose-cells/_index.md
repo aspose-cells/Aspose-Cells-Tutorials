@@ -36,10 +36,6 @@ title: Cómo copiar una tabla dinámica en Java con Aspose.Cells
 url: /es/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar una tabla dinámica en Java con Aspose.Cells
 
 Si necesitas **copiar una tabla dinámica** de un libro a otro, esta guía te muestra exactamente cómo hacerlo en Java. Ya sea que estés construyendo un motor de informes o migrando datos, verás una forma fiable de preservar la caché, los campos y el formato de la tabla dinámica.
@@ -190,8 +186,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [How to copy a pivot table between worksheets in Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
 - [How to copy pivot table to a new workbook in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

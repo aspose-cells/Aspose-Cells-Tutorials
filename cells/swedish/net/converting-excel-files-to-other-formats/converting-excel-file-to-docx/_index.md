@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Excel-fil till DOCX programmatiskt i .NET
 
 ## Introduktion
@@ -125,11 +119,3 @@ Ja, du kan spara utdata till en ström istället för att spara den som en fil. 
 
 ### Påverkar Excel-filens layout DOCX-konverteringen?
 Excel-filens layout bibehålls så mycket som möjligt under konverteringen. Komplex formatering kan dock kräva manuella justeringar efter konverteringen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

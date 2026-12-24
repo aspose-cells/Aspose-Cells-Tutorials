@@ -31,10 +31,6 @@ title: Hoe Excel te gebruiken voor mailmerge – Complete C#‑handleiding
 url: /nl/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel te gebruiken voor mail merge – Complete C# gids
 
 Heb je je ooit afgevraagd **hoe je Excel kunt gebruiken voor mail merge** zonder elke keer Excel handmatig te openen? Je bent niet de enige. In veel bedrijfsdashboards moeten we gegevens in een vooraf opgemaakt spreadsheet sprenkelen, en vervolgens het resultaat naar een klant of een rapportagesysteem sturen. Het goede nieuws? Met een paar regels C# kun je een lege werkmap omtoveren tot een volledig functionele mail‑merge‑sjabloon en de engine het zware werk laten doen.
@@ -259,8 +255,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-cel op naam te benaderen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Hoe randen toe te voegen aan Excel-cellen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Hoe pagina-einden toe te voegen in Excel met Aspose.Cells voor .NET - Een uitgebreide gids](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

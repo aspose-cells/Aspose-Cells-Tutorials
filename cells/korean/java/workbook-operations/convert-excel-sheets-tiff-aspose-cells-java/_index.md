@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel 시트를 TIFF 이미지로 변환
 ## 통합 문서 작업
 ### Aspose.Cells for Java를 사용하여 Excel 시트를 TIFF 이미지로 로드하고 렌더링하는 방법
@@ -161,11 +154,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Come eliminare righe da una tabella Excel e cambiarne il nome in C#
 url: /it/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eliminare righe da una tabella Excel e cambiarne il nome in C#
 
 Se hai bisogno di **eliminare righe da una tabella Excel** mentre lavori con C#, questa guida mostra i passaggi esatti necessari. Vedrai come **caricare una cartella di lavoro Excel in C#**, rimuovere righe specifiche da una tabella e poi **aggiornare il nome della tabella Excel** affinché il file rimanga coerente.
@@ -250,8 +246,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come rinominare una tabella in Excel con C# – Guida passo‑passo](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Creare una tabella Excel in C# – Guida passo‑passo](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Ottenere la prima tabella da una cartella di lavoro Excel in C# – Guida completa](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

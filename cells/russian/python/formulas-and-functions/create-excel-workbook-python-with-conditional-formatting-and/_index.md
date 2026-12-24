@@ -57,10 +57,6 @@ title: Создать Excel‑рабочую книгу в Python с услов�
 url: /ru/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать Excel workbook python с условным форматированием и цветом фона ячейки
 
 Если вам нужно **create Excel workbook python** быстро, это руководство покажет, как именно. Вы увидите полностью готовый, исполняемый пример, который добавляет **excel conditional formatting python**, меняет **cell background color python** и **format cells date python** для выделения «Вчера».  
@@ -285,14 +281,8 @@ Workbook saved to YOUR_DIRECTORY/TimePeriodDemo.xlsx
 
 ## Что изучать дальше?
 
-
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

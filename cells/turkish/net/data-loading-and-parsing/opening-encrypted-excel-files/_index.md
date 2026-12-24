@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şifrelenmiş Excel Dosyalarını Açma
 
 ## giriiş
@@ -87,11 +81,3 @@ Aspose.Cells, .xls, .xlsx, .xlsm ve daha fazlası dahil olmak üzere çeşitli f
 Evet, Aspose.Cells .NET Core ve .NET Framework ile uyumludur.
 ### Sorun yaşarsam nereden destek alabilirim?
 Yardım isteyebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9)Kullanıcıların ve geliştiricilerin konuları tartıştığı yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

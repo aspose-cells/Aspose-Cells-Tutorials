@@ -76,10 +76,6 @@ title: 如何通过合并Excel模板与Smart Markers生成Excel报告
 url: /zh/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何通过合并 Excel 模板与智能标记生成 Excel 报表
 
 如果您需要从可复用的工作簿 **generate Excel report**，Smart Markers 可以让您快速且可靠地合并数据。通过使用 **merge Excel template** 方法，您可以将布局与业务逻辑分离，同一模板即可服务数十个报表。
@@ -255,8 +251,3 @@ Smart Markers 不仅是简单的占位符，它们还支持：
 - [Aspose Cells Smart Markers：加载 Excel 模板并从模板生成 Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [使用 Aspose.Cells .NET Smart Markers 生成动态 Excel 报表](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells Smart Markers：在 C# 中从模型生成 Excel](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie ustawień strony w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -233,12 +226,3 @@ Gotowy do wdrożenia tego rozwiązania? Spróbuj skonfigurować plik Excel już 
 - Licencja tymczasowa: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i rozszerzyć swoje możliwości dzięki Aspose.Cells dla Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

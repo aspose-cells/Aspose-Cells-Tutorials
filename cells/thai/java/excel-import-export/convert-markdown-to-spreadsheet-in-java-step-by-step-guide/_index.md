@@ -32,10 +32,6 @@ title: แปลง markdown เป็นสเปรดชีตใน Java –
 url: /th/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง markdown เป็นสเปรดชีตใน Java – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **แปลง markdown เป็นสเปรดชีต** อย่างอัตโนมัติ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เห็นตัวอย่าง Java แบบครบถ้วนที่นำเข้าไฟล์ Markdown โดยตรงเข้าสู่ Excel workbook แล้วบันทึกผลลัพธ์เป็นไฟล์ `.xlsx`
@@ -257,7 +253,6 @@ class MarkdownExcelConverterTest {
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -265,8 +260,3 @@ class MarkdownExcelConverterTest {
 - [How to Load Markdown into Excel – Import Markdown File with Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [How to Load and Save Excel as Markdown Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

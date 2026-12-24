@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Globalizuj skoroszyty programu Excel .NET w języku rosyjskim za pomocą Aspose.Cells
 
 ## Wstęp
@@ -205,11 +198,3 @@ Gotowy do wdrożenia? Wypróbuj to rozwiązanie w swoim kolejnym projekcie i zob
 
 5. **Gdzie mogę uzyskać pomoc, jeśli napotkam problemy z Aspose.Cells?**
    Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności i profesjonalistów w rozwiązywaniu wspólnych problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

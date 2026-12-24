@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ignorovat chyby při vykreslování Excelu do PDF pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -175,11 +168,3 @@ Jako další krok zvažte prozkoumání dalších funkcí Aspose.Cells, jako je 
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu byste nyní měli být schopni snadno implementovat Aspose.Cells pro .NET ve svých projektech a elegantně zvládat převody z Excelu do PDF. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

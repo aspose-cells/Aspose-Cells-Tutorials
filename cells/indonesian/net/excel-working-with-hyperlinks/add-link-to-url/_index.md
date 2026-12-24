@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Tautan ke URL di Excel
 
 ## Bevezetés
@@ -107,11 +101,3 @@ Aspose.Cells menawarkan serangkaian fitur tangguh untuk membuat, memanipulasi, d
 Tentu saja! Anda dapat mengatur properti pemformatan sel untuk mengubah font, warna, atau gaya menggunakan pustaka Aspose.Cells.
 ### Apakah ada dukungan komunitas untuk Aspose.Cells?  
 Ya! Lihat mereka [támogató fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dan saran komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

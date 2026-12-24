@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте настройки автовосстановления рабочей книги с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -139,11 +132,3 @@ A4: Убедитесь, что все зависимости установле�
 - **Скачать Aspose.Cells:** Получите последнюю версию с сайта [Страница релиза Aspose](https://releases.aspose.com/cells/net/).
 - **Покупка и лицензирование:** Для полного доступа посетите [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия:** Начните с бесплатной пробной версии или получите временную лицензию по адресу [Страница лицензирования Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

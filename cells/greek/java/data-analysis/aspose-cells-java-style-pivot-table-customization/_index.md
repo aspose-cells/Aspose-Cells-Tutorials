@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells για Java: Προσαρμογή στυλ και συγκεντρωτικού πίνακα
 ## Εισαγωγή
 Όταν εργάζεστε με δεδομένα σε υπολογιστικά φύλλα Excel χρησιμοποιώντας Java, η διαμόρφωση και η προσαρμογή των συγκεντρωτικών πινάκων μπορούν να μετατρέψουν τις αναφορές σας από απλές σε οπτικά ελκυστικές. Αυτός ο οδηγός θα σας καθοδηγήσει στον τρόπο αξιοποίησης του Aspose.Cells για Java για να δημιουργήσετε προσαρμοσμένα στυλ και να τα εφαρμόσετε σε συγκεντρωτικούς πίνακες, βελτιώνοντας την αναγνωσιμότητα και την επαγγελματική εμφάνιση.
@@ -177,11 +170,3 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 ## Πόροι
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Λήψη Aspose.Cells για Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

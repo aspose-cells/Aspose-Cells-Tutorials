@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 라이선스 구현 및 검증 방법: 종합 가이드
 
 ## 소개
@@ -196,11 +189,3 @@ Java에서 Aspose.Cells의 라이선스를 확인하고 설정하는 방법을 �
 - **구입**구매 옵션과 업그레이드 경로를 살펴보세요. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 무료 체험판을 시작하거나 제공된 링크를 통해 임시 라이선스를 요청하세요.
 - **지원하다**: 도움이 필요하신가요? [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 당신이 찾아야 할 자료입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

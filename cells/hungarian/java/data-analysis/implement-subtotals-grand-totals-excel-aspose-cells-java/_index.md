@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljunk részösszegeket és végösszegeket Excelben az Aspose.Cells for Java használatával?
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Az Aspose.Cells funkcióinak további felfedezéséhez tekintse meg a következ�
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9) 
 
 Ragadd magadhoz az Aspose.Cells for Java erejét, és emeld a következő szintre az Excel automatizálásodat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

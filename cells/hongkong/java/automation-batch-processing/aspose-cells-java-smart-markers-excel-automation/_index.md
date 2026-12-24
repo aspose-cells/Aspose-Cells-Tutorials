@@ -60,12 +60,6 @@ url: /zh-hant/java/automation-batch-processing/aspose-cells-java-smart-markers-e
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 智能標記：使用 Java 自動化 Excel
 
 ## 簡介
@@ -275,11 +269,3 @@ A: 請確認標記名稱與資料來源名稱完全相符，且標記語法符�
 - [精通 Aspose.Cells Java：實作智能標記與公式以自動化 Excel](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [掌握 Aspose.Cells Java：實例化活頁簿與運用智能標記進行資料操作](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
 - [使用 Aspose.Cells Java 與智能標記建立動態 Excel 報表](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

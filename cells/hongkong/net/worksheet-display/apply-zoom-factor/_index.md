@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將縮放係數應用於工作表
 
 ## 介紹
@@ -137,13 +131,3 @@ Aspose.Cells 支援多種格式，包括 XLS、XLSX、CSV 等。
 
 ### 我可以在哪裡找到額外的支援？  
 您可以在 Aspose 論壇上找到支持 [這裡](https://forum。aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

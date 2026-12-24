@@ -26,10 +26,6 @@ title: Créer un nouveau classeur Excel – Copier et dupliquer le tableau crois
 url: /fr/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur Excel – Copier & dupliquer un tableau croisé dynamique
 
 Vous avez déjà eu besoin de **créer un nouveau classeur Excel** qui reprend un tableau croisé dynamique complexe d’un fichier existant ? Vous n’êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu’ils automatisent des pipelines de reporting. La bonne nouvelle, c’est qu’avec quelques lignes de C# et la bibliothèque Aspose.Cells, vous pouvez **comment copier un tableau croisé dynamique** rapidement, **dupliquer le tableau croisé dynamique**, et **enregistrer le classeur comme nouveau** sans ouvrir Excel manuellement.
@@ -201,8 +197,3 @@ Prochaines étapes possibles :
 * Exporter le classeur en PDF ou CSV pour les systèmes en aval.
 
 Testez, ajustez la plage, et laissez l’automatisation prendre en charge le travail fastidieux de votre flux de reporting. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

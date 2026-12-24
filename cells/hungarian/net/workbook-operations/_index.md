@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells munkafüzet-műveletek
 
 ## Bevezetés
@@ -599,13 +593,3 @@ Kód oktatóanyag az Aspose.Cells Nethez
 
 ### [Új munkafüzet létrehozása C#‑ban – Lépés‑ről‑lépésre útmutató](./create-new-workbook-in-c-step-by-step-guide/)
 Ismerje meg, hogyan hozhat létre új Excel-munkafüzetet C#‑ban az Aspose.Cells segítségével, lépésről‑lépésre útmutatóval.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

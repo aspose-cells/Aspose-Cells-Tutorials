@@ -45,10 +45,6 @@ title: 如何在 Java 中使用 Expand – 完整 Excel 指南
 url: /zh-hant/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 EXPAND – 完整 Excel 指南
 
 有沒有想過在使用 Java 自動化 Excel 時 **如何使用 EXPAND**？你並非唯一有此疑問——開發者常常詢問如何在不寫無盡迴圈的情況下將陣列展開為列。好消息是，你只需要一個公式就能做到，而將該公式寫入活頁簿的 Java 程式碼出奇地簡短。
@@ -266,8 +262,3 @@ public class ExpandDemoFull {
 - [如何使用 Aspose.Cells for Java 在 Excel 活頁簿中插入列](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [如何使用 Aspose.Cells for Java 刪除 Excel 列 | 指南與教學](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 以各種格式儲存 Excel 檔案](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

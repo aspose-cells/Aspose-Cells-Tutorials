@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het beheren van waarschuwingen over lettertypevervanging in Aspose.Cells voor Java: een complete handleiding
 
 ## Invoering
@@ -171,11 +164,3 @@ Volgende stappen kunnen zijn het onderzoeken van andere waarschuwingstypen of he
 - **Documentatie:** Ontdek gedetailleerde API-referenties op [Aspose Cells-documentatie](https://reference.aspose.com/cells/java/).
 - **Downloadbibliotheek:** Krijg toegang tot de nieuwste versies van Aspose.Cells vanaf [Aspose-releases](https://releases.aspose.com/cells/java/).
 - **Aankoop en licentie:** Haal uw licentie of probeer de gratis proefversie via [Aspose Aankoop](https://purchase.aspose.com/buy) of [Aspose gratis proefperiode](https://releases.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

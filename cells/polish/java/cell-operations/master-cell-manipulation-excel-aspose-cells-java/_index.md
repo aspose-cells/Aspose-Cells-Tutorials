@@ -11,12 +11,6 @@ url: /pl/java/cell-operations/master-cell-manipulation-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wycinać komórki w Excelu przy użyciu Aspose.Cells dla Javy
 
 Efektywne zarządzanie dużymi arkuszami kalkulacyjnymi jest kluczowym zadaniem dla programistów pracujących codziennie z danymi. W tym przewodniku dowiesz się, **jak wycinać komórki** szybko i niezawodnie przy użyciu Aspose.Cells dla Javy, pomagając **zoptymalizować duże pliki Excel** bez ręcznego kopiowania‑wklejania.
@@ -155,11 +149,3 @@ A: Zdecydowanie tak. Oferuje operacje bezpieczne wątkowo, szerokie wsparcie for
 **Ostatnia aktualizacja:** 2026-03-20  
 **Testowano z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

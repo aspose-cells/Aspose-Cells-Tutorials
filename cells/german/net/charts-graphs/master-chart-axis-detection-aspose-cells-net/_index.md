@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diagrammachsenerkennung mit Aspose.Cells .NET meistern
 
 ## Einführung
@@ -152,11 +145,3 @@ A: Erwägen Sie, über die Aspose-Website eine vorübergehende Lizenz zu beantra
 - **Unterstützung:** [Aspose-Foren](https://forum.aspose.com/c/cells/9)
 
 Viel Spaß beim Codieren und Verwalten von Diagrammen mit Aspose.Cells für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

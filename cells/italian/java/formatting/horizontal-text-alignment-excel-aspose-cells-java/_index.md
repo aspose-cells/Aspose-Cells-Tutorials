@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare l'allineamento orizzontale del testo in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -190,11 +183,3 @@ Pronti a fare un ulteriore passo avanti? Implementate queste tecniche nel vostro
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Inizia a esplorare queste risorse per migliorare le tue capacità di gestione di Excel nelle applicazioni Java. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

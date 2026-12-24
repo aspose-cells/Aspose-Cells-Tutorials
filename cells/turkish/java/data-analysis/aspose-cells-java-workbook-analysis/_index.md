@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Çalışma Kitabı ve Çalışma Sayfası Analizinde Ustalaşma
 
 ## giriiş
@@ -207,11 +200,3 @@ Evet, dosya erişim mantığınızı uyarlayarak AWS S3 veya Azure Blob Storage 
 
 **S2: Büyük çalışma kitaplarını nasıl verimli bir şekilde yönetebilirim?**
 Bellek kullanımını etkili bir şekilde yönetmek için akış API'lerini kullanmayı ve işlemeyi daha küçük görevlere bölmeyi düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

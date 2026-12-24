@@ -49,12 +49,6 @@ url: /tr/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel grafiğine veri etiketleri ekleyin ve grafik tipini değiştirin – Aspose.Cells Java
 
 Etkileşimli grafikler Excel raporlarınıza yeni bir içgörü seviyesi kazandırır ve **araç ipuçları ekleme** bilgiyi anında okunabilir hâle getirir. Bu öğreticide **Excel grafiğine veri etiketleri ekleme**, **grafik tipini değiştirme** ve Aspose.Cells ile etkileşimli Java çözümleri oluşturmayı öğreneceksiniz. Ayrıca araç ipuçları eklemeyi ve izleyicilerinizin veriyi derinlemesine keşfetmesi için basit bir drill‑down (derinlemesine) hiperlinki nasıl ekleyeceğinizi de göstereceğiz.
@@ -211,11 +205,3 @@ Artık **Excel grafiğine veri etiketleri eklemeyi**, **Excel grafik tipini değ
 - [Aspose.Cells for Java Kullanarak Excel Grafiklerini ve Veri Etiketlerini Nasıl Değiştirilir](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Aspose.Cells Java Kullanarak Excel Grafik Eksen Etiketlerini Çıkarma: Kapsamlı Bir Rehber](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Aspose.Cells for Java Kullanarak Excel'de Balon Grafikler Oluşturma: Adım Adım Rehber](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

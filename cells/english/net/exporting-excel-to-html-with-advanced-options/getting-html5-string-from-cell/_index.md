@@ -7,12 +7,6 @@ weight: 15
 url: /net/exporting-excel-to-html-with-advanced-options/getting-html5-string-from-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getting HTML5 String from Cell in Excel Programmatically
 
 ## Introduction
@@ -92,11 +86,3 @@ Aspose.Cells supports multiple programming languages including C#, Java, and Pyt
 Aspose.Cells is optimized for performance and can handle large spreadsheets efficiently, making it suitable for enterprise-level applications.
 ### Where can I find more examples of using Aspose.Cells?  
 You can refer to the complete [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for more examples and in-depth tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

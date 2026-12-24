@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Yazdırma Alanını HTML'ye Aktarma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -195,11 +188,3 @@ Bir sonraki adımı atın: Bu çözümleri kendi ortamınızda uygulamaya çalı
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzla, Aspose.Cells for .NET kullanarak Excel dosyalarından HTML'e yazdırma alanlarını aktarmaya başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

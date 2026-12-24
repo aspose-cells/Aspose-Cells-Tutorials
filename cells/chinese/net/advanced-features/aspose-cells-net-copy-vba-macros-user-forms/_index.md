@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 复制 VBA 宏和用户表单
 
 在当今数据驱动的世界中，使用 VBA 宏在 Excel 中自动执行任务可以显著提高生产力。本教程将指导您使用 Aspose.Cells .NET 在 Excel 文件之间轻松复制 VBA 宏和用户表单。
@@ -201,11 +194,3 @@ Console.WriteLine("Workbook saved successfully.");
 - [免费试用版下载](https://releases.aspose.com/cells/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

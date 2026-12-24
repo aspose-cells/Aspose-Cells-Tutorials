@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động điều chỉnh hàng và cột
 
 ## Giới thiệu
@@ -50,11 +44,3 @@ Tìm hiểu cách tự động điều chỉnh hàng và cột trong Excel bằn
 Tìm hiểu cách tự động điều chỉnh các hàng cho các ô đã hợp nhất bằng Aspose.Cells cho .NET một cách hiệu quả và nâng cao kỹ năng tự động hóa Excel của bạn.
 ### [Chuyển đổi văn bản thành cột trong Aspose.Cells .NET](./convert-text-to-columns/)
 Tìm hiểu cách chuyển đổi văn bản thành cột dễ dàng bằng Aspose.Cells cho .NET trong hướng dẫn từng bước chi tiết này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

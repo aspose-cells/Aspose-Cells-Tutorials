@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Témaszínek beszerzése és beállítása Excelben
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Igen, a munkafüzeten belül az egyes munkalapok témaszíneit úgy módosíthat
 Igen, ha vissza szeretnéd állítani az alapértelmezett témaszíneket, akkor azokat ugyanazokkal a GetThemeColor és SetThemeColor metódusokkal tudod lekérni és alaphelyzetbe állítani.
 ### Automatizálhatom ezt a folyamatot több munkafüzetre vonatkozóan?
 Abszolút! Az Aspose.Cells lehetővé teszi a témamódosítások programozott alkalmazását több munkafüzetben, kötegelt feldolgozással.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

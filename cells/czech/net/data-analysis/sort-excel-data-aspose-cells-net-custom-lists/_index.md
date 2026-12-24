@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Název: Zvládnutí třídění dat v Excelu pomocí vlastních seznamů pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -193,11 +186,3 @@ Prozkoumejte další funkce knihovny Aspose.Cells, které vám pomohou vylepšit
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte implementovat tato řešení ještě dnes a zefektivnite správu dat v Excelu s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

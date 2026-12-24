@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a exclusão de linhas do Excel com Aspose.Cells Java: um guia completo
 
 ## Introdução
@@ -180,11 +173,3 @@ Este tutorial mostrou como excluir com eficiência várias linhas de uma planilh
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Este guia fornece uma compreensão completa da exclusão de linhas no Excel usando o Aspose.Cells para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Masquer les lignes de la grille dans Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -151,12 +143,3 @@ En suivant ce tutoriel, vous avez appris à utiliser Aspose.Cells pour .NET pour
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Commencez à expérimenter avec Aspose.Cells dès aujourd'hui et faites passer votre manipulation de fichiers Excel au niveau supérieur !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

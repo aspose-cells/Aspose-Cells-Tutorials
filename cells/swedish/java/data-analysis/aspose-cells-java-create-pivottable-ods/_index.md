@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och sparar en pivottabell med Aspose.Cells i Java i ODS-format
 ## Dataanalysverktyg
 den snabba världen av dataanalys är det avgörande att ha robusta verktyg för att hantera och tolka stora datamängder. Oavsett om du arbetar med finansiella rapporter eller analyserar marknadsföringstrender kan skapandet av insiktsfulla pivottabeller omvandla rådata till handlingsbara insikter. Den här handledningen guidar dig genom att använda Aspose.Cells för Java – ett kraftfullt bibliotek som förenklar Excel-automatisering i Java-applikationer – för att skapa och spara en pivottabell som en ODS-fil.
@@ -155,11 +148,3 @@ Du har nu bemästrat hur du skapar och sparar en pivottabell med Aspose.Cells f�
 - [Gratis provperiod](https://releases.aspose.com/cells/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

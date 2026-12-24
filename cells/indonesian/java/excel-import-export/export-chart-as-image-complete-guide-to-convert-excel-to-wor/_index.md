@@ -54,10 +54,6 @@ title: Ekspor Grafik sebagai Gambar – Panduan Lengkap Mengonversi Excel ke Wor
 url: /id/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Diagram sebagai Gambar – Panduan Lengkap Mengonversi Excel ke Word
 
 Pernah bertanya-tanya bagaimana cara mengekspor diagram sebagai gambar dari buku kerja Excel dan langsung menempelkannya ke dokumen Word? Anda bukan satu‑satunya—para pengembang terus menanyakan, “Bagaimana cara mengekspor diagram dari XLSX dan menyematkannya ke DOCX tanpa kehilangan kualitas?”  
@@ -243,8 +239,3 @@ Tutorial berikut membahas topik terkait yang erat kaitannya dengan teknik yang d
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step‑by‑Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

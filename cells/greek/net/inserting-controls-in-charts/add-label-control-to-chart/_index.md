@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στοιχείου ελέγχου ετικέτας σε γράφημα
 
 ## Εισαγωγή
@@ -167,11 +161,3 @@ Console.WriteLine("AddingLabelControlInChart executed successfully.");
 
 ### Πού μπορώ να βρω πιο λεπτομερή τεκμηρίωση για το Aspose.Cells;
 Δείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για ολοκληρωμένους οδηγούς και αναφορές API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

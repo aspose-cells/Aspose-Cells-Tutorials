@@ -55,10 +55,6 @@ title: Εξαγωγή γραφήματος ως εικόνα – Πλήρης ο
 url: /el/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Διαγράμματος ως Εικόνα – Πλήρης Οδηγός για τη Μετατροπή Excel σε Word
 
 Αναρωτηθήκατε ποτέ πώς να εξάγετε ένα διάγραμμα ως εικόνα από ένα βιβλίο εργασίας Excel και να το τοποθετήσετε απευθείας σε ένα έγγραφο Word; Δεν είστε ο μόνος—οι προγραμματιστές ρωτούν συνεχώς, «Πώς μπορώ να εξάγω διάγραμμα από XLSX και να το ενσωματώσω σε DOCX χωρίς να χάσει την ποιότητα;»
@@ -242,8 +238,3 @@ saveOptions.setImageOrPrintOptions(imgOptions);
 - [Μετατροπή Διαγράμματος Excel σε Εικόνα με Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [Πώς να Δημιουργήσετε Διάγραμμα Excel με Γραμμή Τάσης και να το Εξάγετε σε Εικόνα χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Μετατροπή Διάγραμμα Πίτας Excel σε Εικόνα Χρησιμοποιώντας Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

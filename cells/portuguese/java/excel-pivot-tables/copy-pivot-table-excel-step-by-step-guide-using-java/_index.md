@@ -51,10 +51,6 @@ title: Copiar Tabela Dinâmica no Excel – Guia Passo a Passo Usando Java
 url: /pt/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar Tabela Dinâmica Excel – Tutorial Java
 
 Já se perguntou como **copy pivot table excel** arquivos sem perder as conexões de dados subjacentes? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo ao tentar mover uma tabela dinâmica de uma pasta de trabalho para outra, acabando apenas com um intervalo estático ou uma referência quebrada.  
@@ -260,7 +256,6 @@ Tem alguma variação desse cenário? Talvez você precise copiar um gráfico vi
 
 Experimente o código, ajuste o intervalo e deixe suas aventuras de automação Excel começarem. Boa codificação!
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -268,8 +263,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Atualizar a Fonte da Tabela Dinâmica do Excel com Aspose.Cells for Java: Um Guia Abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatizar Estilização e Salvamento de Tabela Dinâmica do Excel com Aspose.Cells for Java: Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Manipulação de Tabela Dinâmica do Excel com Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

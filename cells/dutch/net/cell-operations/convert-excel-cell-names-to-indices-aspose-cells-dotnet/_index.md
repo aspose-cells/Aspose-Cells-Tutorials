@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel-celnamen naar rij- en kolomindexen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -158,12 +151,3 @@ A5: De proefversie bevat alle functies, maar voegt watermerken toe aan de uitvoe
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ga vandaag nog aan de slag met Aspose.Cells en verbeter uw .NET-toepassingen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके सूची ऑब्जेक्ट तालिका से XML पथ प्राप्त करें
 
 ## परिचय
@@ -84,11 +78,3 @@ XML पथ को पुनः प्राप्त करना उन अन�
 हां, Aspose.Cells .NET Core, .NET Framework और विभिन्न अन्य प्लेटफार्मों के साथ पूरी तरह से संगत है, जो इसे विभिन्न परियोजनाओं के लिए बहुमुखी बनाता है।
 ### क्या मुझे .NET के लिए Aspose.Cells का उपयोग करने के लिए लाइसेंस की आवश्यकता है?
 हां, Aspose.Cells को उत्पादन उपयोग के लिए लाइसेंस की आवश्यकता है। आप एक लाइसेंस प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) या पूर्ण लाइसेंस खरीदें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

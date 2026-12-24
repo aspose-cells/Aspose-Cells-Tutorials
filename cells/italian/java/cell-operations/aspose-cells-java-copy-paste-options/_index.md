@@ -51,10 +51,6 @@ url: /it/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incollare valori con le opzioni di copia e incolla di Aspose.Cells
 
 Automatizzare la generazione di report Excel in Java significa che puoi generare, consolidare e formattare cartelle di lavoro senza mai aprire Excel manualmente. Con **Aspose.Cells** ottieni il pieno controllo su formule, righe nascoste e valori delle celle, così i tuoi report rimangono accurati e leggeri. In questo tutorial imparerai a usare **CopyOptions.ReferToDestinationSheet** per mantenere le formule corrette e **PasteOptions** per incollare solo i valori visibili di cui hai bisogno.
@@ -223,11 +219,3 @@ A: Sì, puoi concatenarli copiando prima con `CopyOptions` e poi applicando `Pas
 - [Leggi file Excel Java – Manipolazione avanzata delle celle del workbook con Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aggiungi dati a una cella in Excel usando Aspose.Cells per Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Converti indici di riga e colonna delle celle Excel con Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 페이지 순서 설정
 
 ## 소개
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## 2단계: 새 통합 문서 만들기
 
-
 다음으로, 새 통합 문서 개체를 만들어야 합니다. 이 개체는 작업할 캔버스 역할을 합니다.
 
 통합 문서를 만드는 방법은 다음과 같습니다.
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 이 줄은 새 인스턴스를 초기화합니다. `Workbook` Aspose.Cells에서 Excel 파일을 처리하는 핵심 요소인 클래스입니다.
 
 ## 3단계: 페이지 설정에 액세스
-
 
 이제 우리는 접근해야 합니다 `PageSetup` 워크시트의 속성입니다. 이를 통해 페이지 인쇄 방식을 조정할 수 있습니다.
 
@@ -85,7 +77,6 @@ PageSetup pageSetup = workbook.Worksheets[0].PageSetup;
 
 ## 4단계: 인쇄 순서 설정
 
-
 와 함께 `PageSetup` 개체, 이제 Excel에서 페이지 인쇄 방식을 지정할 차례입니다. 인쇄 순서를 "위쪽에서 아래쪽으로" 또는 "아래쪽에서 위쪽으로"로 설정할 수 있습니다.
 
 인쇄 순서를 설정하는 코드는 다음과 같습니다.
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 이 예에서는 선택 `PrintOrderType.OverThenDown` 즉, Excel에서 각 열의 페이지를 위에서 아래로 인쇄한 후 다음 열로 넘어갑니다. 다음 옵션을 선택할 수도 있습니다. `PrintOrderType.DownThenOver` 다른 배열을 선호하는 경우.
 
 ## 5단계: 통합 문서 저장
-
 
 마지막으로, 작업 내용을 저장할 차례입니다! 이 단계를 통해 모든 사용자 지정 내용이 나중에 사용할 수 있도록 저장됩니다.
 
@@ -129,11 +119,3 @@ Aspose.Cells는 Microsoft Excel 스프레드시트를 조작하는 기능을 제
 
 ### Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?
 더 많은 예제와 기능을 탐색할 수 있습니다. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

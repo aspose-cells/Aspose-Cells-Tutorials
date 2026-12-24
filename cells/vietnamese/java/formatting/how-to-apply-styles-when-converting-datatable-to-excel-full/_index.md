@@ -55,10 +55,6 @@ title: Cách áp dụng kiểu dáng khi chuyển DataTable sang Excel – Hư�
 url: /vi/java/formatting/how-to-apply-styles-when-converting-datatable-to-excel-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Áp Dụng Kiểu Dáng Khi Chuyển DataTable Sang Excel – Hướng Dẫn Java Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách áp dụng kiểu dáng** khi cần **chuyển DataTable sang Excel** chưa? Bạn không phải là người duy nhất. Trong nhiều công cụ nội bộ, chúng tôi lấy dữ liệu từ cơ sở dữ liệu, đưa vào một `DataTable`, và sau đó mong đợi một bảng tính trông đẹp mắt mà không cần công sức thêm. Tiết lộ: bạn phải chỉ cho thư viện *đúng* nghĩa của “đẹp”.
@@ -271,8 +267,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Merge Cells & Apply Styles in Excel using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

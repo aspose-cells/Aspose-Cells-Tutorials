@@ -22,10 +22,6 @@ title: Как сохранить XLSB в C# – пошаговое руков�
 url: /ru/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить XLSB в C# – Полный программный учебник
 
 Когда‑нибудь задумывались **как сохранить XLSB в C#** без борьбы с низкоуровневыми файловыми потоками? Вы не одиноки. Во многих корпоративных приложениях нам нужен компактный бинарный рабочий лист, и самый быстрый способ – позволить библиотеке выполнить тяжёлую работу.
@@ -158,8 +154,3 @@ namespace XlsbDemo
 Что дальше? Попробуйте добавить больше листов, заполнить ячейки данными или поэкспериментировать с другими типами свойств (дата, число, Boolean). Вы также можете изучить техники **write Excel C#** для диаграмм, формул или защиты паролем — всё это построено на том же объекте `Workbook`, который мы использовали здесь.
 
 Есть ещё вопросы по автоматизации Excel или хотите увидеть, как внедрять изображения в XLSB? Оставляйте комментарий, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

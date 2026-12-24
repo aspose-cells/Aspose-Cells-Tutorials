@@ -72,10 +72,6 @@ title: Tworzenie skoroszytu Excel w Pythonie – pełny przewodnik
 url: /pl/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w Pythonie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **tworzyć skoroszyt Excel w stylu python** bez otwierania samego Excela? Być może potrzebujesz przeliczyć listę temperatur w stopniach Celsjusza na Fahrenheit „w locie” i nie chcesz ręcznie kopiować‑wklejać formuł. W tym samouczku rozwiążemy dokładnie ten problem: zobaczysz, jak wygenerować plik Excel, wstawić kolumnę danych w Celsjuszach, a następnie **przekształcić celsius na fahrenheit** jedną elegancką formułą wykorzystującą **funkcję MAP** oraz **lambda**.
@@ -213,8 +209,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

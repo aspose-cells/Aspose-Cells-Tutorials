@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel VBA 프로젝트에 디지털 서명하는 방법: 완전한 가이드
 
 ## 소개
@@ -184,12 +177,3 @@ Aspose.Cells for .NET을 사용하여 Excel 파일에서 VBA 프로젝트에 디
 ## 자원
 - [Aspose.Cells 문서](https://docs.aspose.com/cells/net/)
 - [디지털 서명 개요](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2?view=net-7.0)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

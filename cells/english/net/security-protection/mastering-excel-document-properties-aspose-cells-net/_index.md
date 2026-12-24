@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Document Properties with Aspose.Cells for .NET
 
 In today's data-driven world, managing document properties in Excel can greatly enhance organization and accessibility. This tutorial will teach you how to add and retrieve custom document properties using **Aspose.Cells for .NET**—a powerful library designed to improve your Excel file management capabilities.
@@ -181,11 +174,3 @@ A5: While this guide focuses on custom properties, use `workbook.BuiltInDocument
 - **Support**: Join the [Aspose Forum](https://forum.aspose.com/c/cells/9) for community support and guidance.
 
 By mastering these capabilities, you'll be well-equipped to handle advanced Excel file management tasks using Aspose.Cells with .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إزالة أوراق عمل Excel حسب الاسم باستخدام Aspose.Cells في .NET
 
 ## مقدمة
@@ -160,11 +153,3 @@ A5: تتضمن المشكلات الشائعة مسارات الملفات غي�
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لـ .NET، يمكنك إدارة ملفات Excel بكفاءة وتبسيط عمليات بياناتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

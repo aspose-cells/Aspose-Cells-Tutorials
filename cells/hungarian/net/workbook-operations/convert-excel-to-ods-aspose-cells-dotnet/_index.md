@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan konvertálhatunk Excel-táblázatokat ODS formátumba az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -161,12 +154,3 @@ További információkért és eszközökért ehhez az oktatóanyaghoz:
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Az útmutató követésével most már hatékonyan kezelheti az Excel-ODS konverziókat .NET alkalmazásaiban az Aspose.Cells használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

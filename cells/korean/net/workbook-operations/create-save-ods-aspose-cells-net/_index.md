@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET에서 Aspose.Cells를 사용하여 ODS 파일 만들기 및 저장(ODF 1.1 및 1.2)
 
 ## 소개
@@ -198,12 +191,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면 다음 사항을 고�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 리소스를 탐색하여 Aspose.Cells for .NET에 대한 이해를 높이고 역량을 확장해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

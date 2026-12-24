@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Seguridad de archivos de Excel: Cargar y validar contraseñas con Aspose.Cells para .NET
 ## Introducción
 En el entorno actual, basado en datos, proteger la información confidencial es crucial. Ya sea que gestiones informes financieros o documentos confidenciales de proyectos, proteger tus archivos de Excel del acceso no autorizado es fundamental. Este tutorial te guía en la carga de libros de Excel cifrados y la validación de contraseñas con Aspose.Cells para .NET para reforzar la seguridad sin problemas.
@@ -122,11 +115,3 @@ A estas alturas, ya debería tener una sólida comprensión de cómo administrar
 - **Prueba gratuita**: [Pruebe Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Obtener una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

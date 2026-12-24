@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير بيانات النطاقات المسماة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -164,11 +157,3 @@ var dataTable = range.ExportDataTable(options);
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [النسخة التجريبية المجانية والتراخيص المؤقتة](https://releases.aspose.com/cells/net/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать диаграмму в PDF в .NET
 
 ## Введение
@@ -104,11 +98,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Да, помимо XLS/XLSX, Aspose.Cells поддерживает множество форматов, включая CSV, PDF, HTML и другие.
 ### Могу ли я приобрести лицензию на Aspose.Cells?
 Конечно! Вы можете [купить лицензию](https://purchase.aspose.com/buy) на сайте Aspose для получения информации о преимуществах полной версии.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

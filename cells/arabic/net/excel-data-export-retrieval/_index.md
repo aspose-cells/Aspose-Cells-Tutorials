@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير واسترجاع بيانات Excel
 
 ## مقدمة
@@ -54,11 +48,3 @@
 تعلم كيفية تصدير جدول Excel إلى ملف باستخدام Aspose.Cells لـ .NET في هذا الدليل الشامل خطوة بخطوة، مناسب لجميع المستويات.
 
 ### [تخصيص ExportTableOptions عند ExportAsString لـ Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Nhập dữ liệu có định dạng vào Excel bằng C#
 url: /vi/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập Dữ liệu có Định dạng vào Excel bằng C#
 
 Bạn đã bao giờ **nhập dữ liệu có định dạng** vào một workbook Excel nhưng lại chỉ nhận được một sheet đơn giản, nhàm chán? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp phải vấn đề này khi phát hiện rằng việc nhập mặc định sẽ xóa hết màu sắc và kiểu dáng mà họ đã tỉ mỉ thiết lập trong dữ liệu nguồn.
@@ -289,8 +285,3 @@ Chạy chương trình (`dotnet run`) và mở file *Report.xlsx* để thấy m
 ## Kết luận
 
 Bạn đã có một giải pháp vững chắc, cuối cùng
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

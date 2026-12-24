@@ -33,10 +33,6 @@ title: Dodaj własne menu kontekstowe w Pythonie – kompletny przewodnik
 url: /pl/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj własne menu kontekstowe w Pythonie – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **add custom context menu** items to a spreadsheet grid you’re serving from Python? Maybe you need a quick “Mark as Reviewed” button that pops up when a user right‑clicks a cell, writes a value to the Excel cell, and then saves the updated workbook—all without leaving the web UI.  
@@ -263,8 +259,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

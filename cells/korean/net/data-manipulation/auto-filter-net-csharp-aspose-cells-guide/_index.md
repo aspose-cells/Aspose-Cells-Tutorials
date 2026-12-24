@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET C#에서 자동 필터 구현: 포괄적인 가이드
 
 ## 소개
@@ -150,11 +143,3 @@ AutoFilter를 구현하는 것이 유익할 수 있는 실제 시나리오는 �
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 
 자동화된 Excel 데이터 관리에 뛰어들어 오늘부터 생산성을 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

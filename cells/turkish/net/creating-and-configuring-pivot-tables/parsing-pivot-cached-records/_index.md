@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Excel Dosyası Yüklenirken Pivot Önbelleğe Alınmış Kayıtları Ayrıştırma
 
 ## giriiş
@@ -131,11 +125,3 @@ Evet! Aspose bir teklif sunuyor [ücretsiz deneme](https://releases.aspose.com/)
 Ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells için desteği nasıl alabilirim?
 Destek için Aspose forumunu ziyaret ederek yardım alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

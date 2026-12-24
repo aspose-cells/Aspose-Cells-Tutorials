@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Biztonságos PDF dokumentum létrehozása az Aspose.Cells for .NET segítségével
 ## Bevezetés
 A digitális korban a bizalmas információk védelme kiemelkedő fontosságú. Sok vállalkozásnak biztonságosan kell terjesztenie a dokumentumokat a jogosulatlan hozzáférés és az adatvédelmi incidensek megelőzése érdekében. Ez az oktatóanyag végigvezeti Önt az Aspose.Cells for .NET használatán, amellyel biztonságos, jelszóval védett PDF-dokumentumokat hozhat létre, lehetővé téve a dokumentumok megtekintését, módosítását vagy nyomtatását.
@@ -144,11 +137,3 @@ A következő lépések közé tartozik az Aspose.Cells egyéb funkcióinak felt
 - **Vásárlás:** [Aspose.Cells előfizetés vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Aspose.Cells ingyenes próbaverziók](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

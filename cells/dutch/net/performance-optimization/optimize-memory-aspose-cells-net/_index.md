@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer geheugengebruik in .NET Excel-werkmappen met Aspose.Cells
 
 ## Invoering
@@ -160,11 +153,3 @@ In deze tutorial hebben we het optimaliseren van geheugengebruik in .NET-werkmap
 - **Gratis proefperiode:** Download een gratis proefversie van [Aspose-releases](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie:** Vraag een tijdelijke vergunning aan via [Aspose Aankoop](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Sluit je aan bij de community en zoek hulp op [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vind het type X- en Y-waarden van punten in grafiekreeksen
 
 ## Invoering
@@ -143,11 +137,3 @@ U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/ce
 
 ### Is er een tijdelijke licentie beschikbaar voor Aspose.Cells?
 Ja, u kunt een aanvraag indienen [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om het product vrijelijk te evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

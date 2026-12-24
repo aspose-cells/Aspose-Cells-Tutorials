@@ -6,12 +6,6 @@ url: /zh/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 Java – 使用 Aspose.Cells 进行处理
 
 在本系列中，您将学习如何使用 Aspose.Cells for Java **创建 Excel 工作簿 Java** 应用程序，使您能够 **生成 Excel 报告 Java** 并在大规模上自动化批处理。这些实用指南将带您了解真实场景——批量处理数十个电子表格、构建工作流自动化以及安排定期的 Excel 操作——从而构建稳健、低维护的解决方案。
@@ -139,11 +133,3 @@ A: 有——使用 `PdfSaveOptions options = new PdfSaveOptions(); workbook.save
 **Last Updated:** 2026-03-01  
 **Tested With:** Aspose.Cells for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

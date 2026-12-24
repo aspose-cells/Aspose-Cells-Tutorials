@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và cấu hình biểu đồ Pivot trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -188,11 +181,3 @@ Sẵn sàng áp dụng kiến thức này vào thực tế? Hãy thử triển k
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái khám phá những tài nguyên này để biết thêm thông tin chi tiết và được hỗ trợ trong hành trình sử dụng Aspose.Cells cho .NET của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

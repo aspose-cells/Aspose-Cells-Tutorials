@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande av arbetsböcker och formjustering med Aspose.Cells Java
 
 ## Introduktion
@@ -177,12 +170,3 @@ Försök att implementera den här lösningen i ditt nästa projekt och upplev h
 - **Gratis provperiod**: [Börja här](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Skaffa din tillfälliga licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel グラフの凡例を変更する
 ## 包括的なガイド
 Aspose.Cells for .NET を使えば、Excel グラフの凡例を簡単に変更できるようになります。この包括的なガイドでは、既存のワークブックの読み込み、特定のグラフやワークシートへのアクセス、凡例のプロパティの変更、そして変更内容の保存までを網羅的に解説します。この強力なライブラリを使って、Java でのデータ視覚化スキルを向上させる方法を学びましょう。
@@ -160,11 +153,3 @@ Aspose.Cells を使用する際のパフォーマンスを最適化するには:
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 
 コーディングを楽しんで、Aspose.Cells で Excel ファイルの操作性を向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

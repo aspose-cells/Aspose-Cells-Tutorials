@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablas y listas
 
 ## Introducción
@@ -68,10 +64,3 @@ Aprenda a eliminar el encabezado de una tabla en Excel usando Aspose.Cells con e
 Aprenda a cambiar el nombre de una tabla en Excel usando C# y Aspose.Cells con esta guía paso a paso.
 ### [Eliminar varias filas en Word – Guía completa para eliminar filas de tabla](./delete-multiple-rows-word-complete-guide-to-removing-table-r/)
 Aprenda a eliminar múltiples filas de una tabla en Word usando Aspose.Words para .NET con pasos claros y ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

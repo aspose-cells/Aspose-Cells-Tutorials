@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XAdESSignature támogatás munkafüzetben Aspose.Cells használatával
 
 ## Bevezetés
@@ -106,11 +100,3 @@ Igen, az Aspose.Cells elsősorban Excel fájlokkal működik, de más táblázat
 Természetesen! Ingyenes próbaverziót kaphatsz [itt](https://releases.aspose.com/).
 ### Hol találok további példákat és oktatóanyagokat?
 További példákat és részletes dokumentációt találhat a következő címen: [Aspose.Cells weboldal](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

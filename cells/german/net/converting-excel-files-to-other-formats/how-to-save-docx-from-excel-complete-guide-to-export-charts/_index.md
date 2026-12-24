@@ -24,10 +24,6 @@ title: Wie man DOCX aus Excel speichert – Vollständige Anleitung zum Exportie
 url: /de/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man DOCX aus Excel speichert – Vollständige Anleitung zum Export von Diagrammen nach Word
 
 Haben Sie sich jemals gefragt, **wie man DOCX** direkt aus einer Excel-Arbeitsmappe speichert, ohne manuelles Kopieren‑Einfügen? Vielleicht bauen Sie eine Reporting‑Engine und benötigen das Diagramm automatisch in einem Word‑Dokument. Die gute Nachricht? Das ist ein Kinderspiel mit der richtigen Bibliothek. In diesem Tutorial gehen wir Schritt für Schritt durch die Konvertierung einer `.xlsx`‑Datei in eine `.docx`, den Export der gesamten Arbeitsmappe **und** ihrer Diagramme nach Word – alles in wenigen Zeilen C#.
@@ -250,8 +246,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Sie wissen jetzt, **wie man DOCX** aus einer Excel‑Arbeitsmappe speichert, **wie man Excel zu DOCX** konvertiert und **wie man Diagramme nach Word** exportiert – alles mit Aspose.Cells für .NET. Die Kernschritte – Laden, konfigurieren, speichern – sind einfach, aber flexibel genug für reale Szenarien wie das Erzeugen kundenfertiger Berichte oder das Automatisieren von Dokumenten‑Pipelines.
 
 Weitere Fragen? Vielleicht möchten Sie **export Excel workbook word** mit benutzerdefinierten Kopfzeilen, oder Sie interessieren sich für das Zusammenführen mehrerer DOCX‑Dateien nach dem Export. Schauen Sie in die Aspose‑Dokumentation oder hinterlassen Sie einen Kommentar unten. Viel Spaß beim Coden und beim mühelosen Umwandeln von Tabellenkalkulationen in editierbare Word‑Dokumente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

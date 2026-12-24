@@ -72,10 +72,6 @@ title: Wie man ein Arbeitsbuch erstellt und Excel‑Daten als HTML rendert – K
 url: /de/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Arbeitsmappe erstellt und Excel‑Daten als HTML rendert – Komplett‑Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man programmgesteuert eine Arbeitsmappe erstellt** und dann diese Tabelle in einem Browser anzeigt, ohne ein schweres Excel‑Add‑in? Sie sind nicht allein. Viele Entwickler müssen *Excel nach HTML konvertieren* „on the fly“, besonders beim Bau von Dashboards oder Reporting‑Portalen. In diesem Tutorial gehen wir Schritt für Schritt durch das Erstellen einer Arbeitsmappe, **das Befüllen eines Arbeitsblatts mit Daten** und schließlich **die web‑freundliche Anzeige von Excel‑Daten** mittels eines Lazy‑Loading‑Renderers GridJs.
@@ -257,14 +253,8 @@ Probieren Sie es aus, brechen Sie es, und verbessern Sie es dann. Das ist der be
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

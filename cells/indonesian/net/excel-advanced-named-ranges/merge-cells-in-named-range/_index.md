@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gabungkan Sel dalam Rentang Bernama di Excel
 
 ## Bevezetés
@@ -185,11 +179,3 @@ Tidak, rentang gabungan berfungsi sebagai sel tunggal, jadi Anda tidak dapat men
 
 ### Bagaimana cara mengakses sel yang digabungkan setelah penggabungan?  
 Setelah penggabungan, Anda masih dapat mengakses sel yang digabungkan menggunakan koordinat sudut kiri atasnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

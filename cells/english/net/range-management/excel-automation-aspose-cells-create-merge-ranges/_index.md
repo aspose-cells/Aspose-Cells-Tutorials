@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells .NET: Creating and Merging Ranges
 
 ## Introduction
@@ -188,11 +181,3 @@ By mastering workbook creation and range merging with **Aspose.Cells for .NET**,
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you'll be well on your way to mastering Excel automation with Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

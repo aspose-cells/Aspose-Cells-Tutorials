@@ -5,13 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 위한 Excel 테이블 및 구조화된 참조 튜토리얼
 
 Java 개발자를 위한 Aspose.Cells의 상세한 튜토리얼을 통해 Excel 표와 구조화된 데이터를 완벽하게 익혀 보세요. 이 단계별 가이드는 Excel 표를 만들고 사용자 지정하고, 명명된 범위를 구현하고, 구조화된 참조를 사용하고, 표 형식의 데이터를 효율적으로 관리하는 방법을 보여줍니다. 각 튜토리얼은 Excel의 표 기능을 활용하여 명확하게 구성된 데이터 구조를 갖춘 더욱 관리하기 쉽고 강력한 스프레드시트 애플리케이션을 만드는 방법을 보여주는 실용적인 Java 코드 예제를 제공합니다.
@@ -22,7 +15,6 @@ Java 개발자를 위한 Aspose.Cells의 상세한 튜토리얼을 통해 Excel 
 - 완전한 코드 예제를 통한 단계별 구현
 - 모범 사례 및 최적화 기술
 - 테이블 및 구조화된 참조에서 흔히 발생하는 문제에 대한 솔루션
-
 
 ## 사용 가능한 튜토리얼
 
@@ -74,12 +66,3 @@ Aspose.Cells for Java를 활용해 Excel 테이블에서 특정 행을 안전하
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

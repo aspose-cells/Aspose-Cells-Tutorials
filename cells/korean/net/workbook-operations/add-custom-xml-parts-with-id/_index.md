@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ID가 있는 사용자 지정 XML 부분을 통합 문서에 추가
 
 ## 소개
@@ -113,12 +107,3 @@ Aspose.Cells는 개발자가 Microsoft Excel을 설치하지 않고도 Excel 파
 ID를 모르는 경우 다음을 반복할 수 있습니다. `CustomXmlParts` 사용 가능한 부품과 해당 ID를 확인할 수 있는 컬렉션을 통해 부품을 더 쉽게 식별하고 액세스할 수 있습니다.
 ### Aspose.Cells에 대한 추가 리소스나 지원은 어디에서 찾을 수 있나요?  
 당신은 확인할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/cells/net/) 자세한 지침을 보려면 또는 방문하세요. [지원 포럼](https://forum.aspose.com/c/cells/9) 지역사회의 도움을 위해.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

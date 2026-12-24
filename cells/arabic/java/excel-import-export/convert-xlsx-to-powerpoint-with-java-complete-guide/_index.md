@@ -53,10 +53,6 @@ title: تحويل ملف xlsx إلى PowerPoint باستخدام Java�
 url: /ar/java/excel-import-export/convert-xlsx-to-powerpoint-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل xlsx إلى PowerPoint باستخدام Java – دليل كامل
 
 إذا كنت بحاجة إلى **convert xlsx to powerpoint** في تطبيق Java، يوضح لك هذا البرنامج التعليمي الخطوات الدقيقة. باستخدام Aspose.Cells for Java، يمكنك تصدير مصنف Excel إلى ملف PPTX مع الحفاظ على مربعات النص القابلة للتحرير وتنسيق الخلايا.
@@ -268,8 +264,3 @@ public class ExportToPptx {
 - [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [تحويل Excel إلى تنسيق XPS باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
 - [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

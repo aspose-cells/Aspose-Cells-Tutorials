@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo evitar páginas en blanco en archivos PDF con Aspose.Cells para .NET
 
 ## Introducción
@@ -165,11 +158,3 @@ Sí, Aspose.Cells se puede integrar con varios sistemas como bases de datos o se
 - **Apoyo**: [Foros de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Pruebe implementar la solución hoy y vea cómo Aspose.Cells puede mejorar sus capacidades de procesamiento de documentos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

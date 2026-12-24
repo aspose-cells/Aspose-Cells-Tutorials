@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dela upp sammanslagna celler i Excel
 
 ## Introduktion
@@ -151,11 +145,3 @@ Ja, Aspose.Cells är kompatibel med .NET Core, vilket gör den mångsidig för o
 
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?  
 Du kan utforska den fullständiga dokumentationen på [Aspose.Cells referenssida](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

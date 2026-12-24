@@ -33,12 +33,6 @@ url: /ar/java/advanced-features/mastering-aspose-cells-java-freeze-panes-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose.Cells لتجميد الألواح في Excel (Java)
 
 ## المقدمة
@@ -185,12 +179,3 @@ workbook.save(outDir + "FreezePanes_out.xls");
 - [إتقان عمليات المصنف في Java: تحميل ملفات Excel وإدارة النطاقات المسماة باستخدام Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [حفظ ملف Excel Java باستخدام Aspose.Cells – إتقان أتمتة المصنف](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [استخراج URL من Excel باستخدام Aspose.Cells لـ Java – تحميل اتصالات البيانات](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

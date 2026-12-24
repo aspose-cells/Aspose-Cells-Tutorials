@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java ile PivotTable Seçeneklerini Yapılandırma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -167,11 +160,3 @@ Sonraki adımlar, Aspose.Cells ile grafik entegrasyonu veya gelişmiş veri işl
 - **Ücretsiz Deneme**: Özellikleri bir [ücretsiz deneme sürümü](https://releases.aspose.com/cells/java/)
 
 Bu kılavuz, PivotTable'ları etkili bir şekilde yapılandırmada Aspose.Cells for Java'nın tüm potansiyelinden yararlanmanızı sağlamalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

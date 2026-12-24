@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 사용자 지정 숫자 형식을 구현하고 검증하는 방법
 
 ## 소개
@@ -184,12 +177,3 @@ Aspose.Cells를 사용할 때 다음과 같은 성능 팁을 고려하세요.
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9) 
 
 Aspose.Cells for .NET을 구현하면 Excel 파일 처리 기능이 향상될 뿐만 아니라 사용자 지정 숫자 형식에 대한 강력한 유효성 검사가 보장되어 더욱 안정적인 애플리케이션을 만들 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

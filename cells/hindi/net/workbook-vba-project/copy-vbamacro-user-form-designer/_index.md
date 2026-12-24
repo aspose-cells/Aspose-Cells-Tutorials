@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके VBAMacro उपयोगकर्ता फ़ॉर्म डिज़ाइनर संग्रहण को कार्यपुस्तिका में कॉपी करें
 
 ## परिचय
@@ -136,11 +130,3 @@ Aspose.Cells XLSX, XLSM, CSV, आदि सहित एक्सेल प्�
 आप अन्वेषण कर सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) अधिक उदाहरणों और गहन स्पष्टीकरण के लिए.
 ### मैं Aspose.Cells का उपयोग करते समय समस्याओं का समाधान कैसे करूँ?
 आपको यहाँ अवश्य जाना चाहिए [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) समुदाय और Aspose समर्थन कर्मचारियों से मदद के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

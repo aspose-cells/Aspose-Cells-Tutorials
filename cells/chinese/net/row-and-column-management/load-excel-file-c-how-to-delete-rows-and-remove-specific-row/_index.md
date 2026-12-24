@@ -21,10 +21,6 @@ title: 加载 Excel 文件 C# – 如何删除行并移除特定行
 url: /zh/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 Excel 文件 C# – 如何删除行和移除特定行
 
 是否曾经需要 **load Excel file C#** 并且剪除不需要的行？也许你在清理数据转储，或者有一个模板，需要在将工作簿发送给客户之前删除某些行。无论哪种情况，问题都是相同的：你有一个位于磁盘上的 `.xlsx`，想在 .NET 中打开它，并且需要 **delete rows** 而不破坏任何隐藏的表或列表对象。
@@ -210,8 +206,3 @@ namespace ExcelRowDeletionDemo
 在真实数据集上试一试——也许清理销售报告或从模板中剔除测试行。熟练后，可尝试条件删除和表感知操作。该 API 足够强大，既适用于简单脚本，也适用于企业级批处理。
 
 祝编码愉快，如遇问题，欢迎留言！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

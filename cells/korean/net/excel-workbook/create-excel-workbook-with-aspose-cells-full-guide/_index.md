@@ -30,10 +30,6 @@ title: Aspose.Cells로 Excel 워크북 만들기 – 전체 가이드
 url: /ko/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook – Complete Aspose.Cells Tutorial
 
 프로그램으로 **excel workbook**을 만들려고 시도했지만 출력이 평범하거나 PDF에서 글꼴이 사라지는 문제를 겪어본 적 있나요? 당신만 그런 것이 아닙니다. 실제 프로젝트—예를 들어 월간 매출 보고서나 자동화된 재무 대시보드—에서는 깔끔한 스프레드시트 **와** 기업 브랜딩을 유지하는 PDF가 모두 필요합니다.  
@@ -235,8 +231,3 @@ PDF/A‑1b 사양은 모든 글꼴을 포함하도록 요구합니다. `EmbedSta
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

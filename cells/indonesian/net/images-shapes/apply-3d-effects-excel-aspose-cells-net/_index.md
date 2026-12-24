@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Efek 3D di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -191,11 +184,3 @@ Siap untuk mencobanya? Unduh versi terbaru Aspose.Cells dan mulailah menyempurna
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan komprehensif ini, Anda akan diperlengkapi dengan baik untuk menerapkan efek 3D di Excel menggunakan Aspose.Cells untuk .NET, meningkatkan kemampuan presentasi dan visualisasi data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

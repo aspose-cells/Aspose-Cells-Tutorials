@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ bảo vệ Simple Sheet bằng Aspose.Cells
 
 ## Giới thiệu
@@ -75,12 +69,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng bạn sẽ cần g
 Có, Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm XLS, XLSX và nhiều định dạng khác nữa. 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

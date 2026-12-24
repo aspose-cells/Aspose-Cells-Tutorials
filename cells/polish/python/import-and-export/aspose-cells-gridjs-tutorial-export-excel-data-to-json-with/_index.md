@@ -51,10 +51,6 @@ title: Samouczek Aspose Cells GridJs – Eksport danych z Excela do JSON z leniw
 url: /pl/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samouczek Aspose Cells GridJs – Eksport danych Excel do JSON z leniwym ładowaniem
 
 Zastanawiałeś się kiedyś, jak **eksportować dane Excel do JSON** z ogromnego arkusza kalkulacyjnego bez obciążania przeglądarki? W tym samouczku Aspose Cells GridJs przeprowadzimy Cię przez kompletną, gotową do uruchomienia rozwiązanie, które umożliwia **eksport arkusza do JSON** przy użyciu leniwego ładowania, tak aby pobierane były tylko potrzebne wiersze na żądanie.
@@ -264,8 +260,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Importowanie danych JSON do Excela przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Ładowanie CSV i eksport do JSON przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Eksport danych Excel przy użyciu Aspose.Cells .NET: Pełny przewodnik dla bezproblemowego eksportu danych](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

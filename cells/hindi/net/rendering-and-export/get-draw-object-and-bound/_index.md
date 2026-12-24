@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ ऑब्जेक्ट की सीमाएं बनाएं
-
 
 ## परिचय
 
@@ -162,11 +155,3 @@ Aspose.Cells विभिन्न प्रारूपों का समर�
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 सहायता के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) जहां आप प्रश्न पूछ सकते हैं और समुदाय से सहायता प्राप्त कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie fragmentatorami programu Excel
 
 ## Wstęp
@@ -51,11 +45,3 @@ Dowiedz się, jak łatwo usuwać fragmentatory z plików Excela za pomocą Aspos
 Opanuj renderowanie slicerów z Aspose.Cells dla .NET. Postępuj zgodnie z naszym szczegółowym przewodnikiem i bez wysiłku twórz atrakcyjne wizualnie prezentacje w programie Excel.
 ### [Aktualizacja Slicers w Aspose.Cells .NET](./update-slicers/)
 Dowiedz się, jak aktualizować fragmentatory w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego przewodnika krok po kroku, i zwiększ swoje umiejętności analizy danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

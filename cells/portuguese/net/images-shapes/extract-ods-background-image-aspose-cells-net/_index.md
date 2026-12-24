@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrair imagem de fundo do ODS usando Aspose.Cells para .NET: um guia passo a passo
 
 ## Introdução
@@ -151,12 +144,3 @@ Pronto para experimentar? Explore a documentação e comece a implementar!
 - [Teste gratuito e licença temporária](https://releases.aspose.com/cells/net/)
 
 Para obter suporte adicional, visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9). Boa codificação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

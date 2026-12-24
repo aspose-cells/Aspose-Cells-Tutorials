@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportando Excel para HTML com opções avançadas
 
 ## Introdução
@@ -61,7 +55,6 @@ Estilizar dados tabulares pode melhorar a legibilidade e o apelo estético. Com 
 ## Definindo nomes de guias de planilha única
 
 Por fim, vamos falar sobre os pequenos detalhes que fazem uma grande diferença. A possibilidade de definir um único nome para a aba da planilha durante a exportação para HTML pode proporcionar clareza aos usuários que interagem com seus relatórios em HTML. Esse pequeno ajuste permite uma navegação melhor, principalmente ao lidar com relatórios complexos com várias planilhas. Afinal, quem não aprecia um pouco de organização? [Aprenda como otimizar suas abas aqui](./setting-single-sheet-tab-name/).
-
 
 ## Tutoriais sobre como exportar Excel para HTML com opções avançadas
 ### [Excluindo estilos não utilizados ao exportar Excel para HTML](./excluding-unused-styles/)
@@ -146,11 +139,3 @@ Aprenda a salvar arquivos do Excel como HTML preservando toda a formatação usa
 Aprenda a incorporar fontes ao converter planilhas Excel para HTML usando Aspose.Cells para .NET neste guia passo a passo.
 ### [Como usar wrapcols e incorporar fontes ao salvar Excel para HTML](./how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 Aprenda a usar a opção wrapcols e incorporar fontes ao exportar planilhas Excel para HTML com Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

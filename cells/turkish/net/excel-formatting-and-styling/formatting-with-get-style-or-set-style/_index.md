@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Stil Al veya Stil Ayarla ile Biçimlendirme
 
 ## giriiş
@@ -136,11 +130,3 @@ Aspose.Cells, dosya düzenleme için öncelikle .NET, Java ve diğer birkaç pro
 Birden fazla hücreye aynı anda stil uygulamak için hücre koleksiyonları arasında geçiş yapabilirsiniz.
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Ek kaynaklar ve belgeler bulunabilir [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

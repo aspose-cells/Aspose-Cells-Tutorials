@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء المحتوى المتراكب باستخدام الإخفاء المتقاطع لليمين أثناء الحفظ في HTML
 
 ## مقدمة
@@ -88,11 +82,3 @@ Aspose.Cells هي مكتبة .NET فعّالة مصممة للعمل مع ملف
 يمكنك العثور على الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) حيث يمكنك طرح الأسئلة ومشاركة الخبرات.
 ### كيف يمكنني شراء Aspose.Cells؟
 يمكنك شراء Aspose.Cells عن طريق زيارة [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

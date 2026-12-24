@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: проверка версий и загрузка XML-карт
 
 ## Введение
@@ -215,11 +208,3 @@ A2: Убедитесь, что путь к файлу правильный и с
 
 **В3: Могу ли я использовать Aspose.Cells без лицензии для производственных сред?**
 A3: Временная или приобретенная лицензия необходима для снятия ограничений оценки в производственных условиях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

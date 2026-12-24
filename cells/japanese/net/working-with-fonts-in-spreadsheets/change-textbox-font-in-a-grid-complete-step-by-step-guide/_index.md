@@ -51,10 +51,6 @@ title: グリッド内のテキストボックスのフォントを変更する 
 url: /ja/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グリッド内のテキストボックスフォントを変更する – 完全ステップバイステップガイド
 
 データグリッド内の **テキストボックスフォントを変更** したいけど、どのプロパティをいじればいいか分からないことはありませんか？ 多くの開発者が、編集可能なテーブルやダッシュボードを作成する際にこの壁にぶつかります。このチュートリアルでは、テキストボックスフォントの変更方法、プログラムで色を設定する方法、セルごとにフォントサイズを調整する方法を順を追って解説します。
@@ -288,8 +284,3 @@ textbox.font = original; // revert
 - [Java 用 Aspose.Cells で Excel のフォントカラーを変更する方法：完全ガイド](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Java 用 Aspose.Cells でフォントカラーを変更するチュートリアル（ドイツ語）](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Java 用 Aspose.Cells でフォントカラーを変更するチュートリアル（フランス語）](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

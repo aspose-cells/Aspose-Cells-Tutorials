@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan File di Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Mendukung berbagai format seperti XLS, XLSX, XLSB, ODS, PDF, dan banyak lagi.
 
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Segítséget kaphatsz a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel'de Grup Kutusu ve Radyo Düğmesi Denetimlerinin Uygulanması
 
 Excel'de etkileşimli formlar oluşturmak, kullanıcılardan yapılandırılmış girdi sağlayarak veri girişi verimliliğini önemli ölçüde artırabilir. Aspose.Cells for .NET ile Excel çalışma sayfalarınıza sorunsuz bir şekilde grup kutusu denetimleri ve radyo düğmeleri ekleyebilirsiniz. Bu kapsamlı kılavuz, C# kullanarak sizi süreçte yönlendirecektir.
@@ -146,11 +139,3 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel çalışma say
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

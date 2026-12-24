@@ -22,10 +22,6 @@ title: 從 Excel 中移除自動篩選 – 完整 C# 指南
 url: /zh-hant/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 移除 AutoFilter – 完整 C# 指南
 
 是否曾需要 **remove AutoFilter from Excel** 但不確定哪個 API 呼叫實際會停用它？你並非唯一遇到此情況的人。在許多報表流程中，篩選 UI 會妨礙後續處理，因此清除它是一項常見需求。在本教學中，我們將逐步說明一個簡潔、可投入生產的解決方案，不僅展示 **how to delete AutoFilter**，還說明 **turn off AutoFilter Excel** 風格的篩選，並說明如何徹底 **clear Excel table filter**。
@@ -222,8 +218,3 @@ class RemoveAutoFilterDemo
 ---
 
 ![顯示沒有任何篩選下拉選單的 Excel 工作表螢幕截圖 – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

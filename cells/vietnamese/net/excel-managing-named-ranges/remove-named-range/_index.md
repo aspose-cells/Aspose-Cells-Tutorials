@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Name Range trong Excel
 
 ## Giới thiệu
@@ -222,11 +216,3 @@ Nó chủ yếu hỗ trợ các ngôn ngữ .NET như C# và VB.NET, cùng nhi�
 
 ### Tôi có thể tìm kiếm sự hỗ trợ ở đâu nếu gặp vấn đề?
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được trợ giúp giải đáp mọi thắc mắc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

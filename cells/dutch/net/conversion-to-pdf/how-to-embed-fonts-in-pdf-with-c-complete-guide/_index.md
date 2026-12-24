@@ -53,10 +53,6 @@ title: Hoe lettertypen in PDF inbedden met C# – Complete gids
 url: /nl/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in PDF inbedden met C# – Complete Gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen in PDF inbedt** bij het exporteren van een Excel-werkmap vanuit C#? Je bent niet de enige. Ontbrekende glyphs, onverwachte fallback‑lettertypen en die gevreesde “font not found” waarschuwingen kunnen een nette rapportage in een rommel veranderen.  
@@ -277,8 +273,3 @@ Als je tegen problemen aanloopt, laat dan een reactie achter of raadpleeg de Asp
 - [Excel-werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hoe Excel‑grafieken exporteren naar PDF met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel-werkmap opslaan als PDF met aangepaste lettertypen Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

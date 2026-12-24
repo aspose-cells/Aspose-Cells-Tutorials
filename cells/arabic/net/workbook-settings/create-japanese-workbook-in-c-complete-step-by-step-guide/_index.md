@@ -19,10 +19,6 @@ title: إنشاء دفتر عمل ياباني في C# – دليل شامل خ�
 url: /ar/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل ياباني في C# – دليل كامل خطوة بخطوة
 
 هل احتجت يوماً إلى **إنشاء دفتر عمل ياباني** في C# لكنك لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك؛ التعامل مع التواريخ القائمة على العصور يمكن أن يشعر كالتجول في متاهة، خاصة عندما لا يكون التقويم الميلادي الافتراضي كافيًا.  
@@ -229,8 +225,3 @@ else
 - **نصيحة احترافية:** اضبط `workbook.Settings.CultureInfo` **قبل** كتابة أي سلاسل تاريخية. تعديلها لاحقًا لن يعيد تفسير الخلايا الموجودة.  
 - **احذر:** تنسيق `DateTime` الافتراضي في `Console.WriteLine` يتبع ثقافة الخيط الحالي. إذا كنت بحاجة إلى تنسيق ISO ثابت، استخدم `date:yyyy-MM-dd`.  
 - **ملاحظة أداء:** إذا كنت تعالج آلاف الصفوف، قم بتعيين إعدادات الثقافة والتقويم مرة واحدة على مستوى دفتر العمل — لا تقم بتبديلها بشكل متكرر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

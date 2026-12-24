@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa phạm vi trong bảng tính Excel
 
 ## Giới thiệu
@@ -158,11 +152,3 @@ Mặc dù hướng dẫn này tập trung vào .NET, Aspose.Cells vẫn có sẵ
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?  
 Bạn có thể khám phá tài liệu đầy đủ [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

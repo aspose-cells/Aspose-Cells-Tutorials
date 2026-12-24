@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # จัดรูปแบบ PivotTables อัตโนมัติใน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -130,11 +123,3 @@ Aspose.Cells สำหรับ .NET มีความหลากหลาย:
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ทดลองใช้ทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณในการจัดการไฟล์ Excel ด้วยโปรแกรม Aspose.Cells สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

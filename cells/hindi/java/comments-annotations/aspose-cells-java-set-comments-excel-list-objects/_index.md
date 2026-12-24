@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel सूची ऑब्जेक्ट पर टिप्पणियाँ कैसे सेट करें
 
 डेटा प्रबंधन के क्षेत्र में, स्पष्टता और सहयोग के लिए स्प्रेडशीट को प्रभावी ढंग से एनोटेट करना आवश्यक है। यदि आपको जावा का उपयोग करके एक्सेल वर्कबुक के भीतर विशिष्ट ऑब्जेक्ट्स पर सीधे टिप्पणियाँ जोड़ने में चुनौतियों का सामना करना पड़ा है, तो यह गाइड मदद करेगी। हम जावा के लिए Aspose.Cells के साथ एक्सेल वर्कशीट में टेबल या सूची ऑब्जेक्ट्स के लिए टिप्पणियाँ सेट करने का तरीका जानेंगे - उन्नत एक्सेल हेरफेर के लिए आपका व्यापक समाधान।
@@ -171,11 +164,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ अपनी यात्रा जारी रखते हुए इन संसाधनों का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

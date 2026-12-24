@@ -71,10 +71,6 @@ title: How to copy pivot table while preserving worksheets
 url: /nl/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te kopiëren terwijl werkbladen behouden blijven
 
 Als je **hoe je een draaitabel moet kopiëren** van het ene werkboek naar het andere zonder de onderliggende draaitabelcache te verliezen, biedt deze gids een kant‑klaar oplossing. Je ziet ook hoe je **werkblad met draaitabel kunt kopiëren** en hoe je **werkboek als pptx kunt opslaan** terwijl bewerkbare tekstvakken intact blijven. Alle voorbeelden gebruiken de nieuwste Aspose.Cells voor .NET, zodat je de code in elk C#‑project kunt plaatsen en direct resultaten ziet.
@@ -327,8 +323,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

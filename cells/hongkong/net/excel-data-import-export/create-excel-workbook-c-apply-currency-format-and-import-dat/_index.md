@@ -20,10 +20,6 @@ title: 建立 Excel 工作簿 C# – 套用貨幣格式並匯入 DataTable
 url: /zh-hant/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – 套用貨幣格式並匯入 DataTable
 
 有沒有需要 **create Excel workbook C#**，但希望一開始就像完成的報表一樣？也許你正從資料庫撈取銷售數字，想讓價格欄位直接顯示美元符號，而不必手動在 Excel 裡調整。聽起來很熟悉吧？其實大多數開發者在第一次自動化 Excel 匯出時，都會遇到這個問題。
@@ -274,8 +270,3 @@ A: 匯入後，可設定 `worksheet.Cells.Rows[0].Hidden = true;`，或在 `Impo
 不妨試試看，讓自己成為團隊中 Excel 報表的關鍵人物。有任何新想法或技巧想分享嗎？歡迎在下方留言——祝開發順利！
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

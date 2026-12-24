@@ -50,10 +50,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Πλή�
 url: /el/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook C# – Πλήρης Οδηγός για Ανάγνωση Ημερομηνιών από Κελιά
 
 Έχετε ποτέ χρειαστεί να **create Excel workbook C#** αλλά δεν ήσασταν σίγουροι πώς να εξάγετε μια ημερομηνία από ένα κελί; Δεν είστε ο μόνος. Είτε εισάγετε παλαιά δεδομένα, δημιουργείτε ένα εργαλείο αναφορών, είτε απλώς αυτοματοποιείτε ένα φύλλο εργασίας, η σωστή διαχείριση των ημερομηνιών μπορεί να είναι πραγματική πηγή άγχους—ιδιαίτερα όταν η πηγή χρησιμοποιεί μη Γρηγοριανό ημερολογιακό σύστημα.
@@ -277,8 +273,3 @@ namespace ExcelDateDemo
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

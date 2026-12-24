@@ -34,10 +34,6 @@ title: Μετατροπή markdown σε υπολογιστικό φύλλο σε
 url: /el/java/excel-import-export/convert-markdown-to-spreadsheet-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή markdown σε λογιστικό φύλλο σε Java – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε να **convert markdown to spreadsheet** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες παράδειγμα Java που εισάγει ένα αρχείο Markdown απευθείας σε ένα βιβλίο εργασίας Excel, και στη συνέχεια αποθηκεύει το αποτέλεσμα ως αρχείο `.xlsx`.
@@ -266,8 +262,3 @@ class MarkdownExcelConverterTest {
 - [Πώς να φορτώσετε Markdown σε Excel – Εισαγωγή αρχείου Markdown με Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
 - [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως Markdown χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-markdown/)
 - [Δημιουργία βιβλίου εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra dynamiska Excel-rapporter med Aspose.Cells Java
 
 ## Introduktion
@@ -179,11 +172,3 @@ Redo att implementera det du har lärt dig? Börja skapa dynamiska rapporter ida
 - **Supportforum:** [Ställ frågor](https://forum.aspose.com/c/cells/9)
 
 Dyk ner i världen av dynamiska Excel-rapporter med Aspose.Cells för Java och lås upp nya potentialer inom datahantering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Cách xuất Excel sang TXT với số chữ số có giới hạn bằng
 url: /vi/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang TXT với số chữ số có nghĩa giới hạn bằng Java
 
 Nếu bạn cần **xuất Excel sang TXT** đồng thời kiểm soát số chữ số có nghĩa, hướng dẫn này cung cấp giải pháp đã sẵn sàng để chạy. Bạn sẽ thấy cách đặt số chữ số, chuyển đổi Excel sang văn bản và giữ cho đầu ra gọn gàng chỉ với một thay đổi cấu hình duy nhất.
@@ -274,17 +270,10 @@ Hãy thoải mái thử nghiệm với các giới hạn chữ số và locale k
 
 Chúc lập trình vui vẻ!
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách chuyển đổi Văn bản thành Số trong Excel bằng Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Cách Tạo và Xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn Thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cách Xuất Thuộc tính Excel Tùy chỉnh sang PDF bằng Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak eksportować fragmenty programu Excel do pliku PDF za pomocą Aspose.Cells dla platformy .NET
 ## Wstęp
 Masz problemy z efektywnym eksportowaniem fragmentatorów programu Excel do formatu PDF? Ten przewodnik Ci pomoże! Dzięki bibliotece Aspose.Cells w .NET eksportowanie fragmentatorów programu Excel do formatu PDF jest proste. W tym samouczku pokażemy, jak używać Aspose.Cells dla .NET, aby usprawnić proces konwersji dokumentów.
@@ -100,11 +93,3 @@ Gotowy do wdrożenia? Wypróbuj rozwiązanie już dziś i zobacz, jak może zwi�
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Cells za darmo](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

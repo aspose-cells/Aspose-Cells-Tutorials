@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'yı Kullanarak Excel Yorumlarını Otomatikleştirin
 
 ## giriiş
@@ -194,11 +187,3 @@ Sonraki adımlar arasında Aspose.Cells'in daha gelişmiş özelliklerini keşfe
 - **Destek**: [Yardım için Aspose Forumları](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java'da ustalaşma yolculuğunuza bugün başlayın ve Excel iş akışlarınızı kolaylıkla kolaylaştırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

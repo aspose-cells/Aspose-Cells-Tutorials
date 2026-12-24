@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 工作表中設定背景圖片
 
 ## 介紹
@@ -196,11 +189,3 @@ workbook.Save(OutputDir + "/outputBackImageSheet.html", SaveFormat.Html);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 本綜合指南應能協助您成功實現使用 Aspose.Cells for .NET 在 Excel 表中設定背景圖片的功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

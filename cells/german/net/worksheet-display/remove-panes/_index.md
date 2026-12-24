@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie mit Aspose.Cells Bereiche aus dem Arbeitsblatt
 
 ## Einführung
@@ -79,11 +73,3 @@ Ja, indem Sie mehrere Arbeitsblätter durchlaufen und die `RemoveSplit()` Mit di
 Besuchen Sie die [Aspose.Cells Support-Forum](https://forum.aspose.com/c/cells/9) um Fragen zu stellen und Hilfe von Experten zu erhalten.
 ### Funktioniert Aspose.Cells mit .NET Core?  
 Ja, Aspose.Cells ist sowohl mit .NET Core als auch mit .NET Framework kompatibel und somit vielseitig für verschiedene Projekt-Setups einsetzbar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

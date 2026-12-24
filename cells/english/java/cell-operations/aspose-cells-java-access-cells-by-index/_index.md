@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accessing Excel Cells by Index Using Aspose.Cells for Java
 
 In the realm of data manipulation, accessing specific cells in an Excel file programmatically is essential for tasks such as automating reports or integrating data from various sources. This tutorial will guide you through using Aspose.Cells for Java to access cells by their row and column indices efficiently. By the end, you'll be adept at leveraging Aspose.Cells in your Java applications.
@@ -181,12 +174,3 @@ You've now learned how to access cells by their row and column indices using Asp
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this tutorial, you're well on your way to mastering Aspose.Cells for Java. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

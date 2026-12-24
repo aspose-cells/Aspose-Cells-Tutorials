@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını .NET'te Programatik Olarak PPTX'e Dönüştürme
 
 ## giriiş
@@ -107,11 +101,3 @@ Bu kodu lisans olmadan çalıştırabilirsiniz ancak çıktıda filigran yer ala
 
 ### Birden fazla dosya için dönüştürmeyi otomatikleştirmek mümkün mü?
 Evet, Excel dosyaları listesinde dolaşıp aynı adımları kullanarak bunları PPTX'e dönüştürerek bu işlemi otomatikleştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

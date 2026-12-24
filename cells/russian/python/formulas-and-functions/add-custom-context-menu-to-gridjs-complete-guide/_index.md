@@ -32,10 +32,6 @@ title: Добавление пользовательского контекст�
 url: /ru/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить пользовательское контекстное меню в GridJs – Полное руководство
 
 Хотите **добавить пользовательское контекстное меню** к компоненту GridJs? В этом руководстве мы подробно покажем, как это сделать, и как **экспортировать сетку в CSV** с помощью **download CSV file blob**. Независимо от того, создаёте ли вы быстрый админ‑панель или полноценную аналитическую панель, контекстное меню по правому клику, позволяющее пользователям выгружать данные в CSV, может значительно повысить продуктивность.
@@ -202,8 +198,6 @@ def index():
 
 **`app.py`**
 
-
-
 ## Что вам следует изучить дальше?
 
 Следующие руководства охватывают смежные темы, построенные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -211,8 +205,3 @@ def index():
 - [Load Csv Files Custom Parsers Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Csv Export Java Code](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

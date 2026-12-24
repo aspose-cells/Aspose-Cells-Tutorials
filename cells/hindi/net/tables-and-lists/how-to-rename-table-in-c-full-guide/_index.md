@@ -48,10 +48,6 @@ title: C# में टेबल का नाम कैसे बदलें �
 url: /hi/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में टेबल का नाम कैसे बदलें – पूर्ण गाइड
 
 क्या आपने कभी **टेबल का नाम कैसे बदलें** के बारे में सोचा है जबकि आप C# ऑटोमेशन कोड लिख रहे हों? आप अकेले नहीं हैं—डेवलपर्स अक्सर इस समस्या का सामना करते हैं जहाँ टेबल पहले से ही एक नाम रखती है और API अपवाद फेंक देती है। इस ट्यूटोरियल में हम एक साफ़, डिफेंसिव तरीका दिखाएंगे जिससे आप टेबल का नाम **set table name c#** सुरक्षित रूप से बदल सकें, और टकराव होने पर **assign unique name to table** भी कर सकें।
@@ -299,8 +295,3 @@ Document saved successfully.
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Remove Excel Worksheets by Name Using Aspose.Cells in .NET for Efficient File Management](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [How to Customize Single Sheet Tab Name in HTML Using Aspose.Cells for .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένων ετικετών με έξυπνους δείκτες στο Aspose.Cells
 
 ## Εισαγωγή
@@ -91,11 +85,3 @@ designer.Save(dataDir + "output.xlsx", SaveFormat.Xlsx);
 Ναι, το Aspose.Cells για .NET προσφέρει ένα [δωρεάν δοκιμή](https://releases.aspose.com/) που σας επιτρέπει να αξιολογήσετε τα χαρακτηριστικά και τη λειτουργικότητα της βιβλιοθήκης πριν πραγματοποιήσετε μια αγορά.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και υποστήριξη για το Aspose.Cells για .NET;
 Μπορείτε να βρείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) και [υποστήριξη φόρουμ](https://forum.aspose.com/c/cells/9) για Aspose.Cells για .NET στον ιστότοπο της Aspose. Επιπλέον, μπορείτε να αγοράσετε [μια άδεια](https://purchase.aspose.com/buy) ή [ζητήστε προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) εάν χρειάζεται να χρησιμοποιήσετε τη βιβλιοθήκη σε ένα εμπορικό έργο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

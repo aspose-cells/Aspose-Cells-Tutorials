@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 텍스트 정렬을 설정하는 방법
 
 ## 소개
@@ -165,11 +158,3 @@ A: 탐색하다 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄�
 - **지원 포럼:** [Aspose Cells 포럼](https://forum.aspose.com/c/cells/9)
 
 이제 Aspose.Cells for .NET을 사용하여 Excel에서 텍스트를 정렬하는 방법을 알았으니, 이 기술을 프로젝트에 적용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

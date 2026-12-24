@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Secure Excel Workbooks with Aspose.Cells for .NET: A Comprehensive Guide
 Unlock the power of securing shared Excel workbooks effortlessly using Aspose.Cells for .NET. In this guide, you'll learn how to protect and unprotect workbooks, manage properties, and optimize performance.
 
@@ -153,11 +146,3 @@ To further enhance your expertise:
 - **Download:** Access the latest releases of Aspose.Cells for .NET [here](https://releases.aspose.com/cells/net/).
 - **Purchase License:** Buy a full license to unlock all features without limitations.
 - **Free Trial:** Start with the free trial to evaluate Aspose.Cells capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

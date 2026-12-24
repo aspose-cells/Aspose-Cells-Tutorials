@@ -78,10 +78,6 @@ title: Pivot‑Tabelle in Java mit Aspose.Cells kopieren – kompletter Leitfade
 url: /de/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot-Tabelle in Java mit Aspose.Cells kopieren – Vollständige Anleitung
 
 Haben Sie jemals eine **Pivot‑Tabelle** von einer Excel‑Datei in eine andere kopieren müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In vielen Reporting‑Pipelines müssen wir eine pivot‑gesteuerte Zusammenfassung aus einer Master‑Arbeitsmappe in eine leichte Datei für die Verteilung verschieben, und das manuell zu erledigen ist mühsam.  
@@ -283,17 +279,10 @@ Probieren Sie es mit Ihren eigenen Dateien, passen Sie den Bereich an und beobac
 
 ![Pivot‑Tabelle kopieren Diagramm, das Quell‑ und Ziel‑Arbeitsmappen zeigt](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Wie man die Excel‑Pivot‑Tabellen‑Quelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Pivot‑Tabellen‑Laden in Java mit Aspose.Cells optimieren: Ein umfassender Leitfaden](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Excel‑Pivot‑Tabellen‑Manipulation mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

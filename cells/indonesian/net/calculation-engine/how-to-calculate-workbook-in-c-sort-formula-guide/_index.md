@@ -24,10 +24,6 @@ title: Cara Menghitung Workbook di C# – Panduan Sortir & Rumus
 url: /id/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Workbook di C# – Panduan Sort & Formula
 
 Pernah bertanya‑tanya **bagaimana cara menghitung nilai workbook** secara langsung tanpa membuka Excel? Anda tidak sendirian. Dalam banyak skenario otomatisasi, Anda perlu membuat file Excel, menaruh beberapa angka di dalamnya, mengurutkannya, dan mengambil hasilnya kembali ke aplikasi .NET Anda—semua secara programatik.  
@@ -214,8 +210,3 @@ Apa selanjutnya? Cobalah menggabungkan ini dengan fungsi lain seperti `FILTER`, 
 Silakan bereksperimen—ganti angka, ubah rentang, atau rangkaikan beberapa formula sekaligus. Otomatisasi adalah tentang iterasi cepat, dan kini Anda memiliki fondasi yang kuat untuk dibangun.
 
 Selamat coding, semoga workbook Anda selalu menghitung tepat seperti yang Anda harapkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

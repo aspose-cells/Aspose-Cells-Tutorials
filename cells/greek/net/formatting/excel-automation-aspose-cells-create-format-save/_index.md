@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον αυτοματισμό του Excel με το Aspose.Cells .NET: Δημιουργία, μορφοποίηση και αποθήκευση βιβλίων εργασίας
 
 ## Εισαγωγή
@@ -199,12 +192,3 @@ workbook.Save(outputDir + "output_out.xlsx");
 - **Λήψη**Ξεκινήστε με το Aspose.Cells χρησιμοποιώντας το [σελίδα κυκλοφοριών](https://releases.aspose.com/cells/net/)
 - **Αγορά**: Εξερευνήστε επιλογές αδειοδότησης στο [σελίδα αγοράς](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: Κατεβάστε μια δοκιμαστική έκδοση για να δοκιμάσετε τις λειτουργίες στη διεύθυνση [Aspose Releases](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

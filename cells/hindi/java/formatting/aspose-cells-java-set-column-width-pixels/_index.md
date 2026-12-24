@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: कॉलम की चौड़ाई पिक्सेल में सेट करें
 
 ## परिचय
@@ -177,12 +170,3 @@ Aspose.Cells द्वारा दी जाने वाली अधिक �
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Java के लिए Aspose.Cells की शक्ति को अपनाएं और आज ही अपने Excel दस्तावेज़ प्रबंधन को रूपांतरित करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

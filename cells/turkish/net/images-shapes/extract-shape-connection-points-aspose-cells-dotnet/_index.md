@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Şekil Bağlantı Noktalarını Çıkarma
 ## giriiş
 Excel otomasyon dünyasında, karmaşık diyagramlar ve akış şemaları üzerinde çalışan geliştiriciler için şekil bağlantı noktalarını çıkarmak önemli bir görevdir. Bu eğitim, C# kullanarak bu noktaları verimli bir şekilde almak için güçlü Aspose.Cells for .NET kitaplığından yararlanır. İster raporları otomatikleştirin ister veri görselleştirme araçları oluşturun, şekil bağlantı noktalarına nasıl erişeceğinizi anlamak uygulamanızın işlevselliğini önemli ölçüde artırabilir.
@@ -118,11 +111,3 @@ Excel otomasyonunda sayısız olasılık açan güçlü bir araç olan Aspose.Ce
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

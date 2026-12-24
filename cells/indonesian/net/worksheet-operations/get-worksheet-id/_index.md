@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap egyedi azonosítójának lekérése
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Abszolút! Az Aspose.Cells függetlenül működik, és nem igényli az Excel te
 Különböző Excel formátumokkal dolgozhatsz, beleértve az XLSX, XLS, CSV és egyebeket.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?
 Igen! Ingyenesen kipróbálhatod a licenc megvásárlása előtt. Nézd meg az ingyenes próbaverziót. [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

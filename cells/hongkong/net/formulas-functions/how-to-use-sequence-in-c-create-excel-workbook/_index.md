@@ -60,10 +60,6 @@ title: 如何在 C# 中使用 SEQUENCE – 建立 Excel 工作簿
 url: /zh-hant/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 SEQUENCE – 建立 Excel 工作簿
 
 有沒有想過 **如何使用 SEQUENCE** 從 C# 輸出一系列數字到 Excel 工作表？你並不是唯一有此疑問的人。無論你是在建立報表儀表板、為資料格提供資料，或只是需要快速產生 ID，掌握這個技巧都能讓你免於手動撰寫迴圈。
@@ -245,8 +241,3 @@ for (int i = 0; i < 5; i++)
 - [如何使用 Aspose.Cells .NET 建立與設定 Excel 工作簿：一步步指南](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 建立與儲存 Excel 檔案：完整指南](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 建立與樣式化 Excel 工作簿（2023 指南）](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

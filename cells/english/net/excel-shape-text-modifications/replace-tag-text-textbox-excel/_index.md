@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-shape-text-modifications/replace-tag-text-textbox-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Replace Tag with Text in TextBox in Excel
 
 ## Introduction
@@ -128,11 +122,3 @@ Aspose.Cells primarily deals with text. However, you can manipulate images separ
 You can save it in various formats including XLSX, PDF, CSV, etc.
 ### Where can I find support for Aspose.Cells?
 You can find support and ask questions on the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Как скопировать диапазон с использован�
 url: /ru/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как копировать диапазон с помощью CopyOptions в Aspose.Cells
 
 Если вам нужно **copy range using CopyOptions** в Aspose.Cells, это руководство покажет, как точно дублировать блок ячеек, сохраняя всё форматирование и встроенные сводные таблицы. Многие разработчики сталкиваются с проблемой сохранения стиля при перемещении данных между листами, а класс `CopyOptions` решает эту задачу без дополнительных ручных шагов.
@@ -275,8 +271,3 @@ target.Save("target.xlsx");
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

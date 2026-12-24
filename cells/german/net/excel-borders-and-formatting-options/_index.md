@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Rahmen und Formatierungsoptionen
 
 ## Einführung
@@ -38,11 +32,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET programmgesteuert Rahmen in Exc
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Schriftarten in Excel programmgesteuert festlegen. Optimieren Sie Ihre Tabellen mit stilvollen Schriftarten.
 ### [Muster programmgesteuert in Excel festlegen](./setting-pattern/)
 Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET programmgesteuert Muster in Excel festlegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

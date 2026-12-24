@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία και εισαγωγή δεδομένων XML στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -171,12 +164,3 @@ workbook.save(dataDir + "/ImportedXMLData.xlsx");
 - Επισκεφθείτε το [Τεκμηρίωση Aspose](https://reference.aspose.com/cells/java/) για ολοκληρωμένους οδηγούς και αναφορές API.
 
 Βυθιστείτε στη δημιουργία ισχυρών εφαρμογών Excel με **Aspose.Cells για Java** σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

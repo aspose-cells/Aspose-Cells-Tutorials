@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition d'un modèle par programmation dans Excel
 
 ## Introduction
@@ -102,11 +96,3 @@ Vous pouvez créer et manipuler divers formats Excel, notamment XLS, XLSX, CSV e
 Absolument ! Si vous rencontrez des problèmes, n'hésitez pas à demander de l'aide à la communauté Aspose. [ici](https://forum.aspose.com/c/cells/9).
 ### Comment puis-je appliquer différents modèles à différentes plages de cellules ?
 Vous pouvez définir plusieurs `CellArea` objets et appliquez différentes règles et styles de mise en forme conditionnelle à chaque zone selon les besoins.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Khóa ô trong Excel bằng Aspose.Cells cho Java
 Mở khóa tiềm năng quản lý dữ liệu an toàn bằng cách học cách khóa ô trong sổ làm việc Excel bằng Aspose.Cells for Java. Hướng dẫn toàn diện này bao gồm mọi thứ từ thiết lập môi trường của bạn đến triển khai bảo vệ ô.
 
@@ -161,12 +154,3 @@ A5: Sử dụng các tính năng phát trực tuyến và xử lý dữ liệu t
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thực hiện bước tiếp theo trong hành trình quản lý dữ liệu của bạn với Aspose.Cells for Java và bắt đầu triển khai những tính năng mạnh mẽ này ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

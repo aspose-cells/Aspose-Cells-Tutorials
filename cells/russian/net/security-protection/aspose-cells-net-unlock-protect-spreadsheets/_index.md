@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как разблокировать и защитить рабочие листы Excel с помощью Aspose.Cells для .NET
 Раскройте весь потенциал ваших таблиц Excel, освоив, как разблокировать столбцы, заблокировать строки и защитить рабочие листы с помощью Aspose.Cells для .NET. Это всеобъемлющее руководство проведет вас через эффективную реализацию этих функций, обеспечивая как гибкость, так и безопасность в ваших задачах по управлению данными.
 
@@ -191,11 +184,3 @@ wb.Save(outputDir + "output.out.xls", SaveFormat.Excel97To2003);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению автоматизации Excel с помощью Aspose.Cells для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

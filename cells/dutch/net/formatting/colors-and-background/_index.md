@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Kleuren en achtergronden toepassen in Excel met Aspose.Cells
   
 Met Aspose.Cells voor .NET kunnen ontwikkelaars Excel-werkbladen programmatisch opmaken door kleuren en achtergrondstijlen toe te passen op cellen. Dit voorbeeld laat zien hoe u een Excel-werkmap maakt, een werkblad toevoegt, celstijlen aanpast met verschillende voor- en achtergrondkleuren en het bestand opslaat in Excel 97-2003-indeling. Door Aspose.Cells te gebruiken, kunnen ontwikkelaars eenvoudig de esthetiek van spreadsheets verbeteren en de leesbaarheid van gegevens verbeteren.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/colors-and-background" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Om aan de slag te gaan met Aspose.Cells voor .NET, volgt u deze stappen:  
 
@@ -48,11 +37,3 @@ Om aan de slag te gaan met Aspose.Cells voor .NET, volgt u deze stappen:
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benoemde bereiken in Excel onder de knie krijgen met Aspose.Cells voor Java
 
 Benut de kracht van benoemde bereiken in Excel met Aspose.Cells voor Java om uw taken voor gegevensbeheer te stroomlijnen.
@@ -192,11 +185,3 @@ Je beheerst nu het maken en gebruiken van benoemde bereiken met Aspose.Cells voo
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed toegerust om de kracht van benoemde bereiken met Aspose.Cells voor Java in uw projecten te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

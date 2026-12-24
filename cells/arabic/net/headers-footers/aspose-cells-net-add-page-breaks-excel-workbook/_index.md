@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة فواصل الصفحات في Excel باستخدام Aspose.Cells لـ .NET
 
 في عالمنا الحديث الذي يعتمد على البيانات، تُعدّ إدارة جداول البيانات الكبيرة بكفاءة أمرًا بالغ الأهمية. غالبًا ما تصبح التقارير والمستندات معقدة، مما يجعل فواصل الصفحات أساسية لتحسين سهولة القراءة والتنظيم. سيوضح لك هذا الدليل كيفية استخدام Aspose.Cells لـ .NET لإدراج فواصل صفحات أفقية ورأسية في مصنفات Excel، مما يُبسّط سير عملك ويُحسّن عرض البيانات.
@@ -177,11 +170,3 @@ workbook.Save(outputFilePath);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciamento de linhas e colunas
 
 ## Introdução
@@ -112,10 +108,3 @@ Aprenda a dividir uma linha em várias colunas usando o método WRAPCOLS no Aspo
 Aprenda a deslocar células para cima no Excel usando C# com o Aspose.Cells, passo a passo, para simplificar suas planilhas.
 ### [Como excluir linhas no Excel com C# – proteger cabeçalho da tabela](./how-to-delete-rows-in-excel-with-c-protect-table-header/)
 Aprenda a excluir linhas mantendo o cabeçalho da tabela protegido usando Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 如何在 C# 中使用 WRAPCOLS —— 将数组重塑为 Excel 矩阵
 url: /zh/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 WRAPCOLS – 将数组重塑为 Excel 中的矩阵
 
 是否曾想过 **如何使用 WRAPCOLS** 将一串平铺的数字转换为 Excel 中整齐的表格？你并不孤单。无论是构建报表工具还是仅仅玩玩数据，将数组重塑为矩阵都能为你省下大量手动复制‑粘贴的工作。
@@ -279,8 +275,3 @@ catch (Exception ex)
 - [如何在 .NET 中使用 Aspose.Cells 高效加载 Excel 文件](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [如何在 .NET 中使用 Aspose.Cells 加载并修改 Excel 文件：全面指南](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [如何使用 Aspose.Cells .NET 为 Excel 文件设置语言以实现多语言支持](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

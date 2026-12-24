@@ -24,10 +24,6 @@ title: Crea una nuova cartella di lavoro in C# – Guida passo passo
 url: /it/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo workbook in C# – Guida passo‑passo
 
 Vuoi **creare un nuovo workbook in C#** senza impazzire? In questo tutorial ti guideremo attraverso l'intero processo, dall'**aggiunta di una riga di intestazione** al **log di un messaggio di errore** quando qualcosa va storto. Che tu stia automatizzando una pipeline di reporting o abbia solo bisogno di un rapido foglio di calcolo per un compito occasionale, i passaggi seguenti ti porteranno rapidamente al risultato.
@@ -190,8 +186,3 @@ Ti abbiamo appena mostrato come **creare un nuovo workbook** in C#, **aggiungere
 Prova il codice, modifica i nomi delle intestazioni o aggiungi più fogli—qualunque cosa si adatti al tuo scenario. Successivamente potresti esplorare la formattazione delle celle, l'inserimento di formule o l'esportazione in CSV. Quegli argomenti si estendono naturalmente da quanto trattato qui, quindi sentiti libero di approfondire.
 
 Hai domande su una libreria specifica o hai bisogno di aiuto per adattare questo a .NET 6? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

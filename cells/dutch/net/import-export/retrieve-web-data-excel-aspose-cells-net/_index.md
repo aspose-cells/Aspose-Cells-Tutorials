@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Webgegevens ophalen in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -154,12 +147,3 @@ A5: Absoluut! Je kunt een commerciële licentie van Aspose kopen voor onbeperkt 
 - **Gratis proefperiode**: [Start uw gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Doe mee aan de discussie](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

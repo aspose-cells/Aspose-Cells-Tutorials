@@ -51,10 +51,6 @@ title: إنشاء جدول إكسل في جافا – دليل خطوة بخطو
 url: /ar/java/tables-structured-references/create-excel-table-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول إكسل في جافا – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء جدول إكسل** في جافا، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. ستتعلم **تحديد نطاق الخلايا**، **إيقاف تشغيل الفلتر التلقائي**، و**حفظ المصنف كملف xlsx** ببرنامج واحد قابل للتنفيذ.
@@ -217,8 +213,3 @@ public class CreateExcelTable {
 - [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells للغة Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

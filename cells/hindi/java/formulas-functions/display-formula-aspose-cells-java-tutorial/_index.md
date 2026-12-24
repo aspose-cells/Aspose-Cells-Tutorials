@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके वर्कशीट फ़ार्मुलों को कैसे प्रदर्शित करें
 
 ## परिचय
@@ -141,11 +134,3 @@ Aspose.Cells विभिन्न डोमेन में बहुमुख�
 - **निःशुल्क परीक्षण संस्करण**: [मुफ्त में प्रयास करें](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस का अनुरोध करें**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

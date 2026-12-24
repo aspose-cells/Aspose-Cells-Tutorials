@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление ячеек в окно просмотра формул Microsoft Excel
 
 ## Введение
@@ -156,12 +150,3 @@ Aspose.Cells имеет библиотеки для различных плат�
 
 ### Как я могу сообщить о проблемах или обратиться за поддержкой по Aspose.Cells?  
 Вы можете получить помощь от сообщества Aspose в их [Форум поддержки](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

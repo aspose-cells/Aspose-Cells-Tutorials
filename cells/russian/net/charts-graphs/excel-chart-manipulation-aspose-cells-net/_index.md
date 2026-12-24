@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте обработку диаграмм Excel с помощью Aspose.Cells для .NET
 
 В сфере анализа данных эффективная визуализация сложных наборов данных имеет решающее значение. Ручное копирование или изменение диаграмм в Excel может быть утомительным и отнимать много времени. Это руководство проведет вас через использование Aspose.Cells для .NET для автоматизации этих задач без усилий, экономя драгоценное время и повышая производительность.
@@ -159,11 +152,3 @@ A: Оптимизируйте данные, используя только не
 - **Бесплатная пробная версия**: Тестируйте возможности, используя их [бесплатная пробная версия](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Получите временную лицензию от [временная страница лицензии](https://purchase.aspose.com/temporary-license/).
 - **Форум поддержки**: Получите помощь по любым вопросам на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

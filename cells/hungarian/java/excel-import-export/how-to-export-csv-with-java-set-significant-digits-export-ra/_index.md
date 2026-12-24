@@ -25,10 +25,6 @@ title: CSV exportálása Java-val – Jelentős számjegyek beállítása és ex
 url: /hu/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk CSV-t Java-val – Jelentős számjegyek beállítása és tartomány exportálása CSV-be
 
 Ever wondered **hogyan exportáljunk csv** from a Java workbook without losing numeric precision? Maybe you’ve tried a quick `toString()` and ended up with a mess of rounding errors. That’s a common snag, especially when you need to **jelentős számjegyek beállítása** for financial data or scientific results.  
@@ -262,8 +258,3 @@ You’ll also find `output/pivot.png` (if a pivot existed) and `output/commented
 
 - **What if my sheet uses a different locale for numbers?**  
   Set `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` before exporting; this will swap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

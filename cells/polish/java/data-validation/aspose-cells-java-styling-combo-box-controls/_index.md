@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Stylizowanie komórek i dodawanie kontrolek ComboBox
 ## Wstęp
 Masz problemy z automatyzacją zadań w programie Excel lub rozbudową funkcjonalności arkusza kalkulacyjnego za pomocą języka Java? **Aspose.Cells dla Javy** umożliwia programowe tworzenie, stylizowanie i zarządzanie arkuszami kalkulacyjnymi programu Excel. Ten samouczek przeprowadzi Cię przez podstawowe funkcje, takie jak stylizowanie komórek i dodawanie kontrolek pól kombi w arkuszu kalkulacyjnym programu Excel przy użyciu Aspose.Cells dla języka Java.
@@ -136,11 +129,3 @@ Spróbuj wdrożyć te rozwiązania w swoich projektach i zobacz, jak mogą one z
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells for Java i odkryj pełen potencjał automatyzacji w programie Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

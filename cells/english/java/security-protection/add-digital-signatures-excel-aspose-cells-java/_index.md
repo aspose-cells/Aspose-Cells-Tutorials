@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Digital Signatures to Excel Files Using Aspose.Cells for Java
 
 ## Introduction
@@ -194,11 +187,3 @@ You've now learned how to add digital signatures to Excel workbooks using Aspose
 **Next Steps:**
 - Experiment with different types of certificates
 - Explore additional features provided by Aspose.Cells for more advanced spreadsheet manipulation
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

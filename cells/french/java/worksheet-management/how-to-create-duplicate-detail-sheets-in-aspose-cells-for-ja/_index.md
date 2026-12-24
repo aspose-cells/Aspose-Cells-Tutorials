@@ -48,10 +48,6 @@ title: Comment créer des feuilles de détail dupliquées dans Aspose.Cells pour
 url: /fr/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer des feuilles de détail dupliquées dans Aspose.Cells pour Java
 
 Si vous devez **créer des feuilles de détail dupliquées** dans un classeur Excel, Aspose.Cells pour Java le rend simple. Ce tutoriel montre exactement comment autoriser des noms de feuilles en double lors de la génération de feuilles de détail avec SmartMarkerProcessor, afin de produire un classeur contenant plusieurs feuilles partageant le même nom.
@@ -211,8 +207,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer et accéder aux feuilles Excel, ajouter des signets PDF avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Créer, accéder aux feuilles Excel, ajouter des signets PDF Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Créer, accéder aux feuilles Excel, ajouter des signets PDF Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

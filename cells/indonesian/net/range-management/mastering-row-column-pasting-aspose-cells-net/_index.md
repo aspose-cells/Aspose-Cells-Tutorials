@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penempelan Baris dan Kolom di .NET dengan Aspose.Cells untuk Manajemen Data Excel
 
 Kesulitan mengelola data Excel secara efisien di aplikasi .NET Anda? Temukan cara menempelkan baris dan kolom dengan mudah menggunakan Aspose.Cells untuk .NET. Tutorial ini mencakup opsi lanjutan seperti `PasteOptions` untuk penanganan data yang optimal.
@@ -169,11 +162,3 @@ Siap untuk melangkah ke tahap selanjutnya? Pelajari lebih lanjut tentang [dokume
 - **Vásárlás**: Vásároljon licencet itt: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Unduh dan uji fitur di [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**:Dapatkan untuk pengujian lanjutan dari [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

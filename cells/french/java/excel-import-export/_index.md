@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importation et exportation Excel
-
 
 ## Introduction à l'importation et à l'exportation Excel avec Aspose.Cells pour Java :
 
@@ -223,11 +216,3 @@ Apprenez à exporter un classeur Excel au format texte avec des séparateurs de 
 
 ### [Convertir xlsx en pptx avec Aspose.Cells – guide complet Java](./convert-xlsx-to-pptx-with-aspose-cells-complete-java-guide/)
 Apprenez à convertir des fichiers XLSX en présentations PPTX en Java avec Aspose.Cells, guide complet étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

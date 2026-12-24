@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # شرائح التنسيق في Aspose.Cells .NET
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإدارة ملف�
 بالتأكيد! تتيح لك أدوات التقطيع تصفية البيانات واستكشافها بشكل تفاعلي داخل ملفات Excel.
 ### ما هي التنسيقات التي يمكنني حفظ المصنف بها؟  
 يدعم Aspose.Cells تنسيقات مختلفة مثل XLSX، وXLS، وCSV، وغيرها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

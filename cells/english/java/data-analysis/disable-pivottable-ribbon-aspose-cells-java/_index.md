@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Disable the PivotTable Ribbon in Excel with Aspose.Cells for Java
 
 In today's data-driven environment, managing and analyzing large datasets is essential. Often, this involves working with Excel files that include PivotTables—a powerful tool for summarizing complex information. However, there are times when you might want to streamline your Excel interface by disabling the PivotTable Ribbon using Aspose.Cells for Java. This tutorial will guide you through the process of achieving just that.
@@ -168,12 +161,3 @@ A5: Visit [Aspose's official documentation](https://reference.aspose.com/cells/j
 - **Free Trial:** [Aspose Cells Free Trial](https://releases.aspose.com/cells/java/)
 - **Temporary License:** [Obtain Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forums:** [Ask Questions on Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

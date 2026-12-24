@@ -23,10 +23,6 @@ title: Создание главного листа в C# – Полное ру�
 url: /ru/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание листа‑мастера в C# – Полное руководство по Aspose.Cells
 
 Когда‑нибудь вам нужно было **создать лист‑мастер** в файле Excel, но вы не знали, как обработать множество листов‑деталей, имеющих одинаковое базовое имя? Вы не одиноки. Во многих сценариях отчётности у вас оказывается десятки вкладок‑деталей, а стандартное поведение большинства библиотек — бросать исключение, когда два листа получат одинаковое имя.  
@@ -239,8 +235,3 @@ namespace MasterSheetDemo
 | Совет | Почему это важно |
 |------|-------------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Создать Excel‑файл на C# – стилизовать яче
 url: /ru/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать Excel файл c# – стилизация ячеек и установка формата валюты
 
 Если вам нужно **создать Excel файл c#**, который выглядит профессионально, это руководство покажет, как именно стилизовать ячейки Excel и задать формат валюты для столбца. Вы увидите полный пример от начала до конца, который импортирует `DataTable`, применяет жирный заголовок и задаёт числовой формат `$#,##0.00` для столбца цены.
@@ -291,8 +287,3 @@ Console.WriteLine(isCurrency ? "Currency format applied." : "Currency format mis
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

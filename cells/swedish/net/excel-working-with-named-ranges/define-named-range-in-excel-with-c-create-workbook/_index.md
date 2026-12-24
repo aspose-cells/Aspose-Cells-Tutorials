@@ -37,10 +37,6 @@ title: Definiera namngivet område i Excel med C# – skapa arbetsbok
 url: /sv/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiera namngivet område i Excel med C# – skapa arbetsbok
 
 Om du behöver **definiera namngivet område i Excel** från C#-kod, visar den här handledningen exakt hur du gör det. Du kommer också att se hur du **lägger till en tabell i ett kalkylblad**, skapar arbetsboken **programmerat**, och slutligen **sparar arbetsboken till fil** utan att lämna IDE:n.
@@ -225,8 +221,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa namngivet område av celler i Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [Hur man implementerar formler med namngivet område i .NET med Aspose.Cells för Excel‑automatisering](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Hur man skapar arbetsboks‑specifika namngivna områden i Excel med Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความกว้างของแถบแท็บควบคุมในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -86,12 +80,3 @@ Aspose.Cells มุ่งเป้าไปที่ภาษา .NET เป็�
 การตั้งค่า `ShowTabs` การเลือกเป็นเท็จจะซ่อนแท็บแผ่นงานทั้งหมดในเวิร์กบุ๊ก ซึ่งจะช่วยปรับปรุงเค้าโครงภาพได้หากคุณไม่ต้องการ
 ### ฉันจะได้รับการสนับสนุนด้านเทคนิคสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถขอรับการสนับสนุนได้โดยไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

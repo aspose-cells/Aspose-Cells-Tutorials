@@ -32,10 +32,6 @@ title: Criar modelo de Excel com marcadores inteligentes em C# – Guia completo
 url: /pt/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Modelo Excel com Marcadores Inteligentes em C# – Guia Completo
 
 Já se perguntou como **create excel template** que pode reagir a dados em tempo real? Você não está sozinho—muitos desenvolvedores encontram dificuldades quando precisam de uma planilha reutilizável que altera seu conteúdo com base em valores de entrada.  
@@ -233,7 +229,6 @@ Sinta‑se à vontade para experimentar—trocar a lógica condicional, conectar
 
 Feliz codificação! 🚀
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -241,8 +236,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Automação Excel: Criar uma Pasta de Trabalho e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Criar e Salvar Pasta de Trabalho Excel como PDF em ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Popular Excel com Dados Usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

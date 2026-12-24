@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel のデータインポートをマスターする: 総合ガイド
 
 ## 導入
@@ -188,11 +181,3 @@ A5: はい、Aspose.Cells は、XLS などの古いバージョンや XLSX な�
 - **購入：** [Aspose.Cellsを購入する](https://purchase.aspose.com/buy)
 - **無料トライアル:** [Aspose 無料トライアル](https://releases.aspose.com/cells/net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

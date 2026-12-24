@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить элементы управления кнопками в Excel с помощью Aspose.Cells для .NET
 
 В современном мире, управляемом данными, автоматизация задач в таблицах Excel может значительно повысить производительность. Это руководство поможет вам интегрировать динамические элементы управления кнопками в ваши таблицы Excel с помощью Aspose.Cells для .NET с C#. Выполнив эти шаги, вы сможете оптимизировать рабочие процессы непосредственно в ваших файлах Excel.
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

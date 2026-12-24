@@ -35,10 +35,6 @@ title: Cách xuất Excel sang TXT bằng Aspose.Cells và kiểm soát độ ch
 url: /vi/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel sang TXT với Aspose.Cells và kiểm soát độ chính xác thập phân
 
 Nếu bạn cần **xuất Excel sang TXT** và đảm bảo đầu ra tuân theo số chữ số thập phân nhất định, hướng dẫn này cung cấp giải pháp hoàn chỉnh. Bạn sẽ thấy cách giới hạn chữ số thập phân, giữ các chữ số có ý nghĩa, và **lưu workbook dưới dạng TXT** bằng thư viện Aspose.Cells cho Java.
@@ -184,8 +180,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java | Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Lưu Excel dưới dạng Text – Hướng dẫn C# đầy đủ để xuất Excel sang TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Xuất Workbook Excel dưới dạng Image bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

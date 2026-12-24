@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้างระบบอัตโนมัติของ Excel ด้วย Aspose.Cells .NET: การสร้างเวิร์กบุ๊กและการตั้งค่าลิงก์ภายนอก
 
 ## การแนะนำ
@@ -232,12 +225,3 @@ class Program
 สำรวจทรัพยากรเหล่านี้เพื่อทำความเข้าใจความสามารถของ Aspose.Cells ให้ลึกซึ้งยิ่งขึ้น หากต้องการความช่วยเหลือเพิ่มเติม โปรดเข้าร่วม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) และเชื่อมต่อกับผู้ใช้และผู้เชี่ยวชาญรายอื่น
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมที่จะใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET ในโครงการอัตโนมัติ Excel ของคุณแล้ว!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

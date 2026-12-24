@@ -52,10 +52,6 @@ title: نسخ نطاق ورقة العمل برمجيًا – دليل جافا 
 url: /ar/java/range-management/programmatically-copy-worksheet-range-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ نطاق ورقة العمل برمجيًا – دليل Java كامل
 
 هل تساءلت يومًا كيف **نسخ نطاق ورقة العمل برمجيًا** دون فتح Excel يدويًا؟ لست وحدك. سواء كنت بحاجة إلى تكرار تقرير، أو استنساخ لوحة تحكم تعتمد على Pivot، أو ببساطة نقل البيانات بين الملفات، فإن القيام بذلك عبر الكود يوفر الوقت ويقضي على الأخطاء البشرية.
@@ -263,8 +259,3 @@ public class CopyWorksheetRange {
 - [كيفية نسخ أعمدة متعددة في Excel باستخدام Aspose.Cells Java&#58; دليل كامل](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [نسخ أعمدة Excel بكفاءة باستخدام Aspose.Cells for Java&#58; دليل شامل](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
 - [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells for Java&#58; دليل شامل](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

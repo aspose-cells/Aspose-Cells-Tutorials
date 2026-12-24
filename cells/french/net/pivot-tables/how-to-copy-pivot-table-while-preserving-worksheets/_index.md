@@ -74,10 +74,6 @@ title: Comment copier un tableau croisé dynamique tout en préservant les feuil
 url: /fr/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier un tableau croisé dynamique tout en préservant les feuilles de calcul
 
 Si vous devez **how to copy pivot table** d'un classeur à un autre sans perdre le cache du tableau croisé dynamique sous‑jacent, ce guide fournit une solution prête à l'emploi. Vous verrez également comment **copy worksheet with pivot** et comment **save workbook as pptx** tout en conservant les zones de texte éditables intactes. Tous les exemples utilisent la dernière version d'Aspose.Cells pour .NET, vous pouvez donc insérer le code dans n'importe quel projet C# et voir les résultats immédiatement.
@@ -328,8 +324,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un nouveau classeur – Comment copier une feuille de calcul avec un tableau croisé dynamique](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Comment copier un tableau croisé dynamique en C# – Convertir Excel en PPTX, copier une plage et créer une zone de texte](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copier des feuilles au sein d'un classeur avec Aspose.Cells pour .NET – Guide étape par étape](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

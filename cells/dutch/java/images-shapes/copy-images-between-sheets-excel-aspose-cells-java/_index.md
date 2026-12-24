@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen kopiëren tussen werkbladen in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -203,11 +196,3 @@ Om uw kennis te vergroten, kunt u meer functies van Aspose.Cells verkennen of he
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze bronnen te verkennen, kunt u Aspose.Cells voor Java verder verkennen en uw Excel-automatiseringsmogelijkheden verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

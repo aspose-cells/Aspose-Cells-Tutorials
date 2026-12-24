@@ -62,10 +62,6 @@ title: วิธีเรนเดอร์ Gridjs – คู่มือขั�
 url: /th/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเรนเดอร์ Gridjs – คู่มือขั้นตอนเต็มสำหรับตารางไดนามิก
 
 เคยสงสัย **วิธีการเรนเดอร์ Gridjs** บนหน้า HTML ธรรมดาโดยไม่ต้องดึงเฟรมเวิร์กหนัก ๆ ไหม? คุณไม่ได้เป็นคนเดียวที่คิดแบบนั้น นักพัฒนาหลายคนต้องการตารางที่น้ำหนักเบาและสามารถเรียงลำดับได้ ซึ่งสามารถดึงข้อมูลจากไฟล์ JSON ได้ และ Gridjs ทำให้เรื่องนี้ง่ายดาย ในบทเรียนนี้เราจะเดินผ่านทุกบรรทัดที่คุณต้องใช้ ตั้งแต่การโหลดไลบรารี Gridjs ผ่าน CDN ไปจนถึงการดึงไฟล์ JSON การตั้งค่าแบบ lazy และสุดท้ายการเรียกเมธอด render
@@ -300,8 +296,3 @@ Gridjs จะเพิ่มแอตทริบิวต์ ARIA ให้โ�
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

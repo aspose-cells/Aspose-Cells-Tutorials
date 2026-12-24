@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java zur Optimierung von Pivot-Tabellen beherrschen
 
 In der modernen datengetriebenen Welt ist effektives Datenmanagement unerlässlich. Ob Datenanalyst oder Softwareentwickler: Mit Pivot-Tabellen lassen sich Rohdaten schnell in umsetzbare Erkenntnisse umwandeln. Dieses Tutorial führt Sie durch die Optimierung von Pivot-Tabellen mit der Aspose.Cells-Bibliothek in Java und konzentriert sich dabei auf Aktualisierungs- und Sortierfunktionen.
@@ -194,11 +187,3 @@ Bereit zum Ausprobieren? Implementieren Sie diese Lösungen und übernehmen Sie 
 - **Kaufen:** Für den vollständigen Zugriff erwerben Sie eine Lizenz unter [Asposes Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion:** Testen Sie die Funktionen mit einer kostenlosen Testversion unter [Asposes Versuche](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz:** Entdecken Sie alle Funktionen, indem Sie eine temporäre Lizenz erwerben von [Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

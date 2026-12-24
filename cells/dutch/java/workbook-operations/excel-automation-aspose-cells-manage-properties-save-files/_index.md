@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen met Aspose.Cells voor Java: eigenschappen beheren en bestanden opslaan
 
 ## Invoering
@@ -206,12 +199,3 @@ A5: Bezoek [Aspose's documentatie](https://reference.aspose.com/cells/java/) voo
 - **Ondersteuningsforum**: [Word lid van de community](https://forum.aspose.com/c/cells/9)
 
 Ga op reis met Aspose.Cells voor Java en ontdek nieuwe mogelijkheden voor Excel-automatisering!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

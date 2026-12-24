@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックのコンテンツ タイプ プロパティを操作する
 
 ## 導入
@@ -85,11 +79,3 @@ Aspose.Cellsは、 [購入リンクはこちら](https://purchase。aspose.com/b
 もちろんです！無料トライアルはこちらから [このリンク](https://releases。aspose.com/).
 ### Aspose.Cells のサポートはどこで見つかりますか?
 サポートに関するお問い合わせは、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

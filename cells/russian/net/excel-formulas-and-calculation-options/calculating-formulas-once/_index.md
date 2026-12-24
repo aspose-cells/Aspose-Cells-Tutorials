@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вычисление формул один раз программным способом в Excel
 
 ## Введение
@@ -97,11 +91,3 @@ Aspose.Cells для .NET — это библиотека, которая поз�
 Aspose.Cells поддерживает широкий спектр форматов файлов, включая XLS, XLSX, CSV и многие другие.
 ### Как я могу получить поддержку по Aspose.Cells?
 Вы можете получить поддержку через [Форум Aspose](https://forum.aspose.com/c/cells/9) где вы можете задать вопросы и найти ответы от сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

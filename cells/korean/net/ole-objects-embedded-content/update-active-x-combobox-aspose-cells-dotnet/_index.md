@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 ActiveX ComboBox 컨트롤을 업데이트하는 방법
 Excel 파일에서 ActiveX 컨트롤을 프로그래밍 방식으로 업데이트하는 데 어려움을 겪고 계신가요? 이 단계별 가이드에서는 Aspose.Cells for .NET을 사용하여 ComboBox 컨트롤을 업데이트하는 방법을 보여드리며, 이를 통해 애플리케이션에서 동적 데이터를 효율적으로 처리할 수 있도록 지원합니다.
 
@@ -172,11 +165,3 @@ A5: 매우 다재다능하지만, 사용하려는 모든 기능, 특히 최신 E
 - **무료 체험판**: [Aspose 무료 릴리스](https://releases.aspose.com/cells/net/)
 - **임시 면허 요청**: [임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

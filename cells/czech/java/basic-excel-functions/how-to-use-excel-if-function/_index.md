@@ -76,12 +76,6 @@ url: /cs/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vypočítání známek v Excelu pomocí funkce IF v Aspose.Cells pro Java
 
 ## Úvod
@@ -204,12 +198,3 @@ A: Ano. Knihovna nabízí vysoce výkonné výpočty vzorců, podporuje více ne
 - [Mistrovství funkcí Excel Add‑In s Aspose.Cells pro Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Vypočítání Excel vzorců v Javě: optimalizace s Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Mistrovství prezentace dat v Excelu: číselné a vlastní formátování dat s Aspose.Cells pro Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

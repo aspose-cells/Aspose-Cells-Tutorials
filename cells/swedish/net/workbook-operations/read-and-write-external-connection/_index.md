@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs och skriv extern anslutning av XLSB-fil
 
 ## Introduktion
@@ -131,11 +125,3 @@ Ja! Du kan gå med i [Aspose.Cells supportforum](https://forum.aspose.com/c/cell
 
 ### Kan jag få en tillfällig licens för Aspose.Cells?  
 Ja, Aspose erbjuder en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för användare som vill utvärdera programvaran innan de köper den.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Как использовать функцию expand в Excel с J
 url: /ru/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать функцию EXPAND в Excel с Java и Aspose.Cells
 
 Если вам нужно **использовать функцию expand в Excel** при генерации таблиц из Java, это руководство покажет вам точные шаги. Вы увидите, как создать рабочую книгу, вставить динамическую формулу массива `EXPAND`, принудительно выполнить расчёт и прочитать результат — всё с помощью Aspose.Cells для Java.
@@ -200,8 +196,3 @@ A1 = 42
 - [Expand Array in Excel with Java – Step‑by‑Step Guide](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All Formulas](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

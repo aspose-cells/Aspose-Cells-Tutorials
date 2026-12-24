@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 데이터 검증 오류 메시지
-
 
 ## 데이터 검증 오류 메시지 소개: 종합 가이드
 
@@ -109,11 +102,3 @@ HTML 태그를 사용하여 오류 메시지의 형식을 지정하고, 상황�
 ### 애플리케이션에서 유효성 검사 오류를 정상적으로 처리하려면 어떻게 해야 합니까?
 
 검증 오류를 포착하고 사용자에게 맞춤형 오류 메시지를 표시하여 입력 내용을 수정하도록 안내할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

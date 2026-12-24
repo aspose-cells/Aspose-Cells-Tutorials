@@ -46,10 +46,6 @@ title: 在 C# 中将 Excel 转换为 HTML – 完整指南
 url: /zh/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 Excel 转换为 HTML – 完整指南
 
 是否曾经需要在 .NET 应用程序中 **将 Excel 转换为 HTML**，却不知从何入手？你并不孤单——许多开发者在想要在网页上展示电子表格数据而不引入笨重的客户端库时，都会遇到这个难题。
@@ -242,14 +238,8 @@ Workbook successfully converted to HTML at: YOUR_DIRECTORY\output.html
 
 ![将 Excel 转换为 HTML 示例](excel-to-html.png "Excel 转换为 HTML 的截图 – convert excel to html")
 
-
 ## 相关教程
 
 - [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 HTML：隐藏覆盖内容](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [使用 Aspose.Cells for .NET 将 Excel 转换为带工具提示的 HTML：一步步指南](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 将 HTML 转换为 Excel：完整指南](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

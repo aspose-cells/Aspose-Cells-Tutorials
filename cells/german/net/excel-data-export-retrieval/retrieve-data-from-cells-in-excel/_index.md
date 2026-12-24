@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daten aus Zellen in Excel abrufen
 
 ## Einführung
@@ -46,7 +40,6 @@ Nachdem Sie diese Namespaces importiert haben, können Sie mit dem Programmieren
 
 Der erste Schritt besteht darin, den Pfad zu Ihrem Dokumentenverzeichnis anzugeben, in dem sich Ihre Excel-Datei befindet. Dies ist wichtig, da die Anwendung dadurch weiß, wo sich die gewünschte Datei befindet.
 
-
 ```csharp
 // Der Pfad zum Dokumentenverzeichnis.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Ersetzen `"Your Document Directory"` mit dem tatsächlichen Pfad, wo Ihr `book1.
 ## Schritt 2: Öffnen Sie die vorhandene Arbeitsmappe
 
 Nachdem Sie das Dokumentverzeichnis eingerichtet haben, besteht der nächste Schritt darin, die Arbeitsmappe (Excel-Datei) zu öffnen, mit der Sie arbeiten möchten.
-
 
 ```csharp
 // Öffnen einer vorhandenen Arbeitsmappe
@@ -70,7 +62,6 @@ Hier erstellen wir eine `Workbook` Objekt, indem Sie den vollständigen Pfad der
 
 Nach dem Öffnen der Arbeitsmappe möchten Sie auf das Arbeitsblatt zugreifen, aus dem Sie Daten abrufen möchten. In diesem Fall greifen wir auf das erste Arbeitsblatt zu.
 
-
 ```csharp
 // Zugriff auf das erste Arbeitsblatt
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Der `Worksheets` Sammlung ermöglicht Ihnen den Zugriff auf verschiedene Blätte
 ## Schritt 4: Durchlaufen der Zellen
 
 Nachdem Sie nun das Arbeitsblatt erstellt haben, können Sie jede Zelle einzeln durchlaufen, um die Daten abzurufen. Hier geschieht die Magie!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Sie erhalten Unterstützung durch den Besuch der [Aspose-Forum](https://forum.as
 
 ### Ist eine temporäre Lizenz verfügbar?  
 Ja, Aspose bietet eine temporäre Lizenz zu Testzwecken an. Weitere Informationen finden Sie hier. [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

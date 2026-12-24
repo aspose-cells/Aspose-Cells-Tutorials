@@ -48,10 +48,6 @@ title: Buat Properti Kustom Aspose – Panduan Lengkap Excel
 url: /id/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Properti Kustom Aspose – Panduan Lengkap Excel
 
 Pernah bertanya-tanya bagaimana cara **create custom property aspose** untuk sebuah workbook Excel tanpa harus menyelam ke VBA? Anda tidak sendirian. Dalam banyak skenario pelaporan, Anda perlu menandai sebuah sheet dengan *ReportId* atau beberapa metadata yang berada tepat di dalam file. Untungnya Aspose.Cells membuatnya sangat mudah, dan dalam tutorial ini Anda akan melihat secara tepat cara menambahkan custom property excel, mengambil nilai custom property, dan bahkan membaca excel file aspose dalam beberapa baris C#.
@@ -194,8 +190,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Manajemen Properti Kustom Workbook Excel Menggunakan Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Simpan Excel sebagai File Teks dengan Pemisah Kustom menggunakan Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Manajemen Properti Workbook Excel Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

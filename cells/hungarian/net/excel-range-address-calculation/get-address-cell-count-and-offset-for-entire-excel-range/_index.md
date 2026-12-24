@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cím, cellaszám és eltolás lekérése a teljes Excel-tartományra
 
 ## Bevezetés
@@ -130,11 +124,3 @@ Igen, vannak alternatív könyvtárak, mint például az EPPlus és a ClosedXML,
 Ellenőrizheti a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?  
 Támogatásért és kérdésekért látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) ahol segítséget kaphatsz a közösségtől és a támogató csapattól.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

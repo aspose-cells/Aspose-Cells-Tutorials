@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ czcionki do renderowania skoroszytu
 
 ## Wstęp
@@ -99,11 +93,3 @@ Generalnie, tak! Możesz użyć dowolnej czcionki zainstalowanej w systemie lub 
 Jeśli nie określisz folderu czcionek lub jeśli folder będzie nieprawidłowy, wyjściowy plik PDF może nie wyświetlać poprawnie żądanych czcionek.
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?  
 Możesz uzyskać dostęp do pomocy technicznej lub zadać pytania na stronie [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Přidání vlastního kontextového menu v Pythonu – kompletní průvod
 url: /cs/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vlastního kontextového menu v Pythonu – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **přidat vlastní kontextové menu** položky do mřížky tabulky, kterou poskytujete z Pythonu? Možná potřebujete rychlé tlačítko „Mark as Reviewed“, které se objeví, když uživatel pravým tlačítkem klikne na buňku, zapíše hodnotu do buňky Excelu a poté uloží aktualizovaný sešit – vše bez opuštění webového rozhraní.  
@@ -273,8 +269,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

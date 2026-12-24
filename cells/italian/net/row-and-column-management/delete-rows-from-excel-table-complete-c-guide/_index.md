@@ -46,10 +46,6 @@ title: Elimina righe da una tabella Excel – guida completa C#
 url: /it/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina righe da una tabella Excel – guida completa C#
 
 Se devi **eliminare righe da una tabella Excel** in un progetto .NET, questo tutorial ti mostra un modo affidabile per farlo. Che tu stia pulendo dati importati o riducendo un report, vedrai come rimuovere le righe di dati Excel mentre l'API protegge automaticamente **protect header row excel** da cancellazioni accidentali.
@@ -215,8 +211,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

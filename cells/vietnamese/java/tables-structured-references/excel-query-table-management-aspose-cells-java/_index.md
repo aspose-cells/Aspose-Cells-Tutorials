@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Quản lý bảng truy vấn Excel với Aspose.Cells trong Java
 
 Quản lý hiệu quả các bảng truy vấn trong các tệp Excel là rất quan trọng đối với các nhà phát triển làm việc với các nguồn dữ liệu động hoặc tự động tạo báo cáo. Hướng dẫn này hướng dẫn bạn qua quy trình đọc và viết Bảng truy vấn Excel bằng Aspose.Cells for Java, nâng cao kỹ năng quản lý dữ liệu của bạn.
@@ -199,11 +192,3 @@ Bây giờ bạn đã khám phá cách đọc, sửa đổi và viết Bảng tr
 - **Giấy phép tạm thời:** Nhận được nó thông qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 
 Chúc bạn viết mã vui vẻ và tận hưởng việc quản lý dữ liệu Excel như một chuyên gia với Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

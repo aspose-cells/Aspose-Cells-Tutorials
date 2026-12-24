@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatiskan Penyesuaian Tinggi Baris Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Siap untuk mencobanya? Terapkan apa yang telah Anda pelajari hari ini pada proye
 - **Vásárlási lehetőségek**:Temukan detail lisensi di [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**:Uji coba Aspose.Cells dengan uji coba gratis yang tersedia [itt](https://releases.aspose.com/cells/java/).
 - **Támogatási fórumok**: Bergabunglah dalam diskusi dan ajukan pertanyaan di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

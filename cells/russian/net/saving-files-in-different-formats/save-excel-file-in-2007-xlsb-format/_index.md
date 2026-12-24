@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить файл Excel в формате xlsb 2007 года
 
 ## Введение
@@ -75,11 +69,3 @@ Aspose.Cells — это мощная библиотека для .NET, кото�
 Вы можете купить лицензию напрямую у [Страница покупки Aspose](https://purchase.aspose.com/buy).
 ### Как мне обратиться за поддержкой по вопросам Aspose.Cells?
 Если у вас возникли какие-либо проблемы или есть вопросы, посетите [форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

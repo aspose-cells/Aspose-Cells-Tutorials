@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odblokuj arkusz Excela
 
 ## Wstęp
@@ -33,18 +27,9 @@ Czasami proste odbezpieczenie może prowadzić do znacznych zysków produktywno�
 
 Dzięki tym samouczkom nie tylko nauczysz się odblokowywać i usuwać zabezpieczenia arkuszy Excela, ale także poznasz wszechstronne możliwości Aspose.Cells dla .NET. Niezależnie od tego, czy jest to użytek osobisty, czy w środowisku profesjonalnym, te umiejętności ulepszą Twoje doświadczenie z Excelem. Gotowy na głębsze zanurzenie się? Sprawdź każdy z powyższych samouczków i zmień sposób, w jaki obsługujesz pliki Excela już dziś!
 
-
 ## Samouczki 
 | Tytuł | Opis |
 | --- | --- |
 | [Odblokuj chroniony hasłem arkusz kalkulacyjny programu Excel](./unlock-password-protected-excel-worksheet/) | Dowiedz się, jak odblokować zabezpieczony hasłem arkusz kalkulacyjny programu Excel przy użyciu Aspose.Cells dla .NET. Samouczek krok po kroku w języku C#. |  
 | [Odblokuj chroniony arkusz Excela](./unlock-protected-excel-sheet/) | Dowiedz się, jak odblokować chronione arkusze programu Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego przyjaznego dla początkujących samouczka krok po kroku. |  
 | [Odblokuj prosty arkusz Excela](./unprotect-simple-excel-sheet/) | Dowiedz się, jak łatwo odblokować arkusze Excela za pomocą Aspose.Cells dla .NET dzięki temu przewodnikowi krok po kroku. Odzyskaj dostęp do swoich danych w mgnieniu oka. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Como copiar tabela dinâmica no Aspose.Cells – copiar intervalo para a 
 url: /pt/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como copiar pivot no Aspose.Cells – copiar intervalo para a pasta de trabalho
 
 Se você precisa **how to copy pivot** em um arquivo Excel usando Aspose.Cells, este guia mostra o processo exato. Ao final do tutorial você será capaz de **copy range to workbook** preservando a definição da tabela dinâmica.
@@ -209,8 +205,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como criar tabelas dinâmicas no Excel usando Aspose.Cells para Java: Um guia abrangente](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells para Java: Um guia abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Como implementar segmentações em tabelas dinâmicas usando Aspose.Cells para Java: Um guia abrangente](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การทำงานกับไฮเปอร์ลิงก์ใน Excel
 
 ## การแนะนำ
@@ -35,11 +29,3 @@
 เรียนรู้การเพิ่มลิงก์ภายในไปยังเซลล์ในแผ่นงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET ปรับปรุงการนำทางในสเปรดชีตของคุณได้อย่างง่ายดาย
 ### [เพิ่มลิงก์ไปยัง URL ใน Excel](./add-link-to-url/)
 ค้นพบวิธีการเพิ่มไฮเปอร์ลิงก์ URL ใน Excel ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนโดยละเอียดนี้ ปรับปรุงสเปรดชีตของคุณให้มีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

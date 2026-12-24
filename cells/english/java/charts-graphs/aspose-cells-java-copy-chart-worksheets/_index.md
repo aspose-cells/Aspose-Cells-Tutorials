@@ -10,12 +10,6 @@ keywords:
 - aspose cells maven setup
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Copy Chart Between Sheets with Aspose.Cells for Java
 
 ## Introduction
@@ -216,11 +210,3 @@ A: Aspose.Cells for Java supports JDK 8 and later.
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

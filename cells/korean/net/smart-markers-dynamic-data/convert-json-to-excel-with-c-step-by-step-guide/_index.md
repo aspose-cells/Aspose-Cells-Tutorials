@@ -48,10 +48,6 @@ title: C#로 JSON을 Excel로 변환하기 – 단계별 가이드
 url: /ko/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용한 JSON을 Excel로 변환 – 완전 프로그래밍 가이드
 
 JSON을 Excel로 **변환**해야 했지만, 수많은 보일러플레이트 코드를 작성하지 않고 처리할 수 있는 라이브러리를 찾지 못해 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 데이터 중심 애플리케이션에서는 종종 JSON 형태의 페이로드를 받고, 다음 논리적인 단계는 그 데이터를 익숙한 스프레드시트 형태로 비즈니스 사용자에게 전달하는 것입니다. 좋은 소식은? Aspose.Cells의 SmartMarker를 사용하면 **JSON에서 Excel을 생성**할 수 있으며, C# 몇 줄만으로 가능합니다.
@@ -271,8 +267,3 @@ processor.Options.MemoryManagementOptions = MemoryManagementOptions.Auto;
 - [Aspose.Cells for Java를 사용한 JSON을 Excel로 효율적으로 가져오기: 종합 가이드](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Aspose.Cells Java를 사용한 JSON 데이터를 Excel로 가져오기: 종합 가이드](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [.NET용 Aspose.Cells를 사용한 JSON을 손쉽게 Excel로 가져오기](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

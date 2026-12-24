@@ -50,10 +50,6 @@ title: Betűtípusok beágyazása HTML-be – Excel konvertálása HTML-re és a
 url: /hu/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása HTML-ben – Excel konvertálása HTML-re és munkafüzet mentése
 
 Valaha is szükséged volt **betűtípusok beágyazására HTML-ben**, amikor *Excel-t konvertálsz HTML-re*? Lehet, hogy egy jelentési portált építesz, és az alapértelmezett webes betűtípusok egyszerűen nem elegendőek. A jó hír, hogy nem kell lemondanod az unalmas, általános megjelenésről – az Aspose.Cells lehetővé teszi, hogy a táblázatban használt pontos betűkészleteket közvetlenül a generált HTML fájlba csomagold.
@@ -238,8 +234,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

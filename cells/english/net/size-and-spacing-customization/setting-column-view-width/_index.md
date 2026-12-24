@@ -7,12 +7,6 @@ weight: 10
 url: /net/size-and-spacing-customization/setting-column-view-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Column View Width in Pixels with Aspose.Cells for .NET
 
 ## Introduction
@@ -85,11 +79,3 @@ Yes! Aspose.Cells is designed to efficiently handle large Excel files while main
 Absolutely! You can obtain a free trial of Aspose.Cells [here](https://releases.aspose.com/).
 ### Where can I find help or support?
 For support, check out the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

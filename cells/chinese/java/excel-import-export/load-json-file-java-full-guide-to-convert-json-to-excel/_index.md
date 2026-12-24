@@ -30,10 +30,6 @@ title: 加载 JSON 文件 Java – 完整指南：将 JSON 转换为 Excel
 url: /zh/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 加载 JSON 文件 Java – 完整指南：将 JSON 转换为 Excel
 
 是否曾经需要 **load JSON file Java**，并神奇地在电子表格中看到这些数据？在许多项目——报告仪表盘、数据迁移工具或简单的管理脚本中，你都会希望有一种一键式方式将 JSON 转换为整洁的 Excel 文件。
@@ -225,17 +221,10 @@ public class JsonToExcelDemo {
 
 赶紧用自己的数据集试一试，调整 Smart Marker 模板，感受将原始 JSON 快速转化为精美电子表格的便利。如果遇到问题，欢迎在下方留言——祝编码愉快！
 
-
 ## What Should You Learn Next?
-
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索项目中的其他实现方式，每篇都提供完整可运行的代码示例和逐步解释。
 
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

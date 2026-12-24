@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка и анализ файлов
 
 ## Введение
@@ -75,11 +69,3 @@
 Узнайте, как создать рабочую книгу Excel на C# и читать даты из ячеек с помощью Aspose.Cells для .NET.
 ### [Разбор дат японской эры в C# – Полное руководство](./parse-japanese-era-date-in-c-complete-guide/)
 Узнайте, как правильно парсить даты японской эры в C# с помощью Aspose.Cells, включая примеры кода и пошаговые инструкции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

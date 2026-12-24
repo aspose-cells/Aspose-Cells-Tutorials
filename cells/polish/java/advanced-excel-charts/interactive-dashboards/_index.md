@@ -49,12 +49,6 @@ url: /pl/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć interaktywny pulpit nawigacyjny Excel z przyciskiem
 
 W szybkim tempie świata podejmowania decyzji opartych na danych, **tworzenie interaktywnego pulpitu nawigacyjnego Excel** pozwala przekształcić statyczny arkusz w centrum raportowania typu self‑service. Dodając przycisk do arkusza, dajesz użytkownikom znany interfejs kliknij‑i‑uruchom, który natychmiast odświeża wykresy lub uruchamia własną logikę Java — wszystko bez opuszczania Excela. Ten krok‑po‑kroku poradnik pokazuje, jak skonfigurować pusty skoroszyt, zaimportować dane, zbudować wykres kolumnowy, dodać przycisk odświeżania wykresu i ostatecznie wyeksportować pulpit do PDF przy użyciu Aspose.Cells for Java.
@@ -205,11 +199,3 @@ Teraz nauczyłeś się, jak **add button to Excel**, stworzyć dynamiczny wykres
 - [Utwórz skoroszyt Excel z przyciskiem przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Utwórz interaktywne wykresy w Excelu z polami wyboru przy użyciu Aspose.Cells for Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Utwórz dynamiczne wykresy Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik dla programistów](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

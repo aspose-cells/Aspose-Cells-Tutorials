@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agregar saltos de página en Excel con Aspose.Cells para Java: una guía completa
 
 En el ámbito de la gestión de datos y la generación de informes, presentar la información con claridad es fundamental. A menudo, las hojas de cálculo extensas pueden resultar complejas si no se formatean correctamente. Este tutorial aborda este desafío demostrando cómo usar Aspose.Cells para Java para agregar saltos de página horizontales y verticales en archivos de Excel de forma eficiente.
@@ -181,12 +174,3 @@ Al dominar las funciones de salto de página de Aspose.Cells para Java, podrá m
 - [Apoyo](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía completa, estarás en el camino correcto para aprovechar al máximo el potencial de Aspose.Cells para Java en tus proyectos de Excel. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

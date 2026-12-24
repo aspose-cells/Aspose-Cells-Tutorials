@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schuifbalk toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -147,11 +141,3 @@ Je kunt vergelijkbare methoden gebruiken als voor de schuifbalk. Raadpleeg de do
 Aspose.Cells ondersteunt voornamelijk .NET-talen, waaronder C# en VB.NET.
 ### Waar kan ik hulp vinden als ik problemen ondervind?
 kunt hulp zoeken op de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor eventuele vragen of opmerkingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

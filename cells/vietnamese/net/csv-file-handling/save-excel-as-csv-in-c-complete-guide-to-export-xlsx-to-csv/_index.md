@@ -23,10 +23,6 @@ title: Lưu Excel thành CSV trong C# – Hướng dẫn toàn diện xuất Xls
 url: /vi/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Excel dưới dạng CSV – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **save Excel as CSV** nhưng không chắc API nào thực hiện được không? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một pipeline dữ liệu, cung cấp dữ liệu cho hệ thống legacy, hay chỉ cần một bản dump văn bản nhanh, việc chuyển đổi file `.xlsx` sang file `.csv` là một rào cản phổ biến đối với nhiều nhà phát triển.
@@ -232,8 +228,3 @@ Chúng ta đã đưa bạn từ một dự án C# trống rỗng tới một rou
 Hãy thử nghiệm, thay đổi `SignificantDigits` hoặc dấu phân tách, và bạn sẽ nhanh chóng thấy Aspose.Cells API linh hoạt như thế nào cho các nhiệm vụ xuất dữ liệu hàng ngày. Cần **export xlsx to csv** trên ngôn ngữ hoặc nền tảng khác? Các khái niệm vẫn giữ nguyên—chỉ cần thay thư viện .NET bằng phiên bản Java hoặc Python tương ứng.
 
 Chúc lập trình vui vẻ, và hy vọng các file CSV của bạn luôn sạch, định dạng đúng, sẵn sàng cho bước tiếp theo của pipeline dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

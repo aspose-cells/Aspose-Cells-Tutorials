@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie dem Arbeitsblatt in Excel ein Gruppenfeld hinzu
 
 ## Einführung
@@ -151,11 +145,3 @@ Absolut! Aspose.Cells bietet umfangreiche Optionen zum Gestalten von Formen, ein
 Ja! Sie können es kostenlos testen, indem Sie [Kostenlose Aspose-Testversion](https://releases.aspose.com/).
 ### Wo finde ich weitere Ressourcen oder Support für Aspose.Cells?
 Der [Aspose Support Forum](https://forum.aspose.com/c/cells/9) ist ein hervorragender Ort, um Hilfe zu suchen und Wissen mit der Community zu teilen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

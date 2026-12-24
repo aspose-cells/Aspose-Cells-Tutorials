@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างช่วงเซลล์ที่มีชื่อใน Excel
 
 ## การแนะนำ
@@ -153,11 +147,3 @@ Aspose.Cells รองรับภาษา .NET เป็นหลัก เช
 
 ### ฉันสามารถหาเอกสารเพิ่มเติมสำหรับ Aspose.Cells ได้จากที่ใด
 คุณสามารถค้นหาเอกสารและตัวอย่างที่ครอบคลุมได้ที่ [หน้าเอกสาร Aspose.Cells](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

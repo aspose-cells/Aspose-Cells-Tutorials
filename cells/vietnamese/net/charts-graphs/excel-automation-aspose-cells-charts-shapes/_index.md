@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel: Tạo biểu đồ và hình dạng trong sổ làm việc Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ Trong hướng dẫn này, bạn đã học cách tự động tạo sổ làm v
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tạo sổ làm việc Excel phức tạp bằng Aspose.Cells cho .NET. Hãy bắt đầu khám phá và mở rộng khả năng tự động hóa của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

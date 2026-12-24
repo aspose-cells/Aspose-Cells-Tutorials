@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista objektum létrehozása Excelben az Aspose.Cells használatával
 
 ## Bevezetés
@@ -140,11 +134,3 @@ Nem, az Aspose.Cells nem igényli az Excel telepítését a gépre az Excel-fáj
 
 ### Hol találok további dokumentációt?  
 További információkért és részletes dokumentációért látogassa meg a weboldalt [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

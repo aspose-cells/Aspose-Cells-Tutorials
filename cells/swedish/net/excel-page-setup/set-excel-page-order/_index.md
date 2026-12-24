@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange sidordning i Excel
 
 ## Introduktion
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## Steg 2: Skapa en ny arbetsbok
 
-
 Nästa steg är att skapa ett nytt arbetsboksobjekt. Objektet kommer att fungera som din arbetsyta.
 
 Så här kan du skapa en arbetsbok:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Den här raden initierar en ny instans av `Workbook` klassen, som är kärnelementet för att hantera Excel-filer i Aspose.Cells.
 
 ## Steg 3: Öppna sidans formatering
-
 
 Nu behöver vi få tillgång till `PageSetup` egenskapen för kalkylbladet. Detta gör att du kan justera hur sidorna skrivs ut.
 
@@ -85,7 +77,6 @@ Här, `workbook.Worksheets[0]` hänvisar till det första arbetsbladet i din arb
 
 ## Steg 4: Ställ in utskriftsordningen
 
-
 Med den `PageSetup` objektet är det dags att ange i Excel hur du vill att sidorna ska skrivas ut. Du kan välja att ställa in ordningen som antingen "Över sedan nedåt" eller "Ner sedan över".
 
 Här är koden för att ställa in utskriftsordningen:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 I det här exemplet, att välja `PrintOrderType.OverThenDown` betyder att Excel skriver ut sidorna uppifrån och ner för varje kolumn innan de går vidare till nästa kolumn. Du kan också välja `PrintOrderType.DownThenOver` om du föredrar ett annat arrangemang.
 
 ## Steg 5: Spara arbetsboken
-
 
 Äntligen är det dags att spara ditt arbete! Det här steget säkerställer att alla dina anpassningar lagras för framtida bruk.
 
@@ -129,11 +119,3 @@ Du kan välja mellan "Över, sedan ned" och "Ner, sedan över" för din utskrift
 
 ### Var kan jag hitta fler exempel på hur man använder Aspose.Cells?
 Du kan utforska fler exempel och funktioner i [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

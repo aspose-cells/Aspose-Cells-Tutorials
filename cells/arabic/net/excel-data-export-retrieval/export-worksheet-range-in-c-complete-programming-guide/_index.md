@@ -22,10 +22,6 @@ title: تصدير نطاق ورقة العمل في C# – دليل برمجي �
 url: /ar/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير نطاق ورقة العمل في C# – دليل برمجة كامل
 
 هل احتجت يومًا إلى **تصدير نطاق ورقة العمل** لكن الناتج الافتراضي لم يكن كما تريد؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون استخراج مجموعة من الخلايا إلى ملف CSV أو JSON. الخبر السار؟ ببضع أسطر من C# يمكنك ليس فقط **تصدير نطاق إكسل** بل أيضًا **تخصيص تصدير الخلايا** ليتطابق مع أي تنسيق لاحق.
@@ -178,8 +174,3 @@ exportOptions.CsvSeparator = '\t'; // Tab‑delimited
 ما الخطوة التالية؟ جرّب استبدال تغليف الأقواس بتنسيق صديق لـ JSON، أو جرب منطقًا شرطيًا يتخطى الصفوف المخفية. يمكنك أيضًا استكشاف التصدير مباشرة إلى `MemoryStream` لاستجابات الويب‑API—دون الحاجة إلى ملفات مؤقتة.
 
 إذا تابعت معنا، فأنت الآن تملك نمطًا قويًا وقابلًا لإعادة الاستخدام لتصدير أي نطاق ورقة عمل بالطريقة التي تحتاجها. Happy coding، ولا تتردد في ترك تعليق إذا واجهت أي صعوبة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

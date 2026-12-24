@@ -7,17 +7,9 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động hóa Excel với Java
 
-
 Tự động hóa Excel trong Java trở nên dễ dàng với Aspose.Cells, một thư viện đa năng cho phép bạn thao tác các tệp Excel theo chương trình. Trong hướng dẫn này, chúng tôi sẽ đề cập đến nhiều tác vụ tự động hóa Excel khác nhau với các ví dụ về mã nguồn.
-
 
 ## 1. Giới thiệu
 
@@ -126,11 +118,3 @@ Aspose.Cells for Java cho phép bạn tự động hóa các tác vụ Excel m�
 ---
 
 Hướng dẫn từng bước này với các ví dụ về mã nguồn sẽ cung cấp cho bạn nền tảng vững chắc để tự động hóa Excel trong Java bằng Aspose.Cells. Chúc bạn viết mã và tự động hóa các tác vụ Excel vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

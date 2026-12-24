@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni SUM függvény Excelben az Aspose.Cells használatával Java: Számítások javítása
 
 ## Bevezetés
@@ -139,11 +132,3 @@ Az Aspose.Cells funkcióinak további felfedezéséhez érdemes lehet más függ
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdj el kísérletezni az Aspose.Cells for Java-val még ma, és tárj fel új lehetőségeket az adatfeldolgozási feladataidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

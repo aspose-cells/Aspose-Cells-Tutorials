@@ -68,10 +68,6 @@ title: Exporter Excel vers PowerPoint avec Aspose.Cells – guide complet de pro
 url: /fr/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter Excel vers PowerPoint avec Aspose.Cells – guide complet de programmation
 
 Si vous devez **exporter Excel vers PowerPoint** de façon programmatique, ce guide vous montre exactement comment le faire avec Aspose.Cells pour .NET. Vous apprendrez également à **calculer les formules Excel dans le code**, copier des tableaux croisés dynamiques sans perdre leurs définitions, et utiliser la nouvelle fonction Office‑365 EXPAND pour les tableaux dynamiques.
@@ -219,17 +215,10 @@ N’hésitez pas à expérimenter avec différentes plages, à explorer d’autr
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Automatiser l’exportation de données Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Comment exporter des graphiques Excel vers PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Exporter des cellules Excel en image avec Aspose.Cells .NET : Guide étape par étape](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

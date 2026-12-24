@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hantera och namnge textrutor i Excel med hjälp av Aspose.Cells för Java
 
 Att hantera textrutor effektivt i dina Excel-arbetsböcker kan effektivisera datapresentationen och förbättra användarinteraktionen. Den här handledningen guidar dig genom att använda Aspose.Cells för Java för att hantera och namnge textrutor, ett kraftfullt verktyg för att automatisera manipulation av Excel-filer.
@@ -193,11 +186,3 @@ Som nästa steg, överväg att utforska andra funktioner i Aspose.Cells eller in
 
 **5. Hur åtgärdar jag körtidsfel relaterade till saknade beroenden?**
    - Dubbelkolla projektets byggkonfiguration (Maven/Gradle) för att säkerställa att alla nödvändiga Aspose.Cells-beroenden är korrekt inkluderade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

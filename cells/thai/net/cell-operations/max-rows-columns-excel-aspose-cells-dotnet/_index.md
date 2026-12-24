@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ค้นพบจำนวนแถวและคอลัมน์สูงสุดใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ Aspose.Cells ช่วยให้คุณสามารถสลับระ�
 ## ทรัพยากร
 - **เอกสารประกอบ:** [เอกสาร Aspose.Cells สำหรับ .NET](https://reference.aspose.com/cells/net/)
 - **ดาวน์โหลด:** [รับข่าวสารล่าสุด](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

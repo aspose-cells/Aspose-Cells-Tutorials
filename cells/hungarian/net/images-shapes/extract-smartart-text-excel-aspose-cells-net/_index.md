@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet szöveget kinyerni a SmartArt-ból Excelben az Aspose.Cells for .NET használatával
 
 Az adatkezelés és a prezentáció területén a szöveg kinyerése összetett alakzatokból, például a Microsoft Excel SmartArt-ábráiból, kihívást jelenthet. Ez az oktatóanyag végigvezeti Önt a folyamaton az Aspose.Cells for .NET használatával, leegyszerűsítve a SmartArt alakzatok szövegének elérését és kezelését az Excel-fájlokban.
@@ -167,11 +160,3 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be egy Excel-fájlt, hog
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Most, hogy felvértezve ezzel a tudással, kezdje el implementálni az Aspose.Cells for .NET-et a projektjeiben az Excel adatkezelésének egyszerűsítése érdekében!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

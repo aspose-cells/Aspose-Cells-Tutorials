@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้สูตรอาร์เรย์ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -149,11 +142,3 @@ Aspose.Cells สามารถบูรณาการกับระบบอ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells และปลดล็อกศักยภาพของระบบอัตโนมัติสเปรดชีตใน .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

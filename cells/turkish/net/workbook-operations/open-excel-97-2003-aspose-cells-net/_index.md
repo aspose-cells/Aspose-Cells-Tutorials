@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Microsoft Excel 97-2003 Dosyaları Aspose.Cells .NET ile Nasıl Açılır
 
 ## giriiş
@@ -182,11 +175,3 @@ Bu çözümü projelerinize uygulamayı deneyin ve eski Excel verileriyle çalı
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle özellikleri test edin [Aspose.Cells for .NET İndirmeleri](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Munkafüzet mentése XLSX formátumban – Teljes útmutató az adatokkal
 url: /hu/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet mentése XLSX formátumban – Teljes útmutató az Excel adatokkal való generálásához
 
 Valaha szükséged volt **save workbook as XLSX**-re, de nem tudtad, mely API hívások írják ténylegesen a fájlt a lemezre? Nem vagy egyedül. Akár jelentéskészítő irányítópultot építesz, akár egykattintásos exportgombot, a **generate Excel with data** elsajátítása elengedhetetlen képesség minden .NET fejlesztő számára.
@@ -197,8 +193,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Dinamikus Excel jelentések generálása Aspose.Cells .NET Smart Markerekkel](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Excel munkafüzetek automatizálása Aspose.Cells .NET‑tel: Smart Markerek használata hatékony adatfeldolgozáshoz](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

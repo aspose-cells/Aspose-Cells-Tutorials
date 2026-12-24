@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Grafik Özelleştirmede Ustalaşma: Hücre Aralıklarını Veri Etiketleri Olarak Görüntüleme
 
 ## giriiş
@@ -164,11 +157,3 @@ Bu teknikleri uygulamaya çalışın ve Excel tabanlı uygulamalarınızı nası
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile becerilerinizi daha da geliştirmek için sağlanan belgelere ve kaynaklara göz atın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

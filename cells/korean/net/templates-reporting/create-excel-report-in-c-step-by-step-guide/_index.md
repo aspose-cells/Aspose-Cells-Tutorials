@@ -22,10 +22,6 @@ title: C#에서 엑셀 보고서 만들기 – 단계별 가이드
 url: /ko/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 보고서 만들기 – 단계별 가이드
 
 실시간 데이터에서 **excel report**를 **생성**해야 하나요? 혼자만 그런 고민을 하는 것이 아닙니다. 이 튜토리얼에서는 SmartMarker가 적용된 템플릿을 사용해 **excel을 채우는 방법**을 살펴보고, **excel로 데이터 내보내기**를 통해 이해관계자에게 전달할 수 있는 깔끔한 워크북을 만드는 과정을 안내합니다.  
@@ -233,8 +229,3 @@ namespace ExcelReportDemo
 코드를 실행해보고, 데이터 소스를 바꾸어 보며 보고서가 몇 초 만에 재생성되는 모습을 확인해 보세요. 다음 단계로 차트 추가, 조건부 서식 적용, 혹은 워크북에서 직접 PDF 생성까지 확장해 볼 수 있습니다—모두 지금 익힌 개념을 기반으로 합니다.
 
 궁금한 점이나 어려운 상황이 있으면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autoriser les utilisateurs à modifier les plages dans une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -106,11 +100,3 @@ Absolument. Chacun `ProtectedRange` peut avoir son propre mot de passe unique, v
 Si vous ne définissez pas de plages modifiables, la feuille de calcul entière ne sera pas modifiable une fois protégée.
 ### La plage protégée est-elle visible par les autres utilisateurs ?
 Non, la protection est interne. Les utilisateurs ne seront invités à saisir un mot de passe que s'ils tentent de modifier la zone protégée.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

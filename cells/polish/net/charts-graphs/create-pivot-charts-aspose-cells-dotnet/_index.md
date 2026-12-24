@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć i konfigurować wykresy przestawne w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -188,11 +181,3 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Spróbuj wdrożyć niestandardo
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zachęcamy do zapoznania się z tymi zasobami, aby uzyskać bardziej szczegółowe informacje i pomoc podczas korzystania z Aspose.Cells dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

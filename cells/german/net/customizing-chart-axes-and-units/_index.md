@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassen von Diagrammachsen und -einheiten
 
 ## Einführung
@@ -33,11 +27,3 @@ Nachdem Sie nun den Umgang mit den automatischen Einheiten beherrschen, ist es a
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET wie ein Profi mit automatischen Einheiten von Diagrammachsen in Excel umgehen! Schritt-für-Schritt-Anleitung inklusive.
 ### [Achsenbeschriftungen nach der Diagrammberechnung lesen](./read-axis-labels-after-calculating-chart/)
 Entfalten Sie Ihr Potenzial mit Aspose.Cells für .NET. Erfahren Sie in unserer ausführlichen Schritt-für-Schritt-Anleitung, wie Sie Diagrammachsenbeschriftungen einfach lesen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

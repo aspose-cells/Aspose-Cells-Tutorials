@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Dikdörtgen Denetimi Ekleme
 
 ## giriiş
@@ -108,11 +102,3 @@ Evet, Aspose.Cells .NET Core'un yanı sıra .NET Framework ve diğer .NET tabanl
 Evet, dikdörtgeni belirli satır ve sütunlara yerleştirebilir veya `PlacementType` nasıl sabitleneceğini kontrol etmek için.
 ### Aspose.Cells için ücretsiz deneme sürümü mevcut mu?  
 Evet, alabilirsiniz [ücretsiz deneme](https://releases.aspose.com/) Satın almadan önce kütüphanenin özelliklerini test etmek için web sitesinden yararlanabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

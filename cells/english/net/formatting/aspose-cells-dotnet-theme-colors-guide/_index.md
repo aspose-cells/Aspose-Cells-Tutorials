@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET Theme Colors: A Comprehensive Guide for Excel Styling
 
 ## Introduction
@@ -163,12 +156,3 @@ Explore further features of Aspose.Cells by diving into its extensive documentat
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Try implementing these techniques in your next project and see the difference they can make!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

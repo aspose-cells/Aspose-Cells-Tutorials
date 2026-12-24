@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξάγετε ορατές γραμμές Excel χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -151,11 +144,3 @@ DataTable dataTable = worksheet.Cells.ExportDataTable(0, 0, 10, 4, exportOptions
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δωρεάν δοκιμή [εδώ](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**Υποβάλετε αίτηση για να δοκιμάσετε προηγμένες δυνατότητες χωρίς περιορισμούς.
 - **Υποστήριξη**Για τυχόν απορίες, επικοινωνήστε μέσω του επίσημου φόρουμ υποστήριξης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

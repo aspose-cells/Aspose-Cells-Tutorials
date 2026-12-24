@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells: ładowanie Excela i ustawianie czasu tworzenia pliku PDF
 
 ## Wstęp
@@ -172,11 +165,3 @@ Poznaj dalsze funkcjonalności Aspose.Cells, zagłębiając się w opcje wykres�
 - **Zakup:** Uzyskaj licencję za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Wypróbuj Aspose.Cells za darmo na [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/net/) i poproś o tymczasową licencję [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** Dołącz do społeczności na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Excel에 비밀번호 추가 – 완벽한 시트 보호 가이드
 url: /ko/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에 비밀번호 추가 – 전체 시트 보호 가이드
 
 Excel 파일에 **비밀번호를 추가**하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 스프레드시트에 민감한 데이터를 잠그려 할 때 난관에 부딪히곤 합니다. 좋은 소식은? C#와 Aspose.Cells 몇 줄만으로 시트 보호를 활성화하고, 필요한 정확한 Excel 시트 보호 옵션을 선택하며, 선택된 잠금 해제 셀을 허용해 보다 부드러운 사용자 경험을 제공할 수 있다는 것입니다.
@@ -212,8 +208,3 @@ class ProtectSheetDemo
 ---
 
 *행복한 코딩! 이 가이드를 통해 Excel에 비밀번호를 추가했다면 댓글로 알려주시거나 직접 수정한 내용을 공유해 주세요. 함께 배우면 스프레드시트가 더욱 안전해집니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

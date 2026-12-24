@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة حدود إلى خلايا Excel باستخدام Aspose.Cells لـ .NET
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ عرض المعلومات بوضوح وفعالية أمرًا بالغ الأهمية. سواء كنت تُنشئ لوحات معلومات أو بيانات مالية أو خطط مشاريع، فإن إضافة حدود تُحسّن بشكل كبير من المظهر البصري لمستنداتك. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لإضافة حدود أنيقة إلى خلايا Excel باستخدام C#.
 
@@ -148,11 +141,3 @@ workbook.Save(dataDir + "StyledWorkbook.xls");
 - **نسخة تجريبية مجانية**:اختبر المكتبة من خلال النسخة التجريبية المجانية المتاحة [هنا](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**:اطلب ترخيصًا مؤقتًا للوصول الكامل إلى جميع الميزات [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المناقشات أو اطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

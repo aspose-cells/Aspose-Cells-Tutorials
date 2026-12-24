@@ -52,10 +52,6 @@ title: วิธีทำให้บทเรียน Flat OPC เสร็จ
 url: /th/net/saving-files-in-different-formats/how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บทแนะนำ Flat OPC – บันทึกเวิร์กบุ๊ก Excel เป็น Flat OPC ด้วย Aspose.Cells
 
 หากคุณกำลังมองหา **flat OPC tutorial** คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่า **โหลดเวิร์กบุ๊ก Excel** อย่างไรและส่งออกเป็นรูปแบบไฟล์ Flat OPC ด้วย Aspose.Cells สำหรับ C# ไม่ว่าคุณจะต้องการการแสดงผลแบบ XML ที่มีน้ำหนักเบาของไฟล์ XLSX สำหรับการควบคุมเวอร์ชันหรือการประมวลผลแบบกำหนดเอง ขั้นตอนต่อไปนี้จะให้โซลูชันที่สมบูรณ์และสามารถรันได้
@@ -242,8 +238,3 @@ namespace FlatOpcDemo
 - [วิธีโหลดเวิร์กบุ๊ก Excel โดยไม่มีชื่อที่กำหนดไว้โดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [วิธีสร้างและบันทึกเวิร์กบุ๊ก Excel เป็น ODS โดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [โหลดไฟล์ Excel โดยไม่มีแมโคร VBA โดยใช้ Aspose.Cells สำหรับ .NET | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

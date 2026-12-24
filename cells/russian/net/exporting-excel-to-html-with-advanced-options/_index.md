@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт Excel в HTML с расширенными параметрами
 
 ## Введение
@@ -59,10 +53,8 @@
 
 Наконец, давайте поговорим о маленьких деталях, которые имеют большое значение. Возможность задать имя вкладки одного листа во время экспорта HTML может обеспечить ясность для пользователей, взаимодействующих с вашими отчетами HTML. Эта небольшая настройка обеспечивает лучшую навигацию, особенно при работе со сложными отчетами, содержащими несколько листов. В конце концов, кто не ценит небольшую организацию? [Узнайте, как оптимизировать вкладки здесь.](./setting-single-sheet-tab-name/).
 
-
 ## Экспорт Excel в HTML с расширенными параметрами Учебные пособия
 ### [How to use wrapcols and embed fonts saving Excel to HTML](./how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
 
 ### [Исключение неиспользуемых стилей при экспорте Excel в HTML](./excluding-unused-styles/)
 Узнайте, как исключить неиспользуемые стили при экспорте Excel в HTML с помощью Aspose.Cells для .NET в этом подробном пошаговом руководстве.
@@ -175,11 +167,3 @@
 
 ### [Как конвертировать Excel в HTML с полным форматированием на C#](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
 Узнайте, как полностью конвертировать Excel в HTML с сохранением форматирования, используя Aspose.Cells для .NET на C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: แปลงวันที่ตามสมัยญี่ปุ่น�
 url: /th/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกวิเคราะห์วันที่ตามยุคญี่ปุ่น – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้อง **แยกวิเคราะห์วันที่ตามยุคญี่ปุ่น** จากแผ่น Excel แล้วสงสัยว่าทำไมค่าต่าง ๆ ถึงแปลงเป็นตัวเลขแปลก ๆ หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจอปัญหานี้เมื่อตัวแยกวิเคราะห์ `DateTime` เริ่มต้นไม่รู้จักรูปแบบ “Reiwa 1/04/01” ที่ใช้ในปฏิทินญี่ปุ่น  
@@ -236,8 +232,3 @@ Workbook saved as japan_dates_converted.xlsx
 ลองใช้ปรับตัวเลือก แล้วให้ไลบรารีทำงานหนักแทนคุณ โค้ดดิ้งให้สนุก!  
 
 ![Screenshot of parsed Japanese era dates in a console window – parse japanese era dates example](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

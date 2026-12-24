@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 튜토리얼 - 이름으로 Excel 워크시트 삭제
 
 ## 소개
@@ -117,11 +111,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 계속 사용하려면 라�
 
 ### Aspose.Cells에 대한 더 많은 자료는 어디에서 찾을 수 있나요?
 포괄적인 내용을 확인할 수 있습니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 더 많은 기능과 특징을 탐색할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel: เพิ่มโมดูล VBA ลงในเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -156,11 +149,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนเซลล์ Aspose](https://forum.aspose.com/c/cells/9)
 
 คู่มือที่ครอบคลุมนี้จะช่วยให้คุณสามารถนำโมดูล VBA ไปใช้งานใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Создание новой рабочей книги в Java – пош
 url: /ru/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги Excel в Java – Полное руководство по программированию
 
 Когда‑то задумывались, как **создать новую книгу** в Java без борьбы с низкоуровневыми файловыми потоками? Вы не одиноки. Будь то построение движка отчётности или необходимость сгенерировать проект‑специфичный файл Excel, умение программно создавать книгу Excel — обязательный навык.  
@@ -205,8 +201,3 @@ Loaded ProjectId: 12345
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Как создать и сохранить книгу Excel в формате SVG с помощью Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Создание и сохранение книги Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

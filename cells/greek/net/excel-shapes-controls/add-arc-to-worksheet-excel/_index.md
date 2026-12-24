@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη τόξου σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -121,11 +115,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Το Aspose.Cells υποστηρίζει πολλές γλώσσες, όπως C#, VB.NET και άλλες.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

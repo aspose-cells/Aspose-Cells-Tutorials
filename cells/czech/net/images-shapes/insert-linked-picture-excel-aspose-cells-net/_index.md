@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vložit propojený obrázek do souboru aplikace Excel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -170,12 +163,3 @@ Implementujte toto řešení ve svém dalším projektu a vyzkoušejte sílu Asp
 - **Bezplatná zkušební verze:** [Začít zdarma](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

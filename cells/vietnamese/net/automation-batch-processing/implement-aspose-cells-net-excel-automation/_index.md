@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Aspose.Cells .NET để tạo và quản lý sổ làm việc Excel
 
 Trong thế giới dữ liệu ngày nay, việc quản lý bảng tính hiệu quả là rất quan trọng đối với cả doanh nghiệp và nhà phát triển. Cho dù bạn đang tự động hóa báo cáo hay tích hợp dữ liệu vào ứng dụng, việc tạo và thao tác các tệp Excel theo chương trình có thể tiết kiệm thời gian và giảm lỗi. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để tạo sổ làm việc và thêm siêu liên kết vào ô. Đến cuối bài viết này, bạn sẽ được trang bị kiến thức cần thiết để sắp xếp hợp lý các tác vụ Excel của mình trong môi trường .NET.
@@ -190,11 +183,3 @@ Hướng dẫn này đề cập đến các kỹ thuật thiết yếu để t�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách sử dụng các tài nguyên này, bạn có thể khám phá thêm khả năng của Aspose.Cells và cải thiện các ứng dụng .NET của mình bằng các tính năng tự động hóa Excel mạnh mẽ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

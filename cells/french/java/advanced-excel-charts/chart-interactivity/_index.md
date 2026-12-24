@@ -50,12 +50,6 @@ url: /fr/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des étiquettes de données à un graphique Excel et changer le type de graphique – Aspose.Cells Java
 
 Les graphiques interactifs donnent à vos rapports Excel un nouveau niveau d'analyse, et **how to add tooltips** rend l'information instantanément lisible. Dans ce tutoriel, vous apprendrez comment **add data labels to Excel chart**, **change the chart type**, et créer des solutions Java interactives avec Aspose.Cells. Nous vous montrerons également comment ajouter des info-bulles et un simple hyperlien de drill‑down afin que votre audience puisse explorer les données en profondeur.
@@ -212,12 +206,3 @@ Vous savez maintenant comment **add data labels to Excel chart**, **change Excel
 - [Comment modifier les graphiques Excel et les étiquettes de données avec Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extraire les étiquettes d'axe d'un graphique Excel avec Aspose.Cells Java : guide complet](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Créer des graphiques à bulles dans Excel avec Aspose.Cells for Java : guide étape par étape](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

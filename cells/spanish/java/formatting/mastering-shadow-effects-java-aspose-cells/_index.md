@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo aplicar efectos de sombra en Java usando Aspose.Cells
 
 Mejore sus gráficos y formas de Excel aplicando efectos de sombra profesionales con Aspose.Cells para Java. Esta guía completa le guía por los pasos necesarios para transformar sus datos en atractivas historias visuales.
@@ -163,12 +156,3 @@ Ahora ya sabe cómo aplicar efectos de sombra con Aspose.Cells para Java, lo que
 - **Foro de soporte**: Interactuar con la comunidad en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Esta guía te permite mejorar tus documentos de Excel de forma creativa y eficaz con Aspose.Cells para Java. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

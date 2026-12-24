@@ -25,10 +25,6 @@ title: Как встроить шрифты в HTML при экспорте из
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как внедрить шрифты в HTML при экспорте Excel – Полное руководство
 
 Вы когда‑нибудь задавались вопросом **how to embed fonts in HTML**, преобразуя книгу Excel в готовую к вебу страницу? Вы не одиноки. Многие разработчики сталкиваются с тем, что сгенерированный HTML выглядит нормально на их машине, но в браузере отображается с общими запасными шрифтами. Хорошая новость? С несколькими строками C# и правильными параметрами сохранения вы можете отправить точную типографику, которую спроектировали в Excel.
@@ -192,8 +188,3 @@ Console.WriteLine($"Workbook exported with embedded fonts to: {outputPath}");
 О: Да. Установите `htmlOptions.ExportToSingleFile = false`, и Aspose.Cells создаст папку с отдельными CSS‑ и файловыми шрифтами, что некоторым командам удобнее для контроля версий.
 
 **В: Что если мне нужно внедрить**  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Wie man Schriftarten beim Konvertieren von Excel zu PDF mit Java einbette
 url: /de/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wie man schriftarten beim konvertieren von excel zu pdf mit java einbettet
 
 Haben Sie sich jemals gefragt **wie man Schriftarten einbettet**, damit Ihr PDF genau wie das ursprüngliche Excel‑Blatt auf jedem Computer aussieht? Sie sind nicht allein – viele Entwickler stoßen auf das Problem, dass das erzeugte PDF auf Standardschriftarten zurückgreift und das Layout zerstört. Die gute Nachricht ist, dass Sie mit wenigen Zeilen Aspose.Cells‑Java‑Code **Excel zu PDF konvertieren** und jede Schriftart intakt behalten können.
@@ -225,8 +221,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel zu PDF in Java mit Aspose.Cells konvertiert : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Wie man Schriftarten aus Excel‑Dateien mit Aspose.Cells Java lädt und extrahiert : Ein vollständiger Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Excel zu optimiertem PDF konvertieren mit Aspose.Cells Java : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

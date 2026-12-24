@@ -48,10 +48,6 @@ title: 동적 배열 수식을 사용하여 C#로 Excel 워크북 만들기
 url: /ko/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동적 배열 수식을 사용한 C# Excel 워크북 만들기
 
 프로그래밍 방식으로 **C# Excel 워크북 만들기**가 필요하다면, 이 가이드는 Aspose.Cells를 사용하여 정확히 수행하는 방법을 보여줍니다. 또한 `SORT`와 같은 최신 Excel 함수에 대한 **동적 배열 수식 예제**와 **C# Excel 수식 작성** 방법을 제공합니다.
@@ -270,17 +266,10 @@ workbook.Calculate(); // call once when ready
 
 앞으로는 여러 동적 배열 함수를 체인으로 연결하거나 사용자 지정 숫자 형식을 적용하고, 워크북 생성을 웹 API에 통합하는 등 고급 시나리오를 탐색할 수 있습니다. 항상 입력 데이터를 검증하고, 서버‑사이드 Excel 처리를 위해 Aspose.Cells의 강력한 계산 엔진을 활용하십시오. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼은 이 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 자세히 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
 
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

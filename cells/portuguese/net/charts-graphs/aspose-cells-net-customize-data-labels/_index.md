@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalize rótulos de dados do Excel usando Aspose.Cells .NET
 
 Libere todo o potencial dos seus gráficos do Excel dominando a personalização de rótulos de dados com o Aspose.Cells para .NET. Este tutorial orienta você no carregamento de pastas de trabalho, no acesso a planilhas e gráficos e no aprimoramento de rótulos de dados com rich text para aprimorar a apresentação dos dados.
@@ -167,11 +160,3 @@ A5: A documentação oficial em [Documentação do Aspose.Cells .NET](https://re
 - **Teste grátis**: [Teste gratuito do Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-themes-and-formatting/customizing-excel-themes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customizing Excel Themes Programmatically
 
 ## Introduction
@@ -96,11 +90,3 @@ Nope! You can create as many custom themes as needed. Just make sure to name the
 You can save it in various formats like XLSX, XLS, CSV, and more!
 ### Where can I find documentation on Aspose.Cells?  
 You can find comprehensive documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

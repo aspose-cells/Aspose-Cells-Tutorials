@@ -59,10 +59,6 @@ title: Hur du bäddar in teckensnitt i HTML när du konverterar en XLSX till HTM
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här bäddar du in teckensnitt i HTML när du konverterar en XLSX till HTML med Aspose.Cells
 
 Om du behöver **embed fonts html** under en **excel to html conversion**, visar den här guiden de exakta stegen. Du kommer att se hur du **convert xlsx to html** och behåller varje anpassat typsnitt synligt i webbläsaren utan extra CSS‑knep.
@@ -253,8 +249,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man bäddar in teckensnitt i HTML från Excel – Komplett guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [Hur man bäddar in teckensnitt i HTML från Excel – Fullständig guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

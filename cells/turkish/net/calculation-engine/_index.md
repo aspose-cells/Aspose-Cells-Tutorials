@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Uygulamaları için Excel Hesaplama Motoru
 
 ## Genel bakış
@@ -72,13 +67,3 @@ Aspose.Cells kullanarak Excel'de bir diziyi nasıl genişleteceğinizi adım ad�
 - Özel formül uygulamaları gerektiren iş zekası çözümleri
 
 Aspose.Cells for .NET'teki hesaplama motoru yeteneklerinde ustalaşmak ve Excel otomasyonunuzu bir üst seviyeye taşımak için eğitimlerimizi inceleyin.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

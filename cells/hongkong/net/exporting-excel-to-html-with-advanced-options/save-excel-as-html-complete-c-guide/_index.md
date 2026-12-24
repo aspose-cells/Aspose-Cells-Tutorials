@@ -21,10 +21,6 @@ title: 將 Excel 儲存為 HTML – 完整 C# 指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 儲存為 HTML – 完整 C# 指南
 
 有沒有曾經需要 **將 Excel 儲存為 HTML**，卻不確定該選擇哪個 API？你並不孤單。許多開發者盯著 `.xlsx` 檔案，想著如何在網頁上呈現，卻發現傳統的「另存為」對話框在無頭服務中根本不可用。  
@@ -241,8 +237,3 @@ namespace ExcelToHtmlDemo
 隨意玩弄各種選項——例如關閉內嵌圖片改為分別提供，或微調 CSS 以配合網站主題。若遇到問題，Aspose.Cells 的文件與社群論壇都是極佳的資源。
 
 祝程式開發順利，享受將試算表變身為時尚網頁的樂趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

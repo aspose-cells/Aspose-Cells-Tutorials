@@ -57,10 +57,6 @@ title: 如何使用 Aspose.Cells 设置分隔符并保存为 CSV
 url: /zh/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何设置分隔符并使用 Aspose.Cells 保存为 CSV
 
 如果您需要在从 Excel 工作簿导出数据时 **设置分隔符**，本指南将展示使用 Aspose.Cells for Java 的完整端到端解决方案。您将学习如何配置 CSV 分隔符、限制有效数字位数、导出 CSV 字符串，以及在加载工作簿后刷新动态数组公式。
@@ -303,8 +299,3 @@ public class AsposeCsvFullDemo {
 - [如何使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV：完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [如何使用 Aspose.Cells for Java 加载 CSV 文件：完整指南](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [如何使用 Aspose.Cells 在 Java 中使用自定义解析器加载 CSV 文件](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

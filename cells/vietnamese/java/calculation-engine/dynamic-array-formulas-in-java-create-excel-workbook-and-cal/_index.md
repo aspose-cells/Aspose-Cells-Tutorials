@@ -33,10 +33,6 @@ title: 'Công thức mảng động trong Java: Tạo sổ làm việc Excel và
 url: /vi/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Công Thức Mảng Động trong Java: Tạo Workbook Excel và Tính Toán Tất Cả Công Thức
 
 Bạn đã bao giờ tự hỏi **công thức mảng động** hoạt động như thế nào khi tự động hoá Excel từ Java chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần đưa các công thức phức tạp như `EXPAND` hay `REDUCE` vào một workbook mà không mở Excel.
@@ -226,17 +222,10 @@ Tất cả đều dựa trên cùng những khái niệm chúng ta đã đề c�
 
 Trong hướng dẫn này, chúng tôi đã chỉ ra cách **tạo workbook Excel bằng Java**,
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ, kèm theo giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

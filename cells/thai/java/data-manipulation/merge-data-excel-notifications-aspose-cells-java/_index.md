@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells ใน Java เพื่อผสานข้อมูลกับการแจ้งเตือน
 
 ## การแนะนำ
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## บทสรุป
 
 เมื่อทำตามคำแนะนำนี้ คุณจะได้เรียนรู้วิธีใช้ Aspose.Cells สำหรับ Java อย่างมีประสิทธิภาพในการผสานข้อมูลลงในเทมเพลต Excel ขณะรับการแจ้งเตือนแบบเรียลไทม์ ฟังก์ชันนี้มีประโยชน์อย่างยิ่งในสถานการณ์ที่ต้องมีการอัปเดตเนื้อหาแบบไดนามิกพร้อมการดูแลในแต่ละขั้นตอน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

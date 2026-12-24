@@ -82,10 +82,6 @@ url: /id/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memeriksa sumbu Excel secara programatis dengan Aspose.Cells untuk Java
 
 ### Pendahuluan
@@ -273,12 +269,3 @@ A: Gunakan `WorkbookSettings` untuk mengaktifkan pemuatan yang dioptimalkan memo
 - [Cara Mengubah Label Data Diagram dan Memodifikasi Diagram Excel Menggunakan Aspose.Cells untuk Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Buat Workbook Excel Java dengan Aspose.Cells – Pembuatan Workbook dan Kustomisasi Diagram](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Analisis Diagram Excel dengan Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

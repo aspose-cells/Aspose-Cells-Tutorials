@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cím: A lapeltávolítás elsajátítása Aspose.Cells Java-val: Átfogó útmutató
 
 ## Bevezetés
@@ -195,11 +188,3 @@ Most már megtanultad, hogyan távolíthatsz el egy munkalapot a neve alapján a
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével hatékonyan kezelheted az Excel-táblázatokat az Aspose.Cells segítségével Java nyelven. Kezdd el a megvalósítást még ma, és nézd meg, hogyan segíthet a projektjeid fejlesztésében!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare un grafico a piramide in Excel utilizzando Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -181,11 +174,3 @@ Sì, Aspose.Cells supporta l'esportazione di dati in vari formati, come PDF, HTM
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells per .NET e trasforma il modo in cui gestisci la visualizzazione dei dati in Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

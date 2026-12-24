@@ -24,10 +24,6 @@ title: تنسيق التاريخ والوقت إلى ISO في C# – دليل ك
 url: /ar/net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق datetime إلى iso في C# – الدليل الكامل
 
 هل احتجت يوماً إلى **format datetime to iso** لكن المصدر موجود داخل مصنف Excel؟ ربما تحتوي الخلية على عصر ياباني مثل “令和3年5月1日” وتجد نفسك تحاول معرفة كيفية تحويله إلى سلسلة نظيفة `2021‑05‑01`. لست وحدك. في هذا الدرس سنقوم بـ **extract date from excel**، وتحليل العصر الياباني، ثم **display iso date** على وحدة التحكم—كل ذلك ببضع أسطر من C# و Aspose.Cells.
@@ -220,8 +216,3 @@ string isoDateTime = parsedValue.DateTimeValue.ToString("yyyy-MM-ddTHH:mm:ss");
 لا تتردد في تجربة صيغ تواريخ مختلفة، مناطق زمنية، أو حتى تقاويم مخصصة. مرونة Aspose.Cells تعني أنك نادراً ما تصطدم بحاجز.
 
 برمجة سعيدة، ولتكن جميع تواريخك متوافقة تماماً مع ISO!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

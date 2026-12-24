@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 구현 방법: VBA 프로젝트 보호 확인
 
 ## 소개
@@ -175,11 +168,3 @@ Aspose.Cells for Java를 사용하여 Excel 파일 내 VBA 프로젝트를 검�
 - **지원하다:** [포럼 지원](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells와 함께 여정을 떠나 Java에서 Excel 처리의 모든 잠재력을 활용해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopieer efficiënt één kolom in Excel met Aspose.Cells Java
 
 ## Invoering
@@ -144,12 +137,3 @@ Volgende stappen kunnen zijn het verkennen van meer geavanceerde functies van As
 - Tijdelijke licentie: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Duik in de wereld van programmatische Excel-automatisering met Aspose.Cells Java en stroomlijn uw gegevensverwerkingstaken zoals nooit tevoren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

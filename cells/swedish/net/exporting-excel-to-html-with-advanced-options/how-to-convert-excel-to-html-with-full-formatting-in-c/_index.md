@@ -34,10 +34,6 @@ title: Hur man konverterar Excel till HTML med fullständig formatering i C#
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man konverterar Excel till HTML med full formatering i C#
 
 Om du behöver **konvertera Excel till HTML** samtidigt som du behåller cellstilar, frysta rutor och formler intakta, visar den här guiden en komplett lösning. Du kommer att lära dig hur du **sparar arbetsbok som HTML** med Aspose.Cells, ett pålitligt bibliotek för Excel‑automatisering.
@@ -198,8 +194,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man exporterar Excel till HTML – Bevara frysta rutor i C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Spara Excel som HTML – Komplett guide för att exportera Excel med formatering](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Exportera Excel‑arbetsbok och arbetsblads‑egenskaper till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

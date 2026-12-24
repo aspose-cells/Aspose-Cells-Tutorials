@@ -31,10 +31,6 @@ title: كيفية إنشاء مصنف إكسل مع علامات ذكية لتق
 url: /ar/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر عمل Excel باستخدام العلامات الذكية لتقرير Excel ديناميكي
 
 إذا كنت بحاجة إلى **إنشاء دفتر عمل Excel** برمجياً، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. باستخدام العلامات الذكية يمكنك **إدراج البيانات في Excel** دون كتابة كود خلية بخلية، مما يجعل إنشاء **تقرير Excel ديناميكي** سريعًا وسهل الصيانة.
@@ -207,8 +203,3 @@ namespace ExcelSmartMarkerDemo
 - [إنشاء دفتر عمل Excel برمجيًا باستخدام العلامات الذكية](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [إنشاء دفتر عمل Excel C# – دليل كامل لإدراج المصفوفات في الخلايا](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [إنشاء دفتر عمل Excel وكتابة البيانات في C# – دليل كامل خطوة بخطوة](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

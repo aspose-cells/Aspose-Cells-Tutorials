@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i kullanarak Özel Ayırıcılarla Metin Dosyalarını Yükleme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -173,12 +166,3 @@ Aspose.Cells for .NET'te özel ayırıcılar ve kodlamalarla metin dosyalarını
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile yolculuğunuza bugün başlayın ve uygulamalarınızda verimli metin dosyası işleme potansiyelinin kilidini açın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

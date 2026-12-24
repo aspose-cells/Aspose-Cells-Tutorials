@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells لـ Java: حسّن مصنفات Excel لديك باستخدام جداول البيانات المحورية الديناميكية
 
 ## مقدمة
@@ -212,11 +205,3 @@ pivotTable.setPageFieldOrder(PrintOrderType.DOWN_THEN_OVER);
 - **يدعم**: [منتدى المجتمع](https://forum.aspose.com/c/cells/9)
 
 استمتع بالبرمجة، ولا تتردد في استكشاف المزيد مع Aspose.Cells لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

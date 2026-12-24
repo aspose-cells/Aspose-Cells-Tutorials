@@ -54,10 +54,6 @@ title: Come esportare xlsx in html con riquadri bloccati in C#
 url: /it/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare xlsx in html con riquadri congelati in C#
 
 If you need to **export xlsx to html** while keeping the original frozen panes, this guide shows you a complete, ready‑to‑run solution. You’ll see why preserving frozen panes matters, how to configure the save options, and what the resulting HTML looks like.
@@ -234,8 +230,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come esportare Excel in HTML – Conservare i riquadri congelati in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Come esportare Excel in HTML con linee della griglia usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Esporta Excel in HTML usando Aspose.Cells per .NET: Guida completa](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

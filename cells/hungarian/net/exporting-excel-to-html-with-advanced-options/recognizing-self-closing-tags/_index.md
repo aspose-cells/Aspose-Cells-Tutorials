@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Önzáró címkék programozott felismerése Excelben
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Támogatásért látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cell
 Igen, az Aspose.Cells több .NET verzióval is kompatibilis, beleértve a .NET Core-t is.
 ### Hogyan vásárolhatok licencet az Aspose.Cells-hez?  
 Megteheted [vásároljon licencet itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatérvényesítés Excelben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -239,11 +232,3 @@ Javasoljuk, hogy próbáld ki ezeket a technikákat a projektjeidben!
 
 2. **Dinamikusan alkalmazhatók-e az érvényesítések az adatváltozások alapján?**
    Igen, használj eseménykezelőket a dinamikus adatváltozás-kezeléshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

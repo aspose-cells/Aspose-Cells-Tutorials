@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel laden en opslaan als PDF met Aspose.Cells Java
 
 ## Invoering
@@ -153,11 +146,3 @@ De volgende stappen zijn het verkennen van geavanceerdere functies van Aspose.Ce
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met de implementatie van deze krachtige functies en verbeter de verwerkingsmogelijkheden van uw Excel-werkmap met Aspose.Cells voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

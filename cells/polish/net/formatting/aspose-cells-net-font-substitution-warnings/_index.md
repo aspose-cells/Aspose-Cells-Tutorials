@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć ostrzeżenia o zamianie czcionek za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -159,12 +152,3 @@ Gotowy do rozpoczęcia? Spróbuj wdrożyć to rozwiązanie w swoim następnym pr
 - **Bezpłatna wersja próbna:** Poznaj funkcje za pomocą [bezpłatny okres próbny](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** Uzyskaj [licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** Uzyskaj pomoc w [Forum Aspose](https://forum.aspose.com/c/cells/) w celu uzyskania dodatkowej pomocy i dyskusji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

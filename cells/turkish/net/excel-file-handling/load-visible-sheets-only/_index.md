@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yalnızca Excel Dosyasından Görünür Sayfaları Yükle
 
 ## giriiş
@@ -111,12 +105,3 @@ Evet yapabilirsin [ücretsiz deneme sürümünü indirin](https://releases.aspos
 The [belgeleme](https://reference.aspose.com/cells/net/) tüm özellikler hakkında kapsamlı bilgi sağlar.
 ### Aspose.Cells'i nasıl satın alabilirim?
 Kolayca yapabilirsiniz [Aspose.Cells'i satın al](https://purchase.aspose.com/buy) satın alma sayfalarından.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

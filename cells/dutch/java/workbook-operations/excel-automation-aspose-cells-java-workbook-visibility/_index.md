@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering met Aspose.Cells Java: hoofdwerkmap maken en zichtbaarheid van kolommen/rijen
 
 ## Invoering
@@ -225,12 +218,3 @@ Je zou nu een goed begrip moeten hebben van hoe je Excel-werkmappen kunt maken e
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Nu u over alle middelen en kennis beschikt, kunt u aan de slag gaan met het optimaliseren van uw Excel-workflows met Aspose.Cells voor Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

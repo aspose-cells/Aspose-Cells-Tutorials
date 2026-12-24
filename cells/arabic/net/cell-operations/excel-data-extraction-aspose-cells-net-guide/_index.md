@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخراج بيانات Excel: دليل شامل باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -189,11 +182,3 @@ string OutputDir = @"YOUR_OUTPUT_DIRECTORY";
 
 **2. هل يمكنني تصدير البيانات غير الرقمية باستخدام Aspose.Cells؟**
 نعم، استخدم أنواع البيانات المناسبة أو قم بتحويلها إلى سلاسل لتحقيق التوافق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

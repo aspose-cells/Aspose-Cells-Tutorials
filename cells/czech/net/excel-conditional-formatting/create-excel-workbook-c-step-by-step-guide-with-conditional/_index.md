@@ -23,10 +23,6 @@ title: Vytvoření Excel sešitu v C# – krok za krokem průvodce s podmíněn�
 url: /cs/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v C# – Kompletní programovací tutoriál
 
 Už jste někdy potřebovali **create excel workbook c#** za běhu, ale nevedeli ste, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku, když poprvé automatizují reporty. V tomto průvodci vám ukážeme přesně, jak vytvořit excel workbook c# pomocí Aspose.Cells, aplikovat podmíněné formátování, importovat datatable do Excelu a nakonec uložit sešit jako xlsx.  
@@ -217,8 +213,3 @@ Klidně experimentujte s různými podmíněnými pravidly, barvami nebo dokonce
 ---
 
 *Připravený to vyzkoušet? Vezměte si kód, spusťte ho a otevřete vygenerovaný `SmartMarkersConditional.xlsx`. Pokud narazíte na problémy, zanechte komentář níže — šťastné kódování!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

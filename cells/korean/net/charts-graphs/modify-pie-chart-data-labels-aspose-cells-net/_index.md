@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 원형 차트 데이터 레이블을 수정하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -159,11 +152,3 @@ A5: 각각을 반복합니다. `NSeries` 차트에서 개별 포인트를 수정
 - **무료 체험:** [무료 체험판을 받아보세요](https://releases.aspose.com/cells/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** 문의사항은 다음 사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

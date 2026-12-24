@@ -25,10 +25,6 @@ title: Yeni Çalışma Kitabı Oluştur – Pivot Tablosu İçeren Çalışma Sa
 url: /tr/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Çalışma Kitabı Oluştur – Çalışma Sayfasını ve Pivot Tablosunu C#'ta Kopyalama
 
 Hiç **create new workbook** içeren, sıfırdan yeniden oluşturmak zorunda kalmadan hazır bir pivot tabloyu içeren bir çalışma kitabı oluşturmanız gerekti mi? Tek başınıza değilsiniz. Birçok raporlama senaryosunda karmaşık bir pivot içeren bir ana dosyanız (`src.xlsx`) vardır ve temiz bir kopyasını (`dest.xlsx`) bir müşteriye ya da başka bir sisteme göndermek istersiniz. İyi haber? Bunu sadece iki satır C# koduyla yapabilirsiniz—ve bu rehber tam olarak nasıl yapılacağını gösterecek.
@@ -252,8 +248,3 @@ Artık bir pivot tablo içeren çalışma sayfasını kopyalayarak **create new 
 - Şablon‑tabanlı rapor üretimi için Aspose.Cells’in `WorkbookDesigner`'ına dalın.
 
 Deneyin, yolları ayarlayın ve temiz, pivot‑hazır çalışma kitaplarını göndermenin ne kadar kolay olduğunu görün. Kenar durumları veya lisanslama hakkında sorularınız mı var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

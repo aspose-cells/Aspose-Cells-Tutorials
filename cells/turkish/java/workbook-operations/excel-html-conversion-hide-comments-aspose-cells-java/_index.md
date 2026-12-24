@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'yı Kullanarak Excel'i HTML'ye Dönüştürün ve Yorumları Gizleyin
 
 ## giriiş
@@ -159,12 +152,3 @@ Kütüphanenin potansiyelini daha fazla keşfetmek için Excel dosyalarında gra
 - **İndirmek**: En son sürümü şu adresten edinin: [Bültenler Sayfası](https://releases.aspose.com/cells/java/)
 - **Satın Alma ve Deneme**: Fiyatlandırmayı keşfedin ve deneme lisansı edinin [Aspose'un Satın Alma Sayfası](https://purchase.aspose.com/buy) veya [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmaya katılın [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

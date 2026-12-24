@@ -25,10 +25,6 @@ title: Cara Menyematkan Font Saat Mengonversi Excel ke PDF – Panduan Lengkap
 url: /id/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font Saat Mengonversi Excel ke PDF – Panduan Lengkap
 
 Pernah bertanya-tanya **cara menyematkan font** sehingga konversi Excel‑ke‑PDF Anda terlihat persis sama di setiap mesin? Anda tidak sendirian. Font yang hilang adalah penyebab diam‑diam yang mengubah spreadsheet yang tampak sempurna menjadi berantakan ketika dibuka di penampil PDF.  
@@ -223,8 +219,3 @@ Cobalah: sematkan font perusahaan kustom, bereksperimen dengan penyematan subset
 - Pelajari **kepatuhan PDF/A** jika Anda memerlukan PDF tingkat arsip.  
 
 Punya pertanyaan lebih lanjut atau kasus tepi yang rumit? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

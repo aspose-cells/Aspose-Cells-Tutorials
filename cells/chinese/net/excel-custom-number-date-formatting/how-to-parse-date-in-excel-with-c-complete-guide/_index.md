@@ -50,10 +50,6 @@ title: 如何使用 C# 解析 Excel 中的日期 – 完整指南
 url: /zh/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 解析日期 – 完整指南
 
 是否曾经想过 **如何解析日期**，而不必手动处理字符串转换就能读取存储在 Excel 工作表中的日期？你并非唯一有此困惑的人。无论是获取日本财政日期、欧洲的月‑日组合，还是任何特定语言环境的字符串，在 C# 中获得可靠的 `DateTime` 都可能像在追逐一个不断移动的目标。  
@@ -257,8 +253,3 @@ class Program
 - [Excel 自定义数字和日期格式](/cells/english/net/excel-custom-number-date-formatting/)
 - [精通 Excel 数据呈现：使用 Aspose.Cells for Java 的数字和自定义日期格式](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel 自定义数字日期格式](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

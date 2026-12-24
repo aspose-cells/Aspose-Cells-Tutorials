@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Указание внешнего источника данных соединения в .NET
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Да! Aspose.Cells предлагает функции для чтения, изменения и создания сводных таблиц, а также взаимодействия с внешними источниками данных.
 ### Как получить временную лицензию для Aspose.Cells?  
 Вы можете подать заявку на [временная лицензия здесь](https://purchase.aspose.com/temporary-license/) для целей оценки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

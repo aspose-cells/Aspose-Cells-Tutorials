@@ -24,10 +24,6 @@ title: كيفية إعادة تسمية جدول في إكسل باستخدام 
 url: /ar/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إعادة تسمية جدول في Excel باستخدام C# – دليل خطوة بخطوة
 
 هل تساءلت يومًا **how to rename table** في مصنف Excel برمجيًا؟ ربما تقوم بأتمتة تقرير شهري واسم “Table1” الافتراضي لا يفي بالغرض. الخبر السار؟ إعادة تسمية جدول أمر سهل عندما تستخدم C# ومكتبة Aspose.Cells.  
@@ -251,8 +247,3 @@ ws.ListObjects[index].Name = "NewSalesTable";
 جرّب ذلك في تقاريرك الخاصة—ربما تعيد تسمية جدول “RawData” إلى اسم أكثر صلة بالأعمال، أو تولد أسماء تلقائيًا بناءً على الشهر الحالي. النمط قابل للتوسيع، سواء كنت تتعامل مع ورقة واحدة أو مجموعة كاملة من المصنفات.
 
 إذا وجدت هذا الدليل مفيدًا، استكشف مواضيع ذات صلة مثل **how to add a new table**, **how to delete a table**, أو **how to format table styles programmatically**. استمر في التجربة، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

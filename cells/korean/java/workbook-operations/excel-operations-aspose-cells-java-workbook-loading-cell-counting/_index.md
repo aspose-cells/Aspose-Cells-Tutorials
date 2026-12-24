@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 효율적인 Excel 작업: Aspose.Cells를 사용한 통합 문서 로딩 및 셀 계산
 
 ## 소개
@@ -153,12 +146,3 @@ long largeCellCount = worksheet.getCells().getCountLarge();
 - **구매 및 라이센스**: 다음을 통해 라이센스 옵션을 탐색하세요. [구매 페이지](https://purchase.aspose.com/buy).
 
 Aspose.Cells를 사용하여 스프레드시트 조작을 마스터하는 여정을 시작하고 오늘부터 Java 애플리케이션을 강화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

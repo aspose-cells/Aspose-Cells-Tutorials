@@ -35,10 +35,6 @@ title: Crea un intervallo denominato e rileva nomi duplicati in Excel
 url: /it/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un intervallo denominato e rileva nomi duplicati in Excel
 
 Se devi **creare un intervallo denominato** in una cartella di lavoro Excel e vuoi evitare collisioni di nomi, questa guida ti mostra esattamente come farlo con Aspose.Cells per Java. Imparerai a **aggiungere un intervallo denominato**, **creare una tabella Excel**, **impostare il nome della tabella** e **rilevare errori di nome duplicato** in un unico esempio autonomo.
@@ -220,8 +216,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

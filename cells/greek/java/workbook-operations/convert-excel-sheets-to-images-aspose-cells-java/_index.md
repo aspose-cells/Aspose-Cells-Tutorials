@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή φύλλων Excel σε εικόνες με το Aspose.Cells σε Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -219,12 +212,3 @@ sr.toImage(0, outDir + "/CTransparentImage_out.png");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να αξιοποιείτε το Aspose.Cells για Java σήμερα για να βελτιστοποιήσετε τις ροές εργασίας μετατροπής από Excel σε εικόνα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで極東およびラテンフォントを指定する
 
 ## 導入
@@ -107,11 +101,3 @@ Aspose.Cells は、マシンに Microsoft Excel をインストールしなく�
 サポートを求めたり、貴重なリソースを見つけたりすることができます。 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells はどこで購入できますか?
 Aspose.Cellsは以下から直接購入できます。 [Aspose ウェブサイト](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

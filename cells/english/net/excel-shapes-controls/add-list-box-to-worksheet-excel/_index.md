@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-shapes-controls/add-list-box-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add List Box to Worksheet in Excel
 
 ## Introduction
@@ -115,11 +109,3 @@ You can access and remove the list box from the `Shapes` collection using `sheet
 Yes, simply change the `LinkedCell` property to any other cell where you want to display the selected value.
 ### How do I add more items to the list box?  
 Just update the input range by inserting more values into the specified cells, and the list box will automatically update.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

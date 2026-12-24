@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Justera komprimeringsnivån i arbetsboken
 
 ## Introduktion
@@ -104,11 +98,3 @@ Aspose.Cells stöder flera komprimeringsnivåer, från nivå 1 (lägsta komprime
 Ja! Du kan få en gratis provperiod av Aspose.Cells [här](https://releases.aspose.com/).
 ### Var kan jag hitta support för Aspose.Cells?  
 För eventuella frågor eller support kan du besöka Asposes supportforum [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

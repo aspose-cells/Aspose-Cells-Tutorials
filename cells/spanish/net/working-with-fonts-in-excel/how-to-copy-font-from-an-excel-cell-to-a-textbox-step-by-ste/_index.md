@@ -26,10 +26,6 @@ title: Cómo copiar la fuente de una celda de Excel a un TextBox – Guía paso 
 url: /es/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar la fuente de una celda de Excel a un TextBox – Tutorial completo de C#
 
 ¿Alguna vez necesitaste **copiar la fuente** de una celda de hoja de cálculo y hacer que un cuadro de texto de la UI se vea exactamente igual? No eres el único. En muchas herramientas de informes o paneles personalizados, terminarás extrayendo datos de Excel y luego intentando mantener la fidelidad visual —familia de fuente, tamaño y color— intacta.  
@@ -279,8 +275,3 @@ Got more questions? Drop a comment or explore related topics such as “dynamic 
 ---
 
 ![ejemplo de cómo copiar la fuente](placeholder-image.jpg "cómo copiar la fuente de una celda de Excel a un TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

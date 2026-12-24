@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsを使用してHTMLリンクターゲットを変更する：包括的なガイド
 
 ## 導入
@@ -198,12 +191,3 @@ Aspose.Cells の他の機能を調べたり、機能強化のために大規模�
 - **無料トライアル:** [Aspose.Cellsを無料でお試しください](https://releases.aspose.com/cells/java/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose サポートコミュニティ](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

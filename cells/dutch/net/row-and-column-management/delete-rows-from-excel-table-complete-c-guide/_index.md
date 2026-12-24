@@ -46,10 +46,6 @@ title: Rijen verwijderen uit Excel‑tabel – volledige C#‑gids
 url: /nl/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen verwijderen uit Excel-tabel – volledige C#‑gids
 
 Als je **rijen uit Excel-tabel wilt verwijderen** in een .NET‑project, laat deze tutorial je een betrouwbare manier zien om dit te doen. Of je nu geïmporteerde gegevens wilt opschonen of een rapport wilt inkorten, je ziet hoe je gegevensrijen in Excel kunt verwijderen terwijl de API automatisch **protect header row excel** beschermt tegen accidentele verwijdering.
@@ -213,8 +209,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Meerdere rijen verwijderen in Excel met Aspose.Cells .NET: Een uitgebreide gids voor gegevensmanipulatie](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Hoe rijen invoegen en verwijderen in Excel met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Hoe lege rijen verwijderen in Excel met Aspose.Cells .NET voor gegevensopschoning](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

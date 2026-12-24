@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поиск и обновление вложенных или дочерних сводных таблиц в .NET
 
 ## Введение
@@ -94,11 +88,3 @@ Aspose.Cells для .NET — это мощная библиотека для у�
 Базовые знания C# или .NET будут полезны для эффективного использования Aspose.Cells.
 ### Как мне получить помощь, если у меня возникнут проблемы?
 Вы можете проверить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь или поддержку со стороны сообщества.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

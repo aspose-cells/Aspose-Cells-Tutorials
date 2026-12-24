@@ -35,10 +35,6 @@ title: Hoe Excel te exporteren naar CSV in C# met Aspose.Cells
 url: /nl/net/csv-file-handling/how-to-export-excel-to-csv-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel naar CSV in C# – complete programmeergids
 
 Als je **export Excel to CSV** in C# nodig hebt, laat deze gids je een kant‑klaar werkende oplossing zien. Je ziet hoe je een XLSX‑werkmap laadt, een specifiek bereik selecteert en de resulterende CSV‑string naar schijf schrijft — alles met Aspose.Cells. Dezelfde stappen beantwoorden ook de vragen “write CSV file C#” en “convert XLSX to CSV C#” die je mogelijk hebt.
@@ -251,8 +247,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Export Excel naar CSV met lege rijen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Excel opslaan als CSV in C# – Complete gids om Xlsx naar CSV te exporteren](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
 - [Excel converteren naar CSV met Aspose.Cells .NET: Een complete gids](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

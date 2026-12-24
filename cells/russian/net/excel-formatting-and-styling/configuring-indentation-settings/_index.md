@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка параметров отступа в Excel
 
 ## Введение
@@ -109,11 +103,3 @@ Aspose.Cells — это библиотека .NET для программног�
 Aspose.Cells поддерживает множество форматов Excel, включая старые версии, такие как Excel 97-2003.
 ### Где я могу найти дополнительную документацию?
 Вы можете найти подробную документацию по адресу [Справочная страница Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera sidordning i kalkylblad
 
 ## Introduktion
@@ -75,12 +69,3 @@ Vissa funktioner kan vara begränsade utan licens. Du kan prova [Aspose.Cells f�
 Även om Aspose.Cells tillåter utskriftsinställning, måste du öppna den sparade filen i Excel för att förhandsgranska den eftersom det inte finns någon direkt förhandsgranskning i Aspose.
 ### Är den här sidordningsinställningen kompatibel med andra format som PDF?
 Ja, när sidordningen är inställd kommer den att gälla för PDF-exporter eller andra format som stöds, vilket säkerställer ett konsekvent sidflöde.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

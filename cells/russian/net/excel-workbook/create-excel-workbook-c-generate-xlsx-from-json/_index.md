@@ -23,10 +23,6 @@ title: Создание Excel‑книги в C# – Генерация XLSX и�
 url: /ru/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel‑книги C# – Генерация XLSX из JSON
 
 Когда‑нибудь нужно было **create excel workbook c#** из JSON‑payload и казалось, что процесс громоздкий? Вы не одиноки. В этом руководстве мы пошагово рассмотрим чистое, сквозное решение, которое **generates excel from json** и позволяет **save workbook as xlsx** всего несколькими строками кода.
@@ -207,8 +203,3 @@ Aspose.Cells эффективно стримит данные, но для ог�
 Дальше попробуйте добавить строку заголовка, применить стили к ячейкам или загрузить заранее подготовленный шаблон, чтобы улучшить внешний вид результата. Вы также можете экспортировать несколько листов, передавая объект JSON, содержащий массивы для каждого листа — идеальный вариант для задач **convert json to spreadsheet** с отношениями master‑detail.
 
 Не стесняйтесь менять код, экспериментировать с большими наборами данных и делиться результатами. Приятного кодинга и наслаждайтесь превращением JSON в красивые Excel‑книги!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

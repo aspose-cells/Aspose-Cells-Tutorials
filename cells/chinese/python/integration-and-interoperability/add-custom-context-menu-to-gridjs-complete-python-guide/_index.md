@@ -27,10 +27,6 @@ title: 为 GridJs 添加自定义上下文菜单 – 完整 Python 指南
 url: /zh/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 GridJs 添加自定义上下文菜单 – 完整 Python 指南
 
 有没有想过如何 **添加自定义上下文菜单** 项目到由 Excel 工作簿支持的 GridJs 表格中？你并不孤单。在许多数据密集型应用中，你需要右键菜单让用户标记行、将项目标记为已审阅，或启动服务器端操作——而无需离开网格。
@@ -285,7 +281,6 @@ def index():
 def command(name):
 ```
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源都提供完整的可运行代码示例和逐步解释。
@@ -293,8 +288,3 @@ def command(name):
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

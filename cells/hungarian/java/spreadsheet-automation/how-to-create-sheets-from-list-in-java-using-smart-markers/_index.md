@@ -57,10 +57,6 @@ title: Hogyan hozhatunk létre lapokat listából Java-ban a Smart Markerek hasz
 url: /hu/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre munkalapokat listából Java-ban a Smart Markers használatával
 
 Ha Java‑alkalmazásban **listából szeretne munkalapokat létrehozni**, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Az Aspose.Cells Smart Markers használatával **ismételheti a munkalap** sablonokat minden egyes objektumra egy gyűjteményben, **automatizálhatja a munkalapok létrehozását**, és **kitöltheti az Excel munkafüzetet** manuális ciklusok nélkül.
@@ -287,8 +283,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Részletes munkalapok létrehozása Java-ban Aspose.Cells smart marker-ekkel](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Több munkalap létrehozása Excelben Java-val – Teljes sablon‑alapú útmutató](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Excel munkafüzet létrehozása Smart Markerekkel – Java útmutató](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

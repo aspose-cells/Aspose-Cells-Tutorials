@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando fórmulas compartidas en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -174,11 +167,3 @@ Este tutorial le ha mostrado cómo automatizar fórmulas compartidas en Excel co
 - **Prueba gratuita:** [Descargas de Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencia temporal:** [Obtener licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

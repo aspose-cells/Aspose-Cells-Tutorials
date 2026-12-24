@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aplikovat stín textu v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -142,11 +135,3 @@ A: Navštivte [Dokumentace Aspose](https://reference.aspose.com/cells/net/) pro 
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte Aspose.Cells.
 - **Dočasná licence**Pokud potřebujete prodloužený přístup, požádejte o něj.
 - **Podpora**Kontaktujte nás [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

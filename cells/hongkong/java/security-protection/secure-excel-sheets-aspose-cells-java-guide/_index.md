@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 保護 Excel 工作表
 
 ## 介紹
@@ -173,12 +166,3 @@ excel.save(outDir + "/AdvancedProtection_out.xls");
 如需更多支持，請加入 [Aspose 社群論壇](https://forum.aspose.com/c/cells/9) 與其他用戶和專家聯繫。
 
 立即踏上保護您的 Excel 工作簿的旅程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

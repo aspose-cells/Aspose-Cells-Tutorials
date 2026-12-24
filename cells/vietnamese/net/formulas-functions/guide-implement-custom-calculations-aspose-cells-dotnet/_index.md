@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai tính toán tùy chỉnh trong Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -170,11 +163,3 @@ Bằng cách triển khai một công cụ tính toán tùy chỉnh với Aspose
 - **Tải xuống:** Nhận bản sao của bạn từ [liên kết này](https://releases.aspose.com/cells/net/).
 - **Mua:** Để có đầy đủ giấy phép, hãy truy cập [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Truy cập các tùy chọn cấp phép dùng thử và tạm thời tại [trang tải xuống](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的参考图片单元格
 
 ## 介绍
@@ -112,11 +106,3 @@ Aspose.Cells 是一个用于管理 Excel 文件的 .NET 库，允许开发人员
 Aspose.Cells 支持各种格式，包括 XLSX、XLS、CSV、PDF 等。
 ### 如果遇到问题，我该如何寻求支持？
 您可以通过以下方式获得支持 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)，社区和 Aspose 员工可以在这里帮助您解答疑问。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

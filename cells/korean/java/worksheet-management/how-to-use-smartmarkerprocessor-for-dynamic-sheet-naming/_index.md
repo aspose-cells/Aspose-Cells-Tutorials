@@ -47,10 +47,6 @@ title: 동적 시트 이름 지정에 SmartMarkerProcessor 사용 방법
 url: /ko/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerProcessor를 사용한 동적 시트 이름 지정 방법
 
 템플릿에서 여러 상세 시트를 추출해야 할 때 **SmartMarkerProcessor를 어떻게 사용하는지** 궁금하셨나요? 여러분만 그런 것이 아닙니다—개발자들은 데이터가 수십 개의 행을 생성하면서 시트 이름을 깔끔하게 유지하는 데 어려움을 겪습니다. 좋은 소식은, 몇 줄의 Java 코드만으로 SmartMarkerProcessor에게 무거운 작업을 맡기고 생성된 각 워크시트에 자동으로 의미 있는 이름을 부여할 수 있다는 것입니다.
@@ -230,8 +226,3 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

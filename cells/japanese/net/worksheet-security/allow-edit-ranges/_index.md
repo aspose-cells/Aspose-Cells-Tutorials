@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してユーザーがワークシート内の範囲を編集できるようにする
 
 ## 導入
@@ -106,11 +100,3 @@ Aspose.Cells for .NET は、Excel ファイル内の保護と権限管理を優�
 編集可能な範囲を定義しない場合、保護されるとワークシート全体が編集できなくなります。
 ### 保護された範囲は他のユーザーに表示されますか?
 いいえ、保護は内部で行われます。保護された領域を編集しようとする場合にのみ、パスワードの入力が求められます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

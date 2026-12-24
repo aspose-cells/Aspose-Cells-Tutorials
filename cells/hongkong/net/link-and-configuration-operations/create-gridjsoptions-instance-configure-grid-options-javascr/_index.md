@@ -50,10 +50,6 @@ title: 建立 GridJsOptions 實例 – 設定 Grid Options JavaScript
 url: /zh-hant/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 GridJsOptions 實例 – 設定 Grid Options JavaScript
 
 有沒有想過如何 **create GridJsOptions instance** 而不必在零散的文件中搜尋？你並不是唯一有此困惑的人。當你需要在網頁上呈現一個流暢、可排序的表格時，掌握如何 configure grid options JavaScript 是打造精緻使用者介面的第一步。
@@ -240,8 +236,3 @@ grid.render(document.getElementById("grid-wrapper"));
 - [如何使用 Aspose.Cells .NET 建立與設定 Excel 活頁簿：逐步指南](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 建立與樣式化 Excel 表格 | 逐步指南](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [如何使用 Aspose.Cells for Java 建立與格式化 Excel 儲存格：逐步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

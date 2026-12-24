@@ -25,10 +25,6 @@ title: Jak zmienić nazwę tabeli w Excelu przy użyciu C# – Przewodnik krok p
 url: /pl/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić nazwę tabeli w Excelu przy użyciu C# – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak zmienić nazwę tabeli** w skoroszycie Excela programowo? Być może automatyzujesz comiesięczny raport i domyślna „Table1” po prostu nie wystarcza. Dobra wiadomość? Zmiana nazwy tabeli to bułka z masłem, gdy używasz C# i biblioteki Aspose.Cells.  
@@ -252,8 +248,3 @@ Omówiliśmy **jak zmienić nazwę tabeli** w Excelu przy użyciu C# od początk
 Wypróbuj to w swoich raportach — może zmień nazwę tabeli „RawData” na coś bardziej przyjaznego dla biznesu, lub generuj nazwy w locie w zależności od bieżącego miesiąca. Ten wzorzec skaluje się, niezależnie od tego, czy obsługujesz pojedynczy arkusz, czy całą kolekcję skoroszytów.  
 
 Jeśli ten przewodnik okazał się pomocny, rozważ zapoznanie się z powiązanymi tematami, takimi jak **jak dodać nową tabelę**, **jak usunąć tabelę** lub **jak programowo formatować style tabel**. Eksperymentuj dalej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

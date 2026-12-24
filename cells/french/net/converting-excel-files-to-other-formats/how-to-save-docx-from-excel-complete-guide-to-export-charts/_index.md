@@ -25,10 +25,6 @@ title: Comment enregistrer un DOCX depuis Excel – Guide complet pour exporter 
 url: /fr/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un DOCX depuis Excel – Guide complet pour exporter des graphiques vers Word
 
 Vous vous êtes déjà demandé **comment enregistrer un DOCX** directement depuis un classeur Excel sans copier‑coller manuellement ? Peut‑être que vous construisez un moteur de reporting et avez besoin que le graphique apparaisse automatiquement dans un document Word. Bonne nouvelle ? C’est un jeu d’enfant avec la bonne bibliothèque. Dans ce tutoriel, nous allons parcourir la conversion d’un fichier `.xlsx` en `.docx`, en exportant l’ensemble du classeur **et** ses graphiques vers Word—le tout en quelques lignes de C#.
@@ -243,8 +239,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Vous savez maintenant **comment enregistrer un DOCX** depuis un classeur Excel, comment **convert Excel to DOCX**, et comment **export chart to Word** en utilisant Aspose.Cells pour .NET. Les étapes principales—chargement, configuration, enregistrement—sont simples, tout en étant suffisamment flexibles pour des scénarios réels comme la génération de rapports prêts pour le client ou l’automatisation de pipelines de documents.
 
 Des questions supplémentaires ? Peut‑être avez‑vous besoin de **export Excel workbook word** avec des en‑têtes personnalisés, ou vous vous interrogez sur la fusion de plusieurs fichiers DOCX après l’exportation. N’hésitez pas à explorer la documentation Aspose ou à laisser un commentaire ci‑dessous. Bon codage, et profitez de la transformation de vos feuilles de calcul en documents Word éditables sans aucun effort manuel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

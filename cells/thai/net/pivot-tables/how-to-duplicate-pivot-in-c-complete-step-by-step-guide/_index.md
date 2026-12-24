@@ -21,10 +21,6 @@ title: วิธีทำสำเนา Pivot ใน C# – คู่มือ�
 url: /th/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำสำเนา Pivot ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยหรือไม่ว่า **how to duplicate pivot** ตารางสามารถทำได้โดยอัตโนมัติโดยไม่ต้องลากด้วยตนเองใน Excel? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ กระบวนการรายงานต้องการรูปแบบ pivot เดียวกันบนชุดแถวใหม่ และทำด้วยมือเป็นการเสียเวลา  
@@ -182,8 +178,3 @@ worksheet.Cells.CopyRows(sourceStart, sourceEnd, destStart, new CopyOptions { Co
 - ผสานโค้ดเข้ากับ ASP.NET Core API เพื่อให้ผู้ใช้อัปโหลดไฟล์และรับเวอร์ชันที่ทำสำเนา pivot ทันที.  
 
 ขอให้เขียนโค้ดอย่างสนุกและขอให้การทำอัตโนมัติ Excel ของคุณราบรื่นเสมอ!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,14 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Hide Gridlines in Excel with Aspose.Cells .NET
 
 ## Introduction
@@ -156,12 +148,3 @@ By following this tutorial, you've learned how to use Aspose.Cells for .NET to h
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start experimenting with Aspose.Cells today and take your Excel file manipulation to the next level!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

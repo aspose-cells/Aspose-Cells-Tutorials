@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come inserire immagini in intestazioni e piè di pagina utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -183,11 +176,3 @@ prossimi passi prevedono la sperimentazione di diverse configurazioni di intesta
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Questa guida completa ti fornirà le conoscenze necessarie per utilizzare con sicurezza Aspose.Cells per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

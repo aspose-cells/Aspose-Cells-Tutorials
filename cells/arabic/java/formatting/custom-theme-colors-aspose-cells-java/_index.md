@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان ألوان السمات المخصصة في Aspose.Cells Java: برنامج تعليمي شامل
 ## مقدمة
 هل ترغب في تحسين المظهر المرئي لتقارير Excel الخاصة بك من خلال تطبيق ألوان سمات مخصصة؟ مع Aspose.Cells لجافا، أصبح إنشاء مخطط ألوان مخصص أمرًا سهلًا وفعالًا. سيرشدك هذا البرنامج التعليمي خلال إعداد وتطبيق ألوان سمات مخصصة برمجيًا باستخدام جافا. باتباع هذه العملية خطوة بخطوة، ستتعلم كيفية تحسين الجودة الجمالية لجداول بياناتك بسهولة.
@@ -133,11 +126,3 @@ workbook.save(outDir + "/CustomizingThemes_out.xlsx");
 - شراء ترخيص: [صفحة الشراء](https://purchase.aspose.com/buy)
 - نسخة تجريبية مجانية: [جرب Aspose مجانًا](https://releases.aspose.com/cells/java/)
 - رخصة مؤقتة: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Импорт пользовательских объектов в объединенные ячейки Excel с помощью Aspose.Cells для Java
 ## Введение
 Вы когда-нибудь сталкивались с проблемой эффективного импорта данных в файлы Excel, особенно при работе с объединенными ячейками? Эта задача может быть сложной без правильных инструментов. К счастью, с Aspose.Cells для Java вы можете без труда оптимизировать этот процесс. Это всеобъемлющее руководство проведет вас через импорт пользовательских объектов в объединенные области в таблицах Excel с помощью Aspose.Cells. Освоив эту функцию, вы расширите свои возможности обработки данных в приложениях Java.
@@ -164,12 +157,3 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 Теперь, когда вы вооружены знаниями и инструментами, погрузитесь в свои проекты и посмотрите, как Aspose.Cells может преобразовать ваши возможности обработки данных!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

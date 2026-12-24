@@ -47,10 +47,6 @@ title: Enregistrer une image PNG à partir d’un tableau croisé dynamique Exce
 url: /fr/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer une image PNG à partir d’un tableau croisé dynamique Excel en C# – Guide complet
 
 Vous êtes-vous déjà demandé comment **enregistrer une image PNG** directement depuis un tableau croisé dynamique Excel en C# ? Vous n’êtes pas le seul — les développeurs demandent constamment *comment exporter un pivot* vers un format d’image portable. Dans ce tutoriel, nous parcourrons la lecture d’un fichier XLSX, la localisation du premier pivot, son rendu, puis **enregistrer l’image PNG** sur le disque. Pas de blabla, juste une solution claire et exécutable.
@@ -242,17 +238,10 @@ Toutes ces idées reposent sur les mêmes étapes de base—**read xlsx file c#*
 
 **Félicitations ! Vous avez maintenant**
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment gérer la compatibilité des tableaux croisés dynamiques Excel avec Aspose.Cells pour .NET | Guide d’analyse de données](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Comment enregistrer des pages spécifiques d’un fichier Excel en PDF avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convertir Excel en PNG avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

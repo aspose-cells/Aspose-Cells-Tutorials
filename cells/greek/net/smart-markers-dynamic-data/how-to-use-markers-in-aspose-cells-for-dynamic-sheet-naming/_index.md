@@ -57,10 +57,6 @@ title: Πώς να χρησιμοποιήσετε δείκτες στο Aspose.C
 url: /el/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε Markers στο Aspose.Cells για Δυναμική Ονομασία Φύλλων σε Excel
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε markers** για να μετατρέψετε ένα στατικό πρότυπο Excel σε ένα πλήρες βιβλίο εργασίας master‑detail; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζονται δυνατότητες *dynamic sheet naming excel*, ειδικά όταν τα ονόματα των φύλλων πρέπει να αντικατοπτρίζουν τιμές δεδομένων που προέρχονται από JSON ή μια βάση δεδομένων.  
@@ -285,8 +281,3 @@ namespace DynamicSheetNamingDemo
 - [Πώς να Εφαρμόσετε τα Aspose.Cells Smart Markers σε C# για Δυναμική Αναφορά Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Δημιουργία Δυναμικών Αναφορών Excel Χρησιμοποιώντας Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Κατάκτηση Aspose.Cells .NET: Εφαρμογή Smart Markers και Προσαρμοσμένων Ετικετών για Δυναμικές Αναφορές Excel](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

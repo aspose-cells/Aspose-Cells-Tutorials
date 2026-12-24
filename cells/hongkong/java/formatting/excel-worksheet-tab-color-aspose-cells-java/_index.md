@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 設定 Excel 工作表標籤顏色：完整指南
 
 ## 介紹
@@ -164,12 +157,3 @@ workbook.save(outDir + "worksheettabcolor.xls");
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/java/)
 
 探索這些資源可以加深您的理解並擴展使用 Aspose.Cells for Java 操作 Excel 檔案的功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

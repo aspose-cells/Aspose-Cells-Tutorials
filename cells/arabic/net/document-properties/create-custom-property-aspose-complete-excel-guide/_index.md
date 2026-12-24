@@ -47,10 +47,6 @@ title: إنشاء خاصية مخصصة Aspose – دليل Excel الكامل
 url: /ar/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خاصية مخصصة Aspose – دليل Excel الكامل
 
 هل تساءلت يومًا كيف **create custom property aspose** لملف Excel دون الغوص في VBA؟ لست وحدك. في العديد من سيناريوهات التقارير تحتاج إلى وضع علامة على ورقة بـ *ReportId* أو بعض البيانات الوصفية التي تعيش داخل الملف. لحسن الحظ، تجعل Aspose.Cells ذلك سهلًا، وفي هذا الدرس ستشاهد بالضبط كيفية إضافة custom property excel، واسترجاع قيمة custom property، وحتى قراءة excel file aspose ببضع أسطر من C#.
@@ -194,8 +190,3 @@ After reload – ReportId: 12345
 - [إدارة الخصائص المخصصة لدفتر عمل Excel باستخدام Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [حفظ Excel كملف نصي بفاصل مخصص باستخدام Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [إدارة خصائص دفتر عمل Excel Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

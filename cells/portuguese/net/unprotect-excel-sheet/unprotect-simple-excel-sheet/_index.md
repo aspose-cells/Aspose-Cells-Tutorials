@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteger planilha simples do Excel
 
 ## Introdução
@@ -128,11 +122,3 @@ Sim, você pode baixar uma versão de avaliação gratuita do Aspose.Cells [aqui
 
 ### Onde posso encontrar mais informações sobre como usar o Aspose.Cells?
 Você pode consultar o [documentação](https://reference.aspose.com/cells/net/) para guias detalhados e referências de API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

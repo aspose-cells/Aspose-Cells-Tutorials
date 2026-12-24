@@ -7,12 +7,6 @@ weight: 120
 url: /net/excel-display-settings-csharp-tutorials/remove-panes-of-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Panes Of Worksheet
 
 ## Introduction
@@ -128,11 +122,3 @@ You can access the documentation [here](https://reference.aspose.com/cells/net/)
 
 ### How do I get support for Aspose.Cells?
 For support, you can visit the Aspose forum at this [link](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

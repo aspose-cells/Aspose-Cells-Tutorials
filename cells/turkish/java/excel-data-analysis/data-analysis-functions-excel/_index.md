@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veri Analizi Fonksiyonları Excel
-
 
 ## Java için Aspose.Cells'i kullanarak Excel'de Veri Analizi Fonksiyonlarına Giriş
 
@@ -115,11 +108,3 @@ Pivot tablonuzun görünümünü çeşitli özellikleri ve stilleri değiştirer
 ### Daha gelişmiş örnekleri ve kaynakları nerede bulabilirim?
 
 Java için Aspose.Cells hakkında daha gelişmiş örnekler, eğitimler ve kaynaklar için lütfen şu adresi ziyaret edin: [Java için Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/)Aspose.Cells ile Excel veri analizinde ustalaşmanıza yardımcı olacak birçok bilgi bulacaksınız.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

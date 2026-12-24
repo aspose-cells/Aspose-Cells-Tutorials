@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الجدول إلى ODS باستخدام Aspose.Cells
 
 ## مقدمة
@@ -124,11 +118,3 @@ Aspose.Cells هي مكتبة قوية لإدارة ملفات Excel ومعالج
 
 ### ما هي أنواع تنسيقات الملفات التي يمكنني تحويلها باستخدام Aspose.Cells؟
 مع Aspose.Cells، يمكنك التحويل بين التنسيقات المختلفة بما في ذلك XLSX، XLS، ODS، CSV، وغيرها الكثير!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

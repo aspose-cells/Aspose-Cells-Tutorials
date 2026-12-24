@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel'de Sayfa Sonları Ekleme: Kapsamlı Bir Kılavuz
 
 Veri yönetimi ve raporlama alanında, bilgileri açık bir şekilde sunmak önemlidir. Genellikle, uzun elektronik tablolar düzgün biçimlendirilmezse kullanışsız hale gelebilir. Bu eğitim, Excel dosyalarına hem yatay hem de dikey sayfa sonları eklemek için Java için Aspose.Cells'in nasıl kullanılacağını göstererek bu zorluğun üstesinden gelir.
@@ -181,12 +174,3 @@ Aspose.Cells for Java'nın sayfa sonu özelliklerini öğrenerek Excel'deki veri
 - [Destek](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek, Excel ile ilgili projelerinizde Aspose.Cells for Java'nın gücünden yararlanma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

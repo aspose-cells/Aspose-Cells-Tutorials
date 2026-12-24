@@ -43,10 +43,6 @@ title: 在 C# 中建立新活頁簿 – 複製樞紐分析表
 url: /zh-hant/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立新工作簿 – 複製樞紐分析表
 
 是否曾需要在 C# 中 **create new workbook** 只為了搬移包含樞紐分析表的一段資料？你並非唯一遇到此情況的人。在許多報表流程中，你會抓取少量列，或幾個欄位，並期望樞紐分析表保持原樣——沒有斷裂的參照，沒有遺失的計算。
@@ -257,8 +253,3 @@ A: 使用接受 `CopyOptions` 物件的 `CopyRows`/`CopyColumns` 重載——將
 - [以程式方式在 .NET 中建立新樞紐分析表](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [使用 Aspose.Cells for .NET 變更樞紐分析表來源資料 | 資料分析指南](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 管理 Excel 樞紐分析表相容性 | 資料分析指南](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

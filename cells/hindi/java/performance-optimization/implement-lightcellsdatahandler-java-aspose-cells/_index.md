@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके Java में LightCellsDataHandler को कैसे कार्यान्वित करें
 
 ## परिचय
@@ -200,11 +193,3 @@ public boolean processCell(Cell cell) {
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड का पालन करके, आप Aspose.Cells के साथ जावा में एक्सेल फ़ाइल प्रोसेसिंग में महारत हासिल करने की दिशा में आगे बढ़ रहे हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 암호로 보호된 워크시트 보호 해제
 
 ## 소개
@@ -93,11 +87,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 Excel 파일을 프로
 전체를 탐색할 수 있습니다 [여기에 문서가 있습니다](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells를 어떻게 구매할 수 있나요?
 Aspose.Cells를 직접 구매하실 수 있습니다. [이 구매 링크](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

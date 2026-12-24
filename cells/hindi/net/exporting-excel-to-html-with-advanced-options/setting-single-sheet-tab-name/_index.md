@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML एक्सपोर्ट में एकल शीट टैब नाम सेट करना
 
 ## परिचय
@@ -115,11 +109,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 The [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9) सामुदायिक सहायता प्रदान करें जहां आप प्रश्न पूछ सकते हैं और समाधान पा सकते हैं।
 ### क्या HTML निर्यात में छिपी शीटों को प्रबंधित करना संभव है?  
 बिलकुल! `options.ExportHiddenWorksheet = true;`, छिपी हुई शीटें निर्यात में शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

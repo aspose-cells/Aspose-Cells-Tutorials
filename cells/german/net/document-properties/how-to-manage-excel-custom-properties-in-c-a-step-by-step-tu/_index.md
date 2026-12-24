@@ -58,10 +58,6 @@ title: Wie man benutzerdefinierte Excel‑Eigenschaften in C# verwaltet – ein 
 url: /de/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel custom properties tutorial – vollständiger Leitfaden für C#‑Entwickler
 
 Wenn Sie Metadaten wie Reviewer‑Namen, Versionsnummern oder Projektkennungen in einer Excel‑Arbeitsmappe speichern müssen, zeigt Ihnen dieses **excel custom properties tutorial** genau, wie Sie dies mit C# erledigen können. Am Ende des Leitfadens können Sie custom properties zu einer *.xlsb*-Datei hinzufügen, abrufen und dauerhaft speichern, und zwar mit der Aspose.Cells‑Bibliothek.
@@ -258,8 +254,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsmappe erstellen – Custom Properties hinzufügen und als XLSB speichern](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Zugriff auf benutzerdefinierte Dokument‑Properties in Excel mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Excel‑Custom‑Properties mit Aspose.Cells .NET für erweitertes Datenmanagement meistern](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพ Excel ด้วยการคำนวณสูตรด้วยตนเองโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -155,11 +148,3 @@ workbook.Save(outputDir + "new_workbook.xlsx", SaveFormat.Xlsx);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 บทช่วยสอนนี้มุ่งเน้นที่จะให้พื้นฐานที่มั่นคงสำหรับการเพิ่มประสิทธิภาพเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells และช่วยให้คุณสามารถปรับปรุงประสิทธิภาพและฟังก์ชันการทำงานของแอปพลิเคชันของคุณได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

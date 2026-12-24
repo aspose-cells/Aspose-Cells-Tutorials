@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกความคิดเห็นของ Excel ไปยัง HTML โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -202,11 +195,3 @@ try {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 คู่มือที่ครอบคลุมนี้ได้รับการออกแบบมาเพื่อช่วยให้คุณใช้งานฟังก์ชันการส่งออกความคิดเห็นได้อย่างมีประสิทธิผล และช่วยให้มั่นใจว่าแอปพลิเคชันของคุณมอบประสบการณ์ผู้ใช้ที่ดียิ่งขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

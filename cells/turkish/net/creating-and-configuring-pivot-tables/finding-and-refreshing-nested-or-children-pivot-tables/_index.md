@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te İç İçe veya Alt Pivot Tablolarını Bulma ve Yenileme
 
 ## giriiş
@@ -94,11 +88,3 @@ Kesinlikle! Pivot tabloların ötesinde, diğer özelliklerin yanı sıra grafik
 Aspose.Cells'i etkin bir şekilde kullanmak için temel C# veya .NET bilgisine sahip olmak faydalıdır.
 ### Sorun yaşarsam nasıl yardım alabilirim?
 Kontrol edebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluktan yardım veya destek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

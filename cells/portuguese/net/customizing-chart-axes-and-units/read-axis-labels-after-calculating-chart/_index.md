@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler rótulos de eixos após calcular o gráfico
 
 ## Introdução
@@ -153,11 +147,3 @@ Você pode visitar o fórum Aspose para obter suporte [aqui](https://forum.aspos
 
 ### Posso obter uma licença temporária?
 Sim! A Aspose oferece uma licença temporária que você pode solicitar [este link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

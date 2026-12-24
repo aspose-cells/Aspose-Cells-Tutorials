@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsuk be a vízszintes szövegigazítást Excelben az Aspose.Cells for Java használatával?
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Készen állsz egy lépéssel továbbmenni? Alkalmazd ezeket a technikákat a k�
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdd el felfedezni ezeket az anyagokat, hogy fejleszd az Excel-kezelési képességeidet Java alkalmazásokban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

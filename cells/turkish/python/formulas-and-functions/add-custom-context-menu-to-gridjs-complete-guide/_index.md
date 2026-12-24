@@ -32,10 +32,6 @@ title: GridJs'e Özel Bağlam Menüsü Ekle – Tam Kılavuz
 url: /tr/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs'e Özel Bağlam Menüsü Ekle – Tam Kılavuz
 
 Bir GridJs bileşenine **özel bağlam menüsü eklemek** ister misiniz? Bu öğreticide tam olarak bunu nasıl yapacağınızı ve **CSV dosyası blob'u indir** kullanarak **grid'i CSV olarak dışa aktarmak** göstereceğiz. Hızlı bir yönetim paneli ya da tam kapsamlı bir raporlama panosu oluşturuyor olun, kullanıcıların veriyi CSV olarak almasını sağlayan sağ‑tık menüsü gerçek bir verimlilik artışı sağlayabilir.
@@ -276,17 +272,10 @@ def index():
     <head>
 ```
 
-
 ## Sonra Ne Öğrenmelisin?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [CSV Dosyalarını Özel Ayrıştırıcılarla Yükleme Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [CSV Dışa Aktarma Java Kodu](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Excel CSV Boş Satırları Dışa Aktarma Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

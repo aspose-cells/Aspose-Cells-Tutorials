@@ -55,10 +55,6 @@ title: Πώς να εισάγετε σχόλιο σε Excel χρησιμοποι
 url: /el/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εισαγάγετε σχόλιο Excel χρησιμοποιώντας τα smart markers του Aspose.Cells
 
 Αν χρειάζεται να **εισάγετε σχόλιο Excel** προγραμματιστικά, τα smart markers του Aspose.Cells σας προσφέρουν έναν καθαρό, δεδομενο‑κατευθυνόμενο τρόπο για να το κάνετε. Σε αυτό το tutorial θα δείτε ακριβώς **πώς να προσθέσετε σχόλιο** σε ένα φύλλο εργασίας τοποθετώντας έναν placeholder smart‑marker, δημιουργώντας ένα μοντέλο και επεξεργάζοντας τα markers. Το πλήρες, εκτελέσιμο παράδειγμα λειτουργεί με .NET 6+ και τη νεότερη βιβλιοθήκη Aspose.Cells for .NET.
@@ -249,8 +245,3 @@ namespace InsertExcelCommentDemo
 - [Προσθήκη σχολίου κελιού σε Excel με Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Προσθήκη σχολίου σε κελί Excel χρησιμοποιώντας Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [Πώς να εισαγάγετε σχόλιο σε Excel χρησιμοποιώντας Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

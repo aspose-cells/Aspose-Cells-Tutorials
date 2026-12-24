@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد حقول الصيغة عند استيراد البيانات إلى ورقة Excel
 
 ## مقدمة
@@ -186,12 +180,3 @@ Aspose.Cells هي مكتبة .NET مصممة لإنشاء ملفات Excel وم�
 
 ### ماذا لو واجهت مشاكل أثناء استخدام Aspose؟
 يمكنك طلب المساعدة من منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

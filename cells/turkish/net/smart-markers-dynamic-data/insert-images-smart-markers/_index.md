@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'e Resim İşaretleyicileri ile Resim Ekleme
 
 ## giriiş
@@ -120,12 +114,3 @@ Evet! Aspose.Cells'in ücretsiz deneme sürümünü edinebilirsiniz [Burada](htt
 Evet, üretim kullanımı için bir lisansa ihtiyacınız olacak. Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Cells için teknik destek nasıl alabilirim?
 Teknik sorularınız için şu adresi ziyaret edebilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

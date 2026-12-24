@@ -51,10 +51,6 @@ title: Expandir matriz en Excel con Java – Guía paso a paso
 url: /es/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Expandir matriz en Excel con Java – Guía completa de programación
 
 ¿Alguna vez te has preguntado cómo **expandir una matriz en Excel** sin arrastrar manualmente las celdas? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan generar programáticamente un rango dinámico—especialmente cuando la nueva función `EXPAND` de Excel aún es reciente. En esta guía te mostraremos exactamente **cómo usar EXPAND**, insertar la fórmula en una hoja de cálculo y hacer que el resultado se desborde en las filas que deseas. Al final podrás **expandir una matriz a filas** en una sola línea de código Java.
@@ -282,8 +278,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo insertar filas en libros de Excel usando Aspose.Cells para Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Cómo insertar una columna en Excel usando Aspose.Cells para Java - Guía completa](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Cómo seleccionar rangos de celdas en Excel usando Aspose.Cells para Java (Guía 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

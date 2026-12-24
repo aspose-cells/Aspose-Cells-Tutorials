@@ -22,10 +22,6 @@ title: Cómo incrustar fuentes en HTML – Guía completa de C#
 url: /es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes en HTML – Guía completa en C#
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes en HTML** al exportar un libro de Excel? No eres el único. Muchos desarrolladores se topan con que el HTML generado se ve bien en su máquina pero pierde la tipografía en otro dispositivo. ¿La buena noticia? Con Aspose.Cells para .NET puedes incrustar los archivos de fuente exactos directamente en la salida HTML—no más glifos faltantes.
@@ -212,8 +208,3 @@ Hemos cubierto **cómo incrustar fuentes en HTML** usando Aspose.Cells, mostrado
 ¿Listo para el siguiente paso? Prueba cambiar la fuente incrustada por una tipografía personalizada de tu marca, o experimenta con el modo de incrustación `Subset` para mantener tu HTML ligero. El mismo patrón funciona para PDFs, imágenes e incluso exportaciones CSV—solo cambia la clase `SaveOptions`.
 
 ¿Tienes más preguntas sobre incrustar fuentes, manejo de fórmulas o trucos con áreas de impresión? Deja un comentario abajo o contáctame en los foros de la comunidad Aspose. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

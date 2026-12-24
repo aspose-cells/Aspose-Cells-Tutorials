@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός περιθωρίων Excel
 
 ## Εισαγωγή
@@ -147,11 +141,3 @@ workbook.Save(dataDir + "SetMargins_out.xls");
 
 ### Σε ποιες μορφές μπορώ να αποθηκεύσω το αρχείο Excel μου;
 Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως XLS, XLSX, CSV και PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

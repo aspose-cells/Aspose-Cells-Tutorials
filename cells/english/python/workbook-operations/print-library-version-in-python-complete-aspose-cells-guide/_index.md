@@ -28,10 +28,6 @@ title: Print Library Version in Python – Complete Aspose.Cells Guide
 url: /python/workbook-operations/print-library-version-in-python-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Print Library Version in Python – Complete Aspose.Cells Guide
 
 Ever wondered **how to print library version** of a third‑party package without digging through docs? You’re not the only one. In many projects you need to confirm that the right Aspose.Cells build is installed, especially when CI pipelines or multiple environments are involved. This tutorial shows you exactly how to **print library version** for Aspose.Cells in Python, and along the way we’ll also cover **how to get package version**, **retrieve version info python**, and the correct way to **import aspose.cells python**.
@@ -217,17 +213,10 @@ Armed with this knowledge you can now verify the exact Aspose.Cells build across
 
 Got more questions about version handling or other Aspose.Cells capabilities? Drop a comment, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Retrieve Aspose.Cells Version in Java: A Step-by-Step Guide](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
 - [How to Implement a Version Checker for Aspose.Cells in C# - Performance Optimization Guide](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

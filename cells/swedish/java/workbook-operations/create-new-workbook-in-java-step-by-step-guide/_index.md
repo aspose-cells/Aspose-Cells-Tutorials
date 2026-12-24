@@ -29,10 +29,6 @@ title: Skapa ny arbetsbok i Java – Steg‑för‑steg‑guide
 url: /sv/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok i Java – Komplett programmeringsguide
 
 Har du någonsin funderat på hur du **skapar en ny arbetsbok** i Java utan att kämpa med låg‑nivå filströmmar? Du är inte ensam. Oavsett om du bygger en rapporteringsmotor eller behöver leverera en projekt‑specifik Excel‑fil, är förmågan att programatiskt skapa en Excel‑arbetsbok ett måste.  
@@ -198,17 +194,10 @@ Med detta som grund kan du nu automatisera Excel‑generering för fakturor, ins
 
 Känn dig fri att experimentera: ändra egenskapsnamnet, lägg till diagram eller byt ut utdataformatet till `XLSX` för en mänskligt läsbar version. Om du stöter på problem är Aspose‑dokumentationen och community‑forumen utmärkta resurser. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringssätt i dina egna projekt.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

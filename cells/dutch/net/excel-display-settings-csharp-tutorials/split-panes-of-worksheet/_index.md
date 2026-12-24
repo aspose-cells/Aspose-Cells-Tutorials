@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gesplitste panelen van werkblad
 
 ## Invoering
@@ -114,11 +108,3 @@ Ja, de `Split()` Deze methode werkt voor zowel XLS- als XLSX-formaten.
 
 ### Kan ik Aspose.Cells gebruiken zonder licentie?  
 Ja, maar het heeft beperkingen. Voor een volledige ervaring is het het beste om een [tijdelijk](https://purchase.aspose.com/tempofary-license/) or [betaalde licentie](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

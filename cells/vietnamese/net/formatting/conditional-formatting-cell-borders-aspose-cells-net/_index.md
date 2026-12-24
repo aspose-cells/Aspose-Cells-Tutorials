@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thiết lập đường viền ô có điều kiện trong .NET bằng cách sử dụng Aspose.Cells
 
 Trong lĩnh vực quản lý dữ liệu, việc trình bày thông tin rõ ràng là rất quan trọng. Định dạng có điều kiện cho phép bạn phân biệt trực quan dữ liệu cụ thể một cách dễ dàng bằng Aspose.Cells cho .NET. Cho dù là chuẩn bị báo cáo hay phân tích bảng tính, việc thiết lập đường viền ô có điều kiện sẽ nâng cao hiệu quả và tính hấp dẫn trực quan.
@@ -152,11 +145,3 @@ Bạn đã học cách áp dụng định dạng có điều kiện với đư�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể sử dụng Aspose.Cells hiệu quả để cải thiện các tệp Excel của mình bằng định dạng có điều kiện, cải thiện cả khả năng hiển thị dữ liệu và quy trình ra quyết định.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

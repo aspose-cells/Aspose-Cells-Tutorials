@@ -69,12 +69,6 @@ url: /nl/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel Smart Markers te automatiseren met Aspose.Cells voor Java
 
 ## Inleiding
@@ -229,17 +223,8 @@ Je beschikt nu over een volledige, productie‑klare methode voor **hoe Excel te
 **Getest met:** Aspose.Cells 25.3 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Beheersen van Aspose.Cells voor Java: Excel‑bestanden efficiënt laden en opslaan](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Beheersen van Aspose.Cells Java: Smart Markers & formules implementeren voor Excel‑automatisering](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Dynamische Excel‑rapporten maken met Aspose.Cells Java en Smart Markers](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

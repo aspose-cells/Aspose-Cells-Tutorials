@@ -71,12 +71,6 @@ url: /sv/java/basic-excel-functions/min-function-in-excel-explained/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MIN-funktionssyntax i Excel förklarad
 
 ## Introduktion till MIN-funktionen i Excel förklarad med Aspose.Cells för Java
@@ -182,17 +176,8 @@ double minValue = cell.getDoubleValue();
 System.out.println("The minimum value is: " + minValue);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Skapa en Excel-arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Hur man skapar en Excel‑datavalideringslista med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

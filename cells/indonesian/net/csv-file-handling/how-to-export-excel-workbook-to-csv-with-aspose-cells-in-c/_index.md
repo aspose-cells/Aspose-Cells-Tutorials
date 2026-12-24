@@ -47,10 +47,6 @@ title: Cara mengekspor workbook Excel ke CSV dengan Aspose.Cells di C#
 url: /id/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Buku Kerja Excel ke CSV dengan Aspose.Cells di C#
 
 Jika Anda perlu **mengekspor buku kerja Excel ke CSV**, panduan ini menunjukkan cara melakukannya dengan Aspose.Cells di C#. Anda juga akan melihat cara **mengonversi file xlsx ke CSV** sambil mengontrol pemisah desimal dan digit signifikan.
@@ -319,8 +315,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Ekspor Excel ke CSV dengan Baris Kosong Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Konversi Excel ke CSV menggunakan Aspose.Cells .NET: Panduan Lengkap](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Simpan buku kerja sebagai CSV di C# – Ekspor Excel ke CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

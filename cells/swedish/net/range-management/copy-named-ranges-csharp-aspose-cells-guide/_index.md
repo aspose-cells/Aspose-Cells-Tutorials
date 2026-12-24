@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiera namngivna områden i C# med hjälp av Aspose.Cells: En steg-för-steg-guide
 
 ## Introduktion
@@ -167,12 +160,3 @@ A5: Implementera try-catch-block runt din kod för att hantera undantag på ett 
 - **Supportforum**: [Aspose.Cells Community Support](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells och förändra hur du hanterar Excel-data i .NET-applikationer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

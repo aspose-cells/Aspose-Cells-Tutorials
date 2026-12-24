@@ -23,10 +23,6 @@ title: Excel-werkmap maken in C# – Stapsgewijze handleiding
 url: /nl/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkboek maken in C# – Stapsgewijze gids
 
 Heb je ooit een **Excel-werkboek** moeten maken in C# voor een rapportagetool, maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst spreadsheets willen automatiseren. Het goede nieuws is dat je met een paar regels code een werkboek kunt aanmaken, de weergave van getallen kunt regelen, een waarde naar een cel kunt schrijven en het bestand naar schijf kunt wegschrijven.  
@@ -198,8 +194,3 @@ Je weet nu hoe je een **Excel-werkboek** in C# kunt **maken**, de weergave‑pre
 Klaar voor de volgende stap? Probeer de Aspose.Cells‑dependency te vervangen door EPPlus en kijk hoe de API verschilt, of experimenteer met styling (lettertypen, kleuren) om de gegenereerde spreadsheets productie‑klaar te maken. De wereld van **c# generate excel file** is enorm, en je hebt zojuist de eerste, belangrijkste stap gezet.
 
 Veel plezier met coderen, en moge je spreadsheets altijd perfect precies blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

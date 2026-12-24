@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'analyse personnalisée dans .NET : charger efficacement des fichiers CSV avec Aspose.Cells
 
 ## Introduction
@@ -238,11 +231,3 @@ Dans ce tutoriel, vous avez appris à implémenter des analyseurs personnalisés
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide complet, vous êtes désormais équipé pour relever les défis de l'analyse CSV avec Aspose.Cells pour .NET et ses analyseurs personnalisés. Lancez-vous et commencez à transformer vos workflows de traitement de données !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

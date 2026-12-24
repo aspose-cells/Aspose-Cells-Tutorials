@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة علامة مائية WordArt إلى ورقة عمل Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -187,11 +180,3 @@ workbook.Save(outputDir + "outputAddWordArtWatermarkToWorksheet.xlsx");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 انطلق في رحلة أتمتة Excel مع Aspose.Cells لـ .NET واستكشف إمكانياته الشاملة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

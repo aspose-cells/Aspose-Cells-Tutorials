@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw szerokość kolumny w pikselach za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -90,12 +84,3 @@ Nie, zmiana szerokości kolumny będzie miała wpływ tylko na konkretny arkusz 
 Aspose.Cells jest przeznaczony przede wszystkim dla języków .NET, ale ma również wersje dla Java, Androida i innych platform.
 ### Czy istnieje możliwość cofnięcia wprowadzonych zmian?
 Jeśli zapiszesz zmiany w nowym pliku, oryginał pozostanie niezmieniony. Zawsze rób kopie zapasowe podczas wykonywania modyfikacji.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

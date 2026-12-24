@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer HTML naar Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -194,11 +187,3 @@ Klaar om je HTML-bestanden om te zetten naar Excel-werkmappen? Ga naar [De websi
 - [Ontvang een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

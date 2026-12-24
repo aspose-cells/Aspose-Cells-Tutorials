@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So überprüfen Sie, ob VBA-Code mit Aspose.Cells für .NET signiert ist
 
 ## Einführung
@@ -158,11 +151,3 @@ Versuchen Sie, diese Schritte in Ihrer eigenen .NET-Anwendung zu implementieren,
 - **Temporäre Lizenz**: Sichern Sie sich eine temporäre Lizenz über [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/)
 
 Begeben Sie sich auf die Reise, um VBA-Projekte in Excel-Dateien mit Aspose.Cells für .NET effektiv zu sichern und zu verwalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

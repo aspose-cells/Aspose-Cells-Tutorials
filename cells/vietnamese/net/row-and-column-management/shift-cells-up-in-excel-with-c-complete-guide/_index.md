@@ -51,10 +51,6 @@ title: Di chuyển các ô lên trong Excel bằng C# – Hướng dẫn đầy 
 url: /vi/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Di chuyển ô lên trong Excel bằng C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **di chuyển ô lên** sau khi xóa các hàng trong một tệp Excel chưa? Bạn không phải là người duy nhất. Dù bạn đang dọn dẹp dữ liệu nhập khẩu hay cắt giảm một báo cáo lớn, khả năng xóa các hàng đầu mà không làm hỏng bảng là một kỹ năng cần có cho bất kỳ nhà phát triển C# nào.
@@ -242,8 +238,3 @@ Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú v�
 - [Xóa Nhiều Hàng trong Excel với Aspose.Cells .NET: Hướng dẫn toàn diện về Xử lý Dữ liệu](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Cách chèn và xóa hàng trong Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

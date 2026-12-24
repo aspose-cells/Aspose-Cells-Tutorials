@@ -41,10 +41,6 @@ title: Wie man XLSX in PNG konvertiert – Vollständiger C#‑Leitfaden
 url: /de/net/conversion-and-rendering/how-to-convert-xlsx-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XLSX in PNG konvertiert – Vollständiger C# Leitfaden
 
 Haben Sie sich jemals gefragt, **how to convert xlsx to png** ohne Excel manuell zu öffnen? Sie sind nicht allein. In vielen Projekten – Berichtsgeneratoren, Dashboards oder automatisierten E‑Mails – benötigen Sie einen Schnappschuss eines Tabellenbereichs, und das programmgesteuert zu erledigen spart Stunden.
@@ -253,17 +249,10 @@ Bereit für die Produktion? Passen Sie die `Resolution` für hochauflösende Ass
 
 Bei Fragen schreiben Sie in die Kommentare – happy coding!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sichern Sie Ihre Excel-Arbeitsmappen mit Aspose.Cells in Java
 
 ## So erstellen und schützen Sie eine Arbeitsmappe mit einem Autor mithilfe von Aspose.Cells Java
@@ -134,11 +127,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie eine Excel-Arbeitsmappe mit Aspos
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

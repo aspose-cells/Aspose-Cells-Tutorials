@@ -51,10 +51,6 @@ title: วิธีฝังฟอนต์เมื่อบันทึก Exc
 url: /th/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อบันทึก Excel เป็น HTML – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **วิธีฝังฟอนต์** ขณะส่งออกเวิร์กบุ๊ก Excel เป็น HTML คู่มือนี้จะแสดงขั้นตอนที่แม่นยำให้คุณ การฝังฟอนต์รับประกันว่าไฟล์ HTML ที่สร้างขึ้นจะแสดงรูปแบบตัวอักษรเดียวกันกับเวิร์กบุ๊กต้นฉบับ แม้บนระบบที่ไม่มีแบบอักษรที่ต้องการ คุณยังจะได้เรียนรู้วิธี **เปิดใช้งานการฝังฟอนต์** ด้วย Aspose.Cells for Java ซึ่งเป็นวิธีที่เชื่อถือได้ในการ **บันทึก Excel เป็น HTML** พร้อมความแม่นยำด้านภาพเต็มรูปแบบ
@@ -215,8 +211,3 @@ Aspose.Cells สามารถฝังฟอนต์ได้เฉพาะ�
 - [วิธีฝังฟอนต์เมื่อบันทึก Excel เป็น HTML ด้วย Aspose.Cells for C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [วิธีใช้ wrapcols และฝังฟอนต์เมื่อบันทึก Excel เป็น HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [วิธีฝังฟอนต์ใน HTML เมื่อบันทึกเวิร์กบุ๊ก](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

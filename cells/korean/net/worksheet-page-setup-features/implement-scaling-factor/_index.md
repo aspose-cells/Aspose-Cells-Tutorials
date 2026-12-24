@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에 스케일링 요소 구현
 
 ## 소개
@@ -29,7 +23,6 @@ Excel 워크시트를 한 페이지에 깔끔하게 표시되도록 사용자 �
 - 라이센스: 전체 기능을 사용하려면 다음을 받으세요. [임시 면허증으로 추정](https://purchase.aspose.com/temporary-license/) 또는 구매를 고려하세요 [정식 라이센스](https://purchase.aspose.com/buy).
 
 Aspose.Cells for .NET이 설치되어 있는지 확인하세요. 모든 준비가 완료되면 필요한 네임스페이스를 임포트해 보겠습니다.
-
 
 ## 패키지 가져오기
 
@@ -52,9 +45,7 @@ using System;
 string dataDir = "Your Document Directory";
 ```
 
-
 이 줄은 출력 파일이 저장될 폴더의 경로를 초기화합니다. 바꾸기 `"Your Document Directory"` Excel 파일을 저장할 실제 경로를 입력하세요. 간단하죠? 다음 단계로 넘어가 볼까요?
-
 
 ## 2단계: 통합 문서 개체 인스턴스화
 
@@ -65,9 +56,7 @@ Excel 파일 작업을 시작하려면 인스턴스를 만듭니다. `Workbook` 
 Workbook workbook = new Workbook();
 ```
 
-
 여기서 우리는 새로운 것을 초기화하고 있습니다 `Workbook` 개체입니다. 통합 문서는 여러 워크시트를 포함할 수 있는 전체 Excel 파일이라고 생각해 보세요. 지금은 비어 있지만 수정할 준비가 되었습니다.
-
 
 ## 3단계: 첫 번째 워크시트에 액세스
 
@@ -78,9 +67,7 @@ Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.Worksheets[0];
 ```
 
-
 `Worksheets[0]` 여기서는 첫 번째 워크시트를 가져오는 데 사용됩니다. Excel 작업에 익숙하다면 통합 문서의 첫 번째 시트를 선택하는 것처럼 생각하면 됩니다. 여기서는 첫 번째 시트를 사용하여 작업을 간소화하겠습니다.
-
 
 ## 4단계: 워크시트의 크기 조정 요소 설정
 
@@ -91,9 +78,7 @@ Worksheet worksheet = workbook.Worksheets[0];
 worksheet.PageSetup.Zoom = 100;
 ```
 
-
 이 줄에서는 배율 인수 100%를 적용합니다. 즉, 워크시트가 실제 크기로 표시됩니다. 필요에 따라 이 값을 변경할 수 있습니다. 예를 들어, 더 작은 크기로 보려면 50으로, 더 크게 보려면 150으로 설정할 수 있습니다. 이 기능은 특히 한 페이지에 데이터를 맞추거나 다양한 기기에 맞게 조정할 때 유용합니다.
-
 
 ## 5단계: 크기 조정 요소가 적용된 통합 문서 저장
 
@@ -104,9 +89,7 @@ worksheet.PageSetup.Zoom = 100;
 workbook.Save(dataDir + "ScalingFactor_out.xls");
 ```
 
-
 여기서는 통합 문서를 파일 이름으로 저장합니다. `ScalingFactor_out.xls`. 이 파일에는 배율 인수가 적용된 워크시트가 들어 있습니다. 지정된 경로( `dataDir`)이 정확하므로 파일을 찾는 데 문제가 발생하지 않습니다.
-
 
 ## 결론
 
@@ -128,11 +111,3 @@ workbook.Save(dataDir + "ScalingFactor_out.xls");
 
 ### .NET의 스케일링 인자 기능을 위해 Aspose.Cells를 사용하려면 라이선스가 필요합니까?  
 당신은 그것을 시도 할 수 있습니다 [무료 체험](https://releases.aspose.com/), 그러나 전체 기능을 위해서는 [일시적인](https://purchase.aspose.com/temporary-license/) 또는 유료 라이센스를 권장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

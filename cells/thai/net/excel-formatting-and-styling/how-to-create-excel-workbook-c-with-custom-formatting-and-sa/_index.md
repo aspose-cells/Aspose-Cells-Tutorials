@@ -37,10 +37,6 @@ title: วิธีสร้างเวิร์กบุ๊ก Excel ด้ว
 url: /th/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel workbook C# พร้อมการจัดรูปแบบแบบกำหนดเองและบันทึกเป็น XLSX
 
 หากคุณต้องการ **สร้าง Excel workbook C#** ที่นำเข้าข้อมูล, ใช้รูปแบบตัวเลขแบบกำหนดเอง, และเปลี่ยนสีฟอนต์ของเซลล์, บทเรียนนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้ตัวอย่างที่พร้อมรันซึ่งสร้างไฟล์ `StyleArrayImport.xlsx` ที่มีการจัดรูปแบบภายในไม่กี่วินาที
@@ -301,8 +297,3 @@ Workbook saved successfully to: C:\Users\<YourUser>\Desktop\StyleArrayImport.xls
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

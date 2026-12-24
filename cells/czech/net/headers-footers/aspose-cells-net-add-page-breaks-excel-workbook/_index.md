@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat zalomení stránek v Excelu pomocí Aspose.Cells pro .NET
 
 moderním světě založeném na datech je efektivní správa velkých tabulek klíčová. Sestavy a dokumenty se často stávají složitými, takže zalomení stránek je nezbytné pro zlepšení čitelnosti a organizace. Tato příručka vám ukáže, jak používat Aspose.Cells pro .NET k vkládání vodorovných a svislých zalomení stránek do sešitů aplikace Excel, což zefektivní váš pracovní postup a zlepší prezentaci dat.
@@ -177,11 +170,3 @@ Prozkoumejte dále experimentováním s dalšími funkcemi, které Aspose.Cells 
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

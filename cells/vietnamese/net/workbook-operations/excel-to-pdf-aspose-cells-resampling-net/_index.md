@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi tệp Excel sang PDF bằng cách lấy mẫu lại hình ảnh bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -150,12 +143,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách chuyển đ�
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để xử lý việc chuyển đổi Excel sang PDF bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

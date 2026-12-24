@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementar el ajuste de texto en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -220,11 +213,3 @@ A5: Puede buscar ayuda en el foro de Aspose, donde los miembros de la comunidad 
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Ahora que tienes todas las herramientas y el conocimiento, ¡prueba implementar el ajuste de texto en tus proyectos de Excel con Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

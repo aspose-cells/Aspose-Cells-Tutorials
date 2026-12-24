@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn về chú thích và bình luận Excel cho Aspose.Cells Java
 
 Hướng dẫn về chú thích và bình luận của chúng tôi sẽ chỉ cho bạn cách triển khai các tính năng cộng tác trong tài liệu Excel bằng Aspose.Cells for Java. Các hướng dẫn từng bước này bao gồm việc tạo và định dạng các chú thích ô, quản lý các cuộc thảo luận theo luồng, kiểm soát khả năng hiển thị của chú thích và làm việc với các công cụ đánh giá theo chương trình. Mỗi hướng dẫn đều bao gồm các ví dụ mã Java thực tế minh họa cách cải thiện bảng tính của bạn bằng các ghi chú giải thích và cơ chế phản hồi để hỗ trợ cộng tác nhóm.
@@ -22,7 +15,6 @@ Hướng dẫn về chú thích và bình luận của chúng tôi sẽ chỉ ch
 - Triển khai từng bước với các ví dụ mã hoàn chỉnh
 - Thực hành tốt nhất và kỹ thuật tối ưu hóa
 - Giải pháp cho những thách thức thường gặp trong bình luận và chú thích
-
 
 ## Hướng dẫn có sẵn
 
@@ -49,12 +41,3 @@ Hướng dẫn chi tiết cách thêm bình luận vào tệp Excel bằng Aspos
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración del formato del campo de datos mediante programación en .NET
 
 ## Introducción
@@ -119,11 +113,3 @@ Admite varios formatos, incluidos XLS, XLSX, CSV y más.
 ¡Tienes un par de opciones! Puedes comprar una licencia en el [Página de compra](https://purchase.aspose.com/buy)Alternativamente, una [Licencia temporal](https://purchase.aspose.com/temporary-license/) También está disponible.
 ### ¿Dónde puedo encontrar ayuda si tengo problemas?
 Puede encontrar apoyo en su [Foro de soporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

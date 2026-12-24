@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用選項載入並儲存 Excel 文件
 
 ## 介紹
@@ -36,11 +30,3 @@
 了解如何使用 Aspose.Cells for .NET 在 C# 中建立新工作簿並載入使用日本曆的 Excel 檔案。
 ### [讀取 Excel 檔案 C# – 如何高效載入 Excel 工作簿 C#](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中高效載入 Excel 工作簿。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

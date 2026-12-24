@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet betöltése és nyomtatóméretek beállítása az Aspose.Cells for .NET használatával
 ## Bevezetés
 Szeretnél Excel-adatokból jelentéseket készíteni, és azokat közvetlenül a .NET-alkalmazásodban testre szabni az adott nyomtatási igényeknek megfelelően? Ez az átfogó útmutató végigvezet a hatékony... **Aspose.Cells .NET-hez** könyvtár. Megtanulod, hogyan tölthetsz be munkafüzeteket memóriafolyamokból, hogyan állíthatsz be egyéni nyomtatási méreteket, például A3-at vagy A5-öt, és hogyan exportálhatod őket PDF formátumba – mindezt anélkül, hogy el kellene hagynod a fejlesztői környezetedet.
@@ -141,11 +134,3 @@ A: Az Aspose.Cells hatékonyan kezeli a nagy munkafüzeteket, de ügyeljen arra,
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével kihasználhatod az Aspose.Cells erejét, hogy hatékonyan kezelhesd és kinyomtasd az Excel-adatokat testreszabott beállításokkal a .NET-alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

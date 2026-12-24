@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit prázdné řádky v Excelu pomocí Aspose.Cells .NET pro čištění dat
 
 ## Zavedení
@@ -171,11 +164,3 @@ A5: Navštivte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/n
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí dostupnou na jejich webových stránkách.
 - **Dočasná licence**Požádejte o dočasnou licenci pro otestování plné funkčnosti.
 - **Podpora**Pro další pomoc navštivte fórum podpory Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

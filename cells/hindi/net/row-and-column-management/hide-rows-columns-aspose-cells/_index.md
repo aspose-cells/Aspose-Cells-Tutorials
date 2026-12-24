@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में पंक्तियाँ और कॉलम छिपाएँ
 
 ## परिचय
@@ -102,11 +96,3 @@ fstream.Close();
 हाँ, लूपिंग के माध्यम से `Worksheets` कार्यपुस्तिका में संग्रह को छिपाने और वापस लाने की क्रियाएँ एकाधिक शीटों पर लागू कर सकते हैं।
 ### क्या मुझे .NET के लिए Aspose.Cells का उपयोग करने के लिए लाइसेंस की आवश्यकता है?  
 Aspose एक अस्थायी लाइसेंस विकल्प प्रदान करता है [यहाँ](https://purchase.aspose.com/temporary-license/) यदि आप इसे आज़माना चाहते हैं। पूर्ण लाइसेंस के लिए, जाँच करें [मूल्य निर्धारण विवरण](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

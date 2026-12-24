@@ -12,12 +12,6 @@ url: /pl/java/charts-graphs/add-pictures-to-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać obraz do wykresów Java przy użyciu Aspose.Cells
 
 ## Wprowadzenie
@@ -172,11 +166,3 @@ A5: Tak — pobierz obraz przy użyciu `HttpURLConnection` w Javie lub bibliotek
 **Ostatnia aktualizacja:** 2026-03-31  
 **Testowano z:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

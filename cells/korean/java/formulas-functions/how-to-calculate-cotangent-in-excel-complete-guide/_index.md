@@ -65,10 +65,6 @@ title: Excel에서 코탄젠트를 계산하는 방법 – 완전 가이드
 url: /ko/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 코탄젠트 계산 방법 – 완전 가이드
 
 과학 계산기 없이 **Excel에서 코탄젠트를 계산하는 방법**이 궁금했나요? 당신만 그런 것이 아닙니다. 재무 모델을 만들든, 물리학 워크시트를 작성하든, 혹은 삼각법을 즐기든, Excel의 코탄젠트 함수를 마스터하면 시간을 크게 절약할 수 있습니다.
@@ -269,14 +265,8 @@ Cotangent of π/4 (B1): " + cells.get("B1").getStringValue());
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

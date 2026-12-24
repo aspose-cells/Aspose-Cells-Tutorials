@@ -54,10 +54,6 @@ title: Buat Nilai Sel Bersyarat dengan Smart Marker Aspose.Cells
 url: /id/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Nilai Sel Bersyarat dengan Aspose.Cells Smart Marker
 
 Pernah bertanya-tanya bagaimana cara **membuat nilai sel bersyarat** dalam file Excel tanpa menulis jutaan baris VBA? Anda tidak sendirian. Banyak pengembang perlu mengisi templat berdasarkan aturan bisnis—misalnya harga “Premium” vs. “Standard”—sementara menjaga workbook Excel tetap bersih dan mudah dipelihara.
@@ -254,8 +250,3 @@ Jalankan
 - [Hasilkan Laporan Excel Dinamis Menggunakan Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Cara Mengakses Sel Excel berdasarkan Nama Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

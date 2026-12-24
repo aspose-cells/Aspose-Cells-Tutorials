@@ -23,10 +23,6 @@ title: كيفية إنشاء تقرير إكسل في C# – دليل كامل �
 url: /ar/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء تقرير Excel في C# – دليل كامل باستخدام SmartMarker
 
 هل تساءلت يومًا **how to generate Excel report** في C# دون كتابة كود لا نهائي خلية‑ب‑خلية؟ لست وحدك. معظم المطورين يصطدمون بحائط عندما يحتاجون إلى تقرير متعدد الأوراق مصقول يعكس علاقات master‑detail — فكر في الطلبات وبنودها — لكنهم لا يريدون إعادة اختراع العجلة في كل مرة.
@@ -275,8 +271,3 @@ smartMarkerOptions.EndTag = ">>";
 - أتمتة خطوط **c# excel automation** التي تسحب البيانات من APIs أو قواعد البيانات.
 
 جرّبها، عدّل القالب، وشاهد كيف يمكنك تحويل البيانات الخام إلى تقرير Excel مصقول بسرعة. هل لديك أسئلة أو حالة استخدام مميزة؟ اترك تعليقًا أدناه — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

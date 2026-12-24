@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء وتصميم خلايا جدول محوري باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -186,11 +179,3 @@ workbook.save(outputDir + "/outputFormatPivotTableCells.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، يمكنك استخدام Aspose.Cells لـ .NET بفعالية لتحسين عرض ووظائف جداولك المحورية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

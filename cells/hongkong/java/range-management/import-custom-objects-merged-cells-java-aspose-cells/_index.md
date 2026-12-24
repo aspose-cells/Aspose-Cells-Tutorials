@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 將自訂物件匯入合併的 Excel 儲存格
 ## 介紹
 您是否曾面臨過將資料有效匯入 Excel 檔案的挑戰，尤其是在處理合併儲存格時？如果沒有合適的工具，這項任務可能會非常艱鉅。幸運的是，使用 Aspose.Cells for Java，您可以毫不費力地簡化這個過程。本綜合指南將指導您使用 Aspose.Cells 將自訂物件匯入 Excel 工作表內的合併區域。透過掌握此功能，您將增強 Java 應用程式中的資料處理能力。
@@ -164,12 +157,3 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 現在您已經掌握了知識和工具，深入研究您的專案並了解 Aspose.Cells 如何改變您的資料處理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

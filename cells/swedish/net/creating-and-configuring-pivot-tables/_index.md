@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa och konfigurera pivottabeller
 
 ## Introduktion
@@ -93,11 +87,3 @@ Lär dig hur du analyserar pivottabeller i .NET med hjälp av Aspose.Cells. En e
 Lär dig hur du programmatiskt sorterar pivottabeller i .NET med hjälp av Aspose.Cells. En steg-för-steg-guide som täcker installation, konfiguration, sortering och sparning av resultat som Excel- och PDF-filer.
 ### [Rankning av visningsformat för pivottabelldata i .NET](./pivot-table-data-display-format-ranking/)
 Lär dig hur du skapar och hanterar ranking av pivottabelldata i .NET med hjälp av Aspose.Cells med den här steg-för-steg-guiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

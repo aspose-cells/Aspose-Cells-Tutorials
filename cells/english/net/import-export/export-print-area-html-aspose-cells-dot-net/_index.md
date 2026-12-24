@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Print Area to HTML with Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -202,11 +195,3 @@ Take the next step: try implementing these solutions in your own environment and
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With this guide, you're well-equipped to start exporting print areas from Excel files to HTML using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

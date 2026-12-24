@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξάγετε προσαρμοσμένες ιδιότητες από το Excel σε PDF χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -207,11 +200,3 @@ pdfSaveOpt.CustomPropertiesExport = Rendering.PdfCustomPropertiesExport.Standard
 - **Λήψη**: Πρόσβαση στο Aspose.Cells από [Σελίδα κυκλοφοριών](https://releases.aspose.com/cells/net/)
 - **Αγορά & Δοκιμή**Αποκτήστε μια δωρεάν δοκιμή ή αγοράστε άδειες χρήσης μέσω [Σύνδεσμος αγοράς](https://purchase.aspose.com/buy)
 - **Υποστήριξη**Χρειάζεστε βοήθεια; Επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

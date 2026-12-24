@@ -23,10 +23,6 @@ title: Cách lưu tệp XLSB với thuộc tính tùy chỉnh – Hướng dẫn
 url: /vi/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu XLSB với Thuộc Tính Tùy Chỉnh – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách lưu XLSB** sau khi đã gắn một phần siêu dữ liệu vào sheet chưa? Có thể bạn đang xây dựng một bảng điều khiển tài chính và cần gắn nhãn cho mỗi worksheet với phòng ban của nó, hoặc bạn chỉ muốn nhúng thêm thông tin không phải là dữ liệu ô. Nói tóm lại, bạn cần **mở một file XLSB**, **tạo một custom property**, và sau đó **lưu workbook** mà không làm hỏng định dạng nhị phân.
@@ -239,8 +235,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử liệt kê tất cả các 
 Nếu bạn thấy tutorial này hữu ích, hãy nhấn thích, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới với trường hợp sử dụng của bạn. Chúc lập trình vui vẻ, và mong các bảng tính của bạn luôn được chú thích đầy đủ!
 
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

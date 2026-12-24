@@ -35,10 +35,6 @@ title: C# में प्रोग्रामेटिक रूप से ए
 url: /hi/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में प्रोग्रामेटिकली Excel फ़ाइल बनाएं – ट्यूटोरियल
 
 यदि आपको **प्रोग्रामेटिकली Excel फ़ाइल बनानी** है तो आप इसे कुछ ही पंक्तियों के C# कोड से कर सकते हैं। यह गाइड आपको दिखाता है कि Aspose.Cells के साथ एक Excel वर्कबुक कैसे जेनरेट करें, **DateTime.ParseExact कस्टम फ़ॉर्मेट** का उपयोग करके जापानी युग की तिथि को कैसे पार्स करें, उस तिथि को वर्कशीट की सेल में लिखें, और अंत में **C# शैली में Excel फ़ाइल सेव** करें। अंत तक आपके पास एक तैयार *.xlsx* फ़ाइल होगी जिसमें सही रूप से परिवर्तित ग्रेगोरियन तिथि होगी।
@@ -204,8 +200,3 @@ class Program
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

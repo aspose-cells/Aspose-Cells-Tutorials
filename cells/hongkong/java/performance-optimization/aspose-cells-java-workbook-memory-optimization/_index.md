@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握工作簿記憶體優化
 
 高效管理電子表格中的大型資料集是開發人員面臨的常見挑戰。使用 Aspose.Cells for Java，您可以微調工作簿的記憶體使用情況，以無縫處理大量資料操作。本教學將指導您使用 Aspose.Cells Java API 建立和配置工作簿，重點介紹優化記憶體設定。
@@ -137,11 +130,3 @@ Workbook wb = new Workbook();
 - **免費試用：** 使用免費試用版體驗功能 [Aspose 版本](https://releases.aspose.com/cells/java/)
 - **臨時執照：** 取得完整功能的臨時存取權限 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** 與社區合作尋求協助 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

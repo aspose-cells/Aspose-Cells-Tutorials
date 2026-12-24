@@ -29,10 +29,6 @@ title: ลบหลายแถวใน Word – คู่มือครบว
 url: /th/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบหลายแถวใน Word – คู่มือครบถ้วนสำหรับการลบแถวในตาราง
 
 เคยต้อง **delete multiple rows word** เอกสารแต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่ก็เจอปัญหาเดียวกันเมื่อต้องตัดแถวในตารางโดยยังคงหัวตารางไว้  
@@ -204,8 +200,3 @@ class Program
 - [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [ลบหลายแถวใน Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์สำหรับการจัดการข้อมูล](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [ลบหลายแถวใน Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में वर्कबुक स्कोप्ड नामित रेंज कैसे बनाएं
 
 ## परिचय
@@ -161,11 +154,3 @@ workbook.Save(OutputDir + "outputAddWorkbookScopedNamedRange.xlsx");
 - **मुफ्त परीक्षण**: [अस्थायी लाइसेंस](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [यहां आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

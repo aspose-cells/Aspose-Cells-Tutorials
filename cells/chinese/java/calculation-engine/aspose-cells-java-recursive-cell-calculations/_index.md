@@ -47,12 +47,6 @@ url: /zh/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Gradle 在 Java 中进行递归单元格计算
 
 ## 介绍
@@ -208,17 +202,8 @@ for (int i = 0; i < 1000000; i++) {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [优化 Java Excel 加载使用 Aspose.Cells&#58; 实现自定义工作表过滤器以提升性能](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
 - [精通 Aspose.Cells Java&#58; 实现智能标记和公式以进行 Excel 自动化](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [使用 Aspose.Cells Java&#58; 自动化 Excel：高效管理工作簿属性并保存文件](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

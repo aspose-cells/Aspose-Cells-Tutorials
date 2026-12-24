@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Copy Shapes Between Worksheets Using Aspose.Cells for .NET
 
 ## Introduction
@@ -231,11 +224,3 @@ For further exploration, visit the documentation on their [official website](htt
 4. **Can Aspose.Cells handle complex shapes like images and charts?**
    
    Yes, it supports copying a wide range of shapes, including images, charts, and textboxes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Xóa các hàng trong bảng Word – Hướng dẫn C# hoàn chỉnh
 url: /vi/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa hàng trong bảng Word – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **delete rows word table** nhưng không biết bắt đầu từ đâu? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp khó khăn này khi dọn dẹp các báo cáo được tạo tự động hoặc cắt giảm các bảng dựa trên dữ liệu. Tin tốt là gì? Chỉ với vài dòng C# và Aspose.Words, bạn có thể dễ dàng loại bỏ các hàng không mong muốn, dù là một hàng đơn lẻ hay một loạt hàng. Trong hướng dẫn này, chúng ta sẽ đi qua *cách xóa hàng* và thậm chí đề cập đến trường hợp khó hơn **delete multiple rows word** trong một lần.
@@ -235,8 +231,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách xóa hàng trong Excel bằng Aspose.Cells for Java | Hướng dẫn & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Cách xóa các hàng trống trong Excel bằng Aspose.Cells .NET để làm sạch dữ liệu](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Cách chèn và xóa hàng trong Excel với Aspose.Cells for .NET: Hướng dẫn toàn diện](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

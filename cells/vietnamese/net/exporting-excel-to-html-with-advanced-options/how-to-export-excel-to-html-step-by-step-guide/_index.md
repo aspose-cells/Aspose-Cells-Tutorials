@@ -24,10 +24,6 @@ title: Cách xuất Excel sang HTML – Hướng dẫn từng bước
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel sang HTML – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel** sao cho có thể xem trong trình duyệt mà không cần cài đặt Excel chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần chia sẻ bảng tính với những người không chuyên môn, và tùy chọn “save as HTML” mặc định trong Excel không đáp ứng được đối với các workbook lớn hoặc có các pane cố định.
@@ -235,8 +231,3 @@ Tiếp theo, bạn có thể khám phá:
 Hãy thử, phá vỡ một vài thứ, rồi quay lại để tinh chỉnh các tùy chọn. Bạn càng thử nghiệm, bạn sẽ càng đánh giá cao sự linh hoạt của Aspose.Cells API.
 
 Chúc lập trình vui vẻ! 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Xuất Excel sang PowerPoint với biểu đồ có thể chỉnh sửa t
 url: /vi/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang PowerPoint với biểu đồ có thể chỉnh sửa trong C#
 
 Xuất Excel sang PowerPoint với biểu đồ có thể chỉnh sửa là một yêu cầu phổ biến khi bạn cần tái sử dụng các hình ảnh bảng tính trong bài thuyết trình. Hướng dẫn này chỉ cho bạn cách **export Excel to PowerPoint** trong khi giữ khả năng chỉnh sửa biểu đồ, sử dụng Aspose.Cells cho .NET.
@@ -221,8 +217,3 @@ Hãy tự do thử nghiệm với các loại biểu đồ khác nhau, thêm nh�
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установите ширину всех столбцов на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -90,12 +84,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Вы можете приобрести Aspose.Cells для .NET напрямую у [Сайт Aspose](https://purchase.aspose.com/buy).
 ### Где я могу найти дополнительную информацию и поддержку по Aspose.Cells для .NET?
 Вы можете найти [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) на веб-сайте Aspose, а если вам понадобится дополнительная помощь, вы можете обратиться к [Команда поддержки Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

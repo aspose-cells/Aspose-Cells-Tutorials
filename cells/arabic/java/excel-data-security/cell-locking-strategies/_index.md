@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استراتيجيات قفل الخلية
-
 
 ## مقدمة
 
@@ -140,11 +133,3 @@ worksheet.protect(ProtectionType.ALL);
 ### كيف يمكنني اختبار استراتيجيات قفل الهاتف المحمول الخاص بي؟
 
 لضمان فعالية استراتيجيات قفل الخلايا لديك، اختبرها بدقة باستخدام سيناريوهات وأدوار مستخدمين مختلفة. تأكد من توافق قواعد القفل مع أهداف أمان بياناتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Java에서 정확한 숫자 형식으로 워크북을 CSV로 저장하는
 url: /ko/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 정밀한 숫자 형식으로 워크북을 CSV로 저장하는 방법
 
 워크북을 **save workbook as CSV**하고 숫자 값을 제어해야 한다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. Excel을 CSV로 내보내어 다운스트림 데이터 파이프라인에 사용하거나 보고를 위해 워크북을 CSV로 변환하든, 아래 단계는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다.
@@ -214,8 +210,3 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 - [워크북을 CSV로 저장 – Excel을 CSV로 내보내는 완전한 Java 가이드](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Aspose.Cells for Java를 사용한 워크북 CSV 저장 – 단계별 가이드](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Aspose.Cells for Java를 사용해 Excel을 CSV로 로드 및 저장하는 방법: 종합 가이드](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

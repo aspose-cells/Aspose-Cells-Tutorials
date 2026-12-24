@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporting an Excel Workbook as an Image Using Aspose.Cells for Java
 
 ## Introduction
@@ -139,11 +132,3 @@ Ready to try it out? Visit the [Aspose documentation](https://reference.aspose.c
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial and Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

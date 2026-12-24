@@ -76,10 +76,6 @@ title: Jak skopiować tabelę przestawną do nowego skoroszytu w C#
 url: /pl/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować tabelę przestawną do nowego skoroszytu w C#
 
 Jeśli potrzebujesz **jak skopiować tabelę przestawną** z jednego pliku Excel do nowego skoroszytu, ten przewodnik pokaże Ci dokładne kroki. Dowiesz się, jak **załadować skoroszyt Excel c#**, określić zakres źródłowy oraz **skopiować zakres do nowego skoroszytu**, zachowując tabelę przestawną w nienaruszonym stanie.
@@ -287,8 +283,3 @@ Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

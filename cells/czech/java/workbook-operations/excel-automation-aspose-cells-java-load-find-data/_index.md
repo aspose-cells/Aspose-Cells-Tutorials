@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu s Aspose.Cells v Javě: Načítání a vyhledávání dat
 
 ## Zavedení
@@ -162,12 +155,3 @@ Nyní byste měli být schopni načítat soubory aplikace Excel do sešitů a vy
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k efektivní automatizaci Excelu ještě dnes s Aspose.Cells pro Javu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

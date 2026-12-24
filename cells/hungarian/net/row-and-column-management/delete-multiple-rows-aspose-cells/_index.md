@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több sor törlése az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -98,11 +92,3 @@ Igen, de ezeket egyenként vagy több hívásban kell törölnie a `DeleteRows`m
 Igen, érvényes engedélyre van szüksége a kereskedelmi használathoz. Vásárolhat egyet, vagy kipróbálhat egyet. [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) ha értékeled a könyvtárat.
 ### Hogyan tudom visszavonni a törlést, ha véletlenül rossz sorokat távolítottam el?  
 Az Aspose.Cells-ben nincs beépített visszavonási funkció. A legjobb, ha az eredeti fájlról biztonsági másolatot készít, mielőtt bármilyen módosítást végezne.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

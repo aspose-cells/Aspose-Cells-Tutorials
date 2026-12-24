@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Referensbildcell i Excel
 
 ## Introduktion
@@ -112,11 +106,3 @@ Absolut! Du kan få en gratis provperiod från [Aspose gratis provperiodssida](h
 Aspose.Cells stöder olika format, inklusive XLSX, XLS, CSV, PDF och mer.
 ### Hur kan jag söka stöd om jag stöter på problem?
 Du kan få stöd genom [Aspose Supportforum](https://forum.aspose.com/c/cells/9), där gemenskapen och Aspose-personalen kan hjälpa dig med dina frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

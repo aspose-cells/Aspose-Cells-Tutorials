@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Értékek beállítása Diagramsorozat formátumkódja
 
 ## Bevezetés
@@ -157,11 +151,3 @@ Hozzáférhet a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells
 
 ### Milyen formátumok támogatottak az Excel fájlok mentésekor?
 Az Aspose.Cells számos formátumot támogat, beleértve az XLSX, XLS, CSV, PDF és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

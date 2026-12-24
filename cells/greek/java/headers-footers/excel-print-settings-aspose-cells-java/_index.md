@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις ρυθμίσεις εκτύπωσης του Excel με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -183,11 +176,3 @@ workbook.save(outDir + "HandlingPrintErrors_andPageOrder_out.xls");
    - Ελέγξτε τις διαμορφώσεις εκτύπωσης, όπως το μέγεθος σελίδας, τον προσανατολισμό και τα περιθώρια, για να βεβαιωθείτε ότι ανταποκρίνονται στις προσδοκίες σας.
 4. **Είναι το Aspose.Cells κατάλληλο για επεξεργασία Excel μεγάλης κλίμακας;**
    - Απολύτως! Έχει σχεδιαστεί για να χειρίζεται αποτελεσματικά μεγάλα σύνολα δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Hogyan menthetünk munkafüzetet CSV-ként pontos numerikus formázással
 url: /hu/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a munkafüzetet CSV‑ként pontos numerikus formázással Java‑ban
 
 Ha **save workbook as CSV**-re van szüksége, és a numerikus értékeket szeretné ellenőrzés alatt tartani, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. Akár Excel‑t exportál CSV‑be az adatcsatornák számára, akár egy munkafüzetet konvertál CSV‑be jelentéskészítéshez, az alábbi lépések egy teljes, azonnal futtatható megoldást nyújtanak.
@@ -216,8 +212,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Munkafüzet mentése CSV‑ként – Teljes Java útmutató az Excel CSV‑be exportálásához](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Munkafüzet mentése CSV‑ként Aspose.Cells for Java‑val – lépésről‑lépésre útmutató](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Hogyan töltsünk be és mentsünk Excel‑t CSV‑ként Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

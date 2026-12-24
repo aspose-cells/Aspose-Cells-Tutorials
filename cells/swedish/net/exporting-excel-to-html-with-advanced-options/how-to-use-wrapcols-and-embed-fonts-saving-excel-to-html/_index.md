@@ -37,10 +37,6 @@ title: Hur man använder wrapcols och bäddar in teckensnitt när man sparar Exc
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder wrapcols och bäddar in teckensnitt när man sparar Excel till HTML
 
 Om du behöver **hur du använder wrapcols** i en Aspose.Cells‑formel, visar den här guiden de exakta stegen. Du kommer också att lära dig hur du **bäddar in teckensnitt i HTML** och **sparar Excel som HTML** så att resultatet ser identiskt ut i alla webbläsare.  
@@ -138,17 +134,10 @@ När `EmbedFonts` är `true` konverterar Aspose.Cells varje använt TrueType/Ope
 
 > **Edge case:** Om källarbetsboken refererar till ett teckensnitt som inte är installerat på servern, kommer Aspose.Cells att falla tillbaka på ett standardteckensnitt och ge en varning. Säkerställ att de erforderliga teckensnitten finns tillgängliga.
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Embed Fonts in HTML – Convert Excel to HTML with C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

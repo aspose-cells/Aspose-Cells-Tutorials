@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejo de archivos
 
 ## Introducción
@@ -36,11 +30,3 @@ Descubra el potencial de guardar archivos en .NET con Aspose.Cells. Aprenda a gu
 Aprenda a guardar un archivo de Excel en una secuencia usando Aspose.Cells para .NET con esta guía paso a paso repleta de ejemplos.
 ### [Guardar archivo de texto con separador personalizado](./file-saving-text-file-with-custom-separator/)
 Aprenda a guardar un archivo de texto con un separador personalizado usando Aspose.Cells para .NET. Incluye guía paso a paso y consejos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

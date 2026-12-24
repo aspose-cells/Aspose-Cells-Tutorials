@@ -5,17 +5,10 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ & Đồ thị trong Excel
 
 Biểu đồ và đồ thị là những công cụ trực quan mạnh mẽ giúp chuyển đổi dữ liệu phức tạp thành những hiểu biết dễ hiểu. Aspose.Cells for .NET cung cấp cho các nhà phát triển một bộ công cụ toàn diện để lập trình, thao tác và cải thiện biểu đồ Excel với tính linh hoạt vô song. Các hướng dẫn này sẽ hướng dẫn bạn các kỹ thuật lập biểu đồ nâng cao, từ việc tạo biểu đồ cơ bản đến tùy chỉnh và tự động hóa tinh vi. Tìm hiểu cách tạo biểu đồ động, áp dụng kiểu tùy chỉnh, tương tác với các thành phần biểu đồ và xuất hình ảnh trực quan trên nhiều định dạng khác nhau. Cho dù bạn đang xây dựng bảng thông tin doanh nghiệp, báo cáo khoa học hay bài thuyết trình dữ liệu tương tác, bạn sẽ khám phá cách tận dụng Aspose.Cells để đưa dữ liệu của mình vào cuộc sống với các biểu diễn trực quan chuyên nghiệp.
     
-
 ## Hướng dẫn về Biểu đồ & Đồ thị
 
 ### [Cách thêm nhãn tùy chỉnh vào điểm dữ liệu biểu đồ bằng Aspose.Cells cho .NET](./add-custom-labels-chart-data-points-aspose-cells-net)
@@ -200,13 +193,3 @@ Tìm hiểu cách tự động chuyển đổi biểu đồ Excel thành tài li
 
 ### [Thay đổi nguồn dữ liệu biểu đồ Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện](./update-excel-chart-data-source-aspose-cells-net)
 Tìm hiểu cách cập nhật nguồn dữ liệu biểu đồ Excel của bạn bằng Aspose.Cells cho .NET với hướng dẫn chi tiết này. Hoàn hảo để tự động hóa các tập dữ liệu động.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

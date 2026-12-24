@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Grafik Eksen Etiketleri Nasıl Okunur
 
 ## giriiş
@@ -164,11 +157,3 @@ Daha fazla keşif için Aspose.Cells'in daha gelişmiş özelliklerini incelemey
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza bugün başlayın ve .NET'te Excel dosya düzenleme potansiyelinin kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

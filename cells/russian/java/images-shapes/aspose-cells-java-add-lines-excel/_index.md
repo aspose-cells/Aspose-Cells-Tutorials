@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление строк в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -190,11 +183,3 @@ System.out.println("Excel file with lines saved successfully!");
 - **Поддерживать:** [Форум Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Это всеобъемлющее руководство направлено на то, чтобы снабдить вас знаниями и инструментами, необходимыми для эффективного использования Aspose.Cells Java для улучшения ваших документов Excel. Начните внедрять эти методы сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

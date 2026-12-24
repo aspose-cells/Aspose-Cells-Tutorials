@@ -51,10 +51,6 @@ title: วิธีสร้างไฟล์ Excel ด้วย C# พร้�
 url: /th/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel workbook C# พร้อมการจัดรูปแบบตัวเลขแบบกำหนดเอง
 
 หากคุณต้องการ **create excel workbook c#** ที่แสดงตัวเลขตามที่คุณต้องการ คู่มือนี้จะแสดงวิธีทำในไม่กี่ขั้นตอนที่ชัดเจน คุณจะได้เรียนรู้การใช้รูปแบบตัวเลขแบบกำหนดเอง การตั้งค่าตำแหน่งทศนิยมของเซลล์ และสุดท้าย **save workbook as xlsx** เพื่อการใช้งานต่อไป
@@ -280,8 +276,3 @@ namespace ExcelDemo
 - [สร้าง Excel Workbook C# – ใช้รูปแบบสกุลเงินและนำเข้า DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [สร้าง Excel Workbook C# – คู่มือขั้นตอนโดยละเอียดพร้อมการจัดรูปแบบตามเงื่อนไข](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [สร้าง Excel Workbook C# – เพิ่มคอมเมนต์และบันทึกเป็น XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

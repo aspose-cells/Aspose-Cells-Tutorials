@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Pénznem formátum alkalmaz�
 url: /hu/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Pénznem formátum alkalmazása és DataTable importálása
 
 Volt már szükséged **create Excel workbook C#**-ra, ami már úgy néz ki, mint egy kifinomult jelentés? Lehet, hogy egy adatbázisból húzod a sales számokat, és azt szeretnéd, hogy az ár oszlop dollárban jelenjen meg anélkül, hogy manuálisan bajkálnál az Excelben. Ismerős? Nem vagy egyedül – a legtöbb fejlesztő erre a problémára fut bele, amikor először automatizálja az Excel exportokat.
@@ -279,8 +275,3 @@ From here you might explore:
 Próbáld ki őket, és hamarosan te leszel a csapatod Excel jelentéskészítője. Van egy saját trükköd, amit meg szeretnél osztani? Írj egy megjegyzést alább – jó kódolást!
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

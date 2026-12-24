@@ -23,10 +23,6 @@ title: การจัดรูปแบบวันที่ ISO จาก Exce
 url: /th/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # format date iso from Excel – Complete C# Guide
 
 เคยต้อง **format date iso** เมื่อนำวันที่ออกจากไฟล์ Excel หรือไม่? บางครั้งคุณอาจต้องจัดการกับวันที่ตามยุคญี่ปุ่น, หรือแค่ต้องการสตริง `yyyy‑MM‑dd` ที่สะอาดสำหรับ payload ของ API ในบทแนะนำนี้คุณจะได้เห็นวิธี **read Excel datetime** เซลล์, **extract datetime Excel** ค่า, และแปลงเป็นรูปแบบ ISO‑8601 — ไม่ต้องคาดเดาใด ๆ
@@ -210,8 +206,3 @@ else
 ขั้นตอนต่อไป? ลองวนลูปคอลัมน์วันที่ทั้งหมด, เขียนผลลัพธ์ ISO กลับไปยังชีตใหม่, หรือส่งตรงไปยัง payload JSON ของเว็บเซอร์วิส หากคุณสนใจระบบปฏิทินอื่น (Hebrew, Islamic) Aspose.Cells และ `CultureInfo` ของ .NET ทำให้การทดลองเหล่านั้นง่ายไม่ยาก
 
 มีคำถามหรือรูปแบบวันที่ที่จัดการยาก? แสดงความคิดเห็นด้านล่าง แล้วขอให้โค้ดของคุณสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

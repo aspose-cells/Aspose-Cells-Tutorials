@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.Cells Kullanarak ODS Dosyaları Oluşturun ve Kaydedin (ODF 1.1 ve 1.2)
 
 ## giriiş
@@ -198,12 +191,3 @@ Bu eğitimde, .NET'te hem ODF 1.2 hem de 1.1 spesifikasyonlarıyla Aspose.Cells 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile ilgili anlayışınızı derinleştirmek ve yeteneklerinizi genişletmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

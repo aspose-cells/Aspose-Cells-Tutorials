@@ -74,10 +74,6 @@ title: Cara menyalin rentang dan mempertahankan tabel pivot di Java
 url: /id/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin rentang dan mempertahankan tabel pivot di Java
 
 Jika Anda perlu **how to copy range** yang berisi tabel pivot, panduan ini menunjukkan cara yang dapat diandalkan untuk menjaga pivot tetap utuh. Banyak pengembang mengalami kehilangan pivot saat mengekspor data, tetapi pendekatan di bawah ini memungkinkan Anda **copy pivot table** data tanpa merusak fungsionalitasnya. Pada akhir tutorial ini Anda akan dapat **preserve pivot table** struktur, **export pivot table** file, dan memahami **how to preserve pivot** dalam berbagai skenario.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

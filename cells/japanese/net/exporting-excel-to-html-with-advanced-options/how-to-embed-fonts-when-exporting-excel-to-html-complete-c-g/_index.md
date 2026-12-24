@@ -49,10 +49,6 @@ title: ExcelをHTMLにエクスポートする際のフォント埋め込み方�
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelをHTMLにエクスポートする際にフォントを埋め込む方法 – 完全C#ガイド
 
 Excelブックから生成したHTMLに **フォントを埋め込む方法** を考えたことはありますか？レポートポータルを構築していて、エクスポートされたテーブルが元のスプレッドシートと全く同じ見た目になるようにしたい—カスタムフォントまで正確に再現したい—というケースに最適です。このチュートリアルでは、`.xlsx` ファイルの読み込みから、すべてのフォントが埋め込まれたHTMLページとして保存するまでの全プロセスを解説します。外部CSSのトリックや文字欠損は一切ありません。
@@ -221,8 +217,3 @@ public class ExcelExportController : ControllerBase
 - [Aspose.Cells for .NET を使用してグリッドライン付きでExcelをHTMLにエクスポートする方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用してExcelからHTMLへ類似した罫線スタイルをエクスポートする方法](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Aspose.Cells for .NET を使用してツールチップ付きでExcelをHTMLに変換するステップバイステップガイド](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

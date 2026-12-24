@@ -23,10 +23,6 @@ title: Excluir Linhas de Tabela do Excel com C# – Guia Passo a Passo
 url: /pt/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excluir Linhas de Tabela do Excel com C# – Tutorial de Programação Completo
 
 Já precisou **excluir linhas de tabela do Excel** de uma pasta de trabalho, mas não tinha certeza de qual chamada de API usar? Você não está sozinho — a maioria dos desenvolvedores encontra o mesmo obstáculo na primeira vez que tenta reduzir uma tabela programaticamente.  
@@ -237,8 +233,3 @@ A solução completa está no trecho de código acima — copie, cole e execute 
 * Automatize atualizações em massa em dezenas de pastas de trabalho usando um simples loop `foreach (var file in Directory.GetFiles(...))`.
 
 Tem mais perguntas sobre automação do Excel em C#? Deixe um comentário e vamos continuar a conversa. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

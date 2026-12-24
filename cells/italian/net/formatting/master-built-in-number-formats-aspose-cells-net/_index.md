@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare i formati numerici integrati in Aspose.Cells per .NET
 
 Nell'attuale mondo basato sui dati, creare e gestire file Excel a livello di codice è una competenza fondamentale per gli sviluppatori. Se hai il compito di formattare i numeri in un file Excel utilizzando C#, questa guida completa sull'implementazione di formati numerici predefiniti con Aspose.Cells per .NET è la soluzione perfetta. Questo tutorial ti guiderà nella configurazione e nell'utilizzo di Aspose.Cells per personalizzare la visualizzazione dei numeri, garantendo una presentazione dei dati accurata e visivamente accattivante.
@@ -175,11 +168,3 @@ A: Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per 
 - **Prova gratuita**: Inizia con una prova gratuita da [Download di Aspose](https://releases.aspose.com/cells/net/).
 - **Licenza temporanea**: Ottieni una licenza temporanea per la valutazione completa delle funzionalità su [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Ottieni aiuto su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

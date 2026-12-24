@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells สำหรับ .NET: แปลงไฟล์ Excel เป็น PDF
 
 ## การแนะนำ
@@ -169,11 +162,3 @@ A: ใช่ ทำซ้ำผ่านแต่ละเวิร์กชี�
 - **ดาวน์โหลด**:รับเวอร์ชันล่าสุดของ Aspose.Cells จาก [หน้าเผยแพร่ของพวกเขา](https://releases-aspose.com/cells/net/).
 - **ซื้อ**:รับใบอนุญาตเพื่อปลดล็อคคุณสมบัติเต็มรูปแบบผ่านทาง [หน้าการซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**: เริ่มทดสอบด้วย [ดาวน์โหลดทดลองใช้งานฟรี](https://releases-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

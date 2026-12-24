@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een samenvattingsrij rechts met Aspose.Cells voor .NET
 
 ## Invoering
@@ -94,11 +88,3 @@ Aspose.Cells kan met verschillende Excel-indelingen werken, waaronder XLS, XLSX,
 U kunt ondersteuning krijgen door de [Aspose.Cells ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Kan ik grafieken maken met Aspose.Cells?
 Absoluut! Aspose.Cells ondersteunt het maken van een breed scala aan grafieken, zodat u uw gegevens effectief kunt visualiseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

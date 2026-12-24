@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل بيانات Excel
-
 
 ## مقدمة لتحليل بيانات Excel باستخدام Aspose.Cells لـ Java
 
@@ -39,11 +32,3 @@
 أطلق العنان لتميزك في تحليل البيانات مع Aspose.Cells لجافا. أنشئ مخططات وتقارير Excel مذهلة.
 ### [صيغ تحليل البيانات في إكسل](./data-analysis-excel-formulas/)
 اكتشف قوة تحليل البيانات في Excel مع Aspose.Cells لجافا. تعلّم الصيغ والتقنيات الأساسية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

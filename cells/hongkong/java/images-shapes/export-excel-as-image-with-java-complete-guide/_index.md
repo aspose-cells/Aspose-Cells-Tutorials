@@ -34,10 +34,6 @@ title: 使用 Java 匯出 Excel 為圖像 – 完整指南
 url: /zh-hant/java/images-shapes/export-excel-as-image-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 匯出 Excel 為圖片 – 完整指南
 
 如果您需要在 Java 應用程式中 **export Excel as image**，本教學將展示一個即時可執行的解決方案。您將看到如何向工作表加入圖片、設定匯出選項，最後僅用幾行程式碼就 **save Excel as PNG file**。
@@ -189,8 +185,3 @@ public class ExcelToImage {
 - [如何使用 Aspose.Cells Java 匯出 Excel 工作表為 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 匯出 Excel 活頁簿為影像：逐步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [使用 Aspose Cells for Java 匯出 Excel 活頁簿為影像](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

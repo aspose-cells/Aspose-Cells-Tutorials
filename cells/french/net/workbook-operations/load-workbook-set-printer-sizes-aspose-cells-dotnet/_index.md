@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment charger un classeur Excel et définir la taille de l'imprimante avec Aspose.Cells pour .NET
 ## Introduction
 Vous souhaitez générer des rapports à partir de données Excel et les personnaliser pour répondre à des besoins d'impression spécifiques, directement dans votre application .NET ? Ce guide complet vous guidera dans l'utilisation de ce puissant outil. **Aspose.Cells pour .NET** Bibliothèque. Vous apprendrez à charger des classeurs à partir de flux mémoire, à définir des formats d'impression personnalisés tels que A3 ou A5 et à les exporter au format PDF, le tout sans quitter votre environnement de développement.
@@ -141,11 +134,3 @@ R : Aspose.Cells gère efficacement les classeurs volumineux, mais assurez-vous
 - **Forum d'assistance :** [Soutien communautaire Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous pourrez exploiter la puissance d'Aspose.Cells pour gérer et imprimer efficacement des données Excel avec des paramètres personnalisés dans vos applications .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

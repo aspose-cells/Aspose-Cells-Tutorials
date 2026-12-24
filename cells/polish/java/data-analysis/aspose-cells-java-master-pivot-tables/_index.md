@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tabel przestawnych w Javie z Aspose.Cells
 **Tworzenie i modyfikowanie tabel przestawnych za pomocą Aspose.Cells dla Java**
 
@@ -172,11 +165,3 @@ Poznaj inne funkcje Aspose.Cells, takie jak tworzenie wykresów, obliczanie form
 - **Pobierać:** [Wydania Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Zakup i wersja próbna:** [Zakup Aspose i bezpłatny okres próbny](https://purchase.aspose.com/buy)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE-object vernieuwen in Excel
 
 ## Invoering
@@ -76,11 +70,3 @@ Ja, elke IDE die C# en .NET frameworks ondersteunt werkt prima, maar Visual Stud
 Aspose.Cells is niet gratis, maar er is een gratis proefversie beschikbaar. Je kunt het downloaden. [hier](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 Het Aspose-ondersteuningsforum is een uitstekende bron voor vragen of probleemoplossing waarvoor u hulp nodig hebt ([Ondersteuningsforum](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

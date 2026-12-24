@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Diagram Lingkaran di .NET Menggunakan Aspose.Cells: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -264,11 +257,3 @@ Siap untuk membawa keterampilan visualisasi data Anda ke tingkat berikutnya? Pel
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda kini siap membuat diagram lingkaran yang menarik secara visual dalam aplikasi .NET menggunakan Aspose.Cells. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

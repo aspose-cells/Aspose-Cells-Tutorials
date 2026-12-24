@@ -36,10 +36,6 @@ title: Converter conjunto de dados para Excel e preencher um modelo de Excel
 url: /pt/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter conjunto de dados para Excel e preencher um modelo Excel
 
 Se você precisa **converter conjunto de dados para Excel** e preencher automaticamente uma pasta de trabalho existente, este guia mostra como fazer isso com Aspose.Cells para .NET. Você aprenderá como **carregar modelo Excel**, substituir marcadores inteligentes por dados e **gerar Excel a partir do modelo** em apenas algumas linhas de código.
@@ -206,7 +202,6 @@ Ao dominar **converter conjunto de dados para Excel**, **preencher modelo Excel*
 
 ---
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -214,8 +209,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Adicionar Comentário Excel – Como Preencher um Modelo Excel com Marcadores Inteligentes](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Como Carregar Modelo e Criar Relatório Excel com SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Tutoriais de Modelo Excel e Relatórios para Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

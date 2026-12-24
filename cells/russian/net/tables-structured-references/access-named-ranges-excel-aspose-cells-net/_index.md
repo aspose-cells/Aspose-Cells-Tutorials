@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как получить доступ к именованным диапазонам в Excel с помощью Aspose.Cells для .NET
 ## Введение
 Эффективный доступ к определенным диапазонам данных имеет решающее значение при работе со сложными электронными таблицами. Независимо от того, автоматизируете ли вы отчеты или извлекаете информацию, определение именованных диапазонов становится необходимым. Это руководство проведет вас через использование Aspose.Cells для .NET для доступа и управления определенным именованным диапазоном в файле Excel с помощью C#. К концу этого руководства вы сможете с легкостью оптимизировать свои задачи с электронными таблицами.
@@ -133,11 +126,3 @@ Workbook workbook = new Workbook("your-excel-file.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Погрузитесь в мир автоматизации Excel с Aspose.Cells и откройте для себя новый уровень производительности!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

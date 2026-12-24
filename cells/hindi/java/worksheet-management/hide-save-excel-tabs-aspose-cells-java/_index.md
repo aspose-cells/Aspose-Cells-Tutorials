@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करें: Excel टैब्स को आसानी से छिपाएँ और सहेजें
 
 ## परिचय
@@ -165,12 +158,3 @@ Aspose.Cells के प्रदर्शन को अनुकूलित क
 - [सहायता](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप Aspose.Cells for Java का उपयोग करके अपनी Excel फ़ाइलों को प्रभावी ढंग से प्रबंधित और अनुकूलित कर सकते हैं। आज ही अपने प्रोजेक्ट में इन समाधानों को लागू करने का प्रयास करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

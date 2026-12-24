@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rij- en kolomplakken in .NET onder de knie krijgen met Aspose.Cells voor Excel-gegevensbeheer
 
 Heb je moeite met efficiënt Excel-gegevensbeheer in je .NET-applicaties? Ontdek hoe je naadloos rijen en kolommen plakt met Aspose.Cells voor .NET. Deze tutorial behandelt geavanceerde opties zoals `PasteOptions` voor optimale gegevensverwerking.
@@ -169,11 +162,3 @@ Klaar voor de volgende stap? Duik dieper in de officiële [documentatie](https:/
 - **Aankoop**: Koop een licentie via [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Download en test functies op [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: Vraag voor uitgebreide tests een aanvraag bij [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

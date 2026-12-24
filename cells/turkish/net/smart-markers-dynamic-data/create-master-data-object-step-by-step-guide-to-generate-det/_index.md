@@ -22,10 +22,6 @@ title: Ana Veri Nesnesi Oluşturma – Detay Sayfası Oluşturmak İçin Adım A
 url: /tr/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master Data Object – Tam Kılavuz
 
 Hiç **master data object** oluşturmanız gerektiğinde, bunu bir SmartMarker detay sayfasına nasıl bağlayacağınızdan emin olmadınız mı? Tek başınıza değilsiniz. Birçok raporlama senaryosunda master nesne, dinamik bir detay sayfasını yönlendirir ve bağlantıyı doğru kurmak, resmi olmayan bir bulmacayı birleştirmek gibi hissettirebilir.  
@@ -209,8 +205,3 @@ Bundan sonra keşfedebilecekleriniz:
 - Oluşturulan çalışma kitabını `workbook.SaveAsPdf(...)` ile PDF olarak dışa aktarmak
 
 Deneyin, hatalar yapın ve ardından birleştirin. Bu, çalışma sayfası otomasyonunu en hızlı şekilde öğrenmenin yoludur. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

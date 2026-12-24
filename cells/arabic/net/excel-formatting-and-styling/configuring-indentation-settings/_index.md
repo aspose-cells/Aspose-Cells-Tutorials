@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين إعدادات المسافة البادئة في Excel
 
 ## مقدمة
@@ -109,11 +103,3 @@ Aspose.Cells عبارة عن مكتبة .NET لإنشاء ملفات Excel وت�
 يدعم Aspose.Cells مجموعة متنوعة من تنسيقات Excel، بما في ذلك الإصدارات القديمة مثل Excel 97-2003.
 ### أين يمكنني العثور على مزيد من الوثائق؟
 يمكنك العثور على وثائق شاملة على [صفحة مرجعية لـ Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ url: /zh-hant/java/advanced-features/aspose-cells-java-excel-hyperlinks-processi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Excel 提取超連結 – 高級管理
 
 在當今以數據為驅動的世界，**如何從 Excel 提取超連結**快速且可靠是自動化 Excel 報表的使用者的核心需求。無論您是構建財務儀表板、資料遷移工具，或是文件生成服務，處理充滿超連結的工作簿都是常見挑戰。在本教學中，您將學習如何載入 Excel 工作簿、存取其工作表，並使用 Aspose.Cells for Java **檢索 Excel 超連結**。完成後，您將能將超連結處理整合到自己的應用程式，甚至 **批次處理 Excel 檔案** 以應對大規模情境。
@@ -272,11 +268,3 @@ A: 盡可能重複使用單一 `Workbook` 實例，及時關閉輸入串流，�
 - [如何使用 Aspose.Cells for Java 為 Excel 新增超連結 – 步驟指南](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [處理大型 Excel 檔案：透過 Aspose.Cells 管理超連結](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 找出 Excel 工作簿中的隱藏外部連結](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie Diagramme in Excel mit Aspose.Cells für .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -236,11 +229,3 @@ Implementieren Sie diese Techniken in Ihrem nächsten Projekt und sehen Sie, wie
    - Ja, es unterstützt eine große Bandbreite an Diagrammtypen, darunter Säulen-, Linien-, Kreis- und mehr.
 4. **Welche Programmiersprachen können mit Aspose.Cells verwendet werden?**
    - Es unterstützt hauptsächlich C# und VB.NET, bietet aber auch APIs für Java, Python und andere Sprachen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

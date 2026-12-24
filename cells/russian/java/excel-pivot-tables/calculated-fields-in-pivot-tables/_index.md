@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вычисляемые поля в сводных таблицах
 
 ## Введение
@@ -85,11 +79,3 @@ pivotTable.calculateData();
 
 ### Где я могу найти больше ресурсов по Aspose.Cells для Java?
    Вы можете изучить документацию API по адресу [Документация по Aspose.Cells для Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

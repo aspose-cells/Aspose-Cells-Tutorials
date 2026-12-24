@@ -37,10 +37,6 @@ title: Как скопировать сводную таблицу в C# с по
 url: /ru/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать сводную таблицу в C# с помощью Aspose.Cells
 
 Если вам нужно **скопировать сводную таблицу** из одного листа в другой, изучение **как скопировать сводную таблицу** в C# с Aspose.Cells может сэкономить часы ручной работы. Этот подход также позволяет **скопировать строки с форматированием**, сохранить кэш сводной таблицы неизменным и даже **экспортировать сводную таблицу в новую книгу**, когда требуется отдельный файл.
@@ -254,8 +250,3 @@ namespace PivotTableCopyDemo
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

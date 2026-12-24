@@ -44,10 +44,6 @@ title: تحويل ملف إكسل إلى CSV – دليل C# الكامل
 url: /ar/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل دفتر عمل Excel إلى CSV – دليل C# الكامل
 
 هل تساءلت يومًا كيف **تحويل دفتر عمل Excel إلى CSV** دون فقدان الدقة التي تحتاجها؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون *كتابة بيانات Excel إلى ملف CSV* وينتهي بهم الأمر بأرقام مشوهة أو فواصل مكسورة.
@@ -238,8 +234,3 @@ ID,Amount
 - [تحويل Excel إلى CSV باستخدام Aspose.Cells .NET: دليل كامل](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [كيفية تحويل ملفات Excel إلى MHTML باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [كيفية تحويل أوراق Excel إلى صور باستخدام Aspose.Cells .NET (دليل خطوة بخطوة)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

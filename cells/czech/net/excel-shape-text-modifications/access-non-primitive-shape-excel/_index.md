@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k ne-primitivnímu tvaru v Excelu
 
 ## Zavedení
@@ -128,11 +122,3 @@ Ano, na jejich webových stránkách si můžete zdarma vyzkoušet jeho funkce. 
 Aspose.Cells poskytuje výkonné funkce pro programovou manipulaci s tabulkami aplikace Excel, aniž byste museli mít na svém počítači nainstalovanou aplikaci Excel.
 ### Kde najdu podporu pro Aspose.Cells?
 Pomoc a podporu můžete získat na fóru komunity Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

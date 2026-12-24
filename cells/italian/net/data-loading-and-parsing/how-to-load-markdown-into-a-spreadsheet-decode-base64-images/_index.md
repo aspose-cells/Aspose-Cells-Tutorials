@@ -22,10 +22,6 @@ title: Come caricare Markdown in un foglio di calcolo – Decodificare immagini 
 url: /it/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come caricare Markdown in un foglio di calcolo – Decodificare immagini Base64
 
 **Come caricare markdown in un foglio di calcolo** è un ostacolo comune quando è necessario trasformare la documentazione in dati che possono essere analizzati, filtrati o condivisi con stakeholder non tecnici. Se il tuo markdown contiene immagini incorporate memorizzate come stringhe Base64, vorrai decodificare le immagini Base64 durante l'importazione affinché la cartella di lavoro mostri le immagini reali invece di testo incomprensibile.
@@ -182,8 +178,3 @@ Ora sai **come caricare markdown** in un foglio di calcolo, **decodificare immag
 Pronto per il passo successivo? Prova ad aggiungere stili personalizzati ai fogli generati, sperimenta con diversi livelli di intestazione o esplora l'esportazione del workbook in CSV per pipeline di dati successive. I concetti che hai appena appreso—caricamento markdown, gestione di immagini Base64 e conteggio dei fogli di lavoro—sono mattoni fondamentali per molte scenari di automazione.
 
 Buon coding, e sentiti libero di lasciare un commento se incontri difficoltà!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

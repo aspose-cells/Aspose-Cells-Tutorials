@@ -47,10 +47,6 @@ title: 'Tutoriel Flat OPC Aspose : Charger le classeur Excel en Java'
 url: /fr/java/excel-import-export/flat-opc-tutorial-aspose-load-excel-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel Flat OPC Aspose – Charger un classeur Excel en Java
 
 Vous êtes‑vous déjà demandé comment **flat opc tutorial aspose** vos fichiers Excel sans vous battre avec les archives zip ? Vous n'êtes pas le seul. De nombreux développeurs Java ont besoin d'une représentation propre, uniquement XML, d'une feuille de calcul pour le contrôle de version ou le diff automatisé, et Aspose Cells rend cela très simple.
@@ -199,8 +195,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

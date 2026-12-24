@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить веб-расширение в рабочую книгу с помощью Aspose.Cells
 
 ## Введение
@@ -98,12 +92,3 @@ Aspose.Cells — это мощная библиотека для .NET, кото�
 Вы можете обратиться за помощью к сообществу Aspose на их сайте [форум поддержки](https://forum.aspose.com/c/cells/9).
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Вы можете получить доступ к полной документации Aspose.Cells [здесь](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

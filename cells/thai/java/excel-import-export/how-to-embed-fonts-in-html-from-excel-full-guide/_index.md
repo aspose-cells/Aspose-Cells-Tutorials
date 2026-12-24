@@ -45,10 +45,6 @@ title: วิธีฝังฟอนต์ใน HTML จาก Excel – ค�
 url: /th/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน HTML จาก Excel – คู่มือเต็ม
 
 เคยสงสัย **วิธีฝังฟอนต์** เมื่อคุณต้องการแชร์สเปรดชีตเป็นหน้าเว็บหรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น เมื่อคุณส่งออกเวิร์กบุ๊ก Excel เป็น HTML พฤติกรรมเริ่มต้นมักจะละทิ้งแบบอักษรต้นฉบับ ทำให้คุณได้ฟอนต์ระบบทั่วไปที่ดูไม่เหมือนกับต้นฉบับเลย  
@@ -214,8 +210,3 @@ public class ExcelToHtmlWithFonts {
 - [วิธีโหลดและดึงฟอนต์จากไฟล์ Excel ด้วย Aspose.Cells Java: คู่มือครบถ้วน](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [ส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [วิธีปิดการทำงานของ Frame Scripts และ Document Properties ในการส่งออก HTML ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

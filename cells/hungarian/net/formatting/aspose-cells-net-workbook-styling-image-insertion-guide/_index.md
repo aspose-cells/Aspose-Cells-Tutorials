@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel automatizálása az Aspose.Cells segítségével: Munkafüzet-stílusok és képbeszúrás
 
 ## Az Aspose.Cells .NET elsajátítása: Átfogó útmutató a munkafüzetek formázásához és a képek beszúrásához
@@ -198,11 +191,3 @@ Mostanra már jól felkészültnek kell lenned a munkafüzetek inicializálásá
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Most pedig implementáld a megoldásodat az Aspose.Cells for .NET használatával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

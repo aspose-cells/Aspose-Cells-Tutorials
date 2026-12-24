@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inaktivera menyfliksområdet för pivottabeller programmatiskt i .NET
 
 ## Introduktion
@@ -93,11 +87,3 @@ Absolut! Du kan ställa frågor och få råd om Aspose [forum](https://forum.asp
 Aspose.Cells stöder en mängd olika format inklusive XLS, XLSX, ODS och många fler.
 ### Hur kan jag få en tillfällig licens för Aspose.Cells?
 Du kan få en tillfällig licens genom att besöka [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

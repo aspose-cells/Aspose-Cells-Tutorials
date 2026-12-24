@@ -30,10 +30,6 @@ title: 'Aspose Cells Smart Markers: Tải mẫu Excel và tạo Excel từ mẫu
 url: /vi/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: Tải mẫu Excel & Tạo Excel từ mẫu
 
 Bạn đã bao giờ tự hỏi làm thế nào để **load excel template** và ngay lập tức điền dữ liệu vào mà không phải viết các vòng lặp lộn xộn? Bạn không phải là người duy nhất. Với **Aspose Cells Smart Markers**, bạn có thể lấy một workbook tĩnh, liên kết nó với nguồn dữ liệu, và để thư viện tự mở rộng các hàng, tính lại công thức, và tạo ra một tệp mới hoàn toàn—tất cả chỉ trong vài dòng mã.
@@ -212,8 +208,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Làm chủ Aspose.Cells Java&#58; Triển khai Smart Markers & Công thức cho Tự động hoá Excel](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Cách tự động hoá Excel Smart Markers với Aspose.Cells cho Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Tạo báo cáo Excel động bằng Aspose.Cells Java và Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

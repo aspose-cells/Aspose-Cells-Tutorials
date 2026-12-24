@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel स्वचालन: कार्यपुस्तिका बनाना और बाहरी लिंक सेट करना
 
 ## परिचय
@@ -232,12 +225,3 @@ class Program
 Aspose.Cells क्षमताओं की अपनी समझ को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। अधिक सहायता के लिए, जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) और अन्य उपयोगकर्ताओं और विशेषज्ञों से जुड़ें।
 
 इस व्यापक गाइड के साथ, आप अपने एक्सेल स्वचालन परियोजनाओं में .NET के लिए Aspose.Cells का लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

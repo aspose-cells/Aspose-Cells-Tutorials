@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 단일 행을 복사하는 방법
 
 ## 소개
@@ -170,11 +163,3 @@ A5: 대용량 파일과 복잡한 작업은 메모리 사용량을 증가시킬 
 - **지원 포럼**: [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 탐색하여 Aspose.Cells for Java에 대한 이해를 심화하고 애플리케이션에서 Excel 조작의 모든 잠재력을 활용하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

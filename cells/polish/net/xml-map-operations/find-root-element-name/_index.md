@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Znajdź nazwę głównego elementu mapy XML przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -79,11 +73,3 @@ Chociaż Aspose.Cells nie weryfikuje poprawności XML względem schematu, obsłu
 Nie, nazwa elementu głównego jest ustalana przez schemat XML i nie można jej modyfikować bezpośrednio poprzez Aspose.Cells.
 ### Czy istnieje bezpłatna wersja Aspose.Cells do testowania?
 Tak, Aspose oferuje [bezpłatny okres próbny](https://releases.aspose.com/) abyś mógł wypróbować Aspose.Cells przed zakupem licencji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

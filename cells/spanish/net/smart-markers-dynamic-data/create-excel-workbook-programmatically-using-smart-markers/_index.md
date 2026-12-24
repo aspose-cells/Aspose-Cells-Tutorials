@@ -32,10 +32,6 @@ title: Crear libro de Excel programáticamente usando Smart Markers
 url: /es/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel programáticamente usando Smart Markers
 
 Si necesitas **crear un libro de Excel programáticamente**, esta guía te muestra exactamente cómo hacerlo con Aspose.Cells .NET. También descubrirás **cómo crear varias hojas de detalle** a partir de una única fuente de datos y, finalmente, **guardar el libro como archivo xlsx** sin pasos manuales.  
@@ -250,8 +246,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear libro de Excel C# – Añadir comentario y guardar como XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Crear nuevo libro de Excel en C# – Añadir fórmula y guardar archivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Crear libro de Excel C# – Insertar JSON y guardar como XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

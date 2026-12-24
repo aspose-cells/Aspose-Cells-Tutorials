@@ -52,10 +52,6 @@ title: Tutoriel Aspose Cells GridJs – Exporter les données Excel en JSON avec
 url: /fr/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel Aspose Cells GridJs – Exporter les données Excel au format JSON avec chargement paresseux
 
 Vous vous êtes déjà demandé comment **exporter les données Excel au format JSON** depuis une feuille de calcul massive sans bloquer le navigateur ? Dans ce tutoriel Aspose Cells GridJs, nous allons parcourir une solution complète, prête à l’emploi, qui vous permet de **exporter une feuille de calcul en JSON** en utilisant le chargement paresseux, de sorte que seules les lignes dont vous avez besoin soient récupérées à la demande.
@@ -260,14 +256,8 @@ Prêt à passer à l’étape suivante ? Essayez d’ajouter le tri des colonn
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

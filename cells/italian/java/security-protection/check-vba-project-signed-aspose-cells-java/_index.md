@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come verificare se un progetto VBA è firmato in una cartella di lavoro di Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -151,11 +144,3 @@ Pronti a proteggere le vostre cartelle di lavoro Excel? Iniziate a implementare 
 - [Prova gratuita](https://releases.aspose.com/cells/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Aspose.Cells .NET for Applying Advanced Excel Filters
 
 ## Introduction
@@ -180,11 +173,3 @@ Aspose.Cells is optimized for performance, but always consider range specificati
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to enhance your understanding and application of Aspose.Cells in .NET projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

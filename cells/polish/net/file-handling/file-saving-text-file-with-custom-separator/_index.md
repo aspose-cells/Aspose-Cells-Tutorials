@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie pliku tekstowego z niestandardowym separatorem
 
 ## Wstęp
@@ -87,11 +81,3 @@ Tak! Możesz tworzyć, modyfikować i zapisywać istniejące pliki Excela za pom
 Sprawdź ścieżki plików i upewnij się, że pliki Excel nie są otwarte w innym programie. Jeśli problemy nadal występują, możesz szukać pomocy na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 ### Czy mogę zapisać w formatach innych niż CSV?
 Oczywiście! Aspose.Cells obsługuje różne formaty, w tym XLSX, XLS, a nawet PDF. Musisz tylko odpowiednio zmienić rozszerzenie pliku podczas zapisywania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

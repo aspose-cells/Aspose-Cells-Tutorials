@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat existující nastavení tiskárny z pracovních listů
 
 ## Zavedení
@@ -167,11 +161,3 @@ Můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9) za podp
 
 ### Je k dispozici dočasná licence?  
 Rozhodně! Můžete si požádat o [dočasná licence](https://purchase.aspose.com/temporary-license/) přístup ke všem funkcím bez omezení po omezenou dobu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

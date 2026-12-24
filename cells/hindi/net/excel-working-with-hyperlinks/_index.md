@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में हाइपरलिंक्स के साथ कार्य करना
 
 ## परिचय
@@ -35,11 +29,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके Excel शीट में सेल में आंतरिक लिंक जोड़ना सीखें। अपनी स्प्रेडशीट में नेविगेशन को आसानी से बढ़ाएँ।
 ### [Excel में URL में लिंक जोड़ें](./add-link-to-url/)
 इस विस्तृत ट्यूटोरियल के साथ जानें कि .NET के लिए Aspose.Cells का उपयोग करके Excel में URL हाइपरलिंक को आसानी से कैसे जोड़ा जाए। अपनी स्प्रेडशीट को सुव्यवस्थित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

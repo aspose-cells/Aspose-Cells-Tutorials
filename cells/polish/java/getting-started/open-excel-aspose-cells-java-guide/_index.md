@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otworzyć plik Excela za pomocą Aspose.Cells dla Java
 
 Czy chcesz płynnie manipulować plikami Excela w swoich aplikacjach Java? Niezależnie od tego, czy odczytujesz, modyfikujesz, czy analizujesz dane z arkuszy kalkulacyjnych, biblioteka Aspose.Cells dla Javy oferuje potężne rozwiązanie. Ten kompleksowy przewodnik przeprowadzi Cię przez otwieranie pliku Excela za pomocą Aspose.Cells w Javie, odblokowując wydajność i funkcjonalności.
@@ -146,11 +139,3 @@ Gotowy do rozpoczęcia? Spróbuj wdrożyć te kroki w swoim kolejnym projekcie J
    - Aspose.Cells może odblokować pliki za pomocą odpowiednich wywołań metod.
 
 Aby uzyskać bardziej szczegółowe informacje, zapoznaj się z [Dokumentacja Aspose](https://reference.aspose.com/cells/java/) i zapoznaj się z dodatkowymi materiałami, które poszerzą Twoją wiedzę na temat tej potężnej biblioteki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

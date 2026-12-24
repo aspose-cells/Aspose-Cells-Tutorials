@@ -24,10 +24,6 @@ title: Hur man lägger till en anpassad egenskap i Excel med C# – Steg‑för�
 url: /sv/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till en anpassad egenskap i Excel med C# – Steg‑för‑steg‑guide
 
 Har du någonsin funderat **hur man lägger till en anpassad egenskap** i en Excel‑fil med C#? I den här handledningen går vi igenom hur du laddar en Excel‑arbetsbok, får åtkomst till anpassade egenskaper och skriver ut resultatet i konsolen. Det är ett ganska vanligt scenario när du behöver märka ett blad med metadata som “Department” eller “Budget” utan att ändra de synliga data.
@@ -247,8 +243,3 @@ Vi har nu gått igenom **hur man lägger till en anpassad egenskap** i ett Excel
 Nästa steg kan vara att utforska **access custom properties c#** på arbetsboksnivå, eller experimentera med mer komplexa datatyper som datum och booleska värden. Om du är nyfiken på att automatisera rapportgenerering, kolla in vår guide om **write console output c#** för loggning av stora dataset, eller dyka djupare i **load excel workbook c#**‑serien för avancerad bladmanipulation.
 
 Känn dig fri att justera egenskapsnamnen, lägga till din egen metadata och integrera detta mönster i större databehandlings‑pipelines. Lycka till med kodandet, och må dina kalkylblad förbli rikligt annoterade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

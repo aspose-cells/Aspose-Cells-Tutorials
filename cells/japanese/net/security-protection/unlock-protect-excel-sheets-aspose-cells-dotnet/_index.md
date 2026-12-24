@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# で Aspose.Cells を使用して Excel シートのロックを解除および保護する: 完全ガイド
 
 ## 導入
@@ -200,11 +193,3 @@ Aspose.Cells を使用する際のパフォーマンスを最適化するには:
 - [ライセンスを購入する](https://purchase.aspose.com/buy)
 - [無料トライアルオファー](https://releases.aspose.com/cells/net/)
 - [一時ライセンスの申請](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

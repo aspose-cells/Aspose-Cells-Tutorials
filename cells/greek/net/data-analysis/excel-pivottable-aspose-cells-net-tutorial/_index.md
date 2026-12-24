@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τους Συγκεντρωτικούς Πίνακες του Excel με το Aspose.Cells σε .NET: Φόρτωση, Ταξινόμηση & Αποθήκευση
 
 ## Εισαγωγή
@@ -186,11 +179,3 @@ Workbook workbook = new Workbook(sourceDir + "Book1.xls");
 - Δωρεάν δοκιμή: [Δοκιμάστε το Aspose.Cells](https://releases.aspose.com/cells/net/)
 - Προσωρινή Άδεια: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - Υποστήριξη: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

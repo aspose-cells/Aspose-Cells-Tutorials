@@ -25,10 +25,6 @@ title: Buat PDF dari Excel di C# – Panduan Langkah demi Langkah
 url: /id/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PDF dari Excel di C# – Tutorial Pemrograman Lengkap
 
 Pernah perlu **membuat PDF dari Excel** tetapi tidak yakin pustaka atau pengaturan mana yang harus dipilih? Anda tidak sendirian. Dalam banyak proyek otomasi kantor, atasan meminta ekspor satu‑klik, dan pengembang berakhir mencari melalui dokumentasi untuk solusi yang dapat diandalkan.  
@@ -216,8 +212,3 @@ Jika Anda siap melangkah lebih jauh, pertimbangkan:
 * **Menggabungkan PDF** – Setelah konversi, gabungkan beberapa PDF dengan **Aspose.Pdf** untuk satu laporan.
 
 Silakan bereksperimen dengan `PdfSaveOptions` lanjutan yang telah kami bahas, atau tinggalkan komentar jika Anda mengalami kendala. Selamat coding, dan nikmati kemudahan mengubah spreadsheet menjadi PDF yang rapi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση επιλεγμένων χαρακτήρων στο Excel
 
 ## Εισαγωγή
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Μπορείτε να δείτε το [Απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για πιο αναλυτικά παραδείγματα και εκπαιδευτικά βοηθήματα.
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να αποκτήσετε μια προσωρινή άδεια μέσω αυτού [Σύνδεσμος προσωρινής άδειας χρήσης](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

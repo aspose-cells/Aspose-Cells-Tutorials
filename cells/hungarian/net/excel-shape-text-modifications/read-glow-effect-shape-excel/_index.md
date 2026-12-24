@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alakzat ragyogásának effektusának olvasása Excelben
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Részletesebb dokumentáció található a [Aspose referenciaoldal](https://refe
 Segítséget kérhetsz az Aspose támogatási fórumán [itt](https://forum.aspose.com/c/cells/9).
 ### Van mód ideiglenes licencet szerezni az Aspose.Cells-hez?  
 Igen! Ideiglenes jogosítványt szerezhet. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

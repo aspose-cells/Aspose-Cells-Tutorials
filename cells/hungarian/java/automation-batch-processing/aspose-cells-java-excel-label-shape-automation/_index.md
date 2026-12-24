@@ -70,12 +70,6 @@ url: /hu/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel munkafüzetet az Aspose.Cells for Java segítségével: Címke alakzat hozzáadása
 
 ## Bevezetés
@@ -284,12 +278,3 @@ Ezzel az útmutatóval most már szilárd alapokkal rendelkezel **Excel munkafü
 - [Aspose.Cells Java: Excel munkafüzetek létrehozása és mentése – Lépésről lépésre útmutató](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Excel munkafüzet létrehozása gombbal az Aspose.Cells for Java használatával – Átfogó útmutató](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Excel munkafüzet létrehozása Aspose.Cells Java-val – Teljes útmutató](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

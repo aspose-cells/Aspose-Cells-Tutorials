@@ -38,10 +38,6 @@ title: Προσαρμοσμένες επιλογές ExportTableOptions όταν
 url: /el/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom ExportTableOptions when ExportAsStrin – εξαγωγή Excel ως string σε C#
 
 Αν χρειάζεστε **Custom ExportTableOptions when ExportAsStrin** για να λαμβάνετε κάθε τιμή κελιού ως απλό string, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Είτε χτίζετε μια διαδικασία εισαγωγής δεδομένων είτε χρειάζεστε ένα καθαρό dump έτοιμο για CSV, θα δείτε γιατί η ρύθμιση των επιλογών με αυτόν τον τρόπο αποφεύγει εκπλήξεις μετατροπής τύπων.
@@ -140,8 +136,6 @@ foreach (DataRow row in dataTable.Rows)
 
 Αν ο τελικός σας στόχος είναι ένα αρχείο απλού κειμένου, μπορείτε εύκολα να σειριοποιήσετε το `DataTable` σε CSV:
 
-
-
 ## What Should You Learn Next?
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -149,8 +143,3 @@ foreach (DataRow row in dataTable.Rows)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

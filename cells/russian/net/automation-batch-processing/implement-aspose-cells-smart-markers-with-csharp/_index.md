@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать интеллектуальные маркеры Aspose.Cells с помощью C# для динамической отчетности Excel
 
 ## Введение
@@ -160,11 +153,3 @@ A5: Конечно. Вы можете использовать различны�
 - **Поддерживать**: [Форум Aspose - Раздел ячеек](https://forum.aspose.com/c/cells/9)
 
 Погрузитесь в Aspose.Cells .NET и начните преобразовывать свой способ обработки документов Excel уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

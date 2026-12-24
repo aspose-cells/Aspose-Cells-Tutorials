@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo sổ làm việc và thiết lập kích thước giấy tùy chỉnh bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo sổ làm vi�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Khám phá Aspose.Cells for Java và nâng cao các dự án tự động hóa Excel của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

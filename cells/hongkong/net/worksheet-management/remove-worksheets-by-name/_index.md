@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 以名稱刪除工作表
 
 ## 介紹
@@ -85,11 +79,3 @@ workbook.Save(dataDir + "output.out.xls");
 ### 如何取得 Aspose.Cells 的臨時授權？
 您可以從 [Aspose購買頁面](https://purchase。aspose.com/temporary-license/).
 使用 Aspose.Cells for .NET。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

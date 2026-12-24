@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать именованные диапазоны в области рабочей книги в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -161,11 +154,3 @@ workbook.Save(OutputDir + "outputAddWorkbookScopedNamedRange.xlsx");
 - **Бесплатная пробная версия**: [Временная лицензия](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Подать заявку здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

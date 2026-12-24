@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 修改 Excel 中的 Ole 物件標籤
 
 此範例示範如何使用 .NET 的 Aspose.Cells 庫存取和修改 Excel 檔案中的 Ole 物件的標籤。透過遵循提供的程式碼片段，開發人員可以輕鬆地操作 Ole 物件、更新其標籤並有效地保存變更。此功能對於在應用程式中動態增強 Excel 檔案至關重要。
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/access-and-modify-label-of-ole-object" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 1. 安裝 Aspose.Cells for .NET：使用 NuGet 套件管理器在您的專案中安裝 Aspose.Cells 函式庫。
    ```
@@ -40,11 +29,3 @@
 要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).  
 如需完整文檔，請訪問 [Aspose.Cells for .NET文檔](https://docs。aspose.com/cells/net/).  
 若要探索完整的 API 參考，請查看 [Aspose.Cells for .NET API參考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

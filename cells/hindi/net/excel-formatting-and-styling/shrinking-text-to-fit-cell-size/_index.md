@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सेल आकार में फिट करने के लिए टेक्स्ट को छोटा करना
 
 ## परिचय
@@ -112,11 +106,3 @@ Aspose.Cells एक्सेल स्प्रेडशीट को प्र�
 आप के माध्यम से समर्थन प्राप्त कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### क्या मैं Aspose.Cells के लिए अस्थायी लाइसेंस खरीद सकता हूँ?  
 हां, आप प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) यदि आप इसे परीक्षण अवधि से परे उपयोग करना चाहते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger con contraseña el proyecto VBA del libro de Excel usando Aspose.Cells
 
 ## Introducción
@@ -76,12 +70,3 @@ Si olvida la contraseña, no podrá acceder al proyecto VBA sin un software de t
 Sí, puedes desproteger el proyecto VBA usando el `Unprotect` método proporcionando la contraseña correcta.
 ### ¿La protección con contraseña funciona para todas las versiones de Excel?
 Sí, siempre que el archivo Excel esté en un formato adecuado (.xlsm), la protección con contraseña debería funcionar en diferentes versiones de Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

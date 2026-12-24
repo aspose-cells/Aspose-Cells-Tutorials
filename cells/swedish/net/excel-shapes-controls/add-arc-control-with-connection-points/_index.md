@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bågkontroll med anslutningspunkter
 
 ## Introduktion
@@ -115,11 +109,3 @@ Du kan använda olika klasser som finns i namnrymden Aspose.Cells.Drawing för a
 Du kan skapa och manipulera olika Excel-format, inklusive XLS, XLSX, CSV med flera.
 ### Finns teknisk support tillgänglig för Aspose.Cells?
 Absolut! Du kan komma åt [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

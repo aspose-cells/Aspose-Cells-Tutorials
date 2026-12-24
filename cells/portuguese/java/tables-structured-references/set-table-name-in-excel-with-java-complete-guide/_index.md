@@ -45,10 +45,6 @@ title: Defina o Nome da Tabela no Excel com Java – Guia Completo
 url: /pt/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Nome da Tabela no Excel com Java – Guia Completo
 
 Quer **definir o nome da tabela** em uma pasta de trabalho Excel usando Java? Você está no lugar certo. Seja construindo um mecanismo de relatórios ou apenas precisando de uma planilha organizada, saber *como criar tabelas* e *adicionar intervalos nomeados* torna seu código muito mais fácil de manter.
@@ -213,8 +209,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem a
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [How to Set Comments on Excel List Objects Using Aspose.Cells for Java | Step-by-Step Guide](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

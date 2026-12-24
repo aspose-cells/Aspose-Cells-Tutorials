@@ -32,10 +32,6 @@ title: Javaで和暦日付を含むExcelブックを作成する方法
 url: /ja/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで和暦日付を含むExcelブックを作成する方法
 
 和暦日付（例: “R3‑04‑01”）を保存する **Excelブックを作成** したい場合は、このガイドに従って正確な手順を実行してください。セルを General 形式に設定し、Excelセルにスタイルを適用し、最終的に **ブックをXLSXで保存** して日付が正しく解釈されるようにします。
@@ -189,7 +185,6 @@ Workbook saved successfully to JapaneseEra.xlsx
 
 さまざまなカルチャやカスタム書式、バルクインポートを試してみてください。コーディングを楽しんでください！
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、代替実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
@@ -197,8 +192,3 @@ Workbook saved successfully to JapaneseEra.xlsx
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

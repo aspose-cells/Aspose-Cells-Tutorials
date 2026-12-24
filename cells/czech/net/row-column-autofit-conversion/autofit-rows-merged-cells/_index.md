@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické přizpůsobení řádků pro sloučené buňky Aspose.Cells .NET
 
 ## Zavedení
@@ -146,11 +140,3 @@ Můžete jej snadno nainstalovat pomocí NuGetu ve Visual Studiu pomocí příka
 Aspose.Cells, navržený především pro .NET, lze také použít s dalšími jazyky kompatibilními s .NET, jako jsou C# a VB.NET.
 ### Kde najdu podporu pro Aspose.Cells?
 Pomoc a zdroje najdete na fóru Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

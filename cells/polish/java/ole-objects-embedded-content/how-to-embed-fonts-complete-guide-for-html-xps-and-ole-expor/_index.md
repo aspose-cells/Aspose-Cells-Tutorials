@@ -24,10 +24,6 @@ title: Jak osadzać czcionki – Kompletny przewodnik po HTML, XPS i eksporcie O
 url: /pl/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki – Kompletny przewodnik dla HTML, XPS i eksportu OLE
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki** podczas konwersji skoroszytu Excel na stronę internetową lub dokument do druku? Nie jesteś sam. Wielu programistów napotyka problem, gdy wynik wygląda dobrze na ich komputerze, ale psuje się na innym, ponieważ brakujące czcionki nie są dostępne.  
@@ -227,8 +223,3 @@ Nowy skoroszyt (`smartMarkerResult.xlsx`), w którym zastąpiono znaczniki szabl
 1. Otwórz `embeddedFonts.html` w Chrome/Firefox. Tabela powinna wyświetlać się przy użyciu osadzonej czcionki (np. Arial), nawet jeśli ta czcionka nie jest zainstalowana na komputerze.  
 2. Otwórz `withVariations.xps` w Windows XPS Viewer. Emoji, takie jak 👍, powinny renderować się poprawnie.  
 3. Otwórz `oleEditable.pptx` w PowerPoint. Kliknij dwukrotnie kształt OLE;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

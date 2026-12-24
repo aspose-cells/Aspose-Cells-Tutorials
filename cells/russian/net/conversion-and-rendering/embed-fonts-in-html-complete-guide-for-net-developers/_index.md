@@ -54,10 +54,6 @@ title: Встраивание шрифтов в HTML – Полное руко�
 url: /ru/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # встраивание шрифтов в html – Полное руководство для .NET разработчиков
 
 Задумывались когда‑нибудь, как **embed fonts in html** так, чтобы ваши веб‑страницы выглядели точно как оригинальный документ Word? Вы не одиноки. Когда нужно **convert docx to html** для клиентского портала или платформы e‑learning, отсутствие шрифтов — тихий убийца точности дизайна.  
@@ -237,8 +233,3 @@ Aspose.Words учитывает флаги лицензирования внут
 - [Эффективное преобразование Excel в HTML с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Преобразование Excel в HTML с улучшенной визуализацией с помощью Aspose.Cells в .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Преобразование Excel в HTML с использованием Aspose.Cells Java: Пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

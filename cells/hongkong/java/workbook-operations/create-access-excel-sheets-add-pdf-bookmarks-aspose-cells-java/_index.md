@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 建立和存取 Excel 工作表以及新增 PDF 書籤
 
 ## 介紹
@@ -198,11 +191,3 @@ workbook.save(outDir + "/outputCreatePdfBookmarkEntryForChartSheet.pdf", save_op
 - 臨時執照： [申請臨時許可證](https://purchase.aspose.com/temporary-license/) 
 
 立即開始使用 Aspose.Cells 的旅程並改變您與 Excel 資料的互動方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

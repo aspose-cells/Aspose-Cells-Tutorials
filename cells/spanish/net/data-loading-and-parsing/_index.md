@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carga y análisis de archivos
 
 ## Introducción
@@ -75,11 +69,3 @@ Aprenda a crear archivos Excel desde datos JSON usando C# y Aspose.Cells con est
 Aprenda a crear un libro de Excel en C# y leer fechas de celdas con Aspose.Cells, paso a paso.
 ### [Analizar fecha de era japonesa en C# – Guía completa](./parse-japanese-era-date-in-c-complete-guide/)
 Aprenda a analizar fechas de era japonesa en C# con Aspose.Cells, paso a paso y con ejemplos de código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

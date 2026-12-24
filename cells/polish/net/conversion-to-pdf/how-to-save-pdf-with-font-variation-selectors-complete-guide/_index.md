@@ -43,10 +43,6 @@ title: jak zapisać PDF z selektorami wariantów czcionki – kompletny przewodn
 url: /pl/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak zapisać pdf z selektorami wariacji czcionek – kompletny przewodnik
 
 Ever wondered **how to save pdf** while preserving every little typographic detail? In this tutorial we’ll walk you through the exact steps to **save pdf** using Aspose.Words, with *font variation selectors* turned on so the exported document to pdf looks pixel‑perfect.  
@@ -229,8 +225,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Jak zapisać konkretne strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

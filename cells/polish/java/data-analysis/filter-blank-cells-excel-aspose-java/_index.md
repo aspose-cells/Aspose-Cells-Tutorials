@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak filtrować puste komórki w programie Excel za pomocą Aspose.Cells dla języka Java: kompletny przewodnik
 
 ## Wstęp
@@ -192,12 +185,3 @@ Zachęcamy do [spróbuj wdrożyć to rozwiązanie](https://releases.aspose.com/c
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, możesz pewnie zaimplementować filtrowanie pustych komórek w swoich aplikacjach Java przy użyciu Aspose.Cells. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

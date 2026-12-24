@@ -73,10 +73,6 @@ title: Cómo crear un libro de trabajo y renderizar datos de Excel como HTML –
 url: /es/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de trabajo y renderizar datos de Excel como HTML – Guía completa
 
 ¿Alguna vez te has preguntado **cómo crear un libro de trabajo** de forma programática y luego mostrar esa hoja de cálculo en un navegador sin un complemento pesado de Excel? No estás solo. Muchos desarrolladores necesitan *convertir Excel a HTML* al vuelo, especialmente al crear paneles de control o portales de informes. En este tutorial recorreremos la creación de un libro de trabajo, **poblar la hoja con datos**, y finalmente **mostrar los datos de Excel** de forma amigable para la web usando un renderizador GridJs de carga diferida.
@@ -256,17 +252,10 @@ Pruébalo, rómpelo y luego mejóralo. Esa es la mejor manera de dominar los pip
 
 ![how to create workbook HTML grid example](excel_grid_example.png "Screenshot showing the rendered HTML grid after how to create workbook steps")
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

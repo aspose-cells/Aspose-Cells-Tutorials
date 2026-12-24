@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listes déroulantes en cascade dans Excel
-
 
 ## Introduction aux listes déroulantes en cascade dans Excel
 
@@ -128,11 +121,3 @@ Bien qu'une connaissance de base de Java soit utile, Aspose.Cells pour Java four
 ### Où puis-je trouver plus de ressources et de documentation pour Aspose.Cells pour Java ?
 
 Vous pouvez accéder à une documentation et à des ressources complètes pour Aspose.Cells pour Java à l'adresse [ici](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

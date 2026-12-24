@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar Aspose.Cells .NET para ler comentários encadeados em planilhas do Excel
 
 ## Introdução
@@ -131,11 +124,3 @@ Os próximos passos podem incluir explorar outros recursos do Aspose.Cells ou in
 - **Comprar**: Para opções de licenciamento, visite [Página de compra da Aspose](https://purchase.aspose.com/buy)
 - **Teste grátis**Comece com uma versão de teste em [Teste gratuito do Aspose](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: Solicite uma licença temporária no [Página de licença](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

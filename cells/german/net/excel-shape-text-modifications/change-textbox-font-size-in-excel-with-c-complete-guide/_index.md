@@ -49,10 +49,6 @@ title: Textbox‑Schriftgröße in Excel mit C# ändern – Komplettanleitung
 url: /de/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textfeld‑Schriftgröße in Excel mit C# ändern – Vollständige Anleitung
 
 Möchten Sie **die Schriftgröße eines Textfelds** in einem Excel-Arbeitsblatt aus C# ändern? Sie sind hier genau richtig. Egal, ob Sie Berichte erstellen, ein Dashboard bauen oder einfach eine Vorlage anpassen, das Anpassen des Aussehens eines Textfelds kann Ihre Tabelle deutlich professioneller wirken lassen.
@@ -250,15 +246,8 @@ Wenn Sie lieber einen schnellen visuellen Hinweis bevorzugen, stellen Sie sich d
 
 Wenn wir alles zusammenfügen, erhalten Sie eine einzelne Datei, die Sie in ein Konsolenprojekt kopieren‑und‑einfügen können und sofort ausführen (nur Pfad und Blattnamen anpassen).
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 - [Schriftgröße in Excel ändern](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Wie man die Schriftgröße in Excel‑Zellen mit Aspose.Cells .NET anpasst | Vollständige Anleitung](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Wie man Schriftstile in Excel mit Aspose.Cells für .NET festlegt (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

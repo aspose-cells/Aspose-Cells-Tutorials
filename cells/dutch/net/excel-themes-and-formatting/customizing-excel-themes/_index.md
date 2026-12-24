@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-thema's programmatisch aanpassen
 
 ## Invoering
@@ -96,11 +90,3 @@ Nee! Je kunt zoveel aangepaste thema's maken als je wilt. Zorg er wel voor dat j
 kunt het opslaan in verschillende formaten, zoals XLSX, XLS, CSV en meer!
 ### Waar kan ik documentatie over Aspose.Cells vinden?  
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

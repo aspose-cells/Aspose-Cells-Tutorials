@@ -32,10 +32,6 @@ title: 使用条件格式在Python中创建Excel工作簿
 url: /zh/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用条件格式在 Python 中创建 Excel 工作簿
 
 如果你需要 **create Excel workbook python** 脚本来自动高亮日期，本指南将一步步演示。你将看到如何 **set cell background color**、添加 “Yesterday” 规则并保存文件——全部使用 Aspose.Cells for Python。
@@ -249,8 +245,3 @@ print(f"Workbook saved to: {output_path}")
 - [掌握 Aspose.Cells for .NET 的 Excel 单元格格式化与工作簿管理](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 实现 Excel 自动化：创建工作簿并设置外部链接](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 在 Excel 中创建工作簿范围命名](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

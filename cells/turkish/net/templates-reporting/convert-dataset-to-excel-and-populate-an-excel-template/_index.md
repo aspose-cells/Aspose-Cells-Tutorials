@@ -36,10 +36,6 @@ title: Veri setini Excel'e dönüştür ve bir Excel şablonunu doldur
 url: /tr/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veri kümesini Excel’e dönüştürme ve bir Excel şablonunu doldurma
 
 Bir **veri kümesini Excel’e dönüştürmeniz** ve mevcut bir çalışma kitabını otomatik olarak doldurmanız gerekiyorsa, bu kılavuz Aspose.Cells for .NET ile bunu nasıl yapacağınızı gösterir. **Excel şablonunu yükleme**, akıllı işaretçileri veri ile değiştirme ve **şablondan Excel oluşturma** işlemlerini sadece birkaç satır kodla öğreneceksiniz.
@@ -206,17 +202,10 @@ class Program
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

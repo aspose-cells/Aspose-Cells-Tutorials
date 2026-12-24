@@ -39,10 +39,6 @@ title: Hogyan készítsünk Excel munkafüzetet C#-ban egyedi formázással, és
 url: /hu/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel munkafüzetet C#‑ban egyedi formázással és mentsük XLSX‑ként
 
 Ha **create Excel workbook C#**‑ra van szükséged, amely adatot importál, egyedi számformátumot alkalmaz, és megváltoztatja a cella betűszínét, ez a bemutató pontosan megmutatja, hogyan. Kész, futtatható példát kapsz, amely néhány másodperc alatt egy formázott `StyleArrayImport.xlsx` fájlt hoz létre.
@@ -303,8 +299,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet létrehozása C#‑ban – egyedi számformátum alkalmazása](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Excel munkafüzet egyedi formátummal – C# útmutató](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Excel munkafüzet C# – Lépésről‑lépésre útmutató dátumok írásához és XLSX‑ként mentéshez](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

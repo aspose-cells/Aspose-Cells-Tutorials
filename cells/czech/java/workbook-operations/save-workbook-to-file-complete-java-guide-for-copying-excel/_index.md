@@ -32,10 +32,6 @@ title: Uložení sešitu do souboru – Kompletní Java průvodce pro kopírová
 url: /cs/java/workbook-operations/save-workbook-to-file-complete-java-guide-for-copying-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu do souboru – Kompletní průvodce v Javě pro kopírování oblastí v Excelu
 
 Už jste se někdy zamýšleli, jak **uložit sešit do souboru** po přesunu dat v Excelu pomocí Javy? Nejste jediní — vývojáři často potřebují duplikovat listy, přesouvat kontingenční tabulky nebo jen přenést blok buněk z jednoho souboru do druhého.  
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovská manipulace s Excel soubory pomocí Aspose.Cells pro Java | Průvodce operacemi se sešitem](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Jak implementovat pojmenovanou oblast s rozsahem sešitu v Aspose.Cells Java pro lepší správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Kopírování listu z jednoho sešitu do druhého pomocí Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

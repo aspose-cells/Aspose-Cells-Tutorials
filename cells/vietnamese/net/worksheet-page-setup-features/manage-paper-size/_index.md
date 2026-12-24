@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý kích thước giấy của bảng tính
 
 ## Giới thiệu
@@ -82,12 +76,3 @@ Chỉ cần thay thế `.Save(dataDir + "ManagePaperSize_out.xls")` với `.Save
 Có, Aspose.Cells cho phép bạn điều chỉnh nhiều cài đặt như hướng, tỷ lệ, lề và đầu trang/chân trang thông qua `worksheet.PageSetup`.
 ### Làm thế nào để tôi có thể dùng thử Aspose.Cells miễn phí?
 Bạn có thể tải xuống phiên bản dùng thử miễn phí từ [Trang tải xuống Aspose.Cells](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

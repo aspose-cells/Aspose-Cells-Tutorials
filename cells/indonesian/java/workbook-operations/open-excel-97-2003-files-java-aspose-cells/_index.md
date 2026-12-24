@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuka File Microsoft Excel 97/2003 di Java Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -146,11 +139,3 @@ A: Kunjungi kantor resmi [Aspose dokumentáció](https://reference.aspose.com/ce
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Mulai kelola file Excel di Java dengan Aspose.Cells hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Tanda Air WordArt ke Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -235,11 +228,3 @@ Jelajahi lebih jauh fitur Aspose.Cells dengan mengintegrasikannya dengan sistem 
 - **Ingyenes próbaverzió**: Dapatkan lisensi uji coba melalui [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**: Minta akses sementara melalui [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**:Berinteraksi dengan komunitas di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Jak používat WRAPCOLS v Javě – Kompletní průvodce polemi vzorců v
 url: /cs/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat WRAPCOLS v Javě – Kompletní průvodce maticovými vzorci v Excelu
 
 Už jste se někdy zamýšleli **jak používat WRAPCOLS** při automatizaci tabulek z Javy? Nejste sami. Ať už převádíte plochý seznam hodnot na úhlednou tabulku se 3 sloupci, nebo jen potřebujete rychlý způsob, jak přetvořit data, funkce WRAPCOLS je záchrana.  
@@ -225,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Aspose.Cells for Java: Jak efektivně vytvářet a formátovat Excel sešity](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Jak vytvořit seznam pro ověření dat v Excelu s Aspose.Cells for Java: Průvodce krok za krokem](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Jak použít styly na buňky v Excelu pomocí Aspose.Cells for Java – Kompletní průvodce](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

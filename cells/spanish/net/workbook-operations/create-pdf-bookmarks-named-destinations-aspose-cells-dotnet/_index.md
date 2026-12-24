@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear marcadores PDF con destinos designados mediante Aspose.Cells .NET: guía paso a paso
 
 ## Introducción
@@ -183,11 +176,3 @@ A5: ¡Por supuesto! Puedes recorrer los directorios y procesar cada archivo con 
 - **Compra y prueba gratuita:** Comience con una prueba gratuita o compre licencias en [Compra de Aspose](https://purchase.aspose.com/buy) y [Pruebas gratuitas](https://releases.aspose.com/cells/net/).
 - **Solicitud de licencia temporal:** Obtenga acceso temporal a todas las funciones solicitando una licencia [aquí](https://purchase.aspose.com/temporary-license/).
 - **Foro de soporte:** Interactúe con la comunidad o busque ayuda en [Foros de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

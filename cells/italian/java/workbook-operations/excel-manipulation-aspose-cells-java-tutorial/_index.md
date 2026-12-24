@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'istanziazione delle cartelle di lavoro e lo stile delle celle con Aspose.Cells per Java
 
 ## Introduzione
@@ -183,11 +176,3 @@ A: Visita il [Sito web di Aspose](https://purchase.aspose.com/temporary-license/
 - **Prova gratuita**: Inizia con una prova gratuita da [Download di Aspose](https://releases.aspose.com/cells/java/).
 - **Licenza temporanea**: Assicurati la tua patente temporanea su [Licenze temporanee Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Unisciti alla comunità o ricevi aiuto tramite [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

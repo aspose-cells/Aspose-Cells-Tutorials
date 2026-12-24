@@ -60,10 +60,6 @@ url: /zh-hant/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 Excel 工作簿 Java 並自動化圖表存取
 
 ## 簡介
@@ -229,11 +225,3 @@ A: 請參閱 [官方文件](https://reference.aspose.com/cells/java/) 以取得�
 - [使用 Aspose.Cells for Java 建立 Excel 工作簿&#58; 逐步指南](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells Java 建立動態 Excel 圖表&#58; 開發者完整指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [使用 Aspose.Cells for Java 自訂 Excel 圖表資料標籤&#58; 逐步指南](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

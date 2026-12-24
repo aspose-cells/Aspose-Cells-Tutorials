@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Dosya Algılama ve Şifreleme Kontrollerinde Ustalaşma
 
 ## giriiş
@@ -187,11 +180,3 @@ Bu becerileri uygulamaya koymaya hazır mısınız? Bunları bir sonraki projeni
 - **Destek Forumu:** [Aspose.Cells Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells'in gücünden yararlanarak Java programlamanızı bir üst seviyeye taşıyın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

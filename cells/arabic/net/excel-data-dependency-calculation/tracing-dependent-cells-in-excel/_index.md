@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تتبع الخلايا التابعة في Excel
 
 ## مقدمة
@@ -148,11 +142,3 @@ Aspose.Cells مكتبة فعّالة لإدارة ملفات Excel في تطبي
 
 ### هل يمكنني شراء Aspose.Cells؟
 نعم! يمكنك شراء Aspose.Cells من خلال [صفحة الشراء](https://purchase.aspose.com/buy) للحصول على خيارات ترخيص مرنة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τύποι Excel και επιλογές υπολογισμού
 
 ## Εισαγωγή
@@ -138,11 +132,3 @@
 
 ### [Πώς να δημιουργήσετε βιβλίο εργασίας Excel σε C# και να ορίσετε τύπους](./how-to-create-excel-workbook-in-c-and-set-formulas/)
 Μάθετε πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel με C# και να προσθέσετε τύπους αυτόματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

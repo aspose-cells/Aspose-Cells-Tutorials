@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram konvertálása PDF-be .NET-ben
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Ha bármilyen problémába ütközik, felkeresheti a [Aspose támogatói fórum]
 Igen, az XLS/XLSX mellett az Aspose.Cells számos formátumot támogat, beleértve a CSV-t, PDF-et, HTML-t és egyebeket.
 ### Vásárolhatok licencet az Aspose.Cells-hez?
 Teljesen! Meg tudod csinálni [licenc vásárlása](https://purchase.aspose.com/buy) az Aspose weboldalán a teljes verzió előnyeit megtalálod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

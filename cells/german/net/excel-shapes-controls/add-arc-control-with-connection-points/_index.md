@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arc Control mit Verbindungspunkten hinzufügen
 
 ## Einführung
@@ -115,11 +109,3 @@ Sie können verschiedene im Aspose.Cells.Drawing-Namespace verfügbare Klassen v
 Sie können verschiedene Excel-Formate erstellen und bearbeiten, darunter XLS, XLSX, CSV und mehr.
 ### Gibt es technischen Support für Aspose.Cells?
 Absolut! Sie können auf die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) um Hilfe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

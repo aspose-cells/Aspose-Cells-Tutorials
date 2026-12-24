@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć i zapisać tabelę przestawną za pomocą Aspose.Cells Java w formacie ODS
 ## Narzędzia do analizy danych
 dynamicznym świecie analizy danych posiadanie solidnych narzędzi do zarządzania i interpretowania ogromnych zestawów danych jest kluczowe. Niezależnie od tego, czy pracujesz nad raportami finansowymi, czy analizujesz trendy marketingowe, tworzenie wnikliwych tabel przestawnych może przekształcić surowe dane w praktyczne spostrzeżenia. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Cells for Java — potężnej biblioteki, która upraszcza automatyzację programu Excel w aplikacjach Java — w celu utworzenia i zapisania tabeli przestawnej jako pliku ODS.
@@ -155,11 +148,3 @@ Opanowałeś już tworzenie i zapisywanie tabeli przestawnej przy użyciu Aspose
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/cells/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

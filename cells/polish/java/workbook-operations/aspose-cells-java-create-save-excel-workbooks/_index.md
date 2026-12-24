@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Tworzenie i zapisywanie skoroszytów programu Excel — przewodnik krok po kroku
 
 ## Wstęp
@@ -202,11 +195,3 @@ Aby zagłębić się w możliwości Aspose.Cells, rozważ zbadanie bardziej zaaw
 
 2. **Czy mogę używać Aspose.Cells z innymi narzędziami do kompilacji poza Maven/Gradle?**
    - Tak, możesz ręcznie pobrać i dodać pliki JAR do ścieżki klas swojego projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

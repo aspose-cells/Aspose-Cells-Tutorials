@@ -71,10 +71,6 @@ title: Jak vytvořit data pro smart marker a vyplnit data šablony Excelu
 url: /cs/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit data pro smart marker a vyplnit data šablony Excel
 
 Pokud potřebujete **vytvořit data pro smart marker** pro sešit Excel, smart markery Aspose.Cells to usnadňují. Tento tutoriál ukazuje, jak **vyplnit data šablony Excel** pomocí smart markerů v několika řádcích C# kódu.
@@ -271,8 +267,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Automatizujte sešity Excel s Aspose.Cells .NET: Využijte Smart Markery pro efektivní zpracování dat](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Ovládněte Aspose.Cells .NET Smart Markery a integraci DataTable pro efektivní správu dat v Excelu](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [sloučení dat v Excelu v C# – Kompletní průvodce Smart Markery](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

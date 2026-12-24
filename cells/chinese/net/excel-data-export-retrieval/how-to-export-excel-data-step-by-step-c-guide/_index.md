@@ -20,10 +20,6 @@ title: 如何导出 Excel 数据——一步一步的 C# 指南
 url: /zh/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出 Excel 数据 – 完整 C# 指南
 
 是否曾经想过 **如何在不手动打开电子表格的情况下导出 Excel** 数据？也许你需要将表格转存为一个简单的文本文件供旧系统使用，或者想快速生成 CSV 供数据分析管道使用。在本教程中，我们将一步步演示一个实用的端到端解决方案，**将字符串写入文件**，并准确展示 **如何将 Excel 表格** 数据转换为分隔文本格式（使用 C#）。
@@ -241,8 +237,3 @@ using (StreamWriter writer = new StreamWriter(outputPath))
 还有其他场景想要实现吗？比如 **异步写入字符串到文件**，或在写入时即时压缩。请查看我们后续的 *C# 异步文件 I/O* 与 *使用 .NET 压缩文件* 教程，继续保持学习热情。
 
 祝编码愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

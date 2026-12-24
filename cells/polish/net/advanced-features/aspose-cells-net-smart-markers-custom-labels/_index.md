@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: wdrażanie inteligentnych znaczników i niestandardowych etykiet dla dynamicznych raportów programu Excel
 
 ## Wstęp
@@ -188,12 +181,3 @@ Aby dalej zgłębiać funkcje pakietu Aspose.Cells, rozważ zapoznanie się z je
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Gotowy na kolejny krok? Zanurz się w Aspose.Cells dla .NET i zacznij transformować generowanie raportów Excel już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

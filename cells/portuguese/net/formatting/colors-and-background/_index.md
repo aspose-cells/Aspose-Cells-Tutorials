@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Aplicar cores e fundos no Excel usando Aspose.Cells
   
 O Aspose.Cells para .NET permite que desenvolvedores formatem planilhas do Excel programaticamente, aplicando cores e estilos de fundo às células. Este exemplo demonstra como criar uma pasta de trabalho do Excel, adicionar uma planilha, personalizar estilos de célula com diferentes cores de primeiro e segundo plano e salvar o arquivo no formato Excel 97-2003. Utilizando o Aspose.Cells, os desenvolvedores podem facilmente aprimorar a estética da planilha e a legibilidade dos dados.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/colors-and-background" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 Para começar a usar o Aspose.Cells para .NET, siga estas etapas:  
 
@@ -48,11 +37,3 @@ Para começar a usar o Aspose.Cells para .NET, siga estas etapas:
 Para adquirir uma licença, acesse [Página de compra da Aspose](https://purchase.aspose.com/buy).  
 Para documentação completa, visite [Documentação do Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar a referência completa da API, confira [Referência da API Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

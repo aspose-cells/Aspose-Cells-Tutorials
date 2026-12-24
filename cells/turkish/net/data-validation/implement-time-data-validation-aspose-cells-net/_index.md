@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Zaman Verisi Doğrulaması Nasıl Uygulanır
 
 ## giriiş
@@ -181,11 +174,3 @@ A5: Kesinlikle. Her çalışma sayfasının üzerinde yineleyin `Validations` Ge
 - **Destek**: [Topluluk Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuz, Aspose.Cells for .NET kullanarak Excel'de zaman verisi doğrulamasını uygulamak için gereken bilgi ve araçları sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

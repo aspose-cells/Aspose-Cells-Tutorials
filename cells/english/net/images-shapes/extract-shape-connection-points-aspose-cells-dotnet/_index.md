@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extracting Shape Connection Points with Aspose.Cells for .NET
 ## Introduction
 In the world of Excel automation, extracting shape connection points is a crucial task for developers working on complex diagrams and flowcharts. This tutorial leverages the powerful Aspose.Cells for .NET library to efficiently retrieve these points using C#. Whether you're automating reports or building data visualization tools, understanding how to access shape connection points can significantly enhance your application's functionality.
@@ -123,11 +116,3 @@ You've learned how to extract shape connection points using Aspose.Cells for .NE
 - [Free Trial Version](https://releases.aspose.com/cells/net/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Comment intégrer des polices dans un SVG depuis Excel – Guide complet 
 url: /fr/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices dans SVG depuis Excel – Guide complet Java
 
 Intégrer des polices dans SVG à partir d’un classeur Excel est une question fréquente parmi les développeurs qui ont besoin de graphiques nets et évolutifs pour le web. Que vous transformiez un tableau de bord de ventes en illustration vectorielle ou que vous souhaitiez simplement que vos graphiques basés sur Excel apparaissent identiques dans un navigateur, obtenir les bonnes polices est crucial. Dans ce tutoriel, nous parcourrons **export Excel to SVG** tout en veillant à ce que chaque glyphe reste intégré, afin que le fichier final soit réellement autonome.
@@ -236,8 +232,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convertir Excel en SVG avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convertir des feuilles Excel en SVG avec Aspose.Cells Java : Guide complet](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Comment convertir des graphiques Excel en SVG avec Aspose.Cells pour .NET (Guide étape par étape)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

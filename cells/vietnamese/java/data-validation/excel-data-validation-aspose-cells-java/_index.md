@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo danh sách xác thực dữ liệu Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -203,11 +196,3 @@ Hướng dẫn này trang bị cho bạn cách tạo Danh sách Xác thực Dữ
 - **Mua:** Xin giấy phép thông qua [Cổng thông tin mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Kiểm tra tính năng bằng bản dùng thử miễn phí trên trang web Aspose.
 - **Giấy phép tạm thời:** Yêu cầu cấp giấy phép tạm thời để đánh giá mở rộng tại [Trang giấy phép](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 使用 Aspose.Cells 在 Java 中將 Excel 儲存為 DOCX
 url: /zh-hant/java/integration-interoperability/save-excel-as-docx-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Cells 將 Excel 儲存為 DOCX
 
 如果你需要 **快速將 Excel 儲存為 DOCX**，Aspose.Cells 讓轉換變得相當直接。本教學會一步步示範如何在 Java 中 **將 Excel 轉換為 Word（DOCX）**，讓你可以在 Word 報告中嵌入試算表，或是分享給只有安裝 Word 的使用者。
@@ -194,8 +190,3 @@ A: 把轉換邏輯包在迴圈裡，遍歷某個資料夾中的 `.xlsx` 檔案�
 - [How to Convert Excel Files to DOCX Using Aspose.Cells for .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to export chart to docx from excel using Aspose.Cells for Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

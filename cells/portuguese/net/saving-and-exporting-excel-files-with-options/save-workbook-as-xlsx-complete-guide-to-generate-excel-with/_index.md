@@ -31,10 +31,6 @@ title: Salvar Pasta de Trabalho como XLSX – Guia Completo para Gerar Excel com
 url: /pt/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho como XLSX – Guia Completo para Gerar Excel com Dados
 
 Já precisou **salvar pasta de trabalho como XLSX** mas não tinha certeza de quais chamadas de API realmente gravam o arquivo no disco? Você não está sozinho. Seja construindo um painel de relatórios ou um botão de exportação com um clique, dominar como **gerar Excel com dados** é uma habilidade indispensável para qualquer desenvolvedor .NET.
@@ -193,8 +189,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Gerar Relatórios Dinâmicos de Excel Usando Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Automatizar Pastas de Trabalho Excel com Aspose.Cells .NET: Utilizar Smart Markers para Processamento Eficiente de Dados](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Criar e Salvar Pasta de Trabalho Excel como PDF em ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

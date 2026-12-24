@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memodifikasi Legenda Bagan Excel Menggunakan Aspose.Cells untuk .NET
 ## Panduan Lengkap
 Manfaatkan kemampuan memodifikasi legenda bagan Excel dengan mudah dengan Aspose.Cells untuk .NET. Panduan lengkap ini akan memandu Anda memuat buku kerja yang sudah ada, mengakses bagan dan lembar kerja tertentu, mengubah properti legenda, dan menyimpan perubahan Anda. Pelajari cara meningkatkan keterampilan visualisasi data Anda di Java menggunakan pustaka yang tangguh ini.
@@ -160,11 +153,3 @@ Untuk informasi dan sumber daya lebih lanjut, kunjungi:
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Selamat membuat kode, dan nikmati peningkatan manipulasi berkas Excel Anda dengan Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

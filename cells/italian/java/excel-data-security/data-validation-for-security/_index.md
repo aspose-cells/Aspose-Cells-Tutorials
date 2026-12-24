@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validazione dei dati per la sicurezza
-
 
 ## Introduzione
 
@@ -154,11 +147,3 @@ Sì, puoi creare regole di convalida dei dati personalizzate utilizzando Aspose.
 ### Quali sono alcune tecniche avanzate di convalida dei dati?
 
 Le tecniche avanzate includono l'inserimento di elenchi a discesa a cascata e l'utilizzo di formule per la convalida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

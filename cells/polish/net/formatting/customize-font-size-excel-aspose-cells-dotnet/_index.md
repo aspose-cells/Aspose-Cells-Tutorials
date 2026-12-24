@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dostosować rozmiar czcionki w komórkach programu Excel za pomocą Aspose.Cells .NET | Kompletny przewodnik
 ## Wstęp
 Czy chcesz poprawić czytelność i atrakcyjność wizualną plików Excela, dostosowując rozmiary czcionek programowo? Niezależnie od tego, czy jesteś programistą, czy pracownikiem biurowym, nauczenie się ustawiania określonych rozmiarów czcionek w komórkach Excela za pomocą Aspose.Cells dla .NET może usprawnić Twój przepływ pracy. Ten samouczek zajmuje się powszechnym wyzwaniem zarządzania estetyką dokumentu bezpośrednio za pomocą kodu. 
@@ -131,11 +124,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć te rozwiązania w swoich proj
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 Dzięki temu przewodnikowi będziesz w stanie skutecznie i wydajnie udoskonalić swoje pliki Excela za pomocą Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Aspose.Cells के साथ Excel को टेक्स्ट के �
 url: /hi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel को टेक्स्ट के रूप में सहेजें – चरण‑दर‑चरण गाइड
 
 यदि आपको **Excel को तेज़ी से टेक्स्ट के रूप में सहेजना** है, तो यह ट्यूटोरियल आपको C# में Aspose.Cells के साथ यह कैसे करना है, दिखाता है। आप देखेंगे कि **Excel को txt में कैसे बदलें**, संख्यात्मक परिशुद्धता को कैसे नियंत्रित करें, और सामान्य किनारी मामलों को कैसे संभालें—सब एक ही चलाने योग्य उदाहरण में।
@@ -271,8 +267,3 @@ if (lines.Length > 0)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

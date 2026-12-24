@@ -57,10 +57,6 @@ title: Grafiği PNG Olarak Dışa Aktar – Aspose.Cells ile Excel'i HTML'ye Dö
 url: /tr/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiği PNG Olarak Dışa Aktarma – Aspose.Cells ile Excel'i HTML'ye Dönüştürme Tam Kılavuzu
 
 Hiç **grafiği PNG olarak dışa aktarmayı** doğrudan bir Excel çalışma kitabından yaparken aynı zamanda tüm sayfayı temiz, duyarlı HTML'ye dönüştürmeyi düşündünüz mü? Tek başınıza değilsiniz. Birçok geliştirici, ayrı görüntü dosyalarıyla uğraşmadan grafiklerin gösterildiği web‑hazır rapor ihtiyacıyla karşılaştığında bir çıkmaza giriyor. İyi haber şu ki, Aspose.Cells bu süreci çok kolaylaştırıyor.
@@ -311,8 +307,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve proj
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

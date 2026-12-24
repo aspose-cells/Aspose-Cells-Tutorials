@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportera Excel till HTML utan ramskript med Aspose.Cells för .NET
 
 ## Introduktion
@@ -160,12 +153,3 @@ Redo att testa det? Implementera dessa steg i ditt projekt och se skillnaden!
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Med dessa resurser är du rustad att ta itu med alla utmaningar och få ut det mesta av Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

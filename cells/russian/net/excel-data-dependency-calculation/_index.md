@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Зависимость данных Excel и расчет
-
 
 ## Введение
 Одним из важнейших аспектов автоматизации Excel является понимание зависимостей данных — как значение одной ячейки может быть подвержено влиянию других. Aspose.Cells для .NET предоставляет превосходную функциональность для обработки таких сценариев. Независимо от того, работаете ли вы с простыми вычислениями или сложными зависимостями, управляемыми данными, эти руководства могут вам помочь.
@@ -26,11 +19,3 @@
 ## Учебники по зависимости данных и расчетам в Excel
 ### [Отслеживание зависимых ячеек в Excel](./tracing-dependent-cells-in-excel/)
 Узнайте, как отслеживать зависимые ячейки в Excel с помощью Aspose.Cells для .NET, из этого простого руководства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

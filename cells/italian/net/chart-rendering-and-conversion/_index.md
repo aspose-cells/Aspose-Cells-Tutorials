@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering e conversione dei grafici
 
 ## Introduzione
@@ -54,11 +48,3 @@ Scopri come esportare i grafici Excel in presentazioni PowerPoint usando C# e As
 Impara a inserire un grafico Excel in un documento Word usando Aspose.Cells per .NET con C# in pochi passaggi.
 ### [Esporta grafico Excel in PowerPoint con C# – Guida completa](./how-to-export-excel-charts-to-powerpoint-using-c/)
 Impara a esportare i grafici Excel in presentazioni PowerPoint usando C# con Aspose.Cells, seguendo una guida dettagliata passo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

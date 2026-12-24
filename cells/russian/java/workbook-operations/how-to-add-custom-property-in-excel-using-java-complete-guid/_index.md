@@ -65,10 +65,6 @@ title: Как добавить пользовательское свойство
 url: /ru/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить пользовательское свойство в Excel с помощью Java – Полное руководство
 
 Когда‑нибудь задумывались **как добавить пользовательское свойство** в книгу Excel из Java? Возможно, вы создаёте движок отчётов и нужно пометить каждый файл идентификатором проекта, номером версии или любой метаданной, которую ваш последующий процесс сможет прочитать позже. Хорошая новость? Это довольно просто, как только у вас есть нужная библиотека.
@@ -242,17 +238,10 @@ ProjectId = 12345
 
 ![Диаграмма, показывающая как добавить пользовательское свойство в книгу Excel с помощью Java](/images/add-custom-property-diagram.png "How to add custom property example diagram")
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: PowerPoint maken vanuit Excel – Volledige Java‑gids
 url: /nl/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint maken vanuit Excel – Volledige Java‑gids
 
 Heb je je ooit afgevraagd hoe je **PowerPoint kunt maken vanuit Excel** zonder de apps handmatig te openen? Je bent niet de enige. Veel van ons moeten data‑rijke spreadsheets omzetten naar presentaties die direct klaar zijn voor gebruik, of het nu gaat om wekelijkse verkoopoverzichten of snelle updates voor stakeholders. Het goede nieuws? Met een paar regels Java‑code kun je het hele proces automatiseren – geen copy‑paste, geen handmatige opmaak.
@@ -285,7 +281,6 @@ Daar heb je het – een nette, end‑to‑end‑oplossing om **PowerPoint te mak
 
 Nu kun je die wekelijkse deck‑updates automatiseren, klant‑klare presentaties on‑the‑fly genereren, of deze conversie integreren in een grotere rapportage‑pipeline. Wil je verder gaan? Probeer aangepaste slide‑titels toe te voegen, hyperlinks in te bedden, of de output te combineren met Aspose.Sl
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -293,8 +288,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

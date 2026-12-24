@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Motor de cálculo de Excel para aplicaciones .NET
 
 ## Descripción general
@@ -77,13 +72,3 @@ Aprenda a expandir una matriz en Excel usando Aspose.Cells, con ejemplos de cód
 - Soluciones de inteligencia empresarial que requieren implementaciones de fórmulas personalizadas
 
 Explore nuestros tutoriales para dominar las capacidades del motor de cálculo en Aspose.Cells para .NET y lleve su automatización de Excel al siguiente nivel.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

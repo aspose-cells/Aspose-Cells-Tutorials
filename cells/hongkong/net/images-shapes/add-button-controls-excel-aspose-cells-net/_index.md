@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中新增按鈕控制項
 
 在當今數據驅動的世界中，自動執行 Excel 電子表格中的任務可以顯著提高生產力。本教學將指導您使用 Aspose.Cells for .NET 和 C# 將動態按鈕控制項整合到 Excel 表中。透過遵循這些步驟，您將能夠直接在 Excel 檔案中簡化工作流程。
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - [免費試用](https://releases.aspose.com/cells/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

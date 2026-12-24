@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Excel'de Yazı Tipi Adını Ayarlama
 
 Excel dosyasında yazı tipi adını ayarlamak, profesyonel ve tutarlı bir belge biçimini korumak için önemlidir. Aspose.Cells for .NET ile kolayca bir Excel çalışma kitabı oluşturabilir, bir çalışma sayfası ekleyebilir ve hücre stillerini değiştirebilirsiniz. Bu eğitim, C# dilinde belirli bir hücre için özel bir yazı tipi adı ayarlama sürecinde size yol gösterir. Adım adım kılavuzu izleyin ve Excel belge biçimlendirmenizi kolaylıkla geliştirin.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 
 Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:  
@@ -49,11 +38,3 @@ Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:
 Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).  
 Tam dokümantasyon için şu adresi ziyaret edin: [Aspose.Cells for .NET Belgeleri](https://docs.aspose.com/cells/net/).  
 Tam API referansını keşfetmek için şuraya göz atın: [Aspose.Cells for .NET API Başvurusu](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

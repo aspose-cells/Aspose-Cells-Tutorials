@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị các trang tuần tự trong Aspose.Cells
 
 ## Giới thiệu
@@ -105,11 +99,3 @@ Aspose.Cells hỗ trợ nhiều định dạng, bao gồm JPEG, BMP, TIFF và GI
 Đúng, `ImageOrPrintOptions` cho phép thiết lập DPI cho độ phân giải tùy chỉnh bằng cách sử dụng `HorizontalResolution` Và `VerticalResolution`.
 ### Nếu tôi chỉ cần hiển thị một phần của trang thì sao?  
 Bạn có thể sử dụng `PrintArea` tài sản trong `PageSetup` để xác định các khu vực cụ thể trên bảng tính cần hiển thị.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

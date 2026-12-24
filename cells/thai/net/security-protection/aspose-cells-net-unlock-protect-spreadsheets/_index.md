@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีปลดล็อกและปกป้องเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET
 ปลดล็อกศักยภาพทั้งหมดของสเปรดชีต Excel ของคุณโดยเรียนรู้วิธีปลดล็อกคอลัมน์ ล็อกแถว และป้องกันเวิร์กชีตโดยใช้ Aspose.Cells สำหรับ .NET คู่มือที่ครอบคลุมนี้จะแนะนำคุณตลอดกระบวนการนำคุณลักษณะเหล่านี้ไปใช้ได้อย่างมีประสิทธิภาพ เพื่อให้แน่ใจว่างานการจัดการข้อมูลของคุณมีความยืดหยุ่นและปลอดภัย
 
@@ -191,11 +184,3 @@ wb.Save(outputDir + "output.out.xls", SaveFormat.Excel97To2003);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

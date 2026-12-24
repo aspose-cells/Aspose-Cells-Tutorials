@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ξεκλειδώσετε και να προστατεύσετε γραμμές φύλλου εργασίας στο Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ A5: Η δωρεάν δοκιμαστική περίοδος επιτρέπει �
 - **Λήψη**: Τελευταία έκδοση από [Σελίδα λήψης του Aspose](https://releases.aspose.com/cells/java/).
 - **Αγορά**Αγοράστε μια άδεια χρήσης απευθείας μέσω [Πύλη αγορών της Aspose](https://purchase.aspose.com/buy) για αδιάλειπτη πρόσβαση.
 - **Υποστήριξη**: Επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για τυχόν ερωτήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

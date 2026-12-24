@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Ukuran Kertas Kustom di Aspose.Cells .NET untuk Rendering PDF
 ## Bevezetés
 Apakah Anda kesulitan dengan ukuran kertas default saat merender lembar kerja ke PDF menggunakan pustaka .NET? Dengan Aspose.Cells untuk .NET, Anda dapat menyesuaikan dimensi kertas untuk memenuhi persyaratan bisnis atau pencetakan tertentu. Tutorial ini memandu Anda dalam menetapkan ukuran kertas khusus untuk merender lembar kerja.
@@ -144,11 +137,3 @@ Siap untuk mencobanya sendiri? Mulailah menerapkan pengaturan ukuran kertas khus
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 Kendalikan rendering dokumen Anda dengan Aspose.Cells dan mulailah mengoptimalkan alur kerja Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

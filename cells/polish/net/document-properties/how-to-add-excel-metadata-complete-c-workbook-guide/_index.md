@@ -43,10 +43,6 @@ title: Jak dodać metadane w Excelu – Kompletny przewodnik po skoroszycie C#
 url: /pl/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać metadane Excel – Kompletny przewodnik po skoroszycie C#
 
 Zastanawiałeś się kiedyś **jak dodać metadane Excel** do pliku bez ręcznego otwierania arkusza? Nie jesteś jedynym, który drapie się po głowie nad tym problemem. W wielu aplikacjach biznesowych trzeba otagować skoroszyt takimi informacjami jak identyfikator projektu, nazwa właściciela czy numer wersji, a zrobienie tego programowo oszczędza godziny powtarzalnej pracy.
@@ -221,17 +217,10 @@ Miłego kodowania i niech Twoje arkusze zawsze niosą właściwe metadane!
 
 ![Zrzut ekranu pokazujący właściwości pliku Excel z niestandardowymi metadanymi – jak dodać metadane excel](/images/excel-metadata-screenshot.png "jak dodać metadane excel")
 
-
 ## Co warto się nauczyć dalej?
-
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

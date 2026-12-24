@@ -31,10 +31,6 @@ title: Tạo Bảng Excel Động – Hướng Dẫn Smart Marker
 url: /vi/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bảng Excel Động – Hướng Dẫn Smart Marker
 
 Bạn đã bao giờ cần **tạo bảng excel động** mà tự động mở rộng cho mỗi bản ghi trong bộ dữ liệu của bạn chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng bảng điều khiển bán hàng hàng tháng hay gói hoá đơn theo khách hàng, khả năng **điền dữ liệu excel từ json** mà không phải viết các vòng lặp vô tận có thể tiết kiệm hàng giờ.
@@ -225,8 +221,3 @@ Bước tiếp theo? Hãy thử thêm biểu đồ tham chiếu các bảng đ�
 - [Tạo Pivot Table trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Tạo Biểu Đồ Đường Động trong Excel bằng Aspose.Cells cho .NET&#58; Hướng Dẫn Từng Bước](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Cách Tạo Checkbox trong Excel sử dụng Aspose.Cells cho .NET | Hướng Dẫn Xác Thực Dữ Liệu](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

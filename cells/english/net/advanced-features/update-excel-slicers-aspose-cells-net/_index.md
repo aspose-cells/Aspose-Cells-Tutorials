@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Update Excel Slicer Items Using Aspose.Cells for .NET
 
 ## Introduction
@@ -210,12 +203,3 @@ To further explore Aspose.Cells features or dive deeper into its capabilities, c
 - **Free Trial**: Test out features with a free trial by downloading from [Aspose Downloads](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Request a temporary license for evaluation at [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support**: Access support through the Aspose forum or contact their customer service.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OLE objektum kinyerése Excelből
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Igen, az Aspose.Cells különféle OLE objektumokat képes kezelni, beleértve a
 Az Aspose.Cells programot a következő helyről telepítheted: [kiadási oldal](https://releases.aspose.com/cells/net/).
 ### Hol találok támogatást az Aspose.Cells-hez?
 Az Aspose.Cells-hez támogatást kaphatsz a következő címen: [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

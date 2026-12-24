@@ -31,10 +31,6 @@ title: Добавить комментарий к ячейке в C# – ген
 url: /ru/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить комментарий к ячейке в C# – Генерация Excel из данных
 
 Когда‑нибудь вам нужно было **добавить комментарий к ячейке** при автоматическом создании Excel‑файла в C#? Вы не одиноки, пытаясь управлять отчётами, основанными на данных, и желая, чтобы эти небольшие заметки появлялись именно там, где им место. Хорошая новость в том, что с помощью нескольких строк кода вы можете одновременно **генерировать Excel из данных** и **сохранять книгу в формате xlsx** без усилий.
@@ -181,8 +177,3 @@ class Program
 - [Добавить лист Excel в существующую книгу Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Создать книгу Excel с диаграммами, используя Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Создать и сохранить книгу Excel в PDF в ASP.NET с помощью Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el borde mediante programación en Excel
 
 ## Introducción
@@ -157,11 +151,3 @@ Puede instalar Aspose.Cells a través de NuGet o descargando la DLL del sitio.
 
 ### ¿Dónde puedo obtener ayuda si tengo problemas?  
 Puede visitar el foro de soporte de Aspose para cualquier consulta o problema que encuentre: [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Tabel exporteren naar CSV – Complete C#‑gids met aangepaste getalform
 url: /nl/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Table to CSV – Complete C# Guide with Custom Number Formats
 
 Heb je ooit moeten **export table to CSV** maar wist je niet hoe je je getallen er netjes uit kunt laten zien? Je bent niet de enige. In veel data‑exportscenario's wil je de getallen mooi opgemaakt, de CSV naar schijf geschreven, en de werkmap gesynchroniseerd blijven met eventuele formules. Deze tutorial laat je precies zien **how to export table to CSV**, hoe je **set custom number format**, hoe je **write CSV to file**, en hoe je **enable automatic calculation** zodat alles up-to-date blijft.
@@ -269,8 +265,3 @@ A: Nee. Aspose.Cells 23.9+ richt zich op .NET Standard 2.0+, dus het werkt p
 ## Samenvatting
 
 We hebben behandeld hoe je **export table to csv** kunt uitvoeren terwijl je een **custom number format** behoudt, hoe je **write csv to file** kunt doen, en hoe je **enable automatic calculation** kunt inschakelen zodat je werkmap gesynchroniseerd blijft. We hebben ook een snelle demo toegevoegd van het parseren van een Japanse‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

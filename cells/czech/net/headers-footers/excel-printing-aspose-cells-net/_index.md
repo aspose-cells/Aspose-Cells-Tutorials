@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí funkcí tisku v Excelu s Aspose.Cells .NET
 
 ## Zavedení
@@ -236,11 +229,3 @@ Tyto tiskové funkce jsou obzvláště užitečné v situacích, jako napříkla
 4. **Vzdělávací materiály**Tvorba přehledných tištěných materiálů pro vzdělávací účely.
 
 Zvládnutím těchto funkcí můžete výrazně zlepšit kvalitu a efektivitu prezentací vašich dokumentů v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les limites des objets dessinés avec Aspose.Cells
-
 
 ## Introduction
 
@@ -162,11 +155,3 @@ Vous pouvez explorer plus d'exemples et une documentation détaillée sur leur s
 
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) où vous pouvez poser des questions et obtenir de l'aide de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

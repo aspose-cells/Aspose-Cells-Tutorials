@@ -28,10 +28,6 @@ title: Buat Workbook Excel C# – Batasi Digit Signifikan di Excel
 url: /id/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel C# – Membatasi Digit Signifikan di Excel
 
 Pernah perlu **create excel workbook c#** tetapi tidak yakin bagaimana menjaga angka tetap rapi? Anda bukan satu-satunya. Ketika Anda menaruh nilai double mentah ke dalam sel, Excel suka menampilkan setiap tempat desimal—bagus untuk ilmuwan, tapi kurang cocok untuk laporan bisnis.  
@@ -163,8 +159,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Buat Workbook Excel dengan Grafik Menggunakan Aspose.Cells .NET | Panduan Langkah‑demi‑Langkah](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

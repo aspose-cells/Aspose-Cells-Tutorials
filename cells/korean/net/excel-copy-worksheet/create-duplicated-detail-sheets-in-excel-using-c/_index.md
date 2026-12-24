@@ -53,10 +53,6 @@ title: C#를 사용하여 Excel에서 중복 상세 시트 만들기
 url: /ko/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 중복 상세 시트 만들기
 
 Excel 통합 문서에서 **중복 상세 시트**를 만들어야 하는 경우, 이 가이드는 전체 과정을 단계별로 안내합니다. **여러 워크시트**를 마스터‑디테일 데이터 세트에서 생성하고 테이블에서 직접 깔끔한 Excel 보고서를 만드는 방법을 확인할 수 있습니다.
@@ -303,7 +299,6 @@ namespace ExcelDetailSheetsDemo
             processor.Options.KeepTemplate
 ```
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 전체 작동 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 자체 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
@@ -311,8 +306,3 @@ namespace ExcelDetailSheetsDemo
 - [시트 자동 이름 지정 방법 – C#에서 여러 시트 생성](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [워크시트 만들기 – 동적 Excel 생성 단계별 가이드](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [C#에서 Excel 보고서 생성 – SmartMarker 사용 전체 가이드](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

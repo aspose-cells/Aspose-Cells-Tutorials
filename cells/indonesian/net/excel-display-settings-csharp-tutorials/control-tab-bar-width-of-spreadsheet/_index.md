@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrol Lebar Bilah Tab Spreadsheet
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Cukup atur ulang `workbook.Settings.SheetTabBarWidth` ke nilai default-nya (yang
 
 ### Apakah Aspose.Cells mendukung opsi penyesuaian lain untuk tab?
 Ya, Anda juga dapat mengontrol warna tab, visibilitas, dan opsi tampilan lainnya menggunakan Aspose.Cells untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

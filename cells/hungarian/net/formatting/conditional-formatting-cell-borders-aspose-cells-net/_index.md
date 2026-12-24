@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Feltételes cellaszegélyek beállítása .NET-ben az Aspose.Cells használatával
 
 Az adatkezelés területén az információk világos megjelenítése kulcsfontosságú. A feltételes formázás lehetővé teszi az egyes adatok vizuális megkülönböztetését az Aspose.Cells for .NET használatával. Akár jelentéseket készít, akár táblázatokat elemez, a cellaszegélyek feltételes beállítása növeli a hatékonyságot és a vizuális vonzerőt.
@@ -152,11 +145,3 @@ Megtanultad, hogyan alkalmazhatsz feltételes formázást szaggatott szegéllyel
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével hatékonyan használhatod az Aspose.Cells-t az Excel-fájlok feltételes formázással való kiegészítésére, javítva mind az adatok láthatóságát, mind a döntéshozatali folyamatokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

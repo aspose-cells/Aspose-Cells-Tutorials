@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm nút Radio vào trang tính trong Excel
 
 ## Giới thiệu
@@ -141,11 +135,3 @@ Có, Aspose.Cells cung cấp nhiều tùy chọn tùy chỉnh, bao gồm thay đ
 Không, không có giới hạn cứng nào về số lượng nút radio bạn có thể thêm. Tuy nhiên, tốt nhất là giữ cho giao diện thân thiện với người dùng.
 ### Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác không?  
 Có, Aspose.Cells hỗ trợ nhiều ngôn ngữ lập trình, bao gồm Java. Nhưng hướng dẫn này tập trung cụ thể vào .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

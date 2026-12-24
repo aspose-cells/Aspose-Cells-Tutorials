@@ -53,10 +53,6 @@ title: Hur man kopierar ett område i Java – Kopiera pivottabell med Aspose.Ce
 url: /sv/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så kopierar du område i Java – Kopiera pivottabell med Aspose.Cells
 
 Har du någonsin undrat **how to copy range** från en Excel-arbetsbok till en annan utan att förlora pivottabellens integritet? Du är inte ensam. I många rapporteringspipeline är behovet av att *duplicate Excel range* samtidigt som pivottabellens logik bevaras ett dagligt huvudvärk. Lyckligtvis gör Aspose.Cells för Java detta enkelt, och i den här handledningen går vi igenom ett komplett, körbart exempel som också visar hur du **load Excel workbook**, kopierar en pivottabell och sparar resultatet.
@@ -257,8 +253,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Hur man kopierar flera kolumner i Excel med Aspose.Cells Java: En komplett guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Kopiera områdesdata](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

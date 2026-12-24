@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Tutorial: ODS-bestanden effectief lezen en valideren
 
 In de huidige, snelle zakelijke omgeving is het efficiënt verwerken van spreadsheetgegevens cruciaal voor besluitvorming en rapportage. OpenDocument Spreadsheet (ODS)-bestanden kunnen complex zijn om te beheren zonder de juiste tools. Deze tutorial laat je zien hoe je Aspose.Cells voor Java gebruikt om ODS-bestanden naadloos te lezen en te valideren.
@@ -192,11 +185,3 @@ Ontdek meer geavanceerde functies van Aspose.Cells door in de uitgebreide [docum
 - **Gratis proefperiode:** [Aspose Cells gratis proefperiode](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

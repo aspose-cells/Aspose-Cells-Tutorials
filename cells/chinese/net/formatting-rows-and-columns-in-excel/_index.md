@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中格式化行和列
 
 ## 介绍
@@ -27,7 +21,6 @@
 
 现在您的列看起来已经很清晰了，别忘了行！格式化行可以使您的数据更加生动，有助于突出趋势或重要指标。使用 Aspose.Cells，以编程方式将格式应用于 Excel 行非常简单——只需几行代码，即可获得令人惊叹的效果。我们的教程 [以编程方式将格式应用于 Excel 行](./applying-formatting-to-an-excel-row/) 旨在指导您无缝完成此过程。 
 
-
 ## Excel 教程：格式化行和列
 ### [自定义列的格式设置](./customizing-a-column/)
 本分步指南将指导您如何使用 Aspose.Cells for .NET 自定义 Excel 中的列格式。非常适合开发人员自动化 Excel 任务。
@@ -38,11 +31,3 @@
 ### [如何在 C# 中格式化 Excel 列 – 完整指南](./how-to-format-excel-columns-in-c-complete-guide/)
 本完整指南详细演示如何使用 Aspose.Cells for .NET 在 C# 中设置 Excel 列的格式，包括数字、日期和自定义样式。
 ### [如何在 C# 中使用 wrapcols 将 Excel 中的数据换行](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تأثير الشطب على النص في Excel
 
 ## مقدمة
@@ -125,11 +119,3 @@ Aspose.Cells هي مكتبة قوية لإدارة ملفات Excel في تطب�
 نعم، يمكنك العثور على الكثير من الأمثلة ومقتطفات التعليمات البرمجية في [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم والمساعدة المجتمعية من [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: أتمتة إنشاء الفواتير – تسمية ورقة العمل
 url: /ar/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة إنشاء الفواتير – تسمية أوراق العمل ديناميكيًا وتكرارها في C#
 
 هل تساءلت يومًا كيف **أتمتة إنشاء الفواتير** دون الحاجة إلى نسخ الأوراق يدويًا لكل طلب؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى ورقة عمل منفصلة لكل فاتورة ويرغبون أيضًا في أن يعكس اسم الورقة رقم الطلب. في هذا الدرس سنحل هذه المشكلة باستخدام `SmartMarkerProcessor` من SmartMarker ونُظهر لك **كيفية تسمية أوراق العمل** ديناميكيًا مع تغطية **كيفية تكرار ورقة العمل** لكل سجل. في النهاية ستحصل على عينة C# جاهزة للتنفيذ تُنتج مصنفًا حيث كل فاتورة توجد في تبويب خاص بها، مُسمى بشكل جميل.
@@ -291,8 +287,3 @@ namespace InvoiceAutomation
 من سحب البيانات، إعداد القالب، تكوين `SmartMarkerOptions`، إلى معالجة الحالات الخاصة، لديك الآن حل كامل وقابل للتنفيذ. الآن جرّب إضافة جداول بنود، تطبيق تنسيق شرطي، أو تصدير نفس البيانات إلى PDF لإنشاء خط أنابيب فواتير آلي بالكامل.
 
 هل أنت مستعد للارتقاء؟ استكشف مواضيع ذات صلة مثل “تصدير Excel بالجملة باستخدام Aspose.Cells”، “تحويل أوراق العمل إلى PDF”، أو “إرسال الفواتير المُولدة بالبريد الإلكتروني مباشرة من C#”. السماء هي الحد—برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

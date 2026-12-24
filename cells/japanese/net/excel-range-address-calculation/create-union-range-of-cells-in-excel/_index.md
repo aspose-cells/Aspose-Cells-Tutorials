@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでセルの結合範囲を作成する
 
 ## 導入
@@ -88,11 +82,3 @@ Excel の結合範囲を使用すると、連続していないセル範囲を�
 はい！Aspose.CellsはJava、Pythonなど、複数の言語でご利用いただけます。ご希望の言語のサポートについては、Asposeのドキュメントをご覧ください。
 ### Aspose.Cells の一時ライセンスを取得する方法はありますか?
 はい、取得できます [一時ライセンス](https://purchase.aspose.com/temporary-license/) 評価目的のため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

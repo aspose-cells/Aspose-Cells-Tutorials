@@ -38,10 +38,6 @@ title: Aspose.Cells के साथ Excel को TXT में निर्य�
 url: /hi/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel को TXT में निर्यात करने और दशमलव सटीकता को नियंत्रित करने का तरीका
 
 यदि आपको **Excel को TXT में निर्यात** करना है और सुनिश्चित करना है कि आउटपुट एक विशिष्ट दशमलव स्थानों की संख्या का सम्मान करे, तो यह गाइड एक पूर्ण समाधान प्रदान करता है। आप देखेंगे कि कैसे दशमलव स्थानों को सीमित किया जाए, महत्वपूर्ण अंकों को रखा जाए, और Aspose.Cells लाइब्रेरी for Java का उपयोग करके **वर्कबुक को TXT के रूप में सहेजा** जाए।
@@ -187,8 +183,3 @@ public class ExportExcelToTxtDemo {
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में बनाना और निर्यात करना | वर्कबुक ऑपरेशन्स गाइड](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel को टेक्स्ट के रूप में सहेजें – Excel को TXT में निर्यात करने के लिए पूर्ण C# गाइड](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को इमेज के रूप में निर्यात करना: एक चरण-दर-चरण गाइड](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

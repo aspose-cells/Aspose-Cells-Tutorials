@@ -61,10 +61,6 @@ title: Como criar uma pasta de trabalho do Excel com formato de moeda e fonte em
 url: /pt/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho Excel com formato de moeda e fonte em negrito em Java
 
 Se você precisa **criar uma pasta de trabalho Excel** programaticamente, este guia mostra exatamente como fazer. Vamos percorrer a criação de uma pasta de trabalho, a aplicação de um formato de moeda, a adição de fonte em negrito e o uso do recurso **como importar estilo** do Aspose.Cells para que cada célula importada tenha aparência consistente.
@@ -256,8 +252,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Criar uma pasta de trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Como criar e formatar células Excel usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Como estilizar células Excel e adicionar hyperlinks usando Aspose.Cells para Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

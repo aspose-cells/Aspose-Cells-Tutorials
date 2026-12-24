@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa en SEO-rik handledning: Anpassa arbetsboksfärger med Aspose.Cells Java
 
 ## Introduktion
@@ -226,11 +219,3 @@ Försök att implementera dessa anpassningar i dina projekt och se hur de förb�
 - [Supportforum](https://forum.aspose.com/c/cells/9) 
 
 Ge dig ut på din resa med Aspose.Cells idag och förändra hur du hanterar kalkylbladsdata!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

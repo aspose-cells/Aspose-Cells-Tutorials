@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить гиперссылки в диапазоне в .NET
 
 ## Введение
@@ -113,11 +107,3 @@ Aspose.Cells — это библиотека .NET для работы с фай�
 Для эффективного использования библиотеки желательны базовые знания программирования на C# или .NET.
 ### Как я могу получить поддержку, если у меня возникли проблемы с Aspose.Cells?
 Вы можете получить доступ к форуму поддержки [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

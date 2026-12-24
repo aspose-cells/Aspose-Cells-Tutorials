@@ -55,10 +55,6 @@ title: Cách nhập danh sách vào Excel và định dạng cột trong Java
 url: /vi/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhập danh sách vào Excel và định dạng cột trong Java
 
 Nếu bạn cần **nhập danh sách vào Excel** từ một ứng dụng Java, hướng dẫn này sẽ cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy ngay. Bạn sẽ thấy cách tạo một workbook Excel, nhập một danh sách các map dưới dạng bảng dữ liệu, áp dụng kiểu chữ đậm cho một cột cụ thể, và lưu kết quả dưới dạng tệp **xlsx**.
@@ -233,8 +229,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

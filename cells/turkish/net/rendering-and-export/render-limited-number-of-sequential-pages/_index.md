@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Sıralı Sayfaları Oluştur
 
 ## giriiş
@@ -105,11 +99,3 @@ Büyük dosyalar için, bellek kullanımını etkili bir şekilde yönetmek amac
 Evet, `ImageOrPrintOptions` kullanarak özel çözünürlük için DPI ayarlamasına izin verir `HorizontalResolution` Ve `VerticalResolution`.
 ### Ya sayfanın yalnızca bir kısmını işlemem gerekirse?  
 Kullanabilirsiniz `PrintArea` mülk `PageSetup` Bir çalışma sayfasında oluşturulacak belirli alanları tanımlamak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

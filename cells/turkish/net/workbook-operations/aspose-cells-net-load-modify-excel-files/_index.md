@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Dosyalarını Verimli Şekilde Yükleyin ve Değiştirin
 
 ## giriiş
@@ -236,11 +229,3 @@ C4: Aspose.Cells, .xlsb gibi eski sürümler de dahil olmak üzere çeşitli Exc
 
 **S5: Aspose.Cells for .NET kullanarak grafikler oluşturabilir miyim?**
 C5: Evet, Aspose.Cells verileri etkili bir şekilde görselleştirmek için kapsamlı grafikleme yetenekleri sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

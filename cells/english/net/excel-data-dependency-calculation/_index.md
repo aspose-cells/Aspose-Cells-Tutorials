@@ -7,14 +7,7 @@ weight: 34
 url: /net/excel-data-dependency-calculation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Data Dependency and Calculation
-
 
 ## Introduction
 One of the most important aspects of Excel automation is understanding data dependencies—how one cell's value can be influenced by others. Aspose.Cells for .NET provides excellent functionality for handling these scenarios. Whether you're working on simple calculations or complex data-driven dependencies, these tutorials can help you out.
@@ -26,11 +19,3 @@ Ever wondered how to track which cells are dependent on a particular cell’s va
 ## Excel Data Dependency and Calculation Tutorials
 ### [Tracing Dependent Cells in Excel](./tracing-dependent-cells-in-excel/)
 Learn how to trace dependent cells in Excel using Aspose.Cells for .NET with this easy-to-follow tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

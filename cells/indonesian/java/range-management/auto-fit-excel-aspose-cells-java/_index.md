@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sesuaikan Baris & Kolom Secara Otomatis di Excel dengan Aspose.Cells untuk Java
 
 ## Cara Menerapkan Fitur Penyesuaian Otomatis untuk File Excel Menggunakan Aspose.Cells untuk Java
@@ -180,12 +173,3 @@ Untuk informasi tambahan, lihat:
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/java/)
 
 Támogatásért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9)Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

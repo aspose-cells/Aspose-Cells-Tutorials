@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Bagan di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Pengembang
 
 ## Bevezetés
@@ -236,11 +229,3 @@ Terapkan teknik ini dalam proyek Anda berikutnya dan lihat bagaimana teknik ini 
    - Ya, ia mendukung berbagai jenis grafik termasuk kolom, garis, pai, dan banyak lagi.
 4. **Bahasa pemrograman apa yang dapat digunakan dengan Aspose.Cells?**
    - Ia terutama mendukung C# dan VB.NET tetapi juga menawarkan API untuk Java, Python, dan bahasa lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: जावा में एक्सेल शीट को डुप्�
 url: /hi/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Excel शीट को डुप्लिकेट करें और Pivot Table को अपरिवर्तित रखें
 
 यदि आपको **Excel शीट को डुप्लिकेट** करना है और सभी Pivot Table को जीवित रखना है, तो यह गाइड आपको बिल्कुल वही तरीका दिखाएगा। आप एक संक्षिप्त समाधान देखेंगे जो शीट को कॉपी करता है, एक विशिष्ट रेंज को कॉपी करता है, और यहाँ तक कि Pivot Table को दूसरे वर्कबुक में भी कॉपी करता है—सभी शुद्ध Java में Aspose.Cells का उपयोग करके।
@@ -215,8 +211,3 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 - [Java में Worksheet को डुप्लिकेट करें और Pivot Tables को संरक्षित रखें](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [Java में Pivot Table को कॉपी करें – पूर्ण Aspose.Cells गाइड](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Java में रेंज कॉपी करें और Pivot Table को संरक्षित रखें](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

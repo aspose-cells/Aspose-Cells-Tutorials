@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 머리글과 바닥글에 이미지를 삽입하는 방법
 
 ## 소개
@@ -183,11 +176,3 @@ workbook.Save(dataDir + "InsertImageInHeaderFooter_out.xls");
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 종합 가이드를 통해 Aspose.Cells for .NET을 프로젝트에서 자신 있게 사용하는 데 필요한 지식을 얻을 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

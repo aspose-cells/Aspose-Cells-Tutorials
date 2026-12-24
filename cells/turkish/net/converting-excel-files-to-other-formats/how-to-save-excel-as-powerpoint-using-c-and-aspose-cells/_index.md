@@ -35,10 +35,6 @@ title: C# ve Aspose.Cells kullanarak Excel'i PowerPoint olarak kaydetme
 url: /tr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ve Aspose.Cells ile Excel’i PowerPoint Olarak Kaydetme
 
 Bir .NET projesinde **Excel’i PowerPoint olarak kaydetmeniz** gerekiyorsa, bu kılavuz size tamamen çalışır bir çözüm sunar. XLSX çalışma kitabını nasıl yükleyeceğinizi, sayfadaki her metin kutusunu düzenlenebilir hale getireceğinizi ve sonucu bir PPTX dosyasına dışa aktaracağınızı sadece birkaç C# satırıyla göreceksiniz.
@@ -209,8 +205,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak daha ya
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

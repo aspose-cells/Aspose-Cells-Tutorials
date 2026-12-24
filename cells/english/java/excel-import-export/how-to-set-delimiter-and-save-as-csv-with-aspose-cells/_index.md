@@ -59,10 +59,6 @@ title: How to set delimiter and save as CSV with Aspose.Cells
 url: /java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set delimiter and save as CSV with Aspose.Cells
 
 If you need to **how to set delimiter** while exporting data from an Excel workbook, this guide shows you a complete, end‑to‑end solution using Aspose.Cells for Java. You’ll learn how to configure the CSV delimiter, limit the number of significant digits, export a CSV string, and refresh dynamic‑array formulas after loading a workbook.
@@ -298,17 +294,10 @@ public class AsposeCsvFullDemo {
 | CSV shows extra quotes | Cells contain commas while delimiter is also a comma | Use a different delimiter (`;` or `\t`) via `setDelimiter` |
 | Numbers are rounded incorrectly | `setSignificantDigits` applied after custom number format | Apply `setNumberFormat` **before** `setSignificantDigits`
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Load a CSV File Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [How to Load CSV Files Using Custom Parsers in Java with Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

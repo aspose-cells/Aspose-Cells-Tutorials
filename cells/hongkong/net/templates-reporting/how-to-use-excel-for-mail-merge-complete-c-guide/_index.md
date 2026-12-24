@@ -28,10 +28,6 @@ title: 如何使用 Excel 進行合併列印 – 完整 C# 指南
 url: /zh-hant/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Excel 進行郵件合併 – 完整 C# 教學
 
 有沒有想過 **如何使用 Excel 進行郵件合併**，而不必每次手動開啟 Excel？你並不是唯一有此需求的人。在許多企業儀表板中，我們需要把資料灑入預先格式化的試算表，然後將結果傳送給客戶或報表系統。好消息是，只要幾行 C# 程式碼，就能把空白活頁簿變成功能完整的郵件合併範本，讓引擎自行處理繁重工作。
@@ -256,8 +252,3 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 - [如何使用 Aspose.Cells for .NET 依名稱存取 Excel 儲存格：逐步指南](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 為 Excel 儲存格新增邊框：逐步指南](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [如何在 Excel 中使用 Aspose.Cells for .NET 新增分頁符號：完整指南](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

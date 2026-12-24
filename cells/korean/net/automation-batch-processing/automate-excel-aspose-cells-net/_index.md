@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 작업 자동화: 포괄적인 가이드
 
 C#을 사용하여 Excel 작업을 간소화하고 싶으신가요? 보고서 생성이든 대용량 데이터 세트 처리든, **.NET용 Aspose.Cells** 강력한 솔루션을 제공합니다. 이 튜토리얼에서는 통합 문서 및 워크시트 조작 방법을 안내하고 애플리케이션에서 익명 사용자 지정 객체를 사용하는 방법을 보여줍니다.
@@ -156,12 +149,3 @@ Aspose.Cells for .NET을 사용하여 Excel 파일을 조작하고 사용자 지
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이제 Aspose.Cells for .NET을 사용하여 Excel 작업을 자동화하는 방법을 알았으니, 애플리케이션 구축을 시작하고 얼마나 많은 시간을 절약할 수 있는지 확인해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

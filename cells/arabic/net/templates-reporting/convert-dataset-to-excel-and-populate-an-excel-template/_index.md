@@ -34,10 +34,6 @@ title: تحويل مجموعة البيانات إلى إكسل وتعبئة ق�
 url: /ar/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل مجموعة البيانات إلى Excel وتعبئة قالب Excel
 
 إذا كنت بحاجة إلى **تحويل مجموعة البيانات إلى Excel** وتعبئة دفتر عمل موجود تلقائيًا، يوضح لك هذا الدليل كيفية القيام بذلك باستخدام Aspose.Cells for .NET. ستتعلم كيفية **تحميل قالب Excel**، استبدال العلامات الذكية بالبيانات، و**إنشاء Excel من القالب** في بضع أسطر من الشيفرة فقط.
@@ -204,7 +200,6 @@ class Program
 
 ---
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -212,8 +207,3 @@ class Program
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

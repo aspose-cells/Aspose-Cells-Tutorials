@@ -61,10 +61,6 @@ title: Как внедрить шрифты в SVG из Excel – полное 
 url: /ru/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты в SVG из Excel – Полное руководство на Java
 
 Как встраивать шрифты в SVG из рабочей книги Excel — частый вопрос среди разработчиков, которым нужны чёткие, масштабируемые графики для веба. Будь то преобразование панели продаж в векторную иллюстрацию или простое желание, чтобы диаграммы из Excel выглядели одинаково в браузере, правильная работа со шрифтами имеет решающее значение. В этом руководстве мы пройдём процесс **export Excel to SVG**, гарантируя, что каждый глиф будет встроен, так что итоговый файл действительно автономный.
@@ -230,14 +226,8 @@ public class ExcelToSvg {
 
 ## Что изучать дальше?
 
-
 Ниже представлены руководства, тесно связанные с темами, раскрытыми в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

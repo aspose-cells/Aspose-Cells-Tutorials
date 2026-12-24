@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การออกแบบสมุดงานโดยใช้ SmartMarkers ใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -205,11 +198,3 @@ SmartMarkers ช่วยให้คุณเชื่อมโยงเซล�
 
 **คำถามที่ 3: ฉันสามารถใช้ SmartMarkers สำหรับรูปแบบไฟล์ที่ไม่ใช่ Excel ได้หรือไม่**
 Aspose.Cells ได้รับการออกแบบมาโดยเฉพาะสำหรับไฟล์ Excel อย่างไรก็ตาม คุณสามารถแปลงรูปแบบไฟล์อื่นเป็น Excel ได้ก่อนที่จะนำ SmartMarkers ไปใช้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

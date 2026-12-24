@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java for Tab-Delimited Files
 
 ## Introduction
@@ -139,11 +132,3 @@ Next steps include exploring more advanced features of Aspose.Cells or integrati
 - **Free Trial:** Try out features with a free trial available on their [release page](https://releases.aspose.com/cells/java/).
 - **Temporary License:** Apply for a temporary license through [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support:** For queries, visit the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

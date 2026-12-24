@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Veri Alanı Biçimini Programatik Olarak Ayarlama
 
 ## giriiş
@@ -119,11 +113,3 @@ XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekl
 Birkaç seçeneğiniz var! Lisans satın alabilirsiniz [Sayfayı satın al](https://purchase.aspose.com/buy)Alternatif olarak, bir [Geçici Lisans](https://purchase.aspose.com/temporary-license/) da mevcuttur.
 ### Sorun yaşarsam nereden destek alabilirim?
 Desteklerini şu adreste bulabilirsiniz: [Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

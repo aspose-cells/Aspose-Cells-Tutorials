@@ -29,10 +29,6 @@ title: Java에서 새 워크북 만들기 – 단계별 가이드
 url: /ko/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 새 워크북 만들기 – 완전 프로그래밍 가이드
 
 저수준 파일 스트림을 직접 다루지 않고 **create new workbook**을 Java에서 만드는 방법이 궁금하셨나요? 혼자가 아닙니다. 보고서 엔진을 구축하거나 프로젝트 전용 Excel 파일을 배포해야 할 때, 프로그래밍으로 Excel 워크북을 생성할 수 있는 능력은 필수 기술입니다.  
@@ -205,8 +201,3 @@ Loaded ProjectId: 12345
 - [Aspose.Cells Java를 사용해 Excel을 HTML로 만들고 내보내는 방법 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

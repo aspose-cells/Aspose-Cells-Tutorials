@@ -7,18 +7,11 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s grafickými daty
 
 ## Zavedení
 
 Prozkoumejte komplexní kolekci tutoriálů zaměřených na práci s daty grafů v Aspose.Cells pro .NET. Tento článek vám poskytne snadno srozumitelný návod pro vytváření, úpravy a extrakci dat grafů v Excelu. Ať už jste začátečník nebo zkušený vývojář, naše tutoriály rozdělují složité procesy na snadno zvládnutelné kroky. Ponořením se do těchto tutoriálů odemknete potenciál Aspose.Cells, což vám zjednoduší a zefektivní tvorbu grafů. Přidejte se k nám a ponoříme se do vytváření grafu s čárovými značkami dat, hledání typů hodnot X a Y v sériích grafů a extrakci podnadpisů grafů ze souborů ODS. Každá sekce nabízí podrobná vysvětlení, tipy a triky, které vám zajistí, že tyto techniky budete moci bez problémů aplikovat ve svých projektech.
-
 
 ## Vytvořit čárový graf s datovými značkami
 Vytváření grafů v Excelu se někdy může zdát jako snaha vyřešit hádanku, aniž byste věděli, jak obrázek vypadá. S Aspose.Cells pro .NET však můžete snadno vytvořit čárový graf s datovými značkami, který nejen zobrazuje vaše data, ale také to dělá vizuálně atraktivním způsobem. Představte si, že byste mohli jasně prezentovat trendy v čase! Tento tutoriál vás krok za krokem provede celým procesem a zajistí, že pochopíte každou jeho část, od inicializace grafu až po úpravu jeho vzhledu. Je to jako mít osobního průvodce bludištěm, díky čemuž je cesta mnohem příjemnější. [Číst dále](./create-line-with-data-marker-chart/).
@@ -36,11 +29,3 @@ Naučte se, jak v Excelu vytvořit čárový graf s datovými značkami pomocí 
 Naučte se pomocí tohoto podrobného a snadno srozumitelného průvodce hledat typy hodnot X a Y v sériích grafů pomocí Aspose.Cells pro .NET.
 ### [Získat titulky grafu pro soubor ODS](./get-chart-subtitle-for-ods-file/)
 Prozkoumejte tento podrobný návod krok za krokem, jak extrahovat titulky grafů ze souborů ODS pomocí Aspose.Cells pro .NET. Ideální pro vývojáře.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

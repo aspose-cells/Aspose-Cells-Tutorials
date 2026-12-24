@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperar datos de celdas en Excel
 
 ## Introducción
@@ -46,7 +40,6 @@ Con estos espacios de nombres importados, ya está listo para empezar a programa
 
 El primer paso es definir la ruta al directorio de documentos donde se encuentra el archivo de Excel. Esto es crucial, ya que le indica a la aplicación dónde encontrar el archivo con el que desea trabajar.
 
-
 ```csharp
 // La ruta al directorio de documentos.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Reemplazar `"Your Document Directory"` con el camino real donde se encuentra `bo
 ## Paso 2: Abra el libro de trabajo existente
 
 Ahora que tiene configurado el directorio de documentos, el siguiente paso es abrir el libro de trabajo (archivo de Excel) con el que desea trabajar.
-
 
 ```csharp
 // Abrir un libro de trabajo existente
@@ -70,7 +62,6 @@ Aquí creamos un `Workbook` objeto pasando la ruta completa del archivo de Excel
 
 Después de abrir el libro, deberá acceder a la hoja de cálculo específica de la que desea recuperar datos. En este caso, accederemos a la primera hoja de cálculo.
 
-
 ```csharp
 // Accediendo a la primera hoja de trabajo
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ El `Worksheets` La colección permite acceder a diferentes hojas del libro. El �
 ## Paso 4: Recorrer las celdas
 
 Ahora que tienes la hoja de cálculo, es hora de recorrer cada celda para recuperar los datos. ¡Aquí es donde ocurre la magia!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Puede obtener ayuda visitando el [Foro de Aspose](https://forum.aspose.com/c/cel
 
 ### ¿Existe una licencia temporal disponible?  
 Sí, Aspose ofrece una licencia temporal para fines de evaluación. Puede encontrar más información. [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

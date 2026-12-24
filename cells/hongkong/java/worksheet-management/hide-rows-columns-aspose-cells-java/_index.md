@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 隱藏 Excel 中的行和列
 
 在動態的商業世界中，高效率的電子表格管理至關重要。無論您是產生報告還是組織數據，隱藏特定的行或列都可以顯著提高可讀性並簡化流程。本綜合指南將指導您使用 Aspose.Cells 函式庫和 Java 無縫隱藏 Excel 檔案中的行和列。
@@ -147,11 +140,3 @@ workbook.save(outDir + "/HidingRowsandColumns_out.xls");
 - [購買授權或取得免費試用版](https://purchase.aspose.com/buy)
 
 準備好增強您的 Excel 文件管理了嗎？今天就在您的專案中實施這些解決方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: كيفية حفظ دفتر العمل في C# – دليل برمجي ش�
 url: /ar/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ دفتر العمل في C# – دليل برمجة شامل
 
 هل تساءلت يوماً **كيف تحفظ دفتر العمل** بعد إجراء تغييرات برمجياً؟ ربما قمت بتحميل ورقة إكسل، عدّلت بعض الخلايا، والآن تحتاج إلى إرجاع الملف إلى القرص—*دون* فقدان أحدث نتائج الصيغ. الخبر السار؟ الأمر بسيط جداً، خاصةً مع مكتبة قوية مثل Aspose.Cells.
@@ -207,8 +203,3 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 - [كيفية حفظ ملفات إكسل بصيغ متعددة باستخدام Aspose.Cells .NET (دليل 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [كيفية تحميل دفتر عمل إكسل دون أسماء معرفة باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [كيفية حفظ صفحات محددة من ملف إكسل كملف PDF باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

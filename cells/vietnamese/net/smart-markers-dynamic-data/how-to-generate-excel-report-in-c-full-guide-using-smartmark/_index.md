@@ -25,10 +25,6 @@ title: Cách tạo báo cáo Excel trong C# – Hướng dẫn đầy đủ sử
 url: /vi/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Báo Cáo Excel trong C# – Hướng Dẫn Toàn Diện Sử Dụng SmartMarker
 
 Bạn đã bao giờ tự hỏi **cách tạo báo cáo Excel** trong C# mà không phải viết mã lặp lại từng ô? Bạn không phải là người duy nhất. Hầu hết các lập trình viên gặp khó khăn khi cần một báo cáo đa trang, đa sheet, phản ánh mối quan hệ master‑detail—ví dụ đơn hàng và các mục chi tiết—nhưng không muốn tự xây dựng lại từ đầu mỗi lần.
@@ -277,8 +273,3 @@ Tiếp theo, bạn có thể khám phá:
 - Tự động hoá quy trình **c# excel automation** lấy dữ liệu từ API hoặc cơ sở dữ liệu.
 
 Hãy thử, tùy chỉnh mẫu, và xem nhanh chóng bạn có thể biến dữ liệu thô thành một báo cáo Excel chuyên nghiệp. Có câu hỏi hoặc trường hợp sử dụng thú vị? Để lại bình luận bên dưới—chúc bạn coding vui! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

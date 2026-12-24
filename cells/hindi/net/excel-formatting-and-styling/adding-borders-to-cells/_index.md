@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सेल्स में बॉर्डर जोड़ना
 
 ## परिचय
@@ -118,11 +112,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 हां, आप अस्थायी लाइसेंस का अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### क्या मैं Aspose.Cells का उपयोग करके केवल बॉर्डर से अधिक को अनुकूलित कर सकता हूँ?
 बिल्कुल! आप सेल के रंग, फ़ॉन्ट, फ़ॉर्मूले और बहुत कुछ बदल सकते हैं। संभावनाएँ अनंत हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /th/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แผนภูมิน้ำตก
 
 ## บทนำสู่แผนภูมิน้ำตกโดยใช้ Aspose.Cells for Java
@@ -170,14 +166,6 @@ A: ใช่. หลังจากแก้ไขค่าของเซลล
 **ทดสอบด้วย:** Aspose.Cells for Java (latest)  
 **ผู้เขียน:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -222,11 +210,3 @@ workbook.save("WaterfallChart.xlsx");
 - [ปรับแต่งป้ายข้อมูลแผนภูมิ Excel ด้วย Aspose.Cells for Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [เพิ่มป้ายข้อมูลในแผนภูมิ Excel ด้วย Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [วิธีสร้างและส่งออกแผนภูมิใน Java ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

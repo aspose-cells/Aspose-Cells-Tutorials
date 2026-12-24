@@ -37,10 +37,6 @@ title: Copia intervallo tra cartelle di lavoro in Java – guida passo‑passo
 url: /it/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia intervallo tra cartelle di lavoro in Java – guida passo‑a‑passo
 
 Se hai bisogno di **copiare un intervallo tra cartelle di lavoro** in Java, Aspose.Cells fornisce un'API pulita che gestisce oggetti complessi come tabelle pivot e immagini. Questo tutorial mostra come **copiare una cartella di lavoro con tabella pivot**, **esportare un'immagine in PowerPoint** e **rimuovere l'AutoFilter da una tabella Excel** mantenendo il codice facile da leggere e da mantenere.
@@ -224,8 +220,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Copia immagini tra fogli in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Copia impostazioni di configurazione pagina tra fogli di lavoro in Excel usando Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Copia fogli di lavoro Excel tra cartelle di lavoro](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

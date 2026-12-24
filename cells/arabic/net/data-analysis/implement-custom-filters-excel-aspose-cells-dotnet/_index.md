@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ المرشحات المخصصة في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -165,11 +158,3 @@ A3: بشكل افتراضي، `Contains` قد يكون المشغل غير حس�
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك نحو إتقان أتمتة Excel باستخدام Aspose.Cells لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

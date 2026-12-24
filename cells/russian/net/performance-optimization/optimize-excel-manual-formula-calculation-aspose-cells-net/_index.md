@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте Excel с помощью ручного расчета формул с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -155,11 +148,3 @@ workbook.Save(outputDir + "new_workbook.xlsx", SaveFormat.Xlsx);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Цель этого руководства — предоставить надежную основу для оптимизации рабочих книг Excel с помощью Aspose.Cells, что позволит вам повысить производительность и функциональность ваших приложений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

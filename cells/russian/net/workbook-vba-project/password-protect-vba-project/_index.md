@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитите паролем проект VBA рабочей книги Excel с помощью Aspose.Cells
 
 ## Введение
@@ -76,12 +70,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Да, вы можете снять защиту проекта VBA с помощью `Unprotect` метод, указав правильный пароль.
 ### Работает ли защита паролем во всех версиях Excel?
 Да, если файл Excel имеет подходящий формат (.xlsm), защита паролем должна работать в разных версиях Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

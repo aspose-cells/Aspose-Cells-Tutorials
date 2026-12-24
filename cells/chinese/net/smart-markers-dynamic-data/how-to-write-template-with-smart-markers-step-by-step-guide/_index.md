@@ -20,10 +20,6 @@ title: 如何使用智能标记编写模板——一步一步指南
 url: /zh/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Smart Markers 编写模板 – 完整教程  
 
 是否曾经想过 **how to write template** 能够根据你的数据自动展开？你并不孤单——许多开发者在需要动态 Excel 报表时会卡住，因为不知道该使用哪个 API 功能。好消息是？使用 Aspose.Cells Smart Markers，你可以创建单元格模板，绑定层次化数据，并让库为你重复行。在本指南中，我们还将介绍 **how to repeat rows**、**how to bind data**，甚至 **how to generate report** 文件，而无需手动遍历工作表。
@@ -286,8 +282,3 @@ ${/Detail}";
 随意尝试——更换数据源、添加更多嵌套层级，或与公式结合使用。Smart Markers 的灵活性让你减少编写循环的时间，更多时间用于交付价值。
 
 *Happy coding! 如果遇到任何问题，欢迎在下方留言或在 Stack Overflow 上使用标签 `aspose-cells` 与我联系。让我们保持交流。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

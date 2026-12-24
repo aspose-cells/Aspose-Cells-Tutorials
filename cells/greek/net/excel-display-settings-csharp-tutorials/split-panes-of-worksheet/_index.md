@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχωρισμένα τμήματα παραθύρων του φύλλου εργασίας
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ book.Save(dataDir + "output.xls");
 
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells χωρίς άδεια χρήσης;  
 Ναι, αλλά έχει περιορισμούς. Για μια ολοκληρωμένη εμπειρία, είναι καλύτερο να χρησιμοποιήσετε ένα [προσωρινός](https://purchase.aspose.com/tempήary-license/) or [άδεια επί πληρωμή](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

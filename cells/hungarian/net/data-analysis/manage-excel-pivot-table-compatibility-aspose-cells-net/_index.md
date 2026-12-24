@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel Pivot tábla kompatibilitásának kezelése az Aspose.Cells for .NET programmal
 ## Bevezetés
 Az Excel-fájlokkal való munka gyakran kompatibilitási problémákkal jár, amikor a kimutatástáblákat különböző Excel-verziók vagy platformok között kezeli. A régebbi verziók, például az Excel 2003 és az újabb verziók közötti adatkezelési különbségek bonyodalmakat okozhatnak. Ez az útmutató bemutatja, hogyan kezelheti ezeket a kihívásokat az Aspose.Cells for .NET használatával.
@@ -163,12 +156,3 @@ V: Igen, a jobb olvashatóság érdekében módosíthatja a stílusokat, példá
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el elsajátítani az Excel fájlkezelést az Aspose.Cells for .NET segítségével még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

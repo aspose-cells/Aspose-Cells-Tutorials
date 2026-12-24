@@ -32,10 +32,6 @@ title: C#でテーブルのオートフィルタを削除し、上級のワー�
 url: /ja/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テーブルからオートフィルタを削除し、C#で高度なブックタスクを処理する方法
 
 Excel ファイルで **テーブルからオートフィルタを削除** したい場合、本ガイドでは Aspose.Cells for .NET を使用した正確な手順を示します。また、**範囲を別ブックにコピー**、**チャートを PowerPoint にエクスポート**、**ブックを pptx として保存** し、シェイプを編集可能なままに保つ方法も紹介します。完全に実行可能なコードが含まれているので、プロジェクトに貼り付けるだけで結果をすぐに確認できます。
@@ -239,8 +235,3 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 - [How to remove autofilter from table in Excel using Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [How to copy range from Excel and export it to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

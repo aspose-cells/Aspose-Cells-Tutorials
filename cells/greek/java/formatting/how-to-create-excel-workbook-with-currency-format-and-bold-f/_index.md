@@ -63,10 +63,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας Exce
 url: /el/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε excel workbook με μορφή νομίσματος και έντονη γραμματοσειρά σε Java
 
 Αν χρειάζεστε να **create excel workbook** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα περάσουμε από τη δημιουργία ενός βιβλίου εργασίας, την εφαρμογή μορφής νομίσματος, την προσθήκη έντονης γραμματοσειράς, και τη χρήση της δυνατότητας **how to import style** του Aspose.Cells ώστε κάθε εισαγόμενο κελί να φαίνεται συνεπές.
@@ -256,8 +252,3 @@ public class StyleArrayImportTutorial {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

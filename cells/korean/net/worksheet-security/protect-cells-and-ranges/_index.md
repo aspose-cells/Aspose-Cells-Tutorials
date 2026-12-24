@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트의 셀과 범위 보호
 
 ## 소개
@@ -104,11 +98,3 @@ Aspose.Cells는 Excel 파일을 작업하는 데 필요한 강력한 도구 세�
 물론입니다! 필요한 만큼 편집 가능한 범위를 추가하려면 다음을 호출하세요. `allowRanges.Add()` 여러 번.
 ### Aspose.Cells는 어떤 다른 보안 기능을 제공하나요?
 Aspose.Cells는 통합 문서 암호화, 파일 암호 설정, 셀 및 시트 보호 등 다양한 보안 기능을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

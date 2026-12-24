@@ -33,10 +33,6 @@ title: สร้าง PowerPoint จาก Excel ด้วย Aspose.Cells – 
 url: /th/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PowerPoint จาก Excel ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้อง **สร้าง PowerPoint จาก Excel** คู่มือนี้จะแสดงวิธีทำด้วย Aspose.Cells สำหรับ .NET คุณจะได้เรียนรู้การ **ส่งออก Excel ไปยัง PowerPoint** แปลงไฟล์ XLSX เป็นงานนำเสนอ PPTX และปรับแต่งสไลด์ที่ได้โดยไม่ต้องออกจากโปรเจกต์ C# ของคุณ
@@ -212,8 +208,3 @@ presentation.Save(pptxPath, SaveFormat.Pptx);
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Convert Excel To Powerpoint Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

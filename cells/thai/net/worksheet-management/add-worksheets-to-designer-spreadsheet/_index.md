@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเวิร์กชีตลงในสเปรดชีตของนักออกแบบโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -103,12 +97,3 @@ fstream.Close();
 แน่นอน! เพียงตั้งค่า `Name` ทรัพย์สินของ `Worksheet` คัดค้านชื่อใหม่
 ### 5. Aspose.Cells จำเป็นต้องติดตั้ง Microsoft Excel หรือไม่
 ไม่ Aspose.Cells เป็นไลบรารีแบบสแตนด์อโลน ดังนั้นไม่จำเป็นต้องติดตั้ง Excel บนเครื่องของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

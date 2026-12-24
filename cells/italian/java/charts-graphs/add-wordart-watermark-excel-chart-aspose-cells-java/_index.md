@@ -13,12 +13,6 @@ url: /it/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere una filigrana confidenziale a un grafico Excel usando Aspose.Cells per Java
 
 ## Introduzione
@@ -189,11 +183,3 @@ A: Individua la forma per nome o indice in `chart.getShapes()` e chiama `shape.d
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

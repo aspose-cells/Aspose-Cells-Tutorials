@@ -55,10 +55,6 @@ title: Excel munkafüzet létrehozása Pythonban – Teljes útmutató a formáz
 url: /hu/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Python‑ban – Teljes útmutató a formázáshoz és feltételes formázáshoz
 
 Gondolkodtál már azon, hogyan **create Excel workbook Python**-t lehet létrehozni a semmiből anélkül, hogy saját maga megnyitná az Excelt? Nem vagy egyedül. Sok fejlesztőnek kell jelentéseket, irányítópultokat vagy akár egyszerű adatnaplókat generálnia menet közben, és a programozott megoldás órákat takarít meg a kézi munkában.
@@ -344,7 +340,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási módokat a saját projektjeidben.
@@ -352,8 +347,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel automatizálás Aspose.Cells .NET‑tel: munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Excel cella formázás és munkafüzet kezelés mesterfokon Aspose.Cells for .NET‑tel](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel automatizálás: munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET‑tel](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

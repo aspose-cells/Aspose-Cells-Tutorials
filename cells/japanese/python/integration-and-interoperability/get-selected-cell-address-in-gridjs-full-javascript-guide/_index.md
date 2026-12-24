@@ -25,10 +25,6 @@ title: GridJsで選択されたセルのアドレスを取得する – 完全�
 url: /ja/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 選択されたセルアドレスの取得 – 完全な GridJs JavaScript チュートリアル
 
 GridJs テーブルから **選択されたセルアドレスを取得** したいが、どの API 呼び出しを使えばよいか分からないことはありませんか？ あなただけではありません。多くの管理パネルでは、ユーザーがセルをクリックし、モーダルで値を編集し、グリッドが即座に変更を反映することを期待します。このチュートリアルでは、そのアドレスの取得方法、入力フィールドから新しい価格を読み取る方法、そしてページリロードなしで **グリッドセルの値を更新** する方法を正確に示します。
@@ -287,7 +283,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
         document.getElementById('editModal').classList
 ```
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -295,8 +290,3 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 - [Excel 全体範囲のアドレス、セル数、オフセットの取得](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Excel 全体範囲のアドレス、セル数、オフセットの取得（German）](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Excel 全体範囲のアドレス、セル数、オフセットの取得（French）](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

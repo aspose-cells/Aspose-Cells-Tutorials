@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 編輯 Excel 主題註釋
 
 在當今快節奏的商業環境中，有效的協作是關鍵。團隊成員經常在共享的 Excel 文件中留下評論來澄清資料點或建議更改，從而導致關鍵單元格中的線程評論混亂。如果您正在尋找一種有效的方法來以程式設計方式管理和編輯這些執行緒註釋，Aspose.Cells .NET 提供了一個強大的解決方案。本教學將指導您使用 Aspose.Cells for .NET 在 Excel 中編輯線程註解。
@@ -192,11 +185,3 @@ workbook.Save(OutputDir + "SavedWorkbook.xlsx");
 - **支持：** 與其他開發者互動並獲得支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
 
 透過遵循本指南，您將能夠利用 Aspose.Cells .NET 來增強基於 Excel 的應用程式。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

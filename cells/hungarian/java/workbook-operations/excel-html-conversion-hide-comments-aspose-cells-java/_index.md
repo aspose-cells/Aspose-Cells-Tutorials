@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása HTML-be és megjegyzések elrejtése az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -159,12 +152,3 @@ A könyvtárban rejlő lehetőségek további felfedezéséhez érdemes lehet to
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Kiadások oldala](https://releases.aspose.com/cells/java/)
 - **Vásárlás és próba**: Árak megtekintése és próbalicenc beszerzése a következő címen: [Aspose vásárlási oldala](https://purchase.aspose.com/buy) vagy [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a beszélgetéshez a [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

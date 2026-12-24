@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells en Java: Creación de instancias y acceso a libros de Excel
 
 ## Introducción
@@ -217,11 +210,3 @@ Ha aprendido a instanciar un objeto Workbook y a acceder a hojas de cálculo y r
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

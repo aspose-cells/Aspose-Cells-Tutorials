@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export och hämtning av Excel-data
 
 ## Introduktion
@@ -54,11 +48,3 @@ Lär dig hur du exporterar en Excel‑tabell med Aspose.Cells för .NET i en kom
 
 ### [Anpassade ExportTableOptions vid ExportAsString för Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Lär dig hur du använder anpassade ExportTableOptions när du exporterar Excel-data som sträng med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

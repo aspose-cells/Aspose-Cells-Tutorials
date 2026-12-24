@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.Cells ile TSV Dosyaları Nasıl Açılır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -142,12 +135,3 @@ Veri yönetimi becerilerinizi yükseltmeye hazır mısınız? Bu çözümü bug�
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/) 
 
 Aspose.Cells for .NET ile verimli veri yönetiminin dünyasına dalın ve projelerinizde yeni olasılıkların kilidini açın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

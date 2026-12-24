@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo deshabilitar la cinta de opciones de la tabla dinámica en Excel con Aspose.Cells para Java
 
 En el entorno actual, basado en datos, es fundamental gestionar y analizar grandes conjuntos de datos. Esto suele implicar trabajar con archivos de Excel que incluyen tablas dinámicas, una potente herramienta para resumir información compleja. Sin embargo, en ocasiones, podría ser útil optimizar la interfaz de Excel desactivando la cinta de opciones de tablas dinámicas con Aspose.Cells para Java. Este tutorial le guiará en el proceso para lograrlo.
@@ -163,12 +156,3 @@ A5: Visita [Documentación oficial de Aspose](https://reference.aspose.com/cells
 - **Prueba gratuita:** [Prueba gratuita de Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Licencia temporal:** [Obtener licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foros de soporte:** [Haga preguntas en el foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

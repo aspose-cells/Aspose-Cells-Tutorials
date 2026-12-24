@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Riquadri divisi del foglio di lavoro
 
 ## Introduzione
@@ -114,11 +108,3 @@ Sì, il `Split()` Il metodo funziona sia per i formati XLS che XLSX.
 
 ### Posso usare Aspose.Cells senza licenza?  
 Sì, ma ha delle limitazioni. Per un'esperienza completa, è meglio usare un [temporaneo](https://purchase.aspose.com/tempOary-license/) or [licenza a pagamento](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

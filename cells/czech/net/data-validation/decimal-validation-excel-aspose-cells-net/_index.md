@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat desetinnou validaci v buňkách aplikace Excel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -172,11 +165,3 @@ Další kroky by mohly zahrnovat prozkoumání pokročilejších funkcí Aspose.
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte implementovat tyto techniky ještě dnes a zefektivnite procesy správy dat v Excelu s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

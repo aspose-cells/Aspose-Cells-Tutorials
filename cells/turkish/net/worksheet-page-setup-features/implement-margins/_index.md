@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Kenar Boşluklarını Uygula
 
 ## giriiş
@@ -90,11 +84,3 @@ Aspose forumundan destek alabilirsiniz. [Aspose.Hücreler](https://forum.aspose.
 Kesinlikle! Aspose.Cells, kenar boşluklarının ötesinde yazı tipleri, renkler ve kenarlıklar da dahil olmak üzere kapsamlı biçimlendirme seçeneklerine olanak tanır.
 ### Aspose.Cells için lisans nasıl satın alabilirim?  
 Lisansı doğrudan şu adresten satın alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

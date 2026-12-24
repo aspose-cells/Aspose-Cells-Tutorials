@@ -20,10 +20,6 @@ title: 如何使用 SmartMarker 创建层次结构 – 步骤指南
 url: /zh/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 SmartMarker 创建层级结构 – 完整指南
 
 有没有想过 **如何在 SmartMarker 模板中创建层级结构** 而不抓狂？你并不是唯一的。在许多报表场景中，你需要父子关系——比如部门及其员工。好消息是，一旦掌握正确的步骤，SmartMarker 就能让这变得轻而易举。
@@ -227,8 +223,3 @@ class Program
 ![How to create hierarchy diagram](image.png){alt="展示部门‑员工关系的层级结构图"}
 
 祝编码愉快！如果遇到任何问题，欢迎在下方留言——我很乐意帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

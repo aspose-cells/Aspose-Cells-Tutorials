@@ -54,10 +54,6 @@ title: Excel PDF-re konvertálása C#-ban – teljes programozási útmutató
 url: /hu/net/conversion-to-pdf/convert-excel-to-pdf-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása PDF-re C#-ban – teljes programozási útmutató
 
 Ha gyorsan **Excel-t PDF-re kell konvertálni**, ez az útmutató pontosan megmutatja, hogyan teheted meg az Aspose.Cells for .NET segítségével. Akár jelentéskészítő motor, számlázási rendszer vagy dokumentum‑archiváló szolgáltatás építésén dolgozol, megtanulod, hogyan **exportálj munkafüzetet PDF-ként**, és még PDF/A‑1b kompatibilis fájlokat is létrehozhatsz a hosszú távú megőrzéshez.
@@ -234,8 +230,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan konvertáljunk Excel-t PDF/A formátumba az Aspose.Cells for .NET használatával (Átfogó útmutató)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Hogyan exportáljunk Excel diagramokat PDF-be az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Hogyan exportáljunk Excel szeletelőket PDF-be az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,12 +65,6 @@ url: /zh/java/automation-batch-processing/automate-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 创建 Excel 工作簿 Java – 完整指南
 
 ## 介绍
@@ -298,11 +292,3 @@ workbook.save(dataDir + "/FormatRanges2_out.xls");
 - [使用 Aspose.Cells 保存 Excel 文件 Java – 掌握工作簿自动化](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [使用 Aspose.Cells for Java 进行 Excel 自动化：工作簿与单元格样式指南](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [使用 Aspose.Cells for Java 精通工作簿单元格操作：Excel 自动化完整指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 樣式和管理：綜合指南
 
 **介紹**
@@ -166,11 +159,3 @@ workbook.save(outputDir + "/book1.out.xlsx");
 - **下載庫：** 造訪最新版本的 Aspose.Cells [這裡](https://releases。aspose.com/cells/net/).
 - **購買許可證：** 取得完整許可證以便持續使用 [這裡](https://purchase。aspose.com/buy).
 - **免費試用：** 下載免費試用版評估功能 [這裡](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

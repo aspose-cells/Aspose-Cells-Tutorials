@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több sor beszúrása az Aspose.Cells .NET-be
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Az Aspose.Cells egy kereskedelmi termék, de ingyenesen kipróbálható egy pró
 Licenc vásárlása a következő címen lehetséges: [Vásárlási oldal](https://purchase.aspose.com/buy) vagy kérjen ideiglenes engedélyt [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol találok további információt és támogatást?
 Részletes dokumentációt találhat [itt](https://reference.aspose.com/cells/net/) és tegyél fel kérdéseket a támogatási fórumon [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

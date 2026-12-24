@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Código de formato de valores establecidos de la serie de gráficos
 
 ## Introducción
@@ -157,11 +151,3 @@ Puedes acceder a la [Documentación de Aspose.Cells](https://reference.aspose.co
 
 ### ¿Qué formatos se admiten al guardar archivos de Excel?
 Aspose.Cells admite una amplia gama de formatos, incluidos XLSX, XLS, CSV, PDF y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

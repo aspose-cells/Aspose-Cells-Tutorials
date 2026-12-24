@@ -58,10 +58,6 @@ title: Hoe CSV exporteren vanuit Excel met C# – Complete gids
 url: /nl/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe CSV exporteren vanuit Excel met C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe csv te exporteren** direct vanuit een Excel-werkmap zonder Excel zelf te openen? Je bent niet de enige. In veel data‑pipeline‑scenario's moet je **werkmap opslaan als csv** snel, numerieke precisie behouden, en het proces volledig geautomatiseerd houden. Deze tutorial laat je precies dat zien—hoe CSV te exporteren met C#, de export configureren om **significante cijfers in te stellen**, en de eigenaardigheden van het converteren van XLSX naar CSV afhandelen.
@@ -290,8 +286,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Open and Cleanse CSV Files Using Aspose.Cells for .NET (Data Manipulation Tutorial)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

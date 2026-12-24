@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vensters van werkblad bevriezen
 
 ## Invoering
@@ -146,11 +140,3 @@ U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/ce
 
 ### Kan ik Aspose.Cells op verschillende platforms gebruiken?
 Aspose.Cells voor .NET is ontworpen voor gebruik met .NET Framework, .NET Core en .NET Standard, waardoor het veelzijdig is en geschikt voor verschillende toepassingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

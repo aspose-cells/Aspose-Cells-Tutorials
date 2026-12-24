@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak VBA Makrolarını Excel Çalışma Kitaplarından Nasıl Hariç Tutarsınız: Bir Güvenlik Kılavuzu
 
 ## giriiş
@@ -198,11 +191,3 @@ Bu çözümü uygulamaya hazır mısınız? Bugün ücretsiz denemeyle başlayı
 
 3. **Filtrelemeden sonra çalışma kitabım hala VBA içeriyorsa ne olur?**
    - Doğru dosya yolunu sağlayın ve doğrulayın `LoadOptions` düzgün bir şekilde yapılandırılmıştır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

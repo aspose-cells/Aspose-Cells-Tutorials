@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートのページ設定機能
 
 ## 導入
@@ -82,11 +76,3 @@ Aspose.Cells for .NET を使用して Excel ワークシートの印刷範囲を
 この分かりやすいガイドでは、Aspose.Cells for .NET でワークシートの印刷品質を実装する方法を解説します。Excel ドキュメントを効率的に管理するのに最適です。
 ### [ワークシートに印刷タイトルを実装する](./implement-print-title/)
 この簡単なステップバイステップのチュートリアルを使用して、Aspose.Cells for .NET を使用して Excel ワークシートに印刷タイトルを実装する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

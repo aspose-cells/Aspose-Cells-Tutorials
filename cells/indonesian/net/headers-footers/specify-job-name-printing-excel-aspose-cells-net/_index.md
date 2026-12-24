@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menentukan Nama Pekerjaan Saat Mencetak File Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -167,11 +160,3 @@ A5: Pertimbangkan untuk membaca dan mencetak dalam potongan atau menggunakan str
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan menguasai teknik-teknik ini, Anda akan diperlengkapi dengan baik untuk menangani tugas-tugas pencetakan yang rumit dalam aplikasi .NET Anda menggunakan Aspose.Cells. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

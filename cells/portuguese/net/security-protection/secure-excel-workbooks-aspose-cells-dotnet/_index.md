@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como proteger pastas de trabalho do Excel com Aspose.Cells para .NET: um guia completo
 Descubra o poder de proteger pastas de trabalho compartilhadas do Excel sem esforço usando o Aspose.Cells para .NET. Neste guia, você aprenderá como proteger e desproteger pastas de trabalho, gerenciar propriedades e otimizar o desempenho.
 
@@ -148,11 +141,3 @@ Para aprimorar ainda mais sua expertise:
 - **Download:** Acesse as últimas versões do Aspose.Cells para .NET [aqui](https://releases.aspose.com/cells/net/).
 - **Licença de compra:** Compre uma licença completa para desbloquear todos os recursos sem limitações.
 - **Teste gratuito:** Comece com o teste gratuito para avaliar os recursos do Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

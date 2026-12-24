@@ -45,10 +45,6 @@ title: Δημιουργήστε Διαδραστικό Πλέγμα Δεδομέ
 url: /el/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Διαδραστικού Πλέγματος Δεδομένων με Grid.js – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε διαδραστικό πλέγμα δεδομένων** που επιτρέπει στους χρήστες να ταξινομούν, να αναζητούν και να μετακινούνται μεταξύ των γραμμών χωρίς να γράψετε backend; Δεν είστε μόνοι. Σε πολλά dashboards το μεγαλύτερο πρόβλημα είναι η μετατροπή ενός στατικού αρχείου JSON σε έναν κομψό, αναζητήσιμο πίνακα—κάτι που αισθάνεται τόσο ομαλό όσο ένα λογιστικό φύλλο αλλά εκτελείται εξ ολοκλήρου στον περιηγητή.
@@ -274,7 +270,6 @@ fetch('grid_data.json')
 </html
 ```
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -282,8 +277,3 @@ fetch('grid_data.json')
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

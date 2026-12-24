@@ -60,10 +60,6 @@ title: Analyser une date avec la locale en Java – Guide complet étape par ét
 url: /fr/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analyser une date avec la locale en Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin d'**analyser une date avec la locale** en Java mais vous ne saviez pas quelles classes utiliser ? Vous n'êtes pas seul—gérer des calendriers non grégoriens ou des formats régionaux peut ressembler à décoder un langage secret. Dans ce tutoriel, nous allons parcourir un exemple réel : transformer une chaîne d'ère japonaise comme `R5/04/01` en un objet `Date` grégorien standard `2023‑04‑01`. À la fin, vous disposerez d'un modèle réutilisable pour tout format de date spécifique à une locale.
@@ -241,8 +237,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Maîtriser la présentation des données dans Excel : formatage des nombres et des dates personnalisées avec Aspose.Cells pour Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Convertir efficacement Excel en PDF avec des formats de date personnalisés en utilisant Aspose.Cells pour Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Maîtriser le système de date 1904 dans Excel en utilisant Aspose.Cells Java pour des opérations de cellules efficaces](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

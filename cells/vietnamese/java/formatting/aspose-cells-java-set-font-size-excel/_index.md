@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thiết lập kích thước phông chữ trong Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -189,12 +182,3 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 - **Tải xuống:** Truy cập phiên bản mới nhất của Aspose.Cells cho Java từ [trang phát hành](https://releases.aspose.com/cells/java/).
 - **Mua:** Mua giấy phép trực tiếp từ [trang mua hàng](https://purchase.aspose.com/buy) nếu bạn cần quyền truy cập đầy đủ.
 - **Dùng thử miễn phí:** Bắt đầu dùng thử miễn phí bằng cách tải xuống
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

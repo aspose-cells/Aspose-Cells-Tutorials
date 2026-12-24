@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel को HTML में बदलें और टिप्पणियाँ छिपाएँ
 
 ## परिचय
@@ -159,12 +152,3 @@ wb.save(outDir + "/outputDisableDownlevelRevealedComments_true.html", opts);
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/cells/java/)
 - **खरीद और परीक्षण**: मूल्य निर्धारण का पता लगाएं और एक परीक्षण लाइसेंस प्राप्त करें [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/buy) या [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

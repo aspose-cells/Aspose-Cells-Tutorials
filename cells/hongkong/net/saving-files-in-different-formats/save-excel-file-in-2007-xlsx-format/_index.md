@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 2007 xlsx 格式儲存 Excel 文件
 
 ## 介紹
@@ -67,11 +61,3 @@ Aspose.Cells 提供免費試用，但若要在試用期後繼續使用，則需�
 是的，您可以在任何 .NET 相容環境中使用 Aspose.Cells，而不僅僅是 Visual Studio。
 ### 如何獲得 Aspose.Cells 的支援？
 您可以透過以下方式獲得社區支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

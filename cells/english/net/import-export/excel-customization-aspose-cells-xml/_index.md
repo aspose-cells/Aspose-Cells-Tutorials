@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Enhance Your Excel Experience: Reading XML and Customizing Ribbons with Aspose.Cells .NET
 
 In today's data-driven world, maximizing productivity often means customizing your tools to suit specific workflows. This is where the power of automating Excel ribbon customization using XML files comes into play. With Aspose.Cells for .NET, you can effortlessly read XML configurations and apply them to your Excel workbooks, transforming how you interact with spreadsheets.
@@ -185,11 +178,3 @@ By following this guide, you've learned how to read XML files and customize Exce
 - [Support Forums](https://forum.aspose.com/c/cells/9)
 
 By following this tutorial, you're now equipped to enhance your Excel applications with Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET 中的 Excel 頁首和頁尾
 
 專業的 Excel 文件需要細緻地註意頁面佈局和列印設定。 Aspose.Cells for .NET 提供了強大的功能，可透過程式設定頁首、頁尾、邊距和其他頁面設定選項，從而增強文件的顯示效果。這些教學將引導您實施全面的頁面佈局解決方案，確保您的電子表格無論是在螢幕上查看還是列印時都看起來精美。
@@ -19,7 +12,6 @@
 您將學習使用文字、圖像和動態欄位來建立自訂頁首和頁尾的技術、調整頁邊距以實現最佳內容顯示、設定列印區域以專注於相關資料、配置紙張尺寸以滿足各種輸出要求以及控制分頁符號以實現邏輯內容分離的技術。這些頁面設定功能對於產生專業報告、官方文件和可列印電子表格至關重要，這些報告、官方文件和可列印電子表格可以在不同的檢視環境中保持一致的外觀。
 
 無論您需要建立具有品牌標題的公司報告、準備具有一致頁面佈局的財務報表，還是使用適當的列印設定產生資料匯出，這些教學課程都提供了使用 Aspose.Cells for .NET 以程式設計方式掌握 Excel 頁面設定功能所需的實用指導。
-
 
 ## 頁首和頁尾教程
 
@@ -109,13 +101,3 @@ Aspose.Cells Net 代碼教程
 
 ### [如何使用 Aspose.Cells 在 .NET Excel 中設定紙張尺寸以實現精確列印](./tutorial-set-paper-size-net-excel-aspose-cells)
 了解如何使用 Aspose.Cells 調整 .NET Excel 文件中的紙張尺寸設置，以確保精確的列印格式，例如 A4 或 Letter。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Jak exportovat oblast buněk jako tabulku – Kompletní průvodce C#
 url: /cs/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat oblast buněk jako tabulku – Kompletní průvodce C#  
 
 Už jste se někdy zamýšleli **jak exportovat oblast buněk jako tabulku** bez toho, abyste si trhali vlasy kvůli podivnostem formátování? Nejste v tom sami. Ať už posíláte data do reportovacího kanálu nebo jen potřebujete rychlý výpis ve stylu CSV, zvládnutí exportního procesu vám může ušetřit hodiny ručního kopírování a vkládání.
@@ -210,8 +206,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Jak exportovat soubory Excel v .NET pomocí Aspose.Cells: Kompletní průvodce](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Jak přistupovat k buňce Excelu podle názvu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

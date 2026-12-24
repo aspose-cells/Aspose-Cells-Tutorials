@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'deki Tüm Satırların Yüksekliğini Ayarlama
 
 ## giriiş
@@ -95,11 +89,3 @@ Kesinlikle! Belirli satırlar için yükseklikleri kullanarak ayarlayabilirsiniz
 Evet, Aspose.Cells herhangi bir .NET framework'ünde kullanılabilir ve bu da onu çeşitli uygulama senaryoları için çok yönlü hale getirir.
 ### Aspose.Cells için nasıl destek alabilirim?
 Yardım arayabilir veya soru sorabilirsiniz. [Aspose Forum](https://forum.aspose.com/c/cells/9) Cells kullanıcılarına adanmıştır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

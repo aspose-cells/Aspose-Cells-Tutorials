@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger linha na planilha do Excel
 
 ## Introdução
@@ -142,11 +136,3 @@ Com certeza! O Aspose.Cells pode converter e salvar pastas de trabalho em vário
 
 ### Onde posso obter suporte para o Aspose.Cells?
 Você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência e orientação comunitária.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

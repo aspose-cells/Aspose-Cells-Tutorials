@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเส้นขอบให้กับเซลล์ใน Excel
 
 ## การแนะนำ
@@ -118,11 +112,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 ใช่ คุณสามารถขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถปรับแต่งอะไรมากกว่าแค่เส้นขอบโดยใช้ Aspose.Cells ได้หรือไม่
 แน่นอน! คุณสามารถเปลี่ยนสีเซลล์ แบบอักษร สูตร และอื่นๆ อีกมากมาย ความเป็นไปได้นั้นไม่มีที่สิ้นสุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

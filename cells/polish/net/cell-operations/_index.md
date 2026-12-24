@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Operacje na komórkach z Aspose.Cells dla .NET
 
 ## Wstęp
@@ -107,11 +100,3 @@ Opanuj proces aktualizacji dzienników historii rewizji w udostępnionych skoros
 
 ### [Jak zapisać datę w Excelu w C# – Kompletny przewodnik programistyczny](./how-to-write-date-excel-in-c-complete-programming-guide/)
 Dowiedz się, jak programowo zapisywać daty w komórkach Excela przy użyciu C# i Aspose.Cells, z przykładami kodu i wskazówkami optymalizacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

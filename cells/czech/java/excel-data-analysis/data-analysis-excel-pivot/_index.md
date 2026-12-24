@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analýza dat v Excelu
-
 
 ## Úvod do Aspose.Cells pro Javu
 
@@ -118,11 +111,3 @@ Rozhodně! Aspose.Cells pro Javu vám umožňuje automatizovat úlohy analýzy d
 ### Existují nějaké licenční požadavky pro Aspose.Cells pro Javu?
 
 Ano, Aspose.Cells pro Javu je komerční knihovna a k jejímu použití ve vašich projektech budete potřebovat platnou licenci. Podrobnosti o licencování a informace o cenách naleznete na webových stránkách Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

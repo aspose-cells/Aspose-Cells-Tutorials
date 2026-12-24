@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 Excel 파일 관리 마스터하기
 
 ## 소개
@@ -153,11 +146,3 @@ Aspose.Cells for .NET은 다음과 같은 다양한 실제 시나리오에서 �
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 릴리스](https://releases.aspose.com/cells/net/)
 - **임시 면허**: 임시 면허 신청 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 및 커뮤니티 포럼**토론에 참여하고 지원을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

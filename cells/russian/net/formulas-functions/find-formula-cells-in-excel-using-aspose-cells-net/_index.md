@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Поиск и управление ячейками формул в Excel с помощью Aspose.Cells для .NET
 
 Добро пожаловать в наше полное руководство по использованию Aspose.Cells для .NET. Узнайте, как эта мощная библиотека может помочь вам программно манипулировать файлами Excel, особенно при работе с большими наборами данных и сложными формулами.
@@ -119,11 +112,3 @@ Aspose.Cells .NET предлагает универсальные приложе
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/) 
 
 Начните оптимизировать работу с файлами Excel с помощью Aspose.Cells для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

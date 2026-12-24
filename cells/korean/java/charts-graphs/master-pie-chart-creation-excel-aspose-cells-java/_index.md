@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 원형 차트 만들기
 ## 소개
 Excel에서 매력적이고 유익한 원형 차트를 만들면 원시 데이터를 강력한 통찰력으로 변환하여 정보에 기반한 비즈니스 의사 결정을 신속하게 내릴 수 있습니다. Microsoft Excel의 기본 기능 사용에 어려움을 겪고 있거나 Java 애플리케이션과 완벽하게 통합되는 확장 가능한 솔루션을 찾고 계신가요? Aspose.Cells for Java가 도와드리겠습니다.
@@ -178,11 +171,3 @@ workbook.save(outDir + "/HTCPChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
    - 물론입니다! 막대형 차트, 선 그래프 등을 조정하여 만들 수 있습니다. `ChartType`.
 3. **Java를 사용하여 Excel에서 대용량 데이터 세트를 처리하려면 어떻게 해야 합니까?**
    - 효율적인 데이터 로딩 기술을 사용하고 매우 큰 파일의 경우 스트리밍을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: Jak utworzyć skoroszyt i renderować dane Excel jako HTML – Kompletny 
 url: /pl/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt i renderować dane Excel jako HTML – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak utworzyć skoroszyt** programowo i potem wyświetlić ten arkusz w przeglądarce bez ciężkiego dodatku Excel? Nie jesteś sam. Wielu programistów potrzebuje *konwertować Excel na HTML* w locie, szczególnie przy budowaniu pulpitów nawigacyjnych lub portali raportowych. W tym samouczku przeprowadzimy Cię przez tworzenie skoroszytu, **wypełnianie arkusza danymi**, a na koniec **wyświetlanie danych Excel w sposób przyjazny dla sieci** przy użyciu renderera GridJs z leniwym ładowaniem.
@@ -261,8 +257,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak wyeksportować dane Excel do HTML5 przy użyciu Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Jak wydajnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

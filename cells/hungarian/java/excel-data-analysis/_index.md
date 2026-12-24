@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatelemzés
-
 
 ## Bevezetés az Excel adatelemzésbe az Aspose.Cells for Java segítségével
 
@@ -39,11 +32,3 @@ Tanuljon adatelemzést Excelben az Aspose.Cells for Java segítségével: Lépé
 Engedd szabadjára az adatelemzés kiválóságát az Aspose.Cells for Java segítségével. Készíts lenyűgöző Excel diagramokat és jelentéseket.
 ### [Adatelemzés Excel képletek](./data-analysis-excel-formulas/)
 Engedd szabadjára az adatelemzés erejét Excelben az Aspose.Cells for Java segítségével. Tanulj meg alapvető képleteket és technikákat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

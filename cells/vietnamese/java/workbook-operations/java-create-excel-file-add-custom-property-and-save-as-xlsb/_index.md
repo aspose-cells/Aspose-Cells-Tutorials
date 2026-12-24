@@ -53,10 +53,6 @@ title: Java tạo tệp Excel, thêm thuộc tính tùy chỉnh và lưu dưới
 url: /vi/java/workbook-operations/java-create-excel-file-add-custom-property-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java tạo file excel, thêm thuộc tính tùy chỉnh và lưu dưới dạng XLSB
 
 Nếu bạn cần **java create excel file** mang siêu dữ liệu bổ sung, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng Aspose.Cells for Java, bạn có thể thêm một thuộc tính tùy chỉnh vào worksheet và sau đó **save workbook as xlsb** chỉ với ba bước đơn giản.
@@ -220,8 +216,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

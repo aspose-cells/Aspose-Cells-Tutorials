@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zugriff auf Excel-Zellen über den Index mit Aspose.Cells für Java
 
 Im Bereich der Datenmanipulation ist der programmgesteuerte Zugriff auf bestimmte Zellen in einer Excel-Datei unerlässlich, beispielsweise für die Automatisierung von Berichten oder die Integration von Daten aus verschiedenen Quellen. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für Java, um effizient auf Zellen über ihre Zeilen- und Spaltenindizes zuzugreifen. Am Ende sind Sie im Umgang mit Aspose.Cells in Ihren Java-Anwendungen geübt.
@@ -176,12 +169,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für Java über ihre Zeilen- und
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Tutorial sind Sie auf dem besten Weg, Aspose.Cells für Java zu meistern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

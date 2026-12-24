@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kontrolę łuku za pomocą punktów połączeń
 
 ## Wstęp
@@ -115,11 +109,3 @@ Możesz użyć różnych klas dostępnych w przestrzeni nazw Aspose.Cells.Drawin
 Możesz tworzyć i edytować różne formaty plików Excel, w tym XLS, XLSX, CSV i inne.
 ### Czy dla Aspose.Cells dostępna jest pomoc techniczna?
 Oczywiście! Możesz uzyskać dostęp do [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

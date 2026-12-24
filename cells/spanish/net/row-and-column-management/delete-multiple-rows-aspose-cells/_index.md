@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar varias filas en Aspose.Cells .NET
 
 ## Introducción
@@ -98,11 +92,3 @@ Sí, pero tendrás que eliminarlos individualmente o en varias llamadas para `De
 Sí, necesita una licencia válida para uso comercial. Puede comprar una o probar una [licencia temporal](https://purchase.aspose.com/temporary-license/) Si estás evaluando la biblioteca.
 ### ¿Cómo puedo deshacer una eliminación si accidentalmente elimino las filas incorrectas?  
 Aspose.Cells no incluye una función de deshacer. Es recomendable guardar una copia de seguridad del archivo original antes de realizar cualquier modificación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

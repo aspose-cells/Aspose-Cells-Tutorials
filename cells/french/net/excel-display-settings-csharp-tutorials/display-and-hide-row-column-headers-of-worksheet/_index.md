@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher et masquer les en-têtes de ligne et de colonne de la feuille de calcul
 
 ## Introduction
@@ -133,11 +127,3 @@ Oui, Aspose fournit une assistance via ses forums, auxquels vous pouvez accéder
 
 ### Comment puis-je obtenir une licence temporaire pour Aspose.Cells ?  
 Vous pouvez demander une licence temporaire à des fins d'évaluation à [ce lien](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

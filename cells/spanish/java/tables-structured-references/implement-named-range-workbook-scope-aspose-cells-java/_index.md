@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar un rango con nombre con alcance de libro de trabajo usando Aspose.Cells Java
 
 ## Introducción
@@ -149,11 +142,3 @@ A4: Utilice herramientas de gestión de dependencias como Maven o Gradle como se
 A5: Asegúrese de que los nombres de rango sean únicos y válidos en todo el libro de trabajo para evitar conflictos.
 
 Para obtener más información, explore los recursos disponibles en [Descargas de Aspose](https://releases.aspose.com/cells/java/) y considere obtener una licencia temporal para tener acceso a todas las funciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

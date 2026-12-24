@@ -52,10 +52,6 @@ title: Uložte sešit jako CSV – Kompletní Java průvodce exportem Excelu do 
 url: /cs/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako CSV – Kompletní Java průvodce exportem Excel do CSV
 
 Už jste někdy potřebovali **save workbook as csv**, ale neustále jste naráželi na problémy s zaokrouhlováním? Nejste v tom sami. Když exportujete Excel do CSV, ty otravné nadbytečné desetinné místa mohou proměnit čistou zprávu v chaos čísel.  
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Uložení sešitu do textového CSV formátu](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

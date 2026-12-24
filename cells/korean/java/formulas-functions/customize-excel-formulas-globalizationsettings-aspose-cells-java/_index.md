@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 GlobalizationSettings로 Excel 수식 사용자 지정
 ## 소개
 오늘날의 세계화된 세상에서 소프트웨어는 다양한 언어와 지역에 맞춰 원활하게 작동해야 합니다. Aspose.Cells를 사용하여 Java에서 스프레드시트 작업을 할 때 수식 이름을 지역화 요구 사항에 맞춰야 할 수도 있습니다. 이 튜토리얼에서는 Excel 수식을 사용자 정의하는 방법을 안내합니다. `GlobalizationSettings` Java용 Aspose.Cells에서.
@@ -147,11 +140,3 @@ public class WorkbookFormulaLocalization {
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 이러한 리소스를 활용하여 Aspose.Cells for Java에 대한 이해와 구현 능력을 더욱 향상시키세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

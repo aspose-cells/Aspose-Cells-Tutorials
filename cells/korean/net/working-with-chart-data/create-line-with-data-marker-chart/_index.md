@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 데이터 마커 차트로 선 만들기
 
 ## 소개
@@ -204,11 +198,3 @@ Excel에서 프로그래밍 방식으로 차트를 만드는 것은 어려워 �
 
 ### Aspose.Cells는 3D 차트를 지원합니까?  
 네, Aspose.Cells는 3D 차트를 포함한 다양한 차트 유형을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

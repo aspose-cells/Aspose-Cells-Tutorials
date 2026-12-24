@@ -7,12 +7,6 @@ weight: 15
 url: /net/workbook-operations/allow-leading-apostrophe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allow Leading Apostrophe in Workbook using Aspose.Cells
 
 ## Introduction
@@ -120,11 +114,3 @@ Absolutely! You can start with a free trial available [here](https://releases.as
 A `WorkbookDesigner` is a class in Aspose.Cells that is used for working with template Excel files that contain smart markers for data binding.
 ### Where can I find support if I have questions?  
 You can visit the Aspose support forum [here](https://forum.aspose.com/c/cells/9) for help with any questions or issues.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

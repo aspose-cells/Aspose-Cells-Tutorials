@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить поле со списком на рабочий лист в Excel
 
 ## Введение
@@ -146,11 +140,3 @@ Aspose.Cells поддерживает сохранение файлов в ра�
 Нет, строгих ограничений нет; вы можете добавить столько полей со списком, сколько требуется вашему проекту.
 ### Как получить поддержку по Aspose.Cells?
 Вы можете получить поддержку от [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

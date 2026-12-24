@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Testowanie ładowania dużych plików Excela przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -192,12 +185,3 @@ Poznaj dodatkowe funkcje Aspose.Cells, aby jeszcze bardziej zwiększyć możliwo
 - **Forum wsparcia:** [Odwiedź Pomoc Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy dysponujesz wiedzą pozwalającą na przeprowadzanie testów porównawczych dużych plików programu Excel przy użyciu narzędzia Aspose.Cells for .NET, wypróbuj je i przekonaj się, jak usprawnia ono Twoje zadania związane z przetwarzaniem danych!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

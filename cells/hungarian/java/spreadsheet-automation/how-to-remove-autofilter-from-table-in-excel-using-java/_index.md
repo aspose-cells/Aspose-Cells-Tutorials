@@ -35,10 +35,6 @@ title: Hogyan távolítsuk el az automatikus szűrőt a táblázatból Excelben 
 url: /hu/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsuk el az autofiltert a táblázatból Excelben Java segítségével
 
 Ha **el szeretné távolítani az autofiltert a táblázatból** egy Excel munkafüzetben, ez az útmutató pontosan megmutatja, hogyan teheti meg. Megtanulja, hogyan **tiltsa le az autofiltert Excelben**, hogyan töltse be a munkafüzetet Java-val, és opcionálisan hogyan rejtheti el a szűrő nyilakat egy tisztább megjelenés érdekében.
@@ -147,14 +143,8 @@ Ezután érdemes megtekinteni a kapcsolódó témákat, például **hogyan rejts
 
 ## Mit érdemes legközelebb megtanulni?
 
-
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási módokat saját projektjeiben.
 
 - [Autofilter eltávolítása Excelből Java‑val – Teljes útmutató](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [AutoFilter törlése Excelben Java‑val – Teljes útmutató](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [AutoFilter kikapcsolása Excelben Java‑val – Teljes útmutató](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

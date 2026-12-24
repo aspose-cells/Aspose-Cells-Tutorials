@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat Aspose.Cells .NET pro čtení komentářů s vlákny v pracovních listech aplikace Excel
 
 ## Zavedení
@@ -131,11 +124,3 @@ Další kroky by mohly zahrnovat prozkoumání dalších funkcí Aspose.Cells ne
 - **Nákup**Možnosti licencování naleznete na [Nákupní stránka Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Začněte se zkušební verzí na adrese [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**Požádejte o dočasnou licenci na [Stránka s licencí](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

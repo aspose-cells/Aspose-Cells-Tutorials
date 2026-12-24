@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel PivotTables with Aspose.Cells in Java: A Comprehensive Guide for Data Analysis
 
 ## Introduction
@@ -193,11 +186,3 @@ A5: Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community a
 - **Purchase**: Obtain a full license to unlock all features on the [Aspose Purchase Page](https://purchase.aspose.com/buy).
 - **Free Trial**: Test out Aspose.Cells with their [Free Trial](https://releases.aspose.com/cells/java/).
 - **Temporary License**: Secure temporary access for comprehensive testing at [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

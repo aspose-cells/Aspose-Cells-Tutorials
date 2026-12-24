@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar imagen a una hoja de cálculo de Excel
 
 ## Introducción
@@ -94,11 +88,3 @@ Sí, puedes agregar varios formatos de imagen como PNG, JPEG y BMP a tus hojas d
 Asegúrese de que la ruta de la imagen sea correcta y que el archivo de imagen esté ubicado en el directorio especificado.
 ### ¿Puedo colocar imágenes sobre múltiples celdas?
 ¡Sí! Puedes posicionar imágenes para que cubran varias celdas especificando los índices de fila y columna deseados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

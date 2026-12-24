@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap rácsvonalainak megjelenítése és elrejtése
 
 ## Bevezetés
@@ -142,11 +136,3 @@ Egy Excel Interop könyvtárat kellene használnod, de az Aspose.Cells egy haté
 
 ### Milyen fájlformátumokat támogat az Aspose.Cells?  
 Az Aspose.Cells számos formátumot támogat, beleértve a következőket: `.xls`, `.xlsx`, `.csv`, `.pdf`, és még sok más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

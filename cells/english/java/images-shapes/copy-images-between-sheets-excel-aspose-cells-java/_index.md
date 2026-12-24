@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copying Images Between Sheets in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -208,11 +201,3 @@ To further your understanding, explore more features of Aspose.Cells or integrat
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By exploring these resources, you can delve deeper into Aspose.Cells for Java and enhance your Excel automation capabilities. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

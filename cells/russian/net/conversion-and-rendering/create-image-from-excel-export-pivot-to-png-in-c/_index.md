@@ -24,10 +24,6 @@ title: Создать изображение из Excel – экспорт с�
 url: /ru/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать изображение из Excel – Экспорт сводной таблицы в PNG на C#
 
 Когда‑нибудь нужно было **create image from Excel**, но вы не знали, какой API использовать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, пытаясь превратить живую сводную таблицу в удобный PNG.
@@ -249,8 +245,3 @@ imageOptions.PrintArea = "A1:D20";
 Что дальше? Попробуйте связать этот экспортер с сервисом отправки email, чтобы автоматически рассылать PNG, или поэкспериментируйте с `ImageOrPrintOptions`, чтобы генерировать PDF вместо PNG. Та же схема подходит для задач **convert excel to image** во множестве форматов.
 
 Есть вопросы? Оставляйте комментарий, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -60,12 +60,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 차트 예제: Java에서 피벗 차트 마스터하기
 
 오늘날 데이터 중심의 세계에서 원시 숫자를 명확한 시각적 인사이트로 전환하는 것은 필수적입니다. 이 튜토리얼에서는 Java로 Excel에서 동적 피벗 차트를 구축하는 데 필요한 **aspose cells chart example**을 보여줍니다. 이 가이드를 끝까지 따라하면 워크북을 로드하고, 전용 차트 시트를 추가하고, 피벗 테이블을 바인딩하고, 결과를 내보낼 수 있습니다—몇 줄의 코드만으로 가능합니다.
@@ -300,11 +294,3 @@ Workbook workbook = new Workbook(dataDir + "/pivotTable_test.xls");
 - [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 마스터: 데이터 분석을 위한 종합 가이드](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java로 워크북 생성 및 차트 추가: 종합 가이드](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Java에서 Excel 차트 맞춤화: 원활한 데이터 시각화를 위한 Aspose.Cells 마스터](/cells/java/charts-graphs/excel-chart-customization-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

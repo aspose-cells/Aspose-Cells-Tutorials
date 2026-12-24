@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des graphiques ODS avec Aspose.Cells pour .NET
 
 Vous avez des difficultés avec les fichiers ODS et leurs graphiques dans .NET ? Ce guide complet vous explique comment charger un fichier ODS, accéder à ses graphiques et récupérer leurs sous-titres avec Aspose.Cells pour .NET. À la fin de ce guide, vous maîtriserez la gestion des graphiques ODS pour optimiser vos projets de visualisation de données.
@@ -177,11 +170,3 @@ Vous maîtrisez désormais les bases de la gestion des fichiers ODS avec Aspose.
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour approfondir votre compréhension et vos compétences avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

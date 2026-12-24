@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora XAdESSignature v sešitu pomocí Aspose.Cells
 
 ## Zavedení
@@ -106,11 +100,3 @@ Ano, Aspose.Cells pracuje primárně se soubory aplikace Excel, ale podporuje i 
 Rozhodně! Můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
 ### Kde najdu další příklady a návody?
 Další příklady a podrobnou dokumentaci si můžete prohlédnout na [Webové stránky Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

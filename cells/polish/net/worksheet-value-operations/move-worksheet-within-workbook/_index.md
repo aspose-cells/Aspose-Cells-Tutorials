@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przenoszenie arkusza roboczego w skoroszycie za pomocą Aspose.Cells
 
 ## Wstęp
@@ -91,11 +85,3 @@ Tak, możesz przenieść arkusz kalkulacyjny do dowolnej pozycji w skoroszycie, 
 Aspose.Cells obsługuje różne formaty plików Excel, w tym XLS, XLSX, CSV i wiele innych.
 ### Czy istnieje darmowa wersja Aspose.Cells?  
 Tak, Aspose.Cells oferuje bezpłatną wersję próbną, którą możesz sprawdzić przed zakupem. Sprawdź [Link do bezpłatnej wersji próbnej](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

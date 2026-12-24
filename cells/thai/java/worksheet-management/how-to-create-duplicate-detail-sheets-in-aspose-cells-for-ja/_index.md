@@ -46,10 +46,6 @@ title: วิธีสร้างแผ่นรายละเอียดซ�
 url: /th/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผ่นรายละเอียดซ้ำใน Aspose.Cells สำหรับ Java
 
 หากคุณต้อง **สร้างแผ่นรายละเอียดซ้ำ** ในเวิร์กบุ๊ก Excel, Aspose.Cells สำหรับ Java ทำให้กระบวนการนี้ง่ายดาย ตัวอย่างสอนนี้จะแสดงอย่างละเอียดว่าอย่างไรจึงจะอนุญาตให้ใช้ชื่อแผ่นซ้ำกันขณะสร้างแผ่นรายละเอียดด้วย SmartMarkerProcessor, เพื่อให้คุณสามารถสร้างเวิร์กบุ๊กที่มีหลายแผ่นที่ใช้ชื่อเดียวกันได้
@@ -202,7 +198,6 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 
 *คุณได้เรียนรู้วิธีสร้างแผ่นรายละเอียดซ้ำใน Aspose.Cells สำหรับ Java และวิธีอนุญาตให้ใช้ชื่อแผ่นซ้ำด้วย SmartMarkerProcessor. นำโค้ดไปใช้, ปรับเทมเพลต, และผสานเทคนิคนี้เข้ากับกระบวนการรายงานของคุณ*
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
@@ -210,8 +205,3 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

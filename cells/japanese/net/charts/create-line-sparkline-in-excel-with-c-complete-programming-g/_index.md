@@ -27,10 +27,6 @@ title: C#でExcelのラインスパークラインを作成する – 完全プ�
 url: /ja/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel にライン スパークラインを作成 – 完全プログラミングガイド
 
 C# を使って Excel ファイルに **create line sparkline** を作成する方法を考えたことはありませんか？ あなただけではありません—開発者は常に「Excel を手動で開かずにレポートにスパークラインを追加するにはどうすればいいか？」と質問しています。 良いニュースは、数行のコードでワークブック内に洗練されたライン スパークラインを UI なしで生成できることです。
@@ -238,8 +234,3 @@ C# を使用して Excel ワークブックに **create line sparkline** を作�
 - [Excel 自動化: Aspose.Cells for .NET を使用してワークブックを作成し ListBox を追加](./cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel 自動化: ワークブック作成と ListBox 追加 (Aspose Cells)](./cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel 自動化: ワークブック作成と ListBox 追加 (Aspose Cells)](./cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

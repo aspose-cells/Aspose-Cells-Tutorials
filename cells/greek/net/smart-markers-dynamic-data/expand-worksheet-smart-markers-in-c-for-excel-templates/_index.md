@@ -48,10 +48,6 @@ title: Επέκταση των έξυπνων δεικτών φύλλου εργ
 url: /el/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επέκταση έξυπνων δεικτών φύλλου εργασίας σε C# για πρότυπα Excel
 
 Αν χρειάζεστε να **επεκτείνετε έξυπνους δείκτες φύλλου εργασίας** σε μια εφαρμογή C#, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε να **επανάληψη φύλλων Excel** συλλογές και **συμπλήρωση προτύπου Excel C#** έργα χωρίς να γράφετε χειροκίνητους βρόχους ή κώδικα κελί‑με‑κελί.
@@ -249,8 +245,3 @@ public class SheetInfo
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [How to create smart marker data and fill Excel template data](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

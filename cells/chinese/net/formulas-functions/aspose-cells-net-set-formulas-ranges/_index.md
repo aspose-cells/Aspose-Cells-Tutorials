@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 实现 Excel 自动化：在范围内设置公式
 
 ## 介绍
@@ -181,12 +174,3 @@ A5：是的，请访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 感�
 - **支持**：在 Aspose 论坛获取帮助
 
 实施此解决方案并了解 Aspose.Cells 如何转变您的数据处理任务！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

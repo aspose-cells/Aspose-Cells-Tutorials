@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównywanie tekstu w pionie w komórkach programu Excel
 
 ## Wstęp
@@ -120,11 +114,3 @@ Dokumentację można znaleźć pod adresem [ten link](https://reference.aspose.c
 Oczywiście! Aspose.Cells można używać w różnych aplikacjach .NET, w tym aplikacjach internetowych, aplikacjach desktopowych i usługach.
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?  
 Jeśli masz pytania lub potrzebujesz pomocy, możesz skontaktować się z forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u waarschuwingen voor lettertypevervanging implementeert met Aspose.Cells voor .NET
 
 ## Invoering
@@ -159,12 +152,3 @@ Klaar om te beginnen? Probeer deze oplossing eens in uw volgende project!
 - **Gratis proefperiode:** Ontdek functies met een [gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** Verkrijg een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** Krijg hulp bij het [Aspose-forum](https://forum.aspose.com/c/cells/) voor extra hulp en discussies.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

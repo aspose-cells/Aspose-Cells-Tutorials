@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ładować i modyfikować pliki Excela za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -170,12 +163,3 @@ Opanowanie Aspose.Cells dla .NET otwiera świat możliwości automatyzacji opera
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy dysponujesz wiedzą i narzędziami, możesz spróbować wdrożyć te rozwiązania w swoich projektach!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

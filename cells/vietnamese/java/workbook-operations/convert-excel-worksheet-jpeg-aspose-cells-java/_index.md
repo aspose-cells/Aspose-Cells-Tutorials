@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi bảng tính Excel sang JPEG trong Java bằng Aspose.Cells: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ A4: Có, điều chỉnh mức độ nén JPEG bằng cách sử dụng `imgOpti
 A5: Bạn có thể tìm thấy nó trên [Trang Tải xuống Aspose](https://releases.aspose.com/cells/java/). Đảm bảo bạn có giấy phép hoặc bản dùng thử hợp lệ.
 
 Với hướng dẫn này, giờ đây bạn đã có thể chuyển đổi dữ liệu Excel thành hình ảnh một cách liền mạch bằng Aspose.Cells for Java. Hãy bắt đầu khám phá và tích hợp các kỹ thuật này vào dự án của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

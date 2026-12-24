@@ -5,93 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Cells for .NET視覺化教學  
 Aspose.Cells for .NET Visual Tutorials 為希望在 .NET 應用程式中自動化 Excel 檔案處理的開發人員提供了全面、循序漸進的學習體驗。這些教程涵蓋了廣泛的任務，從基本的電子表格建立和資料處理到圖表、資料透視表和公式計算等高級功能。每個教學都設計得引人入勝且易於理解，即使是經驗最少的開發人員也可以更輕鬆地完成複雜的 Excel 自動化任務。  
 
 教程被組織成嵌套頁面，每個頁面都專注於特定功能，以簡化學習過程。無論您想匯入/匯出資料、動態格式化儲存格或產生專業報告，這些指南都會引導您完成必要的程式碼和技術。透過學習這些教程，您將獲得實用的見解，最大限度地發揮 Aspose.Cells for .NET 的功能，並輕鬆建立高效、功能豐富的電子表格解決方案。
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 .NET 中的 Aspose.Cells 掌握圖表](./charts/)
 了解如何使用 Aspose.Cells 在 .NET 應用程式中建立、自訂和管理圖表。透過簡單、有效的範例探索各種圖表類型。
 
-{{< tutorial-card link="./charts/applying-3d-format/" title="在 Excel 中建立和格式化 3D 圖表" imgSrc="./charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-chart-size-and-position/" title="在 Excel 中調整圖表大小和重新定位" imgSrc="./charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-tick-label-direction/" title="在 Excel 中變更圖表刻度標籤方向" imgSrc="./charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-chart-pdf-with-desired-page-size/" title="使用指定頁面大小從 Excel 圖表建立 PDF" imgSrc="./charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-line-with-data-marker-chart/" title="在 Aspose.Cells 中建立帶有資料標記的折線圖" imgSrc="./charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="尋找圖表點中的 X 和 Y 值的類型" imgSrc="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/get-chart-sub-title-for-ods-file/" title="使用 Aspose.Cells 從 ODS 檔案取得圖表副標題" imgSrc="./charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/set-shape-type-of-data-labels-of-chart/" title="在 Excel 中修改圖表資料標籤形狀" imgSrc="./charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/setting-category-data/" title="使用 Aspose.Cells for .NET 建立 Excel 圖表" imgSrc="./charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [使用 Aspose.Cells for .NET 繪製對象](./drawing-objects/)
 了解如何使用 Aspose.Cells 在 .NET 應用程式中建立、自訂和管理圖表。透過簡單、有效的範例探索各種圖表類型。
 
-{{< tutorial-card link="./drawing-objects/access-and-modify-label-of-ole-object/" title="使用 Aspose.Cells 修改 Excel 中的 Ole 物件標籤" imgSrc="./drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/adding-pictures/" title="使用 Aspose.Cells 建立和儲存 Excel 文件" imgSrc="./drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/rotate-text-with-shape-inside-worksheet/" title="使用 Aspose.Cells 修改 Excel 中形狀文字的對齊方式" imgSrc="./drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/send-shape-front-or-back-in-worksheet/" title="使用 Aspose.Cells 操作 Excel 中形狀的 Z 順序" imgSrc="./drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="使用遠東和拉丁字體建立 Excel 工作簿" imgSrc="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/tile-picture-as-texture-inside-shape/" title="使用 Aspose.Cells 在 Excel 中平鋪紋理填充" imgSrc="./drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Cells for .NET 中的格式化 – 樣式、顏色等](./formatting/)
 了解如何在 Aspose.Cells for .NET 中套用格式，包括專業 Excel 報表的樣式、顏色、字型、邊框等。
 
-{{< tutorial-card link="./formatting/adding-borders-to-range/" title="使用 Aspose.Cells 在 Excel 中為某個區域新增邊框" imgSrc="./formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/colors-and-background/" title="使用 Aspose.Cells 在 Excel 中套用顏色和背景" imgSrc="./formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/merging-cells/" title="使用 Aspose.Cells for .NET 合併 Excel 中的儲存格" imgSrc="./formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-color/" title="使用 Aspose.Cells 設定 Excel 儲存格中的字體顏色" imgSrc="./formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-name/" title="使用 Aspose.Cells 在 Excel 中設定字體名稱" imgSrc="./formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-size/" title="使用 Aspose.Cells 在 Excel 中設定字體大小" imgSrc="./formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/text-alignment-horizontal/" title="使用 Aspose.Cells 在 Excel 中實現水平文字對齊" imgSrc="./formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/wrapping-text/" title="使用 Aspose.Cells 在 Excel 儲存格中換行" imgSrc="./formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Aspose.Cells for .NET 中的資料透視表](./pivot-tables/)
 了解如何在 Aspose.Cells for .NET 中建立、格式化和管理資料透視表。在 C# 中輕鬆產生動態報告並分析資料。
-
-{{< tutorial-card link="./pivot-tables/create-pivot-table/" title="使用 Aspose.Cells 在 Excel 中建立資料透視表" imgSrc="./pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./pivot-tables/pivot-table-save-in-ods/" title="在 Aspose.Cells 中將資料透視表儲存為 ODS" imgSrc="./pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## 教學
 
@@ -335,11 +264,3 @@ Aspose.Cells for .NET 教學課程介紹如何將 Excel 中的 Office 外掛程�
 探索 Aspose.Cells for .NET 工作簿教程，涵蓋資料存取、XML 自訂、簽名、Web 擴充功能等。輕鬆提升 Excel 自動化技能。
 ### [Xml 映射操作](./xml-map-operations/)
 探索涵蓋 XML 映射操作的全面 Aspose.Cells for .NET 教學課程，輕鬆提升您的 Excel 技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

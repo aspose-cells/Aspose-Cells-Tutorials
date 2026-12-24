@@ -49,10 +49,6 @@ title: Uložit XLSX jako PDF v C# – Kompletní průvodce s PDF/A‑1b
 url: /cs/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení XLSX jako PDF v C# – Kompletní průvodce s PDF/A‑1b
 
 Už jste někdy potřebovali **uložit XLSX jako PDF**, ale nebyli jste si jisti, kterou API zvolit? Nejste v tom sami. Ať už vytváříte reportingový engine nebo funkci exportu pro SaaS aplikaci, schopnost **převést Excel do PDF** spolehlivě je nezbytná dovednost pro každého vývojáře C#.
@@ -266,8 +262,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření a uložení Excel sešitu jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Vytvoření a uložení Excel sešitu PDF v Aspnet pomocí Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Vytvoření a uložení Excel sešitu PDF v Aspnet pomocí Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

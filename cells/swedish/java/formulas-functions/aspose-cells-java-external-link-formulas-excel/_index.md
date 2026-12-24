@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra formler för externa länkar i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -185,11 +178,3 @@ A5: Gränsen beror på Excel-versionen och systemresurserna. För stora datamän
 - [Ladda ner Aspose.Cells för Java](https://releases.aspose.com/cells/java/)
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Information om gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

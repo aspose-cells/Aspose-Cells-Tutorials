@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott objektumok kezelése intelligens jelölőkkel Aspose.Cells
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Kipróbálhatsz egy [ingyenes próba itt](https://releases.aspose.com/) vásárl
 Nyugodtan hozzáférhetsz a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) bármilyen kérdés esetén.
 ### Kezelhetem az összetett, beágyazott adatszerkezeteket?  
 Abszolút! Az Aspose.Cells-t úgy tervezték, hogy hatékonyan kezelje az összetett beágyazott objektumokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

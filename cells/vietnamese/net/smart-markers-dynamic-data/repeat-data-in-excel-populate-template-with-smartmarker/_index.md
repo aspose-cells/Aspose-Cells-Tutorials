@@ -23,10 +23,6 @@ title: Lặp dữ liệu trong Excel – Điền mẫu bằng SmartMarker
 url: /vi/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lặp dữ liệu trong Excel – Đổ dữ liệu vào mẫu bằng SmartMarker
 
 Bạn đã bao giờ cần **lặp dữ liệu trong Excel** nhưng không biết cách tránh việc sao chép‑dán thủ công? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo, bạn có một danh sách các mục cần mở rộng thành các hàng một cách tự động, và làm việc này bằng tay là công thức cho lỗi.
@@ -209,8 +205,3 @@ class Program
 ## Kết luận
 
 Bạn đã biết cách **lặp dữ liệu trong Excel** một cách hiệu quả bằng cách tận dụng SmartMarkerProcessor. Bằng cách định nghĩa một đối tượng dữ liệu đơn giản, tải workbook mẫu, và gọi `Process`, bạn có thể **đổ mẫu Excel**, **lặp các hàng trong Excel**, và nói chung **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ url: /hi/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook Java बनाना – Aspose.Cells के साथ प्रोसेसिंग
 
 इस संग्रह में आप सीखेंगे कि कैसे Aspose.Cells for Java के साथ **Excel workbook Java बनाना** एप्लिकेशन बनाएं, जिससे आप **Excel report Java उत्पन्न करना** और बड़े पैमाने पर बैच‑प्रोसेसिंग को स्वचालित कर सकें। ये व्यावहारिक गाइड वास्तविक‑दुनिया के परिदृश्यों—दर्जनों स्प्रेडशीट्स का बैच‑प्रोसेसिंग, वर्कफ़्लो ऑटोमेशन सेटअप, और आवर्ती Excel ऑपरेशन्स का शेड्यूलिंग—के माध्यम से आपको मजबूत, कम‑रखरखाव वाले समाधान बनाने में मदद करते हैं।
@@ -97,11 +91,3 @@ A: हाँ—`PdfSaveOptions options = new PdfSaveOptions(); workbook.save("ou
 **अंतिम अपडेट:** 2026-03-01  
 **परीक्षित संस्करण:** Aspose.Cells for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Excel 파일을 SVG와 PowerPoint로 변환할 때 SVG에 글꼴을 포�
 url: /ko/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일을 SVG 및 PowerPoint 로 변환할 때 SVG에 폰트 포함하는 방법  
 
 Excel 통합 문서를 변환하면서 **SVG에 폰트를 포함**해야 하는 경우, 이 가이드에서 정확한 방법을 알려드립니다. 또한 **Excel 차트를 PowerPoint로 내보내는 방법**, **XLSX를 SVG로 변환** 및 **XLSX를 PPTX로 변환**하여 편집 가능한 차트를 만드는 방법도 배울 수 있습니다.  
@@ -283,8 +279,3 @@ class ExcelExportDemo
 - [Aspose.Cells for .NET을 사용하여 Excel 차트를 SVG로 변환하는 방법 (단계별 가이드)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Excel 차트를 SVG로 변환 Aspose Cells .NET](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Excel 차트를 SVG로 변환 Aspose Cells .NET](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

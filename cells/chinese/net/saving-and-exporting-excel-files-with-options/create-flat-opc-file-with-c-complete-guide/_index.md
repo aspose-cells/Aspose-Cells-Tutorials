@@ -44,10 +44,6 @@ title: 使用 C# 创建平面 OPC 文件 – 完整指南
 url: /zh/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 创建平面 OPC 文件 – 完整指南
 
 是否曾想过 **创建平面 OPC 文件** 而不必手动处理 XML？你并不孤单。无论是为了在版本控制中轻量化表示 Excel 工作簿、进行自动化测试，还是单纯的好奇，Flat OPC 格式都是一个实用工具。
@@ -243,8 +239,3 @@ class Program
 - [创建并保存 Excel 文件 Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [创建并保存 Excel 文件 Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [创建并保存 Excel 文件 Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

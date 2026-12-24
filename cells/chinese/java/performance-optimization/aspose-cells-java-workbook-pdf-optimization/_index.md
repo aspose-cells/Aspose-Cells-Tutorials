@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 优化 Excel 工作簿和 PDF：完整指南
 
 ## 介绍
@@ -184,11 +177,3 @@ class FeatureConfigurePdfSaveOptions {
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells for Java 之旅，释放 Excel 文件管理的全部潜力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

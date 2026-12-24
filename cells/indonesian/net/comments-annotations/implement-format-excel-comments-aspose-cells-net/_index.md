@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan dan Memformat Komentar Excel Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah
 
 Mengelola file Excel secara terprogram dapat menjadi tantangan, terutama saat harus menambahkan komentar yang fungsional dan menarik secara visual. Dengan Aspose.Cells for .NET, Anda dapat dengan mudah membuat buku kerja, menambahkan lembar kerja, dan mengelola komentar dengan presisi. Tutorial ini akan memandu Anda melalui proses penerapan dan pemformatan komentar Excel menggunakan Aspose.Cells for .NET.
@@ -165,11 +158,3 @@ Untuk eksplorasi lebih lanjut, lihat:
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/cells/net/)
 - **Pembelian dan Uji Coba**: Jelajahi pilihan di [Vásárlási oldal](https://purchase.aspose.com/buy) és [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/).
 - **Manajemen Lisensi**: Dapatkan lisensi sementara dari [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonalvezérlés hozzáadása a munkalaphoz Excelben
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Az Aspose.Cells egy fizetős könyvtár, de elkezdheted egy [ingyenes próba](ht
 Természetesen! A vonalak színtulajdonságait a vonalakhoz tartozó beállításokkal állíthatja be. `LineColor` ingatlan.
 ### Hol kérhetek technikai támogatást?
 Támogatást kaphatsz a [Aspose fórum](https://forum.aspose.com/c/cells/9) ahol a közösség tagjai és az Aspose csapat tagjai segítik a felhasználókat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

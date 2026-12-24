@@ -36,10 +36,6 @@ title: C# का उपयोग करके Excel फ़ाइल में �
 url: /hi/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Excel फ़ाइल में पूरी पंक्ति हटाएँ
 
 यदि आपको Excel वर्कबुक में **पूरी पंक्ति हटानी** है, तो यह गाइड आपको C# के साथ इसे कैसे करें, बिल्कुल दिखाता है। चाहे आप आयातित डेटा को साफ़ कर रहे हों या रिपोर्टिंग टूल बना रहे हों, नीचे दिए गए चरण आपको पंक्ति को उसके इंडेक्स से हटाने और परिणाम को अन्य डेटा खोए बिना सहेजने की अनुमति देते हैं।
@@ -217,8 +213,3 @@ workbook.Save("YOUR_DIRECTORY/cleaned.xlsx");
 - [Aspose.Cells .NET का उपयोग करके Excel पंक्ति कैसे हटाएँ: एक व्यापक गाइड](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells पंक्तियों को हटाएँ – Excel में हेडर पंक्ति की सुरक्षा](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Aspose.Cells for Java का उपयोग करके Excel में कुशल पंक्ति प्रबंधन: इन्सर्ट और डिलीट पंक्तियाँ](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

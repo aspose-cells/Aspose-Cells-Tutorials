@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen en kolommen groeperen in Excel met Aspose.Cells
 
 ## Invoering
@@ -106,12 +100,3 @@ Absoluut. Bel de `GroupRows` of `GroupColumns` methode voor elk bereik dat u wil
 Ja, hoewel er een proefversie beschikbaar is, heb je een licentie nodig om de volledige functionaliteit te ontgrendelen. Je kunt een tijdelijke licentie krijgen. [hier](https://purchase.aspose.com/temporary-license/).
 ### Kan ik rijen en kolommen groeperen met voorwaardelijke logica?  
 Jazeker! U kunt voorwaardelijke groepering creëren door logica in uw code op te nemen vóór het groeperen, afhankelijk van de gegevens in elke rij of kolom.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

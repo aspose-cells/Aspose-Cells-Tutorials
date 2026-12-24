@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將 Excel 圖表匯出為 SVG
 
 在當今數據驅動的世界中，以視覺方式呈現資訊可以顯著增強理解和決策過程。然而，將這些視覺效果從 Excel 匯出為更適合網路的格式（如 SVG（可縮放向量圖形））通常會帶來挑戰，因為存在相容性問題以及需要在不同規模下保持品質。本教學將指導您使用 Aspose.Cells for .NET 將 Excel 圖表無縫匯出為 SVG 檔案。
@@ -125,11 +118,3 @@ Console.WriteLine("ExportChartToSvgWithViewBox executed successfully.");
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

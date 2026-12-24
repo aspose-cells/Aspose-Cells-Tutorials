@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้ปัจจัยการซูมกับเวิร์กชีต
 
 ## การแนะนำ
@@ -137,13 +131,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ รวมถึ
 
 ### ฉันสามารถหาการสนับสนุนเพิ่มเติมได้ที่ไหน  
 คุณสามารถหาการสนับสนุนได้จากฟอรั่ม Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

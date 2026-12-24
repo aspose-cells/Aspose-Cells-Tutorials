@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET 中的自定义 DrawObject 事件处理程序
 
 通过在 Aspose.Cells for .NET 中实现自定义 DrawObject 事件处理程序来增强 Excel 文档的渲染效果。本教程将指导您创建自定义处理程序来处理和自定义绘图操作，重点关注单元格和图像。
@@ -170,11 +163,3 @@ public static void Run()
 - [获取免费试用](https://releases.aspose.com/cells/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajuste automático de linhas e colunas no Excel usando Aspose.Cells Java: gerenciamento integrado de pastas de trabalho
 
 ## Introdução
@@ -170,12 +163,3 @@ Explore mais sobre o Aspose.Cells com estes recursos:
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Com essas ferramentas e conhecimento, você estará bem equipado para aprimorar seus projetos relacionados ao Excel usando o Aspose.Cells Java. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

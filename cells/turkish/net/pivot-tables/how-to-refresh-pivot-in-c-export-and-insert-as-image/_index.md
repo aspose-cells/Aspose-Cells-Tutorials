@@ -22,10 +22,6 @@ title: C#'de Pivot'ı Yenileme – Görüntü Olarak Dışa Aktarma ve Ekleme
 url: /tr/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Pivot Yenileme – Görüntü Olarak Dışa Aktarma ve Ekleme
 
 C#'ta pivot yenilemek, Excel raporlarını otomatikleştirirken sık karşılaşılan bir engeldir. Bu rehberde **pivot nasıl yenilenir**, PNG olarak nasıl dışa aktarılır ve bu görüntünün bir çalışma sayfası yer tutucusuna nasıl yerleştirilir—tek bir çalıştırılabilir programla—göreceksiniz.
@@ -254,8 +250,3 @@ Artık **C#'ta pivot nasıl yenilenir**, yenilenmiş görünümü bir görüntü
 Bir sonraki zorluğa hazır mısınız? **Pivot nasıl dışa aktarılır** adımını birden çok dosyanın toplu işlenmesiyle birleştirin ya da dinamik veri kaynakları (veritabanları, CSV akışları) için **pivot tabloyu yenileme kodu**nu keşfedin. Aynı desen geçerli: yükle, yenile, dışa aktar, ekle, kaydet.
 
 İyi kodlamalar, Excel otomasyonlarınız taze ve resim‑kusursuz olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

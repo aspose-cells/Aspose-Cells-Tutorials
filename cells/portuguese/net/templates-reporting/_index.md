@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modelos do Excel e geração de relatórios
 
 ## Introdução
@@ -82,11 +76,3 @@ Aprenda a gerar arquivos Excel a partir de modelos usando C# e Aspose.Cells de f
 
 ### [Como preencher modelo Excel e gerar várias planilhas com Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Aprenda a popular um modelo Excel e gerar múltiplas planilhas programaticamente usando Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

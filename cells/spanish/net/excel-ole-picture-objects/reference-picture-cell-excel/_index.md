@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Celda de imagen de referencia en Excel
 
 ## Introducción
@@ -112,11 +106,3 @@ Sí, Aspose.Cells se puede utilizar en proyectos de Xamarin, lo que permite capa
 Aspose.Cells admite varios formatos, incluidos XLSX, XLS, CSV, PDF y más.
 ### ¿Cómo puedo buscar ayuda si encuentro problemas?
 Puede obtener ayuda a través de [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9), donde la comunidad y el personal de Aspose pueden ayudarlo con sus consultas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

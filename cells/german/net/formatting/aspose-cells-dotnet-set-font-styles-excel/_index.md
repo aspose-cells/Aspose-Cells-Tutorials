@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie Schriftstile in Excel mit Aspose.Cells für .NET fest
 
 ## Einführung
@@ -173,11 +166,3 @@ Bereit, Ihre Excel-Dateien zu verbessern? Experimentieren Sie noch heute mit Asp
 - **Kostenlose Testversion**: Testen Sie Funktionen ohne Einschränkungen. [Hier beginnen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: Verlängern Sie Ihren Testzeitraum mit einer temporären Lizenz. [Jetzt bewerben](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Treten Sie der Community für Fragen und Diskussionen bei. [Forum besuchen](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

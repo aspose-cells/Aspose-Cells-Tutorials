@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesloten Mol-bestand uit werkmap extraheren
 
 ## Invoering
@@ -99,11 +93,3 @@ Ja, zolang het bestandsformaat wordt ondersteund door Aspose.Cells.
 Absoluut! Je kunt dit proces automatiseren door de code in een geplande taak of script te plaatsen.
 ### Waar kan ik meer documentatie over Aspose.Cells vinden?
 Je kunt de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor meer details en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

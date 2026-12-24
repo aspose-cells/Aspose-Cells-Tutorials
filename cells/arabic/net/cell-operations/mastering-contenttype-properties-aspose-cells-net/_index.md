@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان خصائص ContentType في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -168,11 +161,3 @@ namespace Aspose.Cells.Examples.CSharp._Workbook
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 إن تطبيق Aspose.Cells لـ .NET لإدارة خصائص ContentType لا يُحسّن مصنفات Excel فحسب، بل يُضيف أيضًا مرونةً وقوةً لتطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

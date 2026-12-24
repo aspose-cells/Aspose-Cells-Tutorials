@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον αυτοματισμό του Excel με το Aspose.Cells .NET: Ένα ολοκληρωμένο σεμινάριο
 
 ## Εισαγωγή
@@ -242,12 +235,3 @@ Workbook workbook = new Workbook();
 - "Αυτοματοποίηση Excel με Aspose.Cells"
 - "Aspose.Cells .NET"
 - "Έξυπνη Επεξεργασία Δεικτών στο Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

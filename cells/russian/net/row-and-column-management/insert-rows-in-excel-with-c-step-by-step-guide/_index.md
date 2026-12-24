@@ -24,10 +24,6 @@ title: Вставка строк в Excel с помощью C# – пошаго
 url: /ru/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка строк в Excel с помощью C# – Пошаговое руководство
 
 Когда‑нибудь вам нужно было **вставить строки в Excel**, но вы не знали, с чего начать? Вы не одиноки — большинство разработчиков сталкиваются с этим, когда впервые автоматизируют таблицы. Хорошая новость в том, что с несколькими строками C# вы можете вставлять строки в любой позиции, выполнять массовую вставку строк и даже добавить 500 строк за один раз без потери производительности.
@@ -199,8 +195,3 @@ Aspose.Cells автоматически расширяет лист, чтобы 
 Если вам интересны смежные темы, посмотрите руководства по **how to insert columns**, **apply conditional formatting via code**, или **export Excel data to JSON**. Каждое из них опирается на те же принципы, которые вы только что освоили.
 
 Счастливого кодинга и пусть ваши таблицы остаются упорядоченными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

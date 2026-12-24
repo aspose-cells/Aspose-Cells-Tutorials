@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में रिक्त कॉलम कैसे हटाएँ?
 
 ## परिचय
@@ -168,12 +161,3 @@ Console.WriteLine("Successfully deleted blank columns.");
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: [निःशुल्क परीक्षण या अस्थायी लाइसेंस प्राप्त करें](https://releases.aspose.com/cells/net/)
 
 Aspose.Cells for .NET की अपनी समझ को गहरा करने के लिए इन संसाधनों का अन्वेषण करें और इसकी क्षमताओं का पूरा लाभ उठाएँ। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

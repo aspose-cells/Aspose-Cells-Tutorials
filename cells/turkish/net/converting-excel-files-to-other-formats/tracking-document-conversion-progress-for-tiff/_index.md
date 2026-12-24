@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te TIFF için Belge Dönüştürme İlerlemesinin Programatik Olarak İzlenmesi
 
 ## giriiş
@@ -114,11 +108,3 @@ Evet! Geri çağırma mekanizması PDF veya JPEG gibi diğer formatlara da uyarl
 Ziyaret edebilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose ekibinden yardım için.
 ### Aspose.Cells'i kullanmaya nasıl başlarım?  
 Kütüphaneyi indirebilir ve kontrol edebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) öğreticiler ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

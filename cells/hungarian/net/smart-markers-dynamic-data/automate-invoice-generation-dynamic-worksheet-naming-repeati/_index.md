@@ -23,10 +23,6 @@ title: Számlák automatikus generálása – Dinamikus munkalap elnevezés és 
 url: /hu/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Számlagenerálás automatizálása – Dinamikus munkalap‑elnevezés és ismétlés C#‑ban
 
 Gondolkodtál már azon, hogyan **automatizálhatod a számlák generálását** anélkül, hogy minden rendeléshez kézzel másolnád a munkalapokat? Nem vagy egyedül. Sok fejlesztő elakad, amikor külön munkalapra van szüksége minden számlához, de ugyanakkor azt is szeretné, hogy a lap neve tükrözze a rendelés számát. Ebben a tutorialban megoldjuk ezt a problémát a SmartMarker `SmartMarkerProcessor`‑rel, és megmutatjuk, **hogyan nevezhetők el a munkalapok** dinamikusan, miközben **hogyan ismétlődjön a munkalap** minden rekordhoz. A végére egy kész‑C# példát kapsz, amely egy munkafüzetet hoz létre, ahol minden számla a saját, szépen elnevezett fülén jelenik meg.
@@ -293,8 +289,3 @@ Most már **automatizáltad a számlagenerálást** a SmartMarker ismétlő‑mu
 Az adatlekéréstől, a sablon felállításán, a `SmartMarkerOptions` beállításán át a szélső esetek kezeléséig most már egy teljes, futtatható megoldásod van. Következő lépésként próbáld ki tételsor‑táblázatok hozzáadását, feltételes formázást, vagy exportáld ugyanazt az adatot PDF‑be egy teljesen automatizált számlázási folyamatért.
 
 Készen állsz a következő szintre? Fedezd fel a kapcsolódó témákat, mint a „tömeges Excel export Aspose.Cells‑szel”, „munkalapok PDF‑konvertálása”, vagy „számlák e‑mailben történő küldése C#‑ból”. A lehetőségek végtelenek – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

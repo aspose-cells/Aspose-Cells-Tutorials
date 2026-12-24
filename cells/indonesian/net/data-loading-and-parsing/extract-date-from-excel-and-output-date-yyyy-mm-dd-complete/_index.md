@@ -23,10 +23,6 @@ title: Ekstrak tanggal dari Excel dan output tanggal yyyy‑mm‑dd – Panduan 
 url: /id/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak tanggal dari Excel – Cara Mengoutput Tanggal yyyy‑mm‑dd dalam Format ISO
 
 Pernah perlu **extract date from Excel** tetapi tidak yakin cara menangani tanggal era Jepang atau mendapatkan string `yyyy‑mm‑dd` yang bersih? Anda tidak sendirian. Dalam banyak proyek migrasi data, workbook sumber menyimpan tanggal menggunakan kalender Kaisar Jepang, dan sistem hilir mengharapkan tanggal yang sesuai ISO seperti `2024-04-01`.  
@@ -225,8 +221,3 @@ Di bawah ini diagram cepat yang menggambarkan alur data—dari sel Excel ke stri
 Kami telah membahas semua yang Anda perlukan untuk **extract date from Excel**, menangani nilai era Jepang, dan **output date yyyy‑mm‑dd** sehingga sesuai dengan **display date iso format** yang disukai API modern. Solusinya mandiri, bekerja dengan versi .NET apa pun yang mendukung Aspose.Cells, dan dapat diperluas ke kalender lain dengan satu baris perubahan.
 
 Memiliki kalender lain dalam pikiran? Atau mungkin Anda mengambil tanggal dari beberapa kolom? Jangan ragu untuk menyesuaikan helper `ExtractIsoDate` atau tinggalkan komentar di bawah. Selamat coding, dan semoga tanggal Anda selalu sinkron dengan ISO!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

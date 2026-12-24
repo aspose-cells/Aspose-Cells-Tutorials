@@ -22,10 +22,6 @@ title: 'การผูกข้อมูลเทมเพลตใน Excel: �
 url: /th/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การผูกข้อมูลเทมเพลตใน Excel – เติมเทมเพลตด้วย C#
 
 เคยสงสัยไหมว่าจะทำ **template data binding** ใน Excel อย่างไรโดยไม่ต้องเขียนลูป VBA ไม่รู้จบ? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากมักติดขัดเมื่อจำเป็นต้องเติมรายงาน Excel จากโค้ด โดยเฉพาะเมื่อรูปแบบได้ถูกออกแบบไว้แล้ว ข่าวดีคือ? เพียงไม่กี่บรรทัดของ C# คุณก็สามารถเติมเทมเพลต Excel, ทำอัตโนมัติการรายงาน Excel, และสร้างรายงานจากเทมเพลตได้ภายในไม่กี่วินาที
@@ -250,8 +246,3 @@ Smart Markers เคารพรูปแบบตัวเลขที่มี
 มีคำถามหรือสถานการณ์ที่ท้าทาย? แสดงความคิดเห็นด้านล่าง แล้วขอให้สนุกกับการเขียนโค้ด!
 
 ![ตัวอย่างการผูกข้อมูลเทมเพลตใน Excel](https://example.com/images/template-data-binding.png "ตัวอย่างการผูกข้อมูลเทมเพลตใน Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

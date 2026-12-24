@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπολογιζόμενα πεδία σε συγκεντρωτικούς πίνακες
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ pivotTable.calculateData();
 
 ### Πού μπορώ να βρω περισσότερους πόρους για το Aspose.Cells για Java;
    Μπορείτε να εξερευνήσετε την τεκμηρίωση του API στη διεύθυνση [Aspose.Cells για τεκμηρίωση Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

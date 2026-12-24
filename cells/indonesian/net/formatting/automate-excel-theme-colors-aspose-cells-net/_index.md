@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatiskan Warna Tema Excel dengan Aspose.Cells .NET
 ## Menguasai Aspose.Cells untuk Otomatisasi Warna Tema Excel
 ### Bevezetés
@@ -132,11 +125,3 @@ Terapkan blok try-catch untuk mengelola pengecualian yang mungkin muncul selama 
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Csatlakozz a beszélgetéshez](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Comment écrire Lambda dans Excel avec Python – Guide étape par étape
 url: /fr/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment écrire une fonction lambda dans Excel avec Python – Guide étape par étape
 
 Vous vous êtes déjà demandé **how to write lambda** dans une formule Excel lorsque vous automatisez des feuilles de calcul avec Python ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur en essayant de combiner la puissance des nouvelles fonctions de tableau dynamique d'Excel avec un flux de travail piloté par Python. Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre exactement cela — et nous aborderons également **create excel workbook python**, **how to read cells**, et le pratique modèle **how to use byrow**.
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Comment charger un classeur Excel sans noms définis avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Comment créer des plages nommées à portée du classeur dans Excel avec Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

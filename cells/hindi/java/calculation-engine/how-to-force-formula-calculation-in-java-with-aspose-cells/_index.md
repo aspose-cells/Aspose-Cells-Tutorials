@@ -35,10 +35,6 @@ title: Java में Aspose.Cells के साथ फ़ॉर्मूला 
 url: /hi/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Cells के साथ फ़ॉर्मूला गणना को मजबूर करने का तरीका
 
 यदि आपको **फ़ॉर्मूला गणना को मजबूर** करने की आवश्यकता है, तो यह गाइड आपको बिल्कुल सही तरीका दिखाएगा। आप सीखेंगे **सेल फ़ॉर्मूला सेट करना**, **EXPAND** फ़ंक्शन को बुलाना, और Aspose.Cells का उपयोग करके **write Excel file Java** करने का तरीका, केवल कुछ ही चरणों में।
@@ -178,8 +174,3 @@ Aspose.Cells बड़े वर्कबुक को संभालते स
 - [Aspose Cells Java में फ़ॉर्मूला गणना वर्कबुक को बाधित करने में महारत हासिल करें](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [C# में फ़ॉर्मूला गणना को मजबूर करना – Excel ऑटोमेशन के लिए पूर्ण गाइड](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Aspose.Cells for .NET का उपयोग करके कस्टम कैल्कुलेशन इंजन लागू करें | Excel फ़ॉर्मूला सुधार](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

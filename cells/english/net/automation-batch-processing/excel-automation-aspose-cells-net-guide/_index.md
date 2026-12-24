@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells .NET
 
 ## Introduction
@@ -232,11 +225,3 @@ Ready to elevate your Excel automation skills? Start implementing these techniqu
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and enhance your Excel automation projects with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el número de la primera página de la hoja de trabajo
 
 ## Introducción
@@ -79,12 +73,3 @@ Sí, para una funcionalidad completa en un entorno de producción, necesita una 
 Sí, Aspose.Cells le permite controlar varias propiedades de la hoja de cálculo, como encabezados, pies de página y márgenes.
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells?  
 Para obtener guías detalladas y referencias de API, visite [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

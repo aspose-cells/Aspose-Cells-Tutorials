@@ -7,12 +7,6 @@ weight: 27
 url: /net/worksheet-security/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Worksheet Security
 
 ## Introduction
@@ -77,11 +71,3 @@ Learn how to lock cells in Excel using Aspose.Cells for .NET with this step-by-s
 Learn how to lock the header row in an Excel worksheet using Aspose.Cells for .NET with C#.
 ### [Specify Author while Write Protecting Workbook using Aspose.Cells](./specify-author-write-protect-workbook/)
 Learn how to specify an author while write protecting an Excel workbook using Aspose.Cells for .NET in this step-by-step tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

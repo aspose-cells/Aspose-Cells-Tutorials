@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-wijzigingen met Aspose.Cells in .NET
 ## Invoering
 Wilt u uw workflow stroomlijnen door Excel-wijzigingen te automatiseren met .NET? Of u nu een ontwikkelaar bent die werkt aan data-integratieprojecten of iemand die regelmatig spreadsheets bijwerkt, het beheersen van programmatische manipulatie van Excel-bestanden kan de productiviteit aanzienlijk verhogen. Deze uitgebreide handleiding laat zien hoe u een bestaand Excel-bestand laadt, kolommen invoegt en de bijgewerkte werkmap opslaat – allemaal met Aspose.Cells voor .NET.
@@ -140,11 +133,3 @@ Klaar om je Excel-taken te automatiseren? Duik vandaag nog in de wereld van Aspo
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Steun](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

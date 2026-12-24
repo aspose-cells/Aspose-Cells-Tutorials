@@ -32,10 +32,6 @@ title: データセットをExcelに変換し、Excelテンプレートに入力
 url: /ja/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データセットを Excel に変換し、Excel テンプレートにデータを埋め込む
 
 データセットを **Excel に変換** して既存のブックに自動的に埋め込みたい場合は、このガイドで Aspose.Cells for .NET を使用した手順をご紹介します。**Excel テンプレートの読み込み**、スマートマーカーのデータ置換、**テンプレートからの Excel 生成** を数行のコードで実現できます。
@@ -202,7 +198,6 @@ class Program
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に基づく関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能習得や独自実装への応用に役立ちます。
@@ -210,8 +205,3 @@ class Program
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

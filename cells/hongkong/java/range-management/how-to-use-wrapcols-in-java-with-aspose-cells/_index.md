@@ -53,10 +53,6 @@ title: 如何在 Java 中使用 Aspose.Cells 的 wrapcols
 url: /zh-hant/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Cells 的 wrapcols
 
 如果您需要 **how to use wrapcols** 來重新排列 Excel 活頁簿中的資料，本教學將完整示範整個流程。您將看到 WRAPCOLS 公式如何將垂直範圍轉換成多個欄位，讓清單可以並排顯示。
@@ -206,7 +202,6 @@ WRAPCOLS 公式是 Excel 365 中動態陣列函數的一部份，運作方式類
 
 ---
 
-
 ## 接下來您可以學習什麼？
 
 以下教學與本指南緊密相關，能進一步深化您對 API 功能的掌握，並探索在專案中實作的其他方式。
@@ -214,8 +209,3 @@ WRAPCOLS 公式是 Excel 365 中動態陣列函數的一部份，運作方式類
 - [How to use wrapcols to convert a list into multiple columns in Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ جداول المحور باستخدام الفرز والإخفاء المخصصين في .NET
 
 ## مقدمة
@@ -116,11 +110,3 @@ Aspose.Cells for .NET هي مكتبة .NET تُمكّن المطورين من إ
 لأي أسئلة أو مشكلات، يمكنك زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9)حيث ستجد الدعم من المجتمع وفريق Aspose.
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.Cells؟
 نعم! يمكنك تنزيل نسخة تجريبية مجانية من Aspose.Cells لاختبار ميزاته قبل الشراء. تفضل بزيارة [صفحة التجربة المجانية](https://releases.aspose.com/) للبدء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

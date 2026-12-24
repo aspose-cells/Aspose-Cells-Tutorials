@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel ऑटोफ़िल्टर "EndsWith" को कैसे लागू करें
 
 आज की डेटा-संचालित दुनिया में, बड़े डेटासेट को कुशलतापूर्वक फ़िल्टर करना और प्रबंधित करना व्यवसायों और डेवलपर्स दोनों के लिए महत्वपूर्ण है। चाहे आप वित्तीय रिपोर्ट या बिक्री विश्लेषण पर काम कर रहे हों, सही उपकरण होने से आपके वर्कफ़्लो को काफी हद तक सुव्यवस्थित किया जा सकता है। इस डोमेन में एक शक्तिशाली विशेषता एक्सेल ऑटोफ़िल्टर कार्यक्षमता है, जो उपयोगकर्ताओं को विशिष्ट मानदंडों के आधार पर डेटा को सहजता से फ़िल्टर करने की अनुमति देती है। इस ट्यूटोरियल में, हम इस बात पर गहराई से विचार करेंगे कि आप .NET के लिए Aspose.Cells का उपयोग करके "EndsWith" फ़िल्टर कैसे लागू कर सकते हैं - एक मजबूत लाइब्रेरी जो प्रोग्रामेटिक रूप से Excel फ़ाइलों के साथ काम करना आसान बनाती है।
@@ -156,11 +149,3 @@ workbook.Save("outSourceSampleCountryNames.xlsx");
 - **मुफ्त परीक्षण**: से निःशुल्क संस्करण के साथ आरंभ करें [एस्पोज रिलीज](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के माध्यम से पूर्ण सुविधा तक पहुंच के लिए आवेदन करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: समुदाय में शामिल हों और प्रश्न पूछें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /id/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat header excel gabungan dengan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -237,11 +231,3 @@ J: Setelah menggabungkan, ambil sel kiri‑atas dan ubah properti `Style`-nya (m
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

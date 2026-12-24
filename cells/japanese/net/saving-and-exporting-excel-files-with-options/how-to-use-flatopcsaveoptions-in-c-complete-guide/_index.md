@@ -63,10 +63,6 @@ title: C#でFlatOpcSaveOptionsを使用する方法 – 完全ガイド
 url: /ja/net/saving-and-exporting-excel-files-with-options/how-to-use-flatopcsaveoptions-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で FlatOpcSaveOptions を使用する方法 – 完全ガイド
 
 Excel ワークブックの XML 表現が必要なときに **FlatOpcSaveOptions の使い方** を疑問に思ったことはありませんか？ あなたは一人ではありません。多くの開発者が、ドキュメントが散在し、サンプルが中途半端なため、スプレッドシートを Flat OPC 形式にエクスポートしようとして壁にぶつかります。
@@ -311,8 +307,3 @@ A: 完全に適しています。プレーンテキストなので差分取得�
 - [How to Save .NET Workbooks as Strict Open XML Using Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

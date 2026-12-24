@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में प्रोग्रामेटिक रूप से पैटर्न सेट करना
 
 ## परिचय
@@ -102,11 +96,3 @@ Aspose.Cells .NET के लिए एक शक्तिशाली लाइ�
 बिलकुल! अगर आपको कोई समस्या आती है, तो आप Aspose समुदाय से मदद ले सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### मैं विभिन्न सेल श्रेणियों पर अलग-अलग पैटर्न कैसे लागू कर सकता हूँ?
 आप अनेक परिभाषित कर सकते हैं `CellArea` ऑब्जेक्ट्स और आवश्यकतानुसार प्रत्येक क्षेत्र पर अलग-अलग सशर्त स्वरूपण नियम और शैलियाँ लागू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

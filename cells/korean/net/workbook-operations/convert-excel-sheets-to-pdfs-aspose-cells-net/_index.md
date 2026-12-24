@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 시트를 PDF로 변환: 단계별 가이드
 
 ## 소개
@@ -200,11 +193,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++) {
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이제 Aspose.Cells for .NET을 사용하여 Excel 시트를 PDF로 변환하는 방법을 익혔으니, 오늘부터 워크플로를 자동화해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Come esportare Excel in HTML mantenendo i pannelli bloccati
 url: /it/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta Excel in HTML mantenendo i riquadri congelati
 
 Se hai bisogno di esportare Excel in HTML e mantenere visibili i riquadri congelati, questa guida ti mostra esattamente come farlo. Imparerai a convertire Excel in HTML, salvare la cartella di lavoro come HTML e preservare i riquadri congelati senza ulteriori post‑processing.
@@ -207,8 +203,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Salva Excel come HTML con riquadri congelati – Guida completa C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Come esportare Excel in HTML – Preservare i riquadri congelati in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Esporta Excel in HTML – Preservare le righe congelate in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

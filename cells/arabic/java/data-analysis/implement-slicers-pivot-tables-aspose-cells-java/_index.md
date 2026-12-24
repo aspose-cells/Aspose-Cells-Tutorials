@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ الشرائح في جداول البيانات المحورية باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -210,11 +203,3 @@ class FeatureAddSlicerToPivotTable {
 **توضيح:**
 - **المعلمات وقيم الإرجاع:** يأخذ `Worksheet` و `PivotTable` كمدخلات ولا ترجع أي قيمة ولكنها تعدل ورقة العمل عن طريق إضافة مقطع.
 - **غاية:** إضافة مقطع لتعزيز تفاعلية البيانات داخل جدول المحور.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

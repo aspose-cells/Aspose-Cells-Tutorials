@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar estilos de fuente en Excel usando Aspose.Cells para .NET
 
 ## Introducción
@@ -173,11 +166,3 @@ Explora más opciones de personalización, como cambios de color o alineación d
 - **Prueba gratuita**:Pruebe funciones sin limitaciones. [Empieza aquí](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**:Amplíe su período de prueba con una licencia temporal. [Aplicar ahora](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**Únase a la comunidad para hacer preguntas y debates. [Visita el foro](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 26
 url: /net/workbook-operations/stop-conversion-or-loading/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stop Conversion or Loading using Interrupt Monitor
 
 ## Introduction
@@ -126,11 +120,3 @@ Yes, modify the delay in `WaitForWhileAndThenInterrupt()` to a shorter time.
 ### Will the interrupt process impact performance?  
 The impact is minimal, and it’s highly beneficial for managing long-running processes.
 For more information, refer to the [Aspose.Cells for .NET Documentation](https://reference.aspose.com/cells/net/). If you need help, check out the [Support Forum](https://forum.aspose.com/c/cells/9) or get a [Free Trial](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

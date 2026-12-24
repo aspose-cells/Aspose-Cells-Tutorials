@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converta Excel para PDF com eficiência com formatos de data personalizados usando Aspose.Cells para Java
 ## Introdução
 Com dificuldades para converter manualmente arquivos do Excel para PDFs que preservam formatos de data personalizados? Simplifique esse processo sem esforço com **Aspose.Cells para Java**. Este guia demonstra como automatizar a conversão de forma eficiente, garantindo que sua apresentação de dados permaneça intacta.
@@ -139,11 +132,3 @@ R5: Visite os fóruns da Aspose para obter assistência da comunidade ou entre e
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 Seguindo este guia, você agora está equipado para otimizar seus processos de conversão de documentos usando o Aspose.Cells para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

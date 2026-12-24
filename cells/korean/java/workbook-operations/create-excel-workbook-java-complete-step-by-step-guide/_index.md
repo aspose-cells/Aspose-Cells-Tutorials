@@ -30,10 +30,6 @@ title: Java로 Excel 워크북 만들기 – 완전 단계별 가이드
 url: /ko/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 Java 만들기 – 완전 단계별 가이드
 
 저수준 파일 스트림을 직접 다루지 않고 **create Excel workbook Java** 애플리케이션을 만들고 싶었던 적 있나요? 당신만 그런 것이 아닙니다. 특히 `WRAPCOLS` 같은 수식을 사용해야 할 때 스프레드시트를 즉석에서 생성하려다 많은 개발자들이 난관에 부딪히곤 합니다.  
@@ -267,8 +263,3 @@ Workbook saved to: YOUR_DIRECTORY/wrapcols.xlsx
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

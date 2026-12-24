@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel で表示されているシートのみを読み込む方法
 ## 導入
 大きなExcelブックを扱うのは、すべてのデータが必要ない場合、面倒な作業になることがあります。表示されているシートだけを読み込むことで、パフォーマンスと効率が大幅に向上します。このチュートリアルでは、 **Aspose.Cells .NET 版** これを実現するために、.NET 環境で Excel ファイルとシームレスにやり取りできる強力なライブラリが必要です。
@@ -130,11 +123,3 @@ EPPlus や NPOI などの他のライブラリでも Excel ファイルを処理
 - [無料トライアル](https://releases.aspose.com/cells/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

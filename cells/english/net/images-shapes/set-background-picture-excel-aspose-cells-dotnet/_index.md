@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set a Background Picture in an Excel Sheet Using Aspose.Cells .NET
 
 ## Introduction
@@ -203,11 +196,3 @@ For more information and resources on Aspose.Cells for .NET:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 This comprehensive guide should help you successfully implement the feature of setting a background picture in an Excel sheet using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

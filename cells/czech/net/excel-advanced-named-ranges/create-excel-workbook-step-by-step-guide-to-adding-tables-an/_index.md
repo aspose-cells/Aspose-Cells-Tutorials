@@ -26,10 +26,6 @@ title: Vytvořte Excel sešit – krok za krokem průvodce přidáváním tabule
 url: /cs/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu – Kompletní C# průvodce tabulkami a pojmenováváním
 
 Už jste někdy potřebovali **create excel workbook** programově a divili se, proč se název vaší tabulky najednou střetává s pojmenovaným rozsahem? Nejste v tom sami. V mnoha automatizačních projektech, jakmile se pokusíte tabulce přiřadit přátelský identifikátor, Excel vyhodí *named range error*, který zastaví celý proces.
@@ -189,8 +185,3 @@ Neváhejte experimentovat – měňte rozsah, přidávejte další tabulky nebo 
 ---
 
 *Šťastné programování a ať se vaše sešity už nikdy nekříží!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

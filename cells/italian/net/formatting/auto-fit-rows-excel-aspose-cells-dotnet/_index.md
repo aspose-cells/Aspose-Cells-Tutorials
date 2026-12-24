@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'adattamento automatico delle righe in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -168,12 +161,3 @@ R5: Sì, è sufficientemente versatile da poter essere integrato in varie applic
 - **Supporto:** [Supporto del forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida completa, ora sarai in grado di gestire in modo efficiente l'altezza delle righe in Excel con Aspose.Cells per .NET, garantendo che i tuoi dati abbiano sempre un aspetto ottimale. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

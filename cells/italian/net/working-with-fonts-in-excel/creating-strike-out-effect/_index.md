@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creazione dell'effetto barrato sul testo in Excel
 
 ## Introduzione
@@ -125,11 +119,3 @@ Puoi acquistare una licenza per Aspose.Cells tramite il loro sito web [Acquista 
 Sì, puoi trovare molti esempi e frammenti di codice nel [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi ottenere supporto e aiuto dalla comunità [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

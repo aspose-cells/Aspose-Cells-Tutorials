@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # قص وحفظ ملفات Excel بتنسيق CSV باستخدام Aspose.Cells في Java
 
 في بيئة البيانات الحالية، تُعدّ إدارة ملفات Excel وتحويلها إلى صيغة CSV بكفاءة أمرًا بالغ الأهمية لمعالجة البيانات ودمجها بسلاسة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام مكتبة Aspose.Cells في Java لتحميل مصنف Excel، وحذف الصفوف والأعمدة الفارغة غير الضرورية، وحفظه كملف CSV، كل ذلك دون المساس بالأداء أو الدقة.
@@ -154,11 +147,3 @@ wb.save(outDir + "outputTrimBlankColumns.csv", opts);
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/cells/java/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

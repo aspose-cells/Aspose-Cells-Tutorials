@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động điền dữ liệu trên các trang tính trong Aspose.Cells
 
 ## Giới thiệu
@@ -125,11 +119,3 @@ Có, Aspose.Cells cung cấp các tính năng như tải chậm và phân đoạ
 Chắc chắn rồi! Aspose.Cells có thể hoạt động với nhiều nguồn dữ liệu khác nhau, bao gồm cả cơ sở dữ liệu. Bạn có thể sử dụng `DataTableReader` hoặc `DataReader` lớp để kết nối với cơ sở dữ liệu của bạn và sử dụng dữ liệu để tự động điền.
 ### Có cách nào để tự động hóa toàn bộ quá trình tự động điền dữ liệu trên các trang tính không?
 Có, bạn có thể tạo một thành phần hoặc phương thức có thể tái sử dụng, bao gồm các bước chúng tôi đã đề cập trong hướng dẫn này. Theo cách này, bạn có thể dễ dàng tích hợp logic tự động điền vào ứng dụng hoặc tập lệnh của mình, biến nó thành một quy trình liền mạch và tự động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

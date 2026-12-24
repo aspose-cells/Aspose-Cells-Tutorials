@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Excel-werkmappen maken en opslaan - een stapsgewijze handleiding
 
 ## Invoering
@@ -202,11 +195,3 @@ Om dieper in te gaan op de mogelijkheden van Aspose.Cells, kunt u geavanceerdere
 
 2. **Kan ik Aspose.Cells gebruiken met andere buildtools dan Maven/Gradle?**
    - Ja, u kunt JAR-bestanden handmatig downloaden en toevoegen aan het classpath van uw project.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

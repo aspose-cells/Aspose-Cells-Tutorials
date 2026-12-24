@@ -7,12 +7,6 @@ weight: 18
 url: /net/converting-excel-files-to-other-formats/reading-numbers-spreadsheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reading Numbers Spreadsheet Programmatically in .NET
 
 ## Introduction
@@ -89,11 +83,3 @@ Aspose.Cells offers a free trial, but you'll need a license for extended use. Ch
 Make sure you’re using the correct load options and that the file path is accurate. For more support, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### How can I get a temporary license for Aspose.Cells?  
 You can apply for a temporary license [here](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle mit Optionen in Bereich konvertieren
 
 ## Einführung
@@ -86,11 +80,3 @@ Sie können zwar eine kostenlose Testversion herunterladen, um die Funktionen zu
 Absolut! Dank der umfangreichen Dokumentation und zahlreicher Beispiele können sich auch Anfänger schnell in die Bibliothek einarbeiten.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie können eine Fülle von Wissen finden, Fragen stellen und mit der Community interagieren in der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

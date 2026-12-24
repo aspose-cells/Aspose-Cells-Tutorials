@@ -36,10 +36,6 @@ title: Hogyan hozzunk létre Excel-fájlt sablonból, és generáljunk ismétlő
 url: /hu/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel‑t sablonból, és generáljunk ismétlődő munkalapokat
 
 Ha **Excel‑t szeretne létrehozni sablonból**, és automatikusan megkettőzni egy munkalapot minden egyes sorhoz egy `DataSet`‑ben, ez a bemutató pontosan megmutatja, hogyan. Az Aspose.Cells okos jelölői segítségével **exportálhatja a datasetet munkalapokra**, ismételheti a munkalapot, és egy olyan munkafüzetet kap, amely **több munkalapot** tartalmaz anélkül, hogy saját cikluskódot kellene írnia.
@@ -223,17 +219,10 @@ A következő lépésekkel bővítheti a tudását:
 
 Próbálja ki a kódot, módosítsa a sablont, és hagyja, hogy az automatizálás elvégezze a nehéz munkát. Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

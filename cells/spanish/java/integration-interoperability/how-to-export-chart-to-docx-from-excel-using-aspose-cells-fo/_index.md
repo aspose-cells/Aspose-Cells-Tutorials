@@ -35,10 +35,6 @@ title: Cómo exportar un gráfico a docx desde Excel usando Aspose.Cells para Ja
 url: /es/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar gráfico a docx desde un libro de Excel usando Java
 
 Si necesita **exportar gráfico a docx** directamente desde un archivo de Excel, este tutorial le muestra una solución lista para ejecutar. Al final de la guía también sabrá cómo **convertir libro de Excel a docx** conservando un gráfico editable, de modo que el documento Word resultante pueda modificarse sin perder fidelidad.
@@ -206,8 +202,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear un gráfico de Excel con línea de tendencia y exportarlo a imagen usando Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Automatizar el acceso a gráficos de Excel usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Personalizar etiquetas de datos de gráficos de Excel usando Aspose.Cells for Java: Guía paso a paso](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

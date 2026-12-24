@@ -25,10 +25,6 @@ title: Cách phân tích ngày Nhật trong C# – Hướng dẫn toàn diện
 url: /vi/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phân tích ngày Nhật trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **how to parse japanese** chuỗi ngày trong một ứng dụng .NET chưa? Có thể bạn đang làm việc trên một hệ thống tài chính nhận được các ngày như “令和3年5月12日” từ khách hàng Nhật Bản, và bạn cần chuyển chúng thành một `DateTime` thông thường. Bạn không phải là người duy nhất—các vấn đề về bản địa hoá luôn xuất hiện.  
@@ -309,8 +305,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

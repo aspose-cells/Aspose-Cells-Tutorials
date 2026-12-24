@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Smart Art إلى شكل مجموعة في Excel
 
 ## مقدمة
@@ -103,11 +97,3 @@ Console.WriteLine("ConvertSmartArtToGroupShape executed successfully.\r\n");
 نعم، يمكنك العثور على الموارد والدعم المفيد [هنا](https://forum.aspose.com/c/cells/9).
 ### هل يمكنني تنزيل Aspose.Cells كحزمة NuGet؟
 نعم، يمكنك إضافته بسهولة إلى مشروعك عبر NuGet Package Manager.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

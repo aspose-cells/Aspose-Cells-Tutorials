@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevara prefixet för enskilt citattecken för cellvärde eller -intervall i Excel
 
 ## Introduktion
@@ -205,11 +199,3 @@ Du kan besöka [supportforum](https://forum.aspose.com/c/cells/9) för hjälp fr
 
 ### Kan jag prova Aspose.Cells utan att köpa?  
 Absolut! Du kan få tillgång till en gratis provperiod [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

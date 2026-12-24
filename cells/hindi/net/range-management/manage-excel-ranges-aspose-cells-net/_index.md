@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel रेंज को कुशलतापूर्वक बनाएँ और प्रबंधित करें
 
 ## परिचय
@@ -178,11 +171,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET में गहराई से गोता लगाने और अपने Excel स्वचालन कौशल को बढ़ाने के लिए इन संसाधनों का लाभ उठाएँ। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

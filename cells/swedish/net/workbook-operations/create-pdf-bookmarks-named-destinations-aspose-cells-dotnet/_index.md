@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar PDF-bokmärken med namngivna destinationer med Aspose.Cells .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -183,11 +176,3 @@ A5: Absolut! Du kan loopa igenom kataloger och bearbeta varje fil med liknande l
 - **Köp & Gratis provperiod:** Börja med en gratis provperiod eller köp licenser på [Aspose-köp](https://purchase.aspose.com/buy) och [Gratis provperioder](https://releases.aspose.com/cells/net/).
 - **Ansökan om tillfällig licens:** Få tillfällig åtkomst till alla funktioner genom att ansöka om en licens [här](https://purchase.aspose.com/temporary-license/).
 - **Supportforum:** Engagera dig i samhället eller sök hjälp [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

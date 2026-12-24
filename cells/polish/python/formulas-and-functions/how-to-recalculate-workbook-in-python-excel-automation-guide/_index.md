@@ -52,10 +52,6 @@ title: Jak przeliczyć skoroszyt w Pythonie – Przewodnik po automatyzacji Exce
 url: /pl/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przeliczyć skoroszyt w Pythonie – Przewodnik po automatyzacji Excel
 
 Zastanawiałeś się kiedyś **how to recalculate workbook** po wstawieniu formuły do arkusza? Nie jesteś sam. W wielu rzeczywistych projektach przesyłasz dane z Pythona, dodajesz elegancką kombinację MAP/LAMBDA do Excela i patrzysz na nieaktualny arkusz, ponieważ silnik nigdy nie uruchomił obliczeń.  
@@ -221,8 +217,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

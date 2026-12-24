@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare report Excel dinamici con marcatori intelligenti e grafici utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -183,11 +176,3 @@ A3: Le sfide includono il consumo di memoria e prestazioni lente. Ottimizza elab
 - **Supporto**: Per domande, visitare il [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Ora che hai acquisito queste conoscenze, implementa queste funzionalità nei tuoi progetti per semplificare la creazione di report sui dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

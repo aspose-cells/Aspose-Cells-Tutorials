@@ -50,10 +50,6 @@ title: إنشاء ورقة عمل جديدة ونسخ نطاق Excel باستخ�
 url: /ar/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ورقة عمل جديدة ونسخ نطاق Excel باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **إنشاء ورقة عمل جديدة** ونقل البيانات داخل ملف Excel، فإن Aspose.Cells يجعل ذلك بسيطًا. يوضح هذا الدليل بالضبط كيفية نسخ نطاق Excel من ورقة إلى أخرى مع الحفاظ على أي جداول محورية داخل النطاق.
@@ -219,8 +215,3 @@ public class ExcelRangeCopy {
 - [نسخ الأشكال بين أوراق Excel باستخدام Aspose.Cells لـ .NET&#58; دليل كامل](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells لـ Java&#58; دليل شامل](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

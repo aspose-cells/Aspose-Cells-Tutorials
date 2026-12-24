@@ -56,10 +56,6 @@ title: Tạo Bảng tính cho Mỗi Mục – Cách Lặp Lại Bảng tính tro
 url: /vi/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Worksheet cho Mỗi Mục – Cách Lặp Lại Worksheet trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create worksheet per item** khi xuất danh sách các tháng ra Excel chưa? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi cố gắng sao chép một sheet mẫu cho mỗi mục trong một collection, và các vòng lặp sao chép‑dán thường nhanh chóng trở thành cơn ác mộng bảo trì.
@@ -240,8 +236,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

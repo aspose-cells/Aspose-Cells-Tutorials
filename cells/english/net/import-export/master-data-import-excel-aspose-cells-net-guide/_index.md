@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Data Import in Excel with Aspose.Cells .NET: A Comprehensive Guide
 
 ## Introduction
@@ -193,11 +186,3 @@ A5: Yes, Aspose.Cells supports a wide range of Excel formats, including older ve
 - **Purchase:** [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial:** [Aspose Free Trials](https://releases.aspose.com/cells/net/)
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một bảng Pivot mới theo chương trình trong .NET
 
 ## Giới thiệu
@@ -137,11 +131,3 @@ Bạn có thể kiểm tra [tài liệu](https://reference.aspose.com/cells/net/
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Bạn có thể nhận được hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

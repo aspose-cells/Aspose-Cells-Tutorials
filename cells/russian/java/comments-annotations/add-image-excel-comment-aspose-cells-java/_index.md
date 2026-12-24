@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавить изображение в комментарий Excel с помощью Aspose.Cells для Java: полное руководство
 
 ## Введение
@@ -173,11 +166,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/APToExcelComment_out.xlsx");
 - [Покупка или пробная лицензия](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

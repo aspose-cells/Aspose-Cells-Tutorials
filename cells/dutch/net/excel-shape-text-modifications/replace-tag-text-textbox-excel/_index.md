@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tag vervangen door tekst in tekstvak in Excel
 
 ## Invoering
@@ -128,11 +122,3 @@ Aspose.Cells werkt voornamelijk met tekst. Je kunt afbeeldingen echter ook afzon
 U kunt het opslaan in verschillende formaten, waaronder XLSX, PDF, CSV, enz.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 kunt ondersteuning vinden en vragen stellen op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

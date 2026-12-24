@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的 Excel 单元格搜索
 
 ## 介绍
@@ -221,11 +214,3 @@ else
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 遵循本指南，您将能够使用 Aspose.Cells 在 .NET 应用程序中实现强大的 Excel 搜索功能。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

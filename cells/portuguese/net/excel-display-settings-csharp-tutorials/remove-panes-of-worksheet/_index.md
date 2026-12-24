@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover painéis da planilha
 
 ## Introdução
@@ -128,11 +122,3 @@ Você pode acessar a documentação [aqui](https://reference.aspose.com/cells/ne
 
 ### Como obtenho suporte para o Aspose.Cells?
 Para obter suporte, você pode visitar o fórum Aspose neste [link](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

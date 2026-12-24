@@ -50,10 +50,6 @@ title: كيفية إنشاء أوراق عمل باستخدام العلامات
 url: /ar/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أوراق العمل باستخدام العلامات الذكية – دليل Java الكامل
 
 هل تساءلت يومًا **كيفية إنشاء أوراق العمل** تلقائيًا من قالب Excel واحد؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى ورقة منفصلة لكل عنصر في قائمة—مثل تقارير الموظفين، البيانات الشهرية، أو كتالوجات المنتجات. الخبر السار؟ تسمح لك العلامات الذكية بالقيام بذلك ببضع أسطر من الشيفرة فقط.
@@ -219,8 +215,3 @@ for (Worksheet ws : workbook.getWorksheets()) {
 - [كيفية أتمتة العلامات الذكية في Excel باستخدام Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [كيفية إضافة أوراق عمل في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

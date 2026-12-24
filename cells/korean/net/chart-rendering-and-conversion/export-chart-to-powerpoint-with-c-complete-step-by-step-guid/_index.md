@@ -22,10 +22,6 @@ title: C#로 차트를 PowerPoint에 내보내기 – 완전한 단계별 가이
 url: /ko/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트를 PowerPoint로 내보내기 – 완전 프로그래밍 튜토리얼
 
 **차트를 PowerPoint로 내보내기** 할 때 편집 가능성을 유지하고 싶으셨나요? 많은 보고 시나리오에서 슬라이드에 실시간 차트가 필요하지만, 복사‑붙여넣기를 수동으로 하는 것은 번거롭습니다. 좋은 소식은 몇 줄의 C# 코드만으로 프로그래밍 방식으로 구현할 수 있다는 것입니다.
@@ -231,8 +227,3 @@ C#을 사용해 **차트를 PowerPoint로 내보내는** 방법을 살펴보았�
 문제가 발생하면 아래에 댓글을 남기거나 최신 API 변경 사항은 공식 Aspose.Cells 문서를 참고하세요. 즐거운 코딩 되시고, 몇 줄의 C# 코드만으로 Excel 차트를 깔끔한 PowerPoint 프레젠테이션으로 변환해 보세요!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

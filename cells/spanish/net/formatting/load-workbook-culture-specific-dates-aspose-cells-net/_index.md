@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cargar libros de Excel con fechas específicas de la cultura mediante Aspose.Cells para .NET
 
 ## Introducción
@@ -184,11 +177,3 @@ Los próximos pasos incluyen explorar más características de Aspose.Cells o in
 
 5. **¿Dónde puedo encontrar más recursos sobre Aspose.Cells?**
    - Visita el [documentación oficial](https://reference.aspose.com/cells/net/) para guías completas y referencias API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

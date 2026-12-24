@@ -36,12 +36,6 @@ url: /nl/java/automation-batch-processing/create-excel-workbook-button-aspose-ce
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose.Cells voor Java te gebruiken – Een knop toevoegen aan Excel
 
 ## Inleiding
@@ -216,17 +210,8 @@ String dataDir = "YOUR_DATA_DIRECTORY"; // Replace with actual directory path.
 workbook.save(dataDir + "/AddingButtonControl_out.xls", SaveFormat.AUTO);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe een Excel-werkmap te maken met Aspose.Cells voor Java - Een labelvorm toevoegen](/cells/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Een Excel-werkmap maken met Aspose.Cells in Java: Een stapsgewijze handleiding](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hoe een selectievakje toe te voegen in Excel met Aspose.Cells voor Java: Stapsgewijze handleiding](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

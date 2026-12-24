@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta första raden nedåt när du infogar datatabellrader i Excel
 
 ## Introduktion
@@ -182,11 +176,3 @@ Du kan skapa en mängd olika Excel-filformat, inklusive XLSX, XLS, CSV och fler.
 
 ### Var kan jag få support för Aspose.Cells?
 Du kan ställa frågor eller få hjälp i [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

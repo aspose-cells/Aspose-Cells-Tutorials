@@ -53,10 +53,6 @@ title: Excel을 HTML로 저장 – 서식 포함 Excel 내보내기 완전 가�
 url: /ko/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 저장 – 서식 포함 Excel 내보내기 완전 가이드
 
 색상, 테두리, 숫자 서식 등을 잃지 않고 **Excel을 HTML로 저장**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 워크북을 웹에 바로 사용할 수 있는 형태로 보여줘야 하는데, 가장 빠른 방법은 파일을 직접 HTML로 내보내는 것입니다.  
@@ -273,8 +269,3 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [Convert HTML to Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

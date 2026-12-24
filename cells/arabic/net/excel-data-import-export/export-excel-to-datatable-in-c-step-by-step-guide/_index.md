@@ -22,10 +22,6 @@ title: تصدير إكسل إلى DataTable في C# – دليل خطوة بخط
 url: /ar/net/excel-data-import-export/export-excel-to-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير Excel إلى DataTable في C# – دليل خطوة بخطوة
 
 هل احتجت يوماً إلى **تصدير Excel إلى DataTable** لكن لم تكن متأكدًا من الإعدادات المطلوبة؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عند محاولتهم أول مرة سحب بيانات جدول البيانات إلى `DataTable`.
@@ -255,8 +251,3 @@ class Program
 ---
 
 ![مخطط تحويل Excel → DataTable – تصدير excel إلى datatable](https://example.com/placeholder.png "مخطط تصدير excel إلى datatable")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

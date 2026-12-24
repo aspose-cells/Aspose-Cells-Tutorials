@@ -26,10 +26,6 @@ title: Cara Menyalin Pivot Table di C# – Mengonversi Excel ke PPTX, Menyalin R
 url: /id/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyalin Pivot Table di C# – Panduan Lengkap Excel ke PPTX
 
 Menyalin pivot table dari satu workbook ke workbook lain adalah pertanyaan yang sering muncul saat Anda mengotomatisasi laporan berbasis Excel. Dalam tutorial ini kami akan membahas tiga skenario dunia nyata menggunakan **Aspose.Cells for .NET**: menyalin rentang pivot‑table, mengekspor worksheet ke file PPTX dengan textbox yang dapat diedit, dan mengisi satu sel dengan array JSON melalui Smart Markers.  
@@ -245,8 +241,3 @@ A: Ya. Lakukan loop pada setiap worksheet, panggil `Save` dengan `ImageOrPrintOp
 
 **Q: Bagaimana jika array JSON saya berisi objek bersarang?**  
 A: Atur `ArrayAsSingle = false` dan gunakan template khusus yang melakukan iterasi pada
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

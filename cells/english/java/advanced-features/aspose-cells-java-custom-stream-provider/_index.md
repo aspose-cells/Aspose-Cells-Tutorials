@@ -74,10 +74,6 @@ url: /java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Excel to PNG in Java with a custom stream provider
 
 In modern data‑driven applications, **excel to png java** conversion is a common requirement for generating web‑friendly snapshots of spreadsheets. Whether you need to embed a worksheet image in a dashboard, email a static report, or archive a visual record, Aspose.Cells for Java makes the process straightforward. This tutorial shows you how to implement a custom stream provider so that linked images are resolved from any source—filesystem, database, or cloud storage—while you export the workbook as a high‑quality PNG.
@@ -211,14 +207,6 @@ If you need further assistance, visit the [Aspose support forum](https://forum.a
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -282,11 +270,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: How to Initialize a Custom Stream Provider for Efficient File Management](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Implementing Custom Load Filters and Exporting Excel Sheets as Images](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Optimize Java Excel Loading with Aspose.Cells: Implement Custom Worksheet Filters for Enhanced Performance](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

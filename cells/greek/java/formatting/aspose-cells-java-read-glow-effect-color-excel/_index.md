@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαβάσετε το χρώμα του εφέ λάμψης στο Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -158,11 +151,3 @@ system.out.println("Glow Color: " + color);
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον αυτοματισμό του Excel με το Aspose.Cells Java σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

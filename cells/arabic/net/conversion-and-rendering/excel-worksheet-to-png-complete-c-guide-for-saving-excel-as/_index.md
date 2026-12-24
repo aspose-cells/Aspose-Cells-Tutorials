@@ -30,10 +30,6 @@ title: تحويل ورقة عمل Excel إلى PNG – دليل C# الكامل 
 url: /ar/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ورقة عمل إكسل إلى PNG – دليل C# الكامل لحفظ إكسل كصورة
 
 هل تساءلت يومًا كيف تحول **ورقة إكسل إلى png** دون أخذ لقطة شاشة؟ لست وحدك. يحتاج العديد من المطورين إلى **حفظ إكسل كصورة** للتقارير، مرفقات البريد الإلكتروني، أو ردود الـ API، والقيام بذلك برمجياً في C# أنظف بكثير من العبث بالحافظة.
@@ -231,8 +227,3 @@ for (int i = 0; i < pageCount; i++)
 - [كيفية تصدير ورقة إكسل إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

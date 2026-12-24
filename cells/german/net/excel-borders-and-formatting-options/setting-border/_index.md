@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rahmen programmgesteuert in Excel festlegen
 
 ## Einführung
@@ -157,11 +151,3 @@ Auf jeden Fall! Sie können auf die umfassende Dokumentation zugreifen [Hier](ht
 
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?  
 Sie können das Aspose-Supportforum bei allen Fragen oder auftretenden Problemen besuchen: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать и сохранить сводную таблицу с помощью Aspose.Cells Java в формате ODS
 ## Инструменты анализа данных
 В быстро меняющемся мире анализа данных наличие надежных инструментов для управления и интерпретации больших наборов данных имеет решающее значение. Работаете ли вы над финансовыми отчетами или анализируете маркетинговые тенденции, создание содержательных сводных таблиц может преобразовать необработанные данные в действенные идеи. Это руководство проведет вас через использование Aspose.Cells для Java — мощной библиотеки, которая упрощает автоматизацию Excel в приложениях Java — для создания и сохранения сводной таблицы в виде файла ODS.
@@ -155,11 +148,3 @@ Aspose.Cells для Java можно использовать в различны
 - [Бесплатный пробный доступ](https://releases.aspose.com/cells/java/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

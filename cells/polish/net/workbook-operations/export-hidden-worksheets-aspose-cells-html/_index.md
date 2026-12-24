@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportowanie ukrytych arkuszy kalkulacyjnych do HTML za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -164,11 +157,3 @@ A5: Przed uruchomieniem aplikacji sprawdź, czy ustawienia licencjonowania są p
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** [Złóż wniosek tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

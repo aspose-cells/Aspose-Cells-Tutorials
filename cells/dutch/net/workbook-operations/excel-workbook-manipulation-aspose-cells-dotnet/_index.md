@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Volledige handleiding voor het manipuleren van Excel-werkmappen met Aspose.Cells voor .NET
 ## Invoering
 In de huidige datagedreven wereld is het efficiënt beheren en bewerken van Excel-werkmappen cruciaal voor bedrijven en ontwikkelaars. Het automatiseren van taken zoals het verwerken van grote datasets of het genereren van rapporten kan tijd besparen en fouten verminderen.
@@ -144,11 +137,3 @@ A5: Sla werkmappen altijd op in vertrouwde mappen en gebruik indien nodig encryp
 - **Gratis proefperiode**: [Aspose.Cells gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

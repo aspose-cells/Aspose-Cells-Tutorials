@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java でワークブックとワークシートのページを計算する
 
 今日の急速に変化するデジタル世界では、ドキュメントを効率的に管理することが不可欠です。開発者であろうとデータアナリストであろうと、ワークブックやワークシートのページ数を把握することは非常に重要です。Aspose.Cells for Javaを使えば、ページ数の計算がシームレスになり、ドキュメントの取り扱いとプレゼンテーションを最適化できます。このチュートリアルでは、Aspose.Cells for Javaを使って、ワークブックとそのワークシートの合計ページ数を計算して印刷する機能を実装する方法を説明します。
@@ -195,11 +188,3 @@ A5: はい、Aspose.Cells は Maven または Gradle を使用してプロジェ
 - **無料トライアル**： [無料トライアルから始める](https://releases.aspose.com/cells/java/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

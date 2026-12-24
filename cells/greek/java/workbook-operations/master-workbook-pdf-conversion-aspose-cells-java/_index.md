@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πλήρης οδηγός για τη μετατροπή βιβλίων εργασίας σε PDF χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -194,11 +187,3 @@ class TestPageSavingCallback implements IPageSavingCallback {
 - **Λήψη:** Πρόσβαση στις πιο πρόσφατες κυκλοφορίες από [Σελίδα λήψεων Aspose](https://releases.aspose.com/cells/java)
 - **Άδεια Αγοράς:** Διαθέσιμες επιλογές άμεσης αγοράς στο [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** Εξερευνήστε τις λειτουργίες με μια δωρεάν δοκιμή ή ζητήστε μια προσωρινή άδεια χρήσης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

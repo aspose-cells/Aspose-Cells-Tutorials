@@ -50,10 +50,6 @@ title: Как заполнить шаблон Excel и создать неско
 url: /ru/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заполнить шаблон Excel и создать несколько листов с помощью Aspose.Cells
 
 Если вам нужно **заполнить шаблон Excel** динамическими данными, это руководство покажет готовое решение, готовое к запуску. С помощью Smart Marker‑движка Aspose.Cells вы можете **создавать несколько листов**, сохранять **рабочую книгу Aspose** и получать полноценный **отчёт master‑detail** без ручного копирования или макросов VBA.
@@ -286,8 +282,3 @@ class SmartMarkerDetailSheetDemo
 - [Create master detail report in C# – Populate Excel template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [How to generate Excel from template with C# and Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

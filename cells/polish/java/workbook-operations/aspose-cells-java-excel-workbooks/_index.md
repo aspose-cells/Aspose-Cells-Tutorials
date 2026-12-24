@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: automatyzacja skoroszytów programu Excel
 
 ## Wstęp
@@ -214,11 +207,3 @@ Opanowałeś już tworzenie i zarządzanie skoroszytami programu Excel przy uży
 
 3. **Czy są obsługiwane inne formaty plików Excel poza XLSX?**
    - Oczywiście! Aspose.Cells obsługuje różne formaty, w tym XLS i CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

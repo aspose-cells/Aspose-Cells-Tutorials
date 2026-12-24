@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إدراج الصور وإضافة خطوط التوقيع في Excel باستخدام Aspose.Cells لـ .NET
 
 في عصرنا الرقمي، تُعدّ أتمتة سير عمل المستندات أمرًا بالغ الأهمية للمطورين الذين يسعون إلى تعزيز الإنتاجية. سواء كنت تُنشئ فواتير أو تقارير أو عقودًا، فإن تضمين الصور وخطوط التوقيع في مصنفات Excel يُبسّط عملياتك بشكل كبير. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells for .NET - وهي مكتبة فعّالة - لإدراج صورة في مصنف وإضافة خط توقيع رقمي بكفاءة.
@@ -153,11 +146,3 @@ workbook.Save(outputDir + "outputCreateSignatureLineInWorkbook.xlsx");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، تكون قد خطوت الخطوة الأولى نحو إتقان أتمتة المستندات باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Criar Nova Planilha em C# – Guia Completo de Fórmulas de Matrizes Din�
 url: /pt/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Planilha em C# – Guia Completo para Fórmulas de Matriz Dinâmica
 
 Já se perguntou como **criar uma nova planilha** em C# sem abrir o Excel manualmente? Você não está sozinho. Muitos desenvolvedores precisam gerar relatórios, ordenar dados em tempo real e enviar o resultado como um arquivo .xlsx — tudo a partir do código.  
@@ -270,8 +266,3 @@ Happy coding, and may your spreadsheets always stay sorted!
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: C#로 Excel을 HTML로 내보내기 – 완전한 프로그래밍 가이�
 url: /ko/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용한 Excel을 HTML로 내보내기 – 완전 프로그래밍 가이드
 
 Excel을 HTML로 **내보내기** 할 때 형식이 깨지는 문제 때문에 머리를 싸매본 적 있나요? 당신만 그런 것이 아닙니다. 보고서 포털을 구축하거나 스프레드시트 데이터를 웹 페이지에 빠르게 삽입해야 할 때, `.xlsx` 파일을 깔끔한 HTML로 변환하면 시간 절약이 됩니다.
@@ -237,8 +233,3 @@ HTML에는 `excel_` 접두사가 붙은 CSS 클래스가 포함되어 기존 페
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ellenőrizze, hogy a munkalap papírmérete automatikus-e
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Licenc vásárlása a vásárlási oldalon található. [itt](https://purchase.a
 Különböző Excel formátumokkal dolgozhatsz, beleértve az XLS, XLSX, CSV és sok más fájlt.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatási fórumokat és forrásokat találhat [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

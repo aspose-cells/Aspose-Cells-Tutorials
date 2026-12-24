@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自定义单元格公式
 在当今数据驱动的世界中，定制和本地化电子表格公式对于跨地区运营的企业至关重要。本教程探讨如何利用 Aspose.Cells .NET 自定义单元格公式的全球化设置，这对于开发多语言应用程序的开发人员来说是一项强大的功能。
 
@@ -149,11 +142,3 @@ A5：查看官方文档和社区论坛以获取更多见解和代码示例。
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/cells/9)
 
 到目前为止，您应该已经对如何在 Aspose.Cells .NET 中实现和利用自定义全球化设置有了深入的了解。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

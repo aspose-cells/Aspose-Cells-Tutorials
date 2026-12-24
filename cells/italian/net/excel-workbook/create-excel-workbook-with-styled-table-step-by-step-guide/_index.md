@@ -24,10 +24,6 @@ title: Crea cartella di lavoro Excel con tabella stilizzata – Guida passo pass
 url: /it/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel – Tutorial di Programmazione Completo
 
 Mai avuto bisogno di **create excel workbook** che abbia un aspetto curato direttamente dal codice? Forse stai estraendo dati da un database e vuoi che le date vengano visualizzate nel formato corretto senza doverle sistemare in Excel in seguito. È un problema comune—soprattutto quando il risultato arriva nella casella di posta di un cliente e si aspetta che tutto sia pronto all'uso.
@@ -262,8 +258,3 @@ workbook.CalculateFormula();
 Ora hai una ricetta completa, end‑to‑end, per **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel**, e **format excel cells date**—tutto in meno di una dozzina di righe di codice C#. L'approccio è veloce, affidabile, e mantiene le preoccupazioni di formattazione all'interno del codice, così il foglio finale è pronto per gli utenti business non appena lo aprono.
 
 Pronto per la prossima sfida? Prova ad aggiungere formattazione condizionale, inserire grafici, o convertire il
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

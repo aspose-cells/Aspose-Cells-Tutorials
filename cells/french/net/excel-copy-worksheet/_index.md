@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feuille de calcul Excel Copie
 
 ## Introduction
@@ -47,11 +41,3 @@ Aspose.Cells pour .NET offre de puissantes fonctionnalités pour manipuler des f
 | [Copier un classeur en C# – Exporter un tableau vers une autre feuille de calcul](./copy-workbook-in-c-export-table-to-another-worksheet/) | Apprenez à copier un classeur et à exporter une table vers une autre feuille avec Aspose.Cells pour .NET en C#. |
 | [Créer des feuilles de détail dupliquées dans Excel avec C#](./create-duplicated-detail-sheets-in-excel-using-c/) | Apprenez à créer des feuilles de détail dupliquées dans Excel en C# avec Aspose.Cells pour .NET. |
 | [Copier une feuille de calcul avec tableau croisé dynamique en C# avec Aspose.Cells](./copy-worksheet-with-pivot-in-c-using-aspose-cells/) | Apprenez à copier une feuille contenant un tableau croisé dynamique en C# avec Aspose.Cells. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

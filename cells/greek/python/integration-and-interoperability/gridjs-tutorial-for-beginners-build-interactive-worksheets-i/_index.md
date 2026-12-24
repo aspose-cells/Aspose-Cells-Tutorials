@@ -33,10 +33,6 @@ title: Οδηγός gridjs για αρχάριους – Δημιουργία δ
 url: /el/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs tutorial for beginners – Δημιουργία Διαδραστικών Φύλλων Εργασίας σε Python
 
 Έχετε αναρωτηθεί ποτέ πώς να μετατρέψετε ένα απλό φύλλο τύπου Excel σε ένα κομψό, έτοιμο για web grid χωρίς να γράψετε ούτε μία γραμμή JavaScript; **gridjs tutorial for beginners** σας καλύπτει. Σε αυτόν τον οδηγό θα δημιουργήσουμε μια παρουσίαση `GridJs`, θα συνδέσουμε ένα φύλλο εργασίας, θα ενεργοποιήσουμε τη χρήσιμη λειτουργία εξήγησης τύπων, θα ρυθμίσουμε την καθυστέρηση του tooltip και τέλος θα εξάγουμε το JSON διαμόρφωσης στην πλευρά του πελάτη για αποσφαλμάτωση ή ενσωμάτωση.
@@ -246,8 +242,3 @@ if __name__ == "__main__":
 - [Εμφάνιση Τύπου Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Πώς να Διαγράψετε Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells για Java | Οδηγός & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε Checkboxes σε Excel χρησιμοποιώντας Aspose.Cells για .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

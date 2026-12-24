@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie znaków i komórek w programie Excel
 
 ## Wstęp
@@ -36,11 +30,3 @@ Wyobraź sobie, że pracujesz nad raportem sprzedaży i chcesz, aby skupienie by
 Dowiedz się, jak formatować wybrane znaki w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z naszego samouczka krok po kroku.
 ### [Uaktywnianie komórki programowo w programie Excel](./making-a-cell-active/)
 Dowiedz się, jak programowo ustawić aktywną komórkę w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego kompleksowego przewodnika.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

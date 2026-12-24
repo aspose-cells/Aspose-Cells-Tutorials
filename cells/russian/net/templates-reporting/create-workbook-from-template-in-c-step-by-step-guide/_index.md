@@ -23,10 +23,6 @@ title: Создание рабочей книги из шаблона в C# �
 url: /ru/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать книгу из шаблона в C# – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **create workbook from template**, но вы не знали, с чего начать? Возможно, у вас есть пустая таблица, предварительно отформатированный счёт‑фактура или выгрузка данных, которую вы хотите использовать снова и снова. В этом руководстве мы подробно разберём, как создать новый файл Excel из существующего шаблона, скопировать диапазон в стиле Excel, сохранить результат как файл XLSX и даже экспортировать его в PDF — всё с помощью Aspose.Cells в C#.
@@ -194,8 +190,3 @@ class Program
 - **Streaming large workbooks** для избежания высокого потребления памяти (`Workbook.LoadOptions` с `MemoryOptimization`)
 
 Не стесняйтесь экспериментировать с этими идеями и делиться результатами с сообществом. Приятного кодинга, и пусть ваши таблицы всегда остаются аккуратными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: डेटा टेबल को एक्सेल में बदल�
 url: /hi/java/formatting/how-to-apply-styles-when-converting-datatable-to-excel-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DataTable को Excel में कनवर्ट करते समय स्टाइल्स कैसे लागू करें – पूर्ण Java गाइड
 
 क्या आपने कभी सोचा है **स्टाइल्स कैसे लागू करें** जब आपको **DataTable को Excel में कनवर्ट** करना हो? आप अकेले नहीं हैं। कई आंतरिक टूल्स में हम डेटाबेस से डेटा निकालते हैं, उसे `DataTable` में डालते हैं, और फिर बिना किसी अतिरिक्त काम के एक सुंदर‑दिखने वाला स्प्रेडशीट अपेक्षित करते हैं। स्पॉइलर: आपको लाइब्रेरी को *बिल्कुल* बताना पड़ता है कि “सुंदर” का मतलब क्या है।
@@ -262,8 +258,3 @@ fc.getStyle().setBackgroundColor(Color.getLightGreen());
 - [Aspose.Cells for Java का उपयोग करके Excel सेल्स में स्टाइल्स कैसे लागू करें - पूर्ण गाइड](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel में सेल्स मर्ज करें और स्टाइल्स लागू करें - एक पूर्ण गाइड](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Aspose.Cells for .NET का उपयोग करके DataTable को Excel में इम्पोर्ट कैसे करें (चरण‑दर‑चरण गाइड)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra standardinställningen för teckensnitt i Excel till HTML-konvertering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -182,11 +175,3 @@ Du har lärt dig hur du ställer in ett standardteckensnitt när du konverterar 
 - **Köpa**: [Köp Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Testnedladdning](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Licensbegäran](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

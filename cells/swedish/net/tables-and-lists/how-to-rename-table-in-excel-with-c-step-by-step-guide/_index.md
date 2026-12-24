@@ -25,10 +25,6 @@ title: Hur du byter namn på en tabell i Excel med C# – Steg‑för‑steg‑g
 url: /sv/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man byter namn på tabell i Excel med C# – Steg‑för‑steg guide
 
 Har du någonsin undrat **how to rename table** i en Excel-arbetsbok programatiskt? Kanske automatiserar du en månatlig rapport och standard‑“Table1” räcker helt enkelt inte. Den goda nyheten? Att byta namn på en tabell är en barnlek när du använder C# och Aspose.Cells‑biblioteket.  
@@ -242,8 +238,3 @@ Vi har gått igenom **how to rename table** i Excel med C# från början till sl
 Prova det på dina egna rapporter—kanske byta namn på en “RawData”‑tabell till något mer affärsvänligt, eller generera namn i farten baserat på aktuell månad. Mönstret skalar, oavsett om du hanterar ett enda blad eller en hel samling arbetsböcker.  
 
 Om du fann den här guiden hjälpsam, överväg att utforska relaterade ämnen som **how to add a new table**, **how to delete a table**, eller **how to format table styles programmatically**. Fortsätt experimentera, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

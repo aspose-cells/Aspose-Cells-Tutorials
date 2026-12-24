@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come ruotare il testo con forme in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -138,11 +131,3 @@ A: Visita [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/ne
 - **Supporto**: Per qualsiasi domanda, visita il forum di supporto all'indirizzo [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Inizia subito a migliorare i tuoi documenti Excel sfruttando Aspose.Cells per .NET e scopri nuove possibilità nella presentazione dei dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

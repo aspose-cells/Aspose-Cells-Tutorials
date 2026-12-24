@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ersätt tagg med text i textruta i Excel
 
 ## Introduktion
@@ -128,11 +122,3 @@ Aspose.Cells hanterar främst text. Du kan dock manipulera bilder separat om det
 Du kan spara den i olika format, inklusive XLSX, PDF, CSV, etc.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan hitta stöd och ställa frågor på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Definir formato de moeda ao importar dados para o Excel usando C#
 url: /pt/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir formato de moeda ao importar dados para o Excel usando C#
 
 Se você precisar **definir o formato de moeda** em uma planilha do Excel, este guia mostra como **definir o formato numérico** e estilizar as colunas ao realizar uma **importação de planilha do Excel**. Você verá um exemplo completo e executável que atribui o formato numérico correto a cada coluna de um `DataTable` e importa os dados com o estilo desejado.
@@ -213,8 +209,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Exemplo completo e executável
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -222,8 +216,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Criar arquivo Excel c# – estilizar células e definir formato de moeda](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [Como formatar colunas do Excel em C# – Guia completo](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Criar Workbook Excel C# – Aplicar formato de moeda e importar DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

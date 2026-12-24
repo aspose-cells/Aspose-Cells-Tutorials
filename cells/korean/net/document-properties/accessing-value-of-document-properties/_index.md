@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 문서 속성 값에 액세스하기
 
 ## 소개
@@ -91,11 +85,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 Excel 파일을 만들
 문서 속성은 문자열, 숫자, 날짜, 부울 등 다양한 유형이 될 수 있습니다.
 ### Aspose.Cells 무료 체험판이 있나요?
 물론입니다! 무료 체험판 옵션은 다음에서 확인하실 수 있습니다. [이 링크](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

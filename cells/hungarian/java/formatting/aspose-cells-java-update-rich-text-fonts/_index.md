@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Rich Text cellák és betűtípus-beállítások frissítése
 
 ## Bevezetés
@@ -201,12 +194,3 @@ A5: Integrálja Java-alapú webalkalmazásokkal vagy adatfeldolgozó szkriptekke
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Próbáld ki ezt a megoldást a következő Java projektedben, és tapasztald meg első kézből az Aspose.Cells erejét!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

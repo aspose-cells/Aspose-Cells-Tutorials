@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man kopierar en enda rad i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -170,11 +163,3 @@ A5: Stora filer och komplexa operationer kan öka minnesanvändningen. Optimera 
 - **Supportforum**: [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att fördjupa din förståelse av Aspose.Cells för Java och frigöra den fulla potentialen av Excel-manipulation i dina applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

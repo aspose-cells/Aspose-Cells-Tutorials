@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ismétlődő oszlopok automatikus átnevezése Excel-adatok exportálásakor
 
 ## Bevezetés
@@ -105,11 +99,3 @@ Testreszabhatja a `RenameStrategy` hogy jobban megfeleljenek az igényeidnek, p�
 Az Aspose közösségi fórum nagyszerű forrás a hibaelhárításhoz és tanácsadáshoz: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
 ### Van ideiglenes licenc az Aspose.Cells-hez?
 Igen! Ideiglenes jogosítványt kérhet. [itt](https://purchase.aspose.com/temporary-license/) korlátozás nélkül kipróbálhatja az összes funkciót.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

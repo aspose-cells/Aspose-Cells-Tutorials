@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här kopierar du sidinställningar från käll- till målarbetsblad med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -201,12 +194,3 @@ Vi uppmuntrar dig att prova att implementera den här lösningen i dina egna pro
 - **Köp en licens:** [Köp nu](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Kom igång](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Ansök här](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

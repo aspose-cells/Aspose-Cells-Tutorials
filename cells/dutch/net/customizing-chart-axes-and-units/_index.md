@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het aanpassen van grafiekassen en eenheden
 
 ## Invoering
@@ -33,11 +27,3 @@ Nu je de automatische eenheden onder de knie hebt, is het tijd om een ander cruc
 Leer professioneel hoe u automatische eenheden van grafiekassen in Excel kunt gebruiken met Aspose.Cells voor .NET! Inclusief stapsgewijze handleiding.
 ### [Aslabels lezen na het berekenen van de grafiek](./read-axis-labels-after-calculating-chart/)
 Ontgrendel uw potentieel met Aspose.Cells voor .NET. Leer hoe u aslabels in grafieken eenvoudig kunt lezen in onze gedetailleerde stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

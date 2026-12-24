@@ -23,10 +23,6 @@ title: C#'ta Akıllı İşaretçi Koleksiyonu Oluşturma – Tam Kılavuz
 url: /tr/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretleyici Koleksiyonu Oluşturma – Tam C# Öğreticisi
 
 Bir elektronik tabloda **create smart marker collection** oluşturmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, değişkenleri ve formülleri programlı olarak bir Excel çalışma sayfasına enjekte etmeye çalıştıklarında aynı engelle karşılaşıyor.  
@@ -250,8 +246,3 @@ Artık C#'ta **create smart marker collection** nasıl oluşturacağınızı ve 
 Bir sonraki adıma hazır mısınız? İndirimli fiyatı temel alan koşullu biçimlendirme eklemeyi deneyin ya da indirim oranlarını bir JSON yapılandırma dosyasından çekin. Bu varyasyonları keşfetmek, Aspose.Cells akıllı işaretçileri konusundaki ustalığınızı derinleştirecek ve Excel otomasyonunuzu gerçekten esnek hâle getirecektir.
 
 Kodlamaktan keyif alın ve denemekten çekinmeyin—akıllı işaretçilerle otomatikleştirebileceğiniz bir sınır yok!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

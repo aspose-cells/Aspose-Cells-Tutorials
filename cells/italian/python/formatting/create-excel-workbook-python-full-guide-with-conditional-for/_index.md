@@ -39,10 +39,6 @@ title: Crea cartella di lavoro Excel con Python – Guida completa con formattaz
 url: /it/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un Excel Workbook con Python – Guida Completa con Formattazione Condizionale
 
 Ti sei mai chiesto come creare script **create excel workbook python** dall'aspetto professionale senza aprire Excel manualmente? Non sei l'unico. In molti progetti basati sui dati dobbiamo generare fogli di calcolo, colorare le celle e persino evidenziare date che rientrano in un intervallo specifico, tutto da puro codice Python.
@@ -214,8 +210,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Automazione Excel con Aspose.Cells .NET: Crea Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Crea e Salva Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Crea e Salva Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำการวางแนวหน้ากระดาษไปใช้ในเวิร์กชีต
 
 ## การแนะนำ
@@ -83,12 +77,3 @@ Aspose.Cells รองรับ .NET หลายเวอร์ชัน รว
 หากต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) ซึ่งชุมชนและทีมงานสามารถช่วยเหลือคุณได้
 ### ฉันสามารถหาเอกสารประกอบฉบับสมบูรณ์ได้ที่ไหน
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมสำหรับ Aspose.Cells ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

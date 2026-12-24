@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление шириной панели вкладок на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -86,12 +80,3 @@ Aspose.Cells в первую очередь ориентирован на язы
 Параметр `ShowTabs` значение false скроет все вкладки листов в рабочей книге, что может улучшить визуальный макет, если они вам не нужны.
 ### Как получить техническую поддержку по Aspose.Cells?
 Вы можете обратиться за поддержкой, посетив [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

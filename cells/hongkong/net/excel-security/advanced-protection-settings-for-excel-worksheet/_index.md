@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 工作表的進階保護設定
 
 ## 介紹
@@ -166,11 +160,3 @@ Aspose.Cells 是一個功能強大的函式庫，可讓您在 .NET 中以程式�
 
 ### Aspose.Cells 有支援論壇嗎？
 絕對地！您可以在 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

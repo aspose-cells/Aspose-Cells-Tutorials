@@ -20,10 +20,6 @@ title: シート名を自動で付ける方法 – C#で複数シートを生成
 url: /ja/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # シート名を自動で付ける方法 – C#で複数シートを生成する
 
 Excelブックでシートを手動で「Rename」をクリックせずに **シート名を付ける** 方法を考えたことがありますか？ あなただけではありません。多くのレポートシナリオでは、体系的な名前が必要な詳細シートが何十枚もでき、手作業で名前を付けるのは悪夢です。  
@@ -234,8 +230,3 @@ class Program
 次は何をしますか？ データソースをデータベースクエリに置き換えてみる、カスタムサフィックス形式を試す、あるいは複数の SmartMarker グループを連結して本格的なレポートエンジンを構築してみる。ライブラリに繰り返しの命名作業を任せれば、可能性は無限です。
 
 このガイドが役に立ったら、GitHub でスターを付けたり、チームメンバーと共有したり、コメントであなた独自の命名テクニックを教えてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

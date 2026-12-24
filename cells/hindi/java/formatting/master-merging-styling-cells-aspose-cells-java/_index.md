@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में सेल को कैसे मर्ज और स्टाइल करें: एक व्यापक गाइड
 
 ## परिचय
@@ -171,12 +164,3 @@ _worksheet.autoFitRows(options);
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अपने अगले एक्सेल प्रोजेक्ट में Aspose.Cells for Java की शक्ति को अपनाएं और आसानी से डेटा को संभालने के तरीके को बदलें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

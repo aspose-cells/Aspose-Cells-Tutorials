@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Изменение направления текста в комментариях Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -170,12 +163,3 @@ Console.WriteLine("ChangeTextDirection executed successfully.\r\n");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Погрузитесь в Aspose.Cells для .NET и измените свой подход к работе с файлами Excel уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

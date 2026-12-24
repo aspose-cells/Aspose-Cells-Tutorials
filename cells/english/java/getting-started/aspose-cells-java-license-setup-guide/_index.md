@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement and Verify Aspose.Cells Java License: A Comprehensive Guide
 
 ## Introduction
@@ -201,11 +194,3 @@ Ready to implement these solutions in your projects? Head over to the [Aspose do
 - **Purchase**: Explore purchase options and upgrade paths at [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial & Temporary License**: Start with a free trial or request a temporary license through the links provided.
 - **Support**: Need help? The [Aspose Support Forum](https://forum.aspose.com/c/cells/9) is your go-to resource.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

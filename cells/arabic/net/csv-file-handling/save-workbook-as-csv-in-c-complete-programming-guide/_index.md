@@ -29,10 +29,6 @@ title: حفظ دفتر العمل كملف CSV في C# – دليل برمجي �
 url: /ar/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر العمل كملف CSV في C# – دليل برمجي كامل
 
 هل تساءلت يوماً كيف **تحفظ دفتر العمل كملف CSV** دون فقدان الدقة العددية الثمينة؟ لست وحدك. في العديد من خطوط تقارير البيانات، تظهر الحاجة إلى **تصدير ورقة العمل إلى CSV** يوميًا، وغالبًا ما يسرع المطورون للحفاظ على الأجزاء العشرية.  
@@ -302,7 +298,6 @@ Total,9876.54
 
 ## الخلاصة
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -310,8 +305,3 @@ Total,9876.54
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

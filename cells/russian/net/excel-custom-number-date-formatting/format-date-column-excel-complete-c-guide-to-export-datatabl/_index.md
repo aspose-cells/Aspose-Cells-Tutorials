@@ -55,10 +55,6 @@ title: Форматирование столбца даты в Excel – Пол
 url: /ru/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование столбца даты в Excel – Полное руководство C# по экспорту DataTable
 
 Когда‑нибудь вам нужно было **format date column Excel** при извлечении данных из базы, но ячейки показывали сырые метки времени? Вы не одиноки. Во многих бизнес‑приложениях экспорт по умолчанию выводит значение `DateTime`, например `2024‑03‑15 00:00:00`, и никому не нужен такой беспорядок.  
@@ -312,8 +308,3 @@ public class ExcelExporter
 - [Как импортировать DataTable в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Экспорт данных Excel в DataTable с помощью Aspose.Cells для .NET&#58; Полное руководство](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Экспорт HTML‑строк из Excel в DataTable с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

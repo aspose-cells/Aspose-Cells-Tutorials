@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde grafiekbewerkingen
 
 ## Invoering
@@ -75,11 +69,3 @@ Leer hoe u grafiekgegevens instelt met Aspose.Cells voor .NET via een gedetaille
 Leer hoe je de waarden en opmaakcode van grafiekreeksen in Aspose.Cells voor .NET instelt met deze gedetailleerde stapsgewijze tutorial. Perfect voor beginners.
 ### [Sparklines gebruiken](./using-sparklines/)
 Leer hoe u sparklines effectief kunt gebruiken in Excel met Aspose.Cells voor .NET. Inclusief stapsgewijze handleiding voor een soepele ervaring.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

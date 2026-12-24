@@ -52,10 +52,6 @@ title: Cara Mempertahankan Grafik – Mempertahankan Format Grafik di PowerPoint
 url: /id/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara mempertahankan charts – preserve chart formatting in PowerPoint C#
 
 Pernah bertanya-tanya **bagaimana cara mempertahankan charts** ketika Anda perlu mengekspor atau memanipulasi file PowerPoint secara programatis? Mungkin Anda sudah mencoba menyimpan cepat dan chart berubah menjadi gambar statis, menghilangkan kemampuan mengedit yang Anda harapkan.  
@@ -198,8 +194,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Cara Mengonversi Diagram Excel ke SVG Menggunakan Aspose.Cells untuk .NET (Panduan Langkah demi Langkah)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Cara Membuat Diagram di Excel Menggunakan Aspose.Cells untuk .NET: Panduan Pengembang](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

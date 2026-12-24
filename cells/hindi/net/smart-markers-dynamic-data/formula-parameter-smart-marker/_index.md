@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्कर फ़ील्ड Aspose.Cells में फ़ॉर्मूला पैरामीटर का उपयोग करें
 
 ## परिचय
@@ -114,12 +108,3 @@ Aspose.Cells एक्सेल दस्तावेज़ों को प्�
 आप XLSX, XLS, CSV आदि सहित विभिन्न एक्सेल फ़ाइल स्वरूपों को बना सकते हैं, उनमें परिवर्तन कर सकते हैं और उन्हें सहेज सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?  
 सहायता के लिए, यहां जाएं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat vodoznak WordArt do Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -235,11 +228,3 @@ Prozkoumejte další funkce Aspose.Cells jeho integrací s jinými systémy nebo
 - **Bezplatná zkušební verze**Získejte zkušební licenci prostřednictvím [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/java/).
 - **Dočasná licence**Požádejte o dočasný přístup prostřednictvím [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory**Zapojte se do komunity na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

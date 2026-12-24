@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер Aspose.Cells для Java: настройка стиля и сводной таблицы
 ## Введение
 При работе с данными в таблицах Excel с использованием Java стили и настройка сводных таблиц могут превратить ваши отчеты из обыденных в визуально привлекательные. Это руководство покажет вам, как использовать Aspose.Cells для Java для создания пользовательских стилей и применения их к сводным таблицам, улучшая читаемость и профессиональный вид.
@@ -177,11 +170,3 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 ## Ресурсы
 - [Документация Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Загрузить Aspose.Cells для Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

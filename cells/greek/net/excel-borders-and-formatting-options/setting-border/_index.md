@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός περιγράμματος μέσω προγραμματισμού στο Excel
 
 ## Εισαγωγή
@@ -157,11 +151,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### Πού μπορώ να βρω υποστήριξη σε περίπτωση που αντιμετωπίσω κάποιο πρόβλημα;  
 Μπορείτε να επισκεφθείτε το φόρουμ υποστήριξης του Aspose για τυχόν ερωτήσεις ή προβλήματα που αντιμετωπίζετε: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

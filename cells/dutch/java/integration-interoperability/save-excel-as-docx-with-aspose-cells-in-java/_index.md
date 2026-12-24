@@ -47,10 +47,6 @@ title: Excel opslaan als DOCX met Aspose.Cells in Java
 url: /nl/java/integration-interoperability/save-excel-as-docx-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel opslaan als DOCX met Aspose.Cells in Java
 
 Als je snel **Excel als DOCX** wilt opslaan, maakt Aspose.Cells de conversie eenvoudig. Deze tutorial laat je precies zien hoe je **Excel naar Word** (DOCX) kunt **converteren** in Java, zodat je spreadsheets kunt insluiten in Word‑rapporten of kunt delen met gebruikers die alleen Word geïnstalleerd hebben.
@@ -193,8 +189,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑bestanden naar DOCX te converteren met Aspose.Cells voor .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Hoe Excel naar PDF te converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Hoe een grafiek naar docx te exporteren vanuit Excel met Aspose.Cells voor Java](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

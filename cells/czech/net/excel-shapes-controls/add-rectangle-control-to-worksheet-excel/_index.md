@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání ovládacího prvku Obdélník do listu v Excelu
 
 ## Zavedení
@@ -108,11 +102,3 @@ Ano, Aspose.Cells podporuje .NET Core, stejně jako .NET Framework a další pla
 Ano, můžete umístit obdélník do určitých řádků a sloupců nebo použít `PlacementType` ovládat, jak je ukotveno.
 ### Je k dispozici bezplatná zkušební verze pro Aspose.Cells?  
 Ano, můžete získat [bezplatná zkušební verze](https://releases.aspose.com/) z webových stránek, abyste si před zakoupením vyzkoušeli funkce knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

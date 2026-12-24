@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET'te Çalışma Sayfası Koruma Ayarları Nasıl Uygulanır
 ## giriiş
 Elektronik tablolardaki hassas verileri yönetmek, istenmeyen değişiklikleri veya silmeleri önlemek için çok önemlidir. Bu kapsamlı kılavuz, nasıl kullanılacağını gösterecektir. **.NET için Aspose.Cells** Excel sayfalarınızı etkili bir şekilde güvence altına almak, yalnızca yetkili kullanıcıların değişiklik yapabilmesini sağlamak ve belirli eylemlere izin vermek.
@@ -137,11 +130,3 @@ C5: İstisnaları zarif bir şekilde yönetmek için dosya işlemleri etrafında
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

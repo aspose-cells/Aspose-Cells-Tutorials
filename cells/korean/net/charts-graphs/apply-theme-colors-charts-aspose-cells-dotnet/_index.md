@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 차트 시리즈에 테마 색상을 적용하는 방법
 ## 소개
 시각적으로 매력적인 차트를 만드는 것은 효과적인 데이터 표현에 필수적이며, 테마 색상을 적용하면 Excel 시각적 요소를 크게 향상시킬 수 있습니다. 차트의 미적 요소를 회사 또는 개인 색상 구성표에 맞추는 데 어려움을 겪었다면, 이 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 프로세스를 간소화할 수 있습니다.
@@ -131,11 +124,3 @@ A5: 동적 업데이트의 경우 데이터가 변경됨에 따라 통합 문서
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [지원을 위한 Aspose 커뮤니티 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

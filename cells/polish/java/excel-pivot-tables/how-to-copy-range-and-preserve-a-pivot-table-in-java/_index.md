@@ -73,10 +73,6 @@ title: Jak skopiować zakres i zachować tabelę przestawną w Javie
 url: /pl/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować zakres i zachować tabelę przestawną w Javie
 
 Jeśli potrzebujesz **how to copy range** zawierającego tabelę przestawną, ten przewodnik pokaże Ci niezawodny sposób na zachowanie tabeli przestawnej w nienaruszonym stanie. Wielu programistów boryka się z utratą tabeli przestawnej podczas eksportu danych, ale poniższe podejście pozwala **copy pivot table** danych bez uszkadzania jej funkcjonalności. Po zakończeniu tego samouczka będziesz w stanie **preserve pivot table** strukturę, **export pivot table** pliki i zrozumiesz **how to preserve pivot** w różnych scenariuszach.
@@ -264,8 +260,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Kopiowanie tabeli przestawnej w Javie – zachowanie, eksport do PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Jak wyeksportować tabelę przestawną jako obraz w C# – przewodnik krok po kroku](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

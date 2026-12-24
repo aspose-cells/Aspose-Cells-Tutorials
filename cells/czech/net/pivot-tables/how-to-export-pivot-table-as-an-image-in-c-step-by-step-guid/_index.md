@@ -25,10 +25,6 @@ title: Jak exportovat kontingenční tabulku jako obrázek v C# – průvodce kr
 url: /cs/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat kontingenční tabulku jako obrázek v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak exportovat kontingenční tabulku jako obrázek v C#** bez používání třetích stran pro snímání obrazovky? Nejste v tom sami – vývojáři často potřebují čistý obrázek kontingenčního grafu, který lze vložit do PDF, webových stránek nebo e‑mailových reportů. Dobrá zpráva? Několika řádky kódu můžete získat kontingenční tabulku přímo z Excel souboru a uložit ji jako PNG.
@@ -279,8 +275,3 @@ Všechny tyto rozšíření staví na stejných základních principech, takže 
 Probrali jsme vše, co potřebujete vědět o **tom, jak exportovat kontingenční tabulku jako obrázek v C#**: načtení sešitu, získání rozsahu kontingenční tabulky a uložení jako soubor s obrázkem. Kompletní, spustitelný příklad výše ukazuje přesné kroky, vysvětluje „proč“ za každým voláním a upozorňuje na běžné úskalí.
 
 Vyzkoušejte to na svých vlastních Excel souborech, upravte rozlišení nebo projděte více kontingenčních tabulek – máte spoustu prostoru pro další úpravy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

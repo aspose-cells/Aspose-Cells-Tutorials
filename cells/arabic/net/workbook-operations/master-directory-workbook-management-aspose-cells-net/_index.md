@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة الدليل الرئيسي ودفتر العمل في .NET باستخدام Aspose.Cells لأتمتة Excel
 
 ## مقدمة
@@ -196,11 +189,3 @@ workbook.Save(OutputDir + "/book1.out.xls", SaveFormat.Auto);
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل، أنت الآن جاهز لإنشاء وإدارة المجلدات وتخصيص مصنفات Excel باستخدام Aspose.Cells في .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

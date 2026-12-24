@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में चार्ट कैसे बनाएं: एक डेवलपर गाइड
 
 ## परिचय
@@ -236,11 +229,3 @@ workbook.Save(outputDir + "outputSettingCategoryData.xlsx");
    - हां, यह कॉलम, लाइन, पाई आदि सहित चार्ट के विभिन्न प्रकारों का समर्थन करता है।
 4. **Aspose.Cells के साथ कौन सी प्रोग्रामिंग भाषाओं का उपयोग किया जा सकता है?**
    - यह मुख्य रूप से C# और VB.NET का समर्थन करता है, लेकिन जावा, पायथन और अन्य भाषाओं के लिए भी API प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

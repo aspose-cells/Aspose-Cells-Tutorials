@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ CSV फ़ाइलों को कुशलतापूर्वक पढ़ना और परिवर्तित करना
 
 ## परिचय
@@ -157,11 +150,3 @@ A5: पर जाएँ [Aspose समर्थन मंच](https://forum.aspo
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ आरंभ करें [एस्पोज रिलीज](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस:** विस्तारित परीक्षण के लिए अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता:** सहायता और सामुदायिक समर्थन प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

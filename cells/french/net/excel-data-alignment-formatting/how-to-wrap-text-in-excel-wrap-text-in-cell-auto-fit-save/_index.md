@@ -27,10 +27,6 @@ title: 'Comment renvoyer le texte dans Excel : renvoyer le texte dans une cellul
 url: /fr/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment envelopper du texte dans Excel : texte enveloppé dans la cellule, ajustement automatique et sauvegarde
 
 Vous vous êtes déjà demandé **comment envelopper du texte** dans une feuille de calcul Excel sans ajuster manuellement la largeur des colonnes ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, une longue description doit rester dans une seule cellule, tout en souhaitant que la colonne s’élargisse juste assez pour afficher chaque ligne proprement. Bonne nouvelle ? Avec Aspose.Cells, vous pouvez envelopper du texte dans une cellule de façon programmatique, ajuster automatiquement la colonne tout en respectant ces lignes enveloppées, puis **enregistrer le fichier Excel** en un seul flux fluide.
@@ -195,8 +191,3 @@ Maintenant que vous avez maîtrisé **how to wrap text** et **how to auto fit** 
 Tous ces sujets prolongent naturellement les concepts abordés ici et vous aideront à construire des pipelines d’automatisation Excel robustes.
 
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou contactez‑moi sur Twitter @YourHandle. Gardons ces feuilles de calcul propres et votre code encore plus propre.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

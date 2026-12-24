@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kolombreedte instellen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -160,12 +153,3 @@ Voor meer informatie en aanvullende bronnen:
 - [Gemeenschapsondersteuning](https://forum.aspose.com/c/cells/9)
 
 Door deze uitgebreide handleiding te volgen, bent u nu in staat om het volledige potentieel van Aspose.Cells voor .NET te benutten voor het effectief beheren van Excel-documenten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

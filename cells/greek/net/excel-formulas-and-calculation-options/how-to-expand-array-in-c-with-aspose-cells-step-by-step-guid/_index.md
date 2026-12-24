@@ -24,10 +24,6 @@ title: Πώς να επεκτείνετε έναν πίνακα σε C# με τ�
 url: /el/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεκτείνετε έναν πίνακα σε C# με Aspose.Cells – Οδηγός βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να επεκτείνετε έναν πίνακα** μέσα σε ένα φύλλο Excel από C# χωρίς να ασχοληθείτε με ακατάστατους βρόχους; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να μετατρέψουν έναν μικρό σταθερό πίνακα σε μια μεγαλύτερη στήλη ή σειρά για επόμενους υπολογισμούς. Τα καλά νέα; Το Aspose.Cells το κάνει παιχνιδάκι, και μπορείτε να το κάνετε με έναν μόνο τύπο Excel.
@@ -218,8 +214,3 @@ namespace ExpandArrayDemo
 Καλό coding, και απολαύστε τη μετατροπή μικρών πινάκων σε ισχυρές στήλες! 
 
 ![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

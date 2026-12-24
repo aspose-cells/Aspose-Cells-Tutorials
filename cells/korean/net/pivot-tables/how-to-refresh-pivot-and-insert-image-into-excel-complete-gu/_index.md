@@ -22,10 +22,6 @@ title: 피벗 새로 고침 및 엑셀에 이미지 삽입하는 방법 – 완�
 url: /ko/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 새로 고침 및 Excel에 이미지 삽입 방법 – 완전 가이드
 
 소스 데이터가 변경될 때 **피벗을 새로 고치는 방법**과, 최신 차트나 테이블 이미지를 같은 시트에 바로 삽입하는 방법이 궁금하신가요? 여러분만 그런 것이 아닙니다. 많은 보고 파이프라인에서 데이터는 데이터베이스에 저장되고, 피벗 테이블이 이를 가져오며, 최종 Excel 파일은 최신 숫자를 그림으로 표시해야 합니다—그래야 하위 사용자가 실수로 원본을 편집하지 못하게 할 수 있기 때문이죠.
@@ -234,8 +230,3 @@ A: 가능합니다. `sheet.Pictures.Add(row, column, pivotImg)`를 사용하면 
 PNG를 JPEG로 바꾸거나 DPI를 조정하고, 여러 그림을 추가해 보세요. 핵심 아이디어는 변함없습니다: 데이터를 최신 상태로 유지하고, 이미지를 캡처한 뒤, 필요한 위치에 삽입하는 것.
 
 코딩 즐겁게! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

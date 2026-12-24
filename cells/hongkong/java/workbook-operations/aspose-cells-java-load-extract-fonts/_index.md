@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 從 Excel 載入和擷取字體
 
 ## 介紹
@@ -164,12 +157,3 @@ for (int i = 0; i < fnts.length; i++) {
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以加深您的理解並增強您的實施。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

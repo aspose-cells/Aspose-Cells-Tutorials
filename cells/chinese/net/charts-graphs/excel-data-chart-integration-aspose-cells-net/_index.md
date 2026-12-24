@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的数据和图表集成
 
 ## 介绍
@@ -209,12 +202,3 @@ Aspose.Cells for .NET 可用于各种实际场景：
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 深入研究 Aspose.Cells for .NET 并立即开始转变您的 Excel 工作流程！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

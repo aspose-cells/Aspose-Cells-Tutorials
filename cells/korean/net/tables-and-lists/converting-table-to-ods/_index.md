@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 테이블을 ODS로 변환
 
 ## 소개
@@ -124,11 +118,3 @@ Aspose 구매 페이지에서 직접 영구 라이선스를 구매할 수 있습
 
 ### Aspose.Cells를 사용하여 어떤 유형의 파일 형식을 변환할 수 있나요?
 Aspose.Cells를 사용하면 XLSX, XLS, ODS, CSV 등 다양한 형식으로 변환할 수 있습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

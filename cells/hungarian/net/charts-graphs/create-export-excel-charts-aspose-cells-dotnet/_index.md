@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel diagramkészítés és exportálás elsajátítása Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -223,12 +216,3 @@ Kísérletezz további diagramstílusokkal, és fedezd fel az Aspose.Cells egyé
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével felvértezve magad azzal a tudással rendelkezel, hogy lenyűgöző Excel-diagramokat készíthetsz az Aspose.Cells for .NET használatával. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

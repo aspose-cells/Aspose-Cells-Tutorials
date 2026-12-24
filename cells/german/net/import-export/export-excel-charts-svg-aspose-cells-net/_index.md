@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So exportieren Sie Excel-Diagramme mit Aspose.Cells für .NET in SVG
 
 In der heutigen datengetriebenen Welt kann die visuelle Darstellung von Informationen das Verständnis und die Entscheidungsprozesse erheblich verbessern. Der Export dieser Grafiken aus Excel in webfreundlichere Formate wie SVG (Scalable Vector Graphics) stellt jedoch aufgrund von Kompatibilitätsproblemen und der Notwendigkeit, die Qualität in verschiedenen Maßstäben zu gewährleisten, oft eine Herausforderung dar. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für .NET zum nahtlosen Exportieren von Excel-Diagrammen als SVG-Dateien.
@@ -125,11 +118,3 @@ Um mehr über die Möglichkeiten von Aspose.Cells zu erfahren, können Sie sich 
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

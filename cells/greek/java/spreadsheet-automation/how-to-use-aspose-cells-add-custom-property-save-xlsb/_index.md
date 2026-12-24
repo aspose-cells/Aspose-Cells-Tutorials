@@ -38,10 +38,6 @@ title: 'Πώς να χρησιμοποιήσετε το Aspose.Cells: Προσθ
 url: /el/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Aspose.Cells – Προσθήκη Προσαρμοσμένης Ιδιότητας & Αποθήκευση XLSB
 
 Έχετε αναρωτηθεί **πώς να χρησιμοποιήσετε το Aspose.Cells** για να προσθέσετε λίγα μεταδεδομένα στα υπολογιστικά σας φύλλα και στη συνέχεια να τα αποστείλετε ως ένα συμπαγές δυαδικό αρχείο; Δεν είστε ο μόνος. Σε πολλές επιχειρησιακές περιπτώσεις χρειάζεται να ετικετοποιήσουμε ένα βιβλίο εργασίας με έναν αναγνωριστικό έργου, για να το παραδώσουμε σε ένα σύστημα που καταλαβαίνει μόνο τη μορφή XLSB.
@@ -230,8 +226,3 @@ ProjectId read from file: 12345
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

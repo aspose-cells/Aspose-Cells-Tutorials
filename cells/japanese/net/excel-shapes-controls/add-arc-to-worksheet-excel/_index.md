@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のワークシートに円弧を追加する
 
 ## 導入
@@ -121,11 +115,3 @@ Aspose.Cells は、開発者が Microsoft Excel を必要とせずにプログ�
 Aspose.Cells は、C#、VB.NET など複数の言語をサポートしています。
 ### Aspose.Cells のサポートはどこで受けられますか?
 サポートを受けるには [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

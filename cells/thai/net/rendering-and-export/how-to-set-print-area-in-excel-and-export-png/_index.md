@@ -32,10 +32,6 @@ title: วิธีตั้งพื้นที่พิมพ์ใน Excel 
 url: /th/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งพื้นที่พิมพ์ใน Excel และส่งออกเป็น PNG
 
 หากคุณต้องการ **set print area excel** ก่อนสร้างภาพ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องทำอย่างไร คุณยังจะได้เรียนรู้ **how to export png** จากช่วงที่กำหนด, **save range as image**, และ **add picture to worksheet** ในกระบวนการทำงานเดียวที่ทำซ้ำได้
@@ -191,8 +187,3 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 - [ตั้งพื้นที่พิมพ์ใน Excel และส่งออกเป็น PowerPoint – คู่มือแบบขั้นตอน](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [ส่งออกพื้นที่พิมพ์ของ Excel เป็น HTML ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [วิธีตั้งพื้นที่พิมพ์ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

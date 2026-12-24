@@ -25,10 +25,6 @@ title: Utwórz nowy skoroszyt w C# – Przewodnik krok po kroku z formułami roz
 url: /pl/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **create new workbook C#** bez walki z COM interop? Nie jesteś sam. W wielu projektach trzeba w locie wygenerować plik Excel, wstawić dynamiczną formułę tablicową i mieć wszystko automatycznie odświeżane.  
@@ -191,8 +187,3 @@ Gotowy na kolejny krok? Spróbuj zamienić statyczną wartość `5` na odwołani
 ---  
 
 *Jeśli ten tutorial był dla Ciebie pomocny, rozważ nadanie gwiazdki repozytorium, podzielenie się nim z zespołem lub zostawienie komentarza poniżej. Twoja opinia napędza przyszłe poradniki!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

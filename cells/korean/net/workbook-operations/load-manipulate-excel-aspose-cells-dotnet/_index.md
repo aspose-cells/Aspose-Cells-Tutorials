@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 활용한 Excel 파일 관리 마스터하기
 
 ## 소개
@@ -236,11 +229,3 @@ Aspose.Cells의 추가 기능을 확인하려면 다음을 확인하세요. [선
 
 1. **대용량 Excel 파일을 어떻게 처리하나요?**
    - 일괄 처리와 비동기 방식을 활용해 대규모 데이터 세트를 효율적으로 관리합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lọc tên được xác định trong khi tải sổ làm việc
 
 ## Giới thiệu
@@ -89,12 +83,3 @@ Chắc chắn rồi! Aspose.Cells rất tuyệt vời để tạo, chỉnh sửa
 Có! Bạn có thể dùng thử Aspose.Cells miễn phí với phiên bản dùng thử có sẵn [đây](https://releases.aspose.com/).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể tìm thấy sự hỗ trợ và tham gia với cộng đồng trên diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

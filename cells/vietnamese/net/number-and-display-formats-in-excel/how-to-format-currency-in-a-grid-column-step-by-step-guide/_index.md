@@ -24,10 +24,6 @@ title: Cách định dạng tiền tệ trong cột lưới – Hướng dẫn t
 url: /vi/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách định dạng tiền tệ trong một cột Grid – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách định dạng tiền tệ** trong một cột grid mà không phải rối rắm không? Bạn không phải là người duy nhất. Khi bạn nhìn vào một con số đơn giản như `1234.5` và mong muốn nó hiển thị một cách kỳ diệu thành `$1,234.50`, câu trả lời thường chỉ là vài dòng cấu hình.
@@ -228,8 +224,3 @@ Nếu bạn muốn tiến xa hơn, hãy thử:
 
 - **Văn hoá động** – chuyển đổi chuỗi định dạng dựa trên locale của người dùng.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

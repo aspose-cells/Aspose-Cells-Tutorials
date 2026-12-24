@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć tabele przestawne w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -211,11 +204,3 @@ Kolejne kroki obejmują eksperymentowanie z różnymi zbiorami danych i eksplora
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/cells/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license)
 - [Strona zakupu Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Copiar planilha com tabela dinâmica em C# usando Aspose.Cells
 url: /pt/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar planilha com tabela dinâmica em C# usando Aspose.Cells
 
 Se você precisar **copiar planilha com tabela dinâmica** de um arquivo Excel para outro, este guia fornece uma solução completa. Você verá como **copiar tabela dinâmica para uma nova pasta de trabalho**, carregar o arquivo de origem e preservar todos os dados da tabela dinâmica sem recriação manual.
@@ -245,8 +241,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Criar Nova Pasta de Trabalho Excel – Copiar & Duplicar Tabela Dinâmica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Copiar Planilha de uma Pasta de Trabalho para Outra usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Como Copiar Tabela Dinâmica em C# – Converter Excel para PPTX, Copiar Intervalo & Criar Caixa de Texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

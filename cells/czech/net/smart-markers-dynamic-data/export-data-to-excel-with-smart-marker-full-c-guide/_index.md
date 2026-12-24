@@ -56,10 +56,6 @@ title: Export dat do Excelu pomocí Smart Marker – Kompletní C# průvodce
 url: /cs/net/smart-markers-dynamic-data/export-data-to-excel-with-smart-marker-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export data do Excel s Smart Marker – Kompletní průvodce v C#
 
 Už jste se někdy ptali, jak **exportovat data do Excelu** bez boje s COM interop nebo nekonečnými smyčkami? Nejste v tom sami. V mnoha podnikových aplikacích je největším problémem převést kolekci objektů na vyleštěný tabulkový list – například faktury, seznamy zásob nebo prodejní dashboardy.  
@@ -209,8 +205,3 @@ Jste připraveni na další krok? Zkuste přidat grafy, podmíněné formátová
 - [Jak exportovat data z Excelu do HTML5 pomocí Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Export XML dat z Excelu pomocí Aspose.Cells v Java: krok za krokem průvodce](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Jak získat data z buněk Excelu pomocí Aspose.Cells Java: komplexní průvodce](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Java로 통화 형식과 굵은 글꼴이 적용된 Excel 워크북 만�
 url: /ko/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 통화 형식 및 굵은 글꼴이 적용된 Excel 워크북 만들기
 
 프로그램matically **Excel 워크북을 생성**해야 한다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 워크북을 만들고, 통화 형식을 적용하고, 굵은 글꼴을 추가하며, Aspose.Cells의 **how to import style** 기능을 사용해 모든 가져온 셀이 일관되게 보이도록 진행합니다.
@@ -254,8 +250,3 @@ public class StyleArrayImportTutorial {
 - [Aspose.Cells for Java를 사용해 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel 셀 만들기 및 서식 지정: 단계별 가이드](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells for Java를 사용해 Excel 셀에 스타일 적용 및 하이퍼링크 추가](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

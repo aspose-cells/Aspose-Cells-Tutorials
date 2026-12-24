@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécification de la source de données de connexion externe dans .NET
 
 ## Introduction
@@ -90,11 +84,3 @@ Absolument ! Vous pouvez obtenir de l'aide auprès de la communauté Aspose via
 Oui ! Aspose.Cells offre des fonctionnalités pour lire, modifier et créer des tableaux croisés dynamiques ainsi que pour interagir avec des sources de données externes.
 ### Comment puis-je obtenir une licence temporaire pour Aspose.Cells ?  
 Vous pouvez postuler pour un [licence temporaire ici](https://purchase.aspose.com/temporary-license/) à des fins d'évaluation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

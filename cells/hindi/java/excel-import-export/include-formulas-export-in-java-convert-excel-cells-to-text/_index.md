@@ -65,10 +65,6 @@ title: जावा में फ़ॉर्मूला निर्यात 
 url: /hi/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉर्मूला निर्यात को Java में शामिल करें – Excel सेल्स को टेक्स्ट में बदलें
 
 क्या आपको कभी Excel वर्कबुक से डेटा निकालते समय **include formulas export** की आवश्यकता पड़ी है? शायद आप एक रिपोर्टिंग सेवा बना रहे हैं जिसे मूल फ़ॉर्मूले को संरक्षित रखना है जबकि एक साफ़ टेक्स्ट ब्लॉब प्रदान करना है। ऐसे में आप सही जगह पर हैं। यह गाइड आपको Excel सेल्स को साधारण टेक्स्ट में बदलने की प्रक्रिया दिखाता है—*including* कोई भी एम्बेडेड फ़ॉर्मूले—Aspose.Cells for Java का उपयोग करके।
@@ -277,8 +273,3 @@ eto.setSeparator(',');
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

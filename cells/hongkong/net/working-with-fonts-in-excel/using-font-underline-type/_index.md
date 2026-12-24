@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用字體底線類型
 
 ## 介紹
@@ -124,11 +118,3 @@ Aspose.Cells for .NET 是一個強大的函式庫，用於在 .NET 應用程式�
 Aspose.Cells 支援各種格式，包括 XLS、XLSX、CSV 等。
 ### 在哪裡可以找到有關 Aspose.Cells 的協助或支援？
 您可以造訪 Aspose 網站上的社群支援和論壇。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

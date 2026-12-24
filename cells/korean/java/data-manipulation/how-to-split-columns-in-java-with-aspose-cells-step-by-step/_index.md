@@ -34,10 +34,6 @@ title: Aspose.Cells를 사용한 Java에서 열 분할 방법 – 단계별 가�
 url: /ko/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Cells를 사용하여 열을 분할하는 방법 – 단계별 가이드
 
 Excel 워크시트에서 프로그래밍 방식으로 **열을 분할하는 방법**이 필요하다면, 이 가이드는 Aspose.Cells for Java를 사용한 전체 과정을 보여줍니다. 또한 **문자열을 열로 분할하는 방법**, **Excel 수식 자동화** 평가, 그리고 **셀에 수식 쓰기**를 간결하고 프로덕션 수준의 코드로 배울 수 있습니다.
@@ -220,8 +216,3 @@ public class SplitColumnsExample {
 - [aspose cells java – 이름을 열로 분할](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Java에서 Aspose.Cells를 사용해 Excel 열 자동 맞춤](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [Aspose.Cells Java를 사용해 Excel에서 빈 열 삭제하기: 종합 가이드](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

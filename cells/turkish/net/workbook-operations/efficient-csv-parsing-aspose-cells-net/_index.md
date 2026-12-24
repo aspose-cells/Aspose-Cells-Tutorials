@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Özel Ayrıştırmayı Ustalaştırın: Aspose.Cells'i Kullanarak CSV'leri Verimli Şekilde Yükleyin
 
 ## giriiş
@@ -238,11 +231,3 @@ Bu eğitimde, Aspose.Cells for .NET ile özel ayrıştırıcıları nasıl uygul
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzla artık özel ayrıştırıcılarla Aspose.Cells for .NET kullanarak CSV ayrıştırma zorluklarının üstesinden gelmek için donanımlısınız. Dalın ve veri işleme iş akışlarınızı dönüştürmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

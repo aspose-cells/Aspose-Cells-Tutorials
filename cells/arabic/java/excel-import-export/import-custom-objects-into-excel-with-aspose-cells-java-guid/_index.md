@@ -35,10 +35,6 @@ title: استيراد الكائنات المخصصة إلى Excel باستخد�
 url: /ar/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد الكائنات المخصصة إلى Excel باستخدام Aspose.Cells – دليل Java
 
 إذا كنت بحاجة إلى **استيراد الكائنات المخصصة** إلى ورقة عمل Excel، يشرح لك هذا الدليل العملية الكاملة باستخدام Aspose.Cells for Java. سترى كيف **تستورد البيانات إلى Excel**، وتطبق نمط رأس غامق، وتولد ملف `.xlsx` جاهز للمشاركة.
@@ -192,8 +188,3 @@ System.out.println("Workbook saved to: " + outputPath);
 - [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

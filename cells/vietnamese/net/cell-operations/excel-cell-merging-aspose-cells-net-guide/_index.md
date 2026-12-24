@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách hợp nhất các ô Excel với Aspose.Cells .NET: Hướng dẫn dành cho nhà phát triển
 
 Excel là một công cụ không thể thiếu để quản lý và phân tích dữ liệu. Việc hợp nhất các ô có thể cải thiện khả năng trình bày dữ liệu, giúp dữ liệu dễ đọc và có tổ chức hơn. Hướng dẫn này hướng dẫn bạn cách hợp nhất các ô trong bảng tính Excel bằng Aspose.Cells for .NET, một thư viện mạnh mẽ giúp đơn giản hóa việc làm việc với bảng tính theo chương trình.
@@ -163,11 +156,3 @@ A: Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLSX, CSV
 - **Diễn đàn hỗ trợ**: Tham gia thảo luận và nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bạn đã sẵn sàng dùng thử chưa? Hãy tải Aspose.Cells ngay hôm nay và bắt đầu cải thiện các tệp Excel của bạn theo chương trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

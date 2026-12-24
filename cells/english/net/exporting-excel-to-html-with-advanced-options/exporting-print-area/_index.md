@@ -7,12 +7,6 @@ weight: 12
 url: /net/exporting-excel-to-html-with-advanced-options/exporting-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporting Print Area to Html in Excel Programmatically
 
 ## Introduction
@@ -104,11 +98,3 @@ While Aspose.Cells offers a free trial, a license is required for continued use 
 Absolutely! Aspose.Cells enables robust automation possibilities for various Excel operations.
 ### Where can I find more help or documentation?
 Check out the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) or visit the [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsuk be az adatcímkék alakzattípusát diagramokban az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Próbálja ki ezt a megoldást még ma, hogy átalakítsa adatprezentációit!
 - **Ingyenes próbaverzió**Kezdje el egy ingyenes próbaverzióval még ma a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Az Aspose.Cells teljes körű értékeléséhez szerezzen be egy ideiglenes licencet a következőtől: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a beszélgetésekhez, vagy kérj segítséget a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

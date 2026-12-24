@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的に Excel ファイルを DOCX に変換する
 
 ## 導入
@@ -125,11 +119,3 @@ Aspose.Cellsはいくつかの制限付きで無料でご利用いただけま�
 
 ### Excel ファイルのレイアウトは DOCX 変換に影響しますか?
 Excelファイルのレイアウトは変換時に可能な限り維持されます。ただし、複雑な書式設定の場合は、変換後に手動で調整する必要がある場合があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

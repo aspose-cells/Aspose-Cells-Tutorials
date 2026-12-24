@@ -36,10 +36,6 @@ title: كيفية تمكين GridJS في سير عمل Java Excel وتقديم �
 url: /ar/java/integration-interoperability/how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تمكين GridJS في سير عمل Java Excel وتقديم الملفات للويب
 
 إذا كنت بحاجة إلى **كيفية تمكين GridJS** لجدول بيانات سيتم عرضه في المتصفح، فإن هذا الدليل يوضح لك بالضبط كيف. ستتعلم **تحميل دفتر عمل Excel باستخدام Java**، وتفعيل علامة التعاون GridJS، و**حفظ Excel للويب** بصيغة يمكن لـ GridJS استهلاكها فورًا.
@@ -210,8 +206,3 @@ Workbook saved for web at: YOUR_DIRECTORY/GridJsReady.xlsx
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات دفتر العمل](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

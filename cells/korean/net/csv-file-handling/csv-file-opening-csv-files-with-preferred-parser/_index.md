@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선호하는 파서로 CSV 파일 열기
 
 ## 소개
@@ -134,11 +128,3 @@ Aspose.Cells for .NET에서 선호하는 파서로 CSV 파일을 여는 것은 �
 사용자 정의 파서를 사용하여 특정 날짜 형식을 정의하고 날짜 값의 올바른 구문 분석을 보장할 수 있습니다.
 ### 통합 문서를 다른 형식으로 저장할 수 있나요?
 네, Aspose.Cells를 사용하면 XLSX, CSV, PDF 등 다양한 형식으로 통합 문서를 저장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

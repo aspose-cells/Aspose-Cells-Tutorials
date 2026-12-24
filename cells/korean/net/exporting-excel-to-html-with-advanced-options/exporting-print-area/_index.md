@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 인쇄 영역을 프로그래밍 방식으로 HTML로 내보내기
 
 ## 소개
@@ -104,11 +98,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 체험 기간이 끝난 후
 물론입니다! Aspose.Cells는 다양한 Excel 작업에 대한 강력한 자동화 기능을 제공합니다.
 ### 더 많은 도움말이나 문서는 어디에서 찾을 수 있나요?
 확인해 보세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 또는 방문하세요 [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

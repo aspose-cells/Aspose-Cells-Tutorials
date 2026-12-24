@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement and Validate Custom Number Formats Using Aspose.Cells .NET
 
 ## Introduction
@@ -189,12 +182,3 @@ For further exploration, check out these links:
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9) 
 
 Implementing Aspose.Cells for .NET not only enhances your Excel file handling capabilities but also ensures robust validation of custom number formats, leading to more reliable applications. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

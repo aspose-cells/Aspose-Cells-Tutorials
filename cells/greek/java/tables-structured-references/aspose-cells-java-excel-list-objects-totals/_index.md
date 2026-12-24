@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells Java: Αυτοματοποιήστε αντικείμενα λίστας Excel και διαχειριστείτε σύνολα αποτελεσματικά
 
 ## Εισαγωγή
@@ -177,12 +170,3 @@ workbook.save(outDir + dataDir);
 - **Δωρεάν δοκιμή:** [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

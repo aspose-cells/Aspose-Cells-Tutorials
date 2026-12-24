@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xếp hình ảnh thành họa tiết bên trong hình dạng bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -150,11 +143,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 - **Mua giấy phép:** [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời:** [Dùng thử miễn phí hoặc nhận giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

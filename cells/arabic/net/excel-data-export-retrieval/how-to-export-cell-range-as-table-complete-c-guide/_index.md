@@ -35,10 +35,6 @@ title: كيفية تصدير نطاق الخلايا كجدول – دليل C# 
 url: /ar/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير نطاق الخلايا كجدول – دليل C# كامل
 
 هل تساءلت يومًا **كيف تصدر نطاق الخلايا كجدول** دون أن تتعب نفسك بسبب مشاكل التنسيق؟ لست وحدك. سواءً كنت تغذي البيانات إلى خط أنابيب تقارير أو تحتاج فقط إلى تفريغ سريع على نمط CSV، فإن إتقان عملية التصدير يمكن أن يوفر لك ساعات من النسخ واللصق اليدوي.
@@ -209,8 +205,3 @@ class ExportCellRangeDemo
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

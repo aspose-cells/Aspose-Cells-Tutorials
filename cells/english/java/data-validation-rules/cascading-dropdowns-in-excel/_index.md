@@ -7,14 +7,7 @@ weight: 13
 url: /java/data-validation-rules/cascading-dropdowns-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cascading Dropdowns in Excel
-
 
 ## Introduction to Cascading Dropdowns in Excel
 
@@ -128,11 +121,3 @@ While a basic understanding of Java is helpful, Aspose.Cells for Java provides e
 ### Where can I find more resources and documentation for Aspose.Cells for Java?
 
 You can access comprehensive documentation and resources for Aspose.Cells for Java at [here](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

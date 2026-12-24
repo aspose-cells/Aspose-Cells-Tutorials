@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: полное руководство по управлению рабочими книгами и листами
 
 ## Введение
@@ -213,12 +206,3 @@ public class SaveWorkbookToFile {
    - Популярными приложениями являются финансовая отчетность, экспорт данных и динамическая генерация шаблонов.
 5. **Как устранить неполадки с Aspose.Cells?**
    - Проконсультируйтесь с [официальная документация](https://reference.aspose.com/cells/java/) или обратитесь за поддержкой на форумы сообщества.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

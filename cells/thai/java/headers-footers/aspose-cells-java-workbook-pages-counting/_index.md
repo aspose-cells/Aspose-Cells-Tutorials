@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # คำนวณหน้าเวิร์กบุ๊กและเวิร์กชีตด้วย Aspose.Cells Java
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการเอกสารอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะเป็นนักพัฒนาหรือผู้วิเคราะห์ข้อมูล การทราบว่าเวิร์กบุ๊กหรือเวิร์กชีตของคุณมีกี่หน้าก็ถือเป็นสิ่งที่มีค่าอย่างยิ่ง ด้วยความสามารถของ Aspose.Cells สำหรับ Java การคำนวณจำนวนหน้าจะราบรื่นขึ้น ช่วยให้คุณปรับการจัดการและการนำเสนอเอกสารให้เหมาะสมที่สุด บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้งานฟีเจอร์ที่คำนวณและพิมพ์จำนวนหน้าทั้งหมดในเวิร์กบุ๊กและเวิร์กชีตโดยใช้ Aspose.Cells Java
@@ -195,11 +188,3 @@ A5: ใช่ Aspose.Cells สามารถรวมเข้ากับโ�
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

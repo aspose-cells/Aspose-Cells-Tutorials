@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Baris Tersembunyi di Excel dan Manajemen Duplikasi Data
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Selanjutnya, mari kita bahas tentang duplikasi data, masalah umum yang sering ka
 Temukan cara mengambil indeks baris tersembunyi setelah menyegarkan Filter Otomatis di Excel menggunakan Aspose.Cells untuk .NET. Sederhanakan pengelolaan data Anda.
 ### [Ganti Nama Kolom Duplikat Secara Otomatis Saat Mengekspor Data Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Ganti nama kolom duplikat secara otomatis di Excel dengan Aspose.Cells untuk .NET! Ikuti panduan langkah demi langkah kami untuk menyederhanakan ekspor data Anda dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

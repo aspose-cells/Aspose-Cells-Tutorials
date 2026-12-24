@@ -27,10 +27,6 @@ title: Aggiungi commento Excel – Come popolare un modello Excel con Smart Mark
 url: /it/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – Guida completa per popolare un modello Excel con C#
 
 Hai mai avuto bisogno di **add comment Excel** file al volo ma non sapevi come inserire testo personalizzato in un foglio di lavoro pre‑progettato? Non sei solo. In molti flussi di reporting o QA la soluzione più semplice è inserire un commento in una cella senza aprire manualmente Excel.  
@@ -215,8 +211,3 @@ Abbiamo appena percorso un modo concreto per **add comment Excel** file programm
 Cosa fare dopo? Prova a concatenare più marker—commenti, valori di cella, immagini—in un unico modello, o integra questa routine in un servizio in background che produce report QA giornalieri. Il pattern scala e gli stessi principi valgono indipendentemente dalla complessità del tuo workbook.
 
 Hai uno scenario non coperto qui? Lascia un commento e lo esploreremo insieme. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

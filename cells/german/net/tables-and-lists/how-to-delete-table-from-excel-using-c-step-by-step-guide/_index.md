@@ -35,10 +35,6 @@ title: Wie man eine Tabelle aus Excel mit C# löscht – Schritt‑für‑Schrit
 url: /de/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Tabelle aus Excel mit C# löscht – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **eine Tabelle aus Excel** programmgesteuert **löschen** müssen, zeigt Ihnen diese Anleitung genau, wie das mit C# funktioniert. Sie sehen ein vollständiges, ausführbares Beispiel, das eine Excel‑Arbeitsmappe lädt, die erste Tabelle entfernt und das Ergebnis speichert. Das gleiche Muster deckt auch **read excel file c#** und **load excel workbook c#** ab, sodass Sie es an jedes Automatisierungsszenario anpassen können.
@@ -240,14 +236,8 @@ Experimentieren Sie gern mit mehreren Tabellen, verschiedenen Arbeitsblättern o
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Read Excel File C# – How to Load Excel Workbook C# Efficiently](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [How to delete rows from an Excel table and change its name in C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

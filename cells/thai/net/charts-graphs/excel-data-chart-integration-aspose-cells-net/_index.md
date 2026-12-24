@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การรวมข้อมูลและแผนภูมิใน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -209,12 +202,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้งานได�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เจาะลึก Aspose.Cells สำหรับ .NET และเริ่มเปลี่ยนแปลงเวิร์กโฟลว์ Excel ของคุณวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

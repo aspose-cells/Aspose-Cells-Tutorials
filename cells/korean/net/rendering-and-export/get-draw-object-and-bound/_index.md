@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 객체 경계 그리기
-
 
 ## 소개
 
@@ -162,11 +155,3 @@ Aspose.Cells는 XLSX, XLS, CSV, PDF 등 다양한 형식을 지원합니다.
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 질문을 하고, 커뮤니티로부터 도움을 받을 수 있는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

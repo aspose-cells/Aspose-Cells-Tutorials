@@ -35,10 +35,6 @@ title: डायनामिक एरेज़ के साथ एक्से
 url: /hi/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक बनाएं और डायनामिक एरेज़ के साथ PDF के रूप में सहेजें
 
 यदि आपको प्रोग्रामेटिकली **Excel वर्कबुक** बनानी है और फिर **वर्कबुक को PDF के रूप में सहेजना** है, तो यह गाइड C# में एक पूर्ण, एंड‑टू‑एंड समाधान दिखाता है। आप यह भी देखेंगे कि **EXPAND फ़ंक्शन** का उपयोग करके **डायनामिक एरे** परिणाम कैसे स्पिल किए जाते हैं, जो VBA के बिना एरे जेनरेट करने का आधुनिक तरीका है।
@@ -214,8 +210,3 @@ PDF संस्करण वही न्यूमेरिक स्पिल 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

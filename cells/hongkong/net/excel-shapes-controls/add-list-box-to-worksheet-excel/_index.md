@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中將列錶框新增至工作表
 
 ## 介紹
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "book1.out.xls");
 是的，只需更改 `LinkedCell` 屬性到您想要顯示所選值的任何其他儲存格。
 ### 如何為列錶框新增更多項目？  
 只需透過在指定儲存格中插入更多值來更新輸入範圍，列錶框就會自動更新。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

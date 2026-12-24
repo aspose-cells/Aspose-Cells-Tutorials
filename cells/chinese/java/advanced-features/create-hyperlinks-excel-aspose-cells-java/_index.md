@@ -62,10 +62,6 @@ url: /zh/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 为 Excel 添加超链接 – 步骤指南
 
 ## 介绍
@@ -231,17 +227,8 @@ A5: 核实单元格引用和 URL 是否正确。如问题仍然存在，请在 [
 **测试环境：** Aspose.Cells for Java 25.3  
 **作者：** Aspose  
 
-
-
 ## 相关教程
 
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 创建和格式化 Excel 单元格：一步步指南](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [如何使用 Aspose.Cells for Java 为 Excel 中的图像添加超链接](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

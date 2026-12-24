@@ -88,10 +88,6 @@ url: /id/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor diagram ke PNG dan tambahkan seri data untuk diagram gabungan
 
 Dalam tutorial ini Anda akan **menambahkan seri data** ke buku kerja Excel, **menggabungkan elemen diagram garis dan kolom**, dan mempelajari cara **mengekspor diagram ke PNG** menggunakan Aspose.Cells for Java. Kami akan membimbing Anda melalui setiap langkah—dari menyiapkan buku kerja, menambahkan diagram ke lembar kerja, menyesuaikan legenda, hingga **menyimpan buku kerja sebagai XLSX** dan menghasilkan gambar PNG dari diagram. Pada akhir tutorial, Anda akan memiliki diagram gabungan yang siap‑pakai yang dapat Anda sematkan dalam laporan atau dasbor.
@@ -239,11 +235,3 @@ A: Dokumentasi lengkap dan contoh tambahan tersedia di situs referensi Aspose: [
 - [Cara Menambahkan Label ke Diagram Excel Menggunakan Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Cara Membuat Diagram Excel dengan Garis Tren dan Mengekspor ke Gambar menggunakan Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Ekspor Diagram Excel ke PDF Menggunakan Aspose.Cells for Java: Panduan Ukuran Halaman Kustom](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό δεδομένων στο Excel με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -211,12 +204,3 @@ System.out.println("Data Added Successfully");
 - **Αγορά και Άδεια Χρήσης**Εξερευνήστε τις επιλογές αγοράς και αποκτήστε μια προσωρινή άδεια χρήσης για [Σελίδα Αγοράς της Aspose](https://purchase.aspose.com/buy).
 
 Πειραματιστείτε με όσα μάθατε σήμερα και μη διστάσετε να επικοινωνήσετε με τον/την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) Για οποιεσδήποτε ερωτήσεις ή βοήθεια. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση αναλυτών στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -111,11 +105,3 @@ Console.WriteLine("UpdatingSlicer executed successfully.");
 Ναι, μπορείτε να βρείτε υποστήριξη και να συνδεθείτε με την κοινότητα μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
 ### Σε ποιες μορφές μπορώ να αποθηκεύσω το βιβλίο εργασίας μου;
 Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως XLS, XLSX, CSV και πολλά άλλα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

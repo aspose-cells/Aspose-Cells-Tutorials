@@ -25,10 +25,6 @@ title: Πώς να ορίσετε επιλογές PDF σε C# – Εξαγωγ�
 url: /el/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε επιλογές PDF σε C# – Εξαγωγή Excel σε PDF
 
 Έχετε αναρωτηθεί **πώς να ορίσετε παραμέτρους PDF** όταν χρειάζεται να εξάγετε ένα βιβλίο εργασίας Excel από C#; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν η προεπιλεγμένη έξοδος PDF φαίνεται εντάξει αλλά αποτυγχάνει σε ελέγχους συμμόρφωσης ή χάνει λεπτομέρειές μορφοποίησης.  
@@ -278,8 +274,3 @@ PDF/A‑2b compliant? True
 - Αυτοματοποίηση μαζικών μετατροπών για ολόκληρους φακέλους αρχείων Excel
 
 Πειραματιστείτε με τις επιλογές και ενημερώστε μας στα σχόλια ποια παραλλαγή σας εξοικονόμησε τον περισσότερο χρόνο. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Buat Instance GridJsOptions – Konfigurasikan Opsi Grid JavaScript
 url: /id/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Instance GridJsOptions – Konfigurasikan Grid Options JavaScript
 
 Pernah bertanya-tanya bagaimana cara **create GridJsOptions instance** tanpa harus mencari‑cari dokumen yang tersebar? Anda bukan satu‑satunya. Ketika Anda membutuhkan tabel yang halus dan dapat diurutkan di halaman web, menguasai cara mengkonfigurasi grid options JavaScript adalah langkah pertama menuju UI yang rapi.
@@ -256,8 +252,3 @@ Punya kasus penggunaan yang belum pasti? Tinggalkan komentar, dan kami akan menj
 - [Cara Membuat dan Mengonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Cara Membuat dan Menata Tabel Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah‑per‑Langkah](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

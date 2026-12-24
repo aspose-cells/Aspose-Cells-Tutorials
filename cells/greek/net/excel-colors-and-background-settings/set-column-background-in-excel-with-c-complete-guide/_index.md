@@ -54,10 +54,6 @@ title: Ορισμός Φόντου Στήλης στο Excel με C# – Πλή�
 url: /el/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Φόντου Στήλης σε Excel με C# – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **ορίσετε φόντο στήλης** σε ένα φύλλο εργασίας Excel από C# αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν προσπαθούν για πρώτη φορά να μορφοποιήσουν λογιστικά φύλλα προγραμματιστικά. Το καλό νέο; Με λίγες μόνο γραμμές κώδικα μπορείτε να **μορφοποιήσετε συγκεκριμένη στήλη**, να αλλάξετε το **χρώμα φόντου στήλης excel**, και ακόμη να **εισάγετε datatable excel** σε μια ομαλή λειτουργία.
@@ -276,8 +272,3 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 - [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

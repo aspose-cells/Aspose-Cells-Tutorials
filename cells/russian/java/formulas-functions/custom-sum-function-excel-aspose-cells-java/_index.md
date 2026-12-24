@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Пользовательская функция SUM в Excel с использованием Aspose.Cells Java: улучшите свои вычисления
 
 ## Введение
@@ -139,11 +132,3 @@ license.setLicense("path/to/your/license/file");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните экспериментировать с Aspose.Cells для Java уже сегодня и раскройте новый потенциал в своих задачах по обработке данных!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

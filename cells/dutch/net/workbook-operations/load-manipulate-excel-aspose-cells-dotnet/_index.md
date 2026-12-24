@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestandsbeheer onder de knie krijgen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -236,11 +229,3 @@ Ontdek de verdere mogelijkheden van Aspose.Cells door de [documentatie](https://
 
 1. **Hoe ga ik om met grote Excel-bestanden?**
    - Gebruik batchverwerking en asynchrone methoden om grote datasets efficiënt te beheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

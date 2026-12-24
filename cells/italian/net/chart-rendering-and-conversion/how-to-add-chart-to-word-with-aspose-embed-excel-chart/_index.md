@@ -64,10 +64,6 @@ title: Come aggiungere un grafico a Word con Aspose – incorporare un grafico E
 url: /it/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere un grafico a Word con Aspose – incorporare un grafico Excel
 
 Se hai bisogno di **add chart to Word** rapidamente, questo tutorial ti offre una soluzione completa, pronta all'uso. Vedrai come incorporare un grafico Excel in un file Word, esportare il grafico da Excel a Word e, infine, **save chart Word document** con poche righe di C#.
@@ -261,8 +257,3 @@ Prossimi passi che potresti esplorare:
 - [Come salvare DOCX da Excel – Guida completa per esportare grafici in Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Creare cartella di lavoro Excel con grafico a torta usando Aspose.Cells .NET - Guida completa](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Creare un grafico a bolle in Excel usando Aspose.Cells .NET&#58; Guida passo‑passo](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

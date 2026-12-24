@@ -60,10 +60,6 @@ title: Jak utworzyć skoroszyt Excel z formatem walutowym i pogrubioną czcionk�
 url: /pl/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel z formatem waluty i pogrubioną czcionką w Javie
 
 Jeśli potrzebujesz **create excel workbook** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Przejdziemy przez tworzenie skoroszytu, zastosowanie formatu waluty, dodanie pogrubionej czcionki oraz użycie funkcji **how to import style** w Aspose.Cells, aby każda zaimportowana komórka wyglądała spójnie.
@@ -253,8 +249,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

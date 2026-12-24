@@ -57,10 +57,6 @@ title: كيفية تقديم ملفات Excel باستخدام Flask و GridJs
 url: /ar/python/integration-and-interoperability/how-to-serve-excel-files-with-flask-and-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقديم ملفات Excel باستخدام Flask و GridJs
 
 إذا كنت بحاجة إلى **how to serve excel** في تطبيق ويب Python، فإن هذا الدرس يوضح حلاً كاملاً. ستتعلم كيفية **load excel workbook** باستخدام مكتبة `cells`، وتعريضها عبر نقطة نهاية Flask، وتمكين المستخدمين من **display excel web** باستخدام GridJs.
@@ -273,8 +269,3 @@ python app.py
 
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

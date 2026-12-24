@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में पेपर आकार कैसे सेट और अनुकूलित करें
 
 आज के डिजिटल परिदृश्य में, रिपोर्ट, चालान या डेटा-भारी प्रस्तुतियों जैसे पेशेवर दस्तावेज़ों के लिए प्रिंट लेआउट तैयार करना आवश्यक है। यह ट्यूटोरियल आपको दिखाएगा कि स्प्रेडशीट प्रबंधन के लिए एक शक्तिशाली लाइब्रेरी - .NET के लिए Aspose.Cells का उपयोग करके Excel में पेपर आकार कैसे सेट और कस्टमाइज़ करें।
@@ -202,11 +195,3 @@ Aspose.Cells को उन्नत कार्यक्षमता के ल
 - **मुफ्त परीक्षण**: [Aspose.Cells आज़माएँ](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

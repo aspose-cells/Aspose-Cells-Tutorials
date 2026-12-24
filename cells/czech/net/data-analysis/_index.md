@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analýza dat v Excelu
 
 Analýza dat je základem informovaného rozhodování a Excel poskytuje robustní nástroje pro transformaci nezpracovaných dat do smysluplných poznatků. Aspose.Cells pro .NET nabízí vývojářům komplexní sadu API pro automatizaci a vylepšení pracovních postupů analýzy dat. Tyto tutoriály vás naučí, jak využívat pokročilé funkce, jako jsou kontingenční tabulky, sofistikované filtrování, vlastní řazení, správa scénářů a techniky seskupování složitých dat. Ať už pracujete na finančním reportingu, business intelligence nebo vědeckém výzkumu, naučíte se, jak programově extrahovat, manipulovat a vizualizovat data s bezprecedentní efektivitou a přesností.    
@@ -145,13 +139,3 @@ Výukový program pro Aspose.Cells.Net
 
 ### [Stylování pivotních tabulek pomocí Aspose.Cells pro .NET](./styling-pivot-tables-aspose-cells-dotnet)
 Výukový program pro Aspose.Cells.Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

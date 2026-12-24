@@ -70,10 +70,6 @@ title: जावा के साथ एक्सेल को TXT में न
 url: /hi/java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ Excel को TXT में निर्यात करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **Excel को TXT में कैसे निर्यात करें** बिना संख्यात्मक सटीकता खोए? शायद आपको लेगेसी सिस्टम के लिए एक साधारण‑टेक्स्ट डंप चाहिए, या आप डेटा को किसी वैज्ञानिक पाइपलाइन में फीड कर रहे हैं जो विशिष्ट महत्वपूर्ण अंकों की संख्या की अपेक्षा करता है। इस ट्यूटोरियल में हम एक **पूर्ण, चलाने योग्य जावा उदाहरण** के माध्यम से यह दिखाएंगे—साथ ही **महत्वपूर्ण अंकों को सेट करने**, **Excel को टेक्स्ट फ़ाइल के रूप में सहेजने**, और **वर्कबुक को txt के रूप में सहेजने** के बारे में Aspose.Cells का उपयोग करके।
@@ -301,7 +297,6 @@ public class ExportExcelToTxtDemo {
 
 कोई उपयोग‑केस साझा करना चाहते हैं? टिप्पणी दें, या रिपॉज़िटरी फ़ोर्क करके पुल‑रिक्वेस्ट खोलें। कोडिंग का आनंद लें, और स्प्रेडशीट को साधारण टेक्स्ट में बदलने की सरलता का मज़ा उठाएँ!
 
-
 ## आगे आप क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API सुविधाओं में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -309,8 +304,3 @@ public class ExportExcelToTxtDemo {
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

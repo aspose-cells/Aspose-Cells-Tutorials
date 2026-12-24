@@ -52,10 +52,6 @@ title: Hur man skapar Gridjs – Komplett JavaScript‑gridguide
 url: /sv/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Gridjs – Komplett JavaScript Grid‑guide
 
 Har du någonsin undrat **how to create gridjs** och direkt se en snygg datatabell på din sida? Du är inte ensam. Många utvecklare stöter på problem när de första gången försöker sätta upp Gridjs, särskilt kring konfigurationsobjektet och render‑anropet. Den goda nyheten? Det är faktiskt en barnlek när du känner till rätt steg.
@@ -269,8 +265,6 @@ Varje grid fungerar oberoende, så du kan blanda pagineringsgränser, kolumnupps
 
 Nedan är den kompletta HTML‑filen som du kan spara som `gridjs-demo.html` och öppna direkt i en webbläsare.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -278,8 +272,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Aspose.Cells för Java: Hur man skapar och formaterar Excel‑arbetsböcker effektivt](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Arbetsbok Operationsguide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hur man skapar och slår ihop Excel‑arbetsböcker med Aspose.Cells för Java \| Komplett guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

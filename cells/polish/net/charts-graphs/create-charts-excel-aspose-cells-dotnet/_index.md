@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć wykresy w programie Excel przy użyciu Aspose.Cells dla .NET: przewodnik dla programistów
 
 ## Wstęp
@@ -236,11 +229,3 @@ Zastosuj te techniki w swoim kolejnym projekcie i zobacz, jak mogą usprawnić T
    - Tak, obsługuje szeroką gamę typów wykresów, w tym wykresy kolumnowe, liniowe, kołowe i inne.
 4. **Jakie języki programowania można wykorzystać w Aspose.Cells?**
    - Obsługuje przede wszystkim języki C# i VB.NET, ale oferuje także interfejsy API dla języków Java, Python i innych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

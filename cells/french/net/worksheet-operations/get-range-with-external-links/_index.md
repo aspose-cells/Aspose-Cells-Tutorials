@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la plage avec des liens externes dans la feuille de calcul
 
 ## Introduction
@@ -103,12 +97,3 @@ Il prend en charge une large gamme de formats de fichiers, notamment XLS, XLSX, 
 Oui, vous pouvez utiliser le `GetReferredAreas` méthode pour accéder aux références externes liées à une plage nommée.
 ### Existe-t-il un essai gratuit pour Aspose.Cells ?
 Oui, vous pouvez commencer avec un [essai gratuit ici](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

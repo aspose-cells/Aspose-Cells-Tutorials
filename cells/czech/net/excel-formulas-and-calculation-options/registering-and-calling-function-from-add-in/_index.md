@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registrace a volání funkce z doplňku v Excelu
 
 ## Zavedení
@@ -113,11 +107,3 @@ Můžete je navštívit [stránka s dočasnou licencí](https://purchase.aspose.
 Ano! Můžete zaregistrovat více funkcí ze stejného souboru doplňku pomocí `RegisterAddInFunction` metoda.
 ### Kde najdu další dokumentaci k Aspose.Cells?  
 Jejich komplexní dokumentaci si můžete prohlédnout na webu [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Skapa Excel-arbetsbok med japanska kalenderdatum – fullständig guide
 url: /sv/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel‑arbetsbok med japanska kalenderdatum – Fullständig guide
 
 Har du någonsin behövt **skapa en Excel‑arbetsbok** som respekterar den japanska era‑kalendern? Du är inte ensam – många utvecklare fastnar när de försöker tolka datum som “令和3年5月1日” och stoppa in dem i ett kalkylblad. Den goda nyheten? Det är en barnlek när du vet rätt steg.
@@ -243,17 +239,10 @@ Känn dig fri att experimentera: ändra datumsträngen, testa en annan cell, ell
 
 Lycka till med kodandet, och må dina kalkylblad alltid visa rätt era!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Excel‑automatisering med Aspose.Cells .NET&#58; Skapa arbetsbok & sätt externa länkar](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hur man laddar en Excel‑arbetsbok & sätter skrivarstorlekar med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

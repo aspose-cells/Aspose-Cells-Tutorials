@@ -31,10 +31,6 @@ title: 如何在 Excel 設定列印區域並匯出 PNG
 url: /zh-hant/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中設定列印區域並匯出 PNG
 
 如果您需要在建立圖像之前 **set print area excel**，本指南將精確說明如何操作。您還將學習如何從特定範圍 **how to export png** 檔案、**save range as image**，以及 **add picture to worksheet**，全部在單一且可重複的工作流程中完成。
@@ -190,8 +186,3 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

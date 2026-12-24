@@ -49,10 +49,6 @@ title: Hoe een Excel‑sjabloon te vullen en meerdere werkbladen te genereren me
 url: /nl/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel‑sjabloon te vullen en meerdere bladen te genereren met Aspose.Cells
 
 Als je een **Excel‑sjabloon wilt vullen** met dynamische gegevens, laat deze gids je een complete, kant‑klaar oplossing zien. Met de Smart Marker‑engine van Aspose.Cells kun je **meerdere bladen genereren**, het **Aspose‑werkboek** opslaan en een volledige **master‑detail‑rapport** maken zonder handmatig kopiëren of VBA‑macro's.
@@ -283,8 +279,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak master‑detail‑rapport in C# – Vul Excel‑sjabloon met SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [Hoe Excel te genereren vanuit sjabloon met C# en Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Vul Excel‑sjabloon](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

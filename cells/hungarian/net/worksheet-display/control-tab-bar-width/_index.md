@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A tabulátorsáv szélességének szabályozása a munkalapon az Aspose.Cells használatával
 
 ## Bevezetés
@@ -86,12 +80,3 @@ Az Aspose.Cells elsősorban .NET nyelveket céloz meg, de hasonló könyvtáraka
 Beállítás `ShowTabs` „hamis” értékre állítás esetén a munkafüzet összes lapfüle eltűnik, ami javíthatja a vizuális elrendezést, ha nincs rájuk szükség.
 ### Hogyan kaphatok technikai támogatást az Aspose.Cells-hez?
 Támogatást kérhet a következő címen: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

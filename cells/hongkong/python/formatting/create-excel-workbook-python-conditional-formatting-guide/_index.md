@@ -45,10 +45,6 @@ title: 使用 Python 建立 Excel 工作簿 – 條件格式設定指南
 url: /zh-hant/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿（Python） – 條件格式化指南
 
 有沒有想過如何從頭開始 **create Excel workbook Python**，且在不開啟介面的情況下讓它看起來更精緻？你並不孤單。許多開發者在需要 **set cell background color** 或以程式方式套用基於日期的樣式時，常會卡關。  
@@ -262,8 +258,3 @@ print(f"Workbook saved to: {output_path}")
 - [精通 Aspose.Cells for .NET 的 Excel 儲存格格式化與工作簿管理](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 建立工作簿範圍限定的命名範圍](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

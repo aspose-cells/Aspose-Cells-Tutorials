@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับขนาดและจัดตำแหน่งแผนภูมิ Excel ใหม่ด้วย Aspose.Cells สำหรับ Java
 ## วิธีการโหลด ปรับขนาด และเปลี่ยนตำแหน่งแผนภูมิ Excel โดยใช้ Aspose.Cells สำหรับ Java
 ### การแนะนำ
@@ -148,11 +141,3 @@ Aspose.Cells สำหรับ Java มีความหลากหลาย 
 - **ซื้อ**: หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าการสั่งซื้อ](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดลองใช้ Aspose.Cells โดยดาวน์โหลดรุ่นทดลองใช้งานฟรีหรือรับใบอนุญาตชั่วคราวตามลิงก์ที่เกี่ยวข้อง
 เจาะลึกแหล่งข้อมูลเหล่านี้เพื่อเรียนรู้การจัดการแผนภูมิในไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

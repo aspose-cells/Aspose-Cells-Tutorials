@@ -57,10 +57,6 @@ title: Exporter le graphique au format PNG – Guide complet pour convertir Exce
 url: /fr/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter un graphique au format PNG – Guide complet pour convertir Excel en HTML avec Aspose.Cells
 
 Vous êtes-vous déjà demandé comment **exporter un graphique au format PNG** directement depuis un classeur Excel tout en transformant la feuille entière en HTML propre et responsive ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'un rapport web‑ready affichant des graphiques sans devoir gérer des fichiers image séparés. La bonne nouvelle, c’est qu’Aspose.Cells rend cela très simple.
@@ -304,17 +300,10 @@ Prêt pour le prochain défi ? Essayez de combiner cette approche avec **expor
 
 N’hésitez pas à laisser un commentaire si vous rencontrez des difficultés, ou à partager comment vous avez adapté ce modèle dans vos propres projets. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

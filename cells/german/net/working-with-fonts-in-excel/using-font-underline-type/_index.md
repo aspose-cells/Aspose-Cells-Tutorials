@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden der Unterstreichungsschriftart in Excel
 
 ## Einführung
@@ -124,11 +118,3 @@ Ja! Aspose bietet eine kostenlose Testversion und eine temporäre Lizenz zu Eval
 Aspose.Cells unterstützt verschiedene Formate, darunter XLS, XLSX, CSV und viele mehr.
 ### Wo finde ich Hilfe oder Support für Aspose.Cells?
 Sie können auf den Community-Support und die Foren auf der Aspose-Website zugreifen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

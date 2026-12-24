@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel Çalışma Kitabı Bağlantılarını Yönetme
 
 ## giriiş
@@ -205,11 +198,3 @@ Büyük çalışma kitapları veya çok sayıda bağlantıyla çalışırken şu
 - Kullanılmayan nesneleri hemen kapatarak bellek kullanımını optimize edin.
 - Büyük veri kümeleriyle uğraşıyorsanız verileri parçalar halinde işleyin.
 - Performans iyileştirmelerinden ve hata düzeltmelerinden faydalanmak için Aspose.Cells for Java'yı düzenli olarak güncelleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

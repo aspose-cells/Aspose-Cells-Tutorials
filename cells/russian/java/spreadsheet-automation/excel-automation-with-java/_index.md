@@ -7,17 +7,9 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматизация Excel с помощью Java
 
-
 Автоматизация Excel на Java становится легкой с Aspose.Cells, универсальной библиотекой, которая позволяет вам программно манипулировать файлами Excel. В этом руководстве мы рассмотрим различные задачи автоматизации Excel с примерами исходного кода.
-
 
 ## 1. Введение
 
@@ -126,11 +118,3 @@ Aspose.Cells for Java позволяет вам эффективно автом�
 ---
 
 Это пошаговое руководство с примерами исходного кода должно дать вам прочную основу для автоматизации Excel на Java с использованием Aspose.Cells. Удачного кодирования и автоматизации ваших задач Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

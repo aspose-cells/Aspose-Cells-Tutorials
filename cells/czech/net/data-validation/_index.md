@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ověření dat pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -136,11 +129,3 @@ Pro efektivní implementaci validace:
 4. **Pravidla pro ověřování dokumentů**Veďte jasnou dokumentaci o provedených validacích
 
 Zvládnutím těchto technik ověřování dat pomocí Aspose.Cells pro .NET můžete vytvářet excelovské tabulky, které uživatele povedou k přesnému zadávání dat, předejdou chybám a udrží vysokou kvalitu dat – to vše programově bez nutnosti instalace Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

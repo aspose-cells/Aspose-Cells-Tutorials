@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registerkarten der Tabelle ausblenden
 
 ## Einführung
@@ -123,11 +117,3 @@ Nein, das Ausblenden von Registerkarten ist spezifisch für Excel-Dateiformate w
 
 ### Ist Aspose.Cells das beste Tool zum programmgesteuerten Bearbeiten von Excel-Dateien?  
 Aspose.Cells ist eine der leistungsstärksten Bibliotheken zur Bearbeitung von Excel-Dateien in .NET. Sie bietet zahlreiche Funktionen und funktioniert, ohne dass Microsoft Excel auf dem Rechner installiert sein muss.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

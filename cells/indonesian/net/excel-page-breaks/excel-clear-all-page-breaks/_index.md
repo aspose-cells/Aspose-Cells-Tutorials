@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Semua Hentian Halaman di Excel
 
 ## Bevezetés
@@ -113,11 +107,3 @@ Anda dapat mengajukan lisensi sementara untuk membuka fitur lengkap Aspose.Cells
 
 ### Milyen formátumokat támogat az Aspose.Cells?
 Aspose.Cells mendukung berbagai format spreadsheet, termasuk XLS, XLSX, CSV, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

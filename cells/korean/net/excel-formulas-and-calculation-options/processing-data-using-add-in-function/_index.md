@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel의 추가 기능을 사용하여 데이터 처리
 
 ## 소개
@@ -115,11 +109,3 @@ Aspose.Cells는 개발자가 다양한 형식의 Excel 파일을 프로그래밍
 Aspose.Cells에 대한 지원은 다음을 통해 찾을 수 있습니다. [지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells는 어디서 구매할 수 있나요?
 Aspose.Cells는 웹사이트에서 직접 구매하실 수 있습니다. [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

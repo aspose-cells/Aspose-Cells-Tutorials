@@ -36,10 +36,6 @@ title: Как экспортировать диапазон ячеек в вид
 url: /ru/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать диапазон ячеек как таблицу – Полное руководство по C#
 
 Когда‑то задавались вопросом **как экспортировать диапазон ячеек как таблицу** без бесконечных проблем с форматированием? Вы не одиноки. Будь то передача данных в конвейер отчетности или быстрый дамп в стиле CSV, освоение процесса экспорта может сэкономить часы ручного копирования‑вставки.
@@ -210,8 +206,3 @@ class ExportCellRangeDemo
 - [Как экспортировать видимые строки Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Как экспортировать файлы Excel в .NET с помощью Aspose.Cells: всестороннее руководство](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Как получить доступ к ячейке Excel по имени с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

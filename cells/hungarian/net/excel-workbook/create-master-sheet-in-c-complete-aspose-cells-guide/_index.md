@@ -23,10 +23,6 @@ title: Mesterlap létrehozása C#‑ban – Teljes Aspose.Cells útmutató
 url: /hu/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master lap létrehozása C#‑ban – Teljes Aspose.Cells útmutató
 
 Valaha is szükséged volt **master lap** létrehozására egy Excel‑fájlban, de nem tudtad, hogyan kezeld a több részletlapot, amelyek ugyanazzal az alapszínvonallal rendelkeznek? Nem vagy egyedül. Sok jelentéskészítési helyzetben tucatnyi részletfüllel találkozunk, és a legtöbb könyvtár alapértelmezett viselkedése kivételt dob, ha két lap ugyanazzal a névvel jönne létre.  
@@ -239,8 +235,3 @@ Teljesen. A `Save` metódus az Open XML csomagot írja, amelyet az Excel elvár.
 | Tipp | Miért fontos |
 |------|----------------|
 | **Dispose `Workbook** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

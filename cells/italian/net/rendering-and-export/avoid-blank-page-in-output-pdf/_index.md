@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Evita la pagina vuota nel PDF di output in Aspose.Cells
 
 ## Introduzione
@@ -90,11 +84,3 @@ Sì, Aspose.Cells è progettato per gestire in modo efficiente cartelle di lavor
 Puoi scaricarlo da [sito web](https://releases.aspose.com/cells/net/).
 ### Come posso utilizzare Aspose.Cells nel mio progetto?
 Dopo il download, puoi includere Aspose.Cells nel tuo progetto tramite NuGet Package Manager o aggiungendo riferimenti direttamente alle DLL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: eksportowanie z Excela do XPS stało się proste
 
 We współczesnym świecie dane są królem. Niezależnie od tego, czy jesteś deweloperem, który chce usprawnić procesy biznesowe, czy organizacją, która chce zautomatyzować raporty, konwersja plików Excel do formatu XPS może mieć kluczowe znaczenie dla spójności i bezpieczeństwa dokumentów. Ten przewodnik pomoże Ci wykorzystać Aspose.Cells dla .NET do bezproblemowego eksportowania plików Excel jako dokumentów XPS.
@@ -208,11 +201,3 @@ W tym przewodniku nauczyłeś się, jak skutecznie używać Aspose.Cells dla .NE
 - **Forum wsparcia**:Współpracuj ze społecznością i ekspertami w zakresie [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Opanowując Aspose.Cells dla .NET, możesz wznieść swoje zadania przetwarzania dokumentów na nowe wyżyny. Ciesz się odkrywaniem niezliczonych możliwości, jakie oferuje ta potężna biblioteka!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

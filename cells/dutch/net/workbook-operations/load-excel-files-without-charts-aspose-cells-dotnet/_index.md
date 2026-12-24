@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestanden efficiënt laden zonder grafieken met Aspose.Cells .NET
 
 ## Invoering
@@ -179,11 +172,3 @@ Klaar om je Excel-verwerking te optimaliseren? Probeer de oplossing vandaag nog!
 - **Documentatie**: Ontdek uitgebreide gidsen op [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/).
 - **Download Aspose.Cellen**: Download de nieuwste versie van [Releases-pagina](https://releases.aspose.com/cells/net/).
 - **Licentie kopen**: Koop een licentie voor volledige toegang op [Aspose's aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

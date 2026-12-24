@@ -24,10 +24,6 @@ title: Rimuovere l'AutoFiltro da Excel – Guida completa C#
 url: /it/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovere AutoFilter da Excel – Guida Completa in C#
 
 Ti è mai capitato di dover **rimuovere AutoFilter da Excel** senza sapere quale chiamata API lo disattiva realmente? Non sei il solo. In molti flussi di reporting l'interfaccia del filtro ostacola l'elaborazione successiva, quindi eliminarla è una necessità comune. In questo tutorial vedremo una soluzione concisa, pronta per la produzione, che non solo mostra **come cancellare AutoFilter**, ma spiega anche **come disattivare i filtri in stile AutoFilter di Excel** e come **cancellare completamente il filtro di una tabella Excel**.
@@ -224,8 +220,3 @@ Hai domande o hai individuato uno scenario non coperto? Lascia un commento qui s
 ---
 
 ![Screenshot che mostra un foglio Excel senza menu a discesa dei filtri – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

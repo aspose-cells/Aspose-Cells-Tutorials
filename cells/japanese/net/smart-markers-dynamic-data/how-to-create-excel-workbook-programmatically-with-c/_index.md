@@ -31,10 +31,6 @@ title: C#でExcelブックをプログラム的に作成する方法
 url: /ja/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel ワークブックをプログラムから作成する方法
 
 **Excel ワークブックをプログラムから作成**したい場合、このチュートリアルでは Aspose.Cells のスマートマーカーと JSON 形式のデータオブジェクトを使用した完全なソリューションを示します。マーカーの挿入、JSON 配列のバインド、マーカーの処理、結果の保存まで、すべて単一の実行可能な C# コンソール アプリで確認できます。
@@ -234,8 +230,3 @@ C#、Aspose.Cells のスマートマーカー、JSON 形式のデータオブジ
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

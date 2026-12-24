@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna vlastností sliceru v Aspose.Cells .NET
 
 ## Zavedení
@@ -167,11 +161,3 @@ Rozhodně! Můžete se na nás obrátit na [fórum podpory](https://forum.aspose
 
 ### Mohu k vytváření grafů použít i Aspose.Cells?
 Ano! Aspose.Cells má rozsáhlé funkce pro vytváření a manipulaci s grafy, kromě sliceru a datových tabulek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel XML-térképek exportálása az Aspose.Cells for .NET használatával
 ## Hogyan exportálhatunk hatékonyan Excel XML-térképeket az Aspose.Cells for .NET segítségével?
 
@@ -124,12 +117,3 @@ V: Az Aspose.Cells nem szab meg konkrét korlátozást, de a teljesítmény a re
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az oktatóanyag segít kihasználni az Aspose.Cells for .NET erejét a projektjeidben. Fordulj hozzánk bizalommal, ha bármilyen kérdésed van, vagy további segítségre van szükséged!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

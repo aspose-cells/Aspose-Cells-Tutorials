@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken van Excel-grafiek met opgegeven paginaformaat
 
 Het exporteren van grafieken vanuit Excel naar een PDF-bestand met een nauwkeurige pagina-indeling is een cruciale vereiste voor rapportage en datavisualisatie. Deze tutorial laat zien hoe u Aspose.Cells voor .NET kunt gebruiken om een PDF te genereren van een Excel-grafiek, waarbij u de paginagrootte en -uitlijning kunt opgeven. U leert hoe u een Excel-bestand laadt, een werkblad en de bijbehorende grafiek opent en deze converteert naar een correct opgemaakt PDF-bestand.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-chart-pdf-with-desired-page-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Volg deze stappen om Aspose.Cells voor .NET te gebruiken:  
 
@@ -45,11 +34,3 @@ Voor een gratis proefperiode, bezoek [Aspose gratis proefperiode](https://releas
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

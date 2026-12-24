@@ -58,10 +58,6 @@ title: C#'de WRAPCOLS nasıl kullanılır ve çalışma kitabı XLSX olarak nas�
 url: /tr/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta WRAPCOLS Nasıl Kullanılır ve Çalışma Kitabı XLSX Olarak Kaydedilir
 
 Excel dosyasındaki verileri yeniden düzenlemek için **how to use WRAPCOLS**'a ihtiyacınız varsa, bu kılavuz size eksiksiz, çalıştırılabilir bir çözüm gösterir. **excel wrapcols example**'ı görecek, **split range into rows**'u WRAPROWS ile nasıl öğrenip, **save workbook as XLSX** ile bitireceksiniz—tümü **programmatically** yapılır.
@@ -229,8 +225,3 @@ The following tutorials cover closely related topics that build on the technique
 - [C#'ta wrapcols nasıl kullanılır – Excel WRAPROWS ve Formülleri Yeniden Hesaplama ile Tam Kılavuz](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [C#'ta WRAPCOLS Nasıl Kullanılır – Excel'de Bir Diziyi Matrise Dönüştürme](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [WRAPCOLS Nasıl Kullanılır – C# Excel Otomasyonu için Tam Kılavuz](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Java ile çalışma kitabını PDF olarak kaydetme ve yazı tiplerini gö
 url: /tr/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak çalışma kitabını PDF olarak kaydetme ve yazı tiplerini gömmek
 
 Eğer **save workbook as PDF** yapmanız ve ortaya çıkan dosyanın herhangi bir cihazda aynı yazı tiplerini göstermesini garanti etmeniz gerekiyorsa, bu öğretici size tam olarak nasıl yapılacağını gösterir. Yazı tiplerini gömmek, PDF orijinal tipografi yüklü olmayan bir sistemde açıldığında eksik karakter (missing‑glyph) sorunlarını önler. Bu rehberde ayrıca **how to embed fonts in PDF** öğrenirken **convert Excel workbook to PDF** işlemini sadece üç satır kodla yapmayı öğreneceksiniz.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [how to embed fonts when converting Excel to PDF with Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

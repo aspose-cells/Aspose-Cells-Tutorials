@@ -33,10 +33,6 @@ title: كيفية حذف الصفوف في Excel باستخدام C# – حما�
 url: /ar/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حذف الصفوف في Excel باستخدام C# – حماية رأس الجدول
 
 إذا كنت بحاجة إلى معرفة **كيفية حذف الصفوف** في ورقة عمل Excel باستخدام C#، فإن هذا الدليل يوضح لك نهجًا آمنًا يحمي رأس الجدول. ستتعرف أيضًا على كيفية **read excel file c#** دون سحب الرأس إلى مجموعة البيانات الخاصة بك، مما يؤدي إلى **skip header rows** عند معالجة الورقة.
@@ -178,8 +174,6 @@ class ExcelRowDeletion
 
 ## مثال كامل قابل للتنفيذ  
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -187,8 +181,3 @@ class ExcelRowDeletion
 - [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [كيفية حماية الصفوف في Excel باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

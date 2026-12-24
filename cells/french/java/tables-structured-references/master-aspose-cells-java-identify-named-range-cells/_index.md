@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriel : Maîtriser Aspose.Cells Java pour identifier les cellules d'une plage nommée
 
 ## Introduction
@@ -198,11 +191,3 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans des foncti
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarquez pour votre voyage avec Aspose.Cells et élevez vos applications Java vers de nouveaux sommets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

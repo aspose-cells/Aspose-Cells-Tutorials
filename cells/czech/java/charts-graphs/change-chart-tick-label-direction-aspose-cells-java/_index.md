@@ -76,10 +76,6 @@ url: /cs/java/charts-graphs/change-chart-tick-label-direction-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak změnit směr popisků osy v grafu v Javě pomocí Aspose.Cells
 
 ## Úvod
@@ -217,14 +213,6 @@ A: Ne. Operace pouze mění vykreslení popisků osy; hodnoty dat zůstávají b
 
 Feel free to explore these links for deeper dives into chart formatting, workbook optimization, and licensing details.
 
-
-
-
-
-
-
-
-
 ---
 
 **Poslední aktualizace:** 2026-09-17  
@@ -293,11 +281,3 @@ workbook.save(outputDir + "outputChangeTickLabelDirection.xlsx");
 - [Přizpůsobení datových popisků grafu v Excelu pomocí Aspose.Cells pro Javu: Průvodce krok za krokem](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Mistrovství v Aspose.Cells Java pro přizpůsobení grafů v Excelu: Kompletní průvodce](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Vytváření a stylování grafů v Excelu s Aspose.Cells Java: Komplexní průvodce](/cells/java/charts-graphs/aspose-cells-java-excel-charts-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

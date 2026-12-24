@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo dominar la configuración de fuente predeterminada en la conversión de Excel a HTML con Aspose.Cells para .NET
 
 ## Introducción
@@ -182,11 +175,3 @@ Aprendió a establecer una fuente predeterminada al convertir archivos de Excel 
 - **Compra**: [Comprar Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Descarga de prueba](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitud de licencia](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

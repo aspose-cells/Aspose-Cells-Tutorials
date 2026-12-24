@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw linie wykresu
 
 ## Wstęp
@@ -203,11 +197,3 @@ Tak, Aspose obsługuje różne rodzaje wykresów, w tym wykresy liniowe, kołowe
 
 ### Jak uzyskać tymczasową licencję na Aspose.Cells?  
 Możesz złożyć wniosek o [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) poprzez stronę internetową Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získávání varování při načítání souboru aplikace Excel v .NET
 
 ## Zavedení
@@ -92,11 +86,3 @@ Aspose.Cells si můžete koupit přímo od nich [stránka nákupu](https://purch
 Různá varování, jako jsou duplicitní definované názvy, varování před vzorci a varování před styly, můžete zpracovat pomocí `WarningCallback`.
 ### Kde najdu dokumentaci k Aspose.Cells?
 Můžete si prohlédnout komplexní [dokumentace zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

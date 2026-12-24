@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में चार्ट निर्माण में महारत हासिल करें: एक व्यापक गाइड
 
 ## परिचय
@@ -210,11 +203,3 @@ Workbook workbook = new Workbook();
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड के साथ, आप Aspose.Cells का उपयोग करके शक्तिशाली चार्टिंग क्षमताओं के साथ अपने Excel-आधारित अनुप्रयोगों को बढ़ाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

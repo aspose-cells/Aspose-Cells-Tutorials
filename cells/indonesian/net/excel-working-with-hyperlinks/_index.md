@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Hyperlink di Excel
 
 ## Bevezetés
@@ -35,11 +29,3 @@ Pelajari cara menambahkan tautan file eksternal di Excel menggunakan Aspose.Cell
 Pelajari cara menambahkan tautan internal ke sel dalam lembar Excel menggunakan Aspose.Cells for .NET. Sempurnakan navigasi di lembar kerja Anda dengan mudah.
 ### [Tambahkan Tautan ke URL di Excel](./add-link-to-url/)
 Temukan cara mudah menambahkan hyperlink URL di Excel menggunakan Aspose.Cells for .NET dengan tutorial terperinci ini. Sederhanakan spreadsheet Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแสดงตารางสรุปข้อมูลด้วย Aspose.Cells ใน Java: แบบฟอร์มย่อ แบบฟอร์มโครงร่าง และแบบฟอร์มตาราง
 
 ## การแนะนำ
@@ -185,12 +178,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/TabularForm.xlsx");
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) 
 
 ลองนำโซลูชันเหล่านี้ไปใช้ในโครงการของคุณและสำรวจความสามารถอันทรงพลังของ Aspose.Cells Java ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

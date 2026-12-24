@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit vlastní graf
 
 ## Zavedení
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Tento řádek přistupuje k prvnímu listu (index 0). Aspose.Cells umožňuje mít více listů, takže si můžete vybrat podle potřeby.
 
 ## Krok 4: Přidání vzorových dat do pracovního listu
-
 
 S připraveným pracovním listem je čas přidat do buněk ukázková data. Jednoduchá datová sada nám pomůže efektivněji vizualizovat grafy.
 
@@ -173,11 +166,3 @@ Ano, můžete získat dočasnou licenci od [tento odkaz](https://purchase.aspose
 
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Můžete si prohlédnout celou dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

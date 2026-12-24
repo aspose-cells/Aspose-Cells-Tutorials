@@ -62,10 +62,6 @@ title: Excel से SVG में फ़ॉन्ट एम्बेड कर�
 url: /hi/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से SVG में फ़ॉन्ट एम्बेड कैसे करें – पूर्ण Java गाइड
 
 Excel वर्कबुक से SVG में फ़ॉन्ट एम्बेड करना वेब के लिए स्पष्ट, स्केलेबल ग्राफ़िक्स की आवश्यकता रखने वाले डेवलपर्स के बीच अक्सर पूछे जाने वाला प्रश्न है। चाहे आप एक सेल्स डैशबोर्ड को वेक्टर इलेस्ट्रेशन में बदल रहे हों या बस चाहते हों कि आपके Excel‑आधारित चार्ट ब्राउज़र में बिल्कुल वही दिखें, फ़ॉन्ट सही होना बहुत महत्वपूर्ण है। इस ट्यूटोरियल में हम **export Excel to SVG** को चरण‑बद्ध रूप से देखेंगे, यह सुनिश्चित करते हुए कि हर ग्लिफ एम्बेडेड रहे, ताकि अंतिम फ़ाइल वास्तव में स्व-समाहित हो।
@@ -236,8 +232,3 @@ public class ExcelToSvg {
 - [Aspose.Cells for .NET का उपयोग करके Excel को SVG में बदलें: चरण‑बद्ध गाइड](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Aspose.Cells Java का उपयोग करके Excel शीट्स को SVG में बदलें: व्यापक गाइड](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Aspose.Cells for .NET का उपयोग करके Excel चार्ट्स को SVG में बदलें (चरण‑बद्ध गाइड)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

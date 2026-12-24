@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit soubor XLSX
 
 ## Zavedení
@@ -89,11 +83,3 @@ Rozhodně! Existující soubory XLSX můžete načíst tak, že jim předáte ce
 Pokud nejste ve webovém prostředí, můžete sešit jednoduše uložit do cesty k souboru bez použití `HttpResponse`.
 ### Kde mohu najít další podporu?
 Můžete přistupovat k [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) pro jakékoli dotazy nebo problémy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Aspose.Cells ile C#'ta çalışma kitabını PDF olarak nasıl kaydedilir
 url: /tr/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile C#’ta Çalışma Kitabını PDF Olarak Kaydetme
 
 Eğer **save workbook as PDF** işlemini hızlı bir şekilde yapmak istiyorsanız, bu öğretici size her adımın tam kodunu ve mantığını gösterir. Raporlama servisi, bir web uygulaması için dışa aktarma özelliği ya da otomatik bir toplu iş oluşturuyor olun, Aspose.Cells ile Excel’i PDF’e güvenilir bir şekilde dönüştürmeyi öğreneceksiniz.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [ASP.NET'te Aspose.Cells Kullanarak Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET ile Özel Yazı Tipleri Kullanarak Excel Çalışma Kitabını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [C#’ta Çalışma Kitabını PDF Olarak Kaydet – Excel’i PDF/A‑3b’ye Dışa Aktarma](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

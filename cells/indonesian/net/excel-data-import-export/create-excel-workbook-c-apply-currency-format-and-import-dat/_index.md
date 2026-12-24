@@ -24,10 +24,6 @@ title: Buat Workbook Excel C# – Terapkan Format Mata Uang dan Impor DataTable
 url: /id/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel C# – Terapkan Format Mata Uang dan Impor DataTable
 
 Pernahkah Anda perlu **create Excel workbook C#** yang sudah terlihat seperti laporan yang rapi? Mungkin Anda menarik angka penjualan dari basis data dan ingin kolom harga ditampilkan dalam dolar tanpa harus mengutak‑atik Excel secara manual. Kedengarannya familiar? Anda tidak sendiri—banyak pengembang mengalami masalah ini saat pertama kali mengotomatisasi ekspor Excel.
@@ -278,8 +274,3 @@ From here you might explore:
 Give those a try, and you’ll quickly become the go‑to person for Excel reporting in your team. Got a twist you’d like to share? Drop a comment below—happy coding!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

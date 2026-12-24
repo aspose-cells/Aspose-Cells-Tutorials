@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في جافا: إنشاء مثيلات، وتكوين مصنفات العمل، واستخدام العلامات الذكية
 أطلق العنان لإمكانات معالجة بيانات Excel الكاملة مع Aspose.Cells لجافا. يرشدك هذا الدليل الشامل خلال عملية تهيئة كائن مصنف للتعامل مع بادئات الاقتباس، والاستفادة من العلامات الذكية لإدراج البيانات ديناميكيًا. مثالي للمطورين الذين يتطلعون إلى تبسيط مهام معالجة البيانات في جافا.
 
@@ -162,11 +155,3 @@ workbook.save(outDir + "/AllowLeadingApostropheSample_out.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك وتحسين مهام معالجة Excel باستخدام Aspose.Cells لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina-instellingsinstellingen van bron naar doelwerkblad kopiëren met Aspose.Cells .NET
 
 ## Invoering
@@ -201,12 +194,3 @@ We raden u aan deze oplossing in uw eigen projecten te implementeren. Voor meer 
 - **Koop een licentie:** [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Aan de slag](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: JSON konvertálása Excelbe C#‑vel – Lépésről lépésre útmutató
 url: /hu/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON átalakítása Excelbe C#‑vel – Teljes programozási útmutató
 
 Valaha szükséged volt **JSON átalakítására Excelbe**, de nem tudtad, melyik könyvtár tudja ezt megoldani anélkül, hogy millió soros sablonkódot kellene írni? Nem vagy egyedül. Sok adatközpontú alkalmazásban JSON‑ként kapjuk a payload‑eket, és a következő logikus lépés, hogy az adatot egy ismerős táblázatban adjuk át az üzleti felhasználóknak. A jó hír? Az Aspose.Cells SmartMarker‑rel **generálhatsz Excel‑t JSON‑ból** néhány C# sorral.
@@ -291,8 +287,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Effortlessly Import JSON into Excel using Aspose.Cells for .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

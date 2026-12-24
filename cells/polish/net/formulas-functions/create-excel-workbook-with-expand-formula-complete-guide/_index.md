@@ -35,10 +35,6 @@ title: Utwórz skoroszyt Excel z formułą EXPAND – Kompletny przewodnik
 url: /pl/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel z formułą EXPAND – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **utworzyć skoroszyt Excel** programowo i pozwolić jednej formule wypełnić całą tabelę? Nie jesteś jedyny. W wielu scenariuszach raportowania lub eksportu danych musisz umieścić skoroszyt w folderze Pobrania użytkownika, rozrzucić formułę po komórkach i mieć ją automatycznie obliczoną.  
@@ -212,8 +208,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak utworzyć zakresy nazwane scoped w skoroszycie w Excel przy użyciu Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automatyzacja Excel z Aspose.Cells .NET: Utwórz skoroszyt i ustaw linki zewnętrzne](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

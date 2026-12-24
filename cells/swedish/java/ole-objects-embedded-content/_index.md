@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handledningar om Excel OLE-objekt och inbäddat innehåll för Aspose.Cells Java
 
 Bemästra komplexa dokumentkomponenter med våra Aspose.Cells-handledningar för OLE-objekt och inbäddat innehåll i Java. Dessa detaljerade guider visar hur man infogar, extraherar och manipulerar inbäddade objekt, hanterar länkade filer och arbetar med sammansatta dokument programmatiskt. Varje handledning innehåller exempel på fungerande Java-kod som visar hur man implementerar omfattande Excel-dokument som innehåller inbäddat innehåll från olika källor, vilket förbättrar dina kalkylblad med multimedia och interaktiva element.
@@ -22,7 +15,6 @@ Bemästra komplexa dokumentkomponenter med våra Aspose.Cells-handledningar för
 - Steg-för-steg-implementering med kompletta kodexempel
 - Bästa praxis och optimeringstekniker
 - Lösningar på vanliga utmaningar med gamla objekt och inbäddat innehåll
-
 
 ## Tillgängliga handledningar
 
@@ -57,12 +49,3 @@ Lär dig hur du bäddar in teckensnitt vid export till HTML, XPS och OLE med Asp
 - [Ladda ner Aspose.Cells för Java](https://releases.aspose.com/cells/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

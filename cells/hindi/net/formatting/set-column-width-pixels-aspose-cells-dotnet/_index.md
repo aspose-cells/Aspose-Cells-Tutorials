@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके पिक्सेल में कॉलम की चौड़ाई कैसे सेट करें
 
 ## परिचय
@@ -173,11 +166,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **सहायता**: समर्थन और चर्चा के लिए सामुदायिक मंच में शामिल हों।
 
 इस व्यापक गाइड का पालन करके, आप Aspose.Cells .NET का उपयोग करके अपने Excel फ़ाइलों में पिक्सेल में कॉलम की चौड़ाई को आत्मविश्वास से सेट कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

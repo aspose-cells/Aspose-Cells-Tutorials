@@ -56,10 +56,6 @@ title: Så exporterar du data till Excel med en C#‑mall – steg‑för‑steg
 url: /sv/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar data till Excel med en C#‑mall – steg‑för‑steg‑guide
 
 Om du behöver **exportera data till Excel** från en .NET‑applikation visar den här guiden en komplett lösning som körs från början till slut. Genom att ladda en Excel‑mall som redan innehåller Smart Marker‑taggar kan du **automatisera Excel‑generering** och skapa en polerad **employee report Excel** utan att skriva någon cell‑för‑cell‑kod.
@@ -281,8 +277,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Exportera data till Excel: Fyll i en mall från en array i C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Exportera data till Excel – Komplett guide för att fylla i Excel‑mall med Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [Hur man laddar mall och skapar Excel‑rapport med SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Cách tạo bảng tính trong Java bằng SmartMarkerProcessor
 url: /vi/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo các worksheet trong Java bằng SmartMarkerProcessor
 
 Nếu bạn cần **cách tạo các worksheet** trong một tệp Excel, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Sau hai câu đầu tiên, bạn sẽ hiểu cách tạo các worksheet và các sheet Excel động từ một tập hợp các đối tượng, và sẽ có một mẫu mã hoạt động tự động tạo Excel chỉ bằng một lời gọi phương thức.
@@ -248,8 +244,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to generate dynamic sheet names in Excel with Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [How to create Excel from template and generate repeated sheets](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [How to Generate Report with Excel Smart Markers – Full Java Guide](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

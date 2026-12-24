@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ التصفية التلقائية "EndsWith" في Excel باستخدام Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ تصفية وإدارة مجموعات البيانات الضخمة بكفاءة أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. سواء كنت تعمل على التقارير المالية أو تحليلات المبيعات، فإن امتلاك الأدوات المناسبة يُبسّط سير عملك بشكل كبير. من الميزات الفعّالة في هذا المجال وظيفة التصفية التلقائية في Excel، التي تُتيح للمستخدمين تصفية البيانات بناءً على معايير مُحددة بسلاسة. في هذا البرنامج التعليمي، سنتناول بالتفصيل كيفية تنفيذ مُرشّح "EndsWith" باستخدام Aspose.Cells لـ .NET، وهي مكتبة قوية تُبسّط العمل مع ملفات Excel برمجيًا.
@@ -156,11 +149,3 @@ workbook.Save("outSourceSampleCountryNames.xlsx");
 - **نسخة تجريبية مجانية**:ابدأ باستخدام الإصدار المجاني من [إصدارات Aspose](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على إمكانية الوصول الكامل للميزات عبر ترخيص مؤقت في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المجتمع واطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

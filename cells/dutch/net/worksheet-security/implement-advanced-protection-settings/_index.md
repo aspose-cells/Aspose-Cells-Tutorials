@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde beveiligingsinstellingen implementeren in werkbladen met Aspose.Cells
 
 ## Invoering
@@ -105,12 +99,3 @@ Aspose.Cells ondersteunt een breed scala aan formaten, waaronder XLS, XLSX, CSV 
 Ja, met Aspose.Cells kunt u cellen indien nodig selectief vergrendelen en ontgrendelen.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor ondersteuning en vragen van de gemeenschap.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

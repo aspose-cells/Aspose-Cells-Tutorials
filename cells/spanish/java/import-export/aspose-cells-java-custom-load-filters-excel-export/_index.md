@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de Aspose.Cells en Java: Implementación de filtros de carga personalizados y exportación de hojas de Excel como imágenes
 
 ## Introducción
@@ -187,12 +180,3 @@ Los próximos pasos incluyen experimentar con otras características de Aspose.C
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, ya estás listo para aprovechar el potencial de Aspose.Cells para Java en tus proyectos. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

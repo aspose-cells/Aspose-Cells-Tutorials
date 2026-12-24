@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan távolítsunk el bizonyos oldaltöréseket egy .NET munkafüzetben az Aspose.Cells használatával
 
 ## Bevezetés
@@ -174,11 +167,3 @@ A5: Tekintse meg az átfogó [dokumentáció](https://reference.aspose.com/cells
 - **Ingyenes próbaverzió:** [Kezdés](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

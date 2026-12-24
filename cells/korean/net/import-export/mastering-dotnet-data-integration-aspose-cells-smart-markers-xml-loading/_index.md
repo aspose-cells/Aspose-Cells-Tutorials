@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 활용한 .NET 데이터 통합 마스터링: 스마트 마커와 XML 로딩 기술
 
 ## 소개
@@ -209,11 +202,3 @@ DataSet에서 예상하는 것과 XML 구조가 일치하는지 확인하고 오
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells for .NET 다운로드](https://releases.aspose.com/cells/net/)
 - [라이선스 옵션 구매](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

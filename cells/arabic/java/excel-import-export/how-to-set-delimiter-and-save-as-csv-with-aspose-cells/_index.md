@@ -59,10 +59,6 @@ title: كيفية تعيين الفاصل وحفظ الملف كملف CSV با�
 url: /ar/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين الفاصل وحفظ كملف CSV باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **كيفية تعيين الفاصل** أثناء تصدير البيانات من مصنف Excel، يوضح لك هذا الدليل حلاً كاملاً من البداية إلى النهاية باستخدام Aspose.Cells for Java. ستتعلم كيفية تكوين فاصل CSV، تحديد عدد الأرقام ذات الدلالة، تصدير سلسلة CSV، وتحديث صيغ المصفوفة الديناميكية بعد تحميل المصنف.
@@ -305,8 +301,3 @@ public class AsposeCsvFullDemo {
 - [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [كيفية تحميل ملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [كيفية تحميل ملفات CSV باستخدام محللات مخصصة في Java مع Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

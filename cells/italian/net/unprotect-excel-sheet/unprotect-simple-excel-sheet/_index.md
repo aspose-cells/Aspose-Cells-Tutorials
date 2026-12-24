@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi protezione da un semplice foglio Excel
 
 ## Introduzione
@@ -128,11 +122,3 @@ Sì, puoi scaricare una versione di prova gratuita di Aspose.Cells [Qui](https:/
 
 ### Dove posso trovare maggiori informazioni sull'utilizzo di Aspose.Cells?
 Puoi fare riferimento al [documentazione](https://reference.aspose.com/cells/net/) per guide dettagliate e riferimenti API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

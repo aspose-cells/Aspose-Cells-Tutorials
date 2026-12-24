@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Krympa text för att passa cellstorlek i Excel
 
 ## Introduktion
@@ -112,11 +106,3 @@ Aspose.Cells stöder primärt .NET-språk som C# och VB.NET.
 Du kan få tillgång till support via [Aspose supportforum](https://forum.aspose.com/c/cells/9).
 ### Kan jag köpa en tillfällig licens för Aspose.Cells?  
 Ja, du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) om du vill använda den efter provperioden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

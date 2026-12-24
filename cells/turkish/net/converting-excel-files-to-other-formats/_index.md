@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyalarını Diğer Biçimlere Dönüştürme
 
 ## giriiş
@@ -147,10 +141,3 @@ Aspose.Cells for .NET kullanarak Excel dosyalarını PowerPoint sunumlarına nas
 
 ### [C# ile Düzenlenebilir Metin Kutuları İçeren PPT Olarak Excel'i Kaydetme](./how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/)
 Aspose.Cells for .NET kullanarak Excel dosyalarını düzenlenebilir metin kutuları içeren PPT sunumlarına nasıl kaydedeceğinizi adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

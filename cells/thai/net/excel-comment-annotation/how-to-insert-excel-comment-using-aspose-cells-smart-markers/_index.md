@@ -54,10 +54,6 @@ title: วิธีแทรกคอมเมนต์ใน Excel โดยใ
 url: /th/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกคอมเมนต์ Excel ด้วย Aspose.Cells smart markers
 
 หากคุณต้องการ **แทรกคอมเมนต์ Excel** ด้วยโปรแกรม, Aspose.Cells smart markers จะให้วิธีที่สะอาดและขับเคลื่อนด้วยข้อมูลในการทำเช่นนั้น ในบทแนะนำนี้คุณจะได้เห็น **วิธีเพิ่มคอมเมนต์** ลงในแผ่นงานโดยการวางตัวแทน smart‑marker, สร้างโมเดล, และประมวลผลมาร์คเกอร์ ตัวอย่างที่สมบูรณ์และสามารถรันได้ทำงานกับ .NET 6+ และไลบรารี Aspose.Cells for .NET รุ่นล่าสุด
@@ -246,8 +242,3 @@ namespace InsertExcelCommentDemo
 - [เพิ่มคอมเมนต์เซลล์ใน Excel ด้วย Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [เพิ่มคอมเมนต์ให้กับเซลล์ Excel ด้วย Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [วิธีแทรกคอมเมนต์ใน Excel ด้วย Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

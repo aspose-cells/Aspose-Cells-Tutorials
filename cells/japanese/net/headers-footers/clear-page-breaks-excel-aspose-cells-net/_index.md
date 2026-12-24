@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel の改ページをクリアする: 包括的なガイド
 
 ## 導入
@@ -149,11 +142,3 @@ Excel で改ページをクリアする実際の使用例を次に示します�
 - **サポートフォーラム:** [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET を活用することで、Excel ファイル管理を強化し、プロジェクト内でシームレスなデータ プレゼンテーションを実現します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

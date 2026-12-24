@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Couper et coller des cellules dans une feuille de calcul
 
 ## Introduction
@@ -94,11 +88,3 @@ Absolument ! Aspose.Cells vous permet de manipuler facilement des plages, en fa
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/cells/net/) pour des fonctionnalités et des exemples supplémentaires.
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?  
 Si vous avez besoin d'aide, vous pouvez toujours nous contacter sur le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour l'assistance communautaire et experte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

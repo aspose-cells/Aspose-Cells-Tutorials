@@ -58,12 +58,6 @@ url: /fr/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maîtriser la création de classeurs et la personnalisation des graphiques avec Aspose.Cells Java
 
 ## Introduction
@@ -236,17 +230,8 @@ R : Absolument — les objets graphique exposent des propriétés pour le ty
 **Testé avec :** Aspose.Cells 25.3 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Créer un classeur Excel avec un bouton en utilisant Aspose.Cells pour Java : guide complet](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Enregistrer un fichier Excel Java avec Aspose.Cells – Maîtriser l’automatisation des classeurs](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Créer des classeurs et graphiques Excel avec Aspose.Cells pour Java : guide complet](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -22,10 +22,6 @@ title: C#로 Excel 워크북 만들기 – 스마트 마커로 주석 추가 및
 url: /ko/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 C# 만들기 – 스마트 마커로 주석 추가 및 채우기
 
 Ever needed to **create Excel workbook C#** and wondered how to embed a comment that updates itself automatically? You're not the only one. In many reporting scenarios you want a cell comment that says *“Created by Alice on 2024‑07‑15”* without hard‑coding the name or date each time.  
@@ -328,8 +324,3 @@ Give it a try, tweak the placeholders, and let the library handle the heavy lift
 우리는 이제 **create excel workbook c#**, **add comment to excel**, 그리고 스마트 마커를 사용한 **fill excel comment** 전체 과정을 살펴보았습니다. 이 솔루션은 간결하고 재사용 가능하며 프로덕션에 바로 사용할 수 있습니다.  
 
 시도해 보고, 플레이스홀더를 조정하고, 라이브러리가 무거운 작업을 처리하도록 하세요. 문제가 발생하면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

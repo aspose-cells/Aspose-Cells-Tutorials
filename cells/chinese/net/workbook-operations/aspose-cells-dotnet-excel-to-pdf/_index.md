@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for .NET：将 Excel 文件转换为 PDF
 
 ## 介绍
@@ -169,11 +162,3 @@ string outputFilePath = OutputDirPlaceholder + "outputFile.pdf";
 - **下载**：从以下位置获取 Aspose.Cells 的最新版本 [他们的发布页面](https://releases。aspose.com/cells/net/).
 - **购买**：获取许可证以解锁全部功能 [Aspose的购买页面](https://purchase。aspose.com/buy).
 - **免费试用**：开始测试 [免费试用版下载](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

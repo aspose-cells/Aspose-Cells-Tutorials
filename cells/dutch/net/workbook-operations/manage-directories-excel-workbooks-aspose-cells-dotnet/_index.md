@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheersing van .NET-directory's en Excel-werkmappen met Aspose.Cells
 
 Het beheren van mappen en het maken van complexe Excel-werkmappen zijn veelvoorkomende taken in softwareontwikkeling, vooral bij datagedreven applicaties. Deze tutorial begeleidt u bij het controleren op het bestaan van mappen, het aanmaken van mappen indien nodig en het beheren van Excel-werkmappen met Aspose.Cells voor .NET.
@@ -202,11 +195,3 @@ Voor verdere verkenning:
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog aan uw reis naar hoofddirectory- en Excel-werkmapbeheer met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

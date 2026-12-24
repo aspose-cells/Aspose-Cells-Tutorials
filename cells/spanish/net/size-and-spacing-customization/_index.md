@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalización de tamaño y espaciado
 
 ## Introducción
@@ -62,11 +56,3 @@ Descubra el poder de Aspose.Cells para .NET y aprenda a establecer el ancho de t
 Aprenda a configurar el ancho de una columna en un archivo de Excel con la biblioteca Aspose.Cells para .NET. Siga nuestra guía paso a paso para incorporar fácilmente esta funcionalidad a sus aplicaciones.
 ### [Establecer el ancho de todas las columnas con Aspose.Cells para .NET](./setting-width-of-all-columns/)
 Aprenda a configurar el ancho de todas las columnas en una hoja de Excel usando Aspose.Cells para .NET con nuestro tutorial paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

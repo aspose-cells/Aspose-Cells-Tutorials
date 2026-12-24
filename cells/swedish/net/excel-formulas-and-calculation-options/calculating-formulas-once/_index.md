@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beräkna formler en gång programmatiskt i Excel
 
 ## Introduktion
@@ -97,11 +91,3 @@ Ja, du kan beräkna specifika formler genom att rikta in dig på specifika celle
 Aspose.Cells stöder ett brett utbud av filformat, inklusive XLS, XLSX, CSV och många fler.
 ### Hur kan jag få support för Aspose.Cells?
 Du kan få stöd genom [Aspose-forumet](https://forum.aspose.com/c/cells/9) där du kan ställa frågor och få svar från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

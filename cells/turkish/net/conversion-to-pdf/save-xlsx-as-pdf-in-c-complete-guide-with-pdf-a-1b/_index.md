@@ -51,10 +51,6 @@ title: C#'ta XLSX'i PDF olarak kaydet – PDF/A‑1b ile Tam Rehber
 url: /tr/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta XLSX’i PDF Olarak Kaydet – PDF/A‑1b ile Tam Kılavuz
 
 Hiç **save XLSX as PDF** yapmanız gerekti ama hangi API'yi seçeceğinizden emin değildiniz mi? Yalnız değilsiniz. Bir raporlama motoru ya da bir SaaS uygulaması için dışa aktarma özelliği geliştiriyor olun, **Excel'i PDF'e dönüştürme** yeteneği her C# geliştiricisi için olmazsa olmaz bir beceridir.
@@ -268,8 +264,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose Cells ile ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose Cells ile ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluştur ve Kaydet](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

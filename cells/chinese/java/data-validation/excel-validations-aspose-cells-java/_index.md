@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的 Excel 数据验证
 ## 介绍
 在 Excel 中管理复杂数据集时，确保数据完整性至关重要。无效或不一致的输入可能会导致分析和决策错误。Aspose.Cells for Java 是一个功能强大的库，可让您直接从 Java 应用程序中自动执行 Excel 任务。本教程将指导您使用 Aspose.Cells 加载工作簿、访问工作表、管理验证规则、定义用于验证的单元格区域以及保存更改——所有这些都轻松完成。
@@ -147,12 +140,3 @@ Aspose.Cells 可用于各种场景，包括：
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 本指南帮助您在 Java 应用程序中使用 Aspose.Cells 实现 Excel 验证。如有其他问题，请浏览常见问题解答或联系 Aspose 支持社区。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

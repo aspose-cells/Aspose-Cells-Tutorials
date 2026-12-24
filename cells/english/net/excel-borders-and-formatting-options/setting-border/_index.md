@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-borders-and-formatting-options/setting-border/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Border Programmatically in Excel
 
 ## Introduction
@@ -157,11 +151,3 @@ Absolutely! You can access the comprehensive documentation [here](https://refere
 
 ### Where can I get support if I run into issues?  
 You can visit the Aspose support forum for any queries or issues you encounter: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

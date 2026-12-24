@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestión de operaciones largas en Java con Aspose.Cells InterruptMonitor
 
 ## Introducción
@@ -169,12 +162,3 @@ A5: Se integra perfectamente a través de su API y admite bibliotecas y marcos J
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Con esta guía, estarás preparado para gestionar operaciones largas en Java con Aspose.Cells de forma eficaz. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

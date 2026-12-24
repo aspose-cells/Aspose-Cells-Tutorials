@@ -24,10 +24,6 @@ title: Skapa Excel-arbetsbok C# – Lambda, SEQUENCE & EXPAND-guide
 url: /sv/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok C# – Lambda, SEQUENCE & EXPAND‑guide
 
 Har du någonsin behövt **skapa Excel-arbetsbok C#** för en automatiserad rapport, men varit osäker på vilka API‑anrop du ska använda? Du är inte ensam—många utvecklare stöter på samma hinder när de först dyker in i programmatisk Excel‑generering. I den här guiden får du ett komplett, körbart exempel som täcker allt från den nya **SEQUENCE‑funktionen i Excel** till den kraftfulla **LAMBDA‑funktionen i Excel**, och även hur du **expanderar array‑resultat i Excel**.  
@@ -206,8 +202,3 @@ Och när du öppnar *NewFunctions.xlsx* ser du samma siffror placerade i de fyra
 
 - **Spara till en ström istället för en fil?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

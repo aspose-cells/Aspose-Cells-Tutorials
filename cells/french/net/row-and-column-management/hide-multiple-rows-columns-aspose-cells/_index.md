@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer plusieurs lignes et colonnes dans Aspose.Cells .NET
 
 ## Introduction
@@ -109,11 +103,3 @@ Non, le masquage de lignes ou de colonnes n'a pas d'impact sur la taille du fich
 Aspose.Cells prend en charge divers formats de fichiers, notamment XLS, XLSX, CSV, etc. Consultez la section [documentation](https://reference.aspose.com/cells/net/) pour la liste complète.
 ### Comment puis-je essayer Aspose.Cells gratuitement ?  
 Vous pouvez télécharger un [essai gratuit](https://releases.aspose.com/) ou postuler pour un [permis temporaire](https://purchase.aspose.com/temporary-license/) pour Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie plików w różnych formatach
 
 ## Wstęp
@@ -66,11 +60,3 @@ Dowiedz się, jak łatwo zapisywać pliki XLS za pomocą Aspose.Cells dla .NET. 
 Dowiedz się, jak zapisywać pliki XLSX za pomocą Aspose.Cells dla .NET dzięki temu przewodnikowi krok po kroku. Usprawnij zarządzanie programem Excel bez wysiłku.
 ### [Jak ukończyć samouczek płaskiego OPC przy użyciu Aspose.Cells w C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 Dowiedz się, jak krok po kroku zakończyć samouczek płaskiego OPC przy użyciu Aspose.Cells w języku C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

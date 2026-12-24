@@ -20,10 +20,6 @@ title: 如何在 C# 中建立樞紐分析表 – 使用 Aspose.Cells 的完整�
 url: /zh-hant/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立樞紐分析表 – 完整 Aspose.Cells 教學
 
 有沒有想過 **如何在 C# 中建立樞紐分析表**，卻不想與 COM interop 纏鬥？你並不是唯一有此疑問的人。在許多資料驅動的應用程式中，我們需要快速將原始銷售數據轉換成整潔的彙總，而 Aspose.Cells 讓這變得輕而易舉。  
@@ -245,8 +241,3 @@ class PivotRefreshTutorial
 ## 結語
 
 我們已說明了如何以程式方式 **建立樞紐分析表**、如何 **新增資料**、如何 **啟用重新整理**，以及最後如何使用 Aspose.Cells **儲存工作簿為 xlsx**。程式碼
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

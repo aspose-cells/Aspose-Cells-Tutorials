@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Satır Denetimi Ekleme
 
 ## giriiş
@@ -135,11 +129,3 @@ Aspose.Cells ücretli bir kütüphanedir, ancak bir [ücretsiz deneme](https://r
 Kesinlikle! Çizgilerin renk özelliklerini çizginin `LineColor` mülk.
 ### Teknik destek için nereye başvurabilirim?
 Destek alabilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk üyelerinin ve Aspose ekip üyelerinin kullanıcılara yardımcı olduğu yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

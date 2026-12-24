@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में रेडियो बटन जोड़ें
 
 ## परिचय
@@ -141,11 +135,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 नहीं, आप कितने रेडियो बटन जोड़ सकते हैं, इसकी कोई सख्त सीमा नहीं है। हालाँकि, इंटरफ़ेस को उपयोगकर्ता के अनुकूल रखना अच्छा है।
 ### क्या मैं अन्य प्रोग्रामिंग भाषाओं के साथ Aspose.Cells का उपयोग कर सकता हूँ?  
 हां, Aspose.Cells जावा सहित कई प्रोग्रामिंग भाषाओं का समर्थन करता है। लेकिन यह ट्यूटोरियल विशेष रूप से .NET पर केंद्रित है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

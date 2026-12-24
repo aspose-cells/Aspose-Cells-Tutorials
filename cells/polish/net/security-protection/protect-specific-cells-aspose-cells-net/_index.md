@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak chronić określone komórki w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 dzisiejszym świecie opartym na danych, zabezpieczanie poufnych informacji w plikach Excela jest niezbędne. Niezależnie od tego, czy zarządzasz dokumentami finansowymi, czy danymi osobowymi, ochrona określonych komórek przed nieautoryzowanymi zmianami zapewnia poufność. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Cells dla .NET, aby skutecznie chronić określone komórki w arkuszach kalkulacyjnych.
@@ -170,12 +163,3 @@ O: Tak, jest zaprojektowany z myślą o wydajności i może zarządzać dużymi 
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci wdrożyć solidną ochronę danych w plikach Excel. Wypróbuj go i odkryj pełen potencjał Aspose.Cells dla .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

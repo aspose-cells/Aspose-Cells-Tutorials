@@ -56,10 +56,6 @@ title: Cara memaksa perhitungan formula dan menggunakan lambda di Excel dengan C
 url: /id/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memaksa perhitungan formula dan menggunakan lambda di Excel dengan C#
 
 Jika Anda perlu **memaksa perhitungan formula** dalam sebuah workbook Excel dari C#, panduan ini menunjukkan solusi lengkap yang dapat dijalankan. Pada akhir tutorial Anda juga akan mengetahui cara **menghasilkan spill range Excel**, **menggunakan lambda di Excel**, dan bekerja dengan **dynamic array functions C#** menggunakan library Aspose.Cells.
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optimize Excel Workbooks by Setting Manual Formula Calculation in Aspose.Cells for .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

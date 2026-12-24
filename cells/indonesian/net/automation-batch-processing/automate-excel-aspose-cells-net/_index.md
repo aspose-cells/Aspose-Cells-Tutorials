@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Tugas Excel dengan Aspose.Cells untuk .NET: Panduan Lengkap
 
 Apakah Anda ingin menyederhanakan operasi Excel Anda menggunakan C#? Baik itu membuat laporan atau memproses kumpulan data besar, **Aspose.Cells .NET-hez** menyediakan solusi yang hebat. Tutorial ini akan memandu Anda melalui manipulasi buku kerja dan lembar kerja serta menunjukkan cara menggunakan objek kustom anonim dalam aplikasi Anda.
@@ -156,12 +149,3 @@ Anda telah mempelajari cara memanipulasi file Excel dan menggunakan sumber data 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Sekarang Anda telah dilengkapi dengan pengetahuan untuk mengotomatiskan tugas-tugas Excel menggunakan Aspose.Cells untuk .NET, mulailah membangun aplikasi Anda dan lihat berapa banyak waktu yang dapat Anda hemat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

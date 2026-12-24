@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abaikan Kesalahan dalam Rendering Excel ke PDF dengan Aspose.Cells
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Mengabaikan kesalahan memungkinkan konversi dilanjutkan, tetapi perlu diingat ba
 Anda bisa mendapatkan lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
 ### Hol találok további példákat az Aspose.Cells használatára?
 Nézd meg a [dokumentáció](https://reference.aspose.com/cells/net/) untuk tutorial dan contoh lebih lanjut.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

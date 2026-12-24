@@ -30,10 +30,6 @@ title: Şablondan Excel Oluştur – Veri, Görsel Ekle, XLSX Kaydet
 url: /tr/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şablondan Excel Oluştur – Tam C# Rehberi
 
 C# içinde **şablondan Excel oluşturmak** mı istiyorsunuz? Tek başınıza değilsiniz—birçok geliştirici raporlar, faturalar veya panolar otomatikleştirirken aynı sorunu yaşıyor. Bu öğreticide, bir şablonu nasıl yükleyeceğinizi, **Excel'e veri ekleyeceğinizi**, **Excel'e bir görüntü yerleştireceğinizi** ve sonunda **çalışma kitabını XLSX olarak kaydedeceğinizi** adım adım göstereceğiz, böylece dosyayı kullanıcılarınıza veya alt sistemlere gönderebilirsiniz.
@@ -99,15 +95,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 Çalışma kitabı bellekteyken bir sonraki mantıklı adım **Excel'e veri eklemektir**. Örneğin, `A2` hücresinden başlayan bir tabloya yerleştirmek istediğiniz satış rakamları listeniz olduğunu hayal edin. İşte bunu yapmanın kısa bir yolu:
 
-
-
 ## İlgili Eğitimler
 
 - [Aspose.Cells for .NET kullanarak Excel'e Görüntü Ekleme: Adım Adım Rehber](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Aspose.Cells .NET ile Grafikler İçeren Excel Çalışma Kitabı Oluşturma | Adım Adım Rehber](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

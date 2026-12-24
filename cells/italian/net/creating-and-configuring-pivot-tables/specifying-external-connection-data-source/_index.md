@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificazione dell'origine dati di connessione esterna in .NET
 
 ## Introduzione
@@ -90,11 +84,3 @@ Assolutamente! Puoi ottenere aiuto dalla comunità Aspose tramite il loro [Forum
 Sì! Aspose.Cells offre funzionalità per leggere, modificare e creare tabelle pivot, nonché per interagire con fonti dati esterne.
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?  
 Puoi fare domanda per un [licenza temporanea qui](https://purchase.aspose.com/temporary-license/) fini di valutazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

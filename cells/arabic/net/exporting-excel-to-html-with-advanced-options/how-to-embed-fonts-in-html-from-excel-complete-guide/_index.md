@@ -23,10 +23,6 @@ title: كيفية تضمين الخطوط في HTML من Excel – دليل كا
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في HTML من Excel – دليل كامل
 
 هل تساءلت يومًا **عن كيفية تضمين الخطوط** في ملف HTML يتم إنشاؤه من مصنف Excel؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يبدو HTML المُصدَّر جيدًا على جهازهم لكنه يفقد الخطوط الأصلية على جهاز آخر. الخبر السار؟ الحل بسيط جدًا مع Aspose.Cells، ويمكنك تضمين الخطوط مباشرةً داخل مخرجات HTML.
@@ -194,8 +190,3 @@ htmlSaveOptions.FontsList = new string[] { "Calibri", "Times New Roman" };
 - **إنشاء HTML ديناميكي في ASP.NET Core** – بث الـ HTML مباشرةً إلى المتصفح دون الحاجة إلى نظام ملفات.
 
 لا تتردد في تجربة الخيارات، اترك تعليقًا إذا واجهت أي صعوبة، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

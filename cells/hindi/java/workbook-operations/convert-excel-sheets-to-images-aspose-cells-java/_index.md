@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ एक्सेल शीट को छवियों में बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -219,12 +212,3 @@ sr.toImage(0, outDir + "/CTransparentImage_out.png");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अपने Excel-से-छवि रूपांतरण वर्कफ़्लो को सुव्यवस्थित करने के लिए आज ही Java के लिए Aspose.Cells का लाभ उठाना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

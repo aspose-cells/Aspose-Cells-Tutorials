@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET beherrschen, um Hyperlinks in Excel-Arbeitsmappen hinzuzufügen
 
 ## Einführung
@@ -158,11 +151,3 @@ Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren, um die Leis
 - **Kostenlose Testversion:** [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum - Zellen](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando los enlaces externos de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -168,12 +161,3 @@ A estas alturas, ya deberías saber cargar libros de Excel y administrar sus enl
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Esta guía completa te ayudará a dominar la gestión de libros de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

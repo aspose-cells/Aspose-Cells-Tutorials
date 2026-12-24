@@ -7,12 +7,6 @@ weight: 18
 url: /net/excel-shape-text-modifications/set-margins-comment-shape-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Margins for Comment or Shape in Excel
 
 ## Introduction
@@ -114,11 +108,3 @@ You can buy an Aspose.Cells license by visiting this [purchase link](https://pur
 Absolutely! Aspose.Cells integrates easily into .NET projects, and its API is straightforward.
 ### Where can I find support for Aspose.Cells?
 You can get support through the Aspose [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

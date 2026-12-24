@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása Aspose.Cells .NET segítségével: Tartományok létrehozása és egyesítése
 
 ## Bevezetés
@@ -181,11 +174,3 @@ A munkafüzet-létrehozás és a tartományegyesítés elsajátításával **Asp
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével jó úton haladsz az Excel automatizálásának elsajátításához az Aspose.Cells for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

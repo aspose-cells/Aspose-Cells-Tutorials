@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opérations avancées avec des plages nommées dans Excel
 
 ## Introduction
@@ -46,11 +40,3 @@ Apprenez à créer un classeur Excel en C#, ajouter une plage nommée et défini
 Apprenez à nommer un tableau Excel et à prévenir les conflits de nommage avec Aspose.Cells pour .NET, étape par étape.
 ### [Comment renommer un nom Excel en C# et éviter les conflits de nom de tableau](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Apprenez à renommer un nom Excel en C# tout en évitant les conflits de nommage de tableau avec Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

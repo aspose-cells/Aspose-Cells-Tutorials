@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen eines Textfelds zum Arbeitsblatt in Excel
 
 ## Einführung
@@ -158,11 +152,3 @@ Eine umfassende Dokumentation finden Sie unter [Aspose.Cells-Dokumentation](http
 Absolut! Wenn Sie Hilfe benötigen, besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
 ### Kann ich Aspose.Cells ohne Lizenz verwenden?
 Sie können zwar eine kostenlose Testversion nutzen, für den vollen Funktionsumfang ist jedoch der Erwerb einer Lizenz erforderlich. Mehr Informationen zu den Preisen finden Sie hier. [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

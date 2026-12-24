@@ -24,10 +24,6 @@ title: Wie man ein Arbeitsbuch in C# erstellt – Schritt‑für‑Schritt‑Anl
 url: /de/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Workbook in C# erstellt – Vollständiges Programmier‑Tutorial
 
 Haben Sie sich jemals gefragt, **wie man ein Workbook** in C# erstellt, ohne Stunden damit zu verbringen, nach Beispielen zu suchen? Sie sind nicht allein. In vielen Projekten – egal, ob Sie eine Reporting‑Engine, einen Rechnungs‑Generator oder ein Daten‑Export‑Tool bauen – ist die Möglichkeit, eine Excel‑Datei on‑the‑fly zu erzeugen, ein echter Produktivitäts‑Boost.
@@ -257,8 +253,3 @@ Manuelles Durchlaufen erfordert das Erstellen von Sheets, Kopieren von Styles un
 * **Pro‑Tipp:** Verwenden Sie aussagekräftige Sheet‑Namen (`Detail_${MasterId}`), um die Navigation für End‑User zu erleichtern.  
 * **Achten Sie auf:** Doppelte Sheet‑Namen, wenn zwei Master‑Zeilen dieselbe ID besitzen. Stellen Sie sicher, dass Ihr Master‑Schlüssel wirklich eindeutig ist.  
 * **Performance‑Tipp:** Wenn Sie tausende Zeilen erzeugen, rufen Sie `Workbook.BeginUpdate()` vor dem Verarbeiten und `Workbook.EndUpdate()` danach auf, um die Geschwindigkeit zu erhöhen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

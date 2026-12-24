@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj flikar i kalkylblad
 
 ## Introduktion
@@ -123,11 +117,3 @@ Nej, att dölja flikar är specifikt för Excel-filformat som `.xls` och `.xlsx`
 
 ### Är Aspose.Cells det bästa verktyget för att manipulera Excel-filer programmatiskt?  
 Aspose.Cells är ett av de kraftfullaste biblioteken för att manipulera Excel-filer i .NET. Det erbjuder ett brett utbud av funktioner och fungerar utan att Microsoft Excel behöver installeras på maskinen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vlastního formátování desetinných čísel s Aspose.Cells v Javě
 Odemkněte sílu formátování čísel ve stylu Excelu ve vašich aplikacích Java pomocí Aspose.Cells. Tato komplexní příručka vás provede implementací vlastního formátování desetinných čísel (DBNum), díky čemuž bude prezentace vašich dat přesná a profesionální.
 
@@ -179,11 +172,3 @@ Jste připraveni udělat další krok? Zkuste implementovat tyto funkce do svýc
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells ještě dnes a vylepšete způsob, jakým zpracováváte data z Excelu v Javě!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

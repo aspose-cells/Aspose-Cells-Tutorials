@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Displayversion och skapa en delad arbetsbok
 
 Vill du utnyttja Excel-filers fulla kraft i dina Java-applikationer? Har du svårt att spåra biblioteksversioner eller hantera delade arbetsböcker effektivt? Den här handledningen guidar dig genom att använda Aspose.Cells för Java för att både visa dess version och skapa en delad arbetsbok, vilket säkerställer att du kan utnyttja detta kraftfulla verktyg fullt ut.
@@ -175,11 +168,3 @@ A: Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för hjälp från
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Genom att följa den här guiden är du nu rustad att effektivt integrera och använda Aspose.Cells för Java i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel エクスペリエンスを向上させる方法: Aspose.Cells .NET で XML を読み取り、リボンをカスタマイズする
 
 今日のデータドリブンな世界では、生産性を最大化するには、特定のワークフローに合わせてツールをカスタマイズすることがよくあります。そこで、XMLファイルを使用してExcelリボンのカスタマイズを自動化する機能が役立ちます。Aspose.Cells for .NETを使えば、XML設定を簡単に読み取り、Excelブックに適用できるため、スプレッドシートの操作方法が劇的に変わります。
@@ -178,11 +171,3 @@ Aspose.Cells を使用する場合は、最適なパフォーマンスを得る�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このチュートリアルに従うことで、Aspose.Cells for .NET を使って Excel アプリケーションを強化できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj skoroszyty programu Excel do stylizowanych plików PDF za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -180,12 +173,3 @@ Ten samouczek poprowadził Cię przez tworzenie i stylizowanie skoroszytów prog
 
 ## Zasoby
 - **Dokumentacja**:Przeglądaj szczegółowe instrukcje użytkowania na stronie [Dokumentacja Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení a zápis externího připojení souboru XLSB
 
 ## Zavedení
@@ -143,11 +137,3 @@ Rozhodně! Aspose.Cells podporuje různé formáty souborů, včetně XLSX, CSV 
 
 ### Kam mohu hledat pomoc, pokud narazím na problémy?  
 Podporu můžete získat na fórech Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

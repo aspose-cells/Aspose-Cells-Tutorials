@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 创建 Excel 工作簿
 ## 分步指南
 
@@ -197,12 +190,3 @@ Aspose.Cells 与其他系统顺利集成，使您能够自动化需要在 Java �
 - “Aspose.Cells for Java”
 - “Excel 工作簿自动化”
 - “Java Excel 集成”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

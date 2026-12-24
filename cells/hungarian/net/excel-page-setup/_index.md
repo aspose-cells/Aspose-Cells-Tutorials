@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel oldalbeállítás
 
 ## Bevezetés
@@ -60,7 +54,6 @@ Az Excel-dokumentumok megfelelő formázása gyakran jelentheti a különbséget
 
 A rengeteg elérhető oktatóanyagnak köszönhetően az Aspose.Cells .NET-hez való elsajátítása nem kell, hogy ijesztő feladat legyen. Minden útmutató célja, hogy egyértelmű magyarázatot és gyakorlati megoldásokat nyújtson, amelyek fejlesztik táblázatkezelési készségeidet. A nyomtatási beállításoktól az oldalméretekig minden oktatóanyag közelebb visz ahhoz, hogy Excel-szakértővé válj. Készen állsz arra, hogy táblázataidat a megérdemelt fejlesztéssel ruházd fel? Kezdd el az oktatóanyagaink felfedezését még ma, és add ki az adatkezelésedben rejlő lehetőségeket! 
 
-
 ## Oktatóanyagok 
 | Cím | Leírás |
 | --- | --- |
@@ -82,11 +75,3 @@ A rengeteg elérhető oktatóanyagnak köszönhetően az Aspose.Cells .NET-hez v
 | [Excel nyomtatási minőség beállítása](./set-excel-print-quality/) Tanulja meg, hogyan állíthatja be az Excel nyomtatási minőségét az Aspose.Cells for .NET használatával lépésről lépésre bemutató útmutatónkkal. Egyszerű kódolási technikák a jobb nyomtatási eredményekért. |  
 | [Excel nyomtatási cím beállítása](./set-excel-print-title/) | Tanulja meg, hogyan állíthat be hatékonyan Excel nyomtatási címeket az Aspose.Cells for .NET segítségével. Egyszerűsítse nyomtatási folyamatát lépésről lépésre bemutató útmutatónkkal. |  
 | [Excel skálázási tényező beállítása](./set-excel-scaling-factor/) | Tanulja meg az Excel-fájlok egyszerű kezelését és a méretezési tényező testreszabását az Aspose.Cells for .NET segítségével. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

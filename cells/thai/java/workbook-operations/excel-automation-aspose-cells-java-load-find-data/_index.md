@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells Java: การโหลดและการค้นหาข้อมูล
 
 ## การแนะนำ
@@ -162,12 +155,3 @@ Cell cell = cells.find("SH", null, findOptions); // ค้นหาเซลล�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางสู่การทำงานอัตโนมัติของ Excel อย่างมีประสิทธิภาพวันนี้ด้วย Aspose.Cells สำหรับ Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

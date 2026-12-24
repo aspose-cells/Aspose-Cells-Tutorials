@@ -62,10 +62,6 @@ title: C# के साथ Excel को PDF में निर्यात क�
 url: /hi/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PDF में निर्यात करते समय फ़ॉन्ट एम्बेड कैसे करें C# के साथ
 
 यदि आपको Excel वर्कबुक को PDF में निर्यात करते समय **फ़ॉन्ट एम्बेड करने** की आवश्यकता है, तो यह गाइड पूरी प्रक्रिया दिखाता है। आप सीखेंगे कि **Excel को PDF में निर्यात** कैसे करें जिसमें फ़ॉन्ट एम्बेड हों, ताकि परिणामी फ़ाइल किसी भी डिवाइस पर सही ढंग से प्रदर्शित हो।
@@ -190,8 +186,3 @@ workbook.Save(@"C:\Data\output.pdf", pdfOptions);
 - [Excel को PDF में बदलते समय फ़ॉन्ट एम्बेड करने का तरीका – पूर्ण गाइड](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Excel को PDF में बदलते समय फ़ॉन्ट एम्बेड करने का तरीका – चरण‑दर‑चरण गाइड](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Excel से PDF निर्यात करने का तरीका – वर्कबुक को PDF के रूप में सहेजने के लिए पूर्ण गाइड](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

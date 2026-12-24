@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzo di Sparkline
 
 ## Introduzione
@@ -175,11 +169,3 @@ Assolutamente! Aspose.Cells supporta vari tipi di sparkline, tra cui linee, colo
 
 ### È disponibile una prova gratuita?
 Sì, puoi scaricare una versione di prova gratuita di Aspose.Cells [Qui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

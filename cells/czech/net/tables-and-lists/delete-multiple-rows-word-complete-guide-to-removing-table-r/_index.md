@@ -30,10 +30,6 @@ title: Smazání více řádků ve Wordu – Kompletní průvodce odstraňován�
 url: /cs/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smazání více řádků ve Wordu – Kompletní průvodce odstraňováním řádků tabulky
 
 Už jste někdy potřebovali **delete multiple rows word** dokumenty, ale nebyli si jisti, kterou API volání použít? Nejste sami – většina vývojářů narazí na stejný problém, když se snaží zmenšit tabulku a zachovat záhlaví.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit a smazat řádky v Excelu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Smazání více řádků v Excelu s Aspose.Cells .NET: Kompletní průvodce pro manipulaci s daty](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Smazání více řádků v Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

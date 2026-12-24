@@ -54,10 +54,6 @@ title: Jak exportovat xlsx do html se zmraženými panely v C#
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat xlsx do html se zmrazenými panely v C#
 
 Pokud potřebujete **exportovat xlsx do html** a zachovat původní zmrazené panely, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte, proč je zachování zmrazených panelů důležité, jak nastavit možnosti ukládání a jak vypadá výsledné HTML.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel do HTML – Zachovat zmrazené panely v C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Jak exportovat Excel do HTML s mřížkou pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel do HTML pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

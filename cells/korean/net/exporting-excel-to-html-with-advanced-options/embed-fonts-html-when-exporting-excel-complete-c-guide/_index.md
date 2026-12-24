@@ -23,10 +23,6 @@ title: Excel을 내보낼 때 HTML에 글꼴 포함 – 완전한 C# 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts html when exporting Excel – Complete C# guide
 
 Excel 워크북을 웹‑ready 페이지로 변환할 때 **embed fonts html**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 생성된 HTML은 자신의 컴퓨터에서는 정상적으로 보이지만 다른 브라우저에서는 정확한 타이포그래피가 사라지는 문제에 직면합니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.Cells만 있으면 원본 폰트를 파일 내부에 포함한 **export excel html**을 만들 수 있습니다.
@@ -192,8 +188,3 @@ namespace ExcelToHtmlWithEmbeddedFonts
 다음 단계는? 여러 워크시트를 하나의 HTML 페이지로 내보내기, 이미지 처리 옵션(`HtmlSaveOptions.ImageFormat`) 실험하기, 혹은 PDF 변환과 결합해 웹과 인쇄용 포맷을 동시에 제공하기 등입니다. 가능성은 무한하며, 이제 핵심 기술을 손에 넣었습니다.
 
 즐거운 코딩 되세요, 그리고 문제가 생기면 언제든 댓글로 알려 주세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

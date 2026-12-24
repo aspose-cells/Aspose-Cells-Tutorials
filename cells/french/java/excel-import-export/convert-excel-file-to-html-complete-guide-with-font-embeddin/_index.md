@@ -58,10 +58,6 @@ title: Convertir un fichier Excel en HTML – Guide complet avec intégration de
 url: /fr/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un fichier Excel en HTML – Guide complet avec intégration de polices
 
 Ever needed to **convertir un fichier Excel en HTML** but worried that the fonts would look off in the browser? You're not alone. In many reporting scenarios the layout is perfect in Excel, yet the HTML output ends up with generic fonts, breaking the design.  
@@ -272,8 +268,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Convertir Excel en HTML avec Aspose.Cells Java : Guide étape par étape](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Convertir Excel en HTML avec infobulles en utilisant Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Exporter les commentaires lors de la sauvegarde d’un fichier Excel en HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

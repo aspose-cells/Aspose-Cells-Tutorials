@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellák egyesítésének és formázásának elsajátítása az Aspose.Cells for .NET-ben: Fejlesztői útmutató
 
 ## Bevezetés
@@ -224,11 +217,3 @@ A2: Igen, az Aspose.Cells robusztus feltételes formázási lehetőségeket kín
 
 **5. kérdés: Hogyan kezelhetek hatékonyan nagy adathalmazokat az Aspose.Cells segítségével?**
 5. válasz: Nagy adathalmazok esetén az optimális teljesítmény érdekében érdemes memóriahatékony technikákat, például folyamatos adatfeldolgozást használni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

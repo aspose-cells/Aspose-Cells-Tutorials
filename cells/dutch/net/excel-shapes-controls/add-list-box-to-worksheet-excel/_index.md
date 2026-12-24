@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keuzelijst toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -115,11 +109,3 @@ U kunt de keuzelijst openen en verwijderen uit de `Shapes` verzameling met behul
 Ja, verander gewoon de `LinkedCell` eigenschap naar een andere cel waarin u de geselecteerde waarde wilt weergeven.
 ### Hoe voeg ik meer items toe aan de keuzelijst?  
 Werk het invoerbereik bij door meer waarden in de opgegeven cellen in te voeren. De keuzelijst wordt dan automatisch bijgewerkt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

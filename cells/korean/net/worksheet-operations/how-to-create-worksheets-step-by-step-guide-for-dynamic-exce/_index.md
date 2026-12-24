@@ -22,10 +22,6 @@ title: 워크시트 만들기 – 동적 엑셀 생성을 위한 단계별 가�
 url: /ko/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 만들기 – 완전 C# 튜토리얼
 
 매번 Excel을 직접 열지 않고도 **워크시트를 즉석에서 만들** 수 있는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 데이터 소스에서 **Excel 시트를 생성**하고 각 시트에 의미 있는 동적 이름을 부여해야 할 때 난관에 부딪히곤 합니다. 좋은 소식은? Aspose.Cells를 사용하면 전체 과정을 자동화하고, **마스터 시트 처리**, 그리고 **워크북을 XLSX로 저장**까지 몇 줄의 코드만으로 가능합니다.
@@ -270,8 +266,3 @@ namespace ExcelDynamicSheetsDemo
 워크북 초기화, 스마트‑마커 삽입, **동적 워크시트 이름** 구성, 마스터 시트 처리로 **Excel 시트 생성**, 그리고 **워크북을 XLSX로 저장**까지 전체 파이프라인을 다루었습니다. 예제는 완전하고 실행 가능하며 성능과 유지 보수성을 모두 고려한 베스트 프랙티스를 보여줍니다.  
 
 한 번 실행해 보고, 네이밍 패턴을 조정하고, 실제 비즈니스 데이터를 연결해 보세요. Excel 자동화가 눈에 띄게 향상될 것입니다. 문제가 생기면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

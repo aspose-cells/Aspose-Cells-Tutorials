@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells für .NET Seitenumbrüche in Excel hinzu
 
 In der modernen datengetriebenen Welt ist die effiziente Verwaltung großer Tabellenkalkulationen entscheidend. Berichte und Dokumente werden oft komplex, sodass Seitenumbrüche für eine bessere Lesbarkeit und Übersichtlichkeit unerlässlich sind. Diese Anleitung zeigt Ihnen, wie Sie mit Aspose.Cells für .NET horizontale und vertikale Seitenumbrüche in Ihre Excel-Arbeitsmappen einfügen, Ihren Workflow optimieren und die Datenpräsentation verbessern.
@@ -177,11 +170,3 @@ Erkunden Sie die Möglichkeiten noch weiter, indem Sie mit anderen von Aspose.Ce
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

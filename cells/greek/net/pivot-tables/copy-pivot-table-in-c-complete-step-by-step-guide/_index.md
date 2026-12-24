@@ -25,10 +25,6 @@ title: Αντιγραφή Πίνακα Pivot σε C# – Πλήρης Οδηγό
 url: /el/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή Πίνακα Pivot σε C# – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε ποτέ χρειαστεί να **copy pivot table** από ένα βιβλίο εργασίας σε άλλο και να αναρωτηθείτε αν η λογική του pivot παραμένει μετά τη μεταφορά; Δεν είστε οι μόνοι. Σε πολλές αλυσίδες αναφοράς δημιουργούμε ένα κύριο βιβλίο εργασίας, έπειτα αποστέλλουμε ένα ελαφρύ αντίγραφο που εξακολουθεί να επιτρέπει στους τελικούς χρήστες να φιλτράρουν τα δεδομένα. Τα καλά νέα; Με λίγες γραμμές C# και Aspose.Cells μπορείτε να το κάνετε ακριβώς αυτό—χωρίς καμία χειροκίνητη παρέμβαση.
@@ -232,8 +228,3 @@ foreach (PivotTable pt in sourceSheet.PivotTables)
 Τώρα που γνωρίζετε *how to copy pivot* προγραμματιστικά, μπορείτε να αυτοματοποιήσετε τη διανομή αναφορών, να δημιουργήσετε γεννήτριες προτύπων ή να ενσωματώσετε την ανάλυση Excel σε μεγαλύτερες υπηρεσίες .NET. Στο επόμενο βήμα μπορείτε να εξερευνήσετε το **export pivot table file** σε άλλες μορφές (PDF, CSV) ή να ενσωματώσετε το βιβλίο εργασίας σε ένα web API για ανάλυση σε πραγματικό χρόνο.
 
 Έχετε κάποιο ιδιαίτερο σενάριο που θέλετε να μοιραστείτε—ίσως αντιγραφή pivots μεταξύ διαφορετικών εκδόσεων Excel ή διαχείριση μοντέλων PowerPivot; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande av arbetsböcker och konsolidering av pivottabeller med Aspose.Cells .NET för dataanalys
 
 Frigör potentialen hos Aspose.Cells .NET genom att skapa arbetsböcker från befintliga Excel-filer och använda kraftfulla konsolideringsfunktioner som Average och DistinctCount. Den här omfattande guiden tar dig igenom varje steg och förbättrar dina datahanteringsfärdigheter i en .NET-miljö.
@@ -196,11 +189,3 @@ Redo att ta din Excel-automatisering till nästa nivå? Testa att implementera d
 - **Ladda ner:** [Aspose.Cells-utgåvor](https://releases.aspose.com/cells/net/)
 - **Köp en licens:** [Köp Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** [Aspose Gratis Provperiod](https://releases.aspose.com/cells/net/), [Tillfällig licens](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

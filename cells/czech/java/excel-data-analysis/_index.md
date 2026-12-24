@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analýza dat v Excelu
-
 
 ## Úvod do analýzy dat v Excelu s Aspose.Cells pro Javu
 
@@ -39,11 +32,3 @@ Naučte se analýzu dat v Excelu s Aspose.Cells pro Javu: Podrobný návod pro e
 Odemkněte excelenci v analýze dat s Aspose.Cells pro Javu. Vytvářejte úžasné grafy a reporty v Excelu.
 ### [Vzorce pro analýzu dat v Excelu](./data-analysis-excel-formulas/)
 Odemkněte sílu analýzy dat v Excelu s Aspose.Cells pro Javu. Naučte se základní vzorce a techniky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

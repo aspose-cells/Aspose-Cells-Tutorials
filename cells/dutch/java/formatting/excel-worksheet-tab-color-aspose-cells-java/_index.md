@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tabbladkleur van Excel-werkblad instellen met Aspose.Cells voor Java: een complete handleiding
 
 ## Invoering
@@ -164,12 +157,3 @@ De volgende stappen omvatten het experimenteren met andere functies van Aspose.C
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/java/)
 
 Verken deze bronnen om je begrip te verdiepen en de mogelijkheden van je Excel-bestandsmanipulaties met Aspose.Cells voor Java uit te breiden. Veel plezier met programmeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

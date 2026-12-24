@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afhankelijke cellen traceren in Excel
 
 ## Invoering
@@ -148,11 +142,3 @@ Absoluut! Aspose.Cells is ontworpen om efficiënt te werken met grote Excel-best
 
 ### Kan ik Aspose.Cells kopen?
 Ja! U kunt Aspose.Cells kopen via hun [kooppagina](https://purchase.aspose.com/buy) voor flexibele licentieopties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

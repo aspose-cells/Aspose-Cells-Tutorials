@@ -22,10 +22,6 @@ title: Jak uložit XLSB v C# – krok za krokem
 url: /cs/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit XLSB v C# – Kompletní programovací tutoriál
 
 Už jste se někdy zamýšleli **jak uložit XLSB v C#** bez boje s nízkoúrovňovými soubory? Nejste sami. V mnoha podnikových aplikacích potřebujeme kompaktní binární sešit a nejrychlejší cesta je nechat knihovnu, aby se postarala o těžkou práci.
@@ -158,8 +154,3 @@ Probrali jsme vše, co potřebujete vědět o **jak uložit XLSB v C#**: vytvoř
 Další kroky? Zkuste přidat více listů, naplnit buňky daty nebo experimentovat s dalšími typy vlastností (datum, číslo, Boolean). Můžete také prozkoumat techniky **write Excel C#** pro grafy, vzorce nebo ochranu heslem – vše postavené na stejném objektu `Workbook`, který jsme zde použili.
 
 Máte další otázky ohledně automatizace Excelu, nebo chcete vidět, jak vložit obrázky do XLSB? Zanechte komentář a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Comment créer un classeur avec des marqueurs intelligents – Guide Aspo
 url: /fr/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur avec des Smart Markers – Guide Aspose.Cells
 
 Vous vous êtes déjà demandé **comment créer un classeur** qui remplit automatiquement les données à partir d’une source JSON ? Vous n’êtes pas le seul — les développeurs demandent constamment comment ajouter des marqueurs qui extraient des valeurs de tableaux, surtout lorsqu’ils travaillent avec Aspose.Cells. La bonne nouvelle ? C’est assez simple une fois que vous avez compris le concept de smart‑marker. Dans ce tutoriel, nous allons créer un classeur, ajouter des marqueurs, utiliser un tableau JSON, et configurer les smart markers dans Aspose.Cells afin que vous puissiez générer des fichiers Excel à la volée.
@@ -203,8 +199,3 @@ Nous avons parcouru **comment créer un classeur** à partir de zéro, **comment
 Testez le code, modifiez le JSON, et expérimentez avec d’autres marqueurs. Une fois ces blocs de construction maîtrisés, la génération de rapports Excel sophistiqués devient un jeu d’enfant. Des questions ou un cas d’usage à partager ? Laissez un commentaire ci‑dessous—bon codage !
 
 ![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

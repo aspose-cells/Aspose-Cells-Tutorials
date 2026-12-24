@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách bảo mật tệp Excel bằng mã hóa mạnh bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -166,12 +159,3 @@ Tiếp theo, hãy khám phá thêm các tính năng của Aspose.Cells hoặc t�
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

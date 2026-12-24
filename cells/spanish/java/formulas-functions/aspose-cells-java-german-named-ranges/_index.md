@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Administrar fórmulas de rango con nombre en la configuración regional alemana con Aspose.Cells Java
 
 ## Introducción
@@ -163,11 +156,3 @@ Para llevar sus habilidades más allá, explore las funciones más avanzadas de 
 - **Compra**:Considere adquirir una licencia completa para un uso extensivo en [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal**:Pruebe las funciones con un [prueba gratuita](https://releases.aspose.com/cells/java/) o obtener una [licencia temporal](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**Únase a la comunidad y obtenga apoyo en [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

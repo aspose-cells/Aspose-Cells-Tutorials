@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση της δημιουργίας βιβλίου εργασίας και της ενοποίησης συγκεντρωτικών πινάκων με το Aspose.Cells .NET για ανάλυση δεδομένων
 
 Ξεκλειδώστε τις δυνατότητες του Aspose.Cells .NET δημιουργώντας βιβλία εργασίας από υπάρχοντα αρχεία Excel και εφαρμόζοντας ισχυρές συναρτήσεις ενοποίησης όπως το Average και το DistinctCount. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει σε κάθε βήμα, βελτιώνοντας τις δεξιότητές σας στον χειρισμό δεδομένων σε περιβάλλον .NET.
@@ -196,11 +189,3 @@ workbook.Save(outputFilePath);
 - **Λήψη:** [Εκδόσεις Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Αγοράστε μια άδεια χρήσης:** [Αγοράστε το Aspose.Cells](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/net/), [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

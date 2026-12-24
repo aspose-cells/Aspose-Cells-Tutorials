@@ -22,10 +22,6 @@ title: วิธีสร้างสมุดงาน – พื้นหล�
 url: /th/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Workbook – พื้นหลังสีฟ้าอ่อน, การนำเข้าข้อมูล
 
 เคยสงสัย **how to create workbook** ใน C# ที่ดูสวยงามขึ้นมาทันทีหลังจากสร้างหรือไม่? บางทีคุณอาจดึง `DataTable` จากฐานข้อมูลและเบื่อกับเซลล์สีขาวเริ่มต้นที่น่าเบื่อ ในบทเรียนนี้เราจะอธิบายขั้นตอนการสร้าง workbook ใหม่, เพิ่มพื้นหลังสีฟ้าอ่อนให้กับคอลัมน์หนึ่ง, และนำเข้าข้อมูลพร้อมหัวข้อคอลัมน์—ทั้งหมดโดยใช้สไตล์เริ่มต้นที่ Excel มีให้
@@ -189,8 +185,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## ตัวอย่างทำงานเต็ม (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

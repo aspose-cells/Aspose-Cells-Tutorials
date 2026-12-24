@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Read Shape Glow Effects in Excel with Aspose.Cells .NET: A Comprehensive Guide
 
 In today's data-driven world, creating visually appealing presentations is crucial for effectively conveying information. Extracting and manipulating visual properties like shape glow effects from Excel files programmatically can be challenging. This tutorial guides you through using Aspose.Cells for .NET to read the color of shapes' glow effects in C#. By the end, you'll adeptly harness this powerful library to enhance your Excel automation tasks.
@@ -149,12 +142,3 @@ A5: Yes, the Aspose forum is an excellent resource for seeking help from both pe
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Excel automation with Aspose.Cells for .NET today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

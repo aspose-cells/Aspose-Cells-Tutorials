@@ -38,10 +38,6 @@ title: Nieuw Werkboek Opslaan in Java – Tutorial voor het Kopiëren van een Be
 url: /nl/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuw werkboek opslaan in Java – Bereik tussen werkboeken kopiëren tutorial
 
 Heb je ooit een **save new workbook** moeten doen nadat je gegevens van het ene Excel‑bestand naar het andere verplaatste, maar wist je niet hoe je de oorspronkelijke opmaak behouden kon? Je bent niet de enige. In veel bedrijfsapplicaties moeten we een **transfer Excel range** van een sjabloon naar een door de gebruiker gegenereerd bestand verplaatsen, en de truc is ervoor te zorgen dat de opmaak de reis overleeft.
@@ -213,8 +209,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een benoemd bereik met werkboek‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑databeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Excel‑werkboek opslaan met Aspose.Cells voor Java – Complete gids](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Excel‑bestand opslaan Java met Aspose.Cells – Werkboek‑automatisering onder de knie](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

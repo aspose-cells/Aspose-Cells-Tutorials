@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中创建小计：综合指南
 
 在 Excel 工作簿中创建小计对于高效汇总大型数据集至关重要。借助强大的 Java Aspose.Cells 库，您可以通过编程方式自动执行此过程。本教程将指导您如何使用 Aspose.Cells 在 Java 应用程序中创建小计。
@@ -154,11 +147,3 @@ System.out.println("Process completed successfully");
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您现在应该能够使用 Aspose.Cells 将小计功能集成到您的 Java 应用程序中。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

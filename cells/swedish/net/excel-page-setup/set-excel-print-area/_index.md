@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange utskriftsområde i Excel
 
 ## Introduktion
@@ -123,11 +117,3 @@ Omfattande dokumentation finns tillgänglig på [Aspose.Cells dokumentationswebb
 
 ### Hur kan jag få support för Aspose.Cells?
 Vid eventuella frågor eller problem kan du kontakta [Aspose supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

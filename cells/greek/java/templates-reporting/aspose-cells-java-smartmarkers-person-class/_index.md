@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Υλοποίηση SmartMarkers με την κλάση Person για δυναμικές αναφορές Excel
 
 ## Εισαγωγή
@@ -200,12 +193,3 @@ public class SmartMarkerExample {
 - [Υποστήριξη](https://forum.aspose.com/c/cells/9)
 
 Κάντε το επόμενο βήμα και ξεκινήστε την εφαρμογή του Aspose.Cells στα έργα σας σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

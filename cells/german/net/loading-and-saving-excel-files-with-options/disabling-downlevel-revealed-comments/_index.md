@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deaktivieren von Downlevel Revealed-Kommentaren beim Speichern im HTML-Format
 
 ## Einführung
@@ -87,11 +81,3 @@ Sie können ganz einfach eine vorläufige Lizenz beantragen, indem Sie die [Aspo
 Nein, das Deaktivieren von Kommentaren auf niedrigerer Ebene hat keinen Einfluss auf die visuelle Darstellung der HTML-Ausgabe. Es verhindert lediglich die Anzeige zusätzlicher Informationen, die für ältere Browser gedacht sind.
 ### Kann ich die Arbeitsmappe in anderen Formaten als HTML speichern?
 Ja, Aspose.Cells unterstützt eine Vielzahl von Ausgabeformaten wie PDF, CSV und TXT. Weitere Optionen finden Sie im [Dokumentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

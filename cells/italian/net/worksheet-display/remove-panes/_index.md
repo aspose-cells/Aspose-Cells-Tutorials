@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi i riquadri dal foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -79,11 +73,3 @@ Sì, scorrendo più fogli di lavoro e applicando il `RemoveSplit()` metodo, è p
 Puoi visitare il [Forum di supporto di Aspose.Cells](https://forum.aspose.com/c/cells/9) per porre domande e ricevere aiuto dagli esperti.
 ### Aspose.Cells funziona con .NET Core?  
 Sì, Aspose.Cells è compatibile sia con .NET Core che con .NET Framework, il che lo rende versatile per diverse configurazioni di progetto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

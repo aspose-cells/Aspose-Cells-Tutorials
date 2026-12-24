@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-kantlinjer och formateringsalternativ
 
 ## Introduktion
@@ -38,11 +32,3 @@ Lär dig hur du anger kantlinjer programmatiskt i Excel med Aspose.Cells för .N
 Lär dig hur du ställer in teckensnitt programmatiskt i Excel med Aspose.Cells för .NET. Förbättra dina kalkylblad med snygga teckensnitt.
 ### [Programmeringsmässigt ställa in mönster i Excel](./setting-pattern/)
 Lär dig hur du ställer in mönster programmatiskt i Excel med hjälp av Aspose.Cells för .NET med den här steg-för-steg-handledningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

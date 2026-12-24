@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan konvertálhatunk Excel-táblázatokat XPS formátumba az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -190,11 +183,3 @@ A5: Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/
 - **Vásárlás:** Vásároljon licencet közvetlenül a [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy) ha szükséges.
 - **Ingyenes próbaverzió:** Kezdje egy ingyenes próbaverzióval, hogy felmérje a szoftver képességeit a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/).
 - **Támogatás:** Csatlakozzon a beszélgetésekhez és kérjen segítséget a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

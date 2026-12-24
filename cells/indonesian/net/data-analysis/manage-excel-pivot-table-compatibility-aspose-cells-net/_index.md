@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengelola Kompatibilitas Tabel Pivot Excel dengan Aspose.Cells untuk .NET
 ## Bevezetés
 Bekerja dengan file Excel sering kali melibatkan penanganan masalah kompatibilitas saat menangani tabel pivot di berbagai versi atau platform Excel. Perbedaan dalam penanganan data antara versi lama seperti Excel 2003 dan yang lebih baru dapat menyebabkan komplikasi. Panduan ini akan menunjukkan kepada Anda cara mengelola tantangan ini menggunakan Aspose.Cells untuk .NET.
@@ -163,12 +156,3 @@ A: Ya, Anda dapat menyesuaikan gaya seperti ukuran font, warna, dan menerapkan p
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menguasai manajemen file Excel dengan Aspose.Cells untuk .NET hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

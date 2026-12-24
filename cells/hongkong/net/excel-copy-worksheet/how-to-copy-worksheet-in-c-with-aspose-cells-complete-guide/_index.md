@@ -20,10 +20,6 @@ title: 如何在 C# 中使用 Aspose.Cells 複製工作表 – 完整指南
 url: /zh-hant/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 使用 Aspose.Cells 複製工作表 – 完整指南
 
 曾經想過在 C# 中 **how to copy worksheet** 而不遺失任何樞紐分析表或公式嗎？你並不孤單——許多開發者在需要複製工作表同時保留所有功能時會卡關。在本教學中，我們將一步步示範一個實用的端到端解決方案，不僅能複製資料，還能保留 **copy worksheet pivot table**、處理 **copy cell range**，並展示你需要的 **add new worksheet code**。
@@ -257,8 +253,3 @@ class Program
 
 **Q: 這能用於 Excel 2019 建立的 .xlsx 檔案嗎？**  
 A: 當然可以。Aspose.Cells 支援所有現代 Excel 格式，因此相同程式碼同樣適用於 `.xlsx`、`.xlsm`，甚至舊版的 `.xls` 檔案
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Скройте линии сетки в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -151,12 +143,3 @@ using Aspose.Cells;
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните экспериментировать с Aspose.Cells уже сегодня и выведите работу с файлами Excel на новый уровень!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

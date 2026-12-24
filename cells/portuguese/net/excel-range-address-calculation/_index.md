@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cálculo de intervalo e endereço do Excel
 
 ## Introdução
@@ -27,17 +21,8 @@ Já quis combinar várias células não adjacentes em um único intervalo? O rec
 
 A seguir, vamos falar sobre os fundamentos da manipulação de alcance! Você já se viu perdido em um mar de dados, com dificuldade para rastrear onde as coisas estão? O tutorial sobre [Obtenha endereço, contagem de células e deslocamento para todo o intervalo do Excel](./get-address-cell-count-and-offset-for-entire-excel-range/) foi projetado para ajudar você a recuperar seu domínio no Excel. Explicamos como recuperar o endereço de um intervalo, contar o número de células que ele abrange e calcular deslocamentos com rapidez e precisão. Pense nisso como ter um GPS para seus dados — chega de ficar tentando adivinhar onde tudo está. Ao final deste guia, você não só entenderá a teoria, como também colocará a mão na massa com exemplos práticos que mostram aplicações reais.
 
-
 ## Tutoriais de cálculo de intervalo e endereço do Excel
 ### [Criar intervalo de união de células no Excel](./create-union-range-of-cells-in-excel/)
 Aprenda a criar um intervalo de união de células no Excel usando o Aspose.Cells para .NET em etapas fáceis. Aprimore suas habilidades em Excel por meio da programação.
 ### [Obtenha endereço, contagem de células e deslocamento para todo o intervalo do Excel](./get-address-cell-count-and-offset-for-entire-excel-range/)
 Aprenda a manipular intervalos do Excel usando o Aspose.Cells para .NET. Obtenha insights sobre endereços, deslocamentos e muito mais com nosso tutorial fácil.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

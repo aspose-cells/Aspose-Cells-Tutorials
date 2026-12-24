@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Törölje az összes oldaltörést a munkalapról az Aspose.Cells használatával
 
 ## Bevezetés
@@ -75,12 +69,3 @@ A korlátozások nélküli teljes funkcionalitáshoz licencre lesz szüksége. [
 Abszolút! Az Aspose.Cells lehetővé teszi oldaltörések hozzáadását, amikor csak szükséges, olyan metódusok használatával, mint a `AddHorizontalPageBreak` és `AddVerticalPageBreak`.
 ### Az Aspose.Cells támogat más formázási változtatásokat is?  
 Igen, az Aspose.Cells robusztus API-t biztosít az Excel fájlok kezeléséhez, beleértve a formázást, a formázást és az összetett képletekkel való munkát.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

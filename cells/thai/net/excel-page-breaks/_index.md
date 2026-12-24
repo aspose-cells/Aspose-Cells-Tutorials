@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแบ่งหน้า Excel
 
 ## การแนะนำ
@@ -35,11 +29,3 @@
 - [Excel เพิ่มตัวแบ่งหน้า](./excel-add-page-breaks/) | เรียนรู้วิธีการเพิ่มตัวแบ่งหน้าใน Excel ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ในคู่มือทีละขั้นตอนนี้ ปรับปรุงสเปรดชีตของคุณให้มีประสิทธิภาพ -  
 | [Excel ล้างตัวแบ่งหน้าทั้งหมด](./excel-clear-all-page-breaks/) | ค้นพบคำแนะนำง่ายๆ ในการล้างตัวแบ่งหน้าทั้งหมดใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ปฏิบัติตามบทช่วยสอนทีละขั้นตอนของเราเพื่อผลลัพธ์ที่รวดเร็ว -  
 | [Excel ลบตัวแบ่งหน้าเฉพาะ](./excel-remove-specific-page-break/) | เรียนรู้วิธีการลบตัวแบ่งหน้าที่เฉพาะเจาะจงออกจากไฟล์ Excel ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ในคู่มือทีละขั้นตอนที่ครอบคลุมนี้  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

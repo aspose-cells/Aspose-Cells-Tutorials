@@ -53,10 +53,6 @@ title: Maak een Excel-werkmap en sla deze op als bestand in C#
 url: /nl/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Excel-werkmap en sla deze op als bestand in C#
 
 Als je een **Excel-werkmap** vanaf nul moet **maken**, laat deze tutorial zien hoe je dit doet in C# met Aspose.Cells. Je ziet een beknopt, end‑to‑end voorbeeld dat niet alleen de werkmap maakt, maar ook **de werkmap opslaat als bestand** en laat zien hoe je **een Excel‑bestand programmatically maakt**.
@@ -221,8 +217,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel-werkmap maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Hoe een Excel-werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

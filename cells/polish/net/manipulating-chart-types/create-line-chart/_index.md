@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres liniowy
 
 ## Wstęp
@@ -164,11 +158,3 @@ Oczywiście! Odpowiedzi i pytania znajdziesz na [Forum Aspose.Cells](https://for
 
 ### Jak kupić licencję?  
 Licencje można łatwo nabyć za pośrednictwem [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

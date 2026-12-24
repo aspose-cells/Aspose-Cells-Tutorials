@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatérvényesítés és -szűrés
 
 ## Bevezetés
@@ -32,11 +26,3 @@ Most pedig térjünk rá az adatellenőrzésre. Ha valaha is szembesültél a he
 Tanuld meg, hogyan alkalmazhatsz speciális szűrőket Excelben C# és Aspose.Cells használatával. Lépésről lépésre útmutató az egyszerű megvalósításhoz.
 ### [Érvényesítési terület hozzáadása cellákhoz Excelben](./add-validation-area-to-cells-in-excel/)
 Tanuld meg, hogyan adhatsz hozzá érvényesítési területeket az Excelben az Aspose.Cells for .NET használatával lépésről lépésre bemutatott útmutatónkkal. Növeld az adatintegritásodat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

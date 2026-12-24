@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Sayfalarını Nasıl Güvence Altına Alırsınız
 
 ## giriiş
@@ -173,12 +166,3 @@ Excel sayfalarınızı korumaya hazır mısınız? Sağlanan kod parçacıkları
 Ek destek için katılın [Aspose Topluluk Forumu](https://forum.aspose.com/c/cells/9) Diğer kullanıcılar ve uzmanlarla bağlantı kurmak için.
 
 Excel çalışma kitaplarınızı güvence altına almak için yolculuğunuza bugün başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

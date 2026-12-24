@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث عنصر صيغة Power Query في المصنف
 
 ## مقدمة
@@ -90,12 +84,3 @@ Console.WriteLine("UpdatePowerQueryFormulaItem executed successfully.");
 راجع الوثائق للحصول على إرشادات شاملة وأمثلة. تفضل بزيارة [التوثيق](https://reference.aspose.com/cells/net/).
 ### كيف يمكنني الإبلاغ عن الأخطاء أو المشكلات المتعلقة بـ Aspose.Cells؟
 يمكنك التواصل مع المنتدى المدعوم لديهم للحصول على المساعدة فيما يتعلق بأي مشكلات تواجهها.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

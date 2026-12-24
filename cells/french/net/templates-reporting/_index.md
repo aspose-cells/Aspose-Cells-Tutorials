@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modèles Excel et génération de rapports
 
 ## Introduction
@@ -82,11 +76,3 @@ Apprenez à créer un classeur Excel à partir d'un modèle et à générer auto
 
 ### [Comment remplir un modèle Excel et générer plusieurs feuilles avec Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Apprenez à remplir un modèle Excel et à créer plusieurs feuilles automatiquement avec Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

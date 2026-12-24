@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczytaj czas utworzenia komentarzy wątkowych w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -92,11 +86,3 @@ Tak, możesz wypróbować Aspose.Cells za darmo, odwiedzając stronę [strona z 
 Oczywiście! Możesz zmodyfikować odwołanie do komórki w `GetThreadedComments` metoda dostępu do komentarzy z dowolnej komórki.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Aby uzyskać pomoc, możesz odwiedzić stronę [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

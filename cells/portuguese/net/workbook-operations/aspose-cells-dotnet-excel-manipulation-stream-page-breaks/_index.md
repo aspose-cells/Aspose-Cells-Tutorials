@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação de arquivos .NET Excel com Aspose.Cells: quebras de fluxo e de página
 
 No dinâmico campo do desenvolvimento de software, dominar a manipulação programática de arquivos do Excel é essencial. Seja gerando relatórios, automatizando o processamento de dados ou integrando sistemas complexos, o manuseio eficiente de arquivos do Excel pode economizar inúmeras horas. Este guia completo o guiará pelo uso do Aspose.Cells para .NET para abrir um arquivo do Excel via FileStream e manipular quebras de página em planilhas — transformando sua abordagem para a automação do Excel.
@@ -149,11 +142,3 @@ Para aprimorar ainda mais suas capacidades, explore recursos adicionais do Aspos
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial ajude você a lidar com a manipulação de arquivos do Excel com confiança. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

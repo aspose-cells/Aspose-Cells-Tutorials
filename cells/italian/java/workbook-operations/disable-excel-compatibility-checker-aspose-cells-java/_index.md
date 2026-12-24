@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come disattivare il controllo di compatibilità nei file Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -134,11 +127,3 @@ Seguendo questa guida, hai imparato a disabilitare il controllo di compatibilit�
 - [Ottieni una prova gratuita](https://releases.aspose.com/cells/java/)
 - [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto della comunità](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

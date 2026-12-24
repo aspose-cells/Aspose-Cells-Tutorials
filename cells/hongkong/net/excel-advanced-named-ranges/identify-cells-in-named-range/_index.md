@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中辨識命名範圍內的儲存格
 
 ## 介紹
@@ -135,11 +129,3 @@ Aspose.Cells for .NET 是一個功能強大的函式庫，可讓開發人員以�
 
 ### 在哪裡可以找到有關 Aspose.Cells 的更多資訊？
 檢查 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

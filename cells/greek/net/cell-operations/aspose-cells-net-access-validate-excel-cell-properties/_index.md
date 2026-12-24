@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποκτήσετε πρόσβαση και να επικυρώσετε ιδιότητες κελιών στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -168,11 +161,3 @@ Console.WriteLine("Ignore blank: " + ignoreBlank);
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/cells/9)
 
 Μη διστάσετε να ανατρέξετε στην τεκμηρίωση ή στα φόρουμ της κοινότητας εάν χρειάζεστε περαιτέρω βοήθεια. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

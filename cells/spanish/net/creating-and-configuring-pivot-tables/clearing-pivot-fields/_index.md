@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo borrar campos dinámicos mediante programación en .NET
 
 ## Introducción
@@ -156,11 +150,3 @@ Puede trabajar con varios formatos de Excel como XLS, XLSX, CSV y muchos más.
 
 ### ¿Existe una comunidad de ayuda con Aspose.Cells?
 ¡Por supuesto! Puedes encontrar el soporte de la comunidad de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

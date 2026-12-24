@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells 在 .NET 中建立圖表：綜合指南
 
 ## 介紹
@@ -210,11 +203,3 @@ Workbook workbook = new Workbook();
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 透過這份全面的指南，您可以使用 Aspose.Cells 的強大圖表功能來增強基於 Excel 的應用程式。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

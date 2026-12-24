@@ -20,10 +20,6 @@ title: GridJsで行を挿入する方法 – 複数行を素早く追加
 url: /ja/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJsで行を挿入する方法 – 複数行を素早く追加
 
 永遠に続くようなループを書かずに **GridJs のデータグリッドに行を挿入する方法** を考えたことはありませんか？ あなただけではありません。多くのエンタープライズアプリでは、バルクインポート用、テンプレート用、あるいは将来のデータ用のプレースホルダーとしてスペースを確保する必要が出てきます。良いニュースは、GridJs がその重い作業を一手でやってくれるメソッドを提供していることです。
@@ -201,8 +197,3 @@ namespace GridJsDemo
 次のステップは？ CSV ファイルからのバルクインポートと組み合わせたり、ユーザー入力に応じた条件付き行作成を試したりしてみてください。行の削除、ソート、条件付き書式設定に興味がある場合も、同じ API の自然な拡張として実装できます。
 
 Happy coding, and may your grids always stay perfectly sized!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

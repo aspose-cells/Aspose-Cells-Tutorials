@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 독일어 로케일에서 명명된 범위 수식 지원
 
 ## 소개
@@ -81,11 +75,3 @@ Excel에서 명명된 범위를 사용하면 셀이나 셀 범위에 설명적�
 네, Aspose.Cells for .NET은 Excel 파일을 프로그래밍 방식으로 만들고, 읽고, 수정할 수 있는 강력한 라이브러리입니다. 워크시트 생성, 셀 서식 지정, 수식 및 함수 적용 등 다양한 작업을 수행할 수 있습니다.
 ### Aspose.Cells for .NET에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 .NET용 Aspose.Cells에 대한 설명서는 다음에서 찾을 수 있습니다. [Aspose 문서 웹사이트](https://reference.aspose.com/cells/net/). 또한 라이브러리의 최신 버전을 다음에서 다운로드할 수 있습니다. [.NET용 Aspose.Cells 다운로드 페이지](https://releases.aspose.com/cells/net/)추가 지원이 필요하거나 질문이 있는 경우 Aspose 지원팀에 문의할 수 있습니다. [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

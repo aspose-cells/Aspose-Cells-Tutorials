@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst met vorm roteren in Excel
 
 ## Invoering
@@ -116,11 +110,3 @@ Ja, de functionaliteit kan worden toegepast op oudere formaten die door Aspose.C
 U kunt de uitgebreide [documentatie](https://reference.aspose.com/cells/net/) voor meer inzichten.
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt om ondersteuning vragen door de website te bezoeken [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

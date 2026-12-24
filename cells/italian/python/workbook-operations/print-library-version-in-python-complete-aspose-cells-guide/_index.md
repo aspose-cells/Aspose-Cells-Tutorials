@@ -30,10 +30,6 @@ title: Stampa la versione della libreria in Python – Guida completa a Aspose.C
 url: /it/python/workbook-operations/print-library-version-in-python-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stampa la versione della libreria in Python – Guida completa ad Aspose.Cells
 
 Ti sei mai chiesto **come stampare la versione della libreria** di un pacchetto di terze parti senza dover scavare nella documentazione? Non sei l'unico. In molti progetti è necessario confermare che la build corretta di Aspose.Cells sia installata, soprattutto quando sono coinvolte pipeline CI o più ambienti. Questo tutorial ti mostra esattamente come **stampare la versione della libreria** per Aspose.Cells in Python, e nel frattempo tratteremo anche **come ottenere la versione del pacchetto**, **recuperare le informazioni sulla versione python**, e il modo corretto di **import aspose.cells python**.
@@ -226,8 +222,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come recuperare la versione di Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
 - [Come implementare un controllore di versione per Aspose.Cells in C# - Guida all'ottimizzazione delle prestazioni](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
 - [Come impostare la versione del documento Excel usando Aspose.Cells per Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

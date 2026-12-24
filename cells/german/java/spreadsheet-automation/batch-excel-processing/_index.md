@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stapelverarbeitung in Excel
-
 
 Die manuelle Verarbeitung mehrerer Excel-Dateien in einem Batch-Prozess kann zeitaufwändig und fehleranfällig sein. In diesem Tutorial erfahren Sie, wie Sie die Batch-Verarbeitung von Excel mit Aspose.Cells für Java, einer leistungsstarken Java-API für die Arbeit mit Excel-Dateien, optimieren.
 
@@ -111,11 +104,3 @@ Die Automatisierung der Excel-Batchverarbeitung mit Aspose.Cells für Java verei
    Erkunden Sie die API-Dokumentation unter [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) für ausführliche Informationen und Beispiele.
 
 Optimieren Sie Ihre Excel-Batchverarbeitungsaufgaben und steigern Sie die Produktivität mit Aspose.Cells für Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

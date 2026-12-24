@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering .NET Data Integration with Aspose.Cells: Smart Markers and XML Loading Techniques
 
 ## Introduction
@@ -214,11 +207,3 @@ Consider processing data in batches, optimizing memory usage, and avoiding repea
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
 - [Purchase License Options](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

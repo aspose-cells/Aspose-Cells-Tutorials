@@ -13,12 +13,6 @@ url: /ko/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java를 사용하여 Excel 차트에 텍스트 상자 추가하는 방법
 
 ## 소개
@@ -239,10 +233,3 @@ A: 공식 Aspose.Cells 문서와 샘플 저장소에는 동적 시리즈, 차트
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.Cells Java 25.3  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # A4-es papírméret beállítása Excelben az Aspose.Cells Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -189,11 +182,3 @@ A készségeid további bővítéséhez:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el utazását még ma az Aspose.Cells Java segítségével, és aknázza ki az Excel fájlkezelésben rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

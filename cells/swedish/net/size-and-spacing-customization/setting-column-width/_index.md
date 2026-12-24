@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in kolumnbredd i pixlar med Aspose.Cells för .NET
 
 ## Introduktion
@@ -90,12 +84,3 @@ Nej, att ändra kolumnbredden påverkar bara det specifika kalkylbladet du arbet
 Aspose.Cells är främst utformat för .NET-språk, men det finns även versioner för Java, Android och andra plattformar.
 ### Finns det något sätt att återställa ändringar jag har gjort?
 Om du sparar ändringar i en ny fil kommer originalet att förbli oförändrat. Spara alltid säkerhetskopior när du utför ändringar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

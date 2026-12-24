@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Walidacja i filtrowanie danych w programie Excel
 
 ## Wstęp
@@ -32,11 +26,3 @@ Teraz zagłębmy się w walidację danych. Jeśli kiedykolwiek miałeś problem 
 Dowiedz się, jak stosować zaawansowane filtry w programie Excel za pomocą języka C# i Aspose.Cells. Dołączony przewodnik krok po kroku ułatwiający implementację.
 ### [Dodaj obszar walidacji do komórek w programie Excel](./add-validation-area-to-cells-in-excel/)
 Naucz się dodawać obszary walidacji w programie Excel za pomocą Aspose.Cells dla .NET dzięki naszemu przewodnikowi krok po kroku. Zwiększ integralność swoich danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

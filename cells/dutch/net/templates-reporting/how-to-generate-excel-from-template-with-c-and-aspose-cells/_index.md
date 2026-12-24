@@ -33,10 +33,6 @@ title: Hoe Excel genereren vanuit een sjabloon met C# en Aspose.Cells
 url: /nl/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer Excel vanuit sjabloon in C# – volledige stapsgewijze handleiding
 
 Als je **Excel vanuit sjabloon wilt genereren** in een .NET‑project, laat deze tutorial je een kant‑klaar werkende oplossing zien. Met Aspose.Cells Smart Markers kun je een vooraf ontworpen werkmap vullen met master‑detail‑gegevens en een professioneel rapport maken zonder zelf Excel‑specifieke formules te schrijven.
@@ -349,8 +345,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑rapport te genereren door een Excel‑sjabloon te combineren met Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [Hoe een Excel‑rapport te genereren in C# – volledige gids met SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: Excel genereren vanuit model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: C#でPNGピボット画像を作成する – 完全ステップバイス
 url: /ja/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で PNG ピボット画像を作成する – 完全ステップバイステップガイド
 
 C# を使って Excel ブックから直接 **PNG ピボット画像** を作成したいですか？このチュートリアルでは、**ピボットテーブル画像をエクスポート**し、**ピボットテーブルを PNG にレンダリング**し、**ピボット画像を保存**する方法をたった 3 行のコードでご紹介します。  
@@ -250,8 +246,3 @@ Happy coding, and enjoy turning those data‑heavy pivots into lightweight PNGs!
 - [Aspose.Cells for .NET を使用して Excel にピボットテーブルを作成する](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Aspose.Cells .NET でピボットテーブル用スライサーを作成する](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [.NET でプログラムから新しいピボットテーブルを作成する](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

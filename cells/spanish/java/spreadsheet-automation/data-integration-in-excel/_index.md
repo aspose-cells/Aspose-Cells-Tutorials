@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integración de datos en Excel
-
 
 La integración de datos es un aspecto crucial del trabajo con Excel, ya que permite recopilar información de diversas fuentes, analizarla y tomar decisiones informadas. En esta guía, le guiaremos a través del proceso de integración de datos en Excel con Aspose.Cells para Java. Encontrará instrucciones paso a paso y ejemplos de código fuente para optimizar su flujo de trabajo.
 
@@ -111,11 +104,3 @@ El tamaño de los datos integrados depende de la memoria del sistema y de las li
 Si bien Aspose.Cells para Java es una opción sólida, alternativas como Apache POI también ofrecen capacidades de integración con Excel.
 
 Esta guía completa te ayudará a dominar la integración de datos en Excel con Aspose.Cells para Java. Explora más a fondo y adapta estos pasos a tus necesidades. ¡Feliz integración de datos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

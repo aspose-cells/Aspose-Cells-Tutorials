@@ -38,10 +38,6 @@ title: Cómo usar Aspose.Cells para eliminar filas en una tabla de Excel manteni
 url: /es/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar Aspose.Cells para eliminar filas en una tabla de Excel manteniendo el encabezado
 
 Si necesita **aspose cells delete rows** de una tabla pero mantener la fila de encabezado, esta guía muestra una solución completa y ejecutable. Verá por qué una llamada directa a `ListObject.DeleteRows` falla cuando la tabla está protegida, y cómo sortear esa limitación sin comprometer la integridad de los datos.
@@ -274,8 +270,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Aspose Cells Delete Rows – Proteger la fila de encabezado en Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

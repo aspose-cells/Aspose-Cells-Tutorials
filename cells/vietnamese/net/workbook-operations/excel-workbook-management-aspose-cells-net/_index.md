@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý sổ làm việc Excel chuyên nghiệp với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -153,12 +146,3 @@ Trong hướng dẫn này, bạn đã học cách quản lý thư mục và tạ
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái khám phá những tài nguyên này để hiểu sâu hơn về Aspose.Cells cho .NET và viết mã vui vẻ nhé!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

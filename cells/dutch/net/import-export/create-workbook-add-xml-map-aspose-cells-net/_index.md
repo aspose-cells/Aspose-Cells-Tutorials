@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een werkmap maken en er een XML-kaart aan toevoegen met Aspose.Cells .NET
 
 ## Invoering
@@ -185,11 +178,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je een nieuwe Excel-werkmap maa
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door gebruik te maken van deze bronnen kunt u de functionaliteiten van Aspose.Cells verder verkennen en uw mogelijkheden voor gegevensbeheer in .NET-toepassingen verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

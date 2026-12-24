@@ -50,10 +50,6 @@ url: /pt/java/charts-graphs/create-chart-workbook-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar arquivo xlsx Java com gráficos Aspose.Cells
 
 ## Introdução
@@ -268,10 +264,3 @@ Agora você tem uma receita completa e pronta para produção para **criar arqui
 - [Domine Aspose.Cells em Java: Configurar Workbook e Visualizar Dados com Gráficos](/cells/java/charts-graphs/aspose-cells-java-setup-data-visualization/)
 - [Domine Excel com Aspose.Cells Java: Criação de Workbook e Personalização de Gráficos](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Adicionar Rótulos de Dados ao Gráfico Excel com Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

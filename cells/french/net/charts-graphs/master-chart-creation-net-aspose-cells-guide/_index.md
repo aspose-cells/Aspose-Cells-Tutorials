@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création de graphiques dans .NET avec Aspose.Cells : un guide complet
 
 ## Introduction
@@ -210,11 +203,3 @@ Les prochaines étapes incluent l'exploration de fonctionnalités plus avancées
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide complet, vous êtes prêt à enrichir vos applications Excel avec de puissantes fonctionnalités graphiques grâce à Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

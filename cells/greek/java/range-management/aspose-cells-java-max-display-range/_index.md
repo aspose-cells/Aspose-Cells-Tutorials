@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πρόσβαση στο μέγιστο εύρος εμφάνισης σε βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells Java
 ## Εισαγωγή
 Η πλοήγηση σε μεγάλα βιβλία εργασίας του Excel μπορεί να είναι δύσκολη, ειδικά όταν είναι απαραίτητο να προσδιοριστεί το μέγιστο εύρος εμφάνισης ενός φύλλου εργασίας. Αυτό το σεμινάριο αξιοποιεί το Aspose.Cells για Java για αποτελεσματική πρόσβαση και κατανόηση αυτής της κρίσιμης πτυχής.
@@ -118,11 +111,3 @@ System.out.println("Maximum Display Range: " + range.getRefersTo());
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμαστικές λήψεις Aspose](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

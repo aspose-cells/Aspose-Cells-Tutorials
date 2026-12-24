@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex-ersättning
 
 ## Introduktion
@@ -141,11 +135,3 @@ Ja, du kan skapa mer komplexa regex-mönster för att matcha flera termer samtid
 
 ### Var kan jag hitta fler exempel och dokumentation för Aspose.Cells?  
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

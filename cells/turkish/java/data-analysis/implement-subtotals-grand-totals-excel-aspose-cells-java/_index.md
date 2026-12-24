@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java kullanarak Excel'de Alt Toplamlar ve Genel Toplamlar Nasıl Uygulanır
 
 ## giriiş
@@ -203,11 +196,3 @@ Aspose.Cells özelliklerini daha ayrıntılı incelemek için şuraya göz atın
 - [Destek Forumu](https://forum.aspose.com/c/cells/9) 
 
 Java için Aspose.Cells'in gücünü kucaklayın ve Excel otomasyonunuzu bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

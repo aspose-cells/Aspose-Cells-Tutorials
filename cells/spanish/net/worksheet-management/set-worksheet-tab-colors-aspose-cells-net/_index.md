@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la manipulación de Excel con Aspose.Cells .NET: Configuración de los colores de las pestañas de la hoja de cálculo
 
 ## Introducción
@@ -165,12 +158,3 @@ Ha aprendido a abrir, acceder y modificar libros de Excel con Aspose.Cells para 
 - **Foro de soporte:** [Únase a la discusión](https://forum.aspose.com/c/cells/9)
 
 ¡Feliz codificación y deja que tus archivos de Excel brillen con claridad y organización!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

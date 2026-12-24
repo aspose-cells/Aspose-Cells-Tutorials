@@ -30,10 +30,6 @@ title: पिवट टेबल को PNG के रूप में एक्
 url: /hi/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Table को PNG के रूप में निर्यात करने की पूरी Java गाइड
 
 क्या आपने कभी **pivot को निर्यात** करने के बारे में सोचा है, बिना उसकी स्टाइलिंग खोए? शायद आपको रिपोर्ट, ई‑मेल अटैचमेंट या डैशबोर्ड पर एक त्वरित थंबनेल के लिए वह pivot चार्ट चाहिए। इस ट्यूटोरियल में हम **save range as PNG** करने के सटीक चरणों को Aspose.Cells for Java का उपयोग करके दिखाएंगे, और प्रत्येक लाइन क्यों महत्वपूर्ण है, यह समझाएंगे। कोई फालतू बात नहीं, सिर्फ एक चलाने योग्य समाधान जिसे आप आज ही कॉपी‑पेस्ट कर सकते हैं।
@@ -215,7 +211,6 @@ public class ExportPivotAsPng {
 
 ![pivot निर्यात उदाहरण](pivot_export_example.png "pivot निर्यात उदाहरण – Java Aspose.Cells PNG निर्यात")
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -223,8 +218,3 @@ public class ExportPivotAsPng {
 - [Aspose.Cells Java का उपयोग करके Excel वर्कशीट को PNG में निर्यात करने का तरीका](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel वर्कबुक को इमेज के रूप में निर्यात करने का चरण‑दर‑चरण गाइड](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel में Pivot Tables बनाने का व्यापक गाइड](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

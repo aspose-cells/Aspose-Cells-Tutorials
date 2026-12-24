@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET における Excel のセキュリティと保護
 
 機密性の高いスプレッドシートデータのセキュリティ保護は、多くのビジネスアプリケーションにとって不可欠な要件です。Aspose.Cells for .NETは、Excelドキュメントを不正アクセスや改ざんから保護するための様々なセキュリティ対策を実装するための堅牢な機能を提供します。これらのチュートリアルでは、承認されたユーザーによる適切なアクセスを維持しながら、スプレッドシートのコンテンツを保護する包括的なセキュリティソリューションをプログラムで適用する方法を説明します。
@@ -19,7 +12,6 @@
 強力なパスワードによるワークブックの暗号化、認証と整合性検証のためのデジタル署名の適用、構造変更を防ぐためのワークシート保護の実装、特定のセルをロックしながら他のセルは編集可能にする、VBAプロジェクトの改ざん防止、ドキュメント権限の管理といったテクニックを習得します。これらのセキュリティ機能により、アプリケーションはコンプライアンス要件を満たし、知的財産を保護し、Excelドキュメントの共有時にデータの機密性を維持できます。
 
 財務スプレッドシートのセキュリティ保護、レポート テンプレートの保護、ロールベースのアクセス制御の実装、ドキュメントの信頼性の確保などが必要な場合、これらのチュートリアルでは、.NET アプリケーションで Excel セキュリティ対策を効果的に実装するための実用的なガイダンスを提供します。
-
 
 ## セキュリティと保護のチュートリアル
 
@@ -130,13 +122,3 @@ Aspose.Cells Net のコードチュートリアル
 
 ### [Aspose.Cells for .NET を使用してワークシートのパスワードを検証および保護する](./verify-password-protection-aspose-cells-net)
 Aspose.Cells for .NET を使用して Excel ワークシートのパスワード保護を検証する方法を学びます。このガイドでは、セットアップ、実装、トラブルシューティングについて説明します。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

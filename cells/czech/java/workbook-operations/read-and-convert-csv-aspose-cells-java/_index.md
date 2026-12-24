@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní čtení a převod souborů CSV pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -157,11 +150,3 @@ A5: Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) klás
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí od [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Dočasná licence:** Získejte dočasnou licenci pro prodloužené testování prostřednictvím [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Získejte pomoc a podporu komunity na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

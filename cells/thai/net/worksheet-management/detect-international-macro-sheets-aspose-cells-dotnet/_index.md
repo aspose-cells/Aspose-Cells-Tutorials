@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตรวจจับแผ่นแมโครนานาชาติโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -184,12 +177,3 @@ Console.WriteLine("Sheet Type: " + sheetType);
 - [การสนับสนุนและฟอรั่มชุมชน](https://forum.aspose.com/c/cells/9)
 
 หากปฏิบัติตามคู่มือที่ครอบคลุมนี้ คุณก็พร้อมที่จะนำการตรวจจับแมโครชีตระดับนานาชาติไปใช้กับแอปพลิเคชัน .NET ของคุณโดยใช้ Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

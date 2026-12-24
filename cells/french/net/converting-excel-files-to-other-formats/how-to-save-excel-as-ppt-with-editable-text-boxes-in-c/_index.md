@@ -56,10 +56,6 @@ title: Comment enregistrer Excel en PPT avec des zones de texte modifiables en C
 url: /fr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer Excel en PPT avec des zones de texte modifiables en C#
 
 Si vous devez **enregistrer Excel en PPT** et conserver chaque zone de texte et forme modifiable, ce guide vous montre exactement comment faire. En utilisant Aspose.Cells pour .NET, vous pouvez **convertir Excel en PowerPoint** en quelques lignes de code, en préservant la mise en page originale afin que la présentation résultante puisse être modifiée dans PowerPoint sans perdre d'objets.
@@ -212,8 +208,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

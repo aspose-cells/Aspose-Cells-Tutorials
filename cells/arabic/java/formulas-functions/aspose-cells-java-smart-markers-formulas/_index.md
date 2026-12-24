@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: تنفيذ العلامات الذكية والصيغ لأتمتة Excel
 
 ## مقدمة
@@ -205,11 +198,3 @@ wb.save(outDir + "outputUsingFormulaParameterInSmartMarkerField.xlsx");
 - **تحميل:** احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/cells/java/).
 - **شراء:** الوصول إلى خيارات الترخيص المختلفة عبر [شراء Aspose](https://purchase.aspose.com/buy).
 - **النسخة التجريبية المجانية والترخيص المؤقت:** ابدأ بفترة تجريبية مجانية أو احصل على ترخيص مؤقت من [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/java/) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Công thức Excel và Tùy chọn tính toán
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Khám phá cách dùng hàm WRAPCOLS trong C# để chuyển đổi mảng thàn
 Hướng dẫn tạo workbook Excel trong C# và thiết lập công thức bằng Aspose.Cells một cách chi tiết.
 
 ### [Đánh giá công thức Excel với phạm vi tổng động bằng biến](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

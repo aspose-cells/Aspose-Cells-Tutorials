@@ -54,10 +54,6 @@ title: Cách xuất biểu đồ – Hướng dẫn đầy đủ PowerPoint C#
 url: /vi/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Biểu Đồ – Hướng Dẫn PowerPoint C# Hoàn Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách xuất biểu đồ** từ một bộ PowerPoint mà không mất khả năng chỉnh sửa chúng sau này chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, dữ liệu biểu đồ nằm trong file PPTX, và khi bạn chuyển file cho người nhận, họ thường cần chỉnh sửa một giá trị hoặc thay đổi nhãn. Tin tốt là với vài dòng C# bạn có thể giữ được khả năng chỉnh sửa, và thậm chí có thể xuất các đối tượng OLE được nhúng cùng lúc.
@@ -225,14 +221,8 @@ Hãy thử nghiệm, và cho chúng tôi biết những trường hợp đặc b
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Apply Themes to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

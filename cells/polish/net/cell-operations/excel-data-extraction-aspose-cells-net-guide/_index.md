@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie ekstrakcji danych z programu Excel: kompleksowy przewodnik dotyczący korzystania z Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -189,11 +182,3 @@ Upewnij się, że wartości komórek są zgodne z `Double` konwersje typów i ob
 
 **2. Czy mogę eksportować dane niebędące liczbami za pomocą Aspose.Cells?**
 Tak, użyj odpowiednich typów danych lub przekonwertuj je na ciągi znaków, aby zachować zgodność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

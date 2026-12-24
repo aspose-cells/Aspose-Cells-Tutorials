@@ -7,12 +7,6 @@ weight: 13
 url: /net/excel-shape-text-modifications/tile-picture-texture-shape-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tile Picture as Texture in Shape in Excel
 
 ## Introduction
@@ -92,11 +86,3 @@ Absolutely! You can repeat the steps to apply different textures to various shap
 You can seek help from Aspose's support forum to resolve any issues or queries you might have.
 ### Where can I purchase a license for Aspose.Cells?
 You can buy a license directly from the [Aspose purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

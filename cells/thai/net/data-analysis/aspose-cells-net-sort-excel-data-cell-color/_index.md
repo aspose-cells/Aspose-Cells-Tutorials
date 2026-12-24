@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้การเรียงลำดับตามสีของเซลล์โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputsampleBackGroundFile.xlsx");
 - **ใบอนุญาตชั่วคราว:** รับประกันใบอนุญาตชั่วคราวสำหรับการทดสอบและพัฒนาขยายเวลา
 
 การใช้ทรัพยากรเหล่านี้จะช่วยให้คุณมีทุกสิ่งที่จำเป็นในการเริ่มต้นใช้งาน Aspose.Cells สำหรับ .NET เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

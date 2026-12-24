@@ -57,10 +57,6 @@ title: Πώς να εξάγετε δεδομένα σε Excel χρησιμοπο
 url: /el/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε δεδομένα σε Excel χρησιμοποιώντας ένα πρότυπο C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **εξαγωγή δεδομένων σε Excel** από μια εφαρμογή .NET, αυτός ο οδηγός παρουσιάζει μια πλήρη λύση που εκτελείται από άκρη σε άκρη. Φορτώνοντας ένα πρότυπο Excel που ήδη περιέχει ετικέτες Smart Marker, μπορείτε να **αυτοματοποιήσετε τη δημιουργία Excel** και να παραγάγετε ένα επαγγελματικό **employee report Excel** χωρίς να γράψετε κώδικα κελί‑με‑κελί.
@@ -282,8 +278,3 @@ namespace ExcelExportDemo
 - [Εξαγωγή δεδομένων σε Excel: Συμπλήρωση προτύπου από πίνακα σε C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Εξαγωγή δεδομένων σε Excel – Πλήρης οδηγός για τη συμπλήρωση προτύπου Excel με Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [Πώς να φορτώσετε πρότυπο και να δημιουργήσετε αναφορά Excel με SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

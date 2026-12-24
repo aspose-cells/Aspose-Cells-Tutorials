@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating Dynamic Excel Reports & Configuring PDF Bookmarks with Aspose.Cells Java
 
 ## Introduction
@@ -202,11 +195,3 @@ For further exploration, consider diving into more advanced features like chart 
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Purchase a License](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

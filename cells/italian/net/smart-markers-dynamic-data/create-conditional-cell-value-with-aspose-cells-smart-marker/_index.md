@@ -54,10 +54,6 @@ title: Crea valore di cella condizionale con Smart Marker di Aspose.Cells
 url: /it/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea valore di cella condizionale con Aspose.Cells Smart Marker
 
 Ti sei mai chiesto come **creare un valore di cella condizionale** in un file Excel senza scrivere milioni di righe di VBA? Non sei solo. Molti sviluppatori devono compilare modelli in base a regole di business—pensa a prezzi “Premium” vs. “Standard”—mantenendo il workbook Excel pulito e manutenibile.
@@ -254,8 +250,3 @@ Run
 - [Genera report Excel dinamici usando Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Popola Excel con dati usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Come accedere a una cella Excel per nome usando Aspose.Cells per .NET&#58; Guida passo passo](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

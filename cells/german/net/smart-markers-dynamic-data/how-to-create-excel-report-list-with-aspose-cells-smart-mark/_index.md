@@ -56,10 +56,6 @@ title: Wie man eine Excel‑Berichtsliste mit Aspose.Cells Smart Markern erstell
 url: /de/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Excel-Berichtsliste mit Aspose.Cells Smart Markers erstellt
 
 Wenn Sie eine **Excel-Berichtsliste** aus verschachtelten Bestelldaten erstellen müssen, bietet Ihnen dieses Tutorial eine sofort einsatzbereite Lösung. Sie sehen, wie Sie **Bestellungen nach Excel exportieren** können, indem Sie Aspose.Cells Smart Markers nutzen, sodass der gesamte Vorgang mit einem einzigen Methodenaufruf abgeschlossen wird.
@@ -291,8 +287,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Listenobjekte mit Aspose.Cells .NET erstellen: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Wie man Excel‑Tabellen mit Aspose.Cells für .NET erstellt und formatiert | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Wie man sichtbare Excel‑Zeilen mit Aspose.Cells für .NET exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

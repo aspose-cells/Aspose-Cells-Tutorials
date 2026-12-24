@@ -59,10 +59,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε HT
 url: /el/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από DOCX – Ολοκληρωμένος Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές** ενώ μετατρέπετε ένα αρχείο DOCX σε HTML; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το παραγόμενο HTML φαίνεται σωστό στον υπολογιστή τους αλλά σπάει σε άλλον επειδή λείπουν οι απαιτούμενες γραμματοσειρές. Τα καλά νέα; Με λίγες γραμμές κώδικα μπορείτε να ενσωματώσετε κάθε γραμματοσειρά απευθείας στο HTML ώστε να αποδίδει ακριβώς όπως το αρχικό έγγραφο Word — χωρίς εξωτερικά αρχεία γραμματοσειρών.
@@ -264,8 +260,3 @@ foreach (var file in docxFiles)
 - [Πώς να Φορτώσετε και να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας το Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας το Aspose.Cells Java | Οδηγός Λειτουργιών Φύλλου Εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

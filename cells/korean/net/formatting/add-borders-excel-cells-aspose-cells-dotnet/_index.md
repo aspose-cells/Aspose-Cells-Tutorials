@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 셀에 테두리를 추가하는 방법
 오늘날 데이터 중심 세상에서는 정보를 명확하고 효과적으로 표현하는 것이 매우 중요합니다. 대시보드, 재무제표, 프로젝트 계획 등 어떤 문서를 작성하든 테두리를 추가하면 문서의 시각적인 매력을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 C#에서 Excel 셀에 세련된 테두리를 추가하는 방법을 안내합니다.
 
@@ -148,11 +141,3 @@ Aspose.Cells for .NET을 사용하여 셀에 테두리를 추가하는 것은 �
 - **무료 체험**: 무료 체험판을 통해 라이브러리를 테스트해보세요 [여기](https://releases.aspose.com/cells/net/)
 - **임시 면허**: 모든 기능에 대한 전체 액세스를 위해 임시 라이선스를 요청하세요 [여기](https://purchase.aspose.com/temporary-license/)
 - **지원하다**토론에 참여하거나 질문을 하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

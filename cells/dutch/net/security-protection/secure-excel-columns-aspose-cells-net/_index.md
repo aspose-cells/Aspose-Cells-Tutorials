@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Specifieke kolommen in een Excel-werkblad beveiligen met Aspose.Cells .NET
 
 Ontgrendel de kracht van veilig gegevensbeheer in uw Excel-bestanden door te leren hoe u specifieke werkbladkolommen kunt beveiligen met Aspose.Cells voor .NET. Deze robuuste bibliotheek is perfect voor spreadsheetbewerking.
@@ -156,11 +149,3 @@ Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) v
 - **Gratis proefperiode**: [Gratis uitproberen](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

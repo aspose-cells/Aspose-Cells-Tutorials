@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szeletelő létrehozása pivot táblához az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -107,11 +101,3 @@ Az Aspose.Cells egy fizetős könyvtár, de a próbaidőszak alatt ingyenesen ki
 Ellenőrizheti a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) további részletekért.
 ### Van mód támogatást kérni az Aspose.Cells-hez?
 Természetesen! Segítségért forduljon a következőhöz: [Aspose fóruma](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

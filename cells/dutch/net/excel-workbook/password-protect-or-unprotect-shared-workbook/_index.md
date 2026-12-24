@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gedeelde werkmap met wachtwoord beveiligen of de beveiliging ervan opheffen
 
 ## Invoering
@@ -126,11 +120,3 @@ Aspose.Cells ondersteunt voornamelijk .NET, maar ze hebben ook bibliotheken voor
 
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt contact met ons opnemen via hun ondersteuningsforum: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

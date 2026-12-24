@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-weergavebereiken in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -198,11 +191,3 @@ Voor verdere verkenning kunt u dieper ingaan op de geavanceerdere functies van A
 
 **Vraag 4: Wat moet ik doen als mijn dataset te groot is voor het JVM-geheugen?**
 - Overweeg het gebruik van technieken zoals het streamen van gegevens of het optimaliseren van uw code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

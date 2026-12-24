@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thay đổi hiệu quả bố cục bảng Pivot Excel bằng Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc quản lý và trình bày các tập dữ liệu phức tạp một cách hiệu quả là rất quan trọng. Cho dù bạn là nhà phân tích kinh doanh hay nhà phát triển phần mềm, việc thành thạo thao tác lập trình trên các tệp Excel có thể là một bước ngoặt. Hướng dẫn này sẽ hướng dẫn bạn cách thay đổi bố cục PivotTable bằng Aspose.Cells cho .NET trong C#. Bằng cách tận dụng thư viện mạnh mẽ này, bạn sẽ hợp lý hóa quy trình phân tích dữ liệu của mình.
@@ -177,11 +170,3 @@ A5: Ghé thăm [Trang web Aspose](https://purchase.aspose.com/temporary-license/
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn này, bạn đã sẵn sàng cải thiện bài thuyết trình PivotTable của mình bằng Aspose.Cells .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

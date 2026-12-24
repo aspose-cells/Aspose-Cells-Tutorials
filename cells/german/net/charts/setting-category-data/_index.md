@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie Excel-Diagramme mit Aspose.Cells für .NET
 Dieses Beispiel zeigt, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe erstellen, diese mit Beispieldaten füllen und ein Säulendiagramm generieren. Die Schritt-für-Schritt-Anleitung umfasst das Erstellen einer Arbeitsmappe, das Hinzufügen von Daten, das Festlegen von Kategoriebeschriftungen und die Konfiguration des Diagramms. Aspose.Cells bietet eine leistungsstarke API zur Automatisierung der Erstellung und Bearbeitung von Excel-Dateien in .NET-Anwendungen und erleichtert so die programmgesteuerte Erstellung dynamischer Diagramme.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanweisungen  
 
 Um Aspose.Cells für .NET zu verwenden, führen Sie die folgenden Schritte aus:  
@@ -46,11 +35,3 @@ Um Aspose.Cells für .NET zu verwenden, führen Sie die folgenden Schritte aus:
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

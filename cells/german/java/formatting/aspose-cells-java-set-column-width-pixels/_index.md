@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Spaltenbreite in Pixeln festlegen
 
 ## Einführung
@@ -177,12 +170,3 @@ Sind Sie bereit, diese Techniken umzusetzen? Tauchen Sie voller Zuversicht in Ih
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Cells für Java und transformieren Sie noch heute Ihre Excel-Dokumentenverwaltung!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

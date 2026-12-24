@@ -24,10 +24,6 @@ title: Форматирование DateTime в ISO в C# – Полное ру
 url: /ru/net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование datetime в ISO в C# – Полное руководство
 
 Когда‑нибудь вам нужно было **format datetime to iso**, но источник находится в Excel‑файле? Возможно, ячейка содержит японскую эру, например “令和3年5月1日”, и вы ломаете голову, как превратить её в чистую строку `2021‑05‑01`. Вы не одиноки. В этом руководстве мы **extract date from excel**, разберём японскую эру и затем **display iso date** в консоли — всё с помощью нескольких строк C# и Aspose.Cells.
@@ -220,8 +216,3 @@ string isoDateTime = parsedValue.DateTimeValue.ToString("yyyy-MM-ddTHH:mm:ss");
 Экспериментируйте с различными форматами дат, часовыми поясами или даже пользовательскими календарями. Гибкость Aspose.Cells позволяет почти всегда находить решение.
 
 Счастливого кодинга, и пусть все ваши даты будут идеально ISO‑совместимыми!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

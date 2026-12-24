@@ -26,10 +26,6 @@ title: Como salvar a pasta de trabalho em C# – Guia completo para limpar filtr
 url: /pt/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar uma Pasta de Trabalho em C# – Guia Completo para Limpar Filtros e Exportar Excel
 
 Já se perguntou **como salvar uma pasta de trabalho** depois de remover aquelas irritantes setas de filtro? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando precisam remover programaticamente um filtro, ler um arquivo Excel em C#, e então persistir as alterações sem perder dados. A boa notícia? É bastante simples quando você conhece os passos corretos.
@@ -226,8 +222,3 @@ Experimente, ajuste os caminhos e teste com tabelas ou planilhas adicionais. Qua
 Tem perguntas ou um cenário Excel complicado? Deixe um comentário abaixo e vamos solucionar juntos. Boa codificação!  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

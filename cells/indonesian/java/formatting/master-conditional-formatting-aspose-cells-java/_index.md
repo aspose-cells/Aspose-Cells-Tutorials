@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementasi Aspose.Cells Java: Menguasai Pemformatan Bersyarat dengan Rumus
 
 ## Bevezetés
@@ -232,11 +225,3 @@ A: Ya, penggunaan API streaming membantu mengelola penggunaan memori untuk kumpu
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti langkah-langkah dan sumber daya ini, Anda akan diperlengkapi dengan baik untuk mengimplementasikan Aspose.Cells for Java dalam proyek Anda secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

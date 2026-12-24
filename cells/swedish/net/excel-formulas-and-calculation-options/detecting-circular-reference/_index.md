@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmatiskt identifiera cirkulär referens i Excel
 
 ## Introduktion
@@ -125,11 +119,3 @@ Du behöver Visual Studio, .NET Framework och Aspose.Cells-biblioteket installer
 Ja, Aspose.Cells erbjuder en gratis provperiod som du kan använda för att utforska dess funktioner.
 ### Var kan jag hitta mer information om Aspose.Cells?
 Du kan besöka [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för detaljerad information och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

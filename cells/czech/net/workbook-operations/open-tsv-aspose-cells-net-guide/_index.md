@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otevřít soubory TSV v .NET pomocí Aspose.Cells: Komplexní průvodce
 
 ## Zavedení
@@ -142,12 +135,3 @@ Jste připraveni zlepšit své dovednosti v oblasti správy dat? Zkuste toto ře
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/) 
 
 Ponořte se do světa efektivní správy dat s Aspose.Cells pro .NET a odemkněte nové možnosti ve svých projektech!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

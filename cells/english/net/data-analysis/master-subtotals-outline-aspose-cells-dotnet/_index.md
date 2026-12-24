@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Subtotal Application and Outline Control with Aspose.Cells .NET
 
 ## Introduction
@@ -176,12 +169,3 @@ Explore further by experimenting with different consolidation functions or adjus
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 Start implementing Aspose.Cells in your .NET projects today and experience the benefits of automated Excel data management. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация в PDF
 
 ## Введение
@@ -79,11 +73,3 @@ Aspose.Cells для .NET — это жемчужина, если вы работ
 Узнайте, как сохранить рабочую книгу Excel в PDF с помощью Aspose.Cells в C# шаг за шагом.
 ### [Как сохранить PDF из рабочей книги Excel с помощью Aspose.Cells](./how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/)
 Узнайте, как сохранить рабочую книгу Excel в PDF с помощью Aspose.Cells, используя C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

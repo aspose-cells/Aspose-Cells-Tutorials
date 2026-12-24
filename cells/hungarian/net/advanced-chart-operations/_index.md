@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális térképműveletek
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Tanuld meg, hogyan állíthatsz be diagramadatokat az Aspose.Cells for .NET hasz
 Tanuld meg, hogyan állíthatod be a diagramsorozatok értékformátum-kódját az Aspose.Cells for .NET programban ezzel a részletes, lépésről lépésre szóló útmutatóval. Tökéletes kezdőknek.
 ### [Sparkline-ok használata](./using-sparklines/)
 Tanuld meg, hogyan használhatod hatékonyan a sparkline-okat Excelben az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató a zökkenőmentes használat érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

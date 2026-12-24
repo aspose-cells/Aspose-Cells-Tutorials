@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 创建和设置 Excel 表格的样式
 
 ## 介绍
@@ -202,12 +195,3 @@ workbook.Save(Path.Combine(outputDir, "styled_output.xlsx"));
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过遵循本指南，您已朝着掌握 Aspose.Cells for .NET 迈出了重要一步。进一步探索，释放其全部潜力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

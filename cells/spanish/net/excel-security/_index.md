@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seguridad de Excel
 
 ## Introducción
@@ -35,18 +29,9 @@ Tu libro de trabajo podría contener información confidencial, y es perfectamen
 
 En conclusión, mis queridos entusiastas de Excel, el mundo de Aspose.Cells para .NET está lleno de potencial por descubrir. Nuestros tutoriales, cuidadosamente diseñados, son la clave para dominar estas herramientas. ¡Que disfruten aprendiendo y no olviden consultar los enlaces para obtener instrucciones más detalladas!
 
-
 ## Tutoriales 
 | Título | Descripción |
 | --- | --- |
 | [Configuración de protección avanzada para hojas de cálculo de Excel](./advanced-protection-settings-for-excel-worksheet/) ¡Proteja sus datos de Excel con opciones de protección avanzadas usando Aspose.Cells para .NET! Aprenda a implementar controles paso a paso con este completo tutorial.  
 | [Bloquear celda en una hoja de cálculo de Excel](./lock-cell-in-excel-worksheet/) Aprenda a bloquear celdas en hojas de cálculo de Excel con Aspose.Cells para .NET. Tutorial sencillo paso a paso para la gestión segura de datos.  
 | [Especificar autor al proteger contra escritura un libro de Excel](./specify-author-while-write-protecting-excel-workbook/) | Aprenda cómo proteger contra escritura su libro de Excel mientras especifica un autor usando Aspose.Cells para .NET en esta guía paso a paso.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

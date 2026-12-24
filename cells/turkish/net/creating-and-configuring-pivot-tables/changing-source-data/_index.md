@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tablosunun Kaynak Verilerini .NET'te Programatik Olarak Değiştirme
 
 ## giriiş
@@ -113,11 +107,3 @@ Hayır! Aspose.Cells bağımsız bir kütüphanedir, yani Excel dosyalarıyla ç
 Aspose.Cells ücretsiz deneme sürümü sunar, ancak tam işlevsellik için bir lisans satın almanız gerekir. Ayrıntıları burada bulabilirsiniz [Burada](https://purchase.aspose.com/buy).
 ### Daha fazla örnek ve desteği nerede bulabilirim?
 Daha fazla örnek ve destek için şuraya göz atın: [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) ve onların topluluk forumu [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

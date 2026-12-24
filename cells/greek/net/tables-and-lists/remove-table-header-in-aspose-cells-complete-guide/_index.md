@@ -25,10 +25,6 @@ title: Αφαίρεση κεφαλίδας πίνακα στο Aspose.Cells – 
 url: /el/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # αφαίρεση κεφαλίδας πίνακα στο Aspose.Cells – Πλήρης Οδηγός
 
 Need to **remove table header** in an Excel worksheet using Aspose.Cells? You’re not alone. Many developers stumble when they try to **how to delete rows** from a ListObject and end up with an `InvalidOperationException`.  
@@ -186,8 +182,3 @@ wb.Save("sample_cleared.xlsx");
 Τι ακολουθεί; Δοκιμάστε να συνδυάσετε αυτές τις τεχνικές με σενάρια αυτοματοποίησης **delete rows excel table** που επεξεργάζονται πολλαπλά φύλλα, ή εξερευνήστε το `ListObject.Clear()` για μια εντολή εκκαθάρισης μίας γραμμής. Μπορείτε επίσης να ερευνήσετε το **how to delete rows** βάσει μιας συνθήκης (π.χ., διαγραφή γραμμών όπου η τιμή μιας στήλης είναι null) – οι ίδιες αρχές ισχύουν.  
 
 Έχετε μια παραλλαγή αυτού του προβλήματος; Αφήστε ένα σχόλιο και ας συνεχίσουμε τη συζήτηση. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

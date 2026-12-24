@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalize rótulos de tabela dinâmica no .NET usando Aspose.Cells
 
 ## Introdução
@@ -207,11 +200,3 @@ R5: Entre em contato com o suporte da Aspose com os detalhes da sua licença atu
 - **Download:** [Downloads do Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Comprar:** [Compre Aspose.Cells](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Comece um teste gratuito](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

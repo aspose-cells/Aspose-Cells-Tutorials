@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kombinationsruta i kalkylblad i Excel
 
 ## Introduktion
@@ -146,11 +140,3 @@ Aspose.Cells stöder att spara filer i flera format som XLSX, XLS, CSV, PDF och 
 Nej, det finns ingen strikt gräns; du kan lägga till så många kombinationsrutor som ditt projekt kräver.
 ### Hur får jag support för Aspose.Cells?
 Du kan få stöd från [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

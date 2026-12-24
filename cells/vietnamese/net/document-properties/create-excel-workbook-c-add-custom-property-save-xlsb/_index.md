@@ -23,10 +23,6 @@ title: Tạo Workbook Excel bằng C# – Thêm Thuộc tính Tùy chỉnh & Lư
 url: /vi/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel C# – Thêm Thuộc tính Tùy chỉnh & Lưu XLSB
 
 Cần **tạo workbook Excel C#** và nhúng một số siêu dữ liệu tùy chỉnh? Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách thêm một thuộc tính tùy chỉnh, **lưu workbook dưới dạng XLSB**, và sau đó **lấy lại giá trị thuộc tính tùy chỉnh**—tất cả bằng mã ngắn gọn, sẵn sàng chạy.  
@@ -196,8 +192,3 @@ Bây giờ bạn đã biết cách **tạo workbook Excel C#**, nhúng một thu
 Bạn có thể tự do chỉnh sửa ví dụ, thay đổi ID số bằng GUID, hoặc thử nghiệm với các định dạng tệp khác nhau. API rất đơn giản; sức mạnh thực sự đến từ cách bạn sử dụng siêu dữ liệu ẩn trong logic kinh doanh của mình.
 
 Chúc lập trình vui! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

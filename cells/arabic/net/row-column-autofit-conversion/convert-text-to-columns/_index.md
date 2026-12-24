@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل النص إلى أعمدة في Aspose.Cells .NET
 
 ## مقدمة
@@ -100,12 +94,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية تتيح للمطورين 
 بالتأكيد! مع أمثلة واضحة ووثائق شاملة، حتى المبتدئين سيتمكنون من إتقانها بسرعة.
 ### ما هي الميزات الأخرى التي يقدمها Aspose.Cells؟
 إلى جانب معالجة النصوص، يدعم Aspose.Cells إنشاء المخططات، والتحقق من صحة البيانات، وحسابات الصيغ، وغير ذلك الكثير!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

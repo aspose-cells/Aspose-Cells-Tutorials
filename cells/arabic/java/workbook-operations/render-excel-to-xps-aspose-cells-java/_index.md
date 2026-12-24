@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل جداول بيانات Excel إلى تنسيق XPS باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -190,11 +183,3 @@ render.toImage(0, outDir + "CSingleWorksheetToXPS_out.xps");
 - **شراء:** شراء الترخيص مباشرة من خلال [صفحة شراء Aspose](https://purchase.aspose.com/buy) إذا لزم الأمر.
 - **نسخة تجريبية مجانية:** ابدأ بإصدار تجريبي مجاني لتقييم قدرات البرنامج في [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/java/).
 - **يدعم:** انضم إلى المناقشات واطلب المساعدة بشأن [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

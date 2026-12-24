@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Menerapkan Filter Beban Kustom dan Mengekspor Lembar Excel sebagai Gambar
 
 ## Bevezetés
@@ -187,12 +180,3 @@ Langkah selanjutnya termasuk bereksperimen dengan fitur Aspose.Cells lainnya ata
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda kini siap memanfaatkan kekuatan Aspose.Cells untuk Java dalam proyek Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

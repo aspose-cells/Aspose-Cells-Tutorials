@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové čtení čísel v tabulce v .NET
 
 ## Zavedení
@@ -89,11 +83,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro delší používání
 Ujistěte se, že používáte správné možnosti načítání a že je cesta k souboru přesná. Další podporu naleznete na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?  
 Můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datenvalidierung und -Filter
 
 ## Einführung
@@ -32,11 +26,3 @@ Lassen Sie uns nun in die Datenvalidierung eintauchen. Wenn Sie schon einmal mit
 Erfahren Sie, wie Sie mit C# und Aspose.Cells erweiterte Filter in Excel anwenden. Eine Schritt-für-Schritt-Anleitung für eine einfache Implementierung ist enthalten.
 ### [Validierungsbereich zu Zellen in Excel hinzufügen](./add-validation-area-to-cells-in-excel/)
 Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Cells für .NET Validierungsbereiche in Excel hinzufügen. Verbessern Sie Ihre Datenintegrität.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

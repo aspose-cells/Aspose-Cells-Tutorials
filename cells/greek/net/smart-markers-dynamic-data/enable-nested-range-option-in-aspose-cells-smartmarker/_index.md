@@ -33,10 +33,6 @@ title: Ενεργοποίηση της επιλογής ένθετου εύρο�
 url: /el/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση της επιλογής Nested Range στο Aspose.Cells SmartMarker
 
 Σας έχει ποτέ αναρωτηθεί πώς να **ενεργοποιήσετε την επιλογή nested range** στο Aspose.Cells SmartMarkerProcessor; Η ενεργοποίηση αυτής της δυνατότητας σας επιτρέπει να εργάζεστε με ιεραρχικά δεδομένα όπως παραγγελίες και στοιχεία γραμμής χωρίς προβλήματα.  
@@ -247,8 +243,3 @@ class Program
 - [Διαχείριση Στοιχείων με Ενσωματωμένα Αντικείμενα με Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Γέμισμα Excel με Ενσωματωμένα Δεδομένα Χρησιμοποιώντας Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Γέμισμα Excel Ενσωματωμένων Δεδομένων Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

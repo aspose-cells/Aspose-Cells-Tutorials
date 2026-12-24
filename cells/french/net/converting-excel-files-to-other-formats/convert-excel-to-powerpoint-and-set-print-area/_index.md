@@ -37,10 +37,6 @@ title: Convertir Excel en PowerPoint et définir la zone d'impression
 url: /fr/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Excel en PowerPoint et définir la zone d'impression
 
 Si vous devez **convertir Excel en PowerPoint**, ce guide vous montre exactement comment le faire en C#. En définissant d'abord une zone d'impression, vous contrôlez quelles cellules apparaissent sur chaque diapositive, et le fichier PPTX final correspond à vos attentes de mise en page. La solution répond également à « how to export Excel » et « how to set print area » en utilisant la même base de code.
@@ -245,8 +241,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment définir une zone d'impression dans Excel avec Aspose.Cells pour .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Définir la zone d'impression dans Excel et exporter vers PowerPoint – Guide étape par étape](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Définir la zone d'impression Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

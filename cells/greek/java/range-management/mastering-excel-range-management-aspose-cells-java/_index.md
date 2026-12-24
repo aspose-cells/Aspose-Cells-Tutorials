@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη Διαχείριση Εύρους Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -164,12 +157,3 @@ System.out.println("Entire Row: " + rng.getEntireRow().getAddress());
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ελπίζουμε ότι αυτός ο οδηγός ήταν διαφωτιστικός και σας ενθαρρύνει να εμβαθύνετε στις δυνατότητες του Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

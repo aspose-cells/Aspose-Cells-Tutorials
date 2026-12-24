@@ -23,10 +23,6 @@ title: XLSB को कैसे सहेजें – C# में कस्ट
 url: /hi/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB को कैसे सहेजें – C# में कस्टम प्रॉपर्टी जोड़ें
 
 क्या आपने कभी सोचा है **how to save xlsb** फ़ाइलों को सहेजते समय साथ में कुछ मेटाडेटा भी छुपा सकते हैं? शायद आप एक रिपोर्टिंग इंजन बना रहे हैं जिसे एक छुपा हुआ ProjectId चाहिए, या आप केवल वर्कशीट्स को डाउनस्ट्रीम प्रोसेसिंग के लिए टैग करना चाहते हैं। **How to save xlsb** कोई जटिल विज्ञान नहीं है, लेकिन इसे कस्टम प्रॉपर्टी के साथ मिलाने से एक छोटा ट्विस्ट जुड़ जाता है जिसे कई डेवलपर्स नजरअंदाज़ कर देते हैं।
@@ -268,8 +264,3 @@ class SaveXlsbWithCustomProperty
 बिना झिझक प्रयोग करें, प्रॉपर्टी नाम बदलें, या यदि आपको व्यापक संगतता चाहिए तो बाइनरी फॉर्मेट को XLSX में बदलें। कोई जटिल परिदृश्य है? कमेंट छोड़ें, हम साथ मिलकर समस्या हल करेंगे। Happy coding!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

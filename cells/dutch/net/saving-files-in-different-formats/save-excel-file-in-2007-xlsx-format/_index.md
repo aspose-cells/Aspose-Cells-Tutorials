@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand opslaan in 2007 xlsx-indeling
 
 ## Invoering
@@ -67,11 +61,3 @@ U kunt de documentatie raadplegen voor voorbeelden en gedetailleerde informatie 
 Ja, u kunt Aspose.Cells gebruiken in elke .NET-compatibele omgeving, niet alleen in Visual Studio.
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt toegang krijgen tot community-ondersteuning via de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

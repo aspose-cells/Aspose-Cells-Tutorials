@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a inicialização da pasta de trabalho e o estilo do subscrito com Aspose.Cells .NET
 
 No âmbito da manipulação de dados, criar e estilizar arquivos do Excel programaticamente pode otimizar fluxos de trabalho e aumentar a produtividade. Para desenvolvedores que trabalham no ecossistema .NET, o Aspose.Cells oferece uma solução poderosa para automatizar essas tarefas. Este tutorial guiará você pela inicialização de uma pasta de trabalho e pela aplicação de estilo de subscrito usando o Aspose.Cells para .NET.
@@ -173,11 +166,3 @@ Você aprendeu a inicializar uma pasta de trabalho e aplicar estilo de subscrito
 - **Fórum de Suporte**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Comece a implementar essas técnicas em seus aplicativos .NET e aprimore seus recursos de manipulação de arquivos do Excel hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

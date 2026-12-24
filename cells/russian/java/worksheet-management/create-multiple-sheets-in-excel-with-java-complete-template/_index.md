@@ -33,10 +33,6 @@ title: Создание нескольких листов в Excel с помощ
 url: /ru/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание нескольких листов в Excel с помощью Java – Полное руководство на основе шаблона
 
 Когда‑то вам нужно **создать несколько листов** в рабочей книге Excel из Java‑приложения, но вы не знали, с чего начать? Вы не одиноки. Будь то построение движка отчетов, утилиты экспорта данных или просто автоматизация утомительной задачи с таблицами, освоение *экспорта данных в листы* может сэкономить часы ручной работы.
@@ -281,8 +277,3 @@ public class MultiSheetExporter {
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

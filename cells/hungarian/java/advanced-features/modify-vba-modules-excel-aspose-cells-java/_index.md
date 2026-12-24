@@ -12,12 +12,6 @@ url: /hu/java/advanced-features/modify-vba-modules-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be és módosítsunk VBA modulokat egy Excel munkafüzetben az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -212,14 +206,6 @@ Bemutattuk, hogyan teszi lehetővé az **aspose cells vba**, hogy egy Excel munk
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes licenc kérése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

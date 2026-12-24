@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális védelmi beállítások implementálása a munkalapon az Aspose.Cells használatával
 
 ## Bevezetés
@@ -105,12 +99,3 @@ Az Aspose.Cells számos formátumot támogat, beleértve az XLS, XLSX, CSV és s
 Igen, az Aspose.Cells lehetővé teszi a cellák szükség szerinti zárolását és feloldását.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Meglátogathatod a [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért és kérdésekért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

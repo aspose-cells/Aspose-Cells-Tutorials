@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Custom SUM Function in Excel Using Aspose.Cells Java: Enhance Your Calculations
 
 ## Introduction
@@ -144,11 +137,3 @@ To further explore Aspose.Cells' features, consider experimenting with other fun
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start experimenting with Aspose.Cells for Java today and unlock new potentials in your data processing tasks!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

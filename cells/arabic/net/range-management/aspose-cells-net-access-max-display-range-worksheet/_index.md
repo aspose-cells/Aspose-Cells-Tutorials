@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الوصول إلى أقصى نطاق عرض في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -175,12 +168,3 @@ A5: استخدم واجهة برمجة التطبيقات الشاملة الخ�
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ باستكشاف الإمكانيات مع Aspose.Cells لـ .NET اليوم وخذ أتمتة Excel الخاصة بك إلى المستوى التالي!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

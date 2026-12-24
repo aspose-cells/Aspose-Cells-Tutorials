@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szöveghossz-érvényesítés implementálása Excelben az Aspose.Cells for Java használatával: lépésről lépésre útmutató
 
 Üdvözlünk ebben az átfogó oktatóanyagban, amely bemutatja, hogyan használhatja a Java nyelvű Aspose.Cells könyvtárat szöveghossz-érvényesítés megvalósításához egy Excel-munkafüzetben. Ez az útmutató segít hatékonyan kezelni az adatbevitelt azáltal, hogy biztosítja, hogy a felhasználói bemenetek megfeleljenek a megadott szöveghossz-korlátozásoknak, ezáltal javítva az adatok integritását és csökkentve a hibákat.
@@ -193,11 +186,3 @@ Fedezd fel nyugodtan az Aspose.Cells további funkcióit, például a diagramké
 
 **4. kérdés: Alkalmazhatok több típusú érvényesítést egyetlen munkalapon?**
 - Igen, az Aspose.Cells különféle adatérvényesítési típusokat támogat, lehetővé téve a különböző szabályok érvényesítését a munkafüzetben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

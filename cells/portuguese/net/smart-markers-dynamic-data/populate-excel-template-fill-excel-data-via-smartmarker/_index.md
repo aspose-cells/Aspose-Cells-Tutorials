@@ -43,10 +43,6 @@ title: Preencher Modelo Excel – Inserir Dados no Excel via SmartMarker
 url: /pt/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preencher Modelo Excel – Preencher Dados do Excel via SmartMarker
 
 Já precisou **preencher modelo Excel** mas não sabia como automatizar o processo? Neste tutorial vamos mostrar como **preencher Excel com dados** usando Aspose.Cells SmartMarker — uma ferramenta que transforma uma pasta de trabalho estática em um gerador de relatórios dinâmico.
@@ -219,15 +215,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 Abaixo está o programa completo e autocontido que você pode copiar‑colar em um aplicativo de console. Ele inclui todas as diretivas `using`, preparação de dados, processamento e salvamento.
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 - [Preencher Excel com Dados Usando Aspose.Cells e Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Como Preencher Células do Excel com Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Automatizar Exportação de Dados do Excel Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

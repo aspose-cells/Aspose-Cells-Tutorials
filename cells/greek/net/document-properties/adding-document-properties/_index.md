@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ιδιοτήτων εγγράφου στο .NET
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
 ### Τι γίνεται αν χρειαστώ βοήθεια κατά τη χρήση του Aspose.Cells;
 Μπορείτε να επισκεφθείτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια από την κοινότητά τους και την ομάδα υποστήριξής τους.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

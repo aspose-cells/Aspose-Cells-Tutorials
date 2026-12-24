@@ -54,12 +54,6 @@ url: /it/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica collegamenti ipertestuali Excel Java – Elabora più file
 
 Quando devi **modificare i collegamenti ipertestuali Excel Java** su un batch di cartelle di lavoro, farlo manualmente è soggetto a errori e richiede molto tempo. Che tu stia migrando un sito web aziendale, correggendo URL obsoleti o pulendo collegamenti interrotti dopo una migrazione dei dati, Aspose.Cells for Java ti consente di caricare programmaticamente oggetti workbook Excel Java, modificare gli URL dei collegamenti ipertestuali e rimuovere in modo sicuro i collegamenti Excel interrotti—tutto in un'unica esecuzione automatizzata. Questa guida ti accompagna attraverso l'intero flusso di lavoro, dalla configurazione del progetto al salvataggio dei file aggiornati.
@@ -273,17 +267,8 @@ A: Controlla regolarmente lo stato della tua sottoscrizione sulla dashboard di A
 **Testato con:** Aspose.Cells 25.3 for Java  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Master Aspose.Cells per Java&#58; Carica e modifica cartelle di lavoro Excel in modo efficiente](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Padroneggiare Aspose.Cells per Java&#58; Carica e salva file Excel in modo efficiente](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Estrai URL da Excel con Aspose.Cells per Java – Carica connessioni dati](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

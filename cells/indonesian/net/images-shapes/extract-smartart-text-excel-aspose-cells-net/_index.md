@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak Teks dari SmartArt di Excel Menggunakan Aspose.Cells untuk .NET
 
 Dalam bidang manajemen dan presentasi data, mengekstraksi teks dari bentuk kompleks seperti SmartArt Microsoft Excel bisa jadi sulit. Tutorial ini akan memandu Anda melalui proses menggunakan Aspose.Cells untuk .NET, menyederhanakan akses dan manipulasi teks bentuk SmartArt dalam file Excel.
@@ -167,11 +160,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat file Excel, mengakses lem
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Sekarang Anda telah dibekali dengan pengetahuan ini, lanjutkan dan mulai terapkan Aspose.Cells for .NET dalam proyek Anda untuk menyederhanakan manajemen data Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

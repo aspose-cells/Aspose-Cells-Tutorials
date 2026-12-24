@@ -27,10 +27,6 @@ title: 如何在 Excel（Java）中添加自定义属性——检索值并保存
 url: /zh/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel（Java）中添加自定义属性 – 获取值并保存为 XLSB
 
 在使用 Java 为 Excel 添加自定义属性是一项常见需求，尤其是当你想为工作表打上元数据标签时。在本教程中，我们还将演示如何获取自定义属性的值并 **将工作簿保存为 XLSB**，为你提供一个完整的端到端解决方案，直接可用于任何项目。
@@ -219,8 +215,3 @@ Workbook saved as XLSB at YOUR_DIRECTORY/customOut.xlsb
 - [使用 Aspose.Cells .NET 的 Excel 工作簿自定义属性管理](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [如何使用 Aspose.Cells for .NET 访问 Excel 中的自定义文档属性](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

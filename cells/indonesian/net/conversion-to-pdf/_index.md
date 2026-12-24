@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi ke PDF
 
 ## Bevezetés
@@ -58,11 +52,3 @@ Pelajari cara menyimpan PDF dengan selector variasi font secara tepat menggunaka
 Pelajari cara membuat workbook Excel dan menyimpannya sebagai PDF menggunakan array dinamis dengan Aspose.Cells untuk .NET.
 ### [Cara menyimpan PDF dari workbook Excel dengan Aspose.Cells](./how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/)
 Pelajari cara menyimpan PDF langsung dari workbook Excel menggunakan Aspose.Cells dalam C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,12 +16,6 @@ weight: 1
 
  content with translations.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java के साथ Excel रिपोर्ट को स्वचालित करें
 
 ## परिचय
@@ -231,11 +225,3 @@ Aspose.Cells for Java का उपयोग करके, आप कई वा�
 **अंतिम अपडेट:** 2026-03-09  
 **परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

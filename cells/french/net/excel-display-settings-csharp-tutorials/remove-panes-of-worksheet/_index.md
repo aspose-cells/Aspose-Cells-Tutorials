@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les volets de la feuille de calcul
 
 ## Introduction
@@ -128,11 +122,3 @@ Vous pouvez accéder à la documentation [ici](https://reference.aspose.com/cell
 
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Pour obtenir de l'aide, vous pouvez visiter le forum Aspose à cette adresse [lien](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

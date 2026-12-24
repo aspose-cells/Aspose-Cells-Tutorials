@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells में सेल मर्जिंग और स्टाइलिंग में महारत हासिल करना: एक डेवलपर गाइड
 
 ## परिचय
@@ -224,11 +217,3 @@ A4: यद्यपि प्रत्यक्ष पूर्वावलो�
 
 **प्रश्न 5: मैं Aspose.Cells के साथ बड़े डेटासेट को कुशलतापूर्वक कैसे संभाल सकता हूँ?**
 A5: बड़े डेटासेट के साथ इष्टतम प्रदर्शन के लिए, स्ट्रीमिंग डेटा प्रोसेसिंग जैसी मेमोरी-कुशल तकनीकों का उपयोग करने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 擷取 Excel 檔案版本：開發人員指南
 
 ## 介紹
@@ -225,11 +218,3 @@ public class ExcelVersionDemo {
    - 是的，你可以使用 `Workbook` 與 `LoadOptions` 對象來指定密碼。
 3. **使用不同版本的 Excel 時有哪些常見的陷阱？**
    - 注意不同版本的檔案格式規格的差異，例如處理 VBA 專案或巨集。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

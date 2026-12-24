@@ -10,12 +10,6 @@ keywords:
 - WordArt in Excel
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Confidential Watermark Excel Chart Using Aspose.Cells for Java
 
 ## Introduction
@@ -186,11 +180,3 @@ A: Locate the shape by its name or index in `chart.getShapes()` and call `shape.
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

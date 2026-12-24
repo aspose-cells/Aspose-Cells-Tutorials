@@ -23,10 +23,6 @@ title: Come creare un PDF da una cartella di lavoro – Guida completa Java
 url: /it/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare PDF da una cartella di lavoro – Guida completa Java
 
 Ti sei mai chiesto **come creare PDF** direttamente da una cartella di lavoro Excel senza dover ricorrere a convertitori di terze parti? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di un’esportazione rapida in PDF, di un’anteprima HTML o di formule di matrice avanzate—tutto in un unico passaggio.  
@@ -294,8 +290,3 @@ GridJs è una griglia JavaScript leggera che Aspose può renderizzare in HTML. A
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

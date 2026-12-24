@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vkládání řádků a sloupců v .NET s Aspose.Cells pro správu dat v Excelu
 
 Máte potíže s efektivní správou dat v Excelu ve vašich .NET aplikacích? Zjistěte, jak bezproblémově vkládat řádky a sloupce pomocí Aspose.Cells pro .NET. Tento tutoriál se zabývá pokročilými možnostmi, jako je `PasteOptions` pro optimální zpracování dat.
@@ -169,11 +162,3 @@ Jste připraveni udělat další krok? Ponořte se hlouběji do oficiálních in
 - **Nákup**Kupte si licenci prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Stáhněte si a vyzkoušejte funkce na [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**Získejte pro rozšířené testování od [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

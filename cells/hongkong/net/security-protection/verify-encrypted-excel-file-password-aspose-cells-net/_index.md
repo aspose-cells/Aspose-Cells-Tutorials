@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 驗證加密 Excel 檔案的密碼
 
 ## 介紹
@@ -201,11 +194,3 @@ finally
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您現在應該能夠使用 Aspose.Cells 在 .NET 應用程式中處理加密的 Excel 檔案。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

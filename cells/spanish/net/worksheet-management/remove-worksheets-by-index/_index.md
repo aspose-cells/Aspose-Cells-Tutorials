@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminar hojas de trabajo por índice usando Aspose.Cells
 
 ## Introducción
@@ -87,12 +81,3 @@ No, una vez que se elimina una hoja de cálculo, se elimina permanentemente de e
 Sí, Aspose.Cells puede manejar múltiples formatos de archivos, incluidos XLSX, CSV y PDF.
 ### ¿Cómo obtengo una licencia temporal para Aspose.Cells?  
 Puedes obtener una [licencia temporal](https://purchase.aspose.com/temporary-license/) para evaluación, que proporciona funcionalidad completa por un tiempo limitado.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

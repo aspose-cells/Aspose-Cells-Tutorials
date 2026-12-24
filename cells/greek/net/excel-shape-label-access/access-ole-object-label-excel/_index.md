@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ετικέτα αντικειμένου OLE της Access στο Excel
 
 ## Εισαγωγή
@@ -131,11 +125,3 @@ Console.WriteLine("AccessAndModifyLabelOfOleObject executed successfully.");
 Απολύτως! Μπορείτε να κάνετε επανάληψη σε επανάληψη! `ws.OleObjects` για να αποκτήσετε πρόσβαση σε όλα τα ενσωματωμένα αντικείμενα OLE σε ένα φύλλο εργασίας.
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Cells;  
 Μπορείτε να αγοράσετε μια άδεια χρήσης απευθείας από [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

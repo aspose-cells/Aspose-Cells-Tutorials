@@ -34,10 +34,6 @@ title: Cómo eliminar filas en Excel con C# – proteger el encabezado de la tab
 url: /es/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo eliminar filas en Excel con C# – proteger encabezado de tabla
 
 Si necesitas saber **cómo eliminar filas** en una hoja de cálculo de Excel usando C#, esta guía te muestra un enfoque seguro que protege el encabezado de la tabla. También verás cómo **read excel file c#** sin extraer el encabezado a tu conjunto de datos, omitiendo efectivamente **skip header rows** al procesar la hoja.
@@ -179,8 +175,6 @@ Después de la eliminación, puede que quieras exportar los datos restantes a un
 
 ## Ejemplo completo y ejecutable
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -188,8 +182,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Cómo proteger filas en Excel usando Aspose.Cells para .NET: Guía completa](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

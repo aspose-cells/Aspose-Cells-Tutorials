@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operações da pasta de trabalho Aspose.Cells
 
 ## Introdução
@@ -599,13 +593,3 @@ Um tutorial de código para Aspose.Cells Net
 
 ### [Criar nova pasta de trabalho em C# – Guia passo a passo](./create-new-workbook-in-c-step-by-step-guide/)
 Aprenda a criar uma nova pasta de trabalho do Excel em C# usando Aspose.Cells, passo a passo.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

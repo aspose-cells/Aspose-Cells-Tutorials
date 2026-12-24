@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματική αφαίρεση φύλλων Excel ανά ευρετήριο με το Aspose.Cells για Java
 ## Εισαγωγή
 Η διαχείριση βιβλίων εργασίας του Excel μέσω προγραμματισμού μπορεί να είναι δύσκολη, ειδικά όταν χρειάζεται να αφαιρέσετε αποτελεσματικά τα περιττά φύλλα. Αυτό το σεμινάριο δείχνει πώς να το χρησιμοποιήσετε **Aspose.Cells για Java** για να αφαιρέσετε φύλλα εργασίας με βάση τον δείκτη τους γρήγορα και αποτελεσματικά.
@@ -135,11 +128,3 @@ fstream.close();
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
 Ελπίζουμε ότι αυτό το σεμινάριο θα σας δώσει τη δυνατότητα να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.Cells για Java στις εργασίες διαχείρισης δεδομένων σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

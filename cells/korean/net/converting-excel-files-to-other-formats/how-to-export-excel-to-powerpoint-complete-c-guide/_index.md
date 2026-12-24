@@ -65,10 +65,6 @@ title: Excel을 PowerPoint로 내보내는 방법 – 완전한 C# 가이드
 url: /ko/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PowerPoint로 내보내는 방법 – 완전한 C# 가이드
 
 Excel 데이터를 서식 손실 없이 바로 PowerPoint 프레젠테이션으로 내보내는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 보고 파이프라인에서 병목 현상은 Excel 워크북의 차트와 표를 깔끔한 슬라이드 데크로 옮기는 것입니다. 좋은 소식은? C# 몇 줄만으로 **Excel을 PowerPoint로 변환**하고, 완전히 편집 가능한 PPTX를 생성하며, 차트 품질까지 유지할 수 있다는 것입니다.
@@ -274,8 +270,3 @@ A: EPPlus와 같은 오픈소스 라이브러리는 Excel을 읽을 수 있지�
 - [Aspose.Cells for .NET를 사용해 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET를 사용해 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용해 그리드 라인이 포함된 Excel을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

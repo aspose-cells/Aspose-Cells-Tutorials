@@ -23,10 +23,6 @@ title: Jak zduplikować Pivot w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zduplikować tabelę przestawną w C# – Kompletny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak zduplikować tabelę przestawną** programowo, bez ręcznego przeciągania jej w Excelu? Nie jesteś jedyny. W wielu procesach raportowania ten sam układ tabeli przestawnej jest potrzebny na nowym zestawie wierszy, a ręczne kopiowanie to strata czasu.  
@@ -202,8 +198,3 @@ Next steps? Try adapting the script to:
 - Zintegruj kod z API ASP.NET Core, aby użytkownicy mogli wgrać plik i natychmiast otrzymać wersję z duplikowaną tabelą przestawną.
 
 Happy coding, and may your Excel automation be ever smooth!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

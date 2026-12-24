@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren von Zeilen und Spalten in Excel
 
 ## Einführung
@@ -27,7 +21,6 @@ Stellen Sie sich vor, Sie arbeiten mit einer Excel-Tabelle voller Verkaufsdaten.
 
 Jetzt, wo Ihre Spalten gut aussehen, dürfen wir die Zeilen nicht vergessen! Das Formatieren von Zeilen erweckt Ihre Daten zum Leben und hilft, Trends oder wichtige Kennzahlen hervorzuheben. Mit Aspose.Cells ist das programmgesteuerte Formatieren einer Excel-Zeile ein Kinderspiel – mit nur wenigen Codezeilen erzielen Sie beeindruckende Ergebnisse. Unser Tutorial zu [programmgesteuertes Anwenden der Formatierung auf eine Excel-Zeile](./applying-formatting-to-an-excel-row/) wurde entwickelt, um Sie nahtlos durch diesen Prozess zu führen. 
 
-
 ## Formatieren von Zeilen und Spalten in Excel-Tutorials
 ### [Anpassen der Formateinstellungen einer Spalte](./customizing-a-column/)
 Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie das Spaltenformat in Excel mit Aspose.Cells für .NET anpassen. Ideal für Entwickler, die Excel-Aufgaben automatisieren.
@@ -39,11 +32,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe erstell
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel-Spalten in C# vollständig formatieren – von Zahlenformaten bis zu Stiloptionen.
 ### [Wie man wrapcols in C# verwendet, um Daten in Excel zu umbrechen](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET wrapcols einsetzen, um Daten in Excel-Zellen automatisch umzubrechen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

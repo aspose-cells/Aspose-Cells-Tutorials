@@ -24,10 +24,6 @@ title: c# Excel-fájl létrehozása – Lépésről lépésre útmutató feltét
 url: /hu/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Teljes útmutató feltételes logikával
 
 Valaha szükséged volt **c# create excel file**-ra, amely automatikusan „High” vagy „Low” címkéket ad az árakhoz makró írása nélkül? Nem vagy egyedül. Sok jelentési helyzetben van egy számlista, de az üzleti szabály—price > 100 → “High”, otherwise “Low”—közvetlenül a táblázatba kell legyen ágyazva.  
@@ -197,8 +193,3 @@ Next steps could include:
 - Smart Markerek kombinálása diagramokkal a gazdagabb irányítópultokért.
 
 Próbáld ki, finomítsd a feltételeket, és figyeld, milyen gyorsan alakíthatod nyers számokat egy kifinomult Excel jelentéssé. Ha elakadsz, hagyj megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

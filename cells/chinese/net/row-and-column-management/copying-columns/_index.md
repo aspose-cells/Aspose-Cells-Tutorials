@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 复制列
 
 ## 介绍
@@ -86,11 +80,3 @@ Aspose.Cells for .NET 提供了一个强大的解决方案，用于以编程方�
 是的，通过加载单独的工作簿，您可以轻松地将数据从一个工作簿的工作表复制到另一个工作簿的工作表。
 ### 如果遇到问题，如何获得支持？  
 您可以访问 [Aspose.Cells 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助和指导。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

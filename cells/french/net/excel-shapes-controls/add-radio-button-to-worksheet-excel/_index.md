@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un bouton radio à une feuille de calcul dans Excel
 
 ## Introduction
@@ -141,11 +135,3 @@ La cellule liée (par exemple, A1) affichera l'index du bouton radio sélectionn
 Non, il n'y a pas de limite stricte au nombre de cases d'option que vous pouvez ajouter. Il est toutefois préférable de conserver une interface conviviale.
 ### Puis-je utiliser Aspose.Cells avec d’autres langages de programmation ?  
 Oui, Aspose.Cells prend en charge plusieurs langages de programmation, dont Java. Cependant, ce tutoriel se concentre spécifiquement sur .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

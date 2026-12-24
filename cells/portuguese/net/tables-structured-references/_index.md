@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelas e referências estruturadas no Excel
 
 Tabelas e referências estruturadas são recursos poderosos do Excel que transformam dados brutos em informações organizadas, dinâmicas e facilmente gerenciáveis. O Aspose.Cells para .NET capacita desenvolvedores a automatizar operações complexas de tabelas, criar intervalos nomeados dinâmicos e implementar estratégias sofisticadas de gerenciamento de dados. Estes tutoriais guiarão você pelo uso de referências estruturadas para aprimorar fluxos de trabalho de análise de dados, relatórios e inteligência de negócios. Aprenda a criar, estilizar e manipular tabelas do Excel programaticamente, implementar intervalos de dados personalizados e liberar todo o potencial dos recursos de organização de dados do Excel com o mínimo de esforço de codificação.    
@@ -40,13 +34,3 @@ Aprenda a implementar e otimizar tabelas de dados personalizadas no Excel usando
 
 ### [Como recuperar resultados de tabelas de consulta usando Aspose.Cells para .NET: um guia completo](./retrieve-query-table-results-aspose-cells-net)
 Aprenda como recuperar com eficiência os resultados da tabela de consulta de arquivos do Excel usando o Aspose.Cells para .NET com este guia abrangente.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

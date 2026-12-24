@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i formatowanie wykresów 3D w programie Excel za pomocą Aspose.Cells 
 
 Aspose.Cells for .NET to potężna biblioteka, która umożliwia programistom programowe tworzenie, manipulowanie i formatowanie plików Excel. Ten przykład pokazuje, jak utworzyć nowy skoroszyt Excela, wstawić dane do arkusza kalkulacyjnego, dodać wykres i zastosować formatowanie 3D do serii wykresów. Postępując zgodnie z tym przewodnikiem, dowiesz się, jak skonfigurować dane kategorii, skonfigurować właściwości wykresu i ulepszyć wizualizację za pomocą efektów 3D przy użyciu języka C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 Aby użyć Aspose.Cells dla .NET, wykonaj następujące kroki:  
 
@@ -47,11 +36,3 @@ Aby użyć Aspose.Cells dla .NET, wykonaj następujące kroki:
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

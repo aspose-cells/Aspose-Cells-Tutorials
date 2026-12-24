@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：加载和导出 Excel 的打印区域为 HTML
 
 ## 介绍
@@ -228,11 +221,3 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 - **免费试用：** 获取试用许可证以测试功能 [Aspose 免费试用](https://releases.aspose.com/cells/java/)
 - **临时执照：** 申请临时许可证以进行延长评估 [许可证页面](https://purchase。aspose.com/temporary-license/).
 - **支持：** 从社区或 Aspose 支持团队获取帮助 [论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

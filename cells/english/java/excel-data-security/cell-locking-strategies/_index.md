@@ -7,14 +7,7 @@ weight: 11
 url: /java/excel-data-security/cell-locking-strategies/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cell Locking Strategies
-
 
 ## Introduction
 
@@ -140,11 +133,3 @@ Yes, you can conditionally lock cells based on specific criteria using Aspose.Ce
 ### How can I test my cell locking strategies?
 
 To ensure the effectiveness of your cell locking strategies, thoroughly test them with various scenarios and user roles. Verify that your locking rules align with your data security goals.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

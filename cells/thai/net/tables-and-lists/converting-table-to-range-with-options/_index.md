@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงตารางเป็นช่วงด้วยตัวเลือก
 
 ## การแนะนำ
@@ -86,11 +80,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 แน่นอน! ด้วยเอกสารประกอบที่หลากหลายและตัวอย่างมากมาย ผู้เริ่มต้นสามารถคุ้นเคยกับการใช้ไลบรารีได้อย่างรวดเร็ว
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถค้นหาแหล่งความรู้ ถามคำถาม และโต้ตอบกับชุมชนได้ใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

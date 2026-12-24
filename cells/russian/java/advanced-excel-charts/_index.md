@@ -57,10 +57,6 @@ url: /ru/java/advanced-excel-charts/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить анимацию к диаграммам Excel с Java
 
 В современной ориентированной на данные среде изучение **add animation to excel** диаграмм с Java дает вам возможность превратить статические таблицы в убедительные визуальные истории. С помощью Aspose.Cells for Java вы можете программно создавать, стилизовать и **add animation to Excel** рабочие книги, не открывая файл в Microsoft Office. Этот учебник проведет вас через концепции, преимущества и пошаговую реализацию, необходимые для **create animated Excel charts**, которые впечатлят заинтересованные стороны и автоматизируют генерацию отчетов.
@@ -173,11 +169,3 @@ Aspose.Cells for Java позволяет разработчикам создав
 - [Создание рабочих книг Excel и диаграмм с Aspose.Cells for Java: Полное руководство](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [Создание динамических диаграмм Excel с Aspose.Cells Java: Полное руководство для разработчиков](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Как добавить подписи к диаграммам Excel с помощью Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

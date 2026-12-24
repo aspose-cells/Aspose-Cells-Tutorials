@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como desproteger uma planilha do Excel usando Aspose.Cells para Java
 
 Cansado de lidar com arquivos protegidos do Excel que bloqueiam modificações? Seja para atualizar um arquivo compartilhado ou para ajustar alguns dados, gerenciar as configurações de proteção pode ser complicado. **Aspose.Cells para Java** oferece uma solução perfeita para desproteger planilhas do Excel, integrando-se eficientemente aos seus aplicativos.
@@ -186,11 +179,3 @@ R: Embora o Aspose.Cells seja otimizado para eficiência, considere otimizar o u
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Comece a implementar esta solução hoje mesmo para otimizar o gerenciamento de arquivos do Excel com o Aspose.Cells para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

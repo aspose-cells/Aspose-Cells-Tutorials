@@ -24,10 +24,6 @@ title: स्मार्टमार्कर के साथ JSON में �
 url: /hi/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker के साथ JSON में वेरिएबल्स को बदलना – पूर्ण गाइड
 
 क्या आपने कभी कस्टम पार्सर लिखे बिना JSON पेलोड के भीतर **वेरिएबल्स को बदलने** के बारे में सोचा है? आप अकेले नहीं हैं। कई इंटीग्रेशन परिदृश्यों में—जैसे इनवॉइस, प्राइसिंग इंजन, या डायनामिक कॉन्फ़िगरेशन फ़ाइलें—आपको रनटाइम वैल्यूज़ इन्जेक्ट करनी होती हैं, सरल कंडीशनल लागू करने होते हैं, और शायद एक तेज़ मल्टीप्लिकेशन भी करना पड़ता है। यह ट्यूटोरियल आपको बिल्कुल **वेरिएबल्स को बदलने** का तरीका SmartMarker लाइब्रेरी का उपयोग करके दिखाता है, जबकि JSON को साफ़ और पढ़ने योग्य रखता है।
@@ -249,8 +245,3 @@ Generated JSON:
 - अन्य टेम्प्लेटिंग लाइब्रेरीज़ (जैसे Handlebars.NET) की तुलना करें, विशेषकर यदि आपको अधिक समृद्ध सिंटैक्स चाहिए।
 
 क्या आपके पास प्रश्न हैं या कोई विशेष उपयोग‑केस है जिस पर आप काम कर रहे हैं? नीचे कमेंट छोड़ें, और चलिए साथ में ट्रबलशूट करते हैं। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

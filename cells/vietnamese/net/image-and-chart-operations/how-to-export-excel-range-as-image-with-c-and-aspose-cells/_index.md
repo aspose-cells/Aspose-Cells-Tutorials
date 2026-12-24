@@ -46,10 +46,6 @@ title: Cách xuất vùng Excel thành hình ảnh bằng C# và Aspose.Cells
 url: /vi/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất phạm vi Excel thành hình ảnh bằng C# và Aspose.Cells
 
 Nếu bạn cần **xuất phạm vi Excel thành hình ảnh** trong một ứng dụng .NET, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Dù bạn đang xuất bản một bảng điều khiển, nhúng một pivot table vào trang web, hay tạo thumbnail cho báo cáo, bạn có thể chuyển bất kỳ vùng worksheet nào thành PNG (hoặc JPEG) chỉ với vài dòng code C#.
@@ -269,8 +265,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

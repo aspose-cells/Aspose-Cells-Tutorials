@@ -42,10 +42,6 @@ title: ملء قالب إكسل – تعبئة بيانات إكسل عبر Smar
 url: /ar/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعبئة قالب Excel – ملء بيانات Excel عبر SmartMarker
 
 هل احتجت يوماً إلى **تعبئة قالب Excel** لكن لم تكن متأكدًا من كيفية أتمتة العملية؟ في هذا الدرس سنوضح لك كيفية **ملء Excel بالبيانات** باستخدام Aspose.Cells SmartMarker — أداة تحول دفتر عمل ثابت إلى مولد تقارير ديناميكي.
@@ -218,15 +214,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 فيما يلي البرنامج الكامل المستقل الذي يمكنك نسخه ولصقه في تطبيق Console. يتضمن جميع توجيهات `using`، إعداد البيانات، المعالجة، والحفظ.
 
-
-
 ## ما الذي ينبغي أن تتعلمه لاحقًا؟
 
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Populate Excel Cells with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Automate Excel Data Export Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

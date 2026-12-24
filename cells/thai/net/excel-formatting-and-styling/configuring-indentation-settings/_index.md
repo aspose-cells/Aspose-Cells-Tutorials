@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าการตั้งค่าการเยื้องใน Excel
 
 ## การแนะนำ
@@ -109,11 +103,3 @@ Aspose.Cells เป็นไลบรารี .NET สำหรับการ�
 Aspose.Cells รองรับรูปแบบ Excel หลากหลาย รวมถึงเวอร์ชันเก่าๆ เช่น Excel 97-2003
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมได้ที่ [หน้าอ้างอิงของ Aspose](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

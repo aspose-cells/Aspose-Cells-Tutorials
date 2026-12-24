@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแยกเส้นทาง XML จาก Excel ListObjects ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -157,12 +150,3 @@ Console.WriteLine(url);
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells และปรับปรุงงานการจัดการข้อมูลของคุณอย่างมีประสิทธิภาพ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte seznam písem použitých v tabulce
 
 ## Zavedení
@@ -75,12 +69,3 @@ Ano, můžete si vyzkoušet bezplatnou zkušební verzi od [odkaz ke stažení](
 Pokud potřebujete pomoc, [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) je skvělým zdrojem.
 ### Je Aspose.Cells kompatibilní s .NET Core?
 Ano, Aspose.Cells je kompatibilní i s projekty .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

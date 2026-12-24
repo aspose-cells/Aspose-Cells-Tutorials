@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een verenigd celbereik maken in Excel
 
 ## Invoering
@@ -88,11 +82,3 @@ Voor hulp kunt u terecht op de [Aspose-forum](https://forum.aspose.com/c/cells/9
 Ja! Aspose.Cells is beschikbaar voor meerdere talen, waaronder Java, Python en meer. Ondersteuning voor uw gewenste taal vindt u in de Aspose-documentatie.
 ### Is er een manier om een tijdelijke licentie voor Aspose.Cells te verkrijgen?
 Ja, u kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor evaluatiedoeleinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

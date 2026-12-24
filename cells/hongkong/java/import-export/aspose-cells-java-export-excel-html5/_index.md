@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 將 Excel 資料匯出到 HTML5
 
 ## 介紹
@@ -173,11 +166,3 @@ cell.putValue("這是一些文字。");
 - **文件:** 探索深入的使用指南 [Aspose.Cells文檔](https://reference。aspose.com/cells/java/).
 - **下載：** 取得最新版本 [Aspose 版本](https://releases。aspose.com/cells/java/).
 - **購買和授權：** 詳細了解許可證和購買信息，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Tampilan Data Tabel Pivot Peringkat di .NET
 
 ## Bevezetés
@@ -107,11 +101,3 @@ Ya, Aspose.Cells menyediakan fitur-fitur tangguh untuk membuat dan mengelola Tab
 Anda dapat merujuk ke komprehensif [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) untuk panduan terperinci dan referensi API.
 ### Bagaimana jika saya mengalami masalah?
 Jika Anda menghadapi masalah, jangan ragu untuk menghubungi komunitas dan memberikan dukungan di [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

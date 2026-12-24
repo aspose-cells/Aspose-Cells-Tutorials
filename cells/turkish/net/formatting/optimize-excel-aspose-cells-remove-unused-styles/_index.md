@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Çalışma Kitaplarınızı Aspose.Cells ile Optimize Edin: Kullanılmayan Stilleri Kaldırın
 
 ## giriiş
@@ -162,11 +155,3 @@ Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/) ve çevri
 - **Ücretsiz Deneme**: [Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Buraya Başvurun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Sorular Sorun](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

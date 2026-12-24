@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中向工作表添加按钮
 
 ## 介绍
@@ -123,11 +117,3 @@ Aspose.Cells for .NET 是一个功能强大的库，为 Excel 操作提供了无
 当然！您可以根据需要添加任意数量的按钮，只需调用 `AddButton` 方法多次。
 ### 我可以进一步自定义按钮外观吗？
 是的，您可以修改许多属性，包括背景颜色、边框样式等等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

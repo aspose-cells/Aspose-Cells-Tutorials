@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Ukryj linie siatki w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -151,12 +143,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak używać Aspose.Cells dla .NET do
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zacznij eksperymentować z Aspose.Cells już dziś i przenieś manipulowanie plikami Excela na wyższy poziom!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

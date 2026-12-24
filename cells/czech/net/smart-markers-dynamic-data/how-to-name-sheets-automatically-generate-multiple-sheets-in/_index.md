@@ -22,10 +22,6 @@ title: Jak automaticky pojmenovat listy – Vytvořte více listů v C#
 url: /cs/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak automaticky pojmenovávat listy – generovat více listů v C#
 
 Ever wondered **how to name sheets** in an Excel workbook without manually clicking “Rename” each time? You're not alone. In many reporting scenarios you end up with dozens of detail sheets that need systematic names, and doing it by hand is a nightmare.  
@@ -238,8 +234,3 @@ You now know **how to name sheets** in a C# workbook, how to **generate multiple
 What’s next? Try swapping the data source for a database query, experiment with custom suffix formats, or chain multiple SmartMarker groups for a full‑blown reporting engine. The sky’s the limit when you let the library handle the repetitive naming work.
 
 If you found this guide helpful, give it a star on GitHub, share it with teammates, or drop a comment below with your own naming tricks. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

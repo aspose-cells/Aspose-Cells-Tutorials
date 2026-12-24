@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile C# Kullanarak Excel'de Tek Bir Sütun Nasıl Kopyalanır
 
 ## giriiş
@@ -152,12 +145,3 @@ Anlayışınızı daha da geliştirmek için Aspose.Cells tarafından sağlanan 
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile becerilerinizi genişletirken bu kaynakları keşfetmekten çekinmeyin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

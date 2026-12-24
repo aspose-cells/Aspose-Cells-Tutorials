@@ -49,10 +49,6 @@ title: วิธีฝังฟอนต์เมื่อส่งออก Exc
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อส่งออก Excel เป็น HTML – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์** ใน HTML ที่คุณสร้างจากเวิร์กบุ๊ก Excel หรือไม่? บางทีคุณอาจกำลังสร้างพอร์ทัลรายงานและต้องการให้ตารางที่ส่งออกดูเหมือนกับในสเปรดชีตต้นฉบับ—รวมถึงฟอนต์ที่กำหนดเองด้วย ในบทแนะนำนี้เราจะพาคุณผ่านกระบวนการทั้งหมด ตั้งแต่การโหลดไฟล์ `.xlsx` ไปจนถึงการบันทึกเป็นหน้า HTML ที่ฝังฟอนต์ทุกตัวไว้แล้ว ไม่ต้องใช้เทคนิค CSS ภายนอก ไม่ต้องกังวลเรื่องอักขระหายไป
@@ -219,8 +215,3 @@ public class ExcelExportController : ControllerBase
 - [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [วิธีส่งออกสไตล์เส้นขอบที่คล้ายกันจาก Excel ไปยัง HTML โดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [แปลง Excel เป็น HTML พร้อม Tooltip โดยใช้ Aspose.Cells for .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

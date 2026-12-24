@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la manipulación de libros de trabajo y formas en Java con Aspose.Cells
 
 ## Introducción
@@ -203,11 +196,3 @@ En este tutorial, exploramos cómo usar Aspose.Cells para Java eficazmente para 
 - [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Descargar Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Comprar una licencia](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

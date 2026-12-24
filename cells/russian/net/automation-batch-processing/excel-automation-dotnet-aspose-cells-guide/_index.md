@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel в .NET с помощью Aspose.Cells: подробное руководство
 
 ## Введение
@@ -192,12 +185,3 @@ Aspose.Cells поддерживает большое количество раб
 - «Пакетная обработка .NET Excel»
 - «Автоматизация рабочих листов с помощью .NET»
 - «Замораживание панелей в Aspose.Cells»
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

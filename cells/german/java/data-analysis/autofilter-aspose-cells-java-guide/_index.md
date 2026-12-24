@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie Autofilter in Aspose.Cells für Java: Eine vollständige Anleitung
 
 ## Einführung
@@ -200,12 +193,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie die Leistungsfähigkeit von Autof
 - **Unterstützung:** [Aspose-Foren](https://forum.aspose.com/c/cells/9)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um Ihre Reise mit Aspose.Cells für Java fortzusetzen und dessen volles Potenzial auszuschöpfen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

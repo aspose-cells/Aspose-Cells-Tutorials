@@ -46,10 +46,6 @@ title: ฝังฟอนต์ใน SVG และส่งออก Excel ไ�
 url: /th/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน SVG และส่งออก Excel ไปยัง PowerPoint ด้วย C#
 
 หากคุณต้องการ **ฝังฟอนต์ใน SVG** ขณะทำงานกับไฟล์ Excel ใน C# คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจร ตั้งแต่ต้นจนจบ คุณจะได้เรียนรู้วิธี **ส่งออก Excel ไปยัง PowerPoint**, **บันทึกเวิร์กบุ๊กเป็น SVG**, และ **เติมข้อมูล Excel จาก JSON** ด้วย Aspose.Cells for .NET.
@@ -227,8 +223,6 @@ Smart Marker สแกนเทมเพลตเพื่อค้นหา pla
 
 ด้านล่างเป็นแอปพลิเคชันคอนโซลขนาดเล็กที่สาธิตสี่สถานการณ์ทั้งหมดในไฟล์ executable เดียว. คุณสามารถรันได้หลังจากปรับเส้นทางไฟล์ให้ตรง.
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้. แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ.
@@ -236,8 +230,3 @@ Smart Marker สแกนเทมเพลตเพื่อค้นหา pla
 - [วิธีฝังฟอนต์ใน SVG เมื่อแปลงไฟล์ Excel เป็น SVG และ PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [บันทึกเวิร์กบุ๊ก Excel เป็น PDF ด้วยฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [ฝังฟอนต์ใน HTML – ส่งออกเวิร์กบุ๊ก Excel ไปยัง HTML ด้วย Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

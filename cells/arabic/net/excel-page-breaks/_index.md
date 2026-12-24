@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فواصل صفحات Excel
 
 ## مقدمة
@@ -35,11 +29,3 @@
 | [إضافة فواصل الصفحات في Excel](./excel-add-page-breaks/) | تعرّف على كيفية إضافة فواصل الصفحات بسهولة في Excel باستخدام Aspose.Cells لـ .NET في هذا الدليل المفصل. حسّن أداء جداول بياناتك. |  
 | [مسح جميع فواصل الصفحات في Excel](./excel-clear-all-page-breaks/) اكتشف دليلاً بسيطاً لمسح جميع فواصل الصفحات في Excel باستخدام Aspose.Cells لـ .NET. اتبع شرحنا خطوة بخطوة للحصول على نتائج سريعة.  
 | [إزالة فاصل صفحة معين في Excel](./excel-remove-specific-page-break/) |تعلم بسهولة كيفية إزالة فواصل الصفحات المحددة من ملفات Excel باستخدام Aspose.Cells لـ .NET في هذا الدليل الشامل خطوة بخطوة. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

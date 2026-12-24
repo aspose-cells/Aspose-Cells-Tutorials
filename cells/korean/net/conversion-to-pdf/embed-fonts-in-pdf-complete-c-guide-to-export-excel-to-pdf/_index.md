@@ -55,10 +55,6 @@ title: PDF에 글꼴 삽입 – Excel을 PDF로 내보내는 완전한 C# 가이
 url: /ko/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF에 폰트 포함 – Excel을 PDF로 내보내는 완전한 C# 가이드
 
 C#에서 Excel 시트를 PDF로 변환할 때 **PDF에 폰트 포함** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 생성된 PDF가 기본 폰트로 대체되어 레이아웃이 깨지는 문제에 직면합니다.  
@@ -244,8 +240,3 @@ Embedded fonts:
 - [Aspose.Cells for .NET을 사용하여 사용자 지정 폰트로 Excel 워크북을 PDF로 저장](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose Cells Net으로 Excel 워크북 PDF 사용자 지정 폰트 저장](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose Cells Net으로 Excel 워크북 PDF 사용자 지정 폰트 저장](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

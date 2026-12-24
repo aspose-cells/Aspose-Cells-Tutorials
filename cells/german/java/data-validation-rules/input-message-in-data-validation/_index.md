@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eingabenachricht bei der Datenvalidierung
-
 
 ## Einführung in die Datenvalidierung
 
@@ -151,11 +144,3 @@ Ja, Sie können in Aspose.Cells für Java unterschiedliche Fehlermeldungen für 
 ### Wo finde ich weitere Informationen zu Aspose.Cells für Java?
 
 Weitere Informationen zu Aspose.Cells für Java und seinen Funktionen finden Sie in der Dokumentation unter [Hier](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

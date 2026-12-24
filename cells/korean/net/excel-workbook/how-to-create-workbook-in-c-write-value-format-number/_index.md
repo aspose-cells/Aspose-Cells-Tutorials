@@ -22,10 +22,6 @@ title: C#에서 워크북 만들기 – 값 쓰기 및 숫자 서식 지정
 url: /ko/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북 만들기 – 값 쓰기 및 숫자 서식 지정
 
 C#에서 워크북을 만드는 것은 Excel 파일을 즉석에서 생성해야 할 때 흔히 수행하는 작업입니다. 이 가이드에서는 셀에 값을 쓰고 셀의 숫자 서식을 지정하는 방법을 단계별로 안내하여 최종 시트가 깔끔하게 보이도록 합니다.
@@ -224,8 +220,3 @@ A: 가능합니다. `Cells["A:A"]` 로 전체 열을 가져온 뒤 `SetStyle`을
 다음 단계로는 날짜, 백분율, 조건부 서식 등 **셀 숫자 서식**을 확장해 보세요—모두 이번에 다룬 원리를 기반으로 합니다. Aspose.Cells 문서를 참고해 더 다양한 스타일 옵션을 탐색하거나, 여러 워크시트를 하나의 워크북에 결합해 풍부한 보고서를 만들어 보세요.
 
 코딩 즐겁게, 그리고 잘 서식화된 스프레드시트가 얼마나 큰 가치를 제공하는지 기억하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

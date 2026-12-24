@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser des formules dynamiques dans les marqueurs intelligents Aspose.Cells
 
 ## Introduction 
@@ -82,11 +76,3 @@ Vous pouvez consulter la documentation complète [ici](https://reference.aspose.
 Oui ! Vous pouvez télécharger une version d'essai gratuite depuis le [Page de téléchargement d'Aspose.Cells](https://releases.aspose.com/).
 ### Que dois-je faire si je rencontre des problèmes lors de l'utilisation d'Aspose.Cells ?  
 Vous pouvez demander de l'aide par l'intermédiaire du [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide concernant tout problème ou question.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

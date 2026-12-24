@@ -58,10 +58,6 @@ title: Embed fonts in HTML – Export Excel to HTML with C#
 url: /net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed fonts in HTML – Export Excel to HTML with C#
 
 Ever wondered how to **embed fonts in HTML** while you export an Excel workbook? You're not the only one. When you share a spreadsheet as a web page, missing fonts can turn a polished report into a garbled mess—especially if the viewer doesn’t have the original typeface installed.  
@@ -238,14 +234,8 @@ Ready for the next challenge? Try adding **interactive charts** to the HTML expo
 
 Happy coding, and may your spreadsheets always look exactly as you intended—no matter where they’re viewed!
 
-
 ## Related Tutorials
 
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation d'Excel avec Aspose.Cells Java : charger des classeurs et récupérer les résultats des tables de requête
 
 ## Introduction
@@ -186,12 +179,3 @@ Prêt à passer à l'étape suivante ? Essayez dès aujourd'hui d'intégrer ces
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Bénéficiez de la puissance de l'automatisation avec Aspose.Cells Java et transformez votre interaction avec les fichiers Excel dans vos applications. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

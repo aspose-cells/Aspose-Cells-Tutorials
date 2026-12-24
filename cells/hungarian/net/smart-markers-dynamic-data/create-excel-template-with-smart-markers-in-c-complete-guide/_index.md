@@ -32,10 +32,6 @@ title: Excel sablon létrehozása Smart Markerekkel C#-ban – Teljes útmutató
 url: /hu/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel sablon létrehozása okos jelölőkkel C#‑ban – Teljes útmutató
 
 Gondoltad már, hogyan **create excel template**-t készíthetsz, amely valós időben reagál az adatokra? Nem vagy egyedül – sok fejlesztő akad el, amikor újrahasználható táblázatra van szüksége, amely a bemeneti értékek alapján változtatja a tartalmát.
@@ -240,8 +236,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel automatizálás: munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET használatával](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel feltöltése adatokkal Aspose.Cells és Smart Markers használatával](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

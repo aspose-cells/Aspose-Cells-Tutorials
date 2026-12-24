@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez les classeurs Excel avec Aspose.Cells pour .NET
 ## Introduction
 Vous cherchez à simplifier la création et la mise en forme de classeurs Excel dans vos applications .NET ? La gestion des valeurs et des styles de cellules par programmation vous pose problème ? Ne cherchez plus ! Ce guide complet vous guidera dans l'utilisation d'Aspose.Cells pour .NET, une puissante bibliothèque qui simplifie ces tâches. Grâce à Aspose.Cells pour .NET, vous pouvez créer efficacement des classeurs, accéder à des cellules spécifiques, définir leurs valeurs, appliquer la réduction de texte à la taille souhaitée et enregistrer vos fichiers en toute simplicité.
@@ -149,11 +142,3 @@ A5 : Visite [Documentation des cellules Aspose](https://reference.aspose.com/cel
 - **Télécharger:** Obtenez la dernière version à partir de [Page des communiqués](https://releases.aspose.com/cells/net/).
 - **Achat et essai gratuit :** En savoir plus sur les options de licence sur le [Page d'achat](https://purchase.aspose.com/buy) et [Téléchargements d'essai gratuits](https://releases.aspose.com/cells/net/).
 - **Soutien:** Rejoignez les discussions ou demandez de l'aide sur [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

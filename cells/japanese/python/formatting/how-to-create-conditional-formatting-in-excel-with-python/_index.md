@@ -33,10 +33,6 @@ title: PythonでExcelの条件付き書式を作成する方法
 url: /ja/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでPythonを使用した条件付き書式の作成方法
 
 Pythonで作業しながらExcelファイルに**条件付き書式を作成**する必要がある場合、このガイドではその手順を正確に示します。**create excel workbook python**‑styleでワークブックを作成し、書式設定範囲を定義し、IDEを離れることなく日付をハイライトする方法を学びます。
@@ -205,8 +201,3 @@ print(f"Workbook saved to {output_path}")
 - [Excel ワークブック Python 日付条件付き書式の作成](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [Python を使用して Excel で時間期間条件付き書式を適用する方法](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Excel ワークブック Python – スタイリングと条件付き書式の完全ガイド](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

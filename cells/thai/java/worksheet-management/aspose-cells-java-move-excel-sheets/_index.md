@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ย้ายแผ่นงาน Excel ใน Java ได้อย่างง่ายดายด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์
 ## การแนะนำ
 ในโลกปัจจุบันที่ขับเคลื่อนด้วยข้อมูล การจัดการเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับนักพัฒนาที่ต้องการสร้างรายงานอัตโนมัติหรือผสานรวมไฟล์ Excel เข้ากับแอปพลิเคชัน บทช่วยสอนนี้จะแสดงวิธีใช้ Aspose.Cells สำหรับ Java เพื่อโหลด เข้าถึง ย้าย และบันทึกเวิร์กชีต Excel อย่างมีประสิทธิภาพ
@@ -129,11 +122,3 @@ A5: ใช่ คุณสามารถเข้าถึงการสนั
 - **ซื้อ:** ซื้อใบอนุญาต [ตอนนี้](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจคุณสมบัติต่างๆ [ที่นี่](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** รับใบอนุญาตชั่วคราวเพื่อใช้งานเต็มรูปแบบ [ที่นี่](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

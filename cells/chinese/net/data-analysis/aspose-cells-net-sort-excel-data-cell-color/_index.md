@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 实现按单元格颜色排序
 
 ## 介绍
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputsampleBackGroundFile.xlsx");
 - **临时执照：** 获得临时许可证以延长测试和开发时间。
 
 通过利用这些资源，您将拥有开始使用 Aspose.Cells for .NET 所需的一切。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

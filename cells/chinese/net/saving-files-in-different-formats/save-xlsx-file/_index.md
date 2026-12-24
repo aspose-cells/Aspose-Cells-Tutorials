@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存 XLSX 文件
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Cells 是一个用于在 .NET 应用程序中处理 Excel 文件的强大
 如果您不在 Web 环境中，您可以直接将工作簿保存到文件路径，而无需使用 `HttpResponse`。
 ### 我可以在哪里找到额外的支持？
 您可以访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 如有任何疑问或问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

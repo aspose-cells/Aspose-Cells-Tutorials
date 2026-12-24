@@ -68,10 +68,6 @@ url: /hi/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java के साथ Excel डेटा रिफ्रेश को स्वचालित करें
 
 ## परिचय
@@ -278,10 +274,3 @@ CRM, ERP, या BI पाइपलाइन में Aspose.Cells Java को 
 - [Aspose.Cells Java&#58; डेटा इंटीग्रेशन और विश्लेषण के लिए Excel वर्कबुक कनेक्शन में महारत](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [डेटा विश्लेषण के लिए Aspose.Cells Java का उपयोग करके Excel पिवट टेबल्स को स्वचालित करें](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel पिवट टेबल स्रोत को अपडेट करने का तरीका&#58; एक व्यापक गाइड](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

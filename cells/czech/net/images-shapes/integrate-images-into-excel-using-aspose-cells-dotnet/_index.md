@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak integrovat obrázky do Excelu pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -204,12 +197,3 @@ A5: Běžné obrazové formáty jako JPEG, PNG a BMP lze zpracovat pomocí Aspos
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumáním těchto zdrojů si můžete prohloubit znalosti a vylepšit své implementace pomocí Aspose.Cells pro .NET. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

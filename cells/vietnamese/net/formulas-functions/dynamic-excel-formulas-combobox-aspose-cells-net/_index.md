@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai công thức Excel động và ComboBox với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ Bạn đã học cách tạo các phạm vi được đặt tên, thêm ComboBox
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn này giúp bạn tạo các báo cáo Excel động và tương tác một cách dễ dàng. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

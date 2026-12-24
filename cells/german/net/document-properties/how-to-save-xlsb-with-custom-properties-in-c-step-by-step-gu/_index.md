@@ -25,10 +25,6 @@ title: Wie man XLSB mit benutzerdefinierten Eigenschaften in C# speichert – Sc
 url: /de/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XLSB mit benutzerdefinierten Eigenschaften in C# speichert – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man XLSB speichert**, während man zusätzliche Metadaten an ein Arbeitsblatt anhängt? Sie sind nicht der Einzige. In vielen Unternehmensszenarien benötigen Sie eine binäre Excel‑Datei, die dennoch Ihre eigenen Schlüssel‑/Wert‑Paare enthält – denken Sie an eine Vertrags‑ID, ein Verarbeitungs‑Flag oder ein Versions‑Tag.  
@@ -232,8 +228,3 @@ Von hier aus könnten Sie folgendes erkunden:
 Probieren Sie diese Ideen aus, und Sie werden schnell zur Ansprechperson für Excel‑Automatisierung in Ihrem Team. Haben Sie Fragen oder ein kniffliges Szenario? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!  
 
 ![Wie man XLSB mit benutzerdefinierter Eigenschaft speichert](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

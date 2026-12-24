@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hasonló szegélystílusok programozott exportálása Excelben
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Igen! Az Aspose.Cells több formátumot is támogat, például XLSX-et, CSV-t, P
 támogatás elérhető a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi segítségért.
 ### Hogyan tölthetem le az Aspose.Cells fájlt?
 Közvetlenül letöltheted innen: [Aspose.Cells kiadások oldal](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

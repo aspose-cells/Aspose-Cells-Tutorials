@@ -56,10 +56,6 @@ title: Voorwaardelijke celwaarde maken met Aspose.Cells Smart Marker
 url: /nl/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorwaardelijke Celwaarde Maken met Aspose.Cells Smart Marker
 
 Heb je je ooit afgevraagd hoe je **voorwaardelijke celwaarde** in een Excel‑bestand kunt **maken** zonder een miljoen regels VBA te schrijven? Je bent niet de enige. Veel ontwikkelaars moeten sjablonen vullen op basis van bedrijfsregels—denk aan “Premium” versus “Standard” prijzen—terwijl ze het Excel‑werkboek schoon en onderhoudbaar houden.
@@ -251,14 +247,8 @@ namespace ConditionalCellDemo
 
 Uitvoeren
 
-
 ## Gerelateerde Tutorials
 
 - [Dynamische Excel‑rapporten Genereren met Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Excel Vullen met Gegevens met Aspose.Cells en Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Hoe een Excel‑cel op Naam Toegang Krijgen met Aspose.Cells voor .NET: Een Stapsgewijze Gids](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

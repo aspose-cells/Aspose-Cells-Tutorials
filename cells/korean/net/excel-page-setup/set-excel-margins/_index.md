@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 여백 설정
 
 ## 소개
@@ -147,11 +141,3 @@ Aspose.Cells 문서를 탐색할 수 있습니다. [여기](https://reference.as
 
 ### Excel 파일은 어떤 형식으로 저장할 수 있나요?
 Aspose.Cells는 XLS, XLSX, CSV, PDF 등 다양한 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

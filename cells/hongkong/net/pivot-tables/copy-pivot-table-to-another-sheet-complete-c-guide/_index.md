@@ -27,10 +27,6 @@ title: 將樞紐分析表複製到其他工作表 – 完整 C# 指南
 url: /zh-hant/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將樞紐分析表複製到另一工作表 – 完整 C# 指南
 
 是否曾需要**將樞紐分析表複製到另一工作表**，卻擔心會失去切片器、計算欄位或格式？您並不孤單。許多開發人員在自動化 Excel 報表時都會遇到這個問題，且確實令人沮喪。在本指南中，我們將逐步說明一個乾淨、端對端的解決方案，**完整保留樞紐分析表**的原始樣貌。
@@ -194,8 +190,3 @@ class Program
 - [如何使用 Aspose.Cells for .NET 更改樞紐分析表來源資料 | 資料分析指南](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [精通 .NET 中的樞紐分析表格式設定（使用 Aspose.Cells）](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [在 .NET 中使用 Aspose.Cells 存取樞紐分析表的外部資料來源](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

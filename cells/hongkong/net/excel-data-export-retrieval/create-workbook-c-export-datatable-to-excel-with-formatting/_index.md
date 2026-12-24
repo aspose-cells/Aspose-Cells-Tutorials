@@ -20,10 +20,6 @@ title: 建立工作簿 C# – 匯出 DataTable 至 Excel 並套用格式
 url: /zh-hant/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立工作簿 C# – 匯出 DataTable 至 Excel 並套用格式
 
 有沒有曾經需要 **create workbook C#** 並將 `DataTable` 匯入 Excel 並套用自訂樣式？你並不孤單。在許多行業應用程式中，需求是輸出一份格式美觀的試算表，讓非技術使用者能立即開啟並理解。  
@@ -285,8 +281,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

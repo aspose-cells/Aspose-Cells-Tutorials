@@ -29,10 +29,6 @@ title: Excel konvertálása PowerPointba – Teljes Java útmutató
 url: /hu/java/integration-interoperability/convert-excel-to-powerpoint-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása PowerPoint‑ba – Teljes Java útmutató
 
 Gondolkodtál már azon, hogyan **konvertálhatod az Excelt PowerPoint‑ba** anélkül, hogy manuálisan másolnád át minden diagramot? Nem vagy egyedül – azok a csapatok, amelyek heti jelentéseket állítanak elő, gyakran túl sok időt töltenek a vizualizációk újrakészítésével a diákon.  
@@ -205,8 +201,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

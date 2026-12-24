@@ -46,10 +46,6 @@ title: Cara Menggunakan SEQUENCE dalam Workbook Excel Java – Panduan Langkah d
 url: /id/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan SEQUENCE dalam Workbook Excel Java – Panduan Langkah‑ demi‑Langkah
 
 Pernah bertanya‑tanya **bagaimana cara menggunakan sequence** untuk mengisi rentang sel tanpa menulis loop? Anda tidak sendirian. Di Excel modern, fungsi `SEQUENCE` membuat rentang spill‑range berisi angka, dan dengan Java Anda dapat langsung menerapkan kekuatan itu ke dalam workbook.  
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Menyimpan Workbook Excel dengan Aspose.Cells untuk Java – Panduan Lengkap](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Cara Memuat dan Menyimpan Excel sebagai CSV Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; Cara Menambahkan XML Maps dan Menyimpan sebagai XLSX (Panduan 2023)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

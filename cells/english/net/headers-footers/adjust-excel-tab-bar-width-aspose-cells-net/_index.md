@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Adjust Excel Tab Bar Width Using Aspose.Cells for .NET
 
 ## Introduction
@@ -191,11 +184,3 @@ We encourage you to implement these solutions in your own projects and experienc
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this guide was helpful in adjusting Excel tab bar width using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

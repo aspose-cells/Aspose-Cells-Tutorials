@@ -57,10 +57,6 @@ title: 在HTML中嵌入字体 – 使用 C# 将 Excel 导出为 HTML
 url: /zh/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 HTML 中嵌入字体 – 使用 C# 将 Excel 导出为 HTML
 
 是否曾想过在导出 Excel 工作簿时如何 **在 HTML 中嵌入字体**？你并不是唯一有此疑问的人。当你将电子表格以网页形式分享时，缺失的字体会把精美的报告变成一团乱码——尤其是当查看者没有安装原始字体时。  
@@ -242,8 +238,3 @@ Aspose.Cells 只能嵌入运行时可用的字体。请在执行转换的机器�
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

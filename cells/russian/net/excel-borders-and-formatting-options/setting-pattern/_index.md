@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программная установка шаблона в Excel
 
 ## Введение
@@ -102,11 +96,3 @@ Aspose.Cells — это мощная библиотека для .NET, кото�
 Конечно! Если у вас возникнут какие-либо проблемы, вы можете обратиться за помощью в сообщество Aspose [здесь](https://forum.aspose.com/c/cells/9).
 ### Как применить разные шаблоны к разным диапазонам ячеек?
 Вы можете определить несколько `CellArea` объекты и применять различные правила условного форматирования и стили к каждой области по мере необходимости.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

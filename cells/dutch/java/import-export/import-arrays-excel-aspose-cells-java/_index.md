@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u efficiënt arrays in een Excel-werkmap kunt importeren met Aspose.Cells voor Java
 
 ## Invoering
@@ -191,11 +184,3 @@ A: Maak uzelf vertrouwd met de basisconcepten van Java en richt een ontwikkelomg
 - [Download Aspose.Cellen](https://releases.aspose.com/cells/java/)
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Informatie over gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

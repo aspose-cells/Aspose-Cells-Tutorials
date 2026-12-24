@@ -23,10 +23,6 @@ title: Excel jelentés létrehozása C#‑ban – Lépésről lépésre útmutat
 url: /hu/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel jelentés létrehozása C#‑ban – Lépésről‑lépésre útmutató
 
 Szükséged van **excel jelentés** létrehozására élő adatokból? Nem vagy egyedül, aki ezzel a problémával küzd. Ebben a tutorialban végigvezetünk **hogyan töltsünk fel excel‑t** egy SmartMarker‑rel ellátott sablonnal, majd **exportáljuk az adatokat excel‑be** egy kifinomult munkafüzetként, amelyet átadhatsz az érintetteknek.  
@@ -234,8 +230,3 @@ Most már egy teljes, másolás‑beillesztés‑kész útmutatóval rendelkezel
 Próbáld ki, módosítsd az adatforrást, és nézd meg, ahogy a jelentés másodpercek alatt újra generálódik. Legközelebb felfedezhetsz diagramok hozzáadását, feltételes formázást, vagy akár PDF‑ek közvetlen generálását a munkafüzetből – mindegyik természetes kiterjesztése a most elsajátított koncepcióknak.
 
 Van kérdésed vagy bonyolult szituációd? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

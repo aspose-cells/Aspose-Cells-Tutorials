@@ -25,10 +25,6 @@ title: Betűtípusok beágyazása HTML-be Excel exportálásakor – Teljes C# �
 url: /hu/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása HTML-be Excel exportálásakor – Teljes C# útmutató
 
 Valaha is szükséged volt **embed fonts html**-re, miközben egy Excel munkafüzetet web‑kész oldalra konvertálsz? Nem vagy egyedül – sok fejlesztő ütközik problémába, amikor a generált HTML a saját gépén rendben néz ki, de egy másik böngészőben elveszíti a pontos tipográfiát. A jó hír? Néhány C# sorral és az Aspose.Cells segítségével **export excel html**-t készíthetsz, amely az eredeti betűtípusokat közvetlenül a fájlba ágyazza.
@@ -192,8 +188,3 @@ Most már egy teljes, vég‑től‑végig megoldással rendelkezel a **embed fo
 Mi a következő? Próbáld meg több munkalapot exportálni egy HTML oldalra, kísérletezz a különböző kézkezelési beállításokkal (`HtmlSaveOptions.ImageFormat`), vagy kombináld ezt PDF konverzióval, hogy web‑ és nyomtatási formátumot is kínálj. A lehetőségek végtelenek, és most már a fő technikát a repertoárodban tartod.
 
 Boldog kódolást, és nyugodtan hagyj megjegyzést, ha elakadsz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

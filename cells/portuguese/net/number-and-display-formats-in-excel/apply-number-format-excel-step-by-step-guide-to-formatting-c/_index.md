@@ -26,10 +26,6 @@ title: Aplicar formato de número no Excel – Guia passo a passo para formatar 
 url: /pt/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aplicar formatação numérica no Excel – Como estilizar colunas do Excel em C#
 
 Já se perguntou como **aplicar formatação numérica no Excel** enquanto já está percorrendo um `DataTable`? Você não está sozinho. A maioria dos desenvolvedores encontra um obstáculo quando precisa de um cabeçalho com fonte azul *e* uma coluna formatada como moeda na mesma operação de importação. A boa notícia? Com algumas linhas de C# e os objetos de estilo corretos, você pode fazer isso sem pós‑processamento da planilha.
@@ -272,8 +268,3 @@ Sinta‑se à vontade para expandir o padrão: adicionar estilos condicionais, m
 - Experimente **definir formatação numérica da coluna** para datas, percentuais ou notação científica personalizada.
 
 Tentou alguma variação? Compartilhe nos comentários — vamos manter o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

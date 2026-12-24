@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo thanh dữ liệu trong .NET bằng Aspose.Cells
 
 ## Giới thiệu
@@ -168,11 +161,3 @@ Sẵn sàng triển khai các kỹ thuật này vào dự án của bạn? Hãy 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình trực quan hóa dữ liệu của bạn với Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

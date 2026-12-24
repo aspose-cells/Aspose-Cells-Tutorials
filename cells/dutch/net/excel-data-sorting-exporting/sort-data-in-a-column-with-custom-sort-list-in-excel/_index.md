@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens in een kolom sorteren met een aangepaste sorteerlijst in Excel
 
 ## Invoering
@@ -144,11 +138,3 @@ Absoluut! U kunt een tijdelijke licentie aanschaffen als u de volledige function
 
 ### Kan ik voorbeelden of documentatie voor Aspose.Cells downloaden?
 Ja! Aspose biedt uitgebreide documentatie en voorbeeldprojecten die u enorm kunnen helpen. Bekijk de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

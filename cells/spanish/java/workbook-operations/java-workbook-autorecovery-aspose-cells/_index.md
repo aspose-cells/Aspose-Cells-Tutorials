@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Recuperación automática de libros de Java: gestión de archivos de Excel con Aspose.Cells
 
 **Introducción**
@@ -180,11 +173,3 @@ En este tutorial, aprendió a administrar eficazmente la configuración de Autor
 - **Prueba gratuita**:Comience con una prueba completa de 30 días a través de [Prueba gratuita de Aspose](https://releases.aspose.com/cells/java/).
 - **Licencia temporal**:Obtenga uno para evaluación [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Únete a la discusión y busca ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

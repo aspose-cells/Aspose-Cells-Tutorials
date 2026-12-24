@@ -19,10 +19,6 @@ title: 使用 C# 程式自動建立 Excel 檔案 – 步驟說明指南
 url: /zh-hant/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 程式化建立 Excel 檔案 – 完整教學
 
 有沒有曾經需要**程式化建立 Excel 檔案**卻不知從何下手？你並不孤單。無論是構建報表引擎、從 Web API 匯出資料，或只是自動化每日試算表，掌握這項技能都能為你節省大量手動工作時間。
@@ -208,8 +204,3 @@ sheet.Cells["C3"].PutValue(12345);
 盡情試驗吧——更換字串、變更儲存格位址，或嘗試不同的儲存格式（CSV、PDF 等）。底層模式不變，且有了 Aspose.Cells，你手上就擁有一套強大的工具箱。
 
 祝程式開發愉快，願你的試算表永遠保持整潔！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

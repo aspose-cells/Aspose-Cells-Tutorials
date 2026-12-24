@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的にピボットテーブルのソースデータを変更する
 
 ## 導入
@@ -113,11 +107,3 @@ Aspose.Cells は、Excel ファイルの操作のための強力な .NET ライ�
 Aspose.Cellsは無料トライアル版を提供していますが、フル機能を使用するにはライセンスを購入する必要があります。詳細は以下をご覧ください。 [ここ](https://purchase。aspose.com/buy).
 ### さらに詳しい例やサポートはどこで見つかりますか?
 その他の例とサポートについては、 [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) とそのコミュニティフォーラム [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

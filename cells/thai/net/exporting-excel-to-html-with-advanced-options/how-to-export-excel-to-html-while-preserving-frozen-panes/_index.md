@@ -34,10 +34,6 @@ title: วิธีส่งออก Excel เป็น HTML พร้อมค
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Excel เป็น HTML พร้อมคงแผ่นที่ตรึงไว้
 
 หากคุณต้องการส่งออก Excel เป็น HTML และคงให้แผ่นที่ถูกตรึงมองเห็นได้ คู่มือนี้จะแสดงให้คุณทราบอย่างละเอียดว่าต้องทำอย่างไร คุณจะได้เรียนรู้การแปลง Excel เป็น HTML, การบันทึกเวิร์กบุ๊กเป็น HTML, และการคงแผ่นที่ถูกตรึงไว้โดยไม่ต้องทำการประมวลผลต่อเพิ่มเติม
@@ -185,8 +181,3 @@ class Program
 - [บันทึก Excel เป็น HTML พร้อมแผ่นที่ตรึง – คู่มือ C# ฉบับสมบูรณ์](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [วิธีส่งออก Excel เป็น HTML – คงแผ่นที่ตรึงใน C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [ส่งออก Excel เป็น HTML – คงแถวที่ตรึงใน C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

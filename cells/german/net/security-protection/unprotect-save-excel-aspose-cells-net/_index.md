@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Schutz aufheben und Excel-Arbeitsmappen speichern
 
 ## Einführung
@@ -172,11 +165,3 @@ Die nächsten Schritte umfassen die Erkundung erweiterter Funktionen wie das For
 - **Temporäre Lizenz:** Fordern Sie eine temporäre Lizenz für den Zugriff auf alle Funktionen an [Hier](https://purchase.aspose.com/temporary-license/)
 
 Mit diesem Leitfaden sind Sie nun in der Lage, Excel-Dateien mit Aspose.Cells für .NET sicher zu bearbeiten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

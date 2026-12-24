@@ -22,10 +22,6 @@ title: 스마트 마커 컬렉션 만들기 – 완전 C# 가이드
 url: /ko/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 마커 컬렉션 만들기 – 완전 C# 가이드
 
 스프레드시트에서 **스마트 마커 컬렉션을 만들** 필요를 느낀 적이 있지만 어디서 시작해야 할지 몰랐나요? 혼자가 아닙니다; 많은 개발자들이 Aspose.Cells의 SmartMarkers 기능을 처음 사용할 때 같은 장벽에 부딪힙니다. 좋은 소식은? 패턴을 한 번 보면 꽤 직관적이며, 제가 단계별로 안내해 드리겠습니다.
@@ -234,8 +230,3 @@ Workbook saved as Result.xlsx
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

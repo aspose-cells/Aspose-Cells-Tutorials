@@ -35,10 +35,6 @@ title: Insérer du JSON dans Excel avec Aspose Cells – Guide complet Java
 url: /fr/java/excel-import-export/insert-json-into-excel-with-aspose-cells-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer du JSON dans Excel – Tutoriel Java complet avec Aspose.Cells
 
 Vous êtes-vous déjà demandé comment **insérer du JSON dans Excel** sans écrire un analyseur CSV ou copier manuellement les cellules ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent prendre une charge JSON – par exemple une liste d'utilisateurs – et la déposer directement dans une feuille de calcul bien formatée. La bonne nouvelle ? Avec Aspose.Cells pour Java et une fonctionnalité astucieuse appelée *smart markers*, tout le processus ne nécessite que quelques lignes de code.
@@ -212,14 +208,8 @@ N’hésitez pas à expérimenter : remplacez le simple champ `Name` par un en
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

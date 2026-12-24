@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wijzig Excel-grafieklegenda's met Aspose.Cells voor .NET
 ## Een uitgebreide gids
 Ontgrendel de kracht van het moeiteloos aanpassen van Excel-grafieklegen met Aspose.Cells voor .NET. Deze uitgebreide handleiding helpt u bij het laden van een bestaande werkmap, het openen van specifieke grafieken en werkbladen, het wijzigen van legenda-eigenschappen en het opslaan van uw wijzigingen. Leer hoe u uw datavisualisatievaardigheden in Java kunt verbeteren met behulp van deze robuuste bibliotheek.
@@ -160,11 +153,3 @@ Voor meer informatie en bronnen, bezoek:
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Veel plezier met coderen en geniet van het verbeteren van uw Excel-bestandsmanipulaties met Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

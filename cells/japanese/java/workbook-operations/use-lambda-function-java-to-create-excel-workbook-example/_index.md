@@ -33,10 +33,6 @@ title: Lambda関数（Java）でExcelブックを作成する例
 url: /ja/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lambda Function Java を使用して Excel ワークブックを作成する例
 
 Excel ワークブックを作成するために **use lambda function java** を使用したいですか？このチュートリアルでは、Aspose.Cells を使用した完全な例を順に解説します。この例では、ファイルを作成するだけでなく、**use expand function excel**、**use reduce function excel**、および **calculate array functions excel** を単一の分かりやすいスクリプトで示します。
@@ -180,8 +176,3 @@ Excel でブックを開くと、`A1:A5` は次のように表示されます：
 - [Aspose Cells の使用方法 – Java 用 Excel エンジン チュートリアル](/cells/english/java/calculation-engine/)
 - [Aspose.Cells Java を使用したカスタム SUM 関数 : 計算を強化](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Java で Aspose.Cells を使用した Excel スライサー自動化](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

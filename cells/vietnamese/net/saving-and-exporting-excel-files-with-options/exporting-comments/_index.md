@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất bình luận trong khi lưu tệp Excel sang HTML
 
 ## Giới thiệu
@@ -87,11 +81,3 @@ Có! Aspose.Cells hỗ trợ nhiều định dạng xuất, bao gồm PDF và Wo
 Aspose.Cells tự động xử lý vị trí của các chú thích, đảm bảo chúng xuất hiện ở đúng vị trí như trong tệp Excel.
 ### Aspose.Cells có tương thích với mọi phiên bản Excel không?  
 Có, Aspose.Cells được thiết kế để hoạt động với tất cả các phiên bản chính của Excel, đảm bảo khả năng tương thích với các tệp của bạn, cho dù chúng ở định dạng XLS, XLSX hay các định dạng Excel khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

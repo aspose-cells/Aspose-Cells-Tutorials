@@ -39,10 +39,6 @@ title: Criar SmartMarker de Pasta de Trabalho – Preencher Pasta de Trabalho do
 url: /pt/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Workbook SmartMarker – Preencher Pasta de Trabalho Excel
 
 Já precisou **create workbook smartmarker** lógica mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores encontram esse obstáculo ao tentar gerar arquivos Excel dinamicamente. A boa notícia? É realmente bem simples depois que você entende as duas ideias principais: inicializar uma workbook habilitada para SmartMarker e então alimentá‑la com dados para que você possa *populate Excel workbook* células automaticamente.
@@ -175,8 +171,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Criar uma Pasta de Trabalho Excel com um Botão usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

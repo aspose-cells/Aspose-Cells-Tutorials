@@ -43,10 +43,6 @@ title: Создайте интерактивную таблицу данных �
 url: /ru/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание интерактивной таблицы данных с Grid.js – Полное пошаговое руководство
 
 Когда‑нибудь задумывались, как **создать интерактивную таблицу данных**, позволяющую пользователям сортировать, искать и листать строки без написания бэкенда? Вы не одиноки. Во многих дашбордах самая большая боль — превратить статический дамп JSON в гладкую, удобную таблицу, похожую на электронную таблицу, но работающую полностью в браузере.
@@ -207,8 +203,6 @@ fetch('grid_data.json')
 
 Ниже полностью готовый HTML‑файл, который можно сохранить как `index.html`. Откройте его в браузере, и вы увидите полностью функционирующий **демонстрационный пример создания интерактивной таблицы данных**, который **отображает JSON‑таблицу** с сортировкой, поиском и кнопкой помощи.
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
@@ -216,8 +210,3 @@ fetch('grid_data.json')
 - [Как создать список проверки данных Excel с Aspose.Cells для Java: пошаговое руководство](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Как создать флажки в Excel с помощью Aspose.Cells для .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Создание и импорт XML‑данных в Excel с помощью Aspose.Cells для Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

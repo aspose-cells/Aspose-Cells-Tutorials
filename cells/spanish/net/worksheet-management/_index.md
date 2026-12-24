@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestión de hojas de cálculo de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -157,11 +151,3 @@ Aprenda a utilizar Aspose.Cells para .NET para dividir paneles de hojas de cálc
 
 ### [Cómo crear varias hojas en un archivo de Excel usando C#](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 Aprenda a crear varias hojas en un archivo de Excel mediante Aspose.Cells para .NET usando C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

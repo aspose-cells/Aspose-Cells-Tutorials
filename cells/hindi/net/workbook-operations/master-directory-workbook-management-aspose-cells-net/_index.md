@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel स्वचालन के लिए Aspose.Cells का उपयोग करके .NET में मास्टर निर्देशिका और कार्यपुस्तिका प्रबंधन
 
 ## परिचय
@@ -196,11 +189,3 @@ Aspose.Cells XLS, XLSX, और CSV सहित एक्सेल प्रा�
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, अब आप .NET में Aspose.Cells का उपयोग करके निर्देशिकाएँ बनाने और प्रबंधित करने तथा Excel कार्यपुस्तिकाओं को अनुकूलित करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

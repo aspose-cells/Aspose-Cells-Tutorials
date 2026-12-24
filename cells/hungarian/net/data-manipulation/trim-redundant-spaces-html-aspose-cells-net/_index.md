@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Redundáns szóközök eltávolítása HTML-ből az Aspose.Cells for .NET segítségével
 
 ## Hogyan tisztítsuk meg a HTML-adatok importálását Excelbe az Aspose.Cells for .NET használatával
@@ -173,12 +166,3 @@ V: Teljesen biztos! Az Aspose.Cells számos formátumot támogat, beleértve a C
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az anyagokkal elsajátíthatod az adatimportálás és -manipuláció elsajátítását az Aspose.Cells for .NET használatával. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische opmaak van draaitabellen programmatisch instellen in .NET
 
 ## Invoering
@@ -99,11 +93,3 @@ Absoluut! Je kunt beginnen met een gratis proefversie die beschikbaar is [hier](
 Zorg ervoor dat er correct naar de draaitabel wordt verwezen en dat het type automatische opmaak aanwezig is. Anders worden de standaardinstellingen mogelijk hersteld.
 ### Kan ik dit proces automatiseren met geplande taken?
 Jazeker! Door deze code in een geplande taak op te nemen, kunt u het genereren en opmaken van rapporten automatiseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

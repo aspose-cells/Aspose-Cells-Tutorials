@@ -54,10 +54,6 @@ title: Como incorporar fontes em PDF com C# – Guia completo
 url: /pt/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes em PDF com C# – Guia Completo
 
 Já se perguntou **como incorporar fontes em PDF** ao exportar uma pasta de trabalho do Excel a partir de C#? Você não está sozinho. Glifos ausentes, substituições inesperadas e aqueles temidos avisos de “fonte não encontrada” podem transformar um relatório bem elaborado em uma bagunça.  
@@ -278,8 +274,3 @@ Se encontrar algum problema, deixe um comentário abaixo ou consulte a documenta
 - [Salvar pasta de trabalho Excel como PDF com fontes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Como Exportar Gráficos do Excel para PDF usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Salvar pasta de trabalho Excel PDF com fontes personalizadas Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

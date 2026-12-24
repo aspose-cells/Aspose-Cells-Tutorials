@@ -51,10 +51,6 @@ title: Jak líně načíst data z Excelu v Pythonu – Kompletní průvodce
 url: /cs/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak načíst data z Excelu v Pythonu – Kompletní průvodce
 
 Jak načíst velké Excel sešity v Pythonu líně je běžná výzva pro každého, kdo pracuje s gigabajty řádků. Už jste někdy otevřeli tabulku a sledovali, jak váš skript zastaví? V tomto tutoriálu se dozvíte **how to lazy load** data efektivně, **how to bind worksheet** objekty, **how to limit columns**, a **how to get config** pro komponentu GridJs na straně klienta – vše při použití jednoduchého workflow `load excel workbook python`.
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

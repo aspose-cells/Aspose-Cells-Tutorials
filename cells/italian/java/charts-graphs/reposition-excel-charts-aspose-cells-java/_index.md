@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Riposizionamento dei grafici Excel con Aspose.Cells Java
 
 ## Introduzione
@@ -174,11 +167,3 @@ In questo tutorial, abbiamo illustrato come riposizionare i grafici all'interno 
 - **Documentazione**: Esplora le guide approfondite su [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
 - **Scaricamento**: Accedi alle ultime versioni da [Rilasci di Aspose](https://releases.aspose.com/cells/java/).
 - **Acquisto e prova gratuita**: Inizia con una prova o acquista tramite [Il sito web di Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

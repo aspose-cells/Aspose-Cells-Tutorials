@@ -24,10 +24,6 @@ title: Jak zapisać plik DOCX z Excela – Kompletny przewodnik po eksportowaniu
 url: /pl/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać DOCX z Excela – Kompletny przewodnik po eksporcie wykresów do Worda
 
 Zastanawiałeś się kiedyś, **jak zapisać DOCX** bezpośrednio z skoroszytu Excel, omijając ręczne kopiowanie‑wklejanie? Być może tworzysz silnik raportowania i potrzebujesz, aby wykres pojawił się w dokumencie Word automatycznie. Dobra wiadomość? To bułka z masłem przy użyciu odpowiedniej biblioteki. W tym tutorialu przeprowadzimy Cię krok po kroku przez konwersję pliku `.xlsx` do `.docx`, eksportując cały skoroszyt **i** jego wykresy do Worda – wszystko w kilku linijkach C#.
@@ -250,8 +246,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Teraz wiesz, **jak zapisać DOCX** z skoroszytu Excel, **jak convert Excel to DOCX** oraz **jak export chart to Word** przy użyciu Aspose.Cells dla .NET. Główne kroki – załaduj, skonfiguruj, zapisz – są proste, a jednocześnie wystarczająco elastyczne dla rzeczywistych scenariuszy, takich jak generowanie raportów gotowych dla klienta czy automatyzacja pipeline’ów dokumentacyjnych.
 
 Masz więcej pytań? Może potrzebujesz **export Excel workbook word** z niestandardowymi nagłówkami, albo interesuje Cię łączenie wielu plików DOCX po eksporcie. Zapoznaj się z dokumentacją Aspose lub zostaw komentarz poniżej. Powodzenia w kodowaniu i ciesz się przekształcaniem arkuszy kalkulacyjnych w edytowalne dokumenty Word bez żadnego ręcznego wysiłku!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

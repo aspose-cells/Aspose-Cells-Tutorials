@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Полное руководство по работе с книгами Excel с использованием Aspose.Cells для .NET
 ## Введение
 В современном мире, где все основано на данных, эффективное управление и манипулирование рабочими книгами Excel имеет решающее значение для предприятий и разработчиков. Автоматизация задач, таких как обработка больших наборов данных или создание отчетов, может сэкономить время и сократить количество ошибок.
@@ -144,11 +137,3 @@ A5: Всегда сохраняйте рабочие книги в довере�
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

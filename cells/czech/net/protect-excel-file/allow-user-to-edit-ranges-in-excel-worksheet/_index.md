@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolit uživateli upravovat rozsahy v listu aplikace Excel
 
 ## Zavedení
@@ -150,11 +144,3 @@ Ano, Aspose nabízí bezplatnou zkušební verzi, kterou můžete využít k pro
 
 ### Kde najdu více informací o Aspose.Cells?
 Můžete zkontrolovat [dokumentace](https://reference.aspose.com/cells/net/) pro podrobné návody a reference.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de pastas de trabalho com Aspose.Cells para Java: instancie e salve arquivos do Excel sem esforço
 
 ## Introdução
@@ -201,11 +194,3 @@ Experimente implementar a solução hoje mesmo e explore mais sobre o que o Aspo
 - **Teste gratuito:** [Teste gratuito do Aspose](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

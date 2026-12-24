@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczna zmiana nazw duplikatów kolumn podczas eksportowania danych programu Excel
 
 ## Wstęp
@@ -105,11 +99,3 @@ Możesz dostosować `RenameStrategy` aby lepiej dopasować je do Twoich potrzeb,
 Forum społeczności Aspose jest doskonałym źródłem pomocy w rozwiązywaniu problemów i porad: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9).
 ### Czy jest dostępna tymczasowa licencja na Aspose.Cells?
 Tak! Możesz ubiegać się o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/) aby wypróbować wszystkie funkcje bez ograniczeń.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

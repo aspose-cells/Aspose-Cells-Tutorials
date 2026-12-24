@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ अपनी Excel कार्यपुस्तिकाओं को सुरक्षित करें
 
 ## Aspose.Cells Java का उपयोग करके किसी लेखक के साथ कार्यपुस्तिका कैसे बनाएं और उसे लेखन-संरक्षित करें
@@ -134,11 +127,3 @@ Aspose.Cells का उपयोग करके जावा अनुप्र
 - [लाइसेंस खरीदें](https://purchase.aspose.com/buy)
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Przypisz nazwę tabeli w Excelu i unikaj konfliktów nazw
 url: /pl/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przypisywanie nazwy do tabeli Excel i unikanie konfliktów nazw
 
 Jeśli potrzebujesz **assign name to Excel table** w projekcie C#, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz także **how to define named range** prawidłowo i zrozumiesz wpływ, gdy **add table to worksheet**.
@@ -227,8 +223,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

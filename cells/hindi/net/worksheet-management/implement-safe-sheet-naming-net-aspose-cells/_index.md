@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में सुरक्षित शीट नामकरण कैसे लागू करें
 
 ## परिचय
@@ -146,11 +139,3 @@ A5: डुप्लिकेट नामों के लिए अद्वि
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अपने अगले प्रोजेक्ट में इस समाधान को लागू करें और .NET के लिए Aspose.Cells की पूरी क्षमता का पता लगाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

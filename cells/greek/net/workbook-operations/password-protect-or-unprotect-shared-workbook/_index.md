@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία ή κατάργηση προστασίας κοινόχρηστου βιβλίου εργασίας με κωδικό πρόσβασης
 
 ## Εισαγωγή
@@ -87,11 +81,3 @@ Console.WriteLine("PasswordProtectOrUnprotectSharedWorkbook executed successfull
 Μπορείτε να βρείτε περισσότερα παραδείγματα και λεπτομερή τεκμηρίωση στο [Σελίδα τεκμηρίωσης Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα υποστήριξης;
 Αν αντιμετωπίσετε οποιεσδήποτε δυσκολίες, μη διστάσετε να επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για την υποστήριξη της κοινότητας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

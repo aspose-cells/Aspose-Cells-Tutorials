@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET'te ODS Çalışma Kitabı Nasıl Kurulur ve Grafik Arka Planlar Nasıl Eklenir
 
 ## giriiş
@@ -174,11 +167,3 @@ A5: Şunu kullanın: `Workbook` Yazar adı, başlık vb. gibi çeşitli özellik
 - **Ücretsiz Deneme**: [.NET için Aspose Sürümleri](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Aspose Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

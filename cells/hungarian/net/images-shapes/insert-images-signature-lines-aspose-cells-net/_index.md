@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek beszúrása és aláírási sorok hozzáadása Excelben az Aspose.Cells for .NET használatával
 
 A mai digitális korban a dokumentum-munkafolyamatok automatizálása kulcsfontosságú a termelékenység növelésére törekvő fejlesztők számára. Akár számlákat, jelentéseket vagy szerződéseket generál, a képek és aláírási sorok Excel-munkafüzetekbe ágyazása jelentősen leegyszerűsítheti a folyamatokat. Ez az oktatóanyag végigvezeti Önt az Aspose.Cells for .NET – egy hatékony könyvtár – használatán, amellyel hatékonyan szúrhat be képeket egy munkafüzetbe, és hatékonyan adhat hozzá digitális aláírási sort.
@@ -153,11 +146,3 @@ V: Próbaverzió elérhető, de a teljes funkcionalitás eléréséhez licencet 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével megtetted az első lépést a dokumentumautomatizálás elsajátítása felé az Aspose.Cells for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

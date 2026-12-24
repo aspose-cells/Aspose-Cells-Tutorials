@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengakses Nilai Properti Dokumen di .NET
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Ya, Anda dapat mengakses properti kustom dan tertanam menggunakan koleksi proper
 Properti dokumen dapat terdiri dari berbagai jenis, termasuk string, angka, tanggal, dan boolean.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?
 Tentu saja! Anda dapat menemukan opsi uji coba gratis di [ezt a linket](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

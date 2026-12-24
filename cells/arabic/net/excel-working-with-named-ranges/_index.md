@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع النطاقات المسماة في Excel
 
 ## مقدمة
@@ -38,11 +32,3 @@
 تعرف على كيفية الوصول إلى نطاقات محددة مسماة في Excel باستخدام Aspose.Cells لـ .NET باستخدام هذا البرنامج التعليمي الشامل خطوة بخطوة وكود العينة.
 ### [تعريف نطاق مسمى في Excel باستخدام C# – إنشاء دفتر عمل](./define-named-range-in-excel-with-c-create-workbook/)
 تعلم كيفية تعريف نطاق مسمى في Excel باستخدام C# وإنشاء دفتر عمل جديد باستخدام Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Wie man die Berechnung von Formeln erzwingt und Lambda in Excel mit C# ve
 url: /de/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Formelkalkulation erzwingt und Lambda in Excel mit C# verwendet
 
 Wenn Sie die **Formelkalkulation** in einer Excel-Arbeitsmappe aus C# erzwingen müssen, zeigt Ihnen dieser Leitfaden eine vollständige, ausführbare Lösung. Am Ende des Tutorials wissen Sie außerdem, wie Sie **Spill‑Range in Excel erzeugen**, **Lambda in Excel verwenden** und mit **dynamic array functions C#** mithilfe der Aspose.Cells‑Bibliothek arbeiten.
@@ -218,8 +214,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Formelkalkulation in C# erzwingen – Vollständiger Leitfaden zur Excel‑Automatisierung](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Eine benutzerdefinierte Berechnungs‑Engine mit Aspose.Cells für .NET implementieren | Excel‑Formel‑Erweiterung](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Excel‑Arbeitsmappen optimieren durch manuelle Formelkalkulation in Aspose.Cells für .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

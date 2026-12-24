@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 透過名稱存取工作表
 
 ## 介紹
@@ -82,12 +76,3 @@ Console.WriteLine(cell.Value);
 絕對地！ Aspose.Cells 支援 .NET Core、.NET Framework 和 .NET Standard。
 ### 我可以使用 Aspose.Cells 編輯儲存格格式嗎？
 是的，Aspose.Cells 提供了廣泛的單元格格式化選項，包括字體樣式、顏色、邊框等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

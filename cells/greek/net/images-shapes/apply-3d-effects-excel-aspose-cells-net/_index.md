@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε εφέ 3D στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -191,11 +184,3 @@ wb.Save(outputDir + "/outputShape3DEffect.xlsx");
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, θα είστε άρτια εξοπλισμένοι για να εφαρμόσετε εφέ 3D στο Excel χρησιμοποιώντας το Aspose.Cells για .NET, βελτιώνοντας τις δυνατότητες παρουσίασης και οπτικοποίησης δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

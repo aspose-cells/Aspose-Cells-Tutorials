@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegdobozok kezelése és elnevezése Excelben az Aspose.Cells for Java használatával
 
 A szövegdobozok hatékony kezelése az Excel-munkafüzetekben egyszerűsítheti az adatok megjelenítését és javíthatja a felhasználói interakciót. Ez az oktatóanyag bemutatja, hogyan használhatja az Aspose.Cells for Java eszközt a szövegdobozok kezelésére és elnevezésére, amely egy hatékony eszköz az Excel-fájlok manipulációjának automatizálására.
@@ -193,11 +186,3 @@ Következő lépésként érdemes lehet az Aspose.Cells egyéb funkcióit is fel
 
 **5. Hogyan oldhatom meg a hiányzó függőségekkel kapcsolatos futásidejű hibákat?**
    - Ellenőrizd duplán a projekted build konfigurációját (Maven/Gradle), hogy minden szükséges Aspose.Cells függőség helyesen szerepeljen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

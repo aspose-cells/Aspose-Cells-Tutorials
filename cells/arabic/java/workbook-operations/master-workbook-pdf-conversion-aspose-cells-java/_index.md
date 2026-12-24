@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل لتحويل المصنفات إلى ملفات PDF باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -194,11 +187,3 @@ class TestPageSavingCallback implements IPageSavingCallback {
 - **تحميل:** الوصول إلى أحدث الإصدارات من [صفحة تنزيلات Aspose](https://releases.aspose.com/cells/java)
 - **رخصة الشراء:** خيارات الشراء المباشر متاحة في [شراء Aspose](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** استكشف الميزات من خلال الإصدار التجريبي المجاني أو اطلب ترخيصًا مؤقتًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

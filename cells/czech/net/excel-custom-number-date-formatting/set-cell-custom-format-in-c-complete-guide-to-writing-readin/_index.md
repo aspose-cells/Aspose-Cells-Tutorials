@@ -25,10 +25,6 @@ title: Nastavení vlastního formátu buňky v C# – Kompletní průvodce zápi
 url: /cs/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení vlastního formátu buňky – zápis a čtení dat v Excelu pomocí C#
 
 ## Co se naučíte
@@ -197,8 +193,3 @@ Ukázali jsme, jak **nastavit vlastní formát buňky** v C# pro zobrazení dat 
 - Vyzkoušejte **čtení velkých CSV souborů** a jejich převod do Excelu se stejnou logikou zpracování dat.  
 
 Neváhejte experimentovat s různými locale, vlastními vzory nebo dokonce časovými pásmy. Pokud narazíte na problémy, zanechte komentář níže – šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

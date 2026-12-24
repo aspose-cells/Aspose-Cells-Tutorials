@@ -32,10 +32,6 @@ title: 如何在 C# 中将工作簿保存为带自定义格式的 CSV
 url: /zh/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将工作簿保存为 CSV 并进行自定义格式化
 
 如果您需要在 **save workbook as CSV** 的同时控制小数精度、为数值加引号并处理日本纪元日期，本教程将展示如何使用 Aspose.Cells for .NET 实现。您将学习 **export Excel to CSV**、**set Excel number format** 和 **quote CSV values**，以使输出符合典型的数据交换要求。
@@ -191,8 +187,3 @@ using (MemoryStream ms = new MemoryStream())
 - [将工作簿保存为 CSV – 完整指南：受控导出 Excel 为 CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [在 C# 中将工作簿保存为 CSV – 导出 Excel 为 CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

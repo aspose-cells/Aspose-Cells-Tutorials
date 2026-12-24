@@ -35,10 +35,6 @@ title: Excel을 HTML로 저장할 때 wrapcols와 글꼴 삽입을 사용하는 
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wrapcols 사용 및 폰트 임베드로 Excel을 HTML로 저장하는 방법
 
 Aspose.Cells 수식에서 **wrapcols 사용 방법**이 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. 또한 **HTML에 폰트 임베드**와 **Excel을 HTML로 저장**하는 방법을 배워 브라우저마다 동일한 출력 결과를 얻을 수 있습니다.  
@@ -136,17 +132,10 @@ When `EmbedFonts` is `true`, Aspose.Cells converts each used TrueType/OpenType f
 
 > **Edge case:** If the source workbook references a font that is not installed on the server, Aspose.Cells will fall back to a default font and issue a warning. Ensure the required fonts are available
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Embed Fonts in HTML – Convert Excel to HTML with C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

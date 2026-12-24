@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir imagem no cabeçalho e rodapé
 
 ## Introdução
@@ -157,11 +151,3 @@ Certifique-se de que o caminho da imagem esteja correto e que o arquivo exista. 
 
 ### Onde posso encontrar documentação adicional para Aspose.Cells?
 Você pode encontrar documentação detalhada [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Javaでピボットテーブルをコピーする – Aspose.Cellsを使�
 url: /ja/java/excel-pivot-tables/copy-pivot-table-in-java-step-by-step-guide-using-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでピボットテーブルをコピー – Aspose.Cellsを使用したステップバイステップガイド
 
 Javaでワークシート間で**ピボットテーブルをコピー**する必要がある場合、このガイドでは Aspose.Cells を使用して正確に行う方法を示します。レポートをプログラムで生成する場合やデータ移行ツールを構築する場合でも、ピボットテーブルの定義とデータを保持した完全な実行可能サンプルが確認できます。
@@ -196,8 +192,3 @@ workbook.save("YOUR_DIRECTORY/FullCopy.xlsx");
 - [Aspose.Cells for Java を使用した Excel ピボットテーブル ソースの更新方法：包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel ピボットテーブル操作 Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [新しい Excel ワークブックの作成 – ピボットテーブルのコピーと複製](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: फ़ॉर्मेटिंग के साथ Excel निर्य�
 url: /hi/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को फ़ॉर्मेटिंग के साथ निर्यात कैसे करें – नंबर फ़ॉर्मेट बनाए रखें
 
 क्या आपने कभी सोचा है **how to export Excel** डेटा को इस तरह निर्यात करने के बारे में, जबकि प्रत्येक सेल का रूप बिल्कुल वैसा ही रहे जैसा आप वर्कबुक में देखते हैं? शायद आपको क्लाइंट को रिपोर्ट भेजनी है, ग्रिड कंट्रोल को डेटा देना है, या सिर्फ मानों को डेटाबेस में संग्रहीत करना है। आम समस्या नंबर फ़ॉर्मेटिंग के खो जाने या फ़ॉर्मूले के कच्चे स्ट्रिंग में बदल जाने की होती है।  
@@ -246,8 +242,3 @@ Press any key to exit...
 विभिन्न फ़ॉर्मेट्स (मुद्रा, प्रतिशत) और बड़े डेटा ब्लॉक्स के साथ प्रयोग करने में संकोच न करें। यदि आपको कोई अजीब व्यवहार मिलता है, तो **common pitfalls** तालिका को फिर से देखें – यह सबसे सामान्य समस्याओं को कवर करती है जब आप **export excel with formatting** करते हैं।
 
 कोडिंग का आनंद लें, और आपकी निर्यातित स्प्रेडशीट्स हमेशा मूल जैसा ही पॉलिश्ड दिखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

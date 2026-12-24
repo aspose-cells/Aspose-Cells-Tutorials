@@ -48,12 +48,6 @@ url: /cs/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání Aspose.Cells Java: Jak přerušit výpočet vzorců v sešitech Excel
 
 ## Úvod
@@ -214,11 +208,3 @@ V tomto tutoriálu jste se naučili, jak **interrupt excel calculation java** po
 - [Mistrovská optimalizace Excel sešitu s Aspose.Cells Java: Výkon a vylepšení VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [Uložení Excel souboru v Javě s Aspose.Cells – Ovládání automatizace sešitu](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Ovládání operací Excel sešitu s Aspose.Cells Java: Kompletní průvodce pro vývojáře](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

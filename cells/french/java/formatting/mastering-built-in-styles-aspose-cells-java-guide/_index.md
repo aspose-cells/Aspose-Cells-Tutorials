@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les styles intégrés dans Aspose.Cells pour Java : un guide complet
 
 ## Introduction
@@ -164,12 +157,3 @@ A5 : Utilisez le traitement par lots et des techniques d’application de style
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Prêt à enrichir vos fichiers Excel avec des styles intégrés ? Appliquez ces techniques et explorez tout le potentiel d'Aspose.Cells pour Java !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

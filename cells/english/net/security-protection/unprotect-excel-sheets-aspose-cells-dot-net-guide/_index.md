@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Unprotect Excel Worksheets with Aspose.Cells for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -177,11 +170,3 @@ By following this guide, you’ve learned how to efficiently unprotect Excel wor
 - **Purchase a License:** [Buy Now](https://purchase.aspose.com/buy)
 - **Free Trial & Temporary License:** [Get Started](https://releases.aspose.com/cells/net/) and [Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** For questions, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

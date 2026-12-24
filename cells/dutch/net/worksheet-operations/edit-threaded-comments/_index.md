@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geneste opmerkingen in werkblad bewerken
 
 ## Invoering
@@ -103,12 +97,3 @@ U kunt beginnen met een gratis proefperiode die beschikbaar is [hier](https://re
 U kunt de volledige documentatie raadplegen [hier](https://reference.aspose.com/cells/net/).
 ### Wat moet ik doen als ik problemen ondervind bij het gebruik van Aspose.Cells?
 Voor vragen of hulp kunt u gerust het ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

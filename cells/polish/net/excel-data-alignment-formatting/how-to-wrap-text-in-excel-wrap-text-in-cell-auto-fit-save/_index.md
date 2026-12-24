@@ -26,10 +26,6 @@ title: 'Jak zawijać tekst w Excelu: Zawijanie tekstu w komórce, automatyczne d
 url: /pl/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zawijać tekst w Excelu: Zawijanie tekstu w komórce, automatyczne dopasowanie i zapis
 
 Zastanawiałeś się kiedyś **jak zawijać tekst** w arkuszu Excel bez ręcznego dostosowywania szerokości kolumn? Nie jesteś jedyny. W wielu scenariuszach raportowych długi opis musi pozostać w jednej komórce, a jednocześnie chcesz, aby kolumna rozciągnęła się wystarczająco, aby każda linia była wyświetlana estetycznie. Dobra wiadomość? Dzięki Aspose.Cells możesz programowo zawijać tekst w komórce, automatycznie dopasować kolumnę, uwzględniając te zawinięte linie, a następnie **zapisz plik Excel** w jednym płynnym procesie.
@@ -196,8 +192,3 @@ All of these topics naturally extend the concepts covered here and will help you
 ---
 
 *Happy coding! If you run into any hiccups, drop a comment below or ping me on Twitter @YourHandle. Let’s keep those spreadsheets tidy and your code even tidier.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

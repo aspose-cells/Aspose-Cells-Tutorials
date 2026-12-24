@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập loại hình dạng của nhãn dữ liệu trong biểu đồ bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -151,11 +144,3 @@ Hãy thử triển khai giải pháp này ngay hôm nay để chuyển đổi c�
 - **Dùng thử miễn phí**: Bắt đầu dùng thử miễn phí ngay hôm nay tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Đánh giá Aspose.Cells đầy đủ bằng cách mua giấy phép tạm thời từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Tham gia thảo luận hoặc tìm kiếm sự trợ giúp trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

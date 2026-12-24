@@ -35,10 +35,6 @@ title: Java ile Excel'de aralığı nasıl genişletilir
 url: /tr/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Aralığı Genişletme - Java ile
 
 Java'dan bir Excel çalışma sayfasında **arayızı genişletme** yapmanız gerekiyorsa, bu kılavuz size eksiksiz, çalıştırılabilir bir çözüm sunar. Excel hesaplamalarını otomatikleştirmeyi, Java ile bir Excel dosyasını okumayı ve `EXPAND` işlevini IDE'nizden çıkmadan nasıl uygulayacağınızı göreceksiniz.
@@ -180,8 +176,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 
 - [How to use expand function in Java Excel processing](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [How to Use Expand in Java – Complete Excel Guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

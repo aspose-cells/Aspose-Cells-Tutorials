@@ -45,10 +45,6 @@ title: Установка имени таблицы в Excel с помощью J
 url: /ru/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка имени таблицы в Excel с помощью Java – Полное руководство
 
 Хотите **установить имя таблицы** в рабочей книге Excel с помощью Java? Вы попали по адресу. Независимо от того, создаёте ли вы движок отчетности или просто нуждаетесь в аккуратной таблице, знание *как создать таблицу* и *добавить именованный диапазон* делает ваш код гораздо более поддерживаемым.
@@ -203,8 +199,3 @@ implementation 'com.aspose:aspose-cells:23.12:jdk17'
 - [Как реализовать именованный диапазон с областью рабочей книги в Aspose.Cells Java для улучшенного управления данными Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Как установить комментарии к объектам списка Excel с помощью Aspose.Cells for Java | Пошаговое руководство](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

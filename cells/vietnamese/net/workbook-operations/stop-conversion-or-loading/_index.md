@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dừng chuyển đổi hoặc tải bằng cách sử dụng Interrupt Monitor
 
 ## Giới thiệu
@@ -126,11 +120,3 @@ Có, sửa đổi sự chậm trễ trong `WaitForWhileAndThenInterrupt()` đế
 ### Quá trình ngắt có ảnh hưởng đến hiệu suất không?  
 Tác động là rất nhỏ và rất có lợi cho việc quản lý các quy trình chạy lâu dài.
 Để biết thêm thông tin, hãy tham khảo [Tài liệu Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/). Nếu bạn cần trợ giúp, hãy kiểm tra [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) hoặc nhận được một [Dùng thử miễn phí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

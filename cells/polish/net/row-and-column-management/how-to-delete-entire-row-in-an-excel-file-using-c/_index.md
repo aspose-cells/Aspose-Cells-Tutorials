@@ -36,10 +36,6 @@ title: Jak usunąć cały wiersz w pliku Excel przy użyciu C#
 url: /pl/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń cały wiersz w pliku Excel przy użyciu C#
 
 Jeśli potrzebujesz **usunąć cały wiersz** w skoroszycie Excel, ten przewodnik pokaże Ci dokładnie, jak to zrobić w C#. Niezależnie od tego, czy czyszczysz zaimportowane dane, czy tworzysz narzędzie raportujące, poniższe kroki pozwolą usunąć wiersz według jego indeksu i zapisać wynik bez utraty pozostałych danych.
@@ -219,8 +215,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak usunąć wiersz Excel przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Ochrona wiersza nagłówka w Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Efektywne zarządzanie wierszami w Excel przy użyciu Aspose.Cells dla Java: Wstawianie i usuwanie wierszy](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

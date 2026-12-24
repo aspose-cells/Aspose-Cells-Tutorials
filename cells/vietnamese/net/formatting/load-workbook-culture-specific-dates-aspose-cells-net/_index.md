@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải sổ làm việc Excel với ngày cụ thể theo văn hóa bằng cách sử dụng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -184,11 +177,3 @@ Các bước tiếp theo bao gồm khám phá thêm nhiều tính năng của As
 
 5. **Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?**
    - Ghé thăm [tài liệu chính thức](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

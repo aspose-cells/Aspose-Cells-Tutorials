@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimpor DataTables ke Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -204,11 +197,3 @@ További információkért és forrásokért:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Sekarang setelah Anda memiliki semua alat dan pengetahuan yang diperlukan, mengapa tidak mencobanya? Terapkan solusi ini dalam proyek Anda untuk meningkatkan efisiensi penanganan data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

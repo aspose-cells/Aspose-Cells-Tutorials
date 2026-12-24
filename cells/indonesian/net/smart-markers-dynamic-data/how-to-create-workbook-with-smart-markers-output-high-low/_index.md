@@ -24,10 +24,6 @@ title: Cara Membuat Workbook dengan Penanda Pintar – Output Tinggi Rendah
 url: /id/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Workbook dengan Smart Markers – Output High Low
 
 Pernah bertanya‑tanya **cara membuat workbook** yang secara otomatis menentukan apakah suatu nilai “High” atau “Low”? Mungkin Anda sedang membangun dasbor keuangan dan memerlukan logika itu langsung di dalam file Excel. Pada tutorial ini kita akan membahas hal tersebut—menggunakan smart markers Aspose.Cells untuk **output high low**, **create Excel programmatically**, dan akhirnya **save workbook xlsx** untuk distribusi.
@@ -183,8 +179,3 @@ Sekarang Anda memiliki pola yang solid dan dapat digunakan kembali untuk pembuat
 - **Tambahkan styling** – gunakan objek `Style` untuk memberi warna sel “High” merah, sel “Low” hijau.  
 
 Silakan bereksperimen, coba‑coba, dan kembali dengan pertanyaan. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

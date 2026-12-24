@@ -53,10 +53,6 @@ title: Imposta formato numerico personalizzato in Excel con Java – Guida compl
 url: /it/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta un formato numerico personalizzato in Excel con Java – Guida completa
 
 Ti è mai capitato di **impostare un formato numerico personalizzato** in un foglio Excel mentre lavori in Java? Non sei l’unico. Che tu stia costruendo un motore di reportistica o semplicemente cercando di visualizzare correttamente le date dell’era giapponese, padroneggiare questo trucco ti fa risparmiare ore di post‑processing. In questo tutorial percorreremo un esempio reale che **crea un workbook Excel in Java**, applica un formato specifico per locale, ricalcola le formule e infine **ottiene il DateTime dalla cella** per **stampare il valore datetime**.
@@ -244,8 +240,6 @@ Se apri il workbook con un programma di fogli di calcolo, vedrai il testo format
 
 Se preferisci un unico file senza commenti aggiuntivi, ecco la versione minimale:
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -253,8 +247,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea un workbook Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)  
 - [Padroneggiare la presentazione dei dati in Excel: Formattazione numerica e data personalizzata con Aspose.Cells per Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)  
 - [Come creare e formattare celle Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

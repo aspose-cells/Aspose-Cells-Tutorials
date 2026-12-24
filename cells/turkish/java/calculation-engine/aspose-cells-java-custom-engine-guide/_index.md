@@ -75,12 +75,6 @@ url: /tr/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java'da Ustalık: Özel Hesaplama Motoru Uygulama
 
 ## Giriş
@@ -293,17 +287,8 @@ C: `calculate` içinde (ör. `java.util.logging` kullanarak) günlükleme ifadel
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Eğitimler
 
 - [Aspose.Cells Java ile Excel'de Özel SUM Fonksiyonu: Hesaplamalarınızı Geliştirin](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Hücreleri Oluşturma ve Biçimlendirme: Adım Adım Kılavuz](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells for Java'da Özel Yazı Tipleri Uygulama: Tutarlı Çalışma Kitabı Oluşturma İçin Kapsamlı Rehber](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet mentése szigorú nyílt XML táblázatkezelő formátumban .NET-ben
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Részletes útmutatókat és API-referenciákat a dokumentációban talál. [itt
 Ha kérdése van, vagy segítségre van szüksége, látogasson el a támogatási fórumra [itt](https://forum.aspose.com/c/cells/9).
 ### Menthetek munkafüzetet különböző formátumokban?
 Abszolút! Az Aspose.Cells lehetővé teszi a munkafüzet mentését különböző formátumokban, például PDF, CSV és egyebekben, az igényeidtől függően.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

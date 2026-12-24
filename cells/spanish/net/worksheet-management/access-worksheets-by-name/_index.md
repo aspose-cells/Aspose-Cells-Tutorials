@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceda a las hojas de trabajo por nombre usando Aspose.Cells
 
 ## Introducción
@@ -82,12 +76,3 @@ Utilice un `foreach` bucle para iterar `workbook.Worksheets` y verifique el nomb
 ¡Por supuesto! Aspose.Cells es compatible con .NET Core, .NET Framework y .NET Standard.
 ### ¿Puedo editar el formato de celda con Aspose.Cells?
 Sí, Aspose.Cells ofrece amplias opciones para formatear celdas, incluido el estilo de fuente, el color, los bordes y más.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

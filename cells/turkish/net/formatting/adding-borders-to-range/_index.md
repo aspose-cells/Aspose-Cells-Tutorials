@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Excel'de Bir Aralığa Kenarlık Ekleme
   
 Aspose.Cells for .NET, geliştiricilerin Excel dosyalarını programatik olarak oluşturmasını, düzenlemesini ve biçimlendirmesini sağlayan güçlü bir kütüphanedir. Bu örnekte, C# kullanarak bir Excel çalışma kitabındaki belirli bir hücre aralığına kenarlık eklemeyi gösteriyoruz. Bir çalışma kitabı oluşturmayı, bir çalışma sayfasına erişmeyi, bir aralığı tanımlamayı ve farklı yönlerde kalın kenarlıklar uygulamayı öğreneceksiniz. Bu eğitim, Excel biçimlendirmesine pratik bir yaklaşım sunarak elektronik tablolarınızın görsel yapısını geliştirmeyi kolaylaştırır.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:  
 Aspose.Cells for .NET'i kullanmak için şu kurulum adımlarını izleyin:  
 
@@ -49,11 +38,3 @@ Aspose.Cells for .NET'i kullanmak için şu kurulum adımlarını izleyin:
 Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).  
 Tam dokümantasyon için şu adresi ziyaret edin: [Aspose.Cells for .NET Belgeleri](https://docs.aspose.com/cells/net/).  
 Tam API referansını keşfetmek için şuraya göz atın: [Aspose.Cells for .NET API Başvurusu](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

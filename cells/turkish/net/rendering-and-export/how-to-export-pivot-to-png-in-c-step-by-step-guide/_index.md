@@ -25,10 +25,6 @@ title: C#'ta Pivot'ı PNG Olarak Nasıl Dışa Aktarılır – Adım Adım Rehbe
 url: /tr/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot'ı PNG olarak C#'ta Dışa Aktarma – Tam Kılavuz
 
 Hiç **pivot'ı nasıl dışa aktaracağınızı** bir Excel sayfasından net bir PNG dosyası olarak merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler genellikle raporlar, gösterge panoları veya e‑posta ekleri için bir pivot tablosunun hızlı bir görseline ihtiyaç duyar. İyi haber? Aspose.Cells ile Excel çalışma kitabını yükleyebilir, ilk pivot tablosunu alabilir, bir görüntüye dönüştürebilir ve **pivot görüntüsünü kaydedebilir** sadece birkaç C# satırıyla.
@@ -241,8 +237,3 @@ Bunları deneyin ve bir sonraki gösterge panonuzda görsellerin konuşmasına i
 ---
 
 ![pivot dışa aktarma örnek çıktısı](assets/pivot-export-example.png "pivot dışa aktarma örnek çıktısı")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

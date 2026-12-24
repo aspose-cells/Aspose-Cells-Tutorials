@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adattamento automatico delle righe in Excel con Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -167,12 +160,3 @@ Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ass
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Questa guida ti ha fornito le conoscenze necessarie per migliorare i tuoi documenti Excel utilizzando Aspose.Cells per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

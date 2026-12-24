@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspor Gaya Batas Serupa Secara Terprogram di Excel
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Ya! Aspose.Cells mendukung berbagai format seperti XLSX, CSV, PDF, dan banyak la
 Dukungan tersedia melalui [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk bantuan masyarakat.
 ### Hogyan tölthetem le az Aspose.Cells fájlt?
 Anda dapat mengunduhnya langsung dari [Halaman Rilis Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

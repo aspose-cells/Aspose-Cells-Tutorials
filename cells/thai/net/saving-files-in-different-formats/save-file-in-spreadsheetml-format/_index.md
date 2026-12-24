@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์ในรูปแบบ SpreadsheetML
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ SpreadsheetML เป็นรูปแบบไฟล์ที่ใช้ XML �
 Aspose.Cells รองรับภาษา .NET เป็นหลัก รวมถึง C# และ VB.NET
 ### ฉันสามารถหาทรัพยากรและการสนับสนุนเพิ่มเติมได้ที่ไหน
 คุณสามารถเข้าถึงแบบเต็มได้ [เอกสารประกอบ](https://reference.aspose.com/cells/net/)หรือขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

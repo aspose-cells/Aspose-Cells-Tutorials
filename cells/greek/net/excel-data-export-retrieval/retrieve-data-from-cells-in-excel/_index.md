@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση δεδομένων από κελιά στο Excel
 
 ## Εισαγωγή
@@ -46,7 +40,6 @@ using System;
 
 Το πρώτο βήμα είναι να ορίσετε τη διαδρομή προς τον κατάλογο εγγράφων σας όπου βρίσκεται το αρχείο Excel. Αυτό είναι κρίσιμο επειδή υποδεικνύει στην εφαρμογή πού να βρει το αρχείο με το οποίο θέλετε να εργαστείτε.
 
-
 ```csharp
 // Η διαδρομή προς τον κατάλογο εγγράφων.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ string dataDir = "Your Document Directory";
 ## Βήμα 2: Άνοιγμα του υπάρχοντος βιβλίου εργασίας
 
 Τώρα που έχετε ρυθμίσει τον κατάλογο εγγράφων, το επόμενο βήμα είναι να ανοίξετε το βιβλίο εργασίας (αρχείο Excel) με το οποίο θέλετε να εργαστείτε.
-
 
 ```csharp
 // Άνοιγμα ενός υπάρχοντος βιβλίου εργασίας
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 Αφού ανοίξετε το βιβλίο εργασίας, θα θελήσετε να αποκτήσετε πρόσβαση στο συγκεκριμένο φύλλο εργασίας από το οποίο θέλετε να ανακτήσετε δεδομένα. Σε αυτήν την περίπτωση, θα έχουμε πρόσβαση στο πρώτο φύλλο εργασίας.
 
-
 ```csharp
 // Πρόσβαση στο πρώτο φύλλο εργασίας
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 ## Βήμα 4: Επανάληψη μέσω κελιών
 
 Τώρα που έχετε το φύλλο εργασίας, ήρθε η ώρα να κάνετε επανάληψη σε κάθε κελί για να ανακτήσετε τα δεδομένα. Εδώ συμβαίνει η μαγεία!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ foreach (Cell cell1 in worksheet.Cells)
 
 ### Υπάρχει διαθέσιμη προσωρινή άδεια;  
 Ναι, η Aspose προσφέρει μια προσωρινή άδεια για σκοπούς αξιολόγησης. Μπορείτε να βρείτε περισσότερες πληροφορίες. [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

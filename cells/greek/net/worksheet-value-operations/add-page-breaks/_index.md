@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη αλλαγών σελίδας σε φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -80,12 +74,3 @@ workbook.Save(dataDir + "AddingPageBreaks_out.xls");
 Το Aspose.Cells δεν παρέχει αυτόματη λειτουργία για την προσθήκη αλλαγών σελίδας με βάση το μέγεθος περιεχομένου, αλλά μπορείτε να υπολογίσετε μέσω προγραμματισμού πού θα πρέπει να εμφανίζονται οι αλλαγές με βάση τον αριθμό γραμμών/στηλών.
 ### Μπορώ να ορίσω αλλαγές σελίδας με βάση μια συγκεκριμένη περιοχή κελιών;
 Ναι, μπορείτε να καθορίσετε αλλαγές σελίδας για οποιοδήποτε κελί ή εύρος παρέχοντας την αντίστοιχη αναφορά κελιού, όπως "A1" ή "B15".
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cella zárolása az Excel munkalapban
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Feltétlenül! A cellák zárolását feloldhatod a beállítással `IsLocked` i
 
 ### Ingyenesen használható az Aspose.Cells?
 Az Aspose.Cells ingyenes próbaverziót kínál a felhasználóknak. A folyamatos használathoz azonban licencet kell vásárolni. Látogassa meg a [Aspose vásárlási oldal](https://purchase.aspose.com/buy) további részletekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

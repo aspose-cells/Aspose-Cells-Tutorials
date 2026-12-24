@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Perataan Sel Excel Tanpa Kehilangan Pemformatan
 
 ## Bevezetés
@@ -184,11 +178,3 @@ Untuk pertanyaan atau masalah terkait dukungan, kunjungi [támogató fórum](htt
 
 ### Bisakah saya menerapkan beberapa gaya sekaligus?
 Ya, Anda dapat membuat beberapa objek Gaya dan menerapkannya secara berurutan atau bersyarat sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

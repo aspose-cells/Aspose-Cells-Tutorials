@@ -30,10 +30,6 @@ title: C# में XLSB को कैसे सहेजें और कस्
 url: /hi/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में XLSB कैसे सहेजें और कस्टम डॉक्यूमेंट प्रॉपर्टीज़ जोड़ें
 
 क्या आपने कभी **XLSB को सहेजने** के दौरान वह मेटाडेटा खोने की चिंता की है जो आपने मेहनत से जोड़ा है? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में बाइनरी XLSB फ़ॉर्मेट आवश्यक होता है क्योंकि यह बहुत तेज़ और कॉम्पैक्ट होता है, फिर भी डेवलपर्स अक्सर अतिरिक्त जानकारी (जैसे प्रोजेक्ट आईडी, रिव्यू फ़्लैग, या वर्ज़न स्टैम्प) जोड़ने में अटक जाते हैं।  
@@ -207,8 +203,3 @@ class Program
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

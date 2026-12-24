@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Html Kaydetme Seçenekleriyle Tablo Elemanları Stillerini Önekleme
 
 ## giriiş
@@ -105,11 +99,3 @@ Evet! Hücreler arasında döngü kurabilir ve B5 hücresinde yaptığımız gib
 Kesinlikle! Bir tane alabilirsin [ücretsiz deneme burada](https://releases.aspose.com/) Kütüphaneyi test etmek için.
 ### Aspose.Cells hakkında soru gönderebilir miyim?  
 Evet, sorularınızı şuraya göndererek topluluk desteği alabilirsiniz: [Aspose forumları](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

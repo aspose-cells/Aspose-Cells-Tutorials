@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Förenkla Excel-diagrammanipulation för utvecklare och analytiker
 
 ## Introduktion
@@ -193,11 +186,3 @@ För vidare utforskning och detaljerad information:
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här handledningen är du på god väg att bli skicklig med Aspose.Cells för Java, vilket gör hantering av Excel-diagram till en barnlek i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

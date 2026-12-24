@@ -31,10 +31,6 @@ title: Aspose.Cells (Java) के साथ मास्टर‑डिटेल
 url: /hi/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells (Java) के साथ मास्टर‑डिटेल वर्कबुक बनाएं
 
 यदि आपको Java में **मास्टर‑डिटेल वर्कबुक** बनानी है, तो आप सही जगह पर आए हैं। चाहे आप एक सेल्स डैशबोर्ड, इनवॉइस जेनरेटर, या कोई भी रिपोर्टिंग टूल बना रहे हों जिसे मास्टर‑डिटेल व्यू की आवश्यकता हो, यह गाइड आपको पूरी प्रक्रिया से गुज़राएगा—कोई फालतू बातें नहीं, सिर्फ ठोस, चलने योग्य कोड।
@@ -205,8 +201,3 @@ public class MasterDetailExample {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Master Excel File Manipulation Using Aspose.Cells for Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

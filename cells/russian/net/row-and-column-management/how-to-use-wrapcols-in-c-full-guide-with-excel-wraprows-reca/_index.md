@@ -60,10 +60,6 @@ title: Как использовать wrapcols в C# – полное рук�
 url: /ru/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как использовать wrapcols в C# – Полное руководство с Excel WRAPROWS и пересчетом формул
 
 Когда‑нибудь задавались вопросом **how to use wrapcols**, когда нужно преобразовать длинный список в аккуратную сетку? Возможно, вы пробовали ручной способ копирования‑вставки, но он медленный, подвержен ошибкам и, откровенно говоря, доставляет неудобства. Хорошая новость? `WRAPCOLS` в Excel (и его «брат» `WRAPROWS`) могут выполнить всю тяжелую работу за вас — *и* вы можете управлять ими из кода C#.
@@ -286,8 +282,3 @@ class Program
 - [Как использовать Aspose.Cells для .NET для группировки строк и столбцов в Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Как скрыть строки и столбцы в Excel с помощью Aspose.Cells .NET: Полное руководство](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [Как создавать и настраивать Excel‑книги с Aspose.Cells .NET: Пошаговое руководство](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

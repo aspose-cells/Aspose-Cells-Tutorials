@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Slicer sang PDF bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -73,11 +67,3 @@ Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, XLS, 
 Aspose.Cells tương thích với .NET Standard, nghĩa là nó hoạt động trên nhiều phiên bản .NET khác nhau.
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Bạn có thể nhận được hỗ trợ thông qua diễn đàn Aspose có sẵn [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

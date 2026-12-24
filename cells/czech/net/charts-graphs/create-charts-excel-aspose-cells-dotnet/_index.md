@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet grafy v Excelu pomocí Aspose.Cells pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -236,11 +229,3 @@ Implementujte tyto techniky ve svém dalším projektu a uvidíte, jak vám moho
    - Ano, podporuje širokou škálu typů grafů včetně sloupcových, čárových, koláčových a dalších.
 4. **Jaké programovací jazyky lze použít s Aspose.Cells?**
    - Primárně podporuje C# a VB.NET, ale nabízí také API pro Javu, Python a další jazyky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

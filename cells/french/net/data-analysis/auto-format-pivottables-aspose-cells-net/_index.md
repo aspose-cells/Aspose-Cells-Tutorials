@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formatage automatique des tableaux croisés dynamiques dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -130,11 +123,3 @@ En maîtrisant les fonctionnalités de mise en forme automatique des tableaux cr
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Expérimentez ces ressources pour approfondir votre compréhension et vos capacités de gestion de fichiers Excel par programmation à l'aide d'Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

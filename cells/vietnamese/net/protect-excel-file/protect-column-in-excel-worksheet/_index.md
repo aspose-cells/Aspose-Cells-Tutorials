@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ cột trong bảng tính Excel
 
 ## Giới thiệu
@@ -181,11 +175,3 @@ Nếu bạn quên mật khẩu bảo vệ, bạn có thể không truy cập đ�
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện về Aspose.Cells cho .NET [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

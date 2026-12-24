@@ -72,10 +72,6 @@ title: 마스터 디테일 엑셀 가이드 – 스마트 마커로 템플릿 �
 url: /ko/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templates-with-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마스터 디테일 엑셀 – 스마트 마커로 Excel 템플릿 채우기
 
 수동 복사‑붙여넣기에 시달리지 않고 **master detail excel** 보고서를 만들 수 있을까 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 기업에서 마스터‑디테일 보고서—예를 들어 항목이 있는 청구서나 사양이 포함된 제품 카탈로그—를 매일 만들어야 합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **populate excel template** 파일을 자동으로 채울 수 있으며, 스마트 마커가 복잡한 작업을 처리합니다.
@@ -248,8 +244,3 @@ class Program
 - [Aspose.Cells .NET 스마트 마커를 사용한 동적 Excel 보고서 생성](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells for .NET을 활용한 스마트 마커 및 차트 기반 동적 Excel 보고서 마스터링](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
 - [Excel에서 데이터 통합을 위한 Aspose.Cells .NET 스마트 마커 마스터링](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

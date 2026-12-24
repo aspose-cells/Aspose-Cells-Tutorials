@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس التحقق من صحة بيانات Excel لـ Aspose.Cells Java
 
 توضح دروسنا التعليمية حول التحقق من صحة البيانات كيفية ضمان سلامة البيانات في جداول بيانات Excel باستخدام Aspose.Cells لجافا. تُعلّمك هذه الأدلة خطوة بخطوة كيفية إنشاء قواعد تحقق متنوعة، وتخصيص رسائل الإدخال، وتكوين تنبيهات الأخطاء، والتحكم برمجيًا في سلوك التحقق. يتضمن كل درس أمثلة برمجية كاملة بلغة جافا لحالات التحقق الشائعة، مما يساعدك على بناء تطبيقات تُرشد المستخدمين نحو إدخال البيانات بشكل صحيح مع منع الإدخالات غير الصحيحة.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات الشائعة في التحقق من صحة البيانات
-
 
 ## البرامج التعليمية المتاحة
 
@@ -56,8 +48,6 @@
 ### [كيفية التحقق من صحة القوائم المنسدلة في Excel باستخدام Aspose.Cells لـ Java](./validate-excel-dropdowns-aspose-cells-java/)
 تعرّف على كيفية التحقق من صحة القوائم المنسدلة في خلايا Excel باستخدام Aspose.Cells لجافا. بسّط عملية التحقق من صحة بياناتك مع دليلنا الشامل.
 
-
-
 ## موارد إضافية
 
 - [توثيق Aspose.Cells لـ Java](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

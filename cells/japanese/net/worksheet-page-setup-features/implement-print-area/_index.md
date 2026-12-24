@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの印刷領域の実装
 
 ## 導入
@@ -82,11 +76,3 @@ XLS、XLSX、PDF などの形式で保存できます。
 はい。各ワークシートにはそれぞれ `PageSetup` プロパティを使用して、それぞれに固有の印刷領域を設定できます。
 ### Aspose.Cells の無料トライアルを入手するにはどうすればよいですか?  
 無料トライアルをご利用いただけます [ここ](https://releases.aspose.com/) またはリクエスト [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

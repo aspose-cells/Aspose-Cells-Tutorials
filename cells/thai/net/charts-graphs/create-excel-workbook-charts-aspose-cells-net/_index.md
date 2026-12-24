@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET: การสร้างเวิร์กบุ๊ก Excel ด้วยแผนภูมิและข้อมูล
 
 ## การแนะนำ
@@ -214,11 +207,3 @@ A5: การใช้ `PlotArea.Area.FillFormat.ImageData` คุณสมบ�
 ## ทรัพยากร
 - **เอกสารประกอบ**- [เอกสารอ้างอิง Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **ดาวน์โหลด**- [รับข่าวสารล่าสุด](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

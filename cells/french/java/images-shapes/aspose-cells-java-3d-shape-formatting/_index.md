@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment appliquer la mise en forme de formes 3D dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -170,12 +163,3 @@ Pour les prochaines étapes, envisagez d'explorer les fonctionnalités suppléme
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) 
 
 Exploitez la puissance d'Aspose.Cells Java pour transformer votre présentation de données Excel dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

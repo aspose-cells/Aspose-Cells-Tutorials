@@ -72,10 +72,6 @@ title: Skapa Excel-arbetsbok i Python – Fullständig guide
 url: /sv/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel‑arbetsbok med Python – Fullständig guide
 
 Har du någonsin funderat på hur du **skapar Excel‑arbetsbok python**‑stil utan att öppna Excel själv? Kanske behöver du omvandla en lista med Celsius‑temperaturer till Fahrenheit‑värden i farten, och du vill undvika att kopiera‑klistra formler manuellt. I den här handledningen löser vi just det: du får se hur du skapar en Excel‑fil, lägger in en kolumn med Celsius‑data och sedan **omvandlar celsius till fahrenheit** med en enda elegant formel som använder **MAP‑funktionen** och en **lambda**.
@@ -213,8 +209,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

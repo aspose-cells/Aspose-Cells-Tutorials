@@ -30,10 +30,6 @@ title: Μετατροπή φύλλου εργασίας σε DataTable σε C# �
 url: /el/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Φύλλου Εργασίας σε DataTable σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Κάποτε χρειάστηκε να **convert worksheet to DataTable** αλλά δεν ήξερες ποιο API να καλέσεις; Δεν είσαι μόνος σου—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το εμπόδιο όταν αυτοματοποιούν αναφορές ή τροφοδοτούν δεδομένα Excel σε βάση δεδομένων. Τα καλά νέα; Με λίγες γραμμές C# μπορείς να διαβάσεις ένα αρχείο Excel σε ένα `DataTable` και να είσαι έτοιμος να εκτελέσεις ερωτήματα LINQ, μαζικές εισαγωγές ή ό,τι ακολουθεί.
@@ -234,8 +230,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 - [Πώς να Εισάγετε DataTable σε Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Εξαγωγή Δεδομένων Excel σε DataTable Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Εξαγωγή HTML Strings από Excel σε DataTable χρησιμοποιώντας Aspose.Cells για .NET: Βήμα‑Βήμα Οδηγός](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

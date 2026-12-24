@@ -23,10 +23,6 @@ title: Crea Word da Excel – Guida rapida C#
 url: /it/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Word da Excel – Tutorial di Programmazione Completo
 
 Ti è mai capitato di dover **create word from excel** ma non eri sicuro quale API utilizzare? Non sei solo—molti sviluppatori incontrano lo stesso ostacolo quando cercano di trasformare un foglio di calcolo in un report Word rifinito.  
@@ -172,8 +168,3 @@ Qual è il prossimo passo? Considera queste idee successive:
 - **Esporta in PDF** dopo il passaggio DOCX per una versione di sola lettura (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 Sentiti libero di sperimentare e non esitare a lasciare un commento se ti imbatti in uno scenario che non abbiamo coperto. Buon coding e divertiti a trasformare quei fogli di calcolo in report Word rifiniti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

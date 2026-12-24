@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать рабочую книгу и добавить в нее карту XML с помощью Aspose.Cells .NET
 
 ## Введение
@@ -185,11 +178,3 @@ wb.Save(outputDir + "outputAddXmlMapInsideWorkbook.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Используя эти ресурсы, вы сможете глубже изучить функциональные возможности Aspose.Cells и расширить возможности управления данными в приложениях .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

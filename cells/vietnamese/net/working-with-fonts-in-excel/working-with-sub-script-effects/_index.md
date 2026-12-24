@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với hiệu ứng Sub Script trong Excel
 
 ## Giới thiệu
@@ -108,11 +102,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để sử dụng 
 Bạn có thể tìm thấy sự hỗ trợ và đặt câu hỏi trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể nộp đơn xin giấy phép tạm thời thông qua [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

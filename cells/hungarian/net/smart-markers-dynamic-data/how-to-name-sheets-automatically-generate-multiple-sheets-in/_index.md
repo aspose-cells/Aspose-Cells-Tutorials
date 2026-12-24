@@ -23,10 +23,6 @@ title: Hogyan nevezze el a munkalapokat automatikusan – Több munkalap generá
 url: /hu/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nevezzen el lapokat automatikusan – Több lap generálása C#-ban
 
 Gondolkodtál már azon, **hogyan nevezzen el lapokat** egy Excel munkafüzetben anélkül, hogy minden alkalommal manuálisan a „Rename” gombra kattintanál? Nem vagy egyedül. Sok jelentéskészítési helyzetben tucatnyi részletes lapot kapsz, amelyeknek szisztematikus nevekre van szükségük, és kézzel elvégezni ez egy rémálom.  
@@ -237,8 +233,3 @@ Most már tudod, **hogyan nevezzen el lapokat** egy C# munkafüzetben, **hogyan 
 Mi a következő? Próbáld ki az adatforrás cseréjét egy adatbázis‑lekérdezésre, kísérletezz egyedi végződésformátumokkal, vagy láncolj több SmartMarker csoportot egy teljes jelentéskészítő motorhoz. A lehetőségek határtalanok, ha a könyvtárra bízod a ismétlődő névalkotási feladatot.
 
 Ha hasznosnak találtad ezt az útmutatót, adj egy csillagot a GitHub‑on, oszd meg a csapattagokkal, vagy hagyj egy megjegyzést alább a saját elnevezési trükkjeiddel. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

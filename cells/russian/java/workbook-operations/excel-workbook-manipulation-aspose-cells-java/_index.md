@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация Aspose.Cells: Манипуляции с книгами Excel на Java
 
 ## Введение
@@ -171,12 +164,3 @@ try {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Это всеобъемлющее руководство снабжает вас знаниями, необходимыми для эффективной работы с файлами Excel с помощью Aspose.Cells для Java. Начните изучать весь его потенциал уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

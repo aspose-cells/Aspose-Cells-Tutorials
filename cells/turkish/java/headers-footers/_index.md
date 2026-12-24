@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java için Excel Başlıkları ve Altbilgileri Eğitimleri
 
 Java'da başlıklar ve altbilgiler için ayrıntılı Aspose.Cells eğitimlerimizle sayfa düzeni ve yazdırma ayarlarını öğrenin. Bu pratik kılavuzlar, sayfa yönlendirmesi, kenar boşlukları, ölçekleme seçenekleri ve özel başlıklar ve altbilgiler yapılandırarak profesyonel baskıya hazır Excel belgelerinin nasıl oluşturulacağını gösterir. Her eğitim, birden fazla çalışma sayfasında tutarlı sayfalandırma ve düzenin nasıl uygulanacağını gösteren çalışan Java kod örnekleri içerir ve elektronik tablolarınızın hem ekranda hem de baskıda mükemmel görünmesini sağlar.
@@ -22,7 +15,6 @@ Java'da başlıklar ve altbilgiler için ayrıntılı Aspose.Cells eğitimlerimi
 - Tam kod örnekleriyle adım adım uygulama
 - En iyi uygulamalar ve optimizasyon teknikleri
 - Başlıklar ve altbilgilerdeki yaygın zorluklara yönelik çözümler
-
 
 ## Mevcut Eğitimler
 
@@ -92,8 +84,6 @@ Aspose.Cells Java kullanarak Excel dosyanızı A4 kağıt boyutu için nasıl ya
 ### [Aspose.Cells Java'da Ana Kağıt Boyutu Ayarı: Başlıkları ve Altbilgileri Kolayca Yapılandırın](./set-paper-size-aspose-cells-java-guide/)
 Java için Aspose.Cells'i kullanarak A4, A3, A2 ve Letter gibi kağıt boyutlarını nasıl ayarlayacağınızı ve alacağınızı öğrenin. Bu kılavuz kurulumdan gelişmiş yapılandırmalara kadar her şeyi kapsar.
 
-
-
 ## Ek Kaynaklar
 
 - [Java için Aspose.Cells Belgeleri](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Java için Aspose.Cells'i kullanarak A4, A3, A2 ve Letter gibi kağıt boyutlar�
 - [Java için Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

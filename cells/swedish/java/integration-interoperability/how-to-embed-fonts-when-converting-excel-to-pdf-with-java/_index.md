@@ -32,10 +32,6 @@ title: hur man bäddar in teckensnitt när man konverterar Excel till PDF med Ja
 url: /sv/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man bäddar in typsnitt när man konverterar Excel till PDF med Java
 
 Har du någonsin undrat **how to embed fonts** så att din PDF ser exakt ut som det ursprungliga Excel‑arket på vilken dator som helst? Du är inte ensam—många utvecklare stöter på problemet där den genererade PDF‑filen faller tillbaka på standardtypsnitt, vilket förstör layouten. Den goda nyheten är att med några rader Aspose.Cells Java‑kod kan du **convert Excel to PDF** och behålla varje teckensnitt intakt.
@@ -226,8 +222,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konverterar Excel till PDF i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Hur man laddar och extraherar typsnitt från Excel‑filer med Aspose.Cells Java: En komplett guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Konvertera Excel till optimerad PDF med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

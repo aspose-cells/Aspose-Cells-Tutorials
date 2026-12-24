@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till en textruta och ange radavstånd i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -280,12 +273,3 @@ Du har nu lärt dig hur man lägger till en textruta och anger radavstånd i en 
 - "Ställ in radavstånd i Excel"
 - "Excel-arbetsbok med formaterad text"
 - "Java och Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

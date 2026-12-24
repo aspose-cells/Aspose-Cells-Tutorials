@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 识别指定范围内的单元格
 
 ## 介绍
@@ -173,12 +166,3 @@ Console.WriteLine("IdentifyCellsInNamedRange executed successfully.");
 - **支持论坛：** [Aspose 支持社区](https://forum.aspose.com/c/cells/9)
 
 通过本指南，您将能够在 .NET 应用程序中充分发挥 Aspose.Cells 的强大功能。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

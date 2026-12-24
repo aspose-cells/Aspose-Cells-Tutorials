@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zatrzymaj konwersję lub ładowanie za pomocą Monitora przerwań
 
 ## Wstęp
@@ -126,11 +120,3 @@ Tak, zmodyfikuj opóźnienie w `WaitForWhileAndThenInterrupt()` do krótszego cz
 ### Czy proces przerwania wpłynie na wydajność?  
 Wpływ jest minimalny, a rozwiązanie to jest bardzo przydatne przy zarządzaniu długotrwałymi procesami.
 Więcej informacji znajdziesz w [Dokumentacja Aspose.Cells dla .NET](https://reference.aspose.com/cells/net/). Jeśli potrzebujesz pomocy, sprawdź [Forum wsparcia](https://forum.aspose.com/c/cells/9) lub zdobądź [Bezpłatna wersja próbna](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

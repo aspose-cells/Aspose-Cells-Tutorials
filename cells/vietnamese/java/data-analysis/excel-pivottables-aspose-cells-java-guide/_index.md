@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Excel PivotTables với Aspose.Cells trong Java: Hướng dẫn toàn diện về phân tích dữ liệu
 
 ## Giới thiệu
@@ -188,11 +181,3 @@ A5: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để �
 - **Mua**: Nhận giấy phép đầy đủ để mở khóa tất cả các tính năng trên [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Kiểm tra Aspose.Cells với [Dùng thử miễn phí](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời**: Bảo mật quyền truy cập tạm thời để thử nghiệm toàn diện tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

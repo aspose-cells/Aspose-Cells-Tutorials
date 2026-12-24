@@ -7,12 +7,6 @@ weight: 14
 url: /net/row-and-column-management/summary-row-right/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Summary Row Right with Aspose.Cells for .NET
 
 ## Introduction
@@ -94,11 +88,3 @@ Aspose.Cells can work with various Excel formats, including XLS, XLSX, CSV, and 
 You can get support by visiting the [Aspose.Cells support forum](https://forum.aspose.com/c/cells/9).
 ### Can I create charts with Aspose.Cells?
 Absolutely! Aspose.Cells supports creating a wide range of charts, allowing you to visualize your data effectively.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

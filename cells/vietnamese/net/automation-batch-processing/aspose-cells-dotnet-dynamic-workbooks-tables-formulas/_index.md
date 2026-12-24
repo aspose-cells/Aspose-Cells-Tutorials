@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sổ làm việc Excel động với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -182,11 +175,3 @@ Hướng dẫn này cung cấp hướng dẫn toàn diện về cách tạo sổ
    - Một thư viện mạnh mẽ cho phép các nhà phát triển làm việc với bảng tính Excel trong môi trường .NET, cung cấp các tính năng như tạo bảng tính, xử lý dữ liệu và tính toán công thức.
 2. **Làm thế nào để cài đặt Aspose.Cells cho .NET?**
    - Sử dụng lệnh .NET CLI hoặc Package Manager Console được cung cấp ở trên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

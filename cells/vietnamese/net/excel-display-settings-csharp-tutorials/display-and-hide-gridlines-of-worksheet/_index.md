@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị và ẩn các đường lưới của trang tính
 
 ## Giới thiệu
@@ -142,11 +136,3 @@ Bạn sẽ cần sử dụng thư viện Excel Interop, nhưng Aspose.Cells cung
 
 ### Aspose.Cells hỗ trợ những định dạng tệp nào?  
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm `.xls`, `.xlsx`, `.csv`, `.pdf`và nhiều hơn nữa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

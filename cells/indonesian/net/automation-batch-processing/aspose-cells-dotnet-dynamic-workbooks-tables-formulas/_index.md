@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buku Kerja Excel Dinamis dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Tutorial ini menyediakan panduan lengkap tentang cara membuat buku kerja dinamis
    - Pustaka canggih yang memungkinkan pengembang bekerja dengan lembar kerja Excel di lingkungan .NET, menawarkan fitur seperti pembuatan buku kerja, manipulasi data, dan perhitungan rumus.
 2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
    - Gunakan perintah .NET CLI atau Konsol Manajer Paket yang disediakan di atas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Jak osadzić czcionki przy konwertowaniu Excela do PDF – Przewodnik kro
 url: /pl/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki przy konwertowaniu Excela do PDF – Kompletny samouczek
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki przy konwertowaniu Excela do PDF**, aby wynik wyglądał dokładnie tak jak oryginalny arkusz? Nie jesteś sam — brakujące lub zastąpione czcionki to powszechny problem, szczególnie gdy udostępniasz PDF‑y współpracownikom, którzy nie mają zainstalowanych tych samych krojów pisma. W tym przewodniku przeprowadzimy Cię przez zwięzłe, w pełni działające rozwiązanie, które nie tylko **konwertuje Excel do PDF**, ale także zapewnia, że czcionki podróżują razem z plikiem.
@@ -257,8 +253,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Zapisz skoroszyt Excel PDF własne czcionki Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Zapisz skoroszyt Excel PDF własne czcionki Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

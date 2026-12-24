@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 批量 Excel 處理
-
 
 如果手動進行批次處理多個 Excel 檔案可能會非常耗時且容易出錯。在本教程中，我們將探討如何使用 Aspose.Cells for Java（用於處理 Excel 檔案的強大的 Java API）簡化批次 Excel 處理任務。
 
@@ -111,11 +104,3 @@ fileWorkbook.save("output.pdf", SaveFormat.PDF);
    探索 API 文件 [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) 以獲得深入的資訊和範例。
 
 使用 Aspose.Cells for Java 優化您的批次 Excel 處理任務並提高工作效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

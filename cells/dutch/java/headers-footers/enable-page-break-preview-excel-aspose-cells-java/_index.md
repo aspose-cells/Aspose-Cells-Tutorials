@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina-eindevoorbeeld inschakelen in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -192,11 +185,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je pagina-eindevoorbeelden in E
 - **Gratis proefversie en tijdelijke licentie:** Test functies uit met een gratis proefversie of tijdelijke licentie op [deze link](https://releases.aspose.com/cells/java/)
 
 Met deze uitgebreide handleiding bent u goed toegerust om Aspose.Cells voor Java te gebruiken om effectief pagina-eindevoorbeelden mogelijk te maken. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

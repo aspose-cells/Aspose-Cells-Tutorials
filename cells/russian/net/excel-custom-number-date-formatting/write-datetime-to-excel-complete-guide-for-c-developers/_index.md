@@ -23,10 +23,6 @@ title: Запись даты и времени в Excel — Полное рук
 url: /ru/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запись даты и времени в Excel – Полное руководство для разработчиков C#
 
 Когда‑то вам нужно **записать дату и время в Excel**, но вы не уверены, какой вызов API действительно сохраняет корректную дату Excel? Вы не одиноки. Во многих корпоративных инструментах приходится помещать объект C# `DateTime` в таблицу, и результат должен вести себя как настоящая дата Excel — сортироваться, фильтроваться и использоваться в сводных таблицах.  
@@ -180,8 +176,3 @@ targetCell.Style.Custom = "yyyy\"年\"mm\"月\"dd\"日\"";
 Экспериментируйте — заменяйте японскую эпоху на григорианскую, меняйте целевую ячейку или выводите в другой формат (CSV, ODS). Суть остаётся той же: разбор, преобразование и **запись даты и времени в Excel** с уверенностью.
 
 Счастливого кодинга, и пусть ваши таблицы всегда сортируются правильно!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi riga nel foglio di lavoro Excel
 
 ## Introduzione
@@ -142,11 +136,3 @@ Assolutamente sì! Aspose.Cells può convertire e salvare le cartelle di lavoro 
 
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per assistenza e orientamento della comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

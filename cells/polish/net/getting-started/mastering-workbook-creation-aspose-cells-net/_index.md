@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia i stylizowania skoroszytów za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -234,11 +227,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć te rozwiązania już dziś!
 - **Pobierać**:Uzyskaj dostęp do najnowszej wersji z [Wydania Aspose](https://releases.aspose.com/cells/net/).
 - **Zakup i licencje próbne**:Przeglądaj opcje zakupu i licencje próbne na [Zakup Aspose](https://purchase.aspose.com/buy) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) stron.
 - **Forum wsparcia**:Dołącz do dyskusji lub zadawaj pytania w [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

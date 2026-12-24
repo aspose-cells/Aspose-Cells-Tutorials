@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-display-settings-csharp-tutorials/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Display Settings
 
 ## Introduction
@@ -69,11 +63,3 @@ Finding the approach that works best for you is key. Dive into the tutorials, pi
 | [Page Break Preview Of Worksheet](./page-break-preview-of-worksheet/) | Learn to use Aspose.Cells for .NET to enable page break previews in Excel worksheets through a simple step-by-step tutorial. |  
 | [Remove Panes Of Worksheet](./remove-panes-of-worksheet/) | Discover how to effortlessly remove panes from an Excel worksheet using Aspose.Cells for .NET with our step-by-step guide. |  
 | [Split Panes Of Worksheet](./split-panes-of-worksheet/) | Learn how to split worksheet panes in Aspose.Cells for .NET with our step-by-step guide. Improve Excel file navigation with this easy tutorial. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليقات مترابطة في ورقة العمل
 
 ## مقدمة
@@ -79,11 +73,3 @@ Console.WriteLine("AddThreadedComments executed successfully."); // رسالة �
 بعد إضافة التعليقات، يمكنك عرضها عن طريق تحريك المؤشر فوق الخلية التي تم وضع التعليق فيها أو من خلال جزء التعليقات.
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟  
 يمكنك الرجوع إلى [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) لمزيد من المعلومات والأمثلة التفصيلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

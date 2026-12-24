@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلغاء حماية ورقة العمل المحمية بكلمة مرور باستخدام Aspose.Cells
 
 ## مقدمة
@@ -93,11 +87,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح لك بإنشاء مل�
 يمكنك استكشاف كامل [التوثيق هنا](https://reference.aspose.com/cells/net/).
 ### كيف يمكنني شراء Aspose.Cells؟
 يمكنك شراء Aspose.Cells مباشرة من [رابط الشراء هذا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

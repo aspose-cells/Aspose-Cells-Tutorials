@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geneste opmerkingen toevoegen aan werkblad
 
 ## Invoering
@@ -79,11 +73,3 @@ Hoewel je Aspose.Cells gratis kunt uitproberen, is voor productiegebruik een lic
 Nadat u opmerkingen hebt toegevoegd, kunt u deze bekijken door met de muis over de cel te bewegen waarin de opmerking is geplaatst of via het opmerkingenvenster.
 ### Waar kan ik meer informatie vinden over Aspose.Cells?  
 U kunt verwijzen naar de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor meer informatie en gedetailleerde voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

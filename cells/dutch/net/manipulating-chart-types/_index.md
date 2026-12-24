@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiektypen manipuleren
 
 ## Invoering
@@ -55,11 +49,3 @@ Leer hoe u Microsoft-themakleuren kunt toepassen in diagramreeksen met Aspose.Ce
 Leer hoe u lijndiagrammen in Excel kunt wijzigen met Aspose.Cells voor .NET met deze gedetailleerde, stapsgewijze handleiding.
 ### [Cirkeldiagram wijzigen](./modify-pie-chart/)
 Ontgrendel de kracht van Aspose.Cells voor .NET om uw Excel-cirkeldiagrammen moeiteloos aan te passen. Volg deze tutorial voor stapsgewijze instructies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

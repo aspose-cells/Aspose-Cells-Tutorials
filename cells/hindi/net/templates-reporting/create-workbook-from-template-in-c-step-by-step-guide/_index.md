@@ -24,10 +24,6 @@ title: C# में टेम्पलेट से वर्कबुक बन
 url: /hi/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में टेम्पलेट से वर्कबुक बनाएं – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी **टेम्पलेट से वर्कबुक बनाना** की ज़रूरत पड़ी, लेकिन शुरू करने का तरीका नहीं पता था? शायद आपके पास एक खाली स्प्रेडशीट, एक पूर्व‑फ़ॉर्मेटेड इनवॉइस, या एक डेटा‑डम्प है जिसे आप बार‑बार उपयोग करना चाहते हैं। इस ट्यूटोरियल में हम ठीक वही करेंगे—कैसे मौजूदा टेम्पलेट से एक नया Excel फ़ाइल बनाएं, Excel‑स्टाइल रेंज कॉपी करें, परिणाम को XLSX फ़ाइल के रूप में सहेजें, और यहाँ तक कि PDF में एक्सपोर्ट करें—सब कुछ Aspose.Cells के साथ C# में।
@@ -195,8 +191,3 @@ class Program
 - **Streaming large workbooks** ताकि मेमोरी खपत कम रहे (`Workbook.LoadOptions` के साथ `MemoryOptimization`)
 
 इन विचारों के साथ प्रयोग करने में संकोच न करें, और समुदाय को बताएं कि यह आपके लिए कैसे काम करता है। हैप्पी कोडिंग, और आपकी स्प्रेडशीट्स हमेशा व्यवस्थित रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

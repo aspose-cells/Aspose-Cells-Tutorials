@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的に統合関数を実行する
 
 ## 導入
@@ -99,11 +93,3 @@ Aspose.Cells は、開発者がアプリケーション内でプログラムに�
 もちろんです！サポートが必要な場合は、 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells のライセンスはどこで購入できますか?
 ライセンスを購入することができます [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Hur man uppdaterar pivottabell och infogar bild i Excel – Komplett guid
 url: /sv/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man uppdaterar pivottabell och infogar bild i Excel – Komplett guide
 
 Har du någonsin undrat **hur man uppdaterar pivottabell** när källdata ändras, och sedan släpper en ny diagram‑ eller tabellbild direkt i samma blad? Du är inte ensam. I många rapporteringsflöden lagras data i en databas, pivottabellen hämtar den, och den slutgiltiga Excel‑filen måste visa de senaste siffrorna som en bild – så att nedströmsanvändare inte av misstag kan redigera källan.  
@@ -220,8 +216,3 @@ Därefter kan du utforska:
 Känn dig fri att experimentera – byt ut PNG‑filen mot en JPEG, ändra DPI, eller lägg till flera bilder. Kärnidén förblir densamma: håll datan färsk, fånga den som en bild och bädda in den där du behöver den.
 
 Lycklig kodning! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

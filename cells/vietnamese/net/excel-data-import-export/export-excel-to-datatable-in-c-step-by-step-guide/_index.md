@@ -23,10 +23,6 @@ title: Xuất Excel sang DataTable trong C# – Hướng dẫn từng bước
 url: /vi/net/excel-data-import-export/export-excel-to-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang DataTable trong C# – Hướng dẫn từng bước
 
 Bạn đã bao giờ cần **export Excel to DataTable** nhưng không chắc phải bật cờ nào không? Bạn không đơn độc—nhiều nhà phát triển gặp cùng một rào cản khi họ lần đầu cố gắng lấy dữ liệu bảng tính vào một `DataTable`.  
@@ -248,8 +244,3 @@ Từ đây bạn có thể:
 Bạn có thể thoải mái thử nghiệm—có thể thử xuất một sheet lớn hơn, hoặc kết hợp với **how to export excel to datatable** từ một chia sẻ mạng. Mẫu vẫn giống nhau, và code đã sẵn sàng cho môi trường production.
 
 ![Sơ đồ luồng chuyển đổi Excel → DataTable – export excel to datatable](https://example.com/placeholder.png "sơ đồ export excel to datatable")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

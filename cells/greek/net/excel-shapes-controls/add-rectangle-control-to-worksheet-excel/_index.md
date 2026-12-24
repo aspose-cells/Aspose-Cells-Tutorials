@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στοιχείου ελέγχου ορθογωνίου σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -108,11 +102,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Ναι, μπορείτε να τοποθετήσετε το ορθογώνιο μέσα σε συγκεκριμένες γραμμές και στήλες ή να χρησιμοποιήσετε το `PlacementType` για να ελέγξετε τον τρόπο με τον οποίο είναι αγκυροβολημένο.
 ### Υπάρχει διαθέσιμη δωρεάν δοκιμαστική έκδοση για το Aspose.Cells;  
 Ναι, μπορείτε να αποκτήσετε ένα [δωρεάν δοκιμή](https://releases.aspose.com/) από τον ιστότοπο για να δοκιμάσετε τις λειτουργίες της βιβλιοθήκης πριν από την αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

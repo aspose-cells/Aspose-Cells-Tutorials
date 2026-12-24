@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में आकार मार्जिन को कैसे समायोजित करें
 
 ## परिचय
@@ -209,12 +202,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **प्रलेखन**: विस्तृत गाइड यहां देखें [Aspose.Cells जावा दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/cells/java/)
 - **खरीदना**लाइसेंस खरीदने के लिए, Aspose की आधिकारिक वेबसाइट पर जाएं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

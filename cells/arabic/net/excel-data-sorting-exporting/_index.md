@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فرز بيانات Excel وتصديرها
 
 ## مقدمة
@@ -36,11 +30,3 @@
 تعرف على كيفية فرز البيانات في Excel باستخدام قائمة فرز مخصصة مع Aspose.Cells لـ .NET في هذا البرنامج التعليمي الشامل.
 ### [تصدير قيمة سلسلة HTML للخلايا إلى جدول البيانات في Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 تعرف على كيفية تصدير قيم سلسلة HTML من خلايا Excel إلى جدول بيانات باستخدام Aspose.Cells لـ .NET في برنامج تعليمي بسيط خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

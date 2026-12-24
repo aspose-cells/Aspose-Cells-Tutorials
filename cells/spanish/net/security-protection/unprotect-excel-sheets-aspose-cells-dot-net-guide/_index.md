@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo desproteger hojas de cálculo de Excel con Aspose.Cells para .NET: guía paso a paso
 
 ## Introducción
@@ -172,11 +165,3 @@ Siguiendo esta guía, ha aprendido a desproteger hojas de cálculo de Excel de f
 - **Comprar una licencia:** [Comprar ahora](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal:** [Empezar](https://releases.aspose.com/cells/net/) y [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** Si tiene preguntas, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

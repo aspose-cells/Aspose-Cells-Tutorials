@@ -69,10 +69,6 @@ url: /ja/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムストリームプロバイダーを使用したJavaでのExcelからPNGへの変換
 
 現代のデータ駆動型アプリケーションでは、**excel to png java** 変換はスプレッドシートのウェブフレンドリーなスナップショットを生成するための一般的な要件です。ダッシュボードにワークシート画像を埋め込む、静的レポートをメールで送信する、または視覚的記録をアーカイブする必要がある場合でも、Aspose.Cells for Java がプロセスをシンプルにします。このチュートリアルでは、カスタムストリームプロバイダーを実装し、リンクされた画像をファイルシステム、データベース、またはクラウドストレージなど任意のソースから解決しながら、ブックを高品質の PNG にエクスポートする方法を示します。
@@ -203,14 +199,6 @@ A: 公式ドキュメントの [Aspose Documentation](https://reference.aspose.c
 **テスト環境:** Aspose.Cells 25.3 (Java)  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -274,11 +262,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: 効率的なファイル管理のためのカスタムストリームプロバイダーの初期化方法](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: カスタムロードフィルターの実装と Excel シートの画像へのエクスポート](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Aspose.Cells で Java Excel のロードを最適化: パフォーマンス向上のためのカスタムワークシートフィルターの実装](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

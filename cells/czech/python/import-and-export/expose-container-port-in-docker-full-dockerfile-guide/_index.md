@@ -60,10 +60,6 @@ title: Otevření portu kontejneru v Dockeru – Kompletní průvodce Dockerfile
 url: /cs/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exponování portu kontejneru v Dockeru – Kompletní průvodce Dockerfile
 
 Už jste se někdy zamýšleli, jak **expose container port**, když kontejnerizujete Python API? Nejste sami. Většina vývojářů narazí na stejný problém: aplikace běží lokálně, ale jakmile je uvnitř Dockeru, svět zvenčí k ní nedosáhne. V tomto tutoriálu projdeme kompletní Dockerfile, který nejen **expose container port**, ale také **set working directory docker**, **dockerfile copy app** a **copy source into container** – všechny součásti, které potřebujete k **dockerize python api** bez zbytečného úsilí.
@@ -296,8 +292,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Kopírování listů v sešitu pomocí Aspose.Cells pro .NET – krok za krokem](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Kopírování dat v Excelu pomocí Aspose.Cells pro .NET – krok za krokem](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Import DataTable do Excelu pomocí Aspose.Cells pro .NET (krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

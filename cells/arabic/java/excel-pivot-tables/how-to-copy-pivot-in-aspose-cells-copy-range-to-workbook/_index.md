@@ -56,10 +56,6 @@ title: كيفية نسخ Pivot في Aspose.Cells – نسخ النطاق إلى 
 url: /ar/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ Pivot في Aspose.Cells – نسخ النطاق إلى مصنف
 
 إذا كنت بحاجة إلى **كيفية نسخ Pivot** في ملف Excel باستخدام Aspose.Cells، فإن هذا الدليل يوضح لك العملية الدقيقة. في نهاية البرنامج التعليمي ستتمكن من **نسخ النطاق إلى مصنف** مع الحفاظ على تعريف جدول Pivot.
@@ -205,8 +201,3 @@ public class CopyPivotTableRange {
 - [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [كيفية تنفيذ مقاطع (Slicers) في جداول Pivot باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

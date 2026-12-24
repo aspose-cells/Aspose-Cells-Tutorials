@@ -47,10 +47,6 @@ title: Új munkafüzet létrehozása C#‑ban – Pivot tábla másolása
 url: /hu/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Pivot tábla másolása
 
 Valaha szükséged volt már **create new workbook** C#‑ban, csak hogy egy adatrészt áthelyezz, amely tartalmaz egy pivot táblát? Nem vagy egyedül. Sok jelentéskészítési folyamatban néhány sort, esetleg néhány oszlopot veszünk, és azt várjuk, hogy a pivot pontosan úgy maradjon, ahogy volt – ne legyenek törött hivatkozások, ne hiányozzanak számítások.  
@@ -247,8 +243,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Új pivot tábla létrehozása programozottan .NET‑ben](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [Hogyan változtassuk meg a pivot tábla forrásadatait Aspose.Cells for .NET használatával \| Adat-elemzési útmutató](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Hogyan kezeljük az Excel pivot tábla kompatibilitását Aspose.Cells for .NET‑vel \| Adat-elemzési útmutató](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

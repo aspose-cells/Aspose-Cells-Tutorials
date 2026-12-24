@@ -36,10 +36,6 @@ title: Hoe Excel opslaan als DOCX met Aspose.Cells in C#
 url: /nl/java/integration-interoperability/how-to-save-excel-as-docx-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel op te slaan als DOCX met Aspose.Cells in C#
 
 Als je **Excel als DOCX wilt opslaan**, leidt deze gids je stap voor stap door de benodigde handelingen in C#. Of je nu **Excel naar Word wilt converteren** voor verdere bewerking of een Excel‑grafiek wilt insluiten in een Word‑rapport, de onderstaande oplossing behandelt beide scenario's met minimale code.
@@ -241,8 +237,6 @@ class Program
 
 ### Verwachte console‑uitvoer
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -250,8 +244,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑bestanden te converteren naar DOCX met Aspose.Cells voor .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Maak en sla een Excel‑werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Hoe een Excel‑werkmap op te slaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Vytvořte master‑detail sešit pomocí Aspose.Cells (Java)
 url: /cs/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit master‑detail sešit s Aspose.Cells (Java)
 
 Pokud potřebujete **vytvořit master‑detail sešit** v Javě, jste na správném místě. Ať už budujete prodejní dashboard, generátor faktur nebo jakýkoli nástroj pro reportování, který vyžaduje master‑detail zobrazení, tento průvodce vás provede celým procesem – bez zbytečných odboček, jen solidní, spustitelný kód.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: Průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Manipulace s hlavním Excel souborem pomocí Aspose.Cells pro Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

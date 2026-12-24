@@ -31,10 +31,6 @@ title: Crear nuevo libro de trabajo en C# – Guía completa para exportar Excel
 url: /es/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un nuevo libro de trabajo en C# – Guía completa para exportar Excel a CSV
 
 ¿Alguna vez necesitaste **crear un nuevo libro de trabajo** en C# pero no sabías cómo colocar un número pequeño en una celda y luego exportarlo como un CSV limpio? No estás solo—muchos desarrolladores se topan con ese obstáculo al combinar la automatización de Excel y los formatos de intercambio de datos.
@@ -191,8 +187,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

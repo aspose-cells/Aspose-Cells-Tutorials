@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 创建 Excel 工作簿：下标单元格和目录管理
 
 在当今数据驱动的世界中，自动创建 Excel 工作簿可以显著提高生产力并确保文档格式的一致性。如果您希望使用 C# 和 Aspose.Cells for .NET 来充分利用这些优势，那么这份全面的指南将为您提供帮助。本教程将指导您从头开始创建 Excel 工作簿、配置单元格样式以及高效管理目录。
@@ -188,11 +181,3 @@ if (!isExists)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本指南将帮助您掌握使用 Aspose.Cells for .NET 创建和操作 Excel 工作簿的知识。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

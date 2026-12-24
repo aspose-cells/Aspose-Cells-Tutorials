@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: Excel-werkmappen instantiëren en openen
 
 ## Invoering
@@ -217,11 +210,3 @@ Klaar om dieper te duiken? Probeer deze oplossingen vandaag nog in uw projecten 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

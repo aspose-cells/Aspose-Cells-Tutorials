@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 피벗 테이블 서식 지정 마스터하기
 
 ## 소개
@@ -161,12 +154,3 @@ Aspose.Cells를 사용하여 작업할 때 애플리케이션이 효율적으로
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells를 활용하면 .NET 애플리케이션의 Excel 조작 기능을 한 단계 더 발전시킬 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

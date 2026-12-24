@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des graphiques dans .NET avec Aspose.Cells : guide étape par étape
 
 Dans un monde où les données sont omniprésentes, une visualisation efficace de l'information est essentielle pour prendre des décisions éclairées. Que vous soyez un développeur cherchant à améliorer ses applications ou un analyste d'affaires souhaitant présenter des données de manière convaincante, la création de graphiques par programmation peut être une véritable révolution. Ce tutoriel vous guide dans l'utilisation d'Aspose.Cells pour .NET pour créer et personnaliser efficacement des graphiques dans des classeurs Excel.
@@ -226,11 +219,3 @@ A2 : Vous pouvez l’installer via le gestionnaire de packages NuGet ou l’int
 
 **Q3 : Puis-je utiliser Aspose.Cells sans licence ?**
 A3 : Oui, mais avec certaines limitations. Vous pouvez commencer par un essai gratuit pour évaluer ses fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

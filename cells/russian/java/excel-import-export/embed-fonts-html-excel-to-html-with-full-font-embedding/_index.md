@@ -61,10 +61,6 @@ title: Встраивание шрифтов в HTML – Excel в HTML с п
 url: /ru/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание шрифтов в HTML – Полное руководство по конвертации книг Excel в HTML
 
 Когда‑то задавались вопросом, как **встраивать шрифты в HTML**, чтобы ваш лист Excel выглядел точно так же в браузере? Вы не одиноки. При генерации HTML из Excel без встраивания шрифтов результат часто выглядит «зубчатым», особенно если исходная книга использует пользовательские или нестандартные шрифты.  
@@ -265,8 +261,3 @@ public class ExcelToHtmlWithEmbeddedFonts {
 - [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

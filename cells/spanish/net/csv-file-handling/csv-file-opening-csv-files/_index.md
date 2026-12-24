@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrir archivos CSV
 
 ## Introducción
@@ -76,11 +70,3 @@ No es necesario instalar ningún software adicional, pero tener un entorno de de
 Puedes navegar por sus [foro de soporte](https://forum.aspose.com/c/cells/9) Para obtener ayuda o conectar con otros usuarios. ¡Es una gran comunidad!
 ### ¿Dónde puedo comprar Aspose.Cells si decido usarlo?
 Para comprar Aspose.Cells, simplemente visite [este enlace](https://purchase.aspose.com/buy) para diferentes opciones de licencia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

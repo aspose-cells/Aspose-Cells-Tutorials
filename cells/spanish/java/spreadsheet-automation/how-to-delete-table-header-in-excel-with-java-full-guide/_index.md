@@ -43,10 +43,6 @@ title: Cómo eliminar el encabezado de tabla en Excel con Java – Guía complet
 url: /es/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo eliminar el encabezado de tabla en Excel con Java – Guía completa
 
 **Cómo eliminar el encabezado de tabla en Excel usando Java** es una pregunta que surge con frecuencia cuando comienzas a automatizar hojas de cálculo. Tal vez estés generando un informe y el encabezado predeterminado sea solo ruido, o quizás necesites **eliminar varias filas Excel** para purgar datos obsoletos. Sea cual sea el caso, encontrarás una ruta clara aquí, y además te mostraremos cómo **eliminar la primera fila de datos** sin romper la estructura de la tabla.
@@ -242,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo eliminar filas en Excel usando Aspose.Cells para Java | Guía y tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Gestión eficiente de filas en Excel usando Aspose.Cells para Java: Insertar y eliminar filas](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Cómo eliminar filas en blanco de archivos Excel usando Aspose.Cells para Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

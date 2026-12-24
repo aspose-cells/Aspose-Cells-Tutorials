@@ -32,10 +32,6 @@ title: Hogyan exportáljunk Excel táblázatot – Teljes lépésről lépésre 
 url: /hu/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel táblázatot – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk Excel táblázatot** anélkül, hogy az egész munkafüzetet a memóriába töltenénk? Nem vagy egyedül. Sok automatizálási feladatnál a downstream rendszer csak egyszerű `.txt` fájlt fogad el, ezért gyorsan és megbízhatóan **Excel táblázatot .txt fájlba kell menteni**.
@@ -237,8 +233,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan exportáljunk Excel fájlokat .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Hogyan exportáljunk látható Excel sorokat az Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Hogyan kombináljunk Excel lapokat egyetlen szövegfájlba az Aspose.Cells for .NET‑el](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

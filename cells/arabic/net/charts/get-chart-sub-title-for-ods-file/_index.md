@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على عنوان فرعي للمخطط من ملف ODS باستخدام Aspose.Cells  
 يوضح هذا المثال كيفية استخدام Aspose.Cells لـ .NET لتحميل ملف ODS، والوصول إلى مخطط محدد ضمن ورقة عمل، واسترجاع عنوانه الفرعي. باتباع هذا الدليل، يمكن للمطورين قراءة واستخراج معلومات المخططات بكفاءة من جداول بيانات ODS باستخدام لغة C#. يقدم هذا المثال نهجًا واضحًا وخطوة بخطوة للتعامل مع المخططات في ملفات Excel، مما يضمن تنفيذًا سلسًا في تطبيقات .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/get-chart-sub-title-for-ods-file" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت:  
 لاستخدام هذا المثال، اتبع الخطوات التالية:  
 
@@ -40,11 +29,3 @@
 لشراء الترخيص، انتقل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
 للحصول على الوثائق الكاملة، قم بزيارة [توثيق Aspose.Cells لـ .NET](https://docs.aspose.com/cells/net/).  
 لاستكشاف مرجع واجهة برمجة التطبيقات الكامل، راجع [مرجع واجهة برمجة التطبيقات Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

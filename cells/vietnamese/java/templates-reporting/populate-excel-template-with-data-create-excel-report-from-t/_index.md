@@ -67,10 +67,6 @@ title: Điền dữ liệu vào mẫu Excel – Tạo báo cáo Excel từ mẫu
 url: /vi/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điền Dữ Liệu Vào Mẫu Excel – Tạo Báo Cáo Excel Từ Mẫu
 
 Bạn đã bao giờ cần **điền dữ liệu vào mẫu Excel** nhưng không chắc thư viện nào có thể thực hiện công việc nặng? Bạn không phải là người duy nhất. Khi bạn xây dựng các bảng điều khiển hàng tháng, hoá đơn, hoặc bất kỳ bảng tính dựa trên dữ liệu nào, việc làm thủ công nhanh chóng trở thành cơn ác mộng.  
@@ -296,17 +292,10 @@ Từ đây bạn có thể:
 
 Hãy thử nghiệm, tinh chỉnh các marker, và xem quy trình báo cáo của bạn giảm đáng kể. Có câu hỏi hoặc gặp trường hợp marker khó xử? Hãy để lại bình luận bên dưới—chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

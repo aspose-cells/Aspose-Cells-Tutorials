@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tytuł: Implementacja niestandardowej lokalizacji wykresu w Javie z Aspose.Cells
 
 ## Wstęp
@@ -196,11 +189,3 @@ Poznaj dalsze opcje dostosowywania i rozważ integrację innych bibliotek Aspose
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij swoją przygodę z efektywną lokalizacją wykresów dzięki Aspose.Cells i zwiększ zasięg i oddziaływanie swoich aplikacji Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondere il contenuto sovrapposto con Cross Hide Right durante il salvataggio in HTML
 
 ## Introduzione
@@ -88,11 +82,3 @@ Assolutamente sì! Aspose.Cells supporta una vasta gamma di formati Excel, tra c
 Puoi trovare supporto su [Forum Aspose](https://forum.aspose.com/c/cells/9) dove puoi porre domande e condividere esperienze.
 ### Come posso acquistare Aspose.Cells?
 Puoi acquistare Aspose.Cells visitando il [pagina di acquisto](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

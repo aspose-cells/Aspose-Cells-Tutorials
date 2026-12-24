@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mensagem de entrada na validação de dados
-
 
 ## Introdução à Validação de Dados
 
@@ -151,11 +144,3 @@ Sim, você pode definir mensagens de erro diferentes para regras de validação 
 ### Onde posso encontrar mais informações sobre o Aspose.Cells para Java?
 
 Para obter mais informações sobre Aspose.Cells para Java e seus recursos, você pode visitar a documentação em [aqui](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

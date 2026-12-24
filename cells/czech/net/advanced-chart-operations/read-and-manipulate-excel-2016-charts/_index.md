@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení a manipulace s grafy v Excelu 2016
 
 ## Zavedení
@@ -150,11 +144,3 @@ Ano, Aspose nabízí bezplatnou zkušební verzi, ke které máte přístup. [zd
 
 ### Kde mohu získat podporu pro Aspose.Cells?
 Podporu a diskuze v komunitě najdete na fóru Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Simpan Workbook sebagai CSV di C# – Panduan Pemrograman Lengkap
 url: /id/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Workbook sebagai CSV di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **save workbook as CSV** tanpa kehilangan presisi numerik yang berharga? Anda bukan satu-satunya. Dalam banyak alur pelaporan, kebutuhan untuk **export worksheet to CSV** muncul setiap hari, dan para pengembang sering bergegas untuk menjaga angka desimal tetap utuh.  
@@ -304,7 +300,6 @@ Total,9876.54
 
 ## Kesimpulan
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -312,8 +307,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Muat Simpan Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Simpan Workbook ke Format Teks Csv](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Muat Simpan Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

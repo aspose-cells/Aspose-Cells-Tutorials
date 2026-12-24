@@ -11,11 +11,6 @@ url: /ru/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Cells визуальные руководства – Создание сводной таблицы
 
 Погрузитесь в наши визуальные руководства Aspose.Cells, предназначенные для разработчиков и энтузиастов, желающих освоить работу с электронными таблицами. В этом центре вы узнаете, как **создавать сводные таблицы**, **изменять размер диаграмм Excel**, **объединять ячейки Excel**, **добавлять изображения в Excel**, **поворачивать текст фигур**, и **переносить текст в ячейках** — всё это с лаконичными визуальными пошаговыми инструкциями. Независимо от того, создаёте ли вы быстрый отчёт или сложную аналитическую панель, эти руководства предоставят вам практические знания для эффективного выполнения задачи.
@@ -58,87 +53,21 @@ weight: 10
 
 Aspose.Cells for .NET Visual Tutorials provide a comprehensive, step‑by‑step learning experience for developers looking to automate Excel file processing in .NET applications. These tutorials cover a wide range of tasks, from basic spreadsheet creation and data manipulation to advanced features like charts, pivot tables, and formula calculations. Each tutorial is designed to be visually engaging and easy to follow, making complex Excel automation tasks more accessible even to developers with minimal experience.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Освоение диаграмм с Aspose.Cells в .NET – Изменение размера диаграммы Excel](./net/charts/)
 
 Узнайте, как создавать, настраивать и управлять диаграммами в приложениях .NET с помощью Aspose.Cells. Исследуйте различные типы диаграмм с простыми и эффективными примерами.
 
-{{< tutorial-card link="./net/charts/applying-3d-format/" title="Create and Format 3D Charts in Excel" imgSrc="./net/charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/change-chart-size-and-position/" title="Resize and Reposition Chart in Excel" imgSrc="./net/charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/change-tick-label-direction/" title="Change Chart Tick Label Direction in Excel" imgSrc="./net/charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/create-chart-pdf-with-desired-page-size/" title="Create PDF from Excel Chart with Specified Page Size" imgSrc="./net/charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/create-line-with-data-marker-chart/" title="Create a Line Chart with Data Markers in Aspose.Cells" imgSrc="./net/charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="Find Type of X and Y Values in Chart Points" imgSrc="./net/charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/get-chart-sub-title-for-ods-file/" title="Get Chart Subtitle from ODS File using Aspose.Cells" imgSrc="./net/charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/set-shape-type-of-data-labels-of-chart/" title="Modify Chart Data Label Shape in Excel" imgSrc="./net/charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/charts/setting-category-data/" title="Create Excel Chart with Aspose.Cells for .NET" imgSrc="./net/charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Работа с объектами рисования в Aspose.Cells для .NET – Добавление изображений в Excel и вращение текста фигур](./net/drawing-objects/)
 
 Узнайте, как создавать, настраивать и управлять объектами рисования в приложениях .NET с помощью Aspose.Cells. Исследуйте вставку изображений, вращение текста фигур и многое другое.
 
-{{< tutorial-card link="./net/drawing-objects/access-and-modify-label-of-ole-object/" title="Modify Ole Object Labels in Excel Using Aspose.Cells" imgSrc="./net/drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/adding-pictures/" title="Create and Save Excel Files with Aspose.Cells" imgSrc="./net/drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/rotate-text-with-shape-inside-worksheet/" title="Modify Shape Text Alignment in Excel Using Aspose.Cells" imgSrc="./net/drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/send-shape-front-or-back-in-worksheet/" title="Manipulating Z-Order of Shapes in Excel using Aspose.Cells" imgSrc="./net/drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="Create Excel Workbook with Far East & Latin Fonts" imgSrc="./net/drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/drawing-objects/tile-picture-as-texture-inside-shape/" title="Tiling Texture Fill in Excel with Aspose.Cells" imgSrc="./net/drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Форматирование в Aspose.Cells для .NET – Объединение ячеек Excel и перенос текста в ячейках](./net/formatting/)
 
 Узнайте, как применять форматирование в Aspose.Cells для .NET, включая стили, цвета, шрифты, границы и многое другое для профессиональных отчётов Excel.
 
-{{< tutorial-card link="./net/formatting/adding-borders-to-range/" title="Adding Borders to a Range in Excel using Aspose.Cells" imgSrc="./net/formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/colors-and-background/" title="Apply Colors & Backgrounds in Excel using Aspose.Cells" imgSrc="./net/formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/merging-cells/" title="Merging Cells in Excel using Aspose.Cells for .NET" imgSrc="./net/formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/setting-font-color/" title="Set Font Color in Excel Cells using Aspose.Cells" imgSrc="./net/formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/setting-font-name/" title="Setting Font Name in Excel using Aspose.Cells" imgSrc="./net/formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/setting-font-size/" title="Set Font Size in Excel Using Aspose.Cells" imgSrc="./net/formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/text-alignment-horizontal/" title="Horizontal Text Alignment in Excel with Aspose.Cells" imgSrc="./net/formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/formatting/wrapping-text/" title="Wrap Text in Excel Cells Using Aspose.Cells" imgSrc="./net/formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Сводные таблицы в Aspose.Cells для .NET – Создание сводной таблицы](./net/pivot-tables/)
 
 Узнайте, как создавать, форматировать и управлять сводными таблицами в Aspose.Cells для .NET. Генерируйте динамические отчёты и легко анализируйте данные на C#.
-
-{{< tutorial-card link="./net/pivot-tables/create-pivot-table/" title="Create a Pivot Table in Excel Using Aspose.Cells" imgSrc="./net/pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./net/pivot-tables/pivot-table-save-in-ods/" title="Save Pivot Table as ODS in Aspose.Cells" imgSrc="./net/pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 These are links to some useful resources:
  
@@ -255,9 +184,8 @@ These are links to some useful resources:
 
 ## Руководства Aspose.Cells для Java
 
-{{% alert color="primary" %}}
-Изучите руководства Aspose.Cells для Java. Овладейте манипуляцией файлов Excel с примерами кода. Улучшите свои навыки Java уже сегодня!
-{{% /alert %}}
+> [!NOTE]
+> Изучите руководства Aspose.Cells для Java. Овладейте манипуляцией файлов Excel с примерами кода. Улучшите свои навыки Java уже сегодня!
 
 - [Начало работы](./java/getting-started/)
 - [Проверка данных](./java/data-validation/)
@@ -311,11 +239,3 @@ A: Aspose.Cells может обрабатывать миллионы строк,
 **Последнее обновление:** 2026-02-22  
 **Тестировано с:** Aspose.Cells latest stable release  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

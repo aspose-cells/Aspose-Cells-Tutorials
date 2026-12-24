@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'de Formül Hücrelerini Bulma ve Yönetme
 
 .NET için Aspose.Cells'i kullanma konusunda kapsamlı rehberimize hoş geldiniz. Bu güçlü kütüphanenin, özellikle büyük veri kümeleri ve karmaşık formüllerle uğraşırken Excel dosyalarını programatik olarak düzenlemenize nasıl yardımcı olabileceğini keşfedin.
@@ -119,11 +112,3 @@ Daha detaylı bilgi için:
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/) 
 
 Aspose.Cells for .NET ile Excel dosya işlemlerinizi bugün kolaylaştırmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

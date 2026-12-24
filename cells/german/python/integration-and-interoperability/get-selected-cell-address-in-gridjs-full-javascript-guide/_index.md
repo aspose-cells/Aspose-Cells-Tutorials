@@ -29,10 +29,6 @@ title: Adresse der ausgewählten Zelle in GridJs abrufen – Vollständige JavaS
 url: /de/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ausgewählte Zellenadresse erhalten – Vollständiges GridJs JavaScript‑Tutorial
 
 Haben Sie jemals die **ausgewählte Zellenadresse** aus einer GridJs‑Tabelle erhalten müssen, waren sich aber nicht sicher, welchen API‑Aufruf Sie verwenden sollen? Sie sind nicht allein. In vielen Admin‑Panels klicken Benutzer auf eine Zelle, bearbeiten einen Wert in einem Modal und erwarten, dass das Grid die Änderung sofort widerspiegelt. Dieses Tutorial zeigt Ihnen genau, wie Sie diese Adresse abrufen, den neuen Preis aus einem Eingabefeld lesen und **den Zellenwert im Grid aktualisieren** ohne einen Seiten‑Reload.
@@ -291,7 +287,6 @@ Below is the full code you can copy‑paste into a single HTML file. Open it in 
         document.getElementById('editModal').classList
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -299,8 +294,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Adresse, Zellenanzahl und Offset für den gesamten Excel‑Bereich erhalten](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Adresse, Zellenanzahl und Offset für den gesamten Excel‑Bereich erhalten](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Adresse, Zellenanzahl und Offset für den gesamten Excel‑Bereich erhalten](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

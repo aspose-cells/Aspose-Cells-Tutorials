@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปิดไฟล์ SXC
 
 ## การแนะนำ
@@ -95,11 +89,3 @@ Aspose.Cells เป็นผลิตภัณฑ์ระดับพรีเ�
 ใช่! เมื่อคุณโหลดไฟล์ SXC ลงในอ็อบเจ็กต์เวิร์กบุ๊กแล้ว คุณสามารถจัดการข้อมูลภายในเซลล์ได้อย่างง่ายดาย
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 สำหรับรายละเอียดเพิ่มเติมและฟังก์ชันขั้นสูง โปรดดูที่ [เอกสารประกอบ](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

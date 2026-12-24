@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablo Hesaplandıktan Sonra Eksen Etiketlerini Oku
 
 ## giriiş
@@ -153,11 +147,3 @@ Destek için Aspose forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose
 
 ### Geçici ehliyet alabilir miyim?
 Evet! Aspose, talep edebileceğiniz geçici bir lisans sunuyor [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

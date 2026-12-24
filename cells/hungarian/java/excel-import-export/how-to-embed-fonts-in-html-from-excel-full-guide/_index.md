@@ -47,10 +47,6 @@ title: Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Teljes útmuta
 url: /hu/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat**, amikor egy táblázatot weboldalként szeretnéd megosztani? Nem vagy egyedül. Amikor egy Excel munkafüzetet exportálsz HTML-be, az alapértelmezett viselkedés gyakran elhagyja az eredeti betűkészleteket, és általános rendszerbetűtípusokkal hagyja helyettesítve, amelyek egyáltalán nem hasonlítanak a forráshoz.  
@@ -216,8 +212,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan töltsünk be és nyerjünk ki betűtípusokat Excel fájlokból az Aspose.Cells Java segítségével: Teljes útmutató](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Excel exportálása HTML-be az Aspose.Cells Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Hogyan tiltsuk le a keret szkripteket és a dokumentum tulajdonságokat a HTML exportálás során az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

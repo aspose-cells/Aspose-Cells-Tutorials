@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar uma caixa de texto à planilha no Excel
 
 ## Introdução
@@ -158,11 +152,3 @@ Você pode acessar a documentação completa em [Documentação do Aspose.Cells]
 Com certeza! Se precisar de ajuda, vá até o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência.
 ### Posso usar o Aspose.Cells sem uma licença?
 Embora você possa usar uma versão de teste gratuita, para acessar a funcionalidade completa, você precisará adquirir uma licença. Confira os preços [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

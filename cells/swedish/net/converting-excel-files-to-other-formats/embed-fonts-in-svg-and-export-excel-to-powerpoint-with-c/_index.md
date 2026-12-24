@@ -48,10 +48,6 @@ title: Bädda in typsnitt i SVG och exportera Excel till PowerPoint med C#
 url: /sv/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inbädda teckensnitt i SVG och exportera Excel till PowerPoint med C#
 
 Om du behöver **embed fonts in SVG** medan du arbetar med Excel‑filer i C#, visar den här guiden en komplett, end‑to‑end‑lösning. Du kommer också att lära dig hur du **export Excel to PowerPoint**, **save workbook as SVG**, och **populate Excel from JSON** med Aspose.Cells för .NET.
@@ -229,8 +225,6 @@ Smart Marker skannar mallen efter platshållare omgivna av `${}`. När `RepeatWo
 
 Nedan är ett minimalt konsolprogram som demonstrerar alla fyra scenarier i en körbar fil. Du kan köra det efter att ha justerat filsökvägarna.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -238,8 +232,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man inbäddar teckensnitt i SVG när man konverterar Excel‑filer till SVG och PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Spara Excel‑arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Inbädda teckensnitt i HTML – Exportera Excel‑arbetsbok till HTML med Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

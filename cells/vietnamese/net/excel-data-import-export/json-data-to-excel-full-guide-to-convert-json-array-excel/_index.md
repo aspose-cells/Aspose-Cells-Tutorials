@@ -66,10 +66,6 @@ title: Dữ liệu JSON sang Excel – Hướng dẫn đầy đủ để chuyể
 url: /vi/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # json data to excel – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **json data to excel** mà không phải sao chép‑dán một chuỗi khổng lồ? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển đều gặp cùng một rào cản khi họ cần đổ một mảng JSON trực tiếp vào bảng tính và mong muốn nó trông gọn gàng.  
@@ -274,8 +270,3 @@ Khám phá các chủ đề này sẽ giúp bạn hiểu sâu hơn về xử lý
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

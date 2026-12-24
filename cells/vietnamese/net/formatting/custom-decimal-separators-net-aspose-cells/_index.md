@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các dấu phân cách nhóm và thập phân tùy chỉnh trong .NET Excel với Aspose.Cells
 
 ## Giới thiệu
@@ -148,11 +141,3 @@ Tùy chỉnh dấu phân cách thập phân và nhóm bằng Aspose.Cells cho .N
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 
 Hướng dẫn toàn diện này sẽ giúp bạn tùy chỉnh hiệu quả dấu thập phân và dấu phân cách nhóm trong tệp Excel bằng Aspose.Cells cho .NET, nâng cao khả năng quản lý dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

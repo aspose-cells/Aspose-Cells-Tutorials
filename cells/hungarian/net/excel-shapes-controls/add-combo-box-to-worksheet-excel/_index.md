@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kombinált lista hozzáadása a munkalaphoz az Excelben
 
 ## Bevezetés
@@ -146,11 +140,3 @@ Az Aspose.Cells támogatja a fájlok mentését többféle formátumban, példá
 Nem, nincs szigorú korlátozás; annyi kombinált listát adhatsz hozzá, amennyit a projekted megkövetel.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatást kaphatsz a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

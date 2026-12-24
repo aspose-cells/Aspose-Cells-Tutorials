@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí efektů záře v Excelu s Aspose.Cells .NET: Podrobný návod
 
 ## Zavedení
@@ -175,12 +168,3 @@ Pro další zkoumání zvažte hlouběji se ponořit do rozsáhlé dokumentace A
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S touto příručkou jste dobře vybaveni k vylepšení souborů Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

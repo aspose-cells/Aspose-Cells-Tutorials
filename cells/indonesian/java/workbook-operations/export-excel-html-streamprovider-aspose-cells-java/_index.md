@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengekspor File Excel ke HTML Menggunakan IStreamProvider & Aspose.Cells untuk Java: Panduan Lengkap
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Untuk mengeksplorasi fitur Aspose.Cells lebih lanjut, pertimbangkan untuk mendal
 - [Ingyenes próbaverzió igénylése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

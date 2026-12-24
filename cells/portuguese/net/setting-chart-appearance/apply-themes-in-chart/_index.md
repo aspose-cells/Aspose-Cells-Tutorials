@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar temas no gráfico
 
 ## Introdução
@@ -170,11 +164,3 @@ Com certeza! Você pode fazer um loop `worksheet.Charts` e aplique temas conform
 
 ### Onde posso obter suporte para o Aspose.Cells?
 Você pode obter suporte e interagir com uma comunidade de usuários [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 如何使用 Aspose.Cells 在 Java 中建立 Excel 工作簿並寫入日�
 url: /zh-hant/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 在 Java 中建立 Excel 活頁簿並寫入日期至儲存格
 
 如果您需要以程式方式 **create excel workbook**，本教學將完整說明步驟。您將看到一個完整的 Java 範例，該範例會解析日本元號日期，並將產生的 `DateTime` 值寫入工作表儲存格。完成本指南後，您即可在任何使用 Aspose.Cells 的 Java 專案中複製此解決方案。
@@ -205,8 +201,3 @@ public class JapaneseEraParse {
 - [使用 Aspose.Cells 在 Java 中建立 Excel 活頁簿：逐步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [如何在 Java 中使用日本元號日期建立 Excel 活頁簿](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [使用 Aspose.Cells for Java 建立與格式化 Excel 儲存格：逐步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger des cellules spécifiques dans une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -106,11 +100,3 @@ Oui, Aspose.Cells vous permet de verrouiller des lignes ou des colonnes entière
 Pour déprotéger une feuille de calcul, utilisez le `Unprotect()` méthode, fournissant éventuellement le mot de passe si celui-ci a été défini lors de la protection.
 ### Puis-je utiliser Aspose.Cells pour d’autres manipulations Excel, telles que l’ajout de formules ou de graphiques ?
 Absolument ! Aspose.Cells est une bibliothèque robuste qui vous permet d'effectuer un large éventail d'opérations Excel, notamment l'ajout de formules, la création de graphiques et bien plus encore.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

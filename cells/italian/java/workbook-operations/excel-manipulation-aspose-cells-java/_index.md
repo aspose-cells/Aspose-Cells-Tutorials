@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Carica e ripeti le righe di Excel con Aspose.Cells in Java
 
 ## Introduzione
@@ -172,12 +165,3 @@ Hai imparato con successo come caricare e iterare le righe in un file Excel util
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Esplorando queste risorse, puoi approfondire la tua conoscenza di Aspose.Cells e delle sue potenzialità. Buon coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

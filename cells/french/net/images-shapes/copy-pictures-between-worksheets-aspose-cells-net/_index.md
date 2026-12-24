@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copier des images entre des feuilles de calcul Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -165,11 +158,3 @@ Prêt à l'essayer ? Implémentez cette solution dans votre prochain projet et 
 - [Téléchargements d'essai gratuits](https://releases.aspose.com/cells/net/)
 - [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

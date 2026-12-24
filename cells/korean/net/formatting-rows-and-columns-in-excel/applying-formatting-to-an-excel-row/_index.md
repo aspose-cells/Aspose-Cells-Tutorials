@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그래밍 방식으로 Excel 행에 서식 적용
 
 ## 소개
@@ -123,12 +117,3 @@ Aspose.Cells는 다양한 기능을 제공하며, 여기에 소개된 방법들�
 예, 행과 유사하게 다음을 사용하여 열에 액세스할 수 있습니다. `Columns` 컬렉션을 만들고 스타일을 적용합니다.
 ### .NET Core 애플리케이션에서 Aspose.Cells를 사용할 수 있나요?  
 네, Aspose.Cells는 .NET Core와 완벽하게 호환되므로 다양한 플랫폼에서 사용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

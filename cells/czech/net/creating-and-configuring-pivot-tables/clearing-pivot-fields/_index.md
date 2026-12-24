@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové vymazání pivotních polí v .NET
 
 ## Zavedení
@@ -156,11 +150,3 @@ Můžete pracovat s různými formáty aplikace Excel, jako jsou XLS, XLSX, CSV 
 
 ### Existuje nějaká komunita, která by mohla pomoci s Aspose.Cells?
 Rozhodně! Podporu komunity Aspose najdete [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

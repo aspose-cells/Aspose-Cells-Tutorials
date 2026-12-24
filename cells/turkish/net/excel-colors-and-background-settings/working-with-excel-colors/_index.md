@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Renkleriyle Programatik Olarak Çalışma
 
 ## giriiş
@@ -158,11 +152,3 @@ Kesinlikle! Aspose forumundan destek alabilirsiniz, buna erişebilirsiniz [Burad
 
 ### Aspose.Cells için geçici lisans alabilir miyim?
 Evet, Aspose değerlendirme amaçlı geçici bir lisans almanıza izin verir. Bunu bulabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

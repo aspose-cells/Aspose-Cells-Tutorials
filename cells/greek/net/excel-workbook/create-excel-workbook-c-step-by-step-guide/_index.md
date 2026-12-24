@@ -25,10 +25,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Οδη�
 url: /el/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook C# – Οδηγός Βήμα‑βήμα
 
 Έχετε χρειαστεί ποτέ να **δημιουργήσετε Excel workbook C#** κώδικα που γράφει τύπους και αποθηκεύει το αρχείο, αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε από ένα πλήρες, εκτελέσιμο παράδειγμα που δείχνει **πώς να χρησιμοποιήσετε expand**, **πώς να υπολογίσετε την συνεφαπτομένη**, και ακριβώς **πώς να γράψετε τύπο σε κελί** χρησιμοποιώντας τη δημοφιλή βιβλιοθήκη Aspose.Cells. Στο τέλος θα έχετε ένα .xlsx που μπορείτε να ανοίξετε στο Excel και να δείτε τα αποτελέσματα αμέσως.
@@ -217,8 +213,3 @@ public class ExcelDemo
 * Εξαγωγή του workbook σε PDF ή CSV για pipelines αναφορών.
 
 Δοκιμάστε αυτές τις ιδέες, πειραματιστείτε με άλλες συναρτήσεις του Excel, και αφήστε την αυτοματοποίηση να κάνει τη σκληρή δουλειά. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

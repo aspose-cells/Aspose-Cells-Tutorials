@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne dopasowywanie wierszy i kolumn w Aspose.Cells .NET
 
 ## Wstęp
@@ -87,11 +81,3 @@ Oczywiście! Możesz zacząć od bezpłatnego okresu próbnego Aspose.Cells, odw
 Możesz szczegółowo zapoznać się ze wszystkimi funkcjonalnościami Aspose.Cells na ich stronie [strona dokumentacji](https://reference.aspose.com/cells/net/).
 ### Co zrobić, jeśli napotkam jakieś problemy podczas korzystania z Aspose.Cells?
 W przypadku pytań lub problemów możesz uzyskać pomoc na forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

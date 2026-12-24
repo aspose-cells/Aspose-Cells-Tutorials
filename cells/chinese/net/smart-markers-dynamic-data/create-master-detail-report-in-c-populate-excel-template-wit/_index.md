@@ -22,10 +22,6 @@ title: 在 C# 中创建主从报表 – 使用 SmartMarker 填充 Excel 模板
 url: /zh/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建主从报表 – 使用 SmartMarker 填充 Excel 模板
 
 是否曾经想要 **在 C# 中创建主从报表**，但不确定如何将数据写入 Excel 文件？你并不孤单。在本指南中，我们将逐步演示如何 **填充 Excel 模板**、**将数据合并到 Excel**，以及 **以 C# 方式加载 Excel 工作簿**，从而得到一份可直接分发的精美主从报表。
@@ -264,8 +260,3 @@ namespace MasterDetailReportDemo
 ## 结论
 
 现在，你已经掌握了 **如何在 C# 中使用 Aspose.Cells SmartMarker 创建主从报表**，从构建数据源到 **以 C# 方式加载 Excel 工作簿**、**填充 Excel 模板**，直至最终生成报表的完整流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan oldjuk meg az OutOfMemoryException hibát nagyméretű Excel-fájlok betöltésekor az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -165,12 +158,3 @@ Javasoljuk, hogy alkalmazd ezeket a stratégiákat, és tapasztald meg a külön
 - **Ideiglenes engedély**További értékelési időért jelentkezzen a következő címen: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Ezzel az útmutatóval most már magabiztosan kezelheti a nagyméretű Excel-fájlokat .NET-ben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

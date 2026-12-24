@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eliminare un foglio di lavoro Excel in base al nome - Tutorial C#
 
 ## Introduzione
@@ -117,11 +111,3 @@ Una volta eliminato un foglio di lavoro e salvate le modifiche, non è possibile
 
 ### Dove posso trovare altre risorse su Aspose.Cells?
 Puoi consultare la versione completa [documentazione](https://reference.aspose.com/cells/net/) disponibile per esplorare ulteriori caratteristiche e funzionalità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

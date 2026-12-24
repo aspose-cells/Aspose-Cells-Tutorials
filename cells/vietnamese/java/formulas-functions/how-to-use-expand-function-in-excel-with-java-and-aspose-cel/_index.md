@@ -35,10 +35,6 @@ title: How to use expand function in Excel with Java and Aspose.Cells
 url: /vi/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng hàm expand trong Excel với Java và Aspose.Cells
 
 Nếu bạn cần **sử dụng hàm expand trong Excel** khi tạo bảng tính từ Java, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ thấy cách tạo một workbook, chèn công thức mảng động `EXPAND`, buộc tính toán và đọc kết quả — tất cả đều với Aspose.Cells cho Java.
@@ -198,8 +194,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Mở rộng mảng trong Excel với Java – Hướng dẫn từng bước](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Công thức mảng động trong Java: Tạo Excel Workbook và tính toán tất cả công thức](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [Cách sử dụng SEQUENCE trong Excel Workbook Java – Hướng dẫn từng bước](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

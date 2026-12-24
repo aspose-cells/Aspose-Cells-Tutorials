@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uniknąć pustych stron w wynikach PDF za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -165,11 +158,3 @@ Tak, Aspose.Cells można zintegrować z różnymi systemami, takimi jak bazy dan
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/cells/9)
 
 Wypróbuj rozwiązanie już dziś i zobacz, jak Aspose.Cells może usprawnić przetwarzanie Twoich dokumentów!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

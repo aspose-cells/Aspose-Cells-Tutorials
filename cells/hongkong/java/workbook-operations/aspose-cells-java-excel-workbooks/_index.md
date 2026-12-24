@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：自動化 Excel 工作簿
 
 ## 介紹
@@ -214,11 +207,3 @@ Aspose.Cells for Java 可用於各種實際場景：
 
 3. **除了 XLSX 之外，是否支援其他 Excel 檔案格式？**
    - 絕對地！ Aspose.Cells 支援各種格式，包括 XLS 和 CSV。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

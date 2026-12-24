@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 DataTable을 Excel로 가져오는 방법
 
 ## 소개
@@ -204,11 +197,3 @@ Aspose.Cells의 스타일 옵션을 사용하면 셀을 가져온 후에 서식�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이제 필요한 도구와 지식을 모두 갖추었으니, 한번 시도해 보는 건 어떨까요? 프로젝트에 이 솔루션을 구현하여 데이터 처리 효율성을 높여 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

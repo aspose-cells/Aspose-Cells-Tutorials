@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le impostazioni predefinite dei font in Excel per la conversione in HTML con Aspose.Cells per .NET
 
 ## Introduzione
@@ -182,11 +175,3 @@ Hai imparato come impostare un font predefinito durante la conversione di file E
 - **Acquistare**: [Acquista Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Scarica la versione di prova](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiesta di licenza](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

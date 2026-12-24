@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vzhled nastavení grafu
 
 ## Zavedení
@@ -52,11 +46,3 @@ Naučte se, jak přizpůsobit čáry grafu v Excelu pomocí Aspose.Cells pro .NE
 Naučte se, jak nastavit názvy a osy v grafech pomocí Aspose.Cells pro .NET s tímto podrobným návodem, který obsahuje příklady kódu a tipy.
 ### [Jak zachovat grafy – zachování formátování grafu v PowerPointu C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Naučte se, jak pomocí Aspose.Slides pro .NET zachovat formátování grafů v PowerPointu v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの行と列のヘッダーを表示または非表示にする
 
 ## 導入
@@ -140,11 +134,3 @@ Aspose.Cellsに関する詳細とメソッドについては、 [ドキュメン
 
 ### 問題やバグが発生した場合はどうすればよいですか?
 Aspose.Cellsの使用中に問題が発生した場合は、専用のヘルプセンターでサポートを受けることができます。 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

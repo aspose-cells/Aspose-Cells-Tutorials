@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение пользовательского преобразования PDF-страниц с помощью Aspose.Cells для .NET
 
 Добро пожаловать в это всеобъемлющее руководство по использованию Aspose.Cells для .NET для выполнения пользовательских обратных вызовов преобразования страниц PDF. Идеально подходит для тех, кому нужна точность при преобразовании документов Excel в PDF-файлы, особенно при выборочном включении или исключении страниц, — это руководство позволит вам преобразовать определенные страницы из книги Excel в файл PDF, используя надежные функции Aspose.Cells.
@@ -157,12 +150,3 @@ workbook.Save("output-file-path.pdf", pdfSaveOptions);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Готовы применить свои новые навыки? Начните с внедрения этого руководства в свой следующий проект и изучите весь потенциал Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

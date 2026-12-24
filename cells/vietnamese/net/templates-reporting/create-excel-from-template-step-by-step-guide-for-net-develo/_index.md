@@ -25,10 +25,6 @@ title: Tạo Excel từ mẫu – Hướng dẫn chi tiết từng bước cho c
 url: /vi/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel từ Mẫu – Hướng Dẫn .NET Đầy Đủ
 
 Bạn đã bao giờ cần **tạo Excel từ mẫu** nhưng lại gặp khó khăn khi xử lý dữ liệu JSON và tên worksheet? Bạn không phải là người duy nhất. Trong nhiều dự án báo cáo, mẫu giữ bố cục trong khi payload JSON cung cấp các giá trị thực tế, và việc làm cho chúng “giao tiếp” với nhau có thể gây đau đầu.  
@@ -270,8 +266,3 @@ Hãy thử nghiệm với các cấu trúc JSON khác nhau, mẫu đổi tên, h
 Chúng ta đã bao quát mọi thứ cần thiết để **tạo Excel từ mẫu**, **ánh xạ JSON sang Excel**, **điền Excel từ JSON**, sử dụng **đặt tên worksheet động trong Excel**, và cuối cùng **tạo Excel bằng JSON**. Mã đã đầy đủ, giải thích cho bạn *tại sao* mỗi dòng quan trọng, và bạn hiện có nền tảng vững chắc để xây dựng các pipeline báo cáo lớn hơn.
 
 Bạn có ý tưởng nào muốn thực hiện? Hãy để lại bình luận bên dưới, chúng mình sẽ cùng nhau giải quyết. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

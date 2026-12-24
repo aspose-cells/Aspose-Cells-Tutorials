@@ -48,10 +48,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# – Αν
 url: /el/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# – Αναδιαμόρφωση Πινάκων σε Μήτρες
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το WRAPCOLS** όταν χρειάζεται να μετατρέψετε μια επίπεδη λίστα αριθμών σε έναν τακτοποιημένο πίνακα; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν δυσκολίες όταν προσπαθούν να μετατρέψουν μια μονοδιάστατη λίστα σε δισδιάστατο πλέγμα χωρίς να γράψουν πολύ κώδικα βρόχων. Τα καλά νέα; Η συνάρτηση WRAPCOLs (μερικές φορές αποκαλούμενη συνάρτηση wrap columns) κάνει όλη τη δουλειά σε μία γραμμή, και μπορείτε να τη ρίξετε κατευθείαν σε ένα βιβλίο εργασίας Excel από C#.
@@ -208,15 +204,8 @@ workbook.CalculateFormula();
 
 ## Full Working Example (Copy‑Paste Ready)
 
-
-
 ## Related Tutorials
 
 - [Πώς να χρησιμοποιήσετε το Aspose.Cells για .NET ώστε να εμφανίσετε περιοχές κελιών ως ετικέτες δεδομένων σε γραφήματα](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Πώς να χρησιμοποιήσετε το Aspose.Cells για .NET για ομαδοποίηση γραμμών και στηλών στο Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Πώς να χρησιμοποιήσετε τη λειτουργία IF του Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

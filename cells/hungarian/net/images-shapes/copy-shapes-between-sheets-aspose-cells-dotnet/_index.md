@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Alakzatok másolása Excel-táblázatok között az Aspose.Cells for .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -146,11 +139,3 @@ Készen állsz alkalmazni a tanultakat? Próbáld ki ezeket a technikákat a kö
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Fedezze fel ezeket az erőforrásokat a fejlettebb funkciókért és támogatásért!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: 'Μορφή Ημερομηνίας Aspose Cells: Πώς να ορίσετ
 url: /el/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Date Format – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ πώς να ορίσετε προσαρμοσμένη μορφή ημερομηνίας στο Aspose Cells για Java; Δεν είστε οι μόνοι. Είτε δημιουργείτε αναφορές για έναν Ιάπωνα πελάτη είτε χρειάζεστε ένα συνεπές στυλ ημερομηνίας σε ολόκληρο το βιβλίο εργασίας, η κατάκτηση του **aspose cells date format** είναι απαραίτητη.
@@ -321,8 +317,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

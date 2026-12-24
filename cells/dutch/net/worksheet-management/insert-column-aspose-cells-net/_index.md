@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een kolom invoegen in Excel met Aspose.Cells .NET: een uitgebreide handleiding
 
 In de snelle zakenwereld kan het automatiseren van taken tijd besparen en fouten verminderen. Het programmatisch bewerken van Excel-bestanden is een cruciale vaardigheid, vooral voor het genereren van rapporten of het bijwerken van financiële gegevens. Deze uitgebreide handleiding laat zien hoe u Aspose.Cells voor .NET kunt gebruiken om effectief kolommen in een Excel-bestand in te voegen.
@@ -159,12 +152,3 @@ Je hebt geleerd hoe je een kolom in een Excel-bestand invoegt met Aspose.Cells v
 - **Steun**: Doe mee met de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap. 
 
 Begin vandaag nog met Aspose.Cells en ontgrendel krachtige Excel-automatiseringsmogelijkheden!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

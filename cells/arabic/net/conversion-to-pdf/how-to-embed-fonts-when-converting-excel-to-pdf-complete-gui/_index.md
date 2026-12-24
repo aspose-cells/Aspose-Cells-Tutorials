@@ -23,10 +23,6 @@ title: كيفية تضمين الخطوط عند تحويل Excel إلى PDF –
 url: /ar/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند تحويل Excel إلى PDF – دليل كامل
 
 هل تساءلت يومًا **كيفية تضمين الخطوط** بحيث يبدو تحويل Excel إلى PDF بنفس الشكل على كل جهاز؟ لست وحدك. الخطوط المفقودة هي الجناة الصامتون الذين يحولون جدول البيانات المصمم بشكل مثالي إلى فوضى مشوشة بمجرد عرضه في عارض PDF.  
@@ -221,8 +217,3 @@ pdfOptions.FontConfigs = fontConfigs;
 - تحقق من **امتثال PDF/A** إذا كنت بحاجة إلى ملفات PDF ذات جودة أرشيفية.  
 
 هل لديك المزيد من الأسئلة أو حالة خاصة صعبة؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

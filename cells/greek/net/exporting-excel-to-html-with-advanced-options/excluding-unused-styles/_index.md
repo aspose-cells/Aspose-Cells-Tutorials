@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαίρεση αχρησιμοποίητων στυλ κατά την εξαγωγή Excel σε HTML
 
 ## Εισαγωγή
@@ -109,11 +103,3 @@ Console.WriteLine("ExcludeUnusedStylesInExcelToHTML executed successfully.");
 Μπορείτε να λάβετε βοήθεια από την κοινότητα και το φόρουμ υποστήριξης του Aspose.Cells [εδώ](https://forum.aspose.com/c/cells/9).
 ### Είναι δυνατόν να συμπεριλάβω αχρησιμοποίητα στυλ αν τα χρειάζομαι;  
 Απολύτως! Απλά ρυθμίστε το `opts.ExcludeUnusedStyles` να `false` για να συμπεριλάβει όλα τα στυλ, είτε μεταχειρισμένα είτε αχρησιμοποίητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

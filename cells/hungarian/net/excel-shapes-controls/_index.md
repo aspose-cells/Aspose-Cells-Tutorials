@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel alakzatok és vezérlők
 
 ## Bevezetés
@@ -50,7 +44,6 @@ Képzelj el egy tipikus Excel-táblázatot. Funkcionális, de valószínűleg eg
 Az Aspose.Cells segítségével sokkal többet tehetsz, mint az alapvető adatbevitel. Szeretnél hozzáadni egy [Csoportmező](./add-group-box-to-worksheet-excel/) kapcsolódó vezérlőelemek egyben tartása vagy egy [Jelölőnégyzet](./add-checkbox-to-worksheet-excel/) hogy feladatokat készként jelöljön meg? Mindez csak néhány sornyi kódnyira van. És ha interaktív űrlapokat kell létrehoznia, a [Rádiógomb](./add-radio-button-to-worksheet-excel/) Az oktatóanyag bemutatja, hogyan adhatsz hozzá zökkenőmentesen egyetlen választási lehetőséget.
 
 ## Az összetett adatinterakció egyszerűsítése
-
 
 A [Görgetősáv](./add-scroll-bar-to-worksheet-excel/) A funkció tökéletes nagy adathalmazokhoz, ahol a felhasználóknak gyorsan kell navigálniuk anélkül, hogy elveszítenék a pozíciójukat. És részletes oktatóanyagokkal rendelkezik minden vezérlőről, az olyan alapvető alakzatoktól kezdve, mint a [Nyilak](./add-arrow-head-to-shape-excel/) összetett tárgyakhoz, mint például [Téglalap vezérlők](./add-rectangle-control-to-worksheet-excel/), megtudhatod, hogyan javíthatod Excel-fájljaid minden aspektusát.
 
@@ -97,11 +90,3 @@ Tanuld meg, hogyan adhatsz hozzá egy téglalap vezérlőt egy Excel munkalaphoz
 Ebben az átfogó oktatóanyagban megtanulhatod, hogyan adhatsz hozzá és szabhatsz testre vonalvezérlőket Excel-munkafüzetekben az Aspose.Cells for .NET használatával.
 ### [Ívvezérlés hozzáadása csatlakozási pontokkal](./add-arc-control-with-connection-points/)
 Ismerje meg ebben a részletes útmutatóban, hogyan adhat hozzá ívvezérlőket csatlakozási pontokkal az Aspose.Cells for .NET használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

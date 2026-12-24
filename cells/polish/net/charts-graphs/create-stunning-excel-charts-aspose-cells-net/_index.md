@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia wykresów w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -219,11 +212,3 @@ klasa WorkbookSaving {
 3. **Badania naukowe**:Skuteczne prezentowanie wyników badań przy użyciu dostosowanych wykresów w pracach naukowych lub prezentacjach.
 
 4. **Prognozowanie finansowe**:Tworzenie modeli finansowych z dynamicznymi wykresami w celu przewidywania przyszłych trendów i wyników dla lepszego planowania strategicznego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

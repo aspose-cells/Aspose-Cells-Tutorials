@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มเส้นขอบให้กับเซลล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การนำเสนอข้อมูลอย่างชัดเจนและมีประสิทธิภาพถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังสร้างแดชบอร์ด งบการเงิน หรือแผนโครงการ การเพิ่มเส้นขอบสามารถปรับปรุงความน่าสนใจของเอกสารของคุณได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อเพิ่มเส้นขอบที่มีสไตล์ให้กับเซลล์ Excel ด้วย C#
 
@@ -148,11 +141,3 @@ workbook.Save(dataDir + "StyledWorkbook.xls");
 - **ทดลองใช้งานฟรี**:ทดลองใช้งานห้องสมุดพร้อมทดลองใช้งานฟรี [ที่นี่](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อเข้าถึงฟีเจอร์ทั้งหมดได้เต็มรูปแบบ [ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**:เข้าร่วมการสนทนาหรือถามคำถามบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

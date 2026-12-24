@@ -59,13 +59,6 @@ url: /cs/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvoření sešitu Excel v Javě – Jak automatizovat Excel pomocí Aspose.Cells pro Java
 
 **Úvod**
@@ -288,17 +281,8 @@ Další kroky zahrnují prozkoumání pokročilých funkcí, jako jsou kontingen
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java \| Průvodce operacemi sešitu](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak smazat řádky v Excelu pomocí Aspose.Cells pro Java \| Průvodce a tutoriál](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

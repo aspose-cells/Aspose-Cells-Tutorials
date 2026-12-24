@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la automatización de Excel con Aspose.Cells .NET: Crear, dar formato y guardar libros de trabajo
 
 ## Introducción
@@ -199,12 +192,3 @@ Para explorar más a fondo las características de Aspose.Cells, considere sumer
 - **Descargar**:Comience a utilizar Aspose.Cells usando el [página de lanzamientos](https://releases.aspose.com/cells/net/)
 - **Compra**:Explorar las opciones de licencia en el [página de compra](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: Descargue una versión de prueba para probar las funciones en [Lanzamientos de Aspose](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

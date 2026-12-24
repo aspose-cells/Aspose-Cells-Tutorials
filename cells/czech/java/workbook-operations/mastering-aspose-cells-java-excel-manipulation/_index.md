@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells pro Javu: Komplexní průvodce manipulací se sešity v Excelu
 
 ## Zavedení
@@ -194,12 +187,3 @@ Chcete-li se hlouběji seznámit s možnostmi Aspose.Cells, ponořte se do jeho 
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro Javu ještě dnes a odemkněte plný potenciál manipulace s excelovými soubory ve vašich aplikacích!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện các loại liên kết trong sổ làm việc
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Có, bạn có thể tạo các phạm vi bao gồm toàn bộ trang tính, các
 Đảm bảo tệp Excel của bạn có siêu liên kết và bạn đang trỏ đến đúng phạm vi trong bảng tính.
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?
 Các [tài liệu](https://reference.aspose.com/cells/net/) là một nguồn tài nguyên tuyệt vời để tìm hiểu thêm về các tính năng của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

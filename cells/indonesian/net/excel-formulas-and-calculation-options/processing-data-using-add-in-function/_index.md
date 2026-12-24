@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memproses Data Menggunakan Fungsi Add-In di Excel
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Tentu saja! Anda bisa mendapatkan uji coba Aspose.Cells secara gratis [itt](http
 Anda dapat menemukan dukungan untuk Aspose.Cells melalui [támogató fórum](https://forum.aspose.com/c/cells/9).
 ### Hol lehet Aspose.Cells-t vásárolni?
 Anda dapat membeli Aspose.Cells langsung dari situs web [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

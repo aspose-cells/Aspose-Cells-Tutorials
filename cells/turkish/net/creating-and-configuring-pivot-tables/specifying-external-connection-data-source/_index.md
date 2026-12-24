@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Harici Bağlantı Veri Kaynağını Belirleme
 
 ## giriiş
@@ -90,11 +84,3 @@ Kesinlikle! Aspose topluluğundan yardım alabilirsiniz. [Destek Forumu](https:/
 Evet! Aspose.Cells, pivot tabloları okumak, değiştirmek ve oluşturmak ve ayrıca harici veri kaynaklarıyla etkileşim kurmak için işlevler sunar.
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?  
 Başvuruda bulunabilirsiniz [burada geçici lisans](https://purchase.aspose.com/temporary-license/) değerlendirme amaçlı.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

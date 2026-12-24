@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία μη ακολουθούμενων περιοχών χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -195,11 +188,3 @@ Workbook workbook = new Workbook();
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτό το σεμινάριο, είστε σε καλό δρόμο για την αποτελεσματική διαχείριση και αξιοποίηση μη αλληλουχούμενων περιοχών στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

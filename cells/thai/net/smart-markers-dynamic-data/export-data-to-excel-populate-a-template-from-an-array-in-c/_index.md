@@ -22,10 +22,6 @@ title: 'ส่งออกข้อมูลไปยัง Excel: เติม�
 url: /th/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกข้อมูลไปยัง Excel: เติมข้อมูลในเทมเพลตจากอาเรย์ใน C#
 
 เคยต้องการ **export data to Excel** แต่ไม่แน่ใจว่าจะเปลี่ยนอาเรย์ธรรมดาให้เป็นเวิร์กบุ๊กที่จัดรูปแบบสวยงามได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่มักเจออุปสรรคนี้เมื่อต้องแชร์ข้อมูลกับผู้ที่ไม่ใช่เทคนิคแรก ๆ ข่าวดีคือ ด้วยเพียงไม่กี่บรรทัดของ C# คุณสามารถ **load an Excel template**, เติมข้อมูลของคุณลงไป, และทันที **generate an Excel report** ที่ดูเป็นมืออาชีพได้
@@ -226,8 +222,3 @@ namespace ExcelExportDemo
 ต่อไปคุณจะทำอะไร? ลองเปลี่ยนประเภทที่ไม่ระบุชื่อเป็นคลาส `Order` จริง, เพิ่มตัวแทนซับซ้อนเช่น `${OrderDate:MM/dd/yyyy}`, หรือผสานตรรกะนี้เข้าไปใน Web API ที่ส่งไฟล์ตามคำขอ. แพทเทิร์นเดียวกันใช้ได้กับใบแจ้งหนี้, แผ่นสินค้าคงคลัง, หรือผลลัพธ์ตารางใด ๆ ที่คุณต้องการแชร์
 
 มีคำถามหรือสถานการณ์ที่ท้าทาย? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

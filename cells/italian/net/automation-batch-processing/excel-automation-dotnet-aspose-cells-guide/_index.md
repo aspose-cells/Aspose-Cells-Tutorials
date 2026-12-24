@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel in .NET con Aspose.Cells: una guida completa
 
 ## Introduzione
@@ -192,12 +185,3 @@ Per ulteriori approfondimenti e supporto:
 - "Elaborazione batch di Excel .NET"
 - "Automatizzare i fogli di lavoro con .NET"
 - "Blocco dei riquadri in Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Hogyan használjuk a SEQUENCE‑t C#‑ban – Excel munkafüzet létreho
 url: /hu/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a SEQUENCE-et C#-ban – Excel munkafüzet létrehozása
 
 Gondolkodtál már azon, **hogyan használjuk a SEQUENCE-et**, hogy számok listáját jelenítsük meg egy Excel lapon C#-ból? Nem vagy egyedül. Akár jelentéskészítő irányítópultot építesz, adatrácsot töltöd fel, vagy csak gyors módra van szükséged azonosítók generálásához, ennek a trükknek a elsajátítása megkímél a ciklusokkal való bajlódást.
@@ -256,8 +252,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: lépésről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET segítségével: teljes útmutató](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Hogyan hozzunk létre és formázzunk Excel munkafüzeteket az Aspose.Cells for .NET használatával (2023-as útmutató)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

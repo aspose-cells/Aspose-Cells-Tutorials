@@ -22,10 +22,6 @@ title: إنشاء مصنف إكسل – تحويل المصفوفة إلى مص�
 url: /ar/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel – تحويل المصفوفة إلى مصفوفة ثنائية الأبعاد باستخدام WRAPCOLS
 
 هل احتجت يوماً إلى **إنشاء دفتر عمل Excel** من الصفر وفجأة واجهت صعوبة عند محاولة إعادة تشكيل البيانات؟ لست وحدك. العديد من المطورين يلجؤون إلى مصفوفة بسيطة، فقط ليكتشفوا أن Excel يتوقع نطاقًا ثنائي الأبعاد صحيحًا.  
@@ -190,8 +186,3 @@ class Program
 ---
 
 **الخلاصة:** لديك الآن طريقة مختصرة وعملية لإنشاء ملف Excel، إعادة تشكيل البيانات المسطحة باستخدام `WRAPCOLS`، التأكد من حساب القيم، وكتابة النتيجة إلى القرص. احصل على الشيفرة، عدّل المصفوفة، ودع مهمة تصدير البيانات التالية تكون سهلة للغاية. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

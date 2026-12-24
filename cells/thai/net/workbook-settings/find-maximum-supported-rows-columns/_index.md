@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาแถวและคอลัมน์สูงสุดที่รองรับโดยรูปแบบ XLS และ XLSX
 
 ## การแนะนำ
@@ -86,12 +80,3 @@ Console.WriteLine("FindMaximumRowsAndColumnsSupportedByXLSAndXLSXFormats execute
 จำนวนสูงสุดของคอลัมน์ที่รองรับโดยรูปแบบ XLSX (Excel 2007 และใหม่กว่า) คือ 16,384 คอลัมน์
 ### ฉันสามารถใช้ไลบรารี Aspose.Cells สำหรับ .NET เพื่อทำงานกับรูปแบบไฟล์ Excel อื่นๆ ได้หรือไม่
 ใช่ ไลบรารี Aspose.Cells สำหรับ .NET รองรับรูปแบบไฟล์ Excel มากมาย รวมถึง XLS, XLSX, ODS และอื่นๆ คุณสามารถสำรวจ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) เพื่อเรียนรู้เกี่ยวกับคุณลักษณะและฟังก์ชันที่มีอยู่
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

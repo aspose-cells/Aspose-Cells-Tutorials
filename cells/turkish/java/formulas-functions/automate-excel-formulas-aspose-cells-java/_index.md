@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java'da Formülleri Yayma ile Excel Formüllerini Otomatikleştirin
 
 ## giriiş
@@ -208,11 +201,3 @@ Aspose.Cells'in sunduğu kapsamlı yetenekleri denemekten ve keşfetmekten çeki
 ## SSS Bölümü
 1. **Excel'de yayılma formülü nedir?**
    Yayılan formül, yeni veri satırları eklendikçe otomatik olarak güncellenir ve manuel müdahaleye gerek kalmadan sürekli doğruluk sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

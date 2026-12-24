@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Otomasyonunda Ustalaşma: Kapsamlı Bir Eğitim
 
 ## giriiş
@@ -242,12 +235,3 @@ Artık Aspose.Cells for .NET kullanarak Excel'de tekrarlayan görevleri nasıl o
 - "Aspose.Cells ile Excel Otomasyonu"
 - "Aspose.Hücreler .NET"
 - "Excel'de Akıllı İşaret İşleme"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

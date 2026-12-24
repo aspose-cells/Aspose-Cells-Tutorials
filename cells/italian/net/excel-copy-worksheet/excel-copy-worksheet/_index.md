@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Foglio di lavoro di copia Excel
 
 ## Introduzione
@@ -134,11 +128,3 @@ Sì, per evitare le filigrane e sfruttare appieno il potenziale della libreria, 
 
 ### Posso eseguire Aspose.Cells su .NET Core?
 Sì, Aspose.Cells è completamente compatibile sia con .NET Framework che con .NET Core, il che lo rende versatile per le applicazioni multipiattaforma.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizza e nascondi le barre di scorrimento del foglio di lavoro
 
 ## Introduzione
@@ -48,7 +42,6 @@ Ora scomponiamo il compito in passaggi più semplici.
 
 Qui puoi specificare il percorso del file Excel con cui vuoi lavorare.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Sostituire `YOUR DOCUMENT DIRECTORY` Con il percorso effettivo in cui è archivi
 ## Passaggio 2: creare un flusso di file
 
 Qui puoi creare un flusso di file per leggere il file Excel.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ IL `FileStream` La classe permette di leggere e scrivere sui file. In questo cas
 
 Successivamente, è necessario creare un `Workbook` oggetto che rappresenta il file Excel nel codice.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Questo `Workbook` L'oggetto ora contiene tutti i dati e le impostazioni del file
 ## Passaggio 4: nascondere la barra di scorrimento verticale
 
 Ora arriva la parte divertente! Puoi nascondere la barra di scorrimento verticale per creare un'interfaccia più pulita.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Impostando `IsVScrollBarVisible` A `false`, la barra di scorrimento verticale è
 
 Proprio come con lo scorrimento verticale, puoi anche nascondere la barra di scorrimento orizzontale.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Qui rendiamo invisibile anche la barra di scorrimento orizzontale. Questo vi off
 
 Dopo aver modificato le impostazioni di visibilità, è necessario salvare le modifiche. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Questo codice salva la cartella di lavoro modificata con un nuovo nome (`output.
 ## Passaggio 7: chiudere il flusso di file
 
 Infine, ricordatevi sempre di chiudere i flussi di file per liberare risorse di sistema.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Controllare il [Documentazione di Aspose.Cells](https://reference.aspose.com/cel
 
 ### Cosa succede se riscontro problemi durante l'utilizzo di Aspose.Cells?  
 Puoi cercare aiuto o segnalare problemi nel forum di supporto di Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

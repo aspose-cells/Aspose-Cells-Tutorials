@@ -33,10 +33,6 @@ title: Dapatkan Tabel Pertama dari Buku Kerja Excel di C# – Panduan Lengkap
 url: /id/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Tabel Pertama dari Workbook Excel di C# – Panduan Lengkap
 
 Pernah perlu **mendapatkan tabel pertama** dari sebuah workbook Excel di C# tetapi tidak yakin cara menghilangkan baris AutoFilter yang mengganggu? Anda tidak sendirian. Banyak pengembang mengalami kendala yang sama saat mengimpor spreadsheet untuk pelaporan atau tugas migrasi data.  
@@ -299,8 +295,3 @@ Jika Anda merasa panduan ini membantu, beri bintang, bagikan ke rekan tim, atau 
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

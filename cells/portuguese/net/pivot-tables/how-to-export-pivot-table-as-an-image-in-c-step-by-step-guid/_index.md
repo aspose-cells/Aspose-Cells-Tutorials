@@ -25,10 +25,6 @@ title: Como Exportar Tabela Dinâmica como Imagem em C# – Guia Passo a Passo
 url: /pt/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar Tabela Dinâmica como Imagem em C# – Guia Completo
 
 Já se perguntou **como exportar tabela dinâmica como imagem em C#** sem precisar de ferramentas de captura de tela de terceiros? Você não está sozinho — desenvolvedores frequentemente precisam de uma imagem limpa de um gráfico de tabela dinâmica para inserir em PDFs, páginas web ou relatórios por e‑mail. A boa notícia? Com algumas linhas de código você pode extrair a tabela dinâmica diretamente de um arquivo Excel e gravá‑la em PNG.
@@ -279,8 +275,3 @@ Todas essas extensões se baseiam nos mesmos conceitos centrais abordados aqui, 
 Cobremos tudo o que você precisa saber sobre **como exportar tabela dinâmica como imagem em C#**: carregar a pasta de trabalho, extrair o intervalo da tabela dinâmica e salvá‑lo como arquivo de imagem. O exemplo completo e executável acima demonstra os passos exatos, explica o “porquê” de cada chamada e ainda aponta armadilhas comuns.
 
 Teste com seus próprios arquivos Excel, ajuste a resolução ou itere sobre múltiplas tabelas dinâmicas — há muito espaço para personalização.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /vi/java/cell-operations/set-column-width-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Điều Chỉnh Độ Rộng Cột Excel Sử Dụng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -199,14 +193,6 @@ Chúc bạn lập trình vui vẻ!
 - **Dùng thử miễn phí**: [Aspose Free Trials](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Hỗ trợ**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

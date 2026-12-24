@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel 필터링 자동화: 포괄적인 가이드
 
 ## 소개
@@ -154,11 +147,3 @@ Aspose.Cells for Java를 사용하여 Excel 필터링 작업을 자동화하는 
 - **다운로드**: 최신 릴리스를 받으세요 [Aspose 릴리스](https://releases.aspose.com/cells/java/).
 - **구매 및 체험**: 방문하다 [Aspose 구매](https://purchase.aspose.com/buy) 라이센스 및 [무료 체험판](https://releases.aspose.com/cells/java/) 시작하려면.
 - **지원하다**: 커뮤니티 포럼에 참여하세요 [Aspose 지원](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

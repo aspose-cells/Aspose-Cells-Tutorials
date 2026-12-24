@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la creazione di cartelle di lavoro e il consolidamento di tabelle pivot con Aspose.Cells .NET per l'analisi dei dati
 
 Sfrutta il potenziale di Aspose.Cells .NET creando cartelle di lavoro da file Excel esistenti e applicando potenti funzioni di consolidamento come Average e DistinctCount. Questa guida completa ti guiderà passo dopo passo, migliorando le tue competenze di manipolazione dei dati in un ambiente .NET.
@@ -196,11 +189,3 @@ Pronti a portare l'automazione di Excel al livello successivo? Provate a impleme
 - **Scaricamento:** [Rilasci di Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Acquista una licenza:** [Acquista Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea:** [Prova gratuita di Aspose](https://releases.aspose.com/cells/net/), [Licenza temporanea](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

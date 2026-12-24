@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกสไตล์ที่ไม่ได้ใช้ขณะส่งออก Excel ไปยัง HTML
 
 ## การแนะนำ
@@ -109,11 +103,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 คุณสามารถรับความช่วยเหลือจากชุมชน Aspose.Cells และฟอรัมสนับสนุน [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถรวมสไตล์ที่ไม่ได้ใช้ได้ไหมหากฉันต้องการ?  
 แน่นอน! ตั้งค่าง่ายๆ `opts.ExcludeUnusedStyles` ถึง `false` เพื่อรวมทุกสไตล์ ไม่ว่าจะใช้แล้วหรือยังไม่ได้ใช้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

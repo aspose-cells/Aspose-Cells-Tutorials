@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekst met vormen roteren in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -138,11 +131,3 @@ A: Bezoek [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) v
 - **Steun**: Voor vragen kunt u terecht op het ondersteuningsforum op [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Verbeter vandaag nog uw Excel-documenten met Aspose.Cells voor .NET en ontdek nieuwe mogelijkheden voor gegevenspresentatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

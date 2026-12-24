@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen des Zusammenführens und Stylens von Zellen in Aspose.Cells für .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -224,11 +217,3 @@ A4: Obwohl keine direkte Vorschau verfügbar ist, können Sie während der Entwi
 
 **F5: Wie verarbeite ich große Datensätze effizient mit Aspose.Cells?**
 A5: Um eine optimale Leistung bei großen Datensätzen zu erzielen, sollten Sie speichereffiziente Techniken wie die Streaming-Datenverarbeitung verwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

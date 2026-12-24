@@ -45,10 +45,6 @@ title: 如何將 Excel 圖表匯出至 PowerPoint – 完整 Java 指南
 url: /zh-hant/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Excel 匯出圖表至 PowerPoint – 完整 Java 教學
 
 有沒有想過 **如何直接將 Excel 工作簿中的圖表匯出** 到 PowerPoint 投影片？你並不是唯一有此需求的人——開發者常常需要把以資料為驅動的試算表轉換成可直接使用的簡報，而不必手動複製貼上。本文將一步步示範一個乾淨、程式化的解決方案，讓你 **將試算表轉換為 PowerPoint**、將結果儲存為 PPTX，甚至在執行時微調圖表的處理方式。
@@ -259,8 +255,3 @@ public class FullExample {
 - [How to Create and Export Charts in Java Using Aspose.Cells&#58; A Complete Guide](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

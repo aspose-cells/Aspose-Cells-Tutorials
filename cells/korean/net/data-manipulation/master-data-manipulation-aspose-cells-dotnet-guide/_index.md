@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 종합 가이드: Aspose.Cells .NET을 사용한 데이터 조작
 
 ## 소개
@@ -226,11 +219,3 @@ Aspose.Cells 기능을 더 자세히 알아보려면 다음을 고려하세요.
 
 4. **보고서의 출력 형식을 사용자 정의할 수 있나요?**
    - 물론입니다! Aspose.Cells는 보고서를 필요에 맞게 맞춤 설정할 수 있는 다양한 서식 옵션을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

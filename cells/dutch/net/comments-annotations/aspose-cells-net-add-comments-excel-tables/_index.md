@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opmerkingen toevoegen aan Excel-tabellen met Aspose.Cells .NET: een stapsgewijze handleiding
 
 Het verbeteren van de helderheid van Excel-spreadsheets is cruciaal voor effectief gegevensbeheer en rapportage. Deze tutorial begeleidt u bij het toevoegen van opmerkingen aan tabellen of lijstobjecten in Excel-bestanden met Aspose.Cells .NET, zodat uw gegevenspresentatie zowel duidelijk als informatief is.
@@ -135,11 +128,3 @@ Experimenteer met deze concepten om te zien hoe ze passen bij uw projecten.
 - [Gratis proefversie](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

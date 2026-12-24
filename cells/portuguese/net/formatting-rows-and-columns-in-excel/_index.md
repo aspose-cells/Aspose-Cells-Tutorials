@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatando linhas e colunas no Excel
 
 ## Introdução
@@ -26,7 +20,6 @@ Imagine que você está lidando com uma planilha do Excel repleta de dados de ve
 ## Aplicando formatação a uma linha do Excel programaticamente
 
 Agora que suas colunas estão perfeitas, não vamos nos esquecer das linhas! A formatação de linhas pode dar vida aos seus dados, ajudando a destacar tendências ou métricas importantes. Com o Aspose.Cells, aplicar formatação a uma linha do Excel programaticamente é muito fácil — com apenas algumas linhas de código, você pode obter resultados impressionantes. Nosso tutorial sobre [aplicando formatação a uma linha do Excel programaticamente](./applying-formatting-to-an-excel-row/) foi projetado para guiá-lo por esse processo sem problemas. 
-
 
 ## Tutoriais sobre formatação de linhas e colunas no Excel
 ### [Personalizando as configurações de formato de uma coluna](./customizing-a-column/)
@@ -42,11 +35,3 @@ Aprenda a criar uma pasta de trabalho Excel, envolver colunas automaticamente e 
 
 ### [Como usar wrapcols em C# para envolver dados no Excel](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Aprenda a usar o método wrapcols em C# para envolver automaticamente o conteúdo das células no Excel com Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

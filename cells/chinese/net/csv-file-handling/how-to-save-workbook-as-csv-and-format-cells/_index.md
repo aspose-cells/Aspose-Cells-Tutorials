@@ -58,10 +58,6 @@ title: 如何将工作簿另存为 CSV 并格式化单元格
 url: /zh/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将工作簿另存为 CSV 并格式化单元格
 
 如果您需要 **将工作簿另存为 CSV** 并保持数值精度，本指南将一步步演示完整操作。我们还会示例如何 **在单元格值前添加撇号**，以及 **为日语年号日期设置 CultureInfo ja-JP**，全部使用 Aspose.Cells .NET。
@@ -264,8 +260,3 @@ class Program
 
 - [如何使用 Aspose.Cells 将工作簿另存为 CSV 并实现精确格式化](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [如何在 C# 中使用 Aspose.Cells 将 Excel 工作簿导出为 CSV](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

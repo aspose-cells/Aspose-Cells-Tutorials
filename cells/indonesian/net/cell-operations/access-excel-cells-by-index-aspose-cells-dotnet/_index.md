@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengakses Sel Excel berdasarkan Indeks Baris dan Kolom Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -150,11 +143,3 @@ A5: Mendukung berbagai macam format termasuk XLS, XLSX, CSV, dan banyak lagi. Ku
 - **Ingyenes próbaverzió**:Mulailah dengan versi uji coba dari [Bagian Unduhan](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**:Lamaran untuk itu [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: Bergabunglah dengan komunitas atau ajukan pertanyaan di [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

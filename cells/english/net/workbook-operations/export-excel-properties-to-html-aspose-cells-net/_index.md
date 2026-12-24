@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET
 
 ## Introduction
@@ -181,12 +174,3 @@ Ready to try it out? Implement the solution in your projects today!
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 By utilizing Aspose.Cells for .NET, you're empowered to handle Excel-to-HTML exports with precision and efficiency. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

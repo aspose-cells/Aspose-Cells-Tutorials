@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar el almacenamiento del Diseñador de formularios de usuario de VBAMacro al libro de trabajo mediante Aspose.Cells
 
 ## Introducción
@@ -136,11 +130,3 @@ Si bien es muy recomendable debido a sus funciones fáciles de usar, cualquier I
 Puedes explorar el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para más ejemplos y explicaciones detalladas.
 ### ¿Cómo resuelvo problemas al utilizar Aspose.Cells?
 Deberías visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de la comunidad y del personal de soporte de Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

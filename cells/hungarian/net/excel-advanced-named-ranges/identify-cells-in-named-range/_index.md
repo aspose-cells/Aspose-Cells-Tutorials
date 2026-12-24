@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák azonosítása a megnevezett tartományban Excelben
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Bár nem kötelező, a C# vagy a .NET alapvető ismerete segít hatékonyan kiha
 
 ### Hol találok több információt az Aspose.Cells-ről?
 Ellenőrizze a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Importer des objets personnalisés dans Excel avec Aspose.Cells – Guide
 url: /fr/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importer des objets personnalisés dans Excel avec Aspose.Cells – guide Java
 
 Si vous devez **importer des objets personnalisés** dans une feuille de calcul Excel, ce guide vous accompagne pas à pas dans le processus complet à l’aide d’Aspose.Cells pour Java. Vous verrez comment **importer des données vers Excel**, appliquer un style d’en‑tête en gras et générer un fichier `.xlsx` prêt à être partagé.
@@ -193,8 +189,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

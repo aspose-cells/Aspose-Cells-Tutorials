@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # โหลดสมุดงาน Excel ด้วยวันที่เฉพาะวัฒนธรรมโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -184,11 +177,3 @@ class LoadWorkbookWithSpecificCultureInfoDateFormat
 
 5. **ฉันจะหาทรัพยากรเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้ที่ไหน**
    - เยี่ยมชม [เอกสารอย่างเป็นทางการ](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำที่ครอบคลุมและการอ้างอิง API
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση και φιλτράρισμα δεδομένων Excel
 
 ## Εισαγωγή
@@ -32,11 +26,3 @@
 Μάθετε πώς να εφαρμόζετε προηγμένα φίλτρα στο Excel χρησιμοποιώντας C# και Aspose.Cells. Περιλαμβάνεται οδηγός βήμα προς βήμα για εύκολη εφαρμογή.
 ### [Προσθήκη περιοχής επικύρωσης σε κελιά στο Excel](./add-validation-area-to-cells-in-excel/)
 Μάθετε να προσθέτετε περιοχές επικύρωσης στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με τον αναλυτικό μας οδηγό. Βελτιώστε την ακεραιότητα των δεδομένων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

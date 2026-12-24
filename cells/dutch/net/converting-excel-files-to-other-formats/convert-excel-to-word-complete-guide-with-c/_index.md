@@ -56,10 +56,6 @@ title: Excel naar Word converteren – Complete gids met C#
 url: /nl/net/converting-excel-files-to-other-formats/convert-excel-to-word-complete-guide-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel naar Word converteren – Complete gids met C#
 
 Heb je je ooit afgevraagd hoe je **Excel naar Word kunt converteren** zonder handmatig te knippen‑en‑plakken? Je bent niet de enige. Of je nu een rapport moet verzenden, een grafiek in een voorstel wilt opnemen, of gewoon een saaie taak wilt automatiseren, een spreadsheet omzetten naar een Word‑document kan je uren besparen.
@@ -226,15 +222,8 @@ workbook.Save(saveOptions);
 
 Hieronder staat een complete, kant‑klaar console‑app die **excel naar word converteren**, **excel‑gegevens exporteren naar een Word‑document**, **hoe je excel als docx opslaat**, en **excel‑grafiek naar word converteren** demonstreert. Voel je vrij om te kopiëren, plakken en aan te passen.
 
-
-
 ## Wat kun je hierna leren?
 
 - [Hoe Excel‑bestanden naar DOCX converteren met Aspose.Cells voor .NET in C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Hoe Excel naar PDF/A converteren met Aspose.Cells voor .NET (uitgebreide gids)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een complete gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

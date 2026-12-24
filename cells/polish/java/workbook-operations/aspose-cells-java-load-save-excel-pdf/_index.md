@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ładowanie i zapisywanie programu Excel w formacie PDF za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -153,11 +146,3 @@ Kolejne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Cell
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać te zaawansowane funkcje już dziś i rozszerz możliwości przetwarzania skoroszytów programu Excel dzięki Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

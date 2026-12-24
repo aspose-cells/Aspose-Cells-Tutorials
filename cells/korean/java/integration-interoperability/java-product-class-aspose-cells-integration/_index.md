@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells 통합을 사용하여 Java 제품 클래스를 구현하는 방법
 
 ## 소개
@@ -209,11 +202,3 @@ Java와 Excel 통합 기술을 향상시킬 준비가 되셨나요? 이 기술�
 
 **질문 4:** Aspose.Cells를 사용하여 Excel에서 데이터 출력을 사용자 지정하려면 어떻게 해야 하나요?
 - **A4:** Aspose.Cells가 제공하는 셀 스타일 옵션을 사용하여 숫자, 텍스트 등의 서식을 지정합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

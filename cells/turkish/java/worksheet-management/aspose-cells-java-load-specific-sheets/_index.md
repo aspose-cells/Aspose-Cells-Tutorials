@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Belirli Sayfaları Verimli Şekilde Yükleme
 
 ## giriiş
@@ -203,12 +196,3 @@ Java Excel kullanma becerilerinizi bir üst seviyeye taşımaya hazır mısını
 - **Ücretsiz Deneme**: [Buradan Başlayın](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Şimdi Başvur](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Topluluk Forumu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

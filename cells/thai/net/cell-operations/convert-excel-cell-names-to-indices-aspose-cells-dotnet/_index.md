@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงชื่อเซลล์ Excel เป็นดัชนีแถวและคอลัมน์โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -158,12 +151,3 @@ A5: เวอร์ชันทดลองใช้งานมีฟีเจ�
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells และปรับปรุงแอปพลิเคชัน .NET ของคุณวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

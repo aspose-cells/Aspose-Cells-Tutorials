@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση γραμμών και στηλών στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -108,11 +102,3 @@ fstream.Close();
 Μπορείτε να εμφανίσετε πολλές γραμμές σε έναν βρόχο, καθορίζοντας διαφορετικά ύψη όπως απαιτείται. Απλώς θυμηθείτε να προσαρμόσετε τους δείκτες γραμμών στον βρόχο σας.
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω σφάλμα κατά την εργασία με αρχεία Excel;  
 Εάν αντιμετωπίσετε προβλήματα, ελέγξτε το μήνυμα σφάλματος για ενδείξεις. Μπορείτε επίσης να ζητήσετε βοήθεια από το φόρουμ υποστήριξης του Aspose για την αντιμετώπιση προβλημάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

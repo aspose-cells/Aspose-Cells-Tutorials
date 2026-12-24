@@ -29,10 +29,6 @@ title: Excel에서 사용자 정의 속성 추가 방법 (Java) – 값 가져�
 url: /ko/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 사용자 정의 속성 추가 방법 (Java) – 값 가져오기 및 XLSB로 저장
 
 Java를 사용하여 Excel에 사용자 정의 속성을 추가하는 것은 워크시트에 메타데이터를 태그하려는 경우 흔히 필요한 작업입니다. 이 튜토리얼에서는 사용자 정의 속성 값을 가져오고 **워크북을 XLSB로 저장**하는 방법도 다루어, 어떤 프로젝트에든 바로 적용할 수 있는 완전한 엔드‑투‑엔드 솔루션을 제공합니다.
@@ -219,8 +215,3 @@ Excel에서 `customOut.xlsb` 파일을 열고 **File → Info → Properties →
 - [Aspose.Cells .NET을 사용한 Excel 워크북 사용자 정의 속성 관리](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Aspose.Cells for Java를 사용하여 사용자 정의 Excel 속성을 PDF로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 사용자 정의 문서 속성에 액세스하는 방법](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

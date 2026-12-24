@@ -57,10 +57,6 @@ title: Hur man stänger av AutoFilter i Excel med Java – Fullständig guide
 url: /sv/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man stänger av Auto Filter i Excel med Java – Fullständig guide
 
 Har du någonsin funderat **how to turn off auto filter** i en Excel-arbetsbok utan att öppna filen manuellt? Du är inte ensam. I många automationspipelines måste vi *remove auto filter excel* rader, rensa bort dropdown‑pilar, eller helt enkelt leverera en ren kopia av en rapport. Den goda nyheten? Med några rader Java kan du inaktivera filtret på vilken tabell som helst, och resultatet blir ett prydligt kalkylblad redo för distribution.
@@ -223,8 +219,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man filtrerar tomma celler i Excel med Aspose.Cells för Java: En komplett guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Hur man effektivt filtrerar data vid inläsning av Excel‑arbetsböcker med Aspose.Cells i Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Hämta dolda radindex efter uppdatering av Auto Filter i Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

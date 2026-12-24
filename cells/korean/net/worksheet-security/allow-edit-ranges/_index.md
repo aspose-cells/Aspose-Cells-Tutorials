@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 사용자가 워크시트의 범위를 편집하도록 허용
 
 ## 소개
@@ -106,11 +100,3 @@ Aspose.Cells for .NET은 Excel 파일 내에서 보호 및 권한을 관리하�
 편집 가능한 범위를 정의하지 않으면 보호된 워크시트 전체를 편집할 수 없습니다.
 ### 보호된 범위는 다른 사용자에게도 표시됩니까?
 아니요, 보호는 내부적으로 적용됩니다. 사용자가 보호된 영역을 편집하려고 할 때만 비밀번호를 입력하라는 메시지가 표시됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

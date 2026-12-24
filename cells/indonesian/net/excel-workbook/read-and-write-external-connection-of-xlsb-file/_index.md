@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membaca dan Menulis Koneksi Eksternal File XLSB
 
 ## Bevezetés
@@ -143,11 +137,3 @@ Tentu saja! Aspose.Cells mendukung berbagai format file, termasuk XLSX, CSV, dan
 
 ### Di mana saya dapat mencari bantuan jika saya mengalami masalah?  
 Anda bisa mendapatkan dukungan dari forum Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

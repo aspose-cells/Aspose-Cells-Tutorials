@@ -23,10 +23,6 @@ title: Utwórz licencjonowany skoroszyt – Pełny przewodnik Aspose.Cells Java
 url: /pl/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz licencjonowany skoroszyt – Pełny przewodnik Aspose.Cells Java
 
 Zastanawiałeś się kiedyś, jak **create licensed workbook** bez napotkania błędów licencyjnych? Nie jesteś jedyny — wielu programistów natrafia na ten problem, gdy po raz pierwszy używa Aspose.Cells. Dobre wieści? Rozwiązanie jest proste, a ten przewodnik poprowadzi Cię krok po kroku.
@@ -215,8 +211,3 @@ Następnie możesz chcieć zbadać:
 - Praca z dużymi zestawami danych — użyj `WorkbookDesigner` do szablonowania.
 
 Śmiało eksperymentuj, a jeśli napotkasz problemy, zostaw komentarz poniżej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

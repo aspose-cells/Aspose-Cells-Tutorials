@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้งานแบบอักษรที่กำหนดเองใน Aspose.Cells สำหรับ Java: การรับประกันการแสดงผลเวิร์กบุ๊กที่สอดคล้องกัน
 
 ## การแนะนำ
@@ -200,11 +193,3 @@ public class SaveWorkbookAsPDF {
 
 4. **ฉันจะอัปเดต Aspose.Cells ใน Maven ได้อย่างไร?**
    - เปลี่ยนหมายเลขเวอร์ชันในของคุณ `pom.xml` ไฟล์เป็นเวอร์ชันล่าสุดและรีเฟรชการอ้างอิง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

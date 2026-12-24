@@ -61,10 +61,6 @@ title: Hur man bäddar in teckensnitt i SVG från Excel – Komplett Java‑guid
 url: /sv/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så bäddar du in typsnitt i SVG från Excel – Komplett Java‑guide
 
 Att bädda in typsnitt i SVG från en Excel‑arbetsbok är en vanlig fråga bland utvecklare som behöver skarpa, skalbara grafik för webben. Oavsett om du förvandlar en försäljningsdashboard till en vektorillustration eller helt enkelt vill att dina Excel‑baserade diagram ser identiska ut i en webbläsare, är det avgörande att få typsnitten rätt. I den här handledningen går vi igenom **export Excel to SVG** samtidigt som vi säkerställer att varje glyf förblir inbäddad, så att den slutliga filen verkligen är självständig.
@@ -227,14 +223,8 @@ public class ExcelToSvg {
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat pojmenování bezpečných listů v .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -146,11 +139,3 @@ A5: Implementujte další logiku pro připojení jedinečných identifikátorů 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Implementujte toto řešení ve svém dalším projektu a prozkoumejte plný potenciál Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

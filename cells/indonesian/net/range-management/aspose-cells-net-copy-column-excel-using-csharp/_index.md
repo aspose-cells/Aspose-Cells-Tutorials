@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyalin Satu Kolom di Excel Menggunakan C# dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -152,12 +145,3 @@ Untuk lebih memahami Anda, cobalah bereksperimen dengan berbagai metode yang dis
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Jangan ragu untuk menjelajahi sumber daya ini sembari mengembangkan keterampilan Anda dengan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

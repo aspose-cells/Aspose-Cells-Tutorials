@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljunk Aspose.Cells intelligens jelölőket C#-ban dinamikus Excel-jelentéskészítéshez
 
 ## Bevezetés
@@ -160,11 +153,3 @@ A5: Természetesen. Az Aspose.Cells különféle funkcióit használhatod a vég
 - **Támogatás**: [Aspose Fórum - Sejtek szekció](https://forum.aspose.com/c/cells/9)
 
 Merülj el az Aspose.Cells .NET világában, és kezdd el átalakítani az Excel dokumentumok kezelését még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：顯示版本並建立共享工作簿
 
 您是否希望在 Java 應用程式中充分利用 Excel 檔案的全部功能？難以追蹤庫版本或有效管理共享工作簿？本教學將指導您使用 Aspose.Cells for Java 顯示其版本並建立共享工作簿，確保您可以充分利用這個強大的工具。
@@ -175,11 +168,3 @@ public class CreateSharedWorkbook {
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 透過遵循本指南，您現在可以有效地在專案中整合和使用 Aspose.Cells for Java。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

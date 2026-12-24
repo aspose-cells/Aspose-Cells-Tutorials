@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando tabelas do Excel: convertendo em intervalos com Aspose.Cells .NET
 
 No mundo do gerenciamento de dados, converter tabelas do Excel em intervalos pode ser um divisor de águas quando você precisa de maior flexibilidade ou funcionalidades específicas que os recursos de tabela padrão não oferecem. Este guia completo o guiará pelo uso do Aspose.Cells para .NET para converter facilmente uma tabela do Excel em um intervalo. Seja para automatizar relatórios, integrar com outros sistemas ou simplesmente aprimorar suas habilidades de manipulação de dados em C#, este tutorial é feito sob medida para você.
@@ -160,11 +153,3 @@ Pronto para colocar seus novos conhecimentos em prática? Comece implementando e
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells para .NET hoje mesmo e libere todo o potencial da manipulação de dados do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 24
 url: /net/worksheet-security/advanced-protection-settings-example-code/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Advanced Protection Settings with Example Code using Aspose.Cells
 
 ## Introduction
@@ -137,12 +131,3 @@ Yes! You can obtain a [free trial](https://releases.aspose.com/) to explore its 
 Aspose.Cells supports a variety of formats including XLS, XLSX, CSV, and others.
 ### Where can I find support for Aspose.Cells?
 You can access community support through the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

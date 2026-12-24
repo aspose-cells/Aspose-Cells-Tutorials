@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać nagłówek obrazu w programie Excel za pomocą Aspose.Cells dla języka Java (nagłówki i stopki)
 
 ## Wstęp
@@ -163,11 +156,3 @@ Aby uzyskać dalsze informacje i wsparcie, odwiedź stronę [Dokumentacja Aspose
 - Bezpłatna wersja próbna: [Bezpłatne pobieranie](https://releases.aspose.com/cells/java/)
 - Licencja tymczasowa: [Uzyskanie licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - Forum wsparcia: [Społeczność komórek Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

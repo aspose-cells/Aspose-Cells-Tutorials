@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiowanie kształtów między arkuszami Excela za pomocą Aspose.Cells dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -146,11 +139,3 @@ Gotowy do zastosowania tego, czego się nauczyłeś? Spróbuj wdrożyć te techn
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Przeglądaj te zasoby, aby uzyskać dostęp do bardziej zaawansowanych funkcji i wsparcia!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

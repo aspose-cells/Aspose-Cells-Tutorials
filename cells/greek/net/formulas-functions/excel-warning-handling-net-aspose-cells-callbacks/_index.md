@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Χειρισμός προειδοποιήσεων Excel σε .NET με επιστροφές κλήσεων Aspose.Cells
 
 ## Εισαγωγή
@@ -179,12 +172,3 @@ book.Save(OutputDir + "/outputDuplicateDefinedName.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αξιοποιώντας το Aspose.Cells για .NET, μπορείτε να βελτιώσετε σημαντικά τις δυνατότητες χειρισμού αρχείων Excel με αποτελεσματική διαχείριση προειδοποιήσεων. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

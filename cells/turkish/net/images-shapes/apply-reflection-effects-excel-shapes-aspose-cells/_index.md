@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Görsellerini Geliştirin: .NET için Aspose.Cells Kullanarak Şekillere Yansıma Efektleri Uygulayın
 
 ## giriiş
@@ -189,12 +182,3 @@ C5: Ek örnekleri keşfetmek ve topluluktan destek almak için Aspose forumunu v
 - **Ücretsiz Deneme:** [Aspose'u Ücretsiz Deneyin](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

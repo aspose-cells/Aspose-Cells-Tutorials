@@ -5,93 +5,22 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Cells für .NET Visual Tutorials  
 Die visuellen Tutorials von Aspose.Cells für .NET bieten Entwicklern, die die Excel-Dateiverarbeitung in .NET-Anwendungen automatisieren möchten, eine umfassende, schrittweise Lernerfahrung. Diese Tutorials decken ein breites Aufgabenspektrum ab, von der einfachen Tabellenkalkulation und Datenmanipulation bis hin zu erweiterten Funktionen wie Diagrammen, Pivot-Tabellen und Formelberechnungen. Jedes Tutorial ist visuell ansprechend und leicht verständlich gestaltet, sodass komplexe Excel-Automatisierungsaufgaben auch für Entwickler mit wenig Erfahrung leichter zugänglich sind.  
 
 Die Tutorials sind in verschachtelte Seiten unterteilt und konzentrieren sich jeweils auf spezifische Funktionen, um den Lernprozess zu optimieren. Ob Sie Daten importieren/exportieren, Zellen dynamisch formatieren oder professionelle Berichte erstellen möchten – diese Anleitungen führen Sie durch den erforderlichen Code und die erforderlichen Techniken. Durch die Teilnahme an diesen Tutorials erhalten Sie praktische Einblicke in die optimale Nutzung der Funktionen von Aspose.Cells für .NET und die einfache Erstellung effizienter, funktionsreicher Tabellenkalkulationslösungen.
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Diagramme mit Aspose.Cells in .NET meistern](./charts/)
 Erfahren Sie, wie Sie mit Aspose.Cells Diagramme in .NET-Anwendungen erstellen, anpassen und verwalten. Entdecken Sie verschiedene Diagrammtypen anhand einfacher und effizienter Beispiele.
 
-{{< tutorial-card link="./charts/applying-3d-format/" title="Erstellen und Formatieren von 3D-Diagrammen in Excel" imgSrc="./charts/applying-3d-format/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-chart-size-and-position/" title="Ändern der Größe und Neupositionierung von Diagrammen in Excel" imgSrc="./charts/change-chart-size-and-position/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/change-tick-label-direction/" title="Richtung der Diagramm-Tick-Beschriftung in Excel ändern" imgSrc="./charts/change-tick-label-direction/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-chart-pdf-with-desired-page-size/" title="Erstellen Sie PDF aus einem Excel-Diagramm mit angegebener Seitengröße" imgSrc="./charts/create-chart-pdf-with-desired-page-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/create-line-with-data-marker-chart/" title="Erstellen Sie ein Liniendiagramm mit Datenmarkierungen in Aspose.Cells" imgSrc="./charts/create-line-with-data-marker-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/" title="Suchen Sie nach dem Typ der X- und Y-Werte in Diagrammpunkten" imgSrc="./charts/find-type-of-x-and-y-values-of-points-in-chart-series/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/get-chart-sub-title-for-ods-file/" title="Holen Sie sich mit Aspose.Cells den Diagrammuntertitel aus der ODS-Datei" imgSrc="./charts/get-chart-sub-title-for-ods-file/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/set-shape-type-of-data-labels-of-chart/" title="Ändern der Form der Diagrammdatenbeschriftung in Excel" imgSrc="./charts/set-shape-type-of-data-labels-of-chart/images/thumb.png" >}}
-
-{{< tutorial-card link="./charts/setting-category-data/" title="Erstellen Sie Excel-Diagramme mit Aspose.Cells für .NET" imgSrc="./charts/setting-category-data/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Zeichnen von Objekten mit Aspose.Cells für .NET](./drawing-objects/)
 Erfahren Sie, wie Sie mit Aspose.Cells Diagramme in .NET-Anwendungen erstellen, anpassen und verwalten. Entdecken Sie verschiedene Diagrammtypen anhand einfacher und effizienter Beispiele.
 
-{{< tutorial-card link="./drawing-objects/access-and-modify-label-of-ole-object/" title="Ändern Sie OLE-Objektbeschriftungen in Excel mit Aspose.Cells" imgSrc="./drawing-objects/access-and-modify-label-of-ole-object/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/adding-pictures/" title="Erstellen und Speichern von Excel-Dateien mit Aspose.Cells" imgSrc="./drawing-objects/adding-pictures/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/rotate-text-with-shape-inside-worksheet/" title="Ändern Sie die Textausrichtung von Formen in Excel mit Aspose.Cells" imgSrc="./drawing-objects/rotate-text-with-shape-inside-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/send-shape-front-or-back-in-worksheet/" title="Bearbeiten der Z-Reihenfolge von Formen in Excel mit Aspose.Cells" imgSrc="./drawing-objects/send-shape-front-or-back-in-worksheet/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/" title="Erstellen Sie eine Excel-Arbeitsmappe mit fernöstlichen und lateinischen Schriftarten" imgSrc="./drawing-objects/specify-far-east-and-latin-name-of-font-in-text-options-of-shape/images/thumb.png" >}}
-
-{{< tutorial-card link="./drawing-objects/tile-picture-as-texture-inside-shape/" title="Kacheltexturfüllung in Excel mit Aspose.Cells" imgSrc="./drawing-objects/tile-picture-as-texture-inside-shape/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Formatierung in Aspose.Cells für .NET – Stile, Farben und mehr](./formatting/)
 Erfahren Sie, wie Sie in Aspose.Cells für .NET Formatierungen anwenden, einschließlich Stile, Farben, Schriftarten, Rahmen und mehr für professionelle Excel-Berichte.
 
-{{< tutorial-card link="./formatting/adding-borders-to-range/" title="Hinzufügen von Rahmen zu einem Bereich in Excel mit Aspose.Cells" imgSrc="./formatting/adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/colors-and-background/" title="Wenden Sie Farben und Hintergründe in Excel mit Aspose.Cells an" imgSrc="./formatting/colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/merging-cells/" title="Zusammenführen von Zellen in Excel mit Aspose.Cells für .NET" imgSrc="./formatting/merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-color/" title="Legen Sie die Schriftfarbe in Excel-Zellen mit Aspose.Cells fest" imgSrc="./formatting/setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-name/" title="Festlegen des Schriftnamens in Excel mit Aspose.Cells" imgSrc="./formatting/setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/setting-font-size/" title="Legen Sie die Schriftgröße in Excel mit Aspose.Cells fest" imgSrc="./formatting/setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/text-alignment-horizontal/" title="Horizontale Textausrichtung in Excel mit Aspose.Cells" imgSrc="./formatting/text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./formatting/wrapping-text/" title="Umbrechen von Text in Excel-Zellen mit Aspose.Cells" imgSrc="./formatting/wrapping-text/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## [Pivot-Tabellen in Aspose.Cells für .NET](./pivot-tables/)
 Erfahren Sie, wie Sie Pivot-Tabellen in Aspose.Cells für .NET erstellen, formatieren und verwalten. Generieren Sie dynamische Berichte und analysieren Sie Daten mühelos in C#.
-
-{{< tutorial-card link="./pivot-tables/create-pivot-table/" title="Erstellen Sie eine Pivot-Tabelle in Excel mit Aspose.Cells" imgSrc="./pivot-tables/create-pivot-table/images/thumb.png" >}}
-
-{{< tutorial-card link="./pivot-tables/pivot-table-save-in-ods/" title="Pivot-Tabelle als ODS in Aspose.Cells speichern" imgSrc="./pivot-tables/pivot-table-save-in-ods/images/thumb.png" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 ## Anleitungen
 
@@ -335,11 +264,3 @@ Entdecken Sie wichtige Tutorials zu Aspose.Cells für .NET, die Arbeitsblattwert
 Entdecken Sie die Aspose.Cells für .NET-Arbeitsmappen-Tutorials zu Datenzugriff, XML-Anpassung, Signaturen, Web-Erweiterungen und mehr. Verbessern Sie Ihre Excel-Automatisierungskenntnisse ganz einfach.
 ### [XML-Map-Operationen](./xml-map-operations/)
 Entdecken Sie umfassende Aspose.Cells für .NET-Tutorials zu XML-Map-Operationen, um Ihre Excel-Kenntnisse mühelos zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

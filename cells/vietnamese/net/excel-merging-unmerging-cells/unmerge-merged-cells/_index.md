@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ hợp nhất các ô đã hợp nhất trong Excel
 
 ## Giới thiệu
@@ -151,11 +145,3 @@ Có, Aspose.Cells tương thích với .NET Core, khiến nó trở nên linh ho
 
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?  
 Bạn có thể khám phá tài liệu đầy đủ về [Trang tham khảo Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

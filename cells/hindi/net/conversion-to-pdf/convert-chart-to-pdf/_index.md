@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में चार्ट को PDF में बदलें
 
 ## परिचय
@@ -104,11 +98,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 हां, XLS/XLSX के अलावा, Aspose.Cells विभिन्न प्रारूपों का समर्थन करता है, जिनमें CSV, PDF, HTML, आदि शामिल हैं।
 ### क्या मैं Aspose.Cells के लिए लाइसेंस खरीद सकता हूँ?
 बिलकुल! आप कर सकते हैं [लाइसेंस खरीदें](https://purchase.aspose.com/buy) पूर्ण संस्करण के लाभों के लिए Aspose वेबसाइट पर जाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

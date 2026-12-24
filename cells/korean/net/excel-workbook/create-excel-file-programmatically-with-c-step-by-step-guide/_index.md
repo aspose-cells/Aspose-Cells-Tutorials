@@ -20,10 +20,6 @@ title: C#로 프로그래밍하여 Excel 파일 만들기 – 단계별 가이�
 url: /ko/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 파일을 프로그래밍 방식으로 만들기 – 전체 튜토리얼
 
 프로그래밍 방식으로 **Excel 파일을 만들** 필요를 느낀 적이 있지만 어디서 시작해야 할지 몰랐나요? 당신만 그런 것이 아닙니다. 보고 엔진을 구축하거나 웹 API에서 데이터를 내보내거나 일일 스프레드시트를 자동화하든, 이 작업을 마스터하면 수시간의 수작업을 절약할 수 있습니다.
@@ -209,8 +205,3 @@ sheet.Cells["C3"].PutValue(12345);
 자유롭게 실험해 보세요—문자열을 바꾸고, 셀 주소를 변경하고, 다른 저장 형식(CSV, PDF 등)을 시도해 보세요. 기본 패턴은 동일하며, Aspose.Cells와 함께라면 강력한 도구 상자를 손에 넣은 셈입니다.
 
 Happy coding, and may your spreadsheets always stay tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie stylów komórek w programie Excel za pomocą Aspose.Cells dla języka Java
 ## Wstęp
 Masz problemy z formatowaniem komórek Excela w Javie? Precyzyjne stylizowanie komórek jest kluczowe podczas generowania raportów lub przetwarzania danych programowo. Ten samouczek przeprowadzi Cię przez stylizowanie komórek w plikach Excela przy użyciu Aspose.Cells for Java, potężnej biblioteki zaprojektowanej do takich zadań.
@@ -142,11 +135,3 @@ Gotowy, aby zacząć stylizować swoje arkusze Excela? Spróbuj i odkryj możliw
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/java/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

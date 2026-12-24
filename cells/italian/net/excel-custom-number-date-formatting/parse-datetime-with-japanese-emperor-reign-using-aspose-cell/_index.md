@@ -58,10 +58,6 @@ title: Analizza DateTime con il regno dell'imperatore giapponese usando Aspose.C
 url: /it/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analizzare DateTime con il Regno dell'Imperatore Giapponese usando Aspose.Cells
 
 Se hai bisogno di **analizzare DateTime con il Regno dell'Imperatore Giapponese** in un'applicazione .NET, questa guida ti mostra esattamente come farlo con Aspose.Cells. Abilitando il calendario delle ere giapponesi, scrivendo una stringa basata sull'era e leggendo il valore `DateTime` risultante, ottieni date affidabili e sensibili alla cultura senza manipolazioni manuali delle stringhe.
@@ -259,8 +255,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Analizza le date delle ere giapponesi in Excel – Guida completa per sviluppatori C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [Come analizzare le date giapponesi in C# – Guida completa](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [Come implementare la convalida delle date in .NET usando Aspose.Cells: Guida completa](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

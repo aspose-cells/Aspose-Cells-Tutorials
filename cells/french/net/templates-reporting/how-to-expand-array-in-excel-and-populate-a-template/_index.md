@@ -35,10 +35,6 @@ title: Comment étendre un tableau dans Excel et remplir un modèle
 url: /fr/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment développer un tableau dans Excel et remplir un modèle
 
 Si vous devez **how to expand array** dans Excel tout en remplissant un modèle pré‑conçu, ce guide vous montre une solution complète, de bout en bout. En utilisant la fonction `EXPAND` avec les Smart Markers d’Aspose.Cells, vous pouvez transformer une référence de cellule unique en une plage de 5 × 5 et remplacer automatiquement des marqueurs tels que `{IsActive}` par des données en direct.
@@ -196,8 +192,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Exporter des données vers Excel : remplir un modèle à partir d’un tableau en C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Comment créer un tableau dans Excel avec C# – Guide étape par étape](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Traitement des données à l’aide de la fonction tableau dans Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

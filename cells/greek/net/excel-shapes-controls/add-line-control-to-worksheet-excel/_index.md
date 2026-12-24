@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στοιχείου ελέγχου γραμμής σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -135,11 +129,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Απολύτως! Μπορείτε να ορίσετε τις ιδιότητες χρώματος των γραμμών χρησιμοποιώντας τις εντολές της γραμμής. `LineColor` ιδιοκτησία.
 ### Πού μπορώ να ζητήσω τεχνική υποστήριξη;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου τα μέλη της κοινότητας και τα μέλη της ομάδας Aspose βοηθούν τους χρήστες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

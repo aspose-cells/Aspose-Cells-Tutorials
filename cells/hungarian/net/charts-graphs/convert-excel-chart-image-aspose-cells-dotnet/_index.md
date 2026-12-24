@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan konvertálhatunk egy Excel-diagramot képpé az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -155,11 +148,3 @@ Készen állsz a diagramok konvertálására? Próbáld ki, és fedezd fel az ad
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ennek az oktatóanyagnak a követésével most már zökkenőmentesen konvertálhatsz Excel-diagramokat képekké az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

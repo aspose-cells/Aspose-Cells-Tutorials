@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang PDF tương thích bằng Aspose.Cells trong Java
 
 ## Giới thiệu
@@ -197,11 +190,3 @@ Bạn đã sẵn sàng áp dụng những gì đã học vào thực tế chưa?
 
 5. **Tôi có thể tìm thêm thông tin về các tiêu chuẩn PDF/A khác nhau ở đâu?**
    - Bạn có thể khám phá [Tổ chức Tiêu chuẩn hóa Quốc tế (ISO)](https://www.iso.org/standards.html) trang web cung cấp tài liệu chi tiết về nhiều cấp độ tuân thủ PDF/A.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

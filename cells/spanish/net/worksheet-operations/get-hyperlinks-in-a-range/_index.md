@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener hipervínculos en un rango en .NET
 
 ## Introducción
@@ -113,11 +107,3 @@ La versión de prueba puede tener algunas limitaciones de funcionalidad, como ma
 Se recomiendan conocimientos básicos de programación en C# o .NET para utilizar la biblioteca de manera efectiva.
 ### ¿Cómo puedo obtener ayuda si tengo problemas con Aspose.Cells?
 Puedes acceder al foro de soporte [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

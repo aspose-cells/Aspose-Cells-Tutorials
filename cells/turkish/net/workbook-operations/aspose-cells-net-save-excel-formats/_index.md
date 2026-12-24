@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Dosyalarını Birden Fazla Biçimde Nasıl Kaydedebilirsiniz (2023 Rehberi)
 
 ## giriiş
@@ -187,11 +180,3 @@ Bu çözümü uygulamaya hazır mısınız? Bugün deneyin ve Aspose.Cells'in Ex
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

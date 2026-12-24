@@ -24,10 +24,6 @@ title: Excel-Arbeitsmappe in C# erstellen – Kommentar hinzufügen und als XLSX
 url: /de/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit C# erstellen – Kommentar hinzufügen & als XLSX speichern
 
 Haben Sie schon einmal **eine Excel‑Arbeitsmappe mit C#** erstellen und eine Notiz in einer Zelle hinterlassen wollen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – Entwickler fragen ständig, *wie man einen Kommentar hinzufügt*, ohne Excel manuell zu öffnen.  
@@ -197,8 +193,3 @@ Wenn Sie neugierig sind, wie man **add excel comment** programmgesteuert in ande
 Einen Kommentar zu einer Excel‑Datei aus C# hinzuzufügen, muss kein Aufwand sein. Durch die Nutzung der Smart‑Marker‑Engine von Aspose.Cells erhalten Sie einen knappen, datengetriebenen Weg, **excel comment hinzuzufügen**, **excel comment zu generieren** und **die Arbeitsmappe als xlsx zu speichern** – mit minimalem Boilerplate.  
 
 Probieren Sie es aus, passen Sie das JSON an und sehen Sie, wie schnell Sie rohe Daten in eine gepflegte, kommentierte Tabelle verwandeln können. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

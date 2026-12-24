@@ -22,10 +22,6 @@ title: 將 Excel 轉換為 PowerPoint – C# 逐步指南
 url: /zh-hant/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 轉換 Excel 為 PowerPoint – 步驟說明 C# 教學
 
 有沒有曾經想要 **將 Excel 轉換成 PowerPoint**，卻不知從何下手？你並不孤單——許多開發者在嘗試把資料豐富的試算表變成可直接使用的簡報時，都會卡在這裡。
@@ -251,8 +247,3 @@ namespace ExcelToPowerPointDemo
 ## 結論
 
 現在你已掌握 **如何使用 C# 與 Aspose.Cells 將 Excel 轉換成 PowerPoint**。核心步驟——載入活頁簿、設定 `PresentationSaveOptions`、呼叫 `Save`——相當直接，且本教學同時說明了 **從 Excel 產生 PowerPoint** 時的記憶體處理等細節。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

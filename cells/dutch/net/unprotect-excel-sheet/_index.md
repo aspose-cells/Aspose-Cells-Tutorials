@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-blad beveiligen
 
 ## Invoering
@@ -33,18 +27,9 @@ Soms kan een simpele ontbeveiliging al leiden tot aanzienlijke productiviteitswi
 
 Met deze tutorials leert u niet alleen hoe u Excel-sheets kunt ontgrendelen en de beveiliging ervan kunt opheffen, maar krijgt u ook inzicht in de veelzijdige mogelijkheden van Aspose.Cells voor .NET. Of het nu voor persoonlijk gebruik is of in een professionele omgeving, deze vaardigheden zullen uw Excel-ervaring verbeteren. Klaar om dieper te duiken? Bekijk elke tutorial hierboven en transformeer vandaag nog uw Excel-bestanden!
 
-
 ## Zelfstudies 
 | Titel | Beschrijving |
 | --- | --- |
 | [Ontgrendel wachtwoordbeveiligd Excel-werkblad](./unlock-password-protected-excel-worksheet/) | Leer hoe u een met een wachtwoord beveiligd Excel-spreadsheet kunt ontgrendelen met Aspose.Cells voor .NET. Stapsgewijze tutorial in C#. |  
 | [Ontgrendel een beveiligd Excel-bestand](./unlock-protected-excel-sheet/) | Leer hoe u beveiligde Excel-bladen kunt ontgrendelen met Aspose.Cells voor .NET in deze beginnersvriendelijke, stapsgewijze zelfstudie. |  
 | [Eenvoudige Excel-sheet beveiligen](./unprotect-simple-excel-sheet/) | Leer hoe u de beveiliging van Excel-sheets eenvoudig kunt opheffen met Aspose.Cells voor .NET met deze stapsgewijze handleiding. Krijg in een mum van tijd weer toegang tot uw gegevens. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

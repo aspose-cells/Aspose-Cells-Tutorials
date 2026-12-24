@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Báo cáo Excel động
-
 
 Báo cáo Excel động là một cách mạnh mẽ để trình bày dữ liệu có thể thích ứng và cập nhật khi dữ liệu của bạn thay đổi. Trong hướng dẫn này, chúng ta sẽ khám phá cách tạo báo cáo Excel động bằng API Aspose.Cells for Java. 
 
@@ -88,7 +81,6 @@ Báo cáo Excel động là một tài sản có giá trị đối với các do
 
 Bây giờ, bạn đã có nền tảng để tạo các báo cáo động phù hợp với nhu cầu cụ thể của mình. Hãy thử nghiệm với các tính năng khác nhau và bạn sẽ tiến tới xây dựng các báo cáo Excel mạnh mẽ, dựa trên dữ liệu.
 
-
 ## Câu hỏi thường gặp
 
 ### 1. Lợi ích của việc sử dụng Aspose.Cells cho Java là gì?
@@ -110,12 +102,3 @@ Kích thước báo cáo động của bạn có thể bị giới hạn bởi b
 ### 5. Tôi có thể xuất báo cáo động sang các định dạng khác không?
 
 Có, Aspose.Cells for Java cho phép bạn xuất các báo cáo Excel động sang nhiều định dạng khác nhau, bao gồm PDF, HTML, v.v., để dễ dàng chia sẻ và phân phối.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

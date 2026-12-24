@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างเวิร์กบุ๊ก Excel อัตโนมัติด้วย Aspose.Cells .NET: ใช้ Smart Markers เพื่อการประมวลผลข้อมูลที่มีประสิทธิภาพ
 ## การแนะนำ
 เบื่อกับงาน Excel ที่ต้องทำซ้ำๆ ด้วยตนเองหรือไม่? ปรับปรุงเวิร์กโฟลว์ของคุณด้วย Aspose.Cells สำหรับ .NET คู่มือนี้จะแนะนำคุณเกี่ยวกับการตั้งค่าและการทำงานอัตโนมัติของเวิร์กบุ๊กโดยใช้มาร์กเกอร์อัจฉริยะเพื่อประหยัดเวลาและลดข้อผิดพลาด
@@ -142,11 +135,3 @@ A5: แม้ว่าจะใช้งานได้หลากหลาย 
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยเวอร์ชันฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

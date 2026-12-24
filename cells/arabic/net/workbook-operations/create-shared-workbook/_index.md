@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف مشترك باستخدام Aspose.Cells
 
 ## مقدمة
@@ -89,11 +83,3 @@ Console.WriteLine("CreateSharedWorkbook executed successfully.\r\n");
 بالتأكيد! تم تصميم Aspose.Cells للتعامل مع مجموعات البيانات الكبيرة بكفاءة.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 يمكنك الوصول إلى منتدى الدعم [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

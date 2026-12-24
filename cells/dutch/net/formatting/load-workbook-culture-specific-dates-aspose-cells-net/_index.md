@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen laden met cultuurspecifieke datums met Aspose.Cells voor .NET
 
 ## Invoering
@@ -184,11 +177,3 @@ De volgende stappen zijn het verkennen van meer functies van Aspose.Cells of het
 
 5. **Waar vind ik meer informatie over Aspose.Cells?**
    - Bezoek de [officiële documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en API-referenties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

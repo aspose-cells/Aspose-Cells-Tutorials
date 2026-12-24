@@ -56,10 +56,6 @@ title: Aspose.Cells स्मार्ट मार्कर्स के सा
 url: /hi/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells स्मार्ट मार्कर्स के साथ एक्सेल रिपोर्ट सूची कैसे बनाएं
 
 यदि आपको नेस्टेड ऑर्डर डेटा से **एक्सेल रिपोर्ट सूची बनानी** है, तो यह ट्यूटोरियल आपको एक तैयार‑से‑चलाने वाला समाधान देता है। आप देखेंगे कि Aspose.Cells स्मार्ट मार्कर्स का उपयोग करके **ऑर्डर को एक्सेल में एक्सपोर्ट** कैसे किया जाता है, जिससे पूरी प्रक्रिया एक ही मेथड कॉल से समाप्त हो जाती है।
@@ -291,8 +287,3 @@ class Item
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

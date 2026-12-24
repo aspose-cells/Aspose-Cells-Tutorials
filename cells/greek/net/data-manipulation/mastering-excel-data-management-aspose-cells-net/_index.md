@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση δεδομένων Excel με το Aspose.Cells .NET: Ένας ολοκληρωμένος οδηγός για προγραμματιστές και αναλυτές
 
 ## Εισαγωγή
@@ -156,11 +149,3 @@ A5: Εξερευνήστε το API του για απρόσκοπτη ενσω�
 - **Υποστήριξη**: Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για την υποστήριξη της κοινότητας.
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells σήμερα και μεταμορφώστε τον τρόπο που χειρίζεστε δεδομένα Excel σε εφαρμογές .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

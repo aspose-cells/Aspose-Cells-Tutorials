@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Header và Footer trong Worksheet
 
 ## Giới thiệu
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Ở đây, chúng tôi đã tạo ra một `Workbook` đối tượng, đại diện cho tệp Excel của chúng tôi. `PageSetup` của bảng tính là nơi chúng ta có thể sửa đổi các tùy chọn đầu trang và chân trang.
 
-
 ## Bước 2: Truy cập Thuộc tính Worksheet và PageSetup
 
 Trong Aspose.Cells, mỗi trang tính có một `PageSetup` thuộc tính kiểm soát các tính năng bố trí, bao gồm cả tiêu đề và chân trang. Hãy lấy `PageSetup` đối tượng cho bài tập của chúng ta.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Với điều này, `pageSetup` hiện có tất cả các thiết lập cần thiết để tùy chỉnh đầu trang và chân trang.
 
-
 ## Bước 3: Đặt Phần Bên Trái của Tiêu Đề
 
 Tiêu đề trong Excel được chia thành ba phần: trái, giữa và phải. Hãy bắt đầu bằng cách thiết lập phần bên trái để hiển thị tên bảng tính.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Sử dụng `&A` cho phép bạn hiển thị động tên trang tính. Điều này đặc biệt hữu ích nếu bạn có nhiều trang tính trong một sổ làm việc và muốn mỗi tiêu đề phản ánh tiêu đề trang tính của nó.
-
 
 ## Bước 4: Thêm Ngày và Giờ vào Giữa Tiêu đề
 
@@ -96,7 +87,6 @@ Trong đoạn mã này:
 - `&T` chèn thời gian hiện tại.
 - `"Times New Roman,Bold"` áp dụng phông chữ Times New Roman in đậm cho các thành phần này.
 
-
 ## Bước 5: Hiển thị Tên Tệp ở Phần Bên Phải của Tiêu đề
 
 Để hoàn thiện phần tiêu đề, hãy hiển thị tên tệp ở bên phải, cùng với phần điều chỉnh phông chữ.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` biểu thị tên tệp, giúp biết rõ các trang được in thuộc về tệp nào.
 - `&12` thay đổi kích thước phông chữ thành 12 cho phần này.
 
-
 ## Bước 6: Thêm văn bản có phông chữ tùy chỉnh vào phần chân trang bên trái
 
 Chuyển sang phần chân trang! Chúng ta sẽ bắt đầu bằng cách thiết lập phần chân trang bên trái với văn bản tùy chỉnh và kiểu phông chữ được chỉ định.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 Các `&\"Courier New\"&14` thiết lập trong mã trên áp dụng phông chữ "Courier New" với kích thước 14 cho văn bản đã chỉ định (`123`). Phần còn lại của văn bản vẫn giữ nguyên phông chữ chân trang mặc định.
-
 
 ## Bước 7: Chèn số trang vào giữa chân trang
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Đây, `&P` thêm số trang hiện tại vào phần giữa của chân trang. Đây là một chi tiết nhỏ nhưng rất quan trọng đối với các tài liệu có giao diện chuyên nghiệp.
 
-
 ## Bước 8: Hiển thị Tổng số trang trong Phần chân trang bên phải
 
 Cuối cùng, hãy hoàn thiện phần chân trang bằng cách hiển thị tổng số trang ở phần bên phải.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` cung cấp tổng số trang, cho người đọc biết tài liệu dài bao nhiêu.
 
-
 ## Bước 9: Lưu Workbook
 
 Sau khi thiết lập xong header và footer, đã đến lúc lưu workbook. Đây là bước cuối cùng để tạo tệp Excel với header và footer được tùy chỉnh hoàn toàn.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Dòng này lưu tệp vào thư mục được chỉ định của bạn với tiêu đề và chân trang tùy chỉnh đã có sẵn.
-
 
 ## Phần kết luận
 
@@ -178,11 +163,3 @@ Có, bạn có thể sử dụng nhiều mã động khác nhau (như `&D` cho n
 
 ### Làm thế nào để điều chỉnh chiều cao của phần đầu trang hoặc phần chân trang?  
 Aspose.Cells cung cấp các tùy chọn trong `PageSetup` lớp để điều chỉnh lề đầu trang và chân trang, cho phép bạn kiểm soát khoảng cách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

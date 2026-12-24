@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在頁首頁尾中插入圖片
 
 ## 介紹
@@ -157,11 +151,3 @@ Aspose.Cells 提供免費試用，但授權版本可提供完整存取權限和�
 
 ### 在哪裡可以找到 Aspose.Cells 的其他文件？
 您可以找到詳細的文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Python ile Excel'de Dinamik Dizi Oluşturma – Adım Adım Kılavuz
 url: /tr/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Excel’de Dinamik Dizi Oluşturma – Tam Kılavuz
 
 Python betiğinizden çıkmadan Excel’de **dinamik dizi** formüllerini nasıl **oluşturacağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Aylık bir raporu otomatikleştiriyor ya da hafif bir veri motoru inşa ediyor olun, bir `SEQUENCE` formülünü bir çalışma kitabına ekleyebilmek, yeniden hesaplamak ve dökülen aralığı (spill range) Python’a geri çekebilmek büyük bir fark yaratıyor.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

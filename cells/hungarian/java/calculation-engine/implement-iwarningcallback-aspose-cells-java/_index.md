@@ -80,10 +80,6 @@ url: /hu/java/calculation-engine/implement-iwarningcallback-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kezeljük a figyelmeztetéseket az IWarningCallback használatával az Aspose.Cells Java-ban
 
 ## Bevezetés
@@ -271,10 +267,3 @@ Most már tudod, **hogyan kezeljük a figyelmeztetéseket** az Aspose.Cells for 
 - [Aspose.Cells Java: Egyéni számítási motor útmutató](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Kézi számítási mód elsajátítása az Aspose.Cells Java-ban](/cells/java/calculation-engine/aspose-cells-java-manual-calculation-mode/)
 - [Az Aspose.Cells Java mesterfokon: Hogyan szakítsuk meg a képlet számítást Excel munkafüzetekben](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

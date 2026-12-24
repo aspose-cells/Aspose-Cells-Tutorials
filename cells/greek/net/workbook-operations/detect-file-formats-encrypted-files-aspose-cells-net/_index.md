@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εντοπίσετε μορφές αρχείων κρυπτογραφημένων αρχείων Excel χρησιμοποιώντας το Aspose.Cells για .NET
 ## Εισαγωγή
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η ασφαλής διαχείριση κρυπτογραφημένων αρχείων αποτελεί μια κοινή πρόκληση που αντιμετωπίζουν οι προγραμματιστές και οι επαγγελματίες πληροφορικής. Είτε η διασφάλιση της εμπιστευτικότητας των ευαίσθητων πληροφοριών είτε η επαλήθευση της μορφής ενός κρυπτογραφημένου εγγράφου για συμβατότητα με άλλο λογισμικό, αυτές οι εργασίες μπορεί να είναι πολύπλοκες. Το Aspose.Cells για .NET απλοποιεί αυτές τις διαδικασίες.
@@ -146,11 +139,3 @@ public static void Run()
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

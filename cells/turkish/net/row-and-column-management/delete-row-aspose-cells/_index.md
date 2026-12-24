@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Bir Satırı Silme
 
 ## giriiş
@@ -87,12 +81,3 @@ Kullanmak `worksheet.Cells.DeleteColumn(columnIndex)` Neresi `columnIndex` sütu
 Kesinlikle. Koşullu ifadeleri kullanarak belirli hücrelerdeki verilere veya değerlere göre satırları tanımlayabilir ve silebilirsiniz.
 ### Aspose.Cells'i ücretsiz olarak nasıl edinebilirim?  
 Aspose.Cells'i ücretsiz olarak denemek için bir tane edinin [geçici lisans](https://purchase.aspose.com/temporary-license/) veya indirerek [ücretsiz deneme sürümü](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

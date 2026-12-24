@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحميل ملفات Excel بدون وحدات ماكرو VBA باستخدام Aspose.Cells لـ .NET | دليل عمليات المصنف
 
 ## مقدمة
@@ -169,12 +162,3 @@ using Aspose.Cells;
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 
 التفاعل مع المجتمع وتقديم الدعم من خلال [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) لأي استفسار أو لمشاركة تجاربكم. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: วิธีใช้ wrapcols ใน C# – คู่มือฉบั�
 url: /th/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ wrapcols ใน C# – คู่มือเต็มกับ Excel WRAPROWS & การคำนวณสูตรใหม่
 
 เคยสงสัย **วิธีใช้ wrapcols** เมื่อต้องการแปลงรายการยาวให้เป็นตารางที่เป็นระเบียบหรือไม่? บางทีคุณอาจลองวิธีคัดลอก‑วางด้วยตนเองแล้วรู้สึกว่าช้า มีข้อผิดพลาดบ่อย และจริง ๆ แล้วก็เจ็บหัว ข่าวดีคือ `WRAPCOLS` ของ Excel (พร้อมพี่น้อง `WRAPROWS`) สามารถทำงานหนักให้คุณ—*และ* คุณสามารถเรียกใช้จากโค้ด C# ได้
@@ -284,8 +280,3 @@ class Program
 - [วิธีใช้ Aspose.Cells สำหรับ .NET เพื่อจัดกลุ่มแถวและคอลัมน์ใน Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [วิธีซ่อนแถวและคอลัมน์ใน Excel ด้วย Aspose.Cells .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [วิธีสร้างและกำหนดค่า Workbook Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar AutoFilter i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -190,11 +183,3 @@ den här handledningen har du lärt dig hur du implementerar automatiska filter 
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Experimentera med dessa koncept och utforska Aspose.Cells fulla potential för .NET i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Çıktı PDF'de Boş Sayfadan Kaçının
 
 ## giriiş
@@ -90,11 +84,3 @@ Evet, Aspose.Cells, performans sorunlarıyla karşılaşma riski olmadan büyük
 Bunu şuradan indirebilirsiniz: [web sitesi](https://releases.aspose.com/cells/net/).
 ### Projemde Aspose.Cells'i nasıl kullanırım?
 İndirdikten sonra Aspose.Cells'i NuGet Paket Yöneticisi aracılığıyla veya doğrudan DLL'lere referanslar ekleyerek projenize dahil edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

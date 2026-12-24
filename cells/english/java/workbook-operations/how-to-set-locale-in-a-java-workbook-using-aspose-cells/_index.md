@@ -45,10 +45,6 @@ title: How to set locale in a Java workbook using Aspose.Cells
 url: /java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to set locale in a Java workbook using Aspose.Cells
 
 How to set locale in a Java workbook is a common requirement when you need to adapt your spreadsheet to different regions. In this guide you’ll learn how to set locale, change workbook language, and set the calendar to Japanese using the Aspose.Cells API.
@@ -240,17 +236,10 @@ If any of these checks fail, double‑check that the `WorkbookSettings` object y
 * **Localize formulas** – While the locale controls formatting, you can also translate custom function names using `FormulaParser`.  
 * **Apply locale to existing workbooks** – Load a workbook with `new Workbook
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose Cells Date Format: How to Set Custom Date Format in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to set cell number format and convert Japanese dates in C# using Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

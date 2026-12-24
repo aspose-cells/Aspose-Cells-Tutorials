@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания диаграмм Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -219,11 +212,3 @@ Aspose предлагает бесплатную пробную версию, к
 3. **Академические исследования**: Эффективно представляйте результаты исследований, используя индивидуальные диаграммы в научных работах или презентациях.
 
 4. **Финансовое прогнозирование**: Разрабатывайте финансовые модели с динамическими диаграммами, чтобы прогнозировать будущие тенденции и результаты для лучшего стратегического планирования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

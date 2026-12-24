@@ -65,12 +65,6 @@ url: /id/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengubah Label Data Grafik dan Memodifikasi Grafik Excel Menggunakan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -271,16 +265,8 @@ Jelajahi tautan ini untuk memperdalam keahlian Anda dan menemukan API terkait gr
 **Diuji Dengan:** Aspose.Cells 24.12 for Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Cara Mengubah Ukuran Otomatis Label Data Grafik di Excel Menggunakan Aspose.Cells untuk Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Cara Menambahkan Label ke Grafik Excel Menggunakan Aspose.Cells untuk Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Menguasai Aspose.Cells Java untuk Kustomisasi Grafik Excel: Panduan Lengkap](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -57,10 +57,6 @@ title: Excel을 SVG로 내보내는 방법 – 완전한 Java 가이드
 url: /ko/java/excel-import-export/how-to-export-excel-to-svg-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 SVG로 내보내는 방법 – 완전한 Java 가이드
 
 서드파티 변환기와 씨름하지 않고 **Excel을 SVG로 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보고서, 대시보드, 혹은 웹용 그래픽을 위해 스프레드시트 데이터를 깔끔한 벡터 형태로 필요로 합니다. 좋은 소식은? Aspose.Cells for Java를 사용하면 **Excel에서 SVG를 생성**할 수 있으며, 몇 줄의 코드만으로 가능합니다—수동으로 조작할 필요가 없습니다.
@@ -279,8 +275,3 @@ A: 매우 큰 워크북의 경우 `SaveOptions`를 사용해 행/열을 제한�
 - [Aspose.Cells Java를 사용하여 Excel 차트를 SVG로 내보내는 방법 (확장 가능한 벡터 그래픽)](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells를 사용하여 Java에서 Excel 차트를 SVG로 변환하는 방법](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 SVG로 생성 및 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

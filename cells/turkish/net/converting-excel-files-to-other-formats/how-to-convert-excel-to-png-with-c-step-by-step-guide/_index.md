@@ -37,10 +37,6 @@ title: C# ile Excel'i PNG'ye Dönüştürme – Adım Adım Rehber
 url: /tr/net/converting-excel-files-to-other-formats/how-to-convert-excel-to-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PNG'ye C# ile Dönüştürme – adım adım rehber
 
 Programlı olarak **Excel'i PNG'ye dönüştürmeniz** gerekiyorsa, bu rehber Aspose.Cells for .NET kullanarak bunu tam olarak nasıl yapacağınızı gösterir. Raporlama servisi ya da otomatik bir gösterge paneli oluşturuyor olsanız da, bir Excel aralığını dışa aktarmayı, sonucu PNG dosyası olarak kaydetmeyi ve yaygın kenar durumlarını ele almayı öğreneceksiniz.
@@ -241,17 +237,10 @@ Farklı aralıklar, çözünürlükler ve çalışma sayfası seçimleriyle dene
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [Aspose.Cells Java Kullanarak Bir Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells Kullanarak Java'da Excel'i PNG, TIFF ve PDF'ye Dönüştürme](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
 - [Aspose.Cells Java'da Uzmanlaşma: Özel Akış Sağlayıcı ile Excel'i PNG'ye Dönüştürme](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

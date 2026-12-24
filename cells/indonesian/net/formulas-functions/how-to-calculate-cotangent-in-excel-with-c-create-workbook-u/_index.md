@@ -23,10 +23,6 @@ title: Cara Menghitung Kotangen di Excel dengan C# – Buat Workbook, Gunakan EX
 url: /id/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Cotangent di Excel dengan C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menghitung cotangent** langsung di dalam file Excel yang dihasilkan oleh C#? Mungkin Anda sedang membangun model keuangan, laporan ilmiah, atau sekadar mengotomatisasi tugas spreadsheet yang membosankan. Kabar baiknya? Anda dapat melakukannya dalam beberapa baris kode—tanpa rumus manual, tanpa akrobatik copy‑paste.
@@ -212,8 +208,3 @@ Kami telah membahas **cara menghitung cotangent** dalam lembar Excel yang dihasi
 Langkah selanjutnya? Coba ganti sudut dalam rumus `COT` dengan referensi sel (`=COT(PI()*A1/180)`) agar pengguna dapat memasukkan derajat. Atau jelajahi fungsi matematika lain seperti `SIN`, `COS`, dan `ATAN2`—semuanya berfungsi dengan cara yang sama di dalam workbook yang dihasilkan.
 
 Selamat coding, semoga spreadsheet Anda selalu bebas error! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

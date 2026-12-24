@@ -22,10 +22,6 @@ title: Hoe maak je een draaitabel in C# – Volledige gids met Aspose.Cells
 url: /nl/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te maken in C# – Complete Aspose.Cells‑handleiding
 
 Heb je je ooit afgevraagd **hoe je een draaitabel maakt** in C# zonder te worstelen met COM‑interop? Je bent niet de enige. In veel data‑gedreven apps hebben we een snelle manier nodig om ruwe verkoopcijfers om te zetten in een nette samenvatting, en Aspose.Cells maakt dat een eitje.  
@@ -247,8 +243,3 @@ Sla het bestand op, voer het uit en open de gegenereerde **PivotRefresh.xlsx** �
 ## Afronding
 
 We hebben behandeld **hoe je draaitabellen** programmatically maakt, hoe je **gegevens toevoegt**, hoe je **verversing inschakelt**, en uiteindelijk hoe je **werkmap opslaat als xlsx** met Aspose.Cells. De code
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

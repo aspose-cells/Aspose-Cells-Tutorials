@@ -38,10 +38,6 @@ title: Πώς να αποθηκεύσετε το βιβλίο εργασίας �
 url: /el/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το βιβλίο εργασίας ως CSV και να εξάγετε το Excel σε TXT με προσαρμοσμένη μορφοποίηση σε C#
 
 Αν χρειάζεστε **αποθήκευση βιβλίου εργασίας ως CSV** ενώ ταυτόχρονα εξάγετε ένα φύλλο ως απλό‑κείμενο και εφαρμόζετε προσαρμοσμένη μορφή αριθμού, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να διατηρήσετε την αριθμητική ακρίβεια, να μετατρέψετε κάθε τιμή κελιού σε κεφαλαία και να διαχειριστείτε ημερομηνίες ιαπωνικής εποχής — όλα με το Aspose.Cells για .NET.
@@ -253,17 +249,10 @@ Japanese era date formatted: 4/1/2021
 
 ---
 
-
 ## Τι θα πρέπει να μάθετε στη συνέχεια;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Αποθήκευση βιβλίου εργασίας σε μορφή κειμένου Csv](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Αποθήκευση βιβλίου εργασίας σε μορφή κειμένου Csv](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Αποθήκευση βιβλίου εργασίας σε μορφή κειμένου Csv](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

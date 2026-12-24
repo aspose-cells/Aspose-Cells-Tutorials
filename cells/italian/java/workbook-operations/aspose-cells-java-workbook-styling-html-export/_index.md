@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare lo stile delle cartelle di lavoro e l'esportazione HTML con Aspose.Cells per Java
 Nel mondo dello sviluppo software, gestire i file Excel a livello di programmazione può essere un compito complesso. Che si tratti di generare report o di gestire analisi dei dati, disporre degli strumenti giusti è fondamentale. Entra **Aspose.Cells per Java**—una potente libreria progettata per semplificare la manipolazione dei file Excel nelle applicazioni Java. Questo tutorial ti guiderà attraverso il recupero delle informazioni sulla versione, l'applicazione di stili alle cartelle di lavoro e l'esportazione dei fogli di lavoro in formato HTML con stili CSS separati. Al termine di questa guida, avrai una solida conoscenza di queste funzionalità, consentendoti di integrare sofisticate funzionalità di Excel nei tuoi progetti Java.
 
@@ -189,11 +182,3 @@ In questo tutorial, hai imparato come sfruttare la potenza di Aspose.Cells per J
 ### Prossimi passi
 - Sperimenta le funzionalità aggiuntive offerte da Aspose.Cells.
 - Esplora implementazioni pratiche nei tuoi progetti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

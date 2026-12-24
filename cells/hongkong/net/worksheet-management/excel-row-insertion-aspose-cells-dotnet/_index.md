@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中插入和填充行：綜合指南
 
 ## 介紹
@@ -175,12 +168,3 @@ Aspose.Cells for .NET 功能多樣，可用於各種場景：
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 深入研究 Aspose.Cells for .NET 並釋放專案中 Excel 檔案操作的全部潛力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

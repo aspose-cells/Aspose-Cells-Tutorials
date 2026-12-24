@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatérvényesítés az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -136,11 +129,3 @@ A hatékony validáció megvalósításához:
 4. **Dokumentumérvényesítési szabályok**: A végrehajtott validációkról átlátható dokumentációt kell vezetni
 
 Az Aspose.Cells for .NET ezen adatérvényesítési technikáinak elsajátításával olyan Excel-táblázatokat hozhat létre, amelyek a felhasználókat a pontos adatbevitel felé vezetik, megelőzik a hibákat és fenntartják a magas adatminőséget – mindezt programozottan, az Excel telepítése nélkül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

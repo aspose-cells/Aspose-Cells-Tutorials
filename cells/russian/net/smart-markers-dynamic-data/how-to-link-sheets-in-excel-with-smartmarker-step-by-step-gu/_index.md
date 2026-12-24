@@ -49,10 +49,6 @@ title: Как связать листы в Excel с помощью SmartMarker �
 url: /ru/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как связать листы в Excel с помощью SmartMarker – пошаговое руководство
 
 Когда‑то задавались вопросом **как связать листы** в Excel без ручного копирования строк или написания бесконечных VBA‑циклов? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда нужен чистый мастер‑детальный отчет, который остаётся синхронным при изменении данных. Хорошая новость? SmartMarkerProcessor делает всю тяжёлую работу за вас, превращая несколько строк C# в полностью готовый мастер‑детальный workbook.
@@ -216,8 +212,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 Объединяя всё вместе, представляем полностью готовую к копированию программу, которую можно сразу запустить.
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -225,8 +219,3 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 - [Master External Link Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Master Dynamic Excel Reports Using Aspose.Cells Java&#58; Named Ranges & Complex Formulas](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

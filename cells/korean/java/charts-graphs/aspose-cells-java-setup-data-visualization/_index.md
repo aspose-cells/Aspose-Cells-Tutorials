@@ -61,10 +61,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-setup-data-visualization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Cells를 사용하여 데이터를 Excel로 내보내는 방법
 
 ## 소개
@@ -269,11 +265,3 @@ A: Aspose.Cells는 명시적인 제한을 두지 않으며, 실제 제한은 사
 - [Java에서 Aspose.Cells를 사용하여 Excel 워크북 만들기: 단계별 가이드](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Java에서 Aspose.Cells를 사용하여 차트 만들기 및 내보내기: 완전 가이드](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Aspose.Cells Java를 활용한 Excel 자동화: 워크북 속성 관리 및 파일 효율적 저장](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập vùng biểu đồ
 
 ## Giới thiệu
@@ -183,11 +177,3 @@ Bạn có thể tìm kiếm sự giúp đỡ và hỗ trợ từ cộng đồng 
 
 ### Tôi có thể mua giấy phép bằng cách nào?
 Bạn có thể mua giấy phép trực tiếp từ trang web Aspose [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

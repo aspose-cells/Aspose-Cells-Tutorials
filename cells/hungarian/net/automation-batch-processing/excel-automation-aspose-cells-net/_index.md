@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás Aspose.Cells .NET segítségével: Munkafüzet létrehozása és külső hivatkozások beállítása
 
 ## Bevezetés
@@ -232,12 +225,3 @@ Győződjön meg arról, hogy az összes elérési út és munkalap neve helyes,
 Fedezze fel ezeket az erőforrásokat, hogy elmélyítse az Aspose.Cells képességeinek megértését. További segítségért csatlakozzon a [Aspose Fórum](https://forum.aspose.com/c/cells/9) és kapcsolatba léphet más felhasználókkal és szakértőkkel.
 
 Ezzel az átfogó útmutatóval felkészülhetsz arra, hogy az Aspose.Cells for .NET-et kihasználd Excel automatizálási projektjeidben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

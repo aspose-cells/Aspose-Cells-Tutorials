@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xác định các ô trong một phạm vi được đặt tên bằng cách sử dụng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ Hãy khám phá thêm nhiều tính năng khác của Aspose.Cells, chẳng hạ
 - **Diễn đàn hỗ trợ:** [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để khai thác sức mạnh của Aspose.Cells trong các ứng dụng .NET của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

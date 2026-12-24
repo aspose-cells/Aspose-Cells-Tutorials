@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET में Aspose.Cells के साथ Excel संशोधनों को स्वचालित करें
 ## परिचय
 क्या आप .NET का उपयोग करके Excel संशोधनों को स्वचालित करके अपने वर्कफ़्लो को सुव्यवस्थित करना चाहते हैं? चाहे आप डेटा एकीकरण परियोजनाओं पर काम करने वाले डेवलपर हों या कोई ऐसा व्यक्ति जो अक्सर स्प्रेडशीट अपडेट करता हो, Excel फ़ाइलों के प्रोग्रामेटिक हेरफेर में महारत हासिल करने से उत्पादकता में उल्लेखनीय वृद्धि हो सकती है। यह व्यापक मार्गदर्शिका प्रदर्शित करेगी कि मौजूदा Excel फ़ाइल को कैसे लोड किया जाए, कॉलम डालें और अपडेट की गई वर्कबुक को कैसे सेव करें—ये सब Aspose.Cells for .NET के साथ।
@@ -140,11 +133,3 @@ workbook.Save(outputFile);
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहायता](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

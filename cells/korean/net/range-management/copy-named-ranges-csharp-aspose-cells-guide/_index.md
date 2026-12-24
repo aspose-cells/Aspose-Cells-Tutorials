@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 C#에서 명명된 범위 복사: 단계별 가이드
 
 ## 소개
@@ -167,12 +160,3 @@ A5: 예외를 우아하게 관리하려면 코드 주변에 try-catch 블록을 
 - **지원 포럼**: [Aspose.Cells 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells로 여정을 시작하고 .NET 애플리케이션 내에서 Excel 데이터를 관리하는 방식을 혁신해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

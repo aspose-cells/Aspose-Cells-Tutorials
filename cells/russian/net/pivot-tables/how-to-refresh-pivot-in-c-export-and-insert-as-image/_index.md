@@ -22,10 +22,6 @@ title: Как обновить Pivot в C# — экспортировать и �
 url: /ru/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обновить сводную таблицу в C# – экспортировать и вставить как изображение
 
 Как обновить сводную таблицу в C# – частая проблема при автоматизации отчетов Excel. В этом руководстве вы увидите точно **как обновить сводную таблицу**, экспортировать её в PNG и поместить это изображение в заполнитель листа — всё в одной, готовой к запуску программе.
@@ -256,8 +252,3 @@ class Program
 Готовы к следующему вызову? Попробуйте сочетать **how to export pivot** с пакетной обработкой нескольких файлов или изучите **refresh pivot table code** для динамических источников данных, таких как базы данных или CSV‑фиды. Принцип тот же: load, refresh, export, insert, save.
 
 Счастливого кодинга, и пусть ваши автоматизации Excel остаются свежими и картинко‑идеальными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

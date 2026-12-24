@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dostosować pole tekstowe na wykresach programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -156,12 +149,3 @@ W celu dalszych eksploracji:
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Wdrażając te kroki, będziesz na dobrej drodze do efektywnego używania Aspose.Cells dla .NET, aby ulepszyć swoje prezentacje wykresów Excela za pomocą niestandardowych kontrolek pól tekstowych. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

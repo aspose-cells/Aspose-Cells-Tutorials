@@ -7,12 +7,6 @@ weight: 25
 url: /net/worksheet-operations/set-ods-graphic-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Graphic Background in ODS File
 
 ## Introduction
@@ -162,12 +156,3 @@ Absolutely! You can repeat the steps for each worksheet in your workbook.
 
 ### Is there any support available for Aspose.Cells?
 Yes, you can find support on the [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

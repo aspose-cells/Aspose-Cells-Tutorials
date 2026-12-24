@@ -62,12 +62,6 @@ url: /fr/java/advanced-features/excel-master-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un fichier Excel Java et le styliser avec Aspose.Cells
 
 Créer des fichiers Excel de manière programmatique peut sembler intimidant, surtout lorsque vous devez **create excel file java** pour des rapports, la saisie de données ou l’automatisation de documents. Dans ce guide, nous vous accompagnons dans la génération d’un classeur, la définition des valeurs de cellules, l’application d’un style de police riche, puis **save excel workbook java** — le tout avec Aspose.Cells pour Java. À la fin, vous disposerez d’un modèle réutilisable que vous pourrez étendre à tout scénario de reporting critique.
@@ -243,17 +237,8 @@ R : La limite pratique dépend de la mémoire du système ; les applications
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Maîtriser la manipulation d’Excel avec Aspose.Cells pour Java : Tutoriel sur les opérations de classeur et le style des cellules](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Maîtriser Aspose.Cells pour Java : Guide avancé sur le style Excel et la gestion des polices](/cells/java/formatting/aspose-cells-java-style-font-management/)
 - [Enregistrer un fichier Excel Java avec Aspose.Cells – Maîtriser l’automatisation des classeurs](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo actualizar los días conservando el historial de registros de revisión en libros de trabajo compartidos usando Aspose.Cells .NET
 
 ## Introducción
@@ -173,11 +166,3 @@ Siguiendo esta guía, ha aprendido a gestionar eficientemente los registros de r
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía completa, estará bien preparado para gestionar eficazmente los registros de revisión en libros compartidos con Aspose.Cells para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

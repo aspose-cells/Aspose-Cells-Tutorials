@@ -52,10 +52,6 @@ title: C# ile Excel çalışma kitabı oluştur ve XLSB olarak kaydet
 url: /tr/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel çalışma kitabı C# oluşturma ve XLSB olarak kaydetme
 
 Raporlama rutini için **create Excel workbook C#**'a ihtiyacınız varsa, dosyanın rapor sahibinin adı gibi ek meta verileri de tutmasını muhtemelen istersiniz. Bu öğreticide **set worksheet custom property** ve ardından **save workbook as XLSB**'yi tek bir, tekrarlanabilir iş akışında nasıl yapacağınızı gösteriyoruz.
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel Çalışma Kitabı C# Oluştur – Özel Özellik Ekle & XLSB Olarak Kaydet](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Excel Çalışma Kitabı – Özel Özellikler Ekle ve XLSB Olarak Kaydet](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Excel çalışma kitabını C# ile özel biçimlendirme ekleyerek oluşturma ve XLSX olarak kaydetme](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

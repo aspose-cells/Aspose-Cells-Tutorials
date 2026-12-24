@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SXC 파일 열기
 
 ## 소개
@@ -95,11 +89,3 @@ Aspose.Cells는 프리미엄 제품이며, 무료 체험판이 제공되지만 �
 네! SXC 파일을 Workbook 개체에 로드하면 셀 내의 데이터를 쉽게 조작할 수 있습니다.
 ### Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 자세한 내용과 고급 기능은 다음을 참조하세요. [선적 서류 비치](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

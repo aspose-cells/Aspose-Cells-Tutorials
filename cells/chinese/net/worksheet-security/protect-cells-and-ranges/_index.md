@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 保护工作表中的单元格和范围
 
 ## 介绍
@@ -104,11 +98,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 当然！您可以根据需要添加任意数量的可编辑范围，只需调用 `allowRanges.Add()` 多次。
 ### Aspose.Cells 还提供哪些其他安全功能？
 Aspose.Cells 支持各种安全功能，例如工作簿加密、设置文件密码以及保护单元格和工作表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

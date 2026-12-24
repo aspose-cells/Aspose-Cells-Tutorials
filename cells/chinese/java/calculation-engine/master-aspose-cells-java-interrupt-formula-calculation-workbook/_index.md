@@ -44,12 +44,6 @@ url: /zh/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Cells Java：如何在 Excel 工作簿中中断公式计算
 
 ## 介绍
@@ -208,12 +202,3 @@ A: 请访问 [Aspose documentation](https://reference.aspose.com/cells/java/) �
 - [掌握 Aspose.Cells Java Excel 工作簿优化：性能和 VBA 增强](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [使用 Aspose.Cells 保存 Excel 文件 Java – 精通工作簿自动化](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [精通 Aspose.Cells Java Excel 工作簿操作：开发者综合指南](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

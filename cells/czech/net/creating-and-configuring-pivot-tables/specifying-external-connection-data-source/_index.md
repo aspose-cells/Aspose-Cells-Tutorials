@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určení zdroje dat externího připojení v .NET
 
 ## Zavedení
@@ -90,11 +84,3 @@ Rozhodně! Pomoc od komunity Aspose můžete získat prostřednictvím jejich [F
 Ano! Aspose.Cells nabízí funkce pro čtení, úpravu a vytváření kontingenčních tabulek a také pro interakci s externími zdroji dat.
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?  
 Můžete požádat o [dočasná licence zde](https://purchase.aspose.com/temporary-license/) pro účely hodnocení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

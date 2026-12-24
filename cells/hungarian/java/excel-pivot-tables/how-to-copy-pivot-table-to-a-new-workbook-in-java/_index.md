@@ -56,10 +56,6 @@ title: Hogyan másolhatunk pivot táblát egy új munkafüzetbe Java-ban
 url: /hu/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másoljuk a pivot táblát egy új munkafüzetbe Java‑ban
 
 Ha **pivot táblát** kell másolni egy Excel‑fájlból a másikba, ez az útmutató egy teljes, futtatható megoldást mutat be. Megtudja, hogyan őrizze meg a pivot definíciót, tartsa meg az összes formázást, és kerülje el a gyakori buktatókat egy Excel‑tartomány másolásakor.
@@ -189,8 +185,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

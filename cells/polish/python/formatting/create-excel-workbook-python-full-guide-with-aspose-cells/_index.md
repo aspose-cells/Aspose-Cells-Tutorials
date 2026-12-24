@@ -39,10 +39,6 @@ title: Tworzenie skoroszytu Excel w Pythonie – Pełny przewodnik z Aspose.Cell
 url: /pl/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w Pythonie – Kompletny przewodnik z Aspose.Cells
 
 Zastanawiałeś się kiedyś, jak **create Excel workbook python** skrypty, które wyglądają profesjonalnie, bez ręcznego otwierania Excela? Nie jesteś sam. Niezależnie od tego, czy budujesz pulpit raportowy, czy automatyzujesz codzienne zrzuty danych, możliwość generowania pliku Excel z Pythona to prawdziwa rewolucja.
@@ -206,8 +202,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Auto-Fit Rows & Columns in Excel using Aspose.Cells Java for Seamless Workbook Management](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Column Widths&#58; Auto-Fit Columns using Aspose.Cells for .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

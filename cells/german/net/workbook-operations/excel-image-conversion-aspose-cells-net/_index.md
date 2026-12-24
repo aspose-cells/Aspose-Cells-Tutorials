@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Excel-zu-Bild-Konvertierung mit Aspose.Cells .NET
 
 Suchen Sie nach einer effizienten Möglichkeit, bestimmte Seiten einer Excel-Tabelle in Bilder umzuwandeln? Entdecken Sie, wie **Aspose.Cells .NET** kann Ihren Datenvisualisierungs-Workflow nahtlos transformieren! Dieser Leitfaden führt Sie durch die Implementierung einer robusten Lösung zur präzisen Darstellung von Excel-Tabellen als Bilder.
@@ -153,12 +146,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells wie Diagrammmanipulation und F
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und das volle Potenzial von Aspose.Cells in Ihren .NET-Anwendungen auszuschöpfen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

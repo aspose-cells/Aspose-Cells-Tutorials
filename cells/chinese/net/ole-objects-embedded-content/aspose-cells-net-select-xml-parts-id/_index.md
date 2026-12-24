@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：通过 ID 选择自定义 XML 部分
 
 ## 介绍
@@ -200,11 +193,3 @@ Console.WriteLine("AddCustomXMLPartsAndSelectThemByID executed successfully.");
 - **支持论坛**：加入讨论 [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 踏上掌握 Aspose.Cells for .NET 的旅程，开启 Excel 数据管理的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

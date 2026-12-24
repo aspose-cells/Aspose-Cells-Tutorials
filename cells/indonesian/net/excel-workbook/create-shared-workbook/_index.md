@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megosztott munkafüzet létrehozása
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Anda dapat menemukan dukungan dan mengajukan pertanyaan di [Aspose.Cells támoga
 
 ### Bagaimana cara mulai menggunakan Aspose.Cells?
 Mulailah dengan mengunduh perpustakaan dari [Aspose.Cells letöltések](https://releases.aspose.com/cells/net/) halaman dan ikuti langkah-langkah instalasi yang disebutkan dalam panduan ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

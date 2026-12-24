@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan menthetünk el egy Excel fájlt szövegfájlként egyéni elválasztóval az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -181,11 +174,3 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Kezd
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells for .NET használatával hatékonyan kezelheti az Excel-adatokat, és zökkenőmentesen integrálhatja azokat alkalmazásaiba. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวิเคราะห์ข้อมูลแผนภูมิ Excel
-
 
 ## การแนะนำ
 
@@ -121,11 +114,3 @@ Aspose.Cells สำหรับ Java รองรับแผนภูมิป�
 ### ฉันสามารถหาทรัพยากรและบทช่วยสอนเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ Java ได้ที่ไหน
 
 สำหรับทรัพยากรและบทช่วยสอนเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ Java โปรดไปที่เอกสารที่ [ที่นี่](https://reference-aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

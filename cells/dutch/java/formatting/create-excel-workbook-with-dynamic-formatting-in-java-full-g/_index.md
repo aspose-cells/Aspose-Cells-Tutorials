@@ -29,10 +29,6 @@ title: Maak Excel-werkmap met dynamische opmaak in Java – Volledige gids
 url: /nl/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑werkboek maken met dynamische opmaak in Java – volledige gids
 
 Heb je je ooit afgevraagd hoe je **excel workbook** programmatisch kunt maken terwijl je *conditionele* getalopmaak toepast? Misschien bouw je een rapportage‑engine die prijzen boven een bepaalde drempel moet markeren, of je moet simpelweg facturen genereren zonder handmatig aanpassen. Het goede nieuws? Met een paar regels Java en Aspose.Cells kun je precies dat doen—zonder Excel‑UI.
@@ -243,8 +239,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

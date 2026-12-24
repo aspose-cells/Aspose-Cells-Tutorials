@@ -24,10 +24,6 @@ title: Excel'i Biçimlendirme ile Dışa Aktarma – Sayı Formatını Koru
 url: /tr/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Biçimlendirme ile Dışa Aktarma – Sayı Biçimini Korumak
 
 Hiç **Excel'i nasıl dışa aktaracağınızı** merak ettiniz mi ve her hücrenin görünümünün çalışma kitabında gördüğünüz gibi kalmasını istediniz mi? Belki bir raporu müşteriye göndermeniz, bir grid kontrolüne beslemeniz ya da sadece değerleri bir veritabanına kaydetmeniz gerekiyor. En büyük sorun genellikle sayı biçimlerinin kaybolması ya da formüllerin ham stringlere dönüşmesidir.  
@@ -247,8 +243,3 @@ Bundan sonra şunları yapabilirsiniz:
 Farklı biçimler (para birimi, yüzde) ve daha büyük veri bloklarıyla denemeler yapın. Herhangi bir tuhaflıkla karşılaşırsanız, **yaygın tuzaklar** tablosuna geri dönün – **biçimlendirilmiş Excel dışa aktarma** sırasında en sık karşılaşılan sorunları kapsar.
 
 İyi kodlamalar, ve dışa aktardığınız elektronik tablolar her zaman orijinali kadar şık olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

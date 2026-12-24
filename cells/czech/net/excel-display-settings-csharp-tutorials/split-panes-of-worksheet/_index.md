@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělené panely pracovního listu
 
 ## Zavedení
@@ -114,11 +108,3 @@ Ano, `Split()` Metoda funguje pro formáty XLS i XLSX.
 
 ### Mohu používat Aspose.Cells bez licence?  
 Ano, ale má to svá omezení. Pro plnohodnotný zážitek je nejlepší použít [dočasný](https://purchase.aspose.com/tempneboary-license/) or [placená licence](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

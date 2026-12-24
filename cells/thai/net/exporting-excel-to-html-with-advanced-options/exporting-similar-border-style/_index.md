@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งออกรูปแบบเส้นขอบที่คล้ายกันโดยโปรแกรมใน Excel
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ทรงพลั�
 การสนับสนุนมีให้บริการผ่าน [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อการช่วยเหลือชุมชน
 ### ฉันจะดาวน์โหลด Aspose.Cells ได้อย่างไร?
 คุณสามารถดาวน์โหลดได้โดยตรงจาก [หน้าการเผยแพร่ Aspose.Cells](https://releases-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

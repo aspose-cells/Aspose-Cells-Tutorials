@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keamanan dan Enkripsi
 
 ## Bevezetés
@@ -38,11 +32,3 @@ Pelajari cara mendeteksi format file terenkripsi dalam .NET secara efisien mengg
 Amankan file Excel Anda dengan perlindungan kata sandi menggunakan Aspose.Cells untuk .NET. Panduan ini memandu Anda melalui enkripsi langkah demi langkah.
 ### [Mengenkripsi File ODS dalam .NET](./encrypting-ods-files/)
 Pelajari cara mengenkripsi dan mendekripsi file ODS menggunakan Aspose.Cells untuk .NET. Panduan langkah demi langkah untuk mengamankan data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

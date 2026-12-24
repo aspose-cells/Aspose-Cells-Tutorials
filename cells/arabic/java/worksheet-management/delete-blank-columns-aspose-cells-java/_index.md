@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف الأعمدة الفارغة في Excel باستخدام Aspose.Cells Java
 
 في بيئة اليوم المعتمدة على البيانات، تُعدّ إدارة جداول البيانات بكفاءة أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. يُمكن لتنظيف البيانات عن طريق إزالة الأعمدة الفارغة غير الضرورية أن يُحسّن تنظيم ملفات Excel بشكل ملحوظ. سيُوضّح لك هذا الدليل الشامل كيفية استخدام Aspose.Cells مع Java للتخلص من هذه المساحات الفارغة بسلاسة.
@@ -161,12 +154,3 @@ workbook.save(dataDir + "DBlankColumns_out.xlsx");
 - **الشراء والترخيص:** تعرف على المزيد حول خيارات الشراء في [شراء Aspose](https://purchase.aspose.com/buy) أو الحصول على ترخيص مؤقت من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **نسخة تجريبية مجانية:** ابدأ بإصدار تجريبي مجاني لاختبار الميزات من [صفحة الإصدارات](https://releases.aspose.com/cells/java/)
 - **يدعم:** المشاركة في دعم المجتمع [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

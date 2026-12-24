@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a WordArt Watermark to an Excel Worksheet using Aspose.Cells .NET
 
 ## Introduction
@@ -194,11 +187,3 @@ A: There are no explicit limits, but performance may degrade with excessive shap
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Take the next step in your Excel automation journey with Aspose.Cells for .NET and explore its comprehensive capabilities. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

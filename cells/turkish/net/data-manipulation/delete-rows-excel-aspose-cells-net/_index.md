@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'de Birden Fazla Satırı Silin
 
 ## giriiş
@@ -139,11 +132,3 @@ Daha fazla okuma ve keşif için:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu çözümü bugün uygulayın ve Aspose.Cells for .NET'in Excel veri işleme yeteneklerinizi nasıl geliştirebileceğini görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

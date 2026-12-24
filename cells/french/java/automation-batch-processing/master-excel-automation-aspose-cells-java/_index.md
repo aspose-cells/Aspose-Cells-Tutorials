@@ -70,12 +70,6 @@ url: /fr/java/automation-batch-processing/master-excel-automation-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel Java – Gros fichiers avec Aspose.Cells
 
 Dans ce tutoriel, vous apprendrez comment **créer un classeur Excel Java** tout en gérant efficacement des feuilles de calcul massives. Manipuler les fichiers Excel de façon programmatique peut être un défi, surtout lorsque vous devez **gérer de gros fichiers Excel**. Avec le bon outil—**Aspose.Cells for Java**—vous pouvez automatiser la création, la modification et la protection des classeurs en toute confiance. Nous parcourrons la création d’un classeur Excel, la génération d’un fichier vide et sa sécurisation par mot de passe, tout en gardant les performances à l’esprit pour les grands ensembles de données.
@@ -249,17 +243,8 @@ R : Consultez la documentation officielle [Aspose.Cells documentation](https:/
 **Testé avec :** Aspose.Cells for Java 25.3  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Gestion efficace de gros fichiers Excel en Java avec Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [Gestion avancée des classeurs dans Aspose.Cells for Java : gérer les versions et les formats Excel efficacement](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [Automatisation Excel avec Aspose.Cells Java : gestion des propriétés du classeur et enregistrement efficace des fichiers](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

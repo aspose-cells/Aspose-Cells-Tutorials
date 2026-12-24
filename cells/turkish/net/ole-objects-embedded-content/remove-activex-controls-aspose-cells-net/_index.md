@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'den ActiveX Denetimlerini Kaldırın
 
 ## Aspose.Cells for .NET Kullanılarak ActiveX Denetimleri Nasıl Kaldırılır
@@ -157,11 +150,3 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel çalışma kit
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Daha detaylı bilgi ve destek için bu kaynakları inceleyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: वर्कशीट कैसे बनाएं – डायनाम
 url: /hi/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Worksheets – Complete C# Tutorial
 
 क्या आपने कभी सोचा है **वर्कशीट्स को तुरंत कैसे बनाएं** बिना हर बार मैन्युअली Excel खोलें? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है जब उन्हें डेटा स्रोतों से **Excel शीट्स जेनरेट** करनी होती हैं और प्रत्येक शीट को एक अर्थपूर्ण, डायनेमिक नाम देना होता है। अच्छी खबर? Aspose.Cells के साथ आप पूरे प्रोसेस को ऑटोमेट कर सकते हैं, **process master sheet**, और अंत में **save workbook as XLSX** सिर्फ कुछ लाइनों के कोड में।
@@ -270,8 +266,3 @@ namespace ExcelDynamicSheetsDemo
 हमने पूरी पाइपलाइन को कवर किया: वर्कबुक इनिशियलाइज़ करना, स्मार्ट‑मार्कर डालना, **डायनेमिक वर्कशीट नाम** कॉन्फ़िगर करना, मास्टर शीट को **Excel शीट्स जेनरेट** करने के लिए प्रोसेस करना, और अंत में **वर्कबुक को XLSX के रूप में सेव** करना। उदाहरण पूर्ण, रन‑एबल, और परफ़ॉर्मेंस एवं मेंटेनेबिलिटी के बेस्ट प्रैक्टिस को दिखाता है।  
 
 इसे ट्राय करें, नेमिंग पैटर्न को कस्टमाइज़ करें, वास्तविक बिज़नेस डेटा फ़ीड करें, और देखें आपका Excel ऑटोमेशन कैसे उड़ान भरता है। यदि कोई समस्या आती है, तो नीचे कमेंट करें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट का ज़ूम फैक्टर नियंत्रित करें
 
 ## परिचय
@@ -160,11 +154,3 @@ fstream.Close();
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 सामुदायिक मंच से सहायता उपलब्ध है [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: 'Adatok exportálása Excelbe: Sablon kitöltése tömbből C#‑ban'
 url: /hu/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok exportálása Excelbe: Sablon feltöltése tömbből C#-ban
 
 Valaha szükséged volt **export data to Excel**-re, de nem tudtad, hogyan alakíts egy egyszerű tömböt szépen formázott munkafüzetté? Nem vagy egyedül – a legtöbb fejlesztő ezzel a problémával szembesül, amikor először próbálja meg megosztani az adatokat nem‑technikai érintettekkel. A jó hír, hogy néhány C# sorral **load an Excel template**-et tudsz betölteni, belecsepegtetni az adatokat, és azonnal **generate an Excel report**-ot készíthetsz, amely professzionálisnak tűnik.
@@ -228,8 +224,3 @@ Most egy teljes megoldáson mentünk végig a **export data to Excel**-hez, amel
 Mi a következő? Próbáld megcserélni a névtelen típust egy valódi `Order` osztállyal, adj hozzá összetettebb marker-eket, például `${OrderDate:MM/dd/yyyy}`, vagy integráld ezt a logikát egy Web API-ba, amely kérésre visszaadja a fájlt. Ugyanez a minta működik számlák, készletlisták vagy bármilyen táblázatos kimenet esetén, amelyet meg kell osztani.
 
 Van kérdésed vagy bonyolult szituációd? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

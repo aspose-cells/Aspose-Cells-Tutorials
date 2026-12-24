@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή Excel σε HTML και απόκρυψη σχολίων χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -159,12 +152,3 @@ wb.save(outDir + "/outputDisableDownlevelRevealedComments_true.html", opts);
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Σελίδα κυκλοφοριών](https://releases.aspose.com/cells/java/)
 - **Αγορά & Δοκιμή**Εξερευνήστε τις τιμές και αποκτήστε μια δοκιμαστική άδεια χρήσης στο [Σελίδα Αγοράς της Aspose](https://purchase.aspose.com/buy) ή [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε στη συζήτηση στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

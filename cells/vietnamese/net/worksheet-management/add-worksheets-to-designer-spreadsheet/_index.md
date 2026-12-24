@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm trang tính vào bảng tính Designer bằng Aspose.Cells
 
 ## Giới thiệu
@@ -103,12 +97,3 @@ Có, bạn có thể chỉ định vị trí bằng cách sử dụng `Insert` p
 Chắc chắn rồi! Chỉ cần đặt `Name` tài sản của `Worksheet` phản đối tên mới.
 ### 5. Aspose.Cells có yêu cầu cài đặt Microsoft Excel không?
 Không, Aspose.Cells là một thư viện độc lập, do đó không cần phải cài đặt Excel trên máy của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

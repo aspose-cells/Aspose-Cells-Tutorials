@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งรูปแบบการแสดงผลด้วยตัวเลขที่ผู้ใช้กำหนด
 
 ## การแนะนำ
@@ -126,12 +120,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ มากมา
 แน่นอน! คุณสามารถใช้รูปแบบตัวเลขแบบกำหนดเองเพื่อแสดงตัวเลขติดลบด้วยสีหรือสัญลักษณ์ที่แตกต่างกันได้
 ### Aspose.Cells สำหรับ .NET ฟรีหรือไม่?
 Aspose.Cells เสนอให้ทดลองใช้งานฟรี แต่หากต้องการใช้งานฟังก์ชันครบถ้วน คุณจะต้องมีใบอนุญาตที่ถูกต้อง คุณสามารถรับได้ [ใบอนุญาตชั่วคราวที่นี่](https://purchase-aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

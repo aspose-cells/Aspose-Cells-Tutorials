@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man markerar cellintervall i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -148,11 +141,3 @@ För ytterligare utforskning kan du prova att manipulera olika datatyper eller i
 - **Supportforum:** [Aspose.Cells-stöd](https://forum.aspose.com/c/cells/9)
 
 Bemästra Excel-hantering med Aspose.Cells för Java och frigör den fulla potentialen hos dina datadrivna applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

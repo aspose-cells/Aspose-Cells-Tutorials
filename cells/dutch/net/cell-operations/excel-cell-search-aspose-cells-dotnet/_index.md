@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-celzoekopdrachten onder de knie krijgen met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -160,11 +153,3 @@ Nu je hebt geleerd hoe je effectief cellen met getallen en strings kunt vinden m
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze handleiding bent u nu in staat om de kracht van Aspose.Cells voor .NET te benutten bij het zoeken en beheren van gegevens in Excel-bestanden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

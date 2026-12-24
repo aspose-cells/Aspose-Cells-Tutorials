@@ -23,10 +23,6 @@ title: 使用 C# 将 Excel 转换为 PDF – 步骤指南
 url: /zh/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从 Excel 创建 PDF – 完整编程教程
 
 是否曾经需要**从 Excel 创建 PDF**，但不确定该选择哪个库或设置？你并不孤单。在许多办公自动化项目中，老板要求一键导出，而开发者往往要在文档中寻找可靠的解决方案。  
@@ -212,8 +208,3 @@ else
 * **合并 PDF** – 转换完成后，使用 **Aspose.Pdf** 将多个 PDF 合并为单个报告。
 
 欢迎尝试我们提到的高级 `PdfSaveOptions`，或在遇到问题时留下评论。祝编码愉快，尽情享受将电子表格转化为精美 PDF 的简便体验！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

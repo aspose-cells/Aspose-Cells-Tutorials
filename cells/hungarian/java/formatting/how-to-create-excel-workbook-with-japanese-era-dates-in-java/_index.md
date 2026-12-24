@@ -36,10 +36,6 @@ title: Hogyan hozzunk létre Excel-munkafüzetet japán korszak dátumokkal Java
 url: /hu/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel munkafüzetet japán era dátumokkal Java-ban
 
 Ha **Excel munkafüzetet** kell létrehoznod, amely japán era dátumokat tárol, ez az útmutató pontos lépéseket mutat. Megtanulod, hogyan formázd a cellát General‑ként, hogyan alkalmazz stílust az Excel cellára, és végül hogyan **mentsd el a munkafüzetet XLSX‑ként**, hogy a dátum helyesen legyen értelmezve.
@@ -200,8 +196,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

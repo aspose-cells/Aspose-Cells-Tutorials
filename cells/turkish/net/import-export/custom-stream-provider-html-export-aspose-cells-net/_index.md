@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile HTML Dışa Aktarımı için Özel Bir Akış Sağlayıcısı Nasıl Uygulanır
 
 ## giriiş
@@ -197,12 +190,3 @@ Bu çözümü projelerinizde uygulamaya çalışmanızı öneririz. Herhangi bir
 - **Ücretsiz Deneme:** [Aspose.Cells Ücretsiz Deneme Sürümüne Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 26
 url: /net/worksheet-security/specify-author-write-protect-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Author while Write Protecting Workbook using Aspose.Cells
 
 ## Introduction
@@ -85,12 +79,3 @@ You can request a temporary license through the [Aspose website](https://purchas
 Yes, Aspose.Cells is compatible with various .NET applications, including desktop, web, and service-oriented projects.
 ### Where can I find more documentation on Aspose.Cells?
 Comprehensive documentation is available at the [Aspose.Cells reference guide](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

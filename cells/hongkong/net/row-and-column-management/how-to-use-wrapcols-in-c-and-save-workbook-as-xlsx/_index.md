@@ -55,10 +55,6 @@ title: 如何在 C# 中使用 WRAPCOLS 並將工作簿另存為 XLSX
 url: /zh-hant/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 WRAPCOLS 並將活頁簿儲存為 XLSX
 
 如果你需要 **如何使用 WRAPCOLS** 來重新排列 Excel 檔案中的資料，本指南將提供完整、可執行的解決方案。你將看到 **excel wrapcols 範例**、學習如何使用 **WRAPROWS 將範圍拆分為列**，最後完成 **將活頁簿儲存為 XLSX**——全部以 **程式方式** 完成。
@@ -226,8 +222,3 @@ workbook.Save("output.csv", SaveFormat.Csv);   // Export to CSV
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

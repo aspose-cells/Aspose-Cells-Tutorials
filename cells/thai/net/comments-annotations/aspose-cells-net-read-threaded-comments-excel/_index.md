@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการนำ Aspose.Cells .NET มาใช้เพื่ออ่านข้อคิดเห็นแบบเธรดในเวิร์กชีต Excel
 
 ## การแนะนำ
@@ -131,11 +124,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **ซื้อ**:สำหรับตัวเลือกการออกใบอนุญาต โปรดไปที่ [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยเวอร์ชันทดลองใช้ได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**:ยื่นขอใบอนุญาตชั่วคราวได้ที่ [หน้าใบอนุญาต](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

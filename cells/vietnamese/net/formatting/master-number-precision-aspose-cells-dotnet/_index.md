@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ độ chính xác của số: Thiết lập chữ số có nghĩa với Aspose.Cells .NET
 
 Bạn có mệt mỏi khi phải xử lý độ chính xác của số không nhất quán khi làm việc với các tệp Excel không? Cho dù đó là lỗi làm tròn hay các chữ số quá mức làm lộn xộn bảng tính của bạn, việc duy trì dữ liệu số chính xác là rất quan trọng trong nhiều ứng dụng. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho .NET để thiết lập số chữ số có nghĩa trong các tệp Excel của bạn, đảm bảo biểu diễn dữ liệu chính xác và rõ ràng.
@@ -169,11 +162,3 @@ Hãy thử triển khai các giải pháp này vào dự án của bạn ngay h�
 - **Ủng hộ**: https://forum.aspose.com/c/cells/9
 
 Bằng cách thực hiện các bước này, bạn sẽ hiểu rõ cách xử lý các chữ số có nghĩa trong tệp Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

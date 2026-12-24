@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener subtítulos de gráficos para archivos ODS
 
 ## Introducción
@@ -143,11 +137,3 @@ Puedes solicitar una licencia temporal para fines de evaluación desde la plataf
 
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 El soporte está disponible a través del foro de Aspose, donde puede hacer preguntas y encontrar soluciones existentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren Sie benutzerdefinierte Eigenschaften aus Excel in PDF
 
 ## Einführung
@@ -100,11 +94,3 @@ Für die kommerzielle Nutzung ist eine Lizenz erforderlich. Sie können das Prod
 Sie können Community-Support finden und Fragen im Aspose-Forum stellen [Hier](https://forum.aspose.com/c/cells/9).
 ### Kann ich die gespeicherte PDF-Ausgabe anpassen?
 Absolut! Die `PdfSaveOptions` Die Klasse bietet verschiedene Eigenschaften, die eine detaillierte Anpassung der PDF-Ausgabe ermöglichen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

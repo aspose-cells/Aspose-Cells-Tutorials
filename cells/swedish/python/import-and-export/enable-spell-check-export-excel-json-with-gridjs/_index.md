@@ -32,10 +32,6 @@ title: Aktivera stavningskontroll och exportera Excel JSON med GridJs
 url: /sv/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera stavningskontroll & exportera Excel JSON med GridJs
 
 Har du någonsin behövt **enable spell check** i ett web‑baserat kalkylblads‑UI och undrat hur du samtidigt får ut data som JSON? Du är inte ensam. Många utvecklare stöter på samma problem när de försöker **export Excel JSON** från en arbetsbok samtidigt som avancerade funktioner som formelvalidering hålls aktiva.
@@ -263,17 +259,10 @@ Har du fler frågor eller en knepig arbetsbok du kämpar med? Lämna en kommenta
 
 ![Aktivera stavningskontroll i GridJs](/images/enable-spell-check-gridjs.png "Skärmbild som visar stavningskontroll aktiverad i GridJs UI")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Export Excel to JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

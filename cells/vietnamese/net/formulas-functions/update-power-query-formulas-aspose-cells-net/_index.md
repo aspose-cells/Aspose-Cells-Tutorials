@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách cập nhật công thức Power Query trong Excel bằng Aspose.Cells .NET
 
 ### Giới thiệu
@@ -189,11 +182,3 @@ Hãy thử áp dụng các kỹ thuật này vào dự án của bạn để h�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã được trang bị để khai thác sức mạnh của Aspose.Cells cho .NET trong việc cập nhật các công thức Power Query. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

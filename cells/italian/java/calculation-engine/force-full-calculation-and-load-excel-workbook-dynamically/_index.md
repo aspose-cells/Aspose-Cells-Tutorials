@@ -36,10 +36,6 @@ title: Forza il calcolo completo e carica dinamicamente la cartella di lavoro Ex
 url: /it/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forza il calcolo completo e carica dinamicamente la cartella di lavoro Excel
 
 Se devi **forzare il calcolo completo** quando lavori con file Excel in C#, questa guida ti mostra esattamente come farlo con Aspose.Cells. Che la tua cartella di lavoro contenga formule di array dinamici, funzioni volatili o logica personalizzata simile a VBA, un ricalcolo completo garantisce che ogni cella rifletta i dati più recenti.
@@ -197,8 +193,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come forzare il calcolo delle formule in Java con Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [Come caricare una cartella di lavoro Excel senza nomi definiti usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Come forzare il calcolo delle formule e usare lambda in Excel con C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

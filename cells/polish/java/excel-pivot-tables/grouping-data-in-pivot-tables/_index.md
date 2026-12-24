@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grupowanie danych w tabelach przestawnych
-
 
 Tabele przestawne to potężne narzędzie do analizowania i podsumowywania danych w arkuszach kalkulacyjnych. Umożliwiają grupowanie i kategoryzowanie danych w celu uzyskania cennych spostrzeżeń. W tym artykule przyjrzymy się, jak skutecznie grupować dane w tabelach przestawnych przy użyciu Aspose.Cells for Java, wraz z przykładami kodu źródłowego.
 
@@ -110,11 +103,3 @@ Możesz dostosować grupowanie danych w tabeli przestawnej za pomocą `PivotFiel
 ### 3. Czy mogę zautomatyzować tworzenie tabel przestawnych za pomocą Aspose.Cells dla Java?
 
 Tak, można zautomatyzować tworzenie tabel przestawnych w programie Excel za pomocą pakietu Aspose.Cells dla języka Java, jak pokazano w podanych przykładach kodu źródłowego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

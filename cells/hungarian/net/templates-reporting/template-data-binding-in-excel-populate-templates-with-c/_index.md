@@ -24,10 +24,6 @@ title: 'Sablon adatkapcsolás az Excelben: Sablonok feltöltése C#‑val'
 url: /hu/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sablonadat-kötés Excelben – Sablonok feltöltése C#-val
 
 Elmúlt már, hogy hogyan lehet **template data binding**-et végezni Excelben anélkül, hogy végtelen VBA ciklusokat írnánk? Nem vagy egyedül. Sok fejlesztő akad el, amikor kódból kell kitölteni egy Excel jelentést, különösen ha a layout már meg van tervezve. A jó hír? Néhány C# sorral fel tudod tölteni egy Excel sablont, automatizálhatod az Excel jelentéskészítést, és másodpercek alatt generálhatsz jelentést a sablonból.
@@ -236,8 +232,3 @@ Kísérletezz, törj el dolgokat, majd javítsd őket – mert így sajátíthat
 Van kérdésed vagy egy bonyolult helyzet? Írj egy megjegyzést alább, és jó kódolást! 
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

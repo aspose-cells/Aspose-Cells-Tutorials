@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में आकृति में तीर का शीर्ष जोड़ें
 
 ## परिचय
@@ -127,11 +121,3 @@ Aspose.Cells एक सशुल्क उत्पाद है, लेकि�
 बिल्कुल! Aspose.Cells विभिन्न आकृतियों का समर्थन करता है, जिसमें आयत, दीर्घवृत्त और बहुत कुछ शामिल है।
 ### मुझे अतिरिक्त दस्तावेज़ कहां मिल सकते हैं?
 आप .NET के लिए Aspose.Cells का उपयोग करने पर व्यापक दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

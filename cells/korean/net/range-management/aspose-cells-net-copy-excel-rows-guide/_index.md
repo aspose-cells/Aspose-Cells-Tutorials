@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 행 복사를 구현하는 방법: 단계별 가이드
 
 ## 소개
@@ -170,11 +163,3 @@ workbook.Save(outputDir + "/outputCopyingSingleRow.xlsx");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스와 위에 설명된 단계를 사용하면 Aspose.Cells for .NET을 활용하여 Excel 자동화 작업을 향상시킬 준비가 완료됩니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

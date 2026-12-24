@@ -32,10 +32,6 @@ title: Vytvoření Excel sešitu v Javě – kompletní průvodce krok za krokem
 url: /cs/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Javě – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamýšleli, jak **create Excel workbook Java** aplikace vytvořit bez boje s nízkoúrovňovými souborovými proudy? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují za běhu generovat tabulky, zejména když jsou zapojeny vzorce jako `WRAPCOLS`.
@@ -269,8 +265,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

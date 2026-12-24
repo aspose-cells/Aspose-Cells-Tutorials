@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ghép hình ảnh thành họa tiết trong hình dạng trong Excel
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Hoàn toàn được! Bạn có thể lặp lại các bước để áp dụng 
 Bạn có thể tìm kiếm sự trợ giúp từ diễn đàn hỗ trợ của Aspose để giải quyết mọi vấn đề hoặc thắc mắc mà bạn có thể gặp phải.
 ### Tôi có thể mua giấy phép Aspose.Cells ở đâu?
 Bạn có thể mua giấy phép trực tiếp từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

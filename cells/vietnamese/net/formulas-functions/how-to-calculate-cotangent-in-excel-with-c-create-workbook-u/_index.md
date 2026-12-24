@@ -22,10 +22,6 @@ title: Cách tính cotang trong Excel bằng C# – Tạo Workbook, sử dụng 
 url: /vi/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tính Cotangent trong Excel bằng C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tính cotangent** trực tiếp trong một tệp Excel được tạo bằng C# chưa? Có thể bạn đang xây dựng mô hình tài chính, báo cáo khoa học, hoặc chỉ đơn giản là tự động hoá một công việc bảng tính nhàm chán. Tin tốt là gì? Bạn có thể thực hiện chỉ trong vài dòng code—không cần công thức thủ công, không cần sao chép‑dán phức tạp.
@@ -208,8 +204,3 @@ Chúng ta đã tìm hiểu **cách tính cotangent** trong một sheet Excel đ�
 Bước tiếp theo? Thử thay đổi góc trong công thức `COT` bằng một ô tham chiếu (`=COT(PI()*A1/180)`) để người dùng nhập độ. Hoặc khám phá các hàm toán học khác như `SIN`, `COS`, và `ATAN2`—tất cả đều hoạt động tương tự trong workbook được tạo tự động.
 
 Chúc lập trình vui vẻ, và mong bảng tính của bạn luôn không lỗi! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

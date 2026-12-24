@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'de Çalışma Kitabı Gruplandırma ve Özetlemede Ustalaşın
 
 Excel, veri analizi için vazgeçilmez bir araçtır, ancak büyük veri kümelerini yönetmek zor olabilir. Aspose.Cells for .NET ile çalışma kitaplarını zahmetsizce başlatabilir, satırları veya sütunları gruplayabilir, özet sütunları ayarlayabilir ve dosyalarınızı verimli bir şekilde kaydedebilirsiniz. Bu kılavuz, Excel dosya yönetiminizi geliştirmek için bu özelliklerde size yol gösterecektir.
@@ -193,11 +186,3 @@ Excel becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu özellik
 ---
 
 Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel dosya düzenleme konusunda ustalaşma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

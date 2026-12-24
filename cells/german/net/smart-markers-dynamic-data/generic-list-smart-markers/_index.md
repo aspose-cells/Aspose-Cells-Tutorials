@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden Sie eine generische Liste in Smart Markers Aspose.Cells
 
 ## Einführung
@@ -170,12 +164,3 @@ Sie können mit einer kostenlosen Testversion beginnen von [Hier](https://releas
 Smart Markers sind Platzhalter in Excel-Vorlagen, die bei der Verarbeitung durch Aspose.Cells durch tatsächliche Daten ersetzt werden.
 ### Ist Aspose.Cells für große Datensätze geeignet?
 Absolut! Aspose.Cells ist auf Leistung optimiert und kann große Datensätze effizient verarbeiten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

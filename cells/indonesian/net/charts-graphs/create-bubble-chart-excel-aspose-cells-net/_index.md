@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Bagan Gelembung di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -182,12 +175,3 @@ Kami telah membahas hal-hal penting untuk membuat bagan gelembung menggunakan As
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda sekarang akan diperlengkapi dengan baik untuk membuat dan memanipulasi diagram gelembung di Excel menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

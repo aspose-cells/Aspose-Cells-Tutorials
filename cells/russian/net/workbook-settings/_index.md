@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройки рабочей книги
 
 ## Введение
@@ -54,11 +48,3 @@
 Узнайте, как создать рабочую книгу Excel в японской локали с помощью Aspose.Cells для .NET на C#, следуя полному пошаговому руководству.
 ### [Включить разбор японских эпох в C# с Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Узнайте, как включить поддержку японских эпох при разборе дат в C# с помощью Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

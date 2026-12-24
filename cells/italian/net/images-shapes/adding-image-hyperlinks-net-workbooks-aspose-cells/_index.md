@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere collegamenti ipertestuali alle immagini nelle cartelle di lavoro .NET utilizzando Aspose.Cells per una maggiore interattività
 
 ## Introduzione
@@ -216,12 +209,3 @@ Per ulteriori approfondimenti:
 - **Forum di supporto:** [Forum della comunità Aspose](https://forum.aspose.com/c/cells/9)
 
 Questa guida completa fornisce gli strumenti necessari per utilizzare efficacemente Aspose.Cells per .NET nelle vostre applicazioni. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

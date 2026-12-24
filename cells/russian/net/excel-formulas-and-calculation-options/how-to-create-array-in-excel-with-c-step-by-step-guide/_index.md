@@ -48,10 +48,6 @@ title: Как создать массив в Excel с помощью C# – п
 url: /ru/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать массив в Excel с помощью C# – Полное руководство
 
 Когда‑нибудь задавались вопросом **how to create array** внутри листа Excel без открытия пользовательского интерфейса? Вы не один — разработчики постоянно спрашивают *how to create array* программно, когда им нужны массовые данные, шаблонные отчёты или динамические панели. Хорошая новость? Всего несколькими строками C# можно создать рабочую книгу, вставить формулу, которая расширяется в массив, пересчитать её и сохранить файл — и при этом никогда не открывать Excel вручную.
@@ -228,8 +224,3 @@ class Program
 - [Как создать именованные диапазоны, ограниченные рабочей книгой, в Excel с помощью Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Как создать и оформить именованные диапазоны в Excel с помощью Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [Как создать и использовать объединённые диапазоны в Excel с Aspose.Cells .NET (руководство C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

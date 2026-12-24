@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel-filer till interaktiv HTML med verktygstips med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -149,11 +142,3 @@ Försök att implementera den här lösningen i dina projekt för att se hur den
 - **Gratis provperiod**Testfunktioner med begränsade möjligheter på [Aspose-försök](https://releases.aspose.com/cells/net/).
 - **Ansökan om tillfällig licens**Ansök om tillfällig åtkomst till alla funktioner.
 - **Supportforum**Delta i diskussioner och få hjälp från communityn på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

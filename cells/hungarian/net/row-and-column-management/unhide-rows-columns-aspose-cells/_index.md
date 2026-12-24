@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok és oszlopok megjelenítése az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -108,11 +102,3 @@ Természetesen! Letölthet egy ingyenes próbaverziót innen: [Aspose weboldal](
 Egy cikluson belül több sort is megjeleníthetsz, szükség szerint megadva a különböző magasságokat. Csak ne felejtsd el beállítani a sorindexeket a ciklusban.
 ### Mit tegyek, ha hibát tapasztalok Excel fájlokkal való munka közben?  
 Ha problémákba ütközik, ellenőrizze a hibaüzenetet a hibaelhárításhoz. A hibaelhárításhoz segítséget kérhet az Aspose támogatási fórumán is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

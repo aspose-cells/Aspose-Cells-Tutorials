@@ -23,10 +23,6 @@ title: Haz que el texto del TextBox sea negrita en Excel con C# – Guía paso a
 url: /es/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hacer que el texto del TextBox sea negrita en Excel con C# – Guía paso a paso
 
 ¿Necesitas **hacer que el texto del TextBox sea negrita** en un archivo de Excel usando C#? En este tutorial te mostraremos exactamente cómo *cargar un libro de Excel*, **cambiar el tamaño de fuente del TextBox** y formatear el texto de la forma con Aspose.Cells.  
@@ -212,8 +208,3 @@ Ahora sabes **cómo hacer que el texto del TextBox sea negrita** en un libro de 
 ¿Tienes alguna variante que quieras compartir, o encontraste un error inesperado? Deja un comentario y sigamos la conversación. ¡Feliz codificación!
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

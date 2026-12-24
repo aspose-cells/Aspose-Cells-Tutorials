@@ -25,10 +25,6 @@ title: Δημιουργία βιβλίου εργασίας Excel από JSON �
 url: /el/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel από JSON – Πλήρης Οδηγός Aspose.Cells
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε βιβλίο εργασίας Excel** από ένα κομμάτι JSON αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν έχουν ένα JSON payload και χρειάζονται ένα τακτοποιημένο φύλλο εργασίας για αναφορές ή ανταλλαγή δεδομένων.  
@@ -253,8 +249,3 @@ workbook.Worksheets[0].Cells["A1"].SetStyle(style);
 Αν έχετε ερωτήσεις ή αντιμετωπίζετε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω. Καλό coding, και απολαύστε τη μετατροπή του JSON σε όμορφα φύλλα εργασίας! 
 
 ![Δημιουργία βιβλίου εργασίας Excel με δεδομένα JSON](/images/create-excel-workbook-json.png "Εικονογράφηση ενός πίνακα JSON που μετατρέπεται σε φύλλο Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

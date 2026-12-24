@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة أوراق عمل إلى Excel باستخدام Aspose.Cells لـ Java: دليل شامل
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة جداول بيانات Excel برمجيًا أمرًا بالغ الأهمية للمطورين. سواء كنت تُؤتمت التقارير أو تُدمج وظائف جداول البيانات في تطبيقاتك، فإنّ التعامل مع ملفات Excel بفعالية أمرٌ أساسي. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ Java لإضافة أوراق عمل إلى جدول بيانات موجود بسلاسة.
@@ -191,11 +184,3 @@ A1: إنها مكتبة قوية تمكنك من إنشاء جداول بيان�
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة المجانية المتوفرة على [إصدارات Aspose](https://releases.aspose.com/cells/java/).
 - **رخصة مؤقتة**:الحصول على وصول مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم**:انضم إلى المناقشات واحصل على المساعدة بشأن [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

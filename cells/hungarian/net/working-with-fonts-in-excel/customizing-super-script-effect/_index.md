@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A Super Script effektus testreszabása szövegre Excelben
 
 ## Bevezetés
@@ -112,12 +106,3 @@ Igen! Az Aspose.Cells kompatibilis mind a .NET Framework, mind a .NET Core rends
 Segítségért csatlakozhatsz a közösségi fórumhoz [itt](https://forum.aspose.com/c/cells/9).
 ### Honnan tudom letölteni az Aspose.Cells-t?
 Könnyen letöltheted a weboldalról [itt](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odśwież obiekt OLE w programie Excel
 
 ## Wstęp
@@ -76,11 +70,3 @@ Tak, każde środowisko IDE obsługujące frameworki C# i .NET będzie działać
 Aspose.Cells nie jest darmowy, ale jest dostępna bezpłatna wersja próbna. Możesz ją pobrać [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Forum pomocy technicznej Aspose to doskonałe źródło informacji, z którego możesz skorzystać, aby zadać pytania lub rozwiązać problemy, w przypadku których możesz potrzebować pomocy ([Forum wsparcia](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

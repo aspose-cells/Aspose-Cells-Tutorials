@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำ Page Break Preview ไปใช้งานในเวิร์กชีต
 
 ## การแนะนำ
@@ -97,11 +91,3 @@ fstream.Close();
 ใช่ Aspose.Cells เข้ากันได้กับ .NET Framework และ .NET Core จึงทำให้มีความยืดหยุ่นสำหรับแอปพลิเคชัน .NET ต่างๆ
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?  
 แอสโพเซ่ให้บริการ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) ซึ่งคุณสามารถขอความช่วยเหลือเกี่ยวกับปัญหาหรือคำถามต่างๆ ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

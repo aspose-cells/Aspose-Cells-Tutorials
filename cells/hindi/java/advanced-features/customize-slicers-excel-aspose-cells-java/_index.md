@@ -80,10 +80,6 @@ url: /hi/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java के साथ Excel स्लाइसर अनुकूलन में महारत हासिल करना
 
 ## परिचय
@@ -326,11 +322,3 @@ Aspose.Cells for Java के साथ Excel स्लाइसर कस्ट�
 - [Save Excel File Java & Update Slicers Using Aspose.Cells for Java](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [How To Refresh Excel Workbooks In Java Using Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [How to Use Aspose.Cells for Java – Add a Button to Excel](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

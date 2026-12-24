@@ -47,10 +47,6 @@ title: Ανάλυση ημερομηνίας ιαπωνικής εποχής σ�
 url: /el/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση ημερομηνίας ιαπωνικής εποχής σε C# – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **αναλύσετε ημερομηνία ιαπωνικής εποχής** σε μια εφαρμογή .NET και αναρωτηθήκατε γιατί το αποτέλεσμα φαίνεται λανθασμένο; Δεν είστε μόνοι. Σε πολλά παλαιά συστήματα, οι ημερομηνίες εμφανίζονται σε μορφή “R3‑04‑01”, και πρέπει να τις μετατρέψετε σε μια καθαρή συμβολοσειρά **format datetime yyyy-mm-dd** για API ή βάσεις δεδομένων.  
@@ -239,8 +235,3 @@ Converted ISO date: 2021-04-01
 - [Πώς να Εφαρμόσετε Επικύρωση Ημερομηνίας σε .NET Χρησιμοποιώντας Aspose.Cells: Ένας Πλήρης Οδηγός](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Αλλαγή Συστήματος Ημερομηνίας Excel σε 1904 χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Πώς να Εφαρμόσετε και Μορφοποιήσετε Σχόλια Excel Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Οδηγός Βήμα‑Βήμα](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

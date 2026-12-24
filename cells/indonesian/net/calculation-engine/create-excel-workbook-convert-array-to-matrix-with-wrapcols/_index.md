@@ -23,10 +23,6 @@ title: Buat Buku Kerja Excel – Konversi Array menjadi Matriks dengan WRAPCOLS
 url: /id/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Excel Workbook – Konversi Array ke Matriks dengan WRAPCOLS
 
 Pernah perlu **create Excel workbook** dari awal dan tiba‑tiba menemui kendala saat mencoba mengubah bentuk data? Anda tidak sendirian. Banyak pengembang mengambil array sederhana, hanya untuk menemukan bahwa Excel mengharapkan rentang 2‑D yang tepat.  
@@ -191,8 +187,3 @@ Ekstensi ini menjaga gagasan inti—**create Excel workbook**, **convert array t
 ---
 
 **Intinya:** Anda kini memiliki cara singkat dan fungsional untuk membuat file Excel, mengubah data datar dengan `WRAPCOLS`, memastikan nilai dihitung, dan menulis hasilnya ke disk. Ambil kode, ubah array, dan biarkan tugas ekspor data berikutnya menjadi mudah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

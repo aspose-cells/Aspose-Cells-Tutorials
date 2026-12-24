@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή χαρτών XML του Excel χρησιμοποιώντας το Aspose.Cells για .NET
 ## Πώς να εξάγετε αποτελεσματικά χάρτες XML του Excel με το Aspose.Cells για .NET
 
@@ -124,12 +117,3 @@ global for (int i = 0; i < workbook.Worksheets.XmlMaps.Count; i++) {
 - **Φόρουμ υποστήριξης:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ελπίζουμε ότι αυτό το σεμινάριο θα σας βοηθήσει να αξιοποιήσετε τη δύναμη του Aspose.Cells για .NET στα έργα σας. Μη διστάσετε να επικοινωνήσετε μαζί μας εάν έχετε οποιεσδήποτε ερωτήσεις ή χρειάζεστε περαιτέρω βοήθεια!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

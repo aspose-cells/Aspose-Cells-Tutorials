@@ -57,10 +57,6 @@ title: जावा में स्मार्ट मार्कर्स क
 url: /hi/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Smart Markers का उपयोग करके सूची से शीट्स कैसे बनाएं
 
 यदि आपको Java एप्लिकेशन में **सूची से शीट्स बनाना** है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। Aspose.Cells Smart Markers का उपयोग करके आप प्रत्येक वस्तु के लिए **शीट दोहराने** टेम्पलेट बना सकते हैं, **शीट निर्माण को स्वचालित** कर सकते हैं, और **Excel वर्कबुक को भर सकते** हैं बिना मैन्युअल लूप के।
@@ -287,8 +283,3 @@ Smart Markers नेस्टेड रिपीट को सपोर्ट �
 - [Java में Aspose.Cells Smart Markers के साथ डिटेल शीट्स बनाएं](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Java के साथ Excel में कई शीट्स बनाएं – पूर्ण टेम्पलेट‑आधारित गाइड](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Smart Markers के साथ Excel वर्कबुक बनाएं – Java गाइड](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

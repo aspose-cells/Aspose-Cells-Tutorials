@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Manajemen Komentar Excel yang Efisien
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Tutorial ini membahas penggunaan Aspose.Cells untuk Java untuk mengelola komenta
    - Ya, menggunakan metode seperti `addThreadedComment(String cellName, String text)` pada `CommentCollection`.
 5. **Hogyan kezeljem hatékonyan a nagy munkafüzeteket?**
    - Muat hanya lembar yang diperlukan dan optimalkan penggunaan memori dengan memproses data dalam potongan-potongan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

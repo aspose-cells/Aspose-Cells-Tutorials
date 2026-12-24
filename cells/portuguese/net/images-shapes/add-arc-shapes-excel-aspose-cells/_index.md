@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar formas de arco no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -193,12 +186,3 @@ Para uma exploração mais aprofundada, considere integrar essa funcionalidade e
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Leve a automação do Excel para o próximo nível experimentando esses recursos poderosos em `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

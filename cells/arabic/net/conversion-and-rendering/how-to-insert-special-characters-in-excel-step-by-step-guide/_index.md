@@ -40,10 +40,6 @@ title: كيفية إدراج الأحرف الخاصة في إكسل – دلي�
 url: /ar/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج الأحرف الخاصة في Excel – دليل C# كامل
 
 هل تساءلت يومًا **كيف تُدخل أحرفًا خاصة في Excel** دون النسخ‑واللصق من صفحة ويب؟ لست وحدك. في كثير من سيناريوهات التقارير تحتاج إلى علامة نوتة موسيقية، أو علامة تجارية، أو حتى مُحدِّد تنوع داخل خلية، ثم قد ترغب في مشاركة الورقة كرسمة متجهة.
@@ -254,7 +250,6 @@ Exported SVG: C:\Temp\Variations.svg
 
 ![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "how to insert special characters in excel example")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم استعراضها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -262,8 +257,3 @@ Exported SVG: C:\Temp\Variations.svg
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

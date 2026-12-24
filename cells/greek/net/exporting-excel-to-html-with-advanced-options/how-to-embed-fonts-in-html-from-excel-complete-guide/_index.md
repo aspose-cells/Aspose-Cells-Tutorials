@@ -25,10 +25,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε HT
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από το Excel – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές** σε ένα αρχείο HTML που δημιουργείται από ένα βιβλίο εργασίας Excel; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το πρόβλημα όταν το εξαγόμενο HTML φαίνεται σωστό στον υπολογιστή τους, αλλά χάνει την αρχική τυπογραφία σε άλλη συσκευή. Τα καλά νέα; Η λύση είναι αρκετά απλή με το Aspose.Cells, και μπορείτε να έχετε τις γραμματοσειρές ενσωματωμένες απευθείας στο HTML αποτέλεσμα.
@@ -196,8 +192,3 @@ htmlSaveOptions.FontsList = new string[] { "Calibri", "Times New Roman" };
 - **Δυναμική δημιουργία HTML σε ASP.NET Core** – ροή του HTML απευθείας στον περιηγητή χωρίς αποθήκευση στο σύστημα αρχείων.
 
 Πειραματιστείτε με τις επιλογές, αφήστε ένα σχόλιο αν αντιμετωπίσετε πρόβλημα, και καλή προγραμματιστική! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к рабочим листам по имени с помощью Aspose.Cells
 
 ## Введение
@@ -82,12 +76,3 @@ Console.WriteLine(cell.Value);
 Конечно! Aspose.Cells поддерживает .NET Core, .NET Framework и .NET Standard.
 ### Можно ли редактировать форматирование ячеек с помощью Aspose.Cells?
 Да, Aspose.Cells предоставляет обширные возможности форматирования ячеек, включая стиль шрифта, цвет, границы и многое другое.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

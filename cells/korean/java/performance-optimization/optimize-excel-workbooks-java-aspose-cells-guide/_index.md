@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 통합 문서 최적화: 성능 가이드
 
 ## 소개
@@ -199,12 +192,3 @@ wb.save(outDir + "/Demo_out.xlsx", opt);
 3. **Aspose.Cells를 무료로 사용할 수 있나요?**
    - 네, 평가 목적으로 임시 라이선스를 다운로드하거나 상업적 목적으로 전체 라이선스를 구매할 수 있습니다.
 4. **주요 이점은 무엇입니까?
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

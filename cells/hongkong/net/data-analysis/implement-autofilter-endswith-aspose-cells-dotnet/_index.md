@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 實作 Excel 自動篩選器“EndsWith”
 
 在當今數據驅動的世界中，有效地過濾和管理大型數據集對於企業和開發人員都至關重要。無論您從事財務報告還是銷售分析，擁有合適的工具都可以顯著簡化您的工作流程。該領域的一個強大功能是 Excel 自動過濾功能，它允許用戶根據特定條件無縫地過濾資料。在本教學中，我們將深入探討如何使用 Aspose.Cells for .NET 實作「EndsWith」過濾器 - 這是一個強大的函式庫，可以簡化以程式設計方式處理 Excel 檔案的操作。
@@ -156,11 +149,3 @@ workbook.Save("outSourceSampleCountryNames.xlsx");
 - **免費試用**：從免費版本開始 [Aspose 版本](https://releases.aspose.com/cells/net/)
 - **臨時執照**：透過臨時許可證申請完整功能存取權限 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入社群並提出問題 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

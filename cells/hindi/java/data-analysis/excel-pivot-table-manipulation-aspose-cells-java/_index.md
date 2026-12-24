@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ वर्कबुक और पिवट टेबल मैनिपुलेशन में महारत हासिल करना
 
 ## परिचय
@@ -208,12 +201,3 @@ license.setLicense("Path to your Aspose.Cells license file");
    - बिल्कुल! यह विभिन्न जावा वातावरणों और फ्रेमवर्क के साथ अच्छी तरह से एकीकृत होता है।
 
 अधिक जानकारी के लिए यहां जाएं [Aspose के आधिकारिक संसाधन](https://releases.aspose.com/cells/java/) और यदि आपको सहायता की आवश्यकता हो, तो समुदाय से पूछने में संकोच न करें [सहयता मंच](https://forum.aspose.com/c/cells/9). हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

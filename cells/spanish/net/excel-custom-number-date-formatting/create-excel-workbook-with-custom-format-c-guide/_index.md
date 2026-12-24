@@ -77,10 +77,6 @@ title: Crear libro de Excel con formato personalizado – Guía C#
 url: /es/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel con formato personalizado – Guía C#
 
 ¿Alguna vez necesitaste **crear un libro de Excel** desde cero, colocar un número en una celda y luego enviar ese archivo como CSV? No eres el único. En muchos flujos de informes, el objetivo de generar un archivo de Excel es entregarlo a otro sistema que solo entiende CSV, y conseguir el formato correcto puede ser un dolor.
@@ -224,8 +220,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear y guardar libro de Excel Aspose Cells .NET](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Crear y guardar libro de Excel como PDF Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Automatización Excel: crear libro y añadir ListBox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Como definir a área de impressão no Excel e exportar para o PowerPoint
 url: /pt/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como definir a área de impressão no Excel e exportar para PowerPoint
 
 Se você precisar **definir a área de impressão no Excel** antes de compartilhar os dados em uma apresentação, este tutorial mostra exatamente como fazer. Você verá como configurar a área de impressão e, em seguida, **exportar o Excel para pptx** mantendo as caixas de texto editáveis, de modo que o PowerPoint resultante esteja pronto para edições adicionais.
@@ -168,8 +164,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como definir uma área de impressão no Excel usando Aspose.Cells para .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Definir área de impressão Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Definir área de impressão Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

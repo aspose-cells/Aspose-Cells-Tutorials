@@ -25,10 +25,6 @@ title: Excel-Arbeitsmappe in C# erstellen – Währungsformat anwenden und DataT
 url: /de/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen C# – Währungsformat anwenden und DataTable importieren
 
 Haben Sie schon einmal **Excel-Arbeitsmappe erstellen C#** benötigt, die bereits wie ein professioneller Bericht aussieht? Vielleicht ziehen Sie Verkaufszahlen aus einer Datenbank und möchten, dass die Preisspalte als Dollar angezeigt wird, ohne Excel manuell zu bearbeiten. Kommt Ihnen das bekannt vor? Sie sind nicht allein – die meisten Entwickler stoßen auf dieses Problem, wenn sie erstmals Excel-Exporte automatisieren.
@@ -279,8 +275,3 @@ Von hier aus können Sie folgendes erkunden:
 Probieren Sie diese aus, und Sie werden schnell zur Ansprechperson für Excel‑Reporting in Ihrem Team. Haben Sie eine Variante, die Sie teilen möchten? Hinterlassen Sie unten einen Kommentar – happy coding!
 
 ![Excel-Arbeitsmappe erstellen C# Screenshot](image.png "Excel-Arbeitsmappe erstellen C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

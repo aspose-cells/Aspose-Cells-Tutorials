@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista walidacji danych w programie Excel
-
 
 ## Wprowadzenie do sprawdzania poprawności danych listy w programie Excel
 
@@ -136,11 +129,3 @@ Tak, Aspose.Cells for Java jest wszechstronny i może obsługiwać zarówno pros
 ### Czy mogę dostosować wygląd komunikatów o błędach w programie Excel?
 
 Tak, możesz dostosować komunikaty o błędach wyświetlane, gdy użytkownicy wprowadzają nieprawidłowe dane. Aspose.Cells for Java umożliwia ustawienie niestandardowych komunikatów o błędach, aby zapewnić użytkownikom jasne instrukcje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

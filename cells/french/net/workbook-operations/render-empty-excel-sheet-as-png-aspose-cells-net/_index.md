@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment afficher une feuille de calcul vide au format PNG avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -160,12 +153,3 @@ Prêt à essayer la solution ? Explorez plus en détail les fonctionnalités d'
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Profitez de ces ressources pour approfondir votre compréhension et votre application d'Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

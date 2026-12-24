@@ -25,10 +25,6 @@ title: Jak osadzić czcionki w HTML przy eksportowaniu z Excela – Kompletny pr
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w HTML przy eksportowaniu Excela – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **how to embed fonts in HTML**, przekształcając skoroszyt Excela w stronę gotową do wyświetlenia w przeglądarce? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy wygenerowany HTML wygląda dobrze na ich komputerze, ale w przeglądarce wyświetla się z ogólnymi czcionkami zastępczymi. Dobra wiadomość? Kilka linii C# i odpowiednie opcje zapisu pozwolą Ci dostarczyć dokładnie taką typografię, jaką zaprojektowałeś w Excelu.
@@ -190,8 +186,3 @@ A: Zdecydowanie tak. Formuły są obliczane przed wygenerowaniem HTML, więc wy�
 A: Tak. Ustaw `htmlOptions.ExportToSingleFile = false`, a Aspose.Cells utworzy folder z oddzielnymi plikami CSS i czcionek, co niektóre zespoły wolą w kontroli wersji.
 
 **Q: What if I need to embed**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Charger un modèle Excel en C# – Générer rapidement plusieurs feuille
 url: /fr/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Charger un modèle Excel en C# – Générer rapidement plusieurs feuilles
 
 Vous vous êtes déjà demandé comment **charger un modèle excel** en C# et produire instantanément un classeur avec une feuille pour chaque employé, client ou transaction ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, on commence avec un modèle joliment formaté, puis on doit **remplir excel avec des données** et **générer plusieurs feuilles** sans écrire une boucle qui clone les feuilles manuellement.  
@@ -241,17 +237,10 @@ namespace ExcelSmartMarkerDemo
         public string Department { get; set
 ```
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET : A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET : A Step‑by‑Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

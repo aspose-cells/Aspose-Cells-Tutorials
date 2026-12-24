@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter une formule de cellule locale similaire à une formule de plage locale
 
 ## Introduction
@@ -89,12 +83,3 @@ Oui, vous pouvez réinitialiser les noms de fonction en supprimant les noms pers
 Non, le `GlobalizationSettings` Cette classe est conçue pour remplacer le comportement des fonctions Excel intégrées, et non pour créer des fonctions personnalisées. Pour créer des fonctions personnalisées, utilisez la classe `UserDefinedFunction` classe dans Aspose.Cells.
 ### Cette fonctionnalité est-elle disponible dans toutes les versions d'Aspose.Cells pour .NET ?
 Oui, le `GlobalizationSettings` la classe et la possibilité de personnaliser les noms de fonctions sont disponibles dans toutes les versions d'Aspose.Cells pour .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

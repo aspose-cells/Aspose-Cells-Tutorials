@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックのレンダリングに使用するフォントを指定する
 
 ## 導入
@@ -99,11 +93,3 @@ Aspose.Cells for .NET は、開発者がプログラムによって Excel ドキ
 フォント フォルダーを指定しなかった場合、またはフォルダーが正しくない場合は、出力 PDF で目的のフォントが適切に表示されない可能性があります。
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?  
 サポートにアクセスしたり、質問したりすることができます。 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

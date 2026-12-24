@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำ Aspose.Cells ไปใช้สำหรับ Java: เรียนรู้การค้นหาเซลล์ตามสไตล์ใน Excel
 
 ## การแนะนำ
@@ -191,12 +184,3 @@ A4: ตรวจสอบให้แน่ใจว่ารูปแบบเ�
 A5: ใช้ `save()` วิธีการบน `Workbook` วัตถุ โดยระบุเส้นทางเอาต์พุต
 
 หากต้องการแหล่งข้อมูลเพิ่มเติม สามารถเข้าไปเยี่ยมชมได้ที่ [เอกสารประกอบอย่างเป็นทางการของ Aspose](https://reference.aspose.com/cells/java/)หรือหากคุณมีคำถามเฉพาะ โปรดติดต่อ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9). สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

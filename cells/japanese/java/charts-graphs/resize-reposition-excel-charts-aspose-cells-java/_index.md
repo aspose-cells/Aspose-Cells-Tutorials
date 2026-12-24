@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java で Excel グラフのサイズと位置を変更する
 ## Aspose.Cells for Java を使用して Excel グラフを読み込み、サイズ変更、再配置する方法
 ### 導入
@@ -148,11 +141,3 @@ Aspose.Cells for Java を使用して、Excel グラフを効果的に読み込�
 - **購入**ライセンスを購入するには、 [購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**それぞれのリンクから無料トライアルをダウンロードするか、一時ライセンスを取得して、Aspose.Cells を試してみてください。
 これらのリソースを活用して、Aspose.Cells for Java を使った Excel ファイルでのグラフ操作をマスターしましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

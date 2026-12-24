@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat odkaz na jinou buňku listu v Excelu
 
 ## Zavedení
@@ -109,11 +103,3 @@ Ne, Aspose.Cells funguje nezávisle na aplikaci Microsoft Excel.
 Rozhodně! Stejným způsobem můžete vytvořit více hypertextových odkazů směřujících na různé listy.
 ### Kde mohu získat podporu pro Aspose.Cells?  
 Pro podporu se můžete obrátit na komunitu Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

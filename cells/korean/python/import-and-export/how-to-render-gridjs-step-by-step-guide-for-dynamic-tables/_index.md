@@ -62,10 +62,6 @@ title: Gridjs 렌더링 방법 – 동적 테이블을 위한 단계별 가이�
 url: /ko/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Render Gridjs – Step‑by‑Step Guide for Dynamic Tables
 
 Plain HTML 페이지에서 무거운 프레임워크 없이 **Gridjs를 렌더링하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 JSON 파일에서 데이터를 받아와 정렬 가능한 가벼운 테이블을 필요로 하는데, Gridjs는 이를 손쉽게 구현할 수 있게 해줍니다. 이번 튜토리얼에서는 Gridjs 라이브러리를 CDN으로 로드하고, 설정 JSON을 지연 로드한 뒤, 최종적으로 render 메서드를 호출하는 모든 과정을 단계별로 살펴보겠습니다.
@@ -300,8 +296,3 @@ Gridjs는 ARIA 속성을 자동으로 추가하지만, 플레이스홀더 `<div>
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

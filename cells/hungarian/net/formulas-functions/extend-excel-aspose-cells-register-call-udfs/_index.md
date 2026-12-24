@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel bővítése az Aspose.Cells segítségével: Felhasználó által definiált függvények (UDF-ek) regisztrálása és hívása .NET-ben
 
 ## Bevezetés
@@ -148,12 +141,3 @@ Most már kibővítheti az Excel képességeit az Aspose.Cells segítségével, 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezt az átfogó útmutatót követve felkészülhetsz arra, hogy kihasználd az UDF-ek erejét az Excel-munkafüzetekben az Aspose.Cells for .NET használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

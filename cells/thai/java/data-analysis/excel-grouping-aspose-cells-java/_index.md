@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดกลุ่มแถวและคอลัมน์ใน Excel อย่างมีประสิทธิภาพใน Java โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -181,12 +174,3 @@ license.setLicense("path_to_license_file");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells สำหรับ Java และเปลี่ยนแปลงวิธีการจัดการข้อมูล Excel ในแอปพลิเคชันของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

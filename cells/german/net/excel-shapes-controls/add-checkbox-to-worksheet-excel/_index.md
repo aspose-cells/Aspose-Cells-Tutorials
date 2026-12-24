@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollkästchen zum Arbeitsblatt in Excel hinzufügen
 
 ## Einführung
@@ -109,11 +103,3 @@ Während Sie die Testversion kostenlos nutzen können, ist für die kontinuierli
 Die komplette Dokumentation ist verfügbar [Hier](https://reference.aspose.com/cells/net/).
 ### Wie erhalte ich Support für Aspose.Cells?
 Wenn Sie Fragen haben oder Hilfe benötigen, können Sie das Aspose-Supportforum besuchen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

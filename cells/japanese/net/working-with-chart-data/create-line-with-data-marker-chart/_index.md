@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データマーカー付き折れ線グラフを作成する
 
 ## 導入
@@ -204,11 +198,3 @@ Excelでプログラム的にグラフを作成するのは難しそうに思え
 
 ### Aspose.Cells は 3D グラフをサポートしていますか?  
 はい、Aspose.Cells は 3D グラフを含む幅広いグラフ タイプをサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

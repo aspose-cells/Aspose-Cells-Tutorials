@@ -54,10 +54,6 @@ title: Copiar Intervalo de Planilha Programaticamente – Guia Completo de Java
 url: /pt/java/range-management/programmatically-copy-worksheet-range-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar Intervalo de Planilha Programaticamente – Guia Completo em Java
 
 Já se perguntou como **copiar programaticamente um intervalo de planilha** sem abrir o Excel manualmente? Você não está sozinho. Seja para duplicar um relatório, clonar um painel baseado em tabela dinâmica ou simplesmente mover dados entre arquivos, fazer isso por código economiza tempo e elimina erros humanos.
@@ -289,8 +285,3 @@ Os tutoriais abaixo abordam tópicos intimamente relacionados que ampliam as té
 - [Como Copiar Múltiplas Colunas no Excel Usando Aspose.Cells Java: Um Guia Completo](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copiar Colunas do Excel de Forma Eficiente Usando Aspose.Cells for Java: Um Guia Abrangente](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
 - [Copiar Imagens Entre Planilhas no Excel Usando Aspose.Cells for Java: Um Guia Abrangente](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

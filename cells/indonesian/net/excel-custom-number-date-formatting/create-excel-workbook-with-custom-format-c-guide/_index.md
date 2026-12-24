@@ -77,10 +77,6 @@ title: Buat Workbook Excel dengan Format Kustom – Panduan C#
 url: /id/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel dengan Format Kustom – Panduan C#
 
 Pernahkah Anda perlu **create excel workbook** dari awal, menaruh sebuah angka ke dalam sel, dan kemudian mengirim file itu sebagai CSV? Anda bukan satu-satunya. Dalam banyak alur pelaporan, tujuan utama menghasilkan file Excel adalah untuk menyerahkannya ke sistem lain yang hanya memahami CSV, dan mengatur formatnya bisa menjadi pekerjaan yang menyebalkan.  
@@ -224,8 +220,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Simpan Workbook Excel Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Buat Simpan Workbook Excel PDF Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Automasi Excel Buat Workbook Tambah Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Salva immagine PNG da tabella pivot di Excel in C# – Guida completa
 url: /it/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva immagine PNG da tabella pivot di Excel in C# – Guida completa
 
 Ti sei mai chiesto come **salvare un'immagine PNG** direttamente da una tabella pivot di Excel usando C#? Non sei l'unico—gli sviluppatori chiedono continuamente *come esportare i dati della pivot* in un formato immagine portatile. In questo tutorial vedremo come leggere un file XLSX, individuare la prima pivot, renderizzarla e infine **salvare l'immagine PNG** su disco. Nessun superfluo, solo una soluzione chiara e funzionante.
@@ -240,17 +236,10 @@ Tutte queste idee coinvolgono gli stessi passaggi fondamentali—**read xlsx fil
 
 **Congratulazioni! Ora**
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

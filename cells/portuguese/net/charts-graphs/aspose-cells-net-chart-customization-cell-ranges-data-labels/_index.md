@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a personalização de gráficos com Aspose.Cells: Exibir intervalos de células como rótulos de dados
 
 ## Introdução
@@ -164,11 +157,3 @@ Experimente implementar essas técnicas e veja como elas podem aprimorar seus ap
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore a documentação e os recursos fornecidos para aprimorar ainda mais suas habilidades com o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

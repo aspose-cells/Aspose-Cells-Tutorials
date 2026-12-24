@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání odkazu na externí soubor v Excelu
 
 ## Zavedení
@@ -94,11 +88,3 @@ Můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/tempora
 Podrobné návody a příklady naleznete v dokumentaci. [zde](https://reference.aspose.com/cells/net/).
 ### Je technická podpora k dispozici pro uživatele Aspose.Cells?
 Ano, můžete vyhledat pomoc na fóru podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

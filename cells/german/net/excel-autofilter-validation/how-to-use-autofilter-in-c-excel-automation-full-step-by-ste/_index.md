@@ -70,10 +70,6 @@ title: Wie man AutoFilter in C# Excel‑Automatisierung verwendet – Vollständ
 url: /de/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man AutoFilter in C# Excel-Automatisierung verwendet – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man AutoFilter** verwendet, wenn Sie Excel-Dateien aus C#-Code generieren? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie Zeilen ausblenden müssen, die nicht einem bestimmten Kriterium entsprechen.  
@@ -297,8 +293,3 @@ Experimentieren Sie, brechen Sie Dinge und reparieren Sie sie dann—
 - [Wie man AutoFilter in Excel mit Aspose.Cells für .NET implementiert (Leitfaden zur Datenanalyse)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Wie man Autofilter Nicht Enthält in Aspose.Cells .NET für Excel-Datenanalyse verwendet](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [Wie man Excel-Autofilter 'EndsWith' mit Aspose.Cells für .NET implementiert](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

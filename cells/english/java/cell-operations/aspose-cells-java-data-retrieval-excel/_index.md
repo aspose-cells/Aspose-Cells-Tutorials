@@ -10,12 +10,6 @@ keywords:
 - excel cell operations java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose cells performance: Retrieve Excel Cell Data with Java
 
 ## Introduction
@@ -229,11 +223,3 @@ A: Use `LoadOptions.setLoadFilter(new LoadFilter())` to specify the rows/columns
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.Cells 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

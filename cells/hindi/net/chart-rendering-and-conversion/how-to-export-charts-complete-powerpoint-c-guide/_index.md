@@ -54,10 +54,6 @@ title: चार्ट निर्यात कैसे करें – प�
 url: /hi/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint C# में चार्ट निर्यात करने की पूरी गाइड
 
 क्या आपने कभी सोचा है **कि PowerPoint डेक से चार्ट कैसे निर्यात करें** बिना बाद में उन्हें संपादित करने की क्षमता खोए? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में चार्ट डेटा PPTX के अंदर रहता है, और फ़ाइल सौंपने के बाद प्राप्तकर्ता अक्सर कोई मान बदलना या लेबल बदलना चाहता है। अच्छी खबर यह है कि कुछ ही C# लाइनों के साथ आप संपादन योग्यता बनाए रख सकते हैं, और साथ ही एम्बेडेड OLE ऑब्जेक्ट्स को भी निर्यात कर सकते हैं।
@@ -230,8 +226,3 @@ foreach (ISlide slide in presentation.Slides)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Apply Themes to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

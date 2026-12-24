@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ hàng cụ thể trong bảng tính Excel
 
 ## Giới thiệu
@@ -158,11 +152,3 @@ Không, Aspose.Cells là thư viện .NET và có thể hoạt động ngoại t
 
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?  
 Đối với bất kỳ thắc mắc hoặc hỗ trợ nào, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

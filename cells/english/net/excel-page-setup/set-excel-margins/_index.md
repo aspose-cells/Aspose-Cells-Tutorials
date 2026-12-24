@@ -7,12 +7,6 @@ weight: 110
 url: /net/excel-page-setup/set-excel-margins/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Excel Margins
 
 ## Introduction
@@ -147,11 +141,3 @@ Unfortunately, the margin settings generally apply across the entire worksheet r
 
 ### What formats can I save my Excel file in?
 Aspose.Cells supports various formats, including XLS, XLSX, CSV, and PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

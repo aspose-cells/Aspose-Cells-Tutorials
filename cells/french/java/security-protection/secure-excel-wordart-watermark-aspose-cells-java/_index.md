@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment sécuriser vos documents Excel avec un filigrane WordArt à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -186,11 +179,3 @@ Essayez de mettre en œuvre la solution dès aujourd’hui et voyez comment elle
 - [Licence d'essai gratuite](https://releases.aspose.com/cells/java/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

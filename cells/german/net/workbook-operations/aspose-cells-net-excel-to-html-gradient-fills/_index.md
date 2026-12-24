@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel-Farbverlaufsfüllungen mit Aspose.Cells für .NET in HTML
 
 ## Einführung
@@ -146,11 +139,3 @@ A5: Zur Evaluierung genügt eine kostenlose Testversion oder eine temporäre Liz
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit dem Exportieren Ihrer Excel-Dateien mit Farbverlaufsfüllungen in HTML mithilfe von Aspose.Cells für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 下拉列表验证
 
 在数据驱动的决策领域，确保数据完整性至关重要。开发人员面临的一个常见挑战是如何管理和验证 Excel 电子表格中的用户输入。本教程将指导您使用 Aspose.Cells for .NET 高效地检查 Excel 下拉列表中的验证，从而增强应用程序的可靠性。
@@ -182,11 +175,3 @@ foreach (var name in cellNames)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过利用 Aspose.Cells for .NET，您可以确保对 Excel 下拉菜单进行强大的验证，从而保持高数据质量和应用程序性能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

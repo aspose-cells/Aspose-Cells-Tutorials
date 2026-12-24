@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne wypełnianie danych w arkuszach w Aspose.Cells
 
 ## Wstęp
@@ -125,11 +119,3 @@ Tak, Aspose.Cells oferuje funkcje takie jak lazy loading i chunking, które mog�
 Oczywiście! Aspose.Cells może pracować z różnymi źródłami danych, w tym bazami danych. Możesz użyć `DataTableReader` lub `DataReader` Klasa umożliwiająca połączenie się z bazą danych i wykorzystanie danych do automatycznego uzupełniania.
 ### Czy istnieje sposób na zautomatyzowanie całego procesu automatycznego wypełniania danych w arkuszach?
 Tak, możesz utworzyć wielokrotnego użytku komponent lub metodę, która obejmuje kroki, które omówiliśmy w tym samouczku. W ten sposób możesz łatwo zintegrować logikę automatycznego wypełniania z aplikacją lub skryptem, czyniąc go płynnym i zautomatyzowanym procesem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

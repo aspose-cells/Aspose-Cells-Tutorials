@@ -39,10 +39,6 @@ title: Excelで特殊文字を挿入する方法 – ステップバイステッ
 url: /ja/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで特殊文字を挿入する方法 – 完全なC#チュートリアル
 
 Webページからコピー＆ペーストせずに **Excelで特殊文字を挿入する方法** を考えたことがありますか？ あなただけではありません。多くのレポートシナリオでは、セル内に音符や商標記号、さらにはバリエーションセレクタさえ必要になることがあり、そしてそのシートをベクターグラフィックとして共有したい場合があります。  
@@ -260,8 +256,3 @@ SVG ファイルを開くと、3 つの文字がきれいに表示されます�
 - [Aspose.Cells for Java を使用して Excel Workbook を SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells Java を使用して Excel チャートを SVG（スケーラブルベクターグラフィックス）としてエクスポートする方法](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells を使用して Java で Excel チャートを SVG に変換する方法](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

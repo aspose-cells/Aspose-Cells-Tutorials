@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать проверку данных по времени с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -181,11 +174,3 @@ A5: Конечно. Пройдитесь по каждому рабочему л
 - **Поддерживать**: [Форум сообщества](https://forum.aspose.com/c/cells/9)
 
 Это всеобъемлющее руководство снабдит вас знаниями и инструментами для реализации проверки данных времени в Excel с использованием Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

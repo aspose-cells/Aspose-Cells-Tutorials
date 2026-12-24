@@ -49,10 +49,6 @@ title: Aspose.Cells を使ってプログラムで入力済みブックを保存
 url: /ja/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # プログラムで埋め込まれたワークブックを保存 – 完全 C# ガイド
 
 Excel を手動で開かずに **プログラムで埋め込まれたワークブックを保存** できるか、考えたことはありませんか？ あなただけではありません—多くの開発者が請求書、ダッシュボード、監査ログなどのために **テンプレートから Excel レポートを生成** する信頼できる方法を必要としています。
@@ -272,8 +268,3 @@ namespace ExcelReportDemo
 - [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells を使用して ASP.NET で Excel ワークブックを PDF として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF として保存する方法](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

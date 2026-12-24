@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportera HTML-strängar från Excel till DataTable med Aspose.Cells för .NET
 ## Introduktion
 Vill du smidigt konvertera data från ett Excel-kalkylblad till webbvänliga format? `Aspose.Cells` biblioteket för .NET förenklar den här processen. Den här steg-för-steg-guiden guidar dig genom hur du exporterar HTML-strängvärden från celler i en Excel-fil till en DataTable med hjälp av Aspose.Cells för .NET. I slutändan kommer du att vara skicklig på att transformera data mellan Excel och webbkompatibla format.
@@ -130,11 +123,3 @@ Utforska ytterligare `ExportTableOptions` inställningar för att skräddarsy ut
 - **Gratis provperiod**: [Testversion](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

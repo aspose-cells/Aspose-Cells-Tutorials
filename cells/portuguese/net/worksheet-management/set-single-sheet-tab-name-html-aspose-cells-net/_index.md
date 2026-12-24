@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como personalizar o nome de uma única guia de planilha em HTML usando Aspose.Cells para .NET
 
 ## Introdução
@@ -149,12 +142,3 @@ R: Verifique a saída e os logs do console em busca de mensagens de erro. Certif
 - **Apoiar:** [Suporte do Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este guia tenha sido útil. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

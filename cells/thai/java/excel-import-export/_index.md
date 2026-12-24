@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำเข้าส่งออก Excel
-
 
 ## บทนำสู่การนำเข้าและส่งออก Excel ด้วย Aspose.Cells สำหรับ Java:
 
@@ -30,7 +23,6 @@
 
 ## บทช่วยสอนการนำเข้าส่งออก Excel
 ### [How to export Excel to HTML with Grid.js in Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
-
 
 ### [นำเข้าข้อมูลจำนวนมากใน Excel](./bulk-data-import-excel/)
 เรียนรู้วิธีการนำเข้าข้อมูลจำนวนมากจาก Excel โดยใช้ Aspose.Cells สำหรับ Java API ปรับปรุงการประมวลผลข้อมูลของคุณด้วยคู่มือทีละขั้นตอนนี้
@@ -287,11 +279,3 @@
 เรียนรู้วิธีส่งออกไฟล์ Excel เป็น SVG ด้วย Aspose.Cells สำหรับ Java ด้วยขั้นตอนและโค้ดตัวอย่างที่ชัดเจน
 ### [แปลงไฟล์ Excel เป็น HTML – คู่มือฉบับสมบูรณ์พร้อมการฝังฟอนต์](./convert-excel-file-to-html-complete-guide-with-font-embeddin/)
 เรียนรู้วิธีแปลงไฟล์ Excel เป็น HTML พร้อมฝังฟอนต์โดยใช้ Aspose.Cells สำหรับ Java ด้วยคำแนะนำทีละขั้นตอนและโค้ดตัวอย่าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

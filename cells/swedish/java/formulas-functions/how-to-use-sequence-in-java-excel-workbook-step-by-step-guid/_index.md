@@ -44,10 +44,6 @@ title: Hur man använder SEQUENCE i Java Excel‑arbetsbok – Steg‑för‑ste
 url: /sv/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder SEQUENCE i Java Excel‑arbetsbok – Steg‑för‑steg‑guide
 
 Har du någonsin undrat **hur man använder sequence** för att fylla ett cellområde utan att skriva en loop? Du är inte ensam. I modern Excel skapar `SEQUENCE`‑funktionen ett spill‑område av tal, och med Java kan du föra den kraften direkt in i en arbetsbok.  
@@ -219,8 +215,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells के साथ Excel में पूर्ण संख्या डेटा सत्यापन लागू करें
 
 ## परिचय
@@ -187,11 +180,3 @@ tWorkbook.save(dataDir + "WNDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - **मुफ्त परीक्षण:** https://releases.aspose.com/cells/java/
 - **अस्थायी लाइसेंस:** https://purchase.aspose.com/temporary-license/
 - **सहायता:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

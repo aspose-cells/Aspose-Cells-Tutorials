@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация динамических формул Excel и ComboBox с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -173,12 +166,3 @@ chart.NSeries.CategoryData = "=$D$15:$I$15";
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Это руководство позволит вам с легкостью создавать динамические и интерактивные отчеты Excel. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

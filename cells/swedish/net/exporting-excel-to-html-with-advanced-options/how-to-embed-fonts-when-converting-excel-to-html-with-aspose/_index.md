@@ -53,10 +53,6 @@ title: Hur man bäddar in teckensnitt när man konverterar Excel till HTML med A
 url: /sv/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in typsnitt när man konverterar Excel till HTML med Aspose.Cells
 
 Att bädda in typsnitt i HTML när man konverterar en Excel‑arbetsbok är avgörande för att bevara det ursprungliga utseendet i olika webbläsare. Om du behöver konvertera Excel till HTML samtidigt som du behåller anpassade typsnitt intakta, visar den här guiden hela processen. Du får också se hur du exporterar Excel som HTML och varför inbäddning av typsnitt i HTML är viktigt för enhetlig rendering.
@@ -237,8 +233,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Hur man exporterar Excel till HTML – Steg‑för‑steg‑guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Hur man bäddar in typsnitt i HTML – Komplett C#‑guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Hur man bäddar in typsnitt när man konverterar Excel till PDF – Steg‑för‑steg‑guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

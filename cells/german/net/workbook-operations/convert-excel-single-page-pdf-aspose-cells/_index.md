@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel mit Aspose.Cells für .NET in einseitiges PDF: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -160,11 +153,3 @@ Zu den nächsten Schritten gehört das Erkunden anderer Aspose.Cells-Funktionen 
 - **Kostenlose Testversion**Testen Sie die Funktionen mit einer kostenlosen Testversion unter [Aspose Downloads](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz**: Holen Sie sich eines für vollständigen Zugriff unter [Aspose Temporäre Lizenzen](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Treten Sie der Community bei auf [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

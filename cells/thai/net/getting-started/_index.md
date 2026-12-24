@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เริ่มต้นใช้งาน Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -65,12 +58,3 @@ Aspose.Cells สำหรับ .NET ให้ความสามารถใ�
 
 ### [ตั้งค่าไดเรกทอรีและสร้างเวิร์กบุ๊กด้วย Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 เรียนรู้วิธีการจัดโครงสร้างไดเรกทอรีโครงการของคุณอย่างเหมาะสมและสร้างเวิร์กบุ๊ก Excel ด้วยโปรแกรมโดยใช้ Aspose.Cells สำหรับ .NET บทช่วยสอนนี้สาธิตแนวทางปฏิบัติที่ดีที่สุดสำหรับการจัดระเบียบไฟล์และการจัดการเวิร์กบุ๊กในแอปพลิเคชัน .NET
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

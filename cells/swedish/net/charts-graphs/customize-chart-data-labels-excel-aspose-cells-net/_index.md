@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in formtypen för dataetiketter i diagram med Aspose.Cells .NET
 
 ## Introduktion
@@ -151,11 +144,3 @@ Testa att implementera den här lösningen idag för att förändra dina datapre
 - **Gratis provperiod**Börja med en gratis provperiod idag på [Aspose Gratis Testperioder](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Utvärdera Aspose.Cells fullständigt genom att förvärva en tillfällig licens från [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner eller sök hjälp i [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

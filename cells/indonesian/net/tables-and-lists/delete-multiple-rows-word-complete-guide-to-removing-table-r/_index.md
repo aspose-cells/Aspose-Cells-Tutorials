@@ -30,10 +30,6 @@ title: Menghapus Beberapa Baris di Word – Panduan Lengkap Menghapus Baris Tabe
 url: /id/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Beberapa Baris Word – Panduan Lengkap Menghapus Baris Tabel
 
 Pernah perlu **menghapus beberapa baris word** dalam dokumen tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian—banyak pengembang mengalami kendala yang sama saat mencoba memangkas tabel sambil mempertahankan header tetap utuh.  
@@ -205,8 +201,3 @@ Tutorial berikut membahas topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Menyisipkan dan Menghapus Baris di Excel dengan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Hapus Beberapa Baris di Excel dengan Aspose.Cells .NET: Panduan Komprehensif untuk Manipulasi Data](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Hapus Beberapa Baris di Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

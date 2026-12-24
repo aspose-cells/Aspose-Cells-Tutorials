@@ -68,10 +68,6 @@ url: /ko/java/cell-operations/aspose-cells-java-column-iteration-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java 반복으로 대용량 엑셀 파일 처리
 
 Aspose.Cells for Java와 함께 Excel 스프레드시트에서 데이터 조작의 힘을 활용하세요! 이 포괄적인 가이드는 Excel 파일의 열을 반복하는 방법을 단계별로 안내하며, 특히 **대용량 엑셀 파일을 처리**해야 할 때 이 기능을 효과적으로 활용하는 방법을 보여줍니다.
@@ -257,10 +253,3 @@ A: JAR가 프로젝트 종속성에 포함되어 있고 버전 충돌이 없는�
 - [Aspose.Cells for Java를 사용한 차트 없는 Excel 파일 로드 방법: 종합 가이드](/cells/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Aspose.Cells를 이용한 Java에서 Excel 행 로드 및 반복: 종합 가이드](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java/)
 - [Java에서 워크북 작업 마스터하기: Aspose.Cells로 Excel 파일 로드 및 명명된 범위 관리](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

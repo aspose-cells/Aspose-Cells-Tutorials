@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: تحميل المصنفات بدون بيانات المخطط
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة مصنفات Excel بكفاءة أمرًا بالغ الأهمية للشركات التي تسعى إلى تبسيط سير عمل معالجة البيانات لديها. ومع ذلك، قد يكون تحميل ملفات Excel كبيرة الحجم أحيانًا مستهلكًا للموارد وغير ضروري، خاصةً عندما لا تحتاج إلى جميع عناصر المصنف، مثل المخططات البيانية. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells for .NET لتحميل مصنفات Excel مع استبعاد بيانات المخططات البيانية، وهي ميزة تُحسّن الأداء والكفاءة بشكل كبير.
@@ -165,11 +158,3 @@ workbook.Save(OutputDir + "outputLoadTemplateWithoutCharts.pdf", SaveFormat.Pdf)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 قم بتنفيذ هذه الخطوات لتحسين قدرات التعامل مع البيانات في تطبيقك باستخدام Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

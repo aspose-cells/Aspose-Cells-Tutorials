@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-tabeller: Konvertera till intervall med Aspose.Cells .NET
 
 datahanteringens värld kan konvertering av Excel-tabeller till intervall vara banbrytande när du behöver större flexibilitet eller specifik funktionalitet som standardtabellfunktioner inte erbjuder. Den här omfattande guiden guidar dig genom hur du använder Aspose.Cells för .NET för att sömlöst konvertera en Excel-tabell till ett intervall. Oavsett om du automatiserar rapporter, integrerar med andra system eller helt enkelt förfinar dina datahanteringsfärdigheter i C#, är den här handledningen skräddarsydd just för dig.
@@ -160,11 +153,3 @@ Redo att omsätta dina nyfunna kunskaper i praktiken? Kom igång genom att imple
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells för .NET idag och lås upp den fulla potentialen av Excel-datamanipulation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

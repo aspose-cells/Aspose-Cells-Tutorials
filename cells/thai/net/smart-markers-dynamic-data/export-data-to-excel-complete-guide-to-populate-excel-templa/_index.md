@@ -43,10 +43,6 @@ title: ส่งออกข้อมูลไปยัง Excel – คู่�
 url: /th/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกข้อมูลไปยัง Excel – คู่มือเต็มด้วย Smart Markers
 
 เคยสงสัยไหมว่า จะ **export data to Excel** อย่างไรโดยไม่ต้องเขียนโค้ดซ้ำซากหลายร้อยบรรทัด? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนมักเจออุปสรรคเมื่อจำเป็นต้องเติมข้อมูลลงในเทมเพลตสเปรดชีตที่มีโครงสร้างแบบลำดับชั้น—เช่น รายงาน master‑detail, ใบแจ้งหนี้ หรือสรุปคำสั่งซื้อ ข่าวดีคือ? ด้วย Smart Markers ของ Aspose.Cells คุณสามารถ **populate Excel template** ด้วยการเรียกครั้งเดียว, เพิ่ม **detail sheet** โดยอัตโนมัติ, และสุดท้าย **save workbook xlsx** ได้โดยไม่มีความยุ่งยาก
@@ -210,8 +206,3 @@ workbook.Save("filled-report.xlsx", SaveFormat.Xlsx);
 - [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [อัตโนมัติการทำงานของ Excel Workbook ด้วย Aspose.Cells .NET: ใช้ Smart Markers เพื่อประมวลผลข้อมูลอย่างมีประสิทธิภาพ](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [เชี่ยวชาญ Smart Markers ของ Aspose.Cells .NET สำหรับการบูรณาการข้อมูลใน Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

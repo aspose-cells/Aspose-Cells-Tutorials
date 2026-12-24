@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behalten Sie das einfache Anführungszeichen als Präfix für Zellenwerte oder Zellbereiche in Excel bei
 
 ## Einführung
@@ -205,11 +199,3 @@ Besuchen Sie die [Support-Forum](https://forum.aspose.com/c/cells/9) für die Un
 
 ### Kann ich Aspose.Cells ohne Kauf ausprobieren?  
 Absolut! Sie können auf eine kostenlose Testversion zugreifen [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

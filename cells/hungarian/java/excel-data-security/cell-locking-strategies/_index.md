@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellazárási stratégiák
-
 
 ## Bevezetés
 
@@ -140,11 +133,3 @@ Igen, az Aspose.Cells for Java segítségével feltételesen zárolhatja a cell�
 ### Hogyan tesztelhetem a cellazárási stratégiáimat?
 
 A cellazárolási stratégiák hatékonyságának biztosítása érdekében alaposan tesztelje azokat különböző forgatókönyvekkel és felhasználói szerepkörökkel. Ellenőrizze, hogy a zárolási szabályok összhangban vannak-e az adatbiztonsági céljaival.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

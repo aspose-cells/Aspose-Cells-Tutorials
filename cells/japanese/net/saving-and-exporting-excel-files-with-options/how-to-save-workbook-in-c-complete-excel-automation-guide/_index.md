@@ -21,10 +21,6 @@ title: C#でワークブックを保存する方法 – 完全なExcel自動化�
 url: /ja/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でワークブックを保存する方法 – 完全なExcel自動化ガイド
 
 データを加工した後、**ワークブックを保存する方法**を知りたくありませんか？ あなたは一人ではありません。画面上ではレポートが完璧に見えても、ディスクに書き込めない壁にぶつかる開発者は多いです。このチュートリアルでは、**ワークブックを保存する方法**を示すだけでなく、**Excelの読み込み方法**、**シートの作成方法**、**シートの再利用方法**、そして**レポートの生成方法**もすべて Aspose.Cells を使って解説します。
@@ -187,8 +183,3 @@ namespace ExcelReportDemo
 次のチャレンジはどうですか？ 注文数量を可視化するチャートを追加したり、下流処理用に CSV 形式で出力したりしてみましょう。ロード、プロセス、セーブという同じ原則が適用されるので、多くのレポート作成タスクでこのパターンを再利用できるはずです。
 
 問題が発生したり、拡張アイデアがあればぜひコメントを残してください。コーディングを楽しみながら、**ワークブックを保存する** という作業を思い通りに実現できる快適さを体感してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

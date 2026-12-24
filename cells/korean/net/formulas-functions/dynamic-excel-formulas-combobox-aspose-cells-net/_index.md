@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 동적 Excel 수식 및 콤보 상자 구현
 
 ## 소개
@@ -173,12 +166,3 @@ chart.NSeries.CategoryData = "=$D$15:$I$15";
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 통해 동적이고 인터랙티브한 Excel 보고서를 쉽게 만들 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

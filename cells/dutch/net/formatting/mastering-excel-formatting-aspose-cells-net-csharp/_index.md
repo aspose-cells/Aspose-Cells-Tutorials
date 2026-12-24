@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevenspresentatie onder de knie krijgen met Aspose.Cells .NET: een stapsgewijze handleiding voor het opmaken van Excel-cellen in C#
 
 ## Invoering
@@ -194,11 +187,3 @@ Voor verdere verkenning kunt u overwegen Aspose.Cells te integreren met andere g
 - **Gratis proefperiode:** [Probeer Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

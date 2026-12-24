@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan dan Tampilan Tabel Pivot Secara Terprogram di .NET
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Aspose.Cells menyediakan berbagai gaya yang telah ditentukan sebelumnya, yang da
 Anda dapat membuat tabel pivot di Excel menggunakan tab "Sisipkan" pada bilah alat dan memilih "Tabel Pivot" dari opsi yang tersedia.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat menemukan bantuan di forum Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

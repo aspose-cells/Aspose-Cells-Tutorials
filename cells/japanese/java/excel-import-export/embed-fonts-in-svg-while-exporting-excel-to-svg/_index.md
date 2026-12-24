@@ -51,10 +51,6 @@ title: ExcelをSVGにエクスポートする際にフォントをSVGに埋め�
 url: /ja/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を SVG にエクスポートする際のフォント埋め込み
 
 Excel を SVG にエクスポートする際に **フォントを SVG に埋め込む** 必要がある場合、このチュートリアルでは Aspose.Cells for Java を使用した具体的な手順を示します。また、**印刷範囲の設定**、**印刷オプションの設定**、そして **WRAPCOLS 関数の使用** によってレイアウトを失わずにデータを整形する方法もカバーします。
@@ -223,8 +219,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [Aspose.Cells for .NET を使用した Excel の印刷範囲の設定方法](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Aspose.Cells Net で Excel の印刷範囲を設定する](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Aspose.Cells Net で Excel の印刷範囲を設定する](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

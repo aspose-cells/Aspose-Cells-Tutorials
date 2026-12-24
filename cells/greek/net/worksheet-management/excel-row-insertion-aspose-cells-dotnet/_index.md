@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εισαγάγετε και να συμπληρώσετε γραμμές στο Excel με το Aspose.Cells .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -175,12 +168,3 @@ TimeSpan time = end - start;
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Βουτήξτε στο Aspose.Cells για .NET και ξεκλειδώστε όλες τις δυνατότητες χειρισμού αρχείων Excel στα έργα σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

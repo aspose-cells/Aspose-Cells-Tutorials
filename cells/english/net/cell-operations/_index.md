@@ -5,13 +5,6 @@ weight: 4
 url: "/net/cell-operations/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cell Operations with Aspose.Cells for .NET
 
 ## Introduction
@@ -101,12 +94,3 @@ Learn how to unmerge merged cells in Excel with Aspose.Cells for .NET. This guid
 
 ### [Update Revision Log Days in Shared Excel with Aspose.Cells](./update-revision-logs-days-aspose-cells-net)
 Master the process of updating revision history logs in shared Excel workbooks. This tutorial shows how to manipulate the revision tracking features programmatically for better document management in collaborative environments.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

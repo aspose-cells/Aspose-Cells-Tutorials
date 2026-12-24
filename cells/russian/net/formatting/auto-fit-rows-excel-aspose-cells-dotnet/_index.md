@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоподбора строк в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -168,12 +161,3 @@ A5: Да, он достаточно универсален, чтобы инте�
 - **Поддерживать:** [Поддержка форума Aspose](https://forum.aspose.com/c/cells/9)
 
 Следуя этому всеобъемлющему руководству, вы теперь готовы эффективно управлять высотой строк в Excel с помощью Aspose.Cells для .NET, гарантируя, что ваши данные всегда будут выглядеть наилучшим образом. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

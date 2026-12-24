@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất các thuộc tính tùy chỉnh từ Excel sang PDF bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -207,11 +200,3 @@ Sẵn sàng nâng cao kỹ năng của bạn lên một tầm cao mới? Hãy th
 - **Tải về**: Truy cập Aspose.Cells từ [Trang phát hành](https://releases.aspose.com/cells/net/)
 - **Mua & Dùng thử**: Nhận bản dùng thử miễn phí hoặc mua giấy phép qua [Liên kết mua hàng](https://purchase.aspose.com/buy)
 - **Ủng hộ**: Cần giúp đỡ? Truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

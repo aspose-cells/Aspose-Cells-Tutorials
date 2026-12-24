@@ -63,10 +63,6 @@ title: Megjegyzés hozzáadása Excelhez C#‑val – Teljes lépésről‑lép�
 url: /hu/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelhez megjegyzés hozzáadása C#‑vel – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **add comment to Excel** egy C# alkalmazásból anélkül, hogy manuálisan megnyitnád a fájlt? Nem vagy egyedül. Sok fejlesztőnek programozott módon kell **write comment to cell** – legyen szó audit nyomokról, felülvizsgáló megjegyzésekről vagy dinamikus jelentésekről. Ebben az útmutatóban egy tiszta, vég‑ponttól‑végig megoldáson vezetünk keresztül, amely az Aspose.Cells Smart Marker funkcióját használja, és bemutatjuk minden lépés „miértjét”, hogy a mintát saját projektjeidhez is adaptálhasd.
@@ -311,8 +307,3 @@ A: Gyakorlatilag az Excel legfeljebb 32 767 karakteres megjegyzéseket támoga
 - [Megjegyzés hozzáadása képpel Excelben](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java‑val: Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Megjegyzés képpel Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

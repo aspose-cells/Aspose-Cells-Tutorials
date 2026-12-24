@@ -25,10 +25,6 @@ title: Membuat Workbook Excel C# – Panduan Langkah-demi-Langkah untuk Menulis 
 url: /id/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel C# – Tulis Tanggal & Simpan sebagai XLSX
 
 Pernah membutuhkan **create Excel workbook C#** dari awal dan tidak yakin bagaimana cara mendapatkan nilai tanggal yang tepat ke dalam sel? Anda tidak sendirian. Dalam banyak aplikasi bisnis hal pertama yang Anda lakukan adalah menghasilkan spreadsheet, dan saat Anda mencoba memasukkan tanggal era Jepang API melemparkan masalah.  
@@ -236,8 +232,3 @@ Kami telah membahas skenario lengkap **create Excel workbook C#**: menginisialis
 Siap untuk langkah selanjutnya? Cobalah mengekspor seluruh tabel data, menambahkan rumus, atau menghasilkan diagram—semua dengan API Aspose.Cells yang sama. Jika Anda menemukan keanehan, komunitas Aspose aktif, dan dokumentasi resmi menyediakan penjelasan lebih dalam tentang styling, pivot table, dan lainnya.
 
 Selamat coding, semoga spreadsheet Anda selalu terbuka tanpa satu pun peringatan “We found a problem”! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

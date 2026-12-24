@@ -56,10 +56,6 @@ title: C# में Excel वर्कबुक बनाना – सेल्
 url: /hi/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook C# बनाना – सेल में एरे डालने की पूर्ण गाइड
 
 क्या आपको कभी **create excel workbook c#** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि पूरी एरे को एक ही Excel सेल में कैसे डालें? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपके पास मानों की एक सूची होती है—जैसे प्रोडक्ट कोड या टैग—और आप चाहते हैं कि वे `A, B, C` के रूप में एक ही सेल में दिखें, न कि कई पंक्तियों में फैले हों। अच्छी खबर यह है कि Aspose.Cells का SmartMarker इंजन इसे बहुत आसान बना देता है।
@@ -257,8 +253,3 @@ worksheet.Cells["B2"].PutValue(joined);
 - [Aspose.Cells for .NET का उपयोग करके Excel Workbook को ODS के रूप में कैसे बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [ASP.NET में Aspose.Cells का उपयोग करके Excel Workbook को PDF के रूप में बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose Cells Dotnet के साथ Excel Workbook बनाएं और सहेजें](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc phát hiện tệp và kiểm tra mã hóa với Aspose.Cells Java
 
 ## Giới thiệu
@@ -187,11 +180,3 @@ Sẵn sàng áp dụng những kỹ năng này vào thực tế? Hãy thử áp 
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Nâng cao trình độ lập trình Java của bạn bằng cách khai thác sức mạnh của Aspose.Cells. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

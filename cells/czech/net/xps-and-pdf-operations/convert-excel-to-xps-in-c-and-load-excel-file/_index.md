@@ -46,10 +46,6 @@ title: Převod Excelu na XPS v C# a načtení souboru Excel
 url: /cs/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-and-load-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu na XPS v C# a načtení souboru Excel
 
 Pokud potřebujete **převést Excel na XPS** při práci v .NET prostředí, tento návod vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který načte sešit Excelu v C# a uloží jej jako XPS dokument, takže můžete převod začlenit do jakéhokoli automatizačního pipeline.
@@ -250,8 +246,3 @@ Následující tutoriály se zabývají úzce souvisejícími tématy, která st
 - [převod excelu na xps pomocí C# – Kompletní průvodce](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
 - [Jak převést listy Excelu do formátu XPS pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Převod Excelu na XPS pomocí Aspose.Cells pro Java: krok za krokem průvodce](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

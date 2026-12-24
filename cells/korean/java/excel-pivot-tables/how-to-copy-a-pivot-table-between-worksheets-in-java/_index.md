@@ -53,10 +53,6 @@ title: Java에서 워크시트 간 피벗 테이블 복사 방법
 url: /ko/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 워크시트 간 피벗 테이블 복사 방법
 
 같은 워크북 내에서 한 시트에서 다른 시트로 **피벗 테이블 복사 방법**이 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. 피벗 테이블이 포함된 원본 범위를 복사하고, 기능을 유지하며, 결과를 검증하는 방법을 Aspose.Cells for Java를 사용해 보여드립니다.
@@ -228,8 +224,3 @@ Pivot table copied successfully.
 - [Java에서 범위 복사 방법 – Aspose.Cells로 피벗 테이블 복사](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Java에서 피벗 테이블 복사 – 완전한 Aspose.Cells 가이드](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Excel 피벗 테이블 복사 – Java 사용 단계별 가이드](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

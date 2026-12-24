@@ -52,10 +52,6 @@ title: Establecer formato de moneda al importar datos a Excel usando C#
 url: /es/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer formato de moneda al importar datos a Excel con C#
 
 Si necesitas **establecer el formato de moneda** en una hoja de Excel, esta guía te muestra cómo **establecer el formato numérico** y aplicar estilo a las columnas mientras realizas una **importación de hoja de cálculo**. Verás un ejemplo completo y ejecutable que asigna el formato numérico correcto a cada columna de un `DataTable` e importa los datos con el estilo deseado.
@@ -216,8 +212,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Ejemplo completo y ejecutable
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -225,8 +219,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

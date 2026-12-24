@@ -48,10 +48,6 @@ title: Create Custom Property Aspose – Complete Excel Guide
 url: /net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Custom Property Aspose – Complete Excel Guide
 
 Ever wondered how to **create custom property aspose** for an Excel workbook without diving into VBA? You’re not alone. In many reporting scenarios you need to tag a sheet with a *ReportId* or some metadata that lives right inside the file. Luckily Aspose.Cells makes that a breeze, and in this tutorial you’ll see exactly how to add custom property excel, retrieve custom property value, and even read excel file aspose in a few lines of C#.
@@ -189,17 +185,10 @@ We showed how to **create custom property aspose** by loading a workbook, adding
 
 Give it a try in your next reporting project—your future self will thank you for the tidy, searchable metadata you’ve embedded directly into the spreadsheet. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

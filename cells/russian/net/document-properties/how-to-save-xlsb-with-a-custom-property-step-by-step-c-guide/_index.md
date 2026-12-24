@@ -25,10 +25,6 @@ title: Как сохранить XLSB с пользовательским сво
 url: /ru/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить XLSB с пользовательским свойством – Полный учебник C#
 
 Когда‑нибудь задумывались **как сохранить XLSB**, после того как прикрепили к листу метаданные? Возможно, вы создаёте финансовую панель и хотите пометить каждый лист его отделом, или просто хотите вложить дополнительную информацию, не являющуюся данными ячеек. Короче, вам нужно **открыть файл XLSB**, **создать пользовательское свойство**, а затем **сохранить книгу** без нарушения бинарного формата.
@@ -240,11 +236,4 @@ namespace XlsbCustomPropertyDemo
 
 Если вам понравился этот учебник, поставьте лайк, поделитесь им с коллегами или оставьте комментарий с вашим кейсом. Приятного кодинга, и пусть ваши таблицы всегда будут хорошо аннотированы!  
 
-
-
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

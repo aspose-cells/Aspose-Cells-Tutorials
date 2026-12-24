@@ -23,10 +23,6 @@ title: Excel als HTML speichern mit fixierten Bereichen – Vollständiger C#‑
 url: /de/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel als HTML speichern – Vollständiger C# Leitfaden
 
 Haben Sie jemals **Excel als HTML speichern** müssen, waren sich aber Sorgen, dass die eingefrorenen Zeilen oder Spalten verschwinden könnten? Sie sind nicht allein. In diesem Leitfaden zeigen wir Ihnen **wie man Excel HTML exportiert**, wobei wir die praktischen Freeze‑Pane‑Funktionen beibehalten, und zwar mit der beliebten Aspose.Cells‑Bibliothek für .NET.
@@ -245,8 +241,3 @@ class FullExportDemo
 ```
 
 Führen Sie das Programm (`dotnet run`) aus und Sie erhalten
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

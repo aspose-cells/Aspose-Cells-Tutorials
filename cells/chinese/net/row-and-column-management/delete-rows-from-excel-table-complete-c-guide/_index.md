@@ -42,10 +42,6 @@ title: 从 Excel 表格中删除行 – 完整 C# 指南
 url: /zh/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 表中删除行 – 完整 C# 指南
 
 如果您需要在 .NET 项目中 **delete rows from Excel table**，本教程将向您展示一种可靠的实现方式。无论是清理导入的数据还是精简报告，您都将看到如何在 Excel 中删除数据行，同时 API 会自动 **protect header row excel**，防止意外删除标题行。
@@ -209,8 +205,3 @@ Deletion prevented: Cannot delete the header row of a table.
 - [使用 Aspose.Cells .NET 在 Excel 中删除多行：数据操作的完整指南](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 在 Excel 中插入和删除行：完整指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [使用 Aspose.Cells .NET 在 Excel 中删除空白行：数据清理指南](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

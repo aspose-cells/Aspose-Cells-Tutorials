@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení škálovatelné šířky sloupce programově v Excelu
 
 ## Zavedení
@@ -103,11 +97,3 @@ Licenci si můžete zakoupit přímo od Aspose na jejich [stránka nákupu](http
 Kromě HTML můžete převádět soubory Excelu do formátů jako XLSX, CSV, PDF a dalších!
 ### Jak mohu získat podporu pro Aspose.Cells?
 Podporu můžete získat na webu Aspose. [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用内容类型属性
 
 ## 介绍
@@ -129,11 +123,3 @@ Aspose.Cells for .NET 是一个功能强大的库，用于在 .NET 应用程序�
 
 ### 在哪里可以找到更多文档？
 如需更详细的指导，请参阅 [Aspose.Cells文档](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

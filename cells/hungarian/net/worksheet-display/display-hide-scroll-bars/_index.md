@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Görgetősávok megjelenítése vagy elrejtése a munkalapon
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Bár az Aspose.Cells ingyenes próbaverziót kínál, az összes funkció felold
 A könyvtár számos funkciót támogat, mint például az olvasás, írás, táblázatok formázása és összetett számítások elvégzése.
 ### Hol találok további dokumentációt?  
 Az Aspose.Cells összes funkciójáról és funkciójáról átfogó dokumentációt talál. [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

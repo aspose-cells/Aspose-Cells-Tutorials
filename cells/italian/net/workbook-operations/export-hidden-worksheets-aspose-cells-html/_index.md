@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Esportazione di fogli di lavoro nascosti in HTML con Aspose.Cells per .NET
 
 ## Introduzione
@@ -164,11 +157,3 @@ A5: Assicurati che la configurazione della licenza sia corretta e di aver applic
 - **Prova gratuita:** [Prova Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Fai domanda qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

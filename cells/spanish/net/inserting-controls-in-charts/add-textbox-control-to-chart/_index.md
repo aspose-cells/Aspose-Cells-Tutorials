@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar control de cuadro de texto al gráfico
 
 ## Introducción
@@ -166,11 +160,3 @@ Puede acceder a documentación completa [aquí](https://reference.aspose.com/cel
 
 ### ¿Cómo puedo obtener ayuda si encuentro problemas?
 Puede buscar ayuda a través del foro de soporte de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

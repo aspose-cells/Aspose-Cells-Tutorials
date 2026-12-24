@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel चार्ट को SVG के रूप में कैसे निर्यात करें
 
 ## परिचय
@@ -153,11 +146,3 @@ chart.toImage(outDir + "ECharttoSVG_out.svg", opts);
 - **क्रय लाइसेंस:** [Aspose खरीद](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** [एस्पोज ट्रायल](https://releases.aspose.com/cells/java/)
 - **सहयता मंच:** [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

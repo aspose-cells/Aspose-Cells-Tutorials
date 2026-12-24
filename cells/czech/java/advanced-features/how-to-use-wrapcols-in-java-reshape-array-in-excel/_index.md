@@ -35,10 +35,6 @@ title: jak použít wrapcols v Javě – přetvořit pole v Excelu
 url: /cs/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít wrapcols v Javě – přetvořit pole v Excelu
 
 Pokud potřebujete **how to use wrapcols** převést plochý seznam hodnot na víceřádkový rozsah, tento průvodce vám ukáže přesné kroky. Uvidíte **excel wrapcols example**, který přetvoří 1‑D pole na blok 3 řádky × 2 sloupce, a naučíte se, jak **save workbook to file** s Aspose.Cells.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak otevřít Excel soubor pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Jak vytvořit a sloučit Excel sešity pomocí Aspose.Cells pro Java | Kompletní průvodce](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Jak renderovat listy Excelu jako obrázky pomocí Aspose.Cells pro Java (Operace sešitu)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

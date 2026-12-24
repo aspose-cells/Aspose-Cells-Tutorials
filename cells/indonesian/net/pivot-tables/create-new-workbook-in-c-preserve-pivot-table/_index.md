@@ -23,10 +23,6 @@ title: Buat Workbook Baru di C# – Pertahankan Tabel Pivot
 url: /id/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Baru di C# – Pertahankan Pivot Table
 
 Pernahkah Anda perlu **create new workbook** di C# yang berisi salinan persis dari pivot table dari file lain? Anda bukan satu-satunya. Dalam banyak pipeline pelaporan, pivot table adalah inti analisis, dan kehilangan definisinya saat Anda memindahkan data adalah mimpi buruk.
@@ -185,8 +181,3 @@ Kami baru saja menunjukkan cara **create new workbook** di C# dan **copy pivot t
 Langkah selanjutnya? Coba ubah rentang yang disalin untuk menyertakan grafik yang merujuk ke pivot yang sama, atau bereksperimen dengan `PasteOptions` untuk mempertahankan format secara tepat. Pola yang sama bekerja untuk objek Aspose.Cells lainnya seperti tabel dan named ranges, jadi silakan kembangkan.
 
 Ada tantangan yang Anda hadapi—mungkin pivot yang mengambil data dari DB eksternal, atau workbook yang berada di cloud? Tinggalkan komentar di bawah, dan kami akan mengatasinya bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

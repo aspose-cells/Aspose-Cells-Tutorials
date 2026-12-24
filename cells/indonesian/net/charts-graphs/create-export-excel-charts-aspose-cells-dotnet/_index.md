@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan dan Ekspor Bagan Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -223,12 +216,3 @@ Bereksperimenlah dengan gaya bagan tambahan dan jelajahi fitur Aspose.Cells lain
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda telah membekali diri dengan pengetahuan untuk membuat diagram Excel yang menarik menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के लिए Excel टिप्पणियाँ और एनोटेशन ट्यूटोरियल
 
 हमारी टिप्पणियाँ और एनोटेशन ट्यूटोरियल आपको दिखाते हैं कि जावा के लिए Aspose.Cells का उपयोग करके Excel दस्तावेज़ों में सहयोगी सुविधाओं को कैसे लागू किया जाए। ये चरण-दर-चरण मार्गदर्शिकाएँ सेल टिप्पणियाँ बनाना और उन्हें फ़ॉर्मेट करना, थ्रेडेड चर्चाओं को प्रबंधित करना, टिप्पणी दृश्यता को नियंत्रित करना और प्रोग्रामेटिक रूप से समीक्षा टूल के साथ काम करना शामिल करती हैं। प्रत्येक ट्यूटोरियल में व्यावहारिक जावा कोड उदाहरण शामिल हैं जो टीम सहयोग का समर्थन करने के लिए व्याख्यात्मक नोट्स और फ़ीडबैक तंत्र के साथ अपनी स्प्रेडशीट को बेहतर बनाने का तरीका प्रदर्शित करते हैं।
@@ -22,7 +15,6 @@
 - संपूर्ण कोड उदाहरणों के साथ चरण-दर-चरण कार्यान्वयन
 - सर्वोत्तम अभ्यास और अनुकूलन तकनीकें
 - टिप्पणियों और टिप्पणियों में आम चुनौतियों के समाधान
-
 
 ## उपलब्ध ट्यूटोरियल
 
@@ -67,12 +59,3 @@ Java के साथ Aspose.Cells का उपयोग करके Excel म
 - [Java के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

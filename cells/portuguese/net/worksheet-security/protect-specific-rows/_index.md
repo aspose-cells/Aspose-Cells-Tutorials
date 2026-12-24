@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteja linhas específicas na planilha usando Aspose.Cells
 
 ## Introdução
@@ -119,11 +113,3 @@ Você pode desbloquear células específicas acessando seu estilo e definindo o 
 Sim, você pode proteger a planilha inteira aplicando proteção a todas as células e não deixando nenhuma célula desbloqueada.
 ### Como posso desproteger uma planilha?  
 Você pode remover a proteção ligando para o `Unprotect` método na planilha e fornecendo a senha de proteção (se houver uma definida).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

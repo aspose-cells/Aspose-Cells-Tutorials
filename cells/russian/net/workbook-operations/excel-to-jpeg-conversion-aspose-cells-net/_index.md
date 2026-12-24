@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте таблицы Excel в изображения JPEG с помощью Aspose.Cells для .NET
 
 В современном быстро меняющемся мире эффективное преобразование листов Excel в изображения может оптимизировать рабочие процессы и улучшить презентации. Это руководство проведет вас через преобразование листов Excel в изображения JPEG с помощью Aspose.Cells для .NET — мощной библиотеки, которая упрощает задачи по обработке файлов.
@@ -148,11 +141,3 @@ bitmap.Save(outputDir + "SheetImage.out.jpg");
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

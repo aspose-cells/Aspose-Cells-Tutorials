@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать книгу Excel с помощью Aspose.Cells и изображений в Java
 
 ## Введение
@@ -207,12 +200,3 @@ class Person {
 ## Заключение
 
 Следуя этому руководству, вы узнали, как интегрировать изображения в рабочие книги Excel с помощью Java и Aspose.Cells. Этот метод бесценен для улучшения отчетов и презентаций с визуальным контентом.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

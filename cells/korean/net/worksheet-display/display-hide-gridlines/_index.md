@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 눈금선 표시 또는 숨기기
 
 ## 소개
@@ -86,12 +80,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 다양한 기능이나 고�
 물론입니다! Aspose.Cells는 매우 다재다능하며 셀 서식 지정, 수식 추가 등 워크시트 조작을 위한 다양한 속성을 제공합니다.
 ### Aspose.Cells 사용에 대한 지원은 어디에서 받을 수 있나요?
 Aspose.Cells에 대한 지원 및 질문은 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

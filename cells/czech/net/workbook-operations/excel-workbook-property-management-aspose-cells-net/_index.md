@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy vlastních vlastností v sešitu Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -174,11 +167,3 @@ A5: Aspose.Cells bezproblémově podporuje starší (.xls) i moderní (.xlsx) fo
 - **Bezplatná zkušební verze**Vyzkoušejte Aspose.Cells s bezplatnou zkušební verzí přes [tento odkaz](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Získejte dočasnou licenci pro plný přístup od [Stránka s dočasnou licencí společnosti Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se ke komunitě a vyhledejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

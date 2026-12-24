@@ -30,10 +30,6 @@ title: Vložení písem do XPS pomocí C# – Kompletní programovací průvodce
 url: /cs/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení fontů do XPS pomocí C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **embed fonts in XPS**, ale nebyli jste si jisti, které příznaky API nastavit? Nejste v tom sami – mnoho vývojářů narazí na tento problém při exportu PDF nebo jiných dokumentů do formátu XPS. Dobrá zpráva? S několika řádky C# a správnými možnostmi můžete vložit tyto fonty do souboru XPS a zajistit konzistentní vykreslování všude.
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Excel do XPS pomocí Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Jak extrahovat fonty ze souborů Excel pomocí Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel do PNG, TIFF, PDF s vlastními fonty v .NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

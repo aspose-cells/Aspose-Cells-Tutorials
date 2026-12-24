@@ -22,10 +22,6 @@ title: 사용자 정의 속성을 사용하여 XLSB 저장하기 – 단계별 C
 url: /ko/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB 파일을 사용자 정의 속성으로 저장하는 방법 – 완전한 C# 튜토리얼
 
 시트에 메타데이터를 첨부한 후 **XLSB를 저장하는 방법**이 궁금하셨나요? 재무 대시보드를 구축하면서 각 워크시트에 부서를 태그해야 하거나, 셀 데이터와는 별도로 추가 정보를 삽입하고 싶을 수도 있습니다. 요약하면 **XLSB 파일을 열고**, **사용자 정의 속성을 생성한 뒤**, 바이너리 형식을 손상시키지 않고 **워크북을 저장**해야 합니다.
@@ -230,8 +226,3 @@ A: 동일한 방법으로 가져옵니다: `var dept = worksheet.CustomPropertie
 이 튜토리얼이 도움이 되었다면 좋아요를 눌러주시고, 팀원과 공유하거나 아래에 여러분만의 활용 사례를 댓글로 남겨 주세요. 즐거운 코딩 되시길 바라며, 스프레드시트가 항상 잘 주석 달려 있기를 바랍니다!
 
 ![XLSB 파일을 열고, 사용자 정의 속성을 추가하고, 워크북을 저장하는 흐름을 보여주는 다이어그램 – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

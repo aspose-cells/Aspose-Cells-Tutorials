@@ -19,10 +19,6 @@ title: 如何將樞紐分析表另存為圖片 – 步驟教學
 url: /zh-hant/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將樞紐分析表另存為影像 – 完整 C# 教學
 
 有沒有想過直接從 Excel 工作表中 **how to save pivot**，而不必手動開啟檔案？你並不是唯一有此需求的人。在許多報表流程中，樞紐分析表是最終的視覺呈現，而下一步——將它嵌入 PDF、透過電郵發送，或放到儀表板上——都需要靜態影像。好消息是，只要幾個 API 呼叫，就能 **how to save pivot**，完全不需要使用者介面互動。
@@ -247,8 +243,3 @@ namespace PivotExportDemo
 對於特殊情況、授權或效能有任何疑問嗎？在下方留言，我們會回覆。祝開發順利！ 
 
 ![如何儲存樞紐分析表](/images/pivot-save-example.png "如何儲存樞紐分析表")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

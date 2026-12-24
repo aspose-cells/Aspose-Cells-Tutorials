@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi File Excel ke HTML dengan Tooltip di .NET
 
 ## Bevezetés
@@ -111,7 +105,6 @@ Ya, Anda dapat mengatur tooltips khusus secara manual untuk sel individual mengg
 ### Apakah mungkin untuk mengubah berkas Excel dengan beberapa lembar menjadi satu berkas HTML?
 Ya! Aspose.Cells memungkinkan Anda mengontrol bagaimana beberapa lembar ditangani selama konversi. Anda dapat mengekspor semua lembar sebagai halaman HTML terpisah atau menggabungkannya menjadi satu berkas.
 
-
 ### Bisakah saya menyesuaikan tampilan tooltip dalam HTML?
 Sementara Aspose.Cells menambahkan keterangan alat dasar, Anda dapat menatanya lebih lanjut menggunakan CSS dan JavaScript dalam berkas HTML Anda setelah konversi.
 
@@ -120,11 +113,3 @@ Aspose.Cells mendukung berbagai format Excel termasuk `.xlsx`, `.xls`, és `.xls
 
 ### Kipróbálhatom ingyen az Aspose.Cells-t?
 Igen, az Aspose kínál egy [Ingyenes próbaverzió](https://releases.aspose.com/) untuk semua produknya, sehingga Anda dapat menjelajahi kemampuannya secara lengkap sebelum memutuskan untuk membeli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

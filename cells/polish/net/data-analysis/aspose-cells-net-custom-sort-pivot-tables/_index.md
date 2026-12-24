@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Niestandardowe sortowanie w tabelach przestawnych z Aspose.Cells dla .NET
 
 ## Wstęp
@@ -165,11 +158,3 @@ Aby uzyskać bardziej szczegółowe informacje i dokumentację na temat Aspose.C
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję, aby odblokować pełne funkcje do oceny [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/)
 
 Poznaj Aspose.Cells .NET i już dziś zrewolucjonizuj swoje umiejętności manipulowania danymi w programie Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

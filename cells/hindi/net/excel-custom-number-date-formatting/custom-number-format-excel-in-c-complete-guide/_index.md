@@ -25,10 +25,6 @@ title: C# में एक्सेल के कस्टम नंबर फ�
 url: /hi/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम नंबर फ़ॉर्मेट एक्सेल – फुल‑स्टैक C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि C# से सीधे **custom number format excel** शैली कैसे लागू करें? शायद आपने DataTable को स्प्रेडशीट में डंप करने की कोशिश की होगी, लेकिन केवल साधारण संख्याएँ, कोई रंग नहीं, और कोई मुद्रा फ़ॉर्मेट नहीं देखी। यह एक सामान्य समस्या है—विशेषकर जब आपको स्टेकहोल्डर्स के लिए एक पॉलिश्ड रिपोर्ट चाहिए।
@@ -288,8 +284,3 @@ Aspose उन सभी कॉलमों पर डिफ़ॉल्ट श�
 ## निष्कर्ष
 
 हमने वह सब कवर किया है जो आपको C# से **custom number format excel** फ़ाइलें बनाने के लिए चाहिए: `DataTable` से डेटा निकालना, **import datatable to excel**, **set column background color** लागू करना, **format column as currency** का उपयोग करना, और अंत में **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

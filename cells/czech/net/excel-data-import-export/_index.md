@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import a export dat z Excelu
 
 ## Zavedení
@@ -65,11 +59,3 @@ Kompletní průvodce, jak pomocí Aspose.Cells importovat data z JSON souborů d
 Naučte se převést JSON soubor do formátu XLSX pomocí Aspose.Cells pro .NET v jazyce C#.
 ### [Jak importovat DataTable do listu Excel pomocí C#](./how-to-import-datatable-into-an-excel-worksheet-using-c/)
 Naučte se importovat DataTable do listu Excel v C# pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

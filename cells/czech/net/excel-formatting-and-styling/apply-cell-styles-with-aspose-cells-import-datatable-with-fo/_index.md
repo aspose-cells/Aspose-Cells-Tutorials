@@ -56,10 +56,6 @@ title: Použijte styly buněk s Aspose.Cells – Importujte DataTable s formáto
 url: /cs/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití stylů buněk s Aspose.Cells – Import DataTable s formátováním
 
 Už jste se někdy zamýšleli, jak **aplikovat styly buněk**, když načítáte `DataTable` do listu Excel? Nejste jediní. V mnoha scénářích reportování potřebujete, aby data vypadala dobře hned po vytvoření – bez ručního formátování později. Dobrou zprávou je, že Aspose.Cells to umožňuje snadno **importovat s formátováním**, takže vaše řádky mohou být červené nebo modré, tučné nebo jakékoliv jiné.
@@ -275,8 +271,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Jak nastavit styly písma v Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Jak aplikovat stín textu v Excelu pomocí Aspose.Cells .NET: průvodce krok za krokem](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

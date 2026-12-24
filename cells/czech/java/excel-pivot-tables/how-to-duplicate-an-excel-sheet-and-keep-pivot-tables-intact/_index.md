@@ -61,10 +61,6 @@ title: Jak duplikovat list v Excelu a zachovat kontingenční tabulky v neporuš
 url: /cs/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak duplikovat list v Excelu a zachovat kontingenční tabulky v Java
 
 Pokud potřebujete **duplikovat list v Excelu** a zachovat všechny kontingenční tabulky, tento průvodce vám přesně ukáže, jak na to. Uvidíte stručné řešení, které kopíruje list, kopíruje konkrétní oblast a dokonce kopíruje kontingenční tabulku do jiného sešitu – vše v čisté Javě pomocí Aspose.Cells.
@@ -215,8 +211,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

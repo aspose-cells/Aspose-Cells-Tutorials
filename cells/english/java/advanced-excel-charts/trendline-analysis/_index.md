@@ -76,10 +76,6 @@ url: /java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add trendline to chart and export it as an image
 
 In this tutorial you’ll learn how to **add trendline to chart**, display the R‑squared value, and export the visual to a PNG or JPEG file using Aspose.Cells for Java. You’ll see why trendlines matter, how to prepare the workbook, and the exact steps to generate a high‑resolution image that can be embedded in reports, emails, or web pages.
@@ -202,11 +198,3 @@ A: Yes. You can specify the DPI when calling `chart.toImage()` and then scale th
 - [Add Data Labels to Excel Chart with Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

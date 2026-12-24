@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells Java: การสร้างเวิร์กบุ๊กทันที
 
 ## การแนะนำ
@@ -194,12 +187,3 @@ Aspose.Cells สำหรับ Java เปิดโอกาสให้เก�
 - **สนับสนุน:** มีคำถามหรือไม่? เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางสู่การทำงานอัตโนมัติของ Excel ของคุณวันนี้และปลดล็อกโลกแห่งประสิทธิภาพด้วย Aspose.Cells สำหรับ Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

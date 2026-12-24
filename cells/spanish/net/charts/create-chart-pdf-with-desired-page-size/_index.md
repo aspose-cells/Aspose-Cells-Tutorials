@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear PDF a partir de un gráfico de Excel con un tamaño de página especificado
 
 Exportar gráficos de Excel a un archivo PDF con un diseño de página preciso es fundamental para la generación de informes y la visualización de datos. Este tutorial muestra cómo usar Aspose.Cells para .NET para generar un PDF a partir de un gráfico de Excel, especificando el tamaño y la alineación de la página. Aprenderá a cargar un archivo de Excel, acceder a una hoja de cálculo y su gráfico, y convertirlo a un archivo PDF con un formato correcto.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-chart-pdf-with-desired-page-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 Para utilizar Aspose.Cells para .NET, siga estos pasos:  
 
@@ -45,11 +34,3 @@ Para una prueba gratuita, visite [Prueba gratuita de Aspose](https://releases.as
 Para comprar una licencia, vaya a [Página de compra de Aspose](https://purchase.aspose.com/buy).  
 Para obtener la documentación completa, visite [Documentación de Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar la referencia completa de la API, consulte [Referencia de la API de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

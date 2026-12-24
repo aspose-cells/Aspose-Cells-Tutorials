@@ -8,12 +8,6 @@ url: /fr/java/cell-operations/
 weight: 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Texte en Nombres Excel – Tutoriels de Manipulation de Cellules pour Aspose.Cells Java
 
 Nos tutoriels d'opérations sur les cellules vous offrent des conseils pratiques et concrets pour travailler avec les feuilles de calcul Excel en Java. Que vous ayez besoin de **convertir du texte en nombres Excel**, récupérer des données Excel Java, insérer plusieurs lignes java, définir la largeur de colonne java, ou traduire un indice de cellule en nom, vous trouverez des exemples pas à pas qui montrent exactement comment réaliser chaque tâche avec Aspose.Cells for Java. Chaque guide comprend du code Java prêt à exécuter, des conseils de bonnes pratiques et des scénarios réels afin que vous puissiez créer rapidement des solutions de feuilles de calcul robustes.
@@ -47,8 +41,6 @@ Apprenez à extraire la date et l'heure d'une cellule Excel en Java avec Aspose.
 ### [Analyser la date d'ère japonaise depuis Excel en Java – Guide complet](./parse-japanese-era-date-from-excel-in-java-full-guide/)
 Apprenez à extraire et convertir les dates au format d'ère japonaise d'Excel en Java avec Aspose.Cells, incluant exemples de code complets.
 
-
-
 ### [Comment récupérer des données à partir des cellules Excel avec Aspose.Cells Java&#58; Guide complet](./aspose-cells-java-data-retrieval-excel/)
 
 ### [Comment définir une cellule active dans Excel avec Aspose.Cells for Java&#58; Guide complet](./aspose-cells-java-set-active-cell-excel/)
@@ -67,7 +59,6 @@ Un tutoriel de code pour Aspose.Words Java
 ### [Automatisation Excel avec Aspose.Cells pour Java&#58; Intégration de HTML dans les cellules pour des rapports améliorés](./excel-automation-aspose-cells-java-html-cells/)
 ### [Convertir une cellule en chaîne de caractères en Java – Guide complet d'exportation](./convert-cell-to-string-in-java-complete-export-guide/)
 Apprenez à convertir le contenu d'une cellule Excel en texte avec Aspose.Cells pour Java et à l'exporter facilement.
-
 
 ### [Insérer plusieurs lignes dans Excel avec Aspose.Cells Java&#58; Guide complet](./excel-automation-aspose-cells-java-insert-multiple-rows/)
 
@@ -101,11 +92,3 @@ Apprenez à créer un classeur Excel et à y écrire une date avec Aspose.Cells 
 **Dernière mise à jour :** 2026-02-19  
 **Testé avec :** Aspose.Cells for Java (latest release)  
 **Auteur :** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

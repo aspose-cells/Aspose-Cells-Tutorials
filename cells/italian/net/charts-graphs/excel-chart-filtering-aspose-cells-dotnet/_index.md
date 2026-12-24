@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come filtrare i grafici dalle cartelle di lavoro di Excel utilizzando Aspose.Cells .NET per un'elaborazione dati avanzata
 
 ## Introduzione
@@ -165,11 +158,3 @@ Visitare regolarmente il [Documentazione di Aspose](https://reference.aspose.com
 - **Documentazione:** Esplora le guide su [Documentazione di Aspose](https://reference.aspose.com/cells/net/).
 - **Scaricamento:** Ottieni l'ultima versione di Aspose.Cells da [Rilasci di Aspose](https://releases.aspose.com/cells/net/).
 - **Acquisto e prova:** Considera un acquisto o una prova gratuita tramite [Acquisto Aspose](https://purchase.aspose.com/buy) E [Prova gratuita](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

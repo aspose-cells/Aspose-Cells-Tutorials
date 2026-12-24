@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come classificare i dati nelle tabelle pivot .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -194,11 +187,3 @@ Sì, Aspose.Cells può essere integrato in applicazioni web scritte in C# o altr
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Implementa queste pratiche per sfruttare appieno Aspose.Cells nelle tue applicazioni .NET e migliorare le tue capacità di gestione dei dati Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

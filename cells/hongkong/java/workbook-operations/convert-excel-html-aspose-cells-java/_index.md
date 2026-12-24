@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中將 Excel 轉換為 HTML：逐步指南
 
 ## 介紹
@@ -158,11 +151,3 @@ System.out.println("Excel to HTML conversion performed successfully.");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即使用 Aspose.Cells for Java 開始簡化 Excel 到 HTML 轉換的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

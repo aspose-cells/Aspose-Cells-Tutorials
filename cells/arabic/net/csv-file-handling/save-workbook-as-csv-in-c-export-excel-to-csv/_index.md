@@ -23,10 +23,6 @@ title: حفظ المصنف كملف CSV في C# – تصدير Excel إلى CSV
 url: /ar/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر العمل كملف CSV في C# – تصدير Excel إلى CSV
 
 هل احتجت يوماً إلى **حفظ دفتر العمل كملف CSV** لكن لم تكن متأكدًا من كيفية الحفاظ على الأرقام مرتبة؟ لست وحدك. في العديد من سيناريوهات خطوط البيانات علينا **تصدير Excel إلى CSV** مع الحفاظ على عدد محدد من الأرقام ذات الدلالة، ومكتبة Aspose.Cells تجعل ذلك سهلًا للغاية.
@@ -248,8 +244,3 @@ class CsvExporter
 - استكشف `CsvLoadOptions` من Aspose.Cells إذا احتجت يومًا لقراءة CSV مرة أخرى إلى دفتر عمل.
 
 Feel free to tweak the precision, add custom headers, or hook the exporter
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Jak zakázat automatický filtr v Excelu pomocí C# – kompletní průvo
 url: /cs/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zakázat automatický filtr v Excelu pomocí C# – kompletní průvodce
 
 Pokud potřebujete **zakázat automatický filtr v Excelu**, tento průvodce vám přesně ukáže, jak to provést z C#. Ať už čistíte zprávu před publikací nebo automatizujete pipeline pro export dat, odstranění filtru zajistí, že list zobrazí každý řádek. Také se naučíte, jak **odstranit automatický filtr z Excel tabulky** jedním spolehlivým voláním.
@@ -229,8 +225,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to remove autofilter from Excel tables using C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

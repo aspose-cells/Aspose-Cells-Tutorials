@@ -25,10 +25,6 @@ title: Tạo PDF từ Excel trong C# – Hướng dẫn từng bước
 url: /vi/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PDF từ Excel trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **tạo PDF từ Excel** nhưng không chắc thư viện hoặc cài đặt nào nên chọn? Bạn không phải là người duy nhất. Trong nhiều dự án tự động hoá văn phòng, sếp yêu cầu xuất một cú nhấp chuột, và nhà phát triển phải mò mẫm qua tài liệu để tìm giải pháp đáng tin cậy.  
@@ -214,8 +210,3 @@ Nếu bạn sẵn sàng tiến xa hơn, hãy cân nhắc:
 * **Combining PDFs** – Sau khi chuyển đổi, hợp nhất nhiều PDF bằng **Aspose.Pdf** để tạo một báo cáo duy nhất.
 
 Bạn có thể thoải mái thử nghiệm các `PdfSaveOptions` nâng cao mà chúng tôi đã đề cập, hoặc để lại bình luận nếu gặp khó khăn. Chúc lập trình vui vẻ, và tận hưởng sự đơn giản khi biến bảng tính thành các PDF chuyên nghiệp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 셀 범위를 테이블로 내보내는 방법 – 완전한 C# 가이드
 url: /ko/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 셀 범위를 테이블로 내보내는 방법 – 완전한 C# 가이드
 
 포맷 문제 때문에 머리를 싸매지 않고도 **how to export cell range as table**이 궁금했나요? 여러분만 그런 것이 아닙니다. 데이터를 보고 파이프라인에 전달하거나 간단한 CSV 형태로 내보내야 할 때, 내보내기 과정을 마스터하면 수시간의 수동 복사‑붙여넣기를 절약할 수 있습니다.
@@ -209,8 +205,3 @@ CSV 파일을 텍스트 편집기로 열면 정의한 과학적 표기법이 정
 - [Aspose.Cells for .NET을 사용하여 보이는 Excel 행 내보내기: 단계별 가이드](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용한 .NET Excel 파일 내보내기: 종합 가이드](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Aspose.Cells for .NET을 사용하여 이름으로 Excel 셀에 접근하기: 단계별 가이드](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

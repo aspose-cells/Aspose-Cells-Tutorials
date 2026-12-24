@@ -47,10 +47,6 @@ title: Perluas smart marker lembar kerja dalam C# untuk templat Excel
 url: /id/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memperluas smart markers lembar kerja di C# untuk templat Excel
 
 Jika Anda perlu **memperluas smart markers lembar kerja** dalam aplikasi C#, panduan ini menunjukkan secara tepat cara melakukannya. Anda akan belajar **mengulang koleksi lembar Excel** dan **mengisi proyek templat Excel C#** tanpa menulis loop manual atau kode sel‑per‑sel.
@@ -246,8 +242,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [How to create smart marker data and fill Excel template data](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

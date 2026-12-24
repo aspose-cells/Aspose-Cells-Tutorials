@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analýza dat v Excelu
-
 
 ## Zavedení
 
@@ -121,11 +114,3 @@ Aspose.Cells pro Javu podporuje širokou škálu typů grafů, včetně sloupcov
 ### Kde najdu další zdroje a návody k Aspose.Cells pro Javu?
 
 Další zdroje a návody k Aspose.Cells pro Javu naleznete v dokumentaci na adrese [zde](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

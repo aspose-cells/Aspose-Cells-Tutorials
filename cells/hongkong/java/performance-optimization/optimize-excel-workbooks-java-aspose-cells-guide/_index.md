@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 優化 Java 中的 Excel 工作簿：效能指南
 
 ## 介紹
@@ -199,12 +192,3 @@ wb.save(outDir + "/Demo_out.xlsx", opt);
 3. **我可以免費使用 Aspose.Cells 嗎？**
    - 是的，您可以下載臨時許可證用於評估目的，或購買完整許可證用於商業用途。
 4. **主要好處是什麼
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

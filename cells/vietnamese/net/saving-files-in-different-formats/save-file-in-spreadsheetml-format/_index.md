@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tệp ở định dạng SpreadsheetML
 
 ## Giới thiệu
@@ -75,11 +69,3 @@ Có, Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để sử d�
 Aspose.Cells chủ yếu hỗ trợ các ngôn ngữ .NET, bao gồm C# và VB.NET.
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ ở đâu?
 Bạn có thể truy cập đầy đủ [tài liệu](https://reference.aspose.com/cells/net/), hoặc tìm kiếm sự giúp đỡ trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

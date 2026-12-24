@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir uma imagem de fundo em uma planilha do Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -196,11 +189,3 @@ Para mais informações e recursos sobre Aspose.Cells para .NET:
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Este guia completo deve ajudar você a implementar com sucesso o recurso de definir uma imagem de fundo em uma planilha do Excel usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Cách sao chép phạm vi bằng CopyOptions trong Aspose.Cells
 url: /vi/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép phạm vi bằng CopyOptions trong Aspose.Cells
 
 Nếu bạn cần **sao chép phạm vi bằng CopyOptions** trong Aspose.Cells, hướng dẫn này cho bạn biết chính xác cách sao chép một khối ô trong khi giữ nguyên mọi định dạng và các pivot tables được nhúng. Nhiều nhà phát triển gặp khó khăn trong việc bảo tồn kiểu khi di chuyển dữ liệu giữa các worksheet, và lớp `CopyOptions` giải quyết vấn đề này mà không cần các bước thủ công bổ sung.
@@ -266,8 +262,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Sao chép dữ liệu phạm vi Excel Aspose Cells .NET](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Sao chép dữ liệu phạm vi Excel Aspose Cells .NET](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Sao chép dữ liệu phạm vi Excel Aspose Cells .NET](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

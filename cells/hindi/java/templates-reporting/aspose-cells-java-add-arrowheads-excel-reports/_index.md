@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # एक्सेल रिपोर्ट्स में महारत हासिल करना: जावा के लिए Aspose.Cells में एरोहेड्स जोड़ना
 
 ## परिचय
@@ -218,11 +211,3 @@ A: उन तक पहुंचें `getWorksheets().get(index)` वांछ
 
 **प्रश्न: क्या बड़ी कार्यपुस्तिकाओं को संसाधित करते समय प्रदर्शन संबंधी विचार होते हैं?**
 उत्तर: हां, लूप के भीतर ऑब्जेक्ट निर्माण को कम करके कोड को अनुकूलित करें और लीक को रोकने के लिए मेमोरी उपयोग की निगरानी करें। बेहतर प्रदर्शन के लिए Aspose.Cells द्वारा प्रदान की गई कुशल डेटा संरचनाओं का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

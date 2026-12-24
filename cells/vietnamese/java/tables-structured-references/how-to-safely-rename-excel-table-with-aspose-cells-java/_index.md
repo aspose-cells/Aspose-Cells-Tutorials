@@ -52,10 +52,6 @@ title: Cách đổi tên bảng Excel một cách an toàn với Aspose.Cells Ja
 url: /vi/java/tables-structured-references/how-to-safely-rename-excel-table-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đổi tên bảng excel một cách an toàn với Aspose.Cells Java
 
 Nếu bạn cần **rename excel table** mà không gây ra xung đột tên ở mức workbook, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong Java. Aspose.Cells có thể phát hiện xung đột tên và ném ra một ngoại lệ, vì vậy bạn phải xử lý tình huống này để giữ cho workbook ổn định.
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Bí quyết quản lý Excel Query Table bằng Aspose.Cells trong Java: Hướng dẫn toàn diện](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [Cách cập nhật nguồn dữ liệu Excel Pivot Table với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Quản lý Excel Query Table với Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

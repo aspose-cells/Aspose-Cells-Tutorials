@@ -31,10 +31,6 @@ title: สร้างการจัดรูปแบบตามเงื่�
 url: /th/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Conditional Formatting ใน Excel ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัยไหมว่าจะ **สร้าง conditional formatting** ในไฟล์ Excel โดยไม่ต้องเปิด UI? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนต้อง **สร้าง excel workbook** แบบไดนามิก และการทำเช่นนั้นด้วยโค้ดช่วยประหยัดเวลามาก ในบทเรียนนี้เราจะแสดงให้คุณเห็นอย่างละเอียดว่า **สร้าง conditional formatting** อย่างไร, ปรับสไตล์เซลล์, และแม้กระทั่งจัดอันดับค่าที่สูงที่สุด—ทั้งหมดด้วยไลบรารี Aspose.Cells สำหรับ .NET
@@ -247,8 +243,3 @@ Conditional formatting ถูกเก็บเป็นเมตาดาต้
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

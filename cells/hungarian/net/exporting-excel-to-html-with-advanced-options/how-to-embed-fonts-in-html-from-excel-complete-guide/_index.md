@@ -25,10 +25,6 @@ title: Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Teljes útmuta
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat** egy Excel munkafüzetből generált HTML fájlba? Nem vagy egyedül. Sok fejlesztő szembesül azzal a problémával, hogy az exportált HTML a saját gépén rendben néz ki, de egy másik eszközön elveszíti az eredeti tipográfiát. A jó hír? A megoldás meglehetősen egyszerű az Aspose.Cells segítségével, és a betűtípusok közvetlenül a HTML kimenetbe ágyazhatók.
@@ -194,8 +190,3 @@ Ebben az útmutatóban bemutattuk, **hogyan ágyazzunk be betűtípusokat** HTML
 - **Dinamikus HTML generálás ASP.NET Core-ban** – streameld a HTML‑t közvetlenül a böngészőbe anélkül, hogy a fájlrendszert érintenéd.
 
 Nyugodtan kísérletezz a beállításokkal, hagyj megjegyzést, ha elakadsz, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel XLSB File Management with Aspose.Cells in Java
 Manage your Excel files with ease by learning how to load and modify database connections in XLSB format using Aspose.Cells for Java.
 
@@ -167,12 +160,3 @@ Consider exploring other features like chart manipulation or formula calculation
 - [Free Trial and Temporary License](https://releases.aspose.com/cells/java/)
 
 Explore these resources to deepen your understanding of Aspose.Cells for Java. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

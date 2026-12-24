@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja skoroszytów programu Excel za pomocą Aspose.Cells .NET: Zarządzanie stylami i eksportem HTML
 
 ## Wstęp
@@ -206,11 +199,3 @@ A: Oczywiście. Jego wszechstronność pozwala na integrację z różnymi zautom
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś optymalizować swoje pliki Excel za pomocą Aspose.Cells for .NET i rozszerz swoje możliwości zarządzania danymi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

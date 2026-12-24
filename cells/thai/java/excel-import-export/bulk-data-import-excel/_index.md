@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำเข้าข้อมูลจำนวนมากใน Excel
-
 
 ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการนำเข้าข้อมูลจำนวนมากจาก Excel โดยใช้ Aspose.Cells for Java API อันทรงพลัง ไม่ว่าคุณจะกำลังจัดการกับชุดข้อมูลขนาดใหญ่หรือต้องการเพียงปรับปรุงการประมวลผลข้อมูลของคุณ บทช่วยสอนแบบทีละขั้นตอนพร้อมตัวอย่างโค้ดต้นฉบับนี้จะช่วยให้คุณบรรลุเป้าหมายได้อย่างมีประสิทธิภาพ
 
@@ -101,11 +94,3 @@ Aspose.Cells สำหรับ Java มีตัวเลือกและเ�
 ใช่ โปรดตรวจสอบข้อมูลใบอนุญาตบนเว็บไซต์ Aspose เพื่อดูรายละเอียดเกี่ยวกับใบอนุญาตและราคา
 
 อย่าลังเลที่จะสำรวจเพิ่มเติมและปรับใช้ตัวอย่างโค้ดให้ตรงตามความต้องการของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

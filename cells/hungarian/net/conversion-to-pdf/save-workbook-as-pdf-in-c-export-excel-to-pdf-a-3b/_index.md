@@ -24,10 +24,6 @@ title: Munkafüzet mentése PDF-ként C#-ban – Excel exportálása PDF/A‑3b 
 url: /hu/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentsd el a munkafüzetet PDF‑ként C#‑ban – Excel PDF/A‑3b exportálása
 
 Szükséged van arra, hogy **save workbook as PDF** egy C# alkalmazásból? Jó helyen jársz. Akár jelentéskészítő motor, számlázási rendszer, vagy egyszerűen csak gyorsan PDF‑re szeretnéd konvertálni az `.xlsx` fájlt, ez a tutorial végigvezet a teljes folyamaton.
@@ -240,8 +236,3 @@ class PdfAExportDemo
 ## Conclusion
 
 Most már tudod, hogyan **save workbook as PDF** C#‑ban, a egyszerű **convert xlsx to pdf** folyamattól a fejlettebb **embed XMP metadata pdf** szcenárióig a PDF/A‑3b megfelelés érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

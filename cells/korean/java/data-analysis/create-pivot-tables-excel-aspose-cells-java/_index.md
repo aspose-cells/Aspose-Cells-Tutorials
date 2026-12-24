@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블을 만드는 방법
 
 ## 소개
@@ -211,11 +204,3 @@ workbook.save("output.xlsx");
 - [무료 체험판 다운로드](https://releases.aspose.com/cells/java/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license)
 - [Aspose 구매 페이지](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

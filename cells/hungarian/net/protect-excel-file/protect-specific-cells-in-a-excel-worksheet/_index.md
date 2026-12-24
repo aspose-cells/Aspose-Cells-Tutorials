@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védje meg az egyes cellákat egy Excel-munkalapon
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Az Excel-fájlt különféle formátumokban mentheti, például XLSX, XLS, CSV �
 
 ### Hol találok részletesebb dokumentációt az Aspose.Cells-ről?  
 Az Aspose.Cells for .NET dokumentációjában további információkat találhat. [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

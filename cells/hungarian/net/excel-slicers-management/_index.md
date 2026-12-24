@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel szeletelők kezelése
 
 ## Bevezetés
@@ -51,11 +45,3 @@ Tanuld meg, hogyan távolíthatsz el egyszerűen szeletelőket Excel-fájlokból
 Sajátítsd el a renderelési szeletelők használatát az Aspose.Cells for .NET segítségével. Kövesd részletes útmutatónkat, és készíts vizuálisan vonzó Excel-prezentációkat könnyedén.
 ### [Szeletelők frissítése az Aspose.Cells .NET-ben](./update-slicers/)
 Tanuld meg, hogyan frissítheted a szeletelőket az Excelben az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval, és fejleszd adatelemzési készségeidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

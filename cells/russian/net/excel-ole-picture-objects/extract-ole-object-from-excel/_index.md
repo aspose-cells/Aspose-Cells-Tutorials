@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь объект OLE из Excel
 
 ## Введение
@@ -120,11 +114,3 @@ else
 Вы можете установить Aspose.Cells, загрузив его с их сайта [страница релиза](https://releases.aspose.com/cells/net/).
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете получить поддержку Aspose.Cells на их сайте [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

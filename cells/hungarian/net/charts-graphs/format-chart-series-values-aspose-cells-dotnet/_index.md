@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diagramsorozat-értékek formázása Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -183,11 +176,3 @@ A5: Részletes útmutatók és kódpéldák megtekintése itt: [Aspose dokument�
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy elkezdhesd használni az Aspose.Cells for .NET-et a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

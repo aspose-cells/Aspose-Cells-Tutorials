@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So greifen Sie mit Aspose.Cells für .NET auf benannte Bereiche in Excel zu
 ## Einführung
 Der effiziente Zugriff auf bestimmte Datenbereiche ist bei komplexen Tabellenkalkulationen entscheidend. Ob Sie Berichte automatisieren oder Erkenntnisse gewinnen – die genaue Identifizierung benannter Bereiche ist unerlässlich. Diese Anleitung führt Sie durch die Verwendung von Aspose.Cells für .NET, um mit C# auf einen bestimmten benannten Bereich in einer Excel-Datei zuzugreifen und ihn zu bearbeiten. Nach Abschluss dieses Tutorials können Sie Ihre Tabellenkalkulationsaufgaben mühelos optimieren.
@@ -133,11 +126,3 @@ Bereit, mehr zu erfahren? Versuchen Sie, diese Lösung noch heute in Ihren Proje
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Tauchen Sie mit Aspose.Cells in die Welt der Excel-Automatisierung ein und erreichen Sie ein neues Produktivitätsniveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

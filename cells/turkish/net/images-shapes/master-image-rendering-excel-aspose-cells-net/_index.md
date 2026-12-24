@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'de Ana Görüntü İşleme
 
 ## Aspose.Cells for .NET Kullanarak Piksel Biçimi Nasıl Ayarlanır ve Görüntüler Nasıl Oluşturulur
@@ -161,12 +154,3 @@ Artık Excel dosyalarından görüntü oluşturmayı kontrol etmek için Aspose.
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Belirli ihtiyaçlarınıza uyacak şekilde kod ve yapılandırmalarla denemeler yapmaktan çekinmeyin ve herhangi bir sorunla karşılaşırsanız Aspose forumlarına ulaşmaktan çekinmeyin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

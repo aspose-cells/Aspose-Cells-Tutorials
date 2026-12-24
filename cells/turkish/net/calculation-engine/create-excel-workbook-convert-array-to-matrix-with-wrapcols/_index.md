@@ -23,10 +23,6 @@ title: Excel Çalışma Kitabı Oluştur – WRAPCOLS ile Diziyi Matrise Dönü�
 url: /tr/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluştur – Dizi'yi WRAPCOLS ile Matrise Dönüştür
 
 Sıfırdan **Excel çalışma kitabı** oluşturmanız ve verileri yeniden şekillendirmeye çalışırken bir engelle karşılaşmanız hiç oldu mu? Yalnız değilsiniz. Birçok geliştirici basit bir diziye yönelir, ancak Excel'in düzgün bir 2‑D aralık beklediğini fark eder.  
@@ -189,8 +185,3 @@ Artık **WRAPCOLS nasıl kullanılır** bildiğinize göre, şunları keşfedebi
 Bu genişletmeler, temel fikri—**Excel çalışma kitabı oluştur**, **diziyi matrise dönüştür**, **çalışma kitabı hesaplamasını zorla** ve **çalışma kitabını XLSX olarak kaydet**—korurken gerçek dünya dokunuşları ekler.
 
 **Özet:** Artık bir Excel dosyasını hızlıca oluşturmak, düz veriyi `WRAPCOLS` ile yeniden şekillendirmek, değerlerin hesaplandığından emin olmak ve sonucu diske yazmak için özlü ve tam işlevsel bir yolunuz var. Kodu alın, diziyi ayarlayın ve bir sonraki veri dışa aktarma görevinizin çocuk oyuncağı olmasını sağlayın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

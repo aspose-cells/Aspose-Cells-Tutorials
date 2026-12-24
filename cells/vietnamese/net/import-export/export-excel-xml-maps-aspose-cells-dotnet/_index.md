@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất bản đồ Excel XML bằng Aspose.Cells cho .NET
 ## Cách xuất bản đồ Excel XML hiệu quả với Aspose.Cells cho .NET
 
@@ -124,12 +117,3 @@ A: Aspose.Cells không áp đặt giới hạn cụ thể nào, nhưng hiệu su
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn khai thác sức mạnh của Aspose.Cells cho .NET trong các dự án của bạn. Hãy thoải mái liên hệ nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ thêm!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

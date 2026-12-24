@@ -33,10 +33,6 @@ title: Buat rentang bernama dan deteksi nama duplikat di Excel
 url: /id/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat named range dan deteksi nama duplikat di Excel
 
 Jika Anda perlu **membuat named range** dalam sebuah workbook Excel dan ingin menghindari benturan nama, panduan ini menunjukkan cara melakukannya dengan Aspose.Cells untuk Java. Anda akan belajar **menambahkan named range**, **membuat tabel Excel**, **menetapkan nama tabel**, dan **mendeteksi error nama duplikat** dalam satu contoh yang berdiri sendiri.
@@ -211,17 +207,10 @@ Anda kini tahu cara **membuat named range**, **menambahkan named range**, **memb
 
 Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

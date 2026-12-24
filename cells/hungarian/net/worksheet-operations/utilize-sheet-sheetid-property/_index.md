@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Használja az OpenXml Sheet_SheetId tulajdonságát a munkalapon
 
 ## Bevezetés
@@ -97,12 +91,3 @@ Nem, de az OpenXml ismerete javíthatja az Excel-fájlokkal való munka élmény
 Támogatást kaphatsz a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Létrehozhatok Excel fájlokat a semmiből az Aspose.Cells segítségével?
 Abszolút! Az Aspose.Cells lehetővé teszi Excel fájlok programozott létrehozását, módosítását és konvertálását.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

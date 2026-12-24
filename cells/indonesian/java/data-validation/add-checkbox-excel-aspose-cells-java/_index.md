@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Kotak Centang di Excel menggunakan Aspose.Cells untuk Java: Panduan Lengkap
 
 ## Bevezetés
@@ -223,11 +216,3 @@ Kami mendorong Anda untuk menerapkan solusi ini dalam proyek Anda. Selamat membu
 
 **Q4: Bagaimana cara mengelola kotak centang di buku kerja bersama?**
 - Pastikan izin yang tepat dan pertimbangkan untuk mengunci sel tertentu untuk mencegah perubahan yang tidak diinginkan saat menggunakan kotak centang di lingkungan bersama.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

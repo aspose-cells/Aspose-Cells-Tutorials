@@ -37,10 +37,6 @@ title: Excel‑Tabelle aus einer DataTable in C# erstellen – Schritt‑für‑
 url: /de/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel sheet aus einer DataTable in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie in C# **ein Excel sheet** aus einer `DataTable` erstellen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie sehen, wie Sie **datatable nach Excel exportieren**, Zeilen hinzufügen, doppelte Blattnamen behandeln und schließlich **die Arbeitsmappe als xlsx speichern**.
@@ -244,8 +240,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Excel‑Arbeitsbuch als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Wie man ein Excel‑Arbeitsbuch als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Wie man Excel nach HTML exportiert mit Aspose.Cells Java | Leitfaden für Arbeitsbuch‑Operationen](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

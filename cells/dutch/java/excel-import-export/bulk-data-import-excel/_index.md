@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bulkgegevens importeren Excel
-
 
 In deze uitgebreide handleiding leiden we je door het proces van bulkdata-import vanuit Excel met behulp van de krachtige Aspose.Cells voor Java API. Of je nu met een grote dataset werkt of gewoon je dataverwerking wilt stroomlijnen, deze stapsgewijze tutorial met broncodevoorbeelden helpt je om je doelen efficiënt te bereiken.
 
@@ -101,11 +94,3 @@ Absoluut! Aspose.Cells voor Java ondersteunt zowel het importeren als exporteren
 Ja, bekijk de licentie-informatie op de Aspose-website voor meer informatie over licenties en prijzen.
 
 Voel je vrij om verder te kijken en de codevoorbeelden aan te passen aan je specifieke eisen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

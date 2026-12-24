@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Supprimer plusieurs lignes dans Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -139,11 +132,3 @@ Pour plus de lecture et d’exploration :
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Implémentez cette solution dès aujourd’hui et découvrez comment Aspose.Cells pour .NET peut améliorer vos capacités de gestion des données Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

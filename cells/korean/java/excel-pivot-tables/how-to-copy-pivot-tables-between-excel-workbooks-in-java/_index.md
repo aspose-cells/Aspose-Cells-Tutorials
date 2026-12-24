@@ -61,10 +61,6 @@ title: Java에서 Excel 워크북 간 피벗 테이블 복사 방법
 url: /ko/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Excel 워크북 간 피벗 테이블 복사 방법
 
 한 Excel 파일에서 다른 파일로 **how to copy pivot** 테이블을 복사해야 한다면, 이 가이드는 바로 실행할 수 있는 솔루션을 제공합니다. 처음 두 문장을 읽고 나면 데이터 범위를 복사하면서 피벗 정의를 유지하는 정확한 API 호출을 알게 됩니다.
@@ -257,8 +253,3 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 - [Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블 만들기: 종합 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells Java를 사용하여 Excel에서 여러 열 복사하기: 완전 가이드](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 시트 간 이미지 복사: 종합 가이드](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

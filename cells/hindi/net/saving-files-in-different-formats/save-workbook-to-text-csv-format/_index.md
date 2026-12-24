@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका को टेक्स्ट CSV प्रारूप में सहेजें
 
 ## परिचय
@@ -111,11 +105,3 @@ Aspose.Cells XLSX, PDF, आदि सहित कई प्रारूपो�
 हां, Aspose.Cells को बड़ी फ़ाइलों को कुशलतापूर्वक संभालने के लिए डिज़ाइन किया गया है, लेकिन प्रदर्शन सिस्टम संसाधनों पर निर्भर हो सकता है।
 ### मैं अधिक विस्तृत दस्तावेज कहां पा सकता हूं?
 आप उनके यहां व्यापक दस्तावेज और उदाहरण पा सकते हैं [संदर्भ साइट](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

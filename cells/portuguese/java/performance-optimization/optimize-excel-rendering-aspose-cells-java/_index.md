@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize a renderização do Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -220,12 +213,3 @@ Pronto para aprimorar suas habilidades? Experimente implementar essas técnicas 
 - Teste gratuito: [Link de teste gratuito](https://releases.aspose.com/cells/java/)
 - Licença temporária: [Página de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - Apoiar: [Fórum Aspose.Cells](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

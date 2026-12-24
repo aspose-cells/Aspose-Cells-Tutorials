@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विकल्पों के साथ एक्सेल फ़ाइलों को सहेजना और निर्यात करना
 
 ## परिचय
@@ -47,13 +43,6 @@ Aspose.Cells for .NET का उपयोग करके C# में वर्
 ### [C# में FlatOpcSaveOptions का उपयोग कैसे करें – पूर्ण गाइड](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 C# में Aspose.Cells के साथ FlatOpcSaveOptions का उपयोग करके फ़ाइल सहेजने के विकल्प कैसे सेट करें, इस पूर्ण गाइड में जानें।
 
-
-
-
-
-
-
-
 ### [C# में वर्कबुक को सहेजना – फ़िल्टर हटाने और Excel निर्यात करने की पूर्ण गाइड](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 Aspose.Cells for .NET का उपयोग करके फ़िल्टर हटाते हुए वर्कबुक सहेजने और Excel निर्यात करने के चरण-दर-स्टेप निर्देश।
 ### [JSON से Excel वर्कबुक सहेजना – पूर्ण C# गाइड](./save-excel-workbook-from-json-complete-c-guide/)
@@ -68,10 +57,3 @@ Aspose.Cells for .NET के साथ C# में वर्कबुक को
 C# में Aspose.Cells का उपयोग करके कस्टम वर्कशीट प्रॉपर्टीज़ के साथ xlsb फ़ाइल बनाने का तरीका सीखें।
 ### [C# में Excel वर्कबुक बनाएं और XLSB के रूप में सहेजें](./create-excel-workbook-c-and-save-as-xlsb/)
 C# और Aspose.Cells का उपयोग करके Excel वर्कबुक बनाकर उसे XLSB फ़ॉर्मेट में सहेजने की पूरी प्रक्रिया सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

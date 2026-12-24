@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar formas de cópia entre planilhas usando Aspose.Cells para .NET
 
 ## Introdução
@@ -226,11 +219,3 @@ Para uma exploração mais aprofundada, visite a documentação em seu [site ofi
 4. **O Aspose.Cells pode manipular formas complexas, como imagens e gráficos?**
    
    Sim, ele suporta a cópia de uma ampla variedade de formas, incluindo imagens, gráficos e caixas de texto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

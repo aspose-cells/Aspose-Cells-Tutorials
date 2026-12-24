@@ -52,10 +52,6 @@ title: Exporter JSON vers Excel avec Aspose.Cells en Java
 url: /fr/java/excel-import-export/export-json-to-excel-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter JSON vers Excel avec Aspose.Cells en Java
 
 Si vous devez **exporter JSON vers Excel**, ce guide montre une solution complète utilisant Aspose.Cells pour Java. Vous verrez exactement comment insérer JSON dans Excel, convertir JSON en Excel, et enfin **enregistrer le classeur au format XLSX** sans quitter votre IDE.
@@ -271,8 +267,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Importer des données JSON dans Excel avec Aspose.Cells Java : Guide complet](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Comment insérer plusieurs lignes dans Excel avec Aspose.Cells pour Java](/cells/english/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
 - [Comment insérer des images dans Excel avec Java et Aspose.Cells](/cells/english/java/images-shapes/insert-image-into-excel-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

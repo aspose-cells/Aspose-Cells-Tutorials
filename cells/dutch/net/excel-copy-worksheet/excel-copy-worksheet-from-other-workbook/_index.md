@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel werkblad kopiëren van andere werkmap
 
 ## Invoering
@@ -149,11 +143,3 @@ Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/cel
 
 ### Is er ondersteuning beschikbaar voor Aspose.Cells-gebruikers?  
 Absoluut! Je kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

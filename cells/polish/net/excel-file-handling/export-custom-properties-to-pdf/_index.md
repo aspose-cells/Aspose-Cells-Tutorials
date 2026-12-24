@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj właściwości niestandardowe do pliku PDF z programu Excel
 
 ## Wstęp
@@ -100,11 +94,3 @@ Do użytku komercyjnego wymagana jest licencja, ale możesz również wypróbowa
 Wsparcie społeczności i zadawanie pytań znajdziesz na forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
 ### Czy mogę dostosować zapisany plik PDF?
 Absolutnie! `PdfSaveOptions` Klasa ta udostępnia różne właściwości umożliwiające szczegółową personalizację wyników PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

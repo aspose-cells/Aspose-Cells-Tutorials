@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Parıltı Efektlerinde Ustalaşma: Adım Adım Kılavuz
 
 ## giriiş
@@ -175,12 +168,3 @@ Daha detaylı araştırma için Aspose'un kapsamlı API dokümanlarını daha de
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzla, Aspose.Cells for .NET kullanarak Excel dosyalarınızı geliştirmek için gereken donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

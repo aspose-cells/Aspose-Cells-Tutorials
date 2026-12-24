@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से पिवट टेबल का स्वचालित प्रारूप सेट करना
 
 ## परिचय
@@ -99,11 +93,3 @@ Aspose.Cells Microsoft Excel स्थापित किए बिना Excel 
 सुनिश्चित करें कि पिवट तालिका सही ढंग से संदर्भित है और ऑटो-फ़ॉर्मेट प्रकार मौजूद है - अन्यथा, यह डिफ़ॉल्ट सेटिंग्स पर वापस आ सकता है।
 ### क्या मैं निर्धारित कार्यों के साथ इस प्रक्रिया को स्वचालित कर सकता हूँ?
 हाँ! इस कोड को शेड्यूल किए गए कार्य में शामिल करके, आप नियमित रूप से रिपोर्ट निर्माण और फ़ॉर्मेटिंग को स्वचालित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

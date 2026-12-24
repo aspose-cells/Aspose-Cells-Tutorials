@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용한 Excel 자동화: 통합 문서 만들기 및 외부 링크 설정
 
 ## 소개
@@ -232,12 +225,3 @@ Aspose.Cells를 기존 시스템과 통합하면 이러한 애플리케이션을
 다음 리소스를 탐색하여 Aspose.Cells 기능에 대한 이해를 심화하세요. 추가 지원이 필요하면 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 다른 사용자와 전문가와 소통하세요.
 
 이 포괄적인 가이드를 통해 Excel 자동화 프로젝트에서 Aspose.Cells for .NET을 효과적으로 활용할 수 있습니다!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

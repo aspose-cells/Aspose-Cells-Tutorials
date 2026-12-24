@@ -68,10 +68,6 @@ title: Vul Excel-sjabloon met gegevens – Maak Excel-rapport vanuit sjabloon
 url: /nl/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑sjabloon vullen met gegevens – Excel‑rapport maken vanuit sjabloon
 
 Heb je ooit **een Excel‑sjabloon moeten vullen met gegevens** maar wist je niet welke bibliotheek het zware werk kon doen? Je bent niet de enige. Wanneer je maandelijkse dashboards, facturen of andere data‑gedreven spreadsheets bouwt, wordt handmatig invullen al snel een nachtmerrie.  
@@ -304,8 +300,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel vullen met geneste data met Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [XML‑data exporteren vanuit Excel met Aspose.Cells in Java: Stap‑voor‑stap‑gids](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Hoe Excel‑cellen maken & opmaken met Aspose.Cells for Java: Een stap‑voor‑stap‑gids](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

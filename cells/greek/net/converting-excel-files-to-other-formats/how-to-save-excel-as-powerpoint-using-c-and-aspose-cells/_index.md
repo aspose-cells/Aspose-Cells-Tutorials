@@ -34,10 +34,6 @@ title: Πώς να αποθηκεύσετε το Excel ως PowerPoint χρησ�
 url: /el/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε το Excel ως PowerPoint χρησιμοποιώντας C# και Aspose.Cells
 
 Αν χρειάζεστε **αποθήκευση του Excel ως PowerPoint** σε ένα έργο .NET, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να φορτώσετε ένα βιβλίο εργασίας XLSX, να κάνετε κάθε πλαίσιο κειμένου στο φύλλο επεξεργάσιμο και να εξάγετε το αποτέλεσμα σε αρχείο PPTX—όλα με λίγες μόνο γραμμές C#.
@@ -208,8 +204,3 @@ Conversion complete. PPTX saved to: YOUR_DIRECTORY\output.pptx
 - [Πώς να μετατρέψετε το Excel σε PowerPoint χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Πώς να αντιγράψετε Pivot Table σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Κατάσταση Επεξεργασιμότητας Πλαισίου Κειμένου](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Πώς να αποθηκεύσετε αρχεία Excel σε πολλαπλές μορφές χρησιμοποιώντας Aspose.Cells .NET (Οδηγός 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

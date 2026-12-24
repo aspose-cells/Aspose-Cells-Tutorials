@@ -53,12 +53,6 @@ url: /th/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย Aspose.Cells Java – คู่มือเต็ม
 
 ## บทนำ
@@ -243,11 +237,3 @@ A: คุณสามารถเลือกไลเซนส์ประเ�
 - [การจัดการเซลล์ใน Workbook อย่างเต็มที่ด้วย Aspose.Cells ใน Java: คู่มือครบวงจรสำหรับการอัตโนมัติ Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [การจัดรูปแบบ Workbook ใน Excel ด้วย Aspose.Cells Java: คู่มือเชิงลึกสำหรับนักพัฒนา](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)
 - [การอัตโนมัติ Excel และการประมวลผลเป็นชุดสำหรับ Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

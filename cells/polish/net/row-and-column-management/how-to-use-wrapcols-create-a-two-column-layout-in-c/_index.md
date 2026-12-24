@@ -22,10 +22,6 @@ title: 'Jak używać WRAPCOLS: Tworzenie układu dwukolumnowego w C#'
 url: /pl/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać WRAPCOLS: Tworzenie układu dwukolumnowego w C#
 
 Zastanawiałeś się kiedyś **jak używać WRAPCOLS**, gdy potrzebujesz szybkiego widoku dwukolumnowego w arkuszu stylizowanym na Excel? Nie jesteś sam. Wielu programistów napotyka problem, gdy próbują podzielić wygenerowaną listę na schludne kolumny bez pisania pętli dla każdej komórki. Dobre wieści? Dzięki funkcji `WRAPCOLS` możesz wstawić jedną formułę do `A1` i pozwolić Excelowi (lub kompatybilnemu silnikowi) wykonać ciężką pracę.
@@ -229,8 +225,3 @@ Następnie możesz zbadać:
 - **Eksport do CSV** po zbudowaniu układu, w celu dalszego przetwarzania.
 
 Spróbuj, zmodyfikuj liczbę kolumn i zobacz, jak szybko możesz prototypować złożone arkusze kalkulacyjne. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

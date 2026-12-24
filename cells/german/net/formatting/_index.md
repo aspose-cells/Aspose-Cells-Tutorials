@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Formatierung mit Aspose.Cells für .NET
 
 ## Einführung
@@ -38,23 +31,6 @@ Mit diesen Tutorials lernen Sie Folgendes:
 - Optimieren Sie die Formatierung für eine bessere Leistung
 
 ## Beliebte Formatierungs-Tutorials
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Hinzufügen von Rahmen zu einem Bereich in Excel mit Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Wenden Sie Farben und Hintergründe in Excel mit Aspose.Cells an" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Zusammenführen von Zellen in Excel mit Aspose.Cells für .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Legen Sie die Schriftfarbe in Excel-Zellen mit Aspose.Cells fest" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Festlegen des Schriftnamens in Excel mit Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Legen Sie die Schriftgröße in Excel mit Aspose.Cells fest" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Horizontale Textausrichtung in Excel mit Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Umbrechen von Text in Excel-Zellen mit Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Alle Formatierungs-Tutorials
 
@@ -273,11 +249,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET benutzerdefinierte Zahlenformat
 
 ### [So umbrechen Sie Text in Excel mit Aspose.Cells für .NET | Formatierungs-Tutorial](./wrap-text-excel-aspose-cells-net)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Text in Excel-Dateien umbrechen und so eine professionelle Formatierung und verbesserte Lesbarkeit gewährleisten, indem der Zellinhalt sichtbar bleibt, ohne die Spaltenbreite zu erweitern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

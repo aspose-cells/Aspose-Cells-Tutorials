@@ -45,10 +45,6 @@ title: Menetapkan Nama Tabel di Excel dengan Java – Panduan Lengkap
 url: /id/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menetapkan Nama Tabel di Excel dengan Java – Panduan Lengkap
 
 Ingin **set table name** di dalam workbook Excel dengan Java? Anda berada di tempat yang tepat. Baik Anda sedang membangun mesin pelaporan atau hanya membutuhkan spreadsheet yang rapi, mengetahui *how to create table* dan *add named range* membuat kode Anda jauh lebih mudah dipelihara.
@@ -213,8 +209,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan memperluas teknik yang d
 - [Cara Mengimplementasikan Named Range dengan Lingkup Workbook di Aspose.Cells Java untuk Manajemen Data Excel yang Lebih Baik](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Cara Menetapkan Komentar pada List Objects Excel Menggunakan Aspose.Cells for Java | Panduan Langkah‑demi‑Langkah](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [Cara Memperbarui Sumber Pivot Table Excel dengan Aspose.Cells for Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

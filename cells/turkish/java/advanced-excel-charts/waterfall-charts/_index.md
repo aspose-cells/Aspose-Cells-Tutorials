@@ -74,10 +74,6 @@ url: /tr/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şelale grafikleri
 
 ## Aspose.Cells for Java kullanarak şelale grafiklerine giriş
@@ -170,14 +166,6 @@ C: Evet. Hücre değerlerini değiştirdikten sonra sadece çalışma kitabını
 **Test Edilen:** Aspose.Cells for Java (latest)  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -222,11 +210,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Aspose.Cells for Java kullanarak Excel Grafik Veri Etiketlerini Özelleştirme: Adım Adım Kılavuz](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells Java ile Excel Grafiğine Veri Etiketleri Ekle](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Aspose.Cells Kullanarak Java'da Grafik Oluşturma ve Dışa Aktarma: Tam Kılavuz](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

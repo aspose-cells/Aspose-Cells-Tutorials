@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 시트 간 이미지 복사
 
 ## 소개
@@ -203,11 +196,3 @@ workbook.save(outDir + "CPfOneWToAnother_out.xls");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스를 탐색하여 Aspose.Cells for Java를 더욱 심층적으로 살펴보고 Excel 자동화 기능을 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

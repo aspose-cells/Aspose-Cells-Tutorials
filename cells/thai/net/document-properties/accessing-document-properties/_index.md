@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้าถึงคุณสมบัติของเอกสารใน .NET
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 ใช่ คุณสามารถเข้าถึงแหล่งข้อมูลสนับสนุนที่ครอบคลุม รวมถึงฟอรัมและเอกสารประกอบที่มีอยู่ [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถสมัครใบอนุญาตชั่วคราวเพื่อประเมินผลิตภัณฑ์ได้โดยเข้าไปที่ [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

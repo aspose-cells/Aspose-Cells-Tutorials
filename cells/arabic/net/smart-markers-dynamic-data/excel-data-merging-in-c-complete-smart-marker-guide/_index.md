@@ -66,10 +66,6 @@ title: دمج بيانات Excel في C# – دليل Smart Marker الكامل
 url: /ar/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج بيانات Excel في C# – دليل Smart Marker الكامل
 
 هل احتجت يومًا إلى تنفيذ **دمج بيانات Excel** في C# دون كتابة حلقات مرهقة؟ لست وحدك—المطورون يسألون باستمرار، *“كيف يمكنني دمج المجموعات المتداخلة في مصنف واحد مع الحفاظ على ورقة تفاصيل مرتبة؟”* الخبر السار هو أن محرك **Smart Marker** من Aspose.Cells يتولى كل ذلك لك، وهذا الدليل سيرشدك عبر الخطوات الدقيقة.
@@ -267,8 +263,3 @@ namespace ExcelDataMergingDemo
 - [ملء Excel ببيانات متداخلة باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: إتقان اتصالات مصنف Excel لتكامل البيانات والتحليل](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [كيفية تنفيذ نطاق مسمى بنطاق المصنف في Aspose.Cells Java لإدارة بيانات Excel محسنة](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

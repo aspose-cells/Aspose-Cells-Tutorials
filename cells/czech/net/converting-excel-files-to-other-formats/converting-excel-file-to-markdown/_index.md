@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programový převod souboru Excel do Markdownu v .NET
 
 ## Zavedení
@@ -96,11 +90,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro plné funkce potřebu
 Rozhodně. Můžete procházet více souborů aplikace Excel v adresáři a převádět je do formátu Markdown nebo jakéhokoli jiného.
 ### Podporuje knihovna starší formáty Excelu?  
 Ano, podporuje starší formáty jako např. `.xls` a také novější, jako např. `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

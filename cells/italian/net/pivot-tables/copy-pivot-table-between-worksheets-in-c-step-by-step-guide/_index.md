@@ -34,10 +34,6 @@ title: Copia tabella pivot tra fogli di lavoro in C# – guida passo passo
 url: /it/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia tabella pivot tra fogli di lavoro in C# – guida passo‑passo
 
 Se hai bisogno di **copy pivot table** da un foglio all'altro in un file .xlsx, questa guida ti mostra esattamente come farlo con C#. Imparerai come **load Excel workbook C#**, definire intervalli corrispondenti e **copy range to worksheet** mantenendo intatta la pivot. La soluzione funziona con Aspose.Cells .NET, una libreria che conserva le definizioni delle pivot durante le operazioni di copia.
@@ -170,8 +166,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea nuova cartella di lavoro – Come copiare un foglio di lavoro con una tabella pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Crea nuova cartella di lavoro Excel – Copia & duplica tabella pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Come copiare intervallo con tabelle pivot in C# – Guida completa](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบและรูปลักษณ์ของตารางสรุปข้อมูลในโปรแกรม .NET
 
 ## การแนะนำ
@@ -109,11 +103,3 @@ Aspose.Cells มีรูปแบบต่างๆ ที่กำหนดไ
 คุณสามารถสร้างตารางสรุปข้อมูลใน Excel ได้โดยใช้แท็บ "แทรก" ในแถบเครื่องมือ และเลือก "ตารางสรุปข้อมูล" จากตัวเลือก
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถค้นหาความช่วยเหลือได้จากฟอรั่ม Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

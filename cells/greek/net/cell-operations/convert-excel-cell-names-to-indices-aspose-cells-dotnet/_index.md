@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή ονομάτων κελιών Excel σε δείκτες γραμμών και στηλών χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -158,12 +151,3 @@ A5: Η δοκιμαστική έκδοση περιλαμβάνει όλες τ�
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells και βελτιώστε τις εφαρμογές .NET σας σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ title: Объединение данных Excel в C# — Полное руко
 url: /ru/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Объединение данных Excel в C# – Полное руководство по Smart Marker
 
 Когда‑нибудь вам нужно было выполнить **объединение данных Excel** в C# без написания утомительных циклов? Вы не один — разработчики постоянно спрашивают: *«Как объединить вложенные коллекции в одну книгу и при этом сохранить аккуратный лист деталей?»* Хорошая новость в том, что движок **Smart Marker** от Aspose.Cells справляется со всем этим за вас, и это руководство проведёт вас через каждый шаг.
@@ -277,8 +273,3 @@ namespace ExcelDataMergingDemo
 - [Заполнение Excel вложенными данными с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Мастерство соединений Excel Workbook для интеграции и анализа данных](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [Как реализовать именованный диапазон с областью Workbook в Aspose.Cells Java для улучшенного управления данными Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

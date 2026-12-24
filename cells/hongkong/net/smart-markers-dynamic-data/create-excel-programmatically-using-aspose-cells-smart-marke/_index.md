@@ -28,10 +28,6 @@ title: 使用 Aspose.Cells 智能標記程式化建立 Excel
 url: /zh-hant/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式方式建立 Excel 使用 Aspose.Cells 智慧標記
 
 有沒有想過如何 **以程式方式建立 Excel**，而不必在繁瑣的逐格程式碼中掙扎？你並非唯一有此困擾的人。許多開發者在嘗試 *write Excel file* 內容必須因資料集變化而調整時，常會卡住。好消息是？Aspose.Cells 的 **smart markers** 讓你只需定義一次公式，然後由函式庫自動填入數值。  
@@ -217,8 +213,3 @@ namespace ExcelSmartMarkerDemo
 - [使用 Aspose.Cells 與 Smart Markers 填充 Excel 資料](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [如何在 C# 中實作 Aspose.Cells Smart Markers 以進行動態 Excel 報表](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [使用 Aspose.Cells .NET Smart Markers 產生動態 Excel 報表](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Hogyan konvertáljuk az Excelt HTML-re teljes formázással C#-ban
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk Excel-t HTML-re teljes formázással C#-ban
 
 Ha **Excel-t HTML-re kell konvertálni**, miközben megőrzöd a cellastílusokat, a rögzített ablaktáblákat és a képleteket, ez az útmutató egy komplett megoldást mutat be. Megtanulod, hogyan **mentheted el a munkafüzetet HTML-ként** az Aspose.Cells segítségével, amely egy megbízható könyvtár az Excel automatizáláshoz.
@@ -199,8 +195,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan exportáljunk Excel-t HTML-re – Rögzített ablaktáblák megőrzése C#-ban](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel mentése HTML-ként – Teljes útmutató az Excel formázott exportálásához](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Excel munkafüzet és munkalap tulajdonságainak exportálása HTML-be az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

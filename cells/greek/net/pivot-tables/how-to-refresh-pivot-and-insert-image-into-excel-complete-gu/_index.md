@@ -26,10 +26,6 @@ title: Πώς να ανανεώσετε τον πίνακα Pivot και να ε
 url: /el/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ανανεώσετε το pivot και να εισάγετε εικόνα στο Excel – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ανανεώσετε το pivot** όταν αλλάζουν τα δεδομένα προέλευσης και, στη συνέχεια, να τοποθετήσετε μια φρέσκια εικόνα γραφήματος ή πίνακα στο ίδιο φύλλο; Δεν είστε ο μόνος. Σε πολλές αλυσίδες αναφοράς τα δεδομένα βρίσκονται σε μια βάση δεδομένων, ο πίνακας pivot τα αντλεί, και το τελικό αρχείο Excel πρέπει να εμφανίζει τους πιο πρόσφατους αριθμούς ως εικόνα—ώστε οι επόμενοι χρήστες να μην μπορούν να επεξεργαστούν τυχαία την πηγή.  
@@ -224,8 +220,3 @@ namespace ExcelPivotImageDemo
 Νιώστε ελεύθεροι να πειραματιστείτε—αντικαταστήστε το PNG με JPEG, αλλάξτε το DPI, ή προσθέστε πολλαπλές εικόνες. Η βασική ιδέα παραμένει η ίδια: διατηρήστε τα δεδομένα φρέσκα, καταγράψτε τα ως εικόνα και ενσωματώστε τα όπου τα χρειάζεστε.
 
 Καλό προγραμματισμό! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

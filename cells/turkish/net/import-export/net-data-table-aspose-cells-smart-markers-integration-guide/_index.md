@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET DataTable'ı Aspose.Cells Akıllı İşaretleyicileriyle Entegre Etme: Adım Adım Kılavuz
 
 ## giriiş
@@ -176,12 +169,3 @@ Daha detaylı araştırma için daha karmaşık şablonları denemeyi veya Aspos
 - **İndirmek**: [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/net/)
 - **Lisans Satın Al**: [Aspose.Cells'i satın alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

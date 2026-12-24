@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la gestión de libros de trabajo en Aspose.Cells para Java
 ## Introducción
 ¿Busca gestionar eficientemente las versiones y formatos de libros de Excel en sus aplicaciones Java? Esta guía le permitirá recuperar información de versiones, configurar la compatibilidad estricta con Open XML y agregar datos sin problemas mediante la potente biblioteca Aspose.Cells. Tanto si es un desarrollador experimentado como si no está familiarizado con las manipulaciones de Excel basadas en Java, este tutorial le proporcionará las habilidades esenciales para una gestión documental eficaz.
@@ -172,12 +165,3 @@ A5: Visita la documentación oficial en [Documentación de Aspose](https://refer
 ## Recursos
 - **Documentación**:Explore guías completas y referencias de API en [Documentación de Aspose](https://reference.aspose.com/cells/java/).
 - **Descargar**:Acceda a la última versión de Aspose.Cells para Java desde [Página de descargas](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

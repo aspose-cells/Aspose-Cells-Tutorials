@@ -45,10 +45,6 @@ title: Excel munkafüzet konvertálása CSV‑be – Teljes C# útmutató
 url: /hu/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet CSV-re konvertálása – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **convert Excel workbook to CSV** anélkül, hogy elveszítenéd a szükséges pontosságot? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor megpróbálja *write Excel data to CSV file*, és torz számok vagy hibás elválasztók keletkeznek.
@@ -237,8 +233,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Excel CSV-re konvertálása Aspose.Cells .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Hogyan konvertáljunk Excel fájlokat MHTML-re Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [Hogyan konvertáljunk Excel munkalapokat képekké Aspose.Cells .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

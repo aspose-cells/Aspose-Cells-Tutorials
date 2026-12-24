@@ -16,12 +16,6 @@ weight: 1
 
 Let's craft Arabic translation.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل مؤشرات صف وعمود خلية إكسل باستخدام Aspose.Cells للغة Java
 
 ## المقدمة
@@ -201,11 +195,3 @@ workbook.dispose();
 - [Free Trial](https://releases.aspose.com/cells/java/)  
 - [Temporary License](https://purchase.aspose.com/temporary-license/)  
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

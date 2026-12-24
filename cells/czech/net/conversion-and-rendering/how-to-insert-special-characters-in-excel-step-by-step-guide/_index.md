@@ -40,10 +40,6 @@ title: Jak vložit speciální znaky v Excelu – průvodce krok za krokem
 url: /cs/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit speciální znaky v Excelu – kompletní C# tutoriál
 
 Už jste se někdy zamysleli **jak vložit speciální znaky v Excelu** bez kopírování a vkládání z webové stránky? Nejste v tom sami. V mnoha reportovacích scénářích potřebujete hudební notu, znak ochranné známky nebo dokonce selektor variant přímo v buňce a pak chcete tento list sdílet jako vektorovou grafiku.  
@@ -254,17 +250,10 @@ Máte další otázky ohledně **using Unicode characters in Excel cells** nebo 
 
 ![příklad jak vložit speciální znaky v excelu](https://example.com/images/unicode-excel.png "příklad jak vložit speciální znaky v excelu")
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

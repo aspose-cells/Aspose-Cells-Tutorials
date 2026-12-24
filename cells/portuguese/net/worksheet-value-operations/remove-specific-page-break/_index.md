@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover quebra de página específica da planilha usando Aspose.Cells
 
 ## Introdução
@@ -81,11 +75,3 @@ Atualmente, o Aspose.Cells está disponível para .NET, Java e várias outras li
 Sim! Você pode baixar uma versão de teste gratuita no [Página de lançamento do Aspose.Cells](https://releases.aspose.com/cells/net/).
 ### Como obtenho suporte se tiver algum problema?
 Você pode entrar em contato com o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda com quaisquer dúvidas ou problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

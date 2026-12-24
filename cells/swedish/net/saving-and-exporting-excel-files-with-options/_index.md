@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara och exportera Excel-filer med alternativ
 
 ## Introduktion
@@ -47,13 +43,6 @@ Lär dig steg för steg hur du sparar en arbetsbok i C# med Aspose.Cells och aut
 ### [Hur man använder FlatOpcSaveOptions i C# – Komplett guide](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 Lär dig hur du använder FlatOpcSaveOptions i C# för att spara Excel-filer med avancerade alternativ och förbättrad kontroll.
 
-
-
-
-
-
-
-
 ### [Hur man sparar arbetsbok i C# – Komplett guide för att rensa filter och exportera Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 Lär dig spara en arbetsbok i C#, ta bort filter och exportera till Excel med en komplett steg-för-steg-guide.
 ### [Spara Excel-arbetsbok från JSON – Komplett C#-guide](./save-excel-workbook-from-json-complete-c-guide/)
@@ -68,10 +57,3 @@ Lär dig steg för steg hur du sparar en arbetsbok i C# med Aspose.Cells för .N
 Lär dig hur du skapar en xlsb-fil med anpassade arbetsblads‑egenskaper i C# med Aspose.Cells för .NET.
 ### [Skapa Excel-arbetsbok i C# och spara som XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
 Lär dig hur du skapar en Excel-arbetsbok i C# och sparar den som XLSB med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

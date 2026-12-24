@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تقارير Excel الديناميكية باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -179,11 +172,3 @@ range.setRefersTo(
 - **منتدى الدعم:** [اطرح الأسئلة](https://forum.aspose.com/c/cells/9)
 
 انغمس في عالم التقارير الديناميكية في Excel مع Aspose.Cells for Java واكتشف إمكانات جديدة في إدارة البيانات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

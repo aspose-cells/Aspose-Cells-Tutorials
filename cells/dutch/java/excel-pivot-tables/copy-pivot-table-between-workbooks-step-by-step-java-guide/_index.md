@@ -33,10 +33,6 @@ title: Kopieer draaitabel tussen werkmappen – Stapsgewijze Java‑gids
 url: /nl/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer draaitabel tussen werkboeken – Complete Java-tutorial
 
 Heb je ooit een **draaitabel moeten kopiëren** van het ene werkboek naar het andere en je afgevraagd waarom de gebruikelijke copy‑paste trucjes de lay-out breken? Je bent niet de enige. In veel rapportage‑pipelines staat de draaitabel in een master‑bestand, maar downstream‑processen hebben een lichtgewicht kopie nodig.  
@@ -217,17 +213,10 @@ We hebben zojuist **hoe je een draaitabel kopieert** van het ene werkboek naar h
 
 Als je vragen hebt over het omgaan met grote werkboeken of het behouden van externe gegevensbronnen, laat dan een reactie achter. Veel programmeerplezier, en geniet van de vrijheid van programmeerbare Excel‑automatisering!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

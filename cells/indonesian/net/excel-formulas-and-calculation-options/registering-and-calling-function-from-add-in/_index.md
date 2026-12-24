@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendaftarkan dan Memanggil Fungsi dari Add-In di Excel
 
 ## Bevezetés
@@ -113,11 +107,3 @@ Anda dapat mengunjungi mereka [ideiglenes licencoldal](https://purchase.aspose.c
 Ya! Anda dapat mendaftarkan beberapa fungsi dari file add-in yang sama menggunakan `RegisterAddInFunction` módszer.
 ### Hol találok további dokumentációt az Aspose.Cells-ről?  
 Anda dapat menjelajahi dokumentasi lengkap mereka di situs [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

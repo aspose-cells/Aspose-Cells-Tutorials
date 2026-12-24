@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar link para URL no Excel
 
 ## Introdução
@@ -107,11 +101,3 @@ O Aspose.Cells oferece um conjunto robusto de recursos para criar, manipular e c
 Com certeza! Você pode definir propriedades de formatação de células para alterar fonte, cor ou estilos usando a biblioteca Aspose.Cells.
 ### Existe suporte da comunidade para o Aspose.Cells?  
 Sim! Confira seus [fórum de suporte](https://forum.aspose.com/c/cells/9) para obter ajuda e aconselhamento comunitário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 如何从工作簿创建 PDF – 完整的 Java 指南
 url: /zh/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从工作簿创建 PDF – 完整 Java 指南
 
 是否曾想过 **how to create PDF** 直接从 Excel 工作簿创建 PDF，而无需使用第三方转换器？你并不孤单。许多开发者在需要快速 PDF 导出、HTML 预览或高级数组公式时会遇到困难——一次性完成。  
@@ -292,8 +288,3 @@ GridJs 是 Aspose 可以渲染为 HTML 的轻量级 JavaScript 表格。对数�
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

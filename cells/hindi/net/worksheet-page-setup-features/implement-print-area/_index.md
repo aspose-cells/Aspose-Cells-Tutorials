@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट का प्रिंट क्षेत्र लागू करें
 
 ## परिचय
@@ -82,11 +76,3 @@ workbook.Save(dataDir + "SetPrintArea_out.xls");
 बिल्कुल। प्रत्येक वर्कशीट का अपना `PageSetup` गुण, आपको प्रत्येक के लिए अद्वितीय प्रिंट क्षेत्र निर्धारित करने की अनुमति देते हैं।
 ### मैं Aspose.Cells के लिए निःशुल्क परीक्षण कैसे प्राप्त कर सकता हूँ?  
 आप निःशुल्क परीक्षण प्राप्त कर सकते हैं [यहाँ](https://releases.aspose.com/) या अनुरोध करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

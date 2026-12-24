@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetl i ukryj paski przewijania arkusza kalkulacyjnego
 
 ## Wstęp
@@ -48,7 +42,6 @@ Teraz podzielmy zadanie na łatwiejsze do zrozumienia kroki.
 
 tym miejscu należy określić ścieżkę do pliku Excel, z którym chcesz pracować.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Zastępować `YOUR DOCUMENT DIRECTORY` z rzeczywistą ścieżką, gdzie przechow
 ## Krok 2: Utwórz strumień plików
 
 Tutaj tworzysz strumień plików w celu odczytania pliku Excel.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ Ten `FileStream` Klasa umożliwia odczytywanie i zapisywanie plików. W tym przy
 
 Następnie musisz utworzyć `Workbook` obiekt, który reprezentuje plik Excel w kodzie.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Ten `Workbook` Obiekt przechowuje teraz wszystkie dane i ustawienia pliku Excel,
 ## Krok 4: Ukryj pionowy pasek przewijania
 
 Teraz nadchodzi zabawna część! Możesz ukryć pionowy pasek przewijania, aby stworzyć czystszy interfejs.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Poprzez ustawienie `IsVScrollBarVisible` Do `false`, pionowy pasek przewijania j
 
 Podobnie jak w przypadku przewijania pionowego, można również ukryć pasek przewijania poziomego.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Tutaj również uczyniliśmy poziomy pasek przewijania niewidocznym. Daje to wi�
 
 Po zmianie ustawień widoczności należy zapisać zmiany. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Ten kod zapisuje zmodyfikowany skoroszyt pod nową nazwą (`output.xls`). Zapobi
 ## Krok 7: Zamknij strumień plików
 
 Na koniec pamiętaj, aby zawsze zamykać strumienie plików, aby zwolnić zasoby systemowe.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Sprawdź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) ab
 
 ### Co zrobić, jeśli napotkam problemy podczas korzystania z Aspose.Cells?  
 Możesz szukać pomocy lub zgłaszać problemy na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

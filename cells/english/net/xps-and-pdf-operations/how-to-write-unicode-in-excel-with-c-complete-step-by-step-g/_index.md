@@ -24,10 +24,6 @@ title: How to Write Unicode in Excel with C# – Complete Step‑by‑Step Guide
 url: /net/xps-and-pdf-operations/how-to-write-unicode-in-excel-with-c-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Write Unicode in Excel with C# – Complete Step‑by‑Step Guide
 
 Ever wondered **how to write Unicode** into an Excel worksheet without pulling your hair out? You're not the only one. Developers constantly need to drop emojis, special symbols, or language‑specific characters into spreadsheets, and the usual `Cell.Value = "😀"` trick often fails because of encoding mismatches.  
@@ -204,8 +200,3 @@ Ready for the next challenge? Try exporting the same workbook to PDF, or loop ov
 Got questions about other Unicode symbols, font handling, or batch conversions? Drop a comment below, and happy coding! 
 
 ![how to write unicode in Excel using C#](/images/unicode-excel-csharp.png "Screenshot of Excel with Unicode emoji in cell A1")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

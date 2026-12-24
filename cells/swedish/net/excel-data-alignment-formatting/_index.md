@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-datajustering och formatering
 
 ## Introduktion
@@ -40,11 +34,3 @@ Lär dig hur du ändrar justeringen av Excel-celler utan att förlora formaterin
 
 ### [Hur du radbryter text i Excel: Radbryt text i cell, Auto‑Fit och spara](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Lär dig hur du radbryter text i Excel‑celler, använder Auto‑Fit och sparar dina ändringar med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

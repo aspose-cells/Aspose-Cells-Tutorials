@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके डिज़ाइनर स्प्रेडशीट में वर्कशीट जोड़ें
 
 ## परिचय
@@ -103,12 +97,3 @@ fstream.Close();
 बिलकुल! बस सेट करें `Name` की संपत्ति `Worksheet` नये नाम पर आपत्ति
 ### 5. क्या Aspose.Cells को Microsoft Excel स्थापित करने की आवश्यकता है?
 नहीं, Aspose.Cells एक स्टैंडअलोन लाइब्रेरी है, इसलिए आपके मशीन पर Excel स्थापित करने की कोई आवश्यकता नहीं है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

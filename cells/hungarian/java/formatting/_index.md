@@ -5,13 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel formázási és stíluskezelési oktatóanyagok Aspose.Cells Java-hoz
 
 Tanuld meg, hogyan készíthetsz professzionális stílusú Excel dokumentumokat Aspose.Cells Java formázási oktatóanyagaink segítségével. Ezek a részletes útmutatók bemutatják, hogyan alkalmazhatsz és kezelhetsz cellastílusokat, hogyan valósíthatsz meg feltételes formázási szabályokat, hogyan dolgozhatsz színekkel és témákkal, valamint hogyan szabályozhatod a számformátumokat különböző adattípusokhoz. Minden oktatóanyag működő Java kódpéldákat tartalmaz, amelyek bemontják, hogyan hozhatsz létre vizuálisan vonzó táblázatokat egységes formázással, amely javítja az adatok olvashatóságát és megjelenítését.
@@ -22,7 +15,6 @@ Tanuld meg, hogyan készíthetsz professzionális stílusú Excel dokumentumokat
 - Lépésről lépésre történő megvalósítás teljes kódpéldákkal
 - Bevált gyakorlatok és optimalizálási technikák
 - Megoldások a formázás során felmerülő gyakori kihívásokra
-
 
 ## Elérhető oktatóanyagok
 
@@ -264,11 +256,3 @@ Ismerd meg, hogyan alkalmazhatod a WRAPCOLS funkciót az Aspose.Cells Java köny
 Ismerd meg, hogyan hozhatsz létre Excel munkafüzetet pénülönfű... (truncated) 
 
 ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 26
 url: /net/excel-colors-and-background-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Colors and Background Settings
 
 ## Introduction
@@ -44,11 +38,3 @@ Learn how to add alternating column colors in Excel using Aspose.Cells for .NET 
 Learn how to apply alternating row colors in Excel worksheets using C# and Aspose.Cells for .NET to improve readability and visual appeal.
 ### [Apply Alternating Row Colors in Excel with C# – Complete Guide](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Learn how to apply alternating row colors in Excel using C# and Aspose.Cells for .NET to improve readability and visual appeal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

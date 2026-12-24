@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء وتنسيق مصنفات Excel باستخدام Aspose.Cells Java
 ## مقدمة
 في عالم إدارة البيانات، يُعد إنشاء جداول بيانات جذابة بصريًا ومنظمة جيدًا أمرًا بالغ الأهمية. سواء كنت مطورًا تُنشئ أنظمة تقارير آلية أو ترغب ببساطة في تحسين مصنفات Excel برمجيًا، فإن Aspose.Cells for Java يُقدم حلاً فعالًا. سيُرشدك هذا الدليل إلى كيفية استخدام Aspose.Cells لإنشاء مصنفات، وتنسيق الخلايا، وحفظ المستندات بتنسيق PDF مع خيارات تخصيص متقدمة.
@@ -145,11 +138,3 @@ workbook.save(outDir + "/CFOnSUCharacters2_out.pdf", opts);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

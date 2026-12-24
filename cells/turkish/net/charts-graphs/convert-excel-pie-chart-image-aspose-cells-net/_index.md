@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Pasta Grafiğini Resme Dönüştürme: Adım Adım Kılavuz
 
 ## giriiş
@@ -134,12 +127,3 @@ Artık Aspose.Cells for .NET kullanarak Excel dosyalarından pasta grafiklerini 
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile yolculuğunuza başlayın ve bugün .NET uygulamalarında veri görselleştirmeyi bir üst seviyeye taşıyın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

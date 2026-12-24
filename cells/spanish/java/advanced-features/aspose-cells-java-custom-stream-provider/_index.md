@@ -73,10 +73,6 @@ url: /es/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Excel a PNG en Java con un proveedor de flujo personalizado
 
 En las aplicaciones modernas impulsadas por datos, la conversión **excel to png java** es un requisito común para generar instantáneas web‑amigables de hojas de cálculo. Ya sea que necesite incrustar una imagen de hoja de cálculo en un panel, enviar por correo electrónico un informe estático o archivar un registro visual, Aspose.Cells for Java hace que el proceso sea sencillo. Este tutorial le muestra cómo implementar un proveedor de flujo personalizado para que las imágenes vinculadas se resuelvan desde cualquier origen—sistema de archivos, base de datos o almacenamiento en la nube—mientras exporta el libro de trabajo como un PNG de alta calidad.
@@ -271,11 +267,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Cómo inicializar un proveedor de flujo personalizado para una gestión de archivos eficiente](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Implementación de filtros de carga personalizados y exportación de hojas de Excel como imágenes](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Optimizar la carga de Excel en Java con Aspose.Cells: Implementar filtros de hoja de cálculo personalizados para mejorar el rendimiento](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: c# excelbestand maken – Stapsgewijze handleiding met conditionele logic
 url: /nl/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Complete tutorial met conditionele logica
 
 Heb je ooit een **c# create excel file** nodig gehad die automatisch prijzen labelt als “High” of “Low” zonder een macro te schrijven? Je bent niet de enige. In veel rapportagescenario's heb je een lijst met getallen, maar de bedrijfsregel—price > 100 → “High”, anders “Low”—moet direct in het spreadsheet worden ingebed.  
@@ -195,8 +191,3 @@ Volgende stappen kunnen zijn:
 - Smart Markers combineren met grafieken voor rijkere dashboards.
 
 Probeer het, pas de voorwaarden aan, en zie hoe snel je ruwe cijfers kunt omzetten in een gepolijst Excel‑rapport. Als je tegen problemen aanloopt, laat dan een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

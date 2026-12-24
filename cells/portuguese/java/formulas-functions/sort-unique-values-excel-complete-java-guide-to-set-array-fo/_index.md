@@ -61,10 +61,6 @@ title: Ordenar Valores Únicos no Excel – Guia Completo de Java para Configura
 url: /pt/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordenar Valores Únicos no Excel – Guia Completo em Java para Definir Fórmulas de Matriz
 
 Já se perguntou como **sort unique values Excel** sem arrastar fórmulas? Você não está sozinho. Em muitos cenários de relatórios, você precisa de uma lista limpa, ordenada alfabeticamente, de entradas distintas, e fazer isso manualmente é um incômodo.  
@@ -322,8 +318,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

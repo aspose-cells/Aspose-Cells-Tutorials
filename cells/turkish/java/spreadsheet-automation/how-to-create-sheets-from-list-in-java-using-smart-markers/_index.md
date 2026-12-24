@@ -57,10 +57,6 @@ title: Java'da Smart Markers Kullanarak Listeden Sayfalar Nasıl Oluşturulur
 url: /tr/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Smart Markers Kullanarak Listeden Sayfalar Nasıl Oluşturulur
 
 Eğer bir Java uygulamasında **listeden sayfalar oluşturmanız** gerekiyorsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. Aspose.Cells Smart Markers kullanarak bir koleksiyondaki her nesne için **sayfa** şablonlarını **tekrarlayabilir**, **sayfa oluşturmayı otomatikleştirebilir** ve **Excel çalışma kitabını doldurabilirsiniz** manuel döngüler olmadan.
@@ -287,8 +283,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Java'da Aspose.Cells smart markers ile detay sayfaları oluşturun](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Java ile Excel'de Çoklu Sayfa Oluşturma – Tam Şablon‑Tabanlı Kılavuz](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Smart Markers ile Excel Çalışma Kitabı Oluşturma – Java Kılavuzu](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

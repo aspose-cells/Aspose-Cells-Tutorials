@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.Cells의 고급 Excel 기능
 
 기본적인 스프레드시트 조작만으로는 부족할 때, Aspose.Cells for .NET은 Excel의 가장 정교한 기능들을 포괄적으로 지원합니다. 이 튜토리얼에서는 표준 통합 문서를 향상된 상호 작용, 데이터 연결 및 자동화 기능을 갖춘 강력한 비즈니스 도구로 변환하는 고급 기능을 살펴봅니다. Microsoft 스프레드시트 플랫폼의 잠재력을 최대한 활용하는 전문가급 Excel 솔루션을 구현하는 방법을 알아보세요.
@@ -19,7 +12,6 @@
 슬라이서를 사용하여 대화형 데이터 대시보드를 만들고, 향상된 탐색을 위한 하이퍼링크 관리, 실시간 데이터 피드를 유지하기 위한 외부 연결 관리, 자동화를 위한 VBA 매크로 조작, 그리고 계산 기능 확장을 위한 사용자 지정 함수 구현 등의 기술을 배우게 됩니다. 이러한 고급 기능을 사용하면 복잡한 비즈니스 요구 사항과 사용자 기대치를 더욱 효과적으로 충족하는 더욱 정교한 Excel 솔루션을 만들 수 있습니다.
 
 슬라이서를 사용하여 데이터 필터링을 강화하거나, 하이퍼링크를 사용하여 문서 관계를 유지하거나, VBA 코드를 사용하여 작업을 자동화하거나, 사용자 지정 구현을 사용하여 Excel 기능을 확장해야 하는 경우, 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 이러한 고급 기능을 프로그래밍 방식으로 마스터하는 데 필요한 지침을 제공합니다.
-
 
 ## 고급 기능 튜토리얼
 
@@ -112,11 +104,3 @@ Aspose.Cells for .NET을 사용하여 Excel 슬라이서 항목을 프로그래�
 
 ### [C#에서 테이블의 자동 필터를 제거하고 고급 워크북 작업을 처리하는 방법](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 테이블에서 자동 필터를 제거하고 고급 워크북 작업을 수행하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

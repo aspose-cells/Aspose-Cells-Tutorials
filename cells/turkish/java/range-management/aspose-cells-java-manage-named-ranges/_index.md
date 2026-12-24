@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel Dosyalarında Adlandırılmış Aralıklar Oluşturma ve Yönetme
 
 ## giriiş
@@ -214,12 +207,3 @@ Artık Aspose.Cells for Java kullanarak adlandırılmış aralıkları oluşturm
 
 5. **Daha fazla kaynak veya topluluk yardımı nerede bulabilirim?**
    - Ziyaret edin [Aspose.Cells belgeleri](https://docs.aspose.com/cells/java/) ve onlara katıl [topluluk forumları](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

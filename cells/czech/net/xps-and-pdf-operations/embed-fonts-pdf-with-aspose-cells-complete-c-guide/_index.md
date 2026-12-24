@@ -30,10 +30,6 @@ title: Vložení fontů do PDF pomocí Aspose.Cells – Kompletní C# průvodce
 url: /cs/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení fontů do PDF pomocí Aspose.Cells – Kompletní průvodce v C#  
 
 Už jste se někdy zamysleli, jak **embed fonts PDF** při převodu sešitu Excel pomocí Aspose.Cells? Nejste sami — mnoho vývojářů narazí na problém, když vygenerované PDF vypadá špatně na počítačích, které nemají nainstalovány původní fonty.  
@@ -226,8 +222,6 @@ Protože mezipaměť kontingenční tabulky žije v listu, kopírování řádk�
 
 Spojením všeho dohromady je zde kompletní program, který můžete vložit do konzolové aplikace a spustit okamžitě:
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vlastních projektech.
@@ -235,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit sešit Excel jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Jak exportovat grafy z Excelu do PDF pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Jak exportovat řezače (slicers) z Excelu do PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

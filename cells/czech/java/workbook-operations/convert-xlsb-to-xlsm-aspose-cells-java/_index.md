@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod XLSB na XLSM pomocí Aspose.Cells pro Javu: Podrobný návod
 
 ## Zavedení
@@ -171,12 +164,3 @@ Pro další čtení a zdroje:
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte implementovat toto řešení ještě dnes a vylepšete práci se soubory Excel pomocí Javy!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: كيفية تصدير إكسل إلى PNG – دليل كامل خطوة 
 url: /ar/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel إلى PNG – دليل خطوة بخطوة كامل
 
 إذا كنت بحاجة إلى **كيفية تصدير Excel إلى PNG**، فإن هذا الدليل يشرح لك العملية بالكامل باستخدام Aspose.Cells for .NET. سواء كنت تريد **حفظ نطاق Excel كصورة**، أو تضمين صورة ورقة العمل في تقرير، أو **تصدير صورة جدول محوري** للوحة معلومات، فإن الخطوات أدناه توفر لك حلاً جاهزًا للتنفيذ.
@@ -224,8 +220,3 @@ Pivot table image saved to: YOUR_DIRECTORY\PivotImage.png
 - [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [تصدير دفتر عمل Excel كصورة باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [كيفية تصدير خلايا Excel كصور باستخدام Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

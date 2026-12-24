@@ -34,10 +34,6 @@ title: Hoe maak je een Excel-werkmap met Japanse jaartelling datums in Java
 url: /nl/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel‑werkmap te maken met Japanse era‑datums in Java
 
 Als je een **Excel‑werkmap** moet **maken** die Japanse era‑datums opslaat, laat deze gids je de exacte stappen zien. Je ziet hoe je de cel formatteert als Algemeen, een stijl toepast op de Excel‑cel, en uiteindelijk de **werkmap opslaat als XLSX** zodat de datum correct wordt geïnterpreteerd.
@@ -198,8 +194,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

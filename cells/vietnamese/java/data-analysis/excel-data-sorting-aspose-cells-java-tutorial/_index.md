@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc sắp xếp dữ liệu Excel với Aspose.Cells Java
 
 ## Giới thiệu
@@ -212,11 +205,3 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp được thả
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn có thể tự tin triển khai và tối ưu hóa việc sắp xếp dữ liệu Excel trong các ứng dụng Java của mình bằng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

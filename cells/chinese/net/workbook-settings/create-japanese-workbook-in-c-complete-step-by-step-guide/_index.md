@@ -17,10 +17,6 @@ title: 在 C# 中创建日语工作簿 – 完整的逐步指南
 url: /zh/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建日文工作簿 – 完整分步指南
 
 是否曾需要在 C# 中 **创建日文工作簿**，却不确定该调整哪些设置？你并不孤单；处理基于时代的日期常常像在迷宫中徘徊，尤其是默认的公历根本无法满足需求。  
@@ -227,8 +223,3 @@ else
 - **技巧**：在写入任何日期字符串之前 **先设置 `workbook.Settings.CultureInfo`**。之后再更改不会自动重新解释已存在的单元格。  
 - **注意**：`Console.WriteLine` 的默认 `DateTime` 格式遵循当前线程文化。如果需要稳定的 ISO 格式，请使用 `date:yyyy-MM-dd`。  
 - **性能提示**：如果要处理成千上万行数据，请在工作簿层面一次性批量设置文化和日历——不要在循环中频繁切换。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /pl/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt przy użyciu Aspose.Cells for Java: osadzanie HTML w komórkach
 
 ## Wprowadzenie
@@ -212,14 +206,6 @@ O: Zdecydowanie. Biblioteka jest czystą Javą i działa w każdym środowisku, 
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

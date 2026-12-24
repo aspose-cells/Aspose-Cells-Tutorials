@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση υπολογιστικού φύλλου αριθμών μέσω προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -89,11 +83,3 @@ Console.WriteLine("ReadNumbersSpreadsheet executed successfully.\r\n");
 Βεβαιωθείτε ότι χρησιμοποιείτε τις σωστές επιλογές φόρτωσης και ότι η διαδρομή αρχείου είναι ακριβής. Για περισσότερη υποστήριξη, επισκεφθείτε τη διεύθυνση [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Cells;  
 Μπορείτε να υποβάλετε αίτηση για προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

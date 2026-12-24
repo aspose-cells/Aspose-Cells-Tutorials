@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfası İçinde Hücreleri Kes ve Yapıştır
 
 ## giriiş
@@ -94,11 +88,3 @@ Kesinlikle! Aspose.Cells, aralıkları kolayca değiştirmenize olanak tanır ve
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/) ek özellikler ve örnekler için.
 ### Sorun yaşarsam nasıl destek alabilirim?  
 Yardıma ihtiyacınız varsa her zaman bize ulaşabilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve uzman yardımı için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

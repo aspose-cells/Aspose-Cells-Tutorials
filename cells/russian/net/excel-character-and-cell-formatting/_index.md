@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование символов и ячеек Excel
 
 ## Введение
@@ -36,11 +30,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Узнайте, как форматировать выбранные символы в Excel с помощью Aspose.Cells для .NET, следуя нашему пошаговому руководству.
 ### [Программное активирование ячейки в Excel](./making-a-cell-active/)
 Узнайте, как программно установить активную ячейку в Excel с помощью Aspose.Cells для .NET, из этого подробного руководства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

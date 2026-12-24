@@ -49,10 +49,6 @@ title: फ़ॉर्मूलों के साथ एक्सेल वर
 url: /hi/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉर्मूलों के साथ Excel वर्कबुक बनाएं – पूर्ण गाइड
 
 क्या आप कभी सोचते रहे हैं कि प्रोग्रामेटिकली **create excel workbook** कैसे बनाएं और फ़ाइल खोलने पर फ़ॉर्मूले जीवित रहें? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग इंजन बना रहे हों, इनवॉइस जेनरेटर, या सिर्फ़ दैनिक डंप को ऑटोमेट कर रहे हों, सेल फ़ॉर्मूला सेट करना, π फ़ॉर्मूला की गणना करना, और फिर **export excel with formulas** करना आपके कई घंटे मैन्युअल ट्यूनिंग से बचा सकता है।
@@ -232,7 +228,6 @@ namespace ExcelFormulaDemo
 
 ![Excel वर्कबुक बनाने का उदाहरण स्क्रीनशॉट](excel-workbook-example.png "Excel वर्कबुक बनाने का उदाहरण जिसमें A1 और B1 में फ़ॉर्मूले दिखाए गए हैं")
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -240,8 +235,3 @@ namespace ExcelFormulaDemo
 - [Aspose.Cells .NET के साथ Excel ऑटोमेशन: वर्कबुक और फ़ॉर्मूला गणनाओं में महारत](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Aspose.Cells .NET के साथ Excel ऑटोमेशन: वर्कबुक बनाएं और एक्सटर्नल लिंक सेट करें](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में बनाएं और सेव करें](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

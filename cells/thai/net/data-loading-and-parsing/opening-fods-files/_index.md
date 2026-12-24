@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปิดไฟล์ FODS
 
 ## การแนะนำ
@@ -80,11 +74,3 @@ Console.WriteLine("FODS file opened successfully!");
 คุณสามารถเข้าถึงเอกสารฉบับสมบูรณ์ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
 ### ฉันควรทำอย่างไรหากพบข้อผิดพลาดขณะเปิดไฟล์ FODS?
 ตรวจสอบเส้นทางของไฟล์ ตรวจสอบว่ามีอยู่ และตรวจสอบว่าไม่เสียหาย คุณยังสามารถขอความช่วยเหลือได้ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

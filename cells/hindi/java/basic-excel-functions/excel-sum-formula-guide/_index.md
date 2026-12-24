@@ -53,12 +53,6 @@ url: /hi/java/basic-excel-functions/excel-sum-formula-guide/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Excel फ़ाइल उत्पन्न करें – Excel SUM फ़ॉर्मूला गाइड
 
 ## परिचय
@@ -226,12 +220,3 @@ A: आप Aspose.Cells for Java के व्यापक दस्तावे�
 - [जावा के लिए Aspose.Cells के साथ Excel को स्वचालित करने का तरीका - एक व्यापक गाइड](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [जावा में Aspose.Cells&#58; A Comprehensive Guide के साथ Excel सेल स्टाइलिंग में महारत](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
 - [जावा में Aspose.Cells&#58; A Comprehensive Guide के साथ डायनेमिक Excel शीट्स में महारत](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

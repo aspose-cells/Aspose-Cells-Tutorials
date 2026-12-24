@@ -24,10 +24,6 @@ title: Cara Memuat Template dan Membuat Laporan Excel dengan SmartMarker
 url: /id/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Template dan Membuat Laporan Excel dengan SmartMarker
 
 Pernah bertanya-tanya **how to load template** dan mengubahnya menjadi laporan Excel yang rapi hanya dengan beberapa baris kode C#? Anda bukan satu-satunya—banyak pengembang mengalami kendala ini saat pertama kali mencoba mengotomatisasi pelaporan. Kabar baiknya, dengan Aspose.Cells SmartMarker Anda dapat **process excel template** file, secara otomatis mengganti nama sheet bila diperlukan, dan menghasilkan workbook selesai tanpa pernah membuka Excel.
@@ -245,8 +241,3 @@ Siap untuk tantangan berikutnya? Cobalah memberi processor `DataTable` yang diam
 Ada pertanyaan, atau menemukan kasus tepi yang rumit? Tinggalkan komentar di bawah—mari teruskan diskusi. Selamat coding! 
 
 ![Cara memuat template di Excel menggunakan SmartMarker](/images/how-to-load-template-excel.png "cara memuat template")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

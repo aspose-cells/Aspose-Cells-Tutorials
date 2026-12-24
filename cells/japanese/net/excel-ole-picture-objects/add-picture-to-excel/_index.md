@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークシートに画像を追加する
 
 ## 導入
@@ -94,11 +88,3 @@ Aspose.Cells for .NET を使って Excel ワークシートに画像を追加す
 イメージ パスが正しいこと、およびイメージ ファイルが指定されたディレクトリにあることを確認します。
 ### 複数のセルに画像を配置できますか?
 はい！希望の行と列のインデックスを指定することにより、複数のセルをカバーするように画像を配置できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

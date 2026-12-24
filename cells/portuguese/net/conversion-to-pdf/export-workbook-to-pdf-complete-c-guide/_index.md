@@ -25,10 +25,6 @@ title: Exportar Pasta de Trabalho para PDF – Guia Completo de C#
 url: /pt/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Pasta de Trabalho para PDF – Guia Completo em C#
 
 Exportar pasta de trabalho para PDF é uma necessidade comum quando você precisa compartilhar relatórios com partes interessadas que podem não ter o Excel instalado. Neste tutorial também mostraremos como **exportar gráficos para PowerPoint**, copiar uma **planilha de tabela dinâmica** e incorporar fontes para que o PDF tenha exatamente a mesma aparência do seu design na tela.  
@@ -223,8 +219,3 @@ A operação de cópia inclui o cache, não a conexão externa. A tabela dinâmi
 
 - **Fontes de Dados Dinâmicas** – Aprenda a alimentar JSON ou um DataTable nos Smart Markers para relatórios em tempo real.  
 - **Estilização Avançada de PDF** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

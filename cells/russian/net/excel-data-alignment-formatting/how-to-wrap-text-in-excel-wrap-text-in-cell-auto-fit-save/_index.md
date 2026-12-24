@@ -24,10 +24,6 @@ title: 'Как переносить текст в Excel: перенос текс
 url: /ru/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как переносить текст в Excel: перенос текста в ячейке, авто‑подгонка и сохранение
 
 Когда‑нибудь задумывались **как переносить текст** в листе Excel без ручной настройки ширины столбцов? Вы не одиноки. Во многих отчетах длинное описание должно оставаться в одной ячейке, но при этом столбец должен расширяться ровно настолько, чтобы каждая строка была видна аккуратно. Хорошие новости? С Aspose.Cells вы можете программно включить перенос текста в ячейке, автоматически подогнать столбец, учитывая переносы, и затем **сохранить файл Excel** в одном плавном процессе.
@@ -194,8 +190,3 @@ Workbook saved successfully to C:\Users\<YourUser>\Desktop\AutoFitWrapped.xlsx
 ---
 
 *Счастливого кодинга! Если возникнут проблемы, оставляйте комментарий ниже или пишите мне в Twitter @YourHandle. Давайте держать таблицы в порядке, а код — ещё чище.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

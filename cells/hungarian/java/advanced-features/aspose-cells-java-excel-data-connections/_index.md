@@ -87,10 +87,6 @@ url: /hu/java/advanced-features/aspose-cells-java-excel-data-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet URL-t kinyerni az Excelből az Aspose.Cells for Java használatával
 
 ## Hogyan lehet URL-t kinyerni az Excelből az Aspose.Cells for Java használatával
@@ -307,10 +303,3 @@ Készen állsz, hogy új képességeidet a gyakorlatba ültessd? Kezdd el ma alk
        // Access the URL with webQuery.getUrl()
    }
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

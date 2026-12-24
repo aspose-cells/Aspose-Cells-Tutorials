@@ -74,10 +74,6 @@ url: /th/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับแต่งแผนภูมิ Excel ด้วยสีธีมโดยใช้ Aspose.Cells Java
 
 ## บทนำ
@@ -274,10 +270,3 @@ A7: ได้—เข้าถึงชื่อแผนภูมิผ่า�
 - [วิธีใช้ธีมกับซีรีส์แผนภูมิใน Excel ด้วย Aspose.Cells Java](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)  
 - [วิธีเปลี่ยนสีธีมของ Excel ด้วย Aspose.Cells for Java: คู่มือเชิงลึก](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)  
 - [เชี่ยวชาญ Excel ด้วย Aspose.Cells Java: การสร้างเวิร์กบุ๊กและการปรับแต่งแผนภูมิ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

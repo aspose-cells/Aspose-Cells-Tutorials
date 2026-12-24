@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar ou mostrar guias na planilha usando Aspose.Cells
 
 ## Introdução
@@ -129,11 +123,3 @@ Com certeza! Você pode acessar um [teste gratuito](https://releases.aspose.com/
 
 ### Como posso obter suporte se tiver problemas?
 Você pode buscar ajuda no fórum de suporte dedicado encontrado [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

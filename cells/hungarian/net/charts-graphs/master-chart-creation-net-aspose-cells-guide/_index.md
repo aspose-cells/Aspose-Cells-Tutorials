@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diagramkészítés elsajátítása .NET-ben az Aspose.Cells segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -210,11 +203,3 @@ következő lépések közé tartozik a fejlettebb funkciók, például a felté
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezzel az átfogó útmutatóval készen állsz arra, hogy az Aspose.Cells segítségével hatékony diagramkészítési lehetőségekkel fejlesszd Excel-alapú alkalmazásaidat. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

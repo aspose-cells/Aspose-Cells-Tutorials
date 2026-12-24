@@ -36,10 +36,6 @@ title: Excel-bestand programmatically maken in C# – tutorial
 url: /nl/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Excel‑bestand programmatisch in C# – tutorial
 
 Als je een **excel‑bestand programmatisch wilt maken** kun je dat doen in een paar regels C#‑code. Deze gids laat zien hoe je een Excel‑werkmap genereert met Aspose.Cells, een Japanse jaartijd‑datum parseert met een **DateTime.ParseExact‑aangepast formaat**, die datum in een werkbladcel schrijft, en uiteindelijk **het Excel‑bestand opslaat in C#‑stijl**. Aan het einde heb je een kant‑klaar *.xlsx*‑bestand dat een correct geconverteerde Gregoriaanse datum bevat.
@@ -205,8 +201,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑werkmap te maken en op te slaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hoe specifieke pagina's van een Excel‑bestand op te slaan als PDF met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Hoe een Excel‑werkmap te maken en op te slaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

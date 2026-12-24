@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη συγχώνευση και τη διαμόρφωση κελιών στο Aspose.Cells για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -224,11 +217,3 @@ A4: Ενώ οι άμεσες προεπισκοπήσεις δεν είναι δ
 
 **Ε5: Πώς μπορώ να χειριστώ αποτελεσματικά μεγάλα σύνολα δεδομένων με το Aspose.Cells;**
 A5: Για βέλτιστη απόδοση με μεγάλα σύνολα δεδομένων, εξετάστε το ενδεχόμενο χρήσης τεχνικών που εξοικονομούν μνήμη, όπως η επεξεργασία δεδομένων ροής.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

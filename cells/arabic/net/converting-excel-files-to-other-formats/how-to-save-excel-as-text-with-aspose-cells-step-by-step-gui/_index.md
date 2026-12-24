@@ -60,10 +60,6 @@ title: كيفية حفظ ملف Excel كنص باستخدام Aspose.Cells – �
 url: /ar/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Excel كنص باستخدام Aspose.Cells – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **حفظ Excel كنص** بسرعة، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك في C# باستخدام Aspose.Cells. سترى كيف **تحول Excel إلى txt**، وتتحكم في دقة الأرقام، وتتعامل مع الحالات الشائعة—all in a single, runnable example. كل ذلك في مثال واحد قابل للتنفيذ.
@@ -268,8 +264,3 @@ if (lines.Length > 0)
 - [حفظ Excel كملف نصي بفاصل مخصص باستخدام Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [حفظ Excel كملف txt – دليل C# كامل لتصدير الأرقام بالأرقام المهمة](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [كيفية حفظ ملفات Excel بصيغ متعددة باستخدام Aspose.Cells .NET (دليل 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

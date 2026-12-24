@@ -55,10 +55,6 @@ title: 'excel ke pptx: Panduan Java Lengkap untuk Mengekspor Bentuk yang Dapat D
 url: /id/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Panduan Java Lengkap untuk Mengekspor Bentuk yang Dapat Diedit
 
 Pernah bertanya-tanya bagaimana cara **excel to pptx** tanpa kehilangan kemampuan mengedit kotak teks nanti? Mungkin Anda telah membuat workbook pelaporan di Excel, menambahkan beberapa diagram, dan sekarang Anda membutuhkan visual tersebut dalam deck PowerPoint yang dapat tim Anda ubah secara langsung. Kabar baik? Anda dapat melakukannya secara programatis dengan Aspose Cells dan Aspose Slides, dan Anda akan mempertahankan kotak teks yang dapat diedit, mengonversi bentuk diagram, dan bahkan menyematkan gambar pptx sepanjang proses.
@@ -225,8 +221,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cara Menambahkan dan Mengakses Kotak Teks di Excel menggunakan Aspose.Cells .NET | Panduan Langkah‑per‑Langkah](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Cara Mengonversi Sheet Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah‑per‑Langkah)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

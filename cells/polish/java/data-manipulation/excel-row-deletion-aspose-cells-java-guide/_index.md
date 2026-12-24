@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie usuwania wierszy w programie Excel za pomocą Aspose.Cells Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -180,11 +173,3 @@ tym samouczku pokazano, jak skutecznie usuwać wiele wierszy z arkusza kalkulacy
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 W tym przewodniku znajdziesz szczegółowe informacje na temat usuwania wierszy w programie Excel za pomocą pakietu Aspose.Cells for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

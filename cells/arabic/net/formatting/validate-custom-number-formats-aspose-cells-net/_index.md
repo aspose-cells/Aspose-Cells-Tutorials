@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ تنسيقات الأرقام المخصصة والتحقق من صحتها باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -184,12 +177,3 @@ cell.SetStyle(style);
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9) 
 
 تطبيق Aspose.Cells لـ .NET لا يُحسّن فقط من إمكانيات معالجة ملفات Excel، بل يضمن أيضًا التحقق الدقيق من تنسيقات الأرقام المخصصة، مما يُؤدي إلى تطبيقات أكثر موثوقية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

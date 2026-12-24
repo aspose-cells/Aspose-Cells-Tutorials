@@ -57,10 +57,6 @@ title: Como criar planilhas a partir de uma lista em Java usando Smart Markers
 url: /pt/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar planilhas a partir de lista em Java usando Smart Markers
 
 Se você precisa **criar planilhas a partir de lista** em uma aplicação Java, este guia mostra uma solução completa e pronta‑para‑executar. Usando Aspose.Cells Smart Markers, você pode **repetir a planilha** modelos para cada objeto em uma coleção, **automatizar a criação de planilhas** e **preencher o Excel workbook** sem loops manuais.
@@ -287,8 +283,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Create detail sheets in Java with Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Create Excel Workbook with Smart Markers – Java Guide](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

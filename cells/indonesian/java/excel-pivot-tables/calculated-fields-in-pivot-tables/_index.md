@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bidang Hitung dalam Tabel Pivot
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Selamat! Anda telah mempelajari cara membuat kolom terhitung di Tabel Pivot meng
 
 ### Di mana saya dapat menemukan lebih banyak sumber daya tentang Aspose.Cells untuk Java?
    Anda dapat menjelajahi dokumentasi API di [Dokumentasi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /ko/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에 추세선 추가 및 이미지로 내보내기
 
 이 튜토리얼에서는 **차트에 추세선 추가** 방법, R‑제곱값 표시 방법, 그리고 Aspose.Cells for Java를 사용하여 시각화를 PNG 또는 JPEG 파일로 내보내는 방법을 배웁니다. 추세선이 왜 중요한지, 워크북을 어떻게 준비하는지, 그리고 보고서, 이메일 또는 웹 페이지에 삽입할 수 있는 고해상도 이미지를 생성하는 정확한 단계들을 확인할 수 있습니다.
@@ -200,11 +196,3 @@ A: 지원합니다. `chart.toImage()` 호출 시 DPI를 지정하고 저장 전�
 - [Aspose.Cells Java를 사용한 Excel 차트에 데이터 레이블 추가](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Aspose.Cells Java를 사용해 Excel 차트를 SVG(확장 벡터 그래픽)로 내보내는 방법](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel 차트를 PDF로 내보내기: 맞춤 페이지 크기 가이드](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

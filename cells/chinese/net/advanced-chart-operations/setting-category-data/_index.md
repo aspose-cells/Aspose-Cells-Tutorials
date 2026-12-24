@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置类别数据
 
 ## 介绍
@@ -190,11 +184,3 @@ Aspose.Cells 是一个无需 Microsoft Excel 即可管理 Excel 文件的 .NET �
 
 ### 在哪里可以找到更多使用 Aspose.Cells 的示例？
 您可以在以下位置探索更多示例和详细文档 [Aspose.Cells文档页面](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

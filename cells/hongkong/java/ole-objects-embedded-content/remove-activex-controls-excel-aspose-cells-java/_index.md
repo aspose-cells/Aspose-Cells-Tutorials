@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 從 Excel 工作簿中刪除 ActiveX 控制項
 
 ## 介紹
@@ -190,11 +183,3 @@ workbook.save(outDir + "/RemoveActiveXControl_out.xlsx", SaveFormat.XLSX);
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells Java 之旅，釋放 Excel 檔案操作的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

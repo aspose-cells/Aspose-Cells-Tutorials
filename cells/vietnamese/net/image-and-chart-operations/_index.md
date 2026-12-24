@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt động hình ảnh và biểu đồ
 
 ## Giới thiệu
@@ -48,11 +42,3 @@ Hướng dẫn chi tiết cách lưu một sheet Excel thành hình ảnh bằng
 Hướng dẫn chi tiết cách xuất tệp Excel thành hình ảnh PNG bằng Aspose.Cells trong .NET.
 ### [Cách xuất vùng Excel thành hình ảnh bằng C# và Aspose.Cells](./how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 Hướng dẫn chi tiết cách xuất một vùng dữ liệu trong Excel thành hình ảnh sử dụng C# và Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

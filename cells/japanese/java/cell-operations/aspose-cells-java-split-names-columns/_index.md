@@ -12,12 +12,6 @@ url: /ja/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering **aspose cells java**: Split Names into Columns
 
 Welcome to our comprehensive **aspose cells java** tutorial. In this guide you’ll learn **how to split names** that are stored in a single Excel column into two separate columns—first name and last name—using the powerful text‑to‑columns feature. Whether you’re cleaning up a contact list, preparing data for a CRM import, or simply need a fast way to restructure spreadsheets, this tutorial shows you exactly how to **save workbook xlsx** after the transformation.
@@ -170,14 +164,6 @@ A: Supports a wide range of Excel file formats, including XLSX, XLS, CSV, and mo
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Happy coding, and enjoy leveraging the full power of **aspose cells java** in your projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -21,10 +21,6 @@ title: Skapa rabattmall i C# – Steg‑för‑steg‑guide
 url: /sv/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa rabattmall – Fullständig C#‑genomgång
 
 Har du någonsin behövt **create discount template** för en försäljningsrapport men varit osäker på hur du automatiskt matar in siffrorna i ett kalkylblad? Du är inte ensam. I den här handledningen visar vi exakt hur du **create discount template**, sedan **apply discount in spreadsheet** celler, **inject data into template**, och även **define variable prefix** för dina smarta markörer – allt med ren C#‑kod.
@@ -230,8 +226,3 @@ Redo för nästa nivå? Prova:
 Dessa tillägg behåller kärnidén intakt samtidigt som de utökar nytten av din rabattmall.
 
 Har du frågor eller ett coolt användningsfall? Lägg en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

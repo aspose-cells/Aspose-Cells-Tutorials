@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อนุญาตให้ใช้เครื่องหมายอะพอสทรอฟีนำหน้า
 
 ## การแนะนำ
@@ -162,11 +156,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ เช่น XL
 
 ### ฉันจะซื้อใบอนุญาตสำหรับ Aspose.Cells ได้อย่างไร?
 คุณสามารถซื้อใบอนุญาตสำหรับ Aspose.Cells ได้โดยตรงจากหน้าการซื้อ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

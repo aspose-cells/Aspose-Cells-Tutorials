@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De naam van een tabblad in een enkel blad aanpassen in HTML met Aspose.Cells voor .NET
 
 ## Invoering
@@ -149,12 +142,3 @@ A: Controleer de console-uitvoer en logs op foutmeldingen. Zorg ervoor dat alle 
 - **Steun:** [Aspose Forum Ondersteuning](https://forum.aspose.com/c/cells/9)
 
 We hopen dat je deze gids nuttig vond. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

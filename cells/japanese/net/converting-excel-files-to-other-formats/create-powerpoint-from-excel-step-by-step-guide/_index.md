@@ -21,10 +21,6 @@ title: ExcelからPowerPointを作成する – ステップバイステップ�
 url: /ja/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PowerPoint を作成 – 完全プログラミングガイド
 
 Excel から **PowerPoint を作成** したいと思ったことはありますか、でもどの API を呼び出せばよいか分からなかったことはありませんか？ あなたは一人ではありません。多くの開発者が、スプレッドシートを手動でコピー＆ペーストせずにスライドデッキに変換しようとすると壁にぶつかります。  
@@ -198,8 +194,3 @@ namespace ExcelToPowerPointDemo
 - コードを ASP.NET Core API に統合し、ユーザーが Excel ファイルをアップロードして即座に PPTX を受け取れるようにする。
 
 ぜひ試してみて、スライドサイズを調整したりカスタムタイトルを加えたりして、出力を自分色に仕上げてください。質問や問題があれば下のコメント欄にどうぞ。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

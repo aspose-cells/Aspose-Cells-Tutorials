@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi le colonne nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -118,12 +112,3 @@ Per rimuovere la protezione, è sufficiente chiamare `sheet.Unprotect()`È possi
 Sì, puoi passare una password come parametro a `sheet.Protect("yourPassword")` per garantire che solo gli utenti autorizzati possano rimuovere la protezione dal foglio.
 ### È possibile proteggere singole celle invece che intere colonne?  
 Sì, puoi bloccare singole celle accedendo allo stile di ogni cella e applicandovi la proprietà di blocco.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: إنشاء مصنف إكسل مع الصيغ – دليل خطوة بخط
 url: /ar/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel مع الصيغ – دليل شامل
 
 هل تساءلت يومًا كيف **تنشئ مصنف Excel** برمجيًا وتبقى الصيغ فعّالة عند فتح الملف؟ لست وحدك. سواء كنت تبني محرك تقارير، مولد فواتير، أو مجرد أتمتة لتفريغ يومي، فإن القدرة على تعيين صيغة خلية، حساب صيغة π، ثم **تصدير Excel مع الصيغ** توفر لك ساعات من التعديل اليدوي.
@@ -230,7 +226,6 @@ namespace ExcelFormulaDemo
 
 ![مثال على إنشاء مصنف Excel](excel-workbook-example.png "مثال على إنشاء مصنف Excel يظهر الصيغ في A1 و B1")
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -238,8 +233,3 @@ namespace ExcelFormulaDemo
 - [Excel Automation with Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

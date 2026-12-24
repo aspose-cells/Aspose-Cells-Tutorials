@@ -47,10 +47,6 @@ title: Cómo usar SmartMarkerProcessor para nombrar hojas de forma dinámica
 url: /es/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar SmartMarkerProcessor para nombrado dinámico de hojas
 
 ¿Alguna vez te has preguntado **cómo usar SmartMarkerProcessor** cuando necesitas generar un montón de hojas de detalle a partir de una plantilla? No eres el único: los desarrolladores constantemente se topan con el problema de mantener los nombres de las hojas ordenados mientras los datos generan decenas de filas. ¿La buena noticia? Con unas pocas líneas de Java puedes dejar que SmartMarkerProcessor haga el trabajo pesado y asigne automáticamente a cada hoja generada un nombre significativo.
@@ -230,8 +226,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

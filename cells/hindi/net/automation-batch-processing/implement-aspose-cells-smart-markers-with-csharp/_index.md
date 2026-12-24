@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # डायनेमिक एक्सेल रिपोर्टिंग के लिए C# के साथ Aspose.Cells स्मार्ट मार्कर को कैसे लागू करें
 
 ## परिचय
@@ -160,11 +153,3 @@ A5: बिल्कुल। आप आवश्यकतानुसार अ�
 - **सहायता**: [एस्पोज फोरम - सेल अनुभाग](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET में गोता लगाएँ और आज ही Excel दस्तावेज़ों को संभालने के तरीके को बदलना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

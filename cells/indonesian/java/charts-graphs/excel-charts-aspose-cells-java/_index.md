@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat dan Memformat Bagan Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -243,11 +236,3 @@ Siap untuk meningkatkan keterampilan Excel Anda ke tingkat berikutnya? Cobalah m
 
 - **Dokumentáció**: [Referensi Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/)
 - **Letöltés**: [Halaman Unduhan Aspose.Cells untuk Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

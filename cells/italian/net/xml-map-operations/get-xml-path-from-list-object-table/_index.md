@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni il percorso XML dalla tabella degli oggetti elenco utilizzando Aspose.Cells
 
 ## Introduzione
@@ -84,11 +78,3 @@ Sì, Aspose.Cells consente di gestire e modificare i dati XML nei file Excel, in
 Sì, Aspose.Cells è completamente compatibile con .NET Core, .NET Framework e molte altre piattaforme, il che lo rende versatile per progetti diversi.
 ### Ho bisogno di una licenza per utilizzare Aspose.Cells per .NET?
 Sì, Aspose.Cells richiede una licenza per l'uso in produzione. È possibile ottenere una [licenza temporanea](https://purchase.aspose.com/temporary-license/) o acquistare una licenza completa da [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

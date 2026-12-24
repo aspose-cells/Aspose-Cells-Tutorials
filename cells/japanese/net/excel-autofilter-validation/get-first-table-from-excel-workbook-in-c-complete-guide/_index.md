@@ -29,10 +29,6 @@ title: C#でExcelブックから最初のテーブルを取得する – 完全�
 url: /ja/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel ワークブックから最初のテーブルを取得する – 完全ガイド
 
 Excel ワークブックから **最初のテーブル** を C# で取得したいが、厄介な AutoFilter 行を取り除く方法が分からないことはありませんか？ あなたは一人ではありません。多くの開発者が、レポート作成やデータ移行タスクのためにスプレッドシートをインポートする際に同じ壁にぶつかります。
@@ -279,8 +275,3 @@ package.SaveAs(new FileInfo(outputPath));
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

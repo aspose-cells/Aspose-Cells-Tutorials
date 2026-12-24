@@ -31,10 +31,6 @@ title: Cómo guardar XLSB y agregar propiedades de documento personalizadas en C
 url: /es/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar XLSB y agregar propiedades de documento personalizadas en C#
 
 ¿Alguna vez te has preguntado **how to save XLSB** sin perder los metadatos que has añadido con tanto esfuerzo? No eres el único. En muchas canalizaciones de informes el formato binario XLSB es indispensable porque es ultrarrápido y compacto, sin embargo los desarrolladores a menudo tropiezan cuando necesitan adjuntar información adicional—piense en IDs de proyecto, banderas de revisión o marcas de versión.  
@@ -206,8 +202,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo acceder a propiedades de documento personalizadas en Excel usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Agregar propiedades de tipo de contenido personalizadas a libros de Excel usando Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

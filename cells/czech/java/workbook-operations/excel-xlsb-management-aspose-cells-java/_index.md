@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy souborů XLSB v Excelu s Aspose.Cells v Javě
 Spravujte své soubory Excelu snadno tím, že se naučíte, jak načítat a upravovat databázová připojení ve formátu XLSB pomocí Aspose.Cells pro Javu.
 
@@ -162,12 +155,3 @@ Zvažte prozkoumání dalších funkcí, jako je manipulace s grafy nebo výpoč
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/java/)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti o Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

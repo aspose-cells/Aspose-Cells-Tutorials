@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv hantering av trådade kommentarer i Excel med Aspose.Cells Java API
 
 ## Introduktion
@@ -165,11 +158,3 @@ A1: Det är ett bibliotek som låter utvecklare skapa, modifiera och hantera Exc
 A2: Använd Maven- eller Gradle-beroenden som visats tidigare och se till att du har rätt JDK-konfiguration.
 **F3: Kan jag lägga till flera författare för kommentarer?**
 A3: Ja, du kan lägga till flera författare för att hantera olika kommentatorer i din Excel-arbetsbok.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

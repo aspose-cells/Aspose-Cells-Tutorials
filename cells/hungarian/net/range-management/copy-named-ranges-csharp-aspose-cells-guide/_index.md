@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Elnevezett tartományok másolása C#-ban az Aspose.Cells használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -167,12 +160,3 @@ A5: Implementáljon try-catch blokkokat a kód köré a kivételek szabályos ke
 - **Támogatási fórum**: [Aspose.Cells közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells segítségével, és alakítsd át az Excel-adatok kezelését a .NET alkalmazásokban!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

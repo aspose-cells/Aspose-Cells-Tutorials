@@ -60,10 +60,6 @@ title: Přidat komentář do buňky v Excelu pomocí Aspose.Cells Smart Marker
 url: /cs/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání buňky s komentářem v Excelu pomocí Aspose.Cells Smart Marker
 
 Už jste někdy potřebovali **programově přidat obsah buňky s komentářem** a přemýšleli, jak udržet text komentáře flexibilní? Nejste v tom sami — mnoho vývojářů narazí na tento problém při generování reportů, které vyžadují poznámky recenzentů nebo auditní stopy. Dobrou zprávou je, že funkce **Smart Marker** v Aspose.Cells to umožňuje snadno **naplnit Excel komentáře** za běhu.
@@ -221,17 +217,10 @@ Neváhejte upravit datový objekt, změnit umístění komentáře nebo zkombino
 
 Šťastné programování a ať jsou vaše tabulky vždy tak informativní, jak jsou krásné!
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

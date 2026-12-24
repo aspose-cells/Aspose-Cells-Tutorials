@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfa Sırasını Ayarla
 
 ## giriiş
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## Adım 2: Yeni Bir Çalışma Kitabı Oluşturun
 
-
 Sonra, yeni bir çalışma kitabı nesnesi oluşturmamız gerekiyor. Bu nesne, üzerinde çalışacağınız tuvaliniz olarak hizmet edecek.
 
 Çalışma kitabınızı şu şekilde oluşturabilirsiniz:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Bu satır, yeni bir örneğini başlatır `Workbook` Aspose.Cells'de Excel dosyalarını işlemenin temel öğesi olan sınıf.
 
 ## Adım 3: Sayfa Düzenine Erişim
-
 
 Şimdi, şuraya erişmemiz gerekiyor: `PageSetup` çalışma sayfasının özelliği. Bu, sayfaların nasıl yazdırılacağını ayarlamanıza olanak tanır.
 
@@ -85,7 +77,6 @@ Burada, `workbook.Worksheets[0]` çalışma kitabınızdaki ilk çalışma sayfa
 
 ## Adım 4: Yazdırma Sırasını Ayarlayın
 
-
 İle `PageSetup` nesne, Excel'e sayfaların nasıl yazdırılmasını istediğinizi söylemenin zamanı geldi. Sırayı "Üzerinden Sonra Aşağı" veya "Aşağısından Sonra Yukarı" olarak ayarlama seçeneğiniz var.
 
 Yazdırma sırasını ayarlamak için kod şu şekilde:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 Bu örnekte, seçme `PrintOrderType.OverThenDown` Excel'in bir sonraki sütuna geçmeden önce her sütun için yukarıdan aşağıya doğru sayfaları yazdıracağı anlamına gelir. Ayrıca seçebilirsiniz `PrintOrderType.DownThenOver` eğer farklı bir düzenleme tercih ederseniz.
 
 ## Adım 5: Çalışma Kitabını Kaydedin
-
 
 Son olarak, çalışmanızı kaydetme zamanı! Bu adım, tüm özelleştirmelerinizin gelecekteki kullanım için saklanmasını sağlar.
 
@@ -129,11 +119,3 @@ Sayfa yazdırma sıranız için "Üzerinden Aşağı" veya "Aşağısından Üze
 
 ### Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?
 Daha fazla örnek ve işlevselliği şu adreste keşfedebilirsiniz: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแยกสมการเส้นแนวโน้มของแผนภูมิโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -187,11 +180,3 @@ Console.WriteLine("Workbook loaded successfully.");
 - **สนับสนุน**: หากมีข้อสงสัย โปรดไปที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคู่มือนี้ คุณก็พร้อมที่จะเพิ่มความสามารถในการทำงานอัตโนมัติของ Excel โดยใช้ Aspose.Cells สำหรับ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

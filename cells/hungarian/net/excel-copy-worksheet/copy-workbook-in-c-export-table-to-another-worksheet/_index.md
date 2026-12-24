@@ -50,10 +50,6 @@ title: Munkafüzet másolása C#-ban – Táblázat exportálása egy másik mun
 url: /hu/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet másolása C#‑ban – Táblázat exportálása egy másik munkalapra
 
 Gondolkodtál már azon, hogyan **copy workbook in C#** miközben egy adott adatcsoportot egy új lapra mozgatod? Nem vagy egyedül. Sok fejlesztő találkozik ezzel a problémával jelentések, számlák vagy adatátvitelek automatizálásakor. A jó hír? Néhány sor Aspose.Cells kóddal egyszerre megduplikálhatod a munkafüzetet és **export table to another worksheet** egyetlen, rendezett munkafolyamatban.
@@ -200,8 +196,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Munkalap másolása egy munkafüzetből egy másikba az Aspose.Cells használatával](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Munkalapok másolása egy munkafüzeten belül az Aspose.Cells for .NET segítségével – Lépésről‑lépésre útmutató](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Adatok másolása egy munkafüzeten belül az Aspose.Cells használatával](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

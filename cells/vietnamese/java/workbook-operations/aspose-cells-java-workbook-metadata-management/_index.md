@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Quản lý Siêu dữ liệu Sổ làm việc trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ A5: Ghé thăm [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c
 - **Dùng thử miễn phí:** Bắt đầu bằng bản dùng thử miễn phí để kiểm tra khả năng của Aspose.Cells.
 - **Giấy phép tạm thời:** Nộp đơn xin giấy phép tạm thời để đánh giá chuyên sâu.
 - **Ủng hộ:** Truy cập cộng đồng và hỗ trợ chuyên nghiệp thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

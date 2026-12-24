@@ -45,10 +45,6 @@ title: C#에서 워크북을 XPS로 저장하기 – 단계별 가이드
 url: /ko/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북을 XPS로 저장하기 – 완전 프로그래밍 가이드
 
 워크북을 **save workbook as XPS** 하려고 시도했지만 문서가 모호해서 막힌 적 있나요? 당신만 그런 것이 아닙니다. 재무 보고서의 인쇄 가능한 XPS 버전이 필요하든, 벡터 기반 포맷을 실험하든, Excel 워크북을 XPS 문서로 변환하는 과정은 올바른 API 호출만 알면 놀라울 정도로 간단합니다.
@@ -256,8 +252,3 @@ Aspose.Cells와 C#을 사용해 **save workbook as XPS** 하는 전체 과정을
 - [Export Excel to XPS with Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

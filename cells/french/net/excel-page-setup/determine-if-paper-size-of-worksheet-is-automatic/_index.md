@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déterminer si le format de papier de la feuille de calcul est automatique
 
 ## Introduction
@@ -119,11 +113,3 @@ Comme indiqué dans le guide, vous pouvez vérifier le `IsAutomaticPaperSize` pr
 
 ### Où puis-je trouver plus d'informations sur Aspose.Cells ?
 Vous pouvez trouver une documentation complète et des tutoriels [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

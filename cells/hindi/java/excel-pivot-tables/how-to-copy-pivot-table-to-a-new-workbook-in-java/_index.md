@@ -56,10 +56,6 @@ title: जावा में पिवट टेबल को नई वर्�
 url: /hi/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में नई वर्कबुक में पिवट टेबल कैसे कॉपी करें
 
 यदि आपको एक Excel फ़ाइल से दूसरी में **copy pivot table** करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। आप देखेंगे कि पिवट परिभाषा को कैसे संरक्षित रखें, सभी फ़ॉर्मेटिंग को बनाए रखें, और Excel रेंज कॉपी करते समय सामान्य समस्याओं से कैसे बचें।
@@ -189,8 +185,3 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 - [Java में नई वर्कबुक बनाएं – पिवट टेबल कॉपी करने के लिए पूर्ण गाइड](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [वर्कबुक्स के बीच पिवट टेबल कॉपी करें – चरण‑दर‑चरण Java गाइड](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [Java में रेंज कॉपी करने और पिवट टेबल को संरक्षित रखने का तरीका](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

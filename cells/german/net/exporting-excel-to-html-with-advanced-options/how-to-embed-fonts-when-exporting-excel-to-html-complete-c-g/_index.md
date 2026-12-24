@@ -52,10 +52,6 @@ title: Wie man Schriftarten beim Exportieren von Excel nach HTML einbettet – V
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten beim Exportieren von Excel nach HTML einbettet – Vollständige C#‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten** in das HTML einbettet, das Sie aus einer Excel‑Arbeitsmappe erzeugen? Vielleicht bauen Sie ein Reporting‑Portal und benötigen die exportierten Tabellen exakt so, wie sie in der ursprünglichen Tabelle aussehen – bis hin zu den benutzerdefinierten Schriftarten. In diesem Tutorial gehen wir den gesamten Prozess durch, vom Laden einer `.xlsx`‑Datei bis zum Speichern als HTML‑Seite mit allen Schriftarten eingebettet. Keine externen CSS‑Tricks, keine fehlenden Glyphen.
@@ -224,8 +220,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

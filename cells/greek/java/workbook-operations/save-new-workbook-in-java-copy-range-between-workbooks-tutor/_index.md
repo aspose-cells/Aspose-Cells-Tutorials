@@ -39,10 +39,6 @@ title: Αποθήκευση νέου βιβλίου εργασίας σε Java �
 url: /el/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Νέου Φύλλου Εργασίας σε Java – Αντιγραφή Περιοχής μεταξύ Φύλλων Εργασίας
 
 Έχετε χρειαστεί ποτέ να **save new workbook** μετά τη μεταφορά δεδομένων από ένα αρχείο Excel σε άλλο, αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε το αρχικό στυλ; Δεν είστε μόνοι. Σε πολλές επιχειρηματικές εφαρμογές πρέπει να **transfer Excel range** από ένα πρότυπο σε ένα αρχείο που δημιουργείται από τον χρήστη, και το κόλπο είναι να εξασφαλίσουμε ότι η μορφοποίηση παραμένει ανέπαφη.
@@ -212,8 +208,3 @@ Destination workbook saved successfully.
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

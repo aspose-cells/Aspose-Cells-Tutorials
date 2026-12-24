@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljunk Excel sor másolását az Aspose.Cells for .NET segítségével: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Most már megtanultad, hogyan másolhatsz hatékonyan sorokat az Excelben az Asp
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az erőforrásokkal és a fent vázolt lépésekkel készen állsz arra, hogy az Aspose.Cells for .NET segítségével fokozd az Excel automatizálási feladataidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

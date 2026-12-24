@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia foglio di lavoro Excel da un'altra cartella di lavoro
 
 ## Introduzione
@@ -149,11 +143,3 @@ Puoi trovare la documentazione dettagliata [Qui](https://reference.aspose.com/ce
 
 ### Esiste supporto disponibile per gli utenti di Aspose.Cells?  
 Assolutamente! Puoi ottenere supporto tramite [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

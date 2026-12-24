@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a automação do Excel em .NET com Aspose.Cells: um guia completo
 
 ## Introdução
@@ -192,12 +185,3 @@ Para leitura adicional e suporte:
 - "Processamento em lote do .NET Excel"
 - "Automatizando planilhas com .NET"
 - "Congelando painéis em Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

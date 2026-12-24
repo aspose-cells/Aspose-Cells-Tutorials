@@ -83,12 +83,6 @@ url: /sv/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behärska Excel‑automatisering: Skapa en Excel‑arbetsbok och lägg till diagram med Aspose.Cells Java
 
 ## Introduktion
@@ -335,11 +329,3 @@ A: Köp en evig licens, ett abonnemang eller begär en förlängd tillfällig li
 - [Skapa en arbetsbok & lägg till diagram med Aspose.Cells för Java: En omfattande guide](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Skapa och spara Excel‑arbetsböcker – En steg‑för‑steg‑guide](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Excel‑automatisering och batch‑bearbetning för Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

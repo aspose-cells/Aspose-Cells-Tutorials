@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Kullanarak Excel'de 3B Grafikler Oluşturun ve Biçimlendirin 
 
 Aspose.Cells for .NET, geliştiricilerin Excel dosyalarını programatik olarak oluşturmasına, düzenlemesine ve biçimlendirmesine olanak tanıyan güçlü bir kütüphanedir. Bu örnek, yeni bir Excel çalışma kitabı oluşturmayı, bir çalışma sayfasına veri eklemeyi, bir grafik eklemeyi ve grafik serisine 3B biçimlendirme uygulamayı gösterir. Bu kılavuzu izleyerek, kategori verilerini nasıl ayarlayacağınızı, grafik özelliklerini nasıl yapılandıracağınızı ve C# kullanarak 3B efektlerle görselleştirmeyi nasıl geliştireceğinizi öğreneceksiniz.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları  
 Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:  
 
@@ -47,11 +36,3 @@ Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

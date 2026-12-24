@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte, zda je velikost papíru pracovního listu nastavena na automatickou.
 
 ## Zavedení
@@ -94,11 +88,3 @@ Licenci si můžete zakoupit prostřednictvím jejich nákupní stránky, kterou
 Můžete pracovat s různými formáty aplikace Excel, včetně XLS, XLSX, CSV a mnoha dalších.
 ### Kde najdu podporu pro Aspose.Cells?
 Najdete zde fóra podpory a zdroje [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 擴充 Excel：在 .NET 中註冊並呼叫使用者定義函數 (UDF)
 
 ## 介紹
@@ -148,12 +141,3 @@ workbook.Save("outputPath\\test_udf.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循這份全面的指南，您將能夠使用 Aspose.Cells for .NET 充分發揮 Excel 工作簿中 UDF 的強大功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

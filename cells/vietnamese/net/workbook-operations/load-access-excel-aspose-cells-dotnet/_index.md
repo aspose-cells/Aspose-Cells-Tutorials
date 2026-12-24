@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải và truy cập sổ làm việc Excel bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ
 
 Trong thế giới dữ liệu ngày nay, việc quản lý và xử lý các tệp Excel hiệu quả là rất quan trọng đối với cả doanh nghiệp và nhà phát triển. Nếu bạn đang tìm cách tự động tải và truy cập sổ làm việc Excel trong các ứng dụng .NET của mình, hướng dẫn này sẽ hướng dẫn bạn cách sử dụng **Aspose.Cells cho .NET** để đạt được điều đó. Bạn sẽ học cách tải sổ làm việc Excel từ một thư mục, truy cập các trang tính của sổ làm việc đó và lấy các mã định danh duy nhất.
@@ -161,11 +154,3 @@ Hãy cân nhắc khám phá thêm nhiều tính năng khác như thao tác dữ 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường thành thạo Aspose.Cells cho .NET trong các dự án xử lý dữ liệu của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

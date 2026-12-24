@@ -33,10 +33,6 @@ title: كيفية إنشاء مصنف إكسل برمجيًا باستخدام C
 url: /ar/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel برمجيًا باستخدام C#
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel برمجيًا**، فإن هذا الدليل يوضح لك حلاً كاملاً باستخدام العلامات الذكية في Aspose.Cells وكائن بيانات على نمط JSON. سترى كيفية إدراج علامة، ربط مصفوفة JSON، معالجة العلامات، وحفظ النتيجة—كل ذلك في تطبيق وحدة تحكم C# واحد قابل للتنفيذ.
@@ -234,8 +230,3 @@ namespace ExcelSmartMarkerDemo
 - [إنشاء مصنف Excel برمجيًا باستخدام العلامات الذكية](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [كيفية إنشاء مصنف باستخدام العلامات الذكية – دليل Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

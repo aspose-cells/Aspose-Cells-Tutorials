@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi hình dạng nhãn dữ liệu biểu đồ trong Excel bằng Aspose.Cells
 Trong hướng dẫn này, chúng ta sẽ khám phá cách sửa đổi loại hình dạng của nhãn dữ liệu trong biểu đồ Excel bằng Aspose.Cells cho .NET. Nhãn dữ liệu trong biểu đồ giúp cung cấp khả năng trực quan hóa tốt hơn và việc thay đổi hình dạng của chúng có thể cải thiện khả năng đọc. Ví dụ này trình bày cách truy cập biểu đồ Excel hiện có, truy xuất nhãn dữ liệu chuỗi và thay đổi loại hình dạng của chúng thành Speech Bubble Oval (Wedge Ellipse Callout). Chỉ với một vài dòng mã C#, bạn có thể tăng cường hiệu quả tính hấp dẫn trực quan của biểu đồ Excel.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt:  
 
 Để sử dụng Aspose.Cells cho .NET trong dự án của bạn, hãy làm theo các bước sau:  
@@ -51,11 +40,3 @@ Trong hướng dẫn này, chúng ta sẽ khám phá cách sửa đổi loại h
 Để mua giấy phép, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy).  
 Để có tài liệu đầy đủ, hãy truy cập [Tài liệu Aspose.Cells cho .NET](https://docs.aspose.com/cells/net/).  
 Để khám phá tài liệu tham khảo API đầy đủ, hãy xem [Tài liệu tham khảo API Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

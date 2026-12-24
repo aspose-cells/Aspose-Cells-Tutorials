@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel exportálása HTML-be a szegélystílusok megőrzésével az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -208,11 +201,3 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 - **Dokumentáció**Részletes útmutatók itt: [Aspose referenciaoldala](https://reference.aspose.com/cells/java/).
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás**: Vásároljon licencet itt: [Aspose Vásárlási Oldal](https://purchase.aspose.com/temporary-license/) hosszú távú használatra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

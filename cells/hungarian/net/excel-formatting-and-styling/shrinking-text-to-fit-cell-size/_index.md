@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szöveg kicsinyítése a cellamérethez Excelben
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Az Aspose.Cells elsősorban olyan .NET nyelveket támogat, mint a C# és a VB.NE
 A támogatást a következőn keresztül veheti igénybe: [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 ### Vásárolhatok ideiglenes licencet az Aspose.Cells-hez?  
 Igen, szerezhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) ha a próbaidőszakon túl is használni szeretnéd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afdrukgebied programmatisch exporteren naar HTML in Excel
 
 ## Invoering
@@ -104,11 +98,3 @@ Hoewel Aspose.Cells een gratis proefperiode aanbiedt, is voor voortgezet gebruik
 Absoluut! Aspose.Cells biedt robuuste automatiseringsmogelijkheden voor diverse Excel-bewerkingen.
 ### Waar kan ik meer hulp of documentatie vinden?
 Bekijk de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) of bezoek de [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 70
 url: /net/excel-workbook/create-shared-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Shared Workbook
 
 ## Introduction
@@ -125,11 +119,3 @@ You can find support and ask questions on the [Aspose.Cells Support Forum](https
 
 ### How do I begin using Aspose.Cells?
 Start by downloading the library from the [Aspose.Cells Downloads](https://releases.aspose.com/cells/net/) page and follow the installation steps mentioned in this guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

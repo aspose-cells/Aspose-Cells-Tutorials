@@ -50,10 +50,6 @@ title: Converti JSON in Excel con C# – Guida passo‑passo
 url: /it/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti JSON in Excel con C# – Guida Completa di Programmazione
 
 Ti è mai capitato di dover **convertire JSON in Excel** ma non eri sicuro quale libreria potesse gestire il lavoro senza un milione di righe di codice boilerplate? Non sei solo. In molte applicazioni incentrate sui dati riceviamo payload in formato JSON e il passo logico successivo è consegnare i dati agli utenti business in un foglio di calcolo familiare. La buona notizia? Con SmartMarker di Aspose.Cells puoi **generare Excel da JSON** in poche righe di C#.
@@ -289,8 +285,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Importa JSON in modo efficiente in Excel usando Aspose.Cells per Java: Guida Completa](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Importa dati JSON in Excel usando Aspose.Cells Java: Guida Completa](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Importa JSON in Excel senza sforzo usando Aspose.Cells per .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiser la copie de lignes Excel avec Aspose.Cells .NET : Guide complet
 
 ## Introduction
@@ -157,12 +150,3 @@ A5 : Les performances sont généralement similaires, mais il est recommandé d
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Maintenant que vous avez toutes les informations à portée de main, pourquoi ne pas mettre en œuvre ces techniques dans votre prochain projet ? Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

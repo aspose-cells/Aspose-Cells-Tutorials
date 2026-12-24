@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 도형 여백을 조정하는 방법
 
 ## 소개
@@ -209,12 +202,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)
 - **다운로드**: 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/cells/java/)
 - **구입**: 라이선스를 구매하려면 Aspose 공식 웹사이트를 방문하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar una firma digital a un archivo de Excel ya firmado usando Aspose.Cells para .NET
 
 ## Introducción
@@ -164,12 +157,3 @@ Ya domina cómo agregar una firma digital a un archivo de Excel ya firmado con A
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con estos recursos a tu disposición, estás listo para empezar a integrar firmas digitales en tus archivos de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

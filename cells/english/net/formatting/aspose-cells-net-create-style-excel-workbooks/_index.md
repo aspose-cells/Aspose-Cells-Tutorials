@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Creating and Styling Excel Workbooks Programmatically
 
 In today's data-driven business environment, automating Excel tasks can significantly enhance efficiency and productivity. With Aspose.Cells for .NET, you can programmatically create and style Excel files, saving time and ensuring consistency across your workflows. This tutorial will guide you through using Aspose.Cells to manage Excel workbooks with precision.
@@ -195,11 +188,3 @@ For more information:
 - [Free Trial Version](https://releases.aspose.com/cells/net/)
 - [Temporary License Acquisition](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

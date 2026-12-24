@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Tự động hóa sổ làm việc Excel
 
 ## Giới thiệu
@@ -214,11 +207,3 @@ Bây giờ bạn đã thành thạo việc tạo và quản lý sổ làm việc
 
 3. **Có hỗ trợ các định dạng tệp Excel khác ngoài XLSX không?**
    - Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm XLS và CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel Files to PDF with Image Resampling Using Aspose.Cells for .NET
 
 ## Introduction
@@ -155,12 +148,3 @@ By following this tutorial, you've learned how to convert Excel files into PDFs 
 - **Support Forum:** [Aspose.Cells Community Support](https://forum.aspose.com/c/cells/9)
 
 With this guide, you're well-equipped to tackle Excel-to-PDF conversions with Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

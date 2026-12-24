@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie właściwości niestandardowych w skoroszytach Aspose.Cells.NET
 
 W dzisiejszym świecie opartym na danych, możliwość dostosowywania i wydajnego zarządzania skoroszytami programu Excel jest kluczowa zarówno dla firm, jak i deweloperów. Niezależnie od tego, czy chcesz ulepszyć organizację danych, czy dodać określone metadane do arkuszy kalkulacyjnych, opanowanie niestandardowych właściwości w skoroszytach .NET przy użyciu Aspose.Cells może być przełomem. W tym samouczku przeprowadzimy Cię przez proces dodawania prostych i niestandardowych właściwości DateTime do skoroszytu programu Excel za pomocą Aspose.Cells dla .NET.
@@ -186,11 +179,3 @@ Wypróbuj te rozwiązania już dziś, aby usprawnić swój obieg pracy w program
 - **Wsparcie**: [Dołącz do forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Możesz swobodnie przeglądać te zasoby, aby uzyskać bardziej zaawansowane tematy i wsparcie społeczności. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

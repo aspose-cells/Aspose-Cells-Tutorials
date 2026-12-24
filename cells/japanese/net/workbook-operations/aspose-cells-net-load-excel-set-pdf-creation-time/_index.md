@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells をマスターする: Excel を読み込み、PDF 作成時間を設定する
 
 ## 導入
@@ -172,11 +165,3 @@ Aspose.Cells のさらなる機能については、チャート作成オプシ�
 - **購入：** ライセンスを取得するには [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアルと一時ライセンス:** Aspose.Cellsを無料でお試しください [Aspose 無料トライアル](https://releases.aspose.com/cells/net/) 一時ライセンスを申請する [Aspose 一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 - **サポート：** コミュニティに参加する [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

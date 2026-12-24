@@ -46,10 +46,6 @@ title: 构建 Docker 镜像并运行 Docker 容器 – 完整指南
 url: /zh/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 构建 Docker 镜像并运行 Docker 容器 – 完整指南
 
 有没有想过如何为一个简单的 Web 应用 **构建 Docker 镜像**，然后顺利地让它运行起来？你并不孤单——很多开发者在第一次接触容器化时都会遇到同样的难题。在本教程中，我们将完整演示整个流程，从编写 Dockerfile、暴露正确的端口，到使用 `docker run` 将端口映射到主机。完成后，你将清楚地知道如何 **运行 Docker 容器** 并进行正确的端口映射，并了解在 Docker 中暴露端口的重要性。
@@ -277,7 +273,6 @@ docker rmi myflaskapp
 
 祝你玩得开心！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南紧密相关的主题，帮助你在已有技术基础上进一步提升。每篇资源都提供完整可运行的代码示例和逐步解释，助你掌握更多 API 功能并探索替代实现方式。
@@ -285,8 +280,3 @@ docker rmi myflaskapp
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

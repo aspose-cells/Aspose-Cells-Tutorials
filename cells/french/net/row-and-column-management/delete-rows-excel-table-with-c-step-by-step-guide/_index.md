@@ -24,10 +24,6 @@ title: Supprimer des lignes d’un tableau Excel avec C# – Guide étape par é
 url: /fr/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer des lignes d'un tableau Excel avec C# – Tutoriel complet de programmation
 
 Vous avez déjà eu besoin de **supprimer des lignes d'un tableau Excel** d'un classeur mais vous ne saviez pas quel appel d'API utiliser ? Vous n'êtes pas le seul—la plupart des développeurs rencontrent le même problème lorsqu'ils essaient pour la première fois de réduire un tableau par programme.  
@@ -238,8 +234,3 @@ La solution complète se trouve dans l’extrait de code ci‑dessus—copiez, c
 * Automatisez les mises à jour en masse sur des dizaines de classeurs en utilisant une simple boucle `foreach (var file in Directory.GetFiles(...))`.
 
 Vous avez d’autres questions sur l’automatisation d’Excel en C# ? Laissez un commentaire, et continuons la discussion. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

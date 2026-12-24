@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのワークシートにスクロールバーを追加する
 
 ## 導入
@@ -147,11 +141,3 @@ Aspose.Cells は、開発者がプログラムによって Excel ファイルを
 Aspose.Cells は主に C# や VB.NET などの .NET 言語をサポートしています。
 ### 問題が発生した場合、どこでサポートを受けられますか?
 助けを求めるには [Asposeフォーラム](https://forum.aspose.com/c/cells/9) ご質問やご不明な点がございましたら、お気軽にお問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod souborů Excelu do PNG, TIFF a PDF pomocí Aspose.Cells pro Javu
 
 V dnešním datově orientovaném obchodním prostředí je převod souborů aplikace Excel do různých formátů, jako jsou obrázky nebo PDF, nezbytný pro zlepšení kvality zpráv sdílených se zúčastněnými stranami. Tento komplexní tutoriál vás provede bezproblémovou transformací tabulek aplikace Excel do obrazových formátů, jako jsou PNG a TIFF, nebo jejich uložením jako PDF pomocí nástroje Aspose.Cells pro Javu.
@@ -185,11 +178,3 @@ Nyní jste se naučili, jak převádět soubory Excelu do formátů PNG, TIFF a 
 - **Fórum podpory:** [Podpora buněk Aspose](https://forum.aspose.com/c/cells/9)
 
 S touto příručkou jste nyní vybaveni k převodu souborů aplikace Excel do formátů PNG, TIFF a PDF pomocí nástroje Aspose.Cells pro Javu. Vylepšete své možnosti sdílení dat pomocí těchto všestranných konverzních technik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

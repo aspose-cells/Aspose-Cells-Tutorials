@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nhóm hàng và cột Excel hiệu quả trong Java bằng Aspose.Cells
 
 ## Giới thiệu
@@ -181,12 +174,3 @@ Trong hướng dẫn này, chúng tôi đã hướng dẫn các bước nhóm v�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells for Java và thay đổi cách bạn quản lý dữ liệu Excel trong các ứng dụng của mình!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

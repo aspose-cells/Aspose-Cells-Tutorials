@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Kiểm tra phiên bản và tải bản đồ XML
 
 ## Giới thiệu
@@ -215,11 +208,3 @@ A2: Đảm bảo đường dẫn tệp là chính xác và lược đồ XML kh�
 
 **Câu hỏi 3: Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép cho môi trường sản xuất không?**
 A3: Giấy phép tạm thời hoặc giấy phép mua là cần thiết để loại bỏ những hạn chế trong việc đánh giá trong cài đặt sản xuất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

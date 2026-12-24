@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός στοιχείων ελέγχου πλαισίου κειμένου στο Excel
 
 ## Εισαγωγή
@@ -100,11 +94,3 @@ workbook.Save(dataDir + "output.out.xls");
 Ναι, θα χρειαστεί να αγοράσετε μια άδεια χρήσης, αλλά η Aspose προσφέρει επίσης ένα [δωρεάν δοκιμή](https://releases.aspose.com/).
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells με άλλες γλώσσες προγραμματισμού εκτός από C#;
 Ναι, το Aspose.Cells μπορεί να χρησιμοποιηθεί με οποιαδήποτε γλώσσα που υποστηρίζεται από .NET, όπως το VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Come salvare una cartella di lavoro come CSV in C# – guida passo passo
 url: /it/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare una cartella di lavoro come CSV in C# – guida passo‑passo
 
 Se hai bisogno di **salvare una cartella di lavoro come CSV** rapidamente, questo tutorial ti mostra esattamente come fare. Vedrai un esempio completo e eseguibile che converte un file Excel in un file CSV limitando la precisione numerica.  
@@ -240,8 +236,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

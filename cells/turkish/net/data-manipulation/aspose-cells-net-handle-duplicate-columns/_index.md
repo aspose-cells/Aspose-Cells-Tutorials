@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'de Yinelenen Sütunları Yönetme
 ## giriiş
 Özellikle Excel dosyalarındaki yinelenen sütunlarla uğraşırken, elektronik tablolardaki verileri etkin bir şekilde yönetmek önemlidir. Çalışma kitapları oluşturma, sütun adları yazma, veri ekleme ve yinelenenleri işlerken dışa aktarma sürecini otomatikleştirmek zor olabilir. Neyse ki, .NET için Aspose.Cells bu görevleri kolaylaştırmak için güçlü bir çözüm sunar. Bu eğitimde, çalışma kitapları oluşturmak, verileri sorunsuz bir şekilde yönetmek ve yinelenen sütunları etkili bir şekilde işlemek için Aspose.Cells'i nasıl kullanacağınızı keşfedeceğiz.
@@ -137,11 +130,3 @@ Bu eğitimde, Aspose.Cells for .NET'in Excel dosyalarında çalışma kitabı ol
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

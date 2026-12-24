@@ -25,10 +25,6 @@ title: Jak dodać własną właściwość w Excelu przy użyciu C# – przewodni
 url: /pl/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać własną właściwość w Excelu przy użyciu C# – Przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak dodać własną właściwość** do pliku Excel przy użyciu C#? W tym samouczku przeprowadzimy Cię przez ładowanie skoroszytu Excel, dostęp do własnych właściwości oraz wypisanie wyniku w konsoli. To dość powszechny scenariusz, gdy trzeba otagować arkusz metadanymi, takimi jak „Department” czy „Budget”, nie zmieniając widocznych danych.
@@ -228,8 +224,3 @@ Właśnie omówiliśmy **how to add custom property** do arkusza Excel przy uży
 Następnie możesz zbadać **access custom properties c#** na poziomie skoroszytu lub eksperymentować z bardziej złożonymi typami danych, takimi jak daty i wartości logiczne. Jeśli interesuje Cię automatyzacja generowania raportów, zapoznaj się z naszym przewodnikiem o **write console output c#** dotyczącym logowania dużych zestawów danych lub zanurz się w serii **load excel workbook c#** dla zaawansowanej manipulacji arkuszami.
 
 Śmiało modyfikuj nazwy właściwości, dodawaj własne metadane i integruj ten wzorzec w większych pipeline'ach przetwarzania danych. Szczęśliwego kodowania i niech Twoje arkusze pozostaną bogato anotowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

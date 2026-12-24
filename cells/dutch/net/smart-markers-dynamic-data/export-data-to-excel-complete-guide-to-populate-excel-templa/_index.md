@@ -45,10 +45,6 @@ title: Gegevens exporteren naar Excel – Complete gids voor het vullen van een 
 url: /nl/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens exporteren naar Excel – Volledige walkthrough met Smart Markers
 
 Heb je je ooit afgevraagd hoe je **gegevens naar Excel kunt exporteren** zonder honderd regels boilerplate‑code te schrijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een bestaand spreadsheet‑template moeten vullen met hiërarchische data—denk aan master‑detail‑rapporten, facturen of orderoverzichten. Het goede nieuws? Met Aspose.Cells’ Smart Markers kun je **Excel‑template vullen** met één enkele aanroep, automatisch **detailblad toevoegen**, en tenslotte **workbook xlsx opslaan** zonder gedoe.
@@ -212,8 +208,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

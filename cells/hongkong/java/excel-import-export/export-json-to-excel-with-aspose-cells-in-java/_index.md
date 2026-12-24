@@ -50,10 +50,6 @@ title: 使用 Aspose.Cells 在 Java 中將 JSON 匯出為 Excel
 url: /zh-hant/java/excel-import-export/export-json-to-excel-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Java 中匯出 JSON 至 Excel
 
 如果您需要 **匯出 JSON 至 Excel**，本指南展示了使用 Aspose.Cells for Java 的完整解決方案。您將會看到如何將 JSON 插入 Excel、將 JSON 轉換為 Excel，最後 **將工作簿儲存為 XLSX**，且無需離開 IDE。
@@ -269,8 +265,3 @@ Opening **JsonExport.xlsx** shows cell **A1** containing:
 - [使用 Aspose.Cells Java 匯入 JSON 資料至 Excel：完整指南](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 在 Excel 中插入多列](/cells/english/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple-rows/)
 - [如何使用 Java 與 Aspose.Cells 在 Excel 中插入圖片](/cells/english/java/images-shapes/insert-image-into-excel-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

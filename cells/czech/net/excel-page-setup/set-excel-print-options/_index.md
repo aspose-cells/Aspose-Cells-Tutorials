@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení možností tisku v Excelu
 
 ## Zavedení
@@ -164,11 +158,3 @@ Pro podporu navštivte fórum Aspose [zde](https://forum.aspose.com/c/cells/9).
 
 ### Je Aspose.Cells vhodný pro velké soubory aplikace Excel?  
 Rozhodně! Aspose.Cells je navržen pro efektivní zpracování velkých souborů aplikace Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: كيفية تنسيق أعمدة Excel في C# – دليل شامل
 url: /ar/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تنسق أعمدة إكسل في C# – دليل شامل
 
 هل تساءلت يومًا **كيف تنسق أعمدة إكسل** في C# دون أن تشعر بالإحباط؟ لست وحدك. سواء كنت تُخرج تقرير مبيعات أو تُفرغ قاعدة بيانات إلى جدول بيانات، فإن جعل تلك الأعمدة تبدو مرتبة يمكن أن يحدث الفارق بين “عادي” و “مميز”.
@@ -221,8 +217,3 @@ Console.WriteLine($"Workbook saved to: {outputPath}");
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

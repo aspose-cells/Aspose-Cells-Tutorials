@@ -69,10 +69,6 @@ title: Osadzanie czcionek w HTML – Kompletny przewodnik konwersji DOCX do HTML
 url: /pl/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w HTML – Kompletny przewodnik po konwersji DOCX do HTML z pełnym wsparciem czcionek
 
 Zastanawiałeś się kiedyś, jak osadzić czcionki w HTML podczas konwersji dokumentu Word? Nie jesteś sam. Wielu programistów napotyka problem, gdy wyeksportowany HTML wygląda dobrze na ich komputerze, ale psuje się na innym, ponieważ brakuje czcionek. Dobra wiadomość? Osadzanie czcionek w HTML to bułka z masłem, gdy znasz odpowiednie opcje.
@@ -303,8 +299,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

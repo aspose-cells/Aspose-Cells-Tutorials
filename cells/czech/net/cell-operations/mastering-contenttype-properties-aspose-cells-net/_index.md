@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vlastností ContentType v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -168,11 +161,3 @@ Jste připraveni vylepšit svá řešení v Excelu? Implementujte toto řešení
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Implementace Aspose.Cells pro .NET pro správu vlastností ContentType nejen vylepšuje vaše sešity aplikace Excel, ale také přidává vrstvu flexibility a výkonu vašim aplikacím. Hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

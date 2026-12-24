@@ -51,10 +51,6 @@ title: Встраивание шрифтов в HTML – преобразов�
 url: /ru/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание шрифтов в HTML – Конвертация Excel в HTML и сохранение рабочей книги
 
 Когда‑нибудь нужно было **встроить шрифты в HTML** при *конвертации Excel в HTML*? Возможно, вы создаёте портал отчетов, и стандартные веб‑шрифты просто не подходят. Хорошая новость — вам не придётся довольствоваться скучным, общим видом: Aspose.Cells позволяет упаковать именно те типографские гарнитуры, которые использовались в таблице, прямо в сгенерированный HTML‑файл.
@@ -239,8 +235,3 @@ System.out.println("HTML file with embedded fonts created at: " + outputPath);
 - [Конвертация Excel в HTML на Java с использованием Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Экспорт Excel в HTML с помощью Aspose.Cells for Java: полный гид](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Экспорт Excel в HTML с использованием IStreamProvider и Aspose.Cells for Java: всестороннее руководство](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

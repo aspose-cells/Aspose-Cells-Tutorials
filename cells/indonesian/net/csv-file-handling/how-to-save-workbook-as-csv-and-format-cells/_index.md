@@ -62,10 +62,6 @@ title: Cara menyimpan buku kerja sebagai CSV dan memformat sel
 url: /id/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan workbook sebagai CSV dan memformat sel
 
 Jika Anda perlu **save workbook as CSV** sambil mempertahankan presisi numerik, panduan ini menunjukkan secara tepat cara melakukannya. Kami juga akan mendemonstrasikan cara **prepend apostrophe to cell** nilai dan **set CultureInfo ja-JP** untuk tanggal era Jepang, semuanya dengan Aspose.Cells .NET.
@@ -268,8 +264,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 
 - [Cara menyimpan workbook sebagai CSV dengan format presisi menggunakan Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Cara mengekspor workbook Excel ke CSV dengan Aspose.Cells di C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

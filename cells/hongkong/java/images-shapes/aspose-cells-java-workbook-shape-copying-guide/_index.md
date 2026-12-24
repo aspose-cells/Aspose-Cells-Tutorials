@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握工作簿操作和形狀複製
 
 ## 介紹
@@ -183,11 +176,3 @@ Aspose.Cells for Java 可用於各種場景：
 處理大型工作簿或複雜形狀時：
 - 利用 Aspose.Cells 的串流 API 來優化記憶體使用情況，從而高效處理大型檔案。
 - 盡可能將形狀操作分組，以最大程度地減少形狀操作的數量，從而減少處理時間和資源消耗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Задать пользовательский разделитель яч
 url: /ru/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить пользовательский разделитель ячеек – Экспорт таблицы Excel в TXT
 
 Установка пользовательского разделителя ячеек — это секретный ингредиент, который вам нужен, когда требуется аккуратный текстовый дамп из листа Excel. Когда‑нибудь задумывались, как **export excel table to txt** без получения путаницы из запятых и переводов строк? В этом руководстве мы пройдем весь процесс с использованием Aspose.Cells for Java, от загрузки рабочей книги до **save worksheet as txt file** с выбранным вами разделителем.
@@ -174,8 +170,3 @@ Banana|5|0.30|1.50
 - [Сохранить Excel как текстовый файл с пользовательским разделителем с помощью Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Сохранить Excel текст с пользовательским разделителем Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Сохранить Excel текст с пользовательским разделителем Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа со шрифтами в электронных таблицах
 
 ## Введение
@@ -40,11 +34,3 @@
 Узнайте, как указать пользовательские шрифты для рендеринга рабочей книги с помощью Aspose.Cells для .NET. Пошаговое руководство для обеспечения идеального вывода PDF.
 ### [Изменить шрифт текстового поля в сетке – Полное пошаговое руководство](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Узнайте, как изменить шрифт текстового поля в сетке с помощью Aspose.Cells для .NET, следуя подробному пошаговому руководству.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi nâng cao sang PDF trong .NET
 
 ## Giới thiệu
@@ -138,11 +132,3 @@ Bên cạnh PDF, Aspose.Cells còn hỗ trợ các định dạng như XLSX, CSV
 
 ### Có phiên bản miễn phí của Aspose.Cells không?
 Có, bạn có thể bắt đầu với phiên bản dùng thử miễn phí để khám phá các tính năng [đây](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

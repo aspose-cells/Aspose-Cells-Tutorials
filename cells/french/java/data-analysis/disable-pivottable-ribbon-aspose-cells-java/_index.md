@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment désactiver le ruban du tableau croisé dynamique dans Excel avec Aspose.Cells pour Java
 
 Dans l'environnement actuel axé sur les données, la gestion et l'analyse de grands ensembles de données sont essentielles. Cela implique souvent de travailler avec des fichiers Excel incluant des tableaux croisés dynamiques, un outil puissant pour synthétiser des informations complexes. Cependant, il peut être judicieux de simplifier votre interface Excel en désactivant le ruban des tableaux croisés dynamiques à l'aide d'Aspose.Cells pour Java. Ce tutoriel vous guidera dans cette démarche.
@@ -163,12 +156,3 @@ A5 : Visite [Documentation officielle d'Aspose](https://reference.aspose.com/cel
 - **Essai gratuit :** [Essai gratuit d'Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forums de soutien :** [Posez vos questions sur le forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

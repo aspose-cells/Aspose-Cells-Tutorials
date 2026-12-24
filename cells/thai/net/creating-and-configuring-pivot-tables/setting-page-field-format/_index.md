@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่ารูปแบบฟิลด์หน้าเพจตามโปรแกรมใน .NET
 
 ## การแนะนำ
@@ -116,11 +110,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 คุณสามารถเข้าถึงการสนับสนุนและฟอรัมโดยละเอียดได้ที่ [การสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันจะได้รับใบอนุญาตชั่วคราวได้อย่างไร?
 คุณสามารถขอใบอนุญาตชั่วคราวได้จาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

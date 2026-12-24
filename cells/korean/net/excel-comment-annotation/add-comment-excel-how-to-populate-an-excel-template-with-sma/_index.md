@@ -23,10 +23,6 @@ title: Excel에 주석 추가 – C#에서 스마트 마커를 사용해 Excel �
 url: /ko/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – C#로 Excel 템플릿을 채우는 완전 가이드
 
 즉석에서 **add comment Excel** 파일을 추가해야 할 때, 미리 디자인된 워크시트에 사용자 정의 텍스트를 삽입하는 방법을 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고서 작성이나 QA 워크플로우에서 가장 간단한 해결책은 Excel을 직접 열지 않고 셀에 주석을 삽입하는 것입니다.  
@@ -211,8 +207,3 @@ foreach (Comment c in wb.Worksheets[0].Comments)
 다음 단계는 무엇일까요? 여러 마커(주석, 셀 값, 이미지 등)를 하나의 템플릿에 연결하거나, 이 로직을 백그라운드 서비스에 통합해 일일 QA 보고서를 자동으로 생성해 보세요. 패턴은 확장성이 뛰어나며, 워크북이 얼마나 복잡해져도 동일한 원칙을 적용할 수 있습니다.
 
 여기에 없는 시나리오가 있나요? 댓글을 남겨 주세요. 함께 살펴보겠습니다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

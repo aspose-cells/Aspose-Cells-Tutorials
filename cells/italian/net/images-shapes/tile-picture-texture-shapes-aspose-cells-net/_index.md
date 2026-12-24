@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come affiancare un'immagine come texture all'interno di forme utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -150,11 +143,3 @@ In questo tutorial abbiamo esplorato come utilizzare Aspose.Cells per .NET per a
 - **Acquista licenza:** [Acquista Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea:** [Provalo gratis o ottieni una licenza temporanea](https://releases.aspose.com/cells/net/)
 - **Forum di supporto:** [Supporto della comunità Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

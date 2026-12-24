@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία Συγκεντρωτικών Πινάκων σε Αρχεία ODS Χρησιμοποιώντας το Aspose.Cells .NET: Οδηγός Βήμα προς Βήμα
 
 ## Εισαγωγή
@@ -175,12 +168,3 @@ Console.WriteLine("PivotTableSaveInODS executed successfully.");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Τώρα που έχετε τα εργαλεία και τις γνώσεις, ξεκινήστε να δημιουργείτε δυναμικούς συγκεντρωτικούς πίνακες σε αρχεία ODS με το Aspose.Cells για .NET σήμερα κιόλας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok rendezése oszlopban egyéni rendezési listával Excelben
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Természetesen! Ideiglenes licencet szerezhet, ha korlátozások nélkül szeret
 
 ### Letölthetek példákat vagy dokumentációt az Aspose.Cells-hez?
 Igen! Az Aspose kiterjedt dokumentációt és mintaprojekteket biztosít, amelyek nagyban segíthetnek. Nézd meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

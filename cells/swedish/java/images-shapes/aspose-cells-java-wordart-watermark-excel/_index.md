@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till ett WordArt-vattenstämpel i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -235,11 +228,3 @@ Utforska ytterligare funktioner i Aspose.Cells genom att integrera det med andra
 - **Gratis provperiod**Skaffa en testlicens via [Aspose Gratis Testperioder](https://releases.aspose.com/cells/java/).
 - **Tillfällig licens**Begär tillfällig åtkomst via [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Supportforum**: Engagera dig i samhället på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

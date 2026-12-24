@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung meistern: Erstellen und Verwalten von Formeln mit Aspose.Cells .NET
 
 ## Einführung
@@ -203,11 +196,3 @@ Sind Sie bereit, Ihr neues Wissen in die Praxis umzusetzen? Versuchen Sie noch h
 - **Unterstützung:** Brauchen Sie Hilfe? Schauen Sie sich die [Aspose Support Forum](https://forum.aspose.com/c/cells/9). 
 
 Beginnen Sie noch heute Ihre Excel-Automatisierungsreise mit Aspose.Cells und verändern Sie die Art und Weise, wie Sie Daten effizient verarbeiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

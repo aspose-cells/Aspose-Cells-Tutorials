@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الاسترداد التلقائي لملفات Java Workbook: إدارة ملفات Excel باستخدام Aspose.Cells
 
 **مقدمة**
@@ -180,11 +173,3 @@ license.setLicense("path_to_your_license.lic");
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية كاملة الميزات لمدة 30 يومًا عبر [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/java/).
 - **رخصة مؤقتة**:احصل على واحدة للتقييم [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشة واطلب المساعدة في [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

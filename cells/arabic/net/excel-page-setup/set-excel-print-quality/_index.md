@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط جودة الطباعة في Excel
 
 ## مقدمة
@@ -117,11 +111,3 @@ workbook.Save(dataDir + "SetPrintQuality_out.xls");
 
 ### أين يمكنني العثور على المزيد من الموارد حول Aspose.Cells؟  
 يمكنك استكشاف الوثائق [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

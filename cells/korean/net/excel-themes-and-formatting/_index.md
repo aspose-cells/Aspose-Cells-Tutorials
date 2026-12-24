@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 테마 및 서식
 
 ## 소개
@@ -38,11 +32,3 @@ Excel 사용자 지정 기술을 한 단계 더 발전시키고 싶으신가요?
 따라 하기 쉬운 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel에서 테마 색상을 가져오고 설정하는 방법을 알아보세요. 완전한 단계별 가이드와 코드 예제가 포함되어 있습니다.
 ### [Excel에서 프로그래밍 방식으로 테마 색상 활용](./utilizing-theme-colors/)
 Aspose.Cells for .NET을 사용하여 Excel에서 테마 색상을 프로그래밍 방식으로 적용하는 방법을 알아보세요. 코드 예제와 단계별 지침이 포함된 자세한 가이드를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

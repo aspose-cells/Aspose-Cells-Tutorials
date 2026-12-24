@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать сортировку по цвету ячеек с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputsampleBackGroundFile.xlsx");
 - **Временная лицензия:** Получите временную лицензию для расширенного тестирования и разработки.
 
 Используя эти ресурсы, у вас будет все необходимое для начала работы с Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

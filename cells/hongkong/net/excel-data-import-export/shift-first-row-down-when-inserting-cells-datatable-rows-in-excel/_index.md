@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中插入資料表行時將第一行向下移動
 
 ## 介紹
@@ -182,11 +176,3 @@ Aspose.Cells for .NET 是一個程式庫，可讓開發人員在 .NET 應用程�
 
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

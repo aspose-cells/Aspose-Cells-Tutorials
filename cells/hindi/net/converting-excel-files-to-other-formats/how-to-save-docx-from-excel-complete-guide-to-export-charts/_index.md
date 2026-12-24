@@ -23,10 +23,6 @@ title: Excel से DOCX कैसे सेव करें – चार्ट
 url: /hi/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से DOCX कैसे सहेजें – चार्ट को Word में एक्सपोर्ट करने के लिए पूर्ण गाइड
 
 Ever wondered **DOCX कैसे सहेजें** directly from an Excel workbook without a manual copy‑paste? Maybe you’re building a reporting engine and need the chart to appear in a Word document automatically. The good news? It’s a piece of cake with the right library. In this tutorial we’ll walk through converting an `.xlsx` file to a `.docx`, exporting the entire workbook **and** its charts to Word—all in a handful of lines of C#.
@@ -239,8 +235,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 You now know **DOCX कैसे सहेजें** from an Excel workbook, how to **Excel को DOCX में बदलें**, and how to **export chart to Word** using Aspose.Cells for .NET. The core steps—load, configure, save—are simple, yet flexible enough for real‑world scenarios like generating client‑ready reports or automating document pipelines.
 
 Got more questions? Maybe you need to **Excel वर्कबुक को Word में एक्सपोर्ट करें** with custom headers, or you’re curious about merging multiple DOCX files after export. Feel free to explore the Aspose documentation or drop a comment below. Happy coding, and enjoy turning spreadsheets into editable Word docs with zero manual effort!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 工作表合并单元格优化
 
 ## 介绍
@@ -210,12 +203,3 @@ workbook.save(dataDir);
 - **免费试用**：试用 Aspose.Cells，可免费试用 [此链接](https://releases.aspose.com/cells/java/)
 - **临时执照**：申请临时许可证以探索高级功能 [这里](https://purchase.aspose.com/temporary-license/)
 - **支持**：如有任何疑问，请访问 [Aspose 论坛](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

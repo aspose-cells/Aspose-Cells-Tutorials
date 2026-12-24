@@ -23,10 +23,6 @@ title: How to Style Columns in Excel with C# – Import DataTable
 url: /net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Style Columns in Excel with C# – Import DataTable
 
 Ever wondered **how to style columns** in an Excel worksheet while pulling data straight from a `DataTable`? You're not the only one. Many developers hit a wall when they need a quick splash of color—maybe red for the first column, blue for the second—without manually fiddling with each cell after the import.  
@@ -275,8 +271,3 @@ The approach scales: add more `Style` objects for additional columns, adjust sta
 - Use **conditional formatting** to highlight values dynamically (ties into “color second column excel”).  
 - Export multiple worksheets from a single `DataTable` set (great for monthly dashboards).  
 - Combine this with **CSV → DataTable** conversion to build an end‑to‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfası Yazdırma için Kağıt Genişliğini ve Yüksekliğini Alın
 
 ## giriiş
@@ -91,12 +85,3 @@ Aspose.Cells, özelliklerini keşfetmek için kullanabileceğiniz bir deneme sü
 Aspose.Cells, A2, A3, A4, Letter ve daha birçok farklı kağıt boyutunu destekler.
 ### Aspose.Cells için daha fazla kaynak veya desteği nerede bulabilirim?
 Kontrol edebilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9) toplum yardımı ve [belgeleme](https://reference.aspose.com/cells/net/) öğretici materyaller ve referans materyalleri için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

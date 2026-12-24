@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć ustawienia ochrony arkusza kalkulacyjnego w .NET przy użyciu Aspose.Cells
 ## Wstęp
 Zarządzanie poufnymi danymi w arkuszach kalkulacyjnych jest kluczowe, aby zapobiec niezamierzonym modyfikacjom lub usunięciom. Ten kompleksowy przewodnik pokaże Ci, jak korzystać z **Aspose.Cells dla .NET** aby skutecznie zabezpieczyć arkusze programu Excel, zapewniając, że zmiany mogą wprowadzać wyłącznie autoryzowani użytkownicy, a jednocześnie zezwalając na wykonywanie określonych czynności.
@@ -137,11 +130,3 @@ A5: Wdrożenie bloków try-catch wokół operacji na plikach w celu płynnego za
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/cells/net/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

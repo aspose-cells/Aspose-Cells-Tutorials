@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla létrehozása Excelben az Aspose.Cells használatával
 
 A kimutatástáblák programozott létrehozása Excelben még soha nem volt ilyen egyszerű! Az Aspose.Cells for .NET segítségével Excel-munkafüzeteket generálhatsz, strukturált adatokat adhatsz hozzá, és kimutatástáblákat hozhatsz létre dinamikus adatelemzéshez. Ez az oktatóanyag végigvezet egy munkafüzet inicializálásán, adatok feltöltésén, kimutatástábla beszúrásán és szerkezetének konfigurálásán – mindezt C#-ban. Akár jelentéseket automatizálsz, akár értékesítési adatokat elemzel, ez a példa segít hatékonyan leegyszerűsíteni a folyamatot.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 Az Aspose.Cells for .NET használatához a projektben kövesse az alábbi lépéseket:  
 
@@ -52,11 +41,3 @@ Az Aspose.Cells for .NET használatához a projektben kövesse az alábbi lépé
 Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 A teljes dokumentációért látogasson el a következő oldalra: [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 A teljes API-referencia megtekintéséhez tekintse meg a következőt: [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

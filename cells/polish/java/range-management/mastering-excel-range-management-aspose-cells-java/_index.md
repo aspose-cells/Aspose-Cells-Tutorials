@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania zakresami w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -164,12 +157,3 @@ Dalsze informacje i zasoby:
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten przewodnik był oświecający i zachęcił Cię do głębszego zagłębienia się w możliwości Aspose.Cells dla Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie danych za pomocą funkcji tablicowej w programie Excel
 
 ## Wstęp
@@ -120,11 +114,3 @@ Tak, alternatywy obejmują EPPlus i NPOI, ale Aspose.Cells znany jest ze swoich 
 Możesz uzyskać wsparcie na forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9) w celu rozwiązania wszelkich problemów lub uzyskania odpowiedzi na konkretne pytania.
 ### Gdzie mogę znaleźć szczegółową dokumentację?
 Dostępna jest szczegółowa dokumentacja [Tutaj](https://reference.aspose.com/cells/net/) dla wszystkich funkcji i funkcjonalności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

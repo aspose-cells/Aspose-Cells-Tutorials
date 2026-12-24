@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la impresión en Excel con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -171,11 +164,3 @@ Ahora puede imprimir páginas específicas de libros y hojas de cálculo de Exce
 - **Compra**:Adquirir una licencia a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita**:Pruebe las funciones con una versión de prueba gratuita disponible en su [página de descarga](https://releases.aspose.com/cells/net/).
 - **Licencia temporal**:Solicita uno a través de [página de licencias temporales](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

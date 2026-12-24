@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างแผนภูมิวงกลมใน .NET โดยใช้ Aspose.Cells: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -264,11 +257,3 @@ class SaveWorkbook {
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะสามารถสร้างแผนภูมิวงกลมที่สวยงามในแอปพลิเคชัน .NET โดยใช้ Aspose.Cells ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

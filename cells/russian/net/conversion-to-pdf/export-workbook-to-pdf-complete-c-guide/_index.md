@@ -25,10 +25,6 @@ title: Экспорт рабочей книги в PDF – Полное рук�
 url: /ru/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт книги Excel в PDF – Полное руководство на C#
 
 Экспорт книги Excel в PDF — распространённая задача, когда необходимо делиться отчётами со стейкхолдерами, у которых может не быть установлен Excel. В этом руководстве мы также покажем, как **экспортировать диаграммы в PowerPoint**, скопировать **лист с сводной таблицей** и встроить шрифты, чтобы PDF выглядел точно так же, как ваш дизайн на экране.  
@@ -223,8 +219,3 @@ reportWorkbook.Save(@"C:\Temp\CustomFontReport.pdf", pdfOpts);
 
 - **Dynamic Data Sources** – Узнайте, как подавать JSON или DataTable в Smart Markers для отчётности в реальном времени.  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

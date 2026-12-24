@@ -24,10 +24,6 @@ title: Jak skopiować zakres z tabelami przestawnymi w C# – Kompletny przewodn
 url: /pl/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować zakres z tabelami przestawnymi w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak skopiować zakres**, który zawiera tabelę przestawną, nie przerywając połączenia z danymi źródłowymi? Nie jesteś jedyny. W wielu rzeczywistych projektach natrafiłem na ten sam problem — pliki Excel przychodzą z zaawansowanymi tabelami przestawnymi, a wymóg polega na ich przemieszczeniu lub skopiowaniu danych w inne miejsce.  
@@ -195,8 +191,3 @@ Spróbuj z własnymi plikami, dostosuj adres docelowy i eksperymentuj z różnym
 ![Diagram showing the source range A1:G20 being copied to A25 in the same worksheet – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

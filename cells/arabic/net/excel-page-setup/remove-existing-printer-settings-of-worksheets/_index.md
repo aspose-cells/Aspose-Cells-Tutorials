@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة إعدادات الطابعة الموجودة في أوراق العمل
 
 ## مقدمة
@@ -167,11 +161,3 @@ Aspose.Cells هي مكتبة قوية تسمح للمطورين بإنشاء م�
 
 ### هل يوجد ترخيص مؤقت متاح؟  
 بالتأكيد! يمكنك التقديم للحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) للوصول إلى كافة الميزات دون قيود لفترة محدودة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

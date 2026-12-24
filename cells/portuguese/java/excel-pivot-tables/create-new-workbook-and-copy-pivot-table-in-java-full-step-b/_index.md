@@ -60,10 +60,6 @@ title: Criar Nova Pasta de Trabalho e Copiar Tabela Dinâmica em Java – Guia C
 url: /pt/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho e Copiar Tabela Dinâmica em Java – Guia Completo Passo a Passo
 
 Já se perguntou como **create new workbook** preservando uma tabela dinâmica complexa de um arquivo existente? Se você já ficou encarando uma planilha do Excel, pensando “Preciso dessa tabela dinâmica em outra pasta de trabalho”, e coçou a cabeça, não está sozinho. A boa notícia é que com Aspose.Cells for Java você pode duplicar uma tabela dinâmica em apenas algumas linhas.
@@ -277,8 +273,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Criar Tabelas Dinâmicas no Excel Usando Aspose.Cells para Java&#58; Um Guia Abrangente](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Como Atualizar a Fonte da Tabela Dinâmica do Excel com Aspose.Cells para Java&#58; Um Guia Abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipulação de Tabelas Dinâmicas do Excel com Aspose.Cells Java&#58; Um Guia Abrangente](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

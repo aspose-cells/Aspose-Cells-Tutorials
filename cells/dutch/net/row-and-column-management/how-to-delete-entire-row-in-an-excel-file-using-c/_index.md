@@ -36,10 +36,6 @@ title: Hoe een volledige rij in een Excel‑bestand te verwijderen met C#
 url: /nl/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder volledige rij in een Excel‑bestand met C#
 
 Als je een **verwijder volledige rij** in een Excel‑werkmap moet uitvoeren, laat deze gids je precies zien hoe je dat doet met C#. Of je nu geïmporteerde gegevens opschoont of een rapportagetool bouwt, de onderstaande stappen laten je een rij op basis van zijn index verwijderen en het resultaat opslaan zonder andere gegevens te verliezen.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑rij te verwijderen met Aspose.Cells .NET: Een uitgebreide gids](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells rijen verwijderen – Koprij beschermen in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Efficiënt rijen beheren in Excel met Aspose.Cells voor Java: Rijen invoegen en verwijderen](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

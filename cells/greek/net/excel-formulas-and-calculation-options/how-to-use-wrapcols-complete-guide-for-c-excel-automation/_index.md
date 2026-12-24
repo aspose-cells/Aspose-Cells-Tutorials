@@ -55,10 +55,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS – Πλήρης
 url: /el/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το WRAPCOLS – Πλήρης Οδηγός για Αυτοματοποίηση Excel με C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το WRAPCOLS** όταν χρειάζεται να μετατρέψετε μια επίπεδη λίστα σε έναν τακτοποιημένο πίνακα μέσα σε ένα αρχείο Excel που δημιουργείται από C#; Δεν είστε ο μόνος. Είτε δημιουργείτε μια μηχανή αναφορών, εξάγετε αποτελέσματα έρευνας, είτε απλώς παίζετε με δεδομένα, η λειτουργία WRAPCOLS μπορεί άμεσα να αναδιαμορφώσει έναν πίνακα σε αριθμό στηλών που καθορίζετε.  
@@ -326,8 +322,3 @@ namespace WrapColsDemo
 - [Aspose.Cells .NET: Πώς να Δημιουργήσετε & Στυλιζάρετε Excel Workbooks Προγραμματιστικά](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε Named Ranges περιορισμένα στο Workbook σε Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

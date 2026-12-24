@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zalamování dlouhého textu v buňkách v Excelu
 
 ## Zavedení
@@ -109,11 +103,3 @@ Rozhodně! Můžete procházet požadovaný rozsah buněk a podobným způsobem 
 Aspose.Cells podporuje různé formáty, včetně XLSX, CSV a PDF, mimo jiné.
 ### Kde najdu podrobnou dokumentaci k Aspose.Cells?  
 Podívejte se na [dokumentace](https://reference.aspose.com/cells/net/) pro více informací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

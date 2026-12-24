@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε σελιδοδείκτες PDF στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -215,11 +208,3 @@ wb.Save(@"YOUR_OUTPUT_DIRECTORY" + "outputCreateMultipleNestedBookmarks.pdf", op
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε στις δυνατότητες του Aspose.Cells για .NET και να βελτιώσετε τις λύσεις διαχείρισης εγγράφων σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

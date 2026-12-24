@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa och dölj rullningslister i kalkylbladet
 
 ## Introduktion
@@ -48,7 +42,6 @@ Nu ska vi dela upp uppgiften i lättsmälta steg.
 
 Här anger du sökvägen till Excel-filen du vill arbeta med.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Ersätta `YOUR DOCUMENT DIRECTORY` med den faktiska sökvägen där din Excel-fi
 ## Steg 2: Skapa en filström
 
 Här skapar du en filström för att läsa Excel-filen.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ De `FileStream` klassen låter dig läsa från och skriva till filer. I det här
 
 Nästa steg är att skapa en `Workbook` objektet som representerar din Excel-fil i koden.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Detta `Workbook` Objektet innehåller nu all data och inställningar i din Excel
 ## Steg 4: Dölj den vertikala rullningslisten
 
 Nu kommer det roliga! Du kan dölja den vertikala rullningslisten för att skapa ett renare gränssnitt.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Genom att ställa in `IsVScrollBarVisible` till `false`, den vertikala rullnings
 
 Precis som med vertikal rullning kan du även dölja den horisontella rullningslisten.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Här gör vi även den horisontella rullningslisten osynlig. Detta ger dig stör
 
 När du har ändrat synlighetsinställningarna måste du spara dina ändringar. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Den här koden sparar den modifierade arbetsboken under ett nytt namn (`output.x
 ## Steg 7: Stäng filströmmen
 
 Slutligen, kom alltid ihåg att stänga dina filströmmar för att frigöra systemresurser.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Kontrollera [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/
 
 ### Vad händer om jag stöter på problem när jag använder Aspose.Cells?  
 Du kan söka hjälp eller rapportera problem i Aspose supportforum [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

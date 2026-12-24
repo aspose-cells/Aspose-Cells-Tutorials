@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni adatfolyam-szolgáltató implementálása HTML exportáláshoz Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -197,12 +190,3 @@ Javasoljuk, hogy próbálja meg megvalósítani ezt a megoldást a projektjeiben
 - **Ingyenes próbaverzió:** [Kezdje el az Aspose.Cells ingyenes próbaverzióját](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

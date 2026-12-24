@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guia completo para gerenciamento de pastas de trabalho com Aspose.Cells Java
 
 ## Introdução
@@ -150,12 +143,3 @@ R5: Verifique os logs de erros para quaisquer exceções, certifique-se de ter a
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este guia tenha sido útil. Mergulhe no mundo da automação do Excel com o Aspose.Cells para Java e libere todo o seu potencial!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,12 +14,6 @@ url: /pl/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać plik Excel w Javie i zaktualizować Slicery przy użyciu Aspose.Cells dla Javy
 
 ## Introduction
@@ -252,11 +246,3 @@ Optymalizacja wydajności jest kluczowa przy pracy z dużymi plikami lub złożo
 **Ostatnia aktualizacja:** 2026-02-27  
 **Testowano z:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

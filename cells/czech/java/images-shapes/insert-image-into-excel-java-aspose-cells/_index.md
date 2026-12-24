@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat obrázky do Excelu pomocí Javy a Aspose.Cells
 
 ## Zavedení
@@ -235,11 +228,3 @@ A4: Zajistěte, aby cesty k adresářům existovaly a aby měly odpovídající 
 
 **Q5: Dokáže Aspose.Cells zpracovat různé obrazové formáty?**
 A5: Ano, podporuje různé formáty včetně JPEG, PNG, BMP, GIF a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

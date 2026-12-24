@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel प्रिंट सेटिंग्स में महारत हासिल करना
 
 ## परिचय
@@ -183,11 +176,3 @@ Aspose.Cells Java का उपयोग करके इन प्रिंट 
    - अपने प्रिंट सेटअप कॉन्फ़िगरेशन, जैसे पृष्ठ आकार, ओरिएंटेशन और मार्जिन की जांच करें ताकि यह सुनिश्चित हो सके कि वे आपकी अपेक्षाओं के अनुरूप हैं।
 4. **क्या Aspose.Cells बड़े पैमाने पर एक्सेल प्रसंस्करण के लिए उपयुक्त है?**
    - बिल्कुल! इसे बड़े डेटासेट को कुशलतापूर्वक संभालने के लिए डिज़ाइन किया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

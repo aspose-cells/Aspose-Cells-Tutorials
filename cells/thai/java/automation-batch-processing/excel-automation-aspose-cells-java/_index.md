@@ -83,12 +83,6 @@ url: /th/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการอัตโนมัติ Excel: สร้างเวิร์กบุ๊ก Excel และเพิ่มแผนภูมิด้วย Aspose.Cells Java
 
 ## บทนำ
@@ -335,12 +329,3 @@ A: Purchase a perpetual license, a subscription, or request an extended temporar
 - [สร้างเวิร์กบุ๊กและเพิ่มแผนภูมิด้วย Aspose.Cells สำหรับ Java: คู่มือเชิงลึก](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: สร้างและบันทึกเวิร์กบุ๊ก Excel - คู่มือทีละขั้นตอน](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [การอัตโนมัติ Excel และการประมวลผลแบบแบตช์สำหรับ Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

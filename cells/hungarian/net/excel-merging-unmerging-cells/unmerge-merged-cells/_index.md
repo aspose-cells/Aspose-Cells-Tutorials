@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyesített cellák szétválasztása Excelben
 
 ## Bevezetés
@@ -151,11 +145,3 @@ Igen, az Aspose.Cells kompatibilis a .NET Core-ral, így sokoldalúan használha
 
 ### Hol találok további dokumentációt az Aspose.Cells-ről?  
 A teljes dokumentációt megtekintheti a következő címen: [Aspose.Cells referenciaoldal](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

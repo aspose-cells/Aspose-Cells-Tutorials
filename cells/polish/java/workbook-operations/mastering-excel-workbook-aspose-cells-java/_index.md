@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i stylizowanie skoroszytów programu Excel w języku Java przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -254,12 +247,3 @@ Aby uzyskać dalsze informacje, rozważ zanurzenie się w bardziej zaawansowanyc
 - Główne słowo kluczowe: „Aspose.Cells Java”
 - Słowo kluczowe drugorzędne 1: „Tworzenie skoroszytu programu Excel”
 - Słowo kluczowe drugorzędne 2: „stylizacja komórek Excela za pomocą języka Java”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

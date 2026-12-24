@@ -35,10 +35,6 @@ title: Как использовать wrapcols в C# для переноса д
 url: /ru/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать wrapcols в C# для переноса данных в Excel
 
 Если вам нужно **how to use wrapcols** для реорганизации вертикального списка в несколько столбцов, это руководство покажет точные шаги. Вы также узнаете, как **calculate Excel formulas**, чтобы результат был сохранён в файле, который вы сохраняете.
@@ -196,16 +192,9 @@ for (int row = 0; row < 3; row++)
 
 *Image: ![Скриншот, показывающий перенесённые данные в Excel](/images/wrapcols-example.png){.align-center alt="Скриншот, показывающий перенесённые данные в листе Excel после применения WRAPCOLS"}*
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to use WRAPCOLS in C# for Excel arrays and workbook saving](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [How to create Excel workbook and split data with WRAPCOLS in C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

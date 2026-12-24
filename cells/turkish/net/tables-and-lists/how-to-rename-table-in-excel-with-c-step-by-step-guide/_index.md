@@ -26,10 +26,6 @@ title: C# ile Excel'de Tabloyu Yeniden Adlandırma – Adım Adım Rehber
 url: /tr/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel’de Tablo Adını Değiştirme – Adım Adım Kılavuz
 
 Bir Excel çalışma kitabındaki **tablo adını nasıl değiştireceğinizi** hiç merak ettiniz mi? Belki aylık raporu otomatikleştiriyorsunuz ve varsayılan “Table1” yeterli gelmiyor. İyi haber? C# ve Aspose.Cells kütüphanesini kullandığınızda tablo adını değiştirmek çocuk oyuncağı.
@@ -253,8 +249,3 @@ C: Excel, tablo adlarını 255 karakterle sınırlar ve ad bir harf ya da alt ç
 Kendi raporlarınızda deneyin—belki “RawData” tablosunu daha iş dostu bir isimle değiştirin ya da mevcut aya göre isimleri dinamik olarak oluşturun. Bu desen, tek bir sayfa ya da bir bütün çalışma kitabı koleksiyonu ile çalışırken ölçeklenebilir.
 
 Bu rehberi faydalı bulduysanız, **yeni bir tablo ekleme**, **tablo silme** veya **tablo stillerini programatik olarak biçimlendirme** gibi ilgili konuları da inceleyin. Denemeye devam edin ve kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

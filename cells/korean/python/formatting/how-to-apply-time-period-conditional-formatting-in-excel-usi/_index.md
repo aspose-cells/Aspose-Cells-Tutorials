@@ -77,10 +77,6 @@ title: Python을 사용해 Excel에서 기간 조건부 서식을 적용하는 �
 url: /ko/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python을 사용하여 Excel에서 시간 기간 조건부 서식을 적용하는 방법
 
 If you need **time period conditional formatting** in an Excel file, this tutorial shows you exactly how to do it with Python. You’ll see a complete, runnable example that creates a workbook, highlights yesterday’s dates, and **save workbook as XLSX** in just a few lines of code.
@@ -253,8 +249,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells .NET을 사용한 Excel 조건부 서식 마스터: 종합 가이드](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Aspose.Cells .NET 마스터: Excel에서 교대 행에 조건부 서식 적용](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Aspose.Cells for .NET 및 C#를 사용한 Excel에서 사용자 정의 글꼴로 조건부 서식 마스터](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till webbtillägg
 
 ## Introduktion
@@ -152,11 +146,3 @@ Aspose.Cells är främst för .NET-applikationer men har även versioner för Ja
 
 ### Var kan jag hitta support för Aspose.Cells?
 Om du stöter på några problem eller har frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

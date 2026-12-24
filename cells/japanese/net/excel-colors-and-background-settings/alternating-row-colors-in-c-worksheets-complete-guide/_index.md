@@ -51,10 +51,6 @@ title: C# ワークシートで交互に行の色を設定する完全ガイド
 url: /ja/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ワークシートで交互の行色 – 完全ガイド
 
 Excel のエクスポートを **交互の行色** で洗練されたものにしたいと思ったことはありませんか？ あなたは一人ではありません—開発者は常に、何百万行ものコードを書かずに行に *背景色を追加* する方法を尋ねています。  
@@ -222,8 +218,3 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 - [Worksheet の行高さを設定する (Aspose.Cells for .NET)](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Aspose.Cells for .NET を使用して Excel セル名を行・列インデックスに変換する](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Aspose.Cells .NET で Excel のワークシートタブ色を設定する – 包括的ガイド](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načítání a ukládání souborů aplikace Excel s možnostmi
 
 ## Zavedení
@@ -36,11 +30,3 @@ Naučte se, jak zakázat odhalené komentáře nižší úrovně při ukládán�
 Naučte se, jak vytvořit nový sešit v C# a načíst Excel s japonským kalendářem pomocí Aspose.Cells pro .NET.
 ### [Čtení souboru Excel C# – Jak efektivně načíst sešit Excel v C#](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Naučte se, jak efektivně načíst sešit Excel v C# pomocí Aspose.Cells pro .NET v několika jednoduchých krocích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

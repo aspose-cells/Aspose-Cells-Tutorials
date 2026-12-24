@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp Excel sang HTML bằng Tooltip trong .NET
 
 ## Giới thiệu
@@ -111,7 +105,6 @@ Có, bạn có thể thiết lập tooltip tùy chỉnh thủ công cho từng �
 ### Có thể chuyển đổi một tệp Excel có nhiều trang tính thành một tệp HTML duy nhất không?
 Có! Aspose.Cells cho phép bạn kiểm soát cách xử lý nhiều trang tính trong quá trình chuyển đổi. Bạn có thể xuất tất cả các trang tính dưới dạng các trang HTML riêng biệt hoặc kết hợp chúng thành một tệp.
 
-
 ### Tôi có thể tùy chỉnh giao diện của chú giải công cụ trong HTML không?
 Trong khi Aspose.Cells bổ sung các chú giải công cụ cơ bản, bạn có thể định dạng chúng thêm bằng CSS và JavaScript trong tệp HTML sau khi chuyển đổi.
 
@@ -120,11 +113,3 @@ Aspose.Cells hỗ trợ nhiều định dạng Excel bao gồm `.xlsx`, `.xls`, 
 
 ### Tôi có thể dùng thử Aspose.Cells miễn phí không?
 Có, Aspose cung cấp một [Dùng thử miễn phí](https://releases.aspose.com/) cho tất cả các sản phẩm của họ, để bạn có thể khám phá đầy đủ các tính năng trước khi quyết định mua hàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

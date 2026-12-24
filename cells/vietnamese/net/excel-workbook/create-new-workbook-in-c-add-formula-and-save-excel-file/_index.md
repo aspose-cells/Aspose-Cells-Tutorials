@@ -22,10 +22,6 @@ title: Tạo Workbook mới trong C# – Thêm công thức và lưu tệp Excel
 url: /vi/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Làm Việc Mới trong C# – Thêm Công Thức và Lưu Tệp Excel
 
 Bạn đã bao giờ tự hỏi làm sao **tạo workbook mới** từ mã mà không cần mở Excel chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần tạo một bảng tính nhanh chóng — có thể cho báo cáo, xuất dữ liệu, hoặc dump dữ liệu nhanh.
@@ -228,8 +224,3 @@ Bây giờ bạn đã biết cách **tạo workbook mới**, **thêm công thứ
 Tiếp theo bạn muốn làm gì? Hãy thử thay đổi mảng hằng số thành tham chiếu phạm vi, thử các kích thước `EXPAND` khác nhau, hoặc chuỗi nhiều công thức qua các sheet. Mẫu này cũng áp dụng cho biểu đồ, định dạng, và thậm chí pivot table — vì vậy hãy tiếp tục khám phá.
 
 Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và tận hưởng sức mạnh của Excel lập trình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

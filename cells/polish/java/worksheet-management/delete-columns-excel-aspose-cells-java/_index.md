@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć kolumny w programie Excel za pomocą Aspose.Cells dla języka Java: kompletny przewodnik
 
 ## Wstęp
@@ -176,11 +169,3 @@ A: Pobierz plik JAR z [Pobieranie Aspose](https://releases.aspose.com/cells/java
 - **Bezpłatna wersja próbna:** [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Wsparcie forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

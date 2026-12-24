@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حماية خلايا محددة في Excel باستخدام Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ تأمين المعلومات الحساسة في ملفات Excel أمرًا بالغ الأهمية. سواء كنت تُدير سجلات مالية أو بيانات شخصية، فإن حماية خلايا مُحددة من التغييرات غير المُصرّح بها يضمن السرية. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لحماية خلايا مُحددة في أوراق العمل بفعالية.
@@ -170,12 +163,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 - **يدعم**: [منتدى المجتمع](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يُمكّنك هذا الدليل من تطبيق حماية قوية للبيانات في ملفات Excel. جرّبه واكتشف الإمكانات الكاملة لـ Aspose.Cells لـ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

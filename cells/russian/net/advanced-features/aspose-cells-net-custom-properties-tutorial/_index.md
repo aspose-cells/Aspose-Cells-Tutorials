@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение пользовательских свойств в книгах Aspose.Cells.NET
 
 В современном мире, управляемом данными, возможность настраивать и эффективно управлять рабочими книгами Excel имеет решающее значение как для предприятий, так и для разработчиков. Независимо от того, хотите ли вы улучшить организацию данных или добавить определенные метаданные в свои электронные таблицы, освоение пользовательских свойств в рабочих книгах .NET с помощью Aspose.Cells может стать переломным моментом. В этом руководстве мы проведем вас через добавление простых и пользовательских свойств DateTime в рабочую книгу Excel с помощью Aspose.Cells для .NET.
@@ -186,11 +179,3 @@ workbook.Save(outputPath);
 - **Поддерживать**: [Присоединяйтесь к форуму Aspose](https://forum.aspose.com/c/cells/9)
 
 Не стесняйтесь изучать эти ресурсы для более продвинутых тем и поддержки сообщества. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

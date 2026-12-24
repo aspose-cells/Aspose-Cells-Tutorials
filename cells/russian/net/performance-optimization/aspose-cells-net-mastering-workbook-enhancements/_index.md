@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение усовершенствований рабочих книг и фигур с помощью Aspose.Cells для .NET
 
 Хотите ли вы улучшить свои книги Excel программным способом? Независимо от того, автоматизируете ли вы создание отчетов или создаете интерактивные электронные таблицы, овладение искусством автоматизации Excel является ключевым. Это всеобъемлющее руководство проведет вас через использование Aspose.Cells для .NET для создания и настройки книг, добавления фигур, таких как текстовые поля, и применения стилей, таких как WordArt.
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "outputSetPresetWordArtStyle.xlsx");
 - **Форум поддержки**: [Задавайте вопросы](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда у вас есть знания и инструменты для создания сложных рабочих книг Excel, почему бы не попробовать? Изучите возможности Aspose.Cells для .NET и посмотрите, как он может оптимизировать ваши рабочие процессы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

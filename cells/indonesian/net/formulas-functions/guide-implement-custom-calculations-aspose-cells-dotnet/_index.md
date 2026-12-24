@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Perhitungan Kustom di Aspose.Cells untuk .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -170,11 +163,3 @@ Dengan menerapkan mesin kalkulasi kustom dengan Aspose.Cells untuk .NET, Anda me
 - **Letöltés:** Dapatkan salinan Anda dari [ezt a linket](https://releases.aspose.com/cells/net/).
 - **Vásárlás:** Untuk lisensi lengkap, kunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc:** Akses opsi lisensi uji coba dan sementara di [letöltési oldal](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

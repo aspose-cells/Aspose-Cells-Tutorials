@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide complet pour la conversion de classeurs au format PDF à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -194,11 +187,3 @@ Prêt à approfondir vos compétences ? Plongez dans le [Documentation d'Aspose
 - **Télécharger:** Accédez aux dernières versions de [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java)
 - **Licence d'achat :** Options d'achat direct disponibles sur [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire :** Explorez les fonctionnalités avec un essai gratuit ou demandez une licence temporaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

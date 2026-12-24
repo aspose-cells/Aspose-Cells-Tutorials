@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link toevoegen aan andere werkbladcel in Excel
 
 ## Invoering
@@ -109,11 +103,3 @@ Nee, Aspose.Cells werkt onafhankelijk van Microsoft Excel.
 Absoluut! Je kunt op dezelfde manier meerdere hyperlinks maken die naar verschillende bladen verwijzen.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?  
 U kunt contact opnemen met de Aspose-community voor ondersteuning [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

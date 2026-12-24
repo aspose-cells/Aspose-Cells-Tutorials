@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vykreslit excelovské tabulky jako obrázky pomocí Aspose.Cells .NET pro bezproblémovou vizualizaci dat
 
 V dnešním světě založeném na datech je efektivní sdělování poznatků ze složitých datových sad klíčové. Vizuální reprezentace dat, jako jsou grafy a obrázky, usnadňují sdělování zjištění. Pokud pracujete s excelovými soubory v aplikacích .NET a potřebujete bezproblémový způsob převodu pracovních listů do obrázků, je tento tutoriál určen právě vám. Zde se podíváme na to, jak využít Aspose.Cells pro .NET k vykreslení excelových listů jako obrázků s přizpůsobitelnými možnostmi.
@@ -216,11 +209,3 @@ A: Ano, nastavením `OnlyArea` v konfiguraci vykreslování obrázků se můžet
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose pro .Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

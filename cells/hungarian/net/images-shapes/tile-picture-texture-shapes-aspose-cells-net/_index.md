@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet képet textúraként alakzatokba rendezni az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -150,11 +143,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Cel
 - **Licenc vásárlása:** [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Próbálja ki ingyenesen, vagy szerezzen be ideiglenes licencet](https://releases.aspose.com/cells/net/)
 - **Támogatási fórum:** [Aspose.Cells közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

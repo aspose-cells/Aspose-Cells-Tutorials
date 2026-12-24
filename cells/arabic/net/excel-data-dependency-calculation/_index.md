@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اعتماد البيانات والحسابات في Excel
-
 
 ## مقدمة
 من أهم جوانب أتمتة Excel فهم تبعيات البيانات، أي كيفية تأثير قيمة خلية واحدة على قيم أخرى. يوفر Aspose.Cells لـ .NET وظائف ممتازة للتعامل مع هذه السيناريوهات. سواء كنت تعمل على حسابات بسيطة أو تبعيات بيانات معقدة، ستساعدك هذه الدروس التعليمية.
@@ -26,11 +19,3 @@
 ## دروس تعليمية حول اعتماد البيانات والحسابات في Excel
 ### [تتبع الخلايا التابعة في Excel](./tracing-dependent-cells-in-excel/)
 تعرف على كيفية تتبع الخلايا التابعة في Excel باستخدام Aspose.Cells لـ .NET من خلال هذا البرنامج التعليمي السهل المتابعة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

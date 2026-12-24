@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀 크기에 맞게 텍스트 축소
 
 ## 소개
@@ -112,11 +106,3 @@ Aspose.Cells는 주로 C#, VB.NET과 같은 .NET 언어를 지원합니다.
 다음을 통해 지원에 액세스할 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이선스를 구매할 수 있나요?  
 네, 얻을 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) 체험 기간 이후에도 계속 사용하고 싶은 경우.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

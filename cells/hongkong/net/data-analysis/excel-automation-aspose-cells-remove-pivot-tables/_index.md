@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Excel 自動化：使用 Aspose.Cells .NET 刪除資料透視表
 
 在當今快節奏的商業環境中，高效的資料管理至關重要。 Excel 仍然是許多專業人士的首選工具，尤其是在使用資料透視表彙總和分析大型資料集時。然而，管理這些資料透視表（無論是更新還是刪除過時的資料透視表）可能會很麻煩。本指南將向您展示如何使用 Aspose.Cells for .NET 透過物件參考和位置索引自動執行存取和刪除 Excel 檔案中的資料透視表的過程。
@@ -164,11 +157,3 @@ workbook.Save(outputDir + "/outputRemovePivotTableByPosition.xlsx");
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過執行這些步驟，您可以使用 Aspose.Cells for .NET 有效地管理 Excel 中的資料透視表。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

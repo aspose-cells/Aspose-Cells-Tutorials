@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: visualizzare la versione e creare una cartella di lavoro condivisa
 
 Desideri sfruttare appieno la potenza dei file Excel nelle tue applicazioni Java? Hai difficoltà a tenere traccia delle versioni delle librerie o a gestire in modo efficiente le cartelle di lavoro condivise? Questo tutorial ti guiderà nell'utilizzo di Aspose.Cells per Java per visualizzare la versione e creare una cartella di lavoro condivisa, assicurandoti di poter sfruttare appieno questo potente strumento.
@@ -175,11 +168,3 @@ A: Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per ricevere 
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Seguendo questa guida, sarai ora in grado di integrare e utilizzare in modo efficiente Aspose.Cells per Java nei tuoi progetti. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyesuaikan Label Tabel Pivot di .NET Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -207,11 +200,3 @@ A5: Hubungi dukungan Aspose dengan detail lisensi Anda saat ini untuk mencari ta
 - **Letöltés:** [Aspose.Cells letöltések](https://releases.aspose.com/cells/net/)
 - **Vásárlás:** [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Mulai Uji Coba Gratis](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

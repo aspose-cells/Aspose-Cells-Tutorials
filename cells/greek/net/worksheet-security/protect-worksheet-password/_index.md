@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστατέψτε ολόκληρο το φύλλο εργασίας με κωδικό πρόσβασης χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.xls", SaveFormat.Excel97To2003);
 Απολύτως! Μπορείτε εύκολα να καλέσετε το `Unprotect` μέθοδο στο φύλλο εργασίας όταν θέλετε να άρετε την προστασία.
 ### Μπορώ να δοκιμάσω το Aspose.Cells πριν το αγοράσω;
 Ναι! Το Aspose.Cells προσφέρει ένα [δωρεάν δοκιμή](https://releases.aspose.com/) ώστε να μπορείτε να εξερευνήσετε τις δυνατότητές του.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 스파크라인을 복사하는 방법: C# 개발자를 위한 종합 가이드
 ### 차트 및 그래프
 
@@ -160,11 +153,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells .NET으로 여정을 시작하고 Excel 파일 조작 능력을 한 단계 업그레이드하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

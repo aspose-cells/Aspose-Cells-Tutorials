@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Kontrola verzí a načítání XML map
 
 ## Zavedení
@@ -215,11 +208,3 @@ A2: Ujistěte se, že cesta k souboru je správná a schéma XML odpovídá oče
 
 **Q3: Mohu používat Aspose.Cells bez licence pro produkční prostředí?**
 A3: Dočasná nebo zakoupená licence je nezbytná pro odstranění omezení zkušebního provozu v produkčním prostředí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

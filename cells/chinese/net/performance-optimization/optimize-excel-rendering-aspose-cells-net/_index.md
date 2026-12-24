@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 优化 Excel 渲染：掌握文本对齐和精度
 
 ## 介绍
@@ -206,11 +199,3 @@ using (FileStream pngStream = new FileStream(outputDir + "outputCrossType.png", 
 - **免费试用**：免费探索 Aspose.Cells [试用版](https://releases。aspose.com/cells/net/).
 - **临时执照**：从 [Aspose 临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：参与社区活动并获得帮助 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

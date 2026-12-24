@@ -75,10 +75,6 @@ url: /sv/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till trendlinje i diagram och exportera det som en bild
 
 I den här handledningen kommer du att lära dig hur du **lägger till trendlinje i diagram**, visar R‑kvadrerat‑värdet och exporterar visualiseringen till en PNG‑ eller JPEG‑fil med Aspose.Cells för Java. Du kommer att se varför trendlinjer är viktiga, hur du förbereder arbetsboken och de exakta stegen för att generera en högupplöst bild som kan bäddas in i rapporter, e‑post eller webbsidor.
@@ -201,11 +197,3 @@ A: Ja. Du kan ange DPI när du anropar `chart.toImage()` och sedan skala bilden 
 - [Lägg till datamärkningar i Excel-diagram med Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Hur man exporterar Excel-diagram som SVG med Aspose.Cells Java för skalbara vektorgrafik](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Exportera Excel-diagram till PDF med Aspose.Cells för Java: Guide för anpassade sidstorlekar](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

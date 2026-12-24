@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel-delsummor med Aspose.Cells i .NET
 
 ## Introduktion
@@ -172,11 +165,3 @@ Testa att implementera den här lösningen idag och se hur mycket tid du kan spa
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9) 
 
 Genom att utforska dessa resurser kan du fördjupa din förståelse och utöka funktionaliteten hos Aspose.Cells för att möta ännu mer komplexa databehandlingsbehov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

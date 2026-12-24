@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Установка размера шрифта в Excel с помощью Aspose.Cells Java: подробное руководство
 
 ## Введение
@@ -189,12 +182,3 @@ public class SetFontSize {
 - **Скачать:** Получите доступ к последней версии Aspose.Cells для Java с сайта [страница релиза](https://releases.aspose.com/cells/java/).
 - **Покупка:** Купите лицензию напрямую у [страница покупки](https://purchase.aspose.com/buy) если вам нужен полный доступ.
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, загрузив
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

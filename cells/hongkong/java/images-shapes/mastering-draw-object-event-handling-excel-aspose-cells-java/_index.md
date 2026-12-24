@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 中的繪製物件事件處理
 
 ## 介紹
@@ -190,12 +183,3 @@ void Run() throws Exception {
 - **支援論壇：** [提出問題](https://forum.aspose.com/c/cells/9)
 
 立即開始實施這些功能並觀察您的 Excel 處理能力的轉變！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

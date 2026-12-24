@@ -54,10 +54,6 @@ title: Mengatur Latar Belakang Kolom di Excel dengan C# – Panduan Lengkap
 url: /id/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Latar Belakang Kolom di Excel dengan C# – Panduan Lengkap
 
 Pernah perlu **set column background** pada lembar kerja Excel dari C# tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kendala ini saat pertama kali mencoba menata spreadsheet secara programatis. Kabar baik? Dengan hanya beberapa baris kode Anda dapat **style specific column**, mengubah **background color excel column**, dan bahkan **import datatable excel** dalam satu operasi yang mulus.
@@ -274,8 +270,3 @@ Jangan ragu untuk menyesuaikan warna, memperluas array gaya, atau menghubungkan 
 - [Cara Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells .NET | Panduan untuk Pengembang](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Cara Mengatur Lebar Kolom di Excel Menggunakan Aspose.Cells untuk .NET - Panduan Lengkap](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Mengatur Lebar Kolom Excel dalam Piksel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah demi Langkah](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

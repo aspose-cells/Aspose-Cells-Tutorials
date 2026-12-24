@@ -56,10 +56,6 @@ title: Πώς να εξαναγκάσετε τον υπολογισμό τύπω
 url: /el/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξαναγκάσετε τον υπολογισμό τύπων και να χρησιμοποιήσετε lambda στο Excel με C#
 
 Αν χρειάζεστε **εξαναγκασμό υπολογισμού τύπων** σε ένα βιβλίο εργασίας Excel από C#, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, εκτελέσιμη λύση. Στο τέλος του σεμιναρίου θα γνωρίζετε επίσης πώς να **δημιουργήσετε περιοχή εκσπασμού (spill range) στο Excel**, **να χρησιμοποιήσετε lambda στο Excel**, και να εργαστείτε με **συναρτήσεις δυναμικών πινάκων C#** χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells.
@@ -216,8 +212,3 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET \| Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optimize Excel Workbooks by Setting Manual Formula Calculation in Aspose.Cells for .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

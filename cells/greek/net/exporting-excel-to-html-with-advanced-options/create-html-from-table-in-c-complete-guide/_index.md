@@ -49,10 +49,6 @@ title: Δημιουργία HTML από πίνακα σε C# – Πλήρης ο
 url: /el/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία HTML από πίνακα σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **create HTML from table** δεδομένα που βρίσκονται μέσα σε ένα βιβλίο εργασίας Excel; Ίσως χρειάζεστε να ενσωματώσετε έναν πίνακα τύπου υπολογιστικού φύλλου σε μια ιστοσελίδα, ή απλώς θέλετε έναν γρήγορο τρόπο να μοιραστείτε μια προβολή μόνο για ανάγνωση χωρίς το βαρύ αρχείο Excel. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια πρακτική, ολοκληρωμένη λύση που **exports excel table html**, **converts excel table html**, και τελικά **saves excel table html** ως αρχείο στο δίσκο—όλα με λίγες γραμμές C#.
@@ -226,8 +222,3 @@ class Program
 - [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Πώς να Εξάγετε Παρόμοια Στυλ Περιγράμματος από Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Πώς να Μετατρέψετε Αρχεία Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET: Απόκρυψη Επικάλυψης Περιεχομένου](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

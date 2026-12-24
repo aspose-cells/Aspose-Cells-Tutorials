@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ إعدادات الحماية المتقدمة باستخدام الكود المثالى باستخدام Aspose.Cells
 
 ## مقدمة
@@ -137,12 +131,3 @@ Aspose.Cells هو مكون .NET قوي لإدارة ملفات Excel ومعال�
 يدعم Aspose.Cells مجموعة متنوعة من التنسيقات بما في ذلك XLS وXLSX وCSV وغيرها.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك الوصول إلى دعم المجتمع من خلال [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

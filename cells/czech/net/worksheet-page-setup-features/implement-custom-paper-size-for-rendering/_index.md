@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace vlastní velikosti papíru v pracovním listu pro vykreslování
 
 ## Zavedení
@@ -95,11 +89,3 @@ Sešit můžete uložit v různých formátech, včetně XLSX, XLS a PDF, mimo j
 Aspose.Cells nabízí bezplatnou zkušební verzi; pro další používání i po uplynutí zkušební doby je však nutné zakoupit licenci. Můžete prozkoumat více [zde](https://purchase.aspose.com/buy).
 ### Kde mohu získat podporu, pokud narazím na problémy?
 Podporu a zapojení do komunity můžete získat na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

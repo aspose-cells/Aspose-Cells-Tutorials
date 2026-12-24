@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένη μορφοποίηση αριθμών και ημερομηνιών στο Excel
 
 ## Εισαγωγή
@@ -86,10 +80,3 @@
 Μάθετε πώς να αναλύετε τιμές DateTime με βάση την ιαπωνική αυτοκρατορική ηγεμονία χρησιμοποιώντας Aspose.Cells.
 ### [Ορισμός μορφής αριθμού κελιού και μετατροπή ιαπωνικών ημερομηνιών σε C#](./set-cell-number-format-and-convert-japanese-dates-in-c/)
 Μάθετε πώς να ορίσετε μορφή αριθμού κελιού και να μετατρέψετε ιαπωνικές ημερομηνίες σε Excel χρησιμοποιώντας Aspose.Cells για .NET σε C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

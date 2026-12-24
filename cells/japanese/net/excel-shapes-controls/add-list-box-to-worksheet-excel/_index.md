@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのワークシートにリストボックスを追加する
 
 ## 導入
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "book1.out.xls");
 はい、変更するだけです `LinkedCell` 選択した値を表示する他のセルにプロパティを適用します。
 ### リスト ボックスに項目を追加するにはどうすればよいですか?  
 指定したセルにさらに値を挿入して入力範囲を更新するだけで、リスト ボックスが自動的に更新されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

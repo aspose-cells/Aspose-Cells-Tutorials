@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man öppnar och hämtar filnamn från XLSX-filer med hjälp av Aspose.Cells i Java
 ## Introduktion
 Att hantera Microsoft Excel-filer i Java-applikationer kan vara utmanande, särskilt när man arbetar med komplexa format som XLSX. Den här handledningen introducerar det kraftfulla Aspose.Cells-biblioteket för Java, och guidar dig genom att öppna en Excel 2007 (XLSX)-fil och hämta dess filnamn.
@@ -133,11 +126,3 @@ Redo att ta det vidare? Experimentera med olika Aspose.Cells-funktioner och se h
 - [Gratis provversion](https://releases.aspose.com/cells/java/)
 - [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

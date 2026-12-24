@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger filas en la hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -112,11 +106,3 @@ Puedes recorrer varias filas y aplicar el estilo de bloqueo a cada una individua
 Cuando una fila está protegida, Excel evitará que se realicen modificaciones en las celdas bloqueadas a menos que desproteja la hoja.
 ### ¿Puedo proteger rangos específicos en una fila?  
 ¡Sí! Puedes bloquear rangos individuales en una fila configurando el `IsLocked` propiedad para celdas específicas dentro del rango.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

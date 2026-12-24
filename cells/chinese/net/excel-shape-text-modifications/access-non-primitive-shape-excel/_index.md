@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中访问非原始形状
 
 ## 介绍
@@ -128,11 +122,3 @@ foreach (ShapePathPoint pathPoint in segmentPoints)
 Aspose.Cells 提供了强大的功能，可以通过编程方式操作 Excel 电子表格，而无需在您的机器上安装 Excel。
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 您可以从 Aspose 社区论坛获得帮助和支持 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

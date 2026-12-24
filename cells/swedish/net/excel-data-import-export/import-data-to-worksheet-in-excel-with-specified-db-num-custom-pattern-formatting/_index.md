@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importera data till Excel med anpassad DB-nummermönsterformatering
 
 ## Introduktion
@@ -170,11 +164,3 @@ Aspose.Cells stöder en mängd olika format, inklusive XLSX, XLS, CSV, PDF och m
 
 ### Var kan jag hitta mer stöd?  
 Om du behöver hjälp, besök deras [supportforum](https://forum.aspose.com/c/cells/9) för hjälp från samhället och experter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

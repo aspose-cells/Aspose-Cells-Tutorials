@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ liên kết ngoài Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -168,12 +161,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy bắt đầu áp dụng các kỹ 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn toàn diện này sẽ giúp bạn thành thạo nghệ thuật quản lý sổ làm việc Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

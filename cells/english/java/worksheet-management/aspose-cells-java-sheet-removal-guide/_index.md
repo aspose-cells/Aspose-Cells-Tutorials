@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Title: Mastering Sheet Removal with Aspose.Cells Java: A Comprehensive Guide
 
 ## Introduction
@@ -203,11 +196,3 @@ You've now learned how to remove a worksheet by its name using Aspose.Cells for 
 - **Support Forum:** [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you'll be well-equipped to manage Excel sheets using Aspose.Cells in Java efficiently. Start implementing today and see how it can enhance your projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

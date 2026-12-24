@@ -53,10 +53,6 @@ title: Python으로 Excel 워크북 만들기 – 완전 단계별 가이드
 url: /ko/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 Python 만들기 – 완전 단계별 가이드
 
 **create Excel workbook python** 스타일이 필요하신가요? 이 튜토리얼에서는 처음부터 워크북을 구축하고, **add formula to cell**, **concatenate a range with commas**, **calculate workbook formulas**, 그리고 마지막으로 **read cell value python**을 수행하는 과정을 단계별로 안내합니다.  
@@ -248,8 +244,3 @@ python excel_textjoin.py
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

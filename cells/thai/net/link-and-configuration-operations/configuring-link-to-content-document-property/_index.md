@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกำหนดค่าลิงก์ไปยังคุณสมบัติเอกสารเนื้อหาใน .NET
 
 ## การแนะนำ
@@ -152,11 +146,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 
 ### ฉันสามารถใช้คุณลักษณะนี้กับรูปแบบเอกสารอื่น เช่น CSV ได้หรือไม่
 ไม่ คุณลักษณะนี้มีไว้สำหรับไฟล์ Excel โดยเฉพาะ เนื่องจากไฟล์ CSV ไม่รองรับคุณสมบัติเอกสารแบบกำหนดเอง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cómo incrustar fuentes – Guía completa para HTML, XPS y exportación 
 url: /es/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes – Guía completa para HTML, XPS y exportación OLE
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes** al convertir un libro de Excel en una página web o en un documento imprimible? No estás solo. Muchos desarrolladores se topan con un muro cuando la salida se ve bien en su máquina pero se rompe en otra porque faltan las fuentes requeridas.  
@@ -227,8 +223,3 @@ Un nuevo libro (`smartMarkerResult.xlsx`) donde los marcadores de posición de l
 1. Abra `embeddedFonts.html` en Chrome/Firefox. La tabla debería mostrarse usando la fuente incrustada (p.ej., Arial) incluso si esa fuente no está instalada en la máquina.  
 2. Abra `withVariations.xps` en el Visor XPS de Windows. Emojis como 👍 deberían renderizarse correctamente.  
 3. Abra `oleEditable.pptx` en PowerPoint. Haga doble clic en la forma OLE;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

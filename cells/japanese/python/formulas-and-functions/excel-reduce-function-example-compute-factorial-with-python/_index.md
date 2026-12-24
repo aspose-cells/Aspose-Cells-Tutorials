@@ -29,10 +29,6 @@ title: ExcelのREDUCE関数の例：Pythonで階乗を計算
 url: /ja/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE 関数の例: Pythonで階乗を計算
 
 VBAマクロと格闘せずに、クリーンな **Excel REDUCE function example** を手に入れる方法を考えたことはありませんか？ あなたは一人ではありません。このガイドでは、REDUCE 関数と SEQUENCE 関数を組み合わせて階乗を計算する方法を、Excel ブックとやり取りする Python スクリプトから実演します。
@@ -155,8 +151,3 @@ print(worksheet.cells["B1"].value)  # → 5040
 - [Excel IF 関数の使い方](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF 関数の使い方](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF 関数の使い方](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

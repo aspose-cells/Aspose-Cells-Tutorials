@@ -24,10 +24,6 @@ title: PDF में फ़ॉन्ट एम्बेड कैसे कर�
 url: /hi/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF में फ़ॉन्ट एम्बेड कैसे करें – C# में वर्कबुक को PDF के रूप में सहेजें
 
 क्या आपने कभी **फ़ॉन्ट एम्बेड करने** के बारे में सोचा है जब आप Excel स्प्रेडशीट को PDF में एक्सपोर्ट करते हैं? आप अकेले नहीं हैं। कई डेवलपर्स वर्कबुक को PDF के रूप में सहेजने के बाद “missing font” चेतावनी का सामना करते हैं, और फिर पता चलता है कि अंतिम फ़ाइल दूसरे मशीन पर गलत दिखती है।
@@ -219,8 +215,3 @@ namespace PdfExportDemo
 हमने Aspose.Cells का उपयोग करके **how to embed fonts** करते हुए **save workbook as pdf** करने की प्रक्रिया को कवर किया, प्रत्येक कोड लाइन को समझाया, और विश्वसनीय **convert excel to pdf** वर्कफ़्लो के लिए एम्बेडिंग के महत्व को स्पष्ट किया। अब आप **export spreadsheet to pdf** कैसे करें, एम्बेडिंग की जाँच कैसे करें, और कस्टम फ़ॉन्ट्स या बड़ी वर्कबुक जैसे सामान्य एज केस कैसे संभालें, यह जानते हैं।  
 
 आगे आप हेडर/फ़ूटर जोड़ने, PDF को पासवर्ड से सुरक्षित करने, या एक ही रन में कई वर्कबुक को बैच प्रोसेस करने की खोज कर सकते हैं। Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

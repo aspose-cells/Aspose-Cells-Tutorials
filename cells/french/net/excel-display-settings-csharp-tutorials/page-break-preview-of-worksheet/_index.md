@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aperçu du saut de page de la feuille de calcul
 
 ## Introduction
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Créer un nouveau fichier C#
 
 Ouvrez Visual Studio ou IDE et créez un nouveau fichier C# si ce n'est pas déjà fait. C'est ici que nous écrirons notre code d'implémentation.
-
 
 Maintenant, décomposons le code pour activer l’aperçu des sauts de page dans les fichiers Excel étape par étape.
 
@@ -135,11 +128,3 @@ Absolument ! Vous pouvez obtenir de l'aide via le [Forum d'assistance Aspose](ht
 
 ### Puis-je appliquer des aperçus de saut de page sur plusieurs feuilles de calcul ?
 Oui, vous pouvez parcourir les feuilles de calcul de votre classeur et appliquer la même propriété à chacune d'elles individuellement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

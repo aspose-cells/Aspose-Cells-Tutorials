@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Cellák keresése reguláris kifejezések használatával
 
 ### Bevezetés
@@ -159,11 +152,3 @@ Készen állsz a következő lépésre? Próbáld ki ezeket a technikákat a pro
 - **Ingyenes próbaverzió:** Indítsa el az ingyenes próbaverziót a letöltéssel innen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély:** Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Csatlakozz az Aspose közösségi fórumhoz a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm hiểu xem VBA Project có được bảo vệ bằng Aspose.Cells không
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Không, bảo vệ dự án VBA cần có mật khẩu. Hãy đảm bảo chọn
 Aspose.Cells cung cấp phiên bản dùng thử miễn phí, nhưng phải mua giấy phép để sử dụng lâu dài. Bạn có thể kiểm tra [tùy chọn giá ở đây](https://purchase.aspose.com/buy).
 ### Tôi có thể tìm thêm sự hỗ trợ ở đâu?  
 Bạn có thể liên hệ với cộng đồng hỗ trợ của Aspose.Cells [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

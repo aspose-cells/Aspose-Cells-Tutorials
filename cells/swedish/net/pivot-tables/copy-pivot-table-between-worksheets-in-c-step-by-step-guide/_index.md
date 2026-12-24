@@ -34,10 +34,6 @@ title: Kopiera pivottabell mellan kalkylblad i C# – steg‑för‑steg‑guide
 url: /sv/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera pivottabell mellan kalkylblad i C# – steg‑för‑steg guide
 
 Om du behöver **kopiera pivottabell** från ett blad till ett annat i en .xlsx‑fil, visar den här guiden exakt hur du gör det med C#. Du kommer att lära dig hur du **laddar Excel‑arbetsbok C#**, definierar matchande områden och **kopierar område till kalkylblad** samtidigt som pivottabellen förblir intakt. Lösningen fungerar med Aspose.Cells .NET, ett bibliotek som bevarar pivottabellens definitioner under kopieringsoperationer.
@@ -170,8 +166,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

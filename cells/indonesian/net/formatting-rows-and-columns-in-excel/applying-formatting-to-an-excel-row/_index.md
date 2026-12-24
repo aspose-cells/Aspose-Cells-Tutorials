@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Pemformatan ke Baris Excel Secara Terprogram
 
 ## Bevezetés
@@ -123,12 +117,3 @@ Anda dapat mengulang beberapa baris menggunakan `for` loop dan terapkan gaya yan
 Ya, sama seperti baris, Anda dapat mengakses kolom menggunakan `Columns` koleksi dan terapkan gaya padanya.
 ### Dapatkah saya menggunakan Aspose.Cells dengan aplikasi .NET Core?  
 Ya, Aspose.Cells sepenuhnya kompatibel dengan .NET Core, memungkinkan Anda menggunakannya di berbagai platform.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

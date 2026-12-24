@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel nyomtatási minőség beállítása
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Igen, a jobb nyomtatási minőség általában nagyobb fájlméretet eredményez
 
 ### Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?  
 Böngészheted a dokumentációt [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

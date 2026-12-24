@@ -49,10 +49,6 @@ title: Skapa Excel-arbetsbok i C# – Komplett programmeringsguide
 url: /sv/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok i C# – Komplett programmeringsguide
 
 Har du någonsin funderat på hur man **create Excel workbook** i C# utan att kämpa med COM-interoperabilitet eller röriga CSV‑trick? Du är inte ensam. Många utvecklare behöver ett rent, .NET‑native sätt att skapa en .xlsx‑fil, stoppa in ett tal i en cell och sedan exportera det värdet som en snyggt formaterad sträng.  
@@ -273,8 +269,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Behärska arbetsboksoperationer i Aspose.Cells .NET: Ladda Excel‑filer och spåra cell‑föregångare effektivt](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Behärska Excel‑cellformatering och arbetsbokshantering med Aspose.Cells för .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Behärska Aspose.Cells för .NET: Avancerad Excel‑arbetsbok och cellhantering](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

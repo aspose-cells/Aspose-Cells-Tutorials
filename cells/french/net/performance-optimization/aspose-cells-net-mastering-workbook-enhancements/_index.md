@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les améliorations apportées aux classeurs et aux formes avec Aspose.Cells pour .NET
 
 Vous souhaitez améliorer vos classeurs Excel par programmation ? Que vous automatisiez la génération de rapports ou la création de feuilles de calcul interactives, maîtriser l'automatisation Excel est essentiel. Ce guide complet vous explique comment utiliser Aspose.Cells pour .NET pour créer et configurer des classeurs, ajouter des formes comme des zones de texte et appliquer des styles comme WordArt.
@@ -193,11 +186,3 @@ Vous avez maintenant découvert comment créer, configurer et améliorer des cla
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/cells/9)
 
 Maintenant que vous disposez des connaissances et des outils nécessaires pour créer des classeurs Excel sophistiqués, pourquoi ne pas vous lancer ? Explorez les fonctionnalités d'Aspose.Cells pour .NET et découvrez comment il peut optimiser vos flux de travail !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat dan Menyimpan File Excel dengan Opsi
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Pelajari cara menonaktifkan komentar yang diungkapkan downlevel saat menyimpan b
 Pelajari cara membuat workbook baru di C# dan memuat file Excel dengan kalender Jepang menggunakan Aspose.Cells untuk .NET.
 ### [Baca File Excel C# – Cara Memuat Workbook Excel C# Secara Efisien](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Pelajari cara membaca file Excel secara efisien di C# menggunakan Aspose.Cells, termasuk teknik memuat workbook dengan performa optimal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

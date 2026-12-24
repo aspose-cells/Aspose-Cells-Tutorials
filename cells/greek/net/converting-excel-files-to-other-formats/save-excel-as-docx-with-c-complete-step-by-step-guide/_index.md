@@ -24,10 +24,6 @@ title: Αποθήκευση Excel ως Docx με C# – Πλήρης Οδηγό�
 url: /el/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as Docx με C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Ποτέ χρειάστηκε να **save Excel as Docx** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν θέλουν να *convert Excel to Word* διατηρώντας τα γραφήματα ανέπαφα. Σε αυτό το tutorial θα περάσουμε από τον ακριβή κώδικα που χρειάζεσαι, θα εξηγήσουμε γιατί κάθε γραμμή είναι σημαντική, και θα σου δείξουμε πώς να ενσωματώσεις γραφήματα Excel χωρίς να χάσεις ποιότητα.
@@ -244,8 +240,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 Έχεις ερωτήσεις ή ένα δύσκολο βιβλίο εργασίας που αρνείται να μετατραπεί; Άφησε ένα σχόλιο και θα το αντιμετωπίσουμε μαζί. Καλό κώδικα!  
 
 ![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usar lista genérica en marcadores inteligentes Aspose.Cells
 
 ## Introducción
@@ -170,12 +164,3 @@ Puedes empezar con una prueba gratuita desde [aquí](https://releases.aspose.com
 Los marcadores inteligentes son marcadores de posición en las plantillas de Excel que se reemplazan con datos reales cuando son procesados por Aspose.Cells.
 ### ¿Es Aspose.Cells adecuado para conjuntos de datos grandes?
 ¡Por supuesto! Aspose.Cells está optimizado para un alto rendimiento, lo que le permite gestionar grandes conjuntos de datos de forma eficiente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

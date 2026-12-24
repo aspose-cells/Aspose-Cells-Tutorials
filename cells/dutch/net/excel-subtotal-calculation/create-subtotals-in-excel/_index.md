@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Subtotalen maken in Excel
 
 ## Invoering
@@ -90,11 +84,3 @@ Absoluut! Met Aspose.Cells kunt u verschillende Excel-bewerkingen uitvoeren, zoa
 Je kan [probeer een gratis proefperiode](https://releases.aspose.com/) van Aspose.Cells om de functies ervan te verkennen voordat u tot aankoop overgaat.
 ### Welke ondersteuningsopties zijn er beschikbaar?
 Voor eventuele problemen kunt u terecht bij de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) om hulp te krijgen en inzichten te delen met een community van gebruikers en ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

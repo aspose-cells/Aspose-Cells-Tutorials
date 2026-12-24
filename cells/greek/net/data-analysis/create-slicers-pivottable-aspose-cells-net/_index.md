@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία αναλυτών σε Συγκεντρωτικούς Πίνακες χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -195,12 +188,3 @@ wb.Save(outputDir + "outputCreateSlicerToPivotTable.xlsb", SaveFormat.Xlsb);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Αξιοποιώντας αυτούς τους πόρους, μπορείτε να βελτιώσετε περαιτέρω τις δεξιότητές σας στη χρήση του Aspose.Cells για δυναμικό χειρισμό δεδομένων Excel. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

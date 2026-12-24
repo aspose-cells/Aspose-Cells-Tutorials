@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลิงก์ไปยังเซลล์ชีตอื่นใน Excel
 
 ## การแนะนำ
@@ -109,11 +103,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 แน่นอน! คุณสามารถสร้างไฮเปอร์ลิงก์หลายรายการที่ชี้ไปยังชีตต่างๆ โดยใช้แนวทางเดียวกันได้
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน  
 คุณสามารถติดต่อชุมชน Aspose เพื่อรับการสนับสนุนได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

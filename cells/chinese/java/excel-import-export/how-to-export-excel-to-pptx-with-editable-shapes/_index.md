@@ -69,10 +69,6 @@ title: 如何将 Excel 导出为 PPTX 并保留可编辑的形状
 url: /zh/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Excel 导出为带可编辑形状的 PPTX
 
 如果您需要 **how to export Excel** 文件导出到 PowerPoint，同时保留可编辑的文本框和形状，本指南将带您完成整个过程。您还将学习如何 **set print area** 以获得聚焦的幻灯片，以及如何 **convert Excel chart** 对象，使其在导出后仍保持完全可编辑。
@@ -233,8 +229,3 @@ workbook.save("Converted.pdf", SaveFormat.PDF);
 - [如何设置 Excel 打印区域并导出到 PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [将 Excel 转换为 PowerPoint 并设置打印区域](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [在 Excel 中设置打印区域并导出到 PowerPoint – 步骤指南](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

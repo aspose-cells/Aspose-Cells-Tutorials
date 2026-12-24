@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق مما إذا كانت ورقة العمل عبارة عن ورقة حوار
 
 ## مقدمة
@@ -133,12 +127,3 @@ Aspose.Cells for .NET هي مكتبة قوية لإنشاء ملفات Excel و�
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 يمكنك الحصول على المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

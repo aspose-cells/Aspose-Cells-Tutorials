@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Phát hiện và Bỏ hợp nhất các ô đã hợp nhất trong Excel với Aspose.Cells cho .NET
 ## Hướng dẫn quản lý phạm vi
 
@@ -149,11 +142,3 @@ Trước khi xuất, hãy sử dụng logic trên để đảm bảo tất cả 
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Nâng cao khả năng quản lý tệp Excel của bạn với Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

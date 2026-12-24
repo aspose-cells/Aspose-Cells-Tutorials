@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un tableau en plage avec options
 
 ## Introduction
@@ -86,11 +80,3 @@ Bien que vous puissiez télécharger une version d'essai gratuite pour tester se
 Absolument ! Grâce à une documentation riche et à de nombreux exemples, les débutants pourront rapidement se familiariser avec la bibliothèque.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez trouver une mine de connaissances, poser des questions et interagir avec la communauté dans le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

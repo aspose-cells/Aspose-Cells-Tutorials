@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkblad beveiligen
 
 ## Invoering
@@ -133,11 +127,3 @@ U kunt verschillende elementen beschermen, inclusief alle wijzigingen, opmaak en
 
 ### Waar kan ik meer voorbeelden vinden?
 U kunt gedetailleerde documentatie en voorbeelden bekijken [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

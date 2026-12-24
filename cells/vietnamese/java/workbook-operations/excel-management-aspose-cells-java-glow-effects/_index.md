@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ quản lý bảng tính và sổ làm việc Excel với Aspose.Cells cho Java
 ## Giới thiệu
 Việc quản lý các bảng tính Excel phức tạp có thể rất khó khăn, đặc biệt là khi áp dụng các hiệu ứng hình ảnh phức tạp như hiệu ứng phát sáng trên các hình dạng trong bảng tính. **Aspose.Cells cho Java** đơn giản hóa các tác vụ này thông qua API mạnh mẽ của nó. Cho dù là cải thiện việc trình bày các tệp Excel của bạn hay tự động hóa các thao tác sổ làm việc trong các ứng dụng Java, Aspose.Cells đều cung cấp một giải pháp liền mạch.
@@ -127,11 +120,3 @@ A3: Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau như CSV, ODS
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình làm chủ khả năng thao tác với tệp Excel bằng Aspose.Cells for Java và nâng cao các ứng dụng dựa trên dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

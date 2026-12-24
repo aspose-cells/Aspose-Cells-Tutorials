@@ -30,10 +30,6 @@ title: إزالة الفلتر التلقائي من إكسل باستخدام �
 url: /ar/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الفلتر التلقائي من Excel باستخدام Java – دليل كامل
 
 هل تساءلت يومًا كيف **تزيل الفلتر التلقائي من Excel** دون النقر يدويًا عبر الواجهة؟ لست وحدك. سواءً كنت تقوم بتنظيف قالب تقرير أو تحضير مصنف للتوزيع، فإن القدرة على **تعطيل فلتر جدول Excel** برمجيًا توفر الوقت وتجنب الأخطاء البشرية.
@@ -179,8 +175,3 @@ public class RemoveTableAutoFilter {
 - [تنفيذ AutoFilter 'يبدأ بـ' في Excel باستخدام Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [تنفيذ AutoFilter 'ينتهي بـ' في Excel باستخدام Aspose.Cells for Java&#58; دليل شامل](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

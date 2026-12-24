@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel で数式を表示する
 ## 導入
 Excelで数式を手動で確認するのに苦労していませんか？データアナリスト、財務マネージャー、開発者など、スプレッドシートの正確な計算は不可欠です。セルの値と数式の表示を切り替えることは、正確性と透明性を保つために不可欠です。
@@ -175,12 +168,3 @@ Excel 管理スキルを次のレベルに引き上げる準備はできてい�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのリソースを活用して、Aspose.Cells .NET で Excel ファイルを扱うための理解を深め、スキルを向上させましょう。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Excel nach HTML exportieren – Gefrorene Zeilen in C# beibehalten
 url: /de/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel nach HTML – Gefrorene Zeilen in C# beibehalten
 
 Haben Sie jemals **export Excel to HTML** benötigt und sich gefragt, ob die gefrorenen Zeilen, die Sie stundenlang eingerichtet haben, die Konvertierung überstehen? Sie sind nicht allein. In vielen Reporting‑Dashboards bleiben die obersten Zeilen fixiert, während die Benutzer scrollen, und das Verlieren dieses Layouts in der HTML‑Ansicht ist ein echtes Ärgernis.  
@@ -204,8 +200,3 @@ Denken Sie an die wichtigsten Schritte:
 Ab hier können Sie weiter experimentieren – vielleicht Stapelverarbeitung für einen ganzen Ordner, eigenes CSS einbinden oder das HTML in ein größeres Reporting‑Portal einbetten. Das gleiche Muster funktioniert für **save workbook as html** in jedem .NET‑Projekt, egal ob Desktop‑Utility oder Cloud‑Service.
 
 Haben Sie Fragen zu Diagrammen, Bildern oder dem Schutz sensibler Daten beim Export? Hinterlassen Sie einen Kommentar oder schauen Sie sich unsere verwandten Tutorials zu **convert xlsx to html** mit benutzerdefiniertem Styling und **export excel with freeze** für Multi‑Sheet‑Arbeitsmappen an. Viel Spaß beim Coden und genießen Sie den reibungslosen Übergang von Excel ins Web!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

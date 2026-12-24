@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de tabelas de consulta do Excel com Aspose.Cells em Java
 
 Gerenciar tabelas de consulta em arquivos do Excel com eficiência é crucial para desenvolvedores que trabalham com fontes de dados dinâmicas ou automatizam a geração de relatórios. Este tutorial guia você pelo processo de leitura e escrita de tabelas de consulta do Excel usando o Aspose.Cells para Java, aprimorando suas habilidades de gerenciamento de dados.
@@ -199,11 +192,3 @@ Agora você já aprendeu a ler, modificar e escrever tabelas de consulta do Exce
 - **Licença temporária:** Obtenha-o através de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/)
 
 Boa codificação e divirta-se gerenciando dados do Excel como um profissional com o Aspose.Cells para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

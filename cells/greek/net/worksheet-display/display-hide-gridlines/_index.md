@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση ή απόκρυψη γραμμών πλέγματος σε φύλλο εργασίας
 
 ## Εισαγωγή
@@ -86,12 +80,3 @@ fstream.Close();
 Απολύτως! Το Aspose.Cells είναι εξαιρετικά ευέλικτο και παρέχει ένα ευρύ φάσμα ιδιοτήτων για τον χειρισμό φύλλων εργασίας, όπως μορφοποίηση κελιών, προσθήκη τύπων και πολλά άλλα.
 ### Πού μπορώ να λάβω υποστήριξη για τη χρήση του Aspose.Cells;
 Για υποστήριξη και ερωτήσεις σχετικά με το Aspose.Cells, μπορείτε να επισκεφθείτε τη διεύθυνση [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

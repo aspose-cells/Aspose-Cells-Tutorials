@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: Excel-werkmappen automatiseren
 
 ## Invoering
@@ -214,11 +207,3 @@ Je beheerst nu het maken en beheren van Excel-werkmappen met Aspose.Cells voor J
 
 3. **Wordt er ondersteuning geboden voor andere Excel-bestandsformaten naast XLSX?**
    - Absoluut! Aspose.Cells ondersteunt verschillende formaten, waaronder XLS en CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta intervall med externa länkar i arbetsbladet
 
 ## Introduktion
@@ -103,12 +97,3 @@ Den stöder ett brett utbud av filformat, inklusive XLS, XLSX, CSV och andra.
 Ja, du kan använda `GetReferredAreas` metod för att komma åt externa referenser länkade till ett namngivet område.
 ### Finns det en gratis provperiod för Aspose.Cells?
 Ja, du kan börja med en [gratis provperiod här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

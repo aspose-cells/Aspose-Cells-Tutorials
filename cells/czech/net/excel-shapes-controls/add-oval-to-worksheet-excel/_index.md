@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání oválu do listu v Excelu
 
 ## Zavedení
@@ -118,11 +112,3 @@ Aspose.Cells podporuje více formátů, jako například XLSX, CSV a PDF.
 Ano, barvu čáry oválu můžete změnit pomocí `Line.Color` vlastnictví.
 ### Je nutné mít licenci pro Aspose.Cells?
 I když si můžete Aspose.Cells vyzkoušet s bezplatnou zkušební verzí, budete potřebovat [licence](https://purchase.aspose.com/buy) pro dlouhodobé používání nebo pro přístup k pokročilým funkcím.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace vlastních výpočtů v Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -170,11 +163,3 @@ Implementací vlastního výpočetního enginu s Aspose.Cells pro .NET odemknete
 - **Stáhnout:** Získejte svou kopii od [tento odkaz](https://releases.aspose.com/cells/net/).
 - **Nákup:** Pro kompletní licence navštivte [Nákupní stránka společnosti Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence:** Získejte přístup k možnostem zkušebního a dočasného licencování na [stránka ke stažení](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

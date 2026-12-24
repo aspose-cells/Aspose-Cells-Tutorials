@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εντοπισμός κυκλικών αναφορών στο Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -196,11 +189,3 @@ public static class CircularReferenceDetector
 
 **Ε4: Τι είναι οι επαναληπτικοί υπολογισμοί στο Aspose.Cells;**
 Οι επαναληπτικοί υπολογισμοί επιτρέπουν την επανειλημμένη αξιολόγηση τύπων που εξαρτώνται από άλλα υπολογισμένα κελιά μέχρι να σταθεροποιηθεί ένα αποτέλεσμα ή να επιτευχθεί ο μέγιστος αριθμός επαναλήψεων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

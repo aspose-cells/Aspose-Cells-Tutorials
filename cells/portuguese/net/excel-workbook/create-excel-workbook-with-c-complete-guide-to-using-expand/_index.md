@@ -48,10 +48,6 @@ title: Criar Pasta de Trabalho Excel com C# – Guia Completo para Usar EXPAND
 url: /pt/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie uma Pasta de Trabalho Excel com C# – Guia Completo para Usar EXPAND
 
 Já se perguntou como **criar uma pasta de trabalho Excel** do zero usando C#? Neste tutorial vamos mostrar exatamente isso, além de **como usar expand** para construir uma **fórmula de matriz dinâmica**. Também cobriremos os passos de **escrever arquivo Excel** e **adicionar dados de exemplo** para que você veja o resultado instantaneamente.  
@@ -198,8 +194,3 @@ Tem perguntas ou quer compartilhar um caso de uso interessante? Deixe um coment�
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

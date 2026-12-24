@@ -25,10 +25,6 @@ title: Cómo formatear moneda en una columna de cuadrícula – Guía paso a pas
 url: /es/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo formatear moneda en una columna de Grid – Tutorial de programación completo
 
 ¿Alguna vez te has preguntado **cómo formatear moneda** en una columna de grid sin volverte loco? No eres el único. Cuando miras un número simple como `1234.5` y deseas que aparezca mágicamente como `$1,234.50`, la respuesta suele ser solo unas cuantas líneas de configuración.  
@@ -229,8 +225,3 @@ Si estás listo para llevar esto más lejos, prueba:
 
 - **Culturas dinámicas** – cambia la cadena de formato según la localidad del usuario.  
 - **Condicional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

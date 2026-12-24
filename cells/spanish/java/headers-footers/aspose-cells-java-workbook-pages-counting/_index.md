@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Calcular páginas de libros y hojas de trabajo con Aspose.Cells Java
 
 En el acelerado mundo digital actual, la gestión eficiente de documentos es crucial. Tanto si eres desarrollador como analista de datos, saber cuántas páginas ocupará tu libro u hoja de cálculo es fundamental. Con la potencia de Aspose.Cells para Java, calcular el número de páginas se vuelve muy sencillo, lo que te permite optimizar la gestión y la presentación de documentos. Este tutorial te guía en la implementación de una función que calcula e imprime el número total de páginas de un libro y sus hojas de cálculo mediante Aspose.Cells Java.
@@ -195,11 +188,3 @@ A5: Sí, Aspose.Cells se puede integrar fácilmente en proyectos que utilizan Ma
 - **Prueba gratuita**: [Comience con una prueba gratuita](https://releases.aspose.com/cells/java/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

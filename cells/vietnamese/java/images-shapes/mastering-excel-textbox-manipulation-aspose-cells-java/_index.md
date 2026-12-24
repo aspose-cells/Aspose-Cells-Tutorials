@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác TextBox trong Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -190,12 +183,3 @@ Hãy cân nhắc khám phá các chức năng bổ sung như thao tác biểu đ
 
 ## Tài nguyên
 - **Tài liệu**: Khám phá hướng dẫn chi tiết và 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

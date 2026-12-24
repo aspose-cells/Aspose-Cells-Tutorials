@@ -28,10 +28,6 @@ title: Zahlenformat in Excel anwenden – Schritt‑für‑Schritt‑Anleitung z
 url: /de/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zahlenformat in Excel anwenden – Wie man Excel‑Spalten in C# formatiert
 
 Haben Sie sich schon einmal gefragt, wie man **Zahlenformat in Excel anwenden** kann, während man bereits durch eine `DataTable` iteriert? Sie sind nicht allein. Die meisten Entwickler stoßen auf ein Problem, wenn sie gleichzeitig einen blauen Header‑Text *und* eine währungsformatierte Spalte im selben Importvorgang benötigen. Die gute Nachricht? Mit ein paar Zeilen C# und den richtigen Style‑Objekten lässt sich das erledigen, ohne das Blatt nachträglich zu bearbeiten.
@@ -274,8 +270,3 @@ Erweitern Sie das Muster gern: bedingte Formatierung hinzufügen, Zellen für Ü
 - Probieren Sie **Spaltenzahlenformat festlegen** für Datumsangaben, Prozentsätze oder benutzerdefinierte wissenschaftliche Notation.
 
 Haben Sie eine eigene Variante ausprobiert? Teilen Sie sie in den Kommentaren – lassen Sie uns gemeinsam weiterentwickeln.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan alkalmazzunk 3D alakzatformázást Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -170,12 +163,3 @@ Következő lépésként érdemes lehet az Aspose.Cells által kínált további
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) 
 
 Használd ki az Aspose.Cells Java erejét, hogy átalakítsd Excel adatprezentációdat még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opmerkingen exporteren terwijl u een Excel-bestand naar HTML opslaat
 
 ## Invoering
@@ -87,11 +81,3 @@ Ja! Aspose.Cells ondersteunt meerdere exportformaten, waaronder PDF en Word. Je 
 Aspose.Cells verwerkt automatisch de plaatsing van opmerkingen en zorgt ervoor dat deze op de juiste locatie verschijnen, net zoals in het Excel-bestand.
 ### Is Aspose.Cells compatibel met alle versies van Excel?  
 Ja, Aspose.Cells is ontworpen om te werken met alle belangrijke versies van Excel. Zo is de compatibiliteit met uw bestanden gegarandeerd, ongeacht of ze in XLS, XLSX of een andere Excel-indeling staan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

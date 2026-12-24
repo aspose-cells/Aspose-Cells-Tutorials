@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrategias de bloqueo celular
-
 
 ## Introducción
 
@@ -140,11 +133,3 @@ Sí, puede bloquear celdas condicionalmente según criterios específicos con As
 ### ¿Cómo puedo probar mis estrategias de bloqueo de celda?
 
 Para garantizar la eficacia de sus estrategias de bloqueo de celdas, pruébelas exhaustivamente con diversos escenarios y roles de usuario. Verifique que sus reglas de bloqueo se ajusten a sus objetivos de seguridad de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

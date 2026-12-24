@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε ένα βιβλίο εργασίας και να προσθέσετε μια αντιστοίχιση XML μέσα σε αυτό χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -185,11 +178,3 @@ wb.Save(outputDir + "outputAddXmlMapInsideWorkbook.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αξιοποιώντας αυτούς τους πόρους, μπορείτε να εξερευνήσετε περαιτέρω τις λειτουργίες του Aspose.Cells και να βελτιώσετε τις δυνατότητες διαχείρισης δεδομένων σας σε εφαρμογές .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie aplikacji częściowych i kontroli konspektu za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -171,12 +164,3 @@ Eksperymentuj dalej, eksperymentując z różnymi funkcjami konsolidacji lub dos
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij implementować Aspose.Cells w swoich projektach .NET już dziś i poznaj zalety zautomatyzowanego zarządzania danymi w programie Excel. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

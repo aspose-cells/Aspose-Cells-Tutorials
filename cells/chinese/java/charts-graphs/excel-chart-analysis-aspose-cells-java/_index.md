@@ -82,10 +82,6 @@ url: /zh/java/charts-graphs/excel-chart-analysis-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 创建 Excel 图表报告
 
 ## 介绍
@@ -280,14 +276,6 @@ import com.aspose.cells.Chart;
 **测试环境：** Aspose.Cells 24.11 for Java  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
@@ -318,11 +306,3 @@ for (int i = 0; i < series.getPoints().getCount(); i++) {
 - [使用 Aspose.Cells 的 Java Excel 图表完整指南](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [使用 Aspose.Cells Java 创建动态图表：开发者综合指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [精通 Java 透视图表：使用 Aspose.Cells 创建动态图形可视化](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

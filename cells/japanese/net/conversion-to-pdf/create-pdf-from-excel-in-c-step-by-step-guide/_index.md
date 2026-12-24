@@ -22,10 +22,6 @@ title: C#でExcelからPDFを作成する – ステップバイステップガ�
 url: /ja/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel から PDF を作成 – 完全プログラミングチュートリアル
 
 Excel から PDF を **作成** したいと思ったことはありますか？ でもどのライブラリや設定を選べばよいか分からない…という方は多いです。多くのオフィス自動化プロジェクトで上司はワンクリックでのエクスポートを要求し、開発者は信頼できる解決策を探すためにドキュメントを漁ります。  
@@ -213,8 +209,3 @@ C# を使用して **Excel から PDF を作成** するために必要なすべ
 * **Combining PDFs** – 変換後、**Aspose.Pdf** で複数の PDF を結合し、単一のレポートにします。  
 
 高度な `PdfSaveOptions` を自由に試してみてください。また、問題が発生したらコメントを残してください。コーディングを楽しみ、スプレッドシートを洗練された PDF に変換するシンプルさを体感してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

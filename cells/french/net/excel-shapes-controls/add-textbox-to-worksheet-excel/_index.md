@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une zone de texte à une feuille de calcul dans Excel
 
 ## Introduction
@@ -158,11 +152,3 @@ Vous pouvez accéder à une documentation complète à l'adresse [Documentation 
 Absolument ! Si vous avez besoin d'aide, rendez-vous sur [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
 ### Puis-je utiliser Aspose.Cells sans licence ?
 Bien que vous puissiez utiliser une version d'essai gratuite, pour accéder à toutes les fonctionnalités, vous devrez acheter une licence. Consultez les tarifs. [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

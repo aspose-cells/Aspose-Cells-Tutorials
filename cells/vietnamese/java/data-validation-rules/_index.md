@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quy tắc xác thực dữ liệu
-
 
 ## Hiểu về các quy tắc xác thực dữ liệu
 Quy tắc xác thực dữ liệu là một khía cạnh quan trọng của việc tạo và quản lý bảng tính Excel. Với Aspose.Cells for Java, bạn có thể nâng cao kỹ năng Excel của mình và đảm bảo độ chính xác của dữ liệu một cách dễ dàng. Trong loạt bài hướng dẫn này, chúng tôi sẽ đi sâu vào thế giới của Quy tắc xác thực dữ liệu, hướng dẫn bạn qua từng bước của quy trình.
@@ -44,11 +37,3 @@ Tìm hiểu về Xác thực dữ liệu trong Excel bằng Aspose.Cells cho Jav
 Tìm hiểu cách triển khai xác thực dữ liệu có điều kiện bằng Aspose.Cells cho Java. Hướng dẫn từng bước với mã nguồn để xử lý dữ liệu chính xác trong bảng tính Excel.
 ### [Nhập tin nhắn trong Xác thực dữ liệu](./input-message-in-data-validation/)
 Tìm hiểu cách nâng cao xác thực dữ liệu trong Excel bằng Aspose.Cells cho Java. Hướng dẫn từng bước với các ví dụ mã để cải thiện độ chính xác của dữ liệu và hướng dẫn người dùng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

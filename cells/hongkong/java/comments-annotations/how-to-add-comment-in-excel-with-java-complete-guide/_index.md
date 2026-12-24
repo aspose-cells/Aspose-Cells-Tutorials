@@ -51,10 +51,6 @@ title: 如何使用 Java 在 Excel 中添加批註 – 完整指南
 url: /zh-hant/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 在 Excel 中加入註解 – 完整指南
 
 有沒有想過 **如何以程式方式在 Excel 工作表加入註解**？也許你需要在每一列蓋上一個備註，或是自動化一份必須包含審閱者意見的報表。無論是哪種情況，你都來對地方了。在本教學中，我們將一步步說明 **如何使用標記 (markers)**、產生 Excel 註解，最後 **儲存含註解的 Excel**——全部使用乾淨、可直接執行的 Java 程式碼。
@@ -253,8 +249,3 @@ try (Connection conn = DriverManager.getConnection(url, user, pass);
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [How to Add a Signature Line to an Image in Excel Using Java and Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [How to Add HTML‑Rich Text in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

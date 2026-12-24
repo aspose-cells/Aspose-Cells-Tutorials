@@ -55,10 +55,6 @@ title: 如何在 Java 中复制 Excel 工作表并保持数据透视表完整
 url: /zh/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中复制 Excel 工作表并保持数据透视表完整
 
 如果您需要在保持所有数据透视表完整的情况下**复制 Excel 工作表**，本指南将为您提供完整的操作步骤。您将看到一个简洁的解决方案，能够复制工作表、复制特定范围，甚至将数据透视表复制到另一个工作簿——全部使用纯 Java 并借助 Aspose.Cells 实现。
@@ -201,8 +197,3 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 - [如何在 Java 中复制工作表并保留数据透视表](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [如何在 Java 中复制数据透视表 – 完整 Aspose.Cells 指南](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [如何在 Java 中复制范围并保留数据透视表](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

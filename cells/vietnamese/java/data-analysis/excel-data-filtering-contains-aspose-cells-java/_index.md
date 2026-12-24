@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai lọc dữ liệu Excel với Contains bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -197,11 +190,3 @@ A5: Ghé thăm [Trang giấy phép tạm thời Aspose](https://purchase.aspose.
 - **Ủng hộ**: Nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị để triển khai Aspose.Cells for Java vào các dự án của mình một cách hiệu quả. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

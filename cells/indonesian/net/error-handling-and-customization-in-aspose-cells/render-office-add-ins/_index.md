@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Add-in Office di Excel ke PDF dengan Aspose.Cells
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Meskipun Anda dapat menggunakan versi uji coba, lisensi sementara juga dapat dip
 Periksa apakah Anda dapat mengimpor namespace Aspose.Cells tanpa kesalahan. Anda juga dapat merujuk ke [dokumentáció](https://reference.aspose.com/cells/net/) további részletekért.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan bantuan dari komunitas Aspose dan forum dukungan yang terletak [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

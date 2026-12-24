@@ -47,12 +47,6 @@ url: /ko/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 기본 Excel 함수
 
 ## 기본 Excel 함수 소개
@@ -114,8 +108,6 @@ Aspose.Cells for Java와 함께 Excel 텍스트 함수의 비밀을 풀어보세
 ### [Excel 날짜 함수 튜토리얼](./excel-date-functions-tutorial/)
 Aspose.Cells for Java를 사용하여 Excel 날짜 함수를 배우세요. 소스 코드와 함께하는 단계별 튜토리얼을 탐색합니다.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 자주 묻는 질문
 
 **Q: 열의 숫자를 합산하려면 어떤 basic excel function을 사용해야 하나요?**  
@@ -144,10 +136,3 @@ A: 아니요, Aspose.Cells는 자체 수식 엔진을 구현하므로 모든 bas
 - [Aspose.Cells를 사용한 Java에서 효율적인 Excel 워크북 조작](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Aspose.Cells Java용 Excel 데이터 조작 튜토리얼](/cells/java/data-manipulation/)
 - [Aspose.Cells Java용 Excel 자동화 및 배치 처리 튜토리얼](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

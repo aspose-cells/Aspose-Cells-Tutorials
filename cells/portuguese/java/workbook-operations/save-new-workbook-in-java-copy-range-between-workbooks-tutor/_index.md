@@ -39,10 +39,6 @@ title: Salvar Nova Pasta de Trabalho em Java – Tutorial de Copiar Intervalo en
 url: /pt/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Nova Pasta de Trabalho em Java – Tutorial de Copiar Intervalo Entre Pastas de Trabalho
 
 Já precisou **save new workbook** depois de mover dados de um arquivo Excel para outro, mas não tinha certeza de como manter o estilo original? Você não está sozinho. Em muitos aplicativos corporativos, precisamos **transfer Excel range** de um modelo para um arquivo gerado pelo usuário, e o truque é garantir que a formatação sobreviva à transferência.
@@ -214,8 +210,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como Implementar um Intervalo Nomeado com Escopo de Pasta de Trabalho no Aspose.Cells Java para Gerenciamento Avançado de Dados Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Salvar Pasta de Trabalho Excel com Aspose.Cells para Java – Guia Completo](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Salvar Arquivo Excel Java com Aspose.Cells – Dominando a Automação de Pastas de Trabalho](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

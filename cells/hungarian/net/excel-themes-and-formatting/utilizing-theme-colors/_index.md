@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Témaszínek programozott használata az Excelben
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Nem, az Aspose.Cells az Exceltől függetlenül működik, így a Microsoft Exce
 Igen, egyéni RGB vagy HEX színeket is beállíthat, de a témaszínek használata biztosítja a kompatibilitást az Excel előre definiált témáival.
 ### Hogyan szerezhetek ingyenes próbaverziót az Aspose.Cells-ből?
 Ingyenes próbaverziót kaphatsz a [Aspose.Cells ingyenes próbaverzió oldal](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

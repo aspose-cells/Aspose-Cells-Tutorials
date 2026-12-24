@@ -12,12 +12,6 @@ url: /ko/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북에서 숨겨진 외부 링크 찾기 (Aspose.Cells for Java 사용)
 
 ## 소개
@@ -203,11 +197,3 @@ A: `Workbook(String fileName, LoadOptions options)`를 사용해 비밀번호와
 **마지막 업데이트:** 2026-05-03  
 **테스트 환경:** Aspose.Cells for Java 25.3  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение стилей строк и столбцов в Excel с помощью Aspose.Cells .NET: подробное руководство для разработчиков
 ## Введение
 Хотите изменить способ форматирования строк и столбцов в файлах Excel с помощью C#? Устали от повторяющихся ручных задач форматирования, которые съедают вашу производительность? Это всеобъемлющее руководство решает именно эту проблему, используя мощь Aspose.Cells для .NET. Освоив этот инструмент, вы сможете автоматизировать операции по стилизации без особых усилий.
@@ -161,11 +154,3 @@ A5: Используйте возможности обработки данны�
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Cells бесплатно](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

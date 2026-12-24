@@ -31,10 +31,6 @@ title: Intégrer des polices PDF avec Aspose.Cells – Guide complet C#
 url: /fr/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer les polices PDF avec Aspose.Cells – Guide complet C#
 
 Vous vous êtes déjà demandé comment **intégrer les polices PDF** lors de la conversion d’un classeur Excel avec Aspose.Cells ? Vous n’êtes pas seul—de nombreux développeurs se heurtent à un problème lorsque le PDF généré apparaît incorrect sur des machines qui n’ont pas les polices sources installées.  
@@ -227,8 +223,6 @@ Comme le cache du pivot réside dans la feuille de calcul, copier les lignes **n
 
 En réunissant tous les éléments, voici le programme complet que vous pouvez coller dans une application console et exécuter immédiatement :
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -236,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer le classeur Excel au format PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Comment exporter les graphiques Excel en PDF avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Comment exporter les segments Excel en PDF avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

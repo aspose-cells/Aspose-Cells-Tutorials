@@ -48,10 +48,6 @@ title: 如何在 Python 中重新计算工作簿 – Excel 自动化指南
 url: /zh/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中重新计算工作簿 – Excel 自动化指南
 
 是否曾经好奇在向工作表中输入公式后 **how to recalculate workbook** 是怎么做到的？你并不孤单。在许多真实项目中，你从 Python 推送数据，向 Excel 中加入花哨的 MAP/LAMBDA 组合，却只能盯着一张没有更新的表格，因为计算引擎根本没有运行。  
@@ -217,8 +213,3 @@ ws.cells["B1:B5"].style.number = "0 \"°F\""
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Встраивание шрифтов в HTML – Экспорт Excel �
 url: /ru/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание шрифтов в HTML – Экспорт Excel в HTML с C#
 
 Задумывались ли вы когда‑нибудь, как **встроить шрифты в HTML** при экспорте книги Excel? Вы не одиноки. Когда вы делитесь таблицей в виде веб‑страницы, отсутствие шрифтов может превратить аккуратный отчёт в неразборчивый беспорядок — особенно если у зрителя не установлен оригинальный шрифт.
@@ -243,8 +239,3 @@ Aspose.Cells может встраивать только те шрифты, к�
 - [Преобразование Excel в HTML на Java с использованием Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Экспорт Excel в HTML с помощью Aspose.Cells Java: пошаговое руководство](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Преобразование Excel в HTML с подсказками с использованием Aspose.Cells Java: полное руководство](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblattverwaltung mit Aspose.Cells für .NET
 
 ## Einführung
@@ -157,11 +151,3 @@ Erfahren Sie, wie Sie mit SmartMarkerProcessor ein bestehendes Arbeitsblatt in E
 
 ### [Erstellen mehrerer Arbeitsblätter in einer Excel-Datei mit C#](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET mehrere Arbeitsblätter in einer Excel-Datei programmgesteuert erstellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

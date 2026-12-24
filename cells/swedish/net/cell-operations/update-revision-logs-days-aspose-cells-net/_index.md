@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man uppdaterar dagar och bevarar historiken för revisionsloggar i delade arbetsböcker med Aspose.Cells .NET
 
 ## Introduktion
@@ -173,11 +166,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt hanterar revi
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här omfattande guiden kommer du att vara väl rustad för att effektivt hantera revisionsloggar i delade arbetsböcker med hjälp av Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

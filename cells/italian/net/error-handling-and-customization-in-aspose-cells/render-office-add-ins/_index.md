@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trasforma i componenti aggiuntivi di Office in Excel in PDF con Aspose.Cells
 
 ## Introduzione
@@ -80,11 +74,3 @@ Sebbene sia possibile utilizzare la versione di prova, è possibile ottenere anc
 Controlla se riesci a importare lo spazio dei nomi Aspose.Cells senza errori. Puoi anche fare riferimento a [documentazione](https://reference.aspose.com/cells/net/) per maggiori dettagli.
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi ottenere assistenza dalla community Aspose e dal forum di supporto situato [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan File dalam Format HTML
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Dengan Aspose.Cells, Anda dapat menyimpan file dalam berbagai format, termasuk P
 Tentu saja! Anda dapat menemukan bantuan di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes jogosítványt?
 Anda dapat meminta lisensi sementara melalui tautan ini: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

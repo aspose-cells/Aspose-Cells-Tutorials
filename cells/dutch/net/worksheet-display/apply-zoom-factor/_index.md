@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoomfactor toepassen op werkblad
 
 ## Invoering
@@ -137,13 +131,3 @@ Hoewel u een gratis proefversie kunt gebruiken, is voor doorlopend professioneel
 
 ### Waar kan ik extra ondersteuning vinden?  
 Ondersteuning vind je op het Aspose forum [hier](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Python के साथ Excel वर्कबुक बनाना – A
 url: /hi/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook Python बनाएं – Aspose.Cells के साथ पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **create Excel workbook python** स्क्रिप्ट्स को बिना मैन्युअली Excel खोले कैसे पॉलिश्ड दिखाया जा सकता है? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग डैशबोर्ड बना रहे हों या दैनिक डेटा डम्प्स को ऑटोमेट कर रहे हों, Python से Excel फ़ाइल जेनरेट करने की क्षमता एक गेम‑चेंजर है।
@@ -203,8 +199,3 @@ print(f"Workbook saved to {output_file}")
 - [Aspose.Cells Java का उपयोग करके Excel में पंक्तियों और कॉलमों को ऑटो‑फ़िट करना – सहज वर्कबुक प्रबंधन के लिए](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [Aspose.Cells के साथ Java में Excel वर्कबुक बनाना: चरण‑दर‑चरण गाइड](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel कॉलम चौड़ाई को ऑटोमेट करें: Aspose.Cells for .NET का उपयोग करके कॉलम ऑटो‑फ़िट](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

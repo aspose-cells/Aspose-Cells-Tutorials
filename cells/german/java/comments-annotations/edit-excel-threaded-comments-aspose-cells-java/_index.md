@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bearbeiten von Excel-Thread-Kommentaren mit Aspose.Cells in Java
 
 Excel ist für die Zusammenarbeit und das Datenmanagement unerlässlich, doch die programmgesteuerte Bearbeitung von Kommentarthreads kann eine Herausforderung sein. Dieses Tutorial führt Sie durch die Verwendung der Aspose.Cells-Bibliothek zum effizienten Bearbeiten von Kommentarthreads in einer Excel-Datei mit Java.
@@ -161,12 +154,3 @@ Wenn Sie dieses Tutorial hilfreich fanden, setzen Sie die Techniken in Ihren Pro
 - **Kostenlose Testversion**: [Testen Sie Aspose.Cells kostenlos](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Importeren Exporteren
-
 
 ## Inleiding tot Excel importeren en exporteren met Aspose.Cells voor Java:
 
@@ -172,11 +165,3 @@ Leer hoe u met Aspose.Cells voor Java Excel-gegevens naar een txt-bestand export
 
 ### [Hoe Excel naar HTML exporteren met Grid.js in Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
 Leer hoe u Excel-gegevens exporteert naar HTML met Grid.js in Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

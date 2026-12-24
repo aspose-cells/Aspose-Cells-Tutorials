@@ -38,10 +38,6 @@ title: Comment copier un tableau croisé dynamique dans Excel avec C# et Aspose.
 url: /fr/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier un tableau croisé dynamique dans Excel avec C# et Aspose.Cells
 
 Si vous devez **copier un tableau croisé dynamique** d’un classeur à un autre, ce tutoriel vous montre une solution complète et exécutable. Vous verrez exactement comment charger un fichier source, définir la plage qui contient le tableau croisé dynamique, copier les lignes (y compris la définition du tableau), et enregistrer le résultat. Que vous automatisiez un pipeline de reporting ou que vous construisiez un outil de migration, les étapes ci‑dessous vous permettent de dupliquer un tableau croisé dynamique en quelques lignes de C#.
@@ -249,17 +245,10 @@ Prêt pour l’étape suivante ? Essayez d’ajouter du code pour actualiser p
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

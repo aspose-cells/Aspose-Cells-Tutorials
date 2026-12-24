@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Instansiera och komma åt Excel-arbetsböcker
 
 ## Introduktion
@@ -217,11 +210,3 @@ Redo att dyka djupare? Försök att implementera dessa lösningar i dina projekt
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

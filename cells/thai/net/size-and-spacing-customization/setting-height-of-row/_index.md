@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความสูงของแถวใน Excel ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -95,11 +89,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ มากมา
 แน่นอน! Aspose.Cells ได้รับการออกแบบมาเพื่อจัดการกับแอปพลิเคชันที่หลากหลาย รวมถึงการประมวลผลด้านเซิร์ฟเวอร์
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถตรวจสอบเอกสารรายละเอียดสำหรับ Aspose.Cells ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

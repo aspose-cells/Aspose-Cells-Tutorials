@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo sổ làm việc được chia sẻ bằng Aspose.Cells
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí. Tuy nhiên, để tiếp 
 Chắc chắn rồi! Aspose.Cells được thiết kế để xử lý hiệu quả các tập dữ liệu lớn.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

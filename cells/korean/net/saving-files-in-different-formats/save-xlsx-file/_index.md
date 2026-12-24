@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX 파일 저장
 
 ## 소개
@@ -89,11 +83,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 처리하기 위�
 웹 환경이 아닌 경우 다음을 사용하지 않고도 통합 문서를 파일 경로에 간단히 저장할 수 있습니다. `HttpResponse`.
 ### 추가 지원은 어디에서 받을 수 있나요?
 당신은 접근할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 질문이나 문제점이 있으시면 언제든지 문의해 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

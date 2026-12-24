@@ -23,10 +23,6 @@ title: كيفية تضمين الخطوط في تصديرات Excel باستخد
 url: /ar/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في تصدير Excel باستخدام C# – دليل شامل
 
 هل تساءلت يومًا **كيف يتم تضمين الخطوط** في تصدير Excel بحيث يبدو الناتج متطابقًا على كل جهاز؟ لست وحدك. عندما ترسل ورقة عمل إلى عميل لا يمتلك نفس الخطوط المثبتة، قد يصبح المستند مشوشًا، خاصة إذا كان يحتوي على رموز يونيكود خاصة. في هذا الدرس سنستعرض حلًا عمليًا لا يوضح فقط **كيفية تضمين الخطوط**، بل يغطي أيضًا **تصدير Excel إلى SVG**، **كيفية كتابة يونيكود**، و**كيفية تصدير XPS** باستخدام Aspose.Cells.  
@@ -172,8 +168,3 @@ namespace FontEmbeddingDemo
 هل أنت مستعد للتحدي التالي؟ جرّب تضمين خط TrueType مخصص غير مثبت على الخادم، أو جرب تصدير إلى PDF مع الحفاظ على الخطوط المضمَّنة. كلا المسارين يبنيان على نفس المبادئ التي استعرضناها هنا.
 
 برمجة سعيدة، ولتظل مستنداتك المُصدَّرة دائمًا ذات جودة بكسل‑مثالية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

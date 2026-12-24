@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Customize a Textbox in Excel Charts Using Aspose.Cells for .NET
 
 ## Introduction
@@ -161,12 +154,3 @@ For further exploration:
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 By implementing these steps, you'll be well on your way to effectively using Aspose.Cells for .NET to enhance your Excel chart presentations with customized textbox controls. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

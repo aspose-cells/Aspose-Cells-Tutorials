@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 페이지 방향을 설정하는 방법
 
 ## 소개
@@ -184,11 +177,3 @@ Aspose.Cells의 기능을 더욱 자세히 알아보려면 Excel 시트 내에�
 - [구매 옵션](https://purchase.aspose.com/buy)
 - [무료 체험판 액세스](https://releases.aspose.com/cells/net/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

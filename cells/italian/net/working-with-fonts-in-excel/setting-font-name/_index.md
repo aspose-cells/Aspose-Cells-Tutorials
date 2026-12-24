@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del nome del carattere in Excel
 
 ## Introduzione
@@ -124,11 +118,3 @@ Aspose.Cells è un prodotto commerciale, ma puoi iniziare con un [prova gratuita
 Assolutamente! Puoi iterare `workbook.Worksheets` per accedere e modificare più fogli di lavoro all'interno della stessa cartella di lavoro.
 ### Dove posso trovare aiuto se riscontro dei problemi?  
 Puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per ricevere assistenza per qualsiasi domanda o problema tu riscontri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

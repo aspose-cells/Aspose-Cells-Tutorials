@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET でデータ バーを生成する
 
 ## 導入
@@ -168,11 +161,3 @@ Aspose.Cells for .NET を使用して、Excel からデータバー画像を生�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells でデータ視覚化の旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

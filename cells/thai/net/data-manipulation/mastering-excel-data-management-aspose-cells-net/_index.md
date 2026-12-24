@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการข้อมูล Excel อย่างเชี่ยวชาญด้วย Aspose.Cells .NET: คู่มือครอบคลุมสำหรับนักพัฒนาและนักวิเคราะห์
 
 ## การแนะนำ
@@ -156,11 +149,3 @@ A5: สำรวจ API เพื่อการบูรณาการอย�
 - **สนับสนุน**: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อการสนับสนุนชุมชน
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells วันนี้ และเปลี่ยนแปลงวิธีการจัดการข้อมูล Excel ในแอปพลิเคชัน .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

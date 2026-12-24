@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ověřit podpis projektu VBA v souborech Excelu pomocí Aspose.Cells .NET pro zvýšení zabezpečení
 
 ## Zavedení
@@ -170,12 +163,3 @@ Aspose.Cells je bohatý na funkce, ale pro specifické případy použití, zejm
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento tutoriál pomůže vylepšit vaše schopnosti práce s excelovými soubory pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

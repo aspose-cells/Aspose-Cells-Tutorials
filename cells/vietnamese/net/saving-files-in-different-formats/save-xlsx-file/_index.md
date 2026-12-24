@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu tệp XLSX
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Chắc chắn rồi! Bạn có thể tải các tệp XLSX hiện có bằng cá
 Nếu bạn không ở trong môi trường web, bạn có thể chỉ cần lưu sổ làm việc vào một đường dẫn tệp mà không cần sử dụng `HttpResponse`.
 ### Tôi có thể tìm thêm sự hỗ trợ ở đâu?
 Bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) cho bất kỳ câu hỏi hoặc vấn đề nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

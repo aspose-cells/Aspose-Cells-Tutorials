@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 创建非序列范围
 
 ## 介绍
@@ -195,11 +188,3 @@ Workbook workbook = new Workbook();
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过学习本教程，您将能够使用 Aspose.Cells for .NET 高效地管理和利用 Excel 中的非序列区域。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

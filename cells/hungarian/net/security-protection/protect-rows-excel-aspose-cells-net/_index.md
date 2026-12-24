@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok védelme Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes lehet belemer
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells for .NET ismereteidet és képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

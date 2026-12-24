@@ -50,10 +50,6 @@ title: Создание Docker‑образа и запуск Docker‑конт�
 url: /ru/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Docker‑образа и запуск Docker‑контейнера — Полное руководство
 
 Когда‑нибудь задавались вопросом, как **build docker image** для простого веб‑приложения и затем запустить его без проблем? Вы не одиноки — многие разработчики сталкиваются с тем же, когда впервые пробуют контейнеризацию. В этом руководстве мы пройдем весь процесс, от написания Dockerfile до экспонирования нужного порта и, наконец, использования `docker run` для привязки этого порта к вашему хосту. К концу вы точно будете знать, как **run docker container** с правильным сопоставлением портов, и поймёте, почему **expose a port in Docker** имеет значение.
@@ -281,17 +277,10 @@ docker rmi myflaskapp
 
 Happy container
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

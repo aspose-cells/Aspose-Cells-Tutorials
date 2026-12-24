@@ -23,10 +23,6 @@ title: 從 Excel 建立 PowerPoint – 完整 C# 教學
 url: /zh-hant/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 建立 PowerPoint – 完整 C# 教程
 
 是否曾經需要 **從 Excel 建立 PowerPoint**，卻不確定該使用哪個 API？你並不孤單。許多開發者在想把資料豐富的工作表轉換成精緻投影片時會卡關，尤其是當他們希望轉換後的文字方塊仍能在 PowerPoint 中編輯時。
@@ -215,8 +211,3 @@ class Program
 準備好迎接下一個挑戰了嗎？試著結合 **Aspose.Slides**，以程式方式加入轉場、講者備註，甚至將產生的投影片嵌入更大的簡報中。或是嘗試將整本活頁簿一次轉成多張投影片——非常適合自動化報表流程。
 
 有任何問題或發現巧妙的調整方法嗎？歡迎在下方留言，祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

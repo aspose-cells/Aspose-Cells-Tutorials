@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odemknout ochranu listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -96,12 +90,3 @@ Rozhodně! Aspose.Cells je kompatibilní s VB.NET, F# a dalšími jazyky .NET. J
 Pokud je heslo nesprávné, je vyvolána výjimka, která zabrání neoprávněnému přístupu. Ujistěte se, že zadané heslo odpovídá heslu použitému k ochraně listu.
 ### Je Aspose.Cells kompatibilní s různými formáty souborů aplikace Excel?  
 Ano, Aspose.Cells podporuje různé formáty Excelu, včetně XLSX, XLS a XLSM, což vám dává flexibilitu při práci s různými typy souborů.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

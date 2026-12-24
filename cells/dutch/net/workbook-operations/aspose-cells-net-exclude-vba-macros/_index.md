@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestanden laden zonder VBA-macro's met Aspose.Cells voor .NET | Handleiding voor werkmapbewerkingen
 
 ## Invoering
@@ -169,12 +162,3 @@ Voor meer informatie en hulpmiddelen kunt u de volgende links gebruiken:
 - **Gratis proefversie en tijdelijke licentie:** [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
 
 Betrek de gemeenschap en ondersteun via de [Aspose Forum](https://forum.aspose.com/c/cells/9) Voor vragen of om je ervaringen te delen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

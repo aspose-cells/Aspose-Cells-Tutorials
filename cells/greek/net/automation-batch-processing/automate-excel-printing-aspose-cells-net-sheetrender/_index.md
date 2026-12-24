@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εκτύπωση φύλλων Excel χρησιμοποιώντας Aspose.Cells.NET και SheetRender
 
 ## Εισαγωγή
@@ -202,11 +195,3 @@ A5: Ενώ `SheetRender` έχει σχεδιαστεί για φύλλα Excel, 
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ελπίζουμε να βρείτε αυτόν τον οδηγό χρήσιμο στο ταξίδι σας με το Aspose.Cells για .NET. Καλή κωδικοποίηση και εκτύπωση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

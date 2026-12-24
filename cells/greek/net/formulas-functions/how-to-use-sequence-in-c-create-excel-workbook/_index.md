@@ -62,10 +62,6 @@ title: Πώς να χρησιμοποιήσετε το SEQUENCE σε C# – Δη
 url: /el/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε τη SEQUENCE σε C# – Δημιουργία Βιβλίου Εργασίας Excel
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε τη SEQUENCE** για να δημιουργήσετε μια λίστα αριθμών σε ένα φύλλο Excel από C#; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν πίνακα αναφορών, τροφοδοτείτε ένα data‑grid, είτε χρειάζεστε απλώς έναν γρήγορο τρόπο για να δημιουργήσετε IDs, η κατάκτηση αυτού του κόλπου σας εξοικονομεί το να παίζετε με βρόχους.
@@ -256,8 +252,3 @@ for (int i = 0; i < 5; i++)
 - [Πώς να Δημιουργήσετε και Διαμορφώσετε Βιβλία Εργασίας Excel με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε και Αποθηκεύσετε Αρχεία Excel με Aspose.Cells for .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Πώς να Δημιουργήσετε και Στυλιζάρετε Βιβλία Εργασίας Excel Χρησιμοποιώντας Aspose.Cells for .NET (Οδηγός 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

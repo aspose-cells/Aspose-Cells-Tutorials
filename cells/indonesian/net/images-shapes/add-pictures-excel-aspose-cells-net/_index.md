@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Gambar ke Excel menggunakan Aspose.Cells .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -167,12 +160,3 @@ További kutatáshoz:
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda hari ini dan manfaatkan kekuatan Aspose.Cells for .NET untuk meningkatkan penanganan dokumen Excel Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

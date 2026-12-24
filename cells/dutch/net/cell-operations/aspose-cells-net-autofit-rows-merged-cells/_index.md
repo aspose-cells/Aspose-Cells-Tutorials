@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rijen automatisch aanpassen in samengevoegde cellen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -209,11 +202,3 @@ Volg onze installatiehandleiding en ontdek [Aspose-documentatie](https://referen
 - **Gratis proefperiode**: Test de functies met de gratis proefdownload.
 - **Tijdelijke licentie**: Vraag uitgebreide testmogelijkheden aan.
 - **Steun**: Neem deel aan discussies of zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

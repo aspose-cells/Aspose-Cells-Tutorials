@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать качество печати рабочего листа
 
 ## Введение
@@ -78,12 +72,3 @@ Aspose.Cells — это библиотека .NET, предназначенна�
 Да! Для вопросов и поддержки вы можете посетить [Форум Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Как получить временную лицензию?
 Вы можете подать заявление на получение временной лицензии [здесь](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

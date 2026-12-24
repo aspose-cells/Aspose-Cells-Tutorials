@@ -36,10 +36,6 @@ title: Java'da Japon dönem tarihleriyle Excel çalışma kitabı nasıl oluştu
 url: /tr/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Japon era tarihleriyle Excel çalışma kitabı nasıl oluşturulur
 
 Japon era tarihlerini (ör. “R3‑04‑01”) depolayan **Excel çalışma kitabı** oluşturmanız gerekiyorsa, bu kılavuz tam adımları gösterir. Hücreyi Genel olarak biçimlendirmeyi, Excel hücresine stil uygulamayı ve sonunda **XLSX çalışma kitabını kaydetmeyi** göreceksiniz; böylece tarih doğru şekilde yorumlanır.
@@ -200,8 +196,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın ko
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

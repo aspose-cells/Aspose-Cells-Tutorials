@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 接続ポイントを使用して円弧コントロールを追加する
 
 ## 導入
@@ -115,11 +109,3 @@ Aspose.Cells.Drawing 名前空間で使用可能なさまざまなクラスを�
 XLS、XLSX、CSV など、さまざまな Excel 形式を作成および操作できます。
 ### Aspose.Cells のテクニカル サポートは受けられますか?
 もちろんです！ [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) 援助をお願いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

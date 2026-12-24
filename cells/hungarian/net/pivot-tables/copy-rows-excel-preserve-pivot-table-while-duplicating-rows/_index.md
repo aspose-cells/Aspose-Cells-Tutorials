@@ -24,10 +24,6 @@ title: sorok másolása Excelben – Pivot tábla megőrzése sorok duplikálás
 url: /hu/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – Pivot tábla megőrzése sorok duplikálása közben
 
 Volt már szükséged arra, hogy **copy rows excel**-t használj, miközben a pivot tábla érintetlen marad? Ebben az útmutatóban végigvezetünk egy teljes, futtatható megoldáson, amely megmutatja, hogyan **copy rows**-t végezz, fenntartja a **preserve pivot table** viselkedést, és akár **duplicate rows with pivot**-t is végrehajt a munkalapok között az Aspose.Cells for .NET használatával.
@@ -218,8 +214,3 @@ Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alább, vagy írj 
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

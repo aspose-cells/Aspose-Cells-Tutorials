@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ اتجاه الصفحة في ورقة العمل
 
 ## مقدمة
@@ -83,12 +77,3 @@ Aspose.Cells هي مكتبة مدفوعة، ولكن يمكنك البدء بـ 
 للحصول على الدعم، يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) حيث يمكن للمجتمع والفريق مساعدتك.
 ### أين يمكنني العثور على الوثائق الكاملة؟
 يمكنك العثور على وثائق شاملة لـ Aspose.Cells [هنا](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

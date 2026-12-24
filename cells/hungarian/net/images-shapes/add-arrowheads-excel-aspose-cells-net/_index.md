@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nyílhegyek hozzáadása Excelben az Aspose.Cells for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Következő lépések? Kísérletezz különböző vonalkonfigurációkkal, és 
 - **Licenc vásárlása**: Szerezd meg a teljes licencet kereskedelmi felhasználásra [itt](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Töltsön le egy ideiglenes verziót a funkciók teszteléséhez a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/).
 - **Támogatás**Kérdések esetén csatlakozzon az Aspose közösségi fórumhoz a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

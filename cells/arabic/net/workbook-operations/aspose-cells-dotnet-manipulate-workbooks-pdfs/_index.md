@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: التعامل مع مصنفات العمل والإشارات المرجعية في ملفات PDF
 
 في ظلّ المشهد الرقميّ الحالي، تُعدّ إدارة البيانات أمرًا بالغ الأهمية للشركات التي تسعى إلى تبسيط عملياتها وتحسين كفاءتها. سواءً كنت تتعامل مع مجموعات بيانات ضخمة أو تحتاج إلى طريقة منهجية لتنظيم المعلومات في المستندات، فإنّ إدارة مصنفات Excel وتكوين إشارات مرجعية في ملفات PDF بفعالية يُوفّران الوقت ويُعزّزان الإنتاجية. سيُرشدك هذا البرنامج التعليمي خلال عملية الاستفادة من Aspose.Cells .NET لإدارة خلايا مصنفات العمل وإنشاء إشارات مرجعية مُنظّمة داخل ملفات PDF.
@@ -243,11 +236,3 @@ A4: نعم، يمكنك إدراج الصور في الخلايا من خلال 
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells .NET اليوم واكتشف الإمكانات الكاملة للتعامل مع Excel وPDF في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

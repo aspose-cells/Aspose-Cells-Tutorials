@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से पिवट तालिका का स्रोत डेटा बदलें
 
 ## परिचय
@@ -113,11 +107,3 @@ Aspose.Cells एक्सेल फाइलों के साथ काम �
 Aspose.Cells एक निःशुल्क परीक्षण संस्करण प्रदान करता है, लेकिन पूर्ण कार्यक्षमता के लिए, आपको लाइसेंस खरीदना होगा। आप विवरण पा सकते हैं [यहाँ](https://purchase.aspose.com/buy).
 ### मुझे और अधिक उदाहरण और समर्थन कहां मिल सकता है?
 अधिक उदाहरणों और समर्थन के लिए, देखें [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) और उनका सामुदायिक मंच [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

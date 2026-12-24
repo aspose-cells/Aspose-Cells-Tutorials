@@ -45,10 +45,6 @@ title: Đặt Tên Bảng trong Excel bằng Java – Hướng Dẫn Toàn Diệ
 url: /vi/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Tên Bảng trong Excel bằng Java – Hướng Dẫn Toàn Diện
 
 Bạn muốn **đặt tên bảng** trong một workbook Excel bằng Java? Bạn đã đến đúng nơi. Dù bạn đang xây dựng một engine báo cáo hay chỉ cần một bảng tính gọn gàng, việc biết *cách tạo bảng* và *thêm phạm vi có tên* sẽ làm cho mã của bạn dễ bảo trì hơn rất nhiều.
@@ -203,8 +199,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Triển Khai Phạm Vi Có Tên với Phạm Vi Workbook trong Aspose.Cells Java để Quản Lý Dữ Liệu Excel Nâng Cao](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Cách Đặt Bình Luận trên Đối Tượng Danh Sách Excel bằng Aspose.Cells cho Java \| Hướng Dẫn Từng Bước](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [Cách Cập Nhật Nguồn Dữ Liệu Pivot Table Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

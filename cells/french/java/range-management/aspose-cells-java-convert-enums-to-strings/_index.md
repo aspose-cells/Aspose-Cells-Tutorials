@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment convertir des énumérations en chaînes dans Excel avec Aspose.Cells pour Java
 ## Introduction
 La gestion programmatique des fichiers Excel peut s'avérer complexe, notamment lorsqu'un contrôle précis de la représentation des données est requis. Ce tutoriel vous guide dans l'utilisation d'Aspose.Cells pour Java pour afficher la version de la bibliothèque et convertir les valeurs d'énumération de type croisé HTML en chaînes. Ces fonctionnalités améliorent la précision et la flexibilité de la gestion des fichiers Excel.
@@ -151,11 +144,3 @@ Vous savez maintenant comment afficher la version d'Aspose.Cells pour Java et co
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/java/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

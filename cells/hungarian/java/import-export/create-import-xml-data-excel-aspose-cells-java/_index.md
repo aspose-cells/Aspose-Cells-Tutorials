@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XML adatok létrehozása és importálása Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -171,12 +164,3 @@ A következő lépések magukban foglalhatják az Aspose.Cells további funkció
 - Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/java/) átfogó útmutatókért és API-referenciákért.
 
 Merülj el a robusztus Excel-alkalmazások létrehozásában a ... segítségével **Aspose.Cells Java-hoz** ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

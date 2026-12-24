@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak použít přeškrtnutý text v Excelu pomocí Aspose.Cells .NET s C#
 
 ## Zavedení
@@ -168,11 +161,3 @@ A: Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) sdílet své m
 - **Bezplatná zkušební verze**Vyzkoušejte Aspose.Cells s bezplatnou zkušební verzí [zde](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci prostřednictvím [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora**V případě jakýchkoli dotazů se obraťte na [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freigegebene Arbeitsmappe erstellen
 
 ## Einführung
@@ -125,11 +119,3 @@ Sie finden Unterstützung und können Fragen stellen auf der [Aspose.Cells Suppo
 
 ### Wie beginne ich mit der Verwendung von Aspose.Cells?
 Laden Sie zunächst die Bibliothek von der [Aspose.Cells Downloads](https://releases.aspose.com/cells/net/) Seite und befolgen Sie die in diesem Handbuch beschriebenen Installationsschritte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

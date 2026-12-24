@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung in .NET mit Aspose.Cells meistern: Dateistream- und Arbeitsblattschutz
 
 **Einführung**
@@ -158,11 +151,3 @@ In diesem Tutorial haben wir untersucht, wie Aspose.Cells für .NET die Excel-Da
 - **Kostenlose Testversion**: [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

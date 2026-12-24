@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Style Excel Tables in HTML Using Aspose.Cells .NET
 
 ## Introduction
@@ -138,11 +131,3 @@ This tutorial showed you how to use Aspose.Cells for .NET to style Excel tables 
 - Free trial: [Try Aspose Cells](https://releases.aspose.com/cells/net/)
 - Temporary license: [Request a Temp License](https://purchase.aspose.com/temporary-license/)
 - Support: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

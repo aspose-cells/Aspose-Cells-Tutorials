@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Náhled zalomení stránky v pracovním listu
 
 ## Zavedení
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Vytvoření nového souboru C#
 
 Otevřete si Visual Studio nebo IDE a vytvořte nový soubor C#, pokud jste tak ještě neučinili. Zde napíšeme náš implementační kód.
-
 
 Nyní si krok za krokem rozeberme kód pro povolení náhledu zalomení stránky v souborech aplikace Excel.
 
@@ -135,11 +128,3 @@ Rozhodně! Pomoc můžete získat prostřednictvím [Fórum podpory Aspose](http
 
 ### Mohu použít náhledy zalomení stránek na více pracovních listech?
 Ano, můžete procházet listy sešitu a pro každý z nich jednotlivě použít stejnou vlastnost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

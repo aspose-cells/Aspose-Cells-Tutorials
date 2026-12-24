@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Custom Data Tables in Excel with Aspose.Cells for .NET: A Comprehensive Guide
 
 In today's data-driven world, efficiently managing and presenting tabular data in applications is crucial. Whether you're a developer working on business intelligence tools or building financial models, mastering how to manipulate Excel files programmatically can significantly enhance productivity. This tutorial will guide you through implementing custom data tables using Aspose.Cells for .NET, empowering you to seamlessly integrate this functionality into your projects.
@@ -234,12 +227,3 @@ By now, you should have a solid understanding of how to implement custom data ta
 For further exploration and support:
 
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Comment enregistrer un fichier XLSB avec une propriété personnalisée �
 url: /fr/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un XLSB avec une propriété personnalisée – Tutoriel complet C#
 
 Vous êtes-vous déjà demandé **comment enregistrer un XLSB** après avoir ajouté une métadonnée à la feuille ? Peut‑être construisez‑vous un tableau de bord financier et devez taguer chaque feuille avec son département, ou vous voulez simplement incorporer des informations supplémentaires qui ne font pas partie des données des cellules. En bref, vous devez **ouvrir un fichier XLSB**, **créer une propriété personnalisée**, puis **enregistrer le classeur** sans corrompre le format binaire.
@@ -241,11 +237,4 @@ Prêt pour le prochain défi ? Essayez d’énumérer toutes les propriétés 
 
 Si ce tutoriel vous a été utile, laissez un pouce‑en‑haut, partagez‑le avec vos collègues, ou commentez ci‑dessous avec votre propre cas d’usage. Bon codage, et que vos classeurs soient toujours bien annotés !  
 
-
-
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

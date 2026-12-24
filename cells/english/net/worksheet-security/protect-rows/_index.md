@@ -7,12 +7,6 @@ weight: 18
 url: /net/worksheet-security/protect-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Rows in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -112,11 +106,3 @@ Yes! Instead of unlocking columns, you can unlock individual cells by modifying 
 When a row is protected, Excel will prevent any edits from being made to the locked cells unless you unprotect the sheet.
 ### Can I protect specific ranges in a row?  
 Yes! You can lock individual ranges in a row by setting the `IsLocked` property for specific cells within the range.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

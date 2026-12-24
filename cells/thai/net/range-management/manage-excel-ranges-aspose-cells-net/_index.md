@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างและจัดการช่วง Excel อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -178,11 +171,3 @@ Aspose.Cells ยังรวมเข้ากับแอปพลิเคช�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ใช้ประโยชน์จากทรัพยากรเหล่านี้เพื่อเจาะลึก Aspose.Cells สำหรับ .NET และปรับปรุงทักษะการทำงานอัตโนมัติของ Excel ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

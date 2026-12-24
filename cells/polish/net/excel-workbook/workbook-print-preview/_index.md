@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podgląd wydruku skoroszytu
 
 ## Wstęp
@@ -149,11 +143,3 @@ Możesz zapoznać się z obszerną dokumentacją pod adresem [Dokumentacja Aspos
 
 ### Co zrobić, jeśli napotkam problemy podczas korzystania z Aspose.Cells?
 Jeśli napotkasz jakiekolwiek problemy lub będziesz mieć pytania, możesz szukać pomocy na forum Aspose: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

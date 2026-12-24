@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen uit Excel extraheren met Aspose.Cells Java: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -165,12 +158,3 @@ U kunt de afbeelding verder bewerken met behulp van de native afbeeldingsbibliot
 - **Aankoop**: [Koop Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: [Downloaden en licenties](https://releases.aspose.com/cells/java/) / [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

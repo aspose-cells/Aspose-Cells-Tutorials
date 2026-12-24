@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET kullanarak HTML'yi Autofit ile Excel'e yükleyin
 
 ## giriiş
@@ -169,12 +162,3 @@ C5: Karmaşık CSS için HTML kodunuzu basitleştirmeyi veya daha iyi uyumluluk 
 - [Destek Forumları](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'i daha iyi anlamak ve ustalaşmak için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

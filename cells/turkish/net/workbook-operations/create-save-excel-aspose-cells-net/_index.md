@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Dosyaları Oluşturma ve Kaydetme Kılavuzu
 
 ## giriiş
@@ -165,11 +158,3 @@ Daha ayrıntılı yardım için şurayı ziyaret edin: [Aspose destek forumu](ht
 - **Satın almak:** Tam lisansla mı ilgileniyorsunuz? Ziyaret edin [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** Ücretsiz denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** Genişletilmiş değerlendirme için geçici bir lisans talep edin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Markdown를 Excel에 로드하는 방법 – 완전한 C# 가이드
 url: /ko/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마크다운을 Excel에 로드하는 방법 – 완전한 C# 가이드
 
 마크다운을 **로드하는 방법**을 궁금해 본 적 있나요? 그리고 즉시 Excel 시트로 변환하는 방법을요? 당신만 그런 것이 아닙니다. 많은 개발자들이 문서 스타일의 마크다운 테이블을 보고서나 데이터 분석 작업을 위해 스프레드시트로 변환해야 할 때 벽에 부딪히곤 합니다.  
@@ -245,8 +241,3 @@ class MarkdownToExcel
 - 동일한 `Workbook.Save` 오버로드를 사용해 **다른 포맷**(CSV, PDF)으로 **Export**하기.
 
 자유롭게 실험해 보시고, 문제가 생기면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 평문 테이블을 멋진 Excel 대시보드로 바꾸는 경험을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

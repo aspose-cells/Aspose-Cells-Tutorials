@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizzazione del foglio di lavoro
 
 ## Introduzione
@@ -80,11 +74,3 @@ Scopri come rimuovere i riquadri dai fogli di lavoro utilizzando Aspose.Cells pe
 Scopri come dividere i riquadri del foglio di lavoro utilizzando Aspose.Cells per .NET in una guida passo passo. Perfetto per migliorare l'analisi dei dati e la personalizzazione delle visualizzazioni.
 ### [Applica il fattore di zoom al foglio di lavoro](./apply-zoom-factor/)
 Impara a regolare il fattore di zoom dei fogli di lavoro Excel utilizzando Aspose.Cells per .NET. Guida passo passo per migliorare la leggibilità e la presentazione dei dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

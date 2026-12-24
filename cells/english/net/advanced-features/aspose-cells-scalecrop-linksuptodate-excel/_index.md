@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering ScaleCrop & LinksUpToDate in Excel with Aspose.Cells for .NET
 
 ## Introduction
@@ -166,12 +159,3 @@ By following this guide, you've learned how to use Aspose.Cells .NET to set the 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Aspose.Cells .NET today and revolutionize how you handle Excel files programmatically!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανοίξετε αρχεία με διαχωρισμό στηλοθετών χρησιμοποιώντας το Aspose.Cells για .NET
 
 Το αποτελεσματικό άνοιγμα αρχείων με οριοθέτηση στηλοθετών μπορεί να είναι δύσκολο, ειδικά όταν πρόκειται για μεγάλα σύνολα δεδομένων ή συγκεκριμένες διαμορφώσεις. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη χρήση του Aspose.Cells για .NET για να ανοίξετε απρόσκοπτα αυτά τα αρχεία στις εφαρμογές C# σας.
@@ -147,12 +140,3 @@ var workbook = new Workbook();
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: [Δοκιμάστε το Aspose δωρεάν.](https://releases.aspose.com/cells/net/) | [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Ελπίζουμε ότι αυτό το σεμινάριο σας βοήθησε να ξεκινήσετε με το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

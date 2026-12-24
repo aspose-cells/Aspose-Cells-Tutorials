@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Menambahkan Lembar Baru di Excel C#
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Tentu saja! Anda dapat menerapkan gaya, format, dan bahkan rumus ke lembar kerja
 
 ### Di mana saya dapat menemukan informasi dan dukungan lebih lanjut?  
 Felfedezheted a [dokumentáció](https://reference.aspose.com/cells/net/) untuk panduan terperinci dan bergabung dengan dukungan komunitas [fórum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

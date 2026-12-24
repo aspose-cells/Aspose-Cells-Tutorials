@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel File Management with Aspose.Cells for .NET
 
 ## Introduction
@@ -241,11 +234,3 @@ Explore further capabilities of Aspose.Cells by checking out the [documentation]
 
 1. **How do I handle large Excel files?**
    - Utilize batch processing and asynchronous methods to manage large datasets efficiently.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

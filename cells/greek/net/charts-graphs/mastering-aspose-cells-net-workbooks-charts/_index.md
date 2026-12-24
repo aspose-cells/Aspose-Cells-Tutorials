@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells .NET: Δημιουργία και Προσαρμογή Βιβλίων Εργασίας και Γραφημάτων Γραμμών
 
 Θέλετε να βελτιώσετε τις δεξιότητές σας στον αυτοματισμό του Excel χρησιμοποιώντας C#; Είτε αναπτύσσετε επιχειρηματικές εφαρμογές, αυτοματοποιείτε αναφορές είτε εξερευνάτε δυνατότητες οπτικοποίησης δεδομένων, η εξοικείωση με το Aspose.Cells για .NET μπορεί να βελτιστοποιήσει σημαντικά τη ροή εργασίας σας. Αυτό το σεμινάριο θα σας καθοδηγήσει στη δημιουργία ενός βιβλίου εργασίας και στην προσθήκη προσαρμόσιμων γραφημάτων γραμμών στα φύλλα εργασίας σας χρησιμοποιώντας το Aspose.Cells για .NET.
@@ -220,12 +213,3 @@ workbook.Save(outputDir + "outputLineChart.xlsx");
 
 5. **Πού μπορώ να βρω επιπλέον πόρους για την εκμάθηση του Aspose.Cells;**
    - Επισκεφθείτε το [επίσημη τεκμηρίωση](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

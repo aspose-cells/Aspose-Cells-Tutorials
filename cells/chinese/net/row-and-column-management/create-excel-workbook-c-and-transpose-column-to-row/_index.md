@@ -32,10 +32,6 @@ title: 使用 C# 创建 Excel 工作簿并将列转置为行
 url: /zh/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 C# 并将列转置为行
 
 如果您需要 **create excel workbook c#** 并立即将垂直列表转换为水平行，本教程将精准演示。您将看到一个完整、可直接运行的示例，使用 Aspose.Cells，强制公式计算，并让工作簿保持自动计算以应对后续更改。
@@ -229,8 +225,3 @@ Happy coding, and feel free to experiment with different ranges and workbook set
 - [在 C# 中创建新工作簿 – 添加公式并保存 Excel 文件](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [掌握 Excel 中的行列样式（Aspose.Cells .NET）: 开发者的全面指南](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [使用 Aspose.Cells .NET 创建带饼图的 Excel 工作簿 - 综合指南](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

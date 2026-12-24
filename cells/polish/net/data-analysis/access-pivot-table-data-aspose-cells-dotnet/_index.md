@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostęp do zewnętrznych źródeł danych tabeli przestawnej w .NET przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -142,12 +135,3 @@ A5: Sprawdź ścieżki plików i uprawnienia sieciowe. Zapoznaj się z dokumenta
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś przygodę ze sztuką manipulowania danymi dzięki Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

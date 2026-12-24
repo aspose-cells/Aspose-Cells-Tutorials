@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat vlastnosti sešitu a listu aplikace Excel do HTML pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -176,12 +169,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svých projektec
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete přesně a efektivně zpracovávat exporty z Excelu do HTML. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

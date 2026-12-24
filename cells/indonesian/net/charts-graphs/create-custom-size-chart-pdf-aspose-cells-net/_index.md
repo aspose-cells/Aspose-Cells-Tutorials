@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Buat Bagan Ukuran Kustom PDF dengan Aspose.Cells .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -138,11 +131,3 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan teknik ini dalam proyek And
 - **Ingyenes próbaverzió:** Mulailah dengan uji coba gratis untuk menguji fitur.
 - **Ideiglenes engedély:** Ajukan permohonan akses sementara untuk mengevaluasi Aspose.Cells sepenuhnya.
 - **Támogatás:** Untuk pertanyaan apa pun, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

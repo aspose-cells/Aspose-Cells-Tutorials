@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengambil Data dari Sel di Excel
 
 ## Bevezetés
@@ -46,7 +40,6 @@ Setelah namespace ini diimpor, Anda siap untuk memulai pengodean. Mari kita urai
 
 Langkah pertama adalah menentukan jalur ke direktori dokumen tempat file Excel Anda berada. Hal ini penting karena memberi tahu aplikasi tempat menemukan file yang ingin Anda gunakan.
 
-
 ```csharp
 // A dokumentumok könyvtárának elérési útja.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Csere `"Your Document Directory"` a tényleges útvonallal, ahol a `book1.xls` f
 ## Langkah 2: Buka Buku Kerja yang Ada
 
 Sekarang setelah Anda menyiapkan direktori dokumen, langkah berikutnya adalah membuka buku kerja (file Excel) yang ingin Anda kerjakan.
-
 
 ```csharp
 // Membuka buku kerja yang sudah ada
@@ -70,7 +62,6 @@ Di sini, kita membuat `Workbook` objek dengan meneruskan jalur lengkap file Exce
 
 Setelah membuka buku kerja, Anda akan ingin mengakses lembar kerja tertentu tempat Anda ingin mengambil data. Dalam kasus ini, kita akan mengakses lembar kerja pertama.
 
-
 ```csharp
 // Első munkalap elérése
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ A `Worksheets` koleksi memungkinkan Anda mengakses lembar yang berbeda dalam buk
 ## Langkah 4: Melakukan Looping Melalui Sel
 
 Sekarang setelah Anda memiliki lembar kerja, saatnya untuk mengulang setiap sel untuk mengambil data. Di sinilah keajaiban terjadi!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose fórum](ht
 
 ### Van ideiglenes jogosítvány?  
 Ya, Aspose menawarkan lisensi sementara untuk tujuan evaluasi. Anda dapat menemukan informasi lebih lanjut [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

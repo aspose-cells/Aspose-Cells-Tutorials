@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # العنوان: إتقان فرز بيانات Excel باستخدام قوائم مخصصة باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -193,11 +186,3 @@ wb.Save(outputDir + "/outputSortData_CustomSortList.xlsx");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتنفيذ هذه الحلول اليوم وقم بتبسيط مهام إدارة بيانات Excel الخاصة بك باستخدام Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

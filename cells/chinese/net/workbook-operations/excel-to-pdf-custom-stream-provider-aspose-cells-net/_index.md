@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells .NET 中实现自定义 IStreamProvider 以实现 Excel 到 PDF 的转换
 
 ## 介绍
@@ -212,11 +205,3 @@ class ConvertExcelToPdfWithCustomProvider
 - **支持**：与社区和支持团队互动 [Aspose 论坛](https://forum。aspose.com/c/cells/9). 
 
 按照本指南操作，您现在可以使用 Aspose.Cells for .NET 实现自定义流提供程序，从而在 Excel 转 PDF 转换过程中实现高效的资源管理。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

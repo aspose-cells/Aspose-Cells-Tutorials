@@ -51,10 +51,6 @@ title: استيراد JSON إلى Excel في C# – دليل خطوة بخطوة
 url: /ar/net/smart-markers-dynamic-data/import-json-to-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد json إلى Excel في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى استيراد json إلى Excel باستخدام C#، فإن هذا الدليل يشرح العملية بالكامل. ستتعلم كيفية تحميل JSON إلى DataSet، تطبيق علامة ذكية، وحفظ النتيجة كملف xlsx. نفس النهج يتيح لك أيضًا تحويل json إلى xlsx لسلاسل التقارير أو سكريبتات ترحيل البيانات.
@@ -220,8 +216,3 @@ namespace JsonToExcelDemo
 - [استيراد JSON إلى Excel بسهولة باستخدام Aspose.Cells for .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
 - [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [استيراد JSON إلى Excel بفعالية باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

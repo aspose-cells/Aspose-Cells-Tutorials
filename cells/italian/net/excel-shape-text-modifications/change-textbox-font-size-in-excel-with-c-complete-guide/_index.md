@@ -51,10 +51,6 @@ title: Modifica la dimensione del carattere della casella di testo in Excel con 
 url: /it/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifica la dimensione del carattere della casella di testo in Excel con C# – Guida completa
 
 Hai bisogno di **modificare la dimensione del carattere della casella di testo** in un foglio di lavoro Excel da C#? Sei nel posto giusto. Che tu stia generando report, costruendo una dashboard o semplicemente modificando un modello, regolare l'aspetto di una casella di testo può rendere il tuo foglio di calcolo molto più professionale.
@@ -253,8 +249,3 @@ Se preferisci un rapido indizio visivo, immagina il diagramma seguente:
 - [Modificare la dimensione del carattere in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Come personalizzare la dimensione del carattere nelle celle Excel usando Aspose.Cells .NET | Guida completa](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Come impostare gli stili di carattere in Excel usando Aspose.Cells per .NET (Guida passo‑passo)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

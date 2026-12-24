@@ -11,12 +11,6 @@ url: /cs/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit graf: Excel bublinový graf s Aspose.Cells Java
 
 Vylepšete své Excelové zprávy pomocí dynamických bublinových grafů s Aspose.Cells pro Java. V tomto tutoriálu se naučíte **jak vytvořit graf** objekty, které vizualizují data jako bublinové grafy, což vaše prezentace učiní informativnějšími a interaktivními. Provedeme vás každým krokem – od nastavení vývojového prostředí po konfiguraci dat grafu a nakonec uložení sešitu.
@@ -202,11 +196,3 @@ A: Navštivte [Aspose's temporary license page](https://purchase.aspose.com/temp
 **Poslední aktualizace:** 2026-04-02  
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wenden Sie umgekehrte diagonale Streifen in Excel mit Aspose.Cells für .NET an
 
 ## Einführung
@@ -164,11 +157,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells umgekehrte diago
 - **Kostenlose Testversion**: [Holen Sie sich eine kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Treten Sie der [Aspose-Foren](https://forum.aspose.com/c/cells/9) für Hilfe und Diskussionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: टेम्पलेट से एक्सेल बनाएं – �
 url: /hi/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेम्प्लेट से Excel बनाएं – पूर्ण C# गाइड
 
 Need to **create Excel from template** in C#? You're not alone—many developers hit this exact roadblock when automating reports, invoices, or dashboards. In this tutorial we’ll walk through a hands‑on, end‑to‑end solution that shows you how to load a template, **add data to Excel**, drop an **image into Excel**, and finally **save workbook as XLSX** so you can ship the file to users or downstream systems.
@@ -99,15 +95,8 @@ A template lets designers work in Excel’s UI, applying styles, protecting cell
 
 With the workbook in memory, the next logical step is to **add data to Excel**. Imagine you have a list of sales figures you want to drop into a table that starts at cell `A2`. Here’s a concise way to do it:
 
-
-
 ## Related Tutorials
 
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

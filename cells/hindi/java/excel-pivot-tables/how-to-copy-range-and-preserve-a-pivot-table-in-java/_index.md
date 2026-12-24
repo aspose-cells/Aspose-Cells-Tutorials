@@ -73,10 +73,6 @@ title: जावा में रेंज को कॉपी कैसे क�
 url: /hi/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में रेंज कॉपी करना और पिवट टेबल को संरक्षित रखना
 
 यदि आपको **रेंज कॉपी** करने की आवश्यकता है जिसमें पिवट टेबल शामिल है, तो यह गाइड पिवट को अखंड रखने का एक भरोसेमंद तरीका दिखाता है। कई डेवलपर्स डेटा एक्सपोर्ट करते समय पिवट खोने की समस्या से जूझते हैं, लेकिन नीचे दिया गया तरीका आपको **पिवट टेबल कॉपी** करने की अनुमति देता है बिना उसकी कार्यक्षमता को तोड़े। इस ट्यूटोरियल के अंत तक आप **पिवट टेबल संरक्षित** करने, **पिवट टेबल एक्सपोर्ट** करने, और विभिन्न परिदृश्यों में **पिवट को संरक्षित** करने के तरीकों को समझ पाएँगे।
@@ -267,8 +263,3 @@ Pivot table copied successfully. File saved as DestWithPivot.xlsx
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

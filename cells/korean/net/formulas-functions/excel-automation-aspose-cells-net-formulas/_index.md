@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 자동화 마스터하기: Aspose.Cells .NET을 사용한 수식 생성 및 관리
 
 ## 소개
@@ -203,11 +196,3 @@ Aspose.Cells for .NET은 다음을 포함한 다양한 실제 응용 프로그�
 - **지원하다:** 도움이 필요하신가요? [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9). 
 
 Aspose.Cells를 사용하여 오늘부터 Excel 자동화 여정을 시작하고, 데이터를 효율적으로 처리하는 방식을 혁신해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

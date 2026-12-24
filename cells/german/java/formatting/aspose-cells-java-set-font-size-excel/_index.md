@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Schriftgröße in Excel mit Aspose.Cells Java festlegen: Eine umfassende Anleitung
 
 ## Einführung
@@ -189,12 +182,3 @@ Sind Sie bereit, Ihre Fähigkeiten auf die nächste Stufe zu heben? Versuchen Si
 - **Herunterladen:** Greifen Sie auf die neueste Version von Aspose.Cells für Java zu über die [Veröffentlichungsseite](https://releases.aspose.com/cells/java/).
 - **Kaufen:** Kaufen Sie eine Lizenz direkt von der [Kaufseite](https://purchase.aspose.com/buy) wenn Sie vollen Zugriff benötigen.
 - **Kostenlose Testversion:** Beginnen Sie mit einer kostenlosen Testversion, indem Sie sie herunterladen
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

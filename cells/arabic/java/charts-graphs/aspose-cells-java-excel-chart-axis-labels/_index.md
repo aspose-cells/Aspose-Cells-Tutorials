@@ -12,12 +12,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة ملفات Excel الكبيرة – استخراج تسميات المحاور باستخدام Aspose
 
 ## مقدمة
@@ -184,11 +178,3 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 **آخر تحديث:** 2026-04-08  
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

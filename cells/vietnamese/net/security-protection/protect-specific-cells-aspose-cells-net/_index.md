@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách bảo vệ các ô cụ thể trong Excel bằng Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc bảo mật thông tin nhạy cảm trong các tệp Excel là điều cần thiết. Cho dù bạn đang quản lý hồ sơ tài chính hay dữ liệu cá nhân, việc bảo vệ các ô cụ thể khỏi những thay đổi trái phép sẽ đảm bảo tính bảo mật. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho .NET để bảo vệ các ô cụ thể trong bảng tính của bạn một cách hiệu quả.
@@ -170,12 +163,3 @@ A: Có, nó được thiết kế để tăng hiệu suất và có thể quản
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn triển khai bảo vệ dữ liệu mạnh mẽ trong các tệp Excel của mình. Hãy dùng thử và khám phá toàn bộ tiềm năng của Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

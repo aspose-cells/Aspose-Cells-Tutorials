@@ -13,12 +13,6 @@ url: /el/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Δημιουργία Πίνακα KPI σε Excel – Εικονίδια Φαναριών με Aspose.Cells Java  
 
 Το Excel παραμένει το βασικό εργαλείο για πίνακες KPI, αλλά η χειροκίνητη προσθήκη εικονιδίων φαναριών, η ρύθμιση του πλάτους των στηλών και η διατήρηση της απόδοσης του αρχείου είναι μια ταλαιπωρία. Σε αυτό το tutorial θα **δημιουργήσετε πίνακα KPI σε Excel** από το μηδέν με το Aspose.Cells for Java, μαθαίνοντας πώς να ρυθμίζετε δυναμικά το πλάτος των στηλών, να εφαρμόζετε εικονίδια μορφοποίησης υπό όρους και να διαχειρίζεστε μεγάλα αρχεία Excel αποδοτικά. Στο τέλος, θα έχετε ένα έτοιμο για παραγωγή βιβλίο εργασίας που μπορεί να αποθηκευτεί με μια μόνο γραμμή κώδικα Java.  
@@ -225,11 +219,3 @@ A5: Επαναλάβετε τα κελιά κάθε στήλης, υπολογί
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Analyser le JSON imbriqué C# – Créer une charge utile JSON C#
 url: /fr/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analyser le JSON imbriqué C# – Créer une charge JSON C#  
 
 Vous avez déjà eu besoin de **parse nested JSON C#** mais vous n'étiez pas sûr de par où commencer ? Vous n'êtes pas seul—de nombreux développeurs se heurtent à un mur lorsque leurs données contiennent des tableaux à l'intérieur d'objets. La bonne nouvelle, c'est qu'avec quelques lignes de code, vous pouvez à la fois **create JSON payload C#** et laisser SmartMarkers parcourir la structure imbriquée pour vous.  
@@ -182,8 +178,3 @@ Nous avons parcouru un exemple complet de **parse nested json c#**, depuis **cre
 N'hésitez pas à expérimenter—remplacez le tableau `Orders` par des clients, factures, ou toute donnée hiérarchique que vous devez **parse nested json c#**. Le modèle reste le même.
 
 Bonne programmation !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

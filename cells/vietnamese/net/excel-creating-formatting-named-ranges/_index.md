@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo và định dạng phạm vi được đặt tên trong Excel
 
 ## Giới thiệu
@@ -44,11 +38,3 @@ Tóm lại, Aspose.Cells for .NET cung cấp các công cụ mạnh mẽ để t
 Tìm hiểu cách dễ dàng tạo một phạm vi ô được đặt tên trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. Tối ưu hóa việc quản lý dữ liệu của bạn.
 ### [Định dạng phạm vi trong Excel](./format-ranges/)
 Làm chủ nghệ thuật định dạng phạm vi trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước toàn diện của chúng tôi. Nâng cao khả năng trình bày dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

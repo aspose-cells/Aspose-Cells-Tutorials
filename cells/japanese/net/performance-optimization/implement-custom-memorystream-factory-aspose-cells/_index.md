@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET でカスタム MemoryStream ファクトリーを実装する方法
 
 ## 導入
@@ -199,11 +192,3 @@ public class UseCustomFactoryExample
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、カスタムをマスターする道が開けます。 `MemoryStream` Aspose.Cells を使用した .NET アプリケーションでの実装。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

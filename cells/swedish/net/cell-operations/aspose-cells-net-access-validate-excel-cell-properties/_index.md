@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man får åtkomst till och validerar cellegenskaper i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -168,11 +161,3 @@ A: Ja, du kan skapa och tillämpa nya `Validation` objekt till celler efter beho
 - [Forum för samhällsstöd](https://forum.aspose.com/c/cells/9)
 
 Besök gärna dokumentationen eller communityforumen om du behöver ytterligare hjälp. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

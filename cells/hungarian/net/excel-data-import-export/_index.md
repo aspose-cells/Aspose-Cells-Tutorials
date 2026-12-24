@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatimportálás és -exportálás
 
 ## Bevezetés
@@ -64,11 +58,3 @@ Ismerje meg, hogyan importálhat JSON adatokat Excel munkalapba az Aspose.Cells 
 Ismerje meg, hogyan konvertálhat JSON adatokat XLSX fájlba C#-ban az Aspose.Cells for .NET segítségével, lépésről lépésre.
 ### [DataTable importálása Excel munkalapba C#‑ban](./how-to-import-datatable-into-an-excel-worksheet-using-c/)
 Ismerje meg, hogyan importálhat DataTable adatokat egy Excel munkalapba C# nyelven az Aspose.Cells for .NET segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

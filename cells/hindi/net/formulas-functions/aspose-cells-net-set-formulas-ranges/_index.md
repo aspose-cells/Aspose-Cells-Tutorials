@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel को स्वचालित करना: रेंज में सूत्र सेट करना
 
 ## परिचय
@@ -181,12 +174,3 @@ A5: हाँ, जाएँ [एस्पोज फोरम](https://forum.aspo
 - **सहायता**: Aspose फ़ोरम पर सहायता प्राप्त करें
 
 इस समाधान को लागू करें और जानें कि Aspose.Cells आपके डेटा हेरफेर कार्यों को कैसे बदल सकता है!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

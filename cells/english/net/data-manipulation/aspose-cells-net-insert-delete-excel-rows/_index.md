@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Insert and Delete Excel Rows Efficiently
 
 ## Introduction
@@ -172,11 +165,3 @@ For further exploration, consider diving into other features offered by Aspose.C
 - **Purchase License:** For commercial use, consider purchasing a license [here](https://purchase.aspose.com/buy).
 - **Free Trial & Temporary License:** Start with a free trial or request a temporary license [here](https://releases.aspose.com/cells/net/) and [here](https://purchase.aspose.com/temporary-license/), respectively.
 - **Support:** For assistance, visit the Aspose forum at [Aspose Support](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

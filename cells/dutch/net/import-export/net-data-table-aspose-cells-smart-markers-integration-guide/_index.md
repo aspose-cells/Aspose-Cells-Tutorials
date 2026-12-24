@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integreer .NET DataTable met Aspose.Cells Smart Markers: Stapsgewijze handleiding
 
 ## Invoering
@@ -176,12 +169,3 @@ Als u de mogelijkheden verder wilt verkennen, kunt u experimenteren met complexe
 - **Download**: [Aspose.Cells-releases](https://releases.aspose.com/cells/net/)
 - **Licentie kopen**: [Koop Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Gratis proefperiode ontvangen](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

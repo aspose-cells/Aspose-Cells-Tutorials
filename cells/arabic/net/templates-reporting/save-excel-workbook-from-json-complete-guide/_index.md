@@ -22,10 +22,6 @@ title: حفظ مصنف إكسل من JSON – دليل شامل
 url: /ar/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر عمل Excel من JSON – دليل كامل
 
 هل احتجت يوماً إلى **save Excel workbook** المدفوع ببيانات JSON ديناميكية؟ لست وحدك. في العديد من سيناريوهات التقارير، البيانات موجودة في خدمة ويب، ومع ذلك يرغب المستخدمون التجاريون في ملف Excel مصقول—مكتمل بتصميم قالب ورقة تفصيلية منفصلة لكل سجل.
@@ -211,8 +207,3 @@ class Program
 ![مخطط تدفق عمل SmartMarker يُظهر JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

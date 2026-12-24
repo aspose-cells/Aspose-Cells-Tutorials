@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Automating Excel Workbooks
 
 ## Introduction
@@ -219,11 +212,3 @@ You've now mastered creating and managing Excel workbooks using Aspose.Cells for
 
 3. **Is there support for other Excel file formats besides XLSX?**
    - Absolutely! Aspose.Cells supports various formats including XLS and CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

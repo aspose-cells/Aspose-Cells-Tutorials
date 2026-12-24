@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके कस्टम फ़ॉन्ट के साथ स्प्रेडशीट प्रस्तुत करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -157,11 +150,3 @@ ws.Cells.SetRowHeight(3, 60);   // चौथी पंक्ति की ऊं
 - **मुफ्त परीक्षण**: [Aspose निःशुल्क डाउनलोड](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

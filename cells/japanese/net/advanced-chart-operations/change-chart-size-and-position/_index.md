@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフのサイズと位置を変更する
 
 ## 導入
@@ -139,11 +133,3 @@ Aspose.Cellsは無料でお試しいただけますが、本番アプリケー�
 
 ### 一時ライセンスはありますか?  
 はい、Aspose.Cellsを短期間評価するための一時ライセンスを取得することができます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

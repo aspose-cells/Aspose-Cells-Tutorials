@@ -34,10 +34,6 @@ title: Come espandere un array in Excel e popolare un modello
 url: /it/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come espandere un array in Excel e popolare un modello
 
 Se hai bisogno di **come espandere un array** in Excel mentre compili un modello pre‑progettato, questa guida ti mostra una soluzione completa, end‑to‑end. Utilizzando la funzione `EXPAND` insieme ai Smart Markers di Aspose.Cells, puoi trasformare un singolo riferimento di cella in un intervallo 5 × 5 e sostituire automaticamente i marker come `{IsActive}` con dati live.
@@ -195,8 +191,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Esporta dati in Excel: Popola un modello da un array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Come creare un array in Excel con C# – Guida passo‑passo](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Elaborazione dati usando la funzione Array in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

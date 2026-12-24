@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Webbővítmény hozzáadása
 
 ## Bevezetés
@@ -152,11 +146,3 @@ Az Aspose.Cells elsősorban .NET alkalmazásokhoz készült, de Java és más ny
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 Ha bármilyen problémába ütközik, vagy kérdése van, látogasson el a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

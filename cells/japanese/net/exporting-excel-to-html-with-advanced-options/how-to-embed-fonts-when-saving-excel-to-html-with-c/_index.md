@@ -69,10 +69,6 @@ title: C#でExcelをHTMLに保存する際にフォントを埋め込む方法
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML に保存する際にフォントを埋め込む方法（C#）
 
 Excel ワークブックを HTML に保存する際にフォントを埋め込むことは、ブラウザ間でスプレッドシートの外観を正確に保つための一般的な要件です。元のフォントを保持したまま Excel を HTML にエクスポートする必要がある場合、このガイドでは完全で実行可能なソリューションを示します。
@@ -274,8 +270,3 @@ class Program
 - [C# で Excel を HTML にエクスポートする際にフォントを埋め込む方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [Excel を HTML にエクスポートする際にフォントを埋め込む – 完全 C# ガイド](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [wrapcols を使用し、Excel を HTML に保存する際にフォントを埋め込む方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανοίξετε αρχεία Microsoft Excel 97-2003 με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -182,11 +175,3 @@ using Aspose.Cells;
 - **Δωρεάν δοκιμή**: Δοκιμάστε τις λειτουργίες με τη δωρεάν δοκιμαστική έκδοση που είναι διαθέσιμη στη διεύθυνση [Aspose.Cells για λήψεις .NET](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια μέσω [Σελίδα Προσωρινής Άδειας Χρήσης της Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Για οποιεσδήποτε ερωτήσεις, επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

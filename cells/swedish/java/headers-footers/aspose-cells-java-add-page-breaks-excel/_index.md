@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägg till sidbrytningar i Excel med hjälp av Aspose.Cells för Java: En omfattande guide
 
 Inom datahantering och rapportering är det viktigt att presentera information tydligt. Långa kalkylblad kan ofta bli otympliga om de inte formateras korrekt. Den här handledningen tar itu med denna utmaning genom att visa hur man använder Aspose.Cells för Java för att effektivt lägga till både horisontella och vertikala sidbrytningar i Excel-filer.
@@ -181,12 +174,3 @@ Genom att bemästra sidbrytningsfunktionerna i Aspose.Cells för Java kan du avs
 - [Stöd](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här omfattande guiden är du på god väg att utnyttja kraften i Aspose.Cells för Java i dina Excel-relaterade projekt. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

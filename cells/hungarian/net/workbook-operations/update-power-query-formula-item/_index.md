@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Power Query képletelem frissítése a munkafüzetben
 
 ## Bevezetés
@@ -90,12 +84,3 @@ A leírt folyamat a Power Query-elemek frissítésére összpontosít, így ha a
 Átfogó útmutatásért és példákért tekintse meg a dokumentációt. Látogassa meg a következőt: [dokumentáció](https://reference.aspose.com/cells/net/).
 ### Hogyan jelenthetek hibákat vagy problémákat az Aspose.Cells-szel kapcsolatban?
 A támogatott fórumukon segítséget kérhetsz a felmerülő problémákkal kapcsolatban.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

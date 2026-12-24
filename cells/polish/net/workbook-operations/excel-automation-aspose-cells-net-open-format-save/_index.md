@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel z Aspose.Cells dla .NET: otwieranie, formatowanie, zapisywanie i zarządzanie plikami w sposób wydajny
 
 ## Wstęp
@@ -172,11 +165,3 @@ Przeszliśmy przez otwieranie, modyfikowanie i zapisywanie plików Excela przy u
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego [Strona Aspose'a](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** Dołącz do społeczności Aspose na ich stronie [forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

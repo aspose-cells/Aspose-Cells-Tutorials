@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram adatcímkéjének alakjának módosítása Excelben az Aspose.Cells használatával
 Ebben az oktatóanyagban azt vizsgáljuk meg, hogyan módosíthatjuk az adatcímkék alakzattípusát egy Excel-diagramban az Aspose.Cells for .NET használatával. A diagramokban található adatcímkék jobb vizualizációt biztosítanak, alakjuk megváltoztatása pedig javíthatja az olvashatóságot. Ez a példa bemutatja, hogyan férhet hozzá egy meglévő Excel-diagramhoz, hogyan kérheti le a sorozat adatcímkéit, és hogyan módosíthatja alakzattípusukat beszédbuborék-oválisra (ék ellipszis alakúra). Néhány sor C# kóddal hatékonyan javíthatja Excel-diagramjainak vizuális megjelenését.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások:  
 
 Az Aspose.Cells for .NET használatához a projektben kövesse az alábbi lépéseket:  
@@ -51,11 +40,3 @@ Ingyenes próbaverzióért látogasson el a következő oldalra: [Aspose ingyene
 Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 A teljes dokumentációért látogasson el a következő oldalra: [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 A teljes API-referencia megtekintéséhez tekintse meg a következőt: [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

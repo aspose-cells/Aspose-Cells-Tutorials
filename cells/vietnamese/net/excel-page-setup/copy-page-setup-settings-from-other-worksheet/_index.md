@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép thiết lập trang từ trang tính khác
 
 ## Giới thiệu
@@ -158,11 +152,3 @@ Bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](https://f
 
 ### Tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells không?  
 Chắc chắn rồi! Bạn có thể yêu cầu một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để đánh giá sản phẩm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

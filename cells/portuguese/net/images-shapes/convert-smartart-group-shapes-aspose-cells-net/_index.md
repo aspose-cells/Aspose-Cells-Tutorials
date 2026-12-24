@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converter SmartArt para agrupar formas no Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -154,11 +147,3 @@ Experimente implementar essas técnicas em seus projetos e veja como elas otimiz
 - Comprar: [Compre Aspose.Cells](https://purchase.aspose.com/buy)
 - Teste gratuito: [Baixar versão de teste](https://releases.aspose.com/cells/net/)
 - Licença temporária: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

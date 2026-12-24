@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पावर क्वेरी फ़ॉर्मूला आइटम अपडेट करें
 
 ## परिचय
@@ -131,11 +125,3 @@ Aspose.Cells, Microsoft Excel को स्थापित किए बिन�
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूं?
 आप के माध्यम से समर्थन प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9), जहां आप प्रश्न पूछ सकते हैं और समुदाय और Aspose टीम से उत्तर पा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

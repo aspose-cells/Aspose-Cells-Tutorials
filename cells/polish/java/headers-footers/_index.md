@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Samouczki dotyczące nagłówków i stopek w programie Excel dla Aspose.Cells Java
 
 Układ strony wzorcowej i ustawienia wydruku dzięki naszym szczegółowym samouczkom Aspose.Cells dotyczącym nagłówków i stopek w Javie. Te praktyczne przewodniki pokazują, jak tworzyć profesjonalne, gotowe do druku dokumenty Excela, konfigurując orientację strony, marginesy, opcje skalowania oraz niestandardowe nagłówki i stopki. Każdy samouczek zawiera działające przykłady kodu Java, które pokazują, jak wdrożyć spójną paginację i układ w wielu arkuszach roboczych, zapewniając, że arkusze kalkulacyjne będą wyglądać idealnie zarówno na ekranie, jak i w druku.
@@ -22,7 +15,6 @@ Układ strony wzorcowej i ustawienia wydruku dzięki naszym szczegółowym samou
 - Implementacja krok po kroku z kompletnymi przykładami kodu
 - Najlepsze praktyki i techniki optymalizacji
 - Rozwiązania typowych problemów z nagłówkami i stopkami
-
 
 ## Dostępne samouczki
 
@@ -92,8 +84,6 @@ Dowiedz się, jak skonfigurować plik Excel dla rozmiaru papieru A4 za pomocą A
 ### [Konfiguracja głównego rozmiaru papieru w Aspose.Cells Java: łatwa konfiguracja nagłówków i stopek](./set-paper-size-aspose-cells-java-guide/)
 Dowiedz się, jak ustawiać i pobierać rozmiary papieru, takie jak A4, A3, A2 i Letter, używając Aspose.Cells dla Java. Ten przewodnik obejmuje wszystko, od konfiguracji po zaawansowane konfiguracje.
 
-
-
 ## Dodatkowe zasoby
 
 - [Dokumentacja Aspose.Cells dla Java](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Dowiedz się, jak ustawiać i pobierać rozmiary papieru, takie jak A4, A3, A2 i
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

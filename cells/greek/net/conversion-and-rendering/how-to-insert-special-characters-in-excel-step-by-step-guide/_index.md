@@ -42,10 +42,6 @@ title: Πώς να εισάγετε ειδικούς χαρακτήρες στο
 url: /el/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εισάγετε Ειδικούς Χαρακτήρες στο Excel – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε ειδικούς χαρακτήρες στο Excel** χωρίς να κάνετε αντιγραφή‑και‑επικόλληση από μια ιστοσελίδα; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφοράς χρειάζεστε μια νότα μουσικής, ένα σύμβολο εμπορικού σήματος ή ακόμη και έναν επιλογέα παραλλαγής μέσα σε ένα κελί, και στη συνέχεια ίσως θέλετε να μοιραστείτε αυτό το φύλλο ως διανυσματικό γραφικό.  
@@ -256,7 +252,6 @@ Exported SVG: C:\Temp\Variations.svg
 
 ![πώς να εισάγετε ειδικούς χαρακτήρες στο excel παράδειγμα](https://example.com/images/unicode-excel.png "πώς να εισάγετε ειδικούς χαρακτήρες στο excel παράδειγμα")
 
-
 ## Τι Θα Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που βασίζονται στις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -264,8 +259,3 @@ Exported SVG: C:\Temp\Variations.svg
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

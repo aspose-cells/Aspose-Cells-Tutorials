@@ -69,10 +69,6 @@ title: Wie man Excel‑Zahlen in C# rundet – vollständiger Programmierleitfad
 url: /de/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel‑Zahlen in C# rundet – vollständiger Programmierleitfaden
 
 Wenn Sie **wie man Excel‑Zahlen rundet** in einem automatisierten Workflow benötigen, zeigt Ihnen dieser Leitfaden die genauen Schritte. Mit Aspose.Cells für .NET können Sie **Excel‑Arbeitsmappe laden C#**, die Anzahl der **signifikanten Stellen Excel** festlegen, die beibehalten werden sollen, und dann **Excel mit Präzision exportieren** in eine neue Datei.  
@@ -260,8 +256,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man HTML in Excel mit Aspose.Cells für .NET lädt: Ein Präzisionsleitfaden](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Wie man eine Excel‑Arbeitsmappe lädt & Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Wie man eine Excel‑Arbeitsmappe ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

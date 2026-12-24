@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-sheets afdrukken met Aspose.Cells.NET en SheetRender
 
 ## Invoering
@@ -202,11 +195,3 @@ A5: Terwijl `SheetRender` is ontworpen voor Excel-sheets. U kunt andere formaten
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 We hopen dat je deze gids nuttig vindt tijdens je reis met Aspose.Cells voor .NET. Veel plezier met coderen en printen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

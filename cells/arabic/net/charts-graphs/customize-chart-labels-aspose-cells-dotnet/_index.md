@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص تسميات مخططات Excel باستخدام Aspose.Cells لـ .NET: دليل كامل
 
 ## مقدمة
@@ -152,12 +145,3 @@ Console.WriteLine("CustomTextForLabels executed successfully.");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/cells/net/)
 
 انغمس في عالم حلول Excel الآلية مع Aspose.Cells، وقم بتعزيز قدرات عرض البيانات لديك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение обработки файлов Java с помощью Aspose.Cells: эффективное чтение, запись и обработка данных
 
 ## Введение
@@ -191,11 +184,3 @@ license.setLicense("path_to_your_license_file");
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9) 
 
 Следуя этому всеобъемлющему руководству, вы будете на пути к освоению обработки файлов в Java с помощью Aspose.Cells. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

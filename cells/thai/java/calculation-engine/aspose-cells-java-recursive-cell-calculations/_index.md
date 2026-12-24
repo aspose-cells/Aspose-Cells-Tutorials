@@ -49,12 +49,6 @@ url: /th/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การคำนวณเซลล์แบบเรียกซ้ำโดยใช้ Aspose.Cells Gradle ใน Java
 
 ## บทนำ
@@ -209,17 +203,8 @@ for (int i = 0; i < 1000000; i++) {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [เพิ่มประสิทธิภาพการโหลด Excel ใน Java ด้วย Aspose.Cells&#58; การนำ Custom Worksheet Filters ไปใช้เพื่อประสิทธิภาพที่ดีขึ้น](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
 - [เชี่ยวชาญ Aspose.Cells Java&#58; การนำ Smart Markers & Formulas ไปใช้สำหรับการอัตโนมัติ Excel](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [การอัตโนมัติ Excel ด้วย Aspose.Cells Java&#58; การจัดการคุณสมบัติ Workbook และการบันทึกไฟล์อย่างมีประสิทธิภาพ](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

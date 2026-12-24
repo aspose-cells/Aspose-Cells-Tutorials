@@ -44,10 +44,6 @@ title: Jak vyhodnotit vzorec pomocí chytrých značek – kompletní průvodce
 url: /cs/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vyhodnotit vzorec pomocí chytrých značek – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vyhodnotit vzorec** uvnitř šablony Excelu, aniž byste soubor ručně otevírali? Nejste sami. V mnoha scénářích reportování potřebujeme, aby tabulka prováděla výpočty za běhu, a nejjednodušší způsob je nechat Aspose.Cells provádět výpočty pomocí chytrých značek.  
@@ -204,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak implementovat Aspose.Cells Smart Markers v C# pro dynamické reportování v Excelu](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Použití dynamických vzorců v chytrých značkách Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Vyhodnocení IsBlank pomocí chytrých značek v Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

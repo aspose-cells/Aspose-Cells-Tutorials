@@ -32,10 +32,6 @@ title: 'Docker: stáhnout nejnovější obraz a spustit kontejner s mapováním 
 url: /cs/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image a spuštění kontejneru s mapováním portů
 
 Už jste se někdy zamysleli, jak **docker pull latest image** a okamžitě mít službu naslouchající na vašem počítači? Nejste sami — mnoho vývojářů narazí na tento problém, když poprvé spustí kontejner. Dobrá zpráva? Je to hračka, jakmile znáte přesné příkazy.
@@ -189,8 +185,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přidat obrázek do grafu pomocí Aspose.Cells pro .NET&#58; Průvodce krok za krokem](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Převod Excelu na obrázek v Javě&#58; Průvodce krok za krokem s použitím Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Export Excel sešitu jako obrázek pomocí Aspose.Cells pro Java&#58; Průvodce krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

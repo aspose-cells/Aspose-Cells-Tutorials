@@ -62,10 +62,6 @@ title: C# में Excel वर्कबुक बनाएं – विस्
 url: /hi/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Workbook C# बनाना – Expand फ़ंक्शन के साथ पूर्ण गाइड
 
 क्या आप कभी सोचते हैं कि **create Excel workbook C#** कैसे किया जाए बिना COM interop के साथ झंझट या XML के साथ छेड़छाड़ के? आप अकेले नहीं हैं। कई .NET प्रोजेक्ट्स में हमें एक स्प्रेडशीट बनानी होती है, उसमें फ़ॉर्मूले भरने होते हैं, और इसे गैर‑तकनीकी उपयोगकर्ताओं को देना होता है। अच्छी खबर? **Aspose.Cells** जैसी आधुनिक लाइब्रेरी के साथ पूरी प्रक्रिया बहुत आसान है।
@@ -235,8 +231,3 @@ A: हाँ—`workbook.Save(stream, SaveFormat.Xlsx);` वेब API के �
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

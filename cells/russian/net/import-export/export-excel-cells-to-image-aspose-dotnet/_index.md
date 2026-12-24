@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Экспорт ячеек Excel в изображение с помощью Aspose.Cells .NET
 
 ## Как экспортировать диапазон ячеек из листа Excel в изображение с помощью Aspose.Cells .NET
@@ -194,12 +187,3 @@ Aspose.Cells поддерживает множество форматов, вк�
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/cells/9)
 
 Освоив эту технику, вы теперь будете готовы с легкостью и точностью выполнять специализированные задачи экспорта данных Excel. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

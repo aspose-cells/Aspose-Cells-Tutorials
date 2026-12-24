@@ -33,10 +33,6 @@ title: How to export Excel to CSV in C# with Aspose.Cells
 url: /net/csv-file-handling/how-to-export-excel-to-csv-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to CSV in C# – complete programming guide
 
 If you need to **export Excel to CSV** in C#, this guide shows you a ready‑to‑run solution. You’ll see how to load an XLSX workbook, select a specific range, and write the resulting CSV string to disk — all with Aspose.Cells. The same steps also answer “write CSV file C#” and “convert XLSX to CSV C#” questions you may have.
@@ -244,17 +240,10 @@ You now have a complete, production‑ready method to **export Excel to CSV** in
 
 Feel free to experiment with larger ranges, different delimiters, or integrate the code into a larger data‑processing pipeline. If you encounter any issues, revisiting the configuration options in `ExportTableOptions` is often the quickest way to resolve them. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Save Excel as CSV in C# – Complete Guide to Export Xlsx to CSV](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
 - [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

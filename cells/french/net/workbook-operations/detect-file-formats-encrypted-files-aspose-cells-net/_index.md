@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment détecter les formats de fichiers Excel chiffrés avec Aspose.Cells pour .NET
 ## Introduction
 Dans un monde où les données sont omniprésentes, la gestion sécurisée des fichiers chiffrés est un défi courant pour les développeurs et les professionnels de l'informatique. Qu'il s'agisse de garantir la confidentialité des informations sensibles ou de vérifier la compatibilité d'un document chiffré avec d'autres logiciels, ces tâches peuvent s'avérer complexes. Aspose.Cells pour .NET simplifie ces processus.
@@ -146,11 +139,3 @@ Nous avons exploré comment détecter le format des fichiers Excel chiffrés ave
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

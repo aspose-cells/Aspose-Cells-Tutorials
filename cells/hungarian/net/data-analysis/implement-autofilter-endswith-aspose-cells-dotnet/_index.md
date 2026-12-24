@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljuk az „EndsWith” automatikus szűrőt az Excelben az Aspose.Cells for .NET használatával?
 
 A mai adatvezérelt világban a nagy adathalmazok hatékony szűrése és kezelése kulcsfontosságú mind a vállalkozások, mind a fejlesztők számára. Akár pénzügyi jelentéseken, akár értékesítési elemzéseken dolgozik, a megfelelő eszközök jelentősen leegyszerűsíthetik a munkafolyamatokat. Ezen a területen az egyik hatékony funkció az Excel Autofilter funkció, amely lehetővé teszi a felhasználók számára, hogy zökkenőmentesen szűrjék az adatokat adott kritériumok alapján. Ebben az oktatóanyagban bemutatjuk, hogyan valósíthat meg egy "EndsWith" szűrőt az Aspose.Cells for .NET használatával – ez egy robusztus könyvtár, amely leegyszerűsíti az Excel-fájlokkal való programozott munkát.
@@ -156,11 +149,3 @@ További információkért és támogatásért:
 - **Ingyenes próbaverzió**: Kezdje el egy ingyenes verzióval innen: [Aspose kiadások](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**Teljes funkcionalitás elérését kérheti ideiglenes licenccel a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Csatlakozz a közösséghez, és tegyél fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

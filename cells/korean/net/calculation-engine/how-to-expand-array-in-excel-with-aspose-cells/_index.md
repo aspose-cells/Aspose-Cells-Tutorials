@@ -47,10 +47,6 @@ title: Aspose.Cells를 사용하여 Excel에서 배열 확장하는 방법
 url: /ko/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 배열 확장하기
 
 C#에서 Excel 워크시트에 **배열을 확장하는 방법**이 필요하다면, 이 튜토리얼이 정확한 단계를 보여줍니다. Excel 워크북을 생성하고, `EXPAND`와 `REDUCE` 같은 동적 배열 함수를 사용하며, **lambda** 누산기를 적용하고, 마지막으로 **Excel 파일을** 디스크에 **쓰기**합니다. 이 방법은 Aspose.Cells 23.10 이상에서 작동하며, 별도의 Excel 설치가 필요하지 않습니다.
@@ -193,8 +189,3 @@ Aspose.Cells는 수식을 설정할 때 자동으로 계산하지 않습니다. 
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

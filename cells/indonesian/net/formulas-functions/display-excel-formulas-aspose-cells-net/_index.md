@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menampilkan Rumus di Excel dengan Aspose.Cells .NET
 ## Bevezetés
 Kesulitan memeriksa rumus secara manual di Excel? Baik Anda seorang analis data, manajer keuangan, atau pengembang, perhitungan spreadsheet yang akurat sangatlah penting. Beralih antara melihat nilai sel dan rumus yang mendasarinya sangatlah penting untuk akurasi dan transparansi.
@@ -175,12 +168,3 @@ Siap untuk membawa keterampilan manajemen Excel Anda ke tingkat berikutnya? Coba
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan meningkatkan keterampilan Anda dalam menangani file Excel dengan Aspose.Cells .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

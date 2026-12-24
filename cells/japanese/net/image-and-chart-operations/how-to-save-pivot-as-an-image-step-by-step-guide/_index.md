@@ -19,10 +19,6 @@ title: ピボットを画像として保存する方法 – ステップバイ�
 url: /ja/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボットを画像として保存する方法 – 完全な C# チュートリアル
 
 Excel のワークシートから手動でファイルを開かずに **how to save pivot** したことがありますか？ あなただけではありません。多くのレポートパイプラインではピボットテーブルが最終的なビジュアルとなり、次のステップ—PDF に埋め込む、メールで送る、またはダッシュボードに配置する—には静的な画像が必要です。良いニュースは、数回の API 呼び出しだけで UI 操作なしに **how to save pivot** ができることです。
@@ -247,8 +243,3 @@ C# で **how to save pivot** を最初から最後まで実装する方法を網
 エッジケースやライセンス、パフォーマンスに関する質問があれば下のコメント欄にどうぞ。Happy coding!
 
 ![how to save pivot](/images/pivot-save-example.png "how to save pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

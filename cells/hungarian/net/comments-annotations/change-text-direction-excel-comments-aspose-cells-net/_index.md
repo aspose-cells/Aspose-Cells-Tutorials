@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegirány módosítása az Excel megjegyzésekben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -170,12 +163,3 @@ Készen állsz, hogy továbbfejlesszd az Excel testreszabási készségeidet? Pr
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Merülj el az Aspose.Cells for .NET világában, és alakítsd át az Excel-fájlokkal való munkádat még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

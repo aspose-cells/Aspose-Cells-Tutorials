@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитить ячейки на листе Excel
 
 ## Введение
@@ -165,11 +159,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### В каких форматах файлов можно сохранять файлы Excel?
 Aspose.Cells поддерживает множество форматов, включая XLSX, XLS, CSV и другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

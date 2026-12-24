@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 頁面渲染為影像
 在當今數據驅動的世界中，以視覺上吸引人的方式呈現資訊至關重要。將 Excel 工作表轉換為影像可提高可讀性和可存取性，使其成為共用報表或簡報的理想選擇。本綜合指南將向您展示如何使用強大的 .NET Aspose.Cells 庫將 Excel 檔案的特定頁面呈現為圖像。
 
@@ -168,11 +161,3 @@ for (int i = opts.PageIndex; i < opts.PageIndex + opts.PageCount; i++)
 - [免費試用](https://releases.aspose.com/cells/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

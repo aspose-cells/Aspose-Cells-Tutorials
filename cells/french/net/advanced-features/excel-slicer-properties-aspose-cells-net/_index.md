@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment optimiser les propriétés du segment Excel avec Aspose.Cells .NET pour le filtrage dynamique des données
 
 ## Introduction
@@ -205,12 +198,3 @@ Dans ce tutoriel, vous avez appris à optimiser les propriétés des segments Ex
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 N'hésitez pas à explorer ces ressources et à contacter la communauté Aspose si vous rencontrez des difficultés. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

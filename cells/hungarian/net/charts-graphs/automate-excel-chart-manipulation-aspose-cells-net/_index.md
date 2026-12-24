@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-diagramok manipulációjának automatizálása az Aspose.Cells .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Az Aspose.Cells képességeinek további megismeréséhez:
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Merülj el ezekben az anyagokban, hogy elmélyítsd a tudásodat és fejleszd az alkalmazásaidat az Aspose.Cells segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

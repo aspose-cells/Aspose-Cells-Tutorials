@@ -63,10 +63,6 @@ title: 如何在 C# 中使用 EXPAND 函數計算餘切
 url: /zh-hant/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 EXPAND 函數計算餘切
 
 如果你需要在 C# 中於 .xlsx 檔案**計算餘切**，本指南提供完整、可直接執行的解決方案。你將會看到如何**將公式加入儲存格**、利用**EXPAND**函數產生動態陣列，最後**評估所有公式**，使活頁簿內含計算結果。
@@ -239,8 +235,3 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 - [如何在 Excel 中使用 C# 計算餘切 – 步驟指南](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [如何在 C# 中評估公式 – 完整 Aspose.Cells 指南](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [如何在 C# 中使用 Aspose.Cells 展開陣列 – 步驟指南](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

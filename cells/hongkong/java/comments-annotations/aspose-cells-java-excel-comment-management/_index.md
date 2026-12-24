@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：高效率的 Excel 註解管理
 
 ## 介紹
@@ -172,11 +165,3 @@ Aspose.Cells for Java可以應用在各種場景上：
    - 是的，使用類似方法 `addThreadedComment(String cellName, String text)` 在 `CommentCollection`。
 5. **如何有效率地處理大型工作簿？**
    - 僅載入必要的工作表並透過分塊處理資料來優化記憶體使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

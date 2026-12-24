@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση της δημιουργίας και διαχείρισης βιβλίων εργασίας Excel με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -191,11 +184,3 @@ workbook.Save(outputDir + "/ScalingFactor_out.xls");
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμή στο [Δοκιμαστική λήψη](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια από [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

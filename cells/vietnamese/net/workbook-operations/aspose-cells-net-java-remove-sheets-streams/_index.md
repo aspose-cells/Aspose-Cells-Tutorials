@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Quản lý và truyền phát tệp Excel trong Java
 
 Trong thế giới dữ liệu ngày nay, quản lý và thao tác hiệu quả các tệp Excel là một kỹ năng quan trọng đối với các nhà phát triển. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells .NET để quản lý các trang tính Excel bằng Java, tập trung vào việc xóa các trang tính theo chỉ mục và xử lý luồng tệp hiệu quả.
@@ -168,11 +161,3 @@ Bằng cách thành thạo các tính năng này của Aspose.Cells .NET với J
 - **Mua & Dùng thử miễn phí**: Khám phá các tùy chọn cấp phép và bắt đầu dùng thử miễn phí tại [Mua Aspose](https://purchase.aspose.com/buy)
 
 Nâng cao khả năng quản lý tệp Excel của bạn bằng cách tận dụng Aspose.Cells cho .NET trong các ứng dụng Java của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

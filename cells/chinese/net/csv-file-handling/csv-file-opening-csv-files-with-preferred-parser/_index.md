@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用首选解析器打开 CSV 文件
 
 ## 介绍
@@ -134,11 +128,3 @@ oExcelWorkBook.Save(outputDir + "outputsamplePreferredParser.xlsx");
 您可以使用自定义解析器定义特定的日期格式，确保正确解析日期值。
 ### 我可以将工作簿保存为其他格式吗？
 是的，Aspose.Cells 允许您以各种格式保存工作簿，如 XLSX、CSV、PDF 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

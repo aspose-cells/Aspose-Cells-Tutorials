@@ -72,10 +72,6 @@ url: /id/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi indeks sel menjadi nama menggunakan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -262,12 +258,3 @@ A: Aspose menyediakan [forum dukungan](https://forum.aspose.com/c/cells/9) khusu
 - [Akses Sel Excel berdasarkan Indeks di Aspose.Cells untuk Java : Panduan Komprehensif](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [Mengonversi Indeks Baris Kolom Sel Excel dengan Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Mengonversi CSV ke Excel dengan Aspose.Cells untuk Java – Panduan Operasi Workbook & Sel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Java에서 피벗 테이블을 새 워크북으로 복사하는 방법
 url: /ko/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 피벗 테이블을 새 워크북으로 복사하는 방법
 
 한 Excel 파일에서 다른 파일로 **copy pivot table**을 복사해야 한다면, 이 가이드는 완전하고 실행 가능한 솔루션을 보여줍니다. 피벗 정의를 보존하고 모든 서식을 유지하며 Excel 범위를 복사할 때 흔히 발생하는 함정을 피하는 방법을 확인할 수 있습니다.
@@ -187,8 +183,3 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

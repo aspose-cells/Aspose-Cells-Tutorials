@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε κείμενο διαγραφής στο Excel χρησιμοποιώντας Aspose.Cells .NET με C#
 
 ## Εισαγωγή
@@ -168,11 +161,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.Cells με τη δωρεάν δοκιμαστική έκδοση που είναι διαθέσιμη [εδώ](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια μέσω του [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Για οποιεσδήποτε ερωτήσεις, απευθυνθείτε στο [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Jak zapisać plik szablonu Excel – Przewodnik krok po kroku
 url: /pl/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać plik szablonu Excel – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś **jak zapisać plik szablonu Excel**, aby móc wielokrotnie używać tego samego układu? Nie jesteś sam. Wielu programistów potrzebuje prostego sposobu na udostępnienie arkusza, który później zostanie wypełniony rzeczywistymi danymi, a sztuczka polega na osadzeniu znaczników bezpośrednio w skoroszycie.
@@ -262,8 +258,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak tworzyć i zapisywać pliki Excel przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Jak zapisywać pliki Excel w wielu formatach przy użyciu Aspose.Cells .NET (przewodnik 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Jak zapisywać skoroszyt Excel w Javie przy użyciu Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir gráficos de Excel a SVG con Aspose.Cells para .NET
 
 ## Introducción
@@ -167,12 +160,3 @@ Aprendió a convertir un gráfico de Excel a SVG con Aspose.Cells para .NET. Est
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Comience a convertir sus gráficos de Excel a SVG hoy mismo y lleve sus habilidades de visualización de datos al siguiente nivel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

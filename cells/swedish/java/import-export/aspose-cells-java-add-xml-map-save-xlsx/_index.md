@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Lägg till XML-mappningar och spara som XLSX
 
 I dagens datadrivna värld är det avgörande för företag av alla storlekar att effektivt hantera och transformera data. Oavsett om du är ett företag som vill effektivisera din verksamhet eller en utvecklare som arbetar med sofistikerade dataintegrationsprojekt, kan det avsevärt öka produktiviteten att bemästra konsten att manipulera Excel-filer programmatiskt. Den här handledningen guidar dig genom att använda Aspose.Cells Java för att lägga till XML-mappningar i arbetsböcker och spara dem som XLSX-filer, vilket låser upp kraftfulla databehandlingsfunktioner.
@@ -139,11 +132,3 @@ Du har nu bemästrat de viktigaste funktionerna i Aspose.Cells Java, från att i
 - [Köplicens](https://purchase.aspose.com/buy)
 - [Gratis provperiod](https://releases.aspose.com/cells/java/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

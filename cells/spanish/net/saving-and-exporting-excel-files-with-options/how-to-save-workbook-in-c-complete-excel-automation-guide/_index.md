@@ -26,10 +26,6 @@ title: Cómo guardar un libro de trabajo en C# – Guía completa de automatizac
 url: /es/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un libro de trabajo en C# – Guía completa de automatización de Excel
 
 ¿Alguna vez te has preguntado **cómo guardar un libro de trabajo** en C# después de haber procesado algunos datos? No estás solo. La mayoría de los desarrolladores se topan con un obstáculo cuando el informe se ve perfecto en pantalla pero se niega a escribir en el disco. En este tutorial recorreremos un ejemplo completo que no solo te muestra **cómo guardar un libro de trabajo**, sino que también cubre **cómo cargar Excel**, **cómo crear hoja**, **cómo reutilizar hoja**, y **cómo generar informe**—todo con Aspose.Cells.
@@ -192,8 +188,3 @@ Acabamos de cubrir **cómo guardar un libro de trabajo** en C# de principio a fi
 ¿Listo para el próximo desafío? Intenta añadir un gráfico que visualice las cantidades de los pedidos, o cambia el formato de salida a CSV para procesamiento posterior. Los mismos principios—cargar, procesar y guardar—siguen aplicándose, así que te encontrarás reutilizando este patrón en muchas tareas de generación de informes.
 
 Si encuentras algún obstáculo o tienes ideas para extensiones, no dudes en dejar un comentario. ¡Feliz codificación, y disfruta de la experiencia fluida de poder **guardar un libro de trabajo** exactamente como lo necesitas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

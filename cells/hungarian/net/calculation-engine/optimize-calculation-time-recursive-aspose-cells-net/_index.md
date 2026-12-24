@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel számítási idejének optimalizálása rekurzív opciók használatával az Aspose.Cells for .NET-ben
 
 ## Bevezetés
@@ -188,11 +181,3 @@ Optimalizáljon a felesleges újraszámítások csökkentésével, az erőforrá
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ennek az oktatóanyagnak a követésével felkészült leszel az Excel-számítások hatékony kezelésére az Aspose.Cells for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

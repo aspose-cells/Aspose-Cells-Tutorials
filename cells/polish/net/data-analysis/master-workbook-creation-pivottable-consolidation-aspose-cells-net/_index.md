@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia skoroszytów i konsolidacji tabel przestawnych za pomocą Aspose.Cells .NET do analizy danych
 
 Odblokuj potencjał Aspose.Cells .NET, tworząc skoroszyty z istniejących plików Excela i stosując potężne funkcje konsolidacji, takie jak Average i DistinctCount. Ten kompleksowy przewodnik przeprowadzi Cię przez każdy krok, zwiększając Twoje umiejętności manipulowania danymi w środowisku .NET.
@@ -196,11 +189,3 @@ Gotowy, aby przenieść automatyzację Excela na wyższy poziom? Spróbuj wdroż
 - **Pobierać:** [Wydania Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Kup licencję:** [Kup Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/net/), [Licencja tymczasowa](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

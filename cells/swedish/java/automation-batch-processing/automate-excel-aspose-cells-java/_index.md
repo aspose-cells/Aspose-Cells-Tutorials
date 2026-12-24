@@ -67,12 +67,6 @@ url: /sv/java/automation-batch-processing/automate-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok Java med Aspose.Cells – Komplett guide
 
 ## Introduktion
@@ -321,11 +315,3 @@ Du har nu gått igenom de grundläggande stegen för att **create Excel workbook
 - [Spara Excel-fil Java med Aspose.Cells – Mästarens arbetsboksautomatisering](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Excel‑automatisering med Aspose.Cells för Java: Guide för arbetsbok‑ och cellformatering](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Mästra cellmanipulation i arbetsböcker med Aspose.Cells i Java: En komplett guide till Excel‑automatisering](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

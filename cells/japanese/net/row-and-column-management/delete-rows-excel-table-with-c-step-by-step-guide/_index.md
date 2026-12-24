@@ -20,10 +20,6 @@ title: C#でExcelテーブルの行を削除する – ステップバイステ�
 url: /ja/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel テーブルの行を削除 – 完全プログラミングチュートリアル
 
 ワークブックから **delete rows excel table** を削除したいと思ったことはありませんか？どの API 呼び出しを使えば良いか分からないこともあるでしょう。実は多くの開発者が、プログラムでテーブルを削減しようとしたときに同じ壁にぶつかります。  
@@ -234,8 +230,3 @@ C# を使った **delete rows excel table** の手順、**add named range excel*
 * `foreach (var file in Directory.GetFiles(...))` ループで数十個のブックに対して一括更新を自動化する。
 
 C# における Excel 自動化でさらに質問がありますか？ コメントで教えてください。会話を続けましょう。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

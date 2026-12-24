@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη λεπτομερειών Odata
 
 ## Εισαγωγή
@@ -135,11 +129,3 @@ Console.WriteLine("GetOdataDetails executed successfully.");
 
 ### Πού μπορώ να αγοράσω το Aspose.Cells;
 Μπορείτε να αγοράσετε το Aspose.Cells από την [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

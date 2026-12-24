@@ -24,10 +24,6 @@ title: Come creare un array in Excel con C# – Guida passo passo
 url: /it/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un array in Excel con C# – Guida passo passo
 
 Ti sei mai chiesto **how to create array** in Excel usando C# senza passare ore a scavare nella documentazione? Non sei solo. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di un intervallo di spill dinamico, di un valore trigonometrico rapido, o semplicemente di un file XLSX pulito salvato su disco. In questo tutorial risolveremo subito il problema—creando un piccolo workbook che scrive una formula di array espandibile, inserisce un calcolo di cotangente e salva tutto come file XLSX.  
@@ -210,8 +206,3 @@ Eccolo—**how to create array** in Excel con C# da zero, generare numeri di seq
 4. Persiste il risultato con `SaveFormat.Xlsx` per ottenere un file universalmente leggibile.
 
 Pronto per il passo successivo? Prova a sostituire `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

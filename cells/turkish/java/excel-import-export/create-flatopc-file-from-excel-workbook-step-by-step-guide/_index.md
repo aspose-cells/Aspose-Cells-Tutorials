@@ -46,10 +46,6 @@ title: Excel Çalışma Kitabından FlatOPC Dosyası Oluşturma – Adım Adım 
 url: /tr/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabından FlatOPC Dosyası Oluşturma – Tam Kılavuz
 
 Hiç **FlatOPC dosyası oluştur**u doğrudan bir Excel çalışma kitabından, XML ile uğraşmadan oluşturmayı merak ettiniz mi? Tek başınıza değilsiniz. Birçok kurumsal senaryoda sürüm kontrolü veya otomatik fark analizi için düz OPC temsiline ihtiyaç duyarsınız ve bunu manuel yapmak zor.
@@ -304,8 +300,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.Cells for Java kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells for .NET kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

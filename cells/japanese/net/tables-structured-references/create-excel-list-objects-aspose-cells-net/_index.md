@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel リスト オブジェクトを作成する
 
 動的でインタラクティブなExcelワークシートの作成は、効果的なデータ分析、レポート作成、そして自動化タスクの実行に不可欠です。Aspose.Cells for .NETを使えば、合計やフィルターを含むテーブルなどのリストオブジェクトをプログラムでExcelファイルに効率的に追加できます。このステップバイステップガイドでは、Aspose.Cellsを使ってExcelでリストオブジェクトを作成および操作する方法を説明します。
@@ -167,12 +160,3 @@ workbook.Save(dataDir + "output.xls");
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/cells/net/)
 
 これらのリソースを活用して、Aspose.Cells の理解と能力をさらに深めましょう。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hoe een PDF te maken vanuit een werkmap – Complete Java‑gids
 url: /nl/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te maken vanuit een Werkmap – Complete Java-gids
 
 Heb je je ooit afgevraagd **hoe PDF** direct vanuit een Excel-werkmap kunt maken zonder met externe converters te jongleren? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een snelle PDF-export, een HTML-preview of geavanceerde array‑formules nodig hebben — allemaal in één keer.  
@@ -294,8 +290,3 @@ GridJs is een lichtgewicht JavaScript‑grid die Aspose kan renderen naar HTML. 
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

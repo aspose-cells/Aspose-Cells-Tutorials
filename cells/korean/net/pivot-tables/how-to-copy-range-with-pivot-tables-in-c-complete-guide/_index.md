@@ -22,10 +22,6 @@ title: C#에서 피벗 테이블을 사용하여 범위를 복사하는 방법 �
 url: /ko/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 테이블이 포함된 범위 복사 방법 (C#) – 완전 가이드
 
 피벗 테이블이 포함된 **범위 복사 방법**을 원본 데이터와의 연결을 끊지 않고 복사하는 것이 궁금하셨나요? 당신만 그런 것이 아닙니다. 실제 프로젝트에서 저는 이와 같은 문제를 정확히 겪었습니다—Excel 파일에 정교한 피벗 테이블이 포함되어 있고, 이를 다른 위치로 옮기거나 데이터를 복제해야 하는 요구가 있습니다.  
@@ -195,8 +191,3 @@ sourceWorksheet.CopyRange("A1:G20", new WorksheetCopyOptions { CopyPivotTables =
 ![소스 범위 A1:G20이 동일 워크시트의 A25로 복사되는 다이어그램 – 피벗 테이블이 포함된 범위 복사 방법](/images/how-to-copy-range-diagram.png "피벗 테이블이 포함된 범위 복사 방법")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

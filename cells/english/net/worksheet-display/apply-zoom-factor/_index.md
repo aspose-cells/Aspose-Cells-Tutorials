@@ -7,12 +7,6 @@ weight: 22
 url: /net/worksheet-display/apply-zoom-factor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Zoom Factor to Worksheet
 
 ## Introduction
@@ -137,13 +131,3 @@ While you can use a free trial, a license is required for continuous professiona
 
 ### Where can I find additional support?  
 You can find support on the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Hogyan exportáljunk diagramokat – Teljes PowerPoint C# útmutató
 url: /hu/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk diagramokat – Teljes PowerPoint C# útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk diagramokat** egy PowerPoint prezentációból anélkül, hogy elveszítenénk a későbbi szerkeszthetőségüket? Nem vagy egyedül. Sok jelentéskészítési folyamatban a diagram adatai a PPTX‑ben élnek, és miután átadod a fájlt, a címzett gyakran módosítani akar egy értéket vagy címkét. A jó hír, hogy néhány C#‑sorral megőrizheted a szerkeszthetőséget, és még a beágyazott OLE objektumokat is exportálhatod egyszerre.
@@ -232,8 +228,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan exportáljunk Excel diagramokat PDF‑be az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Hogyan konvertáljunk Excel diagramokat SVG‑be az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Hogyan alkalmazzunk témákat Excel diagramokra az Aspose.Cells .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerenciar tamanho de papel do Excel
 
 ## Introdução
@@ -128,11 +122,3 @@ Você pode encapsular seu código em um bloco try-catch para lidar com quaisquer
 
 ### Onde posso encontrar recursos adicionais e suporte para o Aspose.Cells?
 Você pode encontrar mais informações em [documentação](https://reference.aspose.com/cells/net/) ou visite o [fórum de suporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

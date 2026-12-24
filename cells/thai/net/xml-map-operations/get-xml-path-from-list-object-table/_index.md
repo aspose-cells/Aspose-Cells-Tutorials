@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับเส้นทาง XML จากตารางวัตถุรายการโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -84,11 +78,3 @@ Console.WriteLine(url);
 ใช่ Aspose.Cells เข้ากันได้อย่างสมบูรณ์กับ .NET Core, .NET Framework และแพลตฟอร์มอื่นๆ อีกมากมาย จึงทำให้มีความยืดหยุ่นสำหรับโปรเจ็กต์ต่างๆ
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Cells สำหรับ .NET หรือไม่?
 ใช่ Aspose.Cells ต้องมีใบอนุญาตสำหรับการใช้งานจริง คุณสามารถขอรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) หรือซื้อใบอนุญาตเต็มรูปแบบจาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 24
 url: /net/worksheet-page-setup-features/implement-page-order/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Page Order in Worksheet
 
 ## Introduction
@@ -75,12 +69,3 @@ Some features may be limited without a license. You can try [Aspose.Cells for .N
 While Aspose.Cells allows print setup, you’ll need to open the saved file in Excel to preview it as there’s no direct preview in Aspose.
 ### Is this page order setting compatible with other formats like PDF?
 Yes, once set, the page order will apply to PDF exports or other supported formats, ensuring consistent page flow.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Export grafu jako PNG – Kompletní průvodce převodem Excelu do HTML p
 url: /cs/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart as PNG – Kompletní průvodce převodem Excel do HTML pomocí Aspose.Cells
 
 Už jste se někdy zamýšleli, jak **export chart as PNG** přímo z Excel sešitu a zároveň převést celý list na čisté, responzivní HTML? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují web‑připravenou zprávu, která zobrazuje grafy bez manipulace s oddělenými soubory obrázků. Dobrou zprávou je, že Aspose.Cells to umožňuje snadno.
@@ -309,8 +305,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

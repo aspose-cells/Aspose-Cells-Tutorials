@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'den Veri Nasıl Dışa Aktarılır: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -160,12 +153,3 @@ Bu kılavuz, Aspose.Cells for .NET kullanarak Excel'den veri aktarmayı gösterm
 - **Ücretsiz Deneme**: [Aspose.Cells ile Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluğu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

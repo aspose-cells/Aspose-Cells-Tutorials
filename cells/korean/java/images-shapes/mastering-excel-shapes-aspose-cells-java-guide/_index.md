@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 도형 마스터하기: 완벽한 가이드
 
 ## 소개
@@ -192,11 +185,3 @@ Aspose.Cells의 고급 기능을 자세히 살펴보거나 Excel에서 다양한
 - **무료 체험**: 오늘 무료 체험판을 통해 실험을 시작해보세요.
 - **임시 면허**: 일시적으로 모든 기능에 대한 액세스 권한을 신청합니다.
 - **지원 포럼**: 토론에 참여하고 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Como gerar planilhas com Smart Markers – Guia completo em Java
 url: /pt/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como gerar planilhas com Smart Markers – Guia Completo em Java
 
 Já se perguntou **como gerar planilhas** automaticamente a partir de um único modelo Excel? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam de uma planilha separada para cada item em uma lista — pense em relatórios de funcionários, extratos mensais ou catálogos de produtos. A boa notícia? Os Smart Markers permitem fazer isso com apenas algumas linhas de código.
@@ -219,7 +215,6 @@ Sinta‑se à vontade para experimentar — troque a lista `Employee` por client
 
 ---
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -227,8 +222,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como automatizar Smart Markers do Excel com Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Como adicionar planilhas no Excel usando Aspose.Cells for Java: Guia completo](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Como converter Excel para PDF em Java usando Aspose.Cells: Guia passo a passo](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

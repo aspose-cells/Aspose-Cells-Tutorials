@@ -61,12 +61,6 @@ url: /ko/java/automation-batch-processing/aspose-cells-java-smart-markers-excel-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 스마트 마커: Java로 Excel 자동화
 
 ## 소개
@@ -278,12 +272,3 @@ A: 마커 이름이 데이터 소스 이름과 정확히 일치하는지 확인�
 - [Aspose.Cells Java 마스터하기: 스마트 마커 및 수식을 구현하여 Excel 자동화](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Aspose.Cells Java 마스터: 워크북 인스턴스화 및 데이터 조작을 위한 스마트 마커 활용](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
 - [Aspose.Cells Java와 스마트 마커를 사용한 동적 Excel 보고서 생성](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

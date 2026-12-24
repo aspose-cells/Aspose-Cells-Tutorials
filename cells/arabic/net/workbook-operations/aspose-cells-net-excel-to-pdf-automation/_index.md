@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة تحويل Excel إلى PDF باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -176,12 +169,3 @@ workbook.Save(outputDir + "/outputMINIFSAndMAXIFS.pdf", options);
 - **يدعم:** انضم إلى المجتمع واطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 استمتع بقوة Aspose.Cells لـ .NET وقم بتغيير طريقة تعاملك مع بيانات Excel اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

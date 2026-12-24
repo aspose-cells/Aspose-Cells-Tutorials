@@ -67,10 +67,6 @@ url: /zh-hant/java/advanced-features/aspose-cells-java-excel-external-data-conne
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 建立 Excel 資料連接
 
 在現代以資料為中心的應用程式中，**建立 Excel 資料連接** 可程式化地直接從資料庫提取即時資料至活頁簿。加入 Aspose.Cells Maven 相依性可提供單一、文件完善的 API，處理從列出現有連接到擷取完整連接字串的所有工作——且不需在伺服器上安裝 Microsoft Office。本教學將帶您完成設定、取得以及實務使用，讓您能自信地將 Excel 與 SQL 後端整合。
@@ -261,11 +257,3 @@ A: 有效的 Aspose.Cells 授權會移除評估限制，並啟用完整功能。
 - [從 Excel 提取 URL – 使用 Aspose.Cells for Java 載入資料連接](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
 - [Aspose.Cells Java：精通 Excel 活頁簿連接以進行資料整合與分析](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [使用 Aspose.Cells for Java 修改 Excel 資料連接 – 步驟指南](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

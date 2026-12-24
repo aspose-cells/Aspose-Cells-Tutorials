@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: 버전 표시 및 공유 통합 문서 만들기
 
 Java 애플리케이션에서 Excel 파일의 모든 기능을 활용하고 싶으신가요? 라이브러리 버전을 추적하거나 공유 통합 문서를 효율적으로 관리하는 데 어려움을 겪고 계신가요? 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 버전을 표시하고 공유 통합 문서를 생성하는 방법을 안내하여 이 강력한 도구를 최대한 활용할 수 있도록 도와드립니다.
@@ -175,11 +168,3 @@ A: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 더 복�
 - **임시 면허:** [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 
 이 가이드를 따라 하면 이제 Aspose.Cells for Java를 프로젝트에 효율적으로 통합하고 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

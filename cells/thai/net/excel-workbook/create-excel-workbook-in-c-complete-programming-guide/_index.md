@@ -48,10 +48,6 @@ title: สร้าง Excel Workbook ด้วย C# – คู่มือก�
 url: /th/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **create Excel workbook** ใน C# ทำอย่างไรโดยไม่ต้องต่อสู้กับ COM interop หรือเทคนิค CSV ที่ยุ่งยาก? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาจำนวนมากต้องการวิธีที่สะอาดและเป็น .NET‑native เพื่อสร้างไฟล์ .xlsx ใส่ตัวเลขลงในเซลล์ แล้วส่งออกค่าดังกล่าวเป็นสตริงที่จัดรูปแบบอย่างสวยงาม  
@@ -276,8 +272,3 @@ Formatted cell value: 12345.68
 - [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

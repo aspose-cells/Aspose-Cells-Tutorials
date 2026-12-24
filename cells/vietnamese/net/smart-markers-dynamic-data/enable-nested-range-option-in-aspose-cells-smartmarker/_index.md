@@ -33,10 +33,6 @@ title: Bật tùy chọn Phạm vi lồng nhau trong Aspose.Cells SmartMarker
 url: /vi/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kích hoạt tùy chọn Phạm vi Lồng nhau trong Aspose.Cells SmartMarker
 
 Bạn đã bao giờ tự hỏi cách **bật tùy chọn phạm vi lồng nhau** trong Aspose.Cells SmartMarkerProcessor chưa? Kích hoạt tính năng này cho phép bạn làm việc với dữ liệu phân cấp như đơn đặt hàng và các mục chi tiết một cách suôn sẻ.  
@@ -247,8 +243,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Xử lý Đối tượng Lồng nhau với Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Điền dữ liệu lồng nhau vào Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Điền dữ liệu lồng nhau vào Excel Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

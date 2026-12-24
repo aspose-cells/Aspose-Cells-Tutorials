@@ -44,10 +44,6 @@ title: Créer un classeur à partir d’un XLSX avec le SmartMarkerProcessor d�
 url: /fr/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur à partir d'un XLSX avec Aspose.Cells SmartMarkerProcessor
 
 Vous avez déjà eu besoin de **créer un classeur à partir d'un XLSX** mais vous ne saviez pas quel appel d'API utiliser en premier ? Vous n'êtes pas seul—la plupart des développeurs rencontrent ce problème lorsqu'ils passent d'une simple lecture de fichier à un moteur de modèles complet.  
@@ -212,8 +208,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Comment créer des plages nommées à portée de classeur dans Excel avec Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automatisation Excel : créer un classeur et ajouter une ListBox avec Aspose.Cells pour .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

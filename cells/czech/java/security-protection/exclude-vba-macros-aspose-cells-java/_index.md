@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vyloučit makra VBA ze sešitů aplikace Excel pomocí Aspose.Cells pro Javu: Bezpečnostní průvodce
 
 ## Zavedení
@@ -198,11 +191,3 @@ Jste připraveni implementovat toto řešení? Začněte s bezplatnou zkušební
 
 3. **Co když můj sešit i po filtrování stále obsahuje VBA?**
    - Zkontrolujte správnou cestu k souboru a ověřte, že `LoadOptions` jsou správně nakonfigurovány.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

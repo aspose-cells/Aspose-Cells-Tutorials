@@ -25,10 +25,6 @@ title: Hogyan bővítsük a tömböt C#-ban az Aspose.Cells használatával – 
 url: /hu/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan bővítsük a tömböt C#-ban az Aspose.Cells segítségével – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan bővítsünk tömböt** egy Excel‑lapon C#‑ból anélkül, hogy zavaros ciklusokba bonyolódnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy kis állandó tömböt kell nagyobb oszlopba vagy sorba átalakítani a további számításokhoz. A jó hír? Az Aspose.Cells ezt szuper egyszerűvé teszi, és egyetlen Excel‑képlettel megoldható.
@@ -219,8 +215,3 @@ Van kérdésed az Aspose.Cells összetettebb szcenáriókkal kapcsolatban? Hagyj
 Boldog kódolást, és élvezd a kicsi tömbök nagy oszlopokká alakítását! 
 
 ![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

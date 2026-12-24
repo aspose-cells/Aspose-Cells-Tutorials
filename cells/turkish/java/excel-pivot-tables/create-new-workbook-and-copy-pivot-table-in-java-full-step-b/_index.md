@@ -59,10 +59,6 @@ title: Java’da Yeni Çalışma Kitabı Oluşturma ve Pivot Tabloyu Kopyalama �
 url: /tr/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Yeni Çalışma Kitabı Oluşturma ve Pivot Tablosunu Kopyalama – Tam Adım‑Adım Kılavuz
 
 Hiç **create new workbook** işlemini mevcut bir dosyadan karmaşık bir pivot tabloyu koruyarak nasıl yapacağınızı merak ettiniz mi? Excel sayfasına baktığınızda “Bu pivotu başka bir çalışma kitabına ihtiyacım var” diye düşündünüz ve başınızı kaşıdıysanız, yalnız değilsiniz. İyi haber, Aspose.Cells for Java ile sadece birkaç satır kodla bir pivot tabloyu çoğaltabilirsiniz.
@@ -254,8 +250,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

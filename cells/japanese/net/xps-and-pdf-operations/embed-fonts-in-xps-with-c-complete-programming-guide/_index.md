@@ -29,10 +29,6 @@ title: C#でXPSにフォントを埋め込む – 完全プログラミングガ
 url: /ja/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で XPS にフォントを埋め込む – 完全プログラミングガイド
 
 **XPS にフォントを埋め込む** 必要があって、どの API フラグを設定すれば良いか分からないことはありませんか？ あなただけではありません—PDF やその他のドキュメントを XPS 形式にエクスポートする際、多くの開発者が同じ壁にぶつかります。 良いニュースは、数行の C# と正しいオプションさえあれば、フォントを XPS ファイルにロックし、どこでも同じ描画結果を保証できるということです。
@@ -217,8 +213,3 @@ C# と **Aspose.PDF for .NET** を使って **XPS にフォントを埋め込む
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

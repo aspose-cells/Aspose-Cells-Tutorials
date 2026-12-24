@@ -36,10 +36,6 @@ title: Jak uložit sešit jako CSV a exportovat Excel do TXT s vlastním formát
 url: /cs/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit jako CSV a exportovat Excel do TXT s vlastním formátováním v C#
 
 Pokud potřebujete **uložit sešit jako CSV** a zároveň exportovat list jako prostý text a použít vlastní číselný formát, tento průvodce vám ukáže kompletní, připravené řešení. Uvidíte, jak zachovat číselnou přesnost, převést každou hodnotu buňky na velká písmena a pracovat s daty v japonském erovém kalendáři – vše pomocí Aspose.Cells pro .NET.
@@ -250,8 +246,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit sešit do textového CSV formátu](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Uložit sešit do textového CSV formátu](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Uložit sešit do textového CSV formátu](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

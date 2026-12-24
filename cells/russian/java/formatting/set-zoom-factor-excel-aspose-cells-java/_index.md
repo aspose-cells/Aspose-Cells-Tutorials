@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как установить коэффициент масштабирования рабочего листа с помощью Aspose.Cells для Java
 
 ## Введение
@@ -146,12 +139,3 @@ workbook.save(outDir + "ZoomFactor_out.xls");
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните совершенствовать обработку файлов Excel уже сегодня, используя мощные функции Aspose.Cells для Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

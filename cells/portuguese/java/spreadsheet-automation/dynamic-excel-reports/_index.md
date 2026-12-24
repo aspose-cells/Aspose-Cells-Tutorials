@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Relatórios dinâmicos do Excel
-
 
 Relatórios dinâmicos do Excel são uma maneira poderosa de apresentar dados que podem se adaptar e atualizar conforme suas informações mudam. Neste guia, exploraremos como criar relatórios dinâmicos do Excel usando a API Aspose.Cells para Java. 
 
@@ -88,7 +81,6 @@ Relatórios dinâmicos do Excel são um recurso valioso para empresas que depend
 
 Agora você tem a base para criar relatórios dinâmicos personalizados para suas necessidades específicas. Experimente diferentes recursos e você estará no caminho certo para criar relatórios poderosos do Excel baseados em dados.
 
-
 ## Perguntas frequentes
 
 ### 1. Qual é a vantagem de usar Aspose.Cells para Java?
@@ -110,12 +102,3 @@ O tamanho dos seus relatórios dinâmicos pode ser limitado pela memória dispon
 ### 5. Posso exportar relatórios dinâmicos para outros formatos?
 
 Sim, o Aspose.Cells para Java permite que você exporte seus relatórios dinâmicos do Excel para vários formatos, incluindo PDF, HTML e mais, para fácil compartilhamento e distribuição.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

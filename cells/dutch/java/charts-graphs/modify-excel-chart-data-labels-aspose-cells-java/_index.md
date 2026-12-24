@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevenslabels in Excel-grafieken wijzigen met Aspose.Cells Java
 
 ## Invoering
@@ -202,11 +195,3 @@ Ontdek de extra functies die Aspose.Cells biedt, zoals het helemaal opnieuw make
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door Aspose.Cells voor Java te gebruiken, kunt u uw Excel-gerelateerde workflows nauwkeurig en eenvoudig automatiseren en verbeteren. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

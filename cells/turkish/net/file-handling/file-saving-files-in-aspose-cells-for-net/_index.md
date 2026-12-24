@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Cells'te Dosyaları Kaydetme
 
 ## giriiş
@@ -144,11 +138,3 @@ XLS, XLSX, XLSB, ODS, PDF ve daha fazlası gibi çeşitli formatları destekler.
 
 ### Aspose.Cells için desteği nereden bulabilirim?  
 Yardım alabilirsiniz [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

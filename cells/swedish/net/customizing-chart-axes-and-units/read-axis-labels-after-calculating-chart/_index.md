@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs axeletiketter efter att ha beräknat diagrammet
 
 ## Introduktion
@@ -153,11 +147,3 @@ Du kan besöka Aspose-forumet för support [här](https://forum.aspose.com/c/cel
 
 ### Kan jag få en tillfällig licens?
 Ja! Aspose erbjuder en tillfällig licens som du kan begära från [den här länken](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

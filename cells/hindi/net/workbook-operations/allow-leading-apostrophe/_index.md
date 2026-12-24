@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके कार्यपुस्तिका में लीडिंग एपोस्ट्रोफ़ की अनुमति दें
 
 ## परिचय
@@ -120,11 +114,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 ए `WorkbookDesigner` Aspose.Cells में एक क्लास है जिसका उपयोग टेम्पलेट एक्सेल फाइलों के साथ काम करने के लिए किया जाता है जिसमें डेटा बाइंडिंग के लिए स्मार्ट मार्कर होते हैं।
 ### यदि मेरे कोई प्रश्न हों तो मैं सहायता कहां से प्राप्त कर सकता हूं?  
 आप Aspose सहायता फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न या समस्या के लिए सहायता हेतु संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

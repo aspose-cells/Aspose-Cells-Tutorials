@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 OLE 개체를 관리하는 방법 가이드
 
 ## Aspose.Cells for .NET을 사용하여 내장 OLE 개체의 클래스 식별자를 가져오고 설정하는 방법
@@ -158,11 +151,3 @@ wb.Save("updatedWorkbook.xls");
 - **무료 체험**: Aspose.Cells 기능을 테스트하려면 평가판을 다운로드하세요. [여기](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 평가 목적으로 임시 라이센스를 요청합니다. [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 추가 도움이 필요하면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

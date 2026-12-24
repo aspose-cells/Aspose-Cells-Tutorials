@@ -69,10 +69,6 @@ url: /hu/java/charts-graphs/create-sparklines-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre szikra diagramokat az Excelben az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -289,10 +285,3 @@ A: Látogassa meg a hivatalos támogatási fórumot, vagy tekintse meg az alább
 - [Excel munkafüzetek és diagramok létrehozása az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [Az Aspose.Cells Java mestersége az Excel diagram testreszabásához: Teljes útmutató](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Dinamikus Excel diagramok létrehozása az Aspose.Cells Java-val: Fejlesztőknek szóló átfogó útmutató](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

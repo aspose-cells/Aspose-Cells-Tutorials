@@ -69,12 +69,6 @@ url: /ru/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу Excel с помощью Aspose.Cells для Java: добавление формы метки
 
 ## Введение
@@ -280,12 +274,3 @@ Aspose.Cells может использоваться в различных ре�
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

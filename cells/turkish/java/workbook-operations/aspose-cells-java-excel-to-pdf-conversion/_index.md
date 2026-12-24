@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Nasıl Uygulanır: Sürümleme ile Excel'i PDF'ye Dönüştürme
 
 ## giriiş
@@ -190,11 +183,3 @@ Excel dosyalarınızda grafik dönüştürme veya veri işleme gibi Aspose.Cells
 - Destek: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuz, Excel dosyalarını PDF'ye dönüştürmek için Aspose.Cells for Java'nın kullanımına ilişkin kapsamlı bir genel bakış sunarak, bu çözümü etkili bir şekilde uygulamak için gereken araçlara ve bilgiye sahip olmanızı sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

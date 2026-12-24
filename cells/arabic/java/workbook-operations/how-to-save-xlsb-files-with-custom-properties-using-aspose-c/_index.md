@@ -55,10 +55,6 @@ title: كيفية حفظ ملفات xlsb مع خصائص مخصصة باستخد
 url: /ar/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ ملفات xlsb مع خصائص مخصصة باستخدام Aspose.Cells للـ Java
 
 إذا كنت بحاجة إلى معرفة **how to save xlsb** مع الحفاظ على البيانات الوصفية الإضافية، فإن هذا الدليل يقدم لك حلاً كاملاً وجاهزًا للتنفيذ. ستتعلم كيفية إنشاء دفتر عمل، إضافة خاصية مخصصة، وكتابة تلك الخاصية بحيث تبقى بعد تحويل XLSB.  
@@ -263,7 +259,6 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 
 * **how to add property** إلى المخططات أو النطاقات المسماة
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -271,8 +266,3 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 - [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [كيفية حفظ دفتر عمل Excel في Java باستخدام Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [كيفية حفظ XLSB مع خاصية مخصصة – دليل خطوة بخطوة C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

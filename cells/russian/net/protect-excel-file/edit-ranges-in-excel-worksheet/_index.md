@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Редактировать диапазоны на листе Excel
 
 ## Введение
@@ -158,11 +152,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 
 ### Где я могу найти более подробную информацию об Aspose.Cells?  
 Вы можете изучить полную документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

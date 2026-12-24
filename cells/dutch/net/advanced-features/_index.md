@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Geavanceerde Excel-functies in Aspose.Cells voor .NET
 
 Wanneer basisbewerking van spreadsheets niet voldoende is, biedt Aspose.Cells voor .NET uitgebreide ondersteuning voor de meest geavanceerde functies van Excel. Deze tutorials verkennen geavanceerde functionaliteit die standaardwerkmappen transformeert tot krachtige zakelijke tools met verbeterde interactiviteit, dataconnectiviteit en automatiseringsmogelijkheden. Leer hoe u professionele Excel-oplossingen implementeert die het volledige potentieel van Microsofts spreadsheetplatform benutten.
@@ -19,7 +12,6 @@ Wanneer basisbewerking van spreadsheets niet voldoende is, biedt Aspose.Cells vo
 U ontdekt technieken voor het werken met slicers om interactieve datadashboards te maken, hyperlinks te beheren voor verbeterde navigatie, externe verbindingen te beheren om live datafeeds te onderhouden, VBA-macro's te manipuleren voor automatisering en aangepaste functies te implementeren om de rekenmogelijkheden uit te breiden. Deze geavanceerde functies stellen u in staat om geavanceerdere Excel-oplossingen te creëren die beter aansluiten op complexe zakelijke vereisten en gebruikersverwachtingen.
 
 Of u nu de gegevensfiltering met slicers wilt verbeteren, documentrelaties wilt onderhouden met hyperlinks, taken wilt automatiseren met VBA-code of de functionaliteit van Excel wilt uitbreiden met aangepaste implementaties, deze tutorials bieden de begeleiding die u nodig hebt om deze geavanceerde functies programmatisch onder de knie te krijgen met Aspose.Cells voor .NET.
-
 
 ## Geavanceerde functies tutorials
 
@@ -112,11 +104,3 @@ Leer hoe u Excel-sliceritems programmatisch kunt bijwerken met Aspose.Cells voor
 
 ### [Hoe u autofilter uit een tabel verwijdert en geavanceerde werkmaptaken afhandelt in C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 Leer hoe u een autofilter uit een Excel-tabel verwijdert en geavanceerde werkmaptaken uitvoert met C# en Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

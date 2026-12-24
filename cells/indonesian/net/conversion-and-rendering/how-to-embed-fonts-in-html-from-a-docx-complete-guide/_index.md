@@ -57,10 +57,6 @@ title: Cara Menyematkan Font di HTML dari DOCX – Panduan Lengkap
 url: /id/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font di HTML dari DOCX – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menyematkan font** saat Anda mengonversi file DOCX ke HTML? Anda bukan satu-satunya. Banyak pengembang mengalami masalah ketika HTML yang dihasilkan terlihat baik di mesin mereka tetapi rusak di mesin lain karena font yang diperlukan tidak ada. Kabar baiknya? Dengan beberapa baris kode Anda dapat menyematkan setiap font langsung ke dalam HTML sehingga tampil persis seperti dokumen Word asli—tanpa file font eksternal.
@@ -264,8 +260,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Memuat dan Mengekstrak Font dari File Excel Menggunakan Aspose.Cells Java: Panduan Lengkap](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cara Mengekstrak Font dari File Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

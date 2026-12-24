@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将箭头添加到形状
 
 ## 介绍
@@ -127,11 +121,3 @@ Aspose.Cells 是一款付费产品，但它提供了 [免费试用](https://rele
 当然！Aspose.Cells 支持各种形状，包括矩形、椭圆等等。
 ### 在哪里可以找到其他文档？
 您可以找到有关使用 Aspose.Cells for .NET 的全面文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

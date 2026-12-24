@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java
 
 ## Introduction
@@ -212,11 +205,3 @@ Through this tutorial, you've learned how to effectively create, load, and manip
 ## Resources
 - [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

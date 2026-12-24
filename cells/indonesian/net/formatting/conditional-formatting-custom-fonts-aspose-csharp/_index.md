@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pemformatan Bersyarat dengan Gaya Font Kustom Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -182,12 +175,3 @@ Siap mengubah keterampilan manajemen spreadsheet Anda? Mulailah menerapkan solus
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Cells-t](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja zawijania tekstu w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -220,11 +213,3 @@ A5: Możesz zwrócić się o pomoc na forum Aspose, gdzie wsparcia udzielają cz
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy dysponujesz już wszystkimi narzędziami i wiedzą, spróbuj wdrożyć zawijanie tekstu w swoich projektach Excela za pomocą Aspose.Cells dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

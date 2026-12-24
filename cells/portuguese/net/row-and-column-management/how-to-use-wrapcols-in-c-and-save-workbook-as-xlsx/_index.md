@@ -57,10 +57,6 @@ title: Como usar WRAPCOLS em C# e salvar a pasta de trabalho como XLSX
 url: /pt/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar WRAPCOLS em C# e salvar a pasta de trabalho como XLSX
 
 Se você precisa **how to use WRAPCOLS** para reorganizar dados em um arquivo Excel, este guia mostra uma solução completa e executável. Você verá um **excel wrapcols example**, aprenderá como **split range into rows** com WRAPROWS e terminará com **save workbook as XLSX** — tudo feito **programmatically**.
@@ -226,8 +222,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [como usar wrapcols em C# – Guia completo com Excel WRAPROWS & Recalcular Fórmulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Como usar WRAPCOLS em C# – Redimensionar um Array para uma Matriz no Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [Como usar WRAPCOLS – Guia completo para automação Excel em C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

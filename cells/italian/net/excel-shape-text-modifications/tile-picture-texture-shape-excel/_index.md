@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Immagine piastrellata come texture in forma in Excel
 
 ## Introduzione
@@ -92,11 +86,3 @@ Assolutamente! Puoi ripetere i passaggi per applicare texture diverse a diverse 
 Puoi chiedere aiuto al forum di supporto di Aspose per risolvere eventuali problemi o dubbi.
 ### Dove posso acquistare una licenza per Aspose.Cells?
 Puoi acquistare una licenza direttamente dal [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

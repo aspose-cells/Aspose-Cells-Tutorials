@@ -20,10 +20,6 @@ title: สร้างไฟล์ Excel ด้วย C# อย่างเป�
 url: /th/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Excel ด้วยโปรแกรม C# – คู่มือเต็ม
 
 เคยต้องการ **create Excel file programmatically** แต่ไม่แน่ใจว่าจะเริ่มต้นที่ไหน? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะสร้างเครื่องมือรายงาน, ส่งออกข้อมูลจากเว็บ API, หรือเพียงแค่ทำให้สเปรดชีตประจำวันทำงานอัตโนมัติ การเชี่ยวชาญงานนี้สามารถช่วยคุณประหยัดเวลาหลายชั่วโมงจากการทำงานด้วยมือ
@@ -209,8 +205,3 @@ sheet.Cells["C3"].PutValue(12345);
 อย่าลังเลที่จะทดลอง—เปลี่ยนสตริง, เปลี่ยนที่อยู่เซลล์, หรือลองรูปแบบการบันทึกอื่น (CSV, PDF, ฯลฯ) รูปแบบพื้นฐานยังคงเหมือนเดิม และด้วย Aspose.Cells คุณมีเครื่องมือที่ทรงพลังอยู่ในมือ
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และสเปรดชีตของคุณเป็นระเบียบเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

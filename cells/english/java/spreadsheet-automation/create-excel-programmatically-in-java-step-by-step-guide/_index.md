@@ -43,10 +43,6 @@ title: Create Excel programmatically in Java – Step‑by‑Step Guide
 url: /java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel programmatically in Java – Complete Guide
 
 Ever needed to **create Excel programmatically** but weren’t sure where to start? In my experience, the biggest roadblock is figuring out how to *write numeric value* with the exact precision you need while still being able to **save workbook Excel** files without a hitch.  
@@ -217,17 +213,10 @@ Each of those topics builds on the foundation we’ve laid here, so feel free to
 
 **Congratulations!** You’ve just mastered the essential steps to **create Excel programmatically** in Java, from inserting a numeric value to controlling digit precision and finally **saving the Excel file**. Keep playing with the API—there’s a whole world of spreadsheet automation waiting for you. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

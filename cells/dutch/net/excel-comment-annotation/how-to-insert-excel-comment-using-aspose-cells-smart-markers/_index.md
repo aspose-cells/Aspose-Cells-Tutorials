@@ -56,10 +56,6 @@ title: Hoe een Excel-opmerking in te voegen met behulp van Aspose.Cells smart ma
 url: /nl/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-opmerking in te voegen met Aspose.Cells smart markers
 
 Als je programmatically **Excel-opmerking moet invoegen**, bieden Aspose.Cells smart markers een schone, data‑gedreven manier om dit te doen. In deze tutorial zie je precies **hoe je een opmerking toevoegt** aan een werkblad door een smart‑marker placeholder te plaatsen, een model te bouwen en de markers te verwerken. Het volledige, uitvoerbare voorbeeld werkt met .NET 6+ en de nieuwste Aspose.Cells for .NET bibliotheek.
@@ -248,8 +244,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Opmerkingcel toevoegen in Excel met Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Opmerking toevoegen aan Excelcel met Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [Hoe een opmerking in Excel in te voegen met Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

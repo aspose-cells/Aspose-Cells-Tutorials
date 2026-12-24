@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com hiperlinks no Excel
 
 ## Introdução
@@ -35,11 +29,3 @@ Aprenda a adicionar links para arquivos externos no Excel usando o Aspose.Cells 
 Aprenda a adicionar links internos a células em planilhas do Excel usando o Aspose.Cells para .NET. Aprimore a navegação em suas planilhas sem esforço.
 ### [Adicionar link para URL no Excel](./add-link-to-url/)
 Descubra como adicionar facilmente um hiperlink de URL no Excel usando o Aspose.Cells para .NET com este tutorial detalhado. Simplifique suas planilhas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

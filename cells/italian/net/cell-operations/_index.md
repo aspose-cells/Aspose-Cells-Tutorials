@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Operazioni sulle celle con Aspose.Cells per .NET
 
 ## Introduzione
@@ -107,11 +100,3 @@ Padroneggia il processo di aggiornamento dei registri della cronologia delle rev
 
 ### [Come scrivere date in Excel con C# – Guida completa alla programmazione](./how-to-write-date-excel-in-c-complete-programming-guide/)
 Scopri come inserire e formattare correttamente le date in file Excel usando Aspose.Cells per .NET con esempi di codice C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

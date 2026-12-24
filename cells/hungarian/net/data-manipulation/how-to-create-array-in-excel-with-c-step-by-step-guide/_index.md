@@ -24,10 +24,6 @@ title: Hogyan hozzunk létre tömböt az Excelben C#-val – Lépésről lépés
 url: /hu/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre tömböt Excelben C#‑vel – Lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál már azon, **hogyan hozzunk létre tömböt** Excelben C#‑vel anélkül, hogy órákat töltenél a dokumentáció átböngészésével? Nem vagy egyedül. Sok fejlesztő akad el, amikor dinamikus spill tartományra, gyors trigonometrikus értékre vagy egyszerűen egy tiszta XLSX fájlra van szüksége, amely a lemezen tárolódik. Ebben az útmutatóban azonnal megoldjuk a problémát – egy apró munkafüzetet építve, amely egy kiterjesztett tömbképletet ír, beilleszti a kotangens számítást, és mindent XLSX fájlként ment.
@@ -193,8 +189,3 @@ Az Aspose.Cells tiszteletben tartja a munkafüzet helyi beállításait. Ha egy 
 4. Mentsd el az eredményt a `SaveFormat.Xlsx`‑el, hogy univerzálisan olvasható fájlt kapj.
 
 Készen állsz a következő lépésre? Próbáld meg kicserélni a `COT(PI()/4)`‑et
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

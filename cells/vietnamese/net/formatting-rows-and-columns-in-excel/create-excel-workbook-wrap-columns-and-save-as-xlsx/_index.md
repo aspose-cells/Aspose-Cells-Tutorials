@@ -23,10 +23,6 @@ title: Tạo Sổ làm việc Excel – Bọc cột và Lưu dưới dạng XLSX
 url: /vi/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ làm việc Excel – Gói Cột và Lưu dưới dạng XLSX
 
 Bạn đã bao giờ cần **tạo sổ làm việc Excel** một cách lập trình và tự hỏi làm sao để dữ liệu vừa vặn gọn gàng trong một bố cục đa cột chưa? Bạn không phải là người duy nhất. Trong hướng dẫn này chúng ta sẽ đi qua việc tạo sổ làm việc, áp dụng công thức `WRAPCOLS` để **gói cột trong Excel**, buộc engine tính toán kết quả, và cuối cùng **lưu sổ làm việc dưới dạng XLSX** để bạn có thể mở nó trong bất kỳ chương trình bảng tính nào.
@@ -206,8 +202,3 @@ Bây giờ bạn đã biết **cách tạo đối tượng sổ làm việc Exce
 - Tích hợp logic này vào một endpoint ASP.NET Core để người dùng có thể tải xuống báo cáo tùy chỉnh chỉ với một cú nhấp.
 
 Bạn có thể tự do điều chỉnh số cột, phạm vi nguồn, hoặc đường dẫn xuất để phù hợp với nhu cầu dự án của mình. Nếu gặp bất kỳ vấn đề nào, hãy để lại bình luận bên dưới—chúc lập trình vui!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

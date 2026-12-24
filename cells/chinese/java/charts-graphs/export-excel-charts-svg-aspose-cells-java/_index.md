@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 将 Excel 图表导出为 SVG
 
 ## 介绍
@@ -153,11 +146,3 @@ chart.toImage(outDir + "ECharttoSVG_out.svg", opts);
 - **购买许可证：** [Aspose 购买](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证：** [Aspose 试用版](https://releases.aspose.com/cells/java/)
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

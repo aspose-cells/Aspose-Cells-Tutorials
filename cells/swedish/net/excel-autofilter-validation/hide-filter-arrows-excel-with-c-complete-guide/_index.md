@@ -24,10 +24,6 @@ title: Dölj filterpilar i Excel med C# – Komplett guide
 url: /sv/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj filterpilar i Excel – Komplett guide
 
 Har du någonsin funderat på hur du **döljer filterpilar i Excel** utan att manuellt klicka på varje kolumn? Du är inte ensam – de där små rullgardinspilarna kan vara störande när du bäddar in ett kalkylblad i en rapport eller delar en fil med icke‑tekniska användare. Den goda nyheten är att du kan stänga av dem programmässigt med bara några rader C#.
@@ -261,8 +257,3 @@ Härifrån kan du utforska relaterade ämnen som **load excel file c#** för mas
 Lycka till med kodandet, och må dina kalkylblad förbli prydliga! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

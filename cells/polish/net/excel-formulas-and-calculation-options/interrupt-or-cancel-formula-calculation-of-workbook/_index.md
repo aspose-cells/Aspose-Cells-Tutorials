@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przerwij lub anuluj obliczenia formuły skoroszytu
 
 ## Wstęp
@@ -89,12 +83,3 @@ Wcale nie! Aspose.Cells zapewnia doskonałą dokumentację i przykłady, które 
 Tak! Możesz stosować różne logikę i obliczenia w zależności od potrzeb aplikacji, w tym warunki przerywania obliczeń, jak pokazano w tym samouczku.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Możesz uzyskać pomoc poprzez forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

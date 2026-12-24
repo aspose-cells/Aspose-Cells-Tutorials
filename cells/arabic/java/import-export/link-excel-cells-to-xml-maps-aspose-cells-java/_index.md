@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ربط خلايا Excel بخرائط XML باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -156,11 +149,3 @@ A1: يوصى باستخدام Java 8 أو أعلى لضمان التوافق م�
 - **نسخة تجريبية مجانية:** [تنزيل النسخة المجانية](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [احصل على رخصتك المؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Hoe Excel aangepaste eigenschappen te beheren in C# – een stapsgewijze 
 url: /nl/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel aangepaste eigenschappen tutorial – volledige gids voor C#-ontwikkelaars
 
 Als je metadata zoals beoordelaarsnamen, versienummers of projectidentifiers binnen een Excel-werkmap moet opslaan, laat deze **excel custom properties tutorial** je precies zien hoe je dat doet met C#. Aan het einde van de gids kun je aangepaste eigenschappen toevoegen, ophalen en behouden in een *.xlsb* bestand met behulp van de Aspose.Cells bibliotheek.
@@ -256,8 +252,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Excel‑werkmap – Voeg aangepaste eigenschappen toe en sla op als XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Hoe aangepaste documenteigenschappen in Excel te benaderen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Beheers Excel‑aangepaste eigenschappen met Aspose.Cells .NET voor verbeterd datamanagement](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

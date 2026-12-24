@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用查詢資料來源讀寫表
 
 ## 介紹
@@ -97,11 +91,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，旨在建立、讀取和�
 您可以找到完整的文檔 [這裡](https://reference。aspose.com/cells/net/).
 ### 我該如何尋求 Aspose.Cells 的支援？  
 如有任何疑問或問題，您可以造訪 Aspose 支援論壇 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

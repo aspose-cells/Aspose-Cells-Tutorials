@@ -28,10 +28,6 @@ title: C#でXLSBを保存し、カスタムドキュメントプロパティを�
 url: /ja/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でXLSBを保存し、カスタム ドキュメント プロパティを追加する方法
 
 手間暇かけて追加したメタデータを失わずに **XLSB を保存する方法** を考えたことはありませんか？ あなただけではありません。多くのレポート パイプラインでは、バイナリ XLSB 形式は高速でコンパクトなため必須ですが、開発者は追加情報（プロジェクト ID、レビュー フラグ、バージョン スタンプなど）を添付する際に躓きがちです。  
@@ -203,8 +199,3 @@ C# を使用して **how to save XLSB** と **adding custom document properties*
 - [Aspose.Cells for .NET を使用して Excel のカスタム ドキュメント プロパティにアクセスする方法](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Aspose.Cells for Java を使用して カスタム Excel プロパティを PDF にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Aspose.Cells Java を使用して Excel ワークブックにカスタム コンテンツ タイプ プロパティを追加する方法](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

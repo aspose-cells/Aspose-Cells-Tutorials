@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ bảo vệ bảng tính Excel
 
 ## Giới thiệu
@@ -33,18 +27,9 @@ Nếu bạn đang xử lý các trang tính Excel chỉ được bảo vệ (kh�
 
 Với các hướng dẫn này, bạn không chỉ học cách mở khóa và bỏ bảo vệ các trang tính Excel mà còn hiểu sâu hơn về các khả năng đa dạng của Aspose.Cells cho .NET. Cho dù là để sử dụng cá nhân hay trong môi trường chuyên nghiệp, những kỹ năng này sẽ nâng cao trải nghiệm Excel của bạn. Sẵn sàng để tìm hiểu sâu hơn? Hãy xem từng hướng dẫn được liên kết ở trên và thay đổi cách bạn xử lý các tệp Excel ngay hôm nay!
 
-
 ## Hướng dẫn 
 | Tiêu đề | Mô tả |
 | --- | --- |
 | [Mở khóa bảng tính Excel được bảo vệ bằng mật khẩu](./unlock-password-protected-excel-worksheet/) | Tìm hiểu cách mở khóa bảng tính Excel được bảo vệ bằng mật khẩu bằng Aspose.Cells cho .NET. Hướng dẫn từng bước bằng C#. |  
 | [Mở khóa trang tính Excel được bảo vệ](./unlock-protected-excel-sheet/) | Tìm hiểu cách mở khóa các trang tính Excel được bảo vệ bằng Aspose.Cells cho .NET trong hướng dẫn từng bước thân thiện với người mới bắt đầu này. |  
 | [Bỏ bảo vệ bảng tính Excel đơn giản](./unprotect-simple-excel-sheet/) | Tìm hiểu cách dễ dàng bỏ bảo vệ các trang tính Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này. Truy cập lại dữ liệu của bạn ngay lập tức. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

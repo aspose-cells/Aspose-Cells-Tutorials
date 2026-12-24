@@ -23,10 +23,6 @@ title: Como Inserir JSON em um Modelo do Excel – Passo a Passo
 url: /pt/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Inserir JSON em um Modelo Excel – Guia Completo
 
 Já se perguntou **como inserir JSON** em um modelo Excel sem escrever dezenas de linhas de código bagunçado? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando precisam alimentar dados dinâmicos — como uma lista de pessoas — em uma planilha pré‑projetada. A boa notícia? Com alguns passos simples você pode carregar um modelo Excel, injetar JSON bruto e deixar o motor SmartMarker fazer o trabalho pesado.
@@ -195,8 +191,3 @@ Todos esses se baseiam nos mesmos conceitos centrais que abordamos: carregar um 
 Percorremos **como inserir JSON** em um modelo Excel passo a passo, desde o carregamento do modelo até a gravação da planilha final. Agora você tem um trecho sólido, pronto para produção, que demonstra **load excel template**, **how to populate workbook**, e **populate workbook from json** — tudo em um fluxo coeso.
 
 Experimente, ajuste a carga JSON e veja o Aspose.Cells fazer o trabalho pesado por você. Se encontrar algum problema, revise a tabela “Armadilhas Comuns & Dicas Profissionais” ou deixe um comentário abaixo. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

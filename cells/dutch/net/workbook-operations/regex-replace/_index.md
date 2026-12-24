@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex vervangen in werkmap met Aspose.Cells
 
 ## Invoering
@@ -136,11 +130,3 @@ Aspose.Cells is gebouwd voor .NET; u kunt echter .NET-toepassingen op macOS uitv
 
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuning krijgen door de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor hulp en vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

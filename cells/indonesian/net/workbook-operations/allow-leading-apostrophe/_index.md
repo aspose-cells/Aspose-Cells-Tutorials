@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevezető aposztróf engedélyezése a munkafüzetben az Aspose.Cells használatával
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Természetesen! Ingyenes próbaverzióval kezdheted [itt](https://releases.aspos
 Egy `WorkbookDesigner` egy osztály az Aspose.Cells-ben, amelyet az adatkötéshez intelligens jelölőket tartalmazó Excel-sablonfájlok kezelésére használnak.
 ### Hol találok támogatást, ha kérdéseim vannak?  
 Látogass el az Aspose támogatási fórumára [itt](https://forum.aspose.com/c/cells/9) segítségért bármilyen kérdéssel vagy problémával kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

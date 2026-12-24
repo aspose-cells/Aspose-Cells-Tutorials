@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod řetězců na čísla v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -147,11 +140,3 @@ A5: Aspose.Cells podporuje různá lokace; zajistěte správné nastavení pro s
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu jste nyní vybaveni k efektivnímu zpracování převodů řetězců na čísla pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

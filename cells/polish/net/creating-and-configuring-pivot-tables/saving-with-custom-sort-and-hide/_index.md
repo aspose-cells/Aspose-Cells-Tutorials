@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie tabel przestawnych z niestandardowym sortowaniem i ukrywaniem w .NET
 
 ## Wstęp
@@ -116,11 +110,3 @@ O licencję tymczasową możesz się ubiegać za pośrednictwem [tymczasowa stro
 W przypadku pytań lub problemów możesz odwiedzić stronę [Forum Aspose](https://forum.aspose.com/c/cells/9), gdzie znajdziesz wsparcie społeczności i zespołu Aspose.
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.Cells?
 Tak! Możesz pobrać bezpłatną wersję próbną Aspose.Cells, aby przetestować jej funkcje przed dokonaniem zakupu. Odwiedź [strona z bezpłatną wersją próbną](https://releases.aspose.com/) aby zacząć.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determinar si el tamaño del papel de la hoja de cálculo es automático
 
 ## Introducción
@@ -119,11 +113,3 @@ Como se muestra en la guía, puedes consultar el `IsAutomaticPaperSize` propieda
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?
 Puede encontrar documentación completa y tutoriales. [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

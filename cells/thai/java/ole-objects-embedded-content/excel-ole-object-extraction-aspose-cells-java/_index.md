@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแยกวัตถุ OLE จาก Excel ด้วย Aspose.Cells ใน Java
 
 ### การแนะนำ
@@ -214,12 +207,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose.Cells]
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะใช้ประโยชน์จากความสามารถของ Aspose.Cells Java เพื่อแยกวัตถุ OLE และปรับปรุงเวิร์กโฟลว์การประมวลผลข้อมูลของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

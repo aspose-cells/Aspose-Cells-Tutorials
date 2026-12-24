@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 自动执行 Excel 任务：综合指南
 
 您是否希望使用 C# 简化 Excel 操作？无论是生成报告还是处理大型数据集， **Aspose.Cells for .NET** 提供了一个强大的解决方案。本教程将指导您完成工作簿和工作表的操作，并演示如何在应用程序中使用匿名自定义对象。
@@ -156,12 +149,3 @@ designer.Workbook.Save(outputPath);
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 现在您已经掌握了使用 Aspose.Cells for .NET 自动执行 Excel 任务的知识，请开始构建您的应用程序并看看您可以节省多少时间！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

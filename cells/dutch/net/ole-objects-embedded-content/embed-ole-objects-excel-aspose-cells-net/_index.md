@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # OLE-objecten invoegen met Aspose.Cells .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -198,11 +191,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing in uw volgende project
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze tutorial is bedoeld om je te begeleiden bij de nuances van het invoegen van OLE-objecten met Aspose.Cells voor .NET, en biedt zowel technische diepgang als praktische inzichten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

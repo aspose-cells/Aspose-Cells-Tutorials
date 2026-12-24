@@ -8,12 +8,6 @@ url: /ru/java/cell-operations/
 weight: 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Текст в числа Excel – Руководства по манипуляции ячейками для Aspose.Cells Java
 
 Наши руководства по операциям с ячейками предоставляют практические пошаговые инструкции по работе с электронными таблицами Excel в Java. Независимо от того, нужно ли вам **convert text to numbers Excel**, retrieve Excel data Java, insert multiple rows java, set column width java или преобразовать индекс ячейки в имя, вы найдете пошаговые примеры, показывающие, как точно выполнить каждую задачу с помощью Aspose.Cells for Java. Каждый гид включает готовый к запуску Java‑код, рекомендации по лучшим практикам и реальные сценарии, чтобы вы могли быстро создавать надёжные решения для электронных таблиц.
@@ -98,11 +92,3 @@ weight: 4
 **Последнее обновление:** 2026-02-19  
 **Тестировано с:** Aspose.Cells for Java (latest release)  
 **Автор:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

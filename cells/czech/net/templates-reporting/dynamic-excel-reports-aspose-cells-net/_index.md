@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí dynamických excelových reportů s inteligentními značkami a grafy pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -183,11 +176,3 @@ A3: Mezi problémy patří spotřeba paměti a pomalý výkon. Optimalizujte zpr
 - **Podpora**V případě dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Nyní, když máte tyto znalosti, implementujte tyto funkce do svých projektů pro zefektivnění reportingu dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

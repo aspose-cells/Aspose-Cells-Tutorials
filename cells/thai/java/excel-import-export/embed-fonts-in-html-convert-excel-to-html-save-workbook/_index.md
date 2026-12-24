@@ -47,10 +47,6 @@ title: ฝังแบบอักษรใน HTML – แปลง Excel เ�
 url: /th/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน HTML – แปลง Excel เป็น HTML & บันทึกเวิร์กบุ๊ก
 
 เคยต้องการ **ฝังฟอนต์ใน HTML** เมื่อคุณ *แปลง Excel เป็น HTML* ไหม? บางทีคุณอาจกำลังสร้างพอร์ทัลรายงานและฟอนต์เว็บเริ่มต้นไม่เพียงพอ ข่าวดีคือคุณไม่จำเป็นต้องยอมรับลุคที่ธรรมดาและไม่มีสีสัน—Aspose.Cells ให้คุณบรรจุแบบอักษรที่ใช้ในสเปรดชีตลงในไฟล์ HTML ที่สร้างขึ้นโดยตรง
@@ -235,8 +231,3 @@ System.out.println("HTML file with embedded fonts created at: " + outputPath);
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

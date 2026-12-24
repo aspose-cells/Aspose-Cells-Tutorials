@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как извлечь цвета условного форматирования с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -186,12 +179,3 @@ Console.WriteLine(c.Name);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите подробнее и начните внедрять Aspose.Cells в свои проекты уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

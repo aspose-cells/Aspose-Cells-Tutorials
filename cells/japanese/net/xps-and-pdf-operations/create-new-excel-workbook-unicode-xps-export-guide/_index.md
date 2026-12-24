@@ -60,10 +60,6 @@ title: 新規Excelブック作成 – Unicode と XPS エクスポートガイ�
 url: /ja/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しい Excel ワークブックの作成 – Unicode と XPS エクスポートガイド
 
 **create new excel workbook** が、特殊文字を扱いつつ XPS ファイルとして印刷可能にしたいと考えたことはありませんか？ あなただけではありません。多くの開発者が、Unicode グリフ（たとえばバリエーションセレクタ付きの日本語漢字）を Excel のセルに格納し、そして高精細な XPS ドキュメントとして出力しようとしたときに壁にぶつかります。
@@ -238,14 +234,8 @@ A: 影響は最小です。Aspose.Cells は文字列処理を効率的に行い�
 
 ![XPS 出力で特殊 Unicode 文字が表示されたスクリーンショット – create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## 次に学ぶべきこと
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

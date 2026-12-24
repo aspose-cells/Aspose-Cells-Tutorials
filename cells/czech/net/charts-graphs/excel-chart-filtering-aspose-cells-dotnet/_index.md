@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak filtrovat grafy z excelových sešitů pomocí Aspose.Cells .NET pro vylepšené zpracování dat
 
 ## Zavedení
@@ -165,11 +158,3 @@ Pravidelně navštěvujte [Dokumentace Aspose](https://reference.aspose.com/cell
 - **Dokumentace:** Prozkoumejte průvodce na [Dokumentace Aspose](https://reference.aspose.com/cells/net/).
 - **Stáhnout:** Získejte nejnovější verzi Aspose.Cells z [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Nákup a zkušební verze:** Zvažte nákup nebo bezplatnou zkušební verzi prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy) a [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

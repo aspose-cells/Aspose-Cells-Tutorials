@@ -53,10 +53,6 @@ title: Přidat komentář do buňky v Excelu pomocí Aspose.Cells C#
 url: /cs/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání komentáře do buňky Excel pomocí Aspose.Cells C#
 
 Už jste se někdy zamýšleli, jak **přidat komentář do buňky Excel** bez ručního otevírání souboru? Nejste v tom sami — mnoho vývojářů narazí na tento problém při automatizaci generování reportů nebo kontrolních listů. Dobrá zpráva? S engine Smart Marker v Aspose.Cells můžete vložit komentář do libovolné buňky jediným řádkem C# kódu.
@@ -221,8 +217,3 @@ Máte další scénáře, které vás zajímají — například přidání 
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

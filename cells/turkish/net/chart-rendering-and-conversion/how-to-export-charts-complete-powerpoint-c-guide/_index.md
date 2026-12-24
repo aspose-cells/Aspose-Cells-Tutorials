@@ -56,10 +56,6 @@ title: Grafikleri Dışa Aktarma – Tam PowerPoint C# Rehberi
 url: /tr/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint C# ile Grafik Dışa Aktarma – Tam Rehber
 
 PowerPoint sunumundan **grafikleri dışa aktarmanın** ardından daha sonra düzenleme yeteneğini kaybetmeden nasıl yapabileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama sürecinde grafik verileri PPTX içinde bulunur ve dosyayı birine gönderdiğinizde alıcı genellikle bir değeri değiştirmek ya da bir etiketi güncellemek zorunda kalır. İyi haber şu ki, birkaç satır C# kodu ile düzenlenebilirliği koruyabilir ve aynı anda gömülü OLE nesnelerini de dışa aktarabilirsiniz.
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak ya
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Apply Themes to Excel Charts Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

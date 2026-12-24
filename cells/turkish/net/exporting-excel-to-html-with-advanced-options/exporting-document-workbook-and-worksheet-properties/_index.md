@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Belge Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'ye Aktarma
 
 ## giriiş
@@ -144,11 +138,3 @@ Aspose.Cells, PDF, CSV, XML ve diğerleri dahil olmak üzere çeşitli formatlar
 
 ### Deneme sürümü mevcut mu?  
 Evet, Aspose.Cells'in ücretsiz deneme sürümünü şu adresten edinebilirsiniz: [web sitesi](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีป้องกันการส่งออกแผ่นงานที่ซ่อนไว้โดยใช้ Aspose.Cells Java
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญในการจัดการไฟล์ Excel ด้วยโปรแกรมอย่างมีประสิทธิภาพเป็นสิ่งสำคัญสำหรับธุรกิจและนักพัฒนา บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java เพื่อป้องกันการส่งออกเวิร์กชีตที่ซ่อนอยู่จากไฟล์ Excel เพื่อให้แน่ใจว่าผลลัพธ์จะออกมาสะอาด
@@ -177,11 +170,3 @@ A5: แน่นอน Aspose.Cells จัดการและส่งออ�
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดได้ที่ [เอกสารประกอบ Aspose](https://reference-aspose.com/cells/java/).
 - **ดาวน์โหลด**:รับเวอร์ชันล่าสุดของ Aspose.Cells จาก [การเปิดตัว](https://releases-aspose.com/cells/java/).
 - **ซื้อ**:หากต้องการเข้าถึงแบบเต็มรูปแบบ โปรดพิจารณาซื้อใบอนุญาตผ่าน [การซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

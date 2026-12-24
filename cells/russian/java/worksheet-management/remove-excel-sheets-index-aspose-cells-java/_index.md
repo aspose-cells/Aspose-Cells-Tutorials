@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное удаление листов Excel по индексу с помощью Aspose.Cells для Java
 ## Введение
 Программное управление книгами Excel может быть сложным, особенно когда вам нужно эффективно удалить ненужные листы. В этом руководстве показано, как использовать **Aspose.Cells для Java** для быстрого и эффективного удаления рабочих листов по их индексу.
@@ -135,11 +128,3 @@ A: Нет, но при работе с очень большими рабочи�
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9)
 Мы надеемся, что этот урок поможет вам использовать весь потенциал Aspose.Cells для Java в ваших задачах по управлению данными. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

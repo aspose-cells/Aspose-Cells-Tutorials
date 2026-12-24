@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में Arrays कैसे आयात करें: एक चरण-दर-चरण मार्गदर्शिका
 
 क्या आप अपने एक्सेल स्प्रेडशीट में मैन्युअल रूप से डेटा दर्ज करने से थक गए हैं? इस कार्य को स्वचालित करने से आपका समय बच सकता है और त्रुटियाँ कम हो सकती हैं। यह मार्गदर्शिका आपको दिखाएगी कि एक्सेल फ़ाइलों में सीधे एरे आयात करने के लिए .NET के लिए Aspose.Cells का उपयोग कैसे करें।
@@ -180,12 +173,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड के साथ, अब आप अपनी परियोजनाओं में .NET के लिए Aspose.Cells का लाभ उठाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

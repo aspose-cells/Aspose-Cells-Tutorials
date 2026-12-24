@@ -78,10 +78,6 @@ url: /ja/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java を使用した Excel スライサー カスタマイズの習得
 
 ## はじめに
@@ -326,11 +322,3 @@ Aspose.Cells for Java を使用した Excel スライサー カスタマイズ�
 - [Excel ファイルを保存し、Aspose.Cells for Java を使用してスライサーを更新する](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Aspose Cells を使用して Java で Excel ブックブックをリフレッシュする方法](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [Aspose.Cells for Java の使用方法 – Excel にボタンを追加する](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

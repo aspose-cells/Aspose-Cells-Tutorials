@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ بيانات Excel والتحذير منها
 
 ## مقدمة
@@ -40,11 +34,3 @@ Aspose.Cells for .NET أداة فعّالة للتعامل مع جداول بي�
 تعرف على كيفية الحفاظ على بادئات علامات الاقتباس المفردة في خلايا Excel باستخدام Aspose.Cells لـ .NET من خلال هذا البرنامج التعليمي السهل خطوة بخطوة.
 ### [تحديد تحذير الفرز أثناء فرز البيانات في Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 رتّب بيانات Excel بسهولة باستخدام Aspose.Cells لـ .NET. تعلّم استراتيجيات خطوة بخطوة لإدارة بيانات Excel بفعالية في هذا البرنامج التعليمي الشامل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

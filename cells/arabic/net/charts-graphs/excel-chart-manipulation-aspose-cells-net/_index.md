@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة معالجة مخططات Excel باستخدام Aspose.Cells لـ .NET
 
 في مجال تحليل البيانات، يُعدّ تصوّر مجموعات البيانات المعقدة بفعالية أمرًا بالغ الأهمية. قد يكون نسخ المخططات أو تعديلها يدويًا في Excel أمرًا شاقًا ويستغرق وقتًا طويلًا. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لأتمتة هذه المهام بسهولة، مما يوفر وقتًا ثمينًا ويعزز الإنتاجية.
@@ -159,11 +152,3 @@ workbook.Save(OutputDir + "outputCopyChart.xlsx");
 - **نسخة تجريبية مجانية**:اختبار القدرات باستخدام [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم**:احصل على المساعدة بشأن أي مشكلات في [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

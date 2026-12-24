@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Büyük Excel Dosya Yükleme Karşılaştırması
 
 ## giriiş
@@ -192,12 +185,3 @@ Veri işleme kapasitenizi daha da artırmak için Aspose.Cells'in ek özellikler
 - **Destek Forumu:** [Aspose Desteğini ziyaret edin](https://forum.aspose.com/c/cells/9)
 
 Artık Aspose.Cells for .NET kullanarak büyük Excel dosyalarını kıyaslama konusunda bilgi sahibi olduğunuza göre, deneyin ve veri işleme görevlerinizi nasıl kolaylaştırabileceğini görün!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

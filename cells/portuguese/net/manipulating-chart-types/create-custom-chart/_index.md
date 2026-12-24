@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar gráfico personalizado
 
 ## Introdução
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Esta linha acessa a primeira planilha (índice 0). Aspose.Cells permite que você tenha várias planilhas, para que você possa escolher a que melhor se adapta a elas.
 
 ## Etapa 4: Adicionando dados de amostra à planilha
-
 
 Com a planilha pronta, agora é hora de adicionar alguns dados de exemplo às suas células. Um conjunto de dados simples nos ajudará a visualizar gráficos de forma mais eficaz.
 
@@ -173,11 +166,3 @@ Sim, você pode obter uma licença temporária em [este link](https://purchase.a
 
 ### Onde posso encontrar mais documentação sobre o Aspose.Cells?
 Você pode explorar a documentação completa [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

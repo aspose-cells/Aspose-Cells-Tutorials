@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa Excel với Aspose.Cells .NET: Thiết lập công thức trong phạm vi
 
 ## Giới thiệu
@@ -181,12 +174,3 @@ A5: Vâng, hãy ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cell
 - **Ủng hộ**: Nhận trợ giúp tại diễn đàn Aspose
 
 Triển khai giải pháp này và khám phá cách Aspose.Cells có thể chuyển đổi các tác vụ xử lý dữ liệu của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

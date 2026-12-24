@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ علامات Aspose.Cells الذكية باستخدام C# لإعداد تقارير Excel الديناميكية
 
 ## مقدمة
@@ -160,11 +153,3 @@ A3: تنفيذ كتل try-catch حول العمليات الحرجة مثل ات
 - **يدعم**: [منتدى Aspose - قسم الخلايا](https://forum.aspose.com/c/cells/9)
 
 انغمس في Aspose.Cells .NET وابدأ في تحويل طريقة تعاملك مع مستندات Excel اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

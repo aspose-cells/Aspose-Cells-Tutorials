@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando relatórios do Excel: adicionando pontas de seta no Aspose.Cells para Java
 
 ## Introdução
@@ -218,11 +211,3 @@ A: Acesse-os usando `getWorksheets().get(index)` com o índice desejado.
 
 **P: Há considerações de desempenho ao processar pastas de trabalho grandes?**
 R: Sim, otimize o código minimizando a criação de objetos dentro de loops e monitore o uso de memória para evitar vazamentos. Use estruturas de dados eficientes fornecidas pelo Aspose.Cells para melhor desempenho.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

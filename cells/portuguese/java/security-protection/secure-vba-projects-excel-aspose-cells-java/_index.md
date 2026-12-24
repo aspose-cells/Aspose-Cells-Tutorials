@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Projetos seguros do Excel VBA com Aspose.Cells em Java
 
 ## Introdução
@@ -211,12 +204,3 @@ Neste tutorial, abordamos como carregar uma pasta de trabalho do Excel, acessar 
 
 ## Recursos
 - **Documentação**: [Documentação Java do Aspose.Cells](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

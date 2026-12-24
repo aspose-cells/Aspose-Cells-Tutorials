@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effiziente Excel-Zeilen- und Spaltengruppierung in Java mit Aspose.Cells
 
 ## Einführung
@@ -181,12 +174,3 @@ In diesem Tutorial haben wir die Schritte zum Gruppieren und Ausblenden von Zeil
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells für Java auf Ihre Reise und verändern Sie die Art und Weise, wie Sie Excel-Daten in Ihren Anwendungen verwalten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

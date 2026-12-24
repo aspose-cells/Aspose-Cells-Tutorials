@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер-класс по стилизации рабочих книг на Java с Aspose.Cells: полное руководство
 
 ## Введение
@@ -220,11 +213,3 @@ Aspose.Cells для Java универсален и может использов
 
 ## Заключение
 В этом руководстве вы узнали, как создавать и оформлять документы Excel с помощью Aspose.Cells для Java. Освоив эти методы, вы сможете значительно улучшить способность вашего приложения эффективно обрабатывать сложные задачи электронных таблиц.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

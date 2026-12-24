@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar controle retângulo à planilha no Excel
 
 ## Introdução
@@ -108,11 +102,3 @@ Sim, o Aspose.Cells suporta .NET Core, bem como .NET Framework e outras platafor
 Sim, você pode colocar o retângulo dentro de linhas e colunas específicas ou usar o `PlacementType` para controlar como ele é ancorado.
 ### Existe um teste gratuito disponível para o Aspose.Cells?  
 Sim, você pode obter um [teste gratuito](https://releases.aspose.com/) do site para testar os recursos da biblioteca antes de comprar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

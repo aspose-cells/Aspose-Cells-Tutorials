@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET による Excel シナリオ管理の習得
 
 ## 導入
@@ -157,12 +150,3 @@ Excel 管理を次のレベルに引き上げる準備はできていますか? 
 - **サポートフォーラム**コミュニティに参加する [Aspose サポート](https://forum.aspose.com/c/cells/9) 
 
 このガイドを読めば、Aspose.Cells for .NET をプロジェクトで活用するための準備が整います。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

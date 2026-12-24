@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zmiana położenia wykresów programu Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -174,11 +167,3 @@ W tym samouczku przeprowadziliśmy Cię przez proces zmiany położenia wykresó
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose](https://reference.aspose.com/cells/java/).
 - **Pobierać**:Uzyskaj dostęp do najnowszych wersji z [Wydania Aspose](https://releases.aspose.com/cells/java/).
 - **Zakup i bezpłatna wersja próbna**:Rozpocznij okres próbny lub dokonaj zakupu za pośrednictwem [Strona internetowa Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

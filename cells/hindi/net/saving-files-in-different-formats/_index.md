@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # विभिन्न प्रारूपों में फ़ाइलें सहेजना
 
 ## परिचय
@@ -77,11 +71,3 @@
 
 ### [Aspose.Cells के साथ C# में फ्लैट OPC ट्यूटोरियल कैसे पूरा करें](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 C# में Aspose.Cells का उपयोग करके फ्लैट OPC ट्यूटोरियल को चरण-दर-चरण पूरा करने का तरीका सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

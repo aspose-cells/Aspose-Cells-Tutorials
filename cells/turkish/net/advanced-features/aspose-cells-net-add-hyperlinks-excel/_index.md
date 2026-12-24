@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Çalışma Kitaplarına Köprüler Eklemek İçin Aspose.Cells .NET'te Ustalaşma
 
 ## giriiş
@@ -158,11 +151,3 @@ Aspose.Cells for .NET'in gücünü görmek için bu çözümleri projelerinize u
 - **Ücretsiz Deneme:** [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum - Hücreler](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

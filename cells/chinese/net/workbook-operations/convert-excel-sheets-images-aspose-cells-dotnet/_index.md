@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像
 
 ## 介绍
@@ -209,11 +202,3 @@ EMF（增强型图元文件）格式保持高质量并支持矢量图形，使�
 
 ### 3.渲染时可以调整图像分辨率吗？
 是的，您可以设置 `Resolution` 财产 `ImageOrPrintOptions` 自定义输出分辨率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

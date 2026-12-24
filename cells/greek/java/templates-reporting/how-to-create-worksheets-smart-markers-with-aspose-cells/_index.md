@@ -69,10 +69,6 @@ title: Πώς να δημιουργήσετε έξυπνους δείκτες φ
 url: /el/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε smart markers φύλλων εργασίας με το Aspose.Cells
 
 Αν χρειάζεστε **να δημιουργήσετε smart markers φύλλων εργασίας** σε ένα βιβλίο εργασίας Java, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα για να το κάνετε με το Aspose.Cells. Θα δείτε πώς να ρυθμίσετε το `SmartMarkerOptions` ώστε κάθε φύλλο λεπτομερειών να λαμβάνει ένα μοναδικό, προβλέψιμο όνομα.
@@ -255,8 +251,3 @@ public class DuplicateDetailSheetNames {
 - [Κατάκτηση Aspose.Cells Java: Χρήση Smart Markers για Δυναμικά Δεδομένα σε Φύλλα Εργασίας](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Δημιουργία Δυναμικών Διαγραμμάτων με Smart Markers στο Aspose.Cells για Java | Οδηγός Βήμα‑Βήμα](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markers Φύλλα Εργασίας](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

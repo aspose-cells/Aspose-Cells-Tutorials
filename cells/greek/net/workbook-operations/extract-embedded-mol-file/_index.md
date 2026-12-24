@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ενσωματωμένου αρχείου Mol από βιβλίο εργασίας
 
 ## Εισαγωγή
@@ -99,11 +93,3 @@ Console.WriteLine("ExtractEmbeddedMolFile executed successfully.");
 Απολύτως! Μπορείτε να αυτοματοποιήσετε αυτήν τη διαδικασία τοποθετώντας τον κώδικα σε μια προγραμματισμένη εργασία ή ένα σενάριο.
 ### Πού μπορώ να βρω περαιτέρω τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να δείτε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για περισσότερες λεπτομέρειες και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een PDF-bladwijzer voor een grafiekblad in Aspose.Cells
 
 ## Invoering
@@ -126,11 +120,3 @@ Hoewel Aspose.Cells een gratis proefversie aanbiedt, is voor volledige functiona
 Absoluut! Je kunt bladwijzers maken voor zoveel werkbladen als je wilt door een vergelijkbare structuur in de code te volgen.
 ### Waar kan ik meer hulp vinden?
 Je kunt de [Aspose community ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor eventuele problemen of vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

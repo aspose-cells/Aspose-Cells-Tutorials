@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение сводных таблиц с пользовательской сортировкой и скрытием в .NET
 
 ## Введение
@@ -116,11 +110,3 @@ Aspose.Cells для .NET — это библиотека .NET, которая п
 По любым вопросам или проблемам вы можете посетить [Форум Aspose](https://forum.aspose.com/c/cells/9), где вы найдете поддержку сообщества и команды Aspose.
 ### Существует ли бесплатная пробная версия Aspose.Cells?
 Да! Вы можете загрузить бесплатную пробную версию Aspose.Cells, чтобы протестировать ее возможности перед покупкой. Посетите [бесплатная пробная версия](https://releases.aspose.com/) для начала.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

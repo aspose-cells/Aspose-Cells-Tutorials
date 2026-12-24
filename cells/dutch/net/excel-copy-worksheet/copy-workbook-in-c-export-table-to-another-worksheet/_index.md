@@ -49,10 +49,6 @@ title: Werkmap kopiëren in C# – Tabel exporteren naar een ander werkblad
 url: /nl/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap kopiëren in C# – Tabel exporteren naar een ander werkblad
 
 Heb je je ooit afgevraagd hoe je **werkmap kopieert in C#** terwijl je ook een specifiek gegevensbereik naar een nieuw blad verplaatst? Je bent niet de enige. Veel ontwikkelaars lopen tegen dit probleem aan bij het automatiseren van rapporten, facturen of datamigraties. Het goede nieuws? Met een paar regels Aspose.Cells‑code kun je zowel de werkmap dupliceren als **tabel exporteren naar een ander werkblad** in één nette workflow.
@@ -201,8 +197,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

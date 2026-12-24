@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání excelového listu do existujícího sešitu v C# tutoriálu
 
 ## Zavedení
@@ -152,11 +146,3 @@ Můžete na nich najít podporu a klást otázky [fórum podpory](https://forum.
 
 ### Jak získám dočasnou licenci pro Aspose.Cells?
 Dočasnou licenci si můžete vyžádat na webových stránkách Aspose. [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

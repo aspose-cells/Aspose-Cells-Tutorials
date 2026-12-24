@@ -6,12 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة Excel باستخدام Java - إنشاء جداول ومخططات تفاعلية باستخدام Aspose.Cells
 
 **استخدم قوة Java لأتمتة مهام Excel!** يرشدك هذا البرنامج التعليمي الشامل إلى كيفية استخدام Aspose.Cells لجافا لإنشاء جداول Excel احترافية برمجيًا، وإنشاء مخططات ديناميكية وتفاعلية من بياناتك. تعرّف على كيفية تبسيط سير عملك وتحسين قدراتك على تصور البيانات.
@@ -286,12 +280,3 @@ public class CreatingExcelTables {
 * **توثيق Aspose.Cells لـ Java:** [https://docs.aspose.com/cells/java/](https://docs.aspose.com/cells/java/)
 * **مرجع واجهة برمجة تطبيقات Aspose.Cells لـ Java:** [https://reference.aspose.com/cells/java](https://reference.aspose.com/cells/java)
 * **أمثلة Aspose.Cells لـ Java على GitHub:** [https://github.com/aspose-cells/Aspose.Cells-for-Java](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

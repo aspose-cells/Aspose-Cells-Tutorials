@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать локальную формулу ячейки, аналогичную локальной формуле диапазона
 
 ## Введение
@@ -89,12 +83,3 @@ The `GlobalizationSettings` Класс в Aspose.Cells позволяет нас
 Нет, `GlobalizationSettings` класс предназначен для переопределения поведения встроенных функций Excel, а не для создания пользовательских функций. Если вам нужно создать пользовательские функции, вы можете использовать `UserDefinedFunction` класс в Aspose.Cells.
 ### Доступна ли эта функция во всех версиях Aspose.Cells для .NET?
 Да, `GlobalizationSettings` класс и возможность настраивать имена функций доступны во всех версиях Aspose.Cells для .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

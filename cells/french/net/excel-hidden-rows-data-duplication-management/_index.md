@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des lignes cachées et de la duplication des données dans Excel
 
 ## Introduction
@@ -36,11 +30,3 @@ Parlons maintenant de la duplication de données, un problème courant mais souv
 Découvrez comment récupérer les indices de ligne masqués après l'actualisation du filtre automatique dans Excel avec Aspose.Cells pour .NET. Simplifiez la gestion de vos données.
 ### [Renommer automatiquement les colonnes en double lors de l'exportation de données Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Renommez automatiquement les colonnes dupliquées dans Excel avec Aspose.Cells pour .NET ! Suivez notre guide étape par étape pour simplifier vos exportations de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

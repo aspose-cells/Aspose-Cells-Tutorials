@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 建立和優化大型 Excel 檔案以提高效能
 
 在當今數據驅動的世界中，高效創建大型 Excel 文件通常至關重要。無論您是管理庫存、編制報告還是分析資料集，擁有合適的工具都可以顯著簡化您的工作流程。本教學將指導您使用 Aspose.Cells for .NET 建立和基準測試 Excel 檔案建立 - 這是一個功能強大的程式庫，可輕鬆簡化複雜的任務。
@@ -151,12 +144,3 @@ Aspose.Cells 可用於多種實際場景，例如：
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells，您可以像專業人士一樣處理 Excel 檔案的建立和最佳化。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

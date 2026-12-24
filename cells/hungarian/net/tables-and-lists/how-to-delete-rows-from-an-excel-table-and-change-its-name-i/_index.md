@@ -37,10 +37,6 @@ title: Hogyan töröljünk sorokat egy Excel táblából, és módosítsuk a nev
 url: /hu/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töröljünk sorokat egy Excel táblázatból és változtassuk meg a nevét C#‑ban
 
 Ha **sorokat kell törölni egy Excel táblázatból** C#‑ban dolgozva, ez az útmutató bemutatja a pontos lépéseket. Megmutatjuk, hogyan **töltsünk be egy Excel munkafüzetet C#‑ban**, hogyan távolítsunk el adott sorokat egy táblázatból, majd hogyan **frissítsük az Excel táblázat nevét**, hogy a fájl konzisztens maradjon.
@@ -253,8 +249,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง SmartArt เป็นรูปร่างกลุ่มใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -154,11 +147,3 @@ Console.WriteLine("Is Group Shape After Conversion: " + sh.GetResultOfSmartArt()
 - ซื้อ: [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy)
 - ทดลองใช้งานฟรี: [ดาวน์โหลดเวอร์ชันทดลองใช้](https://releases.aspose.com/cells/net/)
 - ใบอนุญาตชั่วคราว: [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

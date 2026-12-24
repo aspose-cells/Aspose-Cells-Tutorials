@@ -31,10 +31,6 @@ title: 'Come esportare Excel: Guida passo passo alla conversione in CSV'
 url: /it/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare Excel: tutorial completo di conversione CSV
 
 Ti sei mai chiesto **come esportare Excel** i dati senza aprire manualmente il foglio di calcolo? Non sei solo—molti sviluppatori hanno bisogno di un modo veloce e programmatico per trasformare una cartella di lavoro *.xlsx* in un file CSV di testo semplice. In questa guida ti mostreremo come convertire una cartella di lavoro Excel in CSV, esportare un intervallo specifico e, infine, scrivere quella stringa CSV su un file. Alla fine avrai uno snippet Java autonomo che fa esattamente questo.
@@ -191,8 +187,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Esporta Excel in CSV con righe vuote usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Esporta Excel Csv righe vuote Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Esporta Excel Csv righe vuote Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

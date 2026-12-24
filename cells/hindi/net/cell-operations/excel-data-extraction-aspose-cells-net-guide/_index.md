@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel डेटा निष्कर्षण में महारत हासिल करना: .NET के लिए Aspose.Cells का उपयोग करके एक व्यापक गाइड
 
 ## परिचय
@@ -189,11 +182,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 
 **2. क्या मैं Aspose.Cells का उपयोग करके गैर-संख्यात्मक डेटा निर्यात कर सकता हूँ?**
 हां, उपयुक्त डेटा प्रकारों का उपयोग करें या संगतता के लिए उन्हें स्ट्रिंग में परिवर्तित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

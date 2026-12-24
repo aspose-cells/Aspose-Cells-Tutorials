@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang HTML bằng Aspose.Cells Java: Làm chủ phương pháp CrossHideRight
 
 Trong thế giới dữ liệu ngày nay, việc chuyển đổi các tệp Excel sang định dạng HTML là một kỹ năng vô giá. Cho dù bạn là nhà phát triển muốn cải thiện các ứng dụng web hay là chuyên gia kinh doanh muốn chia sẻ thông tin chi tiết trên nhiều nền tảng, việc thành thạo chuyển đổi này đảm bảo phân phối thông tin liền mạch. Hướng dẫn này khám phá cách Aspose.Cells for Java có thể chuyển đổi các bảng tính Excel thành các tệp HTML được tối ưu hóa bằng cách giải quyết nội dung được phủ lên bằng phương pháp CrossHideRight.
@@ -151,11 +144,3 @@ Khám phá các tính năng bổ sung của Aspose.Cells như chuyển đổi bi
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn này đóng vai trò là hướng dẫn toàn diện về cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells for Java, đảm bảo tính rõ ràng và chức năng trong các bài thuyết trình trên web của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

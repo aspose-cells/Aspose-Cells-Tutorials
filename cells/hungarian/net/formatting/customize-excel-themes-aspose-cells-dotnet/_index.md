@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-témák testreszabása az Aspose.Cells .NET használatával: Átfogó útmutató programozóknak
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan szabhatod testre az Excel témákat
 - **Ingyenes próbaverzió:** Kezdje egy próbaverzióval a funkciók kiértékeléséhez itt: [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 
 Az Aspose.Cells for .NET használatával az Excelben megvalósított egyéni témák átalakíthatják az adatprezentációkat. Próbáld ki, és lásd a különbséget a projektjeidben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用した Excel の書式設定
 
 ## 導入
@@ -38,23 +31,6 @@ Aspose.Cells for .NET を使用した書式設定を習得すると、組織の�
 - パフォーマンス向上のためにフォーマットを最適化する
 
 ## 人気の書式設定チュートリアル
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Aspose.Cells を使用して Excel の範囲に境界線を追加する" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Aspose.Cells を使用して Excel に色と背景を適用する" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Aspose.Cells for .NET を使用して Excel のセルを結合する" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Aspose.Cells を使用して Excel セルのフォント色を設定する" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Aspose.Cells を使用して Excel でフォント名を設定する" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Aspose.Cells を使用して Excel のフォント サイズを設定する" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Aspose.Cells を使用した Excel での水平方向のテキスト配置" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Aspose.Cells を使用して Excel セル内のテキストを折り返す" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## すべての書式設定チュートリアル
 
@@ -273,11 +249,3 @@ Aspose.Cells for .NET を使用してカスタム数値形式を実装および�
 
 ### [Aspose.Cells for .NET を使用して Excel でテキストを折り返す方法 | 書式設定チュートリアル](./wrap-text-excel-aspose-cells-net)
 Aspose.Cells for .NET を使用して Excel ファイル内のテキストを折り返し、列幅を広げずにセルの内容を表示したままにして、プロフェッショナルな書式設定と読みやすさの向上を実現する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

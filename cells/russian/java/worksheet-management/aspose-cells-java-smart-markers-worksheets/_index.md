@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: использование интеллектуальных маркеров для динамических данных на рабочих листах
 
 Добро пожаловать в полное руководство по использованию возможностей Aspose.Cells для Java для реализации интеллектуальных маркеров и беспрепятственного доступа к рабочим листам. В этом руководстве мы рассмотрим, как можно автоматизировать генерацию файлов Excel с динамическими данными, используя надежные функции Aspose.Cells.
@@ -204,11 +197,3 @@ A5: Посетите [Документация Aspose](https://reference.aspose.
 - **Бесплатная пробная версия**: [Пробные загрузки](https://releases.aspose.com/cells/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Entfernen Sie ActiveX-Steuerelemente aus Excel mit Aspose.Cells .NET
 
 ## So entfernen Sie ActiveX-Steuerelemente mit Aspose.Cells für .NET
@@ -157,11 +150,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie ActiveX-Steuerelemente mit Aspose
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen für ausführlichere Informationen und Unterstützung. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gloei-effecten in Excel-vormen lezen en manipuleren met Aspose.Cells .NET
 
 ## Invoering
@@ -162,11 +155,3 @@ Probeer deze technieken in uw projecten te implementeren en zie hoe ze uw Excel-
 - [Ontvang een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

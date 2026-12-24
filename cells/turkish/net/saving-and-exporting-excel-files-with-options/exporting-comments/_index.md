@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını HTML'ye Kaydederken Yorumları Dışa Aktarma
 
 ## giriiş
@@ -87,11 +81,3 @@ Evet! Aspose.Cells, PDF ve Word dahil olmak üzere birden fazla dışa aktarma b
 Aspose.Cells, yorumların yerleşimini otomatik olarak yönetir ve Excel dosyasında olduğu gibi uygun yerlerde görünmelerini sağlar.
 ### Aspose.Cells Excel'in tüm sürümleriyle uyumlu mudur?  
 Evet, Aspose.Cells, Excel'in tüm önemli sürümleriyle çalışacak şekilde tasarlanmıştır ve dosyalarınız XLS, XLSX veya diğer Excel formatlarında olsun, uyumluluğu garanti eder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

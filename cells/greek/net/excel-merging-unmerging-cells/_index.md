@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγχώνευση και κατάργηση συγχώνευσης κελιών στο Excel
 
 ## Εισαγωγή
@@ -28,11 +22,3 @@
 ## Συγχώνευση και αποσυγχώνευση κελιών στο Excel - Εκπαιδευτικά βίντεο
 ### [Κατάργηση συγχώνευσης συγχωνευμένων κελιών στο Excel](./unmerge-merged-cells/)
 Αποσυνδέστε εύκολα συγχωνευμένα κελιά στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Ακολουθήστε τον αναλυτικό οδηγό μας για να δημιουργήσετε καλύτερα υπολογιστικά φύλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

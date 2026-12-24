@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tytuł: Master Excel do konwersji HTML z niestandardowymi ustawieniami obrazu przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -160,11 +153,3 @@ Następne kroki obejmują eksplorację dodatkowych funkcji Aspose.Cells lub inte
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony do implementacji wysokiej jakości konwersji Excel-do-HTML z Aspose.Cells dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

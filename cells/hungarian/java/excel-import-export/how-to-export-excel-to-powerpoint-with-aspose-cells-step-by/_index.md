@@ -61,10 +61,6 @@ title: Hogyan exportálhatja az Excelt PowerPointba az Aspose.Cells segítségé
 url: /hu/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t PowerPoint-ba az Aspose.Cells segítségével – lépésről‑lépésre útmutató
 
 Ha **hogyan exportáljunk Excel-t** egy PowerPoint‑prezentációba, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Az első két mondat végére pontosan tudni fogja, mely API‑hívások alakítják az `.xlsx` fájlt szerkeszthető `.pptx`‑vé. A megközelítés bármely olyan munkafüzetre működik, amely diagramokat, képeket vagy egyéb alakzatokat tartalmaz, és csak néhány Java‑sor kódot igényel.
@@ -293,8 +289,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan konvertáljunk Excel-t PowerPoint-ba Aspose.Cells segítségével .NET‑hez: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hogyan exportáljunk Excel-t PowerPoint-ba – Lépésről‑lépésre útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Hogyan exportáljunk Excel-t PowerPoint-ba C#‑val – Teljes útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

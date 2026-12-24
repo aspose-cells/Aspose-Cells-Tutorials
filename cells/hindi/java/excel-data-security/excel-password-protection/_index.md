@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल पासवर्ड सुरक्षा
-
 
 ## एक्सेल पासवर्ड सुरक्षा का परिचय
 
@@ -131,11 +124,3 @@ public class ExcelPasswordProtection {
 ### क्या एक्सेल फाइलों में पासवर्ड सुरक्षा की कोई सीमाएं हैं?
 
 एक्सेल फाइलों में पासवर्ड सुरक्षा एक मजबूत सुरक्षा उपाय है, लेकिन सुरक्षा को अधिकतम करने के लिए मजबूत पासवर्ड चुनना और उन्हें गोपनीय रखना आवश्यक है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestisci cartelle di lavoro e slicer di Excel con Aspose.Cells per Java
 ## Introduzione
 Stanco di gestire manualmente complesse cartelle di lavoro Excel piene di filtri? Che tu sia un analista di dati, un professionista o uno sviluppatore software, automatizzare queste attività può farti risparmiare innumerevoli ore di lavoro. Questa guida completa ti mostrerà come utilizzare la potente libreria Aspose.Cells per Java per gestire i tuoi file Excel a livello di codice.
@@ -185,11 +178,3 @@ Passaggi successivi: implementa un piccolo progetto utilizzando queste funzional
    - Uno slicer fornisce un modo interattivo per filtrare i dati e visualizzarli nelle tabelle pivot.
 3. **Posso usare Aspose.Cells senza licenza?**
    - Sì, ma con delle limitazioni. Valuta la possibilità di richiedere una licenza temporanea o permanente per usufruire di tutte le funzionalità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

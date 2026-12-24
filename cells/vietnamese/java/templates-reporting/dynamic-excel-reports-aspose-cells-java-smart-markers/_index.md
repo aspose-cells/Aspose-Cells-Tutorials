@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo báo cáo Excel động bằng Aspose.Cells Java và Smart Markers
 
 ## Giới thiệu
@@ -235,11 +228,3 @@ A: Các điểm đánh dấu thông minh cho phép các thuộc tính lồng nha
 
 **H: Có những tùy chọn cấp phép nào cho Aspose.Cells?**
 A: Các tùy chọn bao gồm dùng thử miễn phí, giấy phép tạm thời và mua đầy đủ. Truy cập [Trang web của Aspose](https://purchase.aspose.com/buy) để biết thêm thông tin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

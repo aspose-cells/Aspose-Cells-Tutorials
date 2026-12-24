@@ -30,10 +30,6 @@ title: 如何匯出 Excel 表格 – 完整逐步指南
 url: /zh-hant/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出 Excel 表格 – 完整步驟指南
 
 有沒有想過 **how to export Excel table** 而不需要將整個工作簿載入記憶體？你並不是唯一有此疑問的人。在許多自動化工作中，下游系統只接受簡單的 `.txt` 檔案，因此你需要快速且可靠地 **save Excel table to .txt file**。
@@ -235,8 +231,3 @@ namespace ExcelTableExport
 - [How to Export Excel Files in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

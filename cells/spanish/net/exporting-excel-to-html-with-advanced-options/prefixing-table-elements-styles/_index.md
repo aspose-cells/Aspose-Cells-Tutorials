@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prefijar estilos de elementos de tabla con opciones de guardado HTML
 
 ## Introducción
@@ -105,11 +99,3 @@ Puede descargar fácilmente Aspose.Cells desde su [sitio web](https://releases.a
 ¡Por supuesto! Puedes tomar uno [prueba gratuita aquí](https://releases.aspose.com/) para probar la biblioteca.
 ### ¿Puedo publicar preguntas sobre Aspose.Cells?  
 Sí, puedes obtener apoyo de la comunidad publicando tus preguntas en el [Foros de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

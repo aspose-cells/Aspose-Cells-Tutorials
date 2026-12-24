@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram adatcímkéinek alakzattípusának beállítása
 
 ## Bevezetés
@@ -162,11 +156,3 @@ Az Aspose.Cells egy kereskedelmi termék, de ingyenes próbaverziót kínálnak,
 
 ### Hol kaphatok segítséget, ha problémákba ütközöm az Aspose.Cells használatával?  
 Ha bármilyen problémába ütközik, azok [támogató fórum](https://forum.aspose.com/c/cells/9) nagyszerű forrás, ahol szakértői segítséget kaphatunk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

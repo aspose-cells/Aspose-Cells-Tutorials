@@ -25,10 +25,6 @@ title: Δημιουργία Νέου Φύλλου Εργασίας – Πώς ν
 url: /el/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Βιβλίου Εργασίας – Αντιγραφή Φύλλου & Πίνακα Pivot σε C#
 
 Έχετε ποτέ χρειαστεί να **create new workbook** που περιέχει έναν έτοιμο πίνακα pivot χωρίς να τον ξαναχτίσετε από την αρχή; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφοράς έχετε ένα κύριο αρχείο (`src.xlsx`) με ένα σύνθετο pivot, και θέλετε να στείλετε ένα καθαρό αντίγραφο (`dest.xlsx`) σε έναν πελάτη ή σε άλλο σύστημα. Τα καλά νέα; Μπορείτε να το κάνετε με μόνο δύο γραμμές C#—και αυτός ο οδηγός θα σας δείξει ακριβώς πώς.
@@ -256,8 +252,3 @@ namespace CopyPivotDemo
 - Εμβαθύνετε στο `WorkbookDesigner` του Aspose.Cells για δημιουργία αναφορών βάσει προτύπου.
 
 Δοκιμάστε το, προσαρμόστε τις διαδρομές, και δείτε πόσο εύκολο είναι να στέλνετε καθαρά, έτοιμα για pivot βιβλία εργασίας. Έχετε ερωτήσεις σχετικά με ειδικές περιπτώσεις ή άδειες; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

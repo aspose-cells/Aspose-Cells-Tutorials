@@ -21,10 +21,6 @@ title: 将工作簿导出为 PDF – 完整 C# 指南
 url: /zh/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将工作簿导出为 PDF – 完整 C# 指南
 
 将工作簿导出为 PDF 是在需要向可能没有安装 Excel 的利益相关者共享报告时的常见需求。在本教程中，我们还将展示如何 **将图表导出到 PowerPoint**、复制 **数据透视表工作表**，以及嵌入字体，使 PDF 看起来与屏幕上的设计完全一致。  
@@ -221,8 +217,3 @@ reportWorkbook.Save(@"C:\Temp\CustomFontReport.pdf", pdfOpts);
 
 - **动态数据源** – 学习如何将 JSON 或 DataTable 注入 Smart Markers，实现实时报告。  
 - **高级 PDF 样式** – 探索 `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

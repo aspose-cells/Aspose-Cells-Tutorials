@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастерская обработка файлов Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -133,11 +126,3 @@ A: Оптимизируйте использование памяти, тщат�
 - **Покупка и лицензирование**: [Купить Aspose.Cells](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия**: Изучите возможности, прежде чем оформлять временную лицензию.
 - **Поддерживать**: По вопросам посетите [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

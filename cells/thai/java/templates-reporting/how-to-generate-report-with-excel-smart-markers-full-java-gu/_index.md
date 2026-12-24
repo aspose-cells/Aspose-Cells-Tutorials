@@ -53,10 +53,6 @@ title: วิธีสร้างรายงานด้วย Excel Smart Mar
 url: /th/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรายงานด้วย Excel Smart Markers – คู่มือ Java เต็มรูปแบบ
 
 เคยสงสัย **วิธีสร้างรายงาน** จากเทมเพลต Excel โดยไม่ต้องเขียนโค้ดวนลูปเป็นล้านบรรทัดหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องดึงข้อมูลจากฐานข้อมูล แล้วใส่ลงในเวิร์กบุ๊กแบบ master‑detail พร้อมคงรูปลักษณ์ที่ดูเป็นมืออาชีพ  
@@ -295,8 +291,3 @@ Smart Markers จะเคารพรูปแบบที่ตั้งไว
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

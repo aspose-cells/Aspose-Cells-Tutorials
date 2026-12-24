@@ -23,10 +23,6 @@ title: Jak vytvořit pracovní listy – krok za krokem průvodce dynamický
 url: /cs/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit listy – Kompletní C# tutoriál
 
 Už jste se někdy zamysleli **jak vytvořit listy** za běhu, aniž byste museli pokaždé ručně otevírat Excel? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují **generovat Excel listy** z datových zdrojů a chtějí, aby každý list měl smysluplný, dynamický název. Dobrá zpráva? S Aspose.Cells můžete automatizovat celý proces, **zpracovat hlavní list**, a nakonec **uložit sešit jako XLSX** během několika řádků kódu.
@@ -271,8 +267,3 @@ Každé z těchto rozšíření staví na stejném konceptu **process master she
 Prošli jsme celým procesem: od inicializace sešitu, vložení smart‑markeru, konfigurace **dynamických názvů listů**, zpracování hlavního listu k **vytvoření Excel listů** a nakonec **uložení sešitu jako XLSX**. Příklad je kompletní, spustitelný a ukazuje osvědčené postupy jak pro výkon, tak pro udržovatelnost.  
 
 Vyzkoušejte to, upravte pojmenovací vzor, naplňte jej reálnými firemními daty a sledujte, jak vaše automatizace Excelu nabírá na obrátkách. Pokud narazíte na problémy, zanechte komentář níže — šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

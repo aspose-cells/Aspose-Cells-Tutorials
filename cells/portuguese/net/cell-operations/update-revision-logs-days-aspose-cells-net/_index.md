@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como atualizar dias preservando o histórico de logs de revisão em pastas de trabalho compartilhadas usando Aspose.Cells .NET
 
 ## Introdução
@@ -173,11 +166,3 @@ Seguindo este guia, você aprendeu a gerenciar com eficiência os registros de r
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia completo, você estará bem equipado para gerenciar logs de revisão em pastas de trabalho compartilhadas com eficiência usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

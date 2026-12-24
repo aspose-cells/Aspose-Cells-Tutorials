@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Esportazione di cartelle di lavoro Excel in SpreadsheetML utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -143,11 +136,3 @@ Problemi comuni includono percorsi di file errati ed errori di autorizzazione. A
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Non esitate a contattare il forum di supporto per qualsiasi problema o domanda. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή προσαρμοσμένου μεγέθους χαρτιού σε φύλλο εργασίας για απόδοση
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 Το Aspose.Cells προσφέρει δωρεάν δοκιμαστική περίοδο. Ωστόσο, απαιτείται η αγορά άδειας χρήσης για συνεχή χρήση πέραν της δοκιμαστικής περιόδου. Μπορείτε να εξερευνήσετε περισσότερα. [εδώ](https://purchase.aspose.com/buy).
 ### Πού μπορώ να βρω υποστήριξη αν αντιμετωπίσω προβλήματα;
 Μπορείτε να λάβετε υποστήριξη και να αλληλεπιδράσετε με την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

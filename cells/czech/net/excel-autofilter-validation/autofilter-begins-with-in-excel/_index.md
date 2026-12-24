@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatický filtr začíná v Excelu
 
 ## Zavedení
@@ -155,11 +149,3 @@ Data můžete filtrovat podle hodnoty, podmínky (například začíná na nebo 
 
 ### Kde najdu více informací o Aspose.Cells pro .NET?  
 Můžete si prohlédnout dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

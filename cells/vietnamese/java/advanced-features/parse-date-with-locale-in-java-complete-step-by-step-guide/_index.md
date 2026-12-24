@@ -61,10 +61,6 @@ title: Phân tích ngày với Locale trong Java – Hướng dẫn chi tiết t
 url: /vi/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích ngày với Locale trong Java – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **parse date with locale** trong Java nhưng không chắc lớp nào nên dùng? Bạn không cô đơn—việc xử lý các lịch không Gregorian hoặc định dạng khu vực có thể giống như giải mã một ngôn ngữ bí mật. Trong hướng dẫn này, chúng ta sẽ đi qua một ví dụ thực tế: chuyển một chuỗi niên hiệu Nhật Bản như `R5/04/01` thành một đối tượng `Date` Gregorian chuẩn `2023‑04‑01`. Khi kết thúc, bạn sẽ có một mẫu có thể tái sử dụng cho bất kỳ định dạng ngày nào dựa trên locale.
@@ -252,8 +248,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Làm chủ việc trình bày dữ liệu trong Excel: Định dạng số và ngày tùy chỉnh với Aspose.Cells cho Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Chuyển đổi Excel sang PDF hiệu quả với định dạng ngày tùy chỉnh bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Làm chủ hệ thống ngày 1904 trong Excel bằng Aspose.Cells Java để thực hiện các thao tác ô hiệu quả](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

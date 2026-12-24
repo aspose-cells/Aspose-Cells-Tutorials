@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách vô hiệu hóa trình kiểm tra khả năng tương thích trong tệp Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -134,11 +127,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách tắt trình
 - [Nhận bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása .NET-ben az Aspose.Cells segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -192,12 +185,3 @@ További olvasmányért és támogatásért:
 - ".NET Excel kötegelt feldolgozás"
 - "Munkalapok automatizálása .NET segítségével"
 - „Ablakok fagyasztása az Aspose.Cells-ben”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

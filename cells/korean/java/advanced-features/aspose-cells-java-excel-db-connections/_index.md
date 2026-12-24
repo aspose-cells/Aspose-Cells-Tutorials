@@ -13,17 +13,6 @@ url: /ko/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용한 동적 Excel 대시보드를 위한 Excel DB 연결 관리
 
 오늘날 데이터 중심 애플리케이션에서 **Excel DB 연결 관리**는 중요한 기술이며, 특히 실시간 데이터베이스에서 자동으로 새로 고쳐지는 **동적 Excel 대시보드**를 구축하려는 경우에 필수적입니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 **excel 데이터 연결 목록을 가져오기**, **db 연결 세부 정보 조회**, 그리고 **excel db 연결** 매개변수를 **수정**하는 방법을 단계별로 안내하여 대시보드가 수동 개입 없이 최신 상태를 유지하도록 합니다.
@@ -207,11 +196,3 @@ A: `dbConn.setCommand("NEW SQL QUERY")`를 사용한 뒤 워크북을 저장하�
 **마지막 업데이트:** 2026-03-17  
 **테스트 환경:** Aspose.Cells for Java 25.3  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

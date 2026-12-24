@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak konwertować wyliczenia na ciągi w programie Excel za pomocą Aspose.Cells dla języka Java
 ## Wstęp
 Obsługa plików Excel programowo może być skomplikowana, szczególnie gdy potrzebujesz precyzyjnej kontroli nad reprezentacją danych. Ten samouczek przeprowadzi Cię przez używanie Aspose.Cells dla Java do wyświetlania wersji biblioteki i konwertowania wartości wyliczeniowych typu krzyżowego HTML na ciągi znaków. Te funkcjonalności zwiększają precyzję i elastyczność w zarządzaniu plikami Excel.
@@ -151,11 +144,3 @@ Teraz nauczyłeś się, jak wyświetlić wersję Aspose.Cells dla Java i przekon
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/cells/java/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

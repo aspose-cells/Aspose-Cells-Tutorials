@@ -55,10 +55,6 @@ title: Excel을 HTML로 저장하기 – 코드 샘플과 함께하는 완전 �
 url: /ko/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 저장하기 – 코드 샘플이 포함된 완전 가이드
 
 Ever wondered **Excel을 HTML로 저장하는 방법** without losing formatting? Maybe you’ve tried copy‑pasting from Excel to a web page and ended up with a mess of broken tables. The good news? With a few lines of C# you can export an *.xlsx* workbook straight to clean HTML, keeping frozen rows, styles, and formulas intact.
@@ -288,8 +284,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET을 사용한 Excel을 HTML로 내보내기: 완전 가이드](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 그리드 라인과 함께 Excel을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel에서 HTML로 유사한 테두리 스타일을 내보내는 방법](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Using Custom Fonts in Excel Text Boxes with Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -188,12 +181,3 @@ For further exploration and troubleshooting:
 - **Support Forum**: Engage with the community at [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this tutorial has been informative and empowers you to use Aspose.Cells effectively in your projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

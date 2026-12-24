@@ -18,10 +18,6 @@ title: 如何在 Excel 中重复项目 – 使用 C# 动态生成行
 url: /zh/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中重复项目 – 使用 C# 动态生成行
 
 是否曾经想过 **如何在 Excel 中重复项目** 而不必手动复制行？也许你有一个订单列表，每个订单包含多个明细项，你需要一个能够自动展开的整洁工作表。在本教程中，你将看到完整的实现：我们将使用 Aspose.Cells 强大的 Smart Marker 功能，动态生成 Excel 行并 **使用 C# 填充 Excel 模板**。
@@ -227,8 +223,3 @@ new { Name = "Banana", Price = 0.59M }
 如果本指南对你有帮助，请在 GitHub 上给它加星，分享给团队成员，或在下方留言。祝编码愉快，尽情享受自动化 Excel 生成的强大力量！
 
 ![展示生成的 Excel 行的截图，说明如何在 Excel 中重复项目](/images/repeat-items-excel.png "如何在 Excel 中重复项目")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

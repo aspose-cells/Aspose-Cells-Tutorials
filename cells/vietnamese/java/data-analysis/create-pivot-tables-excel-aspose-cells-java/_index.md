@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo bảng Pivot trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -211,11 +204,3 @@ Các bước tiếp theo bao gồm thử nghiệm với các tập dữ liệu k
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
 - [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 'วิธีใช้ WRAPCOLS: สร้างเลย์เอาต�
 url: /th/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ WRAPCOLS: สร้างเลเอาต์สองคอลัมน์ใน C#
 
 เคยสงสัย **วิธีใช้ WRAPCOLS** เมื่อคุณต้องการมุมมองสองคอลัมน์อย่างรวดเร็วในแผ่นงานสไตล์ Excel หรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้องแบ่งรายการที่สร้างขึ้นเป็นคอลัมน์ที่เรียบร้อยโดยไม่ต้องเขียนลูปสำหรับแต่ละเซลล์ ข่าวดีคือ? ด้วยฟังก์ชัน `WRAPCOLS` คุณสามารถใส่สูตรเดียวลงใน `A1` แล้วให้ Excel (หรือเอนจินที่เข้ากันได้) ทำงานหนักให้คุณ
@@ -229,8 +225,3 @@ namespace WrapColsDemo
 - **ส่งออกเป็น CSV** หลังจากสร้างเลเอาต์แล้ว เพื่อการประมวลผลต่อเนื่อง
 
 ลองทำดู ปรับจำนวนคอลัมน์ แล้วคุณจะเห็นว่าการสร้างสเปรดชีตที่ซับซ้อนสามารถทำได้เร็วแค่ไหน โค้ดดิ้งสนุก! 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

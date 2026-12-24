@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel の行と列をグループ解除する
 
 ## 導入
@@ -102,11 +96,3 @@ Excel ファイルを保存すると、元のファイルのバックアップ�
 サポートについては、 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)、質問をしたり解決策を見つけたりすることができます。
 ### ライセンスなしで Aspose.Cells を使用できますか?
 はい、Aspose.Cellsは一定の制限付きで無料でご利用いただけます。 [一時ライセンス](https://purchase.aspose.com/temporary-license/) 完全な機能を実現します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

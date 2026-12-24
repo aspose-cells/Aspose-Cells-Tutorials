@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение удаления строк Excel с помощью Aspose.Cells Java: подробное руководство
 
 ## Введение
@@ -180,11 +173,3 @@ Aspose.Cells для Java позволяет использовать разли�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 В этом руководстве дается полное представление об удалении строк в Excel с помощью Aspose.Cells для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

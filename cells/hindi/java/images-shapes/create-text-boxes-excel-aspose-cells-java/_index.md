@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में टेक्स्ट बॉक्स कैसे बनाएं और कॉन्फ़िगर करें
 
 ## परिचय
@@ -147,11 +140,3 @@ Aspose.Cells क्या पेशकश कर सकता है, यह ज
 - **सहायता समुदाय:** [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, अब आप उन्नत Excel स्वचालन और स्वरूपण क्षमताओं के लिए अपनी परियोजनाओं में Aspose.Cells Java को एकीकृत करने के लिए अच्छी तरह से सुसज्जित होंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的列表数据验证
-
 
 ## Excel 中列表数据验证的介绍
 
@@ -136,11 +129,3 @@ Aspose.Cells for Java 支持多种数据验证标准，包括整数、小数、�
 ### 我可以自定义 Excel 中错误消息的外观吗？
 
 是的，您可以自定义用户输入无效数据时显示的错误消息。Aspose.Cells for Java 允许您设置自定义错误消息，以便为用户提供清晰的指导。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

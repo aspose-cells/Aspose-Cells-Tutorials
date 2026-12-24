@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keuzelijst met invoervak toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -146,11 +140,3 @@ Aspose.Cells ondersteunt het opslaan van bestanden in verschillende formaten, zo
 Nee, er is geen strikte limiet. U kunt zoveel keuzelijsten toevoegen als nodig is voor uw project.
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt ondersteuning krijgen van de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

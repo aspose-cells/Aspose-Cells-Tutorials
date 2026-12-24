@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Samostatný export CSS pracovního listu ve výstupním HTML
 
 ## Zavedení
@@ -101,11 +95,3 @@ Ano, Aspose.Cells nabízí různé možnosti pro přizpůsobení HTML výstupu v
 Rozhodně! Aspose.Cells vám umožňuje manipulovat s grafy, obrázky a mnoha dalšími prvky v tabulce.
 ### Kde mohu najít další zdroje?
 Podívejte se na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro podrobné návody a reference API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

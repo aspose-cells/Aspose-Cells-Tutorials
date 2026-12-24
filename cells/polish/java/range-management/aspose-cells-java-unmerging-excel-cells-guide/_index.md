@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak rozdzielić komórki w programie Excel za pomocą Aspose.Cells dla języka Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -151,11 +144,3 @@ Gotowy, aby przenieść swoje umiejętności zarządzania arkuszami kalkulacyjny
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na rozszerzone testy od [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony do obsługi operacji Excela w Javie przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

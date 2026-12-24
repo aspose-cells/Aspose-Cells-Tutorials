@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση Προσαρμοσμένων Υπολογισμών στο Aspose.Cells για .NET: Οδηγός Βήμα προς Βήμα
 
 ## Εισαγωγή
@@ -170,11 +163,3 @@ public class ImplementDirectCalculationOfCustomFunction
 - **Λήψη:** Αποκτήστε το αντίγραφό σας από [αυτός ο σύνδεσμος](https://releases.aspose.com/cells/net/).
 - **Αγορά:** Για πλήρεις άδειες χρήσης, επισκεφθείτε την ιστοσελίδα [Σελίδα αγορών της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** Πρόσβαση σε επιλογές δοκιμαστικής και προσωρινής αδειοδότησης στο [σελίδα λήψεων](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

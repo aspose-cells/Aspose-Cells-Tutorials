@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassa cellformler med Aspose.Cells .NET
 I dagens datadrivna värld är det avgörande för företag som verkar i olika regioner att anpassa och lokalisera kalkylbladsformler. Den här handledningen utforskar hur man använder Aspose.Cells .NET för att anpassa globaliseringsinställningar för cellformler, en kraftfull funktion för utvecklare som arbetar med flerspråkiga applikationer.
 
@@ -149,11 +142,3 @@ A5: Kontrollera den officiella dokumentationen och communityforumen för ytterli
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Vid det här laget bör du ha en gedigen förståelse för hur man implementerar och utnyttjar anpassade globaliseringsinställningar i Aspose.Cells .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

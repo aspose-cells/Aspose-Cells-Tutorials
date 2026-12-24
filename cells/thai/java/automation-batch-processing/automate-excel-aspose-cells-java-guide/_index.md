@@ -51,10 +51,6 @@ url: /th/java/automation-batch-processing/automate-excel-aspose-cells-java-guide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือฉบับสมบูรณ์: ทำอัตโนมัติ Excel ด้วย Java โดยใช้ Aspose.Cells
 
 ## บทนำ
@@ -240,11 +236,3 @@ By following this guide, you now have the tools to **excel automation with java*
 - [การทำอัตโนมัติ Excel ด้วย Aspose.Cells Java: สร้างและแก้ไข Workbook อย่างง่าย](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [การทำอัตโนมัติ Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือการจัดรูปแบบ Workbook & Cell](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [จัดการไฟล์ Excel ขนาดใหญ่ด้วย Aspose.Cells สำหรับ Java](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

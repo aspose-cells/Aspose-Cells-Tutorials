@@ -61,10 +61,6 @@ title: Schriftarten in HTML einbetten – Excel zu HTML mit vollständiger Schri
 url: /de/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einbetten von Schriftarten HTML – Vollständiger Leitfaden zur Konvertierung von Excel-Arbeitsmappen in HTML
 
 Haben Sie sich jemals gefragt, wie man **embed fonts HTML** einbettet, damit Ihr Excel‑Blatt im Browser exakt gleich aussieht? Sie sind nicht allein. Wenn Sie HTML aus Excel erzeugen, ohne die Schriftarten einzubetten, sieht das Ergebnis oft gezackt aus, besonders wenn die ursprüngliche Arbeitsmappe benutzerdefinierte oder nicht‑systeme Schriftarten verwendet.
@@ -247,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel nach HTML konvertieren mit Aspose.Cells Java : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : Wie man Bildpräferenzen für die HTML‑Konvertierung von Excel‑Dateien festlegt](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Excel nach HTML mit Tooltips konvertieren mit Aspose.Cells Java : Ein umfassender Leitfaden](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

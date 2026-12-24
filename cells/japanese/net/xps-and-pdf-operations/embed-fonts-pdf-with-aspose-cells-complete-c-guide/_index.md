@@ -28,10 +28,6 @@ title: Aspose.CellsでPDFにフォントを埋め込む – 完全C#ガイド
 url: /ja/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells でフォントを埋め込んだ PDF – 完全 C# ガイド
 
 Aspose.Cells で Excel ワークブックを変換する際に **フォントを埋め込んだ PDF** を作成する方法を疑問に思ったことはありませんか？ あなたは一人ではありません—多くの開発者が、生成された PDF が元のフォントがインストールされていないマシンで正しく表示されないという壁にぶつかります。  
@@ -224,8 +220,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 すべてを組み合わせた、コンソールアプリに貼り付けてすぐに実行できる完全なプログラムを示します：
 
-
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -233,8 +227,3 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 - [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF として保存](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel チャートを PDF にエクスポートする方法：ステップバイステップガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel スライサーを PDF にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

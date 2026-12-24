@@ -24,10 +24,6 @@ title: Buat PowerPoint dari Excel – Panduan Langkah demi Langkah
 url: /id/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PowerPoint dari Excel – Panduan Pemrograman Lengkap
 
 Pernah perlu **create PowerPoint from Excel** tetapi tidak yakin API mana yang harus dipanggil? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika ingin mengubah spreadsheet menjadi deck slide tanpa menyalin‑tempel manual.  
@@ -201,8 +197,3 @@ Dari sini Anda mungkin ingin mengeksplor:
 - Mengintegrasikan kode ke dalam API ASP.NET Core sehingga pengguna dapat mengunggah file Excel dan menerima PPTX secara instan.
 
 Cobalah, sesuaikan ukuran slide, tambahkan judul khusus—banyak ruang untuk membuat output benar‑benar milik Anda. Ada pertanyaan atau mengalami kendala? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

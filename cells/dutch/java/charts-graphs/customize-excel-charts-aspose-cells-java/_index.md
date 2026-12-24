@@ -76,10 +76,6 @@ url: /nl/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel-grafieken aan te passen met themakleuren met Aspose.Cells Java
 
 ## Introductie
@@ -274,11 +270,3 @@ A7: Ja—benader de grafiektitel via `chart.getTitle()` en stel de `Font`‑kleu
 - [Hoe thema's toe te passen op grafiekseries in Excel met Aspose.Cells Java](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)
 - [Hoe Excel‑themakleuren te wijzigen met Aspose.Cells voor Java: Een uitgebreide gids](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)
 - [Excel beheersen met Aspose.Cells Java: Werkmapcreatie en grafiekaanpassing](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Comment utiliser WRAPCOLS en C# – Transformer un tableau en matrice dan
 url: /fr/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser WRAPCOLS en C# – Remodeler un tableau en matrice dans Excel
 
 Vous êtes-vous déjà demandé **comment utiliser WRAPCOLS** pour transformer une liste plate de nombres en un tableau bien ordonné dans Excel ? Vous n'êtes pas seul. Que vous construisiez un outil de reporting ou que vous jouiez simplement avec des données, remodeler un tableau en matrice peut vous faire économiser beaucoup de copier‑coller manuel.
@@ -276,17 +272,10 @@ Nous avons couvert **comment utiliser WRAPCOLS** en C# de A à Z : création o
 
 Ensuite, vous pourriez explorer :
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

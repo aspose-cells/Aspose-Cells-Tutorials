@@ -50,10 +50,6 @@ title: C#에서 WRAPCOLS를 사용하여 행을 열로 분할하는 방법
 url: /ko/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 WRAPCOLS를 사용하여 행을 열로 나누는 방법
 
 C# 프로젝트에서 **how to use WRAPCOLS**가 필요하다면, 이 가이드는 완전하고 실행 가능한 솔루션을 보여줍니다. 행을 열로 나누고, Excel 워크북을 자동화하며, Excel 수식 계산을 트리거하고, 마지막으로 Excel 파일을 C# 스타일로 저장하는 과정을 확인할 수 있습니다.
@@ -243,8 +239,3 @@ class WrapColsDemo
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

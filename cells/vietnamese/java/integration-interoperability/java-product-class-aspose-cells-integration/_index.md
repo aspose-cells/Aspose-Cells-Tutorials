@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai lớp sản phẩm Java với tích hợp Aspose.Cells
 
 ## Giới thiệu
@@ -209,11 +202,3 @@ Sẵn sàng nâng cao kỹ năng tích hợp Java và Excel của bạn? Hãy th
 
 **Câu hỏi 4:** Làm thế nào để tùy chỉnh đầu ra dữ liệu trong Excel bằng Aspose.Cells?
 - **A4:** Sử dụng các tùy chọn định dạng ô do Aspose.Cells cung cấp để định dạng số, văn bản, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

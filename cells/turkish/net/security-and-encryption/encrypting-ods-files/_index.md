@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te ODS Dosyalarını Şifreleme
 
 ## giriiş
@@ -114,11 +108,3 @@ Kesinlikle! Belirli koşullara veya zamanlanmış zamanlara göre dosyaları oto
 Evet, ticari kullanım için lisans gerekir, ancak mevcut ücretsiz deneme seçeneklerini inceleyebilirsiniz.
 ### Aspose.Cells özellikleri hakkında daha fazla bilgiyi nerede bulabilirim?
 Kapsamlı bir şekilde inceleyebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Özellikler ve işlevler hakkında daha fazla bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

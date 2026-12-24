@@ -74,10 +74,6 @@ title: كيفية نسخ جدول محوري إلى مصنف جديد في C#
 url: /ar/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري إلى مصنف جديد في C#
 
 إذا كنت بحاجة إلى **how to copy pivot table** من ملف Excel إلى مصنف جديد، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعلم كيفية **load excel workbook c#**، تعريف نطاق المصدر، و**copy range to new workbook** مع الحفاظ على الجدول المحوري دون تغيير.
@@ -283,8 +279,3 @@ class PivotCopyDemo
 - [إنشاء مصنف جديد في C# – نسخ جدول محوري](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [كيفية نسخ جدول محوري في Excel باستخدام C# و Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [نسخ جدول محوري إلى مصنف جديد، تصدير الشكل إلى PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

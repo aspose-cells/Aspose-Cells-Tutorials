@@ -20,10 +20,6 @@ title: 如何將 Markdown 載入試算表 – 解碼 Base64 圖像
 url: /zh-hant/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Markdown 載入試算表 – 解碼 Base64 圖片
 
 **How to load markdown into a spreadsheet** 是在需要將文件轉換為可分析、篩選或與非技術利害關係人分享的資料時常見的障礙。如果你的 markdown 包含以 Base64 字串儲存的嵌入圖片，您會希望在匯入過程中解碼 Base64 圖片，讓活頁簿顯示實際圖片而不是亂碼。
@@ -180,8 +176,3 @@ foreach (Picture pic in workbook.Worksheets[0].Pictures)
 準備好進一步探索了嗎？試著為產生的工作表加入自訂樣式、實驗不同的標題層級，或將活頁簿匯出為 CSV 以供下游資料管線使用。您剛剛掌握的概念——載入 markdown、處理 Base64 圖片、計算工作表——是許多自動化情境的基礎構件。
 
 祝開發順利，若遇到任何問題，歡迎留下評論與我們交流！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

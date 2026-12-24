@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ler comentários encadeados no Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -141,12 +134,3 @@ Agora, você já deve ter uma compreensão clara de como ler comentários encade
 - **Apoiar:** Visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio da comunidade.
 
 Com este guia completo, você agora está preparado para aprimorar suas capacidades de processamento no Excel usando o Aspose.Cells para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

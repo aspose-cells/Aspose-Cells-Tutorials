@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells Java: Loading and Finding Data
 
 ## Introduction
@@ -167,12 +160,3 @@ By now, you should be comfortable loading Excel files into workbooks and finding
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to efficient Excel automation today with Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

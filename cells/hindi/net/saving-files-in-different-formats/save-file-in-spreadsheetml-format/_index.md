@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल को स्प्रेडशीटएमएल प्रारूप में सहेजें
 
 ## परिचय
@@ -75,11 +69,3 @@ workbook.Save(dataDir + "output.xml", SaveFormat.SpreadsheetML);
 Aspose.Cells मुख्यतः .NET भाषाओं का समर्थन करता है, जिसमें C# और VB.NET शामिल हैं।
 ### मुझे और अधिक संसाधन और सहायता कहां मिल सकती है?
 आप पूर्ण जानकारी तक पहुंच सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/), या मदद मांगें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

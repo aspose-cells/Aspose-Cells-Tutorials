@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML로 저장하는 동안 하위 레벨 공개 주석 비활성화
 
 ## 소개
@@ -87,11 +81,3 @@ Console.WriteLine("DisableDownlevelRevealedCommentsWhileSavingToHTML executed su
 아니요, 하위 수준 주석 표시를 비활성화해도 HTML 출력의 시각적 모양에는 영향을 미치지 않습니다. 단지 이전 브라우저에 맞춰 추가 정보가 노출되는 것을 방지할 뿐입니다.
 ### HTML 외에 다른 형식으로 통합 문서를 저장할 수 있나요?
 네, Aspose.Cells는 PDF, CSV, TXT 등 다양한 출력 형식을 지원합니다. 더 많은 옵션은 [선적 서류 비치](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

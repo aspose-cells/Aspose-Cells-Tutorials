@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells لـ .NET: عمليات Excel أصبحت سهلة
 
 ## البدء باستخدام Aspose.Cells لـ .NET
@@ -200,12 +193,3 @@ else
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 حاول تنفيذ هذه الحلول اليوم وشاهد كيف يمكنها تبسيط المهام المرتبطة ببرنامج Excel في .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man formaterar värden i diagramserier i Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -183,11 +176,3 @@ A5: Utforska detaljerade guider och kodexempel på [Aspose-dokumentation](https:
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Med dessa resurser är du väl rustad att börja utnyttja Aspose.Cells för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

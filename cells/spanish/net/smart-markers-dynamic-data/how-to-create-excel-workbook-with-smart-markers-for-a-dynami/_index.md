@@ -33,10 +33,6 @@ title: Cómo crear un libro de Excel con marcadores inteligentes para un informe
 url: /es/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de Excel con marcadores inteligentes para un informe dinámico de Excel
 
 Si necesitas **crear un libro de Excel** programáticamente, esta guía te muestra exactamente cómo. Al usar marcadores inteligentes puedes **insertar datos en Excel** sin escribir código celda por celda, lo que hace que generar un **informe dinámico de Excel** sea rápido y fácil de mantener.
@@ -213,8 +209,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear libro de Excel programáticamente usando Marcadores Inteligentes](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Crear libro de Excel C# – Guía completa para insertar matrices en celdas](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Crear libro de Excel y escribir datos en C# – Guía completa paso a paso](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

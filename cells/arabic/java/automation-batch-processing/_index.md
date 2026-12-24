@@ -7,12 +7,6 @@ url: /ar/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel Java – المعالجة باستخدام Aspose.Cells
 
 في هذه المجموعة ستتعلم كيفية **create Excel workbook Java** التطبيقات باستخدام Aspose.Cells for Java، مما يتيح لك **generate Excel report Java** وأتمتة المعالجة الدفعية على نطاق واسع. تُرشدك هذه الأدلة العملية عبر سيناريوهات واقعية—معالجة دفعة لعشرات جداول البيانات، ربط أتمتة سير العمل، وجدولة عمليات Excel المتكررة—حتى تتمكن من بناء حلول قوية قليلة الصيانة.
@@ -139,11 +133,3 @@ A: نعم—استخدم `PdfSaveOptions options = new PdfSaveOptions(); workboo
 **آخر تحديث:** 2026-03-01  
 **تم الاختبار مع:** Aspose.Cells for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

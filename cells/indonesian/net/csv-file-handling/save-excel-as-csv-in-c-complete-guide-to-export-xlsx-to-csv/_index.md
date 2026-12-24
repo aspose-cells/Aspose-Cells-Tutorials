@@ -24,10 +24,6 @@ title: Simpan Excel sebagai CSV di C# – Panduan Lengkap untuk Mengekspor Xlsx 
 url: /id/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Excel sebagai CSV – Panduan Lengkap C#
 
 Pernahkah Anda perlu **save Excel as CSV** tetapi tidak yakin panggilan API mana yang tepat? Anda bukan satu-satunya. Baik Anda sedang membangun data‑pipeline, memberi data ke sistem legacy, atau hanya membutuhkan dump teks cepat, mengonversi file `.xlsx` menjadi file `.csv` adalah hambatan umum bagi banyak pengembang.
@@ -229,8 +225,3 @@ Kami telah membawa Anda dari proyek C# kosong ke rutinitas fungsional penuh yang
 Cobalah, ubah `SignificantDigits` atau delimiter, dan Anda akan segera melihat betapa fleksibel API Aspose.Cells untuk tugas ekspor data sehari‑hari. Perlu **export xlsx to csv** dalam bahasa atau platform lain? Konsep yang sama berlaku—cukup ganti perpustakaan .NET dengan versi Java atau Python-nya.
 
 Selamat coding, dan semoga CSV Anda selalu bersih, terformat dengan benar, dan siap untuk tahap selanjutnya dalam pipeline data Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Váltakozó sorok színei C# munkalapokon – Teljes útmutató
 url: /hu/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Váltakozó sor színek C# munkalapokban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan teheted csiszoltá az Excel exportodat a **váltakozó sor színek** használatával? Nem vagy egyedül – a fejlesztők folyamatosan azt kérdezik, hogyan *adjunk háttérszínt* a sorokhoz anélkül, hogy millió sor kódot kellene írni.  
@@ -226,8 +222,3 @@ Próbáld ki a következő exportfolyamatodban – a felhasználóid hálásak l
 - [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

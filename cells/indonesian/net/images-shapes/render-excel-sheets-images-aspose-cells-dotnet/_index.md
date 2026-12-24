@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Lembar Excel menjadi Gambar Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Langkah selanjutnya dapat mencakup pengintegrasian kemampuan ini ke dalam aplika
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menyajikan data Excel Anda sebagai gambar hari ini dan buka kemungkinan baru untuk berbagi dan menyajikan wawasan Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

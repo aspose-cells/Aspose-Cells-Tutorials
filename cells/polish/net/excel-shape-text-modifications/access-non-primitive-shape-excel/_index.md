@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do kształtu nieprymitywnego w programie Excel
 
 ## Wstęp
@@ -128,11 +122,3 @@ Tak, możesz pobrać bezpłatną wersję próbną z ich strony internetowej, aby
 Aspose.Cells oferuje zaawansowane funkcje umożliwiające programowe manipulowanie arkuszami kalkulacyjnymi programu Excel bez konieczności instalowania programu Excel na komputerze.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Pomoc i wsparcie możesz uzyskać na forum społeczności Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

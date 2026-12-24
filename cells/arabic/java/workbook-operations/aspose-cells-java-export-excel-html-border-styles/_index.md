@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير Excel إلى HTML مع الحفاظ على أنماط الحدود باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -208,11 +201,3 @@ public class SaveWorkbookAsHtml {
 - **التوثيق**:استكشف الأدلة التفصيلية في [موقع مرجعي لـ Aspose](https://reference.aspose.com/cells/java/).
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/cells/java/).
 - **شراء**: شراء ترخيص في [صفحة شراء Aspose](https://purchase.aspose.com/temporary-license/) للاستخدام طويل الأمد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

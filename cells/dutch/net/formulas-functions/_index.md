@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-formules en -functies met Aspose.Cells voor .NET
 
 ## Invoering
@@ -176,11 +169,3 @@ Leer hoe u cotangens berekent in Excel met C# en de EXPAND-functie via Aspose.Ce
 Leer hoe u met Aspose.Cells voor .NET arrayformules in C# kunt schrijven en toepassen in Excel-werkbladen.
 
 ### [Hoe SEQUENCE in C# te gebruiken – Excel-werkmap maken](./how-to-use-sequence-in-c-create-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

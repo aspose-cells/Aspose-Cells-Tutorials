@@ -34,10 +34,6 @@ title: Cách loại bỏ bộ lọc tự động khỏi bảng trong Excel bằn
 url: /vi/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa autofilter khỏi bảng trong Excel bằng Java
 
 Nếu bạn cần **xóa autofilter khỏi bảng** trong một workbook Excel, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách **vô hiệu hoá autofilter trong Excel**, tải workbook bằng Java, và tùy chọn ẩn các mũi tên lọc để giao diện gọn hơn.
@@ -151,8 +147,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Remove Autofilter from Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [How to Clear AutoFilter in Excel Using Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [How to Turn Off AutoFilter in Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

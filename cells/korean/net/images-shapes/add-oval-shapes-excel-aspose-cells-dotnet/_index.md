@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 워크시트에 타원형 모양을 추가하는 방법
 
 ## 소개
@@ -236,12 +229,3 @@ Aspose.Cells를 사용하면 Excel 워크시트에 타원 모양을 추가하는
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells for .NET 다운로드](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

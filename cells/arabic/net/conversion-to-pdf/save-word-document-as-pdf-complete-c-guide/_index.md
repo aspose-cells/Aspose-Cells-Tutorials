@@ -56,10 +56,6 @@ title: حفظ مستند Word كملف PDF – دليل C# الكامل
 url: /ar/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مستند Word كملف PDF – دليل C# كامل
 
 هل تساءلت يومًا كيف **تحفظ مستند Word كملف PDF** دون فتح Microsoft Word؟ لست وحدك. في العديد من خطوط الأتمتة تحتاج إلى طريقة موثوقة بدون واجهة مستخدم لتحويل ملف `.docx` إلى PDF، وإنجاز ذلك في C# سهل بشكل مفاجئ بمجرد حصولك على المكتبة المناسبة.
@@ -321,8 +317,3 @@ namespace WordToPdfDemo
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

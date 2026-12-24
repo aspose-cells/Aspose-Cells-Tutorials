@@ -33,10 +33,6 @@ title: Feltételes formázás létrehozása Excelben az Aspose.Cells segítség�
 url: /hu/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feltételes formázás létrehozása Excelben az Aspose.Cells‑sel – Lépés‑ről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre feltételes formázást** egy Excel‑fájlban anélkül, hogy megnyitnád a felhasználói felületet? Nem vagy egyedül. Sok fejlesztőnek kell **excel munkafüzetet** létrehoznia „on the fly”, és a programozott megoldás órákat takarít meg a kézi munkában. Ebben a bemutatóban pontosan megmutatjuk, hogyan **hozz létre feltételes formázást**, hogyan formázd a cellákat, és még a legmagasabb értékeket is rangsorolhatod – mindezt az erőteljes Aspose.Cells .NET könyvtárral.
@@ -249,8 +245,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

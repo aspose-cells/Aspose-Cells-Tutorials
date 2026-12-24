@@ -22,10 +22,6 @@ title: كيفية تضمين الخطوط في HTML – دليل C# الكامل
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في HTML – دليل C# كامل
 
 هل تساءلت يومًا **كيف يتم تضمين الخطوط في HTML** عند تصدير مصنف Excel؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يبدو HTML المُولد جيدًا على جهازهم لكنه يفقد الطباعة على جهاز آخر. الخبر السار؟ مع Aspose.Cells for .NET يمكنك تضمين ملفات الخطوط الدقيقة مباشرةً داخل مخرجات HTML — لا مزيد من الأحرف المفقودة.
@@ -212,8 +208,3 @@ namespace FontEmbeddingDemo
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال الخط المضمّن بخط علامة تجارية مخصّص، أو جرّب وضع الـ `Subset` لتبقي HTML خفيفًا. نفس النمط يعمل مع PDFs، الصور، وحتى تصدير CSV — فقط غيّر فئة `SaveOptions`.
 
 هل لديك المزيد من الأسئلة حول تضمين الخطوط، معالجة الصيغ، أو حيل منطقة الطباعة؟ اترك تعليقًا أدناه أو تواصل معي عبر منتديات مجتمع Aspose. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

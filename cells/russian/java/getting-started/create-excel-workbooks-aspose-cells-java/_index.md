@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создать и оформить книгу Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -199,12 +192,3 @@ Aspose.Cells для Java универсален и может быть инте�
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 С этим всеобъемлющим руководством вы теперь готовы использовать весь потенциал Aspose.Cells для Java в своих проектах. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

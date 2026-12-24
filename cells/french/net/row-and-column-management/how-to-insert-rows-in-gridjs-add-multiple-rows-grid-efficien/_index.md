@@ -26,10 +26,6 @@ title: Comment insérer des lignes dans GridJs – Ajouter plusieurs lignes à l
 url: /fr/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer des lignes dans GridJs – Ajouter plusieurs lignes de grille efficacement
 
 Vous vous êtes déjà demandé **comment insérer des lignes** dans une table GridJs massive sans bloquer l'interface ? Peut‑être avez‑vous rencontré un mur en essayant de **ajouter des lignes** une par une et les performances se sont effondrées. La bonne nouvelle, c’est que GridJs propose une API batch qui vous permet de **ajouter plusieurs lignes de grille** en un seul appel, gardant les choses rapides même lorsque vous gérez des millions d’enregistrements.
@@ -256,8 +252,3 @@ Nous avons couvert **comment insérer des lignes** dans GridJs en utilisant l’
 Ensuite, vous pourriez explorer **comment supprimer des lignes**, implémenter **annuler/restaurer** pour les éditions batch, ou intégrer GridJs avec un service back‑end qui diffuse les données à la demande. Tous ces sujets s’appuient directement sur les concepts que vous venez d’apprendre.
 
 N’hésitez pas à expérimenter — modifiez la taille du batch, essayez d’insérer au tout début de la grille, ou combinez plusieurs batches dans une même transaction. Plus vous jouez, plus vous serez à l’aise avec de grandes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

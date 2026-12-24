@@ -66,10 +66,6 @@ title: ピボットテーブルを新しいブックにコピーし、シェイ�
 url: /ja/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボットテーブルを新しいブックにコピーし、シェイプを PowerPoint にエクスポート
 
 機能を保持したまま **copy pivot table to new workbook** が必要な場合、このガイドでは Aspose.Cells を使用して正確に実行する方法を示します。また、**export an editable shape to PowerPoint** の最速の方法も紹介し、変換後もテキストボックスが編集可能なままになることを確認できます。
@@ -231,8 +227,3 @@ Microsoft PowerPoint で `Presentation.pptx` を開きます。テキストボ�
 - [新しいブックの作成 – ピボットテーブル付きワークシートのコピー方法](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [ピボットテーブルをコピーして Excel を PPTX にエクスポートする (Aspose.Cells)](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [C# で新しいブックを作成 – ピボットテーブルのコピー](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

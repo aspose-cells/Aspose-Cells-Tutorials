@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm việc với Name Ranges trong Excel
 
 ## Giới thiệu
@@ -38,11 +32,3 @@ Mở khóa sức mạnh của Excel bằng cách truy cập các phạm vi đư�
 Tìm hiểu cách truy cập các phạm vi được đặt tên cụ thể trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước toàn diện và mã mẫu này.
 ### [Định nghĩa phạm vi được đặt tên trong Excel bằng C# – tạo workbook](./define-named-range-in-excel-with-c-create-workbook/)
 Hướng dẫn tạo workbook và định nghĩa phạm vi được đặt tên trong Excel bằng C# với Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và cấu hình sổ làm việc Excel với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -158,12 +151,3 @@ Bạn đã học cách tạo và cấu hình sổ làm việc Excel bằng Aspos
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai các giải pháp này vào dự án của bạn và tận dụng Aspose.Cells cho .NET để hợp lý hóa các tác vụ quản lý tệp Excel của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fungsi Konsolidasi Secara Terprogram di .NET
 
 ## Bevezetés
@@ -99,11 +93,3 @@ Anda dapat mengakses dokumentasi yang komprehensif [itt](https://reference.aspos
 Tentu saja! Anda dapat mencari bantuan di [támogató fórum](https://forum.aspose.com/c/cells/9).
 ### Di mana saya dapat membeli lisensi Aspose.Cells?
 Anda dapat membeli lisensi [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

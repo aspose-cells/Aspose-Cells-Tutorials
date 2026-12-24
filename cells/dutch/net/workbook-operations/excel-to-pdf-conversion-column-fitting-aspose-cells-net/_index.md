@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel naar PDF-conversie onder de knie krijgen: Aspose.Cells .NET voor perfecte kolomaanpassing
 
 ## Invoering
@@ -143,11 +136,3 @@ Experimenteer met verschillende configuraties binnen `PdfSaveOptions` om de uitv
 - **Gratis proefperiode**: Begin met een proefperiode om de functies te verkennen [hier](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Sluit u aan bij de Aspose-communityforums voor hulp en discussies op [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

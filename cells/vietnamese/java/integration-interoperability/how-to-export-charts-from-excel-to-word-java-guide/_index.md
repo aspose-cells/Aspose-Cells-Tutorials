@@ -48,10 +48,6 @@ title: Cách xuất biểu đồ từ Excel sang Word – Hướng dẫn Java
 url: /vi/java/integration-interoperability/how-to-export-charts-from-excel-to-word-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất Biểu Đồ Từ Excel Sang Word – Hướng Dẫn Java
 
 Bạn đã bao giờ tự hỏi **cách xuất biểu đồ** từ một tệp Excel trực tiếp vào tài liệu Word chưa? Bạn không phải là người duy nhất. Dù bạn đang chuẩn bị một bộ tài liệu bán hàng, một báo cáo kỹ thuật, hay một tài liệu giảng dạy, việc chuyển những biểu đồ Excel mượt mà vào Word có thể cảm giác như kéo răng.
@@ -212,17 +208,10 @@ Tiếp theo bạn muốn làm gì? Hãy thử xuất bảng cùng với biểu �
 
 Có câu hỏi hoặc trường hợp biểu đồ khó? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java: Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

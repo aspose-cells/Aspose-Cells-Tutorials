@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: โหลดและเข้าถึงตารางสรุปข้อมูลใน Excel อย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ A1: สำหรับไฟล์ขนาดใหญ่ ควรพิจา
 
 **คำถามที่ 2: ฉันสามารถใช้ Aspose.Cells สำหรับ Java ร่วมกับบริการคลาวด์ได้หรือไม่**
 A2: ใช่ Aspose.Cells สามารถรวมเข้ากับแอปพลิเคชันที่โฮสต์บนแพลตฟอร์มคลาวด์ต่างๆ ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

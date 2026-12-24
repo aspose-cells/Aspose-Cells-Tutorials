@@ -30,10 +30,6 @@ title: Excel Çalışma Kitabını Kaydet ve Adlandırılmış Aralık Ekle – 
 url: /tr/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabını Kaydet ve Adlandırılmış Aralık Ekle – Tam C# Rehberi
 
 Hiç **Excel çalışma kitabını kaydetmek** zorunda kaldınız mı, sayfada birkaç özel ad ekledikten sonra? Yalnız değilsiniz. Birçok raporlama aracı veya veri odaklı uygulamada bir adlandırılmış aralık oluşturur, ardından formüllerde ona referans verir ve son olarak değişiklikleri diske kaydederiz.
@@ -207,8 +203,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel Çalışma Kitabını Kaydet ve Oluştur Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturup Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel Çalışma Kitabını PDF Olarak Kaydetme Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

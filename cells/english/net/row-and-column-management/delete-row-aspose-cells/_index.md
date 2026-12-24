@@ -7,12 +7,6 @@ weight: 20
 url: /net/row-and-column-management/delete-row-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete a Row in Aspose.Cells .NET
 
 ## Introduction
@@ -87,12 +81,3 @@ Use `worksheet.Cells.DeleteColumn(columnIndex)` where `columnIndex` is the zero-
 Absolutely. You can use conditional statements to identify and delete rows based on data or values in specific cells.
 ### How can I get Aspose.Cells for free?  
 You can try Aspose.Cells for free by getting a [temporary license](https://purchase.aspose.com/temporary-license/) or downloading the [free trial version](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

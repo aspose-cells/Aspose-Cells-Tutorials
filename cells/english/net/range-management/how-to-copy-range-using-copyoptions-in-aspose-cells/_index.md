@@ -53,10 +53,6 @@ title: How to duplicate a cell range while preserving formatting and pivot table
 url: /net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy range using CopyOptions in Aspose.Cells
 
 If you need to **copy range using CopyOptions** in Aspose.Cells, this guide shows you exactly how to duplicate a block of cells while keeping all formatting and embedded pivot tables intact. Many developers struggle with preserving style when moving data between worksheets, and the `CopyOptions` class solves that problem without extra manual steps.
@@ -255,17 +251,10 @@ Next steps you might explore:
 
 Feel free to experiment with different source/destination coordinates, and share your results in the comments!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

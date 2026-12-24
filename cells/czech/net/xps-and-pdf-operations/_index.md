@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operace s XPS a PDF
 
 ## Zavedení
@@ -54,11 +48,3 @@ Naučte se převádět soubory Excel do XPS v C# pomocí Aspose.Cells s podrobn�
 Naučte se, jak povolit písma při převodu souborů Excel do XPS pomocí Aspose.Cells pro .NET a zajistit správné zobrazení textu.
 ### [Jak převést Excel do XPS v C# pomocí Aspose.Cells](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Naučte se, jak převést soubory Excel do formátu XPS pomocí Aspose.Cells v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την ταξινόμηση δεδομένων Excel με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -212,11 +205,3 @@ workbook.save(outDir + "outputSortAsNumber.xlsx");
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, μπορείτε με σιγουριά να εφαρμόσετε και να βελτιστοποιήσετε την ταξινόμηση δεδομένων Excel στις εφαρμογές Java σας χρησιμοποιώντας το Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

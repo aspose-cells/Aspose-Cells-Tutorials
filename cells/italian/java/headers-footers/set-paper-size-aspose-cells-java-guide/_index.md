@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Impostazione del formato carta principale in Aspose.Cells Java: configura intestazioni e piè di pagina facilmente
 
 ## Come impostare le dimensioni della carta usando Aspose.Cells Java: guida per sviluppatori
@@ -222,11 +215,3 @@ Successivamente, esplora altre funzionalità di Aspose.Cells o immergiti nelle c
 **Ulteriori letture:**
 - [Documentazione di Aspose.Cells](https://docs.aspose.com/cells/java/)
 - [Fondamenti di programmazione Java](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

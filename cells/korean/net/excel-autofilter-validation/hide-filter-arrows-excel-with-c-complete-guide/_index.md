@@ -22,10 +22,6 @@ title: C#로 Excel 필터 화살표 숨기기 – 완전 가이드
 url: /ko/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 필터 화살표 숨기기 – 완전 가이드
 
 각 열을 수동으로 클릭하지 않고 **hide filter arrows excel** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—작은 드롭다운 화살표가 보고서에 워크시트를 삽입하거나 비기술 사용자와 파일을 공유할 때 방해가 될 수 있습니다. 좋은 소식은 몇 줄의 C# 코드만으로 프로그래밍 방식으로 이를 끌 수 있다는 것입니다.
@@ -259,8 +255,3 @@ package.SaveAs(new FileInfo(outputPath));
 Happy coding, and may your spreadsheets stay tidy! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

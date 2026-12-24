@@ -35,10 +35,6 @@ title: نسخ نطاق بين دفاتر العمل في جافا – دليل �
 url: /ar/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ نطاق بين دفاتر العمل في جافا – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **نسخ نطاق بين دفاتر العمل** في جافا، توفر Aspose.Cells واجهة برمجة تطبيقات نظيفة تتعامل مع الكائنات المعقدة مثل جداول المحور (pivot tables) والصور. يوضح هذا الدليل كيفية **نسخ دفتر عمل جدول المحور**، **تصدير الصورة إلى PowerPoint**، و**إزالة AutoFilter من جدول Excel** مع الحفاظ على سهولة قراءة وصيانة الشيفرة.
@@ -220,8 +216,3 @@ public class CopyRangeDemo {
 - [نسخ الصور بين الأوراق في Excel باستخدام Aspose.Cells لجافا: دليل شامل](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [نسخ إعدادات تخطيط الصفحة بين أوراق العمل في Excel باستخدام Aspose.Cells جافا](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [نسخ أوراق العمل في Excel بين دفاتر العمل](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

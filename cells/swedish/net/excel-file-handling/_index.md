@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantering av Excel-filer
 
 ## Introduktion
@@ -40,11 +34,3 @@ Lär dig hur du behåller avgränsare för tomma rader i Excel med Aspose.Cells 
 Lär dig hur du endast laddar synliga ark från Excel-filer med Aspose.Cells för .NET i den här steg-för-steg-guiden.
 ### [Skapa Excel-fil programatiskt i C# – handledning](./create-excel-file-programmatically-in-c-tutorial/)
 Lär dig hur du skapar en Excel-fil programatiskt i C# med Aspose.Cells för .NET i denna steg-för-steg-handledning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

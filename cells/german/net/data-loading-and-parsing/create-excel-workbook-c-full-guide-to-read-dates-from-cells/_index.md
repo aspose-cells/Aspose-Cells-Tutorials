@@ -50,10 +50,6 @@ title: Excel-Arbeitsmappe mit C# erstellen – Vollständige Anleitung zum Ausle
 url: /de/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen C# – Vollständige Anleitung zum Lesen von Datumswerten aus Zellen
 
 Haben Sie jemals **create Excel workbook C#** benötigt, waren sich aber nicht sicher, wie man ein Datum aus einer Zelle zurückholt? Sie sind nicht allein. Egal, ob Sie Legacy-Daten einlesen, ein Reporting-Tool bauen oder einfach ein Tabellenblatt automatisieren, der korrekte Umgang mit Datumswerten kann ein echtes Problem sein – besonders wenn die Quelle einen nicht‑gregorianischen Kalender verwendet.
@@ -275,8 +271,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ActiveX-vezérlők eltávolítása az Excelből az Aspose.Cells .NET segítségével
 
 ## ActiveX-vezérlők eltávolítása az Aspose.Cells for .NET használatával
@@ -157,11 +150,3 @@ Az útmutató követésével megtanultad, hogyan távolíthatsz el hatékonyan A
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Részletesebb információkért és támogatásért tekintse meg ezeket az erőforrásokat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

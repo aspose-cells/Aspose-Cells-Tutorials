@@ -55,10 +55,6 @@ title: Cómo exportar un rango de Excel como imagen en Java con Aspose.Cells
 url: /es/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar un rango de Excel como imagen en Java con Aspose.Cells
 
 Si necesitas **exportar un rango de Excel como imagen**, este tutorial te guía a través de una solución completa en Java usando la biblioteca Aspose.Cells. También aprenderás cómo **exportar celdas seleccionadas como imagen** y cómo **guardar una hoja de cálculo de Excel como imagen** para fines de informes o documentación.
@@ -256,8 +252,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Exportar libro de Excel como imagen usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Cómo crear un gráfico de Excel con línea de tendencia y exportarlo como imagen usando Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Exportar celdas de Excel a imagen usando Aspose.Cells .NET: Guía paso a paso](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

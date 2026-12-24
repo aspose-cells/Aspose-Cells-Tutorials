@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel グラフのテキストボックスをカスタマイズする方法
 
 ## 導入
@@ -156,12 +149,3 @@ Excelのグラフにテキストボックスコントロールを追加すると
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/cells/9)
 
 これらの手順を実行することで、Aspose.Cells for .NET を効果的に活用し、カスタマイズされたテキストボックス コントロールで Excel のグラフ プレゼンテーションを強化できるようになります。コーディングを楽しみましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

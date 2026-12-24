@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo especificar el máximo de filas de una fórmula compartida en Excel
 
 ## Introducción
@@ -105,11 +99,3 @@ Aspose.Cells ofrece una prueba gratuita, pero para continuar usándola, deberá 
 Aspose.Cells permite la manipulación fluida de archivos de Excel, incluida la creación, modificación y conversión de archivos sin necesidad de tener instalado Microsoft Excel.
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells?
 Puede explorar documentación completa [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

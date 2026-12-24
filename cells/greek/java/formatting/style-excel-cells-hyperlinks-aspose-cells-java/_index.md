@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαμορφώσετε κελιά Excel και να προσθέσετε υπερσυνδέσμους χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ workbook.save(outDir + "/StyledWorkbook.xls");
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Τώρα που έχετε όλες τις πληροφορίες και τους πόρους, προχωρήστε και ξεκινήστε να δημιουργείτε δυναμικά αρχεία Excel με το Aspose.Cells σε Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 'วิธีห่อข้อความใน Excel: ห่อข้�
 url: /th/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้ข้อความห่อหุ้มใน Excel: ห่อข้อความในเซลล์, ปรับอัตโนมัติ & บันทึก
 
 เคยสงสัย **วิธีทำให้ข้อความห่อหุ้ม** ในแผ่นงาน Excel โดยไม่ต้องปรับความกว้างของคอลัมน์ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในหลายกรณีของการรายงาน คำอธิบายยาวต้องอยู่ในเซลล์เดียว แต่คุณก็ยังต้องการให้คอลัมน์ขยายพอที่จะเห็นทุกบรรทัดอย่างเป็นระเบียบ ข่าวดีคือ? ด้วย Aspose.Cells คุณสามารถเขียนโปรแกรมให้ข้อความห่อหุ้มในเซลล์, ปรับความกว้างของคอลัมน์โดยคำนึงถึงบรรทัดที่ห่อหุ้ม, แล้ว **บันทึกไฟล์ Excel** ได้ในขั้นตอนเดียวอย่างราบรื่น
@@ -193,8 +189,3 @@ All of these topics naturally extend the concepts covered here and will help you
 ---
 
 *Happy coding! If you run into any hiccups, drop a comment below or ping me on Twitter @YourHandle. Let’s keep those spreadsheets tidy and your code even tidier.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

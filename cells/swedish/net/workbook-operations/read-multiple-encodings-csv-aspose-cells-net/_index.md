@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man läser CSV-filer med flera kodningar med Aspose.Cells .NET
 
 ## Introduktion
@@ -207,11 +200,3 @@ För att ta detta vidare, överväg att utforska andra funktioner i Aspose.Cells
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här handledningen ger dig möjlighet att hantera CSV-filer med flera kodningar mer effektivt. Om du har ytterligare frågor är du välkommen att kontakta Aspose-forumet eller utforska vår omfattande dokumentation för ytterligare insikter och support. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

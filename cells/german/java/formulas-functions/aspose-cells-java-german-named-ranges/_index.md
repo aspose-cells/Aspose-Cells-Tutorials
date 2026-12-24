@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verwalten Sie benannte Bereichsformeln im deutschen Gebietsschema mit Aspose.Cells Java
 
 ## Einführung
@@ -163,11 +156,3 @@ Um Ihre Fähigkeiten zu erweitern, erkunden Sie erweiterte Funktionen von Aspose
 - **Kaufen**: Erwägen Sie den Erwerb einer Volllizenz für eine umfassende Nutzung unter [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie Funktionen mit einem [kostenlose Testversion](https://releases.aspose.com/cells/java/) oder erhalten Sie eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Treten Sie der Community bei und erhalten Sie Unterstützung unter [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

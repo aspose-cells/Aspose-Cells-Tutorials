@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells Java: Exportera kalkylblad till HTML
 
 ## Introduktion
@@ -178,11 +171,3 @@ Vi uppmuntrar dig att testa den här lösningen i dina projekt och dela med dig 
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden bör du vara väl rustad för att utnyttja Aspose.Cells för Java för att exportera Excel-kalkylblad som HTML. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับแถวให้พอดีในช่วงที่ระบุ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -95,12 +89,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 แน่นอน! คุณสามารถรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อสำรวจศักยภาพของห้องสมุดได้อย่างเต็มที่โดยไม่มีข้อจำกัด
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?  
 หากต้องการความช่วยเหลือ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) ซึ่งคุณสามารถถามคำถามและแบ่งปันข้อมูลเชิงลึกกับผู้ใช้คนอื่นๆ ได้
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

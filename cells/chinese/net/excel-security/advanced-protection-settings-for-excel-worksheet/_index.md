@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 工作表的高级保护设置
 
 ## 介绍
@@ -166,11 +160,3 @@ Aspose.Cells 是一个功能强大的库，允许您在 .NET 中以编程方式�
 
 ### Aspose.Cells 有支持论坛吗？
 当然！你可以在 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

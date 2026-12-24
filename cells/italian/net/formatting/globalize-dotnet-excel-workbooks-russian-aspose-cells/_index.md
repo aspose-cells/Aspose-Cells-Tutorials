@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Globalizzare le cartelle di lavoro Excel .NET in russo utilizzando Aspose.Cells
 
 ## Introduzione
@@ -205,11 +198,3 @@ Pronto per l'implementazione? Prova questa soluzione nel tuo prossimo progetto e
 
 5. **Dove posso ottenere supporto se riscontro problemi con Aspose.Cells?**
    Visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il supporto della comunità e dei professionisti nelle sfide comuni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

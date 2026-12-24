@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java 中的工作簿建立和文字換行
 
 您是否希望利用 Aspose.Cells for Java 的強大功能來建立動態 Excel 工作簿？本教學將指導您建立工作簿、配置工作表、調整儲存格尺寸、新增帶有明確換行符的文字、設定文字換行的儲存格樣式以及儲存您的工作 - 所有這些都使用 Aspose.Cells 完成。在本指南結束時，您將能夠在 Java 應用程式中有效地利用這些功能。
@@ -218,11 +211,3 @@ Aspose.Cells for Java 功能多樣，適用於：
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您應該做好充分準備，在您的專案中使用 Aspose.Cells for Java 實現強大的 Excel 功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez la mise en forme conditionnelle dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -182,11 +175,3 @@ Les prochaines étapes incluent l’expérimentation de différents types de con
 - Essai gratuit : [Essayez Aspose gratuitement](https://releases.aspose.com/cells/java/)
 - Permis temporaire : [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

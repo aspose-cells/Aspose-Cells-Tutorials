@@ -55,10 +55,6 @@ title: Criar planilhas de detalhes duplicadas no Excel usando C#
 url: /pt/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar planilhas de detalhes duplicadas no Excel usando C#
 
 Se você precisa **criar planilhas de detalhes duplicadas** em uma pasta de trabalho do Excel, este guia o conduz por todo o processo. Você verá como **gerar várias planilhas** a partir de um conjunto de dados mestre‑detalhe e produzir um relatório Excel polido diretamente das tabelas.
@@ -307,17 +303,10 @@ namespace ExcelDetailSheetsDemo
             processor.Options.KeepTemplate
 ```
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Como nomear planilhas automaticamente – Gerar múltiplas planilhas em C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [Como criar planilhas – Guia passo a passo para geração dinâmica de Excel](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [Como gerar relatório Excel em C# – Guia completo usando SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

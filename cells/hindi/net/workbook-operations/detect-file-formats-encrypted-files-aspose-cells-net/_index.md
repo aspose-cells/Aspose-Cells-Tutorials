@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके एन्क्रिप्टेड Excel फ़ाइलों के फ़ाइल स्वरूपों का पता कैसे लगाएं
 ## परिचय
 आज की डेटा-संचालित दुनिया में, एन्क्रिप्टेड फ़ाइलों को सुरक्षित रूप से संभालना डेवलपर्स और आईटी पेशेवरों के सामने आने वाली एक आम चुनौती है। चाहे यह सुनिश्चित करना हो कि संवेदनशील जानकारी गोपनीय रहे या किसी एन्क्रिप्टेड दस्तावेज़ के प्रारूप को अन्य सॉफ़्टवेयर के साथ संगतता के लिए सत्यापित करना हो, ये कार्य जटिल हो सकते हैं। .NET के लिए Aspose.Cells इन प्रक्रियाओं को सरल बनाता है।
@@ -146,11 +139,3 @@ public static void Run()
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

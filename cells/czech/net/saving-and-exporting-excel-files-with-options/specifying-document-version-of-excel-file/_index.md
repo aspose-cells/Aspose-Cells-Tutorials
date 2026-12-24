@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové určení verze dokumentu souboru Excel v .NET
 
 ## Zavedení
@@ -81,11 +75,3 @@ Můžete prozkoumat Aspose.Cells pomocí [bezplatná zkušební verze](https://r
 Ano, Aspose.Cells lze použít jak v desktopových, tak i webových aplikacích. Je vysoce všestranný a dobře se integruje s webovými frameworky .NET.
 ### Kde mohu získat podporu pro Aspose.Cells?  
 Komunitu a podporu můžete získat prostřednictvím [Fórum podpory Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

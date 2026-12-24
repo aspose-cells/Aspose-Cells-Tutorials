@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do wartości właściwości dokumentu w .NET
 
 ## Wstęp
@@ -91,11 +85,3 @@ Tak, możesz uzyskać dostęp zarówno do właściwości niestandardowych, jak i
 Właściwości dokumentu mogą być różnych typów, w tym ciągi znaków, liczby, daty i wartości logiczne.
 ### Czy istnieje bezpłatna wersja próbna Aspose.Cells?
 Oczywiście! Możesz znaleźć opcję bezpłatnego okresu próbnego na [ten link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

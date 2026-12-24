@@ -65,12 +65,6 @@ url: /es/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cambiar las etiquetas de datos del gráfico y modificar los gráficos de Excel usando Aspose.Cells para Java
 
 ## Introducción
@@ -271,17 +265,8 @@ Explora estos enlaces para profundizar tu experiencia y descubrir APIs adicional
 **Probado con:** Aspose.Cells 24.12 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo redimensionar automáticamente las etiquetas de datos del gráfico en Excel usando Aspose.Cells para Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Cómo agregar etiquetas a los gráficos de Excel usando Aspose.Cells para Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Domina Aspose.Cells Java para la personalización de gráficos de Excel: Guía completa](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

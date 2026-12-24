@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مسح جميع فواصل الصفحات في Excel
 
 ## مقدمة
@@ -113,11 +107,3 @@ Aspose.Cells for .NET عبارة عن مكتبة قوية تسمح لك بإدا
 
 ### ما هي التنسيقات التي يدعمها Aspose.Cells؟
 يدعم Aspose.Cells تنسيقات جداول البيانات المختلفة، بما في ذلك XLS، وXLSX، وCSV، والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

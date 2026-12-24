@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 圖表
 
 在當今數據驅動的環境中，有效的資訊視覺化是做出明智決策的關鍵。本綜合指南將引導您使用 Aspose.Cells for .NET 建立和自訂 Excel 圖表。無論您是開發人員還是業務分析師，掌握這些技術都可以顯著增強您的資料呈現能力。
@@ -206,11 +199,3 @@ workbook.Save(outputDir + "outputSettingChartLines.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 採取下一步行動並開始嘗試使用 Aspose.Cells 來解鎖 .NET 應用程式中強大的資料視覺化功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

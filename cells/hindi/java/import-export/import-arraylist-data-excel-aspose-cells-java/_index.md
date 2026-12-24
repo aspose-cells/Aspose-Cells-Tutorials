@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके ArrayList से Excel में डेटा आयात कैसे करें
 
 ## परिचय
@@ -175,11 +168,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - **अस्थायी लाइसेंस:** के माध्यम से विस्तारित मूल्यांकन के लिए आवेदन करें [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 
 यह मार्गदर्शिका आपको अपनी परियोजनाओं में जावा के लिए Aspose.Cells का प्रभावी ढंग से उपयोग करने, डेटा हैंडलिंग और उत्पादकता बढ़ाने में सक्षम बनाएगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Çalışma Kitapları Nasıl Oluşturulur ve Özelleştirilir
 
 ## giriiş
@@ -199,11 +192,3 @@ C5: Aspose.Cells for .NET platformlar arasıdır, yani .NET Core veya sonraki s�
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek, Aspose.Cells kullanarak .NET uygulamalarınızda Excel çalışma kitabı yönetim özelliklerini etkili bir şekilde uygulayabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Maak Excel-werkmap van JSON – Complete Aspose.Cells-gids
 url: /nl/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap van JSON – Complete Aspose.Cells-gids
 
 Heb je ooit een **Excel-werkmap** moeten maken van een stuk JSON, maar wist je niet waar te beginnen? Je bent niet de enige. Veel ontwikkelaars lopen tegen hetzelfde probleem aan wanneer ze een JSON‑payload hebben en een nette spreadsheet nodig hebben voor rapportage of gegevensuitwisseling.  
@@ -252,8 +248,3 @@ Klaar voor de volgende stap? Probeer een geneste JSON‑array van objecten te ve
 Als je vragen hebt of tegen een probleem aanloopt, laat dan een reactie achter. Veel plezier met coderen, en geniet van het omzetten van JSON naar mooie spreadsheets! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

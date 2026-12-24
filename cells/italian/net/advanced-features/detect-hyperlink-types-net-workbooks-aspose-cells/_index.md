@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rilevamento e gestione dei tipi di collegamento ipertestuale nelle cartelle di lavoro di Excel .NET con Aspose.Cells
 
 ## Introduzione
@@ -164,12 +157,3 @@ A5: Utilizzare il `LinkType` proprietà per differenziare ed elaborare di conseg
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells e trasforma il modo in cui gestisci i file Excel in .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

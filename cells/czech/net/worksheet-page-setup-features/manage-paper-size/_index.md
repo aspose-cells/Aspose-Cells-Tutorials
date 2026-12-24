@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa velikosti papíru pracovního listu
 
 ## Zavedení
@@ -82,12 +76,3 @@ Stačí vyměnit `.Save(dataDir + "ManagePaperSize_out.xls")` s `.Save(dataDir +
 Ano, Aspose.Cells umožňuje upravit mnoho nastavení, jako je orientace, změna měřítka, okraje a záhlaví/zápatí. `worksheet.PageSetup`.
 ### Jak získám bezplatnou zkušební verzi Aspose.Cells?
 Zkušební verzi zdarma si můžete stáhnout z [Stránka ke stažení Aspose.Cells](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

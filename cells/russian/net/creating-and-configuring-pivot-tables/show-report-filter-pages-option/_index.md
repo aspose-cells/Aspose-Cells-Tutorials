@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Показать опцию страниц фильтра отчета в .NET
 
 ## Введение
@@ -110,11 +104,3 @@ Aspose.Cells — это универсальная библиотека для �
 Вы можете получить поддержку через [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 ### Где я могу купить Aspose.Cells?
 Вы можете приобрести лицензию непосредственно на их сайте. [веб-сайт](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

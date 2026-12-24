@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java और स्मार्ट मार्कर का उपयोग करके डायनामिक एक्सेल रिपोर्ट बनाना
 
 ## परिचय
@@ -235,11 +228,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 
 **प्रश्न: Aspose.Cells के लिए लाइसेंसिंग विकल्प क्या हैं?**
 उत्तर: विकल्पों में निःशुल्क परीक्षण, अस्थायी लाइसेंस और पूर्ण खरीद शामिल है। [Aspose की वेबसाइट](https://purchase.aspose.com/buy) अधिक जानकारी के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

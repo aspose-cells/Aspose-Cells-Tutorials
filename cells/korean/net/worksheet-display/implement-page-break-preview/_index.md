@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 페이지 나누기 미리 보기 구현
 
 ## 소개
@@ -97,11 +91,3 @@ fstream.Close();
 네, Aspose.Cells는 .NET Framework 및 .NET Core와 호환되므로 다양한 .NET 애플리케이션에 다양하게 활용할 수 있습니다.
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?  
 Aspose가 제공합니다 [지원 포럼](https://forum.aspose.com/c/cells/9) 문제나 질문에 대한 도움을 받을 수 있는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

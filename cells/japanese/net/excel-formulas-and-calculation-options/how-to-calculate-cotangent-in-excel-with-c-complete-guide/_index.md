@@ -29,10 +29,6 @@ title: C#でExcelの余接を計算する方法 – 完全ガイド
 url: /ja/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでC#を使用してCotangent（余接）を計算する方法 – 完全ガイド
 
 C#コードからExcelシート内で**cotangent（余接）を計算する方法**を疑問に思ったことはありませんか？ あなただけではありません—レポートツールや科学計算機を構築する開発者は常にこの障壁に直面しています。このチュートリアルでは、cotangentの計算を示すだけでなく、**Excel workbookの作成**、**セル数式の設定**、**配列数式の記述**、そして最終的に**セル値の取得**をAspose.Cellsですべて実演するハンズオン例を順に解説します。
@@ -175,7 +171,6 @@ Cotangent of π/4: 1
 
 ---
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -183,8 +178,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

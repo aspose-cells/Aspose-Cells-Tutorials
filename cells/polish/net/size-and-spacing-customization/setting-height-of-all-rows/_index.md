@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw wysokość wszystkich wierszy w programie Excel za pomocą Aspose.Cells
 
 ## Wstęp
@@ -95,11 +89,3 @@ Oczywiście! Możesz ustawić wysokości dla konkretnych wierszy za pomocą `Cel
 Tak, Aspose.Cells można używać w dowolnym środowisku .NET, co czyni je wszechstronnym rozwiązaniem sprawdzającym się w różnych scenariuszach zastosowań.
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz szukać pomocy lub zadawać pytania w [Forum Aspose](https://forum.aspose.com/c/cells/9) dedykowany użytkownikom telefonów komórkowych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

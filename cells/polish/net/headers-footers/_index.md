@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nagłówki i stopki programu Excel w Aspose.Cells dla platformy .NET
 
 Profesjonalne dokumenty Excel wymagają skrupulatnej uwagi na układ strony i ustawienia drukowania. Aspose.Cells for .NET zapewnia potężne możliwości programowej konfiguracji nagłówków, stopek, marginesów i innych opcji ustawień strony, które ulepszają prezentację dokumentu. Te samouczki przeprowadzą Cię przez implementację kompleksowych rozwiązań układu strony, które zapewnią, że Twoje arkusze kalkulacyjne będą wyglądać dopracowane, niezależnie od tego, czy są wyświetlane na ekranie, czy drukowane.
@@ -19,7 +12,6 @@ Profesjonalne dokumenty Excel wymagają skrupulatnej uwagi na układ strony i us
 Poznasz techniki tworzenia niestandardowych nagłówków i stopek z tekstem, obrazami i polami dynamicznymi, dostosowywania marginesów stron w celu optymalnego wyświetlania treści, ustawiania obszarów wydruku w celu skupienia się na odpowiednich danych, konfigurowania rozmiarów papieru dla różnych wymagań wyjściowych i kontrolowania podziałów stron w celu logicznego rozdzielenia treści. Te funkcje konfiguracji strony są niezbędne do generowania profesjonalnych raportów, oficjalnych dokumentów i arkuszy kalkulacyjnych do wydruku, które zachowują spójny wygląd w różnych środowiskach wyświetlania.
 
 Niezależnie od tego, czy chcesz tworzyć raporty korporacyjne z nagłówkami zawierającymi markę, przygotowywać sprawozdania finansowe ze spójnym układem stron, czy generować eksporty danych z odpowiednimi ustawieniami drukowania, te samouczki zapewniają praktyczne wskazówki niezbędne do opanowania możliwości konfiguracji strony w programie Excel za pomocą programowego narzędzia Aspose.Cells for .NET.
-
 
 ## Samouczki nagłówków i stopek
 
@@ -109,13 +101,3 @@ Dowiedz się, jak określać nazwy zadań podczas drukowania plików Excel za po
 
 ### [Jak ustawić rozmiar papieru w programie .NET Excel za pomocą Aspose.Cells w celu dokładnego drukowania](./tutorial-set-paper-size-net-excel-aspose-cells)
 Dowiedz się, jak dostosować ustawienia rozmiaru papieru w dokumentach programu .NET Excel za pomocą Aspose.Cells, aby uzyskać precyzyjne formaty wydruku, takie jak A4 lub Letter.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Cara Menamai Sheet Secara Otomatis – Menghasilkan Banyak Sheet di C#
 url: /id/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menamai Sheet Secara Otomatis – Menghasilkan Banyak Sheet di C#
 
 Pernah bertanya‑tanya **cara menamai sheet** dalam sebuah workbook Excel tanpa harus mengklik “Rename” secara manual setiap kali? Anda tidak sendirian. Dalam banyak skenario pelaporan, Anda berakhir dengan puluhan sheet detail yang memerlukan nama yang sistematis, dan melakukannya secara manual adalah mimpi buruk.  
@@ -237,8 +233,3 @@ Anda kini tahu **cara menamai sheet** dalam workbook C#, **cara menghasilkan ban
 Apa selanjutnya? Coba ganti sumber data dengan kueri basis data, bereksperimen dengan format sufiks kustom, atau rangkaikan beberapa grup SmartMarker untuk mesin pelaporan lengkap. Langit adalah batasnya ketika Anda membiarkan perpustakaan menangani pekerjaan penamaan yang berulang.
 
 Jika panduan ini membantu, beri bintang di GitHub, bagikan kepada rekan tim, atau tinggalkan komentar di bawah dengan trik penamaan Anda sendiri. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

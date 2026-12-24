@@ -11,12 +11,6 @@ url: /pl/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać poufny znak wodny do wykresu Excel przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -187,11 +181,3 @@ O: Znajdź kształt po nazwie lub indeksie w `chart.getShapes()` i wywołaj `sha
 **Ostatnia aktualizacja:** 2026-03-28  
 **Testowano z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

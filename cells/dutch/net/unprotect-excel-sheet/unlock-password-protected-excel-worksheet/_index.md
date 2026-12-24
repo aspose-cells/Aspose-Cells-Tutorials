@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontgrendel wachtwoordbeveiligd Excel-werkblad
 
 ## Invoering
@@ -154,11 +148,3 @@ U kunt het installeren via NuGet of direct downloaden van [hier](https://release
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?  
 U kunt op de community-gedreven ondersteuning vinden [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

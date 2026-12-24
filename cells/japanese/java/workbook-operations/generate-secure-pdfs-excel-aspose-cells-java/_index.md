@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel から安全な PDF を生成する
 ## 導入
 今日のデジタル時代において、機密情報の保護は極めて重要です。企業の経営者であれ、機密データを扱う開発者であれ、ドキュメントのセキュリティを確保することは極めて重要です。このチュートリアルでは、Aspose.Cells for Javaを用いてExcelファイルから安全なPDFを生成するという課題を解説します。この強力なライブラリをプロジェクトに統合することで、パスワード保護や権限制限といった強力なセキュリティ機能でドキュメントを保護できます。
@@ -160,11 +153,3 @@ A5: もちろんです! この機能は、Excel ファイルを処理するあ�
 - [無料トライアル](https://releases.aspose.com/cells/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

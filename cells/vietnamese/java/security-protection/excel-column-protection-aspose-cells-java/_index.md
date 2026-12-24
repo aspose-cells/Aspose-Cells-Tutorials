@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ bảo vệ cột Excel với Aspose.Cells cho Java
 
 Mở khóa toàn bộ tiềm năng của sổ làm việc Excel của bạn bằng cách thành thạo các tính năng bảo vệ cột với Aspose.Cells for Java. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách mở khóa và khóa các cột, cũng như bảo vệ toàn bộ bảng tính.
@@ -223,11 +216,3 @@ Bằng cách thành thạo Aspose.Cells for Java, bạn đã học được các
 - [Tải xuống phiên bản mới nhất](https://releases.aspose.com/cells/java/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Gói dùng thử miễn phí](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

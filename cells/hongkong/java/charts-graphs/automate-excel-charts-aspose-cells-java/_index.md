@@ -47,12 +47,6 @@ url: /zh-hant/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Aspose.Cells for Java 添加圖表：完整指南
 
 ## 介紹
@@ -218,16 +212,8 @@ A: 可前往 [Aspose Forum](https://forum.aspose.com/c/cells/9) 社群，從 Asp
 **測試環境：** Aspose.Cells for Java 25.3  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [使用 Aspose.Cells for Java 建立工作簿與加入圖表：完整指南](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [精通 Excel 與 Aspose.Cells Java：工作簿建立與圖表自訂](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [如何使用 Aspose.Cells for Java 為 Excel 圖表加入標籤](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel XLSB-filhantering med Aspose.Cells i Java
 Hantera dina Excel-filer enkelt genom att lära dig hur du laddar och ändrar databaskopplingar i XLSB-format med Aspose.Cells för Java.
 
@@ -162,12 +155,3 @@ Du har nu bemästrat hanteringen av XLSB-filer med Aspose.Cells för Java. Genom
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/java/)
 
 Utforska dessa resurser för att fördjupa din förståelse av Aspose.Cells för Java. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

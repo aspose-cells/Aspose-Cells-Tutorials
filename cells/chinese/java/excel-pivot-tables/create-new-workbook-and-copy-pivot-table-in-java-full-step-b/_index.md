@@ -55,10 +55,6 @@ title: 在 Java 中创建新工作簿并复制数据透视表 – 完整分步�
 url: /zh/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中创建新工作簿并复制数据透视表 – 完整分步指南
 
 是否曾想过在 **create new workbook** 的同时保留已有文件中的复杂数据透视表？如果你曾盯着 Excel 表格，心想“我需要把这个数据透视表放到另一个工作簿”，却不知该怎么做，你并不孤单。好消息是，使用 Aspose.Cells for Java，你只需几行代码就能复制数据透视表。
@@ -272,8 +268,3 @@ public class CopyPivotTableDemo {
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

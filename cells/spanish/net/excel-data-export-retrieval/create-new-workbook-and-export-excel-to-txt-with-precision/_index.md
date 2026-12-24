@@ -23,10 +23,6 @@ title: Crear nuevo libro de trabajo y exportar Excel a TXT con precisión
 url: /es/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo libro de trabajo – Exportar Excel a TXT con formato numérico preciso
 
 ¿Alguna vez te has preguntado cómo **create new workbook** objetos en C# y volcarlos instantáneamente a un archivo de texto plano? No eres el único. En muchos escenarios de canalización de datos necesitamos **export Excel to TXT** manteniendo los números legibles, lo que significa limitar la cantidad de dígitos que aparecen después del punto decimal.  
@@ -217,8 +213,3 @@ Siéntete libre de experimentar—cambia el valor de `SignificantDigits`, agrega
 ---
 
 ![Ejemplo de crear nuevo libro de trabajo](/images/create-new-workbook.png "Captura de pantalla que muestra un IDE C# con el código de crear nuevo libro de trabajo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

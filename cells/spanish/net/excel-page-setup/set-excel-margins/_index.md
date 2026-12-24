@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer márgenes de Excel
 
 ## Introducción
@@ -147,11 +141,3 @@ Lamentablemente, la configuración de márgenes generalmente se aplica a toda la
 
 ### ¿En qué formatos puedo guardar mi archivo de Excel?
 Aspose.Cells admite varios formatos, incluidos XLS, XLSX, CSV y PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

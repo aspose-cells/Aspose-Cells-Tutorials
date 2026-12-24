@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديث كائنات OLE في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -168,11 +161,3 @@ wb.Save(outputDir + "RefreshOLEObjects_out.xlsx", SaveFormat.Xlsx);
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون جاهزًا لإدارة كائنات OLE وتحديثها في مصنفات Excel بكفاءة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

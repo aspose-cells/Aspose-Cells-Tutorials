@@ -24,10 +24,6 @@ title: Alle Formeln in C# neu berechnen – Excel aktualisieren
 url: /de/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle Formeln in C# neu berechnen – Excel aktualisieren
 
 Haben Sie sich jemals gefragt, wie man **alle Formeln** in einer Excel-Arbeitsmappe neu berechnet, ohne sie manuell zu öffnen? Sie sind nicht allein – Entwickler benötigen ständig eine Möglichkeit, dynamische Arrays und andere Berechnungen aus dem Code heraus aktuell zu halten. In diesem Tutorial gehen wir genau darauf ein: Eine Excel-Datei laden, eine vollständige Formeln‑Aktualisierung erzwingen und anschließend die Arbeitsmappe wieder speichern oder öffnen.
@@ -244,8 +240,3 @@ Haben Sie ein Szenario, das hier nicht behandelt wird? Hinterlassen Sie einen Ko
 <img src="placeholder.png" alt="Alle Formeln in Excel-Arbeitsmappe mit C# neu berechnen" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

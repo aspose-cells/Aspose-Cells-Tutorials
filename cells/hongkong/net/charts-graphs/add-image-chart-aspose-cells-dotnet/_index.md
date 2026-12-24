@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將圖像新增至圖表
 
 ## 介紹
@@ -149,12 +142,3 @@ Console.WriteLine("AddingPictureInChart executed successfully.");
 - **購買許可證：** [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證：** [免費試用版下載](https://releases.aspose.com/cells/net/) 和 [臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

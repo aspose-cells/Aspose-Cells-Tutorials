@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurazione della directory principale e manipolazione di Excel in .NET con Aspose.Cells
 
 ## Introduzione
@@ -173,12 +166,3 @@ Pronti a iniziare? Immergetevi nel mondo della gestione automatizzata dei file c
 - **Prova gratuita**: [Inizia la tua prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके एक्सेल शीट कैसे बनाएं और एक्सेस करें और पीडीएफ बुकमार्क कैसे जोड़ें
 
 ## परिचय
@@ -198,11 +191,3 @@ Aspose.Cells के साथ काम करते समय, ध्यान 
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/) 
 
 आज ही Aspose.Cells के साथ अपनी यात्रा शुरू करें और Excel डेटा के साथ अपनी सहभागिता के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

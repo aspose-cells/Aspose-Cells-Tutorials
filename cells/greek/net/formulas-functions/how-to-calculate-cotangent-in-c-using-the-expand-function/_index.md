@@ -67,10 +67,6 @@ title: Πώς να υπολογίσετε τη συνεφαπτομένη σε C
 url: /el/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να υπολογίσετε την συνεφαπτομένη σε C# χρησιμοποιώντας τη λειτουργία EXPAND
 
 Αν χρειάζεστε **how to calculate cotangent** σε ένα αρχείο .xlsx από C#, αυτός ο οδηγός σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε πώς να **add formula to cell**, να αξιοποιήσετε τη λειτουργία **EXPAND** για τη δημιουργία δυναμικών πινάκων, και τελικά **evaluate all formulas** ώστε το βιβλίο εργασίας να περιέχει τα υπολογισμένα αποτελέσματα.
@@ -243,8 +239,3 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 - [Πώς να Υπολογίσετε τη Συνεφαπτομένη στο Excel με C# – Οδηγός Βήμα‑Βήμα](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [Πώς να Αξιολογήσετε Τύπους σε C# – Πλήρης Οδηγός Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [Πώς να Επεκτείνετε Πίνακα σε C# με Aspose.Cells – Οδηγός Βήμα‑Βήμα](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

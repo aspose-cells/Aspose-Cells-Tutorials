@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestión de filas ocultas y duplicación de datos en Excel
 
 ## Introducción
@@ -36,11 +30,3 @@ A continuación, hablemos de la duplicación de datos, un problema común que a 
 Descubra cómo recuperar índices de filas ocultas tras actualizar el filtro automático en Excel con Aspose.Cells para .NET. Simplifique la gestión de datos.
 ### [Cambiar automáticamente el nombre de las columnas duplicadas al exportar datos de Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 ¡Renombra automáticamente columnas duplicadas en Excel con Aspose.Cells para .NET! Sigue nuestra guía paso a paso para optimizar tus exportaciones de datos sin esfuerzo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

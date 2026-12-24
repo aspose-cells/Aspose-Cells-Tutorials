@@ -24,10 +24,6 @@ title: Como copiar intervalo com tabelas dinâmicas em C# – Guia completo
 url: /pt/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como copiar intervalo com tabelas dinâmicas em C# – Guia Completo
 
 Já se perguntou **como copiar intervalo** que contém uma tabela dinâmica sem quebrar o vínculo com seus dados de origem? Você não está sozinho. Em muitos projetos reais, encontrei esse mesmo obstáculo—arquivos Excel chegam com tabelas dinâmicas sofisticadas, e a necessidade é reposicioná‑las ou duplicar os dados em outro lugar.  
@@ -197,8 +193,3 @@ Experimente com seus próprios arquivos, ajuste o endereço de destino e experim
 ![Diagrama mostrando o intervalo de origem A1:G20 sendo copiado para A25 na mesma planilha – como copiar intervalo com tabelas dinâmicas](/images/how-to-copy-range-diagram.png "como copiar intervalo com tabelas dinâmicas")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

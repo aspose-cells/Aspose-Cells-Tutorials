@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная оптимизация файлов Excel с помощью Aspose.Cells для Java
 
 В современном мире, управляемом данными, эффективное программное управление файлами Excel имеет решающее значение как для предприятий, так и для разработчиков. Благодаря возможностям Aspose.Cells для Java вы можете легко создавать, изменять и оптимизировать рабочие книги в своих приложениях. Это руководство проведет вас через создание экземпляра рабочей книги с помощью Aspose.Cells и эффективное освобождение неуправляемых ресурсов для обеспечения оптимальной производительности.
@@ -177,12 +170,3 @@ wb1.dispose();
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните внедрять эти методы в свои проекты уже сегодня и ощутите преимущества оптимизированного управления рабочими книгами с помощью Aspose.Cells для Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

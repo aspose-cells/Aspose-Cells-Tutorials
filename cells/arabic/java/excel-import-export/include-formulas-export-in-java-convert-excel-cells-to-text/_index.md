@@ -62,10 +62,6 @@ title: تضمين تصدير الصيغ في جافا – تحويل خلايا 
 url: /ar/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين تصدير الصيغ في Java – تحويل خلايا Excel إلى نص
 
 هل احتجت يومًا إلى **تضمين تصدير الصيغ** عند استخراج البيانات من مصنف Excel؟ ربما تقوم ببناء خدمة تقارير يجب أن تحافظ على الصيغ الأصلية مع تقديم نص منسق. في هذه الحالة، أنت في المكان المناسب. يوضح لك هذا الدليل كيفية تحويل خلايا Excel إلى نص عادي —*متضمنًا* أي صيغ مدمجة — باستخدام Aspose.Cells for Java.
@@ -274,8 +270,3 @@ eto.setSeparator(',');
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [تصدير مصنف Excel كصورة باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

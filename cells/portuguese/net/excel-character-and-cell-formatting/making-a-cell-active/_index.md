@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como ativar uma célula programaticamente no Excel
 
 ## Introdução
@@ -115,12 +109,3 @@ Com certeza! O Aspose.Cells foi projetado para lidar com arquivos grandes do Exc
 Não, o Aspose.Cells opera independentemente do Microsoft Excel, permitindo que você crie e manipule arquivos do Excel em qualquer servidor ou ambiente.
 ### Como posso obter suporte para o Aspose.Cells?
 Você pode acessar o suporte para Aspose.Cells através do [Fórum Aspose](https://forum.aspose.com/c/cells/9), onde você pode fazer perguntas e compartilhar experiências com outros usuários.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

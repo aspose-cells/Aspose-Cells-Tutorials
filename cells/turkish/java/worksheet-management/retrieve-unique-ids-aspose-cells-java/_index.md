@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Çalışma Sayfası Benzersiz Kimliklerini Alın
 
 ## giriiş
@@ -185,12 +178,3 @@ Daha detaylı bilgi için:
 - **Destek Forumu**: [Aspose Hücreleri Forumu](https://forum.aspose.com/c/cells/9)
 
 Excel veri işleme yeteneklerinizi geliştirmek için bugün Aspose.Cells for Java'yı kullanmaya başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

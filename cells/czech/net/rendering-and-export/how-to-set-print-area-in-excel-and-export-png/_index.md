@@ -35,10 +35,6 @@ title: Jak nastavit tiskovou oblast v Excelu a exportovat PNG
 url: /cs/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit oblast tisku v Excelu a exportovat PNG
 
 Pokud potřebujete **set print area excel** před vytvořením obrázku, tento průvodce vám přesně ukáže, jak na to. Také se naučíte **how to export png** soubory z konkrétního rozsahu, **save range as image** a **add picture to worksheet** v jednom opakovatelném pracovním postupu.
@@ -194,8 +190,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Nastavit oblast tisku v Excelu a exportovat do PowerPointu – krok za krokem](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Exportovat oblast tisku Excelu do HTML pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Jak nastavit oblast tisku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

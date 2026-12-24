@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como recuperar versões de arquivos do Excel usando Aspose.Cells para Java: um guia para desenvolvedores
 
 ## Introdução
@@ -225,11 +218,3 @@ Pronto para começar a implementar esta solução nos seus projetos? Experimente
    - Sim, você pode usar `Workbook` com um `LoadOptions` objeto para especificar senhas.
 3. **Quais são algumas armadilhas comuns ao trabalhar com diferentes versões do Excel?**
    - Esteja ciente das diferenças nas especificações de formato de arquivo entre as versões, como no tratamento de projetos VBA ou macros.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

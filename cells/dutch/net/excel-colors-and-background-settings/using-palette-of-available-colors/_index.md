@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het gebruik van een palet met beschikbare kleuren in Excel
 
 ## Invoering
@@ -148,11 +142,3 @@ Zeker! Je kunt de `Style` object's `BackgroundColor` eigenschap om de achtergron
 
 ### Waar kan ik meer voorbeelden en documentatie vinden?
 Bezoek de Aspose.Cells voor .NET-documentatie ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) voor uitgebreide informatie en codevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Delete Multiple Rows in Excel with Aspose.Cells .NET
 
 ## Introduction
@@ -144,11 +137,3 @@ For further reading and exploration:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Implement this solution today and see how Aspose.Cells for .NET can enhance your Excel data handling capabilities!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

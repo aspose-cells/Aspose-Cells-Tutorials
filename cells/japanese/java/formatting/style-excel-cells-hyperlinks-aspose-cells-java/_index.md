@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel セルにスタイルを設定し、ハイパーリンクを追加する方法
 
 ## 導入
@@ -192,11 +185,3 @@ A: はい、Aspose.Cells は幅広い Excel 関数をサポートしており、
 - **サポートフォーラム**： [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これですべての情報とリソースが揃ったので、Java で Aspose.Cells を使用して動的な Excel ファイルを作成してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

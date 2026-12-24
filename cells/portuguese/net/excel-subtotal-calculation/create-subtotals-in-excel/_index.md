@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar subtotais no Excel
 
 ## Introdução
@@ -90,11 +84,3 @@ Com certeza! O Aspose.Cells permite que você execute diversas operações do Ex
 Você pode [experimente um teste gratuito](https://releases.aspose.com/) do Aspose.Cells para explorar seus recursos antes de decidir comprar.
 ### Quais opções de suporte estão disponíveis?
 Para qualquer problema, você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda e compartilhar insights com uma comunidade de usuários e desenvolvedores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

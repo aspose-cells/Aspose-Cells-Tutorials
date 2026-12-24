@@ -29,10 +29,6 @@ title: 使用 C# 在 XPS 中嵌入字体 – 完整编程指南
 url: /zh/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 XPS 中嵌入字体（C#）— 完整编程指南
 
 是否曾经需要 **在 XPS 中嵌入字体**，却不清楚该开启哪些 API 标志？你并不是唯一遇到此问题的开发者——在将 PDF 或其他文档导出为 XPS 格式时，很多人都会卡在这一步。好消息是，只需几行 C# 代码并使用正确的选项，就能将字体锁定在 XPS 文件中，确保在任何环境下都能一致渲染。
@@ -210,7 +206,6 @@ class EmbedFontsInXpsDemo
 
 对许可证、子集化或性能有疑问？欢迎留言讨论，祝编码愉快！
 
-
 ## 接下来你可以学习什么？
 
 以下教程与本指南紧密相关，帮助你在实际项目中进一步扩展 API 功能并探索替代实现方式。
@@ -218,8 +213,3 @@ class EmbedFontsInXpsDemo
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

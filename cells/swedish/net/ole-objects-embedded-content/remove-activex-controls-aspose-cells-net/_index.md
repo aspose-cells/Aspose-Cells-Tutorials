@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ta bort ActiveX-kontroller från Excel med Aspose.Cells .NET
 
 ## Så här tar du bort ActiveX-kontroller med Aspose.Cells för .NET
@@ -157,11 +150,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt tar bort Acti
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för mer detaljerad information och support. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

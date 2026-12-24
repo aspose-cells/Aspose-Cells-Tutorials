@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java API 高效管理 Excel 中的线程注释
 
 ## 介绍
@@ -165,11 +158,3 @@ A1：它是一个允许开发人员在 Java 应用程序中以编程方式创建
 A2：使用前面所示的 Maven 或 Gradle 依赖项，并确保您具有适当的 JDK 设置。
 **Q3：我可以添加多个评论作者吗？**
 A3：是的，您可以添加多个作者来处理 Excel 工作簿中的各种评论者。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

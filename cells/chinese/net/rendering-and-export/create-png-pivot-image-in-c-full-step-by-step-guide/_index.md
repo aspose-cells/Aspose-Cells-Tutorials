@@ -51,10 +51,6 @@ title: 在 C# 中创建 PNG 透视图像 – 完整分步指南
 url: /zh/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 PNG 数据透视图像 – 完整分步指南
 
 想要 **直接从 Excel 工作簿使用 C# 创建 PNG 数据透视图像** 吗？在本教程中，我们将展示如何 **导出数据透视表图像**、将 **数据透视表渲染为 PNG**，以及 **保存数据透视图像**，仅需三行代码。
@@ -243,7 +239,6 @@ output/
 
 祝编码愉快，尽情将沉重的数据透视表转化为轻量的 PNG 吧！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
@@ -251,8 +246,3 @@ output/
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

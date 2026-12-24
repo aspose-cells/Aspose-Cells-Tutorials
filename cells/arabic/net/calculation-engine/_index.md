@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # محرك حسابات Excel لتطبيقات .NET
 
 ## ملخص
@@ -76,13 +71,3 @@
 - حلول ذكاء الأعمال التي تتطلب تنفيذ صيغ مخصصة
 
 استكشف دروسنا التعليمية لإتقان قدرات محرك الحساب في Aspose.Cells لـ .NET وأخذ أتمتة Excel الخاصة بك إلى المستوى التالي.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

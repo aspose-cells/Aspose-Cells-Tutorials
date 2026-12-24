@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 마커 Aspose.Cells를 사용하여 익명 유형 사용
 
 ## 소개
@@ -120,12 +114,3 @@ Aspose.Cells는 유료 제품이지만, 무료 체험판을 통해 기능을 체
 XLS, XLSX, CSV 등 다양한 파일 형식을 지원합니다.
 ### Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 자세한 내용은 다음을 확인하세요. [선적 서류 비치](https://reference.aspose.com/cells/net/) 또는 방문하세요 [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

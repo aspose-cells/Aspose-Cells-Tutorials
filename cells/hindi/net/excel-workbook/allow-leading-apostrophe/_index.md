@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अग्रणी एपोस्ट्रोफी की अनुमति दें
 
 ## परिचय
@@ -162,11 +156,3 @@ Aspose.Cells विभिन्न प्रारूपों का समर�
 
 ### मैं Aspose.Cells के लिए लाइसेंस कैसे खरीदूं?
 आप Aspose.Cells के लिए लाइसेंस सीधे उनके खरीद पृष्ठ से खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

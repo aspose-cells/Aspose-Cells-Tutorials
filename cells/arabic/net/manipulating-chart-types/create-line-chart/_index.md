@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط خطي
 
 ## مقدمة
@@ -164,11 +158,3 @@ Aspose.Cells for .NET هي مكتبة قوية مصممة لإدارة ملفا�
 
 ### كيف يمكنني شراء ترخيص؟  
 يمكن شراء التراخيص بسهولة من خلال [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

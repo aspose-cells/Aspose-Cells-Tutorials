@@ -23,10 +23,6 @@ title: Cara Membuat Buku Kerja dengan Smart Markers – Panduan Aspose.Cells
 url: /id/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Workbook dengan Smart Markers – Panduan Aspose.Cells
 
 Pernah bertanya‑tanya **cara membuat workbook** yang secara otomatis mengisi data dari sumber JSON? Anda bukan satu‑satunya—para pengembang terus menanyakan cara menambahkan marker yang mengambil nilai dari array, terutama saat bekerja dengan Aspose.Cells. Kabar baik? Ini cukup sederhana setelah Anda memahami konsep smart‑marker. Dalam tutorial ini kami akan membahas cara membuat workbook, menambahkan marker, menggunakan array JSON, dan mengonfigurasi smart markers di Aspose.Cells sehingga Anda dapat menghasilkan file Excel secara dinamis.
@@ -203,8 +199,3 @@ Kami telah membahas **cara membuat workbook** dari awal, **cara menambahkan mark
 Cobalah kode tersebut, ubah JSON‑nya, dan bereksperimen dengan marker tambahan. Setelah Anda menguasai blok‑blok bangunan ini, menghasilkan laporan Excel yang canggih menjadi sangat mudah. Ada pertanyaan atau ingin berbagi kasus penggunaan menarik? Tinggalkan komentar di bawah—selamat coding!
 
 ![Diagram yang menunjukkan cara membuat workbook dengan smart markers di Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "cara membuat workbook dengan smart markers di Aspose.Cells")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

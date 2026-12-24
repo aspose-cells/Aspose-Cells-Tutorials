@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 극동 및 라틴 글꼴 지정
 
 ## 소개
@@ -107,11 +101,3 @@ Aspose.Cells는 Microsoft Excel을 컴퓨터에 설치하지 않고도 Excel 스
 지원을 요청하고 귀중한 리소스를 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells는 어디서 구매할 수 있나요?
 Aspose.Cells를 직접 구매하실 수 있습니다. [Aspose 웹사이트](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

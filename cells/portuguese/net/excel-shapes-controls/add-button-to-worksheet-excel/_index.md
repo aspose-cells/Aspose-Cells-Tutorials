@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar um botão à planilha no Excel
 
 ## Introdução
@@ -123,11 +117,3 @@ Use o `PlacementType.Move` propriedade para permitir que o botão seja redimensi
 Com certeza! Você pode adicionar quantos botões precisar chamando o `AddButton` método várias vezes.
 ### Posso personalizar ainda mais a aparência dos botões?
 Sim, você pode modificar muitas propriedades, incluindo a cor de fundo, o estilo da borda e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

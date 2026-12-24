@@ -11,12 +11,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تغيير حجم التسميات في مخططات Excel باستخدام Aspose.Cells للـ Java
 
 ## المقدمة
@@ -228,11 +222,3 @@ public class ResizeChartDataLabelShapeToFitText {
 **آخر تحديث:** 2026-03-31  
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

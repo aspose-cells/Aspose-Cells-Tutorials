@@ -22,10 +22,6 @@ title: Create new workbook in C# – Complete Programming Guide
 url: /net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create new workbook in C# – Complete Programming Guide
 
 Ever needed to **create new workbook** in C# but weren’t sure where to start? You’re not the only one. Whether you’re automating a reporting pipeline or just playing with Excel formulas in code, the ability to spin up a workbook, drop in formulas like `EXPAND` or `COT`, and then **save workbook to file** is a core skill for any .NET developer.
@@ -175,8 +171,3 @@ You now know **how to create new workbook** objects in C#, harness the power of 
 Feel free to experiment: change the array values, tweak the angle, or write the result to a different sheet. The sky’s the limit when you combine C# with Excel’s modern formula engine.
 
 Happy coding, and may your spreadsheets always calculate correctly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

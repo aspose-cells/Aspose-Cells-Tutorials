@@ -69,10 +69,6 @@ title: Comment arrondir les nombres Excel en C# – guide complet de programmati
 url: /fr/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment arrondir les nombres Excel en C# – guide complet de programmation
 
 Si vous avez besoin de **comment arrondir les nombres Excel** dans un flux de travail automatisé, ce guide vous montre les étapes exactes. En utilisant Aspose.Cells for .NET, vous pouvez **charger un classeur Excel C#**, définir le nombre de **chiffres significatifs Excel** à conserver, puis **exporter Excel avec précision** vers un nouveau fichier.  
@@ -258,8 +254,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment charger du HTML dans Excel avec Aspose.Cells for .NET : Guide de précision](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Comment charger un classeur Excel et définir les tailles d’imprimante avec Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Comment charger un classeur Excel sans noms définis avec Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

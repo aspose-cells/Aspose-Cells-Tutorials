@@ -23,10 +23,6 @@ title: Konvertera sträng till DateTime i C# – Skriv och läs datum i Excel
 url: /sv/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera sträng till DateTime – Skriv & läs datum i Excel med C#
 
 Har du någonsin behövt **convert string to DateTime** när du arbetar med Excel-filer i C#? Kanske fick du ett datum i formatet `"R3/04/01"` från ett externt system och du är inte säker på hur du ska omvandla det till ett korrekt `DateTime`-objekt. Den goda nyheten är att lösningen är ganska enkel—bara några rader kod och ett litet “force formula calculation”-knep.
@@ -182,8 +178,3 @@ Du har nu ett robust, end‑to‑end‑mönster för **convert string to datetim
 Känn dig fri att experimentera: ändra inmatningssträngen, prova olika språk/regioner, eller utöka logiken till en hel kolumn. När du behärskar dessa grunder blir hantering av datum i Excel en barnlek.
 
 **Next steps** – utforska relaterade ämnen som **formatting cells as dates**, **using custom number formats**, eller **exporting the workbook back to a stream for web APIs**. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

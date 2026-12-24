@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή γραμμών χρησιμοποιώντας Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 Ναι, το Aspose.Cells υποστηρίζει τα .NET Framework, .NET Core και .NET Standard, παρέχοντας ευελιξία σε διαφορετικά περιβάλλοντα .NET.
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Cells για .NET;  
 Ενώ υπάρχει διαθέσιμη μια δωρεάν δοκιμαστική περίοδος, ένα [προσωρινή ή πλήρης άδεια](https://purchase.aspose.com/buy) συνιστάται για πλήρη λειτουργικότητα και για την άρση τυχόν περιορισμών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel sormagasságok beállítása az Aspose.Cells for .NET segítségével
 
 Az információk Excelben való világos megjelenítése elengedhetetlen a hatékony adatkezeléshez. A .NET-tel dolgozó fejlesztők számára az Excel sormagasságának programozott beállítása javíthatja mind az olvashatóságot, mind a formázás egységességét. Ez az útmutató lépésről lépésre bemutatja az Aspose.Cells for .NET használatát az Excel sormagasságának hatékony beállításához.
@@ -162,12 +155,3 @@ V5: Igen, teljes mértékben kompatibilis az ASP.NET alkalmazásokkal, és haszn
 - **Ingyenes próbaverzió**: [Ismerkedés az Aspose.Cells-szel](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

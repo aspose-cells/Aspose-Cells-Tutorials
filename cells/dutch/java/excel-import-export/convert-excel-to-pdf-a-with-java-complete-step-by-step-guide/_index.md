@@ -31,10 +31,6 @@ title: Excel naar PDF/A converteren met Java – Complete stapsgewijze gids
 url: /nl/java/excel-import-export/convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel naar PDF/A converteren met Java – Complete stapsgewijze gids
 
 Heb je ooit **Excel naar PDF/A moeten converteren** en je afgevraagd waarom de output soms niet door de validatie komt? Je bent niet de enige. In veel enterprise‑projecten is de eis niet alleen “PDF”, maar het archiverings‑grade PDF/A‑formaat, en het correct krijgen in Java kan aanvoelen als het achtervolgen van een bewegend doel.
@@ -214,8 +210,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar PDF te converteren in Java met Aspose.Cells: Een stapsgewijze gids](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Excel naar conform PDF converteren met Aspose.Cells in Java: Een uitgebreide gids](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Aspose.Cells Java: Uitgebreide gids om Excel‑werkboeken naar PDF te converteren](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

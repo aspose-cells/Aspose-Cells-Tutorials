@@ -23,10 +23,6 @@ title: Crear hoja maestra en C# – Guía completa de Aspose.Cells
 url: /es/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear hoja maestra en C# – Guía completa de Aspose.Cells
 
 ¿Alguna vez necesitaste **crear una hoja maestra** en un archivo Excel pero no estabas seguro de cómo manejar un montón de hojas de detalle que comparten el mismo nombre base? No estás solo. En muchos escenarios de informes terminas con docenas de pestañas de detalle, y el comportamiento predeterminado de la mayoría de las bibliotecas es lanzar una excepción cuando dos hojas terminarían con el mismo nombre.  
@@ -239,8 +235,3 @@ Absolutamente. El método `Save` escribe el paquete Open XML que Excel espera. I
 | Consejo | Por qué es importante |
 |---------|-----------------------|
 | **Dispose `Workbook** |  |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

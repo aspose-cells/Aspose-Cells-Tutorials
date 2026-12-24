@@ -34,10 +34,6 @@ title: Python ile Excel Çalışma Kitabı Oluşturma ve Tarih Koşullu Biçimle
 url: /tr/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Excel Çalışma Kitabı Oluşturma ve Tarihe Dayalı Koşullu Biçimlendirme
 
 Eğer **create Excel workbook Python** ve belirli bir tarihle eşleşen hücreleri otomatik olarak vurgulamanız gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. **conditional formatting based on date** uygulamayı öğrenecek ve dün tarihleri pembe renkle aydınlatacaksınız, Aspose.Cells kütüphanesini kullanarak.
@@ -253,8 +249,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Aspose.Cells ile Java’da Excel Çalışma Kitabı Oluşturma: Adım‑Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells .NET ile Grafikler İçeren Excel Çalışma Kitabı Oluşturma | Adım‑Adım Kılavuz](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel Otomasyonu: Aspose.Cells for .NET ile Bir Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء تقرير إكسل في C# – دليل خطوة بخطوة
 url: /ar/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء تقرير Excel في C# – دليل خطوة بخطوة
 
 هل تحتاج إلى **إنشاء تقرير Excel** من بيانات مباشرة؟ لست وحدك من يحاول حل هذه المشكلة. في هذا الدرس سنستعرض **كيفية تعبئة Excel** باستخدام قالب يدعم SmartMarker، ثم **تصدير البيانات إلى Excel** كدفتر عمل مصقول يمكنك تقديمه لأصحاب المصلحة.  
@@ -233,8 +229,3 @@ These tricks turn a simple **create excel report** demo into a production‑read
 جرّبه، عدّل مصدر البيانات، وشاهد التقرير يتجدد في ثوانٍ. بعد ذلك، قد تستكشف إضافة مخططات، تنسيق شرطي، أو حتى إنشاء ملفات PDF مباشرة من دفتر العمل—كل ذلك امتداد طبيعي للمفاهيم التي إتقنتها للتو.
 
 هل لديك أسئلة أو سيناريو صعب؟ اترك تعليقًا أدناه، وبرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

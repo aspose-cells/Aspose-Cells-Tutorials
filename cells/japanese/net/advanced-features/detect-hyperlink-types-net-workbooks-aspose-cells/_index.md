@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET Excel ブック内のハイパーリンクの種類を検出および管理する
 
 ## 導入
@@ -164,12 +157,3 @@ A5: `LinkType` 各ハイパーリンクを区別してそれに応じて処理�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells を使い始め、.NET で Excel ファイルを処理する方法を変革しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

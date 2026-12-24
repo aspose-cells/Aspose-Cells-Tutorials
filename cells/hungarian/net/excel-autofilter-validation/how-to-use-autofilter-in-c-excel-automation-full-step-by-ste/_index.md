@@ -70,10 +70,6 @@ title: Hogyan használjuk az AutoFiltert C# Excel automatizálásban – Teljes 
 url: /hu/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az AutoFilter-t C# Excel automatizálásban – Teljes útmutató
 
 Gondoltad már valaha, **hogyan használjuk az AutoFilter-t**, amikor C# kódból generálsz Excel fájlokat? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor el kell rejteni azokat a sorokat, amelyek nem felelnek meg egy adott kritériumnak.  
@@ -297,8 +293,3 @@ Kísérletezz, törj el dolgokat, majd javítsd őket—
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

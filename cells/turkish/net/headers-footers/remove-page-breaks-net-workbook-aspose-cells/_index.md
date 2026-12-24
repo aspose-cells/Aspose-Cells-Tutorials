@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET Çalışma Kitabındaki Belirli Sayfa Sonlarını Nasıl Kaldırırsınız
 
 ## giriiş
@@ -174,11 +167,3 @@ A5: Kapsamlı çalışmalarına göz atın [belgeleme](https://reference.aspose.
 - **Ücretsiz Deneme:** [Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose.Cells Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

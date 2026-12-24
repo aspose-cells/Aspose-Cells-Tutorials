@@ -21,10 +21,6 @@ title: 在 Java 中复制透视表 – 保持原样，导出为 PPTX
 url: /zh/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中复制数据透视表 – 保持它，导出为 PPTX
 
 是否曾经需要**复制数据透视表**从一个工作簿到另一个工作簿而不丢失底层的数据透视定义？你并不是唯一为此抓头的人。在许多真实项目中，你会发现自己在移动数据，而最不想看到的就是在运行时抛出错误的损坏数据透视表。  
@@ -193,8 +189,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

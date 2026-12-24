@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells elsajátítása Java-ban: Szöveg hatékony betöltése és kinyerése Excel-munkafüzetekből
 
 ## Bevezetés
@@ -198,11 +191,3 @@ következő lépések közé tartozik az Aspose.Cells további funkcióinak felf
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells for Java segítségével még ma, és hozd ki az Excel fájlfeldolgozásban rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

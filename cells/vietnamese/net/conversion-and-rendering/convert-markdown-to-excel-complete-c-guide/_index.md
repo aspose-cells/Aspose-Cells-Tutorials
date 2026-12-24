@@ -23,10 +23,6 @@ title: Chuyển đổi markdown sang Excel – Hướng dẫn C# đầy đủ
 url: /vi/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi markdown sang Excel – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **chuyển đổi markdown sang Excel** nhưng không biết bắt đầu từ đâu? Bạn không đơn độc. Trong nhiều quy trình báo cáo, các nhóm nhận dữ liệu dưới dạng bảng markdown và sau đó phải dán chúng vào bảng tính một cách thủ công—gây ra đau đầu và dễ sai sót.  
@@ -219,8 +215,3 @@ Cách tiếp cận này loại bỏ việc sao chép‑dán thủ công, đảm 
 - Thử nghiệm các tùy chọn định dạng (phông chữ, màu sắc) qua `importOptions.PreserveFormatting`.  
 
 Có thêm câu hỏi về **cách nhập markdown** hoặc cần hỗ trợ xử lý hình ảnh lớn? Hãy để lại bình luận bên dưới hoặc xem tài liệu Aspose.Cells để tùy chỉnh sâu hơn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: How to Embed Fonts in HTML from a DOCX – Complete Guide
 url: /net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Embed Fonts in HTML from a DOCX – Complete Guide
 
 Ever wondered **how to embed fonts** while you convert a DOCX file to HTML? You're not the only one. Many developers hit a snag when the resulting HTML looks fine on their machine but breaks on another because the required fonts are missing. The good news? With a few lines of code you can embed every font directly into the HTML so it renders exactly as the original Word document—no external font files needed.
@@ -257,17 +253,10 @@ Happy coding, and may your HTML always look as polished as your Word docs!
 *Image illustrating the HTML output with embedded fonts*  
 ![HTML output with embedded fonts – the page displays the original Word styling without external resources]
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

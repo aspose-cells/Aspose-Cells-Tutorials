@@ -36,10 +36,6 @@ title: Πώς να διαγράψετε ολόκληρη τη γραμμή σε 
 url: /el/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή ολόκληρης γραμμής σε αρχείο Excel χρησιμοποιώντας C#
 
 Αν χρειάζεστε **διαγραφή ολόκληρης γραμμής** σε ένα βιβλίο εργασίας Excel, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με C#. Είτε καθαρίζετε εισαγόμενα δεδομένα είτε δημιουργείτε ένα εργαλείο αναφοράς, τα παρακάτω βήματα σας επιτρέπουν να αφαιρέσετε μια γραμμή με βάση το δείκτη της και να αποθηκεύσετε το αποτέλεσμα χωρίς να χάσετε άλλα δεδομένα.
@@ -219,8 +215,3 @@ workbook.Save("YOUR_DIRECTORY/cleaned.xlsx");
 - [How to Delete an Excel Row Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

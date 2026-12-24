@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel za pomocą Aspose.Cells .NET: kompleksowy samouczek
 
 ## Wstęp
@@ -242,12 +235,3 @@ Teraz wiesz, jak automatyzować powtarzające się zadania w programie Excel prz
 - „Automatyzacja programu Excel z Aspose.Cells”
 - „Aspose.Cells .NET”
 - „Inteligentne przetwarzanie znaczników w programie Excel”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

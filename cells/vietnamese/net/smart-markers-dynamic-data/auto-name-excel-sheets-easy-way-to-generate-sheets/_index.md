@@ -22,10 +22,6 @@ title: Tự Động Đặt Tên Các Bảng Tính Excel – Cách Dễ Dàng Đ�
 url: /vi/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Tên Tự Động Cho Các Sheet Excel – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **đặt tên tự động cho các sheet excel** mà không cần viết một vòng lặp để đổi tên từng tab một không? Bạn không phải là người duy nhất. Trong nhiều dự án báo cáo, số lượng sheet tăng lên trong thời gian chạy, và việc giữ cho các tên gọn gàng trở thành một vấn đề khó khăn. Tin tốt là gì? Với **SmartMarkers** của Aspose.Cells, bạn có thể để thư viện tự xử lý việc đặt tên cho bạn, và nó thậm chí còn cho phép bạn **cách tạo sheet** một cách tự động.
@@ -254,8 +250,3 @@ Chạy chương trình, mở file *AutoNamedSheets.xlsx* đã tạo, và bạn s
 Bây giờ bạn đã biết **cách đặt tên tự động cho các sheet excel** bằng SmartMarkers của Aspose.Cells, và bạn cũng đã thấy một mẫu vững chắc cho **cách tạo sheet** một cách động trong C#. Ý tưởng cốt lõi rất đơn giản: cấu hình `SmartMarkerOptions.DetailSheetNewName`, cung cấp một collection, và để thư viện làm phần còn lại. Cách này loại bỏ các vòng lặp rườm rà, đảm bảo tên duy nhất, và mở rộng một cách dễ dàng.
 
 Sẵn sàng cho bước tiếp theo? Hãy thử thay đổi nguồn dữ liệu thành một `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

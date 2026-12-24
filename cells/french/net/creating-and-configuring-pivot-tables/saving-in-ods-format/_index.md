@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement d'un tableau croisé dynamique au format ODS par programmation dans .NET
 
 ## Introduction
@@ -133,11 +127,3 @@ Il prend en charge de nombreux formats, notamment XLSX, XLS, ODS, PDF et bien d'
 Vous pouvez trouver de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Existe-t-il une licence temporaire disponible ?
 Oui, vous pouvez demander une licence temporaire via le site Aspose [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

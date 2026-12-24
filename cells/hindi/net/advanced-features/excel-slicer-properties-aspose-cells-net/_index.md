@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # गतिशील डेटा फ़िल्टरिंग के लिए Aspose.Cells .NET का उपयोग करके Excel स्लाइसर गुणों को कैसे अनुकूलित करें
 
 ## परिचय
@@ -205,12 +198,3 @@ workbook.Save("outputChangeSlicerProperties.xlsx", SaveFormat.Xlsx);
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें और यदि आपको कोई चुनौती आती है तो Aspose समुदाय से संपर्क करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

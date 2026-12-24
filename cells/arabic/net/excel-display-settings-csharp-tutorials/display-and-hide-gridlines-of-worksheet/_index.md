@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض وإخفاء خطوط الشبكة في ورقة العمل
 
 ## مقدمة
@@ -142,11 +136,3 @@ fstream.Close();
 
 ### ما هي تنسيقات الملفات التي يدعمها Aspose.Cells؟  
 يدعم Aspose.Cells مجموعة واسعة من التنسيقات، بما في ذلك `.xls`، `.xlsx`، `.csv`، `.pdf`، وأكثر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

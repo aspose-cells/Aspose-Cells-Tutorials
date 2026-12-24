@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registerkarte im Arbeitsblatt mit Aspose.Cells anzeigen
 
 ## Einführung
@@ -80,11 +74,3 @@ Sie können eine Lizenz direkt erwerben bei [Asposes Kaufseite](https://purchase
 Nein, Aspose.Cells ist so konzipiert, dass es unabhängig von Microsoft Excel funktioniert.
 ### Wo finde ich zusätzliche Unterstützung für Aspose.Cells?
 Sie können Unterstützung erhalten oder Fragen stellen im [Aspose-Foren](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

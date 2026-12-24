@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uso de formatos numéricos integrados en Excel mediante programación
 
 ## Introducción
@@ -124,12 +118,3 @@ Para aplicar un símbolo de moneda específico, puede utilizar un formato person
 Puedes utilizar el `Range` objeto para seleccionar varias celdas y aplicar estilos a todas ellas a la vez.
 ### ¿Necesito tener instalado Microsoft Excel para utilizar Aspose.Cells?
 No, Aspose.Cells funciona independientemente de Microsoft Excel, por lo que no necesita tener Excel instalado en su máquina.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

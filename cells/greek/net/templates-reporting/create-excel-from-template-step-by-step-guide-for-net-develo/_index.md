@@ -25,10 +25,6 @@ title: Δημιουργία Excel από Πρότυπο – Οδηγός βήμ�
 url: /el/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel από Πρότυπο – Πλήρης .NET Οδηγός
 
 Έχετε ποτέ χρειαστεί να **create Excel from template** αλλά νιώσατε κολλημένοι προσπαθώντας να διαχειριστείτε δεδομένα JSON και ονόματα φύλλων εργασίας; Δεν είστε μόνοι. Σε πολλά έργα αναφοράς το πρότυπο κρατά τη διάταξη ενώ το JSON payload παρέχει τις πραγματικές τιμές, και η σύνδεσή τους μπορεί να είναι επίπονη.  
@@ -270,8 +266,3 @@ namespace ExcelTemplateDemo
 Καλύψαμε όλα όσα χρειάζεστε για **create Excel from template**, **map JSON to Excel**, **populate Excel from JSON**, χρήση **dynamic worksheet naming excel**, και τελικά **generate Excel using JSON**. Ο κώδικας είναι πλήρης, οι εξηγήσεις σας δείχνουν *γιατί* κάθε γραμμή είναι σημαντική, και τώρα έχετε μια ισχυρή βάση για να δημιουργήσετε μεγαλύτερα pipelines αναφορών.
 
 Έχετε κάποια παραλλαγή που προσπαθείτε να υλοποιήσετε; Αφήστε ένα σχόλιο παρακάτω και ας το αντιμετωπίσουμε μαζί. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

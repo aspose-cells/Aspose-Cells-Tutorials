@@ -20,10 +20,6 @@ title: ワークブックを作成し、ExcelにJSONを挿入する方法
 url: /ja/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックの作成と JSON を Excel に挿入する方法
 
 **ワークブックを作成**して、必要なデータがすでに入っている状態にしたいと考えたことはありませんか？ 手動で行をコピー＆ペーストするのは面倒です。Web サービスから取得した JSON ペイロードを、Excel シートにすぐに表示させたい場合もあるでしょう。このチュートリアルでは、**ワークブックを作成**し、JSON を Excel にロードし、さらに SmartMarker のオプションを調整して配列が期待通りに動作するようにする手順を詳しく解説します。
@@ -206,8 +202,3 @@ namespace JsonToExcelDemo
 質問や面白いユースケースがあれば、下のコメントでシェアしてください。会話を続けましょう。ハッピーコーディング！
 
 ![how to create workbook illustration](workbook-json.png){alt="ワークブック作成例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

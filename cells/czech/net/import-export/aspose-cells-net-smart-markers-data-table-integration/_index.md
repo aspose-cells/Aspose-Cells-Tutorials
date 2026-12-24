@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte Aspose.Cells .NET: Inteligentní markery a integrace datových tabulek
 
 ## Zavedení
@@ -211,11 +204,3 @@ A: Navštivte [Licenční stránka společnosti Aspose](https://purchase.aspose.
 - **Stáhnout**Získejte nejnovější verzi Aspose.Cells z [tento odkaz](https://releases.aspose.com/cells/net/).
 - **Nákup**Prozkoumejte možnosti licencování na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a prozkoumejte možnosti [zde](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

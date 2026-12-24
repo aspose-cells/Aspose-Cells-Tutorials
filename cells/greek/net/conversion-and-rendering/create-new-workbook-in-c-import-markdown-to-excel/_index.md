@@ -24,10 +24,6 @@ title: Δημιουργία νέου βιβλίου εργασίας σε C# –
 url: /el/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου βιβλίου εργασίας σε C# – Εισαγωγή Markdown σε Excel
 
 Έχετε αναρωτηθεί ποτέ πώς να **create new workbook** από μια πηγή Markdown χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν πρέπει να μετατρέψουν την απλή κειμενική τεκμηρίωση σε ένα καλοσχεδιασμένο φύλλο Excel, ειδικά όταν τα δεδομένα βρίσκονται σε αρχείο `.md`.  
@@ -277,8 +273,3 @@ class Program
 Δοκιμάστε το, προσαρμόστε τη μορφοποίηση, και αφήστε την αυτοματοποίηση των spreadsheets να κάνει τη σκληρή δουλειά για εσάς. Έχετε ερωτήσεις ή ένα ιδιόρρυθμο αρχείο Markdown που αρνείται να εισαχθεί; Αφήστε ένα σχόλιο παρακάτω—καλή προγραμματιστική!  
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

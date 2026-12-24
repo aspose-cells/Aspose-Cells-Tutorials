@@ -45,10 +45,6 @@ title: Crear libro de Excel en C# – Guía completa con Aspose.Cells
 url: /es/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel C# – Guía completa con Aspose.Cells
 
 ¿Alguna vez necesitaste **create Excel workbook C#** desde cero y te preguntaste cómo insertar fórmulas en vivo sin abrir Excel tú mismo? No eres el único. Ya sea que estés construyendo un motor de informes, un generador de facturas, o simplemente automatizando el procesamiento de datos, dominar cómo **write Excel formulas** programáticamente ahorra horas de trabajo manual.
@@ -248,8 +244,3 @@ Siéntete libre de experimentar, y no dudes en dejar un comentario si encuentras
 - [Mostrar fórmulas en Excel usando Aspose.Cells .NET: Guía completa para una gestión eficiente de libros](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Cómo crear rangos con nombre de libro de trabajo en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automatización de Excel con Aspose.Cells .NET: Crear libro y establecer enlaces externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

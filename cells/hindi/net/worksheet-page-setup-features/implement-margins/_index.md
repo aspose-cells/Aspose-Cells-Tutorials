@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में मार्जिन लागू करें
 
 ## परिचय
@@ -90,11 +84,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 बिल्कुल! Aspose.Cells मार्जिन से परे फ़ॉन्ट, रंग और बॉर्डर सहित व्यापक फ़ॉर्मेटिंग विकल्पों की अनुमति देता है।
 ### मैं Aspose.Cells के लिए लाइसेंस कैसे खरीदूं?  
 आप सीधे लाइसेंस खरीद सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

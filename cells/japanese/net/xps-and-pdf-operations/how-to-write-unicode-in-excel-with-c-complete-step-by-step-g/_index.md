@@ -22,10 +22,6 @@ title: C#でExcelにUnicodeを書き込む方法 – 完全ステップバイス
 url: /ja/net/xps-and-pdf-operations/how-to-write-unicode-in-excel-with-c-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelにUnicodeを書き込む方法 – 完全ステップバイステップガイド
 
 Excelのワークシートに**Unicodeを書き込む方法**で、髪の毛が抜けそうになることはありませんか？ あなただけではありません。開発者は絵文字や特殊記号、言語固有の文字をスプレッドシートに挿入する必要が頻繁にあり、通常の `Cell.Value = "😀"` トリックはエンコーディングの不一致でうまくいかないことが多いです。  
@@ -202,8 +198,3 @@ worksheet.Cells["A1"].SetStyle(style);
 他の Unicode 記号、フォント処理、バッチ変換について質問がありますか？以下にコメントを残してください。コーディングを楽しんで！
 
 ![C#でExcelにUnicodeを書き込む方法](/images/unicode-excel-csharp.png "セル A1 に Unicode 絵文字が表示された Excel のスクリーンショット")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

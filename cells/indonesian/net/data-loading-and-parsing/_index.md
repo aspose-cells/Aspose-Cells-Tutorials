@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemuatan dan Penguraian File
 
 ## Bevezetés
@@ -73,11 +67,3 @@ Pelajari cara mengonversi data JSON menjadi file Excel menggunakan C# dengan Asp
 Pelajari cara membuat workbook Excel dengan C# dan membaca nilai tanggal dari sel menggunakan Aspose.Cells untuk .NET.
 ### [Mengurai Tanggal Era Jepang di C# – Panduan Lengkap](./parse-japanese-era-date-in-c-complete-guide/)
 Pelajari cara mengonversi tanggal era Jepang menjadi format standar di C# dengan Aspose.Cells, lengkap dengan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

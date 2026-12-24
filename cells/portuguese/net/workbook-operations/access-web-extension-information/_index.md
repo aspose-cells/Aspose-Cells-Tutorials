@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acesse informações da extensão da Web do Excel usando Aspose.Cells
 
 ## Introdução
@@ -102,11 +96,3 @@ Com certeza! O Aspose.Cells pode processar vários tipos de dados, como fórmula
 Você pode explorar o [documentação](https://reference.aspose.com/cells/net/) para guias e recursos detalhados.
 ### Existe um teste gratuito disponível para o Aspose.Cells?
 Sim! Você pode obter um teste gratuito [aqui](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

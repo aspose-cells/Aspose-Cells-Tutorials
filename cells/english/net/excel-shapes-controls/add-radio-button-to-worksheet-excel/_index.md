@@ -7,12 +7,6 @@ weight: 19
 url: /net/excel-shapes-controls/add-radio-button-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Radio Button to Worksheet in Excel
 
 ## Introduction
@@ -141,11 +135,3 @@ The linked cell (e.g., A1) will show the index of the selected radio button. You
 No, there’s no hard limit on the number of radio buttons you can add. However, it’s good to keep the interface user-friendly.
 ### Can I use Aspose.Cells with other programming languages?  
 Yes, Aspose.Cells supports multiple programming languages, including Java. But this tutorial specifically focuses on .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

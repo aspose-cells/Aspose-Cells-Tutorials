@@ -35,10 +35,6 @@ title: Java’da XLSB çalışma kitabı nasıl oluşturulur – adım adım reh
 url: /tr/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da XLSB çalışma kitabı nasıl oluşturulur – adım adım rehber
 
 Eğer **Java’da XLSB çalışma kitabı oluşturmanız** gerekiyorsa, bu öğretici Aspose.Cells ile bunu nasıl yapacağınızı adım adım gösterir. Ayrıca **çalışma kitabını XLSB olarak kaydetmeyi** ve özel çalışma sayfası özellikleri eklemeyi öğrenecek, böylece dosya sonraki işleme veya raporlamaya hazır olacaktır.
@@ -182,17 +178,10 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 
 Artık **Java’da XLSB çalışma kitabı oluşturmayı** ve **çalışma kitabını XLSB olarak kaydederken** özel çalışma sayfası özelliklerini gömmeyi biliyorsunuz. Bu uçtan uca örnek, Aspose.Cells kullanarak Java tabanlı Excel otomasyonu için gerekli temel iş akışını gösterir. Projenizin ihtiyaçlarına göre formüller, grafikler veya ek çalışma sayfaları ekleyerek kodu genişletmekten çekinmeyin.
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımları keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [How to save xlsb files with custom properties using Aspose.Cells for Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Create new workbook Aspose – add custom property Excel and save as XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Create Excel workbook Java using Aspose.Cells – Complete Guide](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

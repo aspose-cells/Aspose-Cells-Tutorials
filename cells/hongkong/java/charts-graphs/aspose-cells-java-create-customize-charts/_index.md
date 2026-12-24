@@ -13,12 +13,6 @@ url: /zh-hant/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Java 產生直條圖
 
 在當今以數據為驅動的應用程式中，**快速且程式化產生直條圖** 能將原始數字轉化為清晰的視覺洞見。無論您是構建報告儀表板、分析工具，或是簡單的匯出功能，Aspose.Cells for Java 為您提供流暢的 API，讓您在不使用 Excel 介面的情況下 **建立 chart java** 專案。在本教學中，您將學習如何設定函式庫、**填充 Excel 儲存格**、新增 **圖表工作表**、自訂 **圖表標題**，以及最終 **匯出 workbook excel** 為檔案。
@@ -242,11 +236,3 @@ A: 使用 `cells.importArray()` 填充儲存格，並在所有資料載入後才
 - [免費試用](https://releases.aspose.com/cells/java/)
 - [臨時授權申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

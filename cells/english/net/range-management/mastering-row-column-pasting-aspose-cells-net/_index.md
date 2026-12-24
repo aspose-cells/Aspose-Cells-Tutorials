@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Row and Column Pasting in .NET with Aspose.Cells for Excel Data Management
 
 Struggling with efficient Excel data management in your .NET applications? Discover how to seamlessly paste rows and columns using Aspose.Cells for .NET. This tutorial covers advanced options like `PasteOptions` for optimal data handling.
@@ -174,11 +167,3 @@ Ready to take the next step? Dive deeper into the official [documentation](https
 - **Purchase**: Buy a license through [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial**: Download and test features at [Free Trial](https://releases.aspose.com/cells/net/)
 - **Temporary License**: Obtain for extended testing from [Temporary License Page](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Buat buku kerja Excel di Python dengan pemformatan bersyarat
 url: /id/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat workbook Excel di Python dengan pemformatan bersyarat
 
 Jika Anda perlu **membuat workbook Excel python** untuk tugas pelaporan, panduan ini menunjukkan cara menghasilkan workbook dan menerapkan aturan pemformatan bersyarat yang menyoroti tanggal kemarin. Anda akan melihat kode persis, mengapa setiap baris ada, dan cara menyesuaikan solusi untuk rentang tanggal lain.
@@ -227,8 +223,6 @@ Saat Anda membuka `TimePeriodExample.xlsx`:
 
 Jika Anda ingin mengonfirmasi pemformatan tanpa membuka Excel, Anda dapat memeriksa gaya sebuah sel setelah menyimpan:
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik yang ditunjukkan dalam panduan ini. Setiap sumber mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -236,8 +230,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun pada teknik y
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

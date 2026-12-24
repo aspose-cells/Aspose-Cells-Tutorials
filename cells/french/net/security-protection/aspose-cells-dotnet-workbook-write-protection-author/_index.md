@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Classeurs Excel sécurisés dans .NET avec Aspose.Cells : implémenter la protection en écriture et l'attribution d'auteur
 
 ## Introduction
@@ -164,11 +157,3 @@ A5 : Oui, il s’intègre parfaitement à divers composants .NET pour une confi
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans votre voyage pour sécuriser et gérer efficacement vos classeurs Excel avec Aspose.Cells .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

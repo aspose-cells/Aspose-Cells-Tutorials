@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में संदर्भ चित्र कक्ष
 
 ## परिचय
@@ -112,11 +106,3 @@ Aspose.Cells एक्सेल फाइलों के प्रबंधन 
 Aspose.Cells विभिन्न प्रारूपों का समर्थन करता है, जिसमें XLSX, XLS, CSV, PDF, आदि शामिल हैं।
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?
 आप इसके माध्यम से सहायता प्राप्त कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9), जहां समुदाय और Aspose कर्मचारी आपकी प्रश्नों में सहायता कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

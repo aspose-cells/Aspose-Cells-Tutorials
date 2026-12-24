@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells के साथ Excel चार्ट बनाना और फ़ॉर्मेट करना
 
 ## परिचय
@@ -243,11 +236,3 @@ Aspose.Cells को अन्य प्रणालियों, जैसे �
 
 - **प्रलेखन**: [जावा संदर्भ के लिए Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **डाउनलोड करना**: [Aspose.Cells for Java डाउनलोड पृष्ठ](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

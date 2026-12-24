@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak HTML'de Tek Sayfa Sekmesi Adı Nasıl Ayarlanır
 
 ## giriiş
@@ -176,11 +169,3 @@ Excel'den HTML'e iş akışlarınızı nasıl kolaylaştırabileceğini görmek 
 - **Lisans Satın Al:** Tam lisansı edinin [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme & Geçici Lisans:** Ücretsiz denemeyle başlayın veya geçici bir lisans talep edin [Aspose Lisansları](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** Tartışmalara katılın ve yardım alın [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

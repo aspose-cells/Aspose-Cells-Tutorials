@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Raggruppa i dati con i marcatori intelligenti in Aspose.Cells .NET
 
 ## Introduzione
@@ -132,11 +126,3 @@ Puoi accedere alla documentazione [Qui](https://reference.aspose.com/cells/net/)
 Assolutamente! Puoi scaricare la versione di prova gratuita. [Qui](https://releases.aspose.com/).
 ### Come posso ottenere supporto per Aspose.Cells?
 Per qualsiasi domanda o problema, puoi visitare il forum di supporto [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

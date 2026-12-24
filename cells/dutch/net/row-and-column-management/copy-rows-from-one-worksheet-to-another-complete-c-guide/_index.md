@@ -51,10 +51,6 @@ title: Rijen kopiëren van het ene werkblad naar het andere – Complete C#‑gi
 url: /nl/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen kopiëren van het ene werkblad naar het andere – Complete C# Gids
 
 Heb je ooit moeten **rijen kopiëren van het ene werkblad naar het andere**, maar wist je niet hoe je de formules en draaitabellen intact kon houden? Je bent niet de enige. In veel rapportage‑pijplijnen moeten we een deel van de gegevens uit een hoofdbestand halen en in een nieuw werkboek plaatsen voor verdere verwerking. Het goede nieuws? Met Aspose.Cells kun je dit programmatisch doen, en de hele bewerking kost slechts een handvol regels.
@@ -225,8 +221,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe rijen te kopiëren in Excel met Aspose.Cells voor .NET: Een C#‑gids](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Werkblad kopiëren van het ene werkboek naar het andere met Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Hoe zichtbare Excel‑rijen te exporteren met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

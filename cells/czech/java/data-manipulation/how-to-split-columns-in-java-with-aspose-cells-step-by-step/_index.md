@@ -36,10 +36,6 @@ title: Jak rozdělit sloupce v Javě pomocí Aspose.Cells – krok za krokem
 url: /cs/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak rozdělit sloupce v Javě pomocí Aspose.Cells – krok za krokem průvodce
 
 Pokud potřebujete **jak rozdělit sloupce** v listu Excel programově, tento průvodce vám ukáže kompletní postup s Aspose.Cells pro Java. Také se naučíte, jak **rozdělit řetězec do sloupců**, **automatizovat vyhodnocování Excelových vzorců** a **zapsat vzorec do buňky** pomocí stručného, produkčně připraveného kódu.
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [aspose cells java – Rozdělení jmen do sloupců](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Automatické přizpůsobení šířky sloupců v Excelu v Javě pomocí Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [Jak smazat prázdné sloupce v Excelu pomocí Aspose.Cells Java&#58; Kompletní průvodce](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

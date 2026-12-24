@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un contrôle de ligne à une feuille de calcul dans Excel
 
 ## Introduction
@@ -135,11 +129,3 @@ Aspose.Cells est une bibliothèque payante, mais vous pouvez commencer avec un [
 Absolument ! Vous pouvez définir les propriétés de couleur des lignes à l'aide des `LineColor` propriété.
 ### Où puis-je demander une assistance technique ?
 Vous pouvez obtenir du soutien auprès du [Forum Aspose](https://forum.aspose.com/c/cells/9) où les membres de la communauté et les membres de l'équipe Aspose aident les utilisateurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

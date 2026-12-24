@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 인쇄 품질 구현
 
 ## 소개
@@ -78,12 +72,3 @@ Aspose.Cells의 무료 체험판을 받아보세요. [여기](https://releases.a
 네! 질문과 지원은 다음에서 확인하실 수 있습니다. [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9).
 ### 임시면허는 어떻게 받을 수 있나요?
 임시면허를 신청할 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

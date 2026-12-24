@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Berechnen Sie Arbeitsmappen- und Arbeitsblattseiten mit Aspose.Cells Java
 
 In der heutigen schnelllebigen digitalen Welt ist effizientes Dokumentenmanagement unerlässlich. Ob Entwickler oder Datenanalyst: Zu wissen, wie viele Seiten Ihre Arbeitsmappe oder Ihr Arbeitsblatt umfasst, ist von unschätzbarem Wert. Mit Aspose.Cells für Java wird die Seitenanzahlberechnung zum Kinderspiel und ermöglicht Ihnen eine optimierte Dokumentenverwaltung und -präsentation. Dieses Tutorial führt Sie durch die Implementierung einer Funktion, die die Gesamtzahl der Seiten einer Arbeitsmappe und ihrer Arbeitsblätter mit Aspose.Cells Java berechnet und druckt.
@@ -195,11 +188,3 @@ A5: Ja, Aspose.Cells kann problemlos mit Maven oder Gradle in Projekte integrier
 - **Kostenlose Testversion**: [Beginnen Sie mit einer kostenlosen Testversion](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

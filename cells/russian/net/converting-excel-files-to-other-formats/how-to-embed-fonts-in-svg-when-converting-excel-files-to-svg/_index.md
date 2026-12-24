@@ -49,10 +49,6 @@ title: Как встроить шрифты в SVG при конвертации
 url: /ru/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты в SVG при конвертации файлов Excel в SVG и PowerPoint  
 
 Если вам нужно **встраивать шрифты в SVG** при конвертации рабочей книги Excel, это руководство покажет, как это сделать. Вы также узнаете, как **экспортировать диаграмму Excel в PowerPoint**, а также как **конвертировать XLSX в SVG** и **конвертировать XLSX в PPTX** с редактируемыми диаграммами.  
@@ -284,8 +280,3 @@ class ExcelExportDemo
 - [Как конвертировать диаграммы Excel в SVG с помощью Aspose.Cells for .NET (Пошаговое руководство)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Конвертировать диаграмму Excel в SVG Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Конвертировать диаграмму Excel в SVG Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

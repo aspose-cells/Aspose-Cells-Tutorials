@@ -49,10 +49,6 @@ title: HTML létrehozása táblázatból C#‑ban – Teljes útmutató
 url: /hu/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML létrehozása táblázatból C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre HTML‑t táblázat** adatokból, amelyek egy Excel munkafüzetben élnek? Lehet, hogy egy táblázat‑stílusú táblát szeretnél beágyazni egy weboldalra, vagy egyszerűen csak gyors módra van szükséged egy csak‑olvasásra szánt nézet megosztásához a nehéz Excel fájl nélkül. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldást mutatunk be, amely **exportálja az excel táblázat html‑t**, **átalakítja az excel táblázat html‑t**, és végül **elmenti az excel táblázat html‑t** fájlként a lemezen – mindezt csak néhány C#‑sorral.
@@ -226,8 +222,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan exportáljunk Excel-t HTML-be rácsvonalakkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Hogyan exportáljunk hasonló szegélystílusokat Excelből HTML-be az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Hogyan konvertáljunk Excel fájlokat HTML-be az Aspose.Cells for .NET használatával: átfedő tartalom elrejtése](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

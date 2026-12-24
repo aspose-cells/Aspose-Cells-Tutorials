@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตัดแถวและคอลัมน์ว่างด้านหน้าขณะส่งออก
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 คุณสามารถสำรวจบทช่วยสอนและเอกสารต่างๆ บน [เว็บไซต์เอกสาร Aspose.Cells](https://reference-aspose.com/cells/net/).
 ### ฉันควรทำอย่างไรหากพบปัญหาเกี่ยวกับ Aspose.Cells?
 คุณสามารถขอรับการสนับสนุนและคำแนะนำได้จาก [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อรับความช่วยเหลือจากชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

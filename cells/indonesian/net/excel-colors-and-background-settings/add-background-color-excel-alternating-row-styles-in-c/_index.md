@@ -26,10 +26,6 @@ title: Menambahkan warna latar belakang di Excel – Gaya Baris Bergantian dalam
 url: /id/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan warna latar belakang excel – Gaya Baris Bergantian di C#
 
 Pernah membutuhkan untuk **add background color excel** baris tetapi tidak yakin cara melakukannya tanpa ribuan baris kode yang rumit? Anda tidak sendirian—sebagian besar pengembang mengalami hal itu ketika pertama kali mencoba membuat spreadsheet mereka terlihat lebih dari sekadar tumpukan data mentah.  
@@ -288,8 +284,3 @@ class Program
 ```
 
 Jalankan program, buka `Report.xlsx`, dan Anda akan melihat latar belakang bergantian persis seperti yang dijelaskan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

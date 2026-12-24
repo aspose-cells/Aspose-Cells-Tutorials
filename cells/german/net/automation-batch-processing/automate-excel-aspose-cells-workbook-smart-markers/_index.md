@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie Excel-Arbeitsmappen mit Aspose.Cells .NET: Nutzen Sie Smart Markers für eine effiziente Datenverarbeitung
 ## Einführung
 Haben Sie genug von manuellen, sich wiederholenden Excel-Aufgaben? Optimieren Sie Ihren Workflow mit Aspose.Cells für .NET. Diese Anleitung führt Sie durch die Einrichtung und Automatisierung von Arbeitsmappen mit intelligenten Markierungen, um Zeit zu sparen und Fehler zu reduzieren.
@@ -142,11 +135,3 @@ A5: Obwohl es vielseitig einsetzbar ist, kann es aufgrund der Kompatibilität de
 - **Kostenlose Testversion**: [Beginnen Sie mit der kostenlosen Version](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

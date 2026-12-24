@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar arquivo no formato SpreadsheetML
 
 ## Introdução
@@ -75,11 +69,3 @@ Sim, o Aspose.Cells oferece um teste gratuito, mas para uso a longo prazo, consi
 O Aspose.Cells oferece suporte principalmente a linguagens .NET, incluindo C# e VB.NET.
 ### Onde posso encontrar mais recursos e suporte?
 Você pode acessar o completo [documentação](https://reference.aspose.com/cells/net/), ou procure ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Excel फ़ॉर्मूला वॉच विंडो में सेल जोड़ना
 
 ## परिचय
@@ -156,12 +150,3 @@ Aspose.Cells में जावा, एंड्रॉइड और क्ल�
 
 ### मैं Aspose.Cells के लिए समस्याओं की रिपोर्ट कैसे कर सकता हूं या समर्थन कैसे प्राप्त कर सकता हूं?  
 आप Aspose समुदाय से उनकी सहायता प्राप्त कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

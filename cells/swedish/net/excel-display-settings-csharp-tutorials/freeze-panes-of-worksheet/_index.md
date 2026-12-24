@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Frys rutor i arbetsblad
 
 ## Introduktion
@@ -146,11 +140,3 @@ Du kan få stöd genom [Aspose-forumet](https://forum.aspose.com/c/cells/9), dä
 
 ### Kan jag använda Aspose.Cells på olika plattformar?
 Aspose.Cells för .NET är utformat för att fungera med .NET Framework, .NET Core och .NET Standard, vilket gör det mångsidigt för olika applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

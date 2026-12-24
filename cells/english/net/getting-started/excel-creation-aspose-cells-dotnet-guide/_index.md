@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Style Excel Files Using Aspose.Cells for .NET
 
 ## Introduction
@@ -208,11 +201,3 @@ Ready to get started? Dive into the world of programmatically managed Excel file
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 This guide provides a solid foundation for creating and styling Excel files using Aspose.Cells in .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

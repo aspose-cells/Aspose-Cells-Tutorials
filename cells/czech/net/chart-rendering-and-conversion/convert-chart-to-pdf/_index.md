@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod grafu do PDF
 
 ## Zavedení
@@ -175,11 +169,3 @@ Navštivte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/)
 
 ### Je k dispozici bezplatná zkušební verze?
 Ano! Zkušební verzi zdarma si můžete stáhnout z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

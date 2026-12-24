@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby adresářů a stylování tvarů v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -222,11 +215,3 @@ V tomto tutoriálu jsme prozkoumali, jak lze Javu efektivně integrovat s Aspose
 
 3. **Mohu si přizpůsobit styl pomlčky nad rámec předdefinovaných možností v Aspose.Cells?**
    - I když existují standardní styly, jako je plný nebo přerušovaný, přizpůsobení mohou vyžadovat další logiku mimo vestavěné metody.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

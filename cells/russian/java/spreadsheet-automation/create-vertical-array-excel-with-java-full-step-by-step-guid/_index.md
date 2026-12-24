@@ -31,10 +31,6 @@ title: Создание вертикального массива в Excel с п
 url: /ru/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание вертикального массива в Excel с помощью Java – Полное пошаговое руководство
 
 Когда‑то задавались вопросом, как **создать вертикальный массив Excel** напрямую из кода Java? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда им нужен динамический список чисел без ручного ввода в ячейки. Хорошая новость: с несколькими строками Java и правильной формулой вы можете сгенерировать такой массив мгновенно.
@@ -230,17 +226,10 @@ public class VerticalArrayDemo {
 
 Счастливого кодинга, и пусть ваши таблицы всегда будут полностью заполнены!
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

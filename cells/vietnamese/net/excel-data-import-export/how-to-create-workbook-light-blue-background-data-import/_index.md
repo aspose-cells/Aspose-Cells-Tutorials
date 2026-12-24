@@ -23,10 +23,6 @@ title: Cách tạo Workbook – Nền xanh nhạt, Nhập dữ liệu
 url: /vi/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Workbook – Nền Xanh Nhạt, Nhập Dữ Liệu
 
 Bạn đã bao giờ tự hỏi **how to create workbook** trong C# sao cho trông đẹp hơn một chút ngay từ đầu chưa? Có thể bạn đã lấy một `DataTable` từ cơ sở dữ liệu và đã chán ngấy những ô trắng mặc định. Trong hướng dẫn này, chúng ta sẽ đi qua việc tạo một workbook mới, thêm nền xanh nhạt cho một cột, và nhập dữ liệu kèm tiêu đề — tất cả đều sử dụng kiểu mặc định mà Excel cung cấp.
@@ -190,8 +186,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Ví Dụ Hoàn Chỉnh (Tất Cả
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

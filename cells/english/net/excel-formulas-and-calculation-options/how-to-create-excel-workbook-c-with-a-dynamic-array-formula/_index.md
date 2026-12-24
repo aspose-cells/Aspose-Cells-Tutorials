@@ -49,10 +49,6 @@ title: How to create Excel workbook C# with a dynamic array formula
 url: /net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Excel workbook C# with a dynamic array formula
 
 If you need to **create Excel workbook C#** programmatically, this guide shows you exactly how to do it using Aspose.Cells. You’ll also get a **dynamic array formula example** that demonstrates the best way to **write Excel formula C#** for modern Excel functions like `SORT`.
@@ -271,17 +267,10 @@ You now know how to **create Excel workbook C#** using Aspose.Cells, insert a **
 
 From here you can explore more advanced scenarios: chaining multiple dynamic array functions, applying custom number formats, or integrating the workbook generation into a web API. Remember to always validate input data before applying formulas, and take advantage of Aspose.Cells’ rich calculation engine for reliable, server‑side Excel processing. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Automation with Aspose.Cells .NET: Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Create Excel Workbook C# – Complete Guide with Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 如何在 C# 中保存 XLSB 并添加自定义文档属性
 url: /zh/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存 XLSB 并添加自定义文档属性
 
 是否曾经想过 **如何保存 XLSB** 而不丢失您辛苦添加的元数据？您并不是唯一有此困惑的人。在许多报表流程中，二进制 XLSB 格式是必不可少的，因为它速度极快且体积紧凑，但开发者在需要附加额外信息时（例如项目 ID、审查标记或版本戳）常常会卡住。
@@ -198,7 +194,6 @@ class Program
 
 有想法想分享吗？留下评论、动手实验，让电子表格自动化之旅继续前行。祝编码愉快！
 
-
 ## 接下来您可以学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助您在自己的项目中进一步掌握 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
@@ -206,8 +201,3 @@ class Program
 - [如何使用 Aspose.Cells for .NET 访问 Excel 中的自定义文档属性](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [如何使用 Aspose.Cells for Java 将自定义 Excel 属性导出为 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells Java 为 Excel 工作簿添加自定义内容类型属性](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

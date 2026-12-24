@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 提升 Excel 性能
 
 ## 介绍
@@ -150,12 +143,3 @@ Aspose.Cells 功能多样。以下是一些实际用例：
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始探索 Aspose.Cells 并彻底改变 .NET 中的 Excel 文件处理！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

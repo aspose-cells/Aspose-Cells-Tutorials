@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में बाहरी फ़ाइल के लिए लिंक जोड़ें
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसका उ�
 आप व्यापक गाइड और उदाहरणों के लिए दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
 ### क्या Aspose.Cells उपयोगकर्ताओं के लिए तकनीकी सहायता उपलब्ध है?
 हां, आप Aspose सहायता फ़ोरम पर सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

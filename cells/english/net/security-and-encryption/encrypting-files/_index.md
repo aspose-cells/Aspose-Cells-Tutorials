@@ -7,12 +7,6 @@ weight: 11
 url: /net/security-and-encryption/encrypting-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Encrypting Files in .NET
 
 ## Introduction
@@ -90,11 +84,3 @@ Yes, you can download a free trial from their [website](https://releases.aspose.
 Support can be accessed through the Aspose forum at [Aspose Support](https://forum.aspose.com/c/cells/9).
 ### How do I purchase Aspose.Cells?
 You can purchase a license from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

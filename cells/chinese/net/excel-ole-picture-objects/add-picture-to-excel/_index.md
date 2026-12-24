@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图片添加到 Excel 工作表
 
 ## 介绍
@@ -94,11 +88,3 @@ workbook.Save(dataDir + "output.xls"); // 保存到指定目录。
 确保图像路径正确并且图像文件位于指定目录中。
 ### 我可以将图像放置在多个单元格上吗？
 是的！您可以通过指定所需的行和列索引来定位图像以覆盖多个单元格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

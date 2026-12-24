@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń cały arkusz kalkulacyjny za pomocą Aspose.Cells
 
 ## Wstęp
@@ -90,11 +84,3 @@ Oczywiście! Możesz zastosować różne rodzaje ochrony (np. wyłączenie edycj
 Możesz przeglądać arkusze w skoroszycie i stosować ochronę do każdego z nich osobno.
 ### Jak sprawdzić, czy arkusz kalkulacyjny jest chroniony?  
 Możesz sprawdzić, czy arkusz roboczy jest chroniony, korzystając z `IsProtected` własność `Worksheet` klasa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

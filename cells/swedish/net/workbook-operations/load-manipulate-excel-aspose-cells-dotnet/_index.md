@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-filhantering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -236,11 +229,3 @@ Utforska ytterligare funktioner i Aspose.Cells genom att kolla in [dokumentation
 
 1. **Hur hanterar jag stora Excel-filer?**
    - Använd batchbehandling och asynkrona metoder för att hantera stora datamängder effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

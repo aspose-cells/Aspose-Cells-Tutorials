@@ -7,12 +7,6 @@ weight: 11
 url: /net/worksheet-operations/setting-image-preferences-for-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Image Preferences for HTML in .NET
 
 ## Introduction
@@ -159,11 +153,3 @@ Aspose.Cells supports multiple image formats for export, including PNG, JPEG, an
 ### How do I get support for Aspose.Cells?
 
 For support, you can visit the [Aspose forum](https://forum.aspose.com/c/cells/9) where community and support teams can assist you.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

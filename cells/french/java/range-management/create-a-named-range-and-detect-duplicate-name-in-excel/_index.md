@@ -35,10 +35,6 @@ title: Créer une plage nommée et détecter les noms en double dans Excel
 url: /fr/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une plage nommée et détecter un nom dupliqué dans Excel
 
 Si vous devez **créer une plage nommée** dans un classeur Excel et souhaitez éviter les collisions de noms, ce guide vous montre exactement comment le faire avec Aspose.Cells for Java. Vous apprendrez à **ajouter une plage nommée**, **créer un tableau Excel**, **définir le nom du tableau**, et **détecter les erreurs de nom dupliqué** dans un exemple unique et autonome.
@@ -220,8 +216,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer une plage nommée stylisée Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Créer une plage nommée stylisée Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Créer une plage nommée stylisée Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

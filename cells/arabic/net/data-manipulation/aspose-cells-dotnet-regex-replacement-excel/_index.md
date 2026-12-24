@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استبدال التعابير العادية في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -162,12 +155,3 @@ workbook.Save(outputDir + "/RegexReplace_out.xlsx");
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من قوة Aspose.Cells لـ .NET في مشاريع أتمتة Excel الخاصة بك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

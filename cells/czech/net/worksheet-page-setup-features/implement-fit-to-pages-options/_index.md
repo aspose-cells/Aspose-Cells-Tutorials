@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace možností Přizpůsobit stránkám v pracovním listu
 
 ## Zavedení
@@ -86,12 +80,3 @@ Ten/Ta/To [dokumentace](https://reference.aspose.com/cells/net/) poskytuje kompl
 Rozhodně! Možnosti nákupu najdete [zde](https://purchase.aspose.com/buy).
 ### Co mám dělat, když se při používání Aspose.Cells setkám s problémy?
 Pokud potřebujete pomoc, můžete své dotazy zveřejnit na Aspose. [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

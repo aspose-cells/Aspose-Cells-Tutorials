@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления пользовательскими свойствами книги Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -174,11 +167,3 @@ A5: Aspose.Cells без проблем поддерживает как уста�
 - **Бесплатная пробная версия**: Попробуйте Aspose.Cells с бесплатной пробной версией через [эта ссылка](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**Получите временную лицензию для полного доступа от [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу и ищите помощь по [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

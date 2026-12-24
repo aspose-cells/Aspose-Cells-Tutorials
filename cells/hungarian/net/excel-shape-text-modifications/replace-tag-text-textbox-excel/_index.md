@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címke cseréje szövegre a TextBoxban az Excelben
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Az Aspose.Cells elsősorban szövegekkel foglalkozik. Azonban a képeket külön
 Különböző formátumokban mentheti, például XLSX, PDF, CSV stb.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatást találhatsz és kérdéseket tehetsz fel a következő címen: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

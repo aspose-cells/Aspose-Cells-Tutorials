@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń określoną kolumnę w arkuszu kalkulacyjnym programu Excel
 
 ## Wstęp
@@ -163,11 +157,3 @@ Aspose.Cells obsługuje wiele formatów, w tym XLSX, XLS, CSV i inne.
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Pomoc i wsparcie społeczności można znaleźć na stronie [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

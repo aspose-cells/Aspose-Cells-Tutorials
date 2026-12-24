@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen dynamischer Excel-Berichte und Konfigurieren von PDF-Lesezeichen mit Aspose.Cells Java
 
 ## Einführung
@@ -197,11 +190,3 @@ Für weitere Informationen können Sie sich mit erweiterten Funktionen wie Diagr
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)
 - [Laden Sie Aspose.Cells herunter](https://releases.aspose.com/cells/java/)
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

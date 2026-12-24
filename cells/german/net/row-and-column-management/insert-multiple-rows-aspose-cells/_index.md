@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfügen mehrerer Zeilen in Aspose.Cells .NET
 
 ## Einführung
@@ -86,11 +80,3 @@ Aspose.Cells ist ein kommerzielles Produkt, aber Sie können es kostenlos mit ei
 Sie können eine Lizenz erwerben bei der [Seite kaufen](https://purchase.aspose.com/buy) oder fordern Sie eine temporäre Lizenz an [Hier](https://purchase.aspose.com/temporary-license/).
 ### Wo finde ich weitere Informationen und Unterstützung?
 Eine ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/) und stellen Sie Fragen im Support-Forum [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatrendezés elsajátítása Excelben az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -177,11 +170,3 @@ Rendezés után használd az Aspose.Cells függvényt. `FormatCondition` objektu
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével minden szükséges eszközzel kiaknázhatod az Aspose.Cells for .NET teljes potenciálját az Excellel kapcsolatos projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

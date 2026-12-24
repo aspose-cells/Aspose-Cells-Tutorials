@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية أعمدة محددة في ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -109,12 +103,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 نعم، يمكنك التنقل عبر نطاق من الخلايا أو الأعمدة وإلغاء قفلها بنفس الطريقة التي فتحنا بها قفل جميع الأعمدة في ورقة العمل.
 ### هل يمكنني تطبيق إعدادات حماية مختلفة على أعمدة مختلفة؟
 نعم، يمكنك تطبيق إعدادات حماية مختلفة على أعمدة أو خلايا مختلفة باستخدام مجموعة من الأنماط وعلامات الحماية.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

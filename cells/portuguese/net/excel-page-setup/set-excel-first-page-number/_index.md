@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir número da primeira página do Excel
 
 ## Introdução
@@ -125,11 +119,3 @@ Para quaisquer questões relacionadas com o suporte, você pode visitar o [Fóru
 
 ### Posso usar o Aspose.Cells em um ambiente de nuvem?
 Sim, o Aspose.Cells pode ser integrado a qualquer aplicativo .NET, incluindo configurações baseadas em nuvem, desde que o tempo de execução do .NET seja suportado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In tờ có cài đặt bổ sung
 
 ## Giới thiệu
@@ -97,11 +91,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để truy cập t
 Bạn có thể điều chỉnh cài đặt và tùy chọn in thông qua `ImageOrPrintOptions` Và `PrinterSettings` lớp học theo yêu cầu của bạn.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể tìm kiếm sự hỗ trợ từ cộng đồng Aspose bằng cách truy cập trang web của họ [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Comment désactiver l'AutoFiltre dans Excel avec Java – Guide complet
 url: /fr/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment désactiver AutoFilter dans Excel avec Java – Guide complet
 
 Vous êtes-vous déjà demandé **comment désactiver AutoFilter dans Excel** lorsque vous automatisez des feuilles de calcul depuis Java ? Peut‑être avez‑vous importé un classeur, pour découvrir ce bouton de filtre gênant qui persiste sur chaque tableau, et vous préféreriez garder la feuille propre pour les utilisateurs finaux. Dans ce tutoriel, nous allons vous montrer exactement cela — supprimer le bouton de filtre d’un tableau Excel tout en vous présentant la meilleure façon de **charger un classeur Excel avec Java**. Pas de blabla, juste une solution pratique et exécutable.
@@ -253,17 +249,10 @@ Vous avez d’autres questions sur l’automatisation d’Excel, ou vous voulez 
 
 ![comment désactiver le filtre automatique dans excel](/images/turn-off-autofilter.png "Illustration d’une feuille Excel sans boutons de filtre")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Comment filtrer efficacement les données lors du chargement de classeurs Excel avec Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Comment charger des fichiers Excel sans graphiques avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Comment charger et enregistrer Excel au format CSV avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

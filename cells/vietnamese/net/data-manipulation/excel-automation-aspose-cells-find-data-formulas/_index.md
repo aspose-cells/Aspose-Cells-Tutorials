@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động tìm kiếm dữ liệu và công thức Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -168,11 +161,3 @@ Hãy thử áp dụng các kỹ thuật này ngay hôm nay và trải nghiệm s
 - **Dùng thử miễn phí:** Hãy dùng thử Aspose.Cells với bản dùng thử miễn phí có sẵn tại [Aspose phát hành](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời:** Nhận quyền truy cập tạm thời để đánh giá thông qua [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Tham gia thảo luận về các vấn đề chung và giải pháp trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

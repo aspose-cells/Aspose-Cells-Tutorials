@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar rango de celdas a imagen con Aspose.Cells
 
 ## Introducción
@@ -114,11 +108,3 @@ Aunque Aspose.Cells es bastante robusto, los rangos extremadamente amplios puede
 ¡Por supuesto! Puedes integrar este código en aplicaciones o scripts más grandes para automatizar tus tareas de Excel.
 ### ¿Dónde puedo obtener ayuda adicional?
 Para obtener más ayuda, visite el sitio web [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

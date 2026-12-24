@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i Kullanarak Excel Gradyan Dolgularını HTML'ye Dönüştürme
 
 ## giriiş
@@ -146,11 +139,3 @@ A5: Değerlendirme için ücretsiz deneme veya geçici lisans yeterlidir. Değer
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET kullanarak Excel dosyalarınızı degrade dolgularla HTML'e aktarmaya hemen başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

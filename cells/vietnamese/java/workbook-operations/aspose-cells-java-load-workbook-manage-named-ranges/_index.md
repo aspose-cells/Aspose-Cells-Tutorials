@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các thao tác trên sổ làm việc với Aspose.Cells trong Java
 
 ## Giới thiệu
@@ -161,12 +154,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy đến [Tài liệu của As
 - [Thông tin về bản dùng thử miễn phí và giấy phép tạm thời](https://releases.aspose.com/cells/java/)
 
 Hướng dẫn toàn diện này nhằm mục đích cung cấp cho bạn các công cụ và kiến thức cần thiết để nâng cao ứng dụng Java của bạn bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

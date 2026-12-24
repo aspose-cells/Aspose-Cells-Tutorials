@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa ngăn trong Excel bằng Aspose.Cells cho .NET (Hướng dẫn C#)
 
 ## Giới thiệu
@@ -173,12 +166,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách xóa các ng�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách khai thác khả năng của Aspose.Cells cho .NET, bạn có thể nâng cao khả năng xử lý tệp Excel của mình lên tầm cao mới. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

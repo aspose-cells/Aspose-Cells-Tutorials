@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على عرض وارتفاع ورقة العمل
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.Cells هي مكتبة .NET مصممة لمعالجة ملفات Excel د�
 
 ### أين يمكنني العثور على المزيد من الأمثلة؟
 ال [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) يقدم مجموعة كبيرة من الأمثلة والبرامج التعليمية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Aspose.Cells का उपयोग करके वर्कबुक �
 url: /hi/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके सटीक फॉर्मेटिंग के साथ वर्कबुक को CSV के रूप में कैसे सहेजें
 
 यदि आपको **save workbook as CSV** करने की आवश्यकता है जबकि केवल एक विशिष्ट संख्या में महत्वपूर्ण अंकों को संरक्षित रखना है, तो यह गाइड आपको बिल्कुल बताता है कि कैसे करना है। आप सीखेंगे **CSV export options** को कॉन्फ़िगर करना, **significant digits** की संख्या सेट करना, और केवल कुछ ही C# लाइनों में एक साफ़ संख्यात्मक CSV फ़ाइल उत्पन्न करना।
@@ -223,8 +219,3 @@ namespace CsvExportDemo
 - [वर्कबुक को टेक्स्ट CSV फॉर्मेट में सहेजें](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose.Cells for Java का उपयोग करके Excel को CSV के रूप में लोड और सहेजने की पूरी गाइड](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells in Java का उपयोग करके Excel फ़ाइलों को ट्रिम और CSV के रूप में सहेजें](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET でピボット テーブルの書式設定をマスターする
 
 ## 導入
@@ -161,12 +154,3 @@ Aspose.Cells for .NET を使ってピボットテーブルを書式設定する�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cellsを活用することで、.NETアプリケーションのExcel操作機能を新たなレベルに引き上げることができます。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

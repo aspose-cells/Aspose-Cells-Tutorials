@@ -30,10 +30,6 @@ title: Hoe een draaitabel exporteren als PNG – Complete Java‑gids
 url: /nl/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel exporteren als PNG – Complete Java-gids
 
 Heb je je ooit afgevraagd **hoe je draaitabel**‑gegevens uit een Excel‑werkmap kunt exporteren zonder de opmaak te verliezen? Misschien heb je die draaitabelgrafiek nodig voor een rapport, een e‑mailbijlage, of een snelle thumbnail op een dashboard. In deze tutorial lopen we de exacte stappen door om **bereik opslaan als PNG** met Aspose.Cells for Java, en leggen we uit waarom elke regel belangrijk is. Geen poespas, alleen een uitvoerbare oplossing die je vandaag kunt copy‑paste.
@@ -202,8 +198,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Excel-werkmap exporteren als afbeelding met Aspose.Cells for Java: Een stap‑voor‑stap gids](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Hoe draaitabellen te maken in Excel met Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

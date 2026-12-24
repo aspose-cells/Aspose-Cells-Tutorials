@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập dữ liệu danh mục
 
 ## Giới thiệu
@@ -190,11 +184,3 @@ Bạn có thể thêm biểu đồ bằng cách tạo một đối tượng bi�
 
 ### Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?
 Bạn có thể khám phá thêm các ví dụ và tài liệu chi tiết tại [Trang tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

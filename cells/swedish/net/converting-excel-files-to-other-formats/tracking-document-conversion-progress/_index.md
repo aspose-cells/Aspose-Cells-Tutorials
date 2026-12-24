@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmatiskt spåra dokumentkonverteringsförlopp i .NET
 
 ## Introduktion
@@ -112,11 +106,3 @@ Ja, med hjälp av återanrop kan du anpassa hur sidor bearbetas under konverteri
 Absolut! Du kan ange vilket namn som helst för din utdatafil när du sparar arbetsboken.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan få stöd genom att besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

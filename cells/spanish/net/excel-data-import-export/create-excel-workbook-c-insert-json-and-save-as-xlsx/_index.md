@@ -23,10 +23,6 @@ title: Crear libro de Excel C# – Insertar JSON y guardar como XLSX
 url: /es/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel C# – Insertar JSON y Guardar como XLSX
 
 ¿Alguna vez necesitaste **create Excel workbook C#** y volcar algún JSON directamente en una celda? No eres el único; los desarrolladores a menudo se enfrentan al mismo problema cuando tienen cargas útiles de API o archivos de configuración que deben llegar a una hoja de cálculo para informes o compartir.  
@@ -245,8 +241,3 @@ Ahora sabes cómo **create excel workbook c#**, incrustar una carga JSON y **sav
 ¿Listo para el siguiente paso? Prueba convertir la matriz JSON en una tabla adecuada (establece `ArrayAsSingle = false`) o explora aplicar estilos a la hoja después de la inserción. El mismo enfoque funciona para CSV, XML o incluso objetos personalizados—solo ajusta el tipo de Smart Marker.
 
 ¡Feliz codificación y siéntete libre de experimentar! Si encuentras algún problema, deja un comentario abajo o consulta la documentación oficial de Aspose para profundizar en los Smart Markers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

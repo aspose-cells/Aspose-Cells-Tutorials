@@ -25,10 +25,6 @@ title: 'C# के साथ JSON को Excel में निर्यात �
 url: /hi/net/excel-data-import-export/export-json-to-excel-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export JSON to Excel with C#: Complete Programming Guide
 
 क्या आपने कभी सोचा है कि **JSON को Excel में एक्सपोर्ट** कैसे करें बिना खुद CSV पार्सर लिखे? आप अकेले नहीं हैं—डेवलपर्स को लगातार API रिस्पॉन्स को साफ‑सुथरे स्प्रेडशीट में बदलना पड़ता है। अच्छी खबर? कुछ ही लाइनों के C# कोड और शक्तिशाली Aspose.Cells लाइब्रेरी के साथ, आप **वर्कबुक को xlsx के रूप में सेव** कर सकते हैं, **JSON एरे को रोज़ में बदल** सकते हैं, और **JSON से Excel को पॉप्युलेट** कर सकते हैं।
@@ -203,8 +199,3 @@ sheet.SmartMarkersProcessor.Process(jsonData);
 अगला कदम? फ़ॉर्मूला, चार्ट, या एक ही फ़ाइल में कई शीट्स जोड़ें। Aspose.Cells के रिच फ़ॉर्मेटिंग API में डुबकी लगाएँ और कच्चे डेटा को पॉलिश्ड रिपोर्ट में बदलें। अगर आप लाइव API से JSON ले रहे हैं, तो कॉल को `HttpClient` में रैप करें और रिस्पॉन्स को सीधे प्रोसेसर में फीड करें।
 
 कोई सवाल या जटिल JSON स्ट्रक्चर है जो समझ नहीं आ रहा? नीचे कमेंट करें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Bagan ke PDF dalam .NET
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Jika Anda mengalami masalah, Anda dapat mengunjungi [Aspose támogatói fórum](
 Ya, selain XLS/XLSX, Aspose.Cells mendukung berbagai format, termasuk CSV, PDF, HTML, dan banyak lagi.
 ### Bisakah saya membeli lisensi untuk Aspose.Cells?
 Tentu saja! Kamu bisa [licenc vásárlása](https://purchase.aspose.com/buy) di situs web Aspose untuk manfaat versi lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

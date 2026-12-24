@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 通过名称访问 Excel 单元格：分步指南
 
 ## 介绍
@@ -167,12 +160,3 @@ Cell cell = worksheet.Cells["C6"];
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过遵循本指南，您将能够在项目中实现 Aspose.Cells for .NET，从而增强您以编程方式与 Excel 文件的交互方式。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

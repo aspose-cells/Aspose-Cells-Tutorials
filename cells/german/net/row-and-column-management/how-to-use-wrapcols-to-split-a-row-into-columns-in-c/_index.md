@@ -53,10 +53,6 @@ title: Wie man WRAPCOLS verwendet, um eine Zeile in Spalten zu splitten in C#
 url: /de/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man WRAPCOLS verwendet, um eine Zeile in Spalten in C# zu teilen
 
 Wenn Sie **how to use WRAPCOLS** in einem C#‑Projekt benötigen, zeigt Ihnen dieser Leitfaden eine vollständige, ausführbare Lösung. Sie sehen, wie man eine Zeile in Spalten aufteilt, ein Excel‑Arbeitsbuch automatisiert, die Berechnung von Excel‑Formeln auslöst und schließlich die Excel‑Datei im C#‑Stil speichert.
@@ -242,8 +238,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man wrapcols in C# verwendet – Vollständiger Leitfaden mit Excel WRAPROWS & Formeln neu berechnen](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Wie man WRAPCOLS verwendet – Vollständiger Leitfaden für C# Excel‑Automatisierung](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [Wie man WRAPCOLS in C# verwendet – Ein Array in eine Matrix in Excel umwandeln](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

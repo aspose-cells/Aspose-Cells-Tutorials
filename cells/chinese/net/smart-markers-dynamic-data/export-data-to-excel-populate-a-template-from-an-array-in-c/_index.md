@@ -21,10 +21,6 @@ title: 导出数据到 Excel：在 C# 中从数组填充模板
 url: /zh/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出数据到 Excel：在 C# 中从数组填充模板
 
 是否曾经需要 **export data to Excel**，但不确定如何将普通数组转换为格式良好的工作簿？你并不孤单——大多数开发者在第一次尝试向非技术利益相关者共享数据时都会遇到这个难题。好消息是，只需几行 C# 代码，你就可以 **load an Excel template**，将数据撒入其中，并立即 **generate an Excel report**，让它看起来专业。
@@ -225,8 +221,3 @@ namespace ExcelExportDemo
 接下来可以尝试将匿名类型换成真实的 `Order` 类，添加更复杂的标记如 `${OrderDate:MM/dd/yyyy}`，或将此逻辑集成到返回文件的 Web API 中。同样的模式适用于发票、库存表或任何需要共享的表格输出。
 
 有问题或遇到棘手场景？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

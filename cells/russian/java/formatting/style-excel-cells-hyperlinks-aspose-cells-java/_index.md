@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как оформить ячейки Excel и добавить гиперссылки с помощью Aspose.Cells для Java
 
 ## Введение
@@ -192,11 +185,3 @@ A: Да, Aspose.Cells поддерживает широкий спектр фу�
 - **Форум поддержки**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда у вас есть вся информация и ресурсы, приступайте к созданию динамических файлов Excel с помощью Aspose.Cells на Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

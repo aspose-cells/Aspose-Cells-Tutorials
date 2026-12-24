@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# – Δη
 url: /el/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία βιβλίου εργασίας Excel με λειτουργίες περιτύλιξης
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το WRAPCOLS** όταν αυτοματοποιείτε το Excel με C#; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να μετατρέψουν μια οριζόντια περιοχή σε κατακόρυφο πίνακα χωρίς να γράψουν πολύ κώδικα. Τα καλά νέα είναι ότι το Aspose.Cells το κάνει παιχνιδάκι.
@@ -208,8 +204,3 @@ sheet["D1"].Formula = "WRAPROWS(A1:B1, 3)";
 * **Pro tip:** Τυλίξτε τη δημιουργία του βιβλίου εργασίας μέσα σε ένα `using` block αν στοχεύετε .NET Core 3.1+ ώστε να εξασφαλίσετε άμεση απελευθέρωση πόρων.  
 * **Watch out for:** Η τοποθέτηση του ίδιου τύπου σε μεγάλη περιοχή χωρίς κλήση `CalculateFormula()` μπορεί να προκαλέσει προβλήματα απόδοσης. Επεξεργαστείτε τους τύπους σε batch όταν είναι δυνατόν.  
 * **Tip:** Αν χρειάζεται να διαβάσετε ξανά τις υπολογισμένες τιμές στον κώδικα, καλέστε `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

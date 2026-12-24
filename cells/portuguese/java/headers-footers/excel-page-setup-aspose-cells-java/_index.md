@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a configuração de páginas do Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -233,12 +226,3 @@ Pronto para implementar esta solução? Experimente configurar um arquivo do Exc
 - Licença temporária: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 
 Explore estes recursos para aprofundar seu conhecimento e expandir suas capacidades com o Aspose.Cells para Java. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

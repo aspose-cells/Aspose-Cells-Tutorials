@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서에서 HTML을 로드하는 동안 열과 행 자동 맞춤
 
 ## 소개
@@ -88,11 +82,3 @@ HTML을 로드한 후 Aspose.Cells의 광범위한 스타일 옵션을 사용하
 네, Aspose.Cells for .NET은 .NET Framework 4.0 이상을 지원합니다.
 ### Aspose.Cells를 사용하여 HTML 외에 다른 유형의 콘텐츠를 Excel에 로드할 수 있나요?
 네, Aspose.Cells는 CSV, JSON, XML 등 다양한 형식을 Excel로 로드하는 것을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

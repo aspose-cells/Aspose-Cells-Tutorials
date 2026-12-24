@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést excelovské listy na obrázky pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -209,11 +202,3 @@ Formát EMF (Enhanced Metafile) si zachovává vysokou kvalitu a podporuje vekto
 
 ### 3. Mohu při vykreslování upravit rozlišení obrázku?
 Ano, můžete nastavit `Resolution` nemovitost v `ImageOrPrintOptions` pro přizpůsobení výstupního rozlišení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak ODS Dosyalarını Şifreleyin ve Şifresini Çözün
 
 Günümüzün veri odaklı dünyasında, hassas bilgileri güvence altına almak çok önemlidir. Finansal raporlarla veya kişisel verilerle uğraşıyor olun, dosyalarınızın korunduğundan emin olmak hayati önem taşır. Bu kapsamlı kılavuz, bu görevleri basitleştiren sağlam bir kütüphane olan Aspose.Cells for Java kullanarak ODS dosyalarını şifreleme ve şifresini çözme sürecinde size yol gösterecektir.
@@ -172,11 +165,3 @@ Artık Aspose.Cells for Java kullanarak ODS dosyalarını nasıl şifreleyeceği
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Aspose.Cells kullanarak Java uygulamalarınızda dosya şifreleme ve şifre çözmeyi uygulamak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

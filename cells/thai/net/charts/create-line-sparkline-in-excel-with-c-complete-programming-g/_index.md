@@ -29,10 +29,6 @@ title: สร้างสปาร์คไลน์แบบเส้นใน 
 url: /th/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง line sparkline ใน Excel ด้วย C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **จะสร้าง line sparkline** ในไฟล์ Excel ด้วย C# อย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามว่า “จะเพิ่ม sparkline ลงในรายงานโดยไม่ต้องเปิด Excel ด้วยตนเองได้อย่างไร?” ข่าวดีคือด้วยโค้ดเพียงไม่กี่บรรทัดคุณก็สามารถสร้าง line sparkline ที่เรียบหรูภายใน workbook ได้โดยไม่ต้องมี UI
@@ -242,8 +238,3 @@ namespace SparklineDemo
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

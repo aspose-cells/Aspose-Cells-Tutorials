@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detekce cyklických odkazů v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -196,11 +189,3 @@ Ten/Ta/To `CircularMonitor` Třída může sledovat cyklické odkazy napříč r
 
 **Q4: Co jsou iterační výpočty v Aspose.Cells?**
 Iterační výpočty umožňují opakované vyhodnocování vzorců, které závisí na jiných vypočítaných buňkách, dokud není výsledek stabilní nebo dokud není dosaženo maximálního počtu iterací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

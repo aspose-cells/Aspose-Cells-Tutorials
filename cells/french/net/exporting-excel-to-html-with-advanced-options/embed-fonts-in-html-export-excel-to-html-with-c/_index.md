@@ -60,10 +60,6 @@ title: Intégrer des polices dans HTML – Exporter Excel en HTML avec C#
 url: /fr/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer des polices dans HTML – Exporter Excel en HTML avec C#
 
 Vous êtes-vous déjà demandé comment **intégrer des polices dans HTML** lors de l’exportation d’un classeur Excel ? Vous n’êtes pas le seul. Lorsque vous partagez une feuille de calcul sous forme de page Web, l’absence de polices peut transformer un rapport soigné en un fouillis illisible—surtout si le lecteur n’a pas la police d’origine installée.  
@@ -245,8 +241,3 @@ Bon codage, et que vos feuilles de calcul conservent toujours exactement l’app
 - [Convertir Excel en HTML en Java avec Aspose.Cells : guide étape par étape](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Exporter Excel en HTML avec Aspose.Cells Java : guide étape par étape](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Convertir Excel en HTML avec infobulles en utilisant Aspose.Cells Java : guide complet](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

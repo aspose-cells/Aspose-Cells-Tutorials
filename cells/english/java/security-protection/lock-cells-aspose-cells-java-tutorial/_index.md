@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lock Cells in Excel Using Aspose.Cells for Java
 Unlock the potential of secure data management by learning to lock cells in an Excel workbook using Aspose.Cells for Java. This comprehensive guide covers everything from setting up your environment to implementing cell protection.
 
@@ -166,12 +159,3 @@ A5: Utilize streaming features and process data in chunks to manage memory usage
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Take the next step in your data management journey with Aspose.Cells for Java and start implementing these powerful features today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

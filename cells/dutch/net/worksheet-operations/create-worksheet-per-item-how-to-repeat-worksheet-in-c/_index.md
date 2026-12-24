@@ -56,10 +56,6 @@ title: Werkblad per item maken – Hoe een werkblad te herhalen in C#
 url: /nl/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad per Item Maken – Hoe Werkblad Herhalen in C#
 
 Heb je je ooit afgevraagd hoe je **werkblad per item** kunt **maken** wanneer je een lijst met maanden naar Excel exporteert? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan bij het dupliceren van een sjabloonblad voor elk item in een collectie, en de gebruikelijke copy‑paste‑lussen worden al snel een onderhoudsnachtmerrie.
@@ -237,14 +233,8 @@ Experimenteer met deze ideeën, en je wordt snel de go‑to persoon voor Excel�
 
 ## Wat Moet Je Hierna Leren?
 
-
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

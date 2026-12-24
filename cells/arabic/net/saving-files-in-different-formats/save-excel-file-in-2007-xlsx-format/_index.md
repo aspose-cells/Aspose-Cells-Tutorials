@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف Excel بتنسيق 2007 xlsx
 
 ## مقدمة
@@ -67,11 +61,3 @@ Aspose.Cells هي مكتبة قوية للعمل مع ملفات Excel في تط
 نعم، يمكنك استخدام Aspose.Cells في أي بيئة متوافقة مع .NET، وليس فقط Visual Studio.
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك الوصول إلى دعم المجتمع من خلال [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

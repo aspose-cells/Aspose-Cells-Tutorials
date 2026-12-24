@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Bir ArrayList'ten Excel'e Veri Nasıl Aktarılır
 
 ## giriiş
@@ -175,11 +168,3 @@ Daha fazla keşif için Aspose.Cells'in daha gelişmiş özelliklerini denemeyi 
 - **Geçici Lisans:** Genişletilmiş bir değerlendirme için başvurun [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuz, projelerinizde Aspose.Cells for Java'yı etkili bir şekilde kullanmanıza, veri işleme ve üretkenliği artırmanıza yardımcı olmalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

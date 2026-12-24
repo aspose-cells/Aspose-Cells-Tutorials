@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sliceru pro kontingenční tabulku v Aspose.Cells .NET
 
 ## Zavedení
@@ -107,11 +101,3 @@ Aspose.Cells je placená knihovna, ale během zkušební doby si ji můžete vyz
 Můžete zkontrolovat [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro více informací.
 ### Existuje způsob, jak získat podporu pro Aspose.Cells?
 Rozhodně! Můžete se obrátit na podporu na [Asposeovo fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Directory Creation and Shape Styling in Excel with Aspose.Cells for .NET
 
 ## Introduction
@@ -227,11 +220,3 @@ Throughout this tutorial, we've explored how Java can be effectively integrated 
 
 3. **Can I customize the dash style beyond predefined options in Aspose.Cells?**
    - While there are standard styles like solid or dashed, customizations might require additional logic outside of built-in methods.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

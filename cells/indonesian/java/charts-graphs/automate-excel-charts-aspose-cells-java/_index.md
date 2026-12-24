@@ -50,12 +50,6 @@ url: /id/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Diagram di Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif
 
 ## Pendahuluan
@@ -215,17 +209,8 @@ A: [Aspose Forum](https://forum.aspose.com/c/cells/9) adalah komunitas aktif di 
 **Diuji Dengan:** Aspose.Cells for Java 25.3  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Workbook & Tambahkan Diagram dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Kuasi Excel dengan Aspose.Cells Java: Pembuatan Workbook dan Kustomisasi Diagram](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Cara Menambahkan Label ke Diagram Excel Menggunakan Aspose.Cells untuk Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

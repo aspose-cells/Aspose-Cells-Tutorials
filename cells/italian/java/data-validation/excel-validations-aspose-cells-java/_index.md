@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la convalida dei dati Excel in Java con Aspose.Cells
 ## Introduzione
 Garantire l'integrità dei dati è fondamentale quando si gestiscono set di dati complessi in Excel. Voci non valide o incoerenti possono causare errori di analisi e decisioni. Aspose.Cells per Java è una potente libreria che consente di automatizzare le attività di Excel direttamente dalle applicazioni Java. Questo tutorial illustra l'utilizzo di Aspose.Cells per caricare cartelle di lavoro, accedere a fogli di lavoro, gestire regole di convalida, definire aree di cella per le convalide e salvare le modifiche, il tutto con semplicità.
@@ -147,12 +140,3 @@ Hai imparato come caricare cartelle di lavoro di Excel, accedere a fogli di lavo
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 Questa guida ti aiuta a implementare le convalide di Excel utilizzando Aspose.Cells nelle applicazioni Java. Per ulteriori domande, consulta le FAQ o contatta la community di supporto di Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

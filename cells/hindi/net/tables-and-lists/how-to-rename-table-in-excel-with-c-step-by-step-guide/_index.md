@@ -25,10 +25,6 @@ title: C# के साथ Excel में टेबल का नाम कै�
 url: /hi/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel में तालिका का नाम कैसे बदलें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी प्रोग्रामेटिकली Excel वर्कबुक में **how to rename table** करने के बारे में सोचा है? शायद आप मासिक रिपोर्ट को ऑटोमेट कर रहे हैं और डिफ़ॉल्ट “Table1” पर्याप्त नहीं है। अच्छी खबर? C# और Aspose.Cells लाइब्रेरी का उपयोग करके तालिका का नाम बदलना बहुत आसान है।  
@@ -242,8 +238,3 @@ ws.ListObjects[index].Name = "NewSalesTable";
 इसे अपने रिपोर्ट्स पर आज़माएँ—शायद “RawData” तालिका का नाम अधिक बिज़नेस‑फ्रेंडली कुछ रखें, या वर्तमान महीने के आधार पर नाम तुरंत जेनरेट करें। यह पैटर्न स्केलेबल है, चाहे आप एक ही शीट या पूरी वर्कबुक कलेक्शन को संभाल रहे हों।  
 
 यदि आपको यह गाइड उपयोगी लगा, तो संबंधित विषयों को देखें जैसे **how to add a new table**, **how to delete a table**, या **how to format table styles programmatically**। प्रयोग करते रहें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

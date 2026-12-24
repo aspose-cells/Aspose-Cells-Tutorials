@@ -25,10 +25,6 @@ title: Πώς να φορτώσετε Markdown σε ένα υπολογιστι�
 url: /el/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε Markdown σε ένα Φύλλο Εργασίας – Αποκωδικοποίηση Εικόνων Base64
 
 **How to load markdown into a spreadsheet** είναι ένα κοινό εμπόδιο όταν χρειάζεται να μετατρέψετε τεκμηρίωση σε δεδομένα που μπορούν να αναλυθούν, φιλτραριστούν ή μοιραστούν με μη‑τεχνικούς ενδιαφερόμενους. Εάν το markdown σας περιέχει ενσωματωμένες εικόνες που αποθηκεύονται ως συμβολοσειρές Base64, θα θέλετε να αποκωδικοποιήσετε τις εικόνες Base64 κατά την εισαγωγή ώστε το βιβλίο εργασίας να εμφανίζει τις πραγματικές εικόνες αντί για ακατάληπτο κείμενο.
@@ -185,8 +181,3 @@ foreach (Picture pic in workbook.Worksheets[0].Pictures)
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να προσθέσετε προσαρμοσμένο στυλ στα παραγόμενα φύλλα, πειραματιστείτε με διαφορετικά επίπεδα τίτλων, ή εξερευνήστε την εξαγωγή του βιβλίου εργασίας σε CSV για downstream pipelines δεδομένων. Οι έννοιες που μόλις μάθατε—φόρτωση markdown, διαχείριση εικόνων Base64 και μέτρηση φύλλων εργασίας—είναι δομικά στοιχεία για πολλές αυτοματοποιημένες διαδικασίες.
 
 Καλό coding, και μη διστάσετε να αφήσετε ένα σχόλιο αν συναντήσετε κάποιο πρόβλημα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

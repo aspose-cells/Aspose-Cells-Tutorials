@@ -66,12 +66,6 @@ url: /it/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere il apice a una cella Excel – Salvare file Excel Java con Aspose.Cells
 
 ## Introduzione
@@ -264,16 +258,8 @@ Adotta questi strumenti per padroneggiare progetti **create excel workbook java*
 **Testato con:** Aspose.Cells 25.3 for Java  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Automazione Excel con Aspose.Cells per Java: Guida a Workbook e Stile Celle](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Padroneggiare la manipolazione delle celle del workbook con Aspose.Cells in Java: Guida completa all'automazione Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Automazione Excel e tutorial di elaborazione batch per Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

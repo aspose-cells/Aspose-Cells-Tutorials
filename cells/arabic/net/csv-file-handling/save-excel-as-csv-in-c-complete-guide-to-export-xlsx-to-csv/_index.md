@@ -22,10 +22,6 @@ title: حفظ إكسل كملف CSV في C# – دليل كامل لتصدير X
 url: /ar/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Excel كـ CSV – دليل C# الكامل
 
 هل احتجت يوماً إلى **حفظ Excel كـ CSV** لكن لم تكن متأكدًا من أي استدعاء API ينجز المهمة؟ لست وحدك. سواءً كنت تبني خط أنابيب بيانات، أو تزود نظامًا قديمًا، أو تحتاج فقط إلى تفريغ نصي سريع، فإن تحويل ملف `.xlsx` إلى ملف `.csv` يُعد عقبة شائعة للعديد من المطورين.
@@ -229,8 +225,3 @@ using (var outStream = new MemoryStream())
 لقد أخذناك من مشروع C# فارغ إلى روتين عملي **يحفظ Excel كـ CSV**، مع تقريب اختياري وتنسيق حسب الثقافة. الآن تعرف كيف **تحمل دفتر Excel**، وتُعد `TxtSaveOptions`، وأخيرًا **تحفظ الدفتر كـ CSV**—كل ذلك في أقل من ثلاثين سطرًا من الكود. جرّبه، عدّل `SignificantDigits` أو الفاصل، وسترى بسرعة مدى مرونة Aspose.Cells في مهام تصدير البيانات اليومية. هل تحتاج إلى **تصدير xlsx إلى csv** بلغة أو منصة أخرى؟ المفاهيم نفسها تنطبق—فقط استبدل مكتبة .NET بنظيرها لـ Java أو Python.
 
 Happy coding, and may your CSVs always be clean, correctly formatted, and ready for the next stage of your data pipeline!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

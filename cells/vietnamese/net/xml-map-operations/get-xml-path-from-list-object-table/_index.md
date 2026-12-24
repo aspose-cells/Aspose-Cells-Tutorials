@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Đường dẫn XML từ Bảng Đối tượng Danh sách bằng Aspose.Cells
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Có, Aspose.Cells cho phép bạn quản lý và sửa đổi dữ liệu XML tr
 Có, Aspose.Cells hoàn toàn tương thích với .NET Core, .NET Framework và nhiều nền tảng khác, giúp nó trở nên linh hoạt cho nhiều dự án khác nhau.
 ### Tôi có cần giấy phép để sử dụng Aspose.Cells cho .NET không?
 Có, Aspose.Cells yêu cầu giấy phép để sử dụng sản xuất. Bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) hoặc mua giấy phép đầy đủ từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

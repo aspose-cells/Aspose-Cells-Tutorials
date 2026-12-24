@@ -47,10 +47,6 @@ title: Cara Menggunakan WRAPCOLS di C# – Mengubah Array Menjadi Matriks
 url: /id/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan WRAPCOLS di C# – Mengubah Array Menjadi Matriks
 
 Pernah bertanya-tanya **bagaimana cara menggunakan WRAPCOLS** ketika Anda perlu mengubah daftar angka datar menjadi tabel yang rapi? Anda tidak sendirian—banyak pengembang mengalami kebuntuan saat mencoba mengonversi daftar 1‑dimensi menjadi grid 2‑dimensi tanpa menulis banyak kode perulangan. Kabar baiknya? Fungsi WRAPCOLS (kadang disebut fungsi wrap columns) melakukan pekerjaan berat dalam satu baris, dan Anda dapat menyisipkannya langsung ke dalam workbook Excel dari C#.
@@ -207,15 +203,8 @@ Sekarang Anda telah **mengonversi 1d ke 2d** untuk panjang berapa pun, dan Anda 
 
 ## Contoh Lengkap yang Siap Pakai (Copy‑Paste)
 
-
-
 ## Tutorial Terkait
 
 - [Cara Menggunakan Aspose.Cells untuk .NET untuk Menampilkan Rentang Sel sebagai Label Data pada Grafik](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Cara Menggunakan Aspose.Cells untuk .NET untuk Mengelompokkan Baris dan Kolom di Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Cara Menggunakan Fungsi IF di Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 開啟 Microsoft Excel 97-2003 文件
 
 ## 介紹
@@ -182,11 +175,3 @@ Aspose.Cells for .NET 可用於涉及舊版 Excel 資料的各種場景：
 - **免費試用**：使用免費試用版測試功能，網址為 [Aspose.Cells for .NET 下載](https://releases。aspose.com/cells/net/).
 - **臨時執照**：透過以下方式申請臨時許可證 [Aspose 的臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援**：如有任何疑問，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

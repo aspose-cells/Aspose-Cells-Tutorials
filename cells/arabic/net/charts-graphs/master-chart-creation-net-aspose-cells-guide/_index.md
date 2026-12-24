@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء المخططات في .NET باستخدام Aspose.Cells: دليل شامل
 
 ## مقدمة
@@ -210,11 +203,3 @@ Workbook workbook = new Workbook();
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل الشامل، أنت جاهز لتعزيز تطبيقاتك المستندة إلى Excel بإمكانيات تخطيطية فعّالة باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

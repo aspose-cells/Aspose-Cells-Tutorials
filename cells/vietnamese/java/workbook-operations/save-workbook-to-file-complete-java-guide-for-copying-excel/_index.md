@@ -30,10 +30,6 @@ title: Lưu Workbook vào Tệp – Hướng Dẫn Java Đầy Đủ về Sao ch
 url: /vi/java/workbook-operations/save-workbook-to-file-complete-java-guide-for-copying-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook to File – Hướng Dẫn Java Toàn Diện về Sao Chép Phạm Vi Excel
 
 Bạn đã bao giờ tự hỏi cách **save workbook to file** sau khi di chuyển dữ liệu trong Excel bằng Java chưa? Bạn không phải là người duy nhất—các nhà phát triển thường xuyên cần sao chép các sheet, di chuyển pivot table, hoặc chỉ đơn giản là kéo một khối ô từ tệp này sang tệp khác.  
@@ -241,8 +237,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Master Excel File Manipulation Using Aspose.Cells for Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

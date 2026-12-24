@@ -23,10 +23,6 @@ title: Excel 워크북 만들기 – 테이블 추가 및 명명 규칙 단계�
 url: /ko/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 만들기 – 테이블 및 명명에 대한 완전한 C# 가이드
 
 프로그래밍 방식으로 **create excel workbook**이(가) 필요했고 테이블 이름이 갑자기 명명된 범위와 충돌하는 이유가 궁금했나요? 당신만 그런 것이 아닙니다. 많은 자동화 프로젝트에서 테이블에 친숙한 식별자를 부여하려는 순간, Excel은 전체 프로세스를 중단시키는 *named range error*를 발생시킵니다.
@@ -186,8 +182,3 @@ System.ArgumentException: A name with the identifier "SalesData" already exists.
 ---
 
 *코딩을 즐기세요, 그리고 워크북이 다시는 충돌하지 않길 바랍니다!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

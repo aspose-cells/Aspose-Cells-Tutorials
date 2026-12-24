@@ -48,10 +48,6 @@ title: Konversi Excel ke HTML dengan C# – Panduan Lengkap
 url: /id/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Excel ke HTML di C# – Panduan Lengkap
 
 Pernah perlu **mengonversi Excel ke HTML** dalam aplikasi .NET tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian—banyak pengembang mengalami kendala ini ketika ingin menampilkan data spreadsheet di halaman web tanpa harus menggunakan pustaka sisi‑klien yang berat.  
@@ -242,14 +238,8 @@ Cobalah—ganti file input, sesuaikan `HtmlSaveOptions`, dan saksikan HTML berub
 
 ![Contoh Mengonversi Excel ke HTML](excel-to-html.png "Tangkapan layar Excel yang dikonversi ke HTML – convert excel to html")
 
-
 ## Tutorial Terkait
 
 - [Cara Mengonversi File Excel ke HTML Menggunakan Aspose.Cells untuk .NET&#58; Menyembunyikan Konten Tertindih](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Mengonversi Excel ke HTML dengan Tooltip Menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah‑per‑Langkah](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Mengonversi HTML ke Excel Menggunakan Aspose.Cells .NET&#58; Panduan Komprehensif](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

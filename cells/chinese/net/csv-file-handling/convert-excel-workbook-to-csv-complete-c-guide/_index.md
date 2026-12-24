@@ -42,10 +42,6 @@ title: 将 Excel 工作簿转换为 CSV – 完整 C# 指南
 url: /zh/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 工作簿转换为 CSV – 完整 C# 指南
 
 是否曾想过如何在不失去所需精度的情况下**将 Excel 工作簿转换为 CSV**？你并不是唯一的遇到此问题的人。许多开发者在尝试*将 Excel 数据写入 CSV 文件*时会遇到障碍，导致数字被破坏或分隔符出错。
@@ -236,8 +232,3 @@ ID,Amount
 - [使用 Aspose.Cells .NET 将 Excel 转换为 CSV：完整指南](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 文件转换为 MHTML：分步指南](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图片（分步指南）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

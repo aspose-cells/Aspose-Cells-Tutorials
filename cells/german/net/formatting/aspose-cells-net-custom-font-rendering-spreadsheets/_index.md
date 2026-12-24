@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rendern von Tabellenkalkulationen mit benutzerdefinierten Schriftarten mithilfe von Aspose.Cells .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -157,11 +150,3 @@ Diese Anleitung ermöglicht Ihnen das Rendern von Tabellenkalkulationen mit benu
 - **Kostenlose Testversion**: [Kostenlose Aspose-Downloads](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,12 +49,6 @@ url: /nl/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg gegevenslabels toe aan Excel‑grafiek en wijzig grafiektype – Aspose.Cells Java
 
 Interactieve grafieken geven uw Excel‑rapporten een nieuw inzichtsniveau, en **hoe u tooltips toevoegt** maakt de informatie direct leesbaar. In deze tutorial leert u hoe u **gegevenslabels toevoegt aan een Excel‑grafiek**, **het grafiektype wijzigt**, en interactieve Java‑oplossingen maakt met Aspose.Cells. We laten ook zien hoe u tooltips en een eenvoudige drill‑down‑hyperlink toevoegt zodat uw publiek de gegevens dieper kan verkennen.
@@ -211,12 +205,3 @@ U weet nu hoe u **gegevenslabels toevoegt aan een Excel‑grafiek**, **het Excel
 - [Hoe Excel‑grafieken en gegevenslabels te wijzigen met Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Excel‑grafiekaslabel‑extractie met Aspose.Cells Java: Een uitgebreide gids](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Bubbelgrafieken maken in Excel met Aspose.Cells for Java: Een stapsgewijze handleiding](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vensters verwijderen in Excel met Aspose.Cells voor .NET (C#-handleiding)
 
 ## Invoering
@@ -173,12 +166,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u deelvensters uit Excel-she
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door de mogelijkheden van Aspose.Cells voor .NET te benutten, kunt u uw Excel-bestandsverwerking naar een hoger niveau tillen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

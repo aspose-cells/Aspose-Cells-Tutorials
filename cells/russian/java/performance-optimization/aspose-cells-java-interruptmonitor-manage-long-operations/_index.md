@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Управление длительными операциями в Java с помощью Aspose.Cells InterruptMonitor
 
 ## Введение
@@ -169,12 +162,3 @@ A5: Он легко интегрируется через свой API, подд
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 С этим руководством вы будете готовы эффективно управлять длительными операциями в Java с помощью Aspose.Cells. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

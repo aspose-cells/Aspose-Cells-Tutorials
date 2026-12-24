@@ -71,10 +71,6 @@ title: Export Excel to HTML – Complete Guide for Preserving Frozen Panes
 url: /net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML – Complete Guide for Preserving Frozen Panes
 
 Ever needed to **export Excel to HTML** but worried that your frozen rows would disappear in the browser? You're not the only one. In many reporting dashboards, those top‑most header rows stay visible while you scroll, and losing that behavior makes the UI feel broken. The good news? With a few lines of C# you can **convert xlsx to HTML**, keep those frozen panes, and end up with a clean, browser‑ready file.
@@ -313,17 +309,10 @@ From here you can experiment—add custom CSS, merge multiple worksheets, or eve
 
 Ready to take the next step? Try converting a workbook with charts, or explore Aspose.Cells’ ability to **convert xlsx to html** with interactive features. Happy coding, and may your reports always stay sticky!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

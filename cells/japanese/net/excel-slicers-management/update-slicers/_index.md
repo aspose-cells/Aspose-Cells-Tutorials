@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET のスライサーを更新する
 
 ## 導入
@@ -111,11 +105,3 @@ Console.WriteLine("UpdatingSlicer executed successfully.");
 はい、サポートを見つけたり、コミュニティとつながることができます。 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
 ### ワークブックはどのような形式で保存できますか?
 Aspose.Cells は、XLS、XLSX、CSV などさまざまな形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

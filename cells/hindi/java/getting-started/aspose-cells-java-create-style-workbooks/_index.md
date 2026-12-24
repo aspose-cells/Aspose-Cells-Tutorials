@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel कार्यपुस्तिकाएँ बनाएँ और स्टाइल करें
 ## परिचय
 डेटा प्रबंधन की दुनिया में, आकर्षक और अच्छी तरह से संरचित स्प्रेडशीट बनाना महत्वपूर्ण है। चाहे आप स्वचालित रिपोर्ट सिस्टम बनाने वाले डेवलपर हों या बस अपने एक्सेल वर्कबुक को प्रोग्रामेटिक रूप से बेहतर बनाना चाहते हों, जावा के लिए Aspose.Cells एक कुशल समाधान प्रदान करता है। यह गाइड आपको वर्कबुक बनाने, सेल को स्टाइल करने और उन्नत अनुकूलन विकल्पों के साथ पीडीएफ के रूप में दस्तावेज़ों को सहेजने के लिए Aspose.Cells का उपयोग करने के बारे में बताएगा।
@@ -145,11 +138,3 @@ workbook.save(outDir + "/CFOnSUCharacters2_out.pdf", opts);
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

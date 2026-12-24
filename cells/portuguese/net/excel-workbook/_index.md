@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pasta de trabalho do Excel
 
 ## Introdução
@@ -63,7 +59,6 @@ Em resumo, o Aspose.Cells para .NET abre um mundo de possibilidades para quem bu
 
 Então, por que não aproveitar esta oportunidade para aprimorar suas habilidades no Excel? Cada tutorial não apenas fornece instruções, mas também envolve você no processo de aprendizagem. Com essas ferramentas ao seu alcance, você estará bem equipado para enfrentar quaisquer desafios que surgirem. 
 
-
 ## Tutoriais 
 | Título | Descrição |
 | --- | --- |
@@ -92,21 +87,7 @@ Então, por que não aproveitar esta oportunidade para aprimorar suas habilidade
 | [Criar pasta de trabalho Excel em C# – Guia completo de programação](./create-excel-workbook-in-c-complete-programming-guide/) | Aprenda a criar uma pasta de trabalho Excel em C# usando Aspose.Cells com este guia completo passo a passo. |
 | [Criar Pasta de Trabalho Excel C# – Guia Completo com Função Expandir](./create-excel-workbook-c-full-guide-with-expand-function/) | Aprenda a criar uma pasta de trabalho Excel em C# com guia completo, incluindo a função Expandir para melhorar a usabilidade. |  
 
-
-
-
-
-
-
-
 | [Criar pasta de trabalho Excel com tabela estilizada – Guia passo a passo](./create-excel-workbook-with-styled-table-step-by-step-guide/) | Aprenda a criar uma pasta de trabalho Excel contendo uma tabela estilizada usando Aspose.Cells para .NET, passo a passo. |
-
-
-
-
-
-
-
 
 | [Criar pasta de trabalho Excel C# – Guia passo a passo](./create-excel-workbook-c-step-by-step-guide/) | Aprenda a criar uma pasta de trabalho Excel usando C# com o Aspose.Cells para .NET neste tutorial passo a passo. |
 | [Criar pasta de trabalho Excel e adicionar data à planilha em C#](./create-excel-workbook-and-add-date-to-worksheet-in-c/) | Aprenda a criar uma pasta de trabalho Excel e inserir a data atual em uma planilha usando Aspose.Cells para .NET em C#. |
@@ -123,9 +104,3 @@ Então, por que não aproveitar esta oportunidade para aprimorar suas habilidade
 | [Criar pasta de trabalho Excel e gravar dados em C# – Guia completo passo a passo](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Aprenda a criar uma pasta de trabalho Excel e gravar dados usando C# com o Aspose.Cells para .NET neste tutorial passo a passo. |
 
 | [Criar pasta de trabalho Excel e salvá‑la em arquivo em C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Aprenda a criar uma pasta de trabalho Excel e salvá‑la em um arquivo usando Aspose.Cells para .NET em C# passo a passo. |
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

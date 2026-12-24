@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Rectangle Control Using Aspose.Cells for .NET
 
 In today's fast-paced world, automating tasks within Excel can save time and reduce errors significantly. Adding interactive elements like rectangle controls enhances user interaction and functionality. This tutorial will guide you through integrating a rectangle control into your .NET applications using Aspose.Cells.
@@ -154,11 +147,3 @@ A5: Ensure you've set a valid license file in your project to avoid restrictions
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 By following this comprehensive guide, you're well-equipped to integrate Aspose.Cells' rectangle control functionality into your .NET applications effectively. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

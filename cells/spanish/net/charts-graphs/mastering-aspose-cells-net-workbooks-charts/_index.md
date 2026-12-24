@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de Aspose.Cells .NET: Creación y personalización de libros de trabajo y gráficos de líneas
 
 ¿Quieres mejorar tus habilidades de automatización de Excel con C#? Ya sea que estés desarrollando aplicaciones empresariales, automatizando informes o explorando las capacidades de visualización de datos, dominar Aspose.Cells para .NET puede optimizar significativamente tu flujo de trabajo. Este tutorial te guiará en la creación de un libro de trabajo y en la adición de gráficos de líneas personalizables en tus hojas de cálculo con Aspose.Cells para .NET.
@@ -220,12 +213,3 @@ Como próximo paso, considere explorar tipos de gráficos más avanzados, trabaj
 
 5. **¿Dónde puedo encontrar recursos adicionales para aprender Aspose.Cells?**
    - Visita el [documentación oficial](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

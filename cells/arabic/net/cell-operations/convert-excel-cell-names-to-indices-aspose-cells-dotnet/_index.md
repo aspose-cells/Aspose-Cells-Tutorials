@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل أسماء خلايا Excel إلى فهرس الصفوف والأعمدة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -158,12 +151,3 @@ A3: استخدم ميزات معالجة الدفعات الخاصة بـ Aspose
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells وقم بتحسين تطبيقات .NET الخاصة بك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Entsperren und Schützen von Excel-Tabellen mit Aspose.Cells in C#: Eine vollständige Anleitung
 
 ## Einführung
@@ -200,11 +193,3 @@ Erkunden Sie als nächste Schritte erweiterte Funktionen von Aspose.Cells oder i
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Kostenloses Testangebot](https://releases.aspose.com/cells/net/)
 - [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

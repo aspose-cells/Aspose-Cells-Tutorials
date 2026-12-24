@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：使用 QueryTable DataSource 读取和写入表数据
 
 ## 介绍
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "SampleTableWithQueryTable_out.xls");
 - [社区支持](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您将能够充分利用 Aspose.Cells for .NET 的全部功能，管理包含查询数据源的 Excel 文件。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

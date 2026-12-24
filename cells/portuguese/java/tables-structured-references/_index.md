@@ -5,13 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriais de tabelas e referências estruturadas do Excel para Aspose.Cells Java
 
 Domine tabelas e dados estruturados do Excel com nossos tutoriais detalhados do Aspose.Cells para desenvolvedores Java. Estes guias passo a passo demonstram como criar e personalizar tabelas do Excel, implementar intervalos nomeados, trabalhar com referências estruturadas e gerenciar dados tabulares com eficiência. Cada tutorial fornece exemplos práticos de código Java que mostram como aproveitar a funcionalidade de tabela do Excel para aplicativos de planilha mais fáceis de manter e poderosos, com estruturas de dados claramente organizadas.
@@ -22,7 +15,6 @@ Domine tabelas e dados estruturados do Excel com nossos tutoriais detalhados do 
 - Implementação passo a passo com exemplos de código completos
 - Melhores práticas e técnicas de otimização
 - Soluções para desafios comuns em tabelas e referências estruturadas
-
 
 ## Tutoriais disponíveis
 
@@ -76,12 +68,3 @@ Aprenda a criar tabelas do Excel usando Aspose.Cells para Java com um tutorial d
 - [Baixe Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: สร้างแผ่น Excel จาก DataTable ใน C# – ค�
 url: /th/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผ่น Excel จาก DataTable ใน C# – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **create excel sheet** จาก `DataTable` ใน C# คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องทำอย่างไร คุณจะได้เห็นวิธี **export datatable to excel**, เพิ่มแถว, จัดการชื่อแผ่นที่ซ้ำกัน, และสุดท้าย **save workbook as xlsx**.
@@ -243,8 +239,3 @@ Workbook saved to YOUR_DIRECTORY\DuplicateSheets.xlsx
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานของ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

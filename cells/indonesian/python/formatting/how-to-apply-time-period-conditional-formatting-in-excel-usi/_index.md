@@ -78,10 +78,6 @@ title: Cara menerapkan pemformatan bersyarat periode waktu di Excel menggunakan 
 url: /id/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerapkan conditional formatting periode waktu di Excel menggunakan Python
 
 Jika Anda memerlukan **conditional formatting periode waktu** dalam file Excel, tutorial ini menunjukkan secara tepat cara melakukannya dengan Python. Anda akan melihat contoh lengkap yang dapat dijalankan yang membuat workbook, menyorot tanggal kemarin, dan **menyimpan workbook sebagai XLSX** hanya dalam beberapa baris kode.
@@ -249,14 +245,8 @@ Selamat coding, dan nikmati kejelasan visual yang dibawa conditional formatting 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

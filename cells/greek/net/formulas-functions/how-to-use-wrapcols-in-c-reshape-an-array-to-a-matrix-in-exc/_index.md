@@ -53,10 +53,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# – Αν
 url: /el/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το WRAPCOLS σε C# – Μετασχηματισμός Πίνακα σε Μήτρα στο Excel
 
 Έχετε αναρωτηθεί **πώς να χρησιμοποιήσετε το WRAPCOLS** για να μετατρέψετε μια επίπεδη λίστα αριθμών σε έναν τακτοποιημένο πίνακα μέσα στο Excel; Δεν είστε μόνοι. Είτε δημιουργείτε ένα εργαλείο αναφορών είτε απλώς παίζετε με δεδομένα, η μετατροπή ενός πίνακα σε μήτρα μπορεί να σας εξοικονομήσει πολύ χρόνο αντιγραφής‑επικόλλησης.
@@ -285,8 +281,3 @@ catch (Exception ex)
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

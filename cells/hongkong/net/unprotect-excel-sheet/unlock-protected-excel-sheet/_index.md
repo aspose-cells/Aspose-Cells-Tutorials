@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解鎖受保護的 Excel 工作表
 
 ## 介紹
@@ -134,11 +128,3 @@ Aspose.Cells 提供免費試用，但生產使用需要授權。檢查他們的 
 
 ### 在哪裡可以找到更多 Aspose.Cells 教學？
 您可以檢查 [Aspose 文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指南和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

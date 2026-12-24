@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حفظ ملفات Excel بتنسيقات مختلفة باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -174,11 +167,3 @@ workbook.save("output.html", SaveFormat.HTML);
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells Java وقم بتغيير طريقة إدارة ملفات Excel عبر التنسيقات المختلفة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

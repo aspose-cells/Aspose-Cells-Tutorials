@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف عمود باستخدام Aspose.Cells .NET في C#
 
 في إدارة البيانات، يُعدّ تحديث ملفات Excel ومعالجتها برمجيًا أمرًا ضروريًا في كثير من الأحيان. يُعدّ حذف الأعمدة من أوراق العمل بناءً على متطلبات متغيرة أو إدخالات خاطئة مهمة شائعة. سيساعدك هذا الدليل على حذف الأعمدة بسلاسة باستخدام Aspose.Cells لـ .NET في تطبيقات C#.
@@ -173,12 +166,3 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.InsertingAndDeleting
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لـ .NET، يمكنك إدارة ملفات Excel بكفاءة في تطبيقات C# الخاصة بك بسهولة ودقة. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

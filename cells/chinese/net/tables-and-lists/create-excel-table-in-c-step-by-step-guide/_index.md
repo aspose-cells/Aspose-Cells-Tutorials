@@ -20,10 +20,6 @@ title: 使用 C# 创建 Excel 表格 – 步骤指南
 url: /zh/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 Excel 表格 – 步骤指南
 
 是否曾经需要使用 C# 以编程方式 **create Excel table**？当你掌握正确的步骤时，创建 Excel 表格会轻而易举。在本教程中，我们将演示一个完整、可运行的示例，展示 **how to add table**、**define table range**、**hide table header**，甚至 **disable table filter** ——全部在 IDE 中完成。
@@ -224,8 +220,3 @@ Aspose.Cells 会根据传递给 `Save` 的文件扩展名自动检测格式。�
 接下来，你可以探索使用动态数据 **how to add table**、应用自定义样式，或将同一工作簿导出为 PDF。这些主题都基于你刚刚掌握的基础，欢迎自行实验并将代码片段应用到自己的项目中。
 
 有想法想分享吗？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

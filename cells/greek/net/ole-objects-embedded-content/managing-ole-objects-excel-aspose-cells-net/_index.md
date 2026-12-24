@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Οδηγός για τη διαχείριση αντικειμένων OLE στο Excel με το Aspose.Cells για .NET
 
 ## Πώς να λάβετε και να ορίσετε το αναγνωριστικό κλάσης των ενσωματωμένων αντικειμένων OLE χρησιμοποιώντας το Aspose.Cells για .NET
@@ -158,11 +151,3 @@ wb.Save("updatedWorkbook.xls");
 - **Δωρεάν δοκιμή**: Λήψη δοκιμαστικών εκδόσεων για δοκιμή των λειτουργιών του Aspose.Cells [εδώ](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**Αίτημα προσωρινής άδειας για σκοπούς αξιολόγησης [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Για περαιτέρω βοήθεια, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

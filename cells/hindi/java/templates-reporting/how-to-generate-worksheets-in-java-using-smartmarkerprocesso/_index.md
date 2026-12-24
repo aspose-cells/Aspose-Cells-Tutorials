@@ -55,10 +55,6 @@ title: SmartMarkerProcessor का उपयोग करके जावा म
 url: /hi/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में SmartMarkerProcessor का उपयोग करके वर्कशीट्स कैसे जेनरेट करें
 
 यदि आपको **वर्कशीट्स जेनरेट करने** की आवश्यकता है, तो यह गाइड एक पूर्ण, तैयार‑से‑चलाने वाला समाधान दिखाता है। पहले दो वाक्यों के अंत तक आप समझ जाएंगे कि ऑब्जेक्ट्स के संग्रह से वर्कशीट्स और डायनामिक एक्सेल शीट्स कैसे जेनरेट करें, और आपके पास एक कार्यशील कोड उदाहरण होगा जो एक ही मेथड कॉल से एक्सेल निर्माण को ऑटोमेट करता है।
@@ -247,8 +243,3 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 - [Java के साथ Excel में डायनामिक शीट नाम कैसे जेनरेट करें](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [टेम्पलेट से Excel बनाएं और रिपीटेड शीट्स जेनरेट करें](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Excel Smart Markers के साथ रिपोर्ट जेनरेट करें – पूर्ण Java गाइड](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

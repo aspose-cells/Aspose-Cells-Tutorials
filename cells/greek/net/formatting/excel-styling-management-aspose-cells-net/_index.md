@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το στυλ και τη διαχείριση του Excel με το Aspose.Cells για .NET: Ένας ολοκληρωμένος οδηγός
 
 **Εισαγωγή**
@@ -166,11 +159,3 @@ workbook.save(outputDir + "/book1.out.xlsx");
 - **Λήψη βιβλιοθήκης:** Αποκτήστε πρόσβαση στην τελευταία έκδοση του Aspose.Cells [εδώ](https://releases.aspose.com/cells/net/).
 - **Άδεια Αγοράς:** Αποκτήστε πλήρη άδεια χρήσης για συνεχή χρήση [εδώ](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή:** Αξιολογήστε τα χαρακτηριστικά με μια δωρεάν δοκιμή κατεβάζοντας το [εδώ](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

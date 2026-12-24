@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 Excel 통합 문서 보호: 쓰기 보호 및 작성자 귀속 구현
 
 ## 소개
@@ -164,11 +157,3 @@ A5: 네, 다양한 .NET 구성 요소와 완벽하게 통합되어 강력한 애
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET을 사용하여 Excel 통합 문서를 효과적으로 보호하고 관리하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

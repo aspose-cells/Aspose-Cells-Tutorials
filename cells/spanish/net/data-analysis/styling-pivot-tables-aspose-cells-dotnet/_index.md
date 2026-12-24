@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creación y aplicación de estilo a celdas de tablas dinámicas con Aspose.Cells para .NET
 
 ## Introducción
@@ -186,11 +179,3 @@ Ya dominas la aplicación de estilos a las celdas de tablas dinámicas con Aspos
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, podrá usar Aspose.Cells para .NET eficazmente para mejorar la presentación y la funcionalidad de sus tablas dinámicas. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

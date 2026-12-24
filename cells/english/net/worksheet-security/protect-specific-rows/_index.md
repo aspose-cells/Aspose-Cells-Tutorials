@@ -7,12 +7,6 @@ weight: 16
 url: /net/worksheet-security/protect-specific-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Specific Rows in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -119,11 +113,3 @@ You can unlock specific cells by accessing their style and setting the `IsLocked
 Yes, you can protect the entire worksheet by applying protection to all cells and leaving no cells unlocked.
 ### How can I unprotect a worksheet?  
 You can remove protection by calling the `Unprotect` method on the worksheet and providing the protection password (if one was set).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

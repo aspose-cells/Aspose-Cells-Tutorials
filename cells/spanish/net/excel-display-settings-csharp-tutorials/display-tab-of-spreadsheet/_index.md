@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pestaña de visualización de la hoja de cálculo
 
 ## Introducción
@@ -101,11 +95,3 @@ Sí, Aspose.Cells admite la conversión de archivos de Excel a varios formatos c
 
 ### ¿Existe una prueba gratuita de Aspose.Cells?
 Sí, puedes descargar un [prueba gratuita aquí](https://releases.aspose.com/) para explorar todas las características de Aspose.Cells antes de comprarlo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

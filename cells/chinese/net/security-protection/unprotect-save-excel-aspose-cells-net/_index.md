@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：取消保护并保存 Excel 工作簿
 
 ## 介绍
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "/output.out.xls", SaveFormat.Excel97To2003);
 - **临时执照：** 申请临时许可证以获得全功能访问 [这里](https://purchase.aspose.com/temporary-license/)
 
 有了本指南，您现在可以自信地使用 Aspose.Cells for .NET 处理 Excel 文件了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

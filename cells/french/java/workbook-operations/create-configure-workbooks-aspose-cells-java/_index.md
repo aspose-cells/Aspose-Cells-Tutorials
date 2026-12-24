@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer et configurer des classeurs à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -251,11 +244,3 @@ Pour améliorer vos compétences, explorez les fonctionnalités supplémentaires
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Maintenant que vous disposez de tous les outils et connaissances nécessaires, commencez à expérimenter avec Aspose.Cells pour Java afin de simplifier vos tâches Excel dans vos applications Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

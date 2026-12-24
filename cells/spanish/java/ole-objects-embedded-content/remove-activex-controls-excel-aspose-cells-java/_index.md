@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo eliminar controles ActiveX de libros de Excel con Aspose.Cells Java
 
 ## Introducción
@@ -190,11 +183,3 @@ Ya aprendió a eliminar eficazmente los controles ActiveX de los libros de Excel
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Cells Java y desbloquee todo el potencial de la manipulación de archivos de Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

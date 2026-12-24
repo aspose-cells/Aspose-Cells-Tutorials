@@ -21,10 +21,6 @@ title: Aspose Cells Hapus Baris – Lindungi Baris Header di Excel
 url: /id/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Lindungi Baris Header di Excel
 
 Pernah mencoba **aspose cells delete rows** dari sebuah tabel hanya untuk menemukan bahwa header menghilang? Itu adalah jebakan umum saat memanipulasi lembar Excel secara programatis. Dalam panduan ini kami akan membahas solusi lengkap yang dapat dijalankan yang **melindungi baris header**, menunjukkan cara **retrieve first table**, dan dengan aman **delete Excel table rows** tanpa merusak struktur.
@@ -272,8 +268,3 @@ Jika Anda menemukan tutorial ini membantu, beri jempol, bagikan kepada rekan tim
 ---
 
 ![Contoh Aspose Cells Delete Rows – Baris Header Dilindungi](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

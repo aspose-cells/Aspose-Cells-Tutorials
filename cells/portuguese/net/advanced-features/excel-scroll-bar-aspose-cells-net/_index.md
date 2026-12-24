@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Controle as barras de rolagem do Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -173,11 +166,3 @@ Agora você domina o controle da visibilidade da barra de rolagem no Excel usand
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Comece a otimizar seus fluxos de trabalho do Excel hoje mesmo com o Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

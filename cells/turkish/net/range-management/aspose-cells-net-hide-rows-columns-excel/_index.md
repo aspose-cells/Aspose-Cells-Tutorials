@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Satır ve Sütunlar Nasıl Gizlenir
 
 Excel çalışma sayfasındaki satır ve sütunların görünürlüğünü yönetmek için Aspose.Cells for .NET'i kullanma konusunda bu kapsamlı kılavuza hoş geldiniz. E-tablonuzun görünümü üzerinde hassas bir kontrole ihtiyacınız varsa, bu eğitim sizin için mükemmeldir. Excel dosyalarını Aspose.Cells ile nasıl verimli bir şekilde yöneteceğinizi göstereceğiz.
@@ -172,11 +165,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri bugün projelerini
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

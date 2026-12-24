@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel のページ設定をマスターする
 
 今日のデータドリブンな世界では、情報を効果的に提示することが極めて重要です。レポートを作成する場合でも、印刷用のドキュメントを準備する場合でも、適切なページ設定オプションを設定することで、読みやすさとプロフェッショナルな印象を与えることができます。Aspose.Cells for .NET を使用すると、ワークシートのページの向きを調整したり、コンテンツを複数のページに分割したり、カスタム用紙サイズを設定したりといった強力な機能を利用できます。このチュートリアルでは、これらの機能を活用して、.NET 環境で Aspose.Cells を使用して Excel ドキュメントを最適化する方法を説明します。
@@ -175,11 +168,3 @@ A: いいえ、Aspose.Cells はさまざまな印刷要件に合わせて広範�
 - [無料トライアルと一時ライセンスの情報](https://releases.aspose.com/cells/net/)
 
 このガイドに従うことで、Aspose.Cells for .NET の強力なページ設定機能を活用して Excel ドキュメントを強化できます。これらのオプションを活用して、ドキュメント作成プロセスを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

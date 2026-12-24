@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt více řádků a sloupců v Aspose.Cells .NET
 
 ## Zavedení
@@ -109,11 +103,3 @@ Ne, skrytí řádků nebo sloupců nemá vliv na velikost souboru, protože data
 Aspose.Cells podporuje různé formáty souborů včetně XLS, XLSX, CSV a dalších. Zkontrolujte [dokumentace](https://reference.aspose.com/cells/net/) pro úplný seznam.
 ### Jak si mohu Aspose.Cells vyzkoušet zdarma?  
 Můžete si stáhnout [bezplatná zkušební verze](https://releases.aspose.com/) nebo si zažádat o [dočasná licence](https://purchase.aspose.com/temporary-license/) pro Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

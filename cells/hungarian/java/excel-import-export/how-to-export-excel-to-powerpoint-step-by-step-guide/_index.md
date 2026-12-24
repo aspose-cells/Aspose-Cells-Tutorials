@@ -57,10 +57,6 @@ title: Hogyan exportáljuk az Excelt PowerPointba – lépésről lépésre útm
 url: /hu/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljuk az Excelt PowerPointba – lépés‑ről‑lépésre útmutató
 
 Ha **hogyan exportáljuk az Excelt** egy szerkeszthető PowerPoint‑prezentációba, ez az útmutató a teljes megoldást nyújtja. Megmutatjuk, hogyan konvertálhatja az Excelt PPTX‑be, hogyan állíthatja be a nyomtatási területet, és hogyan generálhat egy diakészletet, amelyet közvetlenül a PowerPointban szerkeszthet.
@@ -205,8 +201,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan állítsunk be nyomtatási területet Excelben az Aspose.Cells for .NET használatával](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Hogyan konvertáljuk az Excelt PowerPointba az Aspose.Cells for .NET‑el: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hogyan másoljuk a Pivot táblát C#‑ban – Excel konvertálása PPTX‑be, tartomány másolása és szövegdoboz létrehozása](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

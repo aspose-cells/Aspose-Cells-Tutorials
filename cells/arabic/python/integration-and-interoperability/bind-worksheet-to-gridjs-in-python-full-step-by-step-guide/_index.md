@@ -30,10 +30,6 @@ title: ربط ورقة العمل بـ GridJS في بايثون – دليل ك�
 url: /ar/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ربط ورقة العمل بـ GridJS في بايثون – دليل كامل خطوة بخطوة
 
 هل تساءلت يومًا كيف **bind worksheet to GridJS** دون الخوض في تمارين جافاسكريبت المعقدة؟ لست وحدك. يحتاج العديد من مطوري بايثون إلى طريقة سريعة لتحويل ورقة إكسل إلى جدول أنيق على جانب العميل، ومزيج من دفتر عمل `cells` وملف التغليف `gridjs` لبايثون يجعل ذلك سهلًا للغاية.
@@ -223,8 +219,3 @@ print(config_json)   # In a real app, you’d send this to your template or API
 - [كيفية تحميل دفتر عمل Excel بدون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [كيفية تحميل دفتر عمل Excel وتحديد أحجام الطابعة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [تصدير خصائص دفتر عمل Excel وورقة العمل إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

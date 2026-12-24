@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak Java'da Excel Dosya İşlemlerinde Uzmanlaşma
 
 ## giriiş
@@ -188,11 +181,3 @@ Bu çözümleri projelerinize uygulamayı deneyin ve iş akışınızı ne kadar
 - **Belgeler:** Ayrıntılı API referanslarını şu adreste keşfedin: [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/).
 - **İndirmek:** Java için Aspose.Cells'in en son sürümünü şu adresten edinin: [Bültenler Sayfası](https://releases.aspose.com/cells/java/).
 - **Satın Alma ve Lisanslama:** Satın alma veya lisanslama soruları için şu adresi ziyaret edin: [satın alma sayfası](https://purchase.aspose.com/buy) Ve [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

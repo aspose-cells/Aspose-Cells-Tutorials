@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určení maximálního počtu řádků sdíleného vzorce v Excelu
 
 ## Zavedení
@@ -105,11 +99,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro další používání
 Aspose.Cells umožňuje bezproblémovou manipulaci s excelovými soubory, včetně vytváření, úprav a převodu souborů bez nutnosti instalace aplikace Microsoft Excel.
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Můžete si prohlédnout komplexní dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

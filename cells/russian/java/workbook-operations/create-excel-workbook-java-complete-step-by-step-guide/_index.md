@@ -32,10 +32,6 @@ title: Создание Excel‑книги в Java – Полное пошаг�
 url: /ru/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook Java – Полное пошаговое руководство
 
 Вы когда‑нибудь задумывались, как **create Excel workbook Java** приложения без борьбы с низкоуровневыми файловыми потоками? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно генерировать таблицы «на лету», особенно когда задействованы формулы, такие как `WRAPCOLS`.  
@@ -271,8 +267,3 @@ Workbook saved to: YOUR_DIRECTORY/wrapcols.xlsx
 - [Как создать и сохранить книгу Excel в формате SVG с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Создать и сохранить книгу Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Создать и сохранить книгу Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

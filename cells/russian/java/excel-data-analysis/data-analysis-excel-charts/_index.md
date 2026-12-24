@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анализ данных Диаграммы Excel
-
 
 ## Введение
 
@@ -121,11 +114,3 @@ Aspose.Cells для Java поддерживает широкий спектр т
 ### Где я могу найти больше ресурсов и руководств по Aspose.Cells для Java?
 
 Дополнительные ресурсы и руководства по Aspose.Cells для Java см. в документации по адресу [здесь](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

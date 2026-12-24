@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Directory & Excel Management with Aspose.Cells for .NET
 
 ## Introduction
@@ -185,11 +178,3 @@ Explore advanced features of Aspose.Cells like chart creation, data import/expor
 - **Download:** [Get Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
 - **Purchase and Trial:** Explore purchasing options or download a free trial at [Aspose Purchase Page](https://purchase.aspose.com/buy)
 - **Temporary License:** Apply for a temporary license on [Aspose's site](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

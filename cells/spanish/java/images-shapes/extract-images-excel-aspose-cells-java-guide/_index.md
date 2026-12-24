@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer imágenes de Excel con Aspose.Cells (Java): Guía para desarrolladores
 
 ## Introducción
@@ -165,12 +158,3 @@ Puede manipular aún más la imagen utilizando las bibliotecas de imágenes nati
 - **Compra**: [Comprar Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal**: [Descarga y licencia](https://releases.aspose.com/cells/java/) / [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

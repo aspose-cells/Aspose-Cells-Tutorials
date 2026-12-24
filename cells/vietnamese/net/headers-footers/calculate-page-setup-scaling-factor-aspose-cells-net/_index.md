@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tính toán hệ số tỷ lệ thiết lập trang với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -163,11 +156,3 @@ Hãy thử tự mình triển khai giải pháp này và xem nó cải thiện q
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Aspose phát hành](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để thử nghiệm mở rộng từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia cộng đồng và nhận hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Parse Japanese Era Date in C# with Aspose.Cells – Full Guide
 url: /net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Japanese Era Date in C# with Aspose.Cells – Full Guide
 
 Ever needed to **parse japanese era date** strings straight from an Excel sheet? Maybe you’re pulling data from a legacy system that still uses “令和3年5月12日” and you want a clean `DateTime` to run reports. In this tutorial we’ll walk through a complete, ready‑to‑run example that turns those era‑styled strings into proper C# dates—no guesswork required.
@@ -264,17 +260,10 @@ Next, you might explore **Excel date conversion** for numeric serial dates, or d
 
 Got a twist you’re wrestling with? Drop a comment, and let’s troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστατέψτε με κωδικό πρόσβασης το έργο VBA του βιβλίου εργασίας του Excel χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -76,12 +70,3 @@ wb.Save(dataDir + "outputPasswordProtectVBAProject.xlsm");
 Ναι, μπορείτε να καταργήσετε την προστασία του έργου VBA χρησιμοποιώντας το `Unprotect` μέθοδο παρέχοντας τον σωστό κωδικό πρόσβασης.
 ### Λειτουργεί η προστασία με κωδικό πρόσβασης για όλες τις εκδόσεις του Excel;
 Ναι, εφόσον το αρχείο Excel έχει κατάλληλη μορφή (.xlsm), η προστασία με κωδικό πρόσβασης θα πρέπει να λειτουργεί σε διαφορετικές εκδόσεις του Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

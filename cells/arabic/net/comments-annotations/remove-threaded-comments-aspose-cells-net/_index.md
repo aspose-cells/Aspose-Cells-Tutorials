@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إزالة التعليقات المترابطة من مصنفات Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -181,11 +174,3 @@ workbook.Save(outDir + "ThreadedCommentsSample_Out.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان التعامل مع ملفات Excel باستخدام Aspose.Cells لـ .NET وارفع إنتاجيتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

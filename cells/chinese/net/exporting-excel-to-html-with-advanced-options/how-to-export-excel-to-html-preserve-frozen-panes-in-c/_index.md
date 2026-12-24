@@ -20,10 +20,6 @@ title: 如何将 Excel 导出为 HTML – 在 C# 中保留冻结窗格
 url: /zh/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中导出 Excel 为 HTML 并保留冻结窗格
 
 是否曾经想过 **如何导出 Excel** 为网页友好的格式而不失去那些方便的冻结行或列？你并不是唯一有此需求的人。当你需要在网站上共享电子表格时，最不想看到的就是滚动时标题消失的破碎视图。
@@ -253,8 +249,3 @@ namespace ExcelToHtmlExporter
 **后续步骤：** 试着自定义 CSS，尝试仅导出特定工作表，或将此逻辑集成到 ASP.NET Core API 中，让用户上传 XLSX 并即时获得精美的 HTML 预览。
 
 对 *freeze panes export* 或其他 Excel‑to‑HTML 小技巧有疑问吗？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

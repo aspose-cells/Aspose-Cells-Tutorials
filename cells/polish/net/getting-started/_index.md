@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wprowadzenie do Aspose.Cells dla .NET
 
 ## Wstęp
@@ -65,12 +58,3 @@ Odkryj specjalistyczne techniki inicjowania skoroszytów programu Excel i stosow
 
 ### [Konfigurowanie katalogów i tworzenie skoroszytów za pomocą Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Dowiedz się, jak prawidłowo strukturować katalogi projektu i programowo tworzyć skoroszyty programu Excel przy użyciu Aspose.Cells dla .NET. Ten samouczek przedstawia najlepsze praktyki dotyczące organizacji plików i zarządzania skoroszytami w aplikacjach .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

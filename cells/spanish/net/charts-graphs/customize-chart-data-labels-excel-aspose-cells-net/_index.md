@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar el tipo de forma de las etiquetas de datos en gráficos usando Aspose.Cells .NET
 
 ## Introducción
@@ -151,11 +144,3 @@ Aprendió a personalizar las formas de las etiquetas de datos en gráficos de Ex
 - **Prueba gratuita**:Comience hoy mismo con una prueba gratuita en [Pruebas gratuitas de Aspose](https://releases.aspose.com/cells/net/).
 - **Licencia temporal**:Evalúa Aspose.Cells completamente adquiriendo una licencia temporal de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Únase a las discusiones o busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

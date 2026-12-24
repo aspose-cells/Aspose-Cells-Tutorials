@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расположить изображение (пропорционально) в Excel
 
 ## Введение
@@ -111,11 +105,3 @@ Aspose.Cells — это мощная библиотека для .NET, кото�
 Aspose.Cells поддерживает различные форматы, включая JPEG, PNG, BMP, GIF и TIFF.
 ### Как я могу получить поддержку по Aspose.Cells?
 По любым вопросам обращайтесь на сайт [форум поддержки](https://forum.aspose.com/c/cells/9) где вы можете задать свои вопросы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

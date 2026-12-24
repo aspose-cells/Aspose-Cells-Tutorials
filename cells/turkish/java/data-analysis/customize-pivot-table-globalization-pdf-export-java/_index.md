@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Pivot Tablo Küreselleşmesini ve PDF Dışa Aktarmayı Özelleştirin
 
 ## giriiş
@@ -188,12 +181,3 @@ Bu çözümleri uygulamaya hazır mısınız? Bugün basit bir projeyi deneyerek
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Veri yönetimi yolculuğunuzda Aspose.Cells for Java ile bir sonraki adımı atın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

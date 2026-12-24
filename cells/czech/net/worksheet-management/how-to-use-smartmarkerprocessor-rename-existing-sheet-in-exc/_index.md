@@ -47,10 +47,6 @@ title: Jak používat SmartMarkerProcessor – přejmenovat existující list v 
 url: /cs/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat SmartMarkerProcessor – Přejmenování existujícího listu v Excelu
 
 Už jste se někdy zamýšleli **jak použít SmartMarkerProcessor** k přejmenování existujícího listu během naplňování dat? Nejste v tom sami. Mnoho vývojářů narazí na problém, když jejich šablona již obsahuje list s názvem „Detail“ a engine SmartMarker se pokusí vytvořit další se stejným názvem. Dobrá zpráva? Několika řádky kódu můžete **automatizovat přejmenování listu v Excelu** bez narušení pracovního postupu.
@@ -284,8 +280,3 @@ Neváhejte experimentovat – možná vytvoříte list „Report_2024_Q1“, kte
 - [Jak sloučit a přejmenovat listy v Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak změnit ID listu v Excelu v .NET pomocí Aspose.Cells: komplexní průvodce](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [Jak použít Aspose.Cells pro .NET ke skupinování řádků a sloupců v Excelu](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

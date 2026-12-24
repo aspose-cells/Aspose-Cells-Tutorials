@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldaltörések hozzáadása Excelben az Aspose.Cells for Java használatával: Átfogó útmutató
 
 Az adatkezelés és a jelentéskészítés területén kulcsfontosságú az információk világos bemutatása. A hosszú táblázatok gyakran nehézkessé válhatnak, ha nincsenek megfelelően formázva. Ez az oktatóanyag ezt a kihívást kezeli azáltal, hogy bemutatja, hogyan használható az Aspose.Cells for Java hatékony vízszintes és függőleges oldaltörések hozzáadásához Excel-fájlokban.
@@ -181,12 +174,3 @@ Az Aspose.Cells for Java oldaltörési funkcióinak elsajátításával jelentő
 - [Támogatás](https://forum.aspose.com/c/cells/9)
 
 Ha követed ezt az átfogó útmutatót, jó úton haladsz afelé, hogy kihasználd az Aspose.Cells for Java erejét az Excellel kapcsolatos projektjeidben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

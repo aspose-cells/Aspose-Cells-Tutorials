@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल आयात निर्यात
-
 
 ## जावा के लिए Aspose.Cells के साथ Excel आयात और निर्यात का परिचय:
 
@@ -304,11 +297,3 @@ Aspose.Cells for Java का उपयोग करके JSON डेटा क�
 ### [जावा और Aspose.Cells का उपयोग करके Excel से txt निर्यात कैसे करें](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
 ### [जावा में Grid.js के साथ Excel को HTML में निर्यात कैसे करें](./how-to-export-excel-to-html-with-grid-js-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

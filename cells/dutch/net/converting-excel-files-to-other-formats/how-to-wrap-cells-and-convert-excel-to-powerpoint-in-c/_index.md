@@ -37,10 +37,6 @@ title: Hoe cellen te laten afbreken en Excel naar PowerPoint te converteren in C
 url: /nl/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe cellen te wrappen en Excel naar PowerPoint te converteren in C#
 
 Als je **cellensgewikkeld** in een Excel‑blad moet uitvoeren en dat blad vervolgens wilt omzetten naar een PowerPoint‑presentatie, laat deze gids je een complete, kant‑klaar werkende oplossing zien. Na de eerste twee zinnen weet je precies welke API‑aanroepen de wrap uitvoeren en welke methode het bestand opslaat als een PPTX.
@@ -190,17 +186,10 @@ Je weet nu **how to wrap cells** in een Excel‑werkblad, **how to use WRAPCOLS*
 
 Voel je vrij om te experimenteren met verschillende kolomtellingen, bronbereiken, of zelfs grafieken en tabellen te combineren in dezelfde PPTX. Veel plezier met coderen!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

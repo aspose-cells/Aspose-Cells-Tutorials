@@ -49,12 +49,6 @@ url: /th/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มแผนภูมิใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์
 
 ## บทนำ
@@ -223,17 +217,8 @@ A: ฟอรั่ม [Aspose Forum](https://forum.aspose.com/c/cells/9) มี�
 **ทดสอบด้วย:** Aspose.Cells for Java 25.3  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [สร้าง Workbook & เพิ่มแผนภูมิด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [เชี่ยวชาญ Excel กับ Aspose.Cells Java: การสร้าง Workbook และการปรับแต่งแผนภูมิ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [วิธีเพิ่มป้ายกำกับในแผนภูมิ Excel ด้วย Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

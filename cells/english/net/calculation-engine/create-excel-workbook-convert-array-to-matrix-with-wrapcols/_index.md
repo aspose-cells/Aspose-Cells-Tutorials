@@ -22,10 +22,6 @@ title: Create Excel Workbook – Convert Array to Matrix with WRAPCOLS
 url: /net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook – Convert Array to Matrix with WRAPCOLS
 
 Ever needed to **create Excel workbook** from scratch and suddenly hit a wall when trying to reshape data? You’re not alone. Many developers reach for a simple array, only to discover Excel expects a proper 2‑D range.  
@@ -190,8 +186,3 @@ These extensions keep the core idea—**create Excel workbook**, **convert array
 ---
 
 **Bottom line:** You now have a concise, fully‑functional way to spin up an Excel file, reshape flat data with `WRAPCOLS`, ensure the values are calculated, and write the result to disk. Grab the code, tweak the array, and let your next data‑export task be a piece of cake. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

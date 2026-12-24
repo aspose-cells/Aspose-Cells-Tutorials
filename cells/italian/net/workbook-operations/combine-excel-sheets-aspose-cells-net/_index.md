@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come combinare fogli Excel in un unico file di testo utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -188,12 +181,3 @@ Per ulteriori informazioni e risorse:
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Sperimenta questi strumenti e tecniche per padroneggiare la gestione dei dati Excel nelle applicazioni .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

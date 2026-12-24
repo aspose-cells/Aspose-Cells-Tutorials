@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekspor String HTML dari Excel ke DataTable Menggunakan Aspose.Cells untuk .NET
 ## Bevezetés
 Apakah Anda ingin mengonversi data dari lembar kerja Excel ke format yang ramah web dengan mudah? `Aspose.Cells` library untuk .NET menyederhanakan proses ini. Panduan langkah demi langkah ini akan memandu Anda mengekspor nilai string HTML dari sel dalam file Excel ke DataTable menggunakan Aspose.Cells untuk .NET. Pada akhirnya, Anda akan mahir dalam mengubah data antara format Excel dan format yang kompatibel dengan web.
@@ -130,11 +123,3 @@ Jelajahi lebih lanjut `ExportTableOptions` pengaturan untuk menyesuaikan keluara
 - **Ingyenes próbaverzió**: [Próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

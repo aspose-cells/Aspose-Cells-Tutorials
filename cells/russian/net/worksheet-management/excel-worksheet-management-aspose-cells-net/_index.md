@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления рабочими листами Excel в .NET с помощью Aspose.Cells
 
 Эффективное управление рабочими листами Excel может преобразовать ваш подход при работе с большими наборами данных или сложными бизнес-процессами. Это всеобъемлющее руководство покажет вам, как использовать Aspose.Cells для .NET для открытия, доступа, перемещения и сохранения файлов Excel без усилий. Независимо от того, автоматизируете ли вы отчеты или интегрируете рабочие процессы данных, овладение этими навыками упростит ваш рабочий процесс.
@@ -151,11 +144,3 @@ wb.Save(OutputDir + "MoveWorksheet_out.xls");
 - [Сведения о временной лицензии](https://purchase.aspose.com/temporary-license/)
 
 Готовы начать? Внедрите эти методы в свои проекты и ощутите мощь автоматизированного управления Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

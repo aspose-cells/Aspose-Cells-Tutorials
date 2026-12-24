@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ सेल सूत्रों को अनुकूलित करना
 आज की डेटा-संचालित दुनिया में, स्प्रेडशीट फ़ार्मुलों को कस्टमाइज़ करना और स्थानीय बनाना विभिन्न क्षेत्रों में काम करने वाले व्यवसायों के लिए महत्वपूर्ण है। यह ट्यूटोरियल सेल फ़ार्मुलों की वैश्वीकरण सेटिंग्स को कस्टमाइज़ करने के लिए Aspose.Cells .NET का उपयोग करने का तरीका बताता है, जो बहुभाषी अनुप्रयोगों पर काम करने वाले डेवलपर्स के लिए एक शक्तिशाली सुविधा है।
 
@@ -149,11 +142,3 @@ A5: अतिरिक्त जानकारी और कोड नमून
 - **सहयता मंच:** [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
 
 अब तक, आपको Aspose.Cells .NET में कस्टम ग्लोबलाइजेशन सेटिंग्स को लागू करने और उनका लाभ उठाने के तरीके की ठोस समझ हो जानी चाहिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

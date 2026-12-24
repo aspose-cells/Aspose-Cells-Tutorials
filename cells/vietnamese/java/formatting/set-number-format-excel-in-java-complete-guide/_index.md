@@ -53,10 +53,6 @@ title: Đặt Định Dạng Số Excel trong Java – Hướng Dẫn Toàn Di�
 url: /vi/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Định Dạng Số Excel trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **set number format Excel** từ một chương trình Java mà không phải rối rắm? Bạn không phải là người duy nhất. Dù bạn đang tạo các báo cáo tài chính hay xuất dữ liệu cảm biến, việc hiển thị những con số lớn một cách đẹp mắt trong tệp *.xlsx* là một kỹ năng cần thiết.
@@ -264,7 +260,6 @@ Hãy thử những gợi ý này, và bạn sẽ trở thành người được 
 
 *Hình ảnh minh họa quy trình (alt text: “set number format excel workflow diagram showing Java code, scientific notation, and export to xlsx”)*
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều có ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -272,8 +267,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Đặt Ô Hoạt Động trong Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Đặt Ô Hoạt Động Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Đặt Ô Hoạt Động Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

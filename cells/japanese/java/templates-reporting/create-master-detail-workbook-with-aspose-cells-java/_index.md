@@ -29,10 +29,6 @@ title: Aspose.Cells（Java）でマスターディテール ワークブック�
 url: /ja/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells（Java）でマスターディテールブックを作成する
 
 Java で **マスターディテールブックを作成** したい場合、ここが最適な場所です。販売ダッシュボード、請求書ジェネレーター、またはマスタ‑ディテールビューが必要なレポートツールを構築する場合でも、このガイドは余計な説明は省き、実際に動くコードだけでプロセス全体を案内します。
@@ -203,8 +199,3 @@ public class MasterDetailExample {
 - [Aspose.Cells を使用した Java での Excel ワークブック作成：ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java による Excel ファイル操作マスター | ワークブック操作ガイド](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Aspose.Cells Java を使用した Excel の HTML へのエクスポート方法 | ワークブック操作ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

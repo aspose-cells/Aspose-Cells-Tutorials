@@ -46,10 +46,6 @@ title: كيفية تعطيل الفلتر التلقائي في إكسل باس�
 url: /ar/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعطيل الفلتر التلقائي في Excel باستخدام C# – دليل كامل
 
 إذا كنت بحاجة إلى **تعطيل الفلتر التلقائي في Excel**، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام C#. سواءً كنت تقوم بتنظيف تقرير قبل النشر أو أتمتة خط أنابيب تصدير البيانات، فإن إزالة الفلتر تضمن أن تعرض ورقة العمل كل الصفوف. ستتعلم أيضًا كيفية **إزالة الفلتر التلقائي من جدول Excel** في استدعاء واحد موثوق.
@@ -230,8 +226,3 @@ foreach (var tbl in worksheet.Tables)
 - [كيفية إزالة الفلتر التلقائي من جداول Excel باستخدام C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [مسح واجهة الفلتر في Excel باستخدام C# – إزالة زر AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [كيفية استخدام AutoFilter في أتمتة Excel باستخدام C# – دليل كامل خطوة بخطوة](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

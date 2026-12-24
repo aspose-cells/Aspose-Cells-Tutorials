@@ -5,13 +5,6 @@ weight: 7
 url: "/java/formulas-functions/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Formulas and Functions Tutorials for Aspose.Cells Java
 
 Master Excel's calculation capabilities with our comprehensive Aspose.Cells formula tutorials for Java developers. These practical guides show you how to create and manage calculation expressions, implement built-in Excel functions, handle formula references, and control recalculation behavior. Each tutorial provides detailed Java code examples for working with different formula types, from simple arithmetic to complex financial, statistical, and logical functions, helping you build powerful data processing features in your applications.
@@ -22,7 +15,6 @@ Master Excel's calculation capabilities with our comprehensive Aspose.Cells form
 - Step-by-step implementation with complete code examples
 - Best practices and optimization techniques
 - Solutions to common challenges in formulas & functions
-
 
 ## Available Tutorials
 
@@ -115,12 +107,3 @@ Learn how to use the EXPAND function in Excel with Java using Aspose.Cells, incl
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

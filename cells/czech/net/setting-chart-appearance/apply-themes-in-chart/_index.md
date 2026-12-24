@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití motivů v grafu
 
 ## Zavedení
@@ -170,11 +164,3 @@ Rozhodně! Můžete to procházet `worksheet.Charts` a podle potřeby používej
 
 ### Kde mohu získat podporu pro Aspose.Cells?
 Můžete získat podporu a zapojit se do komunity uživatelů [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

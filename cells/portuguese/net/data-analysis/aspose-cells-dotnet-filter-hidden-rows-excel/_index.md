@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Filtrando e Recuperando Índices de Linhas Ocultos
 
 No mundo atual, movido a dados, trabalhar eficientemente com arquivos do Excel é crucial para empresas e desenvolvedores. Seja automatizando relatórios ou analisando conjuntos de dados, a capacidade de manipular planilhas do Excel programaticamente pode economizar inúmeras horas. Este tutorial guiará você pelo uso do Aspose.Cells .NET para aplicar filtros e recuperar índices de linhas ocultos de maneira eficiente.
@@ -172,11 +165,3 @@ Pronto para ir mais longe? Explore mais recursos do Aspose.Cells mergulhando no 
 - **Compra e teste**: Para licenciamento, visite [Aspose Compra](https://purchase.aspose.com/buy) e tente com um [Licença de teste gratuita](https://releases.aspose.com/cells/net/)
 
 Embarque hoje mesmo em sua jornada para dominar a manipulação de dados do Excel usando o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

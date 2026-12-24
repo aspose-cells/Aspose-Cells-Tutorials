@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 파일을 만들고 스타일을 지정하는 방법
 
 ## 소개
@@ -201,11 +194,3 @@ Aspose.Cells를 사용하여 데이터베이스나 웹 서비스의 데이터를
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드는 .NET에서 Aspose.Cells를 사용하여 Excel 파일을 만들고 스타일을 지정하는 데 필요한 탄탄한 기초를 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

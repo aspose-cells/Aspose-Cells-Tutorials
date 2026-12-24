@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # パス経由でファイルを開く
 
 ## 導入
@@ -86,11 +80,3 @@ Aspose.Cells for .NET は、開発者が Microsoft Excel を必要とせずに E
 Aspose.Cells は、.xls、.xlsx、.csv、およびその他の Excel 形式を開くことができます。
 ### Aspose.Cells のドキュメントはどこにありますか?
 包括的なドキュメントが見つかります [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

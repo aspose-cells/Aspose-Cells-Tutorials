@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में डेटा कॉपी करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -201,12 +194,3 @@ A4: हां, व्यावसायिक उपयोग के लिए �
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 अधिक जानें और अपने एक्सेल डेटा हेरफेर क्षमताओं को बढ़ाने के लिए आज Aspose.Cells .NET को लागू करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

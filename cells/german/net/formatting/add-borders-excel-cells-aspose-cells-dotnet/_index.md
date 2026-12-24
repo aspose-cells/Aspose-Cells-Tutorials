@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie Excel-Zellen mit Aspose.Cells für .NET Rahmen hinzu
 In der heutigen datengetriebenen Welt ist die klare und effektive Darstellung von Informationen entscheidend. Ob Dashboards, Finanzberichte oder Projektpläne – Rahmen können die visuelle Attraktivität Ihrer Dokumente deutlich verbessern. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für .NET, um Excel-Zellen mit C# stilvolle Rahmen hinzuzufügen.
 
@@ -148,11 +141,3 @@ Das Hinzufügen von Rahmen zu Zellen mit Aspose.Cells für .NET ist ein unkompli
 - **Kostenlose Testversion**: Testen Sie die Bibliothek mit einer kostenlosen Testversion [Hier](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz für den vollständigen Zugriff auf alle Funktionen an [Hier](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**Nehmen Sie an Diskussionen teil oder stellen Sie Fragen auf der [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

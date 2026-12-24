@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية الوصول إلى النطاقات المسماة في Excel باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 يُعد الوصول بكفاءة إلى نطاقات بيانات محددة أمرًا بالغ الأهمية عند التعامل مع جداول البيانات المعقدة. سواء كنت تُؤتمت التقارير أو تستخرج البيانات، فإن تحديد النطاقات المُسمّاة أمرٌ أساسي. سيُرشدك هذا الدليل إلى كيفية استخدام Aspose.Cells لـ .NET للوصول إلى نطاق مُسمّى مُحدد ومعالجته في ملف Excel باستخدام C#. بنهاية هذا البرنامج التعليمي، ستتمكن من تبسيط مهام جداول البيانات بسهولة.
@@ -133,11 +126,3 @@ Workbook workbook = new Workbook("your-excel-file.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 انغمس في عالم أتمتة Excel مع Aspose.Cells وافتح مستوى جديدًا من الإنتاجية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

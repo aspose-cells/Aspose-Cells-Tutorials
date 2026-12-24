@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 檔案轉換為 PDF 並進行影像重採樣
 
 ## 介紹
@@ -150,12 +143,3 @@ workbook.save(outputPath, pdfSaveOptions);
 - **支援論壇：** [Aspose.Cells社區支持](https://forum.aspose.com/c/cells/9)
 
 透過本指南，您可以使用 Aspose.Cells for .NET 處理 Excel 到 PDF 的轉換。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

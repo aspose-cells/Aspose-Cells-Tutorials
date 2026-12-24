@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: การสร้างตัวอย่างและกำหนดค่าเวิร์กบุ๊ก Excel สำหรับการตั้งค่าหน้า
 
 ## การแนะนำ
@@ -203,11 +196,3 @@ Aspose.Cells นำเสนอความสามารถที่หลา�
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดได้จาก [หน้าดาวน์โหลดของ Aspose](https://releases-aspose.com/cells/java/).
 - **ซื้อ:** รับใบอนุญาตโดยตรงผ่าน [พอร์ทัลการซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี:** ทดสอบคุณสมบัติต่างๆ ด้วยการทดลองใช้ฟรี
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

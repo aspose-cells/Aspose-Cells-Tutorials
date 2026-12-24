@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일에서 보이는 시트만 로드
 
 ## 소개
@@ -111,12 +105,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 Excel 파일을 조작
 그만큼 [선적 서류 비치](https://reference.aspose.com/cells/net/) 모든 기능에 대한 포괄적인 정보를 제공합니다.
 ### Aspose.Cells를 어떻게 구매하나요?
 당신은 쉽게 할 수 있습니다 [Aspose.Cells 구매](https://purchase.aspose.com/buy) 구매 페이지에서.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

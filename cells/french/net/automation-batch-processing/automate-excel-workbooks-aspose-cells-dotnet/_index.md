@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez efficacement vos classeurs Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -200,11 +193,3 @@ A5 : Explorer [Documentation d'Aspose](https://reference.aspose.com/cells/net/) 
 - **Forum d'assistance**: [Rejoignez le forum communautaire Aspose](https://forum.aspose.com/c/cells/9)
 
 Commencez votre voyage avec Aspose.Cells pour .NET et améliorez vos capacités d’automatisation Excel dès aujourd’hui.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

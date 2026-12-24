@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt arkusza kalkulacyjnego liczb programowo w .NET
 
 ## Wstęp
@@ -89,11 +83,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, ale do dłuższego użytkowan
 Upewnij się, że używasz prawidłowych opcji ładowania i że ścieżka pliku jest prawidłowa. Aby uzyskać więcej pomocy, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak mogę uzyskać tymczasową licencję na Aspose.Cells?  
 Możesz złożyć wniosek o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

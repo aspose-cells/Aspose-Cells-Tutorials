@@ -32,10 +32,6 @@ title: 'Пример функции REDUCE в Excel: вычисление фак
 url: /ru/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Пример функции Excel REDUCE: вычисление факториала с помощью Python
 
 Когда‑то задавались вопросом, как получить чистый **пример функции Excel REDUCE** без борьбы с макросами VBA? Вы не одиноки. В этом руководстве мы пройдемся по использованию функции REDUCE вместе с функцией SEQUENCE для вычисления факториала — всё из скрипта Python, который взаимодействует с книгой Excel.
@@ -160,8 +156,3 @@ print(worksheet.cells["B1"].value)  # → 5040
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

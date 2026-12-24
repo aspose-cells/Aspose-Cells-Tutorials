@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Überlagerten Inhalt mit Cross Hide Right beim Speichern im HTML-Format ausblenden
 
 ## Einführung
@@ -88,11 +82,3 @@ Absolut! Aspose.Cells unterstützt eine Reihe von Excel-Formaten, darunter XLS, 
 Unterstützung finden Sie auf der [Aspose Forum](https://forum.aspose.com/c/cells/9) wo Sie Fragen stellen und Erfahrungen austauschen können.
 ### Wie kaufe ich Aspose.Cells?
 Sie können Aspose.Cells erwerben, indem Sie die [Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

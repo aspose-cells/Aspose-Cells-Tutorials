@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strategi Penguncian Sel
-
 
 ## Bevezetés
 
@@ -140,11 +133,3 @@ Ya, Anda dapat mengunci sel secara kondisional berdasarkan kriteria tertentu men
 ### Bagaimana saya dapat menguji strategi penguncian sel saya?
 
 Untuk memastikan efektivitas strategi penguncian sel Anda, ujilah secara menyeluruh dengan berbagai skenario dan peran pengguna. Pastikan aturan penguncian Anda selaras dengan tujuan keamanan data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

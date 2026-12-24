@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizza il filtraggio delle celle vuote di Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -141,11 +134,3 @@ A: Fornire la password quando si carica la cartella di lavoro utilizzando `Workb
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio con Aspose.Cells per .NET e migliora subito le tue capacità di gestione dei dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

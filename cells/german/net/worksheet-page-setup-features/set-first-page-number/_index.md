@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie die erste Seitenzahl des Arbeitsblatts fest
 
 ## Einführung
@@ -79,12 +73,3 @@ Ja, für die volle Funktionalität in einer Produktionsumgebung benötigen Sie e
 Ja, mit Aspose.Cells können Sie verschiedene Arbeitsblatteigenschaften wie Kopf- und Fußzeilen sowie Ränder steuern.
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells?  
 Ausführliche Anleitungen und API-Referenzen finden Sie im [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

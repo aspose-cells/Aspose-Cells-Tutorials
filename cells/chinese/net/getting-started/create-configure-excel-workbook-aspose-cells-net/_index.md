@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 创建和配置 Excel 工作簿
 
 ## 介绍
@@ -158,12 +151,3 @@ if (!IsExists)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 开始在您的项目中实施这些解决方案，并利用 Aspose.Cells for .NET 简化您的 Excel 文件管理任务！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

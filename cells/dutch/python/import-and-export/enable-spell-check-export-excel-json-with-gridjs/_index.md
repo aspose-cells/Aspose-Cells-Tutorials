@@ -32,10 +32,6 @@ title: Spellingcontrole inschakelen & Export Excel JSON met GridJs
 url: /nl/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spellingscontrole inschakelen & Excel JSON exporteren met GridJs
 
 Heb je ooit **spellingscontrole** moeten inschakelen in een web‑gebaseerde spreadsheet‑UI en je afgevraagd hoe je de gegevens tegelijk als JSON kunt krijgen? Je bent niet de enige. Veel ontwikkelaars lopen tegen dezelfde muur wanneer ze proberen **Excel JSON te exporteren** vanuit een werkmap terwijl ze geavanceerde functies zoals formule‑validatie behouden.
@@ -263,7 +259,6 @@ Heb je meer vragen of een lastige werkmap waar je mee worstelt? Laat een reactie
 
 ![Spellingscontrole inschakelen in GridJs](/images/enable-spell-check-gridjs.png "Screenshot showing spell check enabled in GridJs UI")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -271,8 +266,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Export Excel to JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

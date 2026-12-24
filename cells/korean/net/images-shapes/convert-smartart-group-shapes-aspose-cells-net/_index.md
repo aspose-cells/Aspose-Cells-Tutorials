@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 SmartArt를 그룹 모양으로 변환
 
 ## 소개
@@ -154,11 +147,3 @@ Aspose.Cells를 사용할 때 다음 팁을 고려하세요.
 - 구입: [Aspose.Cells 구매](https://purchase.aspose.com/buy)
 - 무료 체험: [평가판 다운로드](https://releases.aspose.com/cells/net/)
 - 임시 면허: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

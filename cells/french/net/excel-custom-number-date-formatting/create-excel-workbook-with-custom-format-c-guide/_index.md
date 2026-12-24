@@ -79,10 +79,6 @@ title: Créer un classeur Excel avec un format personnalisé – Guide C#
 url: /fr/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec format personnalisé – Guide C#
 
 Vous avez déjà eu besoin de **create excel workbook** à partir de zéro, d’insérer un nombre dans une cellule, puis d’envoyer ce fichier sous forme de CSV ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, le but de générer un fichier Excel est de le transmettre à un autre système qui ne comprend que le CSV, et obtenir le bon formatage peut être pénible.  
@@ -226,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание динамических рабочих книг Excel с помощью Aspose.Cells .NET: именованные диапазоны и сложные формулы
 
 ## Введение
@@ -170,11 +163,3 @@ book.Save(@"YOUR_OUTPUT_DIRECTORY\outputSettingComplexFormulaOfRange.xlsx");
 - **Форум поддержки:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и внедрение Aspose.Cells для .NET в ваши проекты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

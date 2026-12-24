@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 옵션을 사용하여 Excel 파일 로드 및 저장
 
 ## 소개
@@ -36,11 +30,3 @@ Aspose.Cells for .NET을 사용하여 HTML을 Excel에 로드할 때 열과 행�
 C#을 사용해 새 워크북을 만들고 일본 달력 형식으로 Excel 파일을 로드하는 방법을 단계별로 안내합니다.
 ### [Excel 파일 읽기 C# – Excel 워크북을 효율적으로 로드하는 방법](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Aspose.Cells for .NET을 사용하여 C#에서 Excel 워크북을 빠르고 효율적으로 로드하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

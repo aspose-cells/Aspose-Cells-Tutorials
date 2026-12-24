@@ -24,10 +24,6 @@ title: 使用 Java 為 Excel 加入註解 – 完整逐步教學
 url: /zh-hant/java/comments-annotations/add-comment-to-excel-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中向 Excel 添加批註 – 完整逐步指南
 
 有沒有曾經需要從 Java 應用程式 **向 Excel 添加批註**，卻不知從何開始？你並非唯一遇到此問題的開發者——大家常問：「如何在不手動開啟 Excel 的情況下寫入儲存格批註？」好消息是，使用 Aspose.Cells for Java 的 Smart Markers，你只需幾行程式碼即可自動化。此教學將帶你逐步完成一個完整、可執行的範例，**向 Excel 添加批註**，並說明程式碼背後的每個細節。
@@ -251,8 +247,3 @@ System.out.println("Comment text: " + existing.getCommentText());
 - [使用 Aspose.Cells for Java 向 Excel 批註添加圖片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose Cells Java 向 Excel 批註添加圖片](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Aspose Cells Java 向 Excel 批註添加圖片](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

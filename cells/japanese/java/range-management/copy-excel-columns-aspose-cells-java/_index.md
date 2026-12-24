@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel の列を効率的にコピーする方法
 
 ## 導入
@@ -176,12 +169,3 @@ Excel の列をコピーすると便利な実際のシナリオを見てみま�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従えば、Aspose.Cells for Java を使って Excel で列のコピーを実装できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

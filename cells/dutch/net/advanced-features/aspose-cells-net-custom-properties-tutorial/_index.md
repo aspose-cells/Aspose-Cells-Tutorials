@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste eigenschappen in Aspose.Cells.NET-werkmappen beheersen
 
 In de huidige datagedreven wereld is de mogelijkheid om Excel-werkmappen aan te passen en efficiënt te beheren cruciaal voor zowel bedrijven als ontwikkelaars. Of u nu de gegevensorganisatie wilt verbeteren of specifieke metadata aan uw spreadsheets wilt toevoegen, het beheersen van aangepaste eigenschappen in .NET-werkmappen met Aspose.Cells kan een revolutie teweegbrengen. In deze tutorial laten we u zien hoe u eenvoudige en aangepaste DateTime-eigenschappen kunt toevoegen aan een Excel-werkmap met Aspose.Cells voor .NET.
@@ -186,11 +179,3 @@ Probeer deze oplossingen vandaag nog om uw Excel-workflows te stroomlijnen!
 - **Steun**: [Word lid van het Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bekijk deze bronnen gerust voor meer geavanceerde onderwerpen en community-ondersteuning. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

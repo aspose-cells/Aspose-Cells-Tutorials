@@ -21,10 +21,6 @@ title: 创建新Excel工作簿 – 复制与复刻数据透视表
 url: /zh/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新的 Excel 工作簿 – 复制并复制数据透视表
 
 是否曾需要 **create new Excel workbook**（创建新的 Excel 工作簿），将复杂的数据透视表从现有文件复制过去？您并非唯一遇到此问题的人——许多开发者在自动化报告流水线时都会碰到此障碍。好消息是，只需几行 C# 代码和 Aspose.Cells 库，您就可以快速 **how to copy pivot**（复制数据透视表），**duplicate pivot table**（复制数据透视表），并 **save workbook as new**（将工作簿另存为新文件），而无需手动打开 Excel。
@@ -196,8 +192,3 @@ class Program
 * 将工作簿导出为 PDF 或 CSV，以供下游系统使用。
 
 尝试运行它，调整范围，让自动化为您的报告工作流减轻繁重任务。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

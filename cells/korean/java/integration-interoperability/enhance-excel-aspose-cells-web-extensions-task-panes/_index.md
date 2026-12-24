@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel 통합 문서를 개선하는 방법: 웹 확장 프로그램 및 작업창 추가
 
 ## 소개
@@ -206,12 +199,3 @@ Aspose를 확인하세요 [지원 포럼](https://forum.aspose.com/c/cells/9) �
 - **무료 체험판 및 임시 라이센스**: 사용 가능한 라이센스로 평가하고 테스트하세요. [Aspose 다운로드](https://releases.aspose.com/cells/java/) 그리고 [임시 면허](https://purchase.aspose.com/temporary-license/).
 
 이 가이드를 통해 Aspose.Cells for Java를 사용하여 강력한 웹 확장 기능과 작업창을 Excel 통합 문서에 통합하고 기능성과 워크플로 효율성을 향상시킬 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

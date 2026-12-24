@@ -54,10 +54,6 @@ title: Crea fogli di dettaglio duplicati in Excel usando C#
 url: /it/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea fogli di dettaglio duplicati in Excel usando C#
 
 Se hai bisogno di **creare fogli di dettaglio duplicati** in una cartella di lavoro Excel, questa guida ti accompagna passo passo nel processo completo. Vedrai come **generare più fogli di lavoro** da un set di dati master‑detail e produrre un report Excel rifinito direttamente dalle tabelle.
@@ -306,7 +302,6 @@ namespace ExcelDetailSheetsDemo
             processor.Options.KeepTemplate
 ```
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -314,8 +309,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come nominare i fogli automaticamente – Generare più fogli in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [Come creare fogli di lavoro – Guida passo‑passo per la generazione dinamica di Excel](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [Come generare un report Excel in C# – Guida completa usando SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

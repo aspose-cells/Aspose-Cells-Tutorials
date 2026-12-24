@@ -33,10 +33,6 @@ title: 在 C# 中创建 Excel 工作簿并向工作表添加日期
 url: /zh/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 Excel 工作簿并向工作表添加日期
 
 如果您需要以编程方式 **create excel workbook**，本指南将向您展示如何 **write date to excel** 并将 **save excel file** 为 *.xlsx* 工作簿。您将看到一个完整的可运行示例，该示例解析日本皇纪字符串并将生成的 `DateTime` 存储在单元格 A1 中。
@@ -237,8 +233,3 @@ class Program
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create Excel Workbook – Wrap Columns and Save as XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

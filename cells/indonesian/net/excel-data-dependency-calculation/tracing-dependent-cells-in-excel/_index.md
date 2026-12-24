@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melacak Sel Dependen di Excel
 
 ## Bevezetés
@@ -148,11 +142,3 @@ Tentu saja! Aspose.Cells dirancang untuk bekerja secara efisien dengan file Exce
 
 ### Bisakah saya membeli Aspose.Cells?
 Ya! Anda dapat membeli Aspose.Cells melalui [vásárlási oldal](https://purchase.aspose.com/buy) untuk pilihan lisensi yang fleksibel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

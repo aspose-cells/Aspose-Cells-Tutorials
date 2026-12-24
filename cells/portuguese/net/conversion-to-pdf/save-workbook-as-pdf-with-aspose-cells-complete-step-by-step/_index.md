@@ -25,10 +25,6 @@ title: Salvar pasta de trabalho como PDF com Aspose.Cells – Guia completo pass
 url: /pt/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar workbook como pdf – Guia Completo Passo a Passo
 
 Já precisou **save workbook as pdf** mas não tinha certeza de qual biblioteca manteria seus números intactos? Você não está sozinho. Em muitos projetos precisamos transformar dados do Excel em um PDF refinado, e fazer isso da maneira correta economiza horas de depuração.  
@@ -234,8 +230,3 @@ Tem alguma variação que gostaria de experimentar? Talvez você precise protege
 *Feliz codificação! Se você encontrou algum problema, deixe um comentário abaixo e nós solucionaremos juntos.*
 
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="exemplo de salvar workbook como pdf mostrando o arquivo PDF gerado"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

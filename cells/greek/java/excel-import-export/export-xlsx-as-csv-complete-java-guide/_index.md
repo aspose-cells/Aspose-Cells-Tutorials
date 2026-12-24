@@ -32,10 +32,6 @@ title: Εξαγωγή XLSX ως CSV – Πλήρης Οδηγός Java
 url: /el/java/excel-import-export/export-xlsx-as-csv-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή XLSX ως CSV – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε XLSX ως CSV** χωρίς να κάνετε χειροκίνητες αντιγραφές‑επικολλήσεις; Δεν είστε οι μόνοι. Είτε χρειάζεστε να τροφοδοτήσετε ένα παλιό σύστημα, είτε μια γραμμή δεδομένων σε data‑warehouse, είτε απλώς να δώσετε σε έναν μη‑τεχνικό συνάδελφο ένα απλό αρχείο κειμένου, η μετατροπή του Excel σε CSV είναι καθημερινή εργασία για πολλούς προγραμματιστές.
@@ -251,8 +247,3 @@ java -cp ".:path/to/aspose-cells-24.10.jar" ExcelToCsvDemo
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hozzáférés a maximális megjelenítési tartományhoz az Excel munkafüzetekben az Aspose.Cells Java használatával
 ## Bevezetés
 A nagyméretű Excel-munkafüzetek navigálása ijesztő lehet, különösen akkor, ha meg kell határozni egy munkalap maximális megjelenítési tartományát. Ez az oktatóanyag az Aspose.Cells for Java-t használja fel ennek a kulcsfontosságú szempontnak a hatékony eléréséhez és megértéséhez.
@@ -118,11 +111,3 @@ Készen állsz a gyakorlatba ültetni? Próbáld meg megvalósítani a megoldás
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverzió letöltések](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

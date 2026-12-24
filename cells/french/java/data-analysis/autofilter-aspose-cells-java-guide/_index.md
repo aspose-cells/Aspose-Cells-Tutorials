@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter un filtre automatique dans Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -200,12 +193,3 @@ En suivant ce guide, vous avez appris à exploiter la puissance des filtres auto
 - **Soutien:** [Forums Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ces ressources, vous êtes prêt à poursuivre votre apprentissage d'Aspose.Cells pour Java et à exploiter tout son potentiel. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

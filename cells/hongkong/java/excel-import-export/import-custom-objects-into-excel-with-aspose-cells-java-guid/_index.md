@@ -32,10 +32,6 @@ title: 使用 Aspose.Cells 將自訂物件匯入 Excel – Java 指南
 url: /zh-hant/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 匯入自訂物件至 Excel – Java 教學
 
 如果您需要將**自訂物件**匯入 Excel 工作表，本指南將帶您使用 Aspose.Cells for Java 完整流程。您將看到如何**將資料匯入 Excel**、套用粗體標題樣式，並產生可直接分享的 `.xlsx` 檔案。
@@ -189,8 +185,3 @@ System.out.println("Workbook saved to: " + outputPath);
 - [使用 Aspose.Cells for Java 匯入自訂物件至合併儲存格的完整指南](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [使用 Aspose.Cells for Java 匯入 ArrayList 資料至 Excel](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Aspose.Cells Java Excel 資料匯入與匯出教學](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

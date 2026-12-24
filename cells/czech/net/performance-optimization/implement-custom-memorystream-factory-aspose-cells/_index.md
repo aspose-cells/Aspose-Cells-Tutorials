@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat vlastní továrnu MemoryStream v .NET s Aspose.Cells
 
 ## Zavedení
@@ -199,11 +192,3 @@ Doporučujeme vám, abyste tato řešení vyzkoušeli implementovat do svých pr
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto průvodce budete na dobré cestě k zvládnutí zakázkové výroby `MemoryStream` implementace v .NET aplikacích s Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

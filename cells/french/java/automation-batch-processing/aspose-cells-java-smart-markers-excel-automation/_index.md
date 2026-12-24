@@ -62,12 +62,6 @@ url: /fr/java/automation-batch-processing/aspose-cells-java-smart-markers-excel-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers : automatiser Excel avec Java
 
 ## Introduction
@@ -279,12 +273,3 @@ A : Ensure the marker name matches the data source name exactly and that the m
 - [Mastering Aspose.Cells Java: Implement Smart Markers & Formulas for Excel Automation](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Master Aspose.Cells Java: Instantiating Workbooks & Leveraging Smart Markers for Data Manipulation](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
 - [Creating Dynamic Excel Reports Using Aspose.Cells Java and Smart Markers](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire più righe in Aspose.Cells .NET
 
 ## Introduzione
@@ -86,11 +80,3 @@ Aspose.Cells è un prodotto commerciale, ma puoi provarlo gratuitamente con una 
 Puoi acquistare una licenza da [Acquista pagina](https://purchase.aspose.com/buy) o richiedere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 ### Dove posso trovare maggiori informazioni e supporto?
 Puoi trovare la documentazione dettagliata [Qui](https://reference.aspose.com/cells/net/) e porre domande nel forum di supporto [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

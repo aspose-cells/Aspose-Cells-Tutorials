@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное создание и управление диапазонами Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -178,11 +171,3 @@ Aspose.Cells также легко интегрируется с другими 
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Используйте эти ресурсы, чтобы глубже погрузиться в Aspose.Cells для .NET и улучшить свои навыки автоматизации Excel. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

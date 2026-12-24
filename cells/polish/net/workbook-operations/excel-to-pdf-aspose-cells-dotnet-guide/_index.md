@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja plików Excel do PDF przy użyciu Aspose.Cells dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -159,11 +152,3 @@ Gotowy, aby to wypróbować? Zacznij od zintegrowania Aspose.Cells ze swoim kole
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby rozpocząć konwersję plików Excel do PDF-ów przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: PythonでExcelブックを作成する – Lambdaを使った完全ガイ
 url: /ja/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックを Python で作成 – Lambda を使った完全ガイド
 
 面倒な数値計算を自動化する **create Excel workbook Python** スクリプトを作りたくないですか？ あなたは一人ではありません。シートを生成し、数式を入れ、結果をコードに戻す必要があるとき、多くの開発者が壁にぶつかります。
@@ -199,8 +195,6 @@ print(results)   # -> [6, 15, 24]
 
 ## Full Working Example (Copy‑Paste Ready)
 
-
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには完全なコード例とステップバイステップの解説が含まれており、追加の API 機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
@@ -208,8 +202,3 @@ print(results)   # -> [6, 15, 24]
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Create Excel Workbook & Automate Reports with Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

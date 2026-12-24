@@ -67,10 +67,6 @@ title: How to round Excel numbers in C# – complete programming guide
 url: /net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to round Excel numbers in C# – complete programming guide
 
 If you need **how to round Excel numbers** in an automated workflow, this guide shows you the exact steps. Using Aspose.Cells for .NET you can **load Excel workbook C#**, define the number of **significant digits Excel** should retain, and then **export Excel with precision** to a new file.  
@@ -253,17 +249,10 @@ Experiment with different `SignificantDigits` values, integrate the code into a 
 
 *You’ve just mastered rounding Excel numbers programmatically. Implement the pattern, adjust precision as needed, and enjoy reliable numeric output across all your .NET projects.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

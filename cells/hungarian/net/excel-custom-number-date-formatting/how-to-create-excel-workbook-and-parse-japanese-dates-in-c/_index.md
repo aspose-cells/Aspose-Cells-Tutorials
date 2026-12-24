@@ -37,10 +37,6 @@ title: Hogyan hozzunk létre Excel munkafüzetet, és dolgozzuk fel a japán dá
 url: /hu/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre Excel munkafüzetet, és elemezzük a japán dátumokat C#-ban
 
 Ha **Excel munkafüzetet** kell létrehoznia a semmiből, ez az útmutató pontosan megmutatja, hogyan. Megtanulja, hogyan **állítsa be a cella értékét** egy japán korszak dátumkarakterlánccal, **alkalmazzon egyedi formátumot**, amely érti a korszakot, és végül **olvassa a dátum cellát**, hogy egy .NET `DateTime`-ot kapjon. A teljes példa a legújabb Aspose.Cells for .NET verzióval működik, így a kódot egyszerűen bemásolhatja bármely C# projektbe.
@@ -197,8 +193,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet létrehozása C#-ban – Egyedi számformátum alkalmazása](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Excel munkafüzet létrehozása egyedi formátummal – C# útmutató](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Excel automatizálás Aspose.Cells .NET-tel: Munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

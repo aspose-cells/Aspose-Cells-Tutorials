@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementación de fuentes personalizadas en Aspose.Cells para Java: cómo garantizar la coherencia en la representación de los libros de trabajo
 
 ## Introducción
@@ -200,11 +193,3 @@ Le animamos a que intente implementar estas soluciones en sus proyectos. Si tien
 
 4. **¿Cómo actualizo Aspose.Cells en Maven?**
    - Cambie el número de versión en su `pom.xml` archivo a la última versión y actualizar las dependencias.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

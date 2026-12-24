@@ -58,10 +58,6 @@ title: Сохранить документ Word в PDF – Полное ру
 url: /ru/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить документ Word в PDF – Полное руководство C#
 
 Когда‑нибудь задавались вопросом, как **save Word document as PDF** без открытия Microsoft Word? Вы не одиноки. Во многих автоматизированных конвейерах нужен надёжный, безголовый способ превратить файл `.docx` в PDF, и сделать это в C# удивительно просто, как только появится нужная библиотека.
@@ -323,8 +319,3 @@ namespace WordToPdfDemo
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

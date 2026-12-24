@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: تحديد أجزاء XML المخصصة حسب المعرف
 
 ## مقدمة
@@ -200,11 +193,3 @@ Console.WriteLine("AddCustomXMLPartsAndSelectThemByID executed successfully.");
 - **منتدى الدعم**:انضم إلى المحادثة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان Aspose.Cells لـ .NET واكتشف إمكانيات جديدة في إدارة بيانات Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

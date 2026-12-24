@@ -24,10 +24,6 @@ title: Excel Çalışma Kitabı Oluştur – Sütunları Kaydır ve XLSX Olarak 
 url: /tr/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluştur – Sütunları Sar ve XLSX Olarak Kaydet
 
 Programlı olarak **Excel çalışma kitabı oluşturma** ihtiyacı hiç duydunuz mu ve verilerin çok sütunlu bir düzen içinde güzelce sığdırılmasını merak ettiniz mi? Yalnız değilsiniz. Bu öğreticide, çalışma kitabını oluşturmayı, `WRAPCOLS` formülünü **Excel'de sütunları sarmak** için uygulamayı, motoru sonucu hesaplamaya zorlamayı ve sonunda **çalışma kitabını XLSX olarak kaydetmeyi** adım adım göstereceğiz, böylece herhangi bir tablo programında açabilirsiniz.
@@ -207,8 +203,3 @@ Artık C#'ta **Excel çalışma kitabı oluşturma** nesnelerini nasıl oluştur
 - Bu mantığı bir ASP.NET Core uç noktasına entegre edin, böylece kullanıcılar tek bir tıklamayla özelleştirilmiş raporu indirebilir.
 
 Sütun sayısını, kaynak aralığını veya çıktı yolunu kendi proje ihtiyaçlarınıza göre değiştirmekten çekinmeyin. Herhangi bir sorunla karşılaşırsanız, aşağıya bir yorum bırakın—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

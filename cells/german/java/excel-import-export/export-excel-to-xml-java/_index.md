@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren von Excel nach XML Java
-
 
 In dieser umfassenden Anleitung führen wir Sie durch den Export von Excel-Daten nach XML mit Aspose.Cells für Java. Mit detaillierten Erklärungen und Quellcodebeispielen meistern Sie diese wichtige Aufgabe im Handumdrehen.
 
@@ -124,11 +117,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie Sie Excel-Daten mit 
 
 ### 5. Gibt es Lizenzanforderungen für die Verwendung von Aspose.Cells für Java?
    Ja, Sie benötigen eine gültige Lizenz von Aspose, um die Bibliothek in einer Produktionsumgebung nutzen zu können. Weitere Informationen zur Lizenzierung finden Sie auf der Website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

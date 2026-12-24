@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie HTML-reichen Text in Excel mit Aspose.Cells für Java hinzu
 
 ## Einführung
@@ -149,12 +142,3 @@ A: Obwohl Sie mit HTML Text formatieren können, sollten Sie für bestimmte Form
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Cells für Java, um die Verarbeitung und Präsentation Ihrer Excel-Daten zu optimieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

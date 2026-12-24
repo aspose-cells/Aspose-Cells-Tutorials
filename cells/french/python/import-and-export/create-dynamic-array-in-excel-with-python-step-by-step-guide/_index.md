@@ -33,10 +33,6 @@ title: Créer un tableau dynamique dans Excel avec Python – Guide étape par �
 url: /fr/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un tableau dynamique dans Excel avec Python – Guide complet
 
 Vous vous êtes déjà demandé comment **créer des formules de tableau dynamique** dans Excel sans quitter votre script Python ? Vous n'êtes pas le seul. Que vous automatisiez un rapport mensuel ou que vous construisiez un moteur de données léger, pouvoir insérer une formule `SEQUENCE` dans un classeur, recalculer, et récupérer la plage de débordement dans Python est une véritable révolution.
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

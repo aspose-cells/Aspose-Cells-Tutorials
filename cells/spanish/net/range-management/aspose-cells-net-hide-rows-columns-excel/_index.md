@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo ocultar filas y columnas en Excel usando Aspose.Cells .NET
 
 Bienvenido a esta guía completa sobre el uso de Aspose.Cells para .NET para administrar la visibilidad de filas y columnas en una hoja de cálculo de Excel. Si necesita un control preciso sobre la visualización de su hoja de cálculo, este tutorial es perfecto para usted. Le mostraremos cómo manipular archivos de Excel eficientemente con Aspose.Cells.
@@ -172,11 +165,3 @@ Acabas de aprender a manipular archivos de Excel ocultando filas y columnas con 
 - [Prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

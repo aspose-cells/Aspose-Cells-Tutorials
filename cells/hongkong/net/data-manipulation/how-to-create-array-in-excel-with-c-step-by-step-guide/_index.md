@@ -20,10 +20,6 @@ title: 使用 C# 在 Excel 中建立陣列 – 步驟教學
 url: /zh-hant/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 建立陣列 – 步驟指南
 
 有沒有想過 **如何在 Excel 中使用 C# 建立陣列**，卻要花好幾個小時翻文件？你並不孤單。許多開發者在需要動態溢位範圍、快速取得三角函數值，或只是想把乾淨的 XLSX 檔案存到磁碟時，常會卡關。在本教學中，我們會立即解決這個問題——建立一個小型活頁簿，寫入可擴展的陣列公式、加入餘切計算，並將所有內容儲存為 XLSX 檔案。
@@ -207,8 +203,3 @@ Aspose.Cells 會遵循活頁簿的語系設定。若需指定特定文化，可�
 4. 使用 `SaveFormat.Xlsx` 將結果持久化，產出通用的檔案格式。
 
 準備好進一步挑戰了嗎？試著把 `COT(PI()/4)` 換成其他角度的計算，看看會得到什麼結果吧。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

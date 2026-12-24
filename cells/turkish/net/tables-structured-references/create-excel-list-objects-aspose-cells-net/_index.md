@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Liste Nesneleri Oluşturun
 
 Etkili veri analizi, raporlama ve otomasyon görevleri için dinamik ve etkileşimli Excel çalışma sayfaları oluşturmak esastır. .NET için Aspose.Cells ile Excel dosyalarınıza toplamlar ve filtreler içeren tablolar gibi liste nesnelerini programatik olarak verimli bir şekilde ekleyebilirsiniz. Bu adım adım kılavuz, Excel'de Liste Nesneleri oluşturmak ve düzenlemek için Aspose.Cells'i nasıl kullanacağınızı gösterecektir.
@@ -167,12 +160,3 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel Liste Nesneleri'nin nasıl 
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/net/)
 
 Aspose.Cells ile ilgili anlayışınızı ve yeteneklerinizi daha da geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

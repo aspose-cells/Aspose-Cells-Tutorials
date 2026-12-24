@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excel Slicer to PDF with Aspose.Cells for Java
 
 ### Introduction
@@ -141,12 +134,3 @@ By following this guide, you have learned how to efficiently export Excel slicer
 - **Support**: For further assistance, visit the [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 By following these guidelines and utilizing Aspose.Cells for Java, you're well-equipped to transform your Excel slicers into PDFs efficiently. Start implementing this solution in your projects today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

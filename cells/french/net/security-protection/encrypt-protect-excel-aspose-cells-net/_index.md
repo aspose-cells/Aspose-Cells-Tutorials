@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chiffrer et sécuriser les fichiers Excel avec Aspose.Cells pour .NET : Guide complet sur la protection des données
 
 ## Introduction
@@ -159,11 +152,3 @@ A5 : Aspose.Cells prend en charge les mots de passe robustes jusqu'à 255 cara
 - **Essai gratuit :** [Essayez Aspose.Cells gratuitement](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

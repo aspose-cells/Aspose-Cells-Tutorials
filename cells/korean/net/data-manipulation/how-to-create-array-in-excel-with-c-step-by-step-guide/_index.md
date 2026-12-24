@@ -22,10 +22,6 @@ title: C#로 Excel에서 배열 만들기 – 단계별 가이드
 url: /ko/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 C#으로 배열 만들기 – 단계별 가이드
 
 문서들을 뒤져보는 데 시간을 들이지 않고 **배열 만들기**를 C#으로 Excel에서 구현하는 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 동적 스필 범위가 필요하거나, 빠른 삼각함수 값을 구하거나, 단순히 디스크에 깔끔한 XLSX 파일을 저장해야 할 때 벽에 부딪히곤 합니다. 이 튜토리얼에서는 그 문제를 바로 해결합니다—확장되는 배열 수식을 쓰고, 코탄젠트 계산을 삽입하며, 모든 것을 XLSX 파일로 저장하는 작은 워크북을 만드는 방법을 보여드립니다.
@@ -208,8 +204,3 @@ Aspose.Cells는 워크북의 로케일을 따릅니다. 특정 문화가 필요�
 4. `SaveFormat.Xlsx`로 결과를 저장해 모든 환경에서 읽을 수 있는 파일을 생성합니다.
 
 다음 단계가 준비되셨나요? `COT(PI()/4)`를 다른 각도로 바꿔 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

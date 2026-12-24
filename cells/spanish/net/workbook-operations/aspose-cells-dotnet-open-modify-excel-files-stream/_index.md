@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Manipulación de archivos de Excel basada en secuencias
 
 ## Introducción
@@ -166,12 +159,3 @@ Como próximos pasos, considere explorar funciones más avanzadas de Aspose.Cell
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial te haya ayudado a aprovechar al máximo Aspose.Cells en tus proyectos de Excel. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

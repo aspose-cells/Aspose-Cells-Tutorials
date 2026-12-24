@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otáčet text s tvary v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -138,11 +131,3 @@ A: Navštivte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/ne
 - **Podpora**V případě jakýchkoli dotazů navštivte fórum podpory na adrese [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Pusťte se do vylepšení svých excelových dokumentů ještě dnes s využitím Aspose.Cells pro .NET a objevte nové možnosti v prezentaci dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

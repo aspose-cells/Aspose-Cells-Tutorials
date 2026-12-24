@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS-achtergrondafbeelding extraheren met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -151,12 +144,3 @@ Klaar om het uit te proberen? Duik in de documentatie en begin met implementeren
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/net/)
 
 Voor extra ondersteuning kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9)Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

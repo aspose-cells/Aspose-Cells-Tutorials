@@ -23,10 +23,6 @@ title: Come incorporare i font in HTML – Guida completa a C#
 url: /it/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font in HTML – Guida completa C#
 
 Ti sei mai chiesto **come incorporare i font in HTML** quando esporti una cartella di lavoro Excel? Non sei l'unico. Molti sviluppatori si trovano di fronte a un ostacolo quando l'HTML generato appare corretto sul loro computer ma perde la tipografia su un altro dispositivo. La buona notizia? Con Aspose.Cells per .NET puoi incorporare i file dei font direttamente nell'output HTML—niente più glifi mancanti.
@@ -213,8 +209,3 @@ Abbiamo coperto **come incorporare i font in HTML** usando Aspose.Cells, mostrat
 Pronto per il passo successivo? Prova a sostituire il font incorporato con un carattere personalizzato del tuo brand, o sperimenta la modalità `Subset` per mantenere leggero l'HTML. Lo stesso schema funziona per PDF, immagini e persino esportazioni CSV—basta cambiare la classe `SaveOptions`.
 
 Hai altre domande su incorporamento dei font, gestione delle formule o trucchi sull'area di stampa? Lascia un commento qui sotto o contattami nei forum della community Aspose. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

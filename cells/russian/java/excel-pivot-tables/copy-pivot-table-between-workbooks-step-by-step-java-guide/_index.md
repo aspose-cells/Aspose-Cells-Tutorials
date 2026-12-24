@@ -37,10 +37,6 @@ title: Копирование сводной таблицы между рабо�
 url: /ru/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать сводную таблицу между рабочими книгами – Полный учебник Java
 
 Когда‑нибудь вам нужно было **copy pivot table** из одной рабочей книги в другую и вы задавались вопросом, почему обычные приёмы копирования‑вставки ломают макет? Вы не одиноки. Во многих конвейерах отчётности сводная таблица находится в мастер‑файле, но последующие процессы требуют лёгкую копию.  
@@ -226,8 +222,3 @@ public class CopyPivotTableExample {
 - [Манипулирование сводными таблицами Excel с Aspose.Cells Java: Полное руководство](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Как обновить источник сводной таблицы Excel с Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Автоматизация стилизации и сохранения сводных таблиц Excel с Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

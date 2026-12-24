@@ -24,10 +24,6 @@ title: Excel adatok exportálása – Lépésről lépésre C# útmutató
 url: /hu/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel adatokat – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk Excel** adatokat anélkül, hogy manuálisan megnyitnánk a táblázatot? Lehet, hogy egy táblázatot egyszerű szövegfájlba kell dumpolnod egy régi rendszerhez, vagy gyors CSV‑exportot szeretnél adat‑elemzési csővezetékekhez. Ebben a tutorialban egy gyakorlati, vég‑től‑végig megoldást mutatunk be, amely **stringet ír fájlba**, és pontosan megmutatja, hogyan **konvertáljuk az Excel táblát** szöveges, elválasztott formátumba C#‑ban.
@@ -245,8 +241,3 @@ Kísérletezz nyugodtan – cseréld az elválasztót, add hozzá a fejléceket,
 Van még más szituáció, amit szeretnél megoldani? Lehet, hogy **aszinkron módon szeretnél stringet fájlba írni**, vagy futás közben szeretnéd zip‑elni a kimenetet. Nézd meg a következő tutorialjainkat a *asynchronous file I/O in C#* és a *.NET‑es fájlok zip‑elése* témakörökben, hogy a lendületet fenntartsd.
 
 Boldog kódolást! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

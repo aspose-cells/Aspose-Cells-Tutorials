@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين رؤوس وتذييلات Excel
 
 ## مقدمة
@@ -167,11 +161,3 @@ Aspose.Cells هي مكتبة .NET تستخدم لإنشاء ملفات Excel و�
 
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 للحصول على الدعم، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

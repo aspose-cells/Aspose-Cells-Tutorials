@@ -24,10 +24,6 @@ title: Wie man ein Arbeitsbuch erstellt – Hellblauer Hintergrund, Datenimport
 url: /de/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Workbook erstellt – Hellblauer Hintergrund, Datenimport
 
 Haben Sie sich jemals gefragt, **how to create workbook** in C#, das gleich nach dem Erstellen etwas ansprechender aussieht? Vielleicht haben Sie eine `DataTable` aus einer Datenbank gezogen und sind die fade, standard‑weißen Zellen leid. In diesem Tutorial führen wir Sie durch das Erstellen eines neuen Workbooks, das Hinzufügen eines hellblauen Hintergrunds zu einer Spalte und das Importieren von Daten mit Überschriften – alles unter Verwendung des von Excel bereitgestellten Standardstils.
@@ -191,8 +187,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Vollständiges funktionierendes Beispiel (Alle
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

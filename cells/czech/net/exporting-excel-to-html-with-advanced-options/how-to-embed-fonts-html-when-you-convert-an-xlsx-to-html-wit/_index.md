@@ -56,10 +56,6 @@ title: Jak vložit písma do HTML při převodu XLSX na HTML pomocí Aspose.Cell
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do HTML při převodu XLSX na HTML pomocí Aspose.Cells
 
 Pokud potřebujete **embed fonts html** během **excel to html conversion**, tento průvodce vám ukáže přesné kroky. Uvidíte, jak **convert xlsx to html** a zachovat každé vlastní písmo viditelné v prohlížeči bez dalších CSS triků.
@@ -248,8 +244,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit písma do HTML z Excelu – Kompletní průvodce](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [Jak vložit písma do HTML z Excelu – Plný průvodce](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Převod Excelu na HTML pomocí Aspose.Cells Java: Krok za krokem průvodce](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

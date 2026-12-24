@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel efficiënt naar PDF met aangepaste datumnotaties met Aspose.Cells voor Java
 ## Invoering
 Heb je moeite met het handmatig converteren van Excel-bestanden naar PDF's die aangepaste datumnotaties behouden? Stroomlijn dit proces moeiteloos met **Aspose.Cells voor Java**Deze handleiding laat zien hoe u de conversie efficiënt kunt automatiseren en ervoor kunt zorgen dat uw gegevenspresentatie intact blijft.
@@ -139,11 +132,3 @@ A5: Bezoek de Aspose-forums voor hulp van de community of neem rechtstreeks cont
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 Als u deze handleiding volgt, bent u nu in staat om uw documentconversieprocessen te stroomlijnen met Aspose.Cells voor Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

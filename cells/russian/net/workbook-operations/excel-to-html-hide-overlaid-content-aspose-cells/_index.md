@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать файлы Excel в HTML с помощью Aspose.Cells для .NET: скрытие наложенного содержимого
 
 В современном мире, управляемом данными, преобразование сложных файлов Excel в веб-форматы, такие как HTML, является необходимым. В этом руководстве основное внимание уделяется использованию Aspose.Cells для .NET для загрузки файла Excel и сохранения его в формате HTML, а также управлению наложенным содержимым путем скрытия определенных элементов. Вы узнаете, как настроить `HtmlSaveOptions` для достижения этой функциональности, гарантируя, что ваши преобразованные файлы будут как визуально привлекательными, так и функциональными.
@@ -140,11 +133,3 @@ A: Следуйте инструкциям, предоставленным пр�
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose Cells](https://releases.aspose.com/cells/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

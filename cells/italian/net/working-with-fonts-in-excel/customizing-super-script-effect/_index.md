@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizzazione dell'effetto apice sul testo in Excel
 
 ## Introduzione
@@ -112,12 +106,3 @@ Sì! Aspose.Cells è compatibile sia con .NET Framework che con .NET Core.
 Puoi partecipare al forum della comunità per ricevere assistenza [Qui](https://forum.aspose.com/c/cells/9).
 ### Dove posso scaricare Aspose.Cells?
 Puoi scaricarlo facilmente dal sito web [Qui](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

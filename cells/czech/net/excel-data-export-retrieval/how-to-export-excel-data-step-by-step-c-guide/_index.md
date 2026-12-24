@@ -23,10 +23,6 @@ title: Jak exportovat data z Excelu – krok za krokem průvodce C#
 url: /cs/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat data z Excelu – Kompletní průvodce C#
 
 Už jste se někdy zamýšleli **jak exportovat data z Excelu** bez ručního otevírání sešitu? Možná potřebujete vypsat tabulku do jednoduchého textového souboru pro starý systém, nebo chcete rychlý CSV export pro datové analytické pipeline. V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které **zapíše řetězec do souboru** a ukáže vám přesně, jak **převést Excel tabulku** do odděleného textového formátu pomocí C#.
@@ -244,8 +240,3 @@ Klidně experimentujte – měňte oddělovač, zahrnujte hlavičky nebo pro
 Máte další scénáře, které chcete řešit? Možná potřebujete **write string to file** asynchronně, nebo chcete výstup během běhu zipovat. Podívejte se na naše další tutoriály o *asynchronous file I/O in C#* a *zipping files with .NET*, abyste udrželi dynamiku.
 
 Šťastné kódování! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

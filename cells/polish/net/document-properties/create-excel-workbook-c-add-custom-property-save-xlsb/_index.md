@@ -23,10 +23,6 @@ title: Utwórz skoroszyt Excel w C# – Dodaj własną właściwość i zapisz j
 url: /pl/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w C# – Dodawanie własnej właściwości i zapisywanie jako XLSB
 
 Potrzebujesz **utworzyć skoroszyt Excel w C#** i osadzić własne metadane? W tym przewodniku pokażemy, jak dodać własną właściwość, **zapisać skoroszyt jako XLSB** oraz później **odczytać wartość własnej właściwości** — wszystko przy użyciu krótkiego, gotowego do uruchomienia kodu.  
@@ -198,8 +194,3 @@ Teraz wiesz, jak **utworzyć skoroszyt Excel w C#**, osadzić własną właściw
 Śmiało modyfikuj przykład, zamień numeryczny ID na GUID lub eksperymentuj z różnymi formatami plików. API jest przejrzyste; prawdziwa moc pochodzi z tego, jak wykorzystasz ukryte metadane w logice biznesowej.
 
 Szczęśliwego kodowania! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

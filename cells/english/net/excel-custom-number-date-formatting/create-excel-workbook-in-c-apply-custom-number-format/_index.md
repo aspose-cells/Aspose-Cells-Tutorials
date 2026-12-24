@@ -32,10 +32,6 @@ title: Create Excel Workbook in C# – Apply Custom Number Format
 url: /net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook in C# – Apply Custom Number Format
 
 Create excel workbook in C# is easier than you might think. In this guide we’ll walk you through applying a custom number format, formatting a cell in scientific notation, setting the cell style programmatically, and finally saving the workbook to an xlsx file.
@@ -226,14 +222,8 @@ We’ve just **create excel workbook** from scratch, **apply custom number forma
 - **Multiple sheets:** Use `workbook.Worksheets.Add("Summary")` to build dashboards.  
 - **Advanced styling:** Borders, conditional formatting, and data validation
 
-
 ## Related Tutorials
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

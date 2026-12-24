@@ -51,10 +51,6 @@ title: Aspose Cells GridJs útmutató – Excel adatok exportálása JSON-ba lus
 url: /hu/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells GridJs tutorial – Excel adatok JSON exportálása lazy loadinggal
 
 Valaha is elgondolkodtál, hogyan **exportálj Excel adatokat JSON** formátumban egy hatalmas táblázatból anélkül, hogy a böngésző elakadna? Ebben az Aspose Cells GridJs tutorialban egy teljes, azonnal futtatható megoldáson keresztül vezetünk végig, amely lehetővé teszi a **worksheet exportálását JSON** formátumba lazy loading segítségével, így csak a szükséges sorok kerülnek lekérésre igény szerint.
@@ -257,17 +253,10 @@ Give it a spin—adjust the chunk size, point at different worksheets, or integr
 
 Ready to take the next step? Try adding column sorting, custom cell renderers, or even server‑side filtering to make your GridJs grid truly interactive. If you hit a snag, drop a comment below; happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

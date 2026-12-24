@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS Dosyasında Grafik Arkaplanı Ayarla
 
 ## giriiş
@@ -162,12 +156,3 @@ Kesinlikle! Çalışma kitabınızdaki her çalışma sayfası için adımları 
 
 ### Aspose.Cells için herhangi bir destek mevcut mu?
 Evet, şu adreste destek bulabilirsiniz: [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

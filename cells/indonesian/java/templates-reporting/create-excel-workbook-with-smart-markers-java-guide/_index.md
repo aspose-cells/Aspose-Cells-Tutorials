@@ -64,10 +64,6 @@ title: Buat Workbook Excel dengan Smart Markers – Panduan Java
 url: /id/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel dengan Smart Markers – Panduan Java
 
 Pernah perlu **membuat workbook Excel** dari awal tetapi tidak yakin bagaimana menyuntikkan data dinamis tanpa menulis kode sel‑per‑sel yang tak berujung? Anda tidak sendirian. Dalam banyak proyek perusahaan pola yang sama berulang: sebuah templat berada di drive bersama, daftar objek datang dari layanan, dan file Excel akhir harus siap diunduh dalam hitungan detik.  
@@ -270,8 +266,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah‑per‑Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai SVG menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

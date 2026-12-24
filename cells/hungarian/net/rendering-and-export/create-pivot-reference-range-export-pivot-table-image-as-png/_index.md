@@ -25,10 +25,6 @@ title: Pivot hivatkozási tartomány létrehozása – Pivot tábla kép export�
 url: /hu/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot referencia tartomány létrehozása – Pivot tábla kép exportálása PNG formátumban
 
 Szükséged van **pivot referencia tartomány** létrehozására egy Excel munkafüzetben C#‑al? Néhány sor kóddal **exportálhatod a pivot tábla képét** és **elmentheted az Excel tartományt PNG‑ként**. Tapasztalatom szerint egy élő pivot statikus képpé alakítása praktikus módja az elemzések beágyazásának jelentésekbe, e‑mailekbe vagy irányítópultokba anélkül, hogy az egész munkafüzetet át kellene vinni.
@@ -231,8 +227,3 @@ Most már tudod, hogyan **hozd létre a pivot referencia tartományt**, **export
 Innen már felfedezheted a kötegelt exportálást, különböző képformátumokat (SVG, JPEG), vagy akár a PNG beágyazását PDF‑be vagy Word dokumentumba. A lehetőségek csak a képzeletedre vannak korlátozva, amint a pivotot statikus grafikává alakítottad.
 
 Van kérdésed vagy egy bonyolult szituáció? Írj kommentet alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

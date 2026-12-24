@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและจัดรูปแบบ PivotTable โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -214,12 +207,3 @@ workbook.Save(outputDir + "outputCreatePivotTableWithFormatting.xlsx");
 - "สร้าง PivotTables ด้วย Aspose.Cells"
 - “จัดรูปแบบข้อมูล Excel โดยใช้ Aspose.Cells”
 - “วิเคราะห์ข้อมูลในแอปพลิเคชัน .NET ด้วย Aspose.Cells”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

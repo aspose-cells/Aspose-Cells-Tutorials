@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # جمع القيم باستخدام نطاقات مُسمّاة في Aspose.Cells Java: برنامج تعليمي شامل
 
 ## مقدمة
@@ -179,11 +172,3 @@ book.save(dataDir + "NamedRangeToSumValues_out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 يقدم لك هذا البرنامج التعليمي فهمًا شاملاً لتنفيذ النطاقات المُسمّاة ودوال الجمع باستخدام Aspose.Cells في Java. جرّبه للاستفادة القصوى من إمكانات أتمتة Excel في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

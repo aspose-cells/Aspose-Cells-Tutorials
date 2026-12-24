@@ -22,10 +22,6 @@ title: إنشاء دفتر عمل من قالب في C# – دليل خطوة ب
 url: /ar/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل من قالب في C# – دليل برمجة كامل
 
 هل احتجت يومًا إلى **create workbook from template** لكن لم تكن متأكدًا من أين تبدأ؟ ربما لديك جدول بيانات فارغ، أو فاتورة مُنسقة مسبقًا، أو تفريغ بيانات تريد إعادة استخدامها مرارًا وتكرارًا. في هذا الدرس سنستعرض بالضبط ذلك—كيفية إنشاء ملف Excel جديد من قالب موجود، نسخ نطاق بطريقة Excel، حفظ النتيجة كملف XLSX، وحتى تصديره إلى PDF—كل ذلك باستخدام Aspose.Cells في C#.
@@ -193,8 +189,3 @@ class Program
 - **بث دفاتر عمل ضخمة** لتجنب استهلاك الذاكرة العالي (`Workbook.LoadOptions` مع `MemoryOptimization`)
 
 لا تتردد في تجربة هذه الأفكار، وأخبر المجتمع كيف سارت الأمور معك. برمجة سعيدة، ولتظل جداولك دائمًا منظمة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

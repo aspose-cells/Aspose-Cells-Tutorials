@@ -77,10 +77,6 @@ title: Hur man tillämpar tidsperiodvillkorsformatering i Excel med Python
 url: /sv/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så applicerar du tidsperiodvillkorformattering i Excel med Python
 
 Om du behöver **time period conditional formatting** i en Excel‑fil, visar den här handledningen exakt hur du gör det med Python. Du får ett komplett, körbart exempel som skapar en arbetsbok, markerar gårdagens datum och **save workbook as XLSX** på bara några kodrader.
@@ -253,8 +249,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Mästra villkorsformatering i Excel med Aspose.Cells .NET : En omfattande guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Mästra Aspose.Cells .NET : Applicera villkorsformatering på alternerande rader i Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Mästra villkorsformatering med anpassade typsnitt i Excel med Aspose.Cells för .NET och C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

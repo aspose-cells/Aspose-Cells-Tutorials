@@ -66,10 +66,6 @@ title: 如何在 C# 中對 Excel 數字進行四捨五入 – 完整程式設計
 url: /zh-hant/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中對 Excel 數字進行四捨五入 – 完整程式指南
 
 如果您需要在自動化工作流程中**如何四捨五入 Excel 數字**，本指南將向您展示具體步驟。使用 Aspose.Cells for .NET，您可以**載入 Excel 工作簿 C#**，定義 Excel 應保留的**有效位數**，然後**以精確度匯出 Excel**至新檔案。
@@ -257,8 +253,3 @@ A: 調整 `SignificantDigits` 為所需的位數。相同的演算法會自動�
 - [如何使用 Aspose.Cells for .NET 將 HTML 載入 Excel：精確指南](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [如何載入 Excel 工作簿並使用 Aspose.Cells for .NET 設定列印尺寸](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [如何在 Aspose.Cells for .NET 中載入未定義名稱的 Excel 工作簿](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

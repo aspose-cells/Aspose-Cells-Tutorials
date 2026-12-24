@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális PDF-konvertálás .NET-ben
 
 ## Bevezetés
@@ -138,11 +132,3 @@ A PDF mellett az Aspose.Cells olyan formátumokat is támogat, mint az XLSX, CSV
 
 ### Van az Aspose.Cells ingyenes verziója?
 Igen, kipróbálhatod az ingyenes próbaverziót, hogy felfedezd a funkciókat [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

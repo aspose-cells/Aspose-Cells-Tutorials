@@ -70,10 +70,6 @@ title: Hoe lettertypen inbedden bij het converteren van Excel naar PDF – Staps
 url: /nl/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij het converteren van Excel naar PDF – Complete tutorial
 
 Heb je je ooit afgevraagd **how to embed fonts when converting Excel to PDF** zodat de output er precies uitziet als de oorspronkelijke spreadsheet? Je bent niet de enige – ontbrekende of vervangen lettertypen zijn een veelvoorkomende bron van hoofdpijn, vooral wanneer je PDF’s deelt met collega's die niet dezelfde lettertypen geïnstalleerd hebben. In deze gids lopen we stap voor stap door een beknopte, volledig werkende oplossing die niet alleen **convert Excel to PDF** uitvoert, maar ook garandeert dat de lettertypen met het bestand meereizen.  
@@ -258,8 +254,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel-werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel-werkmap PDF aangepaste lettertypen Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel-werkmap PDF aangepaste lettertypen Aspose Cells .NET](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

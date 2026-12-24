@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vylepšit sešity aplikace Excel pomocí Aspose.Cells v Javě: Přidání webového rozšíření a podokna úloh
 
 ## Zavedení
@@ -206,12 +199,3 @@ Podívejte se na Aspose's [fórum podpory](https://forum.aspose.com/c/cells/9) p
 - **Bezplatná zkušební verze a dočasná licence**Vyhodnoťte a otestujte s licencemi dostupnými na [Soubory ke stažení Aspose](https://releases.aspose.com/cells/java/) a [Dočasná licence](https://purchase.aspose.com/temporary-license/).
 
 Tato příručka vám umožní integrovat výkonná webová rozšíření a podokna úloh do sešitů aplikace Excel, čímž vylepšíte funkčnost a efektivitu pracovních postupů pomocí Aspose.Cells pro Javu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

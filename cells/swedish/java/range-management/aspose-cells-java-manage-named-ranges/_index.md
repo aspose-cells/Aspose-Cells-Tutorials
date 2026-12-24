@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Skapa och hantera namngivna områden i Excel-filer
 
 ## Introduktion
@@ -214,12 +207,3 @@ Du har nu bemästrat skapandet, kopieringen och borttagningen av namngivna områ
 
 5. **Var kan jag hitta fler resurser eller hjälp från samhället?**
    - Besök [Aspose.Cells-dokumentation](https://docs.aspose.com/cells/java/) och gå med i deras [communityforum](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

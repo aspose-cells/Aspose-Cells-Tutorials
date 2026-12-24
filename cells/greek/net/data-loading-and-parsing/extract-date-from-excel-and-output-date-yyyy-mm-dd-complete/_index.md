@@ -23,10 +23,6 @@ title: Εξαγωγή ημερομηνίας από το Excel και έξοδο
 url: /el/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ημερομηνίας από το Excel – Πώς να εμφανίσετε την ημερομηνία yyyy‑mm‑dd σε μορφή ISO
 
 Έχετε ποτέ χρειαστεί να **extract date from Excel** αλλά δεν ήσασταν σίγουροι πώς να διαχειριστείτε ημερομηνίες ιαπωνικής εποχής ή να πάρετε μια καθαρή συμβολοσειρά `yyyy‑mm‑dd`; Δεν είστε μόνοι. Σε πολλά έργα μεταφοράς δεδομένων το πηγαίο βιβλίο εργασίας αποθηκεύει ημερομηνίες χρησιμοποιώντας το ιαπωνικό ημερολογιακό σύστημα του Αυτοκράτορα, και το σύστημα προορισμού αναμένει μια ημερομηνία συμβατή με ISO όπως `2024-04-01`.  
@@ -223,8 +219,3 @@ loadOptions.Calendar = new HebrewCalendar();         // for Hebrew dates
 Καλύψαμε όλα όσα χρειάζεστε για να **extract date from Excel**, να διαχειριστείτε τιμές ιαπωνικής εποχής, και να **output date yyyy‑mm‑dd** ώστε να συμμορφώνεται με την **display date iso format** που αγαπούν τα σύγχρονα APIs. Η λύση είναι αυτόνομη, λειτουργεί με οποιαδήποτε έκδοση .NET που υποστηρίζει το Aspose.Cells, και μπορεί να επεκταθεί σε άλλα ημερολόγια με μια μόνο αλλαγή γραμμής.
 
 Έχετε κάποιο άλλο ημερολόγιο στο μυαλό σας; Ή ίσως εξάγετε ημερομηνίες από πολλές στήλες; Μη διστάσετε να τροποποιήσετε το βοηθητικό `ExtractIsoDate` ή να αφήσετε ένα σχόλιο παρακάτω. Καλό coding, και εύχομαι οι ημερομηνίες σας να παραμένουν πάντα σε τέλεια ISO συγχρονισμό!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

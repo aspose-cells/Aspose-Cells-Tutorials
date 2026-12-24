@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как применить форматирование 3D-фигур в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -170,12 +163,3 @@ The `save` метод записывает все изменения в новы
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) 
 
 Используйте возможности Aspose.Cells Java, чтобы преобразовать представление данных Excel уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

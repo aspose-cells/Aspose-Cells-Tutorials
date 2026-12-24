@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájlok betöltése és mentése a Beállítások segítségével
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Ebből a részletes, lépésről lépésre szóló útmutatóból megtudhatja, h
 Ismerje meg, hogyan hozhat létre új munkafüzetet C#-ban, és tölthet be Excel-fájlt a japán naptár beállításával az Aspose.Cells for .NET segítségével.
 ### [Excel fájl olvasása C# – Hogyan töltsünk be Excel munkafüzetet C#-ban hatékonyan](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Ismerje meg, hogyan olvashat és tölthet be Excel munkafüzetet C#-ban gyorsan és hatékonyan az Aspose.Cells segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

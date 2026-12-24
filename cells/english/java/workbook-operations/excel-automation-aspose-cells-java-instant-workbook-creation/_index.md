@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells Java: Instant Workbook Creation
 
 ## Introduction
@@ -199,12 +192,3 @@ Explore advanced features like chart manipulation, formula calculation, and cond
 - **Support:** Have questions? Visit the [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your Excel automation journey today and unlock a world of efficiency with Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

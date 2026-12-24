@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 스크롤 막대 추가
 
 ## 소개
@@ -147,11 +141,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 Aspose.Cells는 주로 C#, VB.NET 등 .NET 언어를 지원합니다.
 ### 문제가 생기면 어디에서 도움을 받을 수 있나요?
 당신은 도움을 구할 수 있습니다 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 질문이나 우려 사항이 있으시면 언제든지 문의해 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

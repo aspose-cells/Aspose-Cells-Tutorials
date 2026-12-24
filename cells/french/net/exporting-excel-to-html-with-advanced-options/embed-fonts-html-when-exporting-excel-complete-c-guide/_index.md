@@ -26,10 +26,6 @@ title: Intégrer les polices HTML lors de l'exportation d'Excel – Guide comple
 url: /fr/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts html lors de l'exportation d'Excel – Guide complet C#
 
 Vous avez déjà eu besoin d'**embed fonts html** lors de la conversion d'un classeur Excel en page prête pour le web ? Vous n'êtes pas seul—de nombreux développeurs rencontrent un problème lorsque le HTML généré a l'air correct sur leur machine mais perd la typographie exacte sur un autre navigateur. Bonne nouvelle ? En quelques lignes de C# et Aspose.Cells, vous pouvez **export excel html** qui intègre les polices d'origine directement dans le fichier.
@@ -195,8 +191,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **emb
 Et après ? Essayez d’exporter plusieurs feuilles de calcul dans une seule page HTML, expérimentez différentes options de gestion d’images (`HtmlSaveOptions.ImageFormat`), ou combinez cela avec une conversion PDF pour offrir à la fois des formats web et imprimés. Le ciel est la limite, et vous avez maintenant la technique principale en main.
 
 Bon codage, et n’hésitez pas à laisser un commentaire si vous rencontrez des problèmes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

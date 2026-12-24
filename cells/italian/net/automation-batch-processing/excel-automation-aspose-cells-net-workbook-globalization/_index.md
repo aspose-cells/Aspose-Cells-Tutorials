@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automazione di Excel con Aspose.Cells .NET: operazioni sulla cartella di lavoro principale e globalizzazione
 
 ## Introduzione
@@ -186,12 +179,3 @@ I passaggi successivi potrebbero includere l'integrazione di queste attività di
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Sentiti libero di esplorare queste risorse e di chiedere supporto se necessario. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

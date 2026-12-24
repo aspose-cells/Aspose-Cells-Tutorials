@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 重新定位 Excel 图表
 
 ## 介绍
@@ -174,11 +167,3 @@ workbook.save(outDir + "/CCPosition_out.xls");
 - **文档**：探索深入指南 [Aspose 文档](https://reference。aspose.com/cells/java/).
 - **下载**：访问最新版本 [Aspose 版本](https://releases。aspose.com/cells/java/).
 - **购买和免费试用**：通过以下方式开始试用或购买 [Aspose的网站](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

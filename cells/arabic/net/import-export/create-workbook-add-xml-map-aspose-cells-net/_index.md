@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مصنف وإضافة خريطة XML بداخله باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -185,11 +178,3 @@ wb.Save(outputDir + "outputAddXmlMapInsideWorkbook.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 من خلال الاستفادة من هذه الموارد، يمكنك استكشاف وظائف Aspose.Cells بشكل أكبر وتعزيز قدرات إدارة البيانات في تطبيقات .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

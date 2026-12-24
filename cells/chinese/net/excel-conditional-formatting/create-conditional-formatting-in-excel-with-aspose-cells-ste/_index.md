@@ -29,10 +29,6 @@ title: 使用 Aspose.Cells 在 Excel 中创建条件格式 – 步骤指南
 url: /zh/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Aspose.Cells 创建条件格式 – 步骤指南
 
 是否曾想过在不打开 UI 的情况下 **创建条件格式**？你并不孤单。许多开发者需要 **创建 excel workbook** 文件并且以编程方式完成可以节省大量手动工作时间。在本教程中，我们将展示如何 **创建条件格式**、为单元格设置样式，甚至对最高值进行排名——全部使用功能强大的 Aspose.Cells .NET 库。
@@ -247,8 +243,3 @@ Aspose.Cells 默认保存为现代的 `.xlsx` 格式，兼容 Excel 2007 及�
 - [使用 Aspose.Cells for Java 自动化 Excel 条件格式化：完整指南](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 创建并格式化 Excel 单元格：一步步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [使用 Aspose.Cells for Java 创建 Excel Workbook：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PivotTable benutzerdefinierte Sortierung programmgesteuert in .NET
 
 ## Einführung
@@ -136,11 +130,3 @@ Ja! Sie können es kostenlos testen, indem Sie die [Link zur kostenlosen Testver
 Absolut! Sie können je nach Bedarf mehrere Felder hinzufügen und sortieren.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Die Community ist sehr aktiv und Sie können Fragen in ihrem Forum stellen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

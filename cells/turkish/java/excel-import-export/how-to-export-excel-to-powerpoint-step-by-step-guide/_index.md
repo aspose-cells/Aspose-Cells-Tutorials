@@ -57,10 +57,6 @@ title: Excel'i PowerPoint'e Nasıl Dışa Aktarırsınız – Adım Adım Rehber
 url: /tr/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PowerPoint'e Aktarma – adım adım rehber
 
 Düzenlenebilir bir PowerPoint sunumu içine **how to export Excel** öğrenmeniz gerekiyorsa, bu rehber eksiksiz bir çözüm sunar. Excel'i PPTX'e nasıl dönüştüreceğinizi, yazdırma alanını nasıl ayarlayacağınızı ve PowerPoint'te doğrudan düzenleyebileceğiniz bir slayt destesi oluşturacağınızı göreceksiniz.
@@ -205,8 +201,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET ile Excel'de Yazdırma Alanı Nasıl Ayarlanır](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel'i PowerPoint'e Nasıl Dönüştürürsünüz&#58; Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [C#'ta Pivot Tablo Nasıl Kopyalanır – Excel'i PPTX'e Dönüştür, Aralığı Kopyala & Metin Kutusu Oluştur](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

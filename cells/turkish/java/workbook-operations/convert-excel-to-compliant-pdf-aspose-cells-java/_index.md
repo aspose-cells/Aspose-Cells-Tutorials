@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells Kullanarak Excel'i Uyumlu PDF'ye Dönüştürme
 
 ## giriiş
@@ -197,11 +190,3 @@ Artık Excel çalışma kitaplarını uyumlu PDF'lere dönüştürmek için Aspo
 
 5. **Farklı PDF/A standartları hakkında daha fazla bilgiyi nerede bulabilirim?**
    - Keşfedebilirsiniz [Uluslararası Standardizasyon Örgütü (ISO)](https://www.iso.org/standards.html) Çeşitli PDF/A uyumluluk seviyelerine ilişkin ayrıntılı dokümantasyon için web sitesini ziyaret edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

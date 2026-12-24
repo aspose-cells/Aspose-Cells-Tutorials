@@ -54,10 +54,6 @@ title: Создание отчёта Excel с помощью C# – пошаг�
 url: /ru/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание отчёта Excel – Полный учебник C#
 
 Когда‑нибудь вам нужно было **создать отчёт Excel** из списка заказов, но вы не знали, с чего начать? Вы не одиноки. Во многих бизнес‑приложениях самая большая боль — превратить сырые объекты в красиво оформленную таблицу, которую нетехнические пользователи могут открыть одним щелчком.  
@@ -328,8 +324,3 @@ detail.Cells["A1"].PutValue("Order Summary");
 - [Как создать флажки в Excel с помощью Aspose.Cells для .NET | Руководство по проверке данных](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET Заполнение данных Excel](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

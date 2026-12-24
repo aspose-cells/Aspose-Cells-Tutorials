@@ -30,10 +30,6 @@ title: Aspose.Cells Smart Marker ile Ana Detay Çalışma Kitabı Oluştur
 url: /tr/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Smart Marker ile Ana‑Detay Çalışma Kitabı Oluşturma
 
 Hiç **ana‑detay çalışma kitabı** oluşturmanız gerektiğinde, her veri satırı için sayfaları çoğaltmak zorunda kalıp takıldıysanız? Tek başınıza değilsiniz. Birçok raporlama senaryosunda tekrarlayan VBA kodları ya da manuel kopyala‑yapıştır işlemleri yazmak zorunda kalırsınız; bu da hem hataya açık hem de zaman alıcıdır.  
@@ -272,8 +268,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 - [Aspose.Cells ile Java’da Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Dosyası Manipülasyonu | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Aspose.Cells Java ile Excel Otomasyonu: Ana Çalışma Kitabı Oluşturma ve Sütun/Satır Görünürlüğü](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

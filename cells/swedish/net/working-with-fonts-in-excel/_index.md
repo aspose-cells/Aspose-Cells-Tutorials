@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeta med teckensnitt i Excel
 
 ## Introduktion
@@ -73,11 +67,3 @@ Lär dig steg för steg hur du bäddar in teckensnitt i Excel-filer när du expo
 ### [Hur du kopierar teckensnitt från en Excel-cell till en TextBox – Steg‑för‑steg‑guide](./how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/)
 Lär dig hur du enkelt kopierar teckensnitt från en Excel-cell till en TextBox med Aspose.Cells för .NET i denna steg‑för‑steg‑guide.
 ### [Applicera fet stil på en textruta – steg‑för‑steg C#‑guide](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

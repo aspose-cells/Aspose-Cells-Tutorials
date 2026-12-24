@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में एकल पंक्ति की प्रतिलिपि कैसे बनाएँ
 
 ## परिचय
@@ -170,11 +163,3 @@ A5: बड़ी फ़ाइलें और जटिल ऑपरेशन �
 - **सहयता मंच**: [Aspose.Cells फ़ोरम](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java की अपनी समझ को गहरा करने और अपने अनुप्रयोगों में Excel हेरफेर की पूरी क्षमता को अनलॉक करने के लिए इन संसाधनों का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

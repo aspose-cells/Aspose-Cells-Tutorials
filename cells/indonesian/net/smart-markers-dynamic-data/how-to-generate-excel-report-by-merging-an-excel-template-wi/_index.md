@@ -80,10 +80,6 @@ title: Cara menghasilkan laporan Excel dengan menggabungkan templat Excel dengan
 url: /id/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghasilkan laporan Excel dengan menggabungkan templat Excel menggunakan Smart Markers
 
 Jika Anda perlu **menghasilkan laporan Excel** dari workbook yang dapat digunakan kembali, Smart Markers memungkinkan Anda menggabungkan data dengan cepat dan dapat diandalkan. Dengan menggunakan pendekatan **menggabungkan templat Excel**, Anda memisahkan tata letak dari logika bisnis, dan templat yang sama dapat melayani puluhan laporan.
@@ -259,8 +255,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Aspose Cells Smart Markers: Load Excel Template & Generate Excel from Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells Smart Markers: Generate Excel from Model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

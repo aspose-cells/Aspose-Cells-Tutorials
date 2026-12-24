@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác tệp Excel với Aspose.Cells .NET: Tạo luồng và chèn hàng
 
 Trong thế giới dữ liệu ngày nay, xử lý các tệp Excel theo chương trình là một nhiệm vụ phổ biến mà nhiều nhà phát triển gặp phải. Cho dù bạn đang tự động hóa báo cáo hay tích hợp hệ thống, việc quản lý hiệu quả các tài liệu Excel có thể là một thách thức nếu không có các công cụ phù hợp. Hướng dẫn này sẽ hướng dẫn bạn cách tận dụng thư viện Aspose.Cells for .NET mạnh mẽ để tạo luồng tệp và chèn các hàng có tùy chọn định dạng vào tệp Excel.
@@ -208,12 +201,3 @@ Hãy thử áp dụng các giải pháp này vào dự án của bạn và xem s
 - **Mua & Dùng thử**: Truy cập các tùy chọn cấp phép khác nhau thông qua [Mua Aspose](https://purchase.aspose.com/buy) Và [Dùng thử miễn phí](https://releases.aspose.com/cells/net/).
 
 Để được hỗ trợ thêm, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9). Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

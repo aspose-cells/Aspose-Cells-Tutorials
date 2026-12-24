@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में Excel फ़ाइल हैंडलिंग में महारत हासिल करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -175,11 +168,3 @@ A5: हाँ, Aspose.Cells .NET फ्रेमवर्क और .NET को�
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 यह मार्गदर्शिका आपको अपनी परियोजनाओं में .NET के लिए Aspose.Cells का प्रभावी ढंग से उपयोग करने के ज्ञान से लैस करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

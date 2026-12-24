@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel'deki Hücreleri Nasıl Ayırırsınız: Adım Adım Kılavuz
 
 ## giriiş
@@ -151,11 +144,3 @@ E-tablo yönetimi becerilerinizi bir üst seviyeye taşımaya hazır mısınız?
 - **Geçici Lisans**: Uzun süreli testler için geçici bir lisans edinin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzla, Aspose.Cells'i kullanarak Java'da Excel işlemlerini halletmek için gereken donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

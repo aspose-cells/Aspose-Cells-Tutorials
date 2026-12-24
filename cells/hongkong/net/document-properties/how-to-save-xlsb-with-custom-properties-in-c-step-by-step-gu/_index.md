@@ -20,10 +20,6 @@ title: 如何在 C# 中儲存帶有自訂屬性的 XLSB – 步驟指南
 url: /zh-hant/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存 XLSB 並加入自訂屬性 – 步驟指南
 
 有沒有想過 **如何儲存 XLSB** 同時在工作表上保留額外的中繼資料？你並非唯一有此需求的人。在許多企業情境下，你需要一個二進位的 Excel 檔案，同時攜帶自己的鍵/值對——例如合約編號、處理旗標或版本標籤。
@@ -227,8 +223,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 試試這些想法，你將迅速成為團隊中 Excel 自動化的首選人物。有任何問題或特殊情境，請在下方留言，祝編程愉快！
 
 ![如何儲存帶有自訂屬性的 XLSB](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

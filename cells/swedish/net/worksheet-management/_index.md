@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-kalkylbladshantering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -157,11 +151,3 @@ Lär dig hur du använder Aspose.Cells för .NET för att dela upp kalkylbladsru
 
 ### [Hur du använder SmartMarkerProcessor – Byt namn på ett befintligt blad i Excel](./how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/)
 Lär dig hur du med SmartMarkerProcessor byter namn på ett befintligt kalkylblad i en Excel-fil med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

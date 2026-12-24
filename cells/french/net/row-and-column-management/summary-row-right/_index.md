@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une ligne récapitulative à droite avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -94,11 +88,3 @@ Aspose.Cells peut fonctionner avec différents formats Excel, notamment XLS, XLS
 Vous pouvez obtenir de l'aide en visitant le [Forum d'assistance Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Puis-je créer des graphiques avec Aspose.Cells ?
 Absolument ! Aspose.Cells permet de créer une large gamme de graphiques, vous permettant de visualiser efficacement vos données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

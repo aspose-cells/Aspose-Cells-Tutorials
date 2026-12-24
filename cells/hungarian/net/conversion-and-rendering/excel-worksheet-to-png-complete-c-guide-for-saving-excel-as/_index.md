@@ -31,10 +31,6 @@ title: Excel munkalap PNG-be – Teljes C# útmutató az Excel képként mentés
 url: /hu/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalap PNG‑ként – Teljes C# útmutató az Excel képként mentéséhez
 
 Gondolkodtál már azon, hogyan lehet egy **excel worksheet to png**-t készíteni képernyőmentés nélkül? Nem vagy egyedül. Sok fejlesztőnek szüksége van a **save excel as image** funkcióra jelentésekhez, e‑mail mellékletekhez vagy API válaszokhoz, és a C#‑ban programozott megoldás sokkal tisztább, mint a vágólapgal bajlódni.
@@ -230,8 +226,3 @@ Van kérdésed vagy különleges esetekbe ütközöl? Hagyj egy megjegyzést al�
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

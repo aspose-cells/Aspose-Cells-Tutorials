@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين وقت حساب Excel باستخدام الخيارات المتكررة في Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -188,11 +181,3 @@ Aspose.Cells هي مكتبة لإدارة ملفات Excel برمجيًا في �
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا البرنامج التعليمي، ستكون جاهزًا تمامًا لإجراء حسابات Excel بكفاءة باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

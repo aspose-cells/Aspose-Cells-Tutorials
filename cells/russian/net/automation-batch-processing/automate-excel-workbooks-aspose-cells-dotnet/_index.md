@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная автоматизация рабочих книг Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -200,11 +193,3 @@ A5: Исследуйте [Документация Aspose](https://reference.asp
 - **Форум поддержки**: [Присоединяйтесь к форуму сообщества Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь с Aspose.Cells для .NET и расширьте свои возможности автоматизации Excel уже сегодня.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

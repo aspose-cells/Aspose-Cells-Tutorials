@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare commenti sugli oggetti elenco di Excel utilizzando Aspose.Cells per Java
 
 Nell'ambito della gestione dei dati, annotare efficacemente i fogli di calcolo è essenziale per la chiarezza e la collaborazione. Se hai riscontrato difficoltà nell'aggiungere commenti direttamente a oggetti specifici all'interno di una cartella di lavoro di Excel utilizzando Java, questa guida ti sarà d'aiuto. Esploreremo come impostare commenti per oggetti tabella o elenco in un foglio di lavoro di Excel con Aspose.Cells per Java, la tua soluzione completa per manipolazioni avanzate di Excel.
@@ -171,11 +164,3 @@ Congratulazioni! Hai imparato come impostare commenti sugli oggetti elenco di Ex
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse mentre prosegui il tuo viaggio con Aspose.Cells per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

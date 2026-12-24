@@ -24,10 +24,6 @@ title: 'एक्सेल में टेम्पलेट डेटा ब�
 url: /hi/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में टेम्प्लेट डेटा बाइंडिंग – C# के साथ टेम्प्लेट्स को पॉप्युलेट करें
 
 क्या आपने कभी **टेम्प्लेट डेटा बाइंडिंग** को Excel में अनंत VBA लूप लिखे बिना करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को कोड से Excel रिपोर्ट भरनी पड़ती है, खासकर जब लेआउट पहले से डिज़ाइन किया गया हो, तो वे अटक जाते हैं। अच्छी खबर? कुछ ही C# लाइनों से आप एक Excel टेम्प्लेट को पॉप्युलेट कर सकते हैं, Excel रिपोर्टिंग को ऑटोमेट कर सकते हैं, और सेकंडों में टेम्प्लेट से रिपोर्ट जेनरेट कर सकते हैं।
@@ -252,8 +248,3 @@ Smart Markers सेल के मौजूदा नंबर फ़ॉर्�
 कोई सवाल या जटिल केस है? नीचे कमेंट करें, और हैप्पी कोडिंग! 
 
 ![टेम्प्लेट डेटा बाइंडिंग का उदाहरण Excel में](https://example.com/images/template-data-binding.png "टेम्प्लेट डेटा बाइंडिंग का उदाहरण Excel में")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

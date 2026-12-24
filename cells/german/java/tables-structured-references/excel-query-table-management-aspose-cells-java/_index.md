@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Excel-Abfragetabellenverwaltung mit Aspose.Cells in Java
 
 Die effiziente Verwaltung von Abfragetabellen in Excel-Dateien ist für Entwickler, die mit dynamischen Datenquellen arbeiten oder die Berichterstellung automatisieren, von entscheidender Bedeutung. Dieses Tutorial führt Sie durch das Lesen und Schreiben von Excel-Abfragetabellen mit Aspose.Cells für Java und verbessert Ihre Datenverwaltungsfähigkeiten.
@@ -199,11 +192,3 @@ Sie haben nun gelernt, wie Sie Excel-Abfragetabellen mit Aspose.Cells für Java 
 - **Temporäre Lizenz:** Erhalten Sie es über [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Viel Spaß beim Programmieren und beim Verwalten von Excel-Daten wie ein Profi mit Aspose.Cells für Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

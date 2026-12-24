@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีเปิดใช้งานการแสดงตัวอย่างการแบ่งหน้าใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -192,11 +185,3 @@ workbook.save(dataDir + "PageBreakPreview_out.xls");
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** ทดสอบคุณสมบัติต่างๆ ด้วยการทดลองใช้ฟรีหรือใบอนุญาตชั่วคราวได้ที่ [ลิงค์นี้](https://releases.aspose.com/cells/java/)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะสามารถใช้ Aspose.Cells สำหรับ Java เพื่อเปิดใช้งานการแสดงตัวอย่างการแบ่งหน้าได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

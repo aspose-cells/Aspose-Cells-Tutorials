@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare la copia di forme tra fogli di lavoro utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -226,11 +219,3 @@ Per ulteriori approfondimenti, visita la documentazione sul loro [sito web uffic
 4. **Aspose.Cells può gestire forme complesse come immagini e grafici?**
    
    Sì, supporta la copia di un'ampia gamma di forme, tra cui immagini, grafici e caselle di testo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

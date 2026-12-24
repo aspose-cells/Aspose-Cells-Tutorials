@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη κρυφών δεικτών γραμμών μετά την ανανέωση του αυτόματου φίλτρου στο Excel
 
 ## Εισαγωγή
@@ -138,11 +132,3 @@ Console.WriteLine("GetAllHiddenRowsIndicesAfterRefreshingAutoFilter executed suc
 
 ### Πού μπορώ να βρω την τεκμηρίωση για το Aspose.Cells;
 Η πλήρης τεκμηρίωση είναι διαθέσιμη [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

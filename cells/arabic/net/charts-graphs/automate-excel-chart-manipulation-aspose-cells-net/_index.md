@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة معالجة مخططات Excel باستخدام Aspose.Cells .NET: دليل شامل
 
 ## مقدمة
@@ -173,12 +166,3 @@ A5: قم بالتحسين من خلال معالجة البيانات الضرو
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 انغمس في هذه الموارد لتعميق فهمك وتحسين تطبيقاتك مع Aspose.Cells. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

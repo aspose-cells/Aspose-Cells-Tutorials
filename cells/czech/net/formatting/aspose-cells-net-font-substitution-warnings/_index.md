@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat varování o nahrazování písem pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -159,12 +152,3 @@ Jste připraveni začít? Zkuste toto řešení implementovat ve svém dalším 
 - **Bezplatná zkušební verze:** Prozkoumejte funkce s [bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** Získat [dočasná licence](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** Získejte pomoc na [Fórum Aspose](https://forum.aspose.com/c/cells/) pro další pomoc a diskuzi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

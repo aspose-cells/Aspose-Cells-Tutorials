@@ -58,10 +58,6 @@ title: Lưu Workbook dưới dạng CSV – Hướng dẫn đầy đủ xuất E
 url: /vi/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng CSV – Hướng dẫn đầy đủ để Xuất Excel sang CSV trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save workbook as CSV** mà không mất độ chính xác? Có thể bạn đã thử kéo một tệp Excel vào trình soạn thảo văn bản và kết quả là các số bị biến dạng. Sự bực bội đó là thực tế, đặc biệt khi bạn cần giữ nguyên ký hiệu khoa học cho các phân tích downstream. Trong hướng dẫn này, chúng tôi sẽ đi qua các bước chính xác để **export Excel to CSV** bằng C#, cấu hình đầu ra sao cho các số giữ độ chính xác năm chữ số có nghĩa, và trả lời câu hỏi “how to save Excel as CSV” một lần và mãi mãi.
@@ -269,8 +265,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tải và Lưu Excel CSV với Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Tải và Lưu Excel CSV](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Cắt và Lưu CSV](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Skapa Excel-arbetsbok i C# – Använd anpassat talformat
 url: /sv/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok i C# – Använd anpassat talformat
 
 Att skapa en Excel-arbetsbok i C# är enklare än du tror. I den här guiden går vi igenom hur du applicerar ett anpassat talformat, formaterar en cell i vetenskaplig notation, sätter cellstilen programatiskt och slutligen sparar arbetsboken till en xlsx‑fil.
@@ -230,8 +226,3 @@ Vi har precis **create excel workbook** från grunden, **apply custom number for
 - [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Skapa och spara Excel-arbetsbok Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Skapa och spara Excel-arbetsbok PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

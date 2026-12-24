@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 축 및 단위 사용자 지정
 
 ## 소개
@@ -33,11 +27,3 @@ Excel의 기본 축 설정 때문에 답답했던 적이 있으신가요? 여러
 Aspose.Cells for .NET을 사용하여 Excel에서 차트 축의 자동 단위를 전문가처럼 처리하는 방법을 배워보세요! 단계별 튜토리얼이 포함되어 있습니다.
 ### [차트 계산 후 축 레이블 읽기](./read-axis-labels-after-calculating-chart/)
 Aspose.Cells for .NET으로 잠재력을 발휘하세요. 자세한 단계별 가이드를 통해 차트 축 레이블을 쉽게 읽는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

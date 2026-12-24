@@ -59,10 +59,6 @@ title: Parse Date with Locale in Java – Complete Step‑by‑Step Guide
 url: /java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Date with Locale in Java – Complete Step‑by‑Step Guide
 
 Ever needed to **parse date with locale** in Java but weren’t sure which classes to reach for? You’re not alone—dealing with non‑Gregorian calendars or regional formats can feel like decoding a secret language. In this tutorial we’ll walk through a real‑world example: turning a Japanese era string like `R5/04/01` into a standard Gregorian `2023‑04‑01` `Date` object. By the end you’ll have a reusable pattern for any locale‑specific date format.
@@ -243,17 +239,10 @@ Next steps? Try swapping the `JapaneseChronology` for `ThaiBuddhistChronology` o
 
 Got a tricky locale or an unexpected parsing error? Drop a comment below, and let’s troubleshoot together. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

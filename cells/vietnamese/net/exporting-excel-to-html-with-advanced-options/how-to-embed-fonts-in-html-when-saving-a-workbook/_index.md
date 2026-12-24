@@ -46,10 +46,6 @@ title: Cách nhúng phông chữ vào HTML khi lưu sổ làm việc
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ vào HTML khi lưu một workbook
 
 Nếu bạn cần **how to embed fonts in HTML** khi xuất một bảng tính, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Dù bạn đang xây dựng một cổng báo cáo hay một giao diện phân tích phía khách hàng, việc nhúng phông chữ đảm bảo rằng HTML được hiển thị trông giống hệt workbook gốc, bất kể phông chữ đã cài đặt trên máy người xem.
@@ -290,8 +286,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách nhúng phông chữ vào HTML – Hướng dẫn C# đầy đủ](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Cách xuất Excel sang HTML – Hướng dẫn từng bước](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Cách nhúng phông chữ vào PDF – Lưu workbook dưới dạng PDF trong C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

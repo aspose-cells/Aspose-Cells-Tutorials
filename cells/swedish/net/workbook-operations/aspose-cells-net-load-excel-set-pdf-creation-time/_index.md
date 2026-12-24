@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells: Ladda Excel och ställ in PDF-skapningstid
 
 ## Introduktion
@@ -172,11 +165,3 @@ Utforska ytterligare funktioner i Aspose.Cells genom att fördjupa dig i diagram
 - **Köpa:** Skaffa en licens genom [Aspose köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens:** Testa Aspose.Cells gratis på [Aspose Gratis Provperiod](https://releases.aspose.com/cells/net/) och ansöka om ett tillfälligt körkort från [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** Gå med i gemenskapen på [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

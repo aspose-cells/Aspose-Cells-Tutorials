@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat vložený soubor Mol ze sešitu
 
 ## Zavedení
@@ -99,11 +93,3 @@ Ano, pokud Aspose.Cells daný formát souboru podporuje.
 Rozhodně! Tento proces můžete automatizovat umístěním kódu do naplánované úlohy nebo skriptu.
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Můžete se podívat na [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro více podrobností a příkladů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

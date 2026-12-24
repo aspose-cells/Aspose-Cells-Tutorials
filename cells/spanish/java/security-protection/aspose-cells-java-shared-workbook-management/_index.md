@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando libros de trabajo compartidos en Java con Aspose.Cells
 
 ## Introducción
@@ -148,11 +141,3 @@ A5: Sí, se integra bien con marcos populares como Spring y Hibernate.
 - **Prueba gratuita**: [Prueba gratuita de Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Licencia temporal**: [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

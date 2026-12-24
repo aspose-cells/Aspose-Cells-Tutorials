@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import dat do Excelu s formátováním vlastního vzoru čísel databáze
 
 ## Zavedení
@@ -170,11 +164,3 @@ Aspose.Cells podporuje řadu formátů včetně XLSX, XLS, CSV, PDF a mnoha dal�
 
 ### Kde mohu najít další podporu?  
 Pokud potřebujete pomoc, navštivte jejich [fórum podpory](https://forum.aspose.com/c/cells/9) o pomoc od komunity a odborníků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

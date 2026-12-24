@@ -32,10 +32,6 @@ title: 如何在 Java 中使用 Aspose.Cells 复制数据透视表
 url: /zh/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Cells 复制数据透视表
 
 如果您需要 **复制数据透视表** 从一个工作簿到另一个工作簿，本指南将向您展示在 Java 中的完整操作方法。无论是构建报表引擎还是迁移数据，您都可以看到一种可靠的方式来保留数据透视表的缓存、字段和格式。
@@ -186,8 +182,3 @@ System.out.println("Destination fields: " + destPt.getFields().size());
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [How to copy a pivot table between worksheets in Java](/cells/english/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/)
 - [How to copy pivot table to a new workbook in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

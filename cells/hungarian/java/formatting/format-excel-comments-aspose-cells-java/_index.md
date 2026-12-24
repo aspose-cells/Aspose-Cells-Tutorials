@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel megjegyzésformázás elsajátítása Aspose.Cells használatával Java-ban
 
 ## Bevezetés
@@ -202,12 +195,3 @@ Ha bármilyen kérdése van, vagy segítségre van szüksége, látogassa meg a 
 
 **3. Hogyan kezelhetem hatékonyan a nagyméretű Excel fájlokat?**
 - Optimalizálja a memóriahasználatot és az adatszerkezeteket a teljesítményszempontok részben leírtak szerint.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

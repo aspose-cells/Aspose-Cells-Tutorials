@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes sor magasságának beállítása Excelben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Természetesen! Beállíthatod az egyes sorok magasságát a `Cells.SetRowHeight
 Igen, az Aspose.Cells bármilyen .NET keretrendszerben használható, így sokoldalúan használható különféle alkalmazási forgatókönyvekben.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Segítséget kérhetsz vagy kérdéseket tehetsz fel a [Aspose Fórum](https://forum.aspose.com/c/cells/9) dedikált a Cells felhasználóknak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

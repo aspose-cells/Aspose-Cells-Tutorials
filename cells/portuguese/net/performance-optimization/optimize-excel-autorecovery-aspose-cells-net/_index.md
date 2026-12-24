@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize as configurações de recuperação automática da pasta de trabalho com Aspose.Cells para .NET
 
 ## Introdução
@@ -139,11 +132,3 @@ A5: Visita [Fórum de suporte da Aspose](https://forum.aspose.com/c/cells/9) par
 - **Baixe o Aspose.Cells:** Obtenha a versão mais recente em [Página de lançamento da Aspose](https://releases.aspose.com/cells/net/).
 - **Compra e Licenciamento:** Para acesso total, visite [Página de compras da Aspose](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária:** Comece com um teste gratuito ou obtenha uma licença temporária em [Página de licenciamento da Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

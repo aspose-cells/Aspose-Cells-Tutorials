@@ -49,10 +49,6 @@ title: Chuyển đổi Excel sang HTML trong C# – Hướng dẫn toàn diện
 url: /vi/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Excel sang HTML trong C# – Hướng dẫn toàn diện
 
 Bạn đã bao giờ cần **chuyển đổi Excel sang HTML** trong một ứng dụng .NET nhưng không biết bắt đầu từ đâu? Bạn không đơn độc—nhiều nhà phát triển gặp phải rào cản này khi muốn hiển thị dữ liệu bảng tính trên trang web mà không phải tải các thư viện phía client nặng.  
@@ -250,8 +246,3 @@ Hãy thử—thay đổi tệp đầu vào, điều chỉnh `HtmlSaveOptions`, v
 - [Cách chuyển đổi tệp Excel sang HTML bằng Aspose.Cells cho .NET&#58; Ẩn nội dung chồng lên](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Chuyển đổi Excel sang HTML với Tooltip bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Chuyển đổi HTML sang Excel bằng Aspose.Cells .NET&#58; Hướng dẫn toàn diện](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

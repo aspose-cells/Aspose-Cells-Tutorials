@@ -20,10 +20,6 @@ title: WRAPCOLS の使い方：C# で二列レイアウトを作成する
 url: /ja/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WRAPCOLS の使い方: C# で 2 列レイアウトを作成する
 
 Excel 風のワークシート内で手早く 2 列表示が必要なとき、**WRAPCOLS の使い方**を疑問に思ったことはありませんか？ あなただけではありません。生成されたリストを各セルごとにループを書かずにきれいな列に分割しようとして壁にぶつかる開発者は多いです。良いニュースは、`WRAPCOLS` 関数を使えば、`A1` に単一の数式を入れるだけで、Excel（または互換エンジン）が重い処理をやってくれます。
@@ -227,8 +223,3 @@ namespace WrapColsDemo
 - レイアウト構築後に **CSV へエクスポート** して、下流処理に利用する。
 
 ぜひ試してみて、列数を調整し、どれだけ迅速に複雑なスプレッドシートをプロトタイプできるか体感してください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

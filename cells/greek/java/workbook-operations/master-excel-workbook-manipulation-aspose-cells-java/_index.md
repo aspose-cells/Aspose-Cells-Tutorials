@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Χειρισμός βιβλίου εργασίας Master Excel σε Java με Aspose.Cells
 
 ## Εισαγωγή
@@ -237,11 +230,3 @@ public class SaveWorkbook {
 
 1. **Πώς μπορώ να εγκαταστήσω το Aspose.Cells για Java;**
    - Χρησιμοποιήστε το Maven ή το Gradle για να το συμπεριλάβετε στο έργο σας απευθείας από το αποθετήριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

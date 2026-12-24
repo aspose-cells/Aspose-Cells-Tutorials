@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So gruppieren Sie Pivot-Felder in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -183,11 +176,3 @@ Bereit für den nächsten Schritt? Entdecken Sie weitere Funktionen von Aspose.C
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells und schöpfen Sie das volle Potenzial Ihrer Excel-Daten aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

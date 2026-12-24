@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างการตรวจสอบข้อมูลแบบกำหนดเอง
-
 
 ## การแนะนำ
 
@@ -114,11 +107,3 @@ workbook.save("CustomDataValidation.xlsx");
 ### Aspose.Cells สำหรับ Java ทำงานกับไฟล์ Excel ในรูปแบบที่แตกต่างกันได้หรือไม่
 
 ใช่ Aspose.Cells สำหรับ Java รองรับรูปแบบไฟล์ Excel หลากหลาย รวมถึง XLS, XLSX, XLSM และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

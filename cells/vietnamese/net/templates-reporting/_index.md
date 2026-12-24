@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mẫu Excel & Tạo báo cáo
 
 ## Giới thiệu
@@ -89,11 +83,3 @@ Hướng dẫn chi tiết cách tạo tệp Excel từ mẫu sử dụng C# và 
 
 ### [Cách điền dữ liệu vào mẫu Excel và tạo nhiều sheet với Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Hướng dẫn chi tiết cách tự động điền dữ liệu vào mẫu Excel và tạo nhiều sheet bằng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

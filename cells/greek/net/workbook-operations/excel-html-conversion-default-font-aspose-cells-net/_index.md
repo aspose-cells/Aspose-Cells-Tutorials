@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την προεπιλεγμένη ρύθμιση γραμματοσειράς στη μετατροπή Excel σε HTML με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -182,11 +175,3 @@ cell.SetStyle(st);
 - **Αγορά**: [Αγοράστε το Aspose.Cells](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δοκιμαστική λήψη](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτηση Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: how to format currency in a Grid Column – Step‑by‑Step Guide
 url: /net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to format currency in a Grid Column – Complete Programming Tutorial
 
 Ever wondered **how to format currency** in a grid column without pulling your hair out? You're not the only one. When you stare at a plain number like `1234.5` and wish it would magically appear as `$1,234.50`, the answer is usually just a few lines of configuration.  
@@ -227,8 +223,3 @@ If you’re ready to take this further, try:
 
 - **Dynamic cultures** – switch the format string based on the user’s locale.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

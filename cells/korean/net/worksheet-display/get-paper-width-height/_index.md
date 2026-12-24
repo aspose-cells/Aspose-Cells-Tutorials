@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 인쇄를 위한 용지 너비 및 높이 가져오기
 
 ## 소개
@@ -91,12 +85,3 @@ Aspose.Cells는 기능을 체험해 볼 수 있는 체험판을 제공합니다.
 Aspose.Cells는 A2, A3, A4, Letter 등 다양한 용지 크기를 지원합니다.
 ### Aspose.Cells에 대한 추가 리소스나 지원은 어디에서 찾을 수 있나요?
 확인할 수 있습니다 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회의 도움과 [선적 서류 비치](https://reference.aspose.com/cells/net/) 튜토리얼과 참고 자료를 보려면 여기를 클릭하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

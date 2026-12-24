@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschung der Excel-Druckoptionen mit Aspose.Cells .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -215,11 +208,3 @@ A: Ja, rufen Sie einfach das gewünschte Arbeitsblatt auf und wenden Sie die Dru
 
 **F: Wie verarbeite ich große Excel-Dateien mit Aspose.Cells?**
 A: Teilen Sie Verarbeitungsaufgaben auf oder erhöhen Sie die Systemressourcen, um größere Dateien effektiv zu verwalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

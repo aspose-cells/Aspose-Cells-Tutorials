@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้คุณสมบัติเอกสาร Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ในโลกปัจจุบันที่ขับเคลื่อนด้วยข้อมูล การจัดการคุณสมบัติของเอกสารใน Excel สามารถปรับปรุงการจัดระเบียบและการเข้าถึงได้อย่างมาก บทช่วยสอนนี้จะสอนวิธีการเพิ่มและดึงคุณสมบัติเอกสารที่กำหนดเองโดยใช้ **Aspose.Cells สำหรับ .NET**—ไลบรารีทรงพลังที่ออกแบบมาเพื่อปรับปรุงความสามารถในการจัดการไฟล์ Excel ของคุณ
@@ -176,11 +169,3 @@ A5: แม้ว่าคู่มือนี้จะเน้นที่ค�
 - **สนับสนุน**:เข้าร่วม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) สำหรับการสนับสนุนและคำแนะนำจากชุมชน
 
 เมื่อคุณเชี่ยวชาญความสามารถเหล่านี้แล้ว คุณจะมีความพร้อมในการจัดการงานการจัดการไฟล์ Excel ขั้นสูงโดยใช้ Aspose.Cells ร่วมกับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

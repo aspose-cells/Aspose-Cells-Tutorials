@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń plik Excela
 
 ## Wstęp
@@ -45,8 +39,6 @@ Jednym z najlepszych sposobów zrozumienia dowolnej technologii jest zagłębien
 
 Podsumowując, świat Aspose.Cells dla .NET jest bogaty i różnorodny, pełen możliwości udoskonalenia zadań związanych z programem Excel. Dzięki naszym kompleksowym samouczkom znajdziesz wszystko, czego potrzebujesz, aby udoskonalić swoje umiejętności, zautomatyzować procesy i zapewnić bezpieczeństwo danych. Na co więc czekasz? Zanurz się w naszych zasobach, zapoznaj się z każdym samouczkiem i zmień sposób, w jaki pracujesz z programem Excel już dziś! Jeśli poczujesz ciekawość, nie zapomnij [czytaj więcej](./protect-excel-worksheet/) o konkretnych funkcjonalnościach, aby jeszcze bardziej poszerzyć swoją wiedzę.
 
-
-
 ## Samouczki 
 | Tytuł | Opis |
 | --- | --- |
@@ -59,11 +51,3 @@ Podsumowując, świat Aspose.Cells dla .NET jest bogaty i różnorodny, pełen m
 | [Chroń określone komórki w arkuszu kalkulacyjnym programu Excel](./protect-specific-cells-in-a-excel-worksheet/) | Dowiedz się, jak chronić określone komórki w arkuszu kalkulacyjnym programu Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego samouczka krok po kroku. |  
 | [Chroń określoną kolumnę w arkuszu kalkulacyjnym programu Excel](./protect-specific-column-in-excel-worksheet/) | Dowiedz się, jak skutecznie chronić określone kolumny w programie Excel za pomocą Aspose.Cells for .NET, aby mieć pewność, że Twoje dane pozostaną bezpieczne i niezmienne. |  
 | [Chroń konkretny wiersz w arkuszu kalkulacyjnym programu Excel](./protect-specific-row-in-excel-worksheet/) | Dowiedz się, jak chronić określone wiersze w arkuszach kalkulacyjnych programu Excel za pomocą Aspose.Cells dla .NET. Przewodnik krok po kroku dostosowany do potrzeb programistów. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

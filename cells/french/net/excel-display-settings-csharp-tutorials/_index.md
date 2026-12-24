@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètres d'affichage Excel
 
 ## Introduction
@@ -69,11 +63,3 @@ Trouver l'approche qui vous convient le mieux est essentiel. Plongez dans les tu
 | [Aperçu du saut de page de la feuille de calcul](./page-break-preview-of-worksheet/) | Apprenez à utiliser Aspose.Cells pour .NET pour activer les aperçus de saut de page dans les feuilles de calcul Excel grâce à un didacticiel simple étape par étape. |  
 | [Supprimer les volets de la feuille de calcul](./remove-panes-of-worksheet/) Découvrez comment supprimer sans effort des volets d'une feuille de calcul Excel à l'aide d'Aspose.Cells pour .NET avec notre guide étape par étape. |  
 | [Diviser les volets de la feuille de calcul](./split-panes-of-worksheet/) | Apprenez à diviser les volets d'une feuille de calcul dans Aspose.Cells pour .NET grâce à notre guide étape par étape. Améliorez la navigation dans vos fichiers Excel grâce à ce tutoriel simple. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /it/java/cell-operations/
 weight: 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Testo a Numeri Excel – Tutorial di Manipolazione delle Celle per Aspose.Cells Java
 
 I nostri tutorial sulle operazioni delle celle ti offrono indicazioni pratiche e concrete per lavorare con i fogli di calcolo Excel in Java. Che tu abbia bisogno di **convertire testo in numeri Excel**, recuperare dati Excel in Java, inserire più righe in Java, impostare la larghezza della colonna in Java, o tradurre un indice di cella in nome, troverai esempi passo‑a‑passo che mostrano esattamente come realizzare ogni attività con Aspose.Cells per Java. Ogni guida include codice Java pronto all'uso, consigli sulle migliori pratiche e scenari reali, così potrai creare soluzioni di fogli di calcolo robuste rapidamente.
@@ -44,7 +38,6 @@ I nostri tutorial sulle operazioni delle celle ti offrono indicazioni pratiche e
 ### [Recupera data e ora da una cella in Java Excel – Guida completa](./get-datetime-from-cell-in-java-excel-complete-guide/)
 Scopri come estrarre data e ora da una cella Excel usando Aspose.Cells per Java, con esempi di codice completi.
 
-
 ### [Come Recuperare Dati dalle Celle Excel usando Aspose.Cells Java&#58; Guida Completa](./aspose-cells-java-data-retrieval-excel/)
 
 ### [Come Impostare una Cella Attiva in Excel usando Aspose.Cells per Java&#58; Guida Completa](./aspose-cells-java-set-active-cell-excel/)
@@ -67,7 +60,6 @@ Migliora la gestione dei dati Excel basata su Java con Aspose.Cells. Impara a us
 ### [Automazione Excel con Aspose.Cells per Java&#58; Inserire HTML nelle Celle per Report Avanzati](./excel-automation-aspose-cells-java-html-cells/)
 ### [Convertire la cella in stringa in Java – Guida completa all'esportazione](./convert-cell-to-string-in-java-complete-export-guide/)
 Scopri come trasformare il contenuto di una cella Excel in una stringa con Aspose.Cells per Java e gestire l'esportazione dei dati.
-
 
 ### [Inserire più Righe in Excel usando Aspose.Cells Java&#58; Guida Completa](./excel-automation-aspose-cells-java-insert-multiple-rows/)
 
@@ -99,11 +91,3 @@ Guida completa per creare un workbook Excel e inserire una data in una cella con
 **Ultimo Aggiornamento:** 2026-02-19  
 **Testato Con:** Aspose.Cells for Java (latest release)  
 **Autore:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

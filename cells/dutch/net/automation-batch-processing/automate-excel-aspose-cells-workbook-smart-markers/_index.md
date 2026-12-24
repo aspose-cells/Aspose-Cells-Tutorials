@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-werkmappen met Aspose.Cells .NET: gebruik slimme markeringen voor efficiënte gegevensverwerking
 ## Invoering
 Moe van handmatige, repetitieve Excel-taken? Stroomlijn je workflow met Aspose.Cells voor .NET. Deze handleiding begeleidt je bij het instellen en automatiseren van werkmappen met behulp van slimme markeringen om tijd te besparen en fouten te verminderen.
@@ -142,11 +135,3 @@ A5: Hoewel veelzijdig, kan het beperkingen hebben vanwege de compatibiliteit met
 - **Gratis proefperiode**: [Aan de slag met de gratis versie](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

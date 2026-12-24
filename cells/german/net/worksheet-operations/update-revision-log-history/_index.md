@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualisieren des Revisionsprotokollverlaufs in der freigegebenen Arbeitsmappe
 
 ## Einführung
@@ -95,12 +89,3 @@ Ja! Sie können eine kostenlose Testversion erhalten, um die Funktionen zu teste
 Wenn Sie Hilfe benötigen, besuchen Sie die [Aspose.Cells-Forum](https://forum.aspose.com/c/cells/9).
 ### Wie kaufe ich Aspose.Cells?
 Sie können es sicher kaufen [Hier](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,12 +56,6 @@ url: /ja/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java を使用したチャートの PNG へのエクスポート
 
 ## はじめに
@@ -254,19 +248,11 @@ A: PNG、JPEG、BMP、TIFF が完全にサポートされており、ロスレ�
 **テスト環境:** Aspose.Cells 25.3 for Java  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Cells Java を使用して Excel チャートを SVG にエクスポートする方法](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel チャートを PDF にエクスポートする方法：カスタムページサイズガイド](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Aspose.Cells Java でテーマカラーを使用して Excel チャートをカスタマイズする方法](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

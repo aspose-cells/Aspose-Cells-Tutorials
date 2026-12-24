@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Znajdź i zarządzaj komórkami formuł w programie Excel za pomocą Aspose.Cells dla .NET
 
 Witamy w naszym kompleksowym przewodniku dotyczącym korzystania z Aspose.Cells dla .NET. Odkryj, jak ta potężna biblioteka może pomóc Ci programowo manipulować plikami Excela, zwłaszcza podczas pracy z dużymi zestawami danych i złożonymi formułami.
@@ -119,11 +112,3 @@ W celu dalszych eksploracji:
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) 
 
 Zacznij usprawniać przetwarzanie plików Excel dzięki Aspose.Cells dla .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

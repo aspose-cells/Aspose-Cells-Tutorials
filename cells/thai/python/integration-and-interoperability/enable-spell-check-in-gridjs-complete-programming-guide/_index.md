@@ -60,10 +60,6 @@ title: เปิดใช้งานการตรวจสอบการส�
 url: /th/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดการตรวจสอบการสะกดใน GridJs – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยสงสัย **how to enable spell check** สำหรับ worksheet ของ GridJs โดยไม่ต้องค้นหาเอกสารยาว ๆ หรือไม่? คุณไม่ได้เป็นคนเดียว ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนที่แน่นอนเพื่อเปิดการตรวจสอบการสะกด, เปิดการตรวจสอบไวยากรณ์, ตั้งค่าภาษาสำหรับการตรวจสอบการสะกด, และสุดท้ายดึง JSON การกำหนดค่าคลไอเอนท์เพื่อให้คุณสามารถตรวจสอบหรือบันทึกการตั้งค่าได้
@@ -290,8 +286,3 @@ python gridjs_helpers.py
 - [วิธีตั้งค่าภาษาในไฟล์ Excel ด้วย Aspose.Cells .NET สำหรับการสนับสนุนหลายภาษา](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [วิธีตรวจสอบการป้องกันรหัสผ่านของ Worksheet ใน Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [วิธีตรวจสอบการล็อกโครงการ VBA ในไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

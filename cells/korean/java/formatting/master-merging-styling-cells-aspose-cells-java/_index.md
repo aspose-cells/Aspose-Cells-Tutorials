@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 셀을 병합하고 스타일을 지정하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -171,12 +164,3 @@ _worksheet.autoFitRows(options);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 Excel 프로젝트에서 Aspose.Cells for Java의 강력한 기능을 활용하고 데이터를 쉽게 처리하는 방식을 혁신해보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

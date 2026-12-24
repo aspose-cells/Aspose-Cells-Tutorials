@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 管理 Excel 中的重复列
 ## 介绍
 高效地管理电子表格中的数据至关重要，尤其是在处理 Excel 文件中的重复列时。在处理重复列的同时，自动化创建工作簿、编写列名、插入数据和导出数据的过程可能颇具挑战性。幸运的是，Aspose.Cells for .NET 提供了一个强大的解决方案来简化这些任务。在本教程中，我们将探索如何使用 Aspose.Cells 创建工作簿、无缝管理数据并有效地处理重复列。
@@ -137,11 +130,3 @@ Aspose.Cells for .NET 可用于各种场景：
 - [免费试用](https://releases.aspose.com/cells/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

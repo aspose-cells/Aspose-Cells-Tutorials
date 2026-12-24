@@ -22,10 +22,6 @@ title: स्मार्ट मार्कर्स के साथ टेम
 url: /hi/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेम्प्लेट को स्मार्ट मार्कर्स के साथ कैसे लिखें – पूर्ण ट्यूटोरियल  
 
 क्या आपने कभी सोचा है **कैसे टेम्प्लेट लिखें** जो आपके डेटा के आधार पर स्वचालित रूप से विस्तारित हो? आप अकेले नहीं हैं—कई डेवलपर्स को डायनामिक Excel रिपोर्ट की जरूरत पड़ती है लेकिन उन्हें नहीं पता कि कौन सी API फीचर इस्तेमाल करें। अच्छी खबर? Aspose.Cells Smart Markers के साथ आप एक ही सेल टेम्प्लेट बना सकते हैं, हायरार्किकल डेटा बाइंड कर सकते हैं, और लाइब्रेरी आपके लिए पंक्तियों को दोहराएगी। इस गाइड में हम **पंक्तियों को दोहराने का तरीका**, **डेटा बाइंड करने का तरीका**, और यहाँ तक कि **रिपोर्ट फ़ाइलें जनरेट करने का तरीका** भी कवर करेंगे, बिना वर्कशीट्स को मैन्युअली लूप किए।
@@ -290,8 +286,3 @@ ${/Detail}";
 ---
 
 *हैप्पी कोडिंग! अगर आपको कोई समस्या आती है, तो नीचे कमेंट करें या Stack Overflow पर `aspose-cells` टैग के साथ मुझे पिंग करें। चलिए बातचीत जारी रखते हैं।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

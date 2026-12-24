@@ -54,10 +54,6 @@ title: Formatera datumkolumn i Excel – Komplett C#-guide för att exportera Da
 url: /sv/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatera datumkolumn Excel – Komplett C#‑guide för att exportera DataTable
 
 Har du någonsin behövt **format date column Excel** när du hämtar data från en databas, men cellerna fortsatte visa råa tidsstämplar? Du är inte ensam. I många affärsprogram dumpas standardexporten ett `DateTime`‑värde som `2024‑03‑15 00:00:00` och ingen vill ha den röran.  
@@ -311,8 +307,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man importerar DataTable till Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Exportera Excel‑data till DataTable med Aspose.Cells för .NET&#58; En komplett guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Exportera HTML‑strängar från Excel till DataTable med Aspose.Cells för .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

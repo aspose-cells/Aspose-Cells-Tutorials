@@ -7,12 +7,6 @@ weight: 11
 url: /net/number-and-display-formats-in-excel/customizing-display-formats-with-user-defined-numbers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Customizing Display Formats with User-Defined Numbers
 
 ## Introduction
@@ -126,12 +120,3 @@ Aspose.Cells supports many formats, including XLSX, CSV, and PDF. Simply change 
 Absolutely! You can use custom number formats to display negative numbers with different colors or symbols.
 ### Is Aspose.Cells for .NET free?
 Aspose.Cells offers a free trial, but for full functionality, you will need a valid license. You can get a [temporary license here](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

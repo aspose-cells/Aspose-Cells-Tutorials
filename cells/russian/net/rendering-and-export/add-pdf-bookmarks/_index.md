@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить закладки PDF с именованными назначениями в Aspose.Cells
 
 ## Введение
@@ -117,11 +111,3 @@ Aspose.Cells — мощная библиотека для работы с фай
 Он может работать с различными форматами, включая XLSX, XLS, CSV, PDF и многими другими.
 ### Где я могу получить помощь, если у меня возникнут проблемы?
 Вы можете найти поддержку в [Форумы Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

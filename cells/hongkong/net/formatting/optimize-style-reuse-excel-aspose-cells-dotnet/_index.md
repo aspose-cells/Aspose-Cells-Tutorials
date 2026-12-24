@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 最佳化 Excel 檔案中的樣式重複使用
 
 ## 介紹
@@ -168,11 +161,3 @@ workbook.Save(dataDir + "StyledWorkbook.xlsx");
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for .NET 實作樣式重複使用可以顯著簡化您的 Excel 檔案管理，從而更容易保持一致性和效能。造型愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเชื่อมโยงและการดำเนินการกำหนดค่า
 
 ## การแนะนำ
@@ -30,11 +24,3 @@ Aspose.Cells สำหรับ .NET นำเสนอฟังก์ชัน�
 เรียนรู้วิธีเชื่อมโยงคุณสมบัติของเอกสารกับเนื้อหาใน Excel โดยใช้ Aspose.Cells สำหรับ .NET บทช่วยสอนแบบทีละขั้นตอนสำหรับนักพัฒนา
 ### [สร้างอินสแตนซ์ GridJsOptions – กำหนดค่าตัวเลือกกริด JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 เรียนรู้วิธีสร้างอินสแตนซ์ GridJsOptions และกำหนดค่าตัวเลือกกริดใน JavaScript ด้วย Aspose.Cells
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

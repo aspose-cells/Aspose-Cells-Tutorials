@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में पावर क्वेरी फ़ॉर्मूला को कैसे अपडेट करें
 
 ### परिचय
@@ -189,11 +182,3 @@ Aspose.Cells का उपयोग करके पावर क्वेरी
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस ट्यूटोरियल का अनुसरण करके, अब आप Power Query फ़ॉर्मूले को अपडेट करने में .NET के लिए Aspose.Cells की शक्ति का उपयोग करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

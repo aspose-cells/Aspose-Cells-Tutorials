@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中渲染切片器
 
 ## 介紹
@@ -104,11 +98,3 @@ Aspose.Cells 是一個功能強大的函式庫，可讓您以程式設計方式�
 是的，您可以將列印區域設定為包含多個切片器的範圍並將它們一起渲染。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？  
 您可以在以下位置獲得社區支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

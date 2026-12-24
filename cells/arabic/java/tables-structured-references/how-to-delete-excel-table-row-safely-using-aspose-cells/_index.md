@@ -47,10 +47,6 @@ title: كيفية حذف صف جدول Excel بأمان باستخدام Aspose.
 url: /ar/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حذف صف جدول Excel بأمان باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **how to delete Excel table row** دون كسر بنية الجدول، يوضح هذا الدليل نهجًا موثوقًا باستخدام Aspose.Cells للـ Java. سترى مثالًا كاملاً قابلًا للتنفيذ يلتقط استثناء الأمان ويحفظ المصنف بعد محاولة الحذف.
@@ -285,8 +281,3 @@ public class SafeTableDeletion {
 - [كيفية إدراج وحذف الصفوف في Excel باستخدام Aspose.Cells للـ .NET: دليل شامل](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [كيفية حذف الصفوف الفارغة في Excel باستخدام Aspose.Cells .NET لتنظيف البيانات](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [كيفية حذف عمود في Excel باستخدام Aspose.Cells .NET بلغة C# - دليل شامل](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agregar control de etiqueta a gráficos mediante Aspose.Cells para .NET
 
 ## Introducción
@@ -164,12 +157,3 @@ A5: Por supuesto. Use lógica condicional en su código C# para colocar etiqueta
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje hacia el dominio de la visualización de datos con Aspose.Cells y mejore la forma en que presenta y analiza los datos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

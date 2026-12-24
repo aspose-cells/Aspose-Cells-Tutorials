@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновление элемента формулы Power Query в рабочей книге
 
 ## Введение
@@ -90,12 +84,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Проверьте документацию для получения исчерпывающих рекомендаций и примеров. Посетите [документация](https://reference.aspose.com/cells/net/).
 ### Как сообщить об ошибках или проблемах с Aspose.Cells?
 Вы можете обратиться за помощью по любым возникшим у вас вопросам на поддерживаемом ими форуме.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

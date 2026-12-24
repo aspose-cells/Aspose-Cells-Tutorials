@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher les lignes et les colonnes dans Aspose.Cells .NET
 
 ## Introduction
@@ -108,11 +102,3 @@ Absolument ! Vous pouvez télécharger une version d'essai gratuite sur le site 
 Vous pouvez afficher plusieurs lignes dans une boucle, en spécifiant différentes hauteurs selon vos besoins. N'oubliez pas d'ajuster les indices des lignes dans votre boucle.
 ### Que dois-je faire si je rencontre une erreur lorsque je travaille avec des fichiers Excel ?  
 Si vous rencontrez des problèmes, consultez le message d'erreur pour obtenir des indices. Vous pouvez également demander de l'aide sur le forum d'assistance Aspose pour résoudre le problème.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

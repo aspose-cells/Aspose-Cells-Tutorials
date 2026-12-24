@@ -36,10 +36,6 @@ title: Congelar las dos primeras filas en Excel con Java – Guía completa
 url: /es/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Congelar las dos primeras filas en Excel con Java – Guía completa
 
 ¿Alguna vez necesitaste **congelar las dos primeras filas** en una hoja de Excel mientras generas informes de forma programática? No estás solo—nada es más frustrante que desplazarse más allá de una fila de encabezado y perder el contexto. La buena noticia es que con Aspose.Cells for Java puedes bloquear esas filas superiores en su lugar e incluso **save workbook as HTML** para que el estado congelado sobreviva en una vista web.
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo congelar paneles en Excel usando Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java \| Guía de operaciones de workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Convertir Excel a HTML usando Aspose.Cells Java&#58; Guía paso a paso](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

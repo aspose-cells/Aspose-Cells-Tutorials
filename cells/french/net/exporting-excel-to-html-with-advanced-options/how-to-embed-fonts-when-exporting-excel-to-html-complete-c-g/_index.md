@@ -53,10 +53,6 @@ title: Comment intégrer des polices lors de l'exportation d'Excel en HTML – G
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment incorporer des polices lors de l’exportation d’Excel vers HTML – Guide complet C#
 
 Vous êtes-vous déjà demandé **comment incorporer des polices** dans le HTML que vous générez à partir d’un classeur Excel ? Peut‑être construisez‑vous un portail de reporting et avez besoin que les tableaux exportés ressemblent exactement à ceux du classeur d’origine — jusqu’aux polices personnalisées. Dans ce tutoriel, nous parcourrons l’ensemble du processus, du chargement d’un fichier `.xlsx` à l’enregistrement en tant que page HTML avec chaque police intégrée. Aucun truc CSS externe, aucune glyph manquante.
@@ -225,8 +221,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment exporter Excel vers HTML avec des lignes de grille en utilisant Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Comment exporter des styles de bordure similaires d’Excel vers HTML en utilisant Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convertir Excel en HTML avec des infobulles en utilisant Aspose.Cells for .NET : guide étape par étape](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

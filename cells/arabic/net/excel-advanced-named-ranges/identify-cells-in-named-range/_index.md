@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الخلايا في النطاق المسمى في Excel
 
 ## مقدمة
@@ -135,11 +129,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟
 التحقق من [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) للحصول على أدلة شاملة ومراجع API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как импортировать массивы в Excel с помощью Aspose.Cells для .NET: пошаговое руководство
 
 Вам надоело вручную вводить данные в таблицы Excel? Автоматизация этой задачи может сэкономить вам время и сократить количество ошибок. Это руководство покажет вам, как использовать Aspose.Cells для .NET для импорта массивов напрямую в файлы Excel.
@@ -180,12 +173,3 @@ workbook.Save(dataDir + "DataImport.out.xls");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Благодаря этому всеобъемлющему руководству вы теперь готовы использовать Aspose.Cells для .NET в своих проектах. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

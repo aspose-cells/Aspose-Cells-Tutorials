@@ -31,10 +31,6 @@ title: Назначить имя таблице Excel и избежать кон
 url: /ru/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Присвоить имя таблице Excel и избежать конфликтов имен
 
 Если вам нужно **присвоить имя таблице Excel** в проекте C#, это руководство покажет точные шаги. Вы также увидите **как правильно определить именованный диапазон** и поймёте, как влияет **добавление таблицы на лист**.
@@ -220,17 +216,10 @@ static void AddTableWithUniqueName(Worksheet ws, string baseName, int rows, int 
 
 *Готовы автоматизировать больше задач в Excel? Изучите связанные темы, такие как «работа с диаграммами в Aspose.Cells», «экспорт рабочей книги в PDF» и «использование формул программно».*
 
-
 ## Что стоит изучить дальше?
-
 
 В следующих учебниках рассматриваются тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

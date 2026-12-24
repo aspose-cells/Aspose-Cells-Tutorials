@@ -25,10 +25,6 @@ title: Excel'i Dışa Aktarırken HTML'de Yazı Tiplerini Gömme – Tam Rehber
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Dışa Aktarırken HTML'de Yazı Tiplerini Gömme – Tam Kılavuz
 
 Excel çalışma kitabını web‑hazır bir sayfaya dönüştürürken **HTML'de yazı tiplerini nasıl gömeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, oluşturulan HTML'in kendi makinesinde güzel göründüğünde, tarayıcıda genel yedek yazı tipleriyle görüntülenmesiyle karşılaşıyor. İyi haber? Birkaç C# satırı ve doğru kaydetme seçenekleriyle, Excel'de tasarladığınız tipografiyi tam olarak gönderebilirsiniz.
@@ -190,8 +186,3 @@ C: Kesinlikle. Formüller HTML oluşturulmadan önce değerlendirilir, böylece 
 C: Evet. `htmlOptions.ExportToSingleFile = false` olarak ayarlayın ve Aspose.Cells ayrı CSS ve yazı tipi dosyaları içeren bir klasör oluşturur; bu, bazı ekiplerin sürüm kontrolü için tercih ettiği bir yöntemdir.
 
 **S: What if I need to embed
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

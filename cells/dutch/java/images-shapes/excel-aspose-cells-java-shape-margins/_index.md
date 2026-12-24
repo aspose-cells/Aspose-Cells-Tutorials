@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vormmarges aanpassen in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -209,12 +202,3 @@ Als volgende stap kunt u overwegen om meer geavanceerde functies van Aspose.Cell
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose.Cells Java-documentatie](https://reference.aspose.com/cells/java/)
 - **Download**: Download de nieuwste versies van [Aspose-releases](https://releases.aspose.com/cells/java/)
 - **Aankoop**: Om een licentie te kopen, gaat u naar de officiële website van Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

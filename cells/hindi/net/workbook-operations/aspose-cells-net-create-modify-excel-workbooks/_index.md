@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ट्यूटोरियल: Excel वर्कबुक कैसे बनाएं और संशोधित करें
 
 ## परिचय
@@ -175,11 +168,3 @@ using Aspose.Cells;
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस विकल्प](https://releases.aspose.com/cells/net/)
 
 इस गाइड के साथ, आप .NET के लिए Aspose.Cells के साथ Excel फ़ाइल हेरफेर में महारत हासिल करने के लिए अपने रास्ते पर अच्छी तरह से आगे बढ़ रहे हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

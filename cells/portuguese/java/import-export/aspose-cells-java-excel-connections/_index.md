@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Gerenciando Conexões de Pastas de Trabalho do Excel
 
 ## Introdução
@@ -205,11 +198,3 @@ Ao trabalhar com pastas de trabalho grandes ou inúmeras conexões, considere es
 - Otimize o uso da memória fechando objetos não utilizados imediatamente.
 - Processe dados em blocos se estiver lidando com grandes conjuntos de dados.
 - Atualize regularmente o Aspose.Cells para Java para se beneficiar de melhorias de desempenho e correções de bugs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

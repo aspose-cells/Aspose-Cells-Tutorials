@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie Aspose.Cells .NET zum Lesen von Thread-Kommentaren in Excel-Arbeitsblättern
 
 ## Einführung
@@ -131,11 +124,3 @@ Zu den nächsten Schritten könnte die Erkundung anderer Funktionen von Aspose.C
 - **Kaufen**: Informationen zu Lizenzierungsoptionen finden Sie unter [Aspose-Kaufseite](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**Starten Sie mit einer Testversion unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz auf der [Lizenzseite](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Copiar tabla dinámica a un nuevo libro, exportar forma a PowerPoint
 url: /es/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar tabla dinámica a un nuevo libro, exportar forma a PowerPoint
 
 Si necesitas **copiar tabla dinámica a un nuevo libro** conservando su funcionalidad, esta guía te muestra exactamente cómo hacerlo con Aspose.Cells. También verás la forma más rápida de **exportar una forma editable a PowerPoint**, de modo que el cuadro de texto permanezca editable después de la conversión.
@@ -235,8 +231,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

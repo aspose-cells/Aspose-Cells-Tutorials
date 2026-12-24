@@ -54,10 +54,6 @@ title: PDFへのフォント埋め込み – ExcelをPDFにエクスポートす
 url: /ja/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFにフォントを埋め込む – ExcelをPDFにエクスポートする完全C#ガイド
 
 C#でExcelシートをPDFに変換する際に、**PDFにフォントを埋め込む**方法を考えたことはありますか？ あなたは一人ではありません。生成されたPDFがデフォルトフォントにフォールバックして、苦労して作ったレイアウトが崩れてしまうという問題に直面する開発者は多いです。
@@ -241,8 +237,3 @@ Embedded fonts:
 - [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF として保存する](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel ワークブック PDF カスタムフォント保存（Aspose Cells .NET）](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel ワークブック PDF カスタムフォント保存（Aspose Cells .NET）](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

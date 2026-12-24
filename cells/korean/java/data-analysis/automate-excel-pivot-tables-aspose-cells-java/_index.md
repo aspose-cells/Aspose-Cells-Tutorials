@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 데이터 분석을 위한 Excel 피벗 테이블 자동화
 
 ## 소개
@@ -176,12 +169,3 @@ Aspose.Cells는 다음과 같은 애플리케이션을 통해 데이터 관리�
 - **구입:** 라이센스를 구매하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험:** 테스트 기능 [무료 체험판 라이센스](https://releases.aspose.com/cells/java/)
 - **임시 면허:** 임시 접근을 신청하려면 다음을 수행하십시오. [임시 면허 페이지](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

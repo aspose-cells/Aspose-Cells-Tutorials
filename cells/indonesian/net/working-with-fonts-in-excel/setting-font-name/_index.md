@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípus nevének beállítása Excelben
 
 ## Bevezetés
@@ -124,11 +118,3 @@ Az Aspose.Cells egy kereskedelmi forgalomban kapható termék, de elkezdheted eg
 Teljesen! Végig iterálhatod `workbook.Worksheets` több munkalap eléréséhez és módosításához ugyanazon a munkafüzeten belül.
 ### Hol találok segítséget, ha problémáim vannak?  
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért bármilyen kérdés vagy probléma esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

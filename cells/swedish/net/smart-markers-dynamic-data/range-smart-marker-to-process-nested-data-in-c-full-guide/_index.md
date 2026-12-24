@@ -70,10 +70,6 @@ title: Range smart marker för att bearbeta nästlad data i C# – Fullständig 
 url: /sv/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Range smart marker för att bearbeta nästlad data i C# – Komplett handledning  
 
 Har du någonsin funderat på hur du **range smart marker för att bearbeta nästlad data** utan att skriva ändlösa loopar? Du är inte ensam. Många utvecklare fastnar när deras Excel‑mallar måste spegla hierarkiska objekt som beställningar med radposter.  
@@ -296,8 +292,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

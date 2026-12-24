@@ -25,10 +25,6 @@ title: Criar Pasta de Trabalho Excel C# – Guia Passo a Passo para Inserir Data
 url: /pt/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Gravar Datas e Salvar como XLSX
 
 Já precisou **create Excel workbook C#** do zero e não tinha certeza de como obter um valor de data adequado em uma célula? Você não está sozinho. Em muitos aplicativos empresariais a primeira coisa que se faz é gerar uma planilha, e no momento em que você tenta inserir uma data de era japonesa a API lança uma exceção inesperada.  
@@ -236,8 +232,3 @@ Percorremos um cenário completo de **create Excel workbook C#**: inicializar um
 Pronto para o próximo passo? Tente exportar uma tabela completa, adicionar fórmulas ou gerar gráficos — tudo com a mesma API Aspose.Cells. Se encontrar alguma particularidade, a comunidade ao redor do Aspose é ativa, e a documentação oficial oferece aprofundamentos em estilização, tabelas dinâmicas e muito mais.
 
 Boa codificação, e que suas planilhas sempre abram sem nenhum aviso de “Encontramos um problema”! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

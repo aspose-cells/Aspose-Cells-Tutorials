@@ -50,10 +50,6 @@ title: 如何使用 Aspose.Cells (Java) 清除 Excel 的自動篩選
 url: /zh-hant/java/worksheet-management/how-to-clear-autofilter-in-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells (Java) 清除 Excel 的自動篩選
 
 在使用 Aspose.Cells for Java 以程式方式產生報表時，清除 Excel 的自動篩選是一項常見需求。本指南將示範如何快速且安全地從 Excel 工作表中移除自動篩選，讓最終檔案對最終使用者而言保持乾淨。
@@ -226,8 +222,3 @@ java -cp ".:path/to/aspose-cells-25.11.jar" RemoveAutoFilter
 - [使用 Aspose.Cells 在 Java 中自動化 Excel 篩選：AutoFilter 實作完整指南](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [在 Excel 中使用 Aspose.Cells Java 實作 AutoFilter「以... 開頭」](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [在 Excel 中使用 Aspose.Cells for Java 實作 AutoFilter「以... 結尾」完整指南](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

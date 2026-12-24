@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić i dostosować rozmiary papieru w programie Excel za pomocą Aspose.Cells .NET
 
 dzisiejszym cyfrowym krajobrazie dostosowywanie układów wydruku jest niezbędne w przypadku profesjonalnych dokumentów, takich jak raporty, faktury lub prezentacje zawierające dużo danych. Ten samouczek pokaże Ci, jak ustawić i dostosować rozmiary papieru w programie Excel przy użyciu Aspose.Cells for .NET — potężnej biblioteki do zarządzania arkuszami kalkulacyjnymi.
@@ -202,11 +195,3 @@ tym samouczku nauczyłeś się, jak ustawiać i wyświetlać różne rozmiary pa
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

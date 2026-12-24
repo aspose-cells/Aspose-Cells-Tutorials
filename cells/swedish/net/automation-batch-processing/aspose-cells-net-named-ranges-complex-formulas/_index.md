@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa dynamiska Excel-arbetsböcker med Aspose.Cells .NET: Namngivna områden och komplexa formler
 
 ## Introduktion
@@ -170,11 +163,3 @@ Nästa steg inkluderar att utforska ytterligare funktioner i Aspose.Cells, såso
 - **Supportforum:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att fördjupa din förståelse och implementering av Aspose.Cells för .NET i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

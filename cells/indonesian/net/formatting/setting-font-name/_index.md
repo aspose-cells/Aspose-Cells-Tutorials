@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Nama Font di Excel menggunakan Aspose.Cells
 
 Menetapkan nama fon dalam berkas Excel sangat penting untuk mempertahankan format dokumen yang profesional dan konsisten. Dengan Aspose.Cells for .NET, Anda dapat dengan mudah membuat buku kerja Excel, menambahkan lembar kerja, dan mengubah gaya sel. Tutorial ini memandu Anda melalui proses penetapan nama fon khusus untuk sel tertentu dalam C#. Ikuti panduan langkah demi langkah dan tingkatkan pemformatan dokumen Excel Anda dengan mudah.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 
 Untuk menggunakan Aspose.Cells untuk .NET, ikuti langkah-langkah berikut:  
@@ -49,11 +38,3 @@ Untuk menggunakan Aspose.Cells untuk .NET, ikuti langkah-langkah berikut:
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

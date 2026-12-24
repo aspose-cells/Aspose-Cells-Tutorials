@@ -7,12 +7,6 @@ weight: 19
 url: /net/worksheet-security/unprotect-password-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unprotect Password Protected Worksheet using Aspose.Cells
 
 ## Introduction
@@ -93,11 +87,3 @@ Absolutely, unprotecting your worksheet using your own password is safe as long 
 You can explore the complete [Documentation here](https://reference.aspose.com/cells/net/).
 ### How can I purchase Aspose.Cells?
 You can buy Aspose.Cells directly at [this purchase link](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

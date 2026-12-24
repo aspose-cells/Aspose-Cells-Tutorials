@@ -52,10 +52,6 @@ title: Hur man använder WRAPCOLS – Komplett guide för C# Excel‑automatiser
 url: /sv/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder WRAPCOLS – Komplett guide för C# Excel‑automatisering
 
 Har du någonsin undrat **hur man använder WRAPCOLS** när du behöver omvandla en platt lista till en prydlig tabell i en Excel‑fil som genereras från C#? Du är inte ensam. Oavsett om du bygger en rapporteringsmotor, exporterar enkätresultat eller bara leker med data, kan WRAPCOLS‑funktionen omedelbart omforma en array till det antal kolumner du anger.
@@ -325,8 +321,3 @@ De följande handledningarna täcker närliggande ämnen som bygger på tekniker
 - [Aspose.Cells .NET: Hur man skapar och formaterar Excel‑arbetsböcker programatiskt](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hur man skapar arbetsboks‑omfattande namngivna områden i Excel med Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

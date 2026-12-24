@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation d'Excel : copier les hauteurs de ligne avec Aspose.Cells pour .NET
 
 Excel est un outil puissant utilisé par les professionnels du monde entier pour gérer efficacement leurs données. Cependant, maintenir une mise en forme cohérente sur plusieurs feuilles peut s'avérer complexe. Ce tutoriel vous guidera dans son utilisation. **Aspose.Cells pour .NET** pour copier de manière transparente les hauteurs de ligne d'une plage à une autre dans Excel, garantissant ainsi l'uniformité et améliorant votre flux de travail.
@@ -198,11 +191,3 @@ Découvrez les autres fonctionnalités d'Aspose.Cells pour automatiser et optimi
 - **Essai gratuit et licence temporaire**:Évaluez le produit avec un essai gratuit ou une licence temporaire [ici](https://releases.aspose.com/cells/net/).
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise d'Excel, en tirant parti de la puissance d'Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,12 +77,6 @@ url: /hi/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java में IF फ़ंक्शन के साथ ग्रेड्स की गणना Excel
 
 ## परिचय
@@ -205,12 +199,3 @@ workbook.save("Grades.xlsx");
 - [Aspose.Cells for Java के साथ Excel Add-In फ़ंक्शन में महारत हासिल करें](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Excel फ़ॉर्मूले Java में गणना: Aspose.Cells के साथ अनुकूलित करें](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel में डेटा प्रस्तुति में महारत: संख्या और कस्टम डेट फ़ॉर्मेटिंग Aspose.Cells for Java के साथ](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java do zarządzania skoroszytami programu Excel
 
 ## Jak wdrożyć Aspose.Cells Java do manipulacji skoroszytem programu Excel
@@ -161,11 +154,3 @@ W tym samouczku zbadaliśmy, jak wykorzystać Aspose.Cells for Java do wykonywan
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz możesz sprawdzić swoje nowe umiejętności, tworząc lub modyfikując skoroszyty programu Excel za pomocą pakietu Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

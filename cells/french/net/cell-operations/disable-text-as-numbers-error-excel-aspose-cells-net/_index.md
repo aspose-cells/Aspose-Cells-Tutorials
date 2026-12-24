@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Désactiver la vérification des erreurs « Texte sous forme de nombres » dans Excel à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -175,12 +168,3 @@ A5 : Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) 
 - **Essai gratuit**:Essayez-le avec un [Licence d'essai gratuite](https://releases.aspose.com/cells/net/)
 
 Commencez à implémenter Aspose.Cells pour .NET dès aujourd’hui pour rationaliser vos tâches d’automatisation Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка имени шрифта в Excel
 
 ## Введение
@@ -124,11 +118,3 @@ Aspose.Cells — это коммерческий продукт, но вы мо�
 Конечно! Вы можете повторить `workbook.Worksheets` для доступа и изменения нескольких рабочих листов в одной рабочей книге.
 ### Где я могу найти помощь, если у меня возникнут проблемы?  
 Вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) для получения помощи по любым вопросам или проблемам, с которыми вы столкнетесь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 행 삭제
 
 ## 소개
@@ -87,12 +81,3 @@ fstream.Close();
 물론입니다. 조건문을 사용하면 특정 셀의 데이터나 값을 기준으로 행을 식별하고 삭제할 수 있습니다.
 ### Aspose.Cells를 무료로 받으려면 어떻게 해야 하나요?  
 Aspose.Cells를 무료로 사용해 보려면 다음을 클릭하세요. [임시 면허](https://purchase.aspose.com/temporary-license/) 또는 다운로드 [무료 체험판](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

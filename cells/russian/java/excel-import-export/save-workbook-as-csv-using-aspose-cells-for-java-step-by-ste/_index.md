@@ -36,10 +36,6 @@ title: Сохранить рабочую книгу в формате CSV с п�
 url: /ru/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide
 
 Если вам нужно **save workbook as CSV** быстро и надёжно, этот учебник проведёт вас через весь процесс с Aspose.Cells for Java. Независимо от того, создаёте ли вы конвейер данных, генерируете отчёты для downstream систем или просто нуждаетесь в переносимом текстовом представлении файла Excel, вы узнаете, как **export Excel to CSV**, заставить каждую ячейку рассматривать как строку и даже применить пользовательские преобразования, такие как преобразование значений в верхний регистр.
@@ -257,8 +253,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

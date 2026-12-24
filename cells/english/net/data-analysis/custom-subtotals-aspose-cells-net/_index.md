@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Custom Subtotals in Excel with Aspose.Cells for .NET
 
 ## Introduction
@@ -171,12 +164,3 @@ This tutorial explored how to implement custom subtotals with Aspose.Cells for .
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you're now equipped to harness the power of Aspose.Cells for .NET in creating customized subtotals and beyond. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj manipulację plikami Excela za pomocą Aspose.Cells .NET: grupowanie wierszy i kolumn
 
 ## Wstęp
@@ -194,11 +187,3 @@ Opanowując grupowanie wierszy i kolumn w Aspose.Cells, możesz znacznie zwięks
 - **Wsparcie**: Dołącz do forum społeczności Aspose, aby uzyskać pomoc.
 
 Gotowy, aby przenieść swoje umiejętności zarządzania plikami Excel na wyższy poziom? Zacznij wdrażać te potężne funkcje z Aspose.Cells już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

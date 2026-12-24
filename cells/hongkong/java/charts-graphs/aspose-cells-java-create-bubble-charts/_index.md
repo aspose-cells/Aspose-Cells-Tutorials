@@ -10,12 +10,6 @@ url: /zh-hant/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立圖表：使用 Aspose.Cells for Java 的 Excel 氣泡圖
 
 使用 Aspose.Cells for Java 為您的 Excel 報表增添動態氣泡圖。本教學將教您 **如何建立圖表** 物件，以氣泡圖方式視覺化資料，讓您的簡報更具洞察力與互動性。我們將逐步說明——從設定開發環境、配置圖表資料，到最終儲存活頁簿的完整流程。
@@ -201,11 +195,3 @@ A: 前往 [Aspose's temporary license page](https://purchase.aspose.com/temporar
 **最後更新：** 2026-04-02  
 **測試環境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

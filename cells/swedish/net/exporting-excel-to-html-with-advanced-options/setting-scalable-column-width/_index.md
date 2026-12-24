@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in skalbar kolumnbredd programmatiskt i Excel
 
 ## Introduktion
@@ -103,11 +97,3 @@ Du kan köpa en licens direkt från Aspose på deras webbplats [köpsida](https:
 Förutom HTML kan du konvertera Excel-filer till format som XLSX, CSV, PDF och mer!
 ### Hur kan jag få support för Aspose.Cells?
 Du kan få stöd genom att besöka Aspose [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

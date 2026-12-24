@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở tập tin SXC
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Aspose.Cells là sản phẩm cao cấp và mặc dù có bản dùng thử mi�
 Có! Sau khi bạn tải tệp SXC vào đối tượng Workbook, bạn có thể dễ dàng thao tác dữ liệu trong các ô của nó.
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?
 Để biết thêm chi tiết và các chức năng nâng cao, hãy tham khảo [tài liệu](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

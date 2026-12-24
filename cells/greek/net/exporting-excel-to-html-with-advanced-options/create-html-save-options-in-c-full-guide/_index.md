@@ -56,10 +56,6 @@ title: Δημιουργία επιλογών αποθήκευσης HTML σε C#
 url: /el/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Επιλογών Αποθήκευσης HTML σε C# – Πλήρης Οδηγός
 
 Αναρωτηθήκατε ποτέ πώς να **δημιουργήσετε επιλογές αποθήκευσης HTML** που διατηρούν κάθε γραμματοσειρά ακριβώς όπως εμφανίζεται στο Excel; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το εξαγόμενο HTML χάνει τις προσαρμοσμένες γραμματοσειρές, αφήνοντας τη σελίδα να φαίνεται άτονη. Τα καλά νέα; Με μερικές γραμμές C# μπορείτε να **ενσωματώσετε όλες τις γραμματοσειρές στο HTML** και να **αποθηκεύσετε το βιβλίο εργασίας ως HTML** χωρίς προβλήματα.
@@ -232,8 +228,3 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 - [Πρόσθεση Προθέματος σε Στυλ Στοιχείων Πίνακα με Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Ορισμός Προεπιλεγμένης Γραμματοσειράς στη Μετατροπή Excel‑σε‑HTML με Aspose.Cells για .NET | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Εργασίας Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

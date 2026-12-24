@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Excel 수식 조사식 창에 셀 추가
 
 ## 소개
@@ -156,12 +150,3 @@ Aspose.Cells에서 자세한 문서를 찾을 수 있습니다. [여기](https:/
 
 ### Aspose.Cells에 대한 문제점을 보고하거나 지원을 요청하려면 어떻게 해야 하나요?  
 Aspose 커뮤니티에서 도움을 받을 수 있습니다. [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

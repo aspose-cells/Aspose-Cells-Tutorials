@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie die Schriftfarbe in .NET-Excel-Dateien mit Aspose.Cells fest
 
 ## Einführung
@@ -182,11 +175,3 @@ Ausführlichere Informationen und Ressourcen zu Aspose.Cells für .NET:
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Durch die Nutzung von Aspose.Cells für .NET können Sie die Funktionalität und das Erscheinungsbild Ihrer Excel-Dateien deutlich verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

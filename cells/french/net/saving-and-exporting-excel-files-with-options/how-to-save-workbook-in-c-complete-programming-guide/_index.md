@@ -59,10 +59,6 @@ title: Comment enregistrer un classeur en C# – Guide complet de programmation
 url: /fr/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur en C# – Guide complet de programmation
 
 Vous vous êtes déjà demandé **comment enregistrer un classeur** après y avoir apporté des modifications programmatique ? Peut‑être avez‑vous chargé une feuille Excel, ajusté quelques cellules, et maintenant vous devez remettre le fichier sur le disque—*sans* perdre les derniers résultats de formules. Bonne nouvelle ? C’est assez simple, surtout avec une bibliothèque solide comme Aspose.Cells.
@@ -201,17 +197,10 @@ Prêt pour le prochain défi ? Essayez d’ajouter des graphiques, d’appliqu
 
 Si ce guide vous a été utile, donnez‑lui une étoile, partagez‑le avec votre équipe, ou laissez un commentaire avec les variantes que vous avez essayées. Bon codage !
 
-
 ## Ce que vous devriez apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

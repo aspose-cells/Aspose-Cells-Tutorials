@@ -69,10 +69,6 @@ title: Συμπλήρωση προτύπου Excel με δεδομένα – Δ�
 url: /el/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπλήρωση προτύπου Excel με δεδομένα – Δημιουργία αναφοράς Excel από πρότυπο
 
 Έχετε ποτέ χρειαστεί να **συμπληρώσετε πρότυπο Excel με δεδομένα** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη μπορεί να αναλάβει τη βαριά δουλειά; Δεν είστε οι μόνοι. Όταν δημιουργείτε μηνιαίες πίνακες ελέγχου, τιμολόγια ή οποιοδήποτε φύλλο εργασίας που βασίζεται σε δεδομένα, η χειροκίνητη διαδικασία γρήγορα γίνεται εφιάλτης.  
@@ -305,8 +301,3 @@ processor.apply(workbook, listSource);
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

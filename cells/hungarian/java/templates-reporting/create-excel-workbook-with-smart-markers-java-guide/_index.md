@@ -64,10 +64,6 @@ title: Excel munkafüzet létrehozása okos jelölőkkel – Java útmutató
 url: /hu/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Smart Markerekkel – Java útmutató
 
 Valaha is szükséged volt **Excel munkafüzet** létrehozására a semmiből, de nem tudtad, hogyan injektálj dinamikus adatot anélkül, hogy végtelen cella‑cella kódot írnál? Nem vagy egyedül. Sok vállalati projektben ugyanaz a minta ismétlődik: egy sablon egy megosztott meghajtón él, egy objektumlista egy szolgáltatásból érkezik, és a végső Excel fájlt másodpercek alatt le kell tölthetővé tenni.  
@@ -270,8 +266,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Cách ghi ngày vào Excel trong C# – Hướng dẫn lập trình chi t
 url: /vi/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Ghi Ngày vào Excel trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi **how to write date Excel** các ô trong Excel từ C# mà không phải vật lộn với định dạng chuỗi chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi lịch Hoàng đế Nhật Bản hoặc các ngày đặc thù theo khu vực khác lén lút xuất hiện trong bảng tính. Tin tốt là gì? Chỉ với vài dòng code, bạn có thể **set cell value date** một cách chính xác, và toàn bộ workbook có thể được tạo, tải và lưu ngay trong dự án .NET của bạn.
@@ -272,8 +268,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Master Workbook Operations in Aspose.Cells .NET: Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie arkuszy roboczych między dwoma skoroszytami za pomocą Aspose.Cells
 
 ## Wstęp
@@ -92,11 +86,3 @@ Tak, możesz skopiować arkusz kalkulacyjny do istniejącego skoroszytu, określ
 Oczywiście! Po skopiowaniu użyj `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` aby zmienić nazwę arkusza kalkulacyjnego.
 ### Czy potrzebuję licencji, aby korzystać z Aspose.Cells?  
 Możesz wypróbować Aspose.Cells z [bezpłatna licencja tymczasowa](https://purchase.aspose.com/temporary-license/) lub kup pełną licencję dającą nieograniczony dostęp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

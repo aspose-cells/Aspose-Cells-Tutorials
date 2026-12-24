@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizujte Excel s Aspose.Cells: Stylování sešitů a vkládání obrázků
 
 ## Zvládnutí Aspose.Cells .NET: Komplexní průvodce stylingem sešitů a vkládáním obrázků
@@ -198,11 +191,3 @@ Nyní byste měli být dobře vybaveni k inicializaci sešitů, stylování bun�
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 A teď implementujte své řešení pomocí Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

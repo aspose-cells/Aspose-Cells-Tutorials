@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-tartományok hatékony létrehozása és kezelése az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -178,11 +171,3 @@ Készen áll a következő lépésre? Próbálja ki ezeket a megoldásokat a pro
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Használd ki ezeket az anyagokat, hogy mélyebben elmerülj az Aspose.Cells for .NET-ben, és fejleszd Excel automatizálási készségeidet. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

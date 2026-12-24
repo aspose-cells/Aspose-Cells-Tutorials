@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java ile Excel'den Gömülü Molekül Dosyalarını Çıkarın
 
 ## giriiş
@@ -168,11 +161,3 @@ Bu çıkarma özelliğini bugün uygulamaya çalışın ve veri yönetimi beceri
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Projelerinizde Aspose.Cells for Java'nın potansiyelini en üst düzeye çıkarmak ve anlayışınızı derinleştirmek için bu kaynakları inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

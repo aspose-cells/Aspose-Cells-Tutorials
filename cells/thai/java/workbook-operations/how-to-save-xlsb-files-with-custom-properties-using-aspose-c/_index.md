@@ -55,10 +55,6 @@ title: วิธีบันทึกไฟล์ xlsb พร้อมคุณ�
 url: /th/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกไฟล์ xlsb พร้อมคุณสมบัติที่กำหนดเองโดยใช้ Aspose.Cells สำหรับ Java
 
 หากคุณต้องการทราบ **how to save xlsb** พร้อมการรักษาข้อมูลเมตาเพิ่มเติมไว้ คู่มือฉบับนี้จะให้โซลูชันที่สมบูรณ์และพร้อมใช้งาน คุณจะได้เรียนรู้วิธีสร้าง workbook, เพิ่ม custom property, และเขียน property นั้นให้คงอยู่หลังการแปลงเป็น XLSB.  
@@ -268,8 +264,3 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 - [วิธีบันทึกไฟล์ Excel ในรูปแบบต่าง ๆ ด้วย Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [วิธีบันทึก Excel Workbook ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [วิธีบันทึก XLSB พร้อม Custom Property – คู่มือขั้นตอน C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

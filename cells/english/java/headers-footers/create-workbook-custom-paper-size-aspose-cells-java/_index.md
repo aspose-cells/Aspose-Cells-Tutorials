@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a Workbook and Set Custom Paper Size Using Aspose.Cells for Java
 
 ## Introduction
@@ -178,12 +171,3 @@ To further explore Aspose.Cells’ features, delve into the [documentation](http
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Dive into Aspose.Cells for Java and elevate your Excel automation projects today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

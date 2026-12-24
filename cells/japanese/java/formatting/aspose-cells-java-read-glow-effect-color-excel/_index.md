@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel のグロー効果の色を読み取る方法
 
 ## 導入
@@ -158,11 +151,3 @@ Aspose.Cells for Javaを使用して、Excelファイル内の図形からグロ
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 
 今すぐ Aspose.Cells Java を使用して Excel 自動化をマスターする旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

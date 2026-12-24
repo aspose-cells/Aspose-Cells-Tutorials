@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazioni di colori e sfondo di Excel
 
 ## Introduzione
@@ -44,11 +38,3 @@ Scopri come applicare colori alternati alle colonne di un foglio Excel usando As
 Scopri come applicare colori alternati alle righe dei fogli di lavoro C# con Aspose.Cells per .NET, migliorando la leggibilità dei dati.
 ### [Applicare colori alternati alle righe in Excel con C# – Guida completa](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Scopri come applicare colori alternati alle righe di un foglio Excel usando Aspose.Cells per .NET e C# per migliorare la leggibilità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

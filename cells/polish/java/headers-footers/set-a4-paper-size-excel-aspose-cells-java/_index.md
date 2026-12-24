@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ustaw rozmiar papieru A4 w programie Excel za pomocą Aspose.Cells Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -189,11 +182,3 @@ Aby rozwinąć swoje umiejętności:
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells Java już dziś i odkryj pełen potencjał manipulowania plikami Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

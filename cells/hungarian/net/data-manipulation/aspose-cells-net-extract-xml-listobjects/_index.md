@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XML elérési utak kinyerése Excel ListObjects-ből Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -157,12 +150,3 @@ Készen állsz arra, hogy új készségeidet a gyakorlatban is alkalmazd? Prób�
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells segítségével, és egyszerűsítsd hatékonyan adatkezelési feladataidat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

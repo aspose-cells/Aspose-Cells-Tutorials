@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 禁用 Excel 中的数据透视表功能区
 
 在当今数据驱动的环境中，管理和分析大型数据集至关重要。这通常涉及处理包含数据透视表（用于汇总复杂信息的强大工具）的 Excel 文件。然而，有时您可能希望使用 Aspose.Cells for Java 禁用数据透视表功能区来简化 Excel 界面。本教程将指导您完成此操作。
@@ -163,12 +156,3 @@ A5：参观 [Aspose的官方文档](https://reference.aspose.com/cells/java/) �
 - **免费试用：** [Aspose Cells 免费试用](https://releases.aspose.com/cells/java/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [在 Aspose 论坛上提问](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

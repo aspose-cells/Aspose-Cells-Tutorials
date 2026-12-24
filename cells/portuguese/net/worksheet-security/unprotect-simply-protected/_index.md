@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteger planilha simplesmente protegida usando Aspose.Cells
 
 ## Introdução
@@ -82,12 +76,3 @@ Não, o Aspose.Cells opera independentemente do Microsoft Excel, então você n�
 Sim, você pode. Aspose.Cells suporta vários formatos, incluindo `XLSX`. Basta alterar o formato de salvamento de acordo com o `Save` método.
 ### O Aspose.Cells está disponível para outras plataformas além do .NET?
 Sim, o Aspose.Cells tem versões para Java e outras plataformas, permitindo funcionalidade semelhante em diferentes ambientes de programação.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

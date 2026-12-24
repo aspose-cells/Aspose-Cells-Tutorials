@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: تحميل وحفظ مصنفات Excel وأشكال أوراق عمل Access
 
 ## مقدمة
@@ -196,11 +189,3 @@ Shape sh = ws.getShapes().get(0);
 - **يدعم**:انضم إلى المجتمع واطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
 
 هل أنت مستعد لتطبيق حلك؟ اتبع هذه الخطوات، واستكشف الموارد المتاحة، وابدأ بتحسين تطبيقات جافا لديك باستخدام Aspose.Cells اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

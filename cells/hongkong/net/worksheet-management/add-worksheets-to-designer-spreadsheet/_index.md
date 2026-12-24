@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 將工作表新增至 Designer 電子表格
 
 ## 介紹
@@ -103,12 +97,3 @@ fstream.Close();
 絕對地！只需設定 `Name` 的財產 `Worksheet` 反對新名稱。
 ### 5. Aspose.Cells 需要安裝 Microsoft Excel 嗎？
 不，Aspose.Cells 是一個獨立的庫，因此不需要在您的機器上安裝 Excel。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ các hàng cụ thể trong bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -119,11 +113,3 @@ Bạn có thể mở khóa các ô cụ thể bằng cách truy cập vào kiể
 Có, bạn có thể bảo vệ toàn bộ bảng tính bằng cách áp dụng tính năng bảo vệ cho tất cả các ô và không để ô nào bị mở khóa.
 ### Làm thế nào để bỏ bảo vệ một bảng tính?  
 Bạn có thể xóa bảo vệ bằng cách gọi `Unprotect` phương pháp trên bảng tính và cung cấp mật khẩu bảo vệ (nếu có).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

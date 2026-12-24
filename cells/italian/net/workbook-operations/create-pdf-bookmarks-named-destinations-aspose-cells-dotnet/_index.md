@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare segnalibri PDF con destinazioni denominate utilizzando Aspose.Cells .NET: una guida passo passo
 
 ## Introduzione
@@ -183,11 +176,3 @@ A5: Assolutamente! Puoi scorrere le directory ed elaborare ogni file utilizzando
 - **Acquisto e prova gratuita:** Inizia con una prova gratuita o acquista le licenze su [Acquisto Aspose](https://purchase.aspose.com/buy) E [Prove gratuite](https://releases.aspose.com/cells/net/).
 - **Domanda di licenza temporanea:** Ottieni l'accesso temporaneo alle funzionalità complete richiedendo una licenza [Qui](https://purchase.aspose.com/temporary-license/).
 - **Forum di supporto:** Interagisci con la comunità o chiedi aiuto su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

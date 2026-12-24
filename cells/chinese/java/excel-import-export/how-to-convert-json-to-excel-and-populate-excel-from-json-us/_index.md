@@ -60,10 +60,6 @@ title: 如何使用 Aspose.Cells 将 JSON 转换为 Excel 并从 JSON 填充 Exc
 url: /zh/java/excel-import-export/how-to-convert-json-to-excel-and-populate-excel-from-json-us/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 JSON 转换为 Excel 并使用 Aspose.Cells 从 JSON 填充 Excel
 
 如果您需要 **将 JSON 转换为 Excel**，本指南提供了一个完整、可直接运行的解决方案。阅读前两句话后，您将了解如何使用单个 smart‑marker 表达式 **从 JSON 填充 Excel**，以及为何 `SmartMarkerOptions.setArrayAsSingle(true)` 调用对实现所需布局至关重要。
@@ -196,8 +192,3 @@ workbook.getWorksheets().get(0).autoFitColumns();
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json To Excel Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

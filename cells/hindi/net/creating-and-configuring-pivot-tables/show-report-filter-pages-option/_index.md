@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में रिपोर्ट फ़िल्टर पृष्ठ विकल्प दिखाएँ
 
 ## परिचय
@@ -110,11 +104,3 @@ Aspose.Cells .NET अनुप्रयोगों के लिए एक ब�
 आप इसके माध्यम से सहायता प्राप्त कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells कहां से खरीद सकता हूं?
 आप सीधे उनके यहां से लाइसेंस खरीद सकते हैं [वेबसाइट](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

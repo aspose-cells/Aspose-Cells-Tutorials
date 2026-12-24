@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Mengimpor Objek Kustom ke Sel yang Digabung
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengimpor objek kustom
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Selamat membuat kode, dan jelajahi potensi penuh Aspose.Cells untuk aplikasi .NET Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

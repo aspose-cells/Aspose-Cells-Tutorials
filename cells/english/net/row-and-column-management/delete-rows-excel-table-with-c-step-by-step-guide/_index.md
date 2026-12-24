@@ -22,10 +22,6 @@ title: Delete Rows Excel Table with C# – Step‑by‑Step Guide
 url: /net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Rows Excel Table with C# – Complete Programming Tutorial
 
 Ever needed to **delete rows excel table** from a workbook but weren’t sure which API call to use? You’re not the only one—most developers hit the same wall when they first try to trim down a table programmatically.  
@@ -236,8 +232,3 @@ The complete solution lives in the code snippet above—copy, paste, and run it 
 * Automate bulk updates across dozens of workbooks using a simple `foreach (var file in Directory.GetFiles(...))` loop.
 
 Got more questions about Excel automation in C#? Drop a comment, and let’s keep the conversation going. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

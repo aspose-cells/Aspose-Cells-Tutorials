@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lees geneste opmerkingen in werkblad
 
 ## Invoering
@@ -92,12 +86,3 @@ Ja! Je kunt Aspose.Cells gratis uitproberen. Vind de proefversie [hier](https://
 Absoluut! Je kunt vragen stellen en hulp krijgen in de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Waar kan ik Aspose.Cells kopen?
 Als u besluit Aspose.Cells te kopen, kunt u dat doen [hier](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

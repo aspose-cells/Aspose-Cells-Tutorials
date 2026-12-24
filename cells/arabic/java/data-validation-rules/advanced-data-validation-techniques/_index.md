@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقنيات التحقق من صحة البيانات المتقدمة
-
 
 ## مقدمة
 
@@ -111,11 +104,3 @@ dataValidation.setFormula2("12/31/2023");
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells لـ Java؟
 
 يمكنك العثور على وثائق ومراجع مفصلة في [مراجع واجهة برمجة تطبيقات Aspose.Cells لـ Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

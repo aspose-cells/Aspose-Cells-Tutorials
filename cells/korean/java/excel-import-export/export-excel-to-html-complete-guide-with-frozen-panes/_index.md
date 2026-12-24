@@ -50,10 +50,6 @@ title: Excel을 HTML로 내보내기 – 고정 창이 포함된 완전 가이�
 url: /ko/java/excel-import-export/export-excel-to-html-complete-guide-with-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보내기 – 고정 창을 포함한 완전 가이드
 
 Excel을 **HTML로 내보내**야 하나요? 완벽한 웹‑준비 스프레드시트를 찾는 사람은 당신뿐만이 아닙니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용해 **Excel을 HTML로 내보내는** 방법을 단계별로 살펴보고, **Excel을 HTML로 저장**하면서 편리한 고정 창을 그대로 유지하는 방법도 보여드립니다.
@@ -203,7 +199,6 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 
 ---
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여, 관련 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있습니다.
@@ -211,8 +206,3 @@ wb.save("C:/reports/AllSheets.html", htmlOpts);
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

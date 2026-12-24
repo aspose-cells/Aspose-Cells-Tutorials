@@ -31,10 +31,6 @@ title: Gán tên cho bảng Excel và tránh xung đột tên
 url: /vi/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gán tên cho bảng Excel và tránh xung đột tên
 
 Nếu bạn cần **gán tên cho bảng Excel** trong dự án C#, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn cũng sẽ thấy **cách định nghĩa phạm vi có tên** một cách đúng đắn và hiểu tác động khi bạn **thêm bảng vào worksheet**.
@@ -227,8 +223,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

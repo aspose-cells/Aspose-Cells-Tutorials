@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのコメントと注釈
 
 ## 導入
@@ -45,16 +41,10 @@ Aspose.Cells for .NET を使用して、Excel のセルにコメントを追加�
 ### [C#でExcelにコメントを追加する – 完全ステップバイステップガイド](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Aspose.Cells for .NET を使い、C# で Excel にコメントを追加する方法をステップバイステップで学び、スプレッドシートを強化しましょう。
 
-
-
-
 ### [C# で Excel にコメントを挿入する – ステップバイステップ ガイド](./insert-comment-into-excel-with-c-step-by-step-guide/)
 Aspose.Cells for .NET を使用して、C# で Excel にコメントを追加する方法をステップバイステップで学びます。
 ### [Aspose.Cells のスマートマーカーで Excel にコメントを追加する方法](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 Aspose.Cells のスマートマーカーを使用して、Excel にコメントを簡単に追加する手順を解説します。
-
-
-
 
 ### [C# で Excel ワークブックを作成 – コメントを追加して XLSX 形式で保存](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Aspose.Cells for .NET を使用し、C# で Excel ワークブックを作成し、コメントを追加して XLSX ファイルとして保存する方法を学びます。
@@ -74,10 +64,3 @@ Aspose.Cells for .NET と SmartMarker を使い、C# で Excel コメントを�
 
 ### [Aspose.Cells を使用して Excel にコメントを挿入する方法](./how-to-insert-comment-in-excel-using-aspose-cells/)
 Aspose.Cells for .NET を使用して、Excel にコメントを追加する手順を学びましょう。シンプルな操作でスプレッドシートの可読性を向上させます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

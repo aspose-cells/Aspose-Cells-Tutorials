@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संरक्षित एक्सेल शीट अनलॉक करें
 
 ## परिचय
@@ -134,11 +128,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 
 ### मैं और अधिक Aspose.Cells ट्यूटोरियल कहां पा सकता हूं?
 आप जाँच कर सकते हैं [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) विस्तृत मार्गदर्शन और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

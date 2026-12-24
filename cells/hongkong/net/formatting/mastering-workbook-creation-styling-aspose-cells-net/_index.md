@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells .NET 建立和設定工作簿
 
 您是否希望在 .NET 應用程式中充分發揮電子表格操作的潛力？ Aspose.Cells for .NET 提供了強大的解決方案，使開發人員能夠以程式設計方式建立、修改和設計 Excel 工作簿。本教學將引導您初始化新的工作簿、存取工作表、建立命名範圍、套用樣式以及儲存您的傑作——所有這些都使用 Aspose.Cells 完成。在本指南結束時，您將能夠熟練地利用這些功能來實現不同的應用程式。
@@ -171,11 +164,3 @@ Aspose.Cells 促進了各種實際應用：
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以將 Aspose.Cells 無縫整合到您的 .NET 專案中並提升您的 Excel 操作能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

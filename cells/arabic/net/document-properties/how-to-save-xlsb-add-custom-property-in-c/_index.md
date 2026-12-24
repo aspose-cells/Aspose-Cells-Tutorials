@@ -22,10 +22,6 @@ title: كيفية حفظ ملف XLSB – إضافة خاصية مخصصة في C
 url: /ar/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ XLSB – إضافة خاصية مخصصة في C#
 
 هل تساءلت يومًا **كيفية حفظ xlsb** الملفات مع تضمين قطعة من البيانات الوصفية داخلها؟ ربما تكون تبني محرك تقارير يحتاج إلى معرف ProjectId مخفي، أو ربما تريد فقط وضع علامة على أوراق العمل لمعالجة لاحقة. **كيفية حفظ xlsb** ليست علم صواريخ، لكن دمجها مع خاصية مخصصة يضيف لمسة بسيطة يتغاضى عنها كثير من المطورين.
@@ -251,8 +247,3 @@ class SaveXlsbWithCustomProperty
 لا تتردد في التجربة، تعديل أسماء الخصائص، أو استبدال التنسيق الثنائي بـ XLSX إذا كنت تحتاج إلى توافق أوسع. هل لديك سيناريو معقد؟ اترك تعليقًا، وسنحل المشكلة معًا. برمجة سعيدة!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

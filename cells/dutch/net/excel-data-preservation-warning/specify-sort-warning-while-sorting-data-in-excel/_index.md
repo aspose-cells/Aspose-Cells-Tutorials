@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorteerwaarschuwing opgeven tijdens het sorteren van gegevens in Excel
 
 ## Invoering
@@ -153,11 +147,3 @@ Absoluut! Je kunt de gratis proefperiode bekijken [hier](https://releases.aspose
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?  
 U kunt hulp krijgen op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

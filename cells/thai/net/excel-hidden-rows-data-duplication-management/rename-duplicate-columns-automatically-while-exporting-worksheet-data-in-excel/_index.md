@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนชื่อคอลัมน์ซ้ำโดยอัตโนมัติเมื่อส่งออกข้อมูล Excel
 
 ## การแนะนำ
@@ -105,11 +99,3 @@ Aspose เสนอการทดลองใช้ฟรีที่คุณ�
 ฟอรัมชุมชน Aspose เป็นแหล่งข้อมูลที่ดีสำหรับการแก้ไขปัญหาและคำแนะนำ: [การสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### มีใบอนุญาตชั่วคราวสำหรับ Aspose.Cells หรือไม่
 ใช่ครับ สามารถสมัครขอใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อทดลองใช้ฟีเจอร์ทั้งหมดโดยไม่มีข้อจำกัด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Yeni Excel Dosyasına Çalışma Sayfaları Ekleyin
 
 ## giriiş
@@ -109,11 +103,3 @@ Evet, ancak deneme sürümünün sınırlamaları vardır. Tam işlevsellik içi
 Kullanmak `worksheet.Name = "New Name";` Her çalışma sayfasına özel bir isim vermek.
 ### 5. Sorunla karşılaşırsam nereden destek alabilirim?
 Herhangi bir sorun için şuraya bakın: [Aspose.Cells destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

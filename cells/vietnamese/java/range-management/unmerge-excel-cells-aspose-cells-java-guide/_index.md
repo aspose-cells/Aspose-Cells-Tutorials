@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gỡ bỏ các ô Excel trong Java bằng Aspose.Cells: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Sẵn sàng nâng cao kỹ năng của bạn hơn nữa? Hãy thử áp dụng g
 - **Dùng thử miễn phí:** Bắt đầu thử nghiệm với phiên bản dùng thử từ [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời:** Nộp đơn xin xét nghiệm mở rộng thông qua [Trang Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ:** Tham gia cộng đồng và nhận trợ giúp tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

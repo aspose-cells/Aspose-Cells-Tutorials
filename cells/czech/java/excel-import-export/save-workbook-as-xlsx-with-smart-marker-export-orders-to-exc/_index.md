@@ -49,10 +49,6 @@ title: Uložit sešit jako XLSX pomocí Smart Marker – Exportovat objednávky 
 url: /cs/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložte sešit jako XLSX pomocí Smart Marker – Export objednávek do Excelu
 
 Už jste někdy potřebovali **save workbook as xlsx**, ale nebyli jste si jisti, jak převést kolekci objednávek na úhledné listy v Excelu? Nejste v tom sami. V mnoha scénářích reportování data žijí v objektech a chcete vylepšený tabulkový dokument bez ručního vytváření řádků a sloupců.  
@@ -322,8 +318,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Uložení Excel sešitu pomocí Aspose.Cells pro Java – kompletní průvodce](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

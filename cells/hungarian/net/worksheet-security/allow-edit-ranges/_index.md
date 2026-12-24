@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A felhasználók szerkeszthetik a munkalap tartományait az Aspose.Cells használatával
 
 ## Bevezetés
@@ -106,11 +100,3 @@ Teljesen. Mindegyik `ProtectedRange` saját, egyedi jelszóval rendelkezhet, íg
 Ha nem definiál szerkeszthető tartományokat, a teljes munkalap a védelem bekapcsolása után nem szerkeszthető lesz.
 ### Látható a védett tartomány más felhasználók számára?
 Nem, a védelem belső. A felhasználóknak csak akkor kell megadniuk a jelszót, ha megpróbálják szerkeszteni a védett területet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

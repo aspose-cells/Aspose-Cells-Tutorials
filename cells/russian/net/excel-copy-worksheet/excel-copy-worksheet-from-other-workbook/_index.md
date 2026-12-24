@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Копировать рабочий лист из другой рабочей книги
 
 ## Введение
@@ -149,11 +143,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 
 ### Предоставляется ли какая-либо поддержка пользователям Aspose.Cells?  
 Конечно! Вы можете получить поддержку через [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

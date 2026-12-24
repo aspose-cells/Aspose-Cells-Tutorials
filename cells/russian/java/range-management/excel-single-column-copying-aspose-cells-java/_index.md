@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное копирование одного столбца в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -144,12 +137,3 @@ workbook.save(outDir + "CSingleColumn_out.xlsx");
 - Временная лицензия: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 
 Погрузитесь в мир программной автоматизации Excel с помощью Aspose.Cells Java и оптимизируйте свои задачи по обработке данных, как никогда раньше!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

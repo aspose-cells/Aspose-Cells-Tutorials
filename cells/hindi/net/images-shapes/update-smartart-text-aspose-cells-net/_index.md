@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel कार्यपुस्तिकाओं में स्मार्टआर्ट टेक्स्ट को स्वचालित रूप से अपडेट कैसे करें
 
 ## परिचय
@@ -165,12 +158,3 @@ wb.Save(OutputDir + "outputSmartArt.xlsx", options);
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अपनी परियोजनाओं में Aspose.Cells for .NET की समझ और कार्यान्वयन को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

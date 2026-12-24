@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Como inserir linhas em pastas de trabalho do Excel
 
 ## Introdução
@@ -199,11 +192,3 @@ Parabéns! Você aprendeu a inserir linhas em pastas de trabalho do Excel com ef
 - **Apoiar:** Participe de discussões e procure ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Embarque em sua jornada com o Aspose.Cells para Java hoje mesmo e revolucione a maneira como você lida com dados do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

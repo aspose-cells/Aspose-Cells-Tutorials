@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 용지 너비와 높이 가져오기
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Cells는 다음을 사용하여 사용자 정의 용지 크기를 설정�
 
 ### 더 많은 예를 어디서 볼 수 있나요?
 그만큼 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 다양한 예제와 튜토리얼을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

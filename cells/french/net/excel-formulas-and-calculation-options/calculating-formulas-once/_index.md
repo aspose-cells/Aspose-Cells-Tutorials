@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculer des formules une fois par programmation dans Excel
 
 ## Introduction
@@ -97,11 +91,3 @@ Oui, vous pouvez calculer des formules spécifiques en ciblant des cellules ou d
 Aspose.Cells prend en charge une large gamme de formats de fichiers, notamment XLS, XLSX, CSV et bien d'autres.
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide via le [Forum Aspose](https://forum.aspose.com/c/cells/9) où vous pouvez poser des questions et trouver des réponses auprès de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Créer un rapport maître‑détail en C# – Remplir le modèle Excel av
 url: /fr/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un rapport maître‑détail en C# – Remplir un modèle Excel avec SmartMarker
 
 Vous avez déjà eu besoin de **créer un rapport maître‑détail** en C# mais vous ne saviez pas comment mettre les données dans un fichier Excel ? Vous n'êtes pas seul. Dans ce guide, nous passerons en revue les étapes exactes pour **remplir le modèle Excel**, **fusionner les données dans Excel**, et **charger le classeur Excel en C#**‑style afin d'obtenir un rapport maître‑détail soigné, prêt à être distribué.
@@ -271,8 +267,3 @@ Exécutez le programme, ouvrez `output.xlsx`, et vous verrez les données maîtr
 ## Conclusion
 
 Vous savez maintenant **comment créer un rapport maître‑détail** en C# en utilisant Aspose.Cells SmartMarker, depuis la construction de la source de données jusqu’à **charger le classeur Excel en C#**, **remplir le modèle Excel**, et enfin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

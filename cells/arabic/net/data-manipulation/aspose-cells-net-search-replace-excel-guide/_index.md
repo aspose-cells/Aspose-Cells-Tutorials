@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # البحث والاستبدال بكفاءة في Excel باستخدام Aspose.Cells لـ .NET: دليل المطور
 
 ## مقدمة
@@ -193,12 +186,3 @@ A5: استفد من قدرات Aspose.Cells لإنشاء ملفات Excel ومع
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك والاستفادة القصوى من Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

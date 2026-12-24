@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiera bilder mellan ark i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -203,11 +196,3 @@ För att ytterligare förstå, utforska fler funktioner i Aspose.Cells eller int
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att utforska dessa resurser kan du fördjupa dig i Aspose.Cells för Java och förbättra dina automatiseringsmöjligheter i Excel. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

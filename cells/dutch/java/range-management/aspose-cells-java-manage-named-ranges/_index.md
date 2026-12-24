@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: benoemde bereiken in Excel-bestanden maken en beheren
 
 ## Invoering
@@ -214,12 +207,3 @@ Je beheerst nu het maken, kopiëren en verwijderen van benoemde bereiken met Asp
 
 5. **Waar kan ik meer informatiebronnen of hulp van de community vinden?**
    - Bezoek de [Aspose.Cells-documentatie](https://docs.aspose.com/cells/java/) en sluit je aan bij hun [communityforums](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

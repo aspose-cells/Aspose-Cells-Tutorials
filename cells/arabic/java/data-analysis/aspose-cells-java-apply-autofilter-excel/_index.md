@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة تصفية Excel باستخدام Aspose.Cells في Java: دليل شامل
 
 ## مقدمة
@@ -154,11 +147,3 @@ try {
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/cells/java/).
 - **الشراء والتجربة**: يزور [شراء Aspose](https://purchase.aspose.com/buy) للحصول على التراخيص و [التجارب المجانية](https://releases.aspose.com/cells/java/) للبدء.
 - **يدعم**:انضم إلى منتدى المجتمع على [دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

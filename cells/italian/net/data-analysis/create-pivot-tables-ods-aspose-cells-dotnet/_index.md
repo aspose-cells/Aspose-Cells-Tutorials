@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare tabelle pivot in file ODS utilizzando Aspose.Cells .NET: una guida passo passo
 
 ## Introduzione
@@ -175,12 +168,3 @@ Prossimi passi? Prova a integrare Aspose.Cells con altri sistemi o a esplorare f
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Ora che hai gli strumenti e le conoscenze, inizia subito a creare tabelle pivot dinamiche nei file ODS con Aspose.Cells per .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Crear hojas de cálculo a partir de una lista con Aspose.Cells Java – G
 url: /es/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear hojas de cálculo a partir de una lista con Aspose.Cells Java – Guía completa
 
 ¿Alguna vez te has preguntado cómo **create worksheets from list** sin escribir cientos de líneas de código repetitivo? No eres el único. Cuando necesitas una hoja nueva para cada pedido, factura o fila de datos, hacerlo manualmente es una pesadilla. ¿La buena noticia? Aspose.Cells for Java lo hace muy fácil, e incluso puedes permitir que el motor **allow duplicate sheet names** cuando eso se ajuste a tu escenario.
@@ -279,8 +275,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Crear y personalizar libros de Excel usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Ocultar hojas de Excel usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

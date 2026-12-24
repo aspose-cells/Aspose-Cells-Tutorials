@@ -30,10 +30,6 @@ title: Сохранить книгу как XLSX – Полное руковод
 url: /ru/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить рабочую книгу как XLSX – Полное руководство по генерации Excel с данными
 
 Когда‑нибудь вам нужно было **save workbook as XLSX**, но вы не были уверены, какие вызовы API действительно записывают файл на диск? Вы не одиноки. Независимо от того, создаёте ли вы панель отчетности или кнопку экспорта в один клик, освоение того, как **generate Excel with data**, является обязательным навыком для любого разработчика .NET.
@@ -194,8 +190,3 @@ worksheet.Cells["C1"].PutValue("Result");
 - [Генерация динамических Excel‑отчётов с использованием Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Автоматизация Excel‑рабочих книг с Aspose.Cells .NET: использование Smart Markers для эффективной обработки данных](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Создание и сохранение Excel‑рабочей книги как PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

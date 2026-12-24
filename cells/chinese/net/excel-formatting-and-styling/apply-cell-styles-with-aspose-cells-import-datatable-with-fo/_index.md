@@ -54,10 +54,6 @@ title: 使用 Aspose.Cells 应用单元格样式 – 导入带格式的数据表
 url: /zh/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 应用单元格样式 – 导入带格式的 DataTable
 
 有没有想过在将 `DataTable` 拉入 Excel 工作表时如何 **应用单元格样式**？你并不是唯一有此疑问的人。在许多报表场景中，你需要数据一出来就美观——无需后期手动格式化。好消息是 Aspose.Cells 让 **导入并带格式** 变得轻而易举，这样你的行可以是红色或蓝色、加粗，或任何你想要的样式。
@@ -255,8 +251,3 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 - [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中设置字体样式（分步指南）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [如何使用 Aspose.Cells .NET 在 Excel 中应用文字阴影：分步指南](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

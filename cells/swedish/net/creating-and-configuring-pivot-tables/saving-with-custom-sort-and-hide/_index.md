@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara pivottabeller med anpassad sortering och döljning i .NET
 
 ## Introduktion
@@ -116,11 +110,3 @@ Du kan ansöka om ett tillfälligt körkort via [sida för tillfällig licens](h
 Vid frågor eller problem kan du besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9), där du hittar stöd från communityn och Aspose-teamet.
 ### Finns det en gratis provversion av Aspose.Cells?
 Ja! Du kan ladda ner en gratis testversion av Aspose.Cells för att testa dess funktioner innan du gör ett köp. Besök [gratis provsida](https://releases.aspose.com/) att komma igång.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

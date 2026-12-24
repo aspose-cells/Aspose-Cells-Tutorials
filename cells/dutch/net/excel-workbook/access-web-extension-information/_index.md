@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot webextensie-informatie
 
 ## Invoering
@@ -131,11 +125,3 @@ Aspose.Cells ondersteunt meerdere talen, waaronder C#, VB.NET en ASP.NET.
 
 ### Kan ik Aspose.Cells gratis uitproberen?
 Absoluut! Je kunt een gratis proefperiode krijgen door naar [deze link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

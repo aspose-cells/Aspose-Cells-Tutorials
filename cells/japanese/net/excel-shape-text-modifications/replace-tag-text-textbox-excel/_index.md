@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのテキストボックス内のタグをテキストに置き換える
 
 ## 導入
@@ -128,11 +122,3 @@ Aspose.Cellsは主にテキストを扱いますが、必要に応じて画像�
 XLSX、PDF、CSV などさまざまな形式で保存できます。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 サポートを見つけたり質問したりできます [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

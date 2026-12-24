@@ -68,10 +68,6 @@ title: نسخ جدول محوري إلى مصنف جديد، تصدير الشك
 url: /ar/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ جدول محوري إلى مصنف جديد، وتصدير الشكل إلى PowerPoint
 
 إذا كنت بحاجة إلى **copy pivot table to new workbook** مع الحفاظ على وظيفتها، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Cells. سترى أيضًا أسرع طريقة لـ **export an editable shape to PowerPoint**، بحيث يبقى مربع النص قابلاً للتحرير بعد التحويل.
@@ -234,8 +230,3 @@ workbook.Save("YOUR_DIRECTORY/Presentation.pptx", SaveFormat.Pptx);
 - [إنشاء مصنف جديد – كيفية نسخ ورقة عمل تحتوي على جدول محوري](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [نسخ جدول محوري وتصدير Excel إلى PPTX باستخدام Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [إنشاء مصنف جديد في C# – نسخ جدول محوري](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：管理 Excel 工作簿連接
 
 ## 介紹
@@ -205,11 +198,3 @@ public class PrintRelatedListObjects {
 - 透過及時關閉未使用的物件來優化記憶體使用情況。
 - 如果處理海量資料集，則分塊處理資料。
 - 定期更新 Aspose.Cells for Java 以獲得效能改進和錯誤修復。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

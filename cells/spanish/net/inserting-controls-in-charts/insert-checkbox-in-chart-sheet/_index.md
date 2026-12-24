@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar casilla de verificación en la hoja de gráficos
 
 ## Introducción
@@ -149,11 +143,3 @@ Puedes comprar Aspose.Cells en su [enlace de compra](https://purchase.aspose.com
 
 ### ¿Cómo puedo obtener ayuda si tengo problemas?  
 Aspose ofrece un foro de soporte donde puedes hacer preguntas y encontrar soluciones. Consulta su [página de soporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

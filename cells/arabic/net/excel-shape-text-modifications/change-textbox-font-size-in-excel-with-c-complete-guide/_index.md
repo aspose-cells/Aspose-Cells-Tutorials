@@ -47,10 +47,6 @@ title: تغيير حجم خط مربع النص في Excel باستخدام C# �
 url: /ar/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير حجم خط صندوق النص في Excel باستخدام C# – دليل كامل
 
 هل تحتاج إلى **تغيير حجم خط صندوق النص** في ورقة عمل Excel باستخدام C#؟ أنت في المكان الصحيح. سواءً كنت تُنشئ تقارير، تبني لوحة معلومات، أو فقط تُعدّل قالبًا، فإن تعديل مظهر صندوق النص يمكن أن يجعل جدول البيانات الخاص بك يبدو أكثر احترافية.
@@ -247,8 +243,3 @@ namedBox.TextFrame2.TextRange.Font.Size = newSize;
 - [تغيير حجم الخط في Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [كيفية تخصيص حجم الخط في خلايا Excel باستخدام Aspose.Cells .NET | دليل كامل](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [كيفية تعيين أنماط الخط في Excel باستخدام Aspose.Cells للـ .NET (دليل خطوة بخطوة)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

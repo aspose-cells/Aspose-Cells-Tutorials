@@ -21,10 +21,6 @@ title: Excelでデータを繰り返す – SmartMarkerでテンプレートに�
 url: /ja/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでデータを繰り返す – SmartMarkerでテンプレートを埋め込む
 
 Excelで**データを繰り返す**必要があったが、手動でのコピー＆ペーストを避ける方法が分からなかったことはありませんか？ あなたは一人ではありません。多くのレポートシナリオでは、項目のリストを自動的に行に展開する必要があり、手作業で行うとエラーが発生しやすくなります。
@@ -207,8 +203,3 @@ class Program
 ## 結論
 
 SmartMarkerProcessor を活用して **repeat data in excel** を効率的に行う方法が分かりました。シンプルなデータオブジェクトを定義し、テンプレートワークブックをロードし、`Process` を呼び出すことで、**populate excel template**、**repeat rows in excel**、そして一般的に **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

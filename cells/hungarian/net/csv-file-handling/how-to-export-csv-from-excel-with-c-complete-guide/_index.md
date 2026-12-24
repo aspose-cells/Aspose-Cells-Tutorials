@@ -58,10 +58,6 @@ title: Hogyan exportáljunk CSV-t Excelből C#-val – Teljes útmutató
 url: /hu/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk CSV-t Excelből C#‑val – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk csv**-t közvetlenül egy Excel munkafüzetből anélkül, hogy megnyitnád magát az Excelt? Nem vagy egyedül. Sok adatcsővezeték‑szcenárióban gyorsan kell **workbook‑t csv‑ként menteni**, megőrizni a numerikus pontosságot, és a folyamatot teljesen automatizálni. Ez a bemutató pontosan ezt mutatja be – hogyan exportáljunk CSV-t C#‑ban, hogyan állítsuk be a **set significant digits** opciót, és hogyan kezeljük az XLSX‑ról CSV‑re konvertálás sajátosságait.
@@ -272,8 +268,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Open and Cleanse CSV Files Using Aspose.Cells for .NET (Data Manipulation Tutorial)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

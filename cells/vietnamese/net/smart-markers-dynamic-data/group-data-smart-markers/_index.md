@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm dữ liệu với Smart Markers trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -132,11 +126,3 @@ Bạn có thể truy cập tài liệu [đây](https://reference.aspose.com/cell
 Chắc chắn rồi! Bạn có thể tải xuống phiên bản dùng thử miễn phí [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Nếu có bất kỳ câu hỏi hoặc vấn đề nào, bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

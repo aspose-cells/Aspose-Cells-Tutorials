@@ -6,13 +6,6 @@ url: /zh/java/charts-graphs/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 创建 Excel 图表（Java）
 
 了解如何 **create excel chart java** 并使用我们的 Aspose.Cells Java 图表教程创建引人注目的数据可视化。这些详细指南将带您完成各种图表类型的创建、图表元素的自定义、可视组件的格式设置以及动态数据源的使用。每个教程都包含实用的 Java 代码示例，演示如何实现专业外观的图表，有效可视化您的电子表格数据，提升基于 Excel 的 Java 应用程序的分析能力。
@@ -208,8 +201,6 @@ Learn how to efficiently resize and reposition Excel charts using Aspose.Cells f
 ### [如何在 Aspose.Cells Java 中设置图例文本&#58; 综合指南](./set-chart-legend-text-aspose-cells-java/)
 Learn how to customize chart legends using Aspose.Cells for Java. This guide covers setting legend text, integrating the library, and optimizing your data visualizations.
 
-
-
 ## 附加资源
 
 - [Aspose.Cells for Java 文档](https://docs.aspose.com/cells/java/)
@@ -217,15 +208,6 @@ Learn how to customize chart legends using Aspose.Cells for Java. This guide cov
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免费支持](https://forum.aspose.com/)
 - [临时许可证](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## 常见问题
 

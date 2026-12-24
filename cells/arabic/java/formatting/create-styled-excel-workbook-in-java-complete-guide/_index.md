@@ -34,10 +34,6 @@ title: إنشاء دفتر عمل إكسل مُنسق في جافا – دليل
 url: /ar/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel مُنسق في Java – دليل كامل
 
 هل احتجت يوماً إلى **create styled excel workbook** من Java لكن شعرت بأن تفاصيل التنسيق تثقل كاهلك؟ لست وحدك. سواء كنت تستخرج البيانات من قاعدة بيانات أو تصدر تقريرًا، الحصول على المظهر الصحيح—رموز العملة، أقنعة التاريخ، رؤوس بالخط العريض—يمكن أن يشعرك وكأنه عبء.
@@ -258,8 +254,3 @@ Aspose.Cells يتعامل مع ملايين الصفوف بكفاءة، لكن �
 - [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [كيفية إنشاء دفتر عمل Excel باستخدام Aspose.Cells للـ Java - إضافة شكل تسمية](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [إنشاء دفتر عمل Excel مع زر باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

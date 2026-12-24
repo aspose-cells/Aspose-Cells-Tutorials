@@ -23,10 +23,6 @@ title: ExcelをHTMLにエクスポート – C#で凍結行を保持する
 url: /ja/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML – Preserve Frozen Rows in C#
 
 Excel を **HTML にエクスポート** したとき、何時間もかけて設定した固定行（フリーズ行）が変換後も残るか気になったことはありませんか？ 多くのレポート ダッシュボードでは、最上部の行がスクロール時に固定されているのが普通で、HTML 表示でそのレイアウトが失われると非常に困ります。
@@ -202,8 +198,3 @@ namespace ExcelToHtmlExport
 ここからは、フォルダ全体のバッチ処理や独自 CSS の注入、あるいは大規模レポート ポータルへの埋め込みなど、さらに応用が可能です。**save workbook as html** はデスクトップユーティリティでもクラウドサービスでも同様に利用できます。
 
 チャートや画像の取り扱い、機密データのエクスポート時の保護方法など質問があればコメントを残すか、**convert xlsx to html** とカスタムスタイリング、**export excel with freeze** に関する他のチュートリアルをご覧ください。コーディングを楽しみながら、Excel から Web へのスムーズな移行を体感してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

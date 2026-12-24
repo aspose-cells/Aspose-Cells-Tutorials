@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET cho tiện ích mở rộng web Excel
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ Sẵn sàng cải thiện ứng dụng Excel của bạn? Hãy thử triển kha
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời trên [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia thảo luận và nhận hỗ trợ về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

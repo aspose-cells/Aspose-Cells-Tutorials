@@ -61,10 +61,6 @@ title: Stel celnummerformaat in en converteer Japanse datums in C#
 url: /nl/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel celnummeropmaak in en converteer Japanse datums in C#
 
 Als je **cell number format** moet instellen in een C# Excel-automatiseringsproject, laat deze gids je zien hoe je **Excel datumformaat** toepast en **C# Excel datumconversie** uitvoert voor Japanse era‑datums. Je krijgt een volledig, uitvoerbaar voorbeeld dat een Reiwa‑era tekenreeks (bijv. `R3/04/01`) converteert naar de gregoriaanse datum `2021‑04‑01`.
@@ -236,7 +232,6 @@ Je weet nu hoe je **cell number format** instelt in C# met Aspose.Cells, hoe je 
 
 * Verken andere ingebouwde formaat‑ID's
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -244,8 +239,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [stel Excel datumformaat in C# – Complete stapsgewijze gids](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Hoe nummerformaat toe te passen in Excel met Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [Hoe een aangepast nummerformaat toe te passen in Excel in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

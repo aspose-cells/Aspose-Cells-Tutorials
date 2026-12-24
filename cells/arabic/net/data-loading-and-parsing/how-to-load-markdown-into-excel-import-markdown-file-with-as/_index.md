@@ -23,10 +23,6 @@ title: كيفية تحميل Markdown إلى Excel – استيراد ملف Mar
 url: /ar/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل Markdown إلى Excel – دليل C# كامل
 
 هل تساءلت يومًا **كيف يتم تحميل markdown** إلى مصنف Excel دون التعامل مع محولات الطرف الثالث؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى سحب ملف `.md` مباشرةً إلى جدول بيانات للتقارير أو تحليل البيانات. الخبر السار؟ باستخدام Aspose.Cells يمكنك **استيراد ملف markdown** في مكالمة واحدة، ثم **تحويل markdown** إلى ورقة Excel والحفاظ على كل شيء منظمًا.
@@ -273,8 +269,3 @@ namespace MarkdownToExcelDemo
 ## الخلاصة
 
 لقد غطينا **كيفية تحميل markdown** إلى مصنف Excel باستخدام Aspose.Cells، وأظهرنا **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

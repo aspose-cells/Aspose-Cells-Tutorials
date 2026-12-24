@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok betöltése VBA makrók nélkül az Aspose.Cells for .NET használatával | Munkafüzet-műveletek útmutatója
 
 ## Bevezetés
@@ -169,12 +162,3 @@ További olvasmányokért és eszközökért tekintse meg ezeket a linkeket:
 - **Ingyenes próbaverzió és ideiglenes licenc:** [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Kapcsolódj be a közösségbe és támogass a következőkön keresztül: [Aspose Fórum](https://forum.aspose.com/c/cells/9) ha bármilyen kérdésed van, vagy megosztod a tapasztalataidat. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

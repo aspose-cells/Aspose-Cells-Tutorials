@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkopírujte úložiště návrháře uživatelských formulářů VBAMacro do sešitu pomocí Aspose.Cells
 
 ## Zavedení
@@ -136,11 +130,3 @@ I když je velmi doporučován kvůli svým uživatelsky přívětivým funkcím
 Můžete prozkoumat [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro další příklady a podrobnější vysvětlení.
 ### Jak vyřeším problémy s používáním Aspose.Cells?
 Měli byste navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) za pomoc od komunity a podpůrného personálu Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Aspose.Cells SmartMarker में नेस्टेड रेंज व
 url: /hi/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells SmartMarker में Nested Range विकल्प को सक्षम करें
 
 क्या आपने कभी सोचा है कि **Aspose.Cells SmartMarkerProcessor** में **nested range विकल्प** को कैसे सक्षम किया जाए? इस फीचर को सक्षम करने से आप ऑर्डर और लाइन आइटम जैसे पदानुक्रमित डेटा के साथ बिना किसी दिक्कत के काम कर सकते हैं।  
@@ -247,8 +243,3 @@ class Program
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Populate Excel with Nested Data Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

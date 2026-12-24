@@ -45,10 +45,6 @@ title: 在HTML中嵌入字体 – 将Excel转换为HTML并保存工作簿
 url: /zh/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在HTML中嵌入字体 – 将Excel转换为HTML并保存工作簿
 
 是否曾在 *将 Excel 转换为 HTML* 时需要 **在 HTML 中嵌入字体**？也许你正在构建一个报表门户，默认的网页字体根本不够用。好消息是，你不必妥协于平淡、通用的外观——Aspose.Cells 让你可以将电子表格中使用的确切字体直接打包到生成的 HTML 文件中。
@@ -233,8 +229,3 @@ System.out.println("HTML file with embedded fonts created at: " + outputPath);
 - [使用 Aspose.Cells 将 Excel 转换为 HTML（Java）：分步指南](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 导出 Excel 为 HTML：完整指南](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [使用 IStreamProvider 与 Aspose.Cells for Java 导出 Excel 为 HTML：综合指南](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

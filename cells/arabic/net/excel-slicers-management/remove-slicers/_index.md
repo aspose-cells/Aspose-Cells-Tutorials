@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة الشرائح في Aspose.Cells .NET
 
 ## مقدمة
@@ -101,11 +95,3 @@ Console.WriteLine("Removing Slicer executed successfully.");
 يقدم Aspose.Cells [نسخة تجريبية مجانية](https://releases.aspose.com/) الإصدار، ولكنك ستحتاج إلى ترخيص مدفوع للحصول على الوظائف الكاملة.
 ### هل يمكنني استخدام Aspose.Cells مع تطبيقات .NET Core؟
 نعم، يدعم Aspose.Cells .NET Core، لذا يمكنك استخدامه مع مشاريع .NET Core الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Tạo mẫu giảm giá trong C# – Hướng dẫn từng bước
 url: /vi/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mẫu Giảm Giá – Hướng Dẫn Toàn Diện C#
 
 Bạn đã bao giờ cần **tạo mẫu giảm giá** cho một báo cáo bán hàng nhưng không chắc cách đưa các con số vào bảng tính một cách tự động? Bạn không cô đơn. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **tạo mẫu giảm giá**, sau đó **áp dụng giảm giá trong các ô bảng tính**, **chèn dữ liệu vào mẫu**, và thậm chí **định nghĩa tiền tố biến** cho các smart marker—tất cả bằng mã C# sạch sẽ.
@@ -230,8 +226,3 @@ Sẵn sàng lên cấp độ tiếp theo? Hãy thử:
 Những mở rộng này giữ nguyên ý tưởng cốt lõi trong khi tăng tính hữu dụng của mẫu giảm giá.
 
 Có câu hỏi hoặc muốn chia sẻ trường hợp sử dụng thú vị? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

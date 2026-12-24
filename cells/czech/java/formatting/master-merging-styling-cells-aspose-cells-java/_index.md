@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sloučit a upravovat buňky v Excelu pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -171,12 +164,3 @@ V této příručce jsme se zabývali tím, jak efektivně slučovat a upravovat
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využijte sílu Aspose.Cells pro Javu ve svém dalším projektu v Excelu a snadno transformujte způsob, jakým pracujete s daty!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

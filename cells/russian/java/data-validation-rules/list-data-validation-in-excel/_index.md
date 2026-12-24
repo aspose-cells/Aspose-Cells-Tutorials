@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка данных списка в Excel
-
 
 ## Введение в проверку данных списка в Excel
 
@@ -136,11 +129,3 @@ Aspose.Cells for Java поддерживает различные критери
 ### Можно ли настроить внешний вид сообщений об ошибках в Excel?
 
 Да, вы можете настроить сообщения об ошибках, отображаемые при вводе пользователями недопустимых данных. Aspose.Cells для Java позволяет вам устанавливать пользовательские сообщения об ошибках, чтобы предоставить пользователям четкие инструкции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

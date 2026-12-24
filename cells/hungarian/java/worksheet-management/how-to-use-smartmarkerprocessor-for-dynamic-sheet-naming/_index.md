@@ -47,10 +47,6 @@ title: Hogyan használjuk a SmartMarkerProcessor-t a dinamikus munkalap elnevez�
 url: /hu/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a SmartMarkerProcessor-t dinamikus munkalap elnevezéshez
 
 Gondolkodtál már azon, **hogyan használjuk a SmartMarkerProcessor-t**, amikor egy sablonból sok részletes munkalapot kell előállítani? Nem vagy egyedül – a fejlesztők gyakran akadnak el a munkalapnevek rendezett tartásával, miközben az adatok tucatnyi sort generálnak. A jó hír? Néhány Java sorral a SmartMarkerProcessor elvégezheti a nehéz munkát, és minden létrehozott munkalapnak automatikusan értelmes nevet adhat.
@@ -230,8 +226,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

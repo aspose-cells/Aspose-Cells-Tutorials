@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podmíněné formátování v Excelu
 
 ## Zavedení
@@ -25,8 +19,6 @@ S Aspose.Cells pro .NET je používání podmíněného formátování neuvěři
 
 Chcete prozkoumat další příklady? Ponořte se do nich [použití podmíněného formátování za běhu v Excelu](./applying-conditional-formatting-at-runtime/) průvodce k zvládnutí této funkce.
 
-
-
 ## Výukové programy pro podmíněné formátování v Excelu
 ### [Použití podmíněného formátování za běhu v Excelu](./applying-conditional-formatting-at-runtime/)
 Naučte se, jak v Excelu s Aspose.Cells pro .NET za běhu použít podmíněné formátování v tomto komplexním návodu krok za krokem.
@@ -35,11 +27,3 @@ Naučte se, jak pomocí Aspose.Cells vytvořit podmíněné formátování v Exc
 
 ### [Vytvoření sešitu Excel v C# – krok za krokem průvodce s podmíněným formátováním](./create-excel-workbook-c-step-by-step-guide-with-conditional/)
 Naučte se, jak v C# pomocí Aspose.Cells vytvořit sešit Excel a aplikovat podmíněné formátování v podrobném návodu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

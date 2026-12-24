@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 添加矩形控件
 
 在当今快节奏的世界中，在 Excel 中自动执行任务可以显著节省时间并减少错误。添加矩形控件等交互式元素可以增强用户交互和功能。本教程将指导您使用 Aspose.Cells 将矩形控件集成到您的 .NET 应用程序中。
@@ -149,11 +142,3 @@ A5：确保您已在项目中设置有效的许可证文件以避免限制。
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 通过遵循这份全面的指南，您将能够有效地将 Aspose.Cells 的矩形控件功能集成到您的 .NET 应用程序中。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

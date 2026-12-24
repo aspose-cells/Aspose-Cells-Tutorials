@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 高效地将 Excel 转换为具有自定义日期格式的 PDF
 ## 介绍
 还在为手动将 Excel 文件转换为保留自定义日期格式的 PDF 而苦恼吗？使用 **Aspose.Cells for Java**。本指南演示了如何有效地自动执行转换，以确保您的数据呈现保持完整。
@@ -139,11 +132,3 @@ A5：访问 Aspose 论坛寻求社区帮助，或通过资源中提供的购买�
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 通过遵循本指南，您现在可以使用 Aspose.Cells for Java 简化文档转换流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

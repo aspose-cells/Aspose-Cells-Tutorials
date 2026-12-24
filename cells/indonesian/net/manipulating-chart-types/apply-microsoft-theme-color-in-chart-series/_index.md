@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Warna Tema Microsoft dalam Seri Bagan
 
 ## Bevezetés
@@ -176,11 +170,3 @@ Anda dapat menjelajahi dokumentasi Aspose.Cells [itt](https://reference.aspose.c
 
 ### Van elérhető támogatás, ha problémákba ütközöm?
 Ya! Anda dapat mengunjungi forum Aspose [itt](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan mendapatkan bantuan atas pertanyaan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

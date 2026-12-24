@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自定义 Excel 数据标签
 
 使用 Aspose.Cells for .NET 掌握数据标签自定义，释放 Excel 图表的全部潜力。本教程将指导您加载工作簿、访问工作表和图表，以及如何使用富文本增强数据标签以改善数据呈现效果。
@@ -167,11 +160,3 @@ A5：官方文档 [Aspose.Cells .NET文档](https://reference.aspose.com/cells/n
 - **免费试用**： [Aspose.Cells 免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

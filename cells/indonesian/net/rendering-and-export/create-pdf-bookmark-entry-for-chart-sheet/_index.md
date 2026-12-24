@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Bookmark PDF untuk Lembar Bagan di Aspose.Cells
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Sementara Aspose.Cells menawarkan uji coba gratis, lisensi berbayar diperlukan u
 Tentu saja! Anda dapat membuat penanda halaman untuk sebanyak mungkin lembar yang Anda inginkan dengan mengikuti struktur kode yang serupa.
 ### Di mana saya dapat menemukan bantuan lebih lanjut?
 Megnézheted a [Forum dukungan komunitas Aspose](https://forum.aspose.com/c/cells/9) untuk masalah atau pertanyaan apa pun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

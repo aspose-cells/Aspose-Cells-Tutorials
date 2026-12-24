@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Részösszeg-alkalmazás és vázlatkezelés elsajátítása Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -171,12 +164,3 @@ Fedezze fel a továbbiakat kísérletezve különböző konszolidációs függv�
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Aspose.Cells implementálását .NET projektjeiben még ma, és tapasztalja meg az automatizált Excel adatkezelés előnyeit. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

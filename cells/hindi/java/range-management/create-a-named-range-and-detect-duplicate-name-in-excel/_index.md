@@ -35,10 +35,6 @@ title: एक्सेल में नामित रेंज बनाएं
 url: /hi/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में एक नामित रेंज बनाएं और डुप्लिकेट नाम का पता लगाएँ
 
 यदि आपको Excel वर्कबुक में **नामित रेंज बनाना** है और नामकरण टकराव से बचना है, तो यह गाइड Aspose.Cells for Java के साथ इसे कैसे करना है, दिखाता है। आप **नामित रेंज जोड़ना**, **Excel तालिका बनाना**, **तालिका का नाम सेट करना**, और **डुप्लिकेट नाम** त्रुटियों का पता लगाना एक ही, स्वतंत्र उदाहरण में सीखेंगे।
@@ -220,8 +216,3 @@ Happy coding!
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak usunąć wiersze z tabeli Excel i zmienić jej nazwę w C#
 url: /pl/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć wiersze z tabeli Excel i zmienić jej nazwę w C#
 
 Jeśli potrzebujesz **usunąć wiersze z tabeli Excel** podczas pracy w C#, ten przewodnik pokazuje dokładne wymagane kroki. Zobaczysz, jak **wczytać skoroszyt Excel w C#**, usunąć określone wiersze z tabeli oraz **zaktualizować nazwę tabeli Excel**, aby plik pozostał spójny.
@@ -248,8 +244,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak zmienić nazwę tabeli w Excelu przy użyciu C# – przewodnik krok po kroku](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Utwórz tabelę Excel w C# – przewodnik krok po kroku](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Pobierz pierwszą tabelę z skoroszytu Excel w C# – kompletny przewodnik](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

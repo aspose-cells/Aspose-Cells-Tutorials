@@ -69,10 +69,6 @@ title: Hur man bäddar in teckensnitt vid konvertering av Excel till PDF – Ste
 url: /sv/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så bäddar du in teckensnitt när du konverterar Excel till PDF – Komplett handledning
 
 Har du någonsin undrat **hur man bäddar in teckensnitt när man konverterar Excel till PDF** så att resultatet ser exakt ut som det ursprungliga kalkylbladet? Du är inte ensam—saknade eller ersatta teckensnitt är ett vanligt huvudvärk, särskilt när du delar PDF-filer med kollegor som inte har samma typsnitt installerade. I den här guiden går vi igenom en kortfattad, fullt fungerande lösning som inte bara **konverterar Excel till PDF** utan också garanterar att teckensnitten följer med filen.
@@ -257,8 +253,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Spara Excel‑arbetsbok som PDF med anpassade teckensnitt med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Spara Excel‑arbetsbok PDF med anpassade teckensnitt Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Spara Excel‑arbetsbok PDF med anpassade teckensnitt Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

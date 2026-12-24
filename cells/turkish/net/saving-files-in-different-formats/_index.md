@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyaları Farklı Biçimlerde Kaydetme
 
 ## giriiş
@@ -66,11 +60,3 @@ Bu kapsamlı adım adım kılavuzla Aspose.Cells for .NET'i kullanarak dosyalar�
 Aspose.Cells for .NET kullanarak XLS dosyalarını kolayca nasıl kaydedeceğinizi öğrenin. Pratik örnekler ve SSS içeren adım adım kılavuz.
 ### [XLSX Dosyasını Kaydet](./save-xlsx-file/)
 Bu adım adım kılavuzla Aspose.Cells for .NET kullanarak XLSX dosyalarını nasıl kaydedeceğinizi keşfedin. Excel yönetiminizi zahmetsizce kolaylaştırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

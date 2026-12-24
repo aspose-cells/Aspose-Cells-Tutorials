@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में Excel मैनिपुलेशन: सशर्त स्वरूपण को अनलॉक करना
 
 ## परिचय
@@ -204,11 +197,3 @@ Aspose.Cells के अपने उपयोग को अनुकूलित
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ .NET Excel हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और डेटा विज़ुअलाइज़ेशन कार्यों को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

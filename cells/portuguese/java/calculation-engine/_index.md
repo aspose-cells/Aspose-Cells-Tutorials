@@ -8,12 +8,6 @@ url: /pt/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar Aspose Cells – Tutoriais do Motor de Excel para Java
 
 Se você está desenvolvendo aplicações Java que precisam ler, gravar ou processar pastas de trabalho do Excel, **como usar Aspose Cells** é uma pergunta que surgirá logo no início. Aspose.Cells para Java fornece um poderoso motor de cálculo que pode avaliar fórmulas complexas, lidar com funções personalizadas e oferecer controle detalhado sobre o comportamento de recálculo. Neste guia percorreremos os cenários mais populares, mostraremos onde encontrar exemplos prontos e explicaremos por que o motor de cálculo é a base para uma automação de Excel confiável.
@@ -110,11 +104,3 @@ R: Por padrão ele usa a localidade da pasta de trabalho; você pode sobrescrev�
 **Última Atualização:** 2026-01-27  
 **Testado Com:** Aspose.Cells para Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

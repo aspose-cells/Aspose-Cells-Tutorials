@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteger Planilha Simples usando Aspose.Cells
 
 ## Introdução
@@ -75,12 +69,3 @@ O Aspose.Cells oferece um teste gratuito, mas você precisará de uma licença p
 Sim, o Aspose.Cells suporta uma ampla variedade de formatos do Excel, incluindo XLS, XLSX e muitos outros. 
 ### Onde posso obter suporte para o Aspose.Cells?
 Você pode encontrar suporte no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

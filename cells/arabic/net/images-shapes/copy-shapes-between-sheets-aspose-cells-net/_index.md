@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ نسخ الأشكال بين أوراق العمل باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -226,11 +219,3 @@ Workbook workbook = new Workbook("sampleCopyShapesBetweenWorksheets.xlsx");
 4. **هل يمكن لـ Aspose.Cells التعامل مع الأشكال المعقدة مثل الصور والمخططات؟**
    
    نعم، فهو يدعم نسخ مجموعة واسعة من الأشكال، بما في ذلك الصور والمخططات ومربعات النص.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

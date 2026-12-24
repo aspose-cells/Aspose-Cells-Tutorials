@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.Cells 시작하기
 
 ## 소개
@@ -65,12 +58,3 @@ Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 초기화하고 아
 
 ### [Aspose.Cells .NET을 사용하여 디렉토리 설정 및 통합 문서 만들기](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Aspose.Cells for .NET을 사용하여 프로젝트 디렉터리를 올바르게 구성하고 Excel 통합 문서를 프로그래밍 방식으로 만드는 방법을 알아보세요. 이 자습서에서는 .NET 애플리케이션에서 파일 구성 및 통합 문서 관리에 대한 모범 사례를 보여줍니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

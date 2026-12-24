@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: إدارة ملفات Excel وبثها في Java
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة ملفات Excel ومعالجتها بكفاءة مهارةً أساسيةً للمطورين. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells .NET لإدارة جداول بيانات Excel باستخدام Java، مع التركيز على إزالة جداول البيانات عن طريق الفهرسة ومعالجة تدفقات الملفات بفعالية.
@@ -168,11 +161,3 @@ fstream.close();
 - **الشراء والتجربة المجانية**:استكشف خيارات الترخيص وابدأ بفترة تجريبية مجانية على [شراء Aspose](https://purchase.aspose.com/buy)
 
 قم برفع إدارة ملفات Excel الخاصة بك إلى المستوى التالي من خلال الاستفادة من Aspose.Cells for .NET في تطبيقات Java الخاصة بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

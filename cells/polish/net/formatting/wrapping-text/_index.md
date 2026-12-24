@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zawijanie tekstu w komórkach programu Excel za pomocą Aspose.Cells 
 
 Zawijanie tekstu w komórkach programu Excel zapewnia, że długie wpisy tekstowe są w pełni widoczne bez rozszerzania szerokości kolumny. Używając Aspose.Cells dla .NET, możesz programowo zastosować zawijanie tekstu do dowolnej komórki w arkuszu kalkulacyjnym programu Excel. Ten samouczek przeprowadzi Cię przez proces tworzenia nowego skoroszytu programu Excel, dodawania arkusza kalkulacyjnego, wstawiania tekstu do komórki i włączania zawijania tekstu. Wykonując te kroki, możesz wydajnie formatować dokumenty programu Excel w swoich aplikacjach C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji:  
 Aby użyć Aspose.Cells dla .NET, wykonaj następujące kroki:  
 
@@ -44,11 +33,3 @@ Aby użyć Aspose.Cells dla .NET, wykonaj następujące kroki:
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

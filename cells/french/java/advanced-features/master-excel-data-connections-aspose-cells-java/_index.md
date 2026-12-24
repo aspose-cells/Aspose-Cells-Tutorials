@@ -71,10 +71,6 @@ url: /fr/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatiser le rafraîchissement des données Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -285,11 +281,3 @@ R : La version d’évaluation ajoute des filigranes aux fichiers générés e
 - [Aspose.Cells Java : Maîtriser les connexions de classeur Excel pour l’intégration et l’analyse de données](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Automatiser les tableaux croisés dynamiques Excel avec Aspose.Cells Java pour l’analyse de données](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Comment mettre à jour la source d’un tableau croisé dynamique Excel avec Aspose.Cells pour Java : Guide complet](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

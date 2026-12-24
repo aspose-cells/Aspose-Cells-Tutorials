@@ -23,10 +23,6 @@ title: 'Exportovat data do Excelu: Vyplnit šablonu z pole v C#'
 url: /cs/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export dat do Excelu: Naplnění šablony z pole v C#
 
 Už jste někdy potřebovali **exportovat data do Excelu**, ale nevedeli jste, jak ze obyčejného pole vytvořit hezky formátovaný sešit? Nejste v tom sami — většina vývojářů narazí na tento problém, když poprvé chtějí sdílet data s netechnickými stakeholdery. Dobrou zprávou je, že s několika řádky C# můžete **načíst Excel šablonu**, přidat do ní svá data a okamžitě **vygenerovat Excel report**, který vypadá profesionálně.
@@ -227,8 +223,3 @@ Právě jsme prošli kompletním řešením pro **export dat do Excelu** pomocí
 Co dál? Vyzkoušejte nahradit anonymní typ skutečnou třídou `Order`, přidejte složitější markery jako `${OrderDate:MM/dd/yyyy}` nebo integrujte tuto logiku do Web API, které soubor vrací na požádání. Stejný vzor funguje pro faktury, skladové listy nebo jakýkoli tabulkový výstup, který potřebujete sdílet.
 
 Máte otázky nebo složitý scénář? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

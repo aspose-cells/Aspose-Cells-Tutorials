@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 통합 문서를 만들고 사용자 지정 용지 크기를 설정하는 방법
 
 ## 소개
@@ -173,12 +166,3 @@ Aspose.Cells의 기능을 더 자세히 알아보려면 다음을 살펴보세�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java를 살펴보고 오늘부터 Excel 자동화 프로젝트를 한 단계 업그레이드하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

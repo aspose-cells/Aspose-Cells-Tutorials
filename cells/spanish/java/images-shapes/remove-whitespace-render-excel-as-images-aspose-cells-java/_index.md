@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Elimine espacios en blanco y represente hojas de Excel como imágenes con Aspose.Cells para Java
 
 ## Introducción
@@ -191,11 +184,3 @@ A2: Cada hoja se renderiza como una imagen individual por defecto. Combine las i
 
 **P3: ¿Cuáles son los formatos de imagen admitidos en Aspose.Cells para Java?**
 A3: Los formatos admitidos incluyen EMF, PNG, JPEG, BMP y GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

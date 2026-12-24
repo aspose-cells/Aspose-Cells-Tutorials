@@ -20,10 +20,6 @@ title: Excelファイルをプログラムで作成 – コメントを追加し
 url: /ja/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ファイルをプログラムで作成する – 完全ガイド
 
 **Excel ファイルをプログラムで作成**したいけど、どこから始めればいいか分からないことはありませんか？ たとえば、空白のワークシートを見て「Excel を開かずに B2 にコメントを入れるにはどうすればいいんだろう？」と思ったことはありませんか？ あなたは一人ではありません。このチュートリアルでは、`.xlsx` ファイルを作成し、Smart Markers を使ってセルにコメントを付与し、最終的にディスクに保存する手順を詳しく解説します。
@@ -189,8 +185,3 @@ class Program
 本稿では、**Excel ファイルをプログラムで作成**する全工程を、テンプレートのロード、**セルへのコメント追加**、**Smart Markers の活用**、そして **ワークブックを XLSX として保存** する手順で解説しました。コードはシンプルで概念も明快です。QA レポート、財務サマリー、日次ダッシュボードなど、あらゆる自動化シナリオに応用できます。
 
 ぜひ試してみて、コメントテキストを変更したり、マーカーのコレクションを導入したりして、UI を開かずに洗練された Excel ファイルを高速に生成できることを体感してください。問題があれば下にコメントを残してくださいね。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

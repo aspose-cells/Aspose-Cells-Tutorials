@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anzeigen oder Ausblenden von Zeilen- und Spaltenüberschriften im Arbeitsblatt
 
 ## Einführung
@@ -140,11 +134,3 @@ Weitere Details und Methoden zu Aspose.Cells finden Sie auf der [Dokumentationss
 
 ### Was ist, wenn ich auf Probleme oder Fehler stoße?
 Wenn Sie bei der Verwendung von Aspose.Cells auf Probleme stoßen, können Sie in deren dedizierten [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

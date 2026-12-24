@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Export Excel Charts to PDF Using Aspose.Cells for .NET
 
 ## Introduction
@@ -158,12 +151,3 @@ Explore additional features of Aspose.Cells, such as creating new charts or mani
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and streamline your implementation process. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

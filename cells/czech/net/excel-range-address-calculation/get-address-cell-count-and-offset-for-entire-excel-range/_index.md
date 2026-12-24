@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získání adresy, počtu buněk a posunu pro celý rozsah aplikace Excel
 
 ## Zavedení
@@ -130,11 +124,3 @@ Ano, existují alternativní knihovny, jako například EPPlus a ClosedXML, ale 
 Můžete zkontrolovat [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro podrobné návody a reference API.
 ### Jak mohu získat podporu pro Aspose.Cells?  
 Pro podporu a dotazy navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9) kde můžete najít pomoc od komunity a týmu podpory.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

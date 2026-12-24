@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 사용자 지정 정렬 및 숨기기를 사용하여 피벗 테이블 저장
 
 ## 소개
@@ -116,11 +110,3 @@ Aspose.Cells for .NET은 개발자가 Microsoft Excel에 의존하지 않고도 
 질문이나 문제가 있으면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9)커뮤니티와 Aspose 팀의 지원을 받을 수 있습니다.
 ### Aspose.Cells에 대한 무료 체험판이 있나요?
 네! Aspose.Cells 무료 체험판을 다운로드하여 구매 전 기능을 테스트해 보실 수 있습니다. [무료 체험 페이지](https://releases.aspose.com/) 시작하려면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

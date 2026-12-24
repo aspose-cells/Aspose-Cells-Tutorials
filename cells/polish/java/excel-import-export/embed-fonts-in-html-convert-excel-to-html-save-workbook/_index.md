@@ -48,10 +48,6 @@ title: Osadź czcionki w HTML – konwertuj Excel na HTML i zapisz skoroszyt
 url: /pl/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w HTML – Konwertowanie Excela do HTML i zapisywanie skoroszytu
 
 Kiedykolwiek potrzebowałeś **osadzić czcionki w HTML**, gdy *konwertujesz Excel do HTML*? Być może tworzysz portal raportowy i domyślne czcionki internetowe po prostu nie wystarczają. Dobrą wiadomością jest to, że nie musisz godzić się na nijaki, generyczny wygląd — Aspose.Cells pozwala spakować dokładne kroje pisma użyte w arkuszu bezpośrednio do wygenerowanego pliku HTML.
@@ -236,8 +232,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Konwertowanie Excela do HTML w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Eksportowanie Excela do HTML przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Eksportowanie Excela do HTML przy użyciu IStreamProvider i Aspose.Cells dla Javy: Kompleksowy przewodnik](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

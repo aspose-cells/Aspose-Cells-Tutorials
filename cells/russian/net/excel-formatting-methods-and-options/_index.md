@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Методы и параметры форматирования Excel
 
 ## Введение 
@@ -26,11 +20,3 @@
 ## Методы и параметры форматирования Excel. Учебные пособия
 ### [Использование метода копирования программным способом в Excel](./using-copy-method/)
 Узнайте, как использовать метод копирования в Aspose.Cells для .NET для эффективной работы с файлами Excel. Пошаговое руководство включено.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

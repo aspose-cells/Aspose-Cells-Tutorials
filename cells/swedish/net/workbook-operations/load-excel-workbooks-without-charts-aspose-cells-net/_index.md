@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Läs in arbetsböcker utan diagramdata
 
 I dagens datadrivna värld är det avgörande för företag som vill effektivisera sina databehandlingsarbetsflöden att effektivt hantera Excel-arbetsböcker. Att ladda stora Excel-filer kan dock ibland vara resurskrävande och onödigt, särskilt när du inte behöver alla element i arbetsboken, som diagram. Den här handledningen guidar dig genom att använda Aspose.Cells för .NET för att ladda Excel-arbetsböcker samtidigt som diagramdata exkluderas – en funktion som avsevärt förbättrar prestanda och effektivitet.
@@ -165,11 +158,3 @@ Redo att prova? Implementera den här lösningen och se hur den optimerar dina d
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Implementera dessa steg för att förbättra din applikations datahanteringsfunktioner med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez les couleurs des thèmes Excel avec Aspose.Cells .NET
 ## Maîtriser Aspose.Cells pour l'automatisation des couleurs des thèmes Excel
 ### Introduction
@@ -132,11 +125,3 @@ Implémentez des blocs try-catch pour gérer les exceptions qui peuvent survenir
 - **Essai gratuit**: [Commencer](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Postulez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Rejoignez la discussion](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

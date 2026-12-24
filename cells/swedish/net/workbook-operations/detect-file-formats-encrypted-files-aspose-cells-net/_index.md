@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man identifierar filformat för krypterade Excel-filer med hjälp av Aspose.Cells för .NET
 ## Introduktion
 dagens datadrivna värld är säker hantering av krypterade filer en vanlig utmaning för utvecklare och IT-proffs. Oavsett om det gäller att säkerställa att känslig information förblir konfidentiell eller verifiera formatet på ett krypterat dokument för kompatibilitet med annan programvara, kan dessa uppgifter vara komplexa. Aspose.Cells för .NET förenklar dessa processer.
@@ -146,11 +139,3 @@ Vi har utforskat hur man kan identifiera formatet på krypterade Excel-filer med
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,12 +63,6 @@ url: /cs/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PDF z Excel sešitu a přidání popisků pomocí Aspose.Cells pro Java
 
 V tomto tutoriálu se naučíte **jak vytvořit PDF z Excel** souborů programově pomocí Aspose.Cells pro Java. Provedeme vás vytvořením nového Excel sešitu, přidáním řádku záhlaví, označením sloupců, vložením obrázků a nakonec exportem listu do PDF dokumentu. Správné označování převádí surová čísla na smysluplné informace, což usnadňuje čtení, analýzu a sdílení vašich tabulek se zainteresovanými stranami.
@@ -248,12 +242,3 @@ Nyní máte kompletní, end‑to‑end průvodce pro **vytváření PDF z Excel*
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

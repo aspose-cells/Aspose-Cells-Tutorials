@@ -24,10 +24,6 @@ title: Crea una cartella di lavoro Excel in C# – Guida passo passo
 url: /it/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un workbook Excel in C# – Guida passo‑passo
 
 Ti è mai capitato di dover **creare un workbook Excel** in C# per uno strumento di reporting, ma non sapevi da dove cominciare? Non sei solo: molti sviluppatori si trovano di fronte allo stesso ostacolo quando provano per la prima volta ad automatizzare i fogli di calcolo. La buona notizia è che, con poche righe di codice, puoi generare un workbook, controllare come appaiono i numeri, scrivere un valore in una cella e salvare il file su disco.  
@@ -199,8 +195,3 @@ Ora sai come **creare un workbook Excel** in C#, controllare la precisione di vi
 Pronto per il passo successivo? Prova a sostituire la dipendenza Aspose.Cells con EPPlus e osserva le differenze nell’API, oppure sperimenta con lo styling (font, colori) per rendere i fogli generati pronti per la produzione. Il mondo di **c# generate excel file** è vasto, e tu hai appena compiuto il primo, più importante passo.
 
 Buon coding, e che i tuoi fogli di calcolo rimangano sempre perfettamente precisi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

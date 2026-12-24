@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับแต่งเอฟเฟกต์ข้อความและเงาใน Excel ด้วย Aspose.Cells Java
 
 ## การจัดรูปแบบการนำเสนอใน Excel: เพิ่มเงาแบบไดนามิกให้กับรูปร่างและกล่องข้อความ
@@ -201,11 +194,3 @@ A5: ใช่ การจัดการหน่วยความจำอย
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

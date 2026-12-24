@@ -21,10 +21,6 @@ title: Phân tích JSON lồng nhau C# – Tạo payload JSON C#
 url: /vi/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích JSON lồng nhau C# – Tạo Payload JSON C#  
 
 Bạn đã bao giờ cần **parse nested JSON C#** nhưng không chắc bắt đầu từ đâu chưa? Bạn không đơn độc—nhiều nhà phát triển gặp khó khăn khi dữ liệu của họ chứa mảng bên trong đối tượng. Tin tốt là chỉ với vài dòng code, bạn có thể vừa **create JSON payload C#** vừa để SmartMarkers duyệt qua cấu trúc lồng nhau cho bạn.  
@@ -182,8 +178,3 @@ Chúng ta đã đi qua một ví dụ đầy đủ về **parse nested json c#**
 Hãy thoải mái thử nghiệm—thay mảng `Orders` bằng khách hàng, hoá đơn, hoặc bất kỳ dữ liệu phân cấp nào bạn cần **parse nested json c#**. Mẫu này vẫn giữ nguyên.
 
 Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

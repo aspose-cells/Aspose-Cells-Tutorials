@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A pivot tábla formázási beállításainak megadása .NET-ben
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Igen, az Aspose.Cells lehetővé teszi a pivot táblák létrehozását, módos�
 Az Aspose.Cells egy fizetős könyvtár, de ingyenes próbaverzió is elérhető.
 ### Hol találok további Aspose.Cells dokumentációt?
 Nézd meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

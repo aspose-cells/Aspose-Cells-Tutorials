@@ -25,10 +25,6 @@ title: Enregistrer le classeur au format CSV en C# – Exporter Excel en CSV
 url: /fr/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un classeur au format CSV en C# – Exporter Excel vers CSV
 
 Vous avez déjà eu besoin de **save workbook as CSV** mais vous n'étiez pas sûr de comment garder les nombres propres ? Vous n'êtes pas seul. Dans de nombreux scénarios de pipelines de données, nous devons **export Excel to CSV** tout en préservant un nombre spécifique de chiffres significatifs, et la bibliothèque Aspose.Cells rend cela très simple.
@@ -250,8 +246,3 @@ Vous disposez maintenant d'une recette solide, prête pour la production, pour *
 - Explorez `CsvLoadOptions` d'Aspose.Cells si vous avez besoin de lire des CSV dans un classeur.  
 
 N'hésitez pas à ajuster la précision, ajouter des en‑têtes personnalisés, ou connecter l'exportateur
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

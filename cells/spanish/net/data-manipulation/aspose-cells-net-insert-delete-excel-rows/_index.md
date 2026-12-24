@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Insertar y eliminar filas de Excel de forma eficiente
 
 ## Introducción
@@ -167,11 +160,3 @@ Para una mayor exploración, considere profundizar en otras características ofr
 - **Licencia de compra:** Para uso comercial, considere comprar una licencia. [aquí](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal:** Comience con una prueba gratuita o solicite una licencia temporal [aquí](https://releases.aspose.com/cells/net/) y [aquí](https://purchase.aspose.com/temporary-license/), respectivamente.
 - **Apoyo:** Para obtener ayuda, visite el foro de Aspose en [Soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

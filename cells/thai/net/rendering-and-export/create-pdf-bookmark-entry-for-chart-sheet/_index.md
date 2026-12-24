@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างบุ๊คมาร์ก PDF สำหรับแผ่นงานแผนภูมิใน Aspose.Cells
 
 ## การแนะนำ
@@ -126,11 +120,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 แน่นอน! คุณสามารถสร้างบุ๊กมาร์กสำหรับชีตได้มากเท่าที่คุณต้องการโดยทำตามโครงสร้างที่คล้ายกันในโค้ด
 ### ฉันสามารถหาความช่วยเหลือเพิ่มเติมได้ที่ไหน
 คุณสามารถตรวจสอบได้ [ฟอรั่มสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9) สำหรับปัญหาหรือข้อสงสัยใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beveilig uw Excel-bestanden in Java met Aspose.Cells
 
 ## Invoering
@@ -183,11 +176,3 @@ Ontdek geavanceerdere functies zoals grafiekmanipulatie of dynamische databindin
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek meer en ontgrendel nieuwe mogelijkheden in uw Java-applicaties met Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

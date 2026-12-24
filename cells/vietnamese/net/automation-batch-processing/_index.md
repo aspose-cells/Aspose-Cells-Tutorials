@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động hóa Excel & Xử lý hàng loạt
 
 ## Giới thiệu
@@ -199,11 +193,3 @@ Hướng dẫn mã cho Aspose.Cells Net
 
 ### [Thiết lập thư mục và tạo sổ làm việc với Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Hướng dẫn mã cho Aspose.Cells Net
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cập nhật mục công thức Power Query trong sổ làm việc
 
 ## Giới thiệu
@@ -90,12 +84,3 @@ Quá trình được mô tả tập trung vào việc cập nhật các mục Po
 Kiểm tra tài liệu để biết hướng dẫn và ví dụ toàn diện. Truy cập [tài liệu](https://reference.aspose.com/cells/net/).
 ### Làm thế nào để báo cáo lỗi hoặc sự cố với Aspose.Cells?
 Bạn có thể liên hệ với diễn đàn được hỗ trợ của họ để được trợ giúp về bất kỳ vấn đề nào bạn gặp phải.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

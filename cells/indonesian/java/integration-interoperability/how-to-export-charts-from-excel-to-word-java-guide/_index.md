@@ -49,10 +49,6 @@ title: Cara Mengekspor Grafik dari Excel ke Word – Panduan Java
 url: /id/java/integration-interoperability/how-to-export-charts-from-excel-to-word-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Grafik dari Excel ke Word – Panduan Java
 
 Pernah bertanya‑tanya **cara mengekspor grafik** dari file Excel langsung ke dokumen Word? Anda tidak sendirian. Baik Anda menyiapkan presentasi penjualan, laporan teknis, atau lembar kerja kelas, memindahkan grafik Excel yang halus ke Word bisa terasa seperti menggerogoti gigi.  
@@ -220,8 +216,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java: Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

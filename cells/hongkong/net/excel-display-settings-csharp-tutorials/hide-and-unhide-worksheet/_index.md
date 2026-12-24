@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 隱藏和取消隱藏工作表
 
 ## 介紹
@@ -150,11 +144,3 @@ Aspose.Cells 支援多種格式，包括 XLS、XLSX、CSV 等。您可以查看�
 
 ### 如何獲得 Aspose.Cells 的支援？
 您可以透過以下方式獲得支持 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 如有任何疑問或問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

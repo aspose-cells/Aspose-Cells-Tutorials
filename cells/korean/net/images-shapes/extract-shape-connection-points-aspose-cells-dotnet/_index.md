@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 모양 연결 지점 추출
 ## 소개
 Excel 자동화 분야에서 도형 연결점을 추출하는 것은 복잡한 다이어그램과 플로차트를 작업하는 개발자에게 매우 중요한 작업입니다. 이 튜토리얼에서는 강력한 Aspose.Cells for .NET 라이브러리를 활용하여 C#을 사용하여 이러한 연결점을 효율적으로 검색하는 방법을 설명합니다. 보고서를 자동화하든 데이터 시각화 도구를 구축하든, 도형 연결점에 액세스하는 방법을 이해하면 애플리케이션의 기능을 크게 향상시킬 수 있습니다.
@@ -118,11 +111,3 @@ Excel 자동화에 다양한 가능성을 열어주는 강력한 도구인 Aspos
 - [무료 체험판](https://releases.aspose.com/cells/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

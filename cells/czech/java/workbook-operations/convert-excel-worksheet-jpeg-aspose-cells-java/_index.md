@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod listu aplikace Excel do formátu JPEG v Javě pomocí Aspose.Cells: Podrobný návod
 
 ## Zavedení
@@ -171,12 +164,3 @@ A4: Ano, upravte úroveň komprese JPEG pomocí `imgOptions.setJpegQuality(int v
 A5: Najdete to na [Stránka pro stahování Aspose](https://releases.aspose.com/cells/java/)Ujistěte se, že máte platnou licenci nebo zkušební verzi.
 
 S touto příručkou jste nyní vybaveni k bezproblémovému převodu dat z Excelu do obrázků pomocí Aspose.Cells pro Javu. Začněte tyto techniky objevovat a integrovat do svých projektů!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

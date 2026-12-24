@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートのセルをロックする
 
 ## 導入
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. 開発環境: このチュートリアルでは、.NET 開発環境（Visual Studio など）を使用していることを前提としています。C# コードを実行できる状態になっていることを確認してください。
 
 3. ライセンス設定（オプション）：Aspose.Cellsは無料トライアルでご利用いただけますが、全機能を使用するにはライセンスが必要です。 [仮免許証はこちら](https://purchase.aspose.com/temporary-license/) 完全な機能セットをテストしたい場合。
-
 
 ## パッケージのインポート
 
@@ -116,11 +109,9 @@ workbook.Save(dataDir + "output.xlsx");
 - ロックされたセルを含むワークブックを、次の名前の新しいファイルに保存します。 `output.xlsx` 指定されたディレクトリ内。
 - 元のファイルを上書きしたい場合は、代わりに元のファイル名を使用できます。
 
-
 ## 結論
 
 これで完了です！Aspose.Cells for .NET を使用して、ワークシート内の特定のセルをロックできました。これらの手順に従うことで、Excel ファイル内の重要なデータを保護し、選択したセルのみを編集可能にすることができます。Aspose.Cells を使えば、最小限のコードでこの機能を簡単に追加できるため、ドキュメントのセキュリティとプロ意識を高めることができます。
-
 
 ## よくある質問
 
@@ -138,12 +129,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### ワークシートをパスワードで保護することは可能ですか?
 はい、Aspose.Cells では、ワークシートを保護するときにパスワードを追加して、セキュリティをさらに強化できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

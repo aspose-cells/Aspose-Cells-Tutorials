@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करना: QueryTable डेटा स्रोत के साथ टेबल डेटा पढ़ना और लिखना
 
 ## परिचय
@@ -173,11 +166,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - [समुदाय का समर्थन](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप क्वेरी डेटा स्रोतों के साथ Excel फ़ाइलों को प्रबंधित करने में Aspose.Cells for .NET की पूरी शक्ति का लाभ उठाने के अपने रास्ते पर अच्छी तरह से आगे बढ़ेंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

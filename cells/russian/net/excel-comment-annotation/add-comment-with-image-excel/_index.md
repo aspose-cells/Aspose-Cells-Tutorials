@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить комментарий с изображением в Excel
 
 ## Введение
@@ -118,11 +112,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Да, вы можете настроить шрифт, размер и цвет текста комментария, а также изменить форму и размер самого комментария.
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Вы можете найти подробную документацию по Aspose.Cells [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý hàng loạt Excel
-
 
 Xử lý nhiều tệp Excel trong một quy trình hàng loạt có thể tốn thời gian và dễ xảy ra lỗi nếu thực hiện thủ công. Trong hướng dẫn này, chúng ta sẽ khám phá cách hợp lý hóa các tác vụ xử lý Excel hàng loạt bằng Aspose.Cells for Java, một API Java mạnh mẽ để làm việc với các tệp Excel.
 
@@ -111,11 +104,3 @@ Tự động hóa xử lý hàng loạt Excel với Aspose.Cells for Java giúp 
    Khám phá tài liệu API tại [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) để biết thông tin chi tiết và ví dụ.
 
 Tối ưu hóa các tác vụ xử lý Excel hàng loạt và tăng năng suất bằng Aspose.Cells cho Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

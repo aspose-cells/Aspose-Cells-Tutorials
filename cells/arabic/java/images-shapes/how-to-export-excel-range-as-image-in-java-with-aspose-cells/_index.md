@@ -53,10 +53,6 @@ title: كيفية تصدير نطاق إكسل كصورة في جافا باست
 url: /ar/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير نطاق Excel كصورة في Java باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **export Excel range as image**، فإن هذا الدرس يشرح لك حلاً كاملاً بلغة Java باستخدام مكتبة Aspose.Cells. ستتعلم أيضًا كيفية **export selected cells as image** وكيفية **save Excel worksheet as picture** لأغراض التقارير أو الوثائق.
@@ -252,8 +248,3 @@ Next steps you might explore:
 - [تصدير مصنف Excel كصورة باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells للـ Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

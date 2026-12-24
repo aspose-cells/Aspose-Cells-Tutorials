@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm tham chiếu vào dự án VBA bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -142,11 +135,3 @@ Trong hướng dẫn này, bạn đã học cách thêm tham chiếu đã đăng
 - Dùng thử miễn phí: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - Giấy phép tạm thời: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - Diễn đàn hỗ trợ: [Cộng đồng Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

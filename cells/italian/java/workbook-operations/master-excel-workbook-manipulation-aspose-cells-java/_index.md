@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia la manipolazione delle cartelle di lavoro di Excel in Java con Aspose.Cells
 
 ## Introduzione
@@ -237,11 +230,3 @@ In questa guida abbiamo esplorato gli elementi essenziali dell'utilizzo di Aspos
 
 1. **Come faccio a installare Aspose.Cells per Java?**
    - Utilizza Maven o Gradle per includerlo nel tuo progetto direttamente dal repository.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

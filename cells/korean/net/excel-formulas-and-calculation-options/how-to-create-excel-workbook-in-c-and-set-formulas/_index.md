@@ -34,10 +34,6 @@ title: C#에서 Excel 워크북을 만들고 수식을 설정하는 방법
 url: /ko/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북을 만들고 수식을 설정하는 방법
 
 셀에 수식을 쓰는 **create Excel workbook C#** 코드가 필요하다면, 이 가이드가 정확히 어떻게 하는지 보여줍니다. 워크시트에 수식을 설정하는 방법, 내장된 PI 함수 사용 방법, 각도의 코탄젠트를 계산하는 방법을 Aspose.Cells와 함께 확인할 수 있습니다.
@@ -177,8 +173,3 @@ Cotangent of PI/4 = 1
 - [C#로 Excel에서 코탄젠트 계산하기 – 워크북 만들기, EXPAND 사용](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [C#에서 WRAPCOLS 사용하기 – 랩 함수와 함께 Excel 워크북 만들기](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Aspose.Cells .NET을 사용하여 Excel에서 워크북 범위 지정된 이름 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-excel-charts-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وتنسيق مخططات Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -268,11 +262,3 @@ public class FeatureWorkbookSaving {
 **آخر تحديث:** 2026-04-08  
 **تم الاختبار مع:** Aspose.Cells 25.3 لـ Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

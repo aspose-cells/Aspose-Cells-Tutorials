@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Manipulation in Java: Managing Shapes and ActiveX Controls with Aspose.Cells
 
 ## Introduction
@@ -225,11 +218,3 @@ Try implementing these solutions in your next project, and explore further funct
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to master Excel manipulation in Java with Aspose.Cells today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

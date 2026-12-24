@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Triển khai SmartMarkers với lớp Person cho báo cáo Excel động
 
 ## Giới thiệu
@@ -200,12 +193,3 @@ Sẵn sàng cho nhiều hơn nữa? Khám phá các tính năng nâng cao như l
 - [Ủng hộ](https://forum.aspose.com/c/cells/9)
 
 Hãy thực hiện bước tiếp theo và bắt đầu triển khai Aspose.Cells vào dự án của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

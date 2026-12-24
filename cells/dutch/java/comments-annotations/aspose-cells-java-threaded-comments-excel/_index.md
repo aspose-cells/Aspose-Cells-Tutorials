@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiënt beheer van geneste opmerkingen in Excel met Aspose.Cells Java API
 
 ## Invoering
@@ -165,11 +158,3 @@ A1: Het is een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden 
 A2: Gebruik Maven- of Gradle-afhankelijkheden zoals eerder uitgelegd en zorg ervoor dat u de juiste JDK-instellingen hebt.
 **V3: Kan ik meerdere auteurs toevoegen voor commentaar?**
 A3: Ja, u kunt meerdere auteurs toevoegen om verschillende commentatoren in uw Excel-werkmap te verwerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

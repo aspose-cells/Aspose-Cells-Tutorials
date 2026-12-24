@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة منطقة التحقق إلى الخلايا في Excel
 
 ## مقدمة
@@ -134,11 +128,3 @@ Console.WriteLine("AddValidationArea executed successfully.");
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك طلب المساعدة من خلالهم [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

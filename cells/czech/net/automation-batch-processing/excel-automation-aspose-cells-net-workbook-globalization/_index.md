@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace Excelu s Aspose.Cells .NET: Operace s hlavním sešitem a globalizace
 
 ## Zavedení
@@ -186,12 +179,3 @@ Další kroky by mohly zahrnovat integraci těchto automatizovaných úloh do v�
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Neváhejte prozkoumat tyto zdroje a v případě potřeby se obrátit na podporu. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

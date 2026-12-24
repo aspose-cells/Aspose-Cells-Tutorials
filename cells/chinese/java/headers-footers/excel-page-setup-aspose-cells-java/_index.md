@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 页面设置
 
 ## 介绍
@@ -233,12 +226,3 @@ public class SetupWorkbook {
 - 临时执照： [在此请求](https://purchase.aspose.com/temporary-license/)
 
 探索这些资源，加深您对 Aspose.Cells for Java 的理解，并扩展您的使用能力。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

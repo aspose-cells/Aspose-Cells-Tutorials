@@ -62,10 +62,6 @@ title: Spellingscontrole inschakelen in GridJs – Volledige programmeergids
 url: /nl/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spellingscontrole inschakelen in GridJs – Complete programmeergids
 
 Heb je je ooit afgevraagd **hoe je spellingscontrole** voor een GridJs-werkblad kunt inschakelen zonder eindeloze documentatie te doorzoeken? Je bent niet de enige. In deze tutorial lopen we de exacte stappen door om spell‑check in te schakelen, syntaxiscontrole te activeren, de taal voor spellingscontrole in te stellen, en uiteindelijk de client‑configuratie‑JSON op te halen zodat je deze kunt inspecteren of opslaan.
@@ -292,8 +288,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe de taal in Excel‑bestanden in te stellen met Aspose.Cells .NET voor meertalige ondersteuning](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Hoe werkblad‑wachtwoordbeveiliging in Excel te controleren met Aspose.Cells voor .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Hoe VBA‑projectvergrendelingen in Excel‑bestanden te controleren met Aspose.Cells voor .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

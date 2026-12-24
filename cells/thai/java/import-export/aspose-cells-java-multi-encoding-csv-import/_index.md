@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การโหลด CSV แบบเข้ารหัสหลายรายการด้วย Aspose.Cells Java
 ## การนำเข้าและส่งออก
 ### การควบคุมการนำเข้าข้อมูล: การจัดการไฟล์ CSV ที่เข้ารหัสหลายรายการได้อย่างราบรื่นโดยใช้ Aspose.Cells สำหรับ Java
@@ -150,11 +143,3 @@ workbook.save(outDir + "ConvertedCSVtoXLSX_out.xlsx", SaveFormat.XLSX);
 - **สนับสนุน**- [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณกับ Aspose.Cells วันนี้และเรียนรู้ศิลปะการจัดการข้อมูลที่ซับซ้อนอย่างมีประสิทธิภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

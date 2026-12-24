@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автофильтр начинается с Excel
 
 ## Введение
@@ -155,11 +149,3 @@ Console.WriteLine("AutofilterBeginsWith executed successfully.\r\n");
 
 ### Где я могу найти более подробную информацию об Aspose.Cells для .NET?  
 Вы можете проверить документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

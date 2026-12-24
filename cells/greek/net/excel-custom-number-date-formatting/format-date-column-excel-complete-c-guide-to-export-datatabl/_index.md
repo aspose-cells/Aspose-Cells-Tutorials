@@ -55,10 +55,6 @@ title: Μορφοποίηση στήλης ημερομηνίας στο Excel �
 url: /el/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση Στήλης Ημερομηνίας Excel – Πλήρης Οδηγός C# για Εξαγωγή DataTable
 
 Κάποτε χρειάστηκε να **διαμορφώσετε στήλη ημερομηνίας Excel** όταν εξάγετε δεδομένα από μια βάση, αλλά τα κελιά έδειχναν ακατέργαστες χρονικές σήμανση; Δεν είστε μόνοι. Σε πολλές επιχειρηματικές εφαρμογές η προεπιλεγμένη εξαγωγή ρίχνει μια τιμή `DateTime` όπως `2024‑03‑15 00:00:00` και κανείς δεν θέλει αυτό το ακατάστατο.
@@ -305,17 +301,10 @@ public class ExcelExporter
 - **Conditional formatting** για να επισημαίνετε ληγόμενες ημερομηνίες.  
 - **
 
-
 ## Τι Θα Μάθεις Στη Σύντομη Επόμενη Στιγμή;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς τομείς που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετα χαρακτηριστικά του API και να εξερευνήσετε εναλλακτικές υλοποιήσεις στα δικά σας έργα.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Java'da Pivot Tablolarda Ustalaşma
 
 ## giriiş
@@ -218,11 +211,3 @@ A: Yalnızca gerekli çalışma sayfalarını yükleyin veya büyük veri kümel
 
 **S: Aspose.Cells kullanarak Java'da pivot tabloları yapılandırırken karşılaşılan yaygın tuzaklar nelerdir?
 A:** Hesaplama hatalarından kaçınmak için doğru endekslerin ve konumların ayarlandığından emin olun. Yapılandırmalarınızı üretim çalışma kitaplarına uygulamadan önce her zaman örnek verilerle test edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /de/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meistern **aspose cells java**: Namen in Spalten aufteilen
 
 Willkommen zu unserem umfassenden **aspose cells java** Tutorial. In diesem Leitfaden lernen Sie **wie man Namen aufteilt**, die in einer einzigen Excel‑Spalte gespeichert sind, in zwei separate Spalten – Vorname und Nachname – mithilfe der leistungsstarken Text‑zu‑Spalten‑Funktion. Egal, ob Sie eine Kontaktliste bereinigen, Daten für einen CRM‑Import vorbereiten oder einfach nur eine schnelle Möglichkeit benötigen, Tabellenkalkulationen neu zu strukturieren, dieses Tutorial zeigt Ihnen genau, wie Sie **save workbook xlsx** nach der Umwandlung speichern.
@@ -171,14 +165,6 @@ A: Unterstützt eine Vielzahl von Excel‑Dateiformaten, darunter XLSX, XLS, CSV
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Viel Spaß beim Programmieren und genießen Sie die volle Leistungsfähigkeit von **aspose cells java** in Ihren Projekten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

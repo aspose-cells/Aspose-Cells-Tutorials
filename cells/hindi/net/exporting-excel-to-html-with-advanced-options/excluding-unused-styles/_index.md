@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में निर्यात करते समय अप्रयुक्त शैलियों को हटाना
 
 ## परिचय
@@ -109,11 +103,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 आप Aspose.Cells समुदाय और सहायता मंच से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### यदि मुझे आवश्यकता हो तो क्या अप्रयुक्त शैलियों को शामिल करना संभव है?  
 बिलकुल! बस सेट करें `opts.ExcludeUnusedStyles` को `false` सभी शैलियों को शामिल करना, चाहे वे प्रयुक्त हों या अप्रयुक्त।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

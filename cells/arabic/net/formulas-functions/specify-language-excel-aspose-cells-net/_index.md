@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديد لغة ملف Excel باستخدام Aspose.Cells .NET
 في بيئة الأعمال العالمية اليوم، تُعدّ إدارة المستندات بلغات متعددة أمرًا بالغ الأهمية. سواء كنت تُعدّ تقارير لأصحاب المصلحة الدوليين أو تضمن الامتثال للوائح المحلية، فإن تحديد لغة ملفات Excel قد يكون مهمة بسيطة وضرورية. سيرشدك هذا الدليل إلى كيفية استخدام Aspose.Cells لـ .NET لتحديد لغة ملف Excel بسهولة.
 
@@ -141,11 +134,3 @@ wb.Save(outputDir + "outputSpecifyLanguageOfExcelFileUsingBuiltInDocumentPropert
 - **نسخة تجريبية مجانية**: [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

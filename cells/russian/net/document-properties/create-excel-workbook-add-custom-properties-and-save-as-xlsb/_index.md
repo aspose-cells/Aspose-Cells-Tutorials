@@ -23,10 +23,6 @@ title: Создать книгу Excel – добавить пользоват
 url: /ru/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать книгу Excel – Добавить пользовательские свойства и сохранить как XLSB
 
 Когда‑нибудь вам нужно было **create Excel workbook** программно, но также сохранить некоторые метаданные? Возможно, вы создаёте движок отчётов, который помечает каждый файл идентификатором отчёта, именем автора или номером версии. В этом случае изучение того, как **add custom properties**, одновременно **set worksheet name** и в конце **save as XLSB**, сэкономит вам массу ручной пост‑обработки.
@@ -225,8 +221,3 @@ namespace ExcelDemo
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Создать книгу Excel со пользовательскими свойствами"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: String konvertálása DateTime típusra C#-ban – Dátumok írása és o
 url: /hu/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # String konvertálása DateTime típusra – Dátumok írása és olvasása Excelben C#‑al
 
 Szükséged volt már **string konvertálására DateTime‑ra** Excel‑fájlok kezelése közben C#‑ban? Lehet, hogy egy külső rendszer `"R3/04/01"` formátumú dátumot küldött, és nem vagy biztos benne, hogyan alakítsd át egy megfelelő `DateTime` objektummá. A jó hír, hogy a megoldás meglehetősen egyszerű – néhány kódsor és egy apró “force formula calculation” trükk.
@@ -183,8 +179,3 @@ Most már van egy szilárd, vég‑től‑végig működő minta a **string konv
 Nyugodtan kísérletezz: változtasd meg a bemeneti stringet, próbálj ki különböző nyelvi beállításokat, vagy terjeszd ki a logikát egy teljes oszlopra. Amint elsajátítod ezeket az alapokat, a dátumok kezelése Excelben gyerekjáték lesz.
 
 **Következő lépések** – fedezd fel a kapcsolódó témákat, mint a **cellák formázása dátumként**, **egyedi számformátumok használata**, vagy **a workbook visszaexportálása stream‑ként web API‑khoz**. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

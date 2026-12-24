@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Pivot Tables in ODS Files Using Aspose.Cells .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -180,12 +173,3 @@ Next steps? Try integrating Aspose.Cells with other systems or exploring additio
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Now that you have the tools and knowledge, start creating dynamic pivot tables in ODS files with Aspose.Cells for .NET today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

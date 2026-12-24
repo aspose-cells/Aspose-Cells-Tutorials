@@ -55,10 +55,6 @@ title: แปลง Excel เป็น Word – คู่มือฉบับ�
 url: /th/net/converting-excel-files-to-other-formats/convert-excel-to-word-complete-guide-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง Excel เป็น Word – คู่มือฉบับเต็มด้วย C#
 
 เคยสงสัยไหมว่า **แปลง Excel เป็น Word** อย่างไรโดยไม่ต้องคัดลอก‑วางด้วยมือ? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องส่งรายงาน ฝังแผนภูมิในข้อเสนอ หรือเพียงแค่ทำงานที่น่าเบื่อให้เป็นอัตโนมัติ การเปลี่ยนสเปรดชีตเป็นเอกสาร Word สามารถประหยัดเวลาหลายชั่วโมงได้
@@ -226,8 +222,3 @@ workbook.Save(saveOptions);
 - [วิธีแปลงไฟล์ Excel เป็น DOCX ด้วย Aspose.Cells สำหรับ .NET ใน C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [วิธีแปลง Excel เป็น PDF/A ด้วย Aspose.Cells สำหรับ .NET (คู่มือฉบับสมบูรณ์)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

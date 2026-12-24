@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลงแผ่นงาน Excel เป็น SVG โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ using Aspose.Cells;
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคู่มือนี้ คุณก็พร้อมที่จะผสานการแปลง SVG เข้ากับโปรเจ็กต์ .NET ของคุณโดยใช้ Aspose.Cells แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

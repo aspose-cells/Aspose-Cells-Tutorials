@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide complet pour actualiser et calculer des tableaux croisés dynamiques imbriqués avec Aspose.Cells pour Java
 
 ## Introduction
@@ -201,11 +194,3 @@ Dans ce guide, vous avez appris à gérer efficacement des tableaux croisés dyn
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide complet, vous serez parfaitement équipé pour gérer des tâches complexes de gestion de données Excel avec Aspose.Cells pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

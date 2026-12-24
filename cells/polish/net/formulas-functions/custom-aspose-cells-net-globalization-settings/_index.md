@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostosowywanie formuł komórek za pomocą Aspose.Cells .NET
 W dzisiejszym świecie opartym na danych dostosowywanie i lokalizowanie formuł arkuszy kalkulacyjnych ma kluczowe znaczenie dla firm działających w różnych regionach. Ten samouczek pokazuje, jak wykorzystać Aspose.Cells .NET do dostosowywania ustawień globalizacji formuł komórek, co jest potężną funkcją dla programistów pracujących nad aplikacjami wielojęzycznymi.
 
@@ -149,11 +142,3 @@ A5: Sprawdź oficjalną dokumentację i fora społeczności, aby uzyskać dodatk
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz powinieneś mieć solidne zrozumienie, jak implementować i wykorzystywać niestandardowe ustawienia globalizacji w Aspose.Cells .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

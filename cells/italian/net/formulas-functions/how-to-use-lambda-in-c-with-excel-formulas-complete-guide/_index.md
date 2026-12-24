@@ -25,10 +25,6 @@ title: Come utilizzare le lambda in C# con le formule Excel – Guida completa
 url: /it/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare Lambda in C# con le formule di Excel – Guida completa
 
 Ti sei mai chiesto **come usare lambda** quando automatizzi Excel da C#? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono combinare la potenza delle nuove funzioni di array dinamici di Excel con la capacità `LAMBDA` di C#. La buona notizia? È in realtà piuttosto semplice una volta che vedi come i pezzi si incastrano.
@@ -250,8 +246,3 @@ Sentiti libero di popolare `B1:C2` con i tuoi numeri prima di eseguire – la ma
 - **Caso limite:** Quando il workbook contiene formule che dipendono da funzioni volatili (es. `NOW()`), chiama `workbook.Calculate()` dopo aver impostato tutte le formule per assicurarti che tutto sia aggiornato.
 - **Nota sulle prestazioni:** Per spill di grandi dimensioni, considera di limitare la dimensione nella chiamata `EXPAND`; altrimenti potresti allocare più memoria del necessario.
 - **Compatibilità:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

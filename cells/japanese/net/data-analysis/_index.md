@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでのデータ分析
 
 データ分析は情報に基づいた意思決定の基盤であり、Excel は生データを意味のある洞察へと変換するための強力なツールを提供します。Aspose.Cells for .NET は、データ分析ワークフローを自動化・強化するための包括的な API スイートを開発者に提供します。これらのチュートリアルでは、ピボットテーブル、高度なフィルタリング、カスタム並べ替え、シナリオ管理、複雑なデータグループ化手法といった高度な機能を活用する方法を学習します。財務報告、ビジネスインテリジェンス、科学研究など、どのような業務であっても、プログラムによってデータを抽出、操作、視覚化する方法を学ぶことができます。これまでにない効率性と精度を実現できます。    
@@ -145,13 +139,3 @@ Aspose.Cells Net のコードチュートリアル
 
 ### [Aspose.Cells for .NET でピボット テーブルをスタイル設定する](./styling-pivot-tables-aspose-cells-dotnet)
 Aspose.Cells Net のコードチュートリアル
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

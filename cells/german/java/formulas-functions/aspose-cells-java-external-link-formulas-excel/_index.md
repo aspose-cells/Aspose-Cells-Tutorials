@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen externer Linkformeln in Excel mit Aspose.Cells f체r Java
 
 ## Einf체hrung
@@ -185,11 +178,3 @@ A5: Das Limit h채ngt von der Excel-Version und den Systemressourcen ab. Bei gro�
 - [Laden Sie Aspose.Cells f체r Java herunter](https://releases.aspose.com/cells/java/)
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Informationen zur kostenlosen Testversion und zur tempor채ren Lizenz](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

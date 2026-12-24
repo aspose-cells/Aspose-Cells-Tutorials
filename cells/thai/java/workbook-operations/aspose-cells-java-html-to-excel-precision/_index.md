@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลง HTML เป็น Excel อย่างแม่นยำด้วยการใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -162,11 +155,3 @@ Aspose.Cells มีความยืดหยุ่นสำหรับสถ�
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

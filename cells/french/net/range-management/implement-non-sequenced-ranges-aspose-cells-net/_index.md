@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des plages non séquencées à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -195,11 +188,3 @@ Pour plus de lectures et de ressources :
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce tutoriel, vous serez sur la bonne voie pour gérer et exploiter efficacement les plages non séquencées dans Excel avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

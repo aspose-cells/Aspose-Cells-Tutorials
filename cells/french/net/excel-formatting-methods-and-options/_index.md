@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Méthodes et options de formatage Excel
 
 ## Introduction 
@@ -26,11 +20,3 @@ L'un des outils les plus performants est la méthode de copie, idéale pour dupl
 ## Tutoriels sur les méthodes et options de formatage Excel
 ### [Utilisation de la méthode de copie par programmation dans Excel](./using-copy-method/)
 Apprenez à utiliser la méthode de copie dans Aspose.Cells pour .NET pour manipuler efficacement les fichiers Excel. Guide étape par étape inclus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

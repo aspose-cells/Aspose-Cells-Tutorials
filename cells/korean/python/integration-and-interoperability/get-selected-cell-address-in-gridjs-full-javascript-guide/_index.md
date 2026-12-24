@@ -27,10 +27,6 @@ title: GridJs에서 선택된 셀 주소 가져오기 – 전체 JavaScript 가�
 url: /ko/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 선택된 셀 주소 가져오기 – 완전한 GridJs JavaScript 튜토리얼
 
 GridJs 테이블에서 **선택된 셀 주소를 가져와야** 했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 관리 패널에서 사용자는 셀을 클릭하고 모달에서 값을 편집한 뒤 그리드가 즉시 변경 사항을 반영하기를 기대합니다. 이 튜토리얼에서는 해당 주소를 정확히 어떻게 가져오고, 입력 필드에서 새로운 가격을 읽으며, 페이지를 새로 고치지 않고 **그리드 셀 값을 업데이트**하는 방법을 보여줍니다.
@@ -289,7 +285,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
         document.getElementById('editModal').classList
 ```
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 작동 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -297,8 +292,3 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 - [전체 Excel 범위에 대한 주소, 셀 수, 오프셋 가져오기](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [전체 Excel 범위에 대한 주소 셀 수 및 오프셋 가져오기](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [전체 Excel 범위에 대한 주소 셀 수 및 오프셋 가져오기](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

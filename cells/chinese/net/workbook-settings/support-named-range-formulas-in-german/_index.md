@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在德语区域设置中支持命名范围公式
 
 ## 介绍
@@ -81,11 +75,3 @@ Excel 中的命名区域允许您为单元格或单元格区域分配描述性�
 是的，Aspose.Cells for .NET 是一个功能强大的库，允许您以编程方式创建、读取和修改 Excel 文件。您可以执行各种操作，例如创建工作表、格式化单元格以及应用公式和函数。
 ### 在哪里可以找到有关 Aspose.Cells for .NET 的更多资源和支持？
 您可以在以下位置找到 Aspose.Cells for .NET 的文档 [Aspose 文档网站](https://reference.aspose.com/cells/net/)。此外，您可以从 [Aspose.Cells for .NET下载页面](https://releases.aspose.com/cells/net/)。如果您需要进一步的帮助或有任何疑问，您可以通过 [Aspose.Cells论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Jak osadzić czcionki przy konwersji z Excela do SVG
 url: /pl/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w konwersji z Excel do SVG
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki** podczas przekształcania skoroszytu Excel w obraz SVG? Nie jesteś jedyny — programiści często napotykają problem, gdy powstały SVG traci oryginalne formatowanie czcionek lub pomija selektory wariantów. Dobrą wiadomością jest to, że kilkoma liniami kodu możesz zachować każdy glif dokładnie tak, jak wygląda w arkuszu kalkulacyjnym.
@@ -174,8 +170,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step‑By‑Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

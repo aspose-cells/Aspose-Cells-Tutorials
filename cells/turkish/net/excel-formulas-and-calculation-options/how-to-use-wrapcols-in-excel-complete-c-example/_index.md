@@ -51,10 +51,6 @@ title: WRAPCOLS'i Excel'de Nasıl Kullanılır – Tam C# Örneği
 url: /tr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de WRAPCOLS Kullanımı – Tam C# Örneği
 
 Hiç **WRAPCOLS nasıl kullanılır** bir boyutlu diziyi hücre ızgarasına yaymak için merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, **diziden satır üretmek** için her hücreye döngü yazmadan bir engelle karşılaşıyor.  
@@ -185,8 +181,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Cells Java'yı Ustalaştırma: Excel Çalışma Kitaplarında Formül Hesaplamasını Kesmek](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells for .NET ile Görünür Excel Satırlarını Dışa Aktarma: Adım‑Adım Kılavuz](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Aspose.Cells .NET ile Excel'de Birleşik Aralıklar Oluşturma ve Kullanma (C# Kılavuzu)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

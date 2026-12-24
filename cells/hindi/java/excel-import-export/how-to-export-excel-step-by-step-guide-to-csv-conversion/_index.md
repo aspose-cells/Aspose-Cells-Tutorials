@@ -32,10 +32,6 @@ title: 'Excel को कैसे एक्सपोर्ट करें: CSV 
 url: /hi/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel निर्यात कैसे करें: पूर्ण CSV रूपांतरण ट्यूटोरियल
 
 क्या आपने कभी सोचा है **Excel डेटा को बिना स्प्रेडशीट खोले निर्यात** कैसे किया जाए? आप अकेले नहीं हैं—कई डेवलपर्स को *.xlsx* वर्कबुक को साधारण‑टेक्स्ट CSV फ़ाइल में बदलने का तेज़, प्रोग्रामेटिक तरीका चाहिए। इस गाइड में हम Excel वर्कबुक को CSV में बदलने, एक विशिष्ट रेंज निर्यात करने, और अंत में उस CSV स्ट्रिंग को फ़ाइल में लिखने की प्रक्रिया को चरण‑दर‑चरण देखेंगे। अंत तक आपके पास एक स्व‑समाहित Java स्निपेट होगा जो यही काम करता है।
@@ -194,8 +190,3 @@ public class ExcelToCsvExporter {
 - [Aspose.Cells for .NET के साथ ब्लैंक रोज़ के साथ Excel को CSV में निर्यात करें](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose.Cells Net के साथ ब्लैंक रोज़ के साथ Excel Csv निर्यात](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose.Cells Net के साथ ब्लैंक रोज़ के साथ Excel Csv निर्यात](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

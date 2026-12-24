@@ -59,10 +59,6 @@ title: Cara membuat workbook Excel dengan format mata uang dan huruf tebal di Ja
 url: /id/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat workbook Excel dengan format mata uang dan huruf tebal di Java
 
 Jika Anda perlu **membuat workbook excel** secara programatis, panduan ini menunjukkan secara tepat cara melakukannya. Kami akan menjelaskan cara membuat workbook, menerapkan format mata uang, menambahkan huruf tebal, dan menggunakan fitur **how to import style** Aspose.Cells sehingga setiap sel yang diimpor terlihat konsisten.
@@ -254,8 +250,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat Workbook Excel menggunakan Aspose.Cells di Java: Panduan Langkah demi Langkah](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Cara Menata Sel Excel dan Menambahkan Hyperlink Menggunakan Aspose.Cells untuk Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

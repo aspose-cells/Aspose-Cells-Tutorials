@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells: Load Excel & Set PDF Creation Time
 
 ## Introduction
@@ -177,11 +170,3 @@ Explore further functionalities of Aspose.Cells by diving into charting options 
 - **Purchase:** Acquire a license through [Aspose Purchase Page](https://purchase.aspose.com/buy)
 - **Free Trial & Temporary License:** Try Aspose.Cells for free at [Aspose Free Trial](https://releases.aspose.com/cells/net/) and request a temporary license from [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/)
 - **Support:** Join the community on [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

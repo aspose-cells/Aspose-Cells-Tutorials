@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 인쇄 영역 구현
 
 ## 소개
@@ -82,11 +76,3 @@ XLS, XLSX, PDF 등의 형식으로 저장할 수 있습니다.
 물론입니다. 각 워크시트에는 고유한 `PageSetup` 속성을 사용하면 각각에 대해 고유한 인쇄 영역을 설정할 수 있습니다.
 ### Aspose.Cells 무료 체험판을 받으려면 어떻게 해야 하나요?  
 무료 체험판을 받아보실 수 있습니다 [여기](https://releases.aspose.com/) 또는 요청 [임시 면허](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

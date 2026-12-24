@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalapok hozzáadása a Designer Spreadsheethez az Aspose.Cells használatával
 
 ## Bevezetés
@@ -103,12 +97,3 @@ Igen, a pozíciót a következővel adhatja meg: `Insert` módszer helyett `Add(
 Természetesen! Csak állítsd be a `Name` a tulajdona `Worksheet` tiltakozik az új név ellen.
 ### 5. Az Aspose.Cells használatához szükség van a Microsoft Excel telepítésére?
 Nem, az Aspose.Cells egy önálló függvénykönyvtár, így nincs szükség Excel telepítésére a gépeden.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

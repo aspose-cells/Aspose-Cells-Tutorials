@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cím nyomtatásának megvalósítása a munkalapon
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Ellenőrizheti a dokumentációt [itt](https://reference.aspose.com/cells/net/).
 Letöltheted innen [ezt a linket](https://releases.aspose.com/cells/net/).
 ### Van mód támogatást kérni az Aspose.Cells-hez?
 Igen, támogatásért felkeresheti a következőt: [Aspose fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java：進階 Excel 樣式和字體管理指南
 
 ## 介紹
@@ -162,12 +155,3 @@ Aspose.Cells 可用：
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 探索這些資源可以加深您的理解並擴大 Aspose.Cells 在您的 Java 專案中的功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

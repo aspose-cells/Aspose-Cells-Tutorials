@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός συντελεστή κλιμάκωσης Excel
 
 ## Εισαγωγή
@@ -134,11 +128,3 @@ workbook.Save(dataDir + "ScalingFactor_out.xls");
 
 ### Πώς μπορώ να λάβω τεχνική υποστήριξη για το Aspose.Cells;  
 Μπορείτε να επικοινωνήσετε για βοήθεια μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式對資料透視表進行自訂排序
 
 ## 介紹
@@ -136,11 +130,3 @@ Console.WriteLine("PivotTableCustomSort executed successfully.");
 絕對地！您可以根據需要新增和排序多個欄位。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 社群非常活躍，您可以在他們的論壇上提問 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

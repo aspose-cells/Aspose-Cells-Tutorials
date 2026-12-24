@@ -70,10 +70,6 @@ title: HTML'de Yazı Tiplerini Göm – Tam Yazı Tipi Desteğiyle DOCX'ten HTML
 url: /tr/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'de Yazı Tipi Gömme – DOCX'i Tam Yazı Tipi Desteğiyle HTML'e Dönüştürme Rehberi
 
 Bir Word belgesini dönüştürürken HTML'e nasıl yazı tipi gömeceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, dışa aktarılan HTML'in kendi makinesinde güzel göründüğünü, ancak başka bir makinede eksik yazı tipleri nedeniyle bozulduğunu görür. İyi haber? Doğru seçenekleri bildiğinizde HTML'de yazı tipi gömme çocuk oyuncağıdır.
@@ -306,8 +302,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

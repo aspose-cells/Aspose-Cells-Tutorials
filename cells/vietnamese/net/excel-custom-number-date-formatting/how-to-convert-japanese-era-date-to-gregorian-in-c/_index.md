@@ -53,10 +53,6 @@ title: Cách chuyển đổi ngày theo niên hiệu Nhật sang dương lịch 
 url: /vi/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi ngày theo niên hiệu Nhật sang Dương lịch trong C#
 
 Nếu bạn cần **chuyển đổi chuỗi ngày theo niên hiệu Nhật** sang ngày Dương lịch trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Dù bạn đang xử lý dữ liệu cũ, đọc đầu vào người dùng, hay tạo báo cáo, thư viện Aspose.Cells giúp việc chuyển đổi trở nên đơn giản. Ngoài ra, bạn sẽ khám phá cách **chuyển đổi lịch Nhật** một cách tối ưu khi làm việc với bảng tính.
@@ -226,14 +222,8 @@ Chúc lập trình vui vẻ, và hãy tự do điều chỉnh mẫu code cho quy
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong bài này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [How to create workbook and convert string to date in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

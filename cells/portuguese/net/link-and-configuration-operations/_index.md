@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operações de Link e Configuração
 
 ## Introdução
@@ -31,11 +25,3 @@ Aprenda a vincular propriedades de documentos ao conteúdo no Excel usando o Asp
 
 ### [Criar Instância GridJsOptions – Configurar Opções de Grade JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Aprenda a criar uma instância GridJsOptions e configurar opções de grade usando JavaScript no Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

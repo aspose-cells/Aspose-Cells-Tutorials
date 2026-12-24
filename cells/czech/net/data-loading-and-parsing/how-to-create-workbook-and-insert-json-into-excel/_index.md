@@ -24,10 +24,6 @@ title: Jak vytvořit sešit a vložit JSON do Excelu
 url: /cs/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sešit a vložit JSON do Excelu
 
 Už jste se někdy zamysleli nad **jak vytvořit sešit**, který již obsahuje potřebná data, aniž byste museli ručně kopírovat řádky? Možná máte JSON payload pocházející z webové služby a chtěli byste jej vidět okamžitě v listu Excelu. V tomto tutoriálu vás provedeme přesně tím – **jak vytvořit sešit**, **načíst json do excelu** a dokonce **vložit json do excelu**, a upravit možnosti SmartMarker, aby pole fungovala tak, jak očekáváte.
@@ -208,8 +204,3 @@ Jste připraveni na další výzvu? Zkuste načíst JSON z živého REST endpoin
 Máte otázky nebo zajímavý případ použití, který byste chtěli sdílet? Zanechte komentář níže a pojďme konverzaci udržet. Šťastné kódování!  
 
 ![ilustrace vytvoření sešitu](workbook-json.png){alt="příklad vytvoření sešitu"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

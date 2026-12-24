@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀 범위에 테두리 적용
 
 ## 소개
@@ -96,11 +90,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 만들고 조작�
 Aspose.Cells는 XLS, XLSX, ODS 등 다양한 Excel 형식으로 작업할 수 있습니다.
 ### Aspose.Cells 문제에 대한 지원은 어떻게 받을 수 있나요?
 방문하시면 지원을 받으실 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

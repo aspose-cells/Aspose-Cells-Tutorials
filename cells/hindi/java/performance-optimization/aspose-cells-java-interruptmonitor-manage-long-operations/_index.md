@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells InterruptMonitor के साथ जावा में लंबे ऑपरेशन का प्रबंधन
 
 ## परिचय
@@ -169,12 +162,3 @@ A5: यह अपने API के माध्यम से सहजता स
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड के साथ, आप Aspose.Cells का उपयोग करके जावा में लंबे ऑपरेशन को प्रभावी ढंग से प्रबंधित करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

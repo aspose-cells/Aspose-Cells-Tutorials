@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereiken opmaken in Excel
 
 ## Invoering
@@ -200,11 +194,3 @@ Aspose.Cells is compatibel met .NET Framework 4.0 en hoger, inclusief .NET Core 
 
 ### Wat moet ik doen als ik problemen ondervind tijdens het gebruik van Aspose.Cells?
 Als u uitdagingen tegenkomt, kunt u gerust een bezoek brengen aan de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van de community en Aspose-experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

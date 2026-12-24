@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استخدام الخطوط المخصصة في مربعات نص Excel مع Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -183,12 +176,3 @@ wb.Save("outputSpecifyFarEastAndLatinNameOfFontInTextOptionsOfShape.xlsx", SaveF
 - **منتدى الدعم**:التفاعل مع المجتمع في [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا ويُمكّنك من استخدام Aspose.Cells بفعالية في مشاريعك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

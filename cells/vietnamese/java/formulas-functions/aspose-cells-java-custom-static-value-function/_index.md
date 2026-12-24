@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo hàm giá trị tĩnh tùy chỉnh trong Aspose.Cells Java
 
 ## Giới thiệu
@@ -179,12 +172,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách mở rộng `Abstra
 ## Phần Câu hỏi thường gặp
 1. **Aspose.Cells dành cho Java là gì?**
    - Một thư viện cho phép các nhà phát triển tạo, sửa đổi và chuyển đổi các tệp Excel theo chương trình.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

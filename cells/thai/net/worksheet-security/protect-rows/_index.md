@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การป้องกันแถวในเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 เมื่อมีการป้องกันแถว Excel จะป้องกันไม่ให้มีการแก้ไขใดๆ เกิดขึ้นกับเซลล์ที่ถูกล็อค เว้นแต่คุณจะยกเลิกการป้องกันแผ่นงานนั้น
 ### ฉันสามารถปกป้องช่วงเฉพาะในแถวเดียวกันได้หรือไม่  
 ใช่! คุณสามารถล็อกช่วงแต่ละช่วงในแถวได้โดยการตั้งค่า `IsLocked` คุณสมบัติสำหรับเซลล์เฉพาะภายในช่วง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

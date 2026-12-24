@@ -36,10 +36,6 @@ title: Come creare una cartella di lavoro Excel con date dell'era giapponese in 
 url: /it/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel con date dell'era giapponese in Java
 
 Se devi **creare una cartella di lavoro Excel** che memorizzi date dell'era giapponese, questa guida ti mostra i passaggi esatti. Vedrai come formattare la cella come Generale, applicare uno stile alla cella Excel e infine **salvare la cartella di lavoro XLSX** in modo che la data venga interpretata correttamente.
@@ -200,8 +196,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

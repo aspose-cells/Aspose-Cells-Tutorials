@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kombinieren Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -166,11 +159,3 @@ Um Ihr Fachwissen weiter zu erweitern, erkunden Sie weitere Funktionen von Aspos
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Durch die Erkundung dieser Ressourcen können Sie Ihr Verständnis und Ihre Kenntnisse mit Aspose.Cells für .NET vertiefen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

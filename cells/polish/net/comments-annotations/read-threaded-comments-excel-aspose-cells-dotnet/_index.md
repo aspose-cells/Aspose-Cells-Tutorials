@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odczyt komentarzy wątkowych w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -141,12 +134,3 @@ Teraz powinieneś mieć jasne zrozumienie, jak czytać komentarze wątkowe w pro
 - **Wsparcie:** Odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie społeczności.
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony w narzędzia do usprawnienia obsługi programu Excel za pomocą Aspose.Cells dla .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

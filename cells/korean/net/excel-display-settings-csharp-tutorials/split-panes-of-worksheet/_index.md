@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 분할 창
 
 ## 소개
@@ -114,11 +108,3 @@ book.Save(dataDir + "output.xls");
 
 ### 라이선스 없이 Aspose.Cells를 사용할 수 있나요?  
 네, 하지만 제약이 있습니다. 완벽한 경험을 위해서는 다음을 사용하는 것이 가장 좋습니다. [일시적인](https://purchase.aspose.com/temp또는ary-license/) or [유료 라이센스](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

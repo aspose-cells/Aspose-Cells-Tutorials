@@ -35,10 +35,6 @@ title: Cara menyimpan workbook sebagai CSV dengan pemformatan khusus di C#
 url: /id/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan workbook sebagai CSV dengan format khusus di C#
 
 Jika Anda perlu **save workbook as CSV** sambil mengontrol presisi desimal, mengutip nilai, dan menangani tanggal era Jepang, tutorial ini menunjukkan cara melakukannya dengan Aspose.Cells untuk .NET. Anda akan belajar **export Excel to CSV**, **set Excel number format**, dan **quote CSV values** sehingga outputnya sesuai dengan persyaratan pertukaran data umum.
@@ -194,8 +190,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Simpan Workbook sebagai CSV – Panduan Lengkap untuk Export Excel ke CSV dengan Kontrol](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Simpan workbook sebagai CSV di C# – Export Excel ke CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Buat dan Simpan Excel Workbook sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

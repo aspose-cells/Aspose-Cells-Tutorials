@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 DataTable로 HTML 문자열 내보내기
 ## 소개
 Excel 스프레드시트의 데이터를 웹 친화적인 형식으로 원활하게 변환하고 싶으신가요? `Aspose.Cells` .NET용 Aspose.Cells 라이브러리는 이 과정을 간소화합니다. 이 단계별 가이드는 Aspose.Cells for .NET을 사용하여 Excel 파일 셀의 HTML 문자열 값을 DataTable로 내보내는 방법을 안내합니다. 이 과정을 마치면 Excel과 웹 호환 형식 간에 데이터를 변환하는 데 능숙해질 것입니다.
@@ -130,11 +123,3 @@ Aspose.Cells는 대규모 데이터 세트를 지원하지만, 애플리케이�
 - **무료 체험**: [체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel adatcímkék testreszabása az Aspose.Cells .NET használatával
 
 Használja ki Excel-diagramjaiban rejlő összes lehetőséget az adatcímkék testreszabásának elsajátításával az Aspose.Cells for .NET segítségével. Ez az oktatóanyag végigvezeti Önt a munkafüzetek betöltésén, a munkalapok és diagramok elérésén, valamint az adatcímkék gazdag szöveggel való kiegészítésén az adatok megjelenítésének javítása érdekében.
@@ -167,11 +160,3 @@ A5: A hivatalos dokumentáció a következő címen: [Aspose.Cells .NET dokument
 - **Ingyenes próbaverzió**: [Aspose.Cells ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

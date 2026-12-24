@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में SmartArt से टेक्स्ट कैसे निकालें
 
 डेटा प्रबंधन और प्रस्तुति के क्षेत्र में, Microsoft Excel के SmartArt जैसी जटिल आकृतियों से टेक्स्ट निकालना चुनौतीपूर्ण हो सकता है। यह ट्यूटोरियल आपको .NET के लिए Aspose.Cells का उपयोग करके प्रक्रिया के माध्यम से मार्गदर्शन करेगा, Excel फ़ाइलों में SmartArt आकार के टेक्स्ट तक पहुँच और हेरफेर को सरल बनाएगा।
@@ -167,11 +160,3 @@ for (int i = 0; i < shps.length; i++) {
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 
 अब जब आप इस ज्ञान से लैस हैं, तो आगे बढ़ें और Excel डेटा प्रबंधन को सुव्यवस्थित करने के लिए अपनी परियोजनाओं में .NET के लिए Aspose.Cells को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Excel'i HTML Olarak Kaydet – Excel Dosyalarını Dışa Aktarma ve Dön
 url: /tr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML Olarak Kaydet – Tam C# Dışa Aktarım Öğreticisi
 
 Hiç **Excel'i HTML olarak kaydet**meye çalışıp, satır içi stillerle dolu karışık bir sayfa mı elde ettiniz? Yalnız değilsiniz. Birçok projede—raporlama panoları ya da web‑tabanlı veri görüntüleyicileri düşünün—**Excel'i HTML'e dışa aktarmak** günlük bir sıkıntı olabilir. İyi haber? Birkaç C# satırı ve doğru kütüphane ile **Excel'i HTML'e dönüştürebilir**, düzeni, dondurulmuş bölmeleri ve hatta formülleri temiz bir şekilde koruyabilirsiniz.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

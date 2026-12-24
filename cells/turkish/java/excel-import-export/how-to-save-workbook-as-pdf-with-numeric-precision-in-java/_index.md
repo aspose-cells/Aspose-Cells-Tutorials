@@ -35,10 +35,6 @@ title: Java'da sayısal hassasiyetle çalışma kitabını PDF olarak kaydetme
 url: /tr/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Sayısal Hassasiyetle workbook'u PDF Olarak Kaydetme
 
 Tam sayısal formatı koruyarak **save workbook as PDF** yapmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **export Excel to PDF** yapmayı, anlamlı basamak sayısını kontrol etmeyi ve ortaya çıkan PDF'nin elektronik tablonuzun hassasiyetiyle eşleşmesini öğreneceksiniz.
@@ -162,8 +158,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Excel'den PDF Dışa Aktarma – Workbook'u PDF Olarak Kaydetme Tam Kılavuzu](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [C#'ta PDF Seçeneklerini Ayarlama – Excel'i PDF Olarak Tam Kontrol ile Dışa Aktarma](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [C#'ta Workbook'u PDF Olarak Kaydetme – Excel'i PDF/A‑3b Olarak Dışa Aktarma](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

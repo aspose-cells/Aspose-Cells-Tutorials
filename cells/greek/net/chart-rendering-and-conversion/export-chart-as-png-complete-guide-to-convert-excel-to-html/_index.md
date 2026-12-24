@@ -57,10 +57,6 @@ title: Εξαγωγή διαγράμματος ως PNG – Πλήρης οδη�
 url: /el/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Διαγράμματος ως PNG – Πλήρης Οδηγός για τη Μετατροπή Excel σε HTML με το Aspose.Cells
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε διάγραμμα ως PNG** απευθείας από ένα βιβλίο εργασίας Excel ενώ ταυτόχρονα μετατρέπετε ολόκληρο το φύλλο σε καθαρό, ανταποκρινόμενο HTML; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν χρειάζονται μια αναφορά έτοιμη για το web που εμφανίζει διαγράμματα χωρίς να διαχειρίζονται ξεχωριστά αρχεία εικόνας. Τα καλά νέα είναι ότι το Aspose.Cells το κάνει παιχνιδάκι.
@@ -311,8 +307,3 @@ public static void ConvertExcelToHtmlWithPngCharts(string excelPath, string html
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)  
 - [Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)  
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

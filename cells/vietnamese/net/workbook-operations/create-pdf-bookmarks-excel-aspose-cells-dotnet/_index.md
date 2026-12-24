@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo dấu trang PDF trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -215,11 +208,3 @@ Hãy cân nhắc thực hiện thêm một bước nữa bằng cách tích hợ
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để tìm hiểu sâu hơn về khả năng của Aspose.Cells cho .NET và nâng cao các giải pháp quản lý tài liệu của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

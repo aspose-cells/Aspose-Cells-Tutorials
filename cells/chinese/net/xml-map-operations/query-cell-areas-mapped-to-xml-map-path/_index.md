@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 查询映射到 Xml 地图路径的单元格区域
 
 ## 介绍
@@ -104,11 +98,3 @@ for (int i = 0; i < ret.Count; i++)
 当然！您可以提取查询的数据并将其写入另一个Excel文件或Aspose.Cells支持的任何其他格式。
 ### 是否可以查询 Excel（.xlsx）以外格式的 XML 地图？  
 .xlsx 文件支持 XML 映射。对于其他格式，功能可能受到限制或不受支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

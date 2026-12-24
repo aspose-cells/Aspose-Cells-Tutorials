@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisation d'Excel avec Aspose.Cells .NET : Définition de formules dans des plages
 
 ## Introduction
@@ -181,12 +174,3 @@ A5 : Oui, visitez [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le sou
 - **Soutien**: Obtenez de l'aide sur le forum Aspose
 
 Implémentez cette solution et découvrez comment Aspose.Cells peut transformer vos tâches de manipulation de données !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

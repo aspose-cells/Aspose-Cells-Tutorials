@@ -26,10 +26,6 @@ title: Aangepast getalformaat Excel in C# – Complete gids
 url: /nl/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepast Getalformaat Excel – Full‑Stack C# Tutorial
 
 Heb je je ooit afgevraagd hoe je een **custom number format excel** stijl direct vanuit C# kunt toepassen? Misschien heb je geprobeerd een DataTable in een spreadsheet te dumpen, maar alleen platte getallen te zien, geen kleuren en geen valuta‑opmaak. Dat is een veelvoorkomend pijnpunt—vooral wanneer je een gepolijst rapport voor belanghebbenden nodig hebt.
@@ -291,8 +287,3 @@ Ja—roep `worksheet.AutoFitColumns();` aan na de import. Het voert een snelle b
 ## Conclusie
 
 We hebben alles behandeld wat je nodig hebt om **custom number format excel** bestanden vanuit C# te maken: gegevens ophalen uit een `DataTable`, **import datatable to excel**, een **set column background color** toepassen, **format column as currency** gebruiken, en uiteindelijk **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

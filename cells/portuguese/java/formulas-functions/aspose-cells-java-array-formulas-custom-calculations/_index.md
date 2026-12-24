@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando fórmulas de matriz e cálculos personalizados com Aspose.Cells Java
 
 ## Introdução
@@ -233,11 +226,3 @@ Pronto para o próximo passo? Mergulhe em tópicos mais avançados ou integre es
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Baixe Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Comprar uma licença](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

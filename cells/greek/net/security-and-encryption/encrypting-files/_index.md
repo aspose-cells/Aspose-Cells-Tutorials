@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση αρχείων σε .NET
 
 ## Εισαγωγή
@@ -90,11 +84,3 @@ workbook.Save(dataDir + "encryptedBook1.out.xls");
 Μπορείτε να έχετε πρόσβαση στην υποστήριξη μέσω του φόρουμ Aspose στη διεύθυνση [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να αγοράσω το Aspose.Cells;
 Μπορείτε να αγοράσετε μια άδεια χρήσης από το [σελίδα αγοράς](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

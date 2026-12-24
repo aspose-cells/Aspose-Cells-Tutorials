@@ -43,10 +43,6 @@ title: C#로 Excel 워크북 만들기 – Aspose.Cells 완전 가이드
 url: /ko/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 워크북 만들기 – Aspose.Cells 완전 가이드
 
 처음부터 **create Excel workbook C#** 를 만들어야 했던 적이 있나요? Excel을 직접 열지 않고 실시간 수식을 삽입하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 보고서 엔진, 청구서 생성기, 혹은 데이터 처리 자동화를 구축하든, 프로그래밍으로 **write Excel formulas** 를 마스터하면 수작업 시간을 크게 절감할 수 있습니다.
@@ -248,8 +244,3 @@ namespace ExcelAutomationDemo
 - [Aspose.Cells .NET을 사용한 Excel 수식 표시: 효율적인 워크북 관리를 위한 포괄적인 가이드](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용해 Excel에서 워크북 범위 명명된 영역 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Aspose.Cells .NET을 활용한 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

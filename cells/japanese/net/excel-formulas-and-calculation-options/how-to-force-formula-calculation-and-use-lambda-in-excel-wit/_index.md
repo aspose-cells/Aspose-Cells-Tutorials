@@ -53,10 +53,6 @@ title: C#でExcelの数式計算を強制し、lambdaを使用する方法
 url: /ja/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel の数式計算を強制し、lambda を使用する方法
 
 C# から Excel ワークブックで **force formula calculation** を行う必要がある場合、このガイドでは完全な実行可能なソリューションを示します。チュートリアルの最後までに、**generate spill range Excel**、**use lambda in Excel**、および Aspose.Cells ライブラリを使用した **dynamic array functions C#** の使い方も学べます。
@@ -216,8 +212,3 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 - [C# での数式計算の強制 – Excel 自動化完全ガイド](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Aspose.Cells for .NET を使用したカスタム計算エンジンの実装 | Excel 数式強化](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Aspose.Cells for .NET で手動数式計算を設定して Excel ワークブックを最適化](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

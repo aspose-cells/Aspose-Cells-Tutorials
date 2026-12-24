@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot-Tabellen in Excel mit Aspose.Cells für Java meistern: Ein umfassender Leitfaden zur Datenanalyse
 
 ## So laden, speichern und ändern Sie Pivot-Tabellen in Excel mit Aspose.Cells für Java
@@ -175,12 +168,3 @@ Erwägen Sie als nächsten Schritt die Erkundung zusätzlicher Funktionen von As
 
 ## Ressourcen
 - [Aspose.Cells für Java-Dokumentation](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

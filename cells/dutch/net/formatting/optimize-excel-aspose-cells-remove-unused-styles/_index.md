@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer uw Excel-werkmappen met Aspose.Cells: verwijder ongebruikte stijlen
 
 ## Invoering
@@ -162,11 +155,3 @@ Bezoek de [officiële documentatie](https://reference.aspose.com/cells/net/) en 
 - **Gratis proefperiode**: [Aan de slag](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Stel vragen](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

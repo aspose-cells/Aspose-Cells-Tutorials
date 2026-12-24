@@ -71,10 +71,6 @@ title: تصدير إكسل إلى HTML – دليل شامل للحفاظ على
 url: /ar/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير Excel إلى HTML – دليل شامل للحفاظ على الصفوف المثبتة
 
 هل احتجت يوماً إلى **تصدير Excel إلى HTML** لكنك كنت قلقاً من أن الصفوف المثبتة ستختفي في المتصفح؟ لست وحدك. في العديد من لوحات التقارير، تبقى صفوف العنوان العلوية مرئية أثناء التمرير، وفقدان هذا السلوك يجعل واجهة المستخدم تبدو معطوبة. الخبر السار؟ ببضع أسطر من C# يمكنك **تحويل xlsx إلى HTML**، مع الحفاظ على تلك الألواح المثبتة، والحصول على ملف جاهز للمتصفح.
@@ -320,8 +316,3 @@ namespace ExcelToHtmlDemo
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

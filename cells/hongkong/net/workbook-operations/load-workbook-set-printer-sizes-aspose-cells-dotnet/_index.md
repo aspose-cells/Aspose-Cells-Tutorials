@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 載入 Excel 工作簿並設定印表機尺寸
 ## 介紹
 您是否希望直接在 .NET 應用程式中根據 Excel 資料產生報表並根據特定的列印要求進行自訂？本指南將指導您使用強大的 **Aspose.Cells for .NET** 圖書館。您將學習如何從記憶體流載入工作簿、設定自訂印表機尺寸（如 A3 或 A5）以及將其匯出為 PDF 格式 - 所有這些都無需離開您的開發環境。
@@ -141,11 +134,3 @@ workbook.Save(outputDir + "outputLoadWorkbookWithPrinterSize-A3.pdf");
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以利用 Aspose.Cells 的強大功能，在 .NET 應用程式中使用自訂設定高效管理和列印 Excel 資料。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

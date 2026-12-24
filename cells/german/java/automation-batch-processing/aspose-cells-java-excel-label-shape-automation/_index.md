@@ -69,12 +69,6 @@ url: /de/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel-Arbeitsmappen mit Aspose.Cells für Java erstellt: Hinzufügen einer Beschriftungsform
 
 ## Einleitung
@@ -283,12 +277,3 @@ Indem Sie diesem Leitfaden folgen, haben Sie nun eine solide Grundlage, um **cre
 - [Aspose.Cells Java: Excel-Arbeitsmappen erstellen und speichern – Eine Schritt‑für‑Schritt‑Anleitung](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Erstellen einer Excel-Arbeitsmappe mit einem Button unter Verwendung von Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Excel-Arbeitsmappe mit Aspose.Cells Java erstellen – Vollständiger Leitfaden](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

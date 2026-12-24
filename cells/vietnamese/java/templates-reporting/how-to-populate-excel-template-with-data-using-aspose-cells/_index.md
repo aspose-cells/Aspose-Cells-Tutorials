@@ -50,10 +50,6 @@ title: Cách điền dữ liệu vào mẫu Excel bằng Aspose.Cells
 url: /vi/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách điền dữ liệu vào mẫu Excel bằng Aspose.Cells
 
 Nếu bạn cần **điền dữ liệu vào mẫu Excel**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chi tiết. Bạn cũng sẽ thấy cách **tạo báo cáo Excel từ mẫu** sau khi các marker được xử lý, để bạn có thể cung cấp sổ làm việc hoàn chỉnh cho người dùng hoặc các hệ thống downstream.
@@ -266,8 +262,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Ràng buộc dữ liệu mẫu trong Excel: Điền mẫu bằng C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Xuất dữ liệu ra Excel: Điền mẫu từ một mảng trong C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [lặp lại dữ liệu trong excel – Điền mẫu với SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Повтор данных в Excel — заполнить шаблон 
 url: /ru/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # повтор данных в excel – Заполнение шаблона с помощью SmartMarker
 
 Когда‑то вам **нужно было повторить данные в Excel**, но вы не знали, как избежать ручного копирования‑вставки? Вы не одиноки. Во многих сценариях отчётности у вас есть список элементов, который должен автоматически расширяться в строки, а делать это вручную — рецепт ошибок.
@@ -209,8 +205,3 @@ class Program
 ## Заключение
 
 Теперь вы знаете, как эффективно **повторять данные в Excel**, используя SmartMarkerProcessor. Определив простой объект данных, загрузив шаблон рабочей книги и вызвав `Process`, вы сможете **заполнять шаблон Excel**, **повторять строки в Excel** и в целом **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

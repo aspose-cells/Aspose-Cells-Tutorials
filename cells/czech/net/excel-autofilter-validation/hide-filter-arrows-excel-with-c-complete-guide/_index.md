@@ -24,10 +24,6 @@ title: Skrytí šipek filtrů v Excelu pomocí C# – Kompletní průvodce
 url: /cs/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **hide filter arrows excel** skrýt bez ručního klikání na každý sloupec? Nejste v tom sami—ty malé rozbalovací šipky mohou být rušivé, když vložíte list do zprávy nebo sdílíte soubor s netechnickými uživateli. Dobrou zprávou je, že je můžete vypnout programově pomocí několika řádků C#.
@@ -243,8 +239,3 @@ Odtud můžete zkoumat související témata jako **load excel file c#** pro hro
 Šťastné kódování a ať jsou vaše tabulky vždy úhledné! 
 
 ![příklad skrýt filtrační šipky excel](https://example.com/images/hide-filter-arrows-excel.png "skrýt filtrační šipky excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

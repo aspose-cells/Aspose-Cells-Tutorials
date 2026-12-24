@@ -35,10 +35,6 @@ title: Utwórz skoroszyt Excel z warunkowym formatowaniem dat w Pythonie
 url: /pl/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w Pythonie z formatowaniem warunkowym daty
 
 Jeśli potrzebujesz **create Excel workbook Python** i automatycznie podświetlać komórki, które pasują do określonej daty, ten tutorial pokaże Ci dokładnie, jak to zrobić. Nauczysz się stosować **conditional formatting based on date**, aby wczorajsze daty świeciły na różowo, używając biblioteki Aspose.Cells.
@@ -247,7 +243,6 @@ Uruchomienie skryptu generuje plik Excel, w którym komórka „Yesterday” jes
 
 Teraz wiesz, jak **create Excel workbook Python** tworzyć obiekty, definiować **date‑based conditional formatting**
 
-
 ## What Should You Learn Next?
 
 Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -255,8 +250,3 @@ Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techni
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET | przewodnik krok po kroku](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Automatyzacja Excel: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells dla .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Cómo guardar el libro de trabajo como PDF e incrustar fuentes usando Jav
 url: /es/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un libro de trabajo como PDF e incrustar fuentes usando Java
 
 Si necesitas **guardar un libro de trabajo como PDF** y garantizar que el archivo resultante muestre las mismas fuentes en cualquier dispositivo, este tutorial te muestra exactamente cómo hacerlo. Incrustar fuentes evita problemas de glifos faltantes cuando el PDF se abre en un sistema que no tiene instaladas las tipografías originales. En esta guía también aprenderás **cómo incrustar fuentes en PDF** mientras **conviertes un libro de trabajo de Excel a PDF** con solo tres líneas de código.
@@ -246,8 +242,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo incrustar fuentes en PDF – Guardar libro de trabajo como PDF en C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [cómo incrustar fuentes al convertir Excel a PDF con Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [Cómo exportar PDF desde Excel – Guía completa para guardar libro de trabajo como PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

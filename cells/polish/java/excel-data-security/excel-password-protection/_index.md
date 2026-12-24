@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrona hasłem programu Excel
-
 
 ## Wprowadzenie do ochrony hasłem w programie Excel
 
@@ -131,11 +124,3 @@ Tak, możesz zmienić hasło dla pliku Excel, który jest już zabezpieczony. W 
 ### Czy istnieją jakieś ograniczenia dotyczące ochrony hasłem plików Excel?
 
 Ochrona hasłem plików programu Excel to skuteczny sposób zabezpieczenia, jednak dla zapewnienia maksymalnego bezpieczeństwa ważne jest, aby wybierać silne hasła i zachowywać ich poufność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

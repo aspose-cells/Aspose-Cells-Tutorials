@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Art átalakítása csoportos alakzattá Excelben
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a folyamatos használathoz l
 Igen, hasznos forrásokat és támogatást találhat [itt](https://forum.aspose.com/c/cells/9).
 ### Letölthetem az Aspose.Cells-t NuGet csomagként?
 Igen, könnyen hozzáadhatod a projektedhez a NuGet csomagkezelőn keresztül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

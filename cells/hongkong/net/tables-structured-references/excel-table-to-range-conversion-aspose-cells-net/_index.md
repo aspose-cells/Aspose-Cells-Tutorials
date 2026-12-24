@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 表格轉換為區域：綜合指南
 
 **釋放資料處理的力量：使用 Aspose.Cells for .NET 掌握 Excel 表格轉換**
@@ -192,12 +185,3 @@ Console.WriteLine("Output Directory: " + outputDir);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 本綜合指南將為您提供有效實現 Excel 表轉換的知識。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

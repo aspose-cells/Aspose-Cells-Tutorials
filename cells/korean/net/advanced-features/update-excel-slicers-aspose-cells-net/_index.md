@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 슬라이서 항목을 업데이트하는 방법
 
 ## 소개
@@ -204,12 +197,3 @@ Aspose.Cells 기능을 더 자세히 알아보거나 해당 기능을 더 자세
 - **무료 체험**무료 평가판을 다운로드하여 기능을 테스트해 보세요. [Aspose 다운로드](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 평가를 위한 임시 라이센스를 요청하세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: Aspose 포럼을 통해 지원을 받거나 고객 서비스에 문의하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

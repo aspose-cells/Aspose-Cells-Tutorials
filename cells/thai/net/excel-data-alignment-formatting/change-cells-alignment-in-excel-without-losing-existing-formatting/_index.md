@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนการจัดตำแหน่งเซลล์ Excel โดยไม่สูญเสียการจัดรูปแบบ
 
 ## การแนะนำ
@@ -184,11 +178,3 @@ Aspose.Cells รองรับ .NET, Java และภาษาอื่นๆ 
 
 ### ฉันสามารถใช้หลายสไตล์ในครั้งเดียวได้ไหม?
 ใช่ คุณสามารถสร้างวัตถุสไตล์หลายรายการและนำไปใช้ตามลำดับหรือตามเงื่อนไขตามต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

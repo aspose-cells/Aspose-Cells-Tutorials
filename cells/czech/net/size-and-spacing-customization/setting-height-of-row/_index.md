@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení výšky řádku v Excelu pomocí Aspose.Cells
 
 ## Zavedení
@@ -95,11 +89,3 @@ Aspose.Cells podporuje mnoho formátů, jako XLSX, XLS, CSV a další.
 Rozhodně! Aspose.Cells je navržen pro zpracování různých aplikací, včetně zpracování na straně serveru.
 ### Kde najdu další dokumentaci?
 Podrobnou dokumentaci k Aspose.Cells si můžete prohlédnout. [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

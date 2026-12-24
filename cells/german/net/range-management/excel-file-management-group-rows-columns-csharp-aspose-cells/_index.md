@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Excel-Dateimanipulation mit Aspose.Cells .NET: Zeilen- und Spaltengruppierung
 
 ## Einführung
@@ -194,11 +187,3 @@ Durch die Beherrschung der Zeilen- und Spaltengruppierung in Aspose.Cells könne
 - **Unterstützung**: Treten Sie dem Aspose-Community-Forum bei, um Hilfe zu erhalten.
 
 Sind Sie bereit, Ihre Excel-Dateiverwaltungsfähigkeiten auf die nächste Stufe zu heben? Beginnen Sie noch heute mit der Implementierung dieser leistungsstarken Funktionen mit Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

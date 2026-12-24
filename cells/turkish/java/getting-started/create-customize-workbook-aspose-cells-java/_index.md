@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak Java'da Ana Çalışma Kitabı Oluşturma ve Özelleştirme
 
 ## giriiş
@@ -166,12 +159,3 @@ Ziyaret edin [Aspose.Cells belgeleri](https://reference.aspose.com/cells/java/) 
 - **Destek Forumu:** [Aspose.Cells Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzla, Aspose.Cells for Java kullanarak Excel çalışma kitapları oluşturmak ve özelleştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

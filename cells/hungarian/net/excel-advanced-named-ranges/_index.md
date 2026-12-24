@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális műveletek névvel ellátott tartományokkal az Excelben
 
 ## Bevezetés
@@ -46,11 +40,3 @@ Ismerd meg, hogyan hozhatsz létre Excel munkafüzetet C#-ban, elnevezett tartom
 Ismerd meg, hogyan adhatod meg a táblázat nevét, és kerüld el a névütközéseket az Aspose.Cells for .NET használatával.
 ### [Hogyan nevezd át az Excel nevet C#-ban és kerüld el a táblanevek ütközéseit](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Tanulja meg, hogyan módosíthatja az Excel nevet C#-ban, miközben elkerüli a táblanevek ütközését az Aspose.Cells for .NET használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

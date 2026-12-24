@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์ Add-in ของ Office ใน Excel เป็น PDF ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -80,11 +74,3 @@ Console.WriteLine("RenderOfficeAdd_InsWhileConvertingExcelToPdf executed success
 ตรวจสอบว่าคุณสามารถนำเข้าเนมสเปซ Aspose.Cells ได้โดยไม่มีข้อผิดพลาดหรือไม่ นอกจากนี้ คุณยังสามารถดู [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับรายละเอียดเพิ่มเติม
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถรับความช่วยเหลือจากชุมชน Aspose และฟอรัมสนับสนุนที่ตั้งอยู่ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć inteligentne znaczniki Aspose.Cells za pomocą języka C# w celu dynamicznego raportowania w programie Excel
 
 ## Wstęp
@@ -160,11 +153,3 @@ A5: Oczywiście. Możesz użyć różnych funkcji Aspose.Cells, aby stylizować 
 - **Wsparcie**: [Forum Aspose - Sekcja Komórek](https://forum.aspose.com/c/cells/9)
 
 Poznaj Aspose.Cells .NET i zacznij zmieniać sposób, w jaki obsługujesz dokumenty Excel już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

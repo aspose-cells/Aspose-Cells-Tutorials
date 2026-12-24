@@ -54,10 +54,6 @@ title: Växlande radfärger i C#-arbetsblad – Komplett guide
 url: /sv/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Växlande radfärger i C#-arbetsblad – Komplett guide
 
 Har du någonsin undrat hur du kan få ditt Excel‑export att se snyggt ut genom att använda **växlande radfärger**? Du är inte ensam—utvecklare frågar ständigt hur man *lägger till bakgrundsfärg* på rader utan att skriva en miljon rader kod.  
@@ -225,8 +221,3 @@ Prova det i ditt nästa exportflöde—dina användare kommer att tacka dig för
 - [Ställ in radhöjd i arbetsblad med Aspose.Cells för .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Konvertera Excel‑cellnamn till rad‑ och kolumnindex med Aspose.Cells för .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Ställ in flikfärger i arbetsblad i Excel med Aspose.Cells .NET – En omfattande guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

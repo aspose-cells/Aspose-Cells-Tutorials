@@ -36,10 +36,6 @@ title: Jak utworzyć Excel z szablonu i generować powtarzające się arkusze
 url: /pl/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć Excel z szablonu i generować powtarzane arkusze
 
 Jeśli potrzebujesz **utworzyć Excel z szablonu** i automatycznie powielać arkusz dla każdego wiersza w `DataSet`, ten tutorial pokaże Ci dokładnie, jak to zrobić. Korzystając ze smart markerów Aspose.Cells możesz **eksportować dataset do arkuszy**, powielać arkusz i otrzymać skoroszyt zawierający **wiele arkuszy** bez pisania własnego kodu pętli.
@@ -230,8 +226,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

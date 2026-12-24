@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงและซ่อนเส้นตารางของเวิร์กชีต
 
 ## การแนะนำ
@@ -142,11 +136,3 @@ fstream.Close();
 
 ### Aspose.Cells รองรับรูปแบบไฟล์อะไรบ้าง?  
 Aspose.Cells รองรับรูปแบบต่างๆ มากมาย รวมถึง `.xls`- `.xlsx`- `.csv`- `.pdf`และอื่นๆอีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man anpassar fliknamn för enskilda ark i HTML med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -149,12 +142,3 @@ A: Kontrollera konsolens utdata och loggarna för att se om det finns några fel
 - **Stöd:** [Aspose Forum Support](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att du tyckte att den här guiden var hjälpsam. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить радиокнопку на рабочий лист в Excel
 
 ## Введение
@@ -141,11 +135,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Нет, жесткого ограничения на количество радиокнопок, которые можно добавить, нет. Однако, лучше сохранить интерфейс удобным для пользователя.
 ### Могу ли я использовать Aspose.Cells с другими языками программирования?  
 Да, Aspose.Cells поддерживает несколько языков программирования, включая Java. Но этот урок специально посвящен .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

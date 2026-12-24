@@ -36,10 +36,6 @@ title: Crear libro de Excel en C# y transponer columna a fila
 url: /es/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel C# y transponer columna a fila
 
 Si necesitas **crear libro de Excel c#** y convertir instantáneamente una lista vertical en una fila horizontal, este tutorial te muestra exactamente cómo. Verás un ejemplo completo, listo‑para‑ejecutar que usa Aspose.Cells, fuerza el cálculo de la fórmula y deja el libro configurado para auto‑calcular cambios futuros.
@@ -233,8 +229,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear nuevo libro de trabajo en C# – Añadir fórmula y guardar archivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Dominar el estilo de filas y columnas en Excel con Aspose.Cells .NET: Guía completa para desarrolladores](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Crear libro de Excel con gráfico circular usando Aspose.Cells .NET - Guía completa](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

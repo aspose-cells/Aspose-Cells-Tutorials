@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان عرض النطاقات في Excel باستخدام Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -198,11 +191,3 @@ public class UsingDisplayRange {
 
 **س4: ماذا لو كانت مجموعة البيانات الخاصة بي كبيرة جدًا بالنسبة لذاكرة JVM؟**
 - فكر في استخدام تقنيات مثل تدفق البيانات أو تحسين الكود الخاص بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

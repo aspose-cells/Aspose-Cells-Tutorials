@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Çalışma Sayfasını Görüntüye Dönüştürme
 
 Excel güçlü bir araçtır, ancak bazen sunumlar veya raporlar için çalışma sayfalarınızın görüntü biçiminde olması gerekir. Bu kapsamlı kılavuzda, .NET için Aspose.Cells kullanarak bir Excel çalışma sayfasını görüntüye nasıl dönüştüreceğinizi göstereceğiz. Bu eğitimin sonunda, veri görselleştirme yeteneklerinizi geliştirmek için Aspose.Cells'i nasıl kullanacağınızı öğreneceksiniz.
@@ -167,11 +160,3 @@ Bu eğitimde, bir Excel çalışma sayfasını bir görüntüye dönüştürmek 
 - **Ücretsiz Deneme**: [Ücretsiz sürümü deneyin](https://releases.aspose.com/cells/net/)
 
 Bu eğitimin, Excel veri işleme yeteneklerinizi geliştirmek için Aspose.Cells for .NET'i etkili bir şekilde kullanmanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

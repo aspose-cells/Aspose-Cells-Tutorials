@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calcul de formules dans Excel par programmation
 
 ## Introduction
@@ -118,11 +112,3 @@ Absolument ! Vous pouvez bénéficier d'un essai gratuit. [ici](https://release
 Oui, Aspose.Cells vous permet de charger des fichiers Excel existants et de les modifier selon vos besoins.
 ### Où puis-je trouver plus de documentation sur Aspose.Cells pour .NET ?
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

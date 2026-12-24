@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'de Satır Yüksekliğini Ayarlama
 
 ## giriiş
@@ -95,11 +89,3 @@ Aspose.Cells XLSX, XLS, CSV gibi pek çok formatı destekler.
 Kesinlikle! Aspose.Cells, sunucu tarafı işlemleri de dahil olmak üzere çeşitli uygulamaları işleyecek şekilde tasarlanmıştır.
 ### Daha fazla dokümanı nerede bulabilirim?
 Aspose.Cells için detaylı dokümantasyonu inceleyebilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

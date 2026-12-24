@@ -35,10 +35,6 @@ title: C# में wrapcols का उपयोग करके Excel में
 url: /hi/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में wrapcols का उपयोग करके Excel में डेटा को रैप कैसे करें
 
 यदि आपको **how to use wrapcols** का उपयोग करके एक लंबवत सूची को कई कॉलम में पुनः व्यवस्थित करने की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। आप यह भी सीखेंगे कि **calculate Excel formulas** कैसे करें ताकि परिणाम उस फ़ाइल में संग्रहीत हो जिसे आप सहेजते हैं।
@@ -200,8 +196,3 @@ for (int row = 0; row < 3; row++)
 
 - [WRAPCOLS को C# में Excel एरे और वर्कबुक सहेजने के लिए कैसे उपयोग करें](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [C# में WRAPCOLS के साथ Excel वर्कबुक बनाना और डेटा को विभाजित करना](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

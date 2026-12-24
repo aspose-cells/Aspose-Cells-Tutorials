@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีใช้ Autofilter Not Contains กับ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -175,11 +168,3 @@ A: ใช่ ด้วยแนวทางการจัดการหน่�
 - **สนับสนุน**:เข้าร่วมการสนทนาและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมเพิ่มประสิทธิภาพงานประมวลผลข้อมูล Excel ของคุณโดยใช้ Aspose.Cells แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

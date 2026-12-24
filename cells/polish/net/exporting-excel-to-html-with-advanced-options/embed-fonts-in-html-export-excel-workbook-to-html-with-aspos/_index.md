@@ -30,10 +30,6 @@ title: Osadzanie czcionek w HTML – Eksportuj skoroszyt Excel do HTML przy uży
 url: /pl/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w HTML – Eksportowanie skoroszytu Excel do HTML przy użyciu Aspose.Cells
 
 Zastanawiałeś się kiedyś, jak **osadzić czcionki w HTML** podczas eksportu arkusza Excel? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy wygenerowany HTML wyświetla domyślną czcionkę sans‑serif zamiast oryginalnego formatowania z Excela. Dobra wiadomość? Kilka linii kodu wystarczy, aby **zapisać skoroszyt jako HTML** i zachować wszystkie czcionki.
@@ -181,8 +177,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

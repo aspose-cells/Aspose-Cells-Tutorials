@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eenvoudige Excel-sheet beveiligen
 
 ## Invoering
@@ -128,11 +122,3 @@ Ja, u kunt een gratis proefversie van Aspose.Cells downloaden [hier](https://rel
 
 ### Waar kan ik meer informatie vinden over het gebruik van Aspose.Cells?
 U kunt verwijzen naar de [documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en API-referenties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

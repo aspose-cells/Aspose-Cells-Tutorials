@@ -22,10 +22,6 @@ title: كيفية تصدير بيانات Excel – دليل C# خطوة بخط�
 url: /ar/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير بيانات Excel – دليل C# الكامل
 
 هل تساءلت يومًا **كيفية تصدير Excel** دون فتح جدول البيانات يدويًا؟ ربما تحتاج إلى تفريغ جدول إلى ملف نصي بسيط لنظام قديم، أو تريد تصدير CSV سريع لأنابيب تحليل البيانات. في هذا الدرس سنستعرض حلًا عمليًا من البداية إلى النهاية **يكتب سلسلة إلى ملف** ويظهر لك بالضبط كيف **تحويل جدول Excel** إلى تنسيق نصي محدد باستخدام C#.
@@ -243,8 +239,3 @@ using (StreamWriter writer = new StreamWriter(outputPath))
 هل لديك سيناريوهات أخرى ترغب في معالجتها؟ ربما تحتاج إلى **كتابة سلسلة إلى ملف** بشكل غير متزامن، أو تريد ضغط الإخراج مباشرة. اطلع على دروسنا القادمة حول *الإدخال/الإخراج غير المتزامن للملفات في C#* و*ضغط الملفات باستخدام .NET* للاستمرار في التقدم.
 
 برمجة سعيدة! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

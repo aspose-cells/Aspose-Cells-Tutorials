@@ -23,10 +23,6 @@ title: Crear informe de Excel en C# – Guía paso a paso
 url: /es/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear informe de Excel en C# – Guía paso a paso
 
 ¿Necesitas **crear informe de Excel** a partir de datos en tiempo real? No eres el único que se rasca la cabeza por eso. En este tutorial recorreremos **cómo poblar Excel** usando una plantilla habilitada con SmartMarker, y luego **exportar datos a Excel** como un libro de trabajo pulido que puedes entregar a los interesados.  
@@ -212,8 +208,3 @@ Ahora tienes una guía completa, lista para copiar y pegar, para **crear informe
 Pruébalo, ajusta la fuente de datos y observa cómo el informe se regenera en segundos. A continuación, podrías explorar agregar gráficos, formato condicional o incluso generar PDFs directamente desde el libro—cada uno es una extensión natural de los conceptos que acabas de dominar.  
 
 ¿Tienes preguntas o un escenario complicado? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

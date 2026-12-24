@@ -7,12 +7,6 @@ weight: 13
 url: /net/rendering-and-export/create-pdf-bookmark-entry-for-chart-sheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create PDF Bookmark for Chart Sheet in Aspose.Cells
 
 ## Introduction
@@ -126,11 +120,3 @@ While Aspose.Cells offers a free trial, a paid license is required for full func
 Absolutely! You can create bookmarks for as many sheets as you want by following a similar structure in the code.
 ### Where can I find more help?
 You can check out the [Aspose community support forum](https://forum.aspose.com/c/cells/9) for any issues or queries.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

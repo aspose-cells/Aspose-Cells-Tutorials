@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć funkcję kopiowania wiersza programu Excel za pomocą Aspose.Cells dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -170,11 +163,3 @@ Teraz wiesz, jak skutecznie kopiować wiersze w programie Excel za pomocą Aspos
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki tym zasobom i krokom opisanym powyżej możesz wykorzystać Aspose.Cells dla .NET do usprawnienia zadań automatyzacji w programie Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

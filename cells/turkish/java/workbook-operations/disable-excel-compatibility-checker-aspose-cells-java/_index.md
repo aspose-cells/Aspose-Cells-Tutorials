@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Dosyalarında Uyumluluk Denetleyicisi Nasıl Devre Dışı Bırakılır
 
 ## giriiş
@@ -134,11 +127,3 @@ Bu kılavuzu takip ederek, Java için Aspose.Cells'i kullanarak uyumluluk denetl
 - [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - [Topluluk Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

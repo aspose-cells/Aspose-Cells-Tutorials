@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Control Excel Scroll Bars with Aspose.Cells .NET
 
 ## Introduction
@@ -178,11 +171,3 @@ You've now mastered controlling scroll bar visibility in Excel using Aspose.Cell
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start optimizing your Excel workflows today with Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

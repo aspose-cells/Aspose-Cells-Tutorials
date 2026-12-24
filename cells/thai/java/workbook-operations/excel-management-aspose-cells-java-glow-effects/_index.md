@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการเวิร์กบุ๊กและเวิร์กชีต Excel ด้วย Aspose.Cells สำหรับ Java
 ## การแนะนำ
 การจัดการเวิร์กบุ๊ก Excel ที่ซับซ้อนอาจเป็นเรื่องท้าทาย โดยเฉพาะเมื่อใช้เอฟเฟกต์ภาพที่ซับซ้อน เช่น การเรืองแสงบนรูปร่างในสเปรดชีต **Aspose.Cells สำหรับ Java** ทำให้ภารกิจเหล่านี้ง่ายขึ้นด้วย API ที่แข็งแกร่ง ไม่ว่าจะช่วยปรับปรุงการนำเสนอไฟล์ Excel ของคุณหรือทำให้การจัดการเวิร์กบุ๊กในแอปพลิเคชัน Java เป็นแบบอัตโนมัติ Aspose.Cells ก็มีโซลูชันที่ราบรื่น
@@ -127,11 +120,3 @@ A3: ใช่ Aspose.Cells รองรับรูปแบบต่างๆ �
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการจัดการไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java และยกระดับแอพพลิเคชันที่ขับเคลื่อนด้วยข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

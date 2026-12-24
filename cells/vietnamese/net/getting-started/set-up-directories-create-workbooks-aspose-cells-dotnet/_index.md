@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập thư mục và tạo sổ làm việc bằng Aspose.Cells .NET
 
 Trong phát triển phần mềm hiện đại, quản lý hiệu quả các thư mục tệp và tự động tạo sổ làm việc Excel là những kỹ năng thiết yếu cho các tác vụ xử lý dữ liệu. Hướng dẫn này hướng dẫn bạn cách tạo thư mục theo chương trình và sử dụng Aspose.Cells cho .NET để tạo và thao tác sổ làm việc Excel mà không cần cài đặt Microsoft Office.
@@ -244,11 +237,3 @@ Khám phá những nguồn tài nguyên này để nâng cao kiến thức của
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

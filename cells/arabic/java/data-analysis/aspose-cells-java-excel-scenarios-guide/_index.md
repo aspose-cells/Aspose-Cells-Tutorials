@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء سيناريوهات Excel باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -183,11 +176,3 @@ workbook.save("CSfromWorksheets_out.xlsx");
 - **التوثيق**:استكشف الأدلة التفصيلية في [توثيق Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **تحميل**:احصل على أحدث إصدار من [تنزيلات Aspose](https://releases.aspose.com/cells/java/)
 - **شراء**:شراء الترخيص مباشرة من [شراء Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

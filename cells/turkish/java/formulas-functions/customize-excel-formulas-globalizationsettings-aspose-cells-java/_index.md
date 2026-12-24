@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak GlobalizationSettings ile Excel Formüllerini Özelleştirin
 ## giriiş
 Günümüzün küreselleşmiş dünyasında, yazılım farklı diller ve bölgeler arasında sorunsuz bir şekilde uyum sağlamalıdır. Aspose.Cells kullanarak Java'da elektronik tablolarla çalışırken, formül adlarını yerelleştirme gereksinimleriyle eşleştirme ihtiyacıyla karşılaşabilirsiniz. Bu eğitim, Excel formüllerini uygulayarak özelleştirme konusunda size rehberlik eder `GlobalizationSettings` Java için Aspose.Cells'de.
@@ -147,11 +140,3 @@ Artık Excel formüllerini kullanarak nasıl özelleştireceğiniz konusunda sa�
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 Aspose.Cells for Java ile ilgili anlayışınızı ve uygulama becerilerinizi daha da geliştirmek için bu kaynaklardan yararlanın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

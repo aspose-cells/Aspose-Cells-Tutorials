@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'deki TextBox'taki Etiketi Metinle Değiştirin
 
 ## giriiş
@@ -128,11 +122,3 @@ Aspose.Cells öncelikli olarak metinle ilgilenir. Ancak, gerekirse görüntüler
 XLSX, PDF, CSV gibi çeşitli formatlarda kaydedebilirsiniz.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Destek bulabilir ve soru sorabilirsiniz. [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

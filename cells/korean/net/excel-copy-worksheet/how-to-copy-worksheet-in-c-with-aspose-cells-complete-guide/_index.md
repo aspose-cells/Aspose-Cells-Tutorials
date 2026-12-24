@@ -22,10 +22,6 @@ title: C#에서 Aspose.Cells를 사용하여 워크시트를 복사하는 방법
 url: /ko/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Cells를 사용한 워크시트 복사 방법 – 완전 가이드
 
 C#에서 **how to copy worksheet**을 고민해 본 적 있나요? 피벗 테이블이나 수식을 하나도 잃지 않고 말이죠. 당신만 그런 것이 아닙니다—많은 개발자들이 시트를 복제하면서 모든 요소를 그대로 유지해야 할 때 난관에 봉착합니다. 이 튜토리얼에서는 데이터를 복사할 뿐만 아니라 **copy worksheet pivot table**, **copy cell range**를 처리하고 필요한 **add new worksheet code**를 보여주는 실용적인 엔드‑투‑엔드 솔루션을 단계별로 안내합니다.
@@ -259,8 +255,3 @@ class Program
 
 **Q: 이 코드가 Excel 2019에서 만든 .xlsx 파일에도 작동하나요?**  
 A: 물론입니다. Aspose.Cells는 모든 최신 Excel 형식을 지원하므로 동일한 코드를 `.xlsx`, `.xlsm`, 그리고 오래된 `.xls` 파일에도 사용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

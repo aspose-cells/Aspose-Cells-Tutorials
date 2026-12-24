@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình liên kết đến thuộc tính tài liệu nội dung trong .NET
 
 ## Giới thiệu
@@ -152,11 +146,3 @@ Có, nhưng phiên bản miễn phí có những hạn chế. Bạn có thể nh
 
 ### Tôi có thể sử dụng tính năng này với các định dạng tài liệu khác như CSV không?
 Không, tính năng này chỉ dành riêng cho tệp Excel vì tệp CSV không hỗ trợ thuộc tính tài liệu tùy chỉnh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel에서 도형을 사용하여 텍스트 회전하기
 
 ## 소개
@@ -199,11 +192,3 @@ wb.save(outDir + "/outputRotateTextWithShapeInsideWorksheet.xlsx");
 - 임시 면허: [Aspose 라이센스](https://purchase.aspose.com/temporary-license/)
 
 이러한 기술을 실험하고 Aspose.Cells for Java를 사용하여 Excel 문서 조작을 한 단계 업그레이드해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Come utilizzare WRAPCOLS in Java – Guida completa alle formule matricia
 url: /it/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare WRAPCOLS in Java – Guida completa alle formule matriciali di Excel
 
 Ti sei mai chiesto **come usare WRAPCOLS** quando automatizzi i fogli di calcolo da Java? Non sei l'unico. Che tu stia trasformando un elenco piatto di valori in una tabella ordinata a 3 colonne o abbia semplicemente bisogno di un modo rapido per rimodellare i dati, la funzione WRAPCOLS è una salvezza.  
@@ -228,8 +224,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Aspose.Cells for Java: Come creare e formattare cartelle di lavoro Excel in modo efficiente](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Come creare un elenco di convalida dati Excel con Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Come applicare stili alle celle Excel usando Aspose.Cells per Java - Guida completa](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

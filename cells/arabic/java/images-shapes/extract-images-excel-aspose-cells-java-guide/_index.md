@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخراج الصور من Excel باستخدام Aspose.Cells Java: دليل المطور
 
 ## مقدمة
@@ -165,12 +158,3 @@ pic.toImage(outDir + "/" + fileName, printoption);
 - **شراء**: [شراء Aspose.Cells](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية وترخيص مؤقت**: [التنزيل والترخيص](https://releases.aspose.com/cells/java/) / [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

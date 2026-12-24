@@ -24,10 +24,6 @@ title: تنسيق التاريخ بصيغة ISO من Excel – دليل C# ال�
 url: /ar/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق التاريخ بصيغة ISO من Excel – دليل C# الكامل
 
 هل احتجت يومًا إلى **format date iso** عند استخراج التواريخ من ورقة Excel؟ ربما تتعامل مع تواريخ العصور اليابانية، أو تريد فقط سلسلة `yyyy‑MM‑dd` نظيفة لحمولة API. في هذا الدرس ستتعرف بالضبط على كيفية **read Excel datetime** الخلايا، **extract datetime Excel** القيم، وتحويلها إلى صيغة ISO‑8601 — دون أي تخمين.
@@ -195,8 +191,3 @@ else
 ما الخطوة التالية؟ جرّب التكرار على عمود كامل من التواريخ، اكتب نتائج ISO في ورقة جديدة، أو أدخلها مباشرةً في حمولة JSON لخدمة ويب. إذا كنت مهتمًا بأنظمة تقويم أخرى (Hebrew، Islamic)، فإن Aspose.Cells و `CultureInfo` في .NET تجعل هذه التجارب سهلة بنفس القدر.
 
 هل لديك أسئلة أو صيغة تاريخ معقدة لا تستطيع حلها؟ اترك تعليقًا أدناه، وتمنياتنا لك ببرمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

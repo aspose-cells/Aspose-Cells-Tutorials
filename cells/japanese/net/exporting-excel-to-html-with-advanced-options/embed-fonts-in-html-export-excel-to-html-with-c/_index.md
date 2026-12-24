@@ -57,10 +57,6 @@ title: HTMLにフォントを埋め込む – C#でExcelをHTMLにエクスポ�
 url: /ja/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML にフォントを埋め込む – C# で Excel を HTML にエクスポート
 
 Ever wondered how to **embed fonts in HTML** while you export an Excel workbook? You're not the only one. When you share a spreadsheet as a web page, missing fonts can turn a polished report into a garbled mess—especially if the viewer doesn’t have the original typeface installed.  
@@ -242,8 +238,3 @@ Aspose.Cells はランタイムで利用可能なフォントのみ埋め込む�
 - [Aspose.Cells を使用した Java での Excel を HTML に変換: ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Aspose.Cells Java を使用した Excel の HTML へのエクスポート: ステップバイステップガイド](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Aspose.Cells Java を使用したツールチップ付き Excel の HTML 変換: 包括的ガイド](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

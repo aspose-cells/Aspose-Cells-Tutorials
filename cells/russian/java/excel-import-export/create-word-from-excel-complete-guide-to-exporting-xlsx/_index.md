@@ -47,10 +47,6 @@ title: Создание Word из Excel – Полное руководство
 url: /ru/java/excel-import-export/create-word-from-excel-complete-guide-to-exporting-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word из Excel – Полное руководство по экспорту XLSX
 
 Когда‑нибудь вам нужно было **create word from excel**, но вы не были уверены, какая библиотека справится с этим без множества обходных решений? Вы не одиноки. Многие разработчики сталкиваются с тем же самым, когда пытаются **convert excel to word** для создания отчетов или документации.  
@@ -216,8 +212,3 @@ java -cp ".:aspose-cells-23.9.jar" ExcelToWordDemo
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Как конвертировать Excel в PDF на Java с помощью Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Как конвертировать листы Excel в формат XPS с помощью Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

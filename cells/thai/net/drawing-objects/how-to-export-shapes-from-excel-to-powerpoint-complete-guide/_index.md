@@ -64,10 +64,6 @@ title: วิธีส่งออกรูปทรงจาก Excel ไปย
 url: /th/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกรูปทรงจาก Excel ไปยัง PowerPoint – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีส่งออกรูปทรง** จากไฟล์ Excel แล้วยังคงแก้ไขได้ในสไลด์ PowerPoint หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าจะเป็นการสร้าง pipeline รายงานหรือแค่ต้องการวิธีรวดเร็วในการแปลงสเปรดชีตเป็นงานนำเสนอ ความสามารถในการ **แปลง worksheet ไปยัง PowerPoint** โดยไม่สูญเสียการแก้ไขรูปทรงสามารถประหยัดเวลาหลายชั่วโมงจากการทำงานด้วยมือ
@@ -273,8 +269,3 @@ Exported worksheet with editable shapes.
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

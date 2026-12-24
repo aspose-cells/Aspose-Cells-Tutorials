@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # タブ区切りファイル用の Aspose.Cells Java をマスターする
 
 ## 導入
@@ -134,11 +127,3 @@ Aspose.Cells を使用してタブ区切りファイルを開くことが特に�
 - **無料トライアル:** 無料トライアルで機能を試すことができます [リリースページ](https://releases。aspose.com/cells/java/).
 - **一時ライセンス:** 一時ライセンスの申請はこちら [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート：** ご質問は [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

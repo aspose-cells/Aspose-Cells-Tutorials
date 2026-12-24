@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Administración de directorios maestros y libros de trabajo en .NET mediante Aspose.Cells para la automatización de Excel
 
 ## Introducción
@@ -196,11 +189,3 @@ Echa un vistazo a la [Documentación de Aspose](https://reference.aspose.com/cel
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía, ya está preparado para crear y administrar directorios, y personalizar libros de Excel con Aspose.Cells en .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

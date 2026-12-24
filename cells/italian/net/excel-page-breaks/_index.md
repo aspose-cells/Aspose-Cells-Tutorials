@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interruzioni di pagina di Excel
 
 ## Introduzione
@@ -35,11 +29,3 @@ se volessi rimuovere solo alcune interruzioni di pagina? È qui che entra in gio
 | [Excel Aggiungi interruzioni di pagina](./excel-add-page-breaks/) | Scopri come aggiungere facilmente interruzioni di pagina in Excel utilizzando Aspose.Cells per .NET in questa guida passo passo. Semplifica i tuoi fogli di calcolo. |  
 | [Excel Cancella tutte le interruzioni di pagina](./excel-clear-all-page-breaks/) | Scopri una semplice guida per eliminare tutte le interruzioni di pagina in Excel utilizzando Aspose.Cells per .NET. Segui il nostro tutorial passo passo per risultati rapidi. |  
 | [Excel Rimuovi interruzione di pagina specifica](./excel-remove-specific-page-break/) | Impara facilmente come rimuovere interruzioni di pagina specifiche dai file Excel utilizzando Aspose.Cells per .NET in questa guida completa e dettagliata. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: Rozsahový chytrý marker pro zpracování vnořených dat v C# – Kompl
 url: /cs/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Range smart marker pro zpracování vnořených dat v C# – Kompletní tutoriál  
 
 Už jste se někdy zamýšleli, jak **range smart marker to process nested data** použít bez psaní nekonečných smyček? Nejste v tom sami. Mnoho vývojářů narazí na problém, když jejich šablony Excelu musí odrážet hierarchické objekty, jako jsou objednávky s položkami.  
@@ -283,8 +279,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Automatizujte Excel workbooks pomocí Aspose.Cells .NET: Využijte Smart Markers pro efektivní zpracování dat](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Zpracování vnořených objektů pomocí Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Mistrovství Aspose.Cells .NET Smart Markers a integrace DataTable pro efektivní správu dat v Excelu](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

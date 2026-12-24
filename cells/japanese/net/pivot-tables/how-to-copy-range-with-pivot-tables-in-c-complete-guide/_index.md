@@ -20,10 +20,6 @@ title: C#でピボットテーブルを使用して範囲をコピーする方�
 url: /ja/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボットテーブルを含む範囲のコピー方法（C#） – 完全ガイド
 
 **範囲のコピー方法** が、ピボットテーブルのソースデータへのリンクを壊さずに行えるか気になったことはありませんか？ あなただけではありません。実務プロジェクトで、Excel ファイルに高度なピボットテーブルが含まれており、位置を変更したり別の場所にデータを複製したりする必要に直面したことがあります。
@@ -193,8 +189,3 @@ sourceWorksheet.CopyRange("A1:G20", new WorksheetCopyOptions { CopyPivotTables =
 ![Diagram showing the source range A1:G20 being copied to A25 in the same worksheet – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

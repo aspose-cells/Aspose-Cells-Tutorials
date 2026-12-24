@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие файла через поток
 
 ## Введение
@@ -78,11 +72,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Конечно! Вы можете проверить [бесплатная пробная версия](https://releases.aspose.com/) чтобы увидеть, соответствует ли он вашим потребностям.
 ### Как я могу приобрести Aspose.Cells?
 Вы можете купить Aspose.Cells напрямую у [ссылка для покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

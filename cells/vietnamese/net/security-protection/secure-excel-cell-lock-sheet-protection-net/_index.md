@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách khóa ô và bảo vệ trang tính trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -147,11 +140,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách khóa từng ô ri�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Triển khai các tính năng này ngay hôm nay và tăng cường tính bảo mật cho bảng tính Excel của bạn bằng Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

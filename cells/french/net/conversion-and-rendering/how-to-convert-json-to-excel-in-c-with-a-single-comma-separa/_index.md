@@ -51,10 +51,6 @@ title: Comment convertir JSON en Excel en C# avec une seule cellule séparée pa
 url: /fr/net/conversion-and-rendering/how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment convertir JSON en Excel en C# avec une seule cellule séparée par des virgules
 
 Si vous devez **convertir JSON en Excel** dans un projet C#, ce guide vous montre une solution complète, prête à l'exécution. Vous apprendrez comment **load JSON file C#**, **deserialize JSON string array**, et **save JSON as Excel** où l'ensemble du tableau apparaît comme une **comma separated Excel cell**. L'approche utilise la fonctionnalité Smart Marker d'Aspose.Cells, qui élimine les boucles manuelles et garde le code concis.
@@ -257,8 +253,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [données json vers excel – Guide complet pour convertir un tableau JSON en Excel](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
 - [Convertir JSON en Excel avec C# – Guide étape par étape](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Créer un classeur Excel C# – Insérer JSON et enregistrer en XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

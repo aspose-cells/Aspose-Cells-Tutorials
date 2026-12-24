@@ -68,12 +68,6 @@ url: /ko/java/automation-batch-processing/master-excel-automation-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 Java 만들기 – Aspose.Cells와 대용량 파일
 
 이 튜토리얼에서는 **create excel workbook java**를 배우면서 대용량 스프레드시트를 효율적으로 처리하는 방법을 알아봅니다. 프로그래밍으로 Excel 파일을 관리하는 것은 특히 **대용량 Excel 파일을 처리**해야 할 때 어려울 수 있습니다. 올바른 도구인 **Aspose.Cells for Java**를 사용하면 워크북의 생성, 수정 및 보호를 자신 있게 자동화할 수 있습니다. 여기서는 Excel 워크북을 만들고, 빈 파일을 생성하며, 비밀번호로 보호하는 과정을 단계별로 살펴보면서 대용량 데이터셋에 대한 성능도 고려합니다.
@@ -247,17 +241,8 @@ A: 공식 [Aspose.Cells documentation](https://reference.aspose.com/cells/java/)
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Handling Large Excel Files Efficiently in Java with Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [Master Workbook Management in Aspose.Cells for Java&#58; Manage Excel Versions and Formats Efficiently](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [Excel Automation with Aspose.Cells Java&#58; Managing Workbook Properties and Saving Files Efficiently](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

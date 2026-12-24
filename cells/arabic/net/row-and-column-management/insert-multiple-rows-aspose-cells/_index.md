@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صفوف متعددة في Aspose.Cells .NET
 
 ## مقدمة
@@ -86,11 +80,3 @@ Aspose.Cells هو منتج تجاري، ولكن يمكنك تجربته مجا�
 يمكنك شراء ترخيص من [صفحة الشراء](https://purchase.aspose.com/buy) أو طلب ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 ### أين يمكنني العثور على مزيد من المعلومات والدعم؟
 يمكنك العثور على وثائق مفصلة [هنا](https://reference.aspose.com/cells/net/) وطرح الأسئلة في منتدى الدعم [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

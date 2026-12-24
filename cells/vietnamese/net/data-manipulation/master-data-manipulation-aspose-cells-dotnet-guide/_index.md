@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn toàn diện: Xử lý dữ liệu với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -226,11 +219,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và điền thông tin `
 
 4. **Tôi có thể tùy chỉnh định dạng đầu ra của báo cáo không?**
    - Chắc chắn rồi! Aspose.Cells cung cấp nhiều tùy chọn định dạng để tùy chỉnh báo cáo của bạn khi cần.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

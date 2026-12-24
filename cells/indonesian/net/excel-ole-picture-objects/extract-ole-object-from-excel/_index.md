@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstrak Objek OLE dari Excel
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Ya, Aspose.Cells dapat mengelola berbagai objek OLE, termasuk dokumen Word, lemb
 Anda dapat menginstal Aspose.Cells dengan mengunduhnya dari [kiadási oldal](https://releases.aspose.com/cells/net/).
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan untuk Aspose.Cells di [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití generického seznamu v inteligentních markerech Aspose.Cells
 
 ## Zavedení
@@ -170,12 +164,3 @@ Můžete začít s bezplatnou zkušební verzí od [zde](https://releases.aspose
 Inteligentní značky jsou zástupné symboly v šablonách aplikace Excel, které se při zpracování službou Aspose.Cells nahrazují skutečnými daty.
 ### Je Aspose.Cells vhodný pro velké datové sady?
 Rozhodně! Aspose.Cells je optimalizován pro výkon, takže je schopen efektivně zpracovávat velké datové sady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

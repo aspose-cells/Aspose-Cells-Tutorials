@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 載入包含特定文化日期的 Excel 工作簿
 
 ## 介紹
@@ -184,11 +177,3 @@ class LoadWorkbookWithSpecificCultureInfoDateFormat
 
 5. **在哪裡可以找到更多有關 Aspose.Cells 的資源？**
    - 訪問 [官方文檔](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

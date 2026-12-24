@@ -44,10 +44,6 @@ title: Crea una cartella di lavoro Excel in Java – Guida completa passo passo
 url: /it/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel in Java – Guida Completa Passo‑Passo
 
 Ti è mai capitato di dover **create Excel workbook** da zero in Java ma non sapevi da dove cominciare? Non sei solo. Molti sviluppatori si trovano bloccati quando il primo requisito è “output cell value” dopo aver applicato una formula complessa. In questo tutorial percorreremo un esempio reale che ti mostra esattamente come **set Excel formula**, trasformare un **array to range Excel**, e infine **output cell value** usando la potente funzione `WRAPROWS`.
@@ -232,8 +228,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

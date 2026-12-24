@@ -66,12 +66,6 @@ url: /ar/java/automation-batch-processing/automate-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel Java باستخدام Aspose.Cells – دليل كامل
 
 ## مقدمة
@@ -291,11 +285,3 @@ workbook.save(dataDir + "/FormatRanges2_out.xls");
 - [حفظ ملف Excel Java باستخدام Aspose.Cells – إتقان أتمتة المصنف](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [أتمتة Excel باستخدام Aspose.Cells for Java: دليل تنسيق المصنف والخلايا](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [إتقان معالجة خلايا المصنف باستخدام Aspose.Cells في Java: دليل كامل لأتمتة Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

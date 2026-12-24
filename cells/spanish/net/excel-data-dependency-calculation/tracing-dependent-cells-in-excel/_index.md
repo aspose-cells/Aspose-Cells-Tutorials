@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seguimiento de celdas dependientes en Excel
 
 ## Introducción
@@ -148,11 +142,3 @@ Puede buscar apoyo a través de [Foro de Aspose](https://forum.aspose.com/c/cell
 
 ### ¿Puedo comprar Aspose.Cells?
 ¡Sí! Puedes comprar Aspose.Cells a través de su [página de compra](https://purchase.aspose.com/buy) para opciones de licencia flexibles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

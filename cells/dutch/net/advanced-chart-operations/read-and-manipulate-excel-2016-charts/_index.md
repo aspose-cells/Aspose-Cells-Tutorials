@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 2016-grafieken lezen en bewerken
 
 ## Invoering
@@ -150,11 +144,3 @@ Ja, Aspose biedt een gratis proefperiode aan waartoe u toegang hebt [hier](https
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 Ondersteuning en communitydiscussies vindt u in het Aspose-forum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

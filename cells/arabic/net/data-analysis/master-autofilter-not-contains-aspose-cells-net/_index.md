@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استخدام التصفية التلقائية غير المضمنة مع Aspose.Cells .NET
 
 ## مقدمة
@@ -175,11 +168,3 @@ workbook.Save(outputDir + "outSourceSampleCountryNames.xlsx");
 - **يدعم**:انضم إلى المناقشات واطلب المساعدة بشأن [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لتحسين مهام معالجة بيانات Excel باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datei im Stream speichern
 
 ## Einführung
@@ -93,11 +87,3 @@ Ja, Sie können es mit Einschränkungen nutzen, indem Sie sich für ein [kostenl
 Hilfe erhalten Sie bei der [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### Wie kann ich eine temporäre Lizenz für Aspose.Cells erhalten?
 Sie können sich bewerben für [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) wenn Sie es zu Evaluierungszwecken benötigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

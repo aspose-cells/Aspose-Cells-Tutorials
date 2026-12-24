@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Crear y guardar libros de Excel: guía paso a paso
 
 ## Introducción
@@ -202,11 +195,3 @@ Para profundizar en las capacidades de Aspose.Cells, considere explorar funcione
 
 2. **¿Puedo usar Aspose.Cells con otras herramientas de compilación además de Maven/Gradle?**
    - Sí, puedes descargar y agregar manualmente archivos JAR a la ruta de clases de tu proyecto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing AutoFilter in .NET C# with Aspose.Cells: A Comprehensive Guide
 
 ## Introduction
@@ -155,11 +148,3 @@ Ready to put your skills to the test? Try implementing these steps in a sample p
 - **Temporary License:** [Request Here](https://purchase.aspose.com/temporary-license/)
 
 Dive into automated Excel data management and enhance your productivity today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

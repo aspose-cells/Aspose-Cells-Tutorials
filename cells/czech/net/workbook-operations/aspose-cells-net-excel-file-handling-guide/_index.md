@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí práce s Excelovými soubory v .NET s Aspose.Cells: Podrobný průvodce
 
 ## Zavedení
@@ -175,11 +168,3 @@ A5: Ano, Aspose.Cells je plně kompatibilní s aplikacemi .NET Framework i .NET 
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato příručka by vám měla poskytnout znalosti pro efektivní využití Aspose.Cells pro .NET ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

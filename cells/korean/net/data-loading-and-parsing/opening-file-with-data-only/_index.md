@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 데이터만 있는 파일 열기
 
 ## 소개
@@ -83,11 +77,3 @@ Aspose.Cells는 상용 제품이지만 무료 평가판을 통해 사용해 볼 
 Aspose.Cells 설명서에서 추가 예제와 튜토리얼을 찾을 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티나 지원 채널로부터 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

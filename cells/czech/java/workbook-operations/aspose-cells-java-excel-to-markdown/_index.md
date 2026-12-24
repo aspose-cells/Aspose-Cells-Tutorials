@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst a uložit Excel jako Markdown pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -136,11 +129,3 @@ A: Ano, podporuje širokou škálu formátů, jako je PDF, CSV a HTML. Zkontrolu
 - **Dokumentace:** Prozkoumejte komplexní průvodce na [Dokumentace k buňkám Aspose](https://reference.aspose.com/cells/java/).
 - **Stáhnout:** Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Nákup a podpora:** S dotazy ohledně nákupu a podpory navštivte [Nákup Aspose](https://purchase.aspose.com/buy) a [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

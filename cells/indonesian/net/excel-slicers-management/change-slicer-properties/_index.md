@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Properti Slicer di Aspose.Cells .NET
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Tentu saja! Anda dapat menghubungi kami di [támogató fórum](https://forum.asp
 
 ### Bisakah saya menggunakan Aspose.Cells untuk membuat bagan juga?
 Ya! Aspose.Cells memiliki fitur yang lengkap untuk membuat dan memanipulasi grafik, selain pemotong dan tabel data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

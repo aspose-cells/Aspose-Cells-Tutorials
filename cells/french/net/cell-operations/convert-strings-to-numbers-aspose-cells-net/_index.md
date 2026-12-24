@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des chaînes en nombres dans Excel avec Aspose.Cells .NET : guide complet
 
 ## Introduction
@@ -147,11 +140,3 @@ A5 : Aspose.Cells prend en charge différents paramètres régionaux ; assurez
 - **Forum d'assistance**: [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez désormais équipé pour gérer efficacement les conversions de chaînes en nombres avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

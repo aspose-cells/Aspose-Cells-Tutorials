@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εισαγάγετε έναν Πίνακα Δεδομένων σε ένα Φύλλο Εργασίας Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -184,12 +177,3 @@ workbook.Save(outputDir + "output.xls");
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://purchase.aspose.com/temporary-license/)
 
 Εάν έχετε οποιεσδήποτε ερωτήσεις, επικοινωνήστε στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

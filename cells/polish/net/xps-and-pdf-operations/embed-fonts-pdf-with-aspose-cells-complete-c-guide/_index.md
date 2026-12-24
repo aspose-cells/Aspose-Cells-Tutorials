@@ -32,10 +32,6 @@ title: Osadzanie czcionek w PDF przy użyciu Aspose.Cells – Kompletny przewodn
 url: /pl/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w PDF przy użyciu Aspose.Cells – Kompletny przewodnik C# 
 
 Zastanawiałeś się kiedyś, jak **osadzić czcionki w PDF**, gdy konwertujesz skoroszyt Excel przy użyciu Aspose.Cells? Nie jesteś sam — wielu programistów napotyka problem, gdy wygenerowany PDF wygląda niepoprawnie na komputerach, które nie mają zainstalowanych oryginalnych czcionek.  
@@ -228,8 +224,6 @@ Ponieważ pamięć podręczna tabeli przestawnej znajduje się w arkuszu, kopiow
 
 Łącząc wszystko razem, oto kompletny program, który możesz wkleić do aplikacji konsolowej i uruchomić od razu:
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -237,8 +231,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz skoroszyt Excel jako PDF z własnymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Jak wyeksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: przewodnik krok po kroku](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Jak wyeksportować segmentatory Excel do PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

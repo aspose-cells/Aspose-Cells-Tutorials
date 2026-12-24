@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel till PDF med Aspose.Cells Java: En efterlevnadsguide för PDFA-1a
 
 ## Introduktion
@@ -146,11 +139,3 @@ A5: Ja, med köp av lämplig licens eller testversion. Se till att du följer li
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här guiden ger dig verktygen och kunskapen för att effektivt utnyttja Aspose.Cells för Java och förbättra dina dokumentbehandlingsmöjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

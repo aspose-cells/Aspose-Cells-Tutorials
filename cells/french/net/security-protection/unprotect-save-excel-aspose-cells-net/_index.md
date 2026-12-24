@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : Déprotéger et enregistrer des classeurs Excel
 
 ## Introduction
@@ -172,11 +165,3 @@ Les prochaines étapes incluent l'exploration de fonctionnalités plus avancées
 - **Licence temporaire :** Demander une licence temporaire pour un accès complet aux fonctionnalités [ici](https://purchase.aspose.com/temporary-license/)
 
 Grâce à ce guide, vous êtes désormais équipé pour manipuler vos fichiers Excel en toute confiance avec Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

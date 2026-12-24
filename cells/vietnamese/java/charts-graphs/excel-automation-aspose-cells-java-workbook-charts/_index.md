@@ -60,10 +60,6 @@ url: /vi/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm chủ tự động hóa Excel: tạo sổ làm việc và biểu đồ với Aspose.Cells Java
 
 ## Giới thiệu
@@ -325,11 +321,3 @@ A: Truy cập [Aspose forum](https://forum.aspose.com/c/cells/9) để tìm các
 - [Aspose.Cells Java: Tạo và Lưu Sổ làm việc Excel - Hướng dẫn từng bước](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Cách Thay đổi Nhãn Dữ liệu Biểu đồ và Sửa đổi Biểu đồ Excel bằng Aspose.Cells cho Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Tự động hóa Excel với Aspose.Cells Java: Tải và Tìm Dữ liệu trong Sổ làm việc](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

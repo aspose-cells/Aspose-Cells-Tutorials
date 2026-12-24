@@ -22,10 +22,6 @@ title: 從 Excel 轉換 ISO 日期格式 – 完整 C# 指南
 url: /zh-hant/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 格式化 ISO 日期 – 完整 C# 指南
 
 有沒有需要在從 Excel 工作表中提取日期時 **format date iso**？也許你正在處理日本年號日期，或只是想要一個乾淨的 `yyyy‑MM‑dd` 字串作為 API 載荷。在本教學中，你將會看到如何 **read Excel datetime** 儲存格、**extract datetime Excel** 值，並將它們轉換成 ISO‑8601 格式——不需要猜測。
@@ -193,8 +189,3 @@ else
 接下來的步驟？試著對整欄日期進行迴圈處理，將 ISO 結果寫回新工作表，或直接塞入 Web 服務的 JSON 載荷中。如果你對其他曆法系統（希伯來曆、伊斯蘭曆）感興趣，Aspose.Cells 與 .NET 的 `CultureInfo` 也能讓這些實驗同樣簡單。
 
 有任何問題或遇到難以破解的日期格式嗎？在下方留言，我們會盡力協助。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

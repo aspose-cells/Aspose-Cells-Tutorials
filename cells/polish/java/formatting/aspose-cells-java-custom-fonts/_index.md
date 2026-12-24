@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć niestandardowe ustawienia czcionek w Aspose.Cells Java dla formatowania Excela
 
 Odkryj, jak bezproblemowo integrować niestandardowe czcionki z dokumentami Excela za pomocą Aspose.Cells for Java. Ten przewodnik pomoże Ci skonfigurować źródła czcionek w sposób wydajny, zapewniając, że Twoje aplikacje będą używać precyzyjnej wymaganej typografii.
@@ -195,12 +188,3 @@ Gotowy do wdrożenia? Zacznij od skonfigurowania środowiska i zacznij dostosowy
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony, aby skutecznie wdrożyć niestandardowe ustawienia czcionek w Aspose.Cells dla Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

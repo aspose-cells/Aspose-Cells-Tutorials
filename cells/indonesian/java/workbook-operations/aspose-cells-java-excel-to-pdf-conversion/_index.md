@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Aspose.Cells Java: Mengonversi Excel ke PDF dengan Versioning
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Bereksperimenlah dengan fitur tambahan Aspose.Cells seperti konversi bagan atau 
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan ini menyediakan ikhtisar komprehensif tentang penggunaan Aspose.Cells untuk Java untuk mengonversi file Excel ke PDF, memastikan Anda memiliki alat dan pengetahuan yang diperlukan untuk menerapkan solusi ini secara efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

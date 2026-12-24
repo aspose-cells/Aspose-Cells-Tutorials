@@ -26,10 +26,6 @@ title: Hoe je het lettertype van een Excel-cel naar een tekstvak kopieert – St
 url: /nl/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe je lettertype van een Excel-cel naar een TextBox kopieert – Complete C# Tutorial
 
 Heb je ooit **lettertype** moeten **kopiëren** van een spreadsheetcel en een UI‑tekstvak er precies hetzelfde uit laten zien? Je bent niet de enige. In veel rapportagetools of aangepaste dashboards haal je gegevens uit Excel en probeer je vervolgens de visuele getrouwheid—lettertypefamilie, grootte en kleur—ongewijzigd te houden.  
@@ -279,8 +275,3 @@ Meer vragen? Laat een reactie achter of verken gerelateerde onderwerpen zoals �
 ---
 
 ![hoe je lettertype voorbeeld](placeholder-image.jpg "hoe je lettertype van Excel-cel naar TextBox kopieert")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

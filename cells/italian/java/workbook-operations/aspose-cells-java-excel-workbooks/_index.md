@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: automazione delle cartelle di lavoro di Excel
 
 ## Introduzione
@@ -214,11 +207,3 @@ Ora hai imparato a creare e gestire cartelle di lavoro di Excel utilizzando Aspo
 
 3. **Sono supportati altri formati di file Excel oltre a XLSX?**
    - Assolutamente! Aspose.Cells supporta vari formati, tra cui XLS e CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hogyan töröljünk biztonságosan Excel táblázatsort az Aspose.Cells h
 url: /hu/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töröljünk biztonságosan Excel‑táblázat‑sort az Aspose.Cells segítségével
 
 Ha **hogyan töröljünk Excel táblázat sort** anélkül, hogy a tábla szerkezetét megbontanánk, ez az útmutató megbízható megközelítést mutat be az Aspose.Cells for Java használatával. Látni fog egy teljes, futtatható példát, amely elkapja a biztonsági kivételt, és a törlés kísérlete után elmenti a munkafüzetet.
@@ -280,7 +276,6 @@ Innen tovább:
 
 Kísérletezzen különböző tábla‑elrendezésekkel, képletekkel és adat‑érvényesítési szabályokkal, hogy lássa, hogyan érvényesíti az Aspose.Cells az integritást. Amikor programozottan kell Excel‑fájlokat manipulálni, az itt bemutatott minta szilárd, hibaközvetett alapot nyújt.
 
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutató technikáira épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeiben.
@@ -288,8 +283,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells voor .NET onder de knie krijgen: Excel-bestanden naar PDF converteren
 
 ## Invoering
@@ -169,11 +162,3 @@ A: De [Aspose-forum](https://forum.aspose.com/c/cells/9) is een geweldige plek o
 - **Download**: Download de nieuwste versie van Aspose.Cells van [hun releasepagina](https://releases.aspose.com/cells/net/).
 - **Aankoop**: Koop een licentie om alle functies te ontgrendelen via [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Begin met testen met de [gratis proefversie downloaden](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Αποθήκευση Excel ως CSV σε C# – Πλήρης Οδηγός
 url: /el/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Excel ως CSV – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε Excel ως CSV** αλλά δεν ήξερες ποια κλήση API κάνει τη δουλειά; Δεν είστε οι μόνοι. Είτε χτίζετε μια ροή δεδομένων, τροφοδοτείτε ένα παλιό σύστημα, είτε απλώς χρειάζεστε μια γρήγορη εξαγωγή κειμένου, η μετατροπή ενός αρχείου `.xlsx` σε `.csv` είναι ένα κοινό εμπόδιο για πολλούς προγραμματιστές.
@@ -233,8 +229,3 @@ using (var outStream = new MemoryStream())
 Δοκιμάστε το, τροποποιήστε το `SignificantDigits` ή το διαχωριστικό, και θα δείτε πόσο ευέλικτο είναι το Aspose.Cells API για καθημερινές εργασίες εξαγωγής δεδομένων. Χρειάζεστε να **εξάγετε xlsx σε csv** σε άλλη γλώσσα ή πλατφόρμα; Οι ίδιες έννοιες ισχύουν—απλώς αντικαταστήστε τη βιβλιοθήκη .NET με την αντίστοιχη για Java ή Python.
 
 Καλό κώδικα, και εύχομαι τα CSV σας να είναι πάντα καθαρά, σωστά μορφοποιημένα και έτοιμα για το επόμενο στάδιο της ροής δεδομένων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

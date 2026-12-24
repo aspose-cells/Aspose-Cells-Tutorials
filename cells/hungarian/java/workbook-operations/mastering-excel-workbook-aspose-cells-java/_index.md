@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzetek létrehozása és formázása Java nyelven az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -254,12 +247,3 @@ További felfedezéshez érdemes lehet belemerülni a fejlettebb funkciókba, mi
 - Elsődleges kulcsszó: „Aspose.Cells Java”
 - Másodlagos kulcsszó 1: „Excel munkafüzet létrehozása”
 - Másodlagos kulcsszó 2: „Excel cellák formázása Java nyelven”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

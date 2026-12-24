@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Tema Renklerini Otomatikleştirin
 ## Excel Tema Renk Otomasyonu için Aspose.Cells'i Ustalaştırma
 ### giriiş
@@ -132,11 +125,3 @@ Dosya işlemleri veya veri işleme görevleri sırasında ortaya çıkabilecek i
 - **Ücretsiz Deneme**: [Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Buraya Başvurun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Tartışmaya Katılın](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

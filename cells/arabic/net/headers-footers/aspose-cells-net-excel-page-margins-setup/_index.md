@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعيين هوامش الصفحات في Excel باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -173,12 +166,3 @@ document.Save("HeaderAndFooterMargins_out.xls");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ باستخدام Aspose.Cells لـ .NET اليوم وقم بتحسين قدراتك في التعامل مع مستندات Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

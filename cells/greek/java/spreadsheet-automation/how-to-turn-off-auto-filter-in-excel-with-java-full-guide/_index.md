@@ -59,10 +59,6 @@ title: Πώς να απενεργοποιήσετε το Auto Filter στο Exce
 url: /el/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Απενεργοποιήσετε το Αυτόματο Φίλτρο στο Excel με Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να απενεργοποιήσετε το αυτόματο φίλτρο** σε ένα βιβλίο εργασίας του Excel χωρίς να ανοίξετε το αρχείο χειροκίνητα; Δεν είστε ο μόνος. Σε πολλές αυτοματοποιημένες διαδικασίες χρειάζεται να *αφαιρέσουμε τις γραμμές με αυτόματο φίλτρο στο Excel*, να καθαρίσουμε τα βέλη των πτυσσόμενων λιστών ή απλώς να παραδώσουμε ένα καθαρό αντίγραφο μιας αναφοράς. Τα καλά νέα; Με λίγες γραμμές Java μπορείτε να απενεργοποιήσετε το φίλτρο σε οποιονδήποτε πίνακα, και το αποτέλεσμα είναι ένα τακτοποιημένο φύλλο εργασίας έτοιμο για διανομή.
@@ -244,8 +240,3 @@ table.setShowAutoFilter(true);
 - [Πώς να Φιλτράρετε Κενά Κελιά στο Excel Χρησιμοποιώντας Aspose.Cells for Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Εργασίας Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Λήψη Δεικτών Κρυφών Γραμμών μετά την Ανανέωση του Αυτόματου Φίλτρου στο Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

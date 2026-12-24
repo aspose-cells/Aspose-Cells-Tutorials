@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování objektu seznamu v Excelu pomocí Aspose.Cells
 
 ## Zavedení
@@ -113,11 +107,3 @@ Aspose.Cells nabízí řadu `TableStyleType` možnosti pro stylování tabulek. 
 Rozhodně! Můžete si nastavit vlastní vzorce pomocí `ListColumn.TotalsCalculation` vlastnost pro použití specifických výpočtů, jako je součet, průměr nebo vlastní vzorce.
 ### Je možné automatizovat soubory Excelu bez nainstalovaného Excelu?
 Ano, Aspose.Cells je samostatné API, které nevyžaduje instalaci aplikace Microsoft Excel na serveru nebo počítači, na kterém je kód spuštěn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

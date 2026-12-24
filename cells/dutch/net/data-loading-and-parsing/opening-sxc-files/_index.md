@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SXC-bestanden openen
 
 ## Invoering
@@ -95,11 +89,3 @@ Aspose.Cells is een premiumproduct en hoewel er gratis proefversies beschikbaar 
 Jazeker! Nadat u het SXC-bestand in een werkmapobject hebt geladen, kunt u de gegevens in de cellen eenvoudig bewerken.
 ### Waar kan ik meer informatie vinden over Aspose.Cells?
 Voor meer details en geavanceerde functionaliteiten, zie de [documentatie](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

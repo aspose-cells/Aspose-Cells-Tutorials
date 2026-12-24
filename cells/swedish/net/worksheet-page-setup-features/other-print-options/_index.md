@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Andra utskriftsalternativ i kalkylbladet
 
 ## Introduktion
@@ -112,11 +106,3 @@ Ja, den stöder ett brett utbud av format, inklusive XLSX, CSV och HTML.
 Du kan få en tillfällig licens från Aspose [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta support för Aspose.Cells?  
 Du kan få hjälp från Aspose-communityn på deras [Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

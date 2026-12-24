@@ -24,10 +24,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε HT
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML – Μετατροπή Excel σε HTML με C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές σε HTML** ώστε η μετατροπή Excel‑σε‑HTML να φαίνεται τέλεια; Δεν είστε οι μόνοι. Όταν εξάγετε ένα βιβλίο εργασίας σε HTML, η προεπιλεγμένη συμπεριφορά είναι να γίνεται αναφορά στις γραμματοσειρές του συστήματος, κάτι που μπορεί να σπάσει τη διάταξη σε μηχανές που δεν έχουν αυτές τις γραμματοσειρές εγκατεστημένες.  
@@ -202,8 +198,3 @@ class EmbedFontsDemo
 Δοκιμάστε, ρυθμίστε τις επιλογές, και αφήστε τις ενσωματωμένες γραμματοσειρές να κάνουν τη δουλειά. Αν συναντήσετε δυσκολίες, αφήστε ένα σχόλιο — καλή προγραμματιστική!  
 
 ![Πώς να ενσωματώσετε γραμματοσειρές σε HTML παράδειγμα](https://example.com/images/embed-fonts.png "Πώς να ενσωματώσετε γραμματοσειρές σε HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

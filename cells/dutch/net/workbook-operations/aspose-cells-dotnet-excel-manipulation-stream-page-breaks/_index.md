@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET Excel-bestandsmanipulatie onder de knie krijgen met Aspose.Cells: stroom- en pagina-einden
 
 In de dynamische wereld van softwareontwikkeling is het beheersen van Excel-bestandsmanipulatie via een programma essentieel. Of u nu rapporten genereert, gegevensverwerking automatiseert of complexe systemen integreert, efficiënt omgaan met Excel-bestanden kan u talloze uren besparen. Deze uitgebreide handleiding begeleidt u bij het gebruik van Aspose.Cells voor .NET om een Excel-bestand te openen via FileStream en pagina-einden in werkbladen te bewerken – een transformatie van uw aanpak van Excel-automatisering.
@@ -149,11 +142,3 @@ Om uw mogelijkheden verder te vergroten, kunt u de extra functies van Aspose.Cel
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 We hopen dat deze tutorial je helpt om vol vertrouwen Excel-bestandsmanipulaties uit te voeren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

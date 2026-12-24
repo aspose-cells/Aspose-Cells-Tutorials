@@ -51,10 +51,6 @@ title: Ekspor Excel ke HTML – Panduan Lengkap dengan Panel Beku
 url: /id/java/excel-import-export/export-excel-to-html-complete-guide-with-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Excel ke HTML – Panduan Lengkap dengan Pane Beku
 
 Perlu **mengekspor Excel ke HTML**? Anda bukan satu‑satunya yang menginginkan spreadsheet siap web yang sempurna. Dalam tutorial ini kami akan menjelaskan cara **mengekspor Excel ke HTML** menggunakan Aspose.Cells for Java, dan juga menunjukkan cara **menyimpan Excel sebagai HTML** sambil mempertahankan pane beku yang berguna.
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Ekspor Properti Workbook dan Worksheet Excel ke HTML Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
 - [Cara Mengekspor Excel ke HTML dengan Garis Grid Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Ekspor Excel ke HTML dengan Mempertahankan Gaya Border Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

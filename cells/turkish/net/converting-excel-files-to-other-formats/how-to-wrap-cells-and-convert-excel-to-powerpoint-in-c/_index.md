@@ -36,10 +36,6 @@ title: C#'ta hücreleri kaydırma ve Excel'i PowerPoint'e dönüştürme
 url: /tr/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücreleri nasıl sarar ve Excel'i PowerPoint'e C# ile dönüştürürsünüz
 
 Bir Excel sayfasında **hücreleri nasıl sarılır** yapmanız ve ardından o sayfayı bir PowerPoint sunumuna dönüştürmeniz gerekiyorsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. İlk iki cümlenin sonunda, sarma işlemini gerçekleştiren API çağrılarının ve dosyayı PPTX olarak kaydeden yöntemin tam olarak hangileri olduğunu bileceksiniz.
@@ -196,8 +192,3 @@ Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayanan yakından 
 - [Aspose.Cells for .NET ile Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET ile Excel'de Metni Sarma | Biçimlendirme Eğitimi](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'e Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

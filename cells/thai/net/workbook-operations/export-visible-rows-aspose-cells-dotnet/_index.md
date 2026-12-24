@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกแถว Excel ที่มองเห็นได้โดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -151,11 +144,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้ได้ข้�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรี [ที่นี่](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว**:สมัครเพื่อทดสอบความสามารถขั้นสูงโดยไม่มีข้อจำกัด
 - **สนับสนุน**หากมีคำถามใดๆ โปรดติดต่อผ่านฟอรัมสนับสนุนอย่างเป็นทางการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

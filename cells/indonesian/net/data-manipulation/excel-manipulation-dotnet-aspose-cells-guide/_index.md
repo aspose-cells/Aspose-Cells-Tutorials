@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Excel di .NET Menggunakan Aspose.Cells: Panduan Lengkap
 
 ## Bevezetés
@@ -186,11 +179,3 @@ Untuk bacaan dan sumber daya lebih lanjut, kunjungi:
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan menjelajahi sumber daya ini, Anda dapat memperdalam pemahaman dan kemampuan Anda dengan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

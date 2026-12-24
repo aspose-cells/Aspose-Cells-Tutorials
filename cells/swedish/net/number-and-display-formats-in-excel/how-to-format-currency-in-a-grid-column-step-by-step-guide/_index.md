@@ -24,10 +24,6 @@ title: Hur man formaterar valuta i en rutnätskolumn – steg‑för‑steg‑gu
 url: /sv/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man formaterar valuta i en Grid Column – Komplett programmeringshandledning
 
 Har du någonsin undrat **hur man formaterar valuta** i en grid column utan att rycka ur dig håret? Du är inte ensam. När du stirrar på ett enkelt tal som `1234.5` och önskar att det magiskt skulle visas som `$1,234.50`, är svaret oftast bara några rader konfiguration.  
@@ -226,8 +222,3 @@ If you’re ready to take this further, try:
 
 - **Dynamic cultures** – switch the format string based on the user’s locale.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

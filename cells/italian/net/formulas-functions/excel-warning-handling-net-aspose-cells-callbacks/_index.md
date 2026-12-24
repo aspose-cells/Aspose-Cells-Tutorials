@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestione degli avvisi di Excel in .NET con callback di Aspose.Cells
 
 ## Introduzione
@@ -179,12 +172,3 @@ Pronti a migliorare la vostra applicazione? Approfondite la documentazione di As
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfruttando Aspose.Cells per .NET, puoi migliorare significativamente le capacità di gestione dei file Excel con un'efficace gestione degli avvisi. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

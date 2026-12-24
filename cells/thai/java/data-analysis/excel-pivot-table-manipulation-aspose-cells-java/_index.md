@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการเวิร์กบุ๊กและตารางสรุปข้อมูลด้วย Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -208,12 +201,3 @@ license.setLicense("Path to your Aspose.Cells license file");
    - แน่นอน! สามารถบูรณาการได้ดีกับสภาพแวดล้อมและเฟรมเวิร์ก Java ต่างๆ
 
 สำรวจเพิ่มเติมได้ที่ [แหล่งข้อมูลอย่างเป็นทางการของ Aspose](https://releases.aspose.com/cells/java/) และหากคุณต้องการความช่วยเหลือ โปรดอย่าลังเลที่จะถามชุมชนใน [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9). สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

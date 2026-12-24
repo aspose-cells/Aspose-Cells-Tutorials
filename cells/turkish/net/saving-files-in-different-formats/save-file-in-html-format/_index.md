@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyayı HTML Formatında Kaydet
 
 ## giriiş
@@ -85,11 +79,3 @@ Aspose.Cells ile dosyaları PDF, HTML, CSV ve daha birçok formatta kaydedebilir
 Kesinlikle! Yardımı şurada bulabilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
 ### Geçici ehliyet nasıl alınır?
 Bu bağlantıdan geçici lisans talebinde bulunabilirsiniz: [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

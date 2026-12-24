@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在德語區域設定中支援命名範圍公式
 
 ## 介紹
@@ -81,11 +75,3 @@ Excel 中的命名範圍可讓您為儲存格或儲存格範圍指派描述性�
 是的，Aspose.Cells for .NET 是一個強大的函式庫，可讓您以程式設計方式建立、讀取和修改 Excel 檔案。您可以執行各種操作，例如建立工作表、設定儲存格格式以及套用公式和函數。
 ### 在哪裡可以找到更多關於 Aspose.Cells for .NET 的資源和支援？
 您可以在以下位置找到 Aspose.Cells for .NET 的文檔 [Aspose 文件網站](https://reference.aspose.com/cells/net/)。此外，您可以從 [Aspose.Cells for .NET下載頁面](https://releases.aspose.com/cells/net/)。如果您需要進一步的協助或有任何疑問，您可以透過以下方式聯絡 Aspose 支援團隊 [Aspose.Cells論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

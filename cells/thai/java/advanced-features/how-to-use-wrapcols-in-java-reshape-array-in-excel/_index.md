@@ -35,10 +35,6 @@ title: วิธีใช้ wrapcols ใน Java – ปรับรูปแ�
 url: /th/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ wrapcols ใน Java – ปรับรูปแบบอาร์เรย์ใน Excel
 
 หากคุณต้องการ **how to use wrapcols** เพื่อเปลี่ยนรายการค่าที่เป็นแถวเดียวให้เป็นช่วงหลายแถว คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็น **excel wrapcols example** ที่ปรับรูปแบบอาร์เรย์ 1‑D ให้เป็นบล็อก 3‑row × 2‑column และคุณจะได้เรียนรู้วิธี **save workbook to file** ด้วย Aspose.Cells.
@@ -242,8 +238,3 @@ public class WrapColsDemo {
 - [วิธีเปิดไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [วิธีสร้างและรวม Excel Workbooks ด้วย Aspose.Cells สำหรับ Java | คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [วิธีแสดงผล Excel Sheets เป็นภาพด้วย Aspose.Cells สำหรับ Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

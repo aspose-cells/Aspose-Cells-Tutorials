@@ -51,10 +51,6 @@ title: Wie man in Python ein Excel‑Arbeitsbuch erstellt und Datumswerte format
 url: /de/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Excel‑Arbeitsbuch in Python erstellt und Daten formatiert
 
 Wenn Sie **create Excel workbook Python** erstellen und visuelle Hinweise basierend auf Daten anwenden müssen, zeigt Ihnen diese Anleitung die genauen Schritte. Sie sehen, wie Sie Daten in Excel‑Zellen einfügen, diese Zellen mit `mm/dd/yyyy` formatieren, Zellen basierend auf dem Datum färben und schließlich **save workbook as XLSX**.
@@ -231,8 +227,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsbuch mit Python und Aspose.Cells erstellen](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Excel‑Arbeitsbuch mit Python – Schritt‑für‑Schritt‑Anleitung mit Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Excel‑Arbeitsbuch mit Python – Vollständige Anleitung mit Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

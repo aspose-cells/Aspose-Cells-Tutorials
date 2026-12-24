@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση και Μετατροπή Γραφημάτων
 
 ## Εισαγωγή
@@ -57,11 +51,3 @@
 ### [Πώς να προσθέσετε γράφημα στο Word με Aspose – ενσωμάτωση γραφήματος Excel](./how-to-add-chart-to-word-with-aspose-embed-excel-chart/)
 ### [Πώς να εξάγετε γράφημα Excel ως εικόνα PNG με C#](./how-to-export-excel-chart-as-a-png-image-with-c/)
 Μάθετε πώς να εξάγετε γραφήματα Excel ως εικόνες PNG χρησιμοποιώντας C# και Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

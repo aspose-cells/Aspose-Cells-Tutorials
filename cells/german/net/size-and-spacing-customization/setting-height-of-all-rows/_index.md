@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie die Höhe aller Zeilen in Excel mit Aspose.Cells fest
 
 ## Einführung
@@ -95,11 +89,3 @@ Absolut! Sie können die Höhe für bestimmte Reihen mit dem `Cells.SetRowHeight
 Ja, Aspose.Cells kann in jedem .NET-Framework verwendet werden und ist daher vielseitig für verschiedene Anwendungsszenarien einsetzbar.
 ### Wie erhalte ich Support für Aspose.Cells?
 Sie können Hilfe suchen oder Fragen stellen im [Aspose Forum](https://forum.aspose.com/c/cells/9) speziell für Cells-Benutzer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

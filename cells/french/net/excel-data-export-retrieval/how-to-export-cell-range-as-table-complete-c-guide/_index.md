@@ -38,10 +38,6 @@ title: Comment exporter une plage de cellules en tant que tableau – Guide comp
 url: /fr/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter une plage de cellules en tant que tableau – Guide complet C#
 
 Vous vous êtes déjà demandé **comment exporter une plage de cellules en tant que tableau** sans perdre vos cheveux à cause des bizarreries de formatage ? Vous n'êtes pas seul. Que vous alimentiez un pipeline de rapports ou que vous ayez simplement besoin d'un dump rapide à la façon CSV, maîtriser le processus d'exportation peut vous faire gagner des heures de copier‑coller manuel.
@@ -207,14 +203,8 @@ Essayez ces options, et vous transformerez une simple exportation de cellule en 
 
 ## Que devez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

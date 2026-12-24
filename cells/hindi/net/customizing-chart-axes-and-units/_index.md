@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट अक्ष और इकाइयों को अनुकूलित करना
 
 ## परिचय
@@ -33,11 +27,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके Excel में चार्ट अक्ष की स्वचालित इकाइयों को एक पेशेवर की तरह संभालना सीखें! चरण-दर-चरण ट्यूटोरियल शामिल है।
 ### [चार्ट की गणना के बाद अक्ष लेबल पढ़ें](./read-axis-labels-after-calculating-chart/)
 .NET के लिए Aspose.Cells के साथ अपनी क्षमता को अनलॉक करें। हमारे विस्तृत चरण-दर-चरण गाइड में आसानी से चार्ट अक्ष लेबल पढ़ना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

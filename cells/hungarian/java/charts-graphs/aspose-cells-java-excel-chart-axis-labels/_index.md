@@ -12,12 +12,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nagy Excel-fájlok kezelése – Tengelycímkék kinyerése az Aspose segítségével
 
 ## Bevezetés
@@ -188,11 +182,3 @@ A: A hivatalos dokumentáció és a mintaprojektek számos további forgatókön
 **Legutóbb frissítve:** 2026-04-08  
 **Tesztelt verzióval:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

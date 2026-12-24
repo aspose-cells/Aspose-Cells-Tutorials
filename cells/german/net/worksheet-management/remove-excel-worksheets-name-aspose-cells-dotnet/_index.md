@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entfernen Sie Excel-Arbeitsblätter nach Namen mit Aspose.Cells in .NET
 
 ## Einführung
@@ -160,11 +153,3 @@ A5: Häufige Probleme sind falsche Dateipfade und nicht übereinstimmende Blattn
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit Aspose.Cells für .NET können Sie Excel-Dateien effizient verwalten und Ihre Datenoperationen optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

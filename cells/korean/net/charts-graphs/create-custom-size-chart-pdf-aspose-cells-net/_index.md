@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 사용자 정의 크기 차트 PDF 만들기: 단계별 가이드
 
 ## 소개
@@ -138,11 +131,3 @@ Aspose.Cells는 다음과 같은 다양한 실용적인 응용 프로그램을 �
 - **무료 체험:** 무료 체험판을 통해 기능을 테스트해 보세요.
 - **임시 면허:** Aspose.Cells를 전체적으로 평가하기 위한 임시 액세스를 신청하세요.
 - **지원하다:** 문의사항은 다음 웹사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

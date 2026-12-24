@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Экспорт HTML-строк из Excel в DataTable с помощью Aspose.Cells для .NET
 ## Введение
 Хотите ли вы легко преобразовать данные из таблицы Excel в удобные для веб-пространства форматы? `Aspose.Cells` Библиотека для .NET упрощает этот процесс. Это пошаговое руководство проведет вас через экспорт строковых значений HTML ячеек в файле Excel в DataTable с помощью Aspose.Cells для .NET. К концу вы будете умело преобразовывать данные между Excel и совместимыми с веб-форматами.
@@ -130,11 +123,3 @@ Aspose.Cells поддерживает большие наборы данных, 
 - **Бесплатная пробная версия**: [Пробная версия](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

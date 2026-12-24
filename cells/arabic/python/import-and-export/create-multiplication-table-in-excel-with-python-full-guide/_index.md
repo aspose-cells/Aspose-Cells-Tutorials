@@ -30,10 +30,6 @@ title: إنشاء جدول الضرب في إكسل باستخدام بايثو�
 url: /ar/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول الضرب في Excel باستخدام Python – دليل كامل
 
 هل تساءلت يومًا كيف **تنشئ جدول الضرب** في Excel دون الحاجة إلى كتابة كل خلية يدويًا؟ لست وحدك. في العديد من سيناريوهات التقارير تحتاج إلى شبكة منتجات 5×5 (أو أكبر) بسرعة، والقيام بذلك يدويًا يضيع الوقت.  
@@ -204,8 +200,3 @@ Row5     5    10    15    20    25
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

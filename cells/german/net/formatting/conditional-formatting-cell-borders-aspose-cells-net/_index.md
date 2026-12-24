@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Festlegen bedingter Zellränder in .NET mit Aspose.Cells
 
 Im Bereich Datenmanagement ist die klare Darstellung von Informationen entscheidend. Mit Aspose.Cells für .NET können Sie bestimmte Daten dank bedingter Formatierung mühelos optisch hervorheben. Ob bei der Erstellung von Berichten oder der Analyse von Tabellenkalkulationen – das bedingte Festlegen von Zellrändern steigert die Effizienz und die visuelle Attraktivität.
@@ -152,11 +145,3 @@ Sie haben gelernt, wie Sie mit Aspose.Cells für .NET bedingte Formatierung mit 
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie dieser Anleitung folgen, können Sie Aspose.Cells effektiv nutzen, um Ihre Excel-Dateien mit bedingter Formatierung zu erweitern und so sowohl die Datensichtbarkeit als auch die Entscheidungsprozesse zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

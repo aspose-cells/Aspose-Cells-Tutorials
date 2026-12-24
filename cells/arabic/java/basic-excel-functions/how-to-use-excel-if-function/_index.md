@@ -75,12 +75,6 @@ url: /ar/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حساب الدرجات في Excel باستخدام دالة IF في Aspose.Cells للـ Java
 
 ## المقدمة
@@ -202,11 +196,3 @@ workbook.save("Grades.xlsx");
 - [إتقان وظائف إضافات Excel مع Aspose.Cells للـ Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [حساب صيغ Excel في Java: تحسين باستخدام Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [إتقان عرض البيانات في Excel: تنسيق الأرقام والتواريخ المخصصة مع Aspose.Cells للـ Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

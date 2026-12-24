@@ -55,10 +55,6 @@ title: Vytvoření možností uložení HTML v C# – Kompletní průvodce
 url: /cs/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření možností uložení HTML v C# – Kompletní tutoriál
 
 Už jste se někdy zamysleli, jak **vytvořit možnosti uložení HTML**, které zachovají každé písmo přesně tak, jak vypadá v Excelu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když exportované HTML ztratí vlastní písma a stránka vypadá nevýrazně. Dobrá zpráva? S několika řádky C# můžete **vložit všechna písma do HTML** a **uložit sešit jako HTML** bez problémů.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání prefixu stylům tabulkových elementů pomocí Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Nastavení výchozího písma při konverzi Excel do HTML s Aspose.Cells pro .NET \| Průvodce operacemi sešitu](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Export vlastností Excel sešitu a listu do HTML pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

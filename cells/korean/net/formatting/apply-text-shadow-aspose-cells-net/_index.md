@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에 텍스트 그림자를 적용하는 방법
 
 ## 소개
@@ -142,11 +135,3 @@ A: 방문 [Aspose 문서](https://reference.aspose.com/cells/net/) 포괄적인 
 - **무료 체험**: Aspose.Cells를 무료 체험판으로 평가해보세요.
 - **임시 면허**: 확장된 액세스가 필요한 경우 요청하세요.
 - **지원하다**: 연락하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

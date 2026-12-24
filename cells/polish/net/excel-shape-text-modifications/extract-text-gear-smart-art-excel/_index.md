@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij tekst z grafiki Smart Art typu koła zębatego w programie Excel
 
 ## Wstęp
@@ -121,11 +115,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, ale do dłuższego użytkowan
 Oczywiście! Możesz znaleźć wsparcie społeczności na [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Czy mogę wyodrębnić inne typy obiektów SmartArt za pomocą tej metody?
 Tak, po wprowadzeniu niewielkich modyfikacji można wyodrębnić tekst z różnych kształtów SmartArt, zmieniając warunki w kodzie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

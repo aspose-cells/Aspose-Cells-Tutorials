@@ -45,10 +45,6 @@ title: Listeden Çalışma Sayfaları Oluştur – C# Excel Şablon Rehberi
 url: /tr/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listeden Çalışma Sayfaları Oluşturma – C# Excel Şablon Kılavuzu
 
 Hiç **listeden çalışma sayfaları oluşturmak** gerektiğinde basit bir koleksiyonu tam bir Excel dosyasına nasıl dönüştüreceğinizi bilemediniz mi? Yalnız değilsiniz. Birçok raporlama veya İK senaryosunda tek bir şablonla başlar, departmanların bir listesini beslersiniz ve her giriş için yeni bir çalışma sayfası beklersiniz—tüm bunlar çalışma sayfalarını manuel olarak kopyalamadan.
@@ -273,17 +269,10 @@ Deneyin—`Dept` özelliğini kendi verinizle değiştirin, şablonun düzenini 
 
 ![Diagram illustrating the flow from loading a workbook template, processing a list, and
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

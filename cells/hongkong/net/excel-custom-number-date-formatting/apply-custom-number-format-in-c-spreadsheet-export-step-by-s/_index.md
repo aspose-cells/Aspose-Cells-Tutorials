@@ -19,10 +19,6 @@ title: 在 C# 試算表匯出中套用自訂數字格式 – 逐步指南
 url: /zh-hant/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 試算表匯出中套用自訂數字格式 – 完整教學
 
 是否曾需要 **套用自訂數字格式** 到儲存格，然後再從試算表中取出該格式化的字串？你並不孤單。許多開發者在發現取得的是原始值，而非預期的美觀、符合語系的字串時，常會卡關。在本指南中，我們將示範如何在試算表儲存格中 **format number in spreadsheet**，以及如何使用熱門的 C# 試算表函式庫將儲存格值匯出為格式化字串。
@@ -203,8 +199,3 @@ worksheet.Calculate();   // forces evaluation
 準備好迎接下一個挑戰了嗎？試著將此技巧與 **how to format numeric cell** 結合，處理日期、貨幣符號或條件格式。或探索在保留每個儲存格自訂格式的前提下，將多個儲存格匯出為 CSV。只要有這些基礎，你的可能性無限。
 
 祝開發順利，別忘了多多實驗——有時最佳答案就藏在稍微調整格式字串的那一刻！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

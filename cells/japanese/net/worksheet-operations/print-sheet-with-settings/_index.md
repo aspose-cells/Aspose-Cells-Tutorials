@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 追加設定付きのシートを印刷
 
 ## 導入
@@ -97,11 +91,3 @@ Aspose.Cellsは無料トライアルを提供していますが、すべての�
 印刷設定とオプションは、 `ImageOrPrintOptions` そして `PrinterSettings` ご要望に応じたクラス。
 ### Aspose.Cells のサポートはどこで見つかりますか?  
 Asposeコミュニティからのサポートを受けるには、次のサイトをご覧ください。 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

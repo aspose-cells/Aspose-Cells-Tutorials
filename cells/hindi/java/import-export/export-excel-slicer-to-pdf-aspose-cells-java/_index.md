@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ एक्सेल स्लाइसर को पीडीएफ में निर्यात करें
 
 ### परिचय
@@ -136,12 +129,3 @@ public class ExportSlicerToPDF {
 - **सहायता**: अधिक सहायता के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इन दिशा-निर्देशों का पालन करके और Java के लिए Aspose.Cells का उपयोग करके, आप अपने Excel स्लाइसर को कुशलतापूर्वक PDF में बदलने के लिए अच्छी तरह से सुसज्जित हैं। आज ही अपने प्रोजेक्ट में इस समाधान को लागू करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

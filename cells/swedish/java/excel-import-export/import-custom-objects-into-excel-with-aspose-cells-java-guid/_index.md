@@ -36,10 +36,6 @@ title: Importera anpassade objekt till Excel med Aspose.Cells – Java‑guide
 url: /sv/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importera anpassade objekt till Excel med Aspose.Cells – Java‑guide
 
 Om du behöver **importera anpassade objekt** till ett Excel‑arbetsblad, guidar den här guiden dig genom hela processen med Aspose.Cells för Java. Du kommer att se hur du **importerar data till Excel**, använder en fet rubrikstil och genererar en färdig‑att‑dela `.xlsx`‑fil.
@@ -186,17 +182,10 @@ Utforska sedan relaterade ämnen som **java export to excel** med diagram, villk
 
 Lycka till med kodandet och njut av enkelheten att flytta Java‑objekt direkt till ett stylat Excel‑arbetsbok!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Importera anpassade objekt till sammanslagna Excel‑celler med Aspose.Cells för Java: En omfattande guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Importera ArrayList‑data till Excel med Aspose.Cells för Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Excel‑dataimport‑ och export‑handledningar för Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

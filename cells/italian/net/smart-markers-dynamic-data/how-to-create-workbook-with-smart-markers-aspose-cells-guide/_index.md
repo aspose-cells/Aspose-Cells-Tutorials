@@ -23,10 +23,6 @@ title: Come creare una cartella di lavoro con Smart Markers – Guida Aspose.Cel
 url: /it/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro con Smart Markers – Guida Aspose.Cells
 
 Ti sei mai chiesto **come creare una cartella di lavoro** che riempia automaticamente i dati da una sorgente JSON? Non sei l'unico—gli sviluppatori chiedono continuamente come aggiungere marker che estraggono valori da array, soprattutto quando lavorano con Aspose.Cells. La buona notizia? È piuttosto semplice una volta compreso il concetto di smart‑marker. In questo tutorial vedremo come creare una cartella di lavoro, aggiungere marker, utilizzare un array JSON e configurare gli smart markers in Aspose.Cells così da generare file Excel al volo.
@@ -203,8 +199,3 @@ Abbiamo percorso **come creare una cartella di lavoro** da zero, **come aggiunge
 Prova il codice, modifica il JSON e sperimenta con marker aggiuntivi. Quando padroneggerai questi blocchi fondamentali, generare report Excel sofisticati sarà un gioco da ragazzi. Hai domande o vuoi condividere un caso d’uso interessante? Lascia un commento qui sotto—buona programmazione!
 
 ![Diagramma che mostra come creare una cartella di lavoro con smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "come creare una cartella di lavoro con smart markers Aspose.Cells")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

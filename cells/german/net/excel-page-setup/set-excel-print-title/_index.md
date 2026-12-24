@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Drucktitel festlegen
 
 ## Einführung
@@ -141,11 +135,3 @@ Es unterstützt eine Vielzahl von Formaten, darunter XLS, XLSX, CSV und mehr.
 
 ### Wo finde ich weitere Informationen?
 Sie können die Dokumentation erkunden [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

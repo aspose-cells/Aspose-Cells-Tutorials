@@ -86,10 +86,6 @@ title: Jak použít WRAPCOLS v Aspose.Cells – kompletní příklad v Javě
 url: /cs/java/formatting/how-to-use-wrapcols-in-aspose-cells-complete-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat WRAPCOLS v Aspose.Cells – kompletní příklad v Javě
 
 Už jste se někdy zamysleli **jak používat WRAPCOLS**, když potřebujete přetvořit plochý seznam do přehledného sloupcového rozložení v Excelu? Nejste v tom sami. Mnoho vývojářů v Javě narazí na tento konkrétní problém při generování reportů s Aspose.Cells. Dobrá zpráva? Řešení je jen pár řádků kódu a zde uvidíte kompletní **příklad Excel WRAPCOLS**, plus doprovodnou techniku **WRAPROWS**, výpočet vzorců a jak **uložit sešit jako XLSX**.
@@ -286,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak používat Aspose Cells – tutoriály Excel Engine pro Javu](/cells/english/java/calculation-engine/)
 - [Jak uložit Excel sešit v Javě pomocí Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Javu: komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

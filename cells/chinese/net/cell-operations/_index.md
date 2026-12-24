@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 进行单元格操作
 
 ## 介绍
@@ -101,12 +94,3 @@
 
 ### [使用 Aspose.Cells 更新共享 Excel 中的修订日志天数](./update-revision-logs-days-aspose-cells-net)
 掌握在共享 Excel 工作簿中更新修订历史记录日志的流程。本教程将演示如何以编程方式操作修订跟踪功能，以便在协作环境中更好地管理文档。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

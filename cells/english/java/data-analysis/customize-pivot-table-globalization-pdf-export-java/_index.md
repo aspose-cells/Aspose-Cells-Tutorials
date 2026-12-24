@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Customize Pivot Table Globalization & PDF Export in Java with Aspose.Cells
 
 ## Introduction
@@ -193,12 +186,3 @@ Ready to implement these solutions? Start by trying out a simple project today!
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Take the next step in your data management journey with Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

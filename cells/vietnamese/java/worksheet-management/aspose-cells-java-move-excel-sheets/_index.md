@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Di chuyển các trang tính Excel trong Java một cách dễ dàng với Aspose.Cells: Hướng dẫn toàn diện
 ## Giới thiệu
 Trong thế giới dữ liệu ngày nay, việc quản lý hiệu quả sổ làm việc Excel là điều cần thiết đối với các nhà phát triển tự động hóa báo cáo hoặc tích hợp các tệp Excel vào ứng dụng. Hướng dẫn này chỉ cho bạn cách sử dụng Aspose.Cells for Java để tải, truy cập, di chuyển và lưu các bảng tính Excel hiệu quả.
@@ -129,11 +122,3 @@ A5: Có, bạn có thể truy cập hỗ trợ thông qua [Diễn đàn Aspose](
 - **Mua:** Mua giấy phép [Hiện nay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để khám phá các tính năng [đây](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời:** Nhận giấy phép tạm thời cho đầy đủ chức năng [đây](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

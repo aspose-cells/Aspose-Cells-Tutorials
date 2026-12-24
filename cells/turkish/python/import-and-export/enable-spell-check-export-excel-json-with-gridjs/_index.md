@@ -32,10 +32,6 @@ title: Yazım Denetimini Etkinleştir & GridJs ile Excel JSON Dışa Aktar
 url: /tr/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs ile Yazım Denetimini Etkinleştirme ve Excel JSON Dışa Aktarma
 
 Web tabanlı bir elektronik tablo UI'sinde **yazım denetimini etkinleştirmek** gerektiğinde ve aynı anda verileri JSON olarak nasıl alacağınızı merak ettiğiniz oldu mu? Tek başınıza değilsiniz. Birçok geliştirici, formül doğrulama gibi gelişmiş özellikleri korurken bir çalışma kitabından **Excel JSON dışa aktarmaya** çalışırken aynı duvara çarpıyor.
@@ -263,7 +259,6 @@ Daha fazla sorunuz veya zorlandığınız bir çalışma kitabınız mı var? A�
 
 ![Enable spell check in GridJs](/images/enable-spell-check-gridjs.png "Screenshot showing spell check enabled in GridJs UI")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
@@ -271,8 +266,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Excel'i JSON'a Dışa Aktar](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Aspose.Cells Java Kullanarak JSON Verisini Excel'e İçe Aktarma: Kapsamlı Rehber](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose.Cells Java ile Excel Çalışma Kitaplarını Yüklerken Veriyi Verimli Filtreleme](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

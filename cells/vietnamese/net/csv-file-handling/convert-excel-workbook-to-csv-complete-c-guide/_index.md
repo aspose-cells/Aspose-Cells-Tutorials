@@ -44,10 +44,6 @@ title: Chuyển đổi Sổ làm việc Excel sang CSV – Hướng dẫn C# đ�
 url: /vi/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển Đổi Sổ Excel Sang CSV – Hướng Dẫn Toàn Diện C#
 
 Bạn đã bao giờ tự hỏi làm thế nào **chuyển đổi sổ Excel sang CSV** mà không mất độ chính xác cần thiết? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi *ghi dữ liệu Excel vào tệp CSV* và kết quả là các số bị biến dạng hoặc dấu phân cách bị hỏng.
@@ -231,17 +227,10 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm tiêu đề tùy ch�
 
 Có câu hỏi hoặc phát hiện trường hợp chúng tôi chưa đề cập? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [How to Convert Excel Files to MHTML Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#에서 Excel 피벗 테이블 새로 고침 – PNG 이미지로 내보
 url: /ko/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 피벗 테이블 새로 고침 – PNG 이미지로 내보내기
 
 C# 애플리케이션에서 **Excel 피벗 테이블을 새로 고침**하고 이를 이미지로 변환해야 했던 적이 있나요? 이 문제에 머리를 싸매는 사람은 당신뿐만이 아닙니다. 이 튜토리얼에서는 **Excel 피벗 테이블 새로 고침**, **C#에서 Excel 워크북 로드**, 그리고 최종적으로 **피벗을 이미지로 내보내기**를 단계별로 살펴보겠습니다—모두 깔끔하고 실행 가능한 코드 스니펫으로 제공합니다.
@@ -225,8 +221,3 @@ A: Aspose.Cells can refresh external connections if they’re embedded in the fi
 실험해 보고, 깨뜨려 보고, 댓글로 질문을 남겨 주세요—행복한 코딩 되세요! 
 
 ![Excel 피벗 테이블 새로 고침 스크린샷](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

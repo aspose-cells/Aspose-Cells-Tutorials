@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische Pivot-Tabellen
-
 
 Pivot-Tabellen sind ein leistungsstarkes Werkzeug in der Datenanalyse und ermöglichen die Zusammenfassung und Bearbeitung von Daten in einer Tabellenkalkulation. In diesem Tutorial erfahren Sie, wie Sie dynamische Pivot-Tabellen mit der Aspose.Cells für Java-API erstellen.
 
@@ -109,11 +102,3 @@ Ja, Sie können Filter auf Pivot-Tabellen anwenden, um bestimmte Datenteilmengen
 ### F5: Unterstützt Aspose.Cells die erweiterten PivotTable-Funktionen von Excel?
 
 Ja, Aspose.Cells bietet umfassende Unterstützung für die erweiterten PivotTable-Funktionen von Excel, sodass Sie komplexe PivotTables erstellen können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

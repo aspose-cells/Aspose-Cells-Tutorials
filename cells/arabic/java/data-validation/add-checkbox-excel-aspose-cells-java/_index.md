@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة مربع اختيار في Excel باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -223,11 +216,3 @@ public class Main {
 
 **س4: كيف يمكنني إدارة مربعات الاختيار في المصنفات المشتركة؟**
 - تأكد من الحصول على الأذونات المناسبة وفكر في قفل خلايا معينة لمنع التغييرات غير المقصودة عند استخدام مربعات الاختيار في البيئات المشتركة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

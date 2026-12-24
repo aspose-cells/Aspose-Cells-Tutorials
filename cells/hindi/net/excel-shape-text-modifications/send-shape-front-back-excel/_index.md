@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में आकृति को आगे या पीछे भेजें
 
 ## परिचय
@@ -117,11 +111,3 @@ Aspose.Cells के साथ काम करने के लिए आपक�
 किसी भी सहायता या प्रश्न के लिए आप उनके सामुदायिक मंच पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### क्या Aspose.Cells के लिए कोई अस्थायी लाइसेंस उपलब्ध है?  
 हां, आप अस्थायी लाइसेंस का अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

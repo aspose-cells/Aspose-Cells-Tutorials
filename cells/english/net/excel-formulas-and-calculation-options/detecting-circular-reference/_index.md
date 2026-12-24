@@ -7,12 +7,6 @@ weight: 13
 url: /net/excel-formulas-and-calculation-options/detecting-circular-reference/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detecting Circular Reference in Excel Programmatically
 
 ## Introduction
@@ -125,11 +119,3 @@ You need Visual Studio, the .NET Framework, and the Aspose.Cells library install
 Yes, Aspose.Cells offers a free trial that you can use to explore its features.
 ### Where can I find more information about Aspose.Cells?
 You can visit the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for detailed information and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

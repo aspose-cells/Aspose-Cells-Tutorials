@@ -69,10 +69,6 @@ title: Create Excel workbook in Python and set cell background
 url: /python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel workbook in Python and set cell background
 
 Create Excel workbook in Python and apply conditional formatting with just a few lines of code. This tutorial shows you **how to create excel** files programmatically, set cell background color, auto‑fit Excel columns, and populate dates in Excel using the Aspose.Cells library.
@@ -227,17 +223,10 @@ Open the generated file in Excel – cells `I19:K20` will show a pink background
 * **Explicit styling** – Setting `background_color` and `pattern` guarantees the visual result across Excel versions.  
 * **Auto‑fit after data
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

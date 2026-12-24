@@ -58,10 +58,6 @@ title: Word Belgesini PDF Olarak Kaydet – Tam C# Rehberi
 url: /tr/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word Belgesini PDF Olarak Kaydet – Tam C# Kılavuzu
 
 Microsoft Word'ü açmadan **Word belgesini PDF olarak kaydetmeyi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok otomasyon hattında `.docx` dosyasını PDF'e dönüştürmek için güvenilir, başsız bir yönteme ihtiyacınız var ve doğru kütüphane elinizde olduğunda bunu C# ile yapmak şaşırtıcı derecede basit.
@@ -323,8 +319,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET kullanarak bir Excel dosyasının belirli sayfalarını PDF olarak kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET kullanarak Excel çalışma kitabını özel fontlarla PDF olarak kaydetme](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells kullanarak ASP.NET içinde Excel çalışma kitabını oluşturma ve PDF olarak kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

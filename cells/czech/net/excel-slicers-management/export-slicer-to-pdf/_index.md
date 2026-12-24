@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Sliceru do PDF pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -73,11 +67,3 @@ Aspose.Cells podporuje různé formáty, včetně XLSX, XLS, CSV, PDF a dalšíc
 Aspose.Cells je kompatibilní se standardem .NET, což znamená, že funguje na různých implementacích .NET.
 ### Jak mohu získat podporu pro Aspose.Cells?
 Podporu můžete získat prostřednictvím dostupných fór Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

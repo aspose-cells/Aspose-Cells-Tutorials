@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulacja programem Excel w środowisku .NET przy użyciu Aspose.Cells: Odblokowywanie formatowania warunkowego
 
 ## Wstęp
@@ -204,11 +197,3 @@ Masz teraz narzędzia do automatyzacji manipulacji w programie Excel za pomocą 
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę ze sztuką manipulowania danymi w programie Excel .NET dzięki Aspose.Cells i zmień sposób, w jaki radzisz sobie z zadaniami wizualizacji danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

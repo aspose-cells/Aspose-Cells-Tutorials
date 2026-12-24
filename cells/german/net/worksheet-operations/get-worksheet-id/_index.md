@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eindeutige ID des Arbeitsblatts abrufen
 
 ## Einführung
@@ -85,11 +79,3 @@ Absolut! Aspose.Cells arbeitet unabhängig und erfordert keine Installation von 
 Sie können mit verschiedenen Excel-Formaten arbeiten, darunter XLSX, XLS, CSV und mehr.
 ### Gibt es eine kostenlose Testversion für Aspose.Cells?
 Ja! Sie können es kostenlos testen, bevor Sie eine Lizenz erwerben. Kostenlose Testversion ansehen [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

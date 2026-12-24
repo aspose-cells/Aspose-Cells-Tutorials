@@ -7,12 +7,6 @@ weight: 24
 url: /net/creating-and-configuring-pivot-tables/specifying-external-connection-data-source/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifying External Connection Data Source in .NET
 
 ## Introduction
@@ -90,11 +84,3 @@ Absolutely! You can get help from the Aspose community via their [Support Forum]
 Yes! Aspose.Cells offers functionalities to read, modify, and create pivot tables as well as interact with external data sources.
 ### How can I get a temporary license for Aspose.Cells?  
 You can apply for a [temporary license here](https://purchase.aspose.com/temporary-license/) for evaluation purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

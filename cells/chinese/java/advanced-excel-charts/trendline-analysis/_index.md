@@ -74,10 +74,6 @@ url: /zh/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为图表添加趋势线并导出为图像
 
 在本教程中，您将学习如何**为图表添加趋势线**、显示 R 平方值，并使用 Aspose.Cells for Java 将可视化导出为 PNG 或 JPEG 文件。您将了解趋势线的重要性、如何准备工作簿，以及生成可嵌入报告、电子邮件或网页的高分辨率图像的具体步骤。
@@ -200,11 +196,3 @@ workbook.save("output.xlsx");
 - [使用 Aspose.Cells Java 为 Excel 图表添加数据标签](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [使用 Aspose.Cells Java 将 Excel 图表导出为 SVG（可缩放矢量图形）](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 将 Excel 图表导出为 PDF：自定义页面尺寸指南](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

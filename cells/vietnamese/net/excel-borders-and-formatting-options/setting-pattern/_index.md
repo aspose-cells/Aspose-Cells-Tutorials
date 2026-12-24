@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập mẫu theo chương trình trong Excel
 
 ## Giới thiệu
@@ -102,11 +96,3 @@ Bạn có thể tạo và thao tác nhiều định dạng Excel khác nhau, bao
 Chắc chắn rồi! Nếu bạn gặp bất kỳ vấn đề nào, bạn có thể tìm kiếm sự trợ giúp từ cộng đồng Aspose [đây](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào tôi có thể áp dụng các mẫu khác nhau cho các phạm vi ô khác nhau?
 Bạn có thể xác định nhiều `CellArea` các đối tượng và áp dụng các quy tắc định dạng có điều kiện và kiểu khác nhau cho từng khu vực khi cần.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

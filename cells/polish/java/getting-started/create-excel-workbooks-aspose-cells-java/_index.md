@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć i stylizować skoroszyt programu Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -199,12 +192,3 @@ Odkryj więcej funkcji Aspose.Cells, zagłębiając się w [dokumentacja](https:
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz gotowy wykorzystać pełen potencjał Aspose.Cells dla Java w swoich projektach. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

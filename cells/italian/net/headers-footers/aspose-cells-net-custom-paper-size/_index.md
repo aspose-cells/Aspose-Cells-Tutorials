@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare un formato carta personalizzato in Aspose.Cells .NET per il rendering PDF
 ## Introduzione
 Hai difficoltà con i formati carta predefiniti quando converti i fogli di lavoro in PDF utilizzando le librerie .NET? Con Aspose.Cells per .NET, puoi personalizzare le dimensioni della carta per soddisfare specifiche esigenze aziendali o di stampa. Questo tutorial ti guiderà nell'impostazione di un formato carta personalizzato per il rendering dei fogli di lavoro.
@@ -144,11 +137,3 @@ Pronti a provarlo? Iniziate a implementare le vostre impostazioni personalizzate
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 Prendi il controllo del rendering dei tuoi documenti con Aspose.Cells e inizia subito a ottimizzare il tuo flusso di lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

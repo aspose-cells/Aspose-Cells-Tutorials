@@ -52,10 +52,6 @@ title: Copiar filas de una hoja de cálculo a otra – Guía completa de C#
 url: /es/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar filas de una hoja a otra – Guía completa en C#
 
 ¿Alguna vez necesitaste **copiar filas de una hoja a otra** pero no estabas seguro de cómo mantener intactas las fórmulas y las tablas dinámicas? No estás solo. En muchos flujos de informes debemos extraer una porción de datos de una hoja maestra y colocarla en un libro nuevo para su procesamiento posterior. ¿La buena noticia? Con Aspose.Cells puedes hacerlo programáticamente, y toda la operación requiere solo unas pocas líneas.
@@ -226,8 +222,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo copiar filas en Excel usando Aspose.Cells para .NET: Guía en C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copiar hoja de cálculo de un libro a otro usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Cómo exportar filas visibles de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

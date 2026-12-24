@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разрешить начальный апостроф в рабочей книге с помощью Aspose.Cells
 
 ## Введение
@@ -120,11 +114,3 @@ Aspose.Cells для .NET — это мощная библиотека, пред�
 А `WorkbookDesigner` — это класс в Aspose.Cells, который используется для работы с шаблонами файлов Excel, содержащими интеллектуальные маркеры для привязки данных.
 ### Где я могу найти поддержку, если у меня возникнут вопросы?  
 Вы можете посетить форум поддержки Aspose [здесь](https://forum.aspose.com/c/cells/9) за помощь в решении любых вопросов или проблем.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

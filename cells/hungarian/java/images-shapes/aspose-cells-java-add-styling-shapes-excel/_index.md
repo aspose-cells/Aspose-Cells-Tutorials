@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Alakzatok hozzáadása és formázása Excelben az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -176,11 +169,3 @@ Kísérletezz különböző alakzattípusokkal és stílusokkal, vagy integráld
 - **Letöltés:** Hozzáférés az Aspose.Cells kiadásaihoz innen: [itt](https://releases.aspose.com/cells/java/).
 - **Vásárlás:** teljes funkcionalitás eléréséhez érdemes licencet vásárolni. [itt](https://purchase.aspose.com/buy).
 - **Támogatás:** Kérjen segítséget a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

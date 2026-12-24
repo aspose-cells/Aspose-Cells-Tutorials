@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lưu tệp Excel dưới dạng tệp văn bản với dấu phân cách tùy chỉnh bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -181,11 +174,3 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells cho .NET, bạn có thể quản lý dữ liệu Excel hiệu quả và tích hợp liền mạch vào các ứng dụng của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detectar tipos de links na pasta de trabalho
 
 ## Introdução
@@ -90,11 +84,3 @@ Sim, você pode criar intervalos que abrangem planilhas inteiras, linhas especí
 Certifique-se de que seu arquivo Excel tenha hiperlinks e que você esteja apontando para o intervalo correto na planilha.
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?
 O [documentação](https://reference.aspose.com/cells/net/) é um recurso fantástico para aprender mais sobre seus recursos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

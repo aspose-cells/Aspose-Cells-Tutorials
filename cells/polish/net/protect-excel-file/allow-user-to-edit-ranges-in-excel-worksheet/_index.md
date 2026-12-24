@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zezwalaj użytkownikowi na edycję zakresów w arkuszu kalkulacyjnym programu Excel
 
 ## Wstęp
@@ -150,11 +144,3 @@ Tak, Aspose oferuje bezpłatną wersję próbną, z której możesz skorzystać,
 
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?
 Możesz sprawdzić [dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i odniesienia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodaj tekst sformatowany HTML do programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -204,11 +197,3 @@ Aby kontynuować eksplorację oferty Aspose.Cells, rozważ zagłębienie się w 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi jesteś teraz wyposażony, aby ulepszyć swoje pliki Excela za pomocą Aspose.Cells dla .NET. Odkryj możliwości i stwórz bardziej dynamiczne i atrakcyjne wizualnie dokumenty już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

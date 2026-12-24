@@ -63,12 +63,6 @@ url: /cs/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mistrovství v Aspose.Cells Java: nastavení režimu výpočtu vzorců na manuální
 
 ## Úvod
@@ -223,17 +217,8 @@ A: Prozkoumejte oficiální dokumentaci na [Aspose Documentation](https://refere
 **Testováno s:** Aspose.Cells 25.3 pro Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Aspose.Cells Java: Průvodce vlastním výpočetním enginem](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Mistrovství v Aspose.Cells Java: Jak přerušit výpočet vzorců v Excelových sešitech](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Jak implementovat rekurzivní výpočet buněk v Aspose.Cells Java pro pokročilou automatizaci Excelu](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

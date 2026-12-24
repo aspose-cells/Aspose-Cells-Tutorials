@@ -23,10 +23,6 @@ title: สร้างไฟล์ Excel ด้วย C# – สร้างไ�
 url: /th/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook C# – สร้างไฟล์ XLSX จาก JSON
 
 เคยต้อง **สร้าง excel workbook c#** จาก payload JSON แล้วรู้สึกว่ากระบวนการนั้นยุ่งยากหรือไม่? คุณไม่ได้อยู่คนเดียว ในบทเรียนนี้เราจะพาคุณผ่านโซลูชันที่สะอาดและครบวงจรที่ **สร้าง excel จาก json** และทำให้คุณ **บันทึก workbook เป็น xlsx** เพียงไม่กี่บรรทัดโค้ด
@@ -207,8 +203,3 @@ Aspose.Cells สตรีมข้อมูลอย่างมีประส�
 ต่อไปลองเพิ่มแถวหัวข้อ, ใช้สไตล์เซลล์, หรือโหลดแม่แบบที่ออกแบบไว้ล่วงหน้าเพื่อให้ผลลัพธ์ดูเป็นมืออาชีพ คุณอาจทดลองส่งออกหลาย worksheet โดยให้ JSON มีอาเรย์สำหรับแต่ละแผ่น—เหมาะอย่างยิ่งสำหรับงาน **แปลง json เป็นสเปรดชีต** ที่มีความสัมพันธ์ master‑detail
 
 ปรับแต่งโค้ด, ทดลองกับชุดข้อมูลขนาดใหญ่, และแบ่งปันผลลัพธ์ของคุณได้เลย ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการแปลง JSON ให้เป็น Excel Workbook ที่สวยงาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

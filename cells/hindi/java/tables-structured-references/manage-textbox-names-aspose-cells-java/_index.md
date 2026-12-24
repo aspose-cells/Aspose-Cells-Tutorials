@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में टेक्स्टबॉक्स प्रबंधित करें और नाम दें
 
 अपनी Excel कार्यपुस्तिकाओं में टेक्स्ट बॉक्स को प्रभावी ढंग से प्रबंधित करने से डेटा प्रस्तुति को सुव्यवस्थित किया जा सकता है और उपयोगकर्ता सहभागिता को बढ़ाया जा सकता है। यह ट्यूटोरियल आपको टेक्स्ट बॉक्स को प्रबंधित करने और नाम देने के लिए Aspose.Cells for Java का उपयोग करने के बारे में मार्गदर्शन करेगा, जो Excel फ़ाइल हेरफेर को स्वचालित करने के लिए एक शक्तिशाली उपकरण है।
@@ -193,11 +186,3 @@ Aspose.Cells के साथ काम करते समय और बड़�
 
 **5. मैं अनुपलब्ध निर्भरताओं से संबंधित रनटाइम त्रुटियों का समाधान कैसे करूँ?**
    - यह सुनिश्चित करने के लिए कि सभी आवश्यक Aspose.Cells निर्भरताएँ सही ढंग से शामिल हैं, अपने प्रोजेक्ट के बिल्ड कॉन्फ़िगरेशन (Maven/Gradle) की दोबारा जाँच करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione delle caselle di testo in Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -190,12 +183,3 @@ Valuta la possibilità di esplorare funzionalità aggiuntive, come la manipolazi
 
 ## Risorse
 - **Documentazione**: Esplora guide dettagliate e 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: วิธีคำนวณโคแทนเจนต์ใน Excel ด
 url: /th/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณ Cotangent ใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีคำนวณ cotangent** ภายในแผ่นงาน Excel จากโค้ด C# ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาที่สร้างเครื่องมือรายงานหรือเครื่องคิดเลขวิทยาศาสตร์มักเจออุปสรรคนี้บ่อยครั้ง ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างเชิงปฏิบัติที่ไม่เพียงแสดงการคำนวณ cotangent แต่ยังสาธิตวิธี **สร้าง Excel workbook**, **ตั้งสูตรเซลล์**, **เขียนสูตรอาเรย์**, และสุดท้าย **ดึงค่าจากเซลล์**—ทั้งหมดด้วย Aspose.Cells.
@@ -184,8 +180,3 @@ Cotangent of π/4: 1
 - [วิธีเข้าถึงเซลล์ Excel ตามชื่อโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [วิธีปรับขนาดเซลล์ Excel เป็นพิกเซลโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [วิธีสร้าง Named Ranges ระดับ Workbook ใน Excel โดยใช้ Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

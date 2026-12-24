@@ -29,10 +29,6 @@ title: GridJs에 사용자 정의 컨텍스트 메뉴 추가 – 완전한 파�
 url: /ko/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs에 사용자 정의 컨텍스트 메뉴 추가 – 완전한 Python 가이드
 
 Excel 워크북을 기반으로 하는 GridJs 테이블에 **사용자 정의 컨텍스트 메뉴** 항목을 추가하는 방법이 궁금하셨나요? 혼자가 아닙니다. 데이터가 많은 앱에서는 사용자가 행을 표시하거나, 항목을 검토됨으로 표시하거나, 서버‑사이드 작업을 시작하도록 하는 오른쪽 클릭 메뉴가 필요합니다—그리드를 떠나지 않고도 말이죠.
@@ -287,7 +283,6 @@ def index():
 def command(name):
 ```
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 심도 있게 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -295,8 +290,3 @@ def command(name):
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

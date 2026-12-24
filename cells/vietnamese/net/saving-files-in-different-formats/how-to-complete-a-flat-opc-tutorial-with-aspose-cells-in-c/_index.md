@@ -52,10 +52,6 @@ title: Cách hoàn thành hướng dẫn flat OPC với Aspose.Cells trong C#
 url: /vi/net/saving-files-in-different-formats/how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Flat OPC – lưu một workbook Excel dưới dạng Flat OPC bằng Aspose.Cells
 
 Nếu bạn đang tìm kiếm một **hướng dẫn flat OPC**, hướng dẫn này sẽ cho bạn thấy chính xác cách **tải một workbook Excel** và xuất nó sang định dạng tệp Flat OPC bằng Aspose.Cells cho C#. Cho dù bạn cần một biểu diễn nhẹ, dựa trên XML của tệp XLSX cho việc kiểm soát phiên bản hoặc xử lý tùy chỉnh, các bước dưới đây sẽ cung cấp cho bạn một giải pháp hoàn chỉnh, có thể chạy được.
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Load Excel Files Without VBA Macros Using Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

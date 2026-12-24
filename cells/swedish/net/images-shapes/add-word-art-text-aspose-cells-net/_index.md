@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till Word Art-text med hjälp av inbyggda Aspose.Cells .NET-stilar
 
 ## Introduktion
@@ -145,11 +138,3 @@ Redo att förbättra dina Excel-dokument? Dyk ner i [Aspose.Cells-dokumentation]
 - **Supportforum**Engagera dig i samhället på [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa för att skapa fantastiska Excel-dokument idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

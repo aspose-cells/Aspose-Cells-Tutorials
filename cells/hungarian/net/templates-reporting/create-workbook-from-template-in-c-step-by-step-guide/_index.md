@@ -24,10 +24,6 @@ title: Munkafüzet létrehozása sablonból C#‑ban – Lépésről lépésre �
 url: /hu/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet létrehozása sablonból C#‑ban – Teljes programozási útmutató
 
 Valaha is szükséged volt **munkafüzet létrehozása sablonból**, de nem tudtad, hol kezdjed? Lehet, hogy van egy üres táblázatod, egy előre formázott számla, vagy egy adat‑kiürítés, amit újra és újra fel szeretnél használni. Ebben az útmutatóban pontosan ezt mutatjuk be – hogyan hozhatsz létre egy új Excel fájlt egy meglévő sablonból, hogyan másolj egy tartományt Excel‑stílusban, hogyan mentsd el az eredményt XLSX fájlként, és még PDF‑be is exportáld – mindezt az Aspose.Cells segítségével C#‑ban.
@@ -195,8 +191,3 @@ A következőket érdemes felfedezni:
 - **Nagy munkafüzetek streamelése** a magas memóriafogyasztás elkerülése érdekében (`Workbook.LoadOptions` `MemoryOptimization`‑nal)
 
 Nyugodtan kísérletezz ezekkel az ötletekkel, és oszd meg a közösséggel, hogyan működnek nálad. Boldog kódolást, és legyenek a táblázataid mindig rendezettek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

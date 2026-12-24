@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 對 Excel 工作簿的 VBA 項目進行密碼保護
 
 ## 介紹
@@ -76,12 +70,3 @@ Aspose.Cells 提供免費試用，但要獲得完全訪問權限，您需要購�
 是的，您可以使用 `Unprotect` 方法，提供正確的密碼。
 ### 密碼保護適用於所有 Excel 版本嗎？
 是的，只要 Excel 檔案是合適的格式（.xlsm），密碼保護就應該可以在不同的 Excel 版本中運作。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

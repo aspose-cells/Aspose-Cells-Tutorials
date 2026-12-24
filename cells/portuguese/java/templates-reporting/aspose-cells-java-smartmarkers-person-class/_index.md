@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Implementando SmartMarkers com a Classe Person para Relatórios Dinâmicos do Excel
 
 ## Introdução
@@ -200,12 +193,3 @@ Pronto para mais? Explore recursos avançados, como gráficos e validação de d
 - [Apoiar](https://forum.aspose.com/c/cells/9)
 
 Dê o próximo passo e comece a implementar o Aspose.Cells em seus projetos hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

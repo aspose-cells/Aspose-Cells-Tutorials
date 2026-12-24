@@ -21,10 +21,6 @@ title: 'Aspose Cells: удаление строк – защита строки 
 url: /ru/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Защита заголовка строки в Excel
 
 Когда‑либо пытались **aspose cells delete rows** из таблицы и обнаружили, что заголовок исчез? Это распространённая ошибка при программном управлении листами Excel. В этом руководстве мы пройдём полный, готовый к запуску пример, который **protects the header row**, показывает, как **retrieve first table**, и безопасно **delete Excel table rows** без нарушения структуры.
@@ -272,8 +268,3 @@ class AsposeDeleteRowsDemo
 ---
 
 ![Пример Aspose Cells Delete Rows – Защищённый заголовок строки](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

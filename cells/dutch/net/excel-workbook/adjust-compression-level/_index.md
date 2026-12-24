@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compressieniveau aanpassen
 
 ## Invoering
@@ -155,11 +149,3 @@ Aspose.Cells ondersteunt meerdere compressieniveaus, van niveau 1 (minste compre
 
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuning krijgen en vragen stellen op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

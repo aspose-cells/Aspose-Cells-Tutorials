@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bỏ ẩn hàng và cột trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -124,11 +117,3 @@ A: Khám phá [Kho lưu trữ GitHub Aspose.Cells](https://github.com/aspose-cel
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells cho .NET ngay hôm nay và khai thác toàn bộ tiềm năng của tính năng tự động hóa Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية استبدال المتغيرات في JSON باستخدام S
 url: /ar/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استبدال المتغيرات في JSON باستخدام SmartMarker – دليل كامل
 
 هل تساءلت يومًا **how to substitute variables** داخل حمولة JSON دون كتابة محلل مخصص؟ لست وحدك. في العديد من سيناريوهات التكامل—فكر في الفواتير، محركات التسعير، أو ملفات التكوين الديناميكية—تحتاج إلى حقن قيم وقت التشغيل، تطبيق شروط بسيطة، وربما حتى إجراء عملية ضرب سريعة. يوضح لك هذا الدرس بالضبط **how to substitute variables** باستخدام مكتبة SmartMarker، مع الحفاظ على JSON نظيفًا وقابلًا للقراءة.
@@ -247,8 +243,3 @@ Generated JSON:
 - استكشف مكتبات القوالب الأخرى (مثل Handlebars.NET) للمقارنة، خاصة إذا كنت تحتاج إلى صياغة أغنى.
 
 هل لديك أسئلة أو حالة استخدام معينة تواجهها؟ اترك تعليقًا أدناه، ولنحل المشكلة معًا. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

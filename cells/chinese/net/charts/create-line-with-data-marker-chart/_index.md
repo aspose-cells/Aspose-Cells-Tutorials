@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中创建带有数据标记的折线图
 
 本教程演示如何使用 Aspose.Cells for .NET 在 Excel 工作簿中创建带有数据标记的折线图。您将学习如何生成随机数据、将其插入工作表以及如何使用可自定义的样式配置美观的图表。本指南涵盖了从设置工作簿到保存最终文件的所有内容。无论您是要自动化 Excel 报表还是增强数据可视化，本分步示例都将帮助您使用 C# 轻松实现折线图。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明：  
 
 要在您的项目中使用 Aspose.Cells for .NET，请按照以下步骤操作：  
@@ -54,11 +43,3 @@
 要购买许可证，请访问 [Aspose 购买页面](https://purchase。aspose.com/buy).  
 如需完整文档，请访问 [Aspose.Cells for .NET文档](https://docs。aspose.com/cells/net/).  
 要探索完整的 API 参考，请查看 [Aspose.Cells for .NET API参考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

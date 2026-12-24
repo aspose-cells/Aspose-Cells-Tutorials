@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menentukan Sumber Data Koneksi Eksternal di .NET
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Tentu saja! Anda bisa mendapatkan bantuan dari komunitas Aspose melalui [Támoga
 Ya! Aspose.Cells menawarkan fungsionalitas untuk membaca, memodifikasi, dan membuat tabel pivot serta berinteraksi dengan sumber data eksternal.
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Pályázatot tehet egy [ideiglenes jogosítvány itt](https://purchase.aspose.com/temporary-license/) értékelési célokra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

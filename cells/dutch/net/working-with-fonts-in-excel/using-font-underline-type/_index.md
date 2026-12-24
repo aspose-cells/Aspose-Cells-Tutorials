@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onderstreping van lettertypen gebruiken in Excel
 
 ## Invoering
@@ -124,11 +118,3 @@ Ja! Aspose biedt een gratis proefversie en een tijdelijke licentie voor evaluati
 Aspose.Cells ondersteunt verschillende formaten, waaronder XLS, XLSX, CSV en nog veel meer.
 ### Waar kan ik hulp of ondersteuning vinden voor Aspose.Cells?
 Op de Aspose-website vindt u communityondersteuning en forums.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

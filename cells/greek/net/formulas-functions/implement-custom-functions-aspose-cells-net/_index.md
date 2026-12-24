@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε προσαρμοσμένες συναρτήσεις στο Aspose.Cells για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ public class UsingAbstractCalculationEngineFeature
 
 **Ε: Τι γίνεται αν η προσαρμοσμένη συνάρτησή μου χρειάζεται πρόσβαση σε εξωτερικές πηγές δεδομένων;**
 Α: Βεβαιωθείτε ότι η λογική σας λαμβάνει υπόψη την πιθανή καθυστέρηση και τον χειρισμό σφαλμάτων κατά την πρόσβαση σε αυτές τις πηγές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

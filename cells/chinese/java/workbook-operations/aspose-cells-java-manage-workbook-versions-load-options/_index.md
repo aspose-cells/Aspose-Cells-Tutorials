@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for Java：管理工作簿版本和加载选项
 
 ## 介绍
@@ -173,11 +166,3 @@ workbook.save(outDir + "/outputFilterDefinedNamesWhileLoadingWorkbook.xlsx");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 探索这些资源，加深您对 Aspose.Cells for Java 的理解和掌握。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

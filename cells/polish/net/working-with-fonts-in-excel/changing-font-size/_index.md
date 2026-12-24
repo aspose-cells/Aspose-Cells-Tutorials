@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana rozmiaru czcionki w programie Excel
 
 ## Wstęp
@@ -123,11 +117,3 @@ Oczywiście! Pomoc i wsparcie znajdziesz na [Forum Aspose](https://forum.aspose.
 Możesz zapisywać w różnych formatach, w tym XLS, XLSX, CSV i innych.
 ### Gdzie mogę kupić Aspose.Cells?
 Licencję można kupić tutaj: [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

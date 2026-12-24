@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Доступ к ячейкам Excel по индексу с помощью Aspose.Cells для Java
 
 В сфере обработки данных программный доступ к определенным ячейкам в файле Excel необходим для таких задач, как автоматизация отчетов или интеграция данных из различных источников. Это руководство проведет вас через использование Aspose.Cells для Java для эффективного доступа к ячейкам по индексам строк и столбцов. К концу вы будете мастерски использовать Aspose.Cells в своих приложениях Java.
@@ -176,12 +169,3 @@ public class UsingRowAndColumnIndexOfCell {
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы на пути к освоению Aspose.Cells для Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

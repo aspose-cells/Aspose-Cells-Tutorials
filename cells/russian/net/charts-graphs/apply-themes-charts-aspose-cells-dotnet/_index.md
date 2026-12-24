@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как применять темы к диаграммам Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -154,11 +147,3 @@ Console.WriteLine("ApplyingThemesInChart executed successfully.");
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/cells/net/).
 - **Покупка**: Получите лицензию на дальнейшее использование через [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Попробуйте Aspose.Cells с бесплатной пробной версией или временной лицензией по адресу [Бесплатная пробная версия Aspose](https://releases.aspose.com/cells/net/) и [Временная лицензия](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

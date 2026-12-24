@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como exportar dados de intervalo nomeado usando Aspose.Cells para .NET
 
 ## Introdução
@@ -164,11 +157,3 @@ Pronto para se aprofundar? Implemente esta solução no seu projeto hoje mesmo!
 - [Comprar uma licença](https://purchase.aspose.com/buy)
 - [Licenças de teste gratuitas e temporárias](https://releases.aspose.com/cells/net/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

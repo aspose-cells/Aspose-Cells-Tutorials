@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Конвертируйте файлы Excel в PDF с помощью передискретизации изображений с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -150,12 +143,3 @@ workbook.save(outputPath, pdfSaveOptions);
 - **Форум поддержки:** [Поддержка сообщества Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 С этим руководством вы будете хорошо подготовлены к преобразованию Excel в PDF с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

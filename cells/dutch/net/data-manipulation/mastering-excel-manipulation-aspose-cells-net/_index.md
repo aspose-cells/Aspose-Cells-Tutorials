@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-manipulatie in .NET met Aspose.Cells: voorwaardelijke opmaak ontgrendelen
 
 ## Invoering
@@ -204,11 +197,3 @@ beschikt nu over de tools om Excel-bewerking te automatiseren met Aspose.Cells v
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Ga aan de slag met het beheersen van .NET Excel-manipulatie met Aspose.Cells en transformeer de manier waarop u datavisualisatietaken aanpakt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

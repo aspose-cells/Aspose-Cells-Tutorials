@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung meistern: VBA-Modul zu Excel-Arbeitsmappen hinzufügen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -156,11 +149,3 @@ Obwohl sie leistungsstark sind, müssen Sie unbedingt sicherstellen, dass komple
 - **Support-Forum:** [Aspose Cells-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um VBA-Module in Excel mit Aspose.Cells für .NET zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

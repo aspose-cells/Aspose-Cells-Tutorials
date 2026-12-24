@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에서 특정 행 보호
 
 ## 소개
@@ -158,11 +152,3 @@ Aspose.Cells는 상용 제품이지만 무료 평가판을 통해 사용해 볼 
 
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?  
 문의사항이나 지원이 필요하시면 다음 사이트를 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

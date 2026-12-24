@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Apply Shadow Effects in Java Using Aspose.Cells
 
 Enhance your Excel charts and shapes by applying professional shadow effects using Aspose.Cells for Java. This comprehensive guide walks you through the steps needed to transform your data into compelling visual stories.
@@ -168,12 +161,3 @@ You now know how to apply shadow effects using Aspose.Cells for Java, allowing y
 - **Support Forum**: Engage with the community on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 This guide empowers you to creatively and effectively enhance your Excel documents using Aspose.Cells for Java. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการไดเรกทอรี .NET และสมุดงาน Excel ด้วย Aspose.Cells
 
 การจัดการไดเร็กทอรีและการสร้างเวิร์กบุ๊ก Excel ที่ซับซ้อนเป็นงานทั่วไปในการพัฒนาซอฟต์แวร์ โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับแอปพลิเคชันที่มีข้อมูลจำนวนมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับกระบวนการตรวจสอบการมีอยู่ของไดเร็กทอรี การสร้างไดเร็กทอรีหากจำเป็น และการจัดการเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ .NET
@@ -202,11 +195,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้ประโย�
 - [ฟอรั่มการสนับสนุนชุมชน](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางสู่ความเชี่ยวชาญในการจัดการไดเรกทอรีและเวิร์กบุ๊ก Excel วันนี้ด้วย Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

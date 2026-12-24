@@ -26,10 +26,6 @@ title: 'Jak zalamovat text v Excelu: zalamování textu v buňce, automatické p
 url: /cs/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zalomit text v Excelu: zalomení textu v buňce, automatické přizpůsobení a uložení
 
 Už jste se někdy ptali, **jak zalomit text** v listu Excelu bez ručního upravování šířky sloupců? Nejste v tom sami. V mnoha scénářích reportování je potřeba, aby dlouhý popis zůstal v jedné buňce, ale přesto chcete, aby se sloupec rozšířil právě natolik, aby zobrazil každý řádek přehledně. Dobrá zpráva? S Aspose.Cells můžete programově zalomit text v buňce, automaticky přizpůsobit sloupec s ohledem na zalomené řádky a poté **uložit soubor Excel** v jednom plynulém procesu.
@@ -196,8 +192,3 @@ Všechna tato témata přirozeně rozšiřují zde probírané koncepty a pomoho
 ---
 
 *Šťastné kódování! Pokud narazíte na nějaké problémy, zanechte komentář níže nebo mi napište na Twitteru @YourHandle. Udržujme ty tabulky přehledné a váš kód ještě přehlednější.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

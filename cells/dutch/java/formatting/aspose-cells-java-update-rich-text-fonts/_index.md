@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: Rich Text-cellen en lettertype-instellingen bijwerken
 
 ## Invoering
@@ -201,12 +194,3 @@ A5: Integreer het met Java-gebaseerde webapplicaties of gegevensverwerkingsscrip
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Probeer deze oplossing in uw volgende Java-project en ervaar zelf de kracht van Aspose.Cells!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία νέου βιβλίου εργασίας σε C# –
 url: /el/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Workbook σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **create new workbook** σε C# αλλά δεν ήσασταν σίγουροι ποια αντικείμενα να χρησιμοποιήσετε πρώτα; Δεν είστε μόνοι· πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αυτοματοποιούν αρχεία Excel. Σε αυτό το tutorial θα περάσουμε από τη δημιουργία ενός νέου workbook, την εισαγωγή ενός πίνακα, την ενεργοποίηση/απενεργοποίηση του auto‑filter, και τέλος **save workbook as xlsx**—όλα με σαφή, εκτελέσιμο κώδικα.
@@ -196,8 +192,3 @@ public class WorkbookDemo
 - **Read existing workbooks** – αντικαταστήστε το `new Workbook()` με `new Workbook("ExistingFile.xlsx")` για να τροποποιήσετε υπάρχοντα αρχεία εν κινήσει.
 
 Μη διστάσετε να πειραματιστείτε με αυτές τις ιδέες και να αφήσετε ένα σχόλιο αν κάτι δεν είναι σαφές. Καλή προγραμματιστική και καλή διασκέδαση με την αυτοματοποίηση του Excel σε C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

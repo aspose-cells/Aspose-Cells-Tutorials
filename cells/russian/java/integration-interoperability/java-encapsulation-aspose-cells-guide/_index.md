@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация инкапсулированных объектов данных в Java с помощью Aspose.Cells
 
 ## Введение
@@ -219,11 +212,3 @@ class DataObject {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Не стесняйтесь изучать эти ресурсы для получения дополнительной информации и поддержки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

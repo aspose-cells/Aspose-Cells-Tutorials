@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lấy phiên bản Aspose.Cells trong Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -148,12 +141,3 @@ Bây giờ bạn đã biết cách kiểm tra phiên bản thư viện Aspose.Ce
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Để biết thêm thông tin và hỗ trợ, đừng ngần ngại liên hệ qua diễn đàn hỗ trợ hoặc khám phá thêm tài liệu có sẵn trên trang web của Aspose. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

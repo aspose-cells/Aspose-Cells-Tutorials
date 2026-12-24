@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Hücrelerinde Metni Yatay Olarak Hizalama
 
 ## giriiş
@@ -96,11 +90,3 @@ Kesinlikle! Aspose.Cells, yazı tipleri, renkler, kenarlıklar ve daha fazlası 
 Aspose.Cells, XLS, XLSX ve daha fazlası dahil olmak üzere çok çeşitli Excel formatlarını destekler.
 ### Aspose.Cells için desteği nereden alabilirim?
 Yardımı şu adreste bulabilirsiniz: [Aspose.Cells destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

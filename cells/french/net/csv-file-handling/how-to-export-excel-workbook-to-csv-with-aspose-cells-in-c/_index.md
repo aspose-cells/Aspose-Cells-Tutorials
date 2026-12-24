@@ -47,10 +47,6 @@ title: Comment exporter un classeur Excel au format CSV avec Aspose.Cells en C#
 url: /fr/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter un classeur Excel au format CSV avec Aspose.Cells en C#
 
 Si vous devez **exporter un classeur Excel au format CSV**, ce guide vous montre comment le faire avec Aspose.Cells en C#. Vous verrez également comment **convertir un fichier xlsx en CSV** tout en contrôlant les séparateurs décimaux et les chiffres significatifs.
@@ -319,8 +315,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Exporter Excel en CSV avec des lignes vides en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Convertir Excel en CSV avec Aspose.Cells .NET : Guide complet](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Enregistrer le classeur au format CSV en C# – Exporter Excel en CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

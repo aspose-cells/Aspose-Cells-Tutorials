@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide de création et d'enregistrement de classeurs Excel avec Aspose.Cells en Java
 ## Introduction
 La gestion programmatique de fichiers Excel peut s'avérer complexe, notamment lorsqu'il s'agit de manipuler des données complexes. La bibliothèque Aspose.Cells simplifie considérablement ces opérations pour les développeurs Java. Que vous automatisiez des rapports ou traitiez de grands ensembles de données, la maîtrise d'Aspose.Cells améliorera votre productivité.
@@ -134,11 +127,3 @@ Les prochaines étapes pourraient impliquer l’intégration de ces fonctionnali
 - [Essai gratuit](https://releases.aspose.com/cells/java/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

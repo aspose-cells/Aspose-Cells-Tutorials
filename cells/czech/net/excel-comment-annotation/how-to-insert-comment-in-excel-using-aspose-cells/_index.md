@@ -52,10 +52,6 @@ title: Jak vložit komentář do Excelu pomocí Aspose.Cells
 url: /cs/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit komentář v Excelu pomocí Aspose.Cells
 
 Už jste se někdy zamýšleli **jak vložit komentář** do listu Excelu, aniž byste soubor otevírali ručně? Nejste v tom sami. Mnoho vývojářů potřebuje generovat Excel z šablonových souborů, přidávat anotace a výsledek doručovat koncovým uživatelům – vše v kódu. V tomto tutoriálu projdeme praktickým příkladem, který nejen ukazuje **jak vložit komentář**, ale také demonstruje, jak generovat Excel ze šablony, vytvořit šablonu sešitu Excel a naplnit data šablony pomocí Aspose.Cells smart markers.
@@ -271,8 +267,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

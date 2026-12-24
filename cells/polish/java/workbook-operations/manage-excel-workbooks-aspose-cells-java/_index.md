@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zarządzaj skoroszytami i fragmentatorami programu Excel za pomocą Aspose.Cells dla języka Java
 ## Wstęp
 Czy jesteś zmęczony ręcznym zarządzaniem złożonymi skoroszytami programu Excel wypełnionymi fragmentatorami? Niezależnie od tego, czy jesteś analitykiem danych, profesjonalistą biznesowym czy programistą, automatyzacja tych zadań może zaoszczędzić Ci niezliczone godziny. Ten kompleksowy przewodnik pokaże Ci, jak używać potężnej biblioteki Aspose.Cells for Java do programowego zarządzania plikami programu Excel.
@@ -185,11 +178,3 @@ Następne kroki: Wdróż mały projekt wykorzystujący te funkcjonalności, aby 
    - Narzędzie do filtrowania danych umożliwia interaktywne filtrowanie danych i ich wizualizację w tabelach przestawnych.
 3. **Czy mogę używać Aspose.Cells bez licencji?**
    - Tak, ale z ograniczeniami. Rozważ złożenie wniosku o tymczasową lub stałą licencję na pełne funkcje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

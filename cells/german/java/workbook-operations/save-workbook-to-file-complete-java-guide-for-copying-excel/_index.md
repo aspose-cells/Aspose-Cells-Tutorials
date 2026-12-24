@@ -32,10 +32,6 @@ title: Arbeitsmappe in Datei speichern – Vollständiger Java-Leitfaden zum Kop
 url: /de/java/workbook-operations/save-workbook-to-file-complete-java-guide-for-copying-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe in Datei speichern – Vollständiger Java‑Leitfaden zum Kopieren von Excel‑Bereichen
 
 Haben Sie sich jemals gefragt, wie man **save workbook to file** nach dem Verschieben von Daten in Excel mit Java **speichert**? Sie sind nicht der Einzige – Entwickler müssen ständig Arbeitsblätter duplizieren, Pivot‑Tabellen verschieben oder einfach einen Zellblock von einer Datei in eine andere ziehen.  
@@ -233,8 +229,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Meistern der Excel‑Dateimanipulation mit Aspose.Cells für Java | Workbook‑Operations‑Leitfaden](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Wie man einen benannten Bereich mit Arbeitsmappen‑Scope in Aspose.Cells Java für verbessertes Excel‑Datenmanagement implementiert](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Arbeitsblatt von einer Arbeitsmappe in eine andere kopieren mit Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan távolítsunk el ablaktáblákat az Excelben az Aspose.Cells for .NET használatával (C# útmutató)
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Az útmutató követésével megtanultad, hogyan távolíthatsz el ablaktáblák
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells for .NET képességeinek kihasználásával új magasságokba emelheted az Excel fájlok kezelését. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

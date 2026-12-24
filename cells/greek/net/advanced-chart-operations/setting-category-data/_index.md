@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός δεδομένων κατηγορίας
 
 ## Εισαγωγή
@@ -190,11 +184,3 @@ Console.WriteLine("SettingCategoryData executed successfully.");
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.Cells;
 Μπορείτε να εξερευνήσετε περισσότερα παραδείγματα και λεπτομερή τεκμηρίωση στο [Σελίδα τεκμηρίωσης Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

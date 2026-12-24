@@ -69,10 +69,6 @@ url: /ko/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Cells를 사용한 차트 사용자 정의 마스터하기: 데이터 레이블 모양 수정
 
 ## 소개
@@ -229,8 +225,6 @@ A: `ws.getCharts()`를 반복하고 각 차트의 시리즈 컬렉션에 동일�
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -251,11 +245,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Aspose.Cells Java를 사용한 Excel 차트 데이터 레이블 수정](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 차트 레이블 크기 조정 방법](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Aspose Cells for Java로 Excel 차트에 레이블 추가](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

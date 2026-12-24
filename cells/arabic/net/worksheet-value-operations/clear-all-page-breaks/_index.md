@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مسح جميع فواصل الصفحات من ورقة العمل باستخدام Aspose.Cells
 
 ## مقدمة
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "ClearAllPageBreaks_out.xls");
 بالتأكيد! يتيح لك Aspose.Cells إضافة فواصل الصفحات عند الحاجة باستخدام طرق مثل `AddHorizontalPageBreak` و `AddVerticalPageBreak`.
 ### هل يدعم Aspose.Cells تغييرات التنسيق الأخرى؟  
 نعم، يوفر Aspose.Cells واجهة برمجة تطبيقات قوية للتعامل مع ملفات Excel، بما في ذلك التصميم والتنسيق والعمل مع الصيغ المعقدة.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

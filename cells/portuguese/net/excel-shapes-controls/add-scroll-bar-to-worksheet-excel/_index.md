@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar barra de rolagem à planilha no Excel
 
 ## Introdução
@@ -147,11 +141,3 @@ Você pode usar métodos semelhantes aos mostrados para a barra de rolagem. Bast
 O Aspose.Cells oferece suporte principalmente a linguagens .NET, incluindo C# e VB.NET.
 ### Onde posso encontrar ajuda se tiver problemas?
 Você pode procurar ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9) para quaisquer dúvidas ou preocupações que você tenha.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

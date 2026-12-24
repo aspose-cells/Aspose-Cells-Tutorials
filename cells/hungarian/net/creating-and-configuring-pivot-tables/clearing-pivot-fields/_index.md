@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot mezők programozott törlése .NET-ben
 
 ## Bevezetés
@@ -156,11 +150,3 @@ Különböző Excel formátumokkal dolgozhatsz, például XLS, XLSX, CSV és mé
 
 ### Van közösség, ahol segítséget lehet kérni az Aspose.Cells-szel kapcsolatban?
 Abszolút! Az Aspose közösségi támogatás megtalálható. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

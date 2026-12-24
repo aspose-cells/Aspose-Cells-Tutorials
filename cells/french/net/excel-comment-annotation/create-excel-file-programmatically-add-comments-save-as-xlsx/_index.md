@@ -25,10 +25,6 @@ title: Créer un fichier Excel par programmation – Ajouter des commentaires et
 url: /fr/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un fichier Excel programmatique – Guide complet
 
 Vous avez déjà eu besoin de **create Excel file programmatically** mais vous ne saviez pas par où commencer ? Peut-être avez‑vous fixé une feuille vierge en vous demandant, *« Comment insérer un commentaire dans B2 sans ouvrir Excel ? »* Vous n’êtes pas seul. Dans ce tutoriel, nous parcourrons les étapes exactes pour générer un fichier `.xlsx`, ajouter un commentaire à une cellule à l’aide de Smart Markers, puis enregistrer le résultat sur le disque.
@@ -190,8 +186,3 @@ Maintenant que vous savez comment **create excel file programmatically**, vous p
 Nous venons de parcourir tout le cycle de vie de **creating an Excel file programmatically**, depuis le chargement d’un modèle, **adding a comment to a cell**, l’utilisation des **Smart Markers**, jusqu’à **saving the workbook as XLSX**. Le code est court, les concepts sont clairs, et vous pouvez l’adapter à n’importe quel scénario d’automatisation — qu’il s’agisse de rapports QA, de résumés financiers ou de tableaux de bord quotidiens.
 
 Essayez‑le, modifiez le texte du commentaire, testez une collection de marqueurs, et voyez à quel point il est rapide de générer des fichiers Excel soignés sans jamais ouvrir l’interface. Si vous rencontrez un problème, laissez un commentaire ci‑dessous ; bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

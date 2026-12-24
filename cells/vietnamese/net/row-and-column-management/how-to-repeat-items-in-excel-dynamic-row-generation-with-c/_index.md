@@ -22,10 +22,6 @@ title: Cách Lặp Lại Các Mục Trong Excel – Tạo Dòng Động Bằng C
 url: /vi/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lặp Lại Các Mục trong Excel – Tạo Dòng Động với C#
 
 Bạn đã bao giờ tự hỏi **cách lặp lại các mục trong Excel** mà không cần sao chép dòng thủ công chưa? Có thể bạn có một danh sách đơn hàng, mỗi đơn hàng có nhiều mục, và bạn cần một bảng tính gọn gàng tự mở rộng tự động. Trong hướng dẫn này, bạn sẽ thấy chính xác điều đó: chúng ta sẽ tạo các dòng Excel một cách động và **populate an Excel template C#** bằng tính năng Smart Marker mạnh mẽ của Aspose.Cells.
@@ -231,8 +227,3 @@ Tiếp theo? Hãy thử thêm tổng cộng, định dạng có điều kiện, 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy cho nó một ngôi sao trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới. Chúc lập trình vui vẻ, và tận hưởng sức mạnh của việc tạo Excel tự động!
 
 ![Ảnh chụp màn hình các dòng Excel đã tạo hiển thị cách lặp lại các mục trong Excel](/images/repeat-items-excel.png "cách lặp lại các mục trong Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

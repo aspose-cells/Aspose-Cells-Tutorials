@@ -43,10 +43,6 @@ title: 在 C# 中寫陣列公式 – 完整程式設計指南
 url: /zh-hant/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中寫入陣列公式 – 完整程式指南
 
 是否曾需要 **在 C# 中寫入陣列公式**，卻不確定如何讓 Excel 輸出整齊的列表？你並不孤單。許多開發者在嘗試 *產生 Excel 陣列* 結果而不開啟 UI 時，常會卡住。本文將一步步示範一個簡潔、端對端的範例，說明如何 **寫入陣列公式**、**計算 Excel 儲存格**，以及 **將列表換列** 成 **2 欄陣列**，讓你可以儲存並檢視。
@@ -222,8 +218,3 @@ range.Calculate();
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

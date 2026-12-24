@@ -24,10 +24,6 @@ title: Как экспортировать CSV с помощью Java – за�
 url: /ru/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать CSV с помощью Java – установить значимые цифры и экспортировать диапазон в CSV
 
 Когда‑нибудь задавались вопросом **как экспортировать csv** из Java‑рабочей книги без потери числовой точности? Возможно, вы пробовали быстро вызвать `toString()` и получили кучу ошибок округления. Это распространённая проблема, особенно когда нужно **установить значимые цифры** для финансовых данных или научных результатов.  
@@ -261,8 +257,3 @@ Parsed Japanese date: 2021-04-01T00:00:00
 
 - **Что делать, если мой лист использует другую локаль для чисел?**  
   Установите `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` перед экспортом; это переключит
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

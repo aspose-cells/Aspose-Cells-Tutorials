@@ -30,10 +30,6 @@ title: Set Number of Threads for Multi‑Threaded Excel Calculation in Python
 url: /python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Number of Threads for Multi‑Threaded Excel Calculation in Python
 
 Ever wondered how to **set number of threads** so your Excel formulas crunch faster? You're not the only one—many data‑engineers hit a wall when large workbooks stall the CPU. The good news? With just a few lines of Python you can **enable multi‑threaded calculation** and **increase Excel calculation speed** dramatically.
@@ -236,17 +232,10 @@ Your exact numbers will vary, but you should notice a clear reduction in calcula
 
 We’ve just **set number of threads** for a Python‑driven Excel workflow, **enabled multi‑threaded calculation**, and shown how that can **increase Excel calculation speed**. By loading
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

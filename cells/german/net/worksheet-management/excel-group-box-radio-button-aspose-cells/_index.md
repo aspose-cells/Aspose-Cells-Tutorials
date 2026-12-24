@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren von Gruppenfeld- und Optionsfeld-Steuerelementen in Excel mit Aspose.Cells für .NET
 
 Das Erstellen interaktiver Formulare in Excel steigert die Effizienz der Dateneingabe erheblich, indem es strukturierte Benutzereingaben ermöglicht. Mit Aspose.Cells für .NET können Sie Ihren Excel-Arbeitsblättern nahtlos Gruppenfelder und Optionsfelder hinzufügen. Diese umfassende Anleitung führt Sie mithilfe von C# durch den Prozess.
@@ -146,11 +139,3 @@ In dieser Anleitung erfahren Sie, wie Sie Ihre Excel-Arbeitsblätter mit Aspose.
 - [Kostenloser Testdownload](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

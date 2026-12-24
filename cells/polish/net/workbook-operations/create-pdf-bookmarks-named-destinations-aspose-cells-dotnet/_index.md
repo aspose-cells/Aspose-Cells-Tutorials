@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć zakładki PDF z nazwanymi miejscami docelowymi za pomocą Aspose.Cells .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -183,11 +176,3 @@ A5: Oczywiście! Możesz przechodzić przez katalogi i przetwarzać każdy plik,
 - **Zakup i bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego lub kup licencje na [Zakup Aspose](https://purchase.aspose.com/buy) I [Bezpłatne wersje próbne](https://releases.aspose.com/cells/net/).
 - **Wniosek o licencję tymczasową:** Uzyskaj tymczasowy dostęp do pełnych funkcji, składając wniosek o licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Forum wsparcia:** Zaangażuj się w społeczność lub poszukaj pomocy na [Fora Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /ar/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تخصيص المخططات في Java باستخدام Aspose.Cells: تعديل أشكال تسميات البيانات
 
 ## مقدمة
@@ -229,8 +225,6 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -251,11 +245,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [تعديل تسميات بيانات مخطط Excel باستخدام Aspose.Cells Java](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [كيفية تغيير حجم التسميات في مخططات Excel باستخدام Aspose.Cells لـ Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [إضافة تسميات إلى مخططات Excel باستخدام Aspose Cells لـ Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

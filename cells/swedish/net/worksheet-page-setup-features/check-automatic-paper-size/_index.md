@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollera om pappersstorleken för kalkylbladet är inställd på automatisk
 
 ## Introduktion
@@ -94,11 +88,3 @@ Du kan köpa en licens via deras köpsida [här](https://purchase.aspose.com/buy
 Du kan arbeta med olika Excel-format, inklusive XLS, XLSX, CSV och många andra.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan hitta supportforum och resurser [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

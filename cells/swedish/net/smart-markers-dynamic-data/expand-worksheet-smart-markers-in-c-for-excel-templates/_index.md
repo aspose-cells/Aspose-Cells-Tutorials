@@ -47,10 +47,6 @@ title: Expandera smartmarkörer i kalkylblad i C# för Excel‑mallar
 url: /sv/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Expandera kalkylbladssmartmarkörer i C# för Excel-mallar
 
 Om du behöver **expandera kalkylblads smart markers** i en C#-applikation, visar den här guiden exakt hur du gör det. Du kommer att lära dig att **loopa Excel‑ark** samlingar och **fylla Excel‑mall C#**-projekt utan att skriva manuella loopar eller cell‑för‑cell‑kod.
@@ -248,8 +244,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Automatisera Excel‑arbetsböcker med Aspose.Cells .NET: Använd smarta markörer för effektiv databehandling](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Skapa Excel‑mall med smarta markörer i C# – Komplett guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [Hur man skapar smart marker‑data och fyller Excel‑malldata](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

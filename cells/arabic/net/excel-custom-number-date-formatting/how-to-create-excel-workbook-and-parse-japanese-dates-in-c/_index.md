@@ -34,10 +34,6 @@ title: كيفية إنشاء مصنف Excel وتحليل التواريخ الي
 url: /ar/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel وتحليل تواريخ يابانية في C#
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel** من الصفر، يوضح لك هذا الدليل الخطوات بالضبط. ستتعلم **تعيين قيمة الخلية** بسلسلة تاريخ ياباني وفق العصر، **تطبيق تنسيق مخصص** يفهم العصر، وأخيرًا **قراءة خلية التاريخ** للحصول على كائن .NET `DateTime`. المثال الكامل يعمل مع أحدث نسخة من Aspose.Cells for .NET، لذا يمكنك نسخ‑لصق الشيفرة في أي مشروع C#.
@@ -194,8 +190,3 @@ class JapaneseDateExample
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 在 C# 中將 docx 轉換為 xps – 完整指南
 url: /zh-hant/net/xps-and-pdf-operations/convert-docx-to-xps-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 docx 轉換為 xps – 完整指南
 
 有沒有曾經需要 **convert docx to xps**，卻不確定要使用哪個 API 呼叫？你並不孤單——許多開發者在嘗試自動化報表產生或將 Word 檔案以固定版面格式存檔時，都會卡在這裡。好消息是，只要幾行 C# 程式碼加上正確的設定，就能將 Word 匯出為 XPS、在程式碼中載入 docx，並將文件儲存為 XPS，完全不需要外部工具。
@@ -189,8 +185,3 @@ namespace DocxToXpsDemo
 如果你已跟著操作完畢，現在應該已能熟練 **exporting Word to XPS**、**loading docx in code**，以及 **saving the document as XPS**，並將其套用於任何 .NET 應用程式。歡迎自行調整選項、嘗試批次處理，或結合其他 Aspose 函式庫打造端到端的文件工作流程。
 
 有任何問題或卡關，請在下方留言，我們會盡快回覆。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

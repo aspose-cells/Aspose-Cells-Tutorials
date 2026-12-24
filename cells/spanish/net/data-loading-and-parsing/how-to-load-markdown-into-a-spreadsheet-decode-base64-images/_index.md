@@ -22,10 +22,6 @@ title: Cómo cargar Markdown en una hoja de cálculo – Decodificar imágenes B
 url: /es/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo cargar Markdown en una hoja de cálculo – Decodificar imágenes Base64
 
 **Cómo cargar markdown en una hoja de cálculo** es un obstáculo común cuando necesitas convertir documentación en datos que pueden ser analizados, filtrados o compartidos con partes interesadas no técnicas. Si tu markdown contiene imágenes incrustadas que están almacenadas como cadenas Base64, querrás decodificar esas imágenes Base64 durante la importación para que el libro de trabajo muestre las imágenes reales en lugar de texto ilegible.
@@ -182,8 +178,3 @@ Ahora sabes **cómo cargar markdown** en una hoja de cálculo, **decodificar im�
 ¿Listo para el siguiente paso? Prueba agregar estilos personalizados a las hojas generadas, experimenta con diferentes niveles de encabezado o explora exportar el libro de trabajo a CSV para canalizaciones de datos posteriores. Los conceptos que acabas de dominar—cargar markdown, manejar imágenes Base64 y contar hojas de cálculo—son bloques de construcción para muchos escenarios de automatización.
 
 ¡Feliz codificación, y no dudes en dejar un comentario si encuentras algún obstáculo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

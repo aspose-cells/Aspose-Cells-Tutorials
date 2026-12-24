@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como remover painéis no Excel usando Aspose.Cells para .NET (guia em C#)
 
 ## Introdução
@@ -173,12 +166,3 @@ Seguindo este guia, você aprendeu a remover painéis de planilhas do Excel usan
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Ao aproveitar os recursos do Aspose.Cells para .NET, você pode elevar o processamento de arquivos do Excel a novos patamares. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

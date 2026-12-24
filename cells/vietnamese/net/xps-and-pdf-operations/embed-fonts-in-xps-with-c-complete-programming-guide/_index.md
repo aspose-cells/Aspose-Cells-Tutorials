@@ -30,10 +30,6 @@ title: Nhúng phông chữ vào XPS bằng C# – Hướng dẫn lập trình to
 url: /vi/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng phông chữ trong XPS bằng C# – Hướng dẫn lập trình toàn diện
 
 Bạn đã bao giờ cần **nhúng phông chữ trong XPS** nhưng không chắc phải bật cờ API nào chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi xuất PDF hoặc các tài liệu khác sang định dạng XPS. Tin tốt là gì? Chỉ với vài dòng C# và các tùy chọn phù hợp, bạn có thể gói các phông chữ vào trong tệp XPS và đảm bảo việc hiển thị nhất quán ở mọi nơi.
@@ -216,8 +212,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Xuất Excel sang XPS với Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Cách Trích xuất Phông chữ từ Tệp Excel bằng Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel thành PNG, TIFF, PDF với Phông chữ Tùy chỉnh trong .NET bằng Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 통합 문서 쓰기 보호 시 작성자 지정
 
 ## 소개
@@ -119,11 +113,3 @@ Aspose.Cells는 다음을 통해 구매할 수 있습니다. [구매 페이지](
 
 ### 지원이 필요하면 어떻게 해야 하나요?  
 질문과 문제 해결에 도움이 필요하면 Aspose 커뮤니티를 방문해 보세요. [지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

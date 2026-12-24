@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวิเคราะห์ข้อมูลสูตร Excel
-
 
 ## บทนำสู่ Aspose.Cells สำหรับ Java
 
@@ -117,11 +110,3 @@ Aspose.Cells สำหรับ Java สามารถจัดการไฟ�
 ### ฉันสามารถหาบทช่วยสอนและทรัพยากรเพิ่มเติมได้ที่ Aspose.Cells สำหรับ Java ได้จากที่ไหน
 
 คุณสามารถสำรวจบทช่วยสอนและเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ Java ได้ที่ [เอกสารอ้างอิง Java API ของ Aspose.Cells](https://reference-aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

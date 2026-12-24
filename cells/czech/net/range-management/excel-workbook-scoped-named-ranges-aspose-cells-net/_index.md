@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit pojmenované oblasti s vymezeným rozsahem sešitu v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -161,11 +154,3 @@ Pro další zkoumání zvažte integraci Aspose.Cells s dalšími knihovnami .NE
 - **Bezplatná zkušební verze**: [Dočasná licence](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Přihlaste se zde](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

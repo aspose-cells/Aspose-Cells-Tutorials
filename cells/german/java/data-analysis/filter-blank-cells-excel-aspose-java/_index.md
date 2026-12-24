@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So filtern Sie leere Zellen in Excel mit Aspose.Cells für Java: Eine vollständige Anleitung
 
 ## Einführung
@@ -192,12 +185,3 @@ Wir ermutigen Sie [Versuchen Sie, diese Lösung zu implementieren](https://relea
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung können Sie die Filterung leerer Zellen mithilfe von Aspose.Cells problemlos in Ihren Java-Anwendungen implementieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

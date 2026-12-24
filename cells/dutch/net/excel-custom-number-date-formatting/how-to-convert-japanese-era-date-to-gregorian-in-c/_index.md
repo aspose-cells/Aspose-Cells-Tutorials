@@ -53,10 +53,6 @@ title: Hoe Japanse jaartelling om te zetten naar de Gregoriaanse datum in C#
 url: /nl/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Japanse jaartelling om te zetten naar de Gregoriaanse kalender in C#
 
 Als je **Japanse jaartelling‑strings** wilt omzetten naar Gregoriaanse datums in C#, laat deze gids je precies zien hoe. Of je nu legacy‑data verwerkt, gebruikersinvoer leest of rapporten genereert, de Aspose.Cells‑bibliotheek maakt de conversie eenvoudig. Bovendien ontdek je de beste manier om **hoe je Japanse kalender**‑waarden te converteren bij het werken met spreadsheets.
@@ -224,17 +220,10 @@ Je weet nu hoe je **Japanse era‑strings** kunt omzetten naar standaard Gregori
 
 Veel programmeerplezier, en voel je vrij om het voorbeeld aan te passen aan je eigen data‑verwerkingsworkflows!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [How to create workbook and convert string to date in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

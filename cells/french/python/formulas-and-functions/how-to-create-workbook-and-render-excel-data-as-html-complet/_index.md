@@ -71,10 +71,6 @@ title: Comment créer un classeur et rendre les données Excel en HTML – Guide
 url: /fr/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur et rendre les données Excel en HTML – Guide complet
 
 Vous vous êtes déjà demandé **comment créer un classeur** de façon programmatique puis afficher cette feuille de calcul dans un navigateur sans un add‑in Excel lourd ? Vous n'êtes pas seul. De nombreux développeurs doivent *convertir Excel en HTML* à la volée, surtout lorsqu'ils construisent des tableaux de bord ou des portails de reporting. Dans ce tutoriel, nous allons parcourir la création d’un classeur, **remplir la feuille de calcul avec des données**, et enfin **afficher les données Excel** de façon adaptée au web en utilisant un rendu GridJs à chargement paresseux.
@@ -254,17 +250,10 @@ Essayez, cassez, puis améliorez. C’est la meilleure façon de maîtriser les 
 
 ![exemple de grille HTML après les étapes de création du classeur](excel_grid_example.png "Capture d’écran montrant la grille HTML rendue après les étapes de création du classeur")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

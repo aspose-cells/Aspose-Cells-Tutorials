@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: تحميل وتعديل مصنفات Excel
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة مصنفات Excel ومعالجتها بكفاءة أمرًا بالغ الأهمية. يُعلّمك هذا الدليل الشامل كيفية استخدام Aspose.Cells لـ Java لتحميل ملفات Excel والوصول إليها وتعديلها برمجيًا. سواءً كنت تُؤتمت التقارير أو تُدمج وظائف Excel في تطبيقات Java، فإن هذا البرنامج التعليمي يُزوّدك بالمهارات الأساسية.
@@ -187,12 +180,3 @@ license.setLicense("Aspose.Cells.lic");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ Java وقم بتغيير طريقة تفاعلك مع مصنفات Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

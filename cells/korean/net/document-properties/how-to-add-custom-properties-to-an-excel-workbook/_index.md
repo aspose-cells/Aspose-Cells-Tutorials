@@ -45,10 +45,6 @@ title: Excel 워크북에 사용자 정의 속성을 추가하는 방법
 url: /ko/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북에 사용자 정의 속성 추가하는 방법
 
 Excel 워크북에 **사용자 정의 속성**을 추가해야 하는 경우, 이 가이드는 Aspose.Cells for .NET을 사용하여 정확히 수행하는 방법을 보여줍니다. 또한 프로젝트 ID를 추가하고, 검토자 이름을 설정하며, 나중에 파일에서 **사용자 정의 속성**을 **읽는 방법**도 배울 수 있습니다.
@@ -271,8 +267,3 @@ namespace ExcelCustomPropertiesDemo
 - [Excel 워크북 만들기 – 사용자 정의 속성 추가 및 XLSB로 저장](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 사용자 정의 문서 속성에 액세스하는 방법](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [향상된 데이터 관리를 위한 Aspose.Cells .NET을 활용한 Excel 사용자 정의 속성 마스터](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

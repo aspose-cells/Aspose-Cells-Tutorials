@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter le facteur d'échelle dans la feuille de calcul
 
 ## Introduction
@@ -29,7 +23,6 @@ Avant de commencer, assurez-vous que les exigences suivantes sont couvertes :
 - Licence : Pour bénéficier de toutes les fonctionnalités, obtenez une [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/) ou envisagez d'acheter un [licence complète](https://purchase.aspose.com/buy).
 
 Assurez-vous d'avoir installé Aspose.Cells pour .NET. Une fois tout prêt, importons les espaces de noms nécessaires.
-
 
 ## Importer des packages
 
@@ -52,9 +45,7 @@ Chaque projet nécessite un emplacement pour stocker le fichier généré. Comme
 string dataDir = "Your Document Directory";
 ```
 
-
 Cette ligne initialise un chemin vers le dossier où le fichier de sortie sera enregistré. Remplacer `"Your Document Directory"` avec le chemin d'accès exact où vous souhaitez placer le fichier Excel. Simple, non ? Passons à l'étape suivante.
-
 
 ## Étape 2 : instancier l'objet classeur
 
@@ -65,9 +56,7 @@ Pour commencer à travailler avec des fichiers Excel, créez une instance du `Wo
 Workbook workbook = new Workbook();
 ```
 
-
 Ici, nous initialisons un nouveau `Workbook` Objet. Imaginez un classeur comme un fichier Excel complet pouvant contenir plusieurs feuilles de calcul. Pour l'instant, il est vide, mais prêt à être modifié.
-
 
 ## Étape 3 : Accéder à la première feuille de travail
 
@@ -78,9 +67,7 @@ Une fois le classeur configuré, accédons à sa première feuille. C'est là qu
 Worksheet worksheet = workbook.Worksheets[0];
 ```
 
-
 `Worksheets[0]` est utilisé ici pour obtenir la première feuille de calcul. Si vous êtes habitué à travailler avec Excel, imaginez qu'il s'agit simplement de sélectionner la première feuille de votre classeur. Nous simplifions les choses en travaillant avec la première feuille.
-
 
 ## Étape 4 : Définir le facteur d’échelle de la feuille de calcul
 
@@ -91,9 +78,7 @@ Passons maintenant à la partie principale du tutoriel : la configuration du fa
 worksheet.PageSetup.Zoom = 100;
 ```
 
-
 Dans cette ligne, nous appliquons un facteur d'échelle de 100 %, ce qui signifie que la feuille de calcul s'affichera à sa taille réelle. Vous pouvez modifier cette valeur selon vos besoins, par exemple à 50 pour une vue plus petite ou à 150 pour l'agrandir. Ceci est particulièrement utile pour ajuster les données sur une seule page ou pour les adapter à différents appareils.
-
 
 ## Étape 5 : Enregistrez le classeur avec le facteur d’échelle appliqué
 
@@ -104,9 +89,7 @@ Enfin, il est temps d'enregistrer le classeur. Une fois enregistré, votre feuil
 workbook.Save(dataDir + "ScalingFactor_out.xls");
 ```
 
-
 Ici, nous enregistrons le classeur avec le nom de fichier `ScalingFactor_out.xls`Ce fichier contiendra votre feuille de calcul avec le facteur d'échelle appliqué. Assurez-vous que le chemin spécifié (dans `dataDir`) est correct, vous ne rencontrerez donc aucun problème pour trouver le fichier.
-
 
 ## Conclusion
 
@@ -128,11 +111,3 @@ Définir un facteur d'échelle de 0 est invalide et générera probablement une 
 
 ### Ai-je besoin d’une licence pour utiliser la fonctionnalité de facteur d’échelle d’Aspose.Cells pour .NET ?  
 Vous pouvez l'essayer avec un [essai gratuit](https://releases.aspose.com/), mais pour une fonctionnalité complète, un [temporaire](https://purchase.aspose.com/temporary-license/) ou une licence payante est recommandée.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

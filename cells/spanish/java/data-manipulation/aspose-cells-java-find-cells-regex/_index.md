@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells en Java: Encontrar celdas mediante expresiones regulares
 
 ### Introducción
@@ -159,11 +152,3 @@ Para mayor exploración:
 - **Prueba gratuita:** Comience su prueba gratuita descargando desde [Pruebas gratuitas de Aspose](https://releases.aspose.com/cells/java/).
 - **Licencia temporal:** Solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo:** Únase al foro de la comunidad Aspose en [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

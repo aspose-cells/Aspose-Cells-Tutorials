@@ -52,10 +52,6 @@ title: Como usar WRAPCOLS para dividir uma linha em colunas no C#
 url: /pt/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar WRAPCOLS para dividir uma linha em colunas no C#
 
 Se você precisa **como usar WRAPCOLS** em um projeto C#, este guia mostra uma solução completa e executável. Você verá como dividir uma linha em colunas, automatizar uma pasta de trabalho do Excel, disparar o cálculo de fórmulas do Excel e, finalmente, salvar o arquivo Excel C# style.
@@ -238,17 +234,10 @@ Agora você sabe **como usar WRAPCOLS** em C# para **split row into columns**, c
 
 Sinta‑se à vontade para experimentar diferentes intervalos de origem e contagens de colunas — ajuste a fórmula, reexecute o cálculo e veja a pasta de trabalho atualizar instantaneamente. Feliz codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [como usar wrapcols em C# – Guia completo com Excel WRAPROWS & Recalcular Fórmulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Como usar WRAPCOLS – Guia completo para automação Excel em C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [Como usar WRAPCOLS em C# – Transformar um Array em Matriz no Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

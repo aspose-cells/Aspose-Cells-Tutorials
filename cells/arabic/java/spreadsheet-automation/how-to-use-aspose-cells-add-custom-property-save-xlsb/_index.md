@@ -34,10 +34,6 @@ title: 'كيفية استخدام Aspose.Cells: إضافة خاصية مخصصة
 url: /ar/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose.Cells – إضافة خاصية مخصصة وحفظ XLSB
 
 هل تساءلت يومًا **how to use Aspose.Cells** عن إضافة بعض البيانات الوصفية إلى جداولك ثم إرسالها كملف ثنائي مضغوط؟ لست وحدك. في العديد من سيناريوهات الشركات نحتاج إلى وضع علامة على دفتر العمل بمعرف مشروع، ثم تسليمه إلى نظام لاحق لا يفهم سوى تنسيق XLSB.  
@@ -226,8 +222,3 @@ ProjectId read from file: 12345
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

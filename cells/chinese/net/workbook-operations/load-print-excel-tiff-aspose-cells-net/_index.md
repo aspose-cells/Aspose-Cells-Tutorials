@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 将 Excel 工作簿加载并打印为 TIFF
 
 ## 介绍
@@ -180,12 +173,3 @@ catch (Exception ex)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 如果您还有其他问题或需要有关 Aspose.Cells for .NET 的帮助，请随时通过论坛联系！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

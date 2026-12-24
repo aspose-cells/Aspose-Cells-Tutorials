@@ -24,10 +24,6 @@ title: Wie man eine Arbeitsmappe erstellt und JSON in Excel einfügt
 url: /de/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsbuch erstellt und JSON in Excel einfügt
 
 Haben Sie sich jemals gefragt, **wie man ein Arbeitsbuch erstellt**, das bereits die benötigten Daten enthält, ohne Zeilen manuell zu kopieren und einzufügen? Vielleicht haben Sie eine JSON‑Payload von einem Webservice und möchten sie sofort in einem Excel‑Blatt sehen. In diesem Tutorial gehen wir genau darauf ein – **wie man ein Arbeitsbuch erstellt**, **json in excel laden**, **json in excel einfügen** und sogar SmartMarker‑Optionen anpassen, damit Arrays sich so verhalten, wie Sie es erwarten.
@@ -206,8 +202,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, JSON von einem Live‑R
 Haben Sie Fragen oder ein cooles Anwendungsbeispiel, das Sie teilen möchten? Hinterlassen Sie unten einen Kommentar, und wir halten die Unterhaltung am Laufen. Viel Spaß beim Coden!  
 
 ![Illustration zum Erstellen eines Arbeitsbuchs](workbook-json.png){alt="Beispiel zum Erstellen eines Arbeitsbuchs"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

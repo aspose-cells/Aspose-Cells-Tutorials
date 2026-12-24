@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové zadávání HTML CrossType ve výstupním HTML v .NET
 
 ## Zavedení
@@ -95,11 +89,3 @@ Aspose.Cells můžete nainstalovat pomocí Správce balíčků NuGet ve Visual S
 Komplexní dokumentaci naleznete na Aspose.Cells. [zde](https://reference.aspose.com/cells/net/).
 ### Co mám dělat, když se při ukládání HTML souboru setkám s chybou?  
 Ujistěte se, že cesty k adresářům jsou správné a že máte oprávnění k zápisu do výstupního adresáře. Pokud problém přetrvává, vyhledejte pomoc na fóru podpory Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: สร้างเวิร์กบุ๊ก Excel ด้วย C# – �
 url: /th/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ใน C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยต้องการ **create Excel workbook** ใน C# สำหรับเครื่องมือรายงาน แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อพยายามอัตโนมัติสเปรดชีต ข่าวดีคือด้วยไม่กี่บรรทัดของโค้ดคุณสามารถสร้าง workbook, ควบคุมการแสดงผลของตัวเลข, เขียนค่าลงในเซลล์, และบันทึกไฟล์ลงดิสก์ได้  
@@ -195,8 +191,3 @@ Open the file in Excel to see the rounded value in A1.
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองเปลี่ยนการพึ่งพา Aspose.Cells ไปเป็น EPPlus แล้วดูว่าต่างกันอย่างไร หรือทดลองปรับสไตล์ (ฟอนต์, สี) เพื่อทำให้สเปรดชีตที่สร้างดูพร้อมใช้งานในผลิตภัณฑ์ โลกของ **c# generate excel file** มีขนาดใหญ่และคุณเพิ่งก้าวแรกที่สำคัญที่สุด  
 
 ขอให้เขียนโค้ดอย่างสนุกสนาน และขอให้สเปรดชีตของคุณแม่นยำเสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

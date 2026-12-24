@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में वर्कशीट में टेक्स्टबॉक्स जोड़ें
 
 ## परिचय
@@ -158,11 +152,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 बिल्कुल! अगर आपको मदद की ज़रूरत है, तो यहाँ जाएँ [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सहायता के लिए.
 ### क्या मैं लाइसेंस के बिना Aspose.Cells का उपयोग कर सकता हूँ?
 हालाँकि आप निःशुल्क परीक्षण संस्करण का उपयोग कर सकते हैं, लेकिन पूर्ण कार्यक्षमता तक पहुँचने के लिए आपको लाइसेंस खरीदना होगा। मूल्य निर्धारण देखें [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

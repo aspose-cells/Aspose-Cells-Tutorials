@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Anwenden der Formatierung auf eine Excel-Zeile
 
 ## Einführung
@@ -123,12 +117,3 @@ Sie können mehrere Zeilen durchlaufen, indem Sie `for` Führen Sie eine Schleif
 Ja, ähnlich wie bei Zeilen können Sie auf Spalten zugreifen, indem Sie `Columns` Sammlung und wenden Sie Stile darauf an.
 ### Kann ich Aspose.Cells mit .NET Core-Anwendungen verwenden?  
 Ja, Aspose.Cells ist vollständig mit .NET Core kompatibel, sodass Sie es plattformübergreifend verwenden können.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

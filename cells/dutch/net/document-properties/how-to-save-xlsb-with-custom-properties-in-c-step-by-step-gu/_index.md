@@ -23,10 +23,6 @@ title: Hoe XLSB met aangepaste eigenschappen opslaan in C# – Stapsgewijze gids
 url: /nl/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe XLSB op te slaan met aangepaste eigenschappen in C# – Stapsgewijze handleiding
 
 Heb je je ooit afgevraagd **hoe je XLSB kunt opslaan** terwijl je extra metadata aan een werkblad toevoegt? Je bent niet de enige. In veel bedrijfsomgevingen heb je een binair Excel‑bestand nodig dat nog steeds je eigen sleutel/waarde‑paren bevat—denk aan een contract‑ID, een verwerkings‑vlag, of een versie‑tag.  
@@ -225,8 +221,3 @@ Vanaf hier kun je het volgende verkennen:
 Probeer die ideeën uit, en je wordt al snel de aangewezen persoon voor Excel‑automatisering in je team. Heb je vragen of een lastig scenario? Laat een reactie achter, en happy coding!  
 
 ![Hoe XLSB opslaan met aangepaste eigenschap](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

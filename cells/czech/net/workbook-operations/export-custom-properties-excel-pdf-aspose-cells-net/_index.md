@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat vlastní vlastnosti z Excelu do PDF pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -207,11 +200,3 @@ Jste připraveni posunout své dovednosti na další úroveň? Zkuste tyto techn
 - **Stáhnout**Přístup k Aspose.Cells z [Stránka s vydáními](https://releases.aspose.com/cells/net/)
 - **Nákup a zkušební verze**Získejte bezplatnou zkušební verzi nebo si zakupte licence prostřednictvím [Odkaz na nákup](https://purchase.aspose.com/buy)
 - **Podpora**Potřebujete pomoc? Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

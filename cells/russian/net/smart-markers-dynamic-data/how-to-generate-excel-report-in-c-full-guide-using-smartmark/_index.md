@@ -24,10 +24,6 @@ title: Как создать Excel‑отчет в C# – полное руко
 url: /ru/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Excel‑отчет в C# – Полное руководство с использованием SmartMarker
 
 Когда‑нибудь задумывались **как создать Excel‑отчет** в C# без написания бесконечного кода построчно по ячейкам? Вы не одиноки. Большинство разработчиков сталкиваются с проблемой, когда нужен отшлифованный многолистовый отчет, отражающий отношения мастер‑деталь — например, заказы и позиции — но они не хотят каждый раз изобретать велосипед.
@@ -256,8 +252,3 @@ smartMarkerOptions.EndTag = ">>";
 - Автоматизацию конвейеров **c# excel automation**, извлекающих данные из API или баз данных.
 
 Попробуйте, настройте шаблон и посмотрите, как быстро можно превратить сырые данные в отшлифованный Excel‑отчёт. Есть вопросы или интересный кейс? Оставьте комментарий ниже — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

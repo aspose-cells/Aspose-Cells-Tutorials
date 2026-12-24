@@ -23,10 +23,6 @@ title: C#에서 PDF 옵션 설정 방법 – Excel을 PDF로 완전하게 제어
 url: /ko/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 PDF 옵션 설정 방법 – Excel을 PDF로 내보내기
 
 C#에서 Excel 워크북을 내보낼 때 **PDF 설정 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 기본 PDF 출력은 괜찮아 보이지만, 규정 준수 검사에 통과하지 못하거나 서식 세부 사항을 놓치는 경우가 많습니다.  
@@ -274,8 +270,3 @@ A: `PdfSaveOptions`에서 `EnableMemoryOptimization = true`를 설정하고, 시
 - 전체 Excel 파일 폴더에 대한 배치 변환 자동화
 
 옵션을 자유롭게 실험해 보고, 어떤 변형이 가장 많은 시간을 절약했는지 댓글로 알려 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

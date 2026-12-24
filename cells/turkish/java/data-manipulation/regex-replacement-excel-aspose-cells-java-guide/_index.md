@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel'de Regex Değiştirme Nasıl Yapılır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -171,11 +164,3 @@ Excel otomasyon yeteneklerinizi daha da geliştirmek için Aspose.Cells'in veri 
 - Ücretsiz Deneme: [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/java/)
 - Geçici Lisans: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - Destek: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

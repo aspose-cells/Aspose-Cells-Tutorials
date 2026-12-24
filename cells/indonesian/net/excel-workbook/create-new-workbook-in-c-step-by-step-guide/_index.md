@@ -24,10 +24,6 @@ title: Buat Workbook Baru di C# – Panduan Langkah demi Langkah
 url: /id/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Baru di C# – Panduan Pemrograman Lengkap
 
 Pernah perlu **membuat workbook baru** di C# tetapi tidak yakin objek mana yang harus disentuh pertama kali? Anda tidak sendirian; banyak pengembang mengalami kebuntuan saat mengotomatisasi file Excel. Dalam tutorial ini kita akan melangkah melalui pembuatan workbook baru, menyisipkan tabel, mengaktifkan auto‑filter, dan akhirnya **menyimpan workbook sebagai xlsx**—semua dengan kode yang jelas dan dapat dijalankan.
@@ -198,8 +194,3 @@ Kami memulai dengan **membuat workbook baru**, kemudian mempelajari **cara menam
 - **Membaca workbook yang sudah ada** – ganti `new Workbook()` dengan `new Workbook("ExistingFile.xlsx")` untuk memodifikasi file yang sudah ada secara langsung.
 
 Silakan bereksperimen dengan ide‑ide ini, dan jangan ragu meninggalkan komentar jika ada yang belum jelas. Selamat coding, dan nikmati mengotomatisasi Excel dengan C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

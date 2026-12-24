@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの小計と計算
 
 ## 導入
@@ -34,11 +28,3 @@ Excelファイルの操作は、特に合計計算や詳細な操作を行うと
 この簡単なステップバイステップのチュートリアルで、Aspose.Cells for .NET を使用して Excel で小計を作成する方法を学習します。
 ### [Excelで前例をトレースする](./tracing-precedents-in-excel/)
 Aspose.Cells for .NET を使って、Excel で前例をトレースする方法を学びましょう。ステップバイステップのコードチュートリアルで、スプレッドシートのスキルを向上しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

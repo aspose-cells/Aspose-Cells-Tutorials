@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して Java で Excel セルの結合を解除する: ステップバイステップ ガイド
 
 ## 導入
@@ -172,11 +165,3 @@ Aspose.Cells for Javaを使ってセルを結合解除する手順をマスタ�
 - **無料トライアル:** 試用版で実験を始めてください [Aspose 無料トライアル](https://releases。aspose.com/cells/java/).
 - **一時ライセンス:** 延長テストの申請は、 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート：** コミュニティに参加して助けを得るには [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

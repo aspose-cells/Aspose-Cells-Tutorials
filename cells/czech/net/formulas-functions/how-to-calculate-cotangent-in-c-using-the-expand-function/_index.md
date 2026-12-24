@@ -65,10 +65,6 @@ title: Jak vypočítat kotangens v C# pomocí funkce EXPAND
 url: /cs/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat kotangens v C# pomocí funkce EXPAND
 
 Pokud potřebujete **how to calculate cotangent** v souboru .xlsx z C#, tento průvodce vám poskytne kompletní, připravené řešení. Uvidíte, jak **add formula to cell**, využít funkci **EXPAND** k vytvoření dynamických polí a nakonec **evaluate all formulas**, aby se sešit obsahoval vypočítané výsledky.
@@ -234,7 +230,6 @@ Další kroky, které můžete prozkoumat:
 
 Neváhejte experimentovat s dalšími matematickými funkcemi (`SIN`, `COS`, `TAN`, `COT`) a kombinovat je s `EXPAND` pro vytvoření výkonných kalkulaček řízených tabulkami přímo z C#. Šťastné programování
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -242,8 +237,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vypočítat kotangens v Excelu s C# – krok za krokem průvodce](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [Jak vyhodnotit vzorce v C# – kompletní průvodce Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [Jak rozšířit pole v C# s Aspose.Cells – krok za krokem průvodce](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

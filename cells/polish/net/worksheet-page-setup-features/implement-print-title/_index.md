@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie tytułu wydruku w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -79,11 +73,3 @@ Możesz sprawdzić dokumentację [Tutaj](https://reference.aspose.com/cells/net/
 Można go pobrać z [ten link](https://releases.aspose.com/cells/net/).
 ### Czy istnieje sposób na uzyskanie wsparcia dla Aspose.Cells?
 Tak, w celu uzyskania pomocy możesz odwiedzić stronę [Forum Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exibir ou ocultar barras de rolagem na planilha
 
 ## Introdução
@@ -95,11 +89,3 @@ Embora o Aspose.Cells ofereça um teste gratuito, para desbloquear todos os recu
 A biblioteca oferece suporte a uma ampla variedade de recursos, como leitura, escrita, formatação de planilhas e execução de cálculos complexos.
 ### Onde posso encontrar mais documentação?  
 Você pode encontrar documentação abrangente sobre todos os recursos e funcionalidades do Aspose.Cells [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

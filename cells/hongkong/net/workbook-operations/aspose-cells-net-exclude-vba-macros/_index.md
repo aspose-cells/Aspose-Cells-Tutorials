@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 無需 VBA 巨集即可載入 Excel 檔案 |工作簿操作指南
 
 ## 介紹
@@ -169,12 +162,3 @@ Aspose.Cells for .NET可以整合到各種場景：
 - **免費試用和臨時許可證：** [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 
 與社區互動並透過 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 如有任何問題或分享您的經驗。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

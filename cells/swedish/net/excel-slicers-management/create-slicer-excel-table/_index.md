@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa utskärare för Excel-tabell i Aspose.Cells .NET
 
 ## Introduktion
@@ -106,11 +100,3 @@ Aspose.Cells erbjuder en gratis provperiod, men du måste köpa en licens för f
   
 ### Hur kan jag söka support för Aspose.Cells?
 Du kan få hjälp via deras dedikerade supportforum [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

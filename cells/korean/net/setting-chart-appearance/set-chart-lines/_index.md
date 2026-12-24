@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 선 설정
 
 ## 소개
@@ -203,11 +197,3 @@ Aspose.Cells for .NET은 .NET 애플리케이션에서 Excel 스프레드시트�
 
 ### Aspose.Cells에 대한 임시 라이선스를 받으려면 어떻게 해야 하나요?  
 당신은 신청할 수 있습니다 [임시 면허](https://purchase.aspose.com/temporary-license/) Aspose 웹사이트를 통해서.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

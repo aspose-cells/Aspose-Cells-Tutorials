@@ -32,10 +32,6 @@ title: Excel-Arbeitsmappe speichern und benannten Bereich hinzufügen – Vollst
 url: /de/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe speichern und benannten Bereich hinzufügen – Vollständige C#‑Anleitung
 
 Haben Sie schon einmal **eine Excel‑Arbeitsmappe speichern** müssen, nachdem Sie ein paar benutzerdefinierte Namen im Blatt verteilt haben? Sie sind nicht allein. In vielen Reporting‑Tools oder datengetriebenen Apps erstellen wir einen benannten Bereich, verweisen darauf in Formeln und speichern schließlich die Änderungen zurück auf die Festplatte.  
@@ -204,17 +200,10 @@ Probieren Sie es aus, passen Sie die Referenz an oder verwenden Sie den Namen in
 
 *Bereit, Ihre Excel‑Reports zu automatisieren? Hinterlassen Sie einen Kommentar, teilen Sie Ihre Anpassungen oder forken Sie das Repo auf GitHub. Viel Spaß beim Coden!*
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit schrittweisen Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

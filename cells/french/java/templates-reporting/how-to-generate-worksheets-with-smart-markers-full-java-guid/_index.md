@@ -53,10 +53,6 @@ title: Comment générer des feuilles de calcul avec les Smart Markers – Guide
 url: /fr/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment générer des feuilles de calcul avec les Smart Markers – Guide complet Java
 
 Vous vous êtes déjà demandé **comment générer des feuilles de calcul** automatiquement à partir d'un seul modèle Excel ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'une feuille distincte pour chaque élément d'une liste — pensez aux rapports d'employés, aux relevés mensuels ou aux catalogues de produits. Bonne nouvelle ? Les Smart Markers vous permettent de le faire en quelques lignes de code.
@@ -218,8 +214,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Comment ajouter des feuilles de calcul dans Excel en utilisant Aspose.Cells for Java : Guide complet](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Comment convertir Excel en PDF en Java avec Aspose.Cells : Guide étape par étape](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

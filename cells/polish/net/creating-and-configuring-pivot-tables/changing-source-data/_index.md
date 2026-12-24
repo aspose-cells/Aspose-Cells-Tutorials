@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmiana danych źródłowych tabeli przestawnej programowo w .NET
 
 ## Wstęp
@@ -113,11 +107,3 @@ Nie! Aspose.Cells to samodzielna biblioteka, co oznacza, że nie potrzebujesz za
 Aspose.Cells oferuje bezpłatną wersję próbną, ale aby uzyskać pełną funkcjonalność, musisz kupić licencję. Szczegóły znajdziesz [Tutaj](https://purchase.aspose.com/buy).
 ### Gdzie mogę znaleźć więcej przykładów i pomoc?
 Aby uzyskać więcej przykładów i wsparcia, zapoznaj się z [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) i ich forum społecznościowe [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

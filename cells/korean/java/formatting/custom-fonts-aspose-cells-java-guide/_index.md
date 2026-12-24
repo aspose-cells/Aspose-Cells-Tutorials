@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells에서 사용자 정의 글꼴 구현: 일관된 통합 문서 렌더링 보장
 
 ## 소개
@@ -200,11 +193,3 @@ public class SaveWorkbookAsPDF {
 
 4. **Maven에서 Aspose.Cells를 업데이트하려면 어떻게 해야 하나요?**
    - 버전 번호를 변경하세요 `pom.xml` 파일을 최신 릴리스로 업데이트하고 종속성을 새로 고칩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

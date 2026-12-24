@@ -35,10 +35,6 @@ title: Excel-Arbeitsmappe erstellen und als PDF mit dynamischen Arrays speichern
 url: /de/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen und als PDF speichern mit dynamischen Arrays
 
 Wenn Sie programmgesteuert **Excel-Arbeitsmappe** erstellen und anschließend **Arbeitsmappe als PDF speichern** müssen, zeigt Ihnen dieser Leitfaden eine vollständige End‑to‑End‑Lösung in C#. Außerdem sehen Sie, wie Sie **dynamische Array‑Ergebnisse** mit der **EXPAND‑Funktion** ausgeben können, die moderne Methode zur Erzeugung von Arrays ohne VBA.  
@@ -214,8 +210,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsmappe erstellen und als PDF in ASP.NET mit Aspose.Cells speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Wie man eine Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Wie man eine Excel‑Arbeitsmappe als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

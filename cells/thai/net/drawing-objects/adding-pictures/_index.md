@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells
 บทช่วยสอนนี้สาธิตวิธีการใช้ Aspose.Cells สำหรับ .NET เพื่อสร้างไฟล์ Excel ใหม่ด้วยโปรแกรม คุณจะได้เรียนรู้การตรวจสอบการมีอยู่ของไดเรกทอรี การสร้างอินสแตนซ์ของวัตถุเวิร์กบุ๊ก การเพิ่มเวิร์กชีต การแทรกภาพลงในเซลล์ที่ระบุ และการบันทึกไฟล์ไปยังเส้นทางที่คุณต้องการ ทำตามสไนปเป็ตโค้ดง่ายๆ ที่ให้มาเพื่อเริ่มต้นปรับปรุงงานอัตโนมัติของ Excel ของคุณ
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/adding-pictures" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 1. ติดตั้ง Aspose.Cells: ตรวจสอบให้แน่ใจว่าคุณได้ติดตั้งไลบรารี Aspose.Cells แล้ว คุณสามารถทำได้โดยใช้ตัวจัดการแพ็กเกจ NuGet โดยรัน:
    ```
@@ -35,11 +24,3 @@
 หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).  
 สำหรับเอกสารประกอบทั้งหมด กรุณาเยี่ยมชม [เอกสาร Aspose.Cells สำหรับ .NET](https://docs-aspose.com/cells/net/).  
 หากต้องการสำรวจข้อมูลอ้างอิง API แบบเต็ม โปรดดู [เอกสารอ้างอิง API Aspose.Cells สำหรับ .NET](https://reference-aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

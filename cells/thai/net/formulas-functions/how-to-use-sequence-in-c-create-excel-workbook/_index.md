@@ -60,10 +60,6 @@ title: วิธีใช้ SEQUENCE ใน C# – สร้างสมุด�
 url: /th/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ SEQUENCE ใน C# – สร้าง Excel Workbook
 
 เคยสงสัย **วิธีใช้ SEQUENCE** เพื่อสร้างรายการตัวเลขในแผ่น Excel จาก C# ไหม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างแดชบอร์ดรายงาน, เติมข้อมูลให้กับ data‑grid, หรือแค่ต้องการวิธีเร็ว ๆ ในการสร้าง ID การเชี่ยวชาญเทคนิคนี้จะช่วยคุณหลีกเลี่ยงการเขียนลูป
@@ -254,8 +250,3 @@ for (int i = 0; i < 5; i++)
 - [วิธีสร้างและกำหนดค่า Excel Workbook ด้วย Aspose.Cells .NET: คู่มือขั้นตอน](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [วิธีสร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells for .NET: คู่มือครบวงจร](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [วิธีสร้างและจัดรูปแบบ Excel Workbook ด้วย Aspose.Cells for .NET (คู่มือ 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

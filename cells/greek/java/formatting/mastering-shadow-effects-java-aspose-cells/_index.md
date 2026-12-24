@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε εφέ σκιάς σε Java χρησιμοποιώντας το Aspose.Cells
 
 Βελτιώστε τα γραφήματα και τα σχήματα του Excel εφαρμόζοντας επαγγελματικά εφέ σκιάς χρησιμοποιώντας το Aspose.Cells για Java. Αυτός ο ολοκληρωμένος οδηγός σας καθοδηγεί στα βήματα που απαιτούνται για να μετατρέψετε τα δεδομένα σας σε συναρπαστικές οπτικές ιστορίες.
@@ -163,12 +156,3 @@ workbook.save(dataDir + "WorkingWithShadowEffect_out.xlsx");
 - **Φόρουμ Υποστήριξης**: Αλληλεπιδράστε με την κοινότητα στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αυτός ο οδηγός σάς δίνει τη δυνατότητα να βελτιώσετε δημιουργικά και αποτελεσματικά τα έγγραφά σας στο Excel χρησιμοποιώντας το Aspose.Cells για Java. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

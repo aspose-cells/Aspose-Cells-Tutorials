@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: 버전 확인 및 XML 맵 로드
 
 ## 소개
@@ -215,11 +208,3 @@ A2: 파일 경로가 정확하고 XML 스키마가 예상 형식과 일치하는
 
 **질문 3: 라이선스 없이도 Aspose.Cells를 프로덕션 환경에서 사용할 수 있나요?**
 A3: 프로덕션 환경에서 평가 제한을 제거하려면 임시 라이선스나 구매 라이선스가 필수입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

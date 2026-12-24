@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 匯出為 JSON
-
 
 在本教學中，我們將引導您完成使用 Aspose.Cells for Java 函式庫將 Excel 資料匯出為 JSON 格式的過程。本逐步指南將為您提供原始程式碼範例，幫助您輕鬆地將 Excel 檔案轉換為 JSON 資料。
 
@@ -78,11 +71,3 @@ workbook.save("output.json", jsonSaveOptions);
    是的，您可以從他們的網站下載 Aspose.Cells for Java 的試用版來評估其功能。
 
 歡迎隨意探索使用 Aspose.Cells for Java 的更多可能性，以增強您的資料處理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

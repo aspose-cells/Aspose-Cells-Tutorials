@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wiersz podsumowania poniżej za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -80,12 +74,3 @@ Oczywiście! Możesz grupować tyle wierszy, ile potrzebujesz. Wystarczy dostoso
 Obsługuje różne formaty, w tym XLSX, XLS, CSV i inne.
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?  
 Możesz odwiedzić [dokumentacja](https://reference.aspose.com/cells/net/) Aby uzyskać szczegółowe przewodniki i odniesienia do API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

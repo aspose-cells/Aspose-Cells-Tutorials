@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verschlüsseln und Entschlüsseln von ODS-Dateien mit Aspose.Cells für Java
 
 In der heutigen datengetriebenen Welt ist der Schutz sensibler Informationen von größter Bedeutung. Ob Finanzberichte oder persönliche Daten – der Schutz Ihrer Dateien ist entscheidend. Diese umfassende Anleitung führt Sie durch die Ver- und Entschlüsselung von ODS-Dateien mit Aspose.Cells für Java – einer robusten Bibliothek, die diese Aufgaben vereinfacht.
@@ -172,11 +165,3 @@ Sie haben nun gelernt, wie Sie ODS-Dateien mit Aspose.Cells für Java ver- und e
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um die Dateiverschlüsselung und -entschlüsselung in Ihren Java-Anwendungen mit Aspose.Cells zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

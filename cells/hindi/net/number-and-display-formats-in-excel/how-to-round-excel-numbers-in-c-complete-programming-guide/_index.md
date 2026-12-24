@@ -69,10 +69,6 @@ title: C# में Excel संख्याओं को कैसे राउ
 url: /hi/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel संख्याओं को गोल करने का तरीका – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको स्वचालित कार्यप्रवाह में **Excel संख्याओं को गोल करने** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। Aspose.Cells for .NET का उपयोग करके आप **C# में Excel वर्कबुक लोड** कर सकते हैं, **Excel के महत्वपूर्ण अंकों** की संख्या निर्धारित कर सकते हैं, और फिर **सटीकता के साथ Excel निर्यात** एक नई फ़ाइल में कर सकते हैं।
@@ -260,8 +256,3 @@ namespace ExcelRoundingDemo
 - [Aspose.Cells for .NET के साथ HTML को Excel में लोड करने का तरीका: एक सटीक गाइड](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक लोड करना और प्रिंटर आकार सेट करना](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET का उपयोग करके परिभाषित नामों के बिना Excel वर्कबुक लोड करना](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 자동화 마스터하기: Aspose.Cells for .NET을 사용하여 Excel 통합 문서에서 차트 및 도형 만들기
 
 ## 소개
@@ -171,12 +164,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 이제 Aspose.Cells for .NET을 사용하여 정교한 Excel 통합 문서를 만들 수 있습니다. 지금 바로 자동화 기능을 탐색하고 확장해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

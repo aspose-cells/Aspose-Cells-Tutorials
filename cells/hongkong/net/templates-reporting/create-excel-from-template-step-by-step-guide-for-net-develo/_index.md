@@ -23,10 +23,6 @@ title: 從範本建立 Excel – .NET 開發人員逐步指南
 url: /zh-hant/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從範本建立 Excel – 完整 .NET 教程
 
 曾經需要**從範本建立 Excel**，卻因為要同時處理 JSON 資料與工作表名稱而卡住嗎？你並不孤單。在許多報表專案中，範本負責版面配置，而 JSON 負載則提供實際的數值，讓兩者協同往往是一大難題。  
@@ -268,8 +264,3 @@ namespace ExcelTemplateDemo
 我們已說明如何**從範本建立 Excel**、**將 JSON 對映至 Excel**、**從 JSON 填充 Excel**、使用**dynamic worksheet naming excel**，以及最終**使用 JSON 產生 Excel**。程式碼已完整，說明也闡述了每行程式碼的*原因*，讓你具備堅實基礎以建構更大型的報表管線。
 
 有想實作的變化嗎？在下方留下評論，我們一起排除問題。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

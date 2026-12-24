@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hosszú műveletek kezelése Java-ban az Aspose.Cells InterruptMonitor segítségével
 
 ## Bevezetés
@@ -169,12 +162,3 @@ A5: Zökkenőmentesen integrálódik az API-ján keresztül, támogatva a gyakor
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy hatékonyan kezelj hosszú Java műveleteket az Aspose.Cells használatával. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir un format de papier personnalisé dans Aspose.Cells .NET pour le rendu PDF
 ## Introduction
 Vous rencontrez des difficultés avec les formats de papier par défaut lors du rendu de feuilles de calcul au format PDF avec les bibliothèques .NET ? Avec Aspose.Cells pour .NET, vous pouvez personnaliser les dimensions du papier pour répondre à des besoins spécifiques, professionnels ou d'impression. Ce tutoriel vous guide dans la définition d'un format de papier personnalisé pour le rendu des feuilles de calcul.
@@ -144,11 +137,3 @@ Prêt à essayer ? Commencez dès aujourd'hui à personnaliser vos paramètres 
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 Prenez le contrôle du rendu de vos documents avec Aspose.Cells et commencez à optimiser votre flux de travail dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

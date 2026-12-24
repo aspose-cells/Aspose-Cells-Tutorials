@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljunk egyéni részösszegeket Excelben az Aspose.Cells for .NET segítségével?
 
 ## Bevezetés
@@ -166,12 +159,3 @@ Ez az oktatóanyag azt vizsgálta, hogyan lehet egyéni részösszegeket megval�
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már képes leszel kihasználni az Aspose.Cells for .NET erejét testreszabott részösszegek létrehozásában és azon túl is. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

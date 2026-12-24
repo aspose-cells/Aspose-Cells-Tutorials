@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So speichern Sie eine Excel-Datei als Textdatei mit einem benutzerdefinierten Trennzeichen mithilfe von Aspose.Cells .NET
 
 ## Einführung
@@ -181,11 +174,3 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Starten Sie
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit Aspose.Cells für .NET können Sie Excel-Daten effizient verwalten und nahtlos in Ihre Anwendungen integrieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

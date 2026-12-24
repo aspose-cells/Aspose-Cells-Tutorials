@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Externe verbindingsgegevensbron specificeren in .NET
 
 ## Invoering
@@ -90,11 +84,3 @@ Absoluut! Je kunt hulp krijgen van de Aspose-community via hun [Ondersteuningsfo
 Jazeker! Aspose.Cells biedt functionaliteit voor het lezen, wijzigen en maken van draaitabellen en voor interactie met externe gegevensbronnen.
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells krijgen?  
 U kunt een aanvraag indienen voor een [tijdelijke licentie hier](https://purchase.aspose.com/temporary-license/) voor evaluatiedoeleinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

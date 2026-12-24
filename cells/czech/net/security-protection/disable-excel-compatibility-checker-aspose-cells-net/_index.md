@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zakázat kontrolu kompatibility s Excelem pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -175,12 +168,3 @@ A5: Zkontrolujte oprávnění adresáře, ujistěte se, že jsou zadány správn
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu ke zjednodušení správy souborů v Excelu s Aspose.Cells pro .NET ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw numer pierwszej strony arkusza kalkulacyjnego
 
 ## Wstęp
@@ -79,12 +73,3 @@ Tak, aby uzyskać pełną funkcjonalność w środowisku produkcyjnym, potrzebuj
 Tak, Aspose.Cells umożliwia kontrolowanie różnych właściwości arkusza kalkulacyjnego, takich jak nagłówki, stopki i marginesy.
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?  
 Aby uzyskać szczegółowe przewodniki i odniesienia do interfejsu API, odwiedź stronę [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

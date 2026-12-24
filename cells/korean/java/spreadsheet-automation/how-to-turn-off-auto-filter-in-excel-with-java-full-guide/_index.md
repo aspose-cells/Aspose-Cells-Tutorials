@@ -55,10 +55,6 @@ title: Java로 Excel 자동 필터 끄는 방법 – 전체 가이드
 url: /ko/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 자동 필터 끄기(Java 사용) – 전체 가이드
 
 Ever wondered **how to turn off auto filter** in an Excel workbook without opening the file manually? You're not the only one. In many automation pipelines we need to *remove auto filter excel* rows, clean up dropdown arrows, or simply ship a clean copy of a report. The good news? With a few lines of Java you can disable the filter on any table, and the result is a tidy spreadsheet ready for distribution.
@@ -222,8 +218,3 @@ A: 예. Aspose.Cells는 순수 Java 라이브러리이며 Excel 설치가 필요
 - [Aspose.Cells for Java를 사용하여 Excel에서 빈 셀 필터링하기: 완전 가이드](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북 로드 시 데이터를 효율적으로 필터링하는 방법](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Excel에서 자동 필터 새로 고침 후 숨겨진 행 인덱스 가져오기](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

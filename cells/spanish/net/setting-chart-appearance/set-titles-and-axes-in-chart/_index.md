@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer títulos y ejes en el gráfico
 
 ## Introducción
@@ -221,11 +215,3 @@ Puede encontrar documentación completa en [Página de referencia de Aspose.Cell
 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede obtener apoyo de la comunidad en [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

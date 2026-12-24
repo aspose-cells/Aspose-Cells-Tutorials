@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Yazdırma Özelliklerinde Ustalaşma
 
 ## giriiş
@@ -236,11 +229,3 @@ Bu yazdırma özellikleri özellikle şu gibi senaryolarda faydalıdır:
 4. **Eğitim Materyali**:Eğitim amaçlı anlaşılır basılı materyaller üretmek.
 
 Bu özelliklere hakim olarak Excel belgelerinizin sunumlarının kalitesini ve etkinliğini önemli ölçüde artırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

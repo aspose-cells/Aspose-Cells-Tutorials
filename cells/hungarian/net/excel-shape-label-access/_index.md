@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel alakzat- és címkehozzáférés
 
 ## Bevezetés
@@ -36,11 +30,3 @@ A mechanizmus egyszerű. A megfelelő kódrészletekkel megtanulhatod, hogyan v�
 Tanulja meg, hogyan férhet hozzá és módosíthatja az OLE objektumcímkéket Excelben az Aspose.Cells for .NET használatával. Egyszerű útmutató kódpéldákkal.
 ### [Az alakzat Smart Art-jának meghatározása Excelben](./determine-smart-art-shape-excel/)
 Tanuld meg egyszerűen ellenőrizni egy alakzat Smart Art-eségét az Excelben az Aspose.Cells for .NET segítségével ezzel a lépésről lépésre szóló útmutatóval. Tökéletes az Excel-feladatok automatizálásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

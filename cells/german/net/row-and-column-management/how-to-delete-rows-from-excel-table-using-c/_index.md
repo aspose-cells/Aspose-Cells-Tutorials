@@ -65,10 +65,6 @@ title: Wie man Zeilen aus einer Excel‑Tabelle mit C# löscht
 url: /de/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilen aus Excel‑Tabelle in C# löschen – vollständige Programmieranleitung
 
 Wenn Sie **Zeilen aus einer Excel‑Tabelle** in einer .xlsx‑Datei löschen müssen, zeigt Ihnen dieses Tutorial genau, wie Sie das mit C# erledigen. Sie sehen ein kompaktes, ausführbares Beispiel, das eine Excel‑Arbeitsmappe lädt, bestimmte Zeilen aus der ersten Tabelle entfernt und das Ergebnis speichert. Der Ansatz funktioniert mit der populären Aspose.Cells‑Bibliothek und kann an andere .NET‑Excel‑APIs angepasst werden.
@@ -271,8 +267,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Datei in C# laden – Zeilen löschen und bestimmte Zeilen entfernen](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [Einfügen und Löschen von Zeilen in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Leere Zeilen in Excel mit Aspose.Cells .NET für Datenbereinigung löschen](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

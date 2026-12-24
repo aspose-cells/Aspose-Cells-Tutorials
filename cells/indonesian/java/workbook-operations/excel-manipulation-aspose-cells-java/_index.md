@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memuat dan Mengulangi Baris Excel dengan Aspose.Cells di Java
 
 ## Bevezetés
@@ -172,12 +165,3 @@ Anda telah berhasil mempelajari cara memuat dan mengulang baris dalam file Excel
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan menjelajahi sumber daya ini, Anda dapat memperdalam pemahaman Anda tentang Aspose.Cells dan kemampuannya. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: C# を使用して Excel ファイルに複数のシートを作成する
 url: /ja/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Excel ファイルに複数のシートを作成する方法
 
 C# から Excel ブックに **複数のシートを作成** したい場合、このチュートリアルはすぐに実行できるソリューションを提供します。ガイドの最後までに、マスターシートを生成し、スマートマーカーで詳細シートを作成し、**XLSX** ファイルとして保存するプログラムが完成します。また、**重複シート名** を安全に処理します。
@@ -245,8 +241,3 @@ namespace ExcelMultipleSheetsDemo
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

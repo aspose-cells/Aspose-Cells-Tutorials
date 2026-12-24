@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel adatkezelés elsajátítása az Aspose.Cells .NET segítségével: Átfogó útmutató fejlesztőknek és elemzőknek
 
 ## Bevezetés
@@ -156,11 +149,3 @@ A3: Igen, több platformon is elérhető, beleértve a Java, C++, Python stb. ve
 - **Támogatás**Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
 
 Kezdje el utazását még ma az Aspose.Cells-szel, és alakítsa át az Excel-adatok kezelését a .NET alkalmazásokban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

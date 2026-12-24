@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการไฟล์ Excel ด้วย Aspose.Cells .NET: การสร้างสตรีมและการแทรกแถว
 
 ในโลกปัจจุบันที่ขับเคลื่อนด้วยข้อมูล การจัดการไฟล์ Excel ด้วยโปรแกรมเป็นงานทั่วไปที่นักพัฒนาจำนวนมากพบเจอ ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติหรือผสานระบบ การจัดการเอกสาร Excel อย่างมีประสิทธิภาพอาจเป็นเรื่องท้าทายหากไม่มีเครื่องมือที่เหมาะสม บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ประโยชน์จากไลบรารี Aspose.Cells for .NET ที่ทรงพลังเพื่อสร้างสตรีมไฟล์และแทรกแถวด้วยตัวเลือกการจัดรูปแบบในไฟล์ Excel
@@ -208,12 +201,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/InsertingARowWithFormatting.out.xls");
 - **การซื้อและทดลองใช้**:เข้าถึงตัวเลือกการออกใบอนุญาตที่แตกต่างกันผ่านทาง [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ทดลองใช้งานฟรี](https://releases-aspose.com/cells/net/).
 
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9). สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

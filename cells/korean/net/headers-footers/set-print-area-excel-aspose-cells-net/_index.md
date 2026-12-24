@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 인쇄 영역을 설정하는 방법
 
 ## 소개
@@ -153,11 +146,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 .NET용 Aspose.Cells를 활용하면 Excel 통합 문서의 인쇄 영역을 효율적으로 관리하고 문서 처리 워크플로를 개선할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

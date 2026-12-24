@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern Sie sequenzielle Seiten in Aspose.Cells
 
 ## Einführung
@@ -105,11 +99,3 @@ Bei großen Dateien sollten Sie das Rendering in kleinere Abschnitte aufteilen, 
 Ja, `ImageOrPrintOptions` ermöglicht die Einstellung von DPI für benutzerdefinierte Auflösungen durch `HorizontalResolution` Und `VerticalResolution`.
 ### Was ist, wenn ich nur einen Teil einer Seite rendern muss?  
 Sie können die `PrintArea` Eigentum in `PageSetup` um bestimmte Bereiche auf einem Arbeitsblatt zum Rendern zu definieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

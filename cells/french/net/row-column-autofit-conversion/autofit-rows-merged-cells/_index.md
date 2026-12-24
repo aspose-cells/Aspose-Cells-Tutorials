@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajustement automatique des lignes pour les cellules fusionnées Aspose.Cells .NET
 
 ## Introduction
@@ -146,11 +140,3 @@ Vous pouvez facilement l'installer en utilisant NuGet dans Visual Studio avec la
 Principalement conçu pour .NET, Aspose.Cells peut également être utilisé avec d'autres langages compatibles .NET comme C# et VB.NET.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez trouver de l'aide et des ressources sur le forum Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

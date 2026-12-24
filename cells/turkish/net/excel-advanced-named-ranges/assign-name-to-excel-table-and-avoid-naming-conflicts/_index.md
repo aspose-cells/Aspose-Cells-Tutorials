@@ -32,10 +32,6 @@ title: Excel tablosuna ad atayın ve ad çakışmalarını önleyin
 url: /tr/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel tablosuna ad atama ve ad çakışmalarını önleme
 
 Eğer bir C# projesinde **Excel tablosuna ad atama** ihtiyacınız varsa, bu kılavuz size tam adımları gösterir. Ayrıca **adlandırılmış aralığı nasıl tanımlayacağınızı** doğru bir şekilde görecek ve **çalışma sayfasına tablo ekleme** sırasında oluşan etkiyi anlayacaksınız.
@@ -228,8 +224,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C# ile Excel'de Tabloyu Yeniden Adlandırma – Adım Adım Kılavuz](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Excel'de Tabloyu Aralığa Dönüştürme](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [C# ile Pivot Tablo Kopyalama – Excel'i PPTX'e Dönüştürme, Aralık Kopyalama ve Metin Kutusu Oluşturma](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

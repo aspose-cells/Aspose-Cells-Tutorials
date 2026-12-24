@@ -21,10 +21,6 @@ title: Excelセルからテキストボックスへフォントをコピーす�
 url: /ja/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のセルからフォントをコピーして TextBox に適用する方法 – 完全 C# チュートリアル
 
 スプレッドシートのセルから **フォントをコピー** して、UI のテキストボックスをまったく同じ見た目にしたいこと、ありませんか？ あなただけではありません。多くのレポーティングツールやカスタムダッシュボードでは、Excel からデータを取得し、フォントファミリー、サイズ、カラーといった視覚的な忠実度を保つ必要があります。  
@@ -274,8 +270,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 ---
 
 ![Excel のセルからフォントをコピーして TextBox に適用する例](placeholder-image.jpg "Excel のセルからフォントをコピーして TextBox に適用する方法")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

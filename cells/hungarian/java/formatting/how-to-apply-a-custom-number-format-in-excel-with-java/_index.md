@@ -36,10 +36,6 @@ title: Hogyan alkalmazzunk egyedi számformátumot az Excelben Java segítségé
 url: /hu/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazzunk egyedi számformátumot az Excelben Java-val
 
 Ha egy oszlopot **custom number format** szeretnél formázni egy Excel munkalapon, ez az útmutató pontosan megmutatja, hogyan teheted ezt Java-val. Akár pénzügyi jelentéseket generálsz, akár könyvelési adatokat exportálsz, az első oszlop valutakénti formázása azonnal olvashatóvá teszi a kimenetet.
@@ -273,8 +269,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel számformátum beállítása Java-ban – Teljes útmutató](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Számformátum alkalmazása Excelben Java-val – Teljes Aspose.Cells útmutató](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Hogyan hozzunk létre Excel munkafüzetet valutaformátummal és félkövér betűtípussal Java-ban](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

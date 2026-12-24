@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Evidenziare gli intervalli intersecanti in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -166,11 +159,3 @@ Ora hai imparato a rilevare ed evidenziare intervalli intersecanti utilizzando A
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Adesso tocca a te implementare questa soluzione e migliorare la gestione dei tuoi fogli di calcolo Excel con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

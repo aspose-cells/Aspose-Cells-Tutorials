@@ -65,10 +65,6 @@ url: /nl/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voeg Aspose.Cells Maven‑afhankelijkheid toe voor Excel‑formules in Java
 
 Het berekenen van Excel‑formules in Java kan een prestatie‑knelpunt zijn, vooral bij grote werkmappen die duizenden onderling afhankelijke cellen bevatten. Door de **aspose cells maven dependency** toe te voegen, krijg je toegang tot de krachtige berekeningsengine van Aspose.Cells, waarmee je berekeningsketens kunt inschakelen, een eenmalige formule‑evaluatie kunt uitvoeren en automatisch afhankelijke cellen kunt vernieuwen. Deze tutorial leidt je door de volledige installatie, demonstreert vier belangrijke functies en laat zien hoe je je werkmap snel en nauwkeurig houdt. Voor meer details, zie de [official documentation](https://reference.aspose.com/cells/java/).
@@ -265,11 +261,3 @@ A: Schakel berekeningsketens in, verwerk bladen afzonderlijk, en vergroot de JVM
 - [Hoe Aspose Cells gebruiken – Excel Engine Tutorials voor Java](/cells/java/calculation-engine/)
 - [Aspose.Cells Java beheersen: Hoe formuleberekening in Excel‑werkboeken te onderbreken](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: Gids voor aangepaste berekeningsengine](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

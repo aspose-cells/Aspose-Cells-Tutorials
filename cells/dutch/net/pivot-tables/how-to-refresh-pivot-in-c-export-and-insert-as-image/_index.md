@@ -23,10 +23,6 @@ title: Hoe een draaitabel te vernieuwen in C# – Exporteren en invoegen als afb
 url: /nl/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Pivot te Vernieuwen in C# – Exporteren en Invoegen als Afbeelding
 
 Hoe een pivot vernieuwen in C# is een veelvoorkomend obstakel wanneer je Excel‑rapporten automatiseert. In deze gids zie je precies **hoe je een pivot vernieuwt**, deze exporteert als PNG, en die afbeelding in een werkblad‑placeholder plaatst — alles met één enkel, uitvoerbaar programma.
@@ -257,8 +253,3 @@ Je weet nu **hoe je een pivot vernieuwt** in C#, die vernieuwde weergave als afb
 Klaar voor de volgende uitdaging? Probeer **how to export pivot** te combineren met batchverwerking van meerdere bestanden, of verken de **refresh pivot table code** voor dynamische gegevensbronnen zoals databases of CSV‑feeds. Hetzelfde patroon geldt: laden, vernieuwen, exporteren, invoegen, opslaan.
 
 Veel programmeerplezier, en moge je Excel‑automatiseringen fris en afbeelding‑perfect blijven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wenden Sie durchgestrichenen Text in Excel mit Aspose.Cells .NET und C# an
 
 ## Einführung
@@ -168,11 +161,3 @@ A: Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) um Ihre G
 - **Kostenlose Testversion**: Probieren Sie Aspose.Cells mit der verfügbaren kostenlosen Testversion aus [Hier](https://releases.aspose.com/cells/net/).
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz über das [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Bei Fragen wenden Sie sich bitte an die [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

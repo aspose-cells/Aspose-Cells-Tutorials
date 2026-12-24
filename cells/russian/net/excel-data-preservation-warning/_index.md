@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение данных Excel и предупреждение
 
 ## Введение
@@ -40,11 +34,3 @@ Aspose.Cells для .NET — это мощный инструмент для о�
 Узнайте, как сохранить префиксы одинарных кавычек в ячейках Excel с помощью Aspose.Cells для .NET, следуя этому простому пошаговому руководству.
 ### [Укажите предупреждение о сортировке при сортировке данных в Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Сортируйте данные Excel без усилий с помощью Aspose.Cells для .NET. Изучите пошаговые стратегии эффективного управления данными Excel в этом всеобъемлющем руководстве.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

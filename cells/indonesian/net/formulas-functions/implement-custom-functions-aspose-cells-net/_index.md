@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Fungsi Kustom di Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -192,11 +185,3 @@ A: Fungsi kustom yang dibuat dengan Aspose.Cells khusus untuk penanganan berkas 
 
 **T: Bagaimana jika fungsi kustom saya perlu mengakses sumber data eksternal?**
 A: Pastikan logika Anda memperhitungkan potensi latensi dan penanganan kesalahan saat mengakses sumber ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

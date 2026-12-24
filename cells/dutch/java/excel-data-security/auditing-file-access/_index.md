@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controle van bestandstoegang
-
 
 ## Inleiding tot het controleren van bestandstoegang
 
@@ -135,11 +128,3 @@ U kunt filterlogica implementeren in de `FileAccessLogger` klasse. Voeg voorwaar
 ### Welke andere acties kan ik loggen, naast het openen en opslaan van bestanden?
 
 Je kunt de `ExcelFileManager` klasse om andere acties te loggen, zoals het bewerken, verwijderen of delen van bestanden, afhankelijk van de vereisten van uw toepassing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

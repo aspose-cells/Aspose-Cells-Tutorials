@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Excel中更改字体大小
 
 ## 介绍
@@ -123,11 +117,3 @@ Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中创建�
 您可以保存为多种格式，包括 XLS、XLSX、CSV 等。
 ### 我可以在哪里购买 Aspose.Cells？
 您可以从 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lege werkbladen in .NET detecteren met Aspose.Cells
 
 Welkom bij onze uitgebreide handleiding over het detecteren van lege werkbladen met Aspose.Cells voor .NET. Deze functionaliteit is essentieel bij het werken met grote werkmappen, omdat het identificeren van lege werkbladen tijd en middelen kan besparen. In deze tutorial leert u hoe u efficiënt lege werkbladen in een werkmap kunt identificeren met C#.
@@ -173,11 +166,3 @@ Klaar om verder te gaan? Probeer deze technieken eens in je volgende project!
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

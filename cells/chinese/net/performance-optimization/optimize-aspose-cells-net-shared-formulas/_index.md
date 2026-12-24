@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 优化 .NET 中的 Excel 操作：掌握共享公式
 
 ## 介绍
@@ -169,12 +162,3 @@ wb.Save(outputDir + "outputApplySharedFormula.xlsx");
 - 支持论坛： [Aspose 社区支持](https://forum.aspose.com/c/cells/9)
 
 开始在您的下一个项目中实施这些技术，看看 Aspose.Cells 如何增强您的数据处理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

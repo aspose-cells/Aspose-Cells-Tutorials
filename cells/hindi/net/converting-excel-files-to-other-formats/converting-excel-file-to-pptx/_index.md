@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से Excel फ़ाइल को PPTX में परिवर्तित करना
 
 ## परिचय
@@ -107,11 +101,3 @@ Aspose.Cells रूपांतरण के दौरान अधिकां�
 
 ### क्या एकाधिक फ़ाइलों के लिए रूपांतरण को स्वचालित करना संभव है?
 हां, आप एक्सेल फाइलों की सूची के माध्यम से लूपिंग करके और समान चरणों का उपयोग करके उन्हें PPTX में परिवर्तित करके इस प्रक्रिया को स्वचालित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

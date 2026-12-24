@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dan Memformat Rentang Bernama di Excel
 
 ## Bevezetés
@@ -44,11 +38,3 @@ Singkatnya, Aspose.Cells untuk .NET menyediakan alat yang hebat untuk membuat da
 Pelajari cara mudah membuat rentang sel bernama di Excel menggunakan Aspose.Cells for .NET dengan panduan langkah demi langkah ini. Sederhanakan pengelolaan data Anda.
 ### [Format Rentang di Excel](./format-ranges/)
 Kuasai seni memformat rentang di Excel menggunakan Aspose.Cells untuk .NET dengan panduan langkah demi langkah kami yang komprehensif. Tingkatkan presentasi data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

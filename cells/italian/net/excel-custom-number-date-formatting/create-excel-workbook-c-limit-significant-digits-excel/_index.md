@@ -29,10 +29,6 @@ title: Creare cartella di lavoro Excel C# – Limitare le cifre significative in
 url: /it/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un workbook Excel C# – Limitare le cifre significative in Excel
 
 Hai mai avuto bisogno di **create excel workbook c#** ma non eri sicuro di come tenere i numeri ordinati? Non sei l'unico. Quando inserisci un double grezzo in una cella, Excel ama mostrare ogni cifra decimale—ottimo per gli scienziati, meno per i report aziendali.  
@@ -164,8 +160,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Creare e salvare un workbook Excel come PDF in ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Come creare e salvare un workbook Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Creare un workbook Excel con grafici usando Aspose.Cells .NET | Guida passo‑passo](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

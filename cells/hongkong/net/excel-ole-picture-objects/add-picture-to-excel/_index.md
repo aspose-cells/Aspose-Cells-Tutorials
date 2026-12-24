@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將圖片新增至 Excel 工作表
 
 ## 介紹
@@ -94,11 +88,3 @@ workbook.Save(dataDir + "output.xls"); // 儲存到指定目錄。
 確保影像路徑正確且影像檔案位於指定目錄中。
 ### 我可以將圖像放置在多個單元格上嗎？
 是的！您可以透過指定所需的行和列索引來定位影像以覆寫多個儲存格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

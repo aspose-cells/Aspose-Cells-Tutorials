@@ -24,10 +24,6 @@ title: Excel에서 숫자 형식 적용 – 열 서식 지정 단계별 가이�
 url: /ko/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – C#에서 Excel 열 스타일링 방법
 
 Ever wondered how to **apply number format excel** while you’re already looping through a `DataTable`? You’re not the only one. Most developers hit a wall when they need a blue‑font header *and* a currency‑styled column in the same import operation. The good news? With a few lines of C# and the right style objects, you can do it without post‑processing the sheet.
@@ -260,8 +256,3 @@ Feel free to extend the pattern: add conditional styling, merge cells for headin
 - Try **setting column number format** for dates, percentages, or custom scientific notation.
 
 Got a twist you tried? Share it in the comments—let’s keep the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

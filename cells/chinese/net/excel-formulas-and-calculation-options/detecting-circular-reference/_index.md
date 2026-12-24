@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式检测 Excel 中的循环引用
 
 ## 介绍
@@ -125,11 +119,3 @@ public class CircularMonitor : AbstractCalculationMonitor
 是的，Aspose.Cells 提供免费试用，您可以使用它来探索其功能。
 ### 在哪里可以找到有关 Aspose.Cells 的更多信息？
 您可以访问 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 了解详细信息和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

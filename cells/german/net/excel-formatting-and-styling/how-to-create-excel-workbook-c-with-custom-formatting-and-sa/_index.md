@@ -39,10 +39,6 @@ title: Wie man in C# ein Excel-Arbeitsbuch mit benutzerdefinierter Formatierung 
 url: /de/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Excel-Arbeitsbuch C# mit benutzerdefinierter Formatierung erstellt und als XLSX speichert
 
 Wenn Sie ein **Excel-Arbeitsbuch C#** erstellen müssen, das Daten importiert, ein benutzerdefiniertes Zahlenformat anwendet und die Schriftfarbe der Zelle ändert, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie erhalten ein sofort ausführbares Beispiel, das in Sekunden eine formatierte `StyleArrayImport.xlsx`‑Datei erzeugt.
@@ -303,8 +299,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsbuch in C# erstellen – Benutzerdefiniertes Zahlenformat anwenden](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Excel-Arbeitsbuch mit benutzerdefiniertem Format – C#‑Leitfaden](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Excel-Arbeitsbuch C# – Schritt‑für‑Schritt‑Anleitung zum Schreiben von Daten & Speichern als XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

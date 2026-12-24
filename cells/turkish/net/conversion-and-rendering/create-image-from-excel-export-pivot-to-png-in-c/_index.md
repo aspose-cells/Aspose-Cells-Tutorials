@@ -24,10 +24,6 @@ title: Excel'den Görsel Oluştur – C# ile Pivot'u PNG Olarak Dışa Aktar
 url: /tr/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den Görüntü Oluştur – Pivot'u PNG Olarak Dışa Aktar (C#)
 
 ## Gereksinimler
@@ -245,8 +241,3 @@ Artık **Excel'den görüntü oluştur** için sağlam, uçtan uca bir tarifiniz
 Sonraki adım? Bu dışa aktarıcıyı bir e‑posta servisiyle zincirleyerek PNG'yi otomatik gönderin ya da `ImageOrPrintOptions` ile PDF üretmeyi deneyin. Aynı desen, **excel'i görüntüye dönüştür** görevleri için birçok formatta işe yarar.
 
 Başka sorularınız mı var? Yorum bırakın, iyi kodlamalar!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

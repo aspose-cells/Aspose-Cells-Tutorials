@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 中的 SmartMarkers 掌握工作簿設計
 
 ## 介紹
@@ -205,11 +198,3 @@ SmartMarkers 允許您將 Excel 範本單元格直接與資料來源欄位鏈接
 
 **問題 3：我可以將 SmartMarkers 用於非 Excel 檔案格式嗎？**
 Aspose.Cells 主要針對 Excel 檔案設計；但是，您可以在套用 SmartMarkers 之前將其他檔案格式轉換為 Excel。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

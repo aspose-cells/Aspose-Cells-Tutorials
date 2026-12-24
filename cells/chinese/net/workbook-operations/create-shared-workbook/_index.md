@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 创建共享工作簿
 
 ## 介绍
@@ -89,11 +83,3 @@ Aspose.Cells提供免费试用。但继续使用需要购买许可证。
 当然！Aspose.Cells 旨在高效处理大型数据集。
 ### 我可以在哪里获得 Aspose.Cells 的支持？  
 您可以访问支持论坛 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

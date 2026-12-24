@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come estrarre le equazioni delle linee di tendenza del grafico utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -187,11 +180,3 @@ Assolutamente! Puoi programmare l'intero flusso di lavoro per gestire più file 
 - **Supporto**: Per domande, visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a migliorare le tue capacità di automazione in Excel utilizzando Aspose.Cells per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

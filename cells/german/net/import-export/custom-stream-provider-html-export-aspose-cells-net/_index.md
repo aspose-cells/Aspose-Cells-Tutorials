@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie einen benutzerdefinierten Stream-Provider für den HTML-Export mit Aspose.Cells .NET
 
 ## Einführung
@@ -197,12 +190,3 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren. Bei Pro
 - **Kostenlose Testversion:** [Beginnen Sie mit der kostenlosen Testversion von Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

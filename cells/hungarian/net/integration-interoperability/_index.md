@@ -5,13 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel integráció és API interoperabilitás az Aspose.Cells .NET-tel
 
 A modern fejlesztés gyakran megköveteli a különböző technológiák és rendszerek zökkenőmentes összekapcsolását. Az Aspose.Cells for .NET kiválóan alkalmas az Excel funkcióinak más alkalmazásokkal, szolgáltatásokkal és adatforrásokkal való összekapcsolására. Ezek az oktatóanyagok bemutatják, hogyan integrálható az Aspose.Cells más Aspose termékekkel, harmadik féltől származó rendszerekkel és meglévő környezetekkel az alkalmazás képességeinek bővítése érdekében.
@@ -19,7 +12,6 @@ A modern fejlesztés gyakran megköveteli a különböző technológiák és ren
 Az integrációs forgatókönyvek magukban foglalják a webbővítmények elérését és kezelését, az SQL-kapcsolatok lekérését Excel-fájlokból, a dokumentumok tulajdonságainak kezelését, valamint a VBA-projektekkel és -referenciákkal való munkát. Ezen interoperabilitási technikák elsajátításával hatékonyabb alkalmazásokat hozhat létre, amelyek kihasználják az Excel képességeit, miközben csatlakoznak a szélesebb technológiai ökoszisztémájához. Az Aspose.Cells for .NET egyszerűvé teszi ezeket az integrációkat, kiküszöböli a kompatibilitási akadályokat és csökkenti a fejlesztési időt.
 
 Kövesd ezeket a gyakorlati oktatóanyagokat, hogy az Excel automatizálását az alapvető táblázatkezelésen túl is kiterjesszd, és olyan robusztus, integrált rendszerekké alakítsd, amelyek harmonikusan működnek a meglévő technikai infrastruktúráddal.
-
 
 ## Integrációs és interoperabilitási oktatóanyagok
 
@@ -37,13 +29,3 @@ Ismerje meg, hogyan férhet hozzá és kezelheti a webbővítmény-információk
 
 ### [SQL-kapcsolatok lekérése Excelben az Aspose.Cells for .NET használatával](./retrieve-sql-connections-excel-aspose-cells-net)
 Ismerje meg, hogyan kérhet le hatékonyan SQL-kapcsolati adatokat Excel-fájlokból az Aspose.Cells for .NET használatával, ezáltal javítva adatkezelési képességeit.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

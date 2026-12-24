@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Operasi Buku Kerja dengan Aspose.Cells di Java
 
 ## Bevezetés
@@ -161,12 +154,3 @@ Siap untuk melangkah ke tahap selanjutnya? Kunjungi [Az Aspose dokumentációja]
 - [Informasi Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/cells/java/)
 
 Panduan lengkap ini bertujuan untuk memberi Anda alat dan pengetahuan yang diperlukan untuk menyempurnakan aplikasi Java Anda menggunakan Aspose.Cells. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

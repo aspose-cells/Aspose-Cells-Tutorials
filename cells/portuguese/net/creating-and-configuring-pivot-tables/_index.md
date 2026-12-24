@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criando e configurando tabelas dinâmicas
 
 ## Introdução
@@ -94,11 +88,3 @@ Aprenda a analisar registros em cache dinâmicos no .NET usando Aspose.Cells. Um
 Aprenda a classificar tabelas dinâmicas programaticamente em .NET usando Aspose.Cells. Um guia passo a passo que abrange instalação, configuração, classificação e salvamento de resultados como arquivos Excel e PDF.
 ### [Classificação do formato de exibição de dados da tabela dinâmica em .NET](./pivot-table-data-display-format-ranking/)
 Aprenda a criar e gerenciar classificações de formatos de exibição de dados de Tabela Dinâmica no .NET usando Aspose.Cells com este guia passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

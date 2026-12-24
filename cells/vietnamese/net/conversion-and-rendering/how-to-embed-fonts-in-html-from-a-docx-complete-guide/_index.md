@@ -57,10 +57,6 @@ title: Cách Nhúng Phông Chữ vào HTML từ DOCX – Hướng Dẫn Toàn Di
 url: /vi/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông chữ vào HTML từ DOCX – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ thắc mắc **cách nhúng phông chữ** khi chuyển đổi tệp DOCX sang HTML chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp rắc rối khi HTML tạo ra trông ổn trên máy của họ nhưng bị lỗi trên máy khác vì thiếu phông chữ cần thiết. Tin tốt là gì? Chỉ với vài dòng mã, bạn có thể nhúng mọi phông chữ trực tiếp vào HTML để nó hiển thị chính xác như tài liệu Word gốc — không cần tệp phông chữ bên ngoài.
@@ -259,14 +255,8 @@ Chúc lập trình vui vẻ, và hy vọng HTML của bạn luôn bóng bẩy nh
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ và giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

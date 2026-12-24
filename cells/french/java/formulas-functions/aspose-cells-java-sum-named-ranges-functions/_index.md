@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Somme de valeurs avec plages nommées dans Aspose.Cells Java : tutoriel complet
 
 ## Introduction
@@ -179,11 +172,3 @@ Ce tutoriel a montré comment utiliser des plages nommées avec les fonctions SO
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce tutoriel vous offre une compréhension complète de l'implémentation des plages nommées et des fonctions de somme avec Aspose.Cells pour Java. Essayez-le pour exploiter tout le potentiel de l'automatisation Excel dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

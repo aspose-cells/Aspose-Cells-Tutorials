@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Cells ile Özet Satırını Sağdan Oluşturun
 
 ## giriiş
@@ -94,11 +88,3 @@ Aspose.Cells, XLS, XLSX, CSV ve diğerleri de dahil olmak üzere çeşitli Excel
 Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose.Cells destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells ile grafik oluşturabilir miyim?
 Kesinlikle! Aspose.Cells, verilerinizi etkili bir şekilde görselleştirmenize olanak tanıyan çok çeşitli grafikler oluşturmanızı destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

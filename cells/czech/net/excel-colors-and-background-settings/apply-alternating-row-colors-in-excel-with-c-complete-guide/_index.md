@@ -56,10 +56,6 @@ title: Aplikujte střídavé barvy řádků v Excelu pomocí C# – Kompletní p
 url: /cs/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použít střídavé barvy řádků v Excelu s C# – Kompletní průvodce
 
 Už jste někdy potřebovali **aplikovat střídavé barvy řádků** při exportu C# `DataTable` do Excelu? Nejste jediní – vývojáři se neustále ptají, jak udělat tyto tabulky vypadat profesionálně, aniž by po exportu ručně upravovali Excel. Dobrá zpráva? Můžete to provést programově během několika řádků kódu.
@@ -301,8 +297,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Použití barev a pozadí v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automatizace tématických barev v Excelu pomocí Aspose.Cells .NET pro efektivní formátování](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

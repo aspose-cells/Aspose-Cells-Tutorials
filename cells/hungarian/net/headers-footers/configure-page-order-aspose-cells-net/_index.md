@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az oldalak sorrendjének konfigurálása Excelben az Aspose.Cells .NET használatával
 
 Az Excel-dokumentumok oldalsorrendjének konfigurálása elengedhetetlen a kívánt elrendezések eléréséhez, különösen jelentések vagy prezentációk készítésekor. Az Aspose.Cells for .NET hatékony eszközöket kínál, amelyek zökkenőmentessé teszik ezt a folyamatot az alkalmazásaidban. Ez az útmutató végigvezet az oldalsorrend beállításainak konfigurálásán az Aspose.Cells for .NET használatával, hogy pontosan szabályozhasd a munkafüzet nyomtatási elrendezését.
@@ -164,11 +157,3 @@ Próbálja meg megvalósítani a megoldást a következő projektjében, és tá
 - **Ingyenes próbaverzió és ideiglenes licenc**: [Kérelem itt](https://releases.aspose.com/cells/net/)
 
 Támogatásért forduljon hozzánk bizalommal a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

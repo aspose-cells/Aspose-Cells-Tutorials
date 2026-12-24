@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidávání a umisťování obrázků v Excelu pomocí Aspose.Cells .NET: Komplexní průvodce
 
 **Zavedení**
@@ -148,11 +141,3 @@ Dodržováním tohoto průvodce jste se naučili, jak pomocí Aspose.Cells progr
    - Ověřte, zda je cesta k výstupnímu adresáři správná a zda má oprávnění k zápisu.
 5. **Mohu programově změnit velikost obrázku?**
    - Ano, použijte vlastnosti jako `picture.WidthScale` a `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

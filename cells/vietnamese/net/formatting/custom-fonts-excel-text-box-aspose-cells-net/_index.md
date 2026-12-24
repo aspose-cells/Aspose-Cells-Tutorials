@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sử dụng Phông chữ Tùy chỉnh trong Hộp văn bản Excel với Aspose.Cells cho .NET: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -183,12 +176,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng bổ sung của A
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích và giúp bạn sử dụng Aspose.Cells hiệu quả trong các dự án của mình. Chúc bạn viết code vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

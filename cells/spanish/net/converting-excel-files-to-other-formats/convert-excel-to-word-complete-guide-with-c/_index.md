@@ -56,10 +56,6 @@ title: Convertir Excel a Word – Guía completa con C#
 url: /es/net/converting-excel-files-to-other-formats/convert-excel-to-word-complete-guide-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Excel a Word – Guía Completa con C#
 
 ¿Alguna vez te has preguntado cómo **convertir Excel a Word** sin copiar y pegar manualmente? No eres el único. Ya sea que necesites enviar un informe, incrustar un gráfico en una propuesta, o simplemente automatizar una tarea aburrida, convertir una hoja de cálculo en un documento de Word puede ahorrarte horas.
@@ -226,15 +222,8 @@ workbook.Save(saveOptions);
 
 A continuación se muestra una aplicación de consola completa, lista para ejecutar, que demuestra **convertir excel a word**, **exportar datos de excel a documento word**, **cómo guardar excel como docx**, y **convertir gráfico de excel a word**. Siéntete libre de copiar, pegar y modificar.
 
-
-
 ## ¿Qué Deberías Aprender a Continuación?
 
 - [Cómo Convertir Archivos Excel a DOCX Usando Aspose.Cells para .NET en C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Cómo Convertir Excel a PDF/A Usando Aspose.Cells para .NET (Guía Completa)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Cómo Convertir Excel a PowerPoint Usando Aspose.Cells para .NET: Guía Completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

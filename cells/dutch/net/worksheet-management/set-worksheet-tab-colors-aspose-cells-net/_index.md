@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-manipulatie onder de knie krijgen met Aspose.Cells .NET: kleuren van werkbladtabbladen instellen
 
 ## Invoering
@@ -165,12 +158,3 @@ Je hebt geleerd hoe je Excel-werkmappen kunt openen, openen en wijzigen met Aspo
 - **Ondersteuningsforum:** [Doe mee aan de discussie](https://forum.aspose.com/c/cells/9)
 
 Veel plezier met coderen en zorg dat uw Excel-bestanden helder en georganiseerd zijn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

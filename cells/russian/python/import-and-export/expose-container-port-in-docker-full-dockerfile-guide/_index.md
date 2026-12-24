@@ -59,10 +59,6 @@ title: Открытие порта контейнера в Docker – Полн�
 url: /ru/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие порта контейнера в Docker – Полное руководство по Dockerfile
 
 Когда‑то задумывались, как **expose container port** при контейнеризации Python API? Вы не одиноки. Большинство разработчиков сталкиваются с тем же: приложение работает локально, но внутри Docker наружный мир к нему не может подключиться. В этом руководстве мы пройдемся по полному Dockerfile, который не только **expose container port**, но и **set working directory docker**, **dockerfile copy app**, и **copy source into container** — все необходимые части для **dockerize python api** без лишних хлопот.
@@ -288,7 +284,6 @@ docker run -d -p 5000:5000 -e SECRET_KEY=supersecret my-python-api
 - **Реализуйте логирование** в stdout, чтобы Docker мог его захватывать.
 - **Защитите API** с помощью HTTPS
 
-
 ## What Should You Learn Next?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -296,8 +291,3 @@ docker run -d -p 5000:5000 -e SECRET_KEY=supersecret my-python-api
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑by‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step‑by‑Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

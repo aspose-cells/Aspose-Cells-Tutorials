@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania tabelami zapytań programu Excel za pomocą Aspose.Cells w języku Java
 
 Efektywne zarządzanie tabelami zapytań w plikach Excela jest kluczowe dla programistów pracujących z dynamicznymi źródłami danych lub automatyzujących generowanie raportów. Ten samouczek przeprowadzi Cię przez proces odczytywania i zapisywania tabel zapytań Excela przy użyciu Aspose.Cells for Java, zwiększając Twoje umiejętności zarządzania danymi.
@@ -199,11 +192,3 @@ Poznałeś już, jak czytać, modyfikować i zapisywać tabele zapytań programu
 - **Licencja tymczasowa:** Uzyskaj to poprzez [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 
 Życzymy przyjemnego kodowania i zarządzania danymi w programie Excel jak profesjonalista dzięki Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

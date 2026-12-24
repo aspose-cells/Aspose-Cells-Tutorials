@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir altura da linha na planilha com Aspose.Cells para .NET
 
 ## Introdução
@@ -85,11 +79,3 @@ Sim, o Aspose.Cells requer uma licença para uso comercial. Você pode explorar 
 Com certeza! Você pode calcular a altura com base no conteúdo das células e defini-la usando um loop para ajustar cada linha conforme necessário.
 ### Onde posso encontrar mais documentação?
 Você pode encontrar ampla documentação [aqui](https://reference.aspose.com/cells/net/) para ajudar você com outras manipulações do Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

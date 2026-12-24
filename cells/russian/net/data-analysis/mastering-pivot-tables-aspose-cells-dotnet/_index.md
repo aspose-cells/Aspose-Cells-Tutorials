@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение сводных таблиц в .NET с Aspose.Cells: подробное руководство
 
 Управление сложными наборами данных и динамическими потребностями в отчетности в Excel может быть сложным, особенно при работе со сводными таблицами. Однако Aspose.Cells для .NET предлагает надежные функции для упрощения этих задач. В этом подробном руководстве вы узнаете, как загрузить файл Excel, получить доступ к свойствам сводной таблицы и настроить их, настроить страницы фильтра отчетов по индексу и имени, а также эффективно сохранить изменения с помощью Aspose.Cells.
@@ -151,11 +144,3 @@ A: Да, Aspose.Cells поддерживает множество формато
 - [Бесплатные пробные загрузки](https://releases.aspose.com/cells/net/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

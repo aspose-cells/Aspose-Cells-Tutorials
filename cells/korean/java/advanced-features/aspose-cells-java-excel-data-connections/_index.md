@@ -85,10 +85,6 @@ url: /ko/java/advanced-features/aspose-cells-java-excel-data-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Aspose.Cells for Java를 사용하여 URL 추출하는 방법
 
 ## Excel에서 Aspose.Cells for Java를 사용하여 URL 추출하는 방법
@@ -302,10 +298,3 @@ A: 스트리밍 방식을 사용하고 적절한 메모리 옵션을 설정하�
        // Access the URL with webQuery.getUrl()
    }
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

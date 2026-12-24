@@ -51,10 +51,6 @@ title: Lưu Sổ làm việc dưới dạng PDF với Flask – Hướng dẫn P
 url: /vi/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng PDF với Flask – Hướng dẫn Python Excel sang PDF
 
 Cần **lưu workbook dưới dạng PDF** từ một dịch vụ web? Bạn không phải là người duy nhất đang thắc mắc cách chuyển một tệp Excel đã tải lên thành PDF mượt mà ngay lập tức. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách lưu workbook dưới dạng PDF bằng Flask và Aspose.Cells, đồng thời đề cập đến cách **chuyển đổi XLSX sang PDF**, tự động điều chỉnh độ rộng cột Excel, và cuối cùng gửi kết quả bằng `flask send_file pdf`.
@@ -231,8 +227,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Lưu Các Trang Cụ thể của Tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Lưu Workbook Excel dưới dạng PDF với Font Tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Chuyển đổi Excel sang PDF với Điều chỉnh Cột trong Java bằng Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Címkevezérlő hozzáadása diagramokhoz az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -164,12 +157,3 @@ V5: Teljesen egyetértek. Használj feltételes logikát a C# kódodban, hogy di
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az adatvizualizáció elsajátításának útját az Aspose.Cells segítségével, és emelje az adatok bemutatásának és elemzésének módját!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

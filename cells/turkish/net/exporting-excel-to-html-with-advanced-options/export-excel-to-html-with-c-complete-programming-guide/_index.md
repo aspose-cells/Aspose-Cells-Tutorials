@@ -54,10 +54,6 @@ title: C# ile Excel'i HTML'ye Dışa Aktarma – Tam Programlama Rehberi
 url: /tr/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'e Aktarma C# ile – Tam Programlama Rehberi
 
 Hiç **Excel'i HTML'e aktarmanın** eksik biçimlendirmeler yüzünden saçınızı yolmak zorunda kalmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Raporlama portalı oluşturuyor olun ya da bir web sayfasına elektronik tablo verilerini gömmenin hızlı bir yoluna ihtiyacınız olsun, bir `.xlsx` dosyasını temiz HTML'e dönüştürmek gerçek bir zaman kazandırıcı olabilir.
@@ -252,17 +248,10 @@ Herhangi bir sorunla karşılaşırsanız ya da ek geliştirme fikirleriniz vars
 
 ---
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalar ve tam çalışan kod örnekleri içerir.
 
 - [Aspose.Cells for .NET ile Excel'i HTML'e Aktarma&#58; Tam Rehber](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Grid Çizgileriyle Excel'i HTML'e Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'e Aktarma](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

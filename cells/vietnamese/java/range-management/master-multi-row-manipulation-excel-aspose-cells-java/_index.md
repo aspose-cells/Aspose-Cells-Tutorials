@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác nhiều hàng trong Excel bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -195,11 +188,3 @@ A5: Lưu và mở bảng tính trong Excel để kiểm tra trực quan các tha
 - **Ủng hộ**: Đối với bất kỳ vấn đề nào, hãy liên hệ qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao khả năng của bạn với Aspose.Cells for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel Tables to Ranges Using Aspose.Cells Java: A Comprehensive Guide
 
 ## Introduction
@@ -179,12 +172,3 @@ Explore further with these resources:
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Leverage Aspose.Cells for your Java projects and streamline how you manage Excel files today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szövegdobozok hozzáadása és elérése Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -193,11 +186,3 @@ Kísérletezz ezen technikák integrálásával a projektjeidbe, vagy fedezd fel
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezzel az átfogó útmutatóval felkészülhetsz arra, hogy elkezdj szövegdobozokat hozzáadni és kezelni az Excel-munkafüzeteidben az Aspose.Cells for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

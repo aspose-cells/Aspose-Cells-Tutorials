@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesen Sie den Leuchteffekt der Form in Excel
 
 ## Einführung
@@ -91,11 +85,3 @@ Ausführlichere Dokumentation finden Sie auf der [Aspose Referenzseite](https://
 Sie können im Aspose-Supportforum Hilfe suchen [Hier](https://forum.aspose.com/c/cells/9).
 ### Gibt es eine Möglichkeit, eine temporäre Lizenz für Aspose.Cells zu erhalten?  
 Ja! Sie können eine temporäre Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

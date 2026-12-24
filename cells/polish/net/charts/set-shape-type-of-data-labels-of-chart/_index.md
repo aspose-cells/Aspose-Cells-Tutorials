@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikowanie kształtu etykiety danych wykresu w programie Excel przy użyciu Aspose.Cells
 W tym samouczku pokażemy, jak modyfikować typ kształtu etykiet danych na wykresie programu Excel przy użyciu Aspose.Cells dla .NET. Etykiety danych na wykresach pomagają zapewnić lepszą wizualizację, a zmiana ich kształtu może poprawić czytelność. Ten przykład pokazuje, jak uzyskać dostęp do istniejącego wykresu programu Excel, pobrać etykiety danych serii i zmienić ich typ kształtu na Speech Bubble Oval (Wedge Ellipse Callout). Za pomocą kilku wierszy kodu C# możesz skutecznie poprawić atrakcyjność wizualną swoich wykresów programu Excel.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji:  
 
 Aby użyć Aspose.Cells dla .NET w swoim projekcie, wykonaj następujące kroki:  
@@ -51,11 +40,3 @@ Aby skorzystać z bezpłatnej wersji próbnej, odwiedź stronę [Bezpłatna wers
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

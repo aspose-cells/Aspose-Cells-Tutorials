@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen en kolommen in Excel degroeperen met Aspose.Cells
 
 ## Invoering
@@ -102,11 +96,3 @@ Zodra u een Excel-bestand opslaat, kunt u de vorige status niet meer herstellen,
 U kunt ondersteuning vinden door de [Aspose Supportforum](https://forum.aspose.com/c/cells/9), waar u vragen kunt stellen en oplossingen kunt vinden.
 ### Kan ik Aspose.Cells gebruiken zonder licentie?
 Ja, u kunt Aspose.Cells gratis gebruiken met bepaalde beperkingen, en u kunt beginnen met een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor volledige functionaliteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

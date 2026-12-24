@@ -51,10 +51,6 @@ title: Wie man WRAPCOLS in C# verwendet – Ein Array in eine Matrix in Excel um
 url: /de/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man WRAPCOLS in C# verwendet – Ein Array in eine Matrix in Excel umwandeln
 
 Haben Sie sich jemals gefragt, **wie man WRAPCOLS** verwendet, um eine flache Liste von Zahlen in eine übersichtliche Tabelle in Excel zu verwandeln? Sie sind nicht allein. Egal, ob Sie ein Reporting‑Tool erstellen oder einfach nur mit Daten experimentieren, das Umwandeln eines Arrays in eine Matrix kann Ihnen jede Menge manuelles Kopieren‑Einfügen ersparen.
@@ -283,8 +279,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel‑Dateien effizient mit Aspose.Cells in .NET lädt](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [Wie man Excel‑Dateien mit Aspose.Cells für .NET lädt und ändert: Ein umfassender Leitfaden](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [Wie man die Sprache in Excel‑Dateien mit Aspose.Cells .NET für mehrsprachige Unterstützung festlegt](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

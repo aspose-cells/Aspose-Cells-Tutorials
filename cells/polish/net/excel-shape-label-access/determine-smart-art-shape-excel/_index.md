@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ, czy kształt jest obiektem Smart Art w programie Excel
 
 ## Wstęp
@@ -96,11 +90,3 @@ Chociaż dostępna jest wersja próbna, Aspose.Cells jest płatną biblioteką. 
 Możesz zwrócić się o pomoc na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 ### Gdzie mogę znaleźć więcej dokumentacji dla Aspose.Cells?
 Dostępna jest kompleksowa dokumentacja [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

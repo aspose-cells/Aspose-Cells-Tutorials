@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Phát hiện các loại giá trị X & Y trong biểu đồ .NET bằng Aspose.Cells: Hướng dẫn toàn diện
 ## Giới thiệu
 Hiểu được bản chất chính xác của các điểm dữ liệu trong biểu đồ của bạn là rất quan trọng trong việc trực quan hóa dữ liệu. Cho dù bạn là nhà phân tích kinh doanh hay nhà phát triển, việc biết giá trị X và Y của biểu đồ là ngày, danh mục hay số có thể ảnh hưởng đến quá trình phân tích và ra quyết định. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để xác định các loại giá trị này trong biểu đồ Excel một cách hiệu quả.
@@ -121,11 +114,3 @@ Thăm nom [Diễn đàn hỗ trợ của Aspose](https://forum.aspose.com/c/cell
 - **Mua giấy phép**: Tìm hiểu thêm về việc mua giấy phép hoặc nhận bản dùng thử miễn phí tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Hỗ trợ và Diễn đàn**: Truy cập vào diễn đàn và hỗ trợ cộng đồng để được trợ giúp thêm.
 Với các tài nguyên này, bạn đã sẵn sàng nâng cao khả năng trực quan hóa dữ liệu bằng Aspose.Cells trong các ứng dụng .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

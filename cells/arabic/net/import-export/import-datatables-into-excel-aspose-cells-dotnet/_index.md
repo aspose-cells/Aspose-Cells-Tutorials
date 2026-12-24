@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استيراد جداول البيانات إلى Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -204,11 +197,3 @@ workbook.Save(outputDir + "/DataImport.out.xls"); // احفظ ملف Excel في 
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 الآن وقد أصبحت لديك جميع الأدوات والمعرفة اللازمة، لمَ لا تُجرّبه؟ طبّق هذا الحل في مشاريعك لتحسين كفاءة معالجة البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

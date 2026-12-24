@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen dynamischer Diagramme in .NET mit Aspose.Cells
 
 ## Einführung
@@ -183,11 +176,3 @@ Stellen Sie sicher, dass Sie über Schreibberechtigungen für Ihr Ausgabeverzeic
 - [Laden Sie Aspose.Cells für .NET herunter](https://releases.aspose.com/cells/net/)
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
 - [Beginnen Sie mit einer kostenlosen Testversion](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

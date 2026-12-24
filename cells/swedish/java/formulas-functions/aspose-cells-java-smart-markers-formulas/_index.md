@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Implementera smarta markörer och formler för Excel-automation
 
 ## Introduktion
@@ -205,11 +198,3 @@ Genom att implementera funktionerna som tas upp i den här handledningen har du 
 - **Ladda ner:** Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/cells/java/).
 - **Köpa:** Få tillgång till olika licensalternativ via [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens:** Börja med en gratis provperiod eller skaffa en tillfällig licens på [Aspose Gratis Provperiod](https://releases.aspose.com/cells/java/) och [Tillfällig licens](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

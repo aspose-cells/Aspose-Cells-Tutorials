@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή εικόνας στην κεφαλίδα, το υποσέλιδο του φύλλου εργασίας
 
 ## Εισαγωγή
@@ -106,11 +100,3 @@ inFile.Close();
 Ναι, εφόσον έχετε το περιβάλλον εκτέλεσης .NET, μπορείτε να χρησιμοποιήσετε το Aspose.Cells σε οποιοδήποτε περιβάλλον ανάπτυξης συμβατό με .NET.
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα ή χρειάζεστε υποστήριξη, ελέγξτε το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια από την κοινότητα και τους προγραμματιστές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

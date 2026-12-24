@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar un tamaño de papel personalizado en la hoja de cálculo para renderizar
 
 ## Introducción
@@ -95,11 +89,3 @@ Puede guardar su libro de trabajo en varios formatos, incluidos XLSX, XLS y PDF,
 Aspose.Cells ofrece una prueba gratuita; sin embargo, se requiere la compra de una licencia para continuar usándola una vez finalizado el periodo de prueba. Puede explorar más. [aquí](https://purchase.aspose.com/buy).
 ### ¿Dónde puedo obtener ayuda si tengo problemas?
 Puede obtener apoyo e interactuar con la comunidad en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

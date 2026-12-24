@@ -16,12 +16,6 @@ url: /ru/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление соединениями Excel DB для динамической панели Excel с Aspose.Cells для Java
 
 В современных приложениях, ориентированных на данные, **управление соединениями Excel DB** является критически важным навыком, особенно когда вы хотите создать **динамическую панель Excel**, которая автоматически обновляется из живых баз данных. Этот учебник проведет вас через использование Aspose.Cells для Java, чтобы **перечислить соединения данных Excel**, получить **детали соединения с БД**, и **изменить параметры соединения Excel DB**, чтобы ваши панели оставались актуальными без ручного вмешательства.
@@ -204,11 +198,3 @@ A: Используйте `dbConn.setCommand("NEW SQL QUERY")` и затем с�
 **Последнее обновление:** 2026-03-17  
 **Тестировано с:** Aspose.Cells for Java 25.3  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

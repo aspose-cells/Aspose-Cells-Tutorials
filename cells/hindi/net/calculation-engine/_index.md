@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET अनुप्रयोगों के लिए एक्सेल गणना इंजन
 
 ## अवलोकन
@@ -76,13 +71,3 @@ Aspose.Cells का उपयोग करके Excel में एरे क�
 - कस्टम फ़ॉर्मूला कार्यान्वयन की आवश्यकता वाले व्यावसायिक इंटेलिजेंस समाधान
 
 Aspose.Cells for .NET में गणना इंजन क्षमताओं में महारत हासिल करने के लिए हमारे ट्यूटोरियल का अन्वेषण करें और अपने Excel स्वचालन को अगले स्तर तक ले जाएं।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

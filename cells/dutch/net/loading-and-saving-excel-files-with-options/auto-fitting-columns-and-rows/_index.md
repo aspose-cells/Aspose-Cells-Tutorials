@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolommen en rijen automatisch aanpassen tijdens het laden van HTML in een werkmap
 
 ## Invoering
@@ -88,11 +82,3 @@ Nadat u de HTML hebt geladen, kunt u stijlen toepassen met behulp van de uitgebr
 Ja, Aspose.Cells voor .NET ondersteunt .NET Framework 4.0 en hoger.
 ### Kan ik met Aspose.Cells ook andere soorten inhoud dan HTML in Excel laden?
 Ja, Aspose.Cells ondersteunt het laden van verschillende formaten zoals CSV, JSON en XML in Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

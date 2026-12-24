@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do etykiety obiektu OLE w programie Excel
 
 ## Wstęp
@@ -131,11 +125,3 @@ Tak! Możesz spróbować [Tutaj](https://releases.aspose.com/).
 Oczywiście! Możesz przejść przez `ws.OleObjects` aby uzyskać dostęp do wszystkich osadzonych obiektów OLE w arkuszu kalkulacyjnym.
 ### Jak kupić licencję na Aspose.Cells?  
 Licencję można kupić bezpośrednio od [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

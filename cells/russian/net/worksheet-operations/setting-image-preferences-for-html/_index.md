@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка параметров изображения для HTML в .NET
 
 ## Введение
@@ -159,11 +153,3 @@ Aspose.Cells поддерживает несколько форматов изо
 ### Как получить поддержку по Aspose.Cells?
 
 Для получения поддержки вы можете посетить [Форум Aspose](https://forum.aspose.com/c/cells/9) где вам могут помочь сообщества и группы поддержки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

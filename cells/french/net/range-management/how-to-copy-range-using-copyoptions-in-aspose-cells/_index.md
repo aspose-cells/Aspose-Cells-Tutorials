@@ -59,10 +59,6 @@ title: Comment copier une plage à l'aide de CopyOptions dans Aspose.Cells
 url: /fr/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier une plage à l'aide de CopyOptions dans Aspose.Cells
 
 Si vous devez **copier une plage à l'aide de CopyOptions** dans Aspose.Cells, ce guide vous montre exactement comment dupliquer un bloc de cellules tout en conservant le formatage et les tableaux croisés dynamiques intégrés. De nombreux développeurs rencontrent des difficultés à préserver le style lors du déplacement de données entre feuilles de calcul, et la classe `CopyOptions` résout ce problème sans étapes manuelles supplémentaires.
@@ -268,8 +264,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Copier des données de plage Excel Aspose Cells .NET](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Copier des données de plage Excel Aspose Cells .NET](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Copier des données de plage Excel Aspose Cells .NET](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

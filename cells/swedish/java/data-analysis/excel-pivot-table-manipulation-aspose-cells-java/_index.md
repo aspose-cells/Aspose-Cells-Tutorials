@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra manipulation av arbetsböcker och pivottabeller med Aspose.Cells Java
 
 ## Introduktion
@@ -208,12 +201,3 @@ Redo att dyka djupare? Besök [Aspose-dokumentation](https://reference.aspose.co
    - Absolut! Det integreras bra i olika Java-miljöer och ramverk.
 
 Utforska mer på [Asposes officiella resurser](https://releases.aspose.com/cells/java/) och om du behöver hjälp, tveka inte att fråga communityn på deras [supportforum](https://forum.aspose.com/c/cells/9)Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

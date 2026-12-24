@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός έγχρωμου φόντου σε αρχείο ODS
 
 ## Εισαγωγή
@@ -105,11 +99,3 @@ Console.WriteLine("SetODSColoredBackground executed successfully.");
 Απολύτως! Μπορείτε να αποκτήσετε μια δωρεάν δοκιμή του Aspose.Cells από το [Δοκιμαστική σελίδα Aspose.Cells](https://releases.aspose.com/).
 ### Τι τύπους αρχείων μπορώ να δημιουργήσω με το Aspose.Cells;
 Μπορείτε να δημιουργήσετε διάφορες μορφές υπολογιστικών φύλλων, όπως XLSX, XLS, ODS και πολλές άλλες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

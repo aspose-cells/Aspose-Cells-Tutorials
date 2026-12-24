@@ -24,10 +24,6 @@ title: Excel mentése txt formátumba – Teljes C# útmutató a számok jelent�
 url: /hu/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése txt‑ként – Teljes C# útmutató a számok jelentős számjegyeinek exportálásához
 
 Szükséged volt már **Excel mentésére txt‑ként**, de attól tartottál, hogy a számok elveszítik a pontosságukat? Nem vagy egyedül. Sok fejlesztő akad el, amikor Excel‑t exportál txt‑be, és vagy túl sok tizedesjegyet kap, vagy egy kerekített káoszt.  
@@ -261,8 +257,3 @@ Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan testre szabtad 
 
 *Image: A screenshot of the generated `Numbers.txt` file showing rounded values.*  
 *Alt text: “Numbers.txt file displaying 12350, 0.0001235, and -98800 after saving Excel as txt with 4 significant digits.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

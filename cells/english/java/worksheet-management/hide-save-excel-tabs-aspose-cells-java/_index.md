@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Hide and Save Excel Tabs Effortlessly
 
 ## Introduction
@@ -170,12 +163,3 @@ Ready to take the next step? Explore more features of Aspose.Cells and integrate
 - [Support](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you can effectively manage and customize your Excel files using Aspose.Cells for Java. Try implementing these solutions in your projects today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

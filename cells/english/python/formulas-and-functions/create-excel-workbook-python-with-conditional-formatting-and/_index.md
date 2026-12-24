@@ -57,10 +57,6 @@ title: Create Excel workbook python with conditional formatting and cell backgro
 url: /python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel workbook python with conditional formatting and cell background color
 
 If you need to **create Excel workbook python** quickly, this guide shows you exactly how. You’ll see a complete, runnable example that adds **excel conditional formatting python**, changes the **cell background color python**, and **format cells date python** for a “Yesterday” highlight.  
@@ -283,17 +279,10 @@ Opening the generated file shows the pink background on the cell that matches th
 | **Use a custom date format** | Replace `style.number = 30` with `style.custom = "dd-mmm-yyyy"` for a more readable format. |
 | **Multiple conditions on the same range**
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

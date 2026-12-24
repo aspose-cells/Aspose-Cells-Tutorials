@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Font Secara Terprogram di Excel
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Aspose.Cells adalah produk komersial, tetapi Anda dapat mencobanya secara gratis
 Ya! Anda dapat mengatur format untuk seluruh baris atau kolom berdasarkan nilai sel tertentu menggunakan format bersyarat.
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells?  
 Anda dapat menemukan dokumentasi dan sumber daya yang luas di [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

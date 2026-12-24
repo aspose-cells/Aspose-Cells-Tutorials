@@ -46,10 +46,6 @@ title: Разбор дат японской эры в C# — полное ру�
 url: /ru/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разбор даты японской эры в C# – Полное руководство
 
 Когда‑то вам нужно было **разобрать дату японской эры** в приложении .NET и вы заметили, что результат выглядит неверно? Вы не одиноки. Во многих устаревших системах даты приходят в виде «R3‑04‑01», и их нужно превратить в чистую строку **format datetime yyyy-mm-dd** для API или баз данных.  
@@ -238,8 +234,3 @@ Converted ISO date: 2021-04-01
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [How to Implement and Format Excel Comments Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Excel-werkmap maken – Kolommen ombreken en opslaan als XLSX
 url: /nl/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap – Kolommen omwikkelen en opslaan als XLSX
 
 Heb je ooit **een Excel-werkmap** programmatically moeten maken en je afgevraagd hoe je de gegevens netjes in een meer‑kolomsindeling kunt laten passen? Je bent niet de enige. In deze tutorial lopen we stap voor stap door het maken van de werkmap, het toepassen van de `WRAPCOLS`‑formule om **kolommen in Excel te omwikkelen**, het dwingen van de engine om het resultaat te berekenen, en uiteindelijk **de werkmap opslaan als XLSX** zodat je deze in elk spreadsheet‑programma kunt openen.
@@ -206,8 +202,3 @@ Je weet nu hoe je **Excel-werkmap**‑objecten in C# maakt, de krachtige `WRAPCO
 - Integreer deze logica in een ASP.NET Core‑endpoint zodat gebruikers met één klik een aangepast rapport kunnen downloaden.
 
 Voel je vrij om het aantal kolommen, het bronbereik of het uitvoerpad aan te passen aan de behoeften van je eigen project. Als je ergens vastloopt, laat dan een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

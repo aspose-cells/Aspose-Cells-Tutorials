@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX-Datei speichern
 
 ## Einführung
@@ -89,11 +83,3 @@ Absolut! Sie können vorhandene XLSX-Dateien laden, indem Sie den Dateipfad an d
 Wenn Sie sich nicht in einer Webumgebung befinden, können Sie die Arbeitsmappe einfach in einem Dateipfad speichern, ohne die `HttpResponse`.
 ### Wo finde ich zusätzliche Unterstützung?
 Sie können auf die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) bei Fragen oder Problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

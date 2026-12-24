@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Veri Analizi için Aspose.Cells .NET ile Pivot Tablo Yenileme Bilgilerine Nasıl Erişilir
 
 ## giriiş
@@ -149,12 +142,3 @@ Denemeye hazır mısınız? Bu çözümleri bugün projelerinize uygulayın!
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells สำหรับ Java: การตรวจสอบเวอร์ชันและข้อจำกัดของ Excel
 
 ## การแนะนำ
@@ -185,12 +178,3 @@ public class MaxRowsColsXLSXFormat {
 ## ทรัพยากร
 - **เอกสารประกอบ**- [อ้างอิงเซลล์ Aspose สำหรับ Java](https://reference.aspose.com/cells/java/)
 - **ดาวน์โหลด**- [การเปิดตัวเซลล์ Aspose](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

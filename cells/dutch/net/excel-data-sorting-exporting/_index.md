@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-gegevens sorteren en exporteren
 
 ## Invoering
@@ -36,11 +30,3 @@ Met de [Zelfstudie: HTML-tekenreekswaarde van cellen exporteren naar een gegeven
 Leer in deze uitgebreide tutorial hoe u gegevens in Excel kunt sorteren met behulp van een aangepaste sorteerlijst met Aspose.Cells voor .NET.
 ### [Exporteer HTML-tekenreekswaarde van cellen naar DataTable in Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Leer hoe u HTML-tekenreekswaarden uit Excel-cellen naar een DataTable exporteert met Aspose.Cells voor .NET in een eenvoudige, stapsgewijze zelfstudie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

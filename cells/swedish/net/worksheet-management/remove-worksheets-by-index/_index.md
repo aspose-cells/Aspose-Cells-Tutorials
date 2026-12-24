@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort kalkylblad efter index med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -87,12 +81,3 @@ Nej, när ett kalkylblad har tagits bort tas det permanent bort från den arbets
 Ja, Aspose.Cells kan hantera flera filformat, inklusive XLSX, CSV och PDF.
 ### Hur får jag en tillfällig licens för Aspose.Cells?  
 Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för utvärdering, vilket ger full funktionalitet under en begränsad tid.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

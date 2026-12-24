@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ kết xuất
 
 ## Giới thiệu
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Các không gian tên này sẽ cung cấp cho bạn quyền truy cập vào chức năng do thư viện Aspose.Cells cung cấp, cho phép bạn tạo và thao tác biểu đồ một cách liền mạch.
-
 
 Bây giờ chúng ta đã đề cập đến các điều kiện tiên quyết và nhập, hãy cùng đi sâu vào chi tiết của việc kết xuất biểu đồ! Chúng ta sẽ chia nhỏ thành các bước rõ ràng và dễ quản lý.
 
@@ -187,11 +180,3 @@ Bạn có thể tìm thấy sự hỗ trợ và nguồn lực của cộng đồ
 
 ### Tôi có cần giấy phép để sử dụng Aspose.Cells không?
 Có, cần có giấy phép để tiếp tục sử dụng sau thời gian dùng thử, nhưng bạn có thể nộp đơn xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

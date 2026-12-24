@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Λειτουργίες κελιών με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -101,12 +94,3 @@
 
 ### [Ενημέρωση ημερών καταγραφής αναθεωρήσεων σε κοινόχρηστο Excel με το Aspose.Cells](./update-revision-logs-days-aspose-cells-net)
 Κατακτήστε τη διαδικασία ενημέρωσης των αρχείων καταγραφής ιστορικού αναθεωρήσεων σε κοινόχρηστα βιβλία εργασίας του Excel. Αυτό το σεμινάριο δείχνει πώς να χειρίζεστε τις λειτουργίες παρακολούθησης αναθεωρήσεων μέσω προγραμματισμού για καλύτερη διαχείριση εγγράφων σε συνεργατικά περιβάλλοντα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

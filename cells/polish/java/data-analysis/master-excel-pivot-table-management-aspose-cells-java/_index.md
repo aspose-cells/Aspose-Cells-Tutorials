@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania tabelami przestawnymi w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -210,11 +203,3 @@ Postępując zgodnie z tym przewodnikiem, masz teraz narzędzia potrzebne do efe
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś odkrywać możliwości pakietu Aspose.Cells for Java i przenieś procesy zarządzania danymi na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

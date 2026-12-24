@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка высоты строки на листе с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -85,11 +79,3 @@ Aspose.Cells — это мощная библиотека для обработ�
 Конечно! Вы можете рассчитать высоту на основе содержимого ячеек, а затем задать ее с помощью цикла, чтобы отрегулировать каждую строку по мере необходимости.
 ### Где я могу найти дополнительную документацию?
 Вы можете найти подробную документацию [здесь](https://reference.aspose.com/cells/net/) чтобы помочь вам с дальнейшими манипуляциями в Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

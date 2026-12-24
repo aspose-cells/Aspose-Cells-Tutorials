@@ -25,10 +25,6 @@ title: Hogyan exportáljunk diagramokat a Wordből – Teljes C# útmutató
 url: /hu/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk diagramokat Word‑ből – Teljes C# útmutató
 
 Volt már szükséged **diagramok exportálására** egy Word‑dokumentumból, de nem tudtad, hol kezdjed? Nem vagy egyedül; sok fejlesztő találkozik ezzel a problémával jelentések automatizálásakor. Ebben az útmutatóban egy gyakorlati, vég‑től‑végig megoldást mutatunk be, amely nem csak **diagramok exportálását** mutatja be, hanem elmagyarázza, **hogyan lehet diagramokat belefoglalni** az exportált fájlba is. A végére képes leszel diagramokat exportálni Word‑ből néhány C# sorral.
@@ -159,8 +155,3 @@ Most már tudod, **hogyan exportálj diagramokat** egy Word‑dokumentumból az 
 Mi a következő lépés? Próbáld ki csak a kiválasztott diagramok kinyerését, konvertáld őket PNG‑re webes felhasználáshoz, vagy automatizálj egy kötegelt folyamatot, amely egy mappában lévő Word‑fájlokból egyből exportálja a diagramokat. Mindezek a kiterjesztések a most elsajátított alaptechnikán épülnek.
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan adaptáltad ezt a mintát a saját projektjeidben. Boldog kódolást, és legyenek a diagramjaid mindig tökéletesen megjelenítve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

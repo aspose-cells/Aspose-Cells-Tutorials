@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके छुपी हुई वर्कशीट को निर्यात होने से कैसे रोकें
 
 आज की डेटा-संचालित दुनिया में, एक्सेल फ़ाइलों को प्रोग्रामेटिक रूप से कुशलतापूर्वक प्रबंधित करना व्यवसायों और डेवलपर्स के लिए महत्वपूर्ण है। यह ट्यूटोरियल आपको एक्सेल फ़ाइल से छिपी हुई वर्कशीट को निर्यात करने से रोकने के लिए जावा के लिए Aspose.Cells का उपयोग करने के माध्यम से मार्गदर्शन करता है, जिससे साफ आउटपुट सुनिश्चित होता है।
@@ -177,11 +170,3 @@ A5: बिल्कुल। Aspose.Cells जटिल सूत्र गणन
 - **प्रलेखन**: विस्तृत गाइड यहां देखें [Aspose दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/).
 - **डाउनलोड करना**: Aspose.Cells का नवीनतम संस्करण यहाँ से प्राप्त करें [विज्ञप्ति](https://releases.aspose.com/cells/java/).
 - **खरीदना**पूर्ण पहुँच के लिए, लाइसेंस खरीदने पर विचार करें [Aspose खरीद](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

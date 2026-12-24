@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать предварительный просмотр разрыва страницы на рабочем листе
 
 ## Введение
@@ -97,11 +91,3 @@ fstream.Close();
 Да, Aspose.Cells совместим с .NET Framework и .NET Core, что делает его универсальным для различных приложений .NET.
 ### Как я могу получить поддержку, если у меня возникнут проблемы?  
 Aspose обеспечивает [форумы поддержки](https://forum.aspose.com/c/cells/9) где вы можете получить помощь по любым вопросам или проблемам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

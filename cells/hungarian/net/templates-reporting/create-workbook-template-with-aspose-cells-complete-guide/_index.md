@@ -31,10 +31,6 @@ title: Munkafüzet sablon létrehozása az Aspose.Cells segítségével – Telj
 url: /hu/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet-sablon létrehozása Aspose.Cells segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **create workbook template**-et hozhatsz létre, amely varázslatosan kiterjeszti magát minden részleg, régió vagy termékcsoport számára? Nem vagy egyedül. Sok jelentési helyzetben egyetlen Excel fájlra van szükség, amely minden adat sorhoz megismétli a munkalapot – gondolj a havi értékesítési lapokra vagy a HR nyilvántartásokra.  
@@ -241,8 +237,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan töltsünk be egy Excel munkafüzetet meghatározott nevek nélkül az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

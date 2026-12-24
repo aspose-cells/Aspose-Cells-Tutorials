@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel의 참조 그림 셀
 
 ## 소개
@@ -112,11 +106,3 @@ Aspose.Cells는 Excel 파일을 관리하기 위한 .NET 라이브러리로, 개
 Aspose.Cells는 XLSX, XLS, CSV, PDF 등 다양한 형식을 지원합니다.
 ### 문제가 발생하면 어떻게 지원을 요청할 수 있나요?
 다음을 통해 지원을 받을 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)커뮤니티와 Aspose 직원이 귀하의 질문에 도움을 드릴 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

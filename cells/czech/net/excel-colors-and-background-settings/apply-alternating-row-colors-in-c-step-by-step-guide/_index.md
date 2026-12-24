@@ -24,10 +24,6 @@ title: Použijte střídavé barvy řádků v C# – krok za krokem
 url: /cs/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití střídavých barev řádků v C# – Kompletní tutoriál
 
 Už jste někdy potřebovali **aplikovat střídavé barvy řádků** na tabulku řízenou daty, ale nebyli jste si jisti, kde začít? Nejste v tom jediní — většina vývojářů narazí na tento problém, když poprvé chtějí, aby tabulky vypadaly přátelštěji. Dobrá zpráva? Už v několika řádcích C# můžete **nastavit barvu pozadí řádku**, přidat **světle žluté pozadí** a získat vylepšenou mřížku, která okamžitě zvyšuje čitelnost.
@@ -243,8 +239,3 @@ A: Ano. Pokud vaše knihovna podporuje podmíněná pravidla, můžete stejnou l
 
 **Q: Co když potřebuji **barevně odlišovat řádky střídavě** v PDF tabulce místo Excel listu?**  
 A: Většina generátorů PDF tabulek (např. iTextSharp, PdfSharp) umožňuje nastavit `BackgroundColor` pro každý řádek. Stejný výpočet modulo se použije—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με Python �
 url: /el/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Βιβλίου Εργασίας Excel με Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **create Excel workbook python**‑style χωρίς να ανοίξετε το Excel εσείς; Ίσως χρειάζεστε να μετατρέψετε μια λίστα θερμοκρασιών σε Κελσίου σε τιμές σε Φαρενάιτ άμεσα, και προτιμάτε να μην αντιγράψετε‑επικολλήσετε τύπους χειροκίνητα. Σε αυτό το tutorial θα λύσουμε ακριβώς αυτό: θα δείτε πώς να δημιουργήσετε ένα αρχείο Excel, να προσθέσετε μια στήλη δεδομένων σε Κελσίου, και στη συνέχεια **convert celsius to fahrenheit** με έναν ενιαίο κομψό τύπο που χρησιμοποιεί τη **MAP function** και ένα **lambda**.
@@ -215,8 +211,3 @@ print(fahrenheit)
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε και να Εξάγετε το Excel σε HTML Χρησιμοποιώντας το Aspose.Cells Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

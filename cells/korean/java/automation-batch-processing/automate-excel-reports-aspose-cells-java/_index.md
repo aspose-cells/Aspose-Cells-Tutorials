@@ -11,12 +11,6 @@ url: /ko/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Aspose.Cells Java를 사용한 KPI 대시보드 Excel 구축 – 트래픽 라이트 아이콘  
 
 Excel은 KPI 대시보드에 여전히 가장 많이 사용되는 도구이지만, 트래픽 라이트 아이콘을 수동으로 추가하고, 열 너비를 조정하며, 파일 성능을 유지하는 것은 큰 골칫거리입니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용해 **KPI 대시보드 Excel 구축**을 처음부터 구축하면서 열 너비를 동적으로 설정하고, 조건부 서식 아이콘을 적용하며, 대용량 Excel 파일을 효율적으로 처리하는 방법을 배웁니다. 최종적으로 한 줄의 Java 코드로 저장할 수 있는 프로덕션 준비된 워크북을 얻게 됩니다.  
@@ -223,11 +217,3 @@ A5: 각 열의 셀을 순회하여 최대 문자 길이를 계산하고, 적절�
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

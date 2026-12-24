@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านและเขียนตารางพร้อมสอบถามแหล่งข้อมูล
 
 ## การแนะนำ
@@ -97,11 +91,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 คุณสามารถค้นหาเอกสารฉบับสมบูรณ์ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
 ### ฉันสามารถขอรับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร?  
 หากมีคำถามหรือปัญหาใดๆ คุณสามารถเยี่ยมชมฟอรัมสนับสนุน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

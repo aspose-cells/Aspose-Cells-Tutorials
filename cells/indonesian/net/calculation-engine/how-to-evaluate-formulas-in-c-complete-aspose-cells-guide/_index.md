@@ -47,10 +47,6 @@ title: Cara Mengevaluasi Rumus di C# – Panduan Lengkap Aspose.Cells
 url: /id/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengevaluasi Rumus di C# – Panduan Lengkap Aspose.Cells
 
 Pernah bertanya-tanya **bagaimana cara mengevaluasi rumus** dalam spreadsheet tanpa membuka Excel? Mungkin Anda perlu menghasilkan laporan di server, atau Anda sedang membangun pipeline data yang menghasilkan file Excel secara langsung. Singkatnya, Anda membutuhkan cara yang andal untuk menghitung sel secara programatis.  
@@ -296,8 +292,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengimplementasikan Rumus Named Range di .NET menggunakan Aspose.Cells untuk Otomatisasi Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Cara Membuat dan Mengkonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Cara Membuat dan Menata Named Ranges di Excel Menggunakan Aspose.Cells .NET | Panduan Langkah‑per‑Langkah](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak exportovat Excel – Průvodce textem odděleným tabulátory
 url: /cs/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak exportovat excel – Kompletní C# tutoriál
 
 Už jste se někdy zamysleli **jak exportovat excel** data do prostého textového souboru bez ztráty formátování? Možná potřebujete rychlý TSV (tabulkově oddělené hodnoty) pro datový pipeline, nebo napájíte starý systém, který čte jen `.txt`. V každém případě nejste sami — vývojáři často narazí na tuto překážku při přesunu dat z tabulek.
@@ -223,8 +219,3 @@ Vyzkoušejte to, upravte oddělovač a nechte data proudit kamkoli potřebujete.
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सामग्री प्रकार गुणों के साथ कार्य करना
 
 ## परिचय
@@ -129,11 +123,3 @@ Aspose.Cells for .NET .NET अनुप्रयोगों में Excel फ
 
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?
 अधिक विस्तृत मार्गदर्शन के लिए कृपया देखें [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel megjegyzések és jegyzetek az Aspose.Cells for .NET-ben
 
 megjegyzések és jegyzetek létfontosságúak az Excel dokumentumokon végzett közös munkához, mivel kontextust, visszajelzést és magyarázatokat biztosítanak a táblázatokban. Az Aspose.Cells for .NET átfogó lehetőségeket kínál a megjegyzések programozott hozzáadására, szerkesztésére és kezelésére, lehetővé téve a fejlesztők számára, hogy dokumentum-ellenőrzési és jegyzetelési funkciókat valósítsanak meg alkalmazásaikban. Ezek az oktatóanyagok végigvezetik Önt a megjegyzésekkel és a témaszálas beszélgetésekkel való munkán Excel fájlokban.
@@ -19,7 +12,6 @@ megjegyzések és jegyzetek létfontosságúak az Excel dokumentumokon végzett 
 Megtanulod, hogyan hozhatsz létre és formázhatsz cellamegjegyzéseket egyéni szöveggel, szerzői adatokkal és láthatósági beállításokkal, hogyan dolgozhatsz modern, témaszerű megjegyzésekkel több résztvevős beszélgetésekhez, hogyan szerkesztheted a meglévő megjegyzéseket a visszajelzések frissítéséhez, és hogyan kinyerheted a megjegyzésinformációkat az ellenőrzések nyomon követéséhez. Ezek a jegyzetelési funkciók lehetővé teszik az alkalmazások számára a dokumentum-ellenőrzési munkafolyamatok megvalósítását, a változások nyomon követését, a kontextuális segítségnyújtást és a csapatmunka elősegítését az Excel-fájlokon belül.
 
 Akár együttműködésen alapuló dokumentumrendszereket épít, akár felülvizsgálati folyamatokat valósít meg, akár kontextuális útmutatást ad táblázatokhoz, ezek az oktatóanyagok gyakorlati példákat mutatnak be az Excel-megjegyzések és -jegyzetek hatékony kezelésére .NET-alkalmazásaiban, Microsoft Excel nélkül.
-
 
 ## Megjegyzések és jegyzetek oktatóanyagai
 ### [Megjegyzések hozzáadása Excel-táblázatokhoz az Aspose.Cells .NET használatával: lépésről lépésre útmutató](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Tanuld meg, hogyan olvashatsz hatékonyan hozzáfűzött megjegyzéseket Excel-f
 
 ### [Távolítsa el a menetes megjegyzéseket az Excel fájlokból az Aspose.Cells for .NET használatával](./remove-threaded-comments-aspose-cells-net)
 Ismerje meg, hogyan távolíthat el hatékonyan hozzászólásláncokba rendezett megjegyzéseket az Excel-munkafüzetekből az Aspose.Cells for .NET használatával. Ez az útmutató a beállítással, a megvalósítással és a teljesítménnyel kapcsolatos tippeket tartalmazza.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

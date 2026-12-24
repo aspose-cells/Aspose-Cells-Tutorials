@@ -25,10 +25,6 @@ title: Crea nuova cartella di lavoro – Come copiare un foglio di lavoro con un
 url: /it/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea nuovo workbook – Copia foglio di lavoro e tabella pivot in C#
 
 Hai mai avuto bisogno di **creare un nuovo workbook** che contenga una tabella pivot pronta all'uso senza ricrearla da zero? Non sei l'unico. In molti scenari di reporting hai un file master (`src.xlsx`) con una pivot complessa, e vuoi inviare una copia pulita (`dest.xlsx`) a un cliente o a un altro sistema. La buona notizia? Puoi farlo in sole due righe di C# — e questa guida ti mostrerà esattamente come.
@@ -252,8 +248,3 @@ Ora sai come **create new workbook** copiando un foglio di lavoro che contiene u
 - Approfondisci `WorkbookDesigner` di Aspose.Cells per la generazione di report basati su template.
 
 Provalo, modifica i percorsi, e vedrai quanto è facile distribuire workbook puliti e pronti per le pivot. Hai domande su casi limite o licenze? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Page Setup with Aspose.Cells .NET
 
 In today's data-driven world, presenting information effectively is crucial. Whether you're creating reports or preparing documents for print, setting the right page setup options can significantly enhance readability and professionalism. With Aspose.Cells for .NET, you gain powerful capabilities to adjust your worksheet's page orientation, fit content across multiple pages, set custom paper sizes, and more. In this tutorial, we'll explore how to utilize these features to optimize your Excel documents using Aspose.Cells in a .NET environment.
@@ -180,11 +173,3 @@ A: No, Aspose.Cells offers extensive customization for various printing requirem
 - [Free Trial and Temporary License Information](https://releases.aspose.com/cells/net/)
 
 By following this guide, you can enhance your Excel documents using Aspose.Cells for .NET's powerful page setup features. Explore these options to streamline your document preparation process!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

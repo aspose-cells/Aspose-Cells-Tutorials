@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozhatunk létre és menthetünk el egy kimutatástáblát az Aspose.Cells Java használatával ODS formátumban?
 ## Adatelemző eszközök
 Az adatelemzés gyorsan változó világában elengedhetetlenek a hatalmas adathalmazok kezelésére és értelmezésére szolgáló robusztus eszközök. Akár pénzügyi jelentéseken dolgozik, akár marketingtrendeket elemez, a hasznos pivottáblák létrehozása a nyers adatokat hasznosítható információkká alakíthatja. Ez az oktatóanyag végigvezeti Önt az Aspose.Cells for Java – egy hatékony könyvtár, amely leegyszerűsíti az Excel automatizálását Java alkalmazásokban – használatán, amellyel pivottáblákat hozhat létre és menthet ODS-fájlként.
@@ -155,11 +148,3 @@ Most már elsajátítottad a kimutatástáblák létrehozását és mentését a
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

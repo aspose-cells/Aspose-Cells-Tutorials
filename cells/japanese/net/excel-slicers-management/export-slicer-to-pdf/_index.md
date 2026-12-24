@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET を使用してスライサーを PDF にエクスポートする
 
 ## 導入
@@ -73,11 +67,3 @@ Aspose.Cells は、XLSX、XLS、CSV、PDF など、さまざまな形式をサ�
 Aspose.Cells は .NET Standard と互換性があるため、さまざまな .NET 実装で動作します。
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 Asposeフォーラムを通じてサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

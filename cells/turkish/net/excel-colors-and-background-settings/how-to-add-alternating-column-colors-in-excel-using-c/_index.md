@@ -36,10 +36,6 @@ title: C# kullanarak Excel'de alternatif sütun renkleri ekleme
 url: /tr/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak Excel'de alternatif sütun renkleri nasıl eklenir
 
 Uygulamanızdan oluşturulan bir raporda **alternating column colors excel** ihtiyacınız varsa, bu kılavuz size eksiksiz bir çözüm gösterir. `DataTable`'dan bir Excel dosyası oluşturmayı, hücre arka plan rengini C# stiliyle ayarlamayı ve her sütuna ayrı bir stil uygulayarak datatable'ı Excel'e aktarmayı göreceksiniz.
@@ -252,8 +248,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C# ile Excel'de Sütun Arka Planını Ayarlama – Tam Kılavuz](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Excel'de arka plan rengi ekle – C#'ta Alternatif Satır Stilleri](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Workbook Oluşturma C# – Stil ile DataTable'ı Excel'e Aktarma](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

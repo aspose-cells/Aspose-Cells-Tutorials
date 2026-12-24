@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizálja hatékonyan az Excel-munkafüzeteket az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -200,11 +193,3 @@ A5: Felfedezés [Aspose dokumentációja](https://reference.aspose.com/cells/net
 - **Támogatási fórum**: [Csatlakozz az Aspose közösségi fórumhoz](https://forum.aspose.com/c/cells/9)
 
 Kezdje utazását az Aspose.Cells for .NET segítségével, és fejlessze Excel automatizálási képességeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

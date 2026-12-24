@@ -7,12 +7,6 @@ weight: 14
 url: /net/saving-files-in-different-formats/save-file-in-ods-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save File in ODS Format
 
 ## Introduction
@@ -77,11 +71,3 @@ For support, you can visit the [Aspose forum](https://forum.aspose.com/c/cells/9
 Yes, you can get a free trial of Aspose.Cells from the [site](https://releases.aspose.com/).
 ### How can I get a temporary license for Aspose.Cells?  
 You can acquire a temporary license from the [Aspose purchase page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

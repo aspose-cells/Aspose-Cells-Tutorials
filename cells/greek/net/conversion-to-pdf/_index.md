@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε PDF
 
 ## Εισαγωγή
@@ -104,11 +98,3 @@
 Μάθετε πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel και να το αποθηκεύσετε ως PDF χρησιμοποιώντας δυναμικούς πίνακες.
 ### [Πώς να αποθηκεύσετε PDF από βιβλίο εργασίας Excel με Aspose.Cells](./how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/)
 Μάθετε πώς να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως PDF χρησιμοποιώντας Aspose.Cells σε C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

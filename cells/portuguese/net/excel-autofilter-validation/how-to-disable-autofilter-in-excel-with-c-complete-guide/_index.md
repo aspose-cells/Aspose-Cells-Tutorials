@@ -47,10 +47,6 @@ title: Como desativar o autofiltro no Excel com C# – guia completo
 url: /pt/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como desativar o autofiltro no Excel com C# – guia completo
 
 Se você precisa **desativar o autofiltro no Excel**, este guia mostra exatamente como fazer isso a partir do C#. Seja limpando um relatório antes de publicá‑lo ou automatizando um pipeline de exportação de dados, remover o filtro garante que a planilha exiba todas as linhas. Você também aprenderá como **remover o autofiltro de uma tabela do Excel** em uma única chamada confiável.
@@ -229,8 +225,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como remover o autofiltro de tabelas do Excel usando C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [Limpar a UI de filtro no Excel com C# – Remover botão AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Como usar AutoFilter na automação de Excel com C# – Guia completo passo a passo](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Skapa tabell från område i C# – Komplett Aspose.Cells-handledning
 url: /sv/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa tabell från område i C# – Komplett Aspose.Cells-handledning
 
 Har du någonsin behövt **create table from range** i C# men varit osäker på hur du omvandlar ett enkelt datablok till en fullt utrustad Excel‑tabell? Du är inte ensam. Oavsett om du automatiserar rapporter, genererar poängkort eller bara rensar data för vidare analys, kan behärskning av detta lilla trick spara dig mycket manuellt arbete.
@@ -224,8 +220,3 @@ Nästa steg kan vara att utforska:
 Känn dig fri att experimentera med olika dataset, tabellstilar eller till och med flera arbetsblad. API:et är tillräckligt flexibelt för att hantera allt från en liten poängtavla till en massiv finansiell huvudbok.
 
 Har du frågor eller stöter på problem? Lämna en kommentar nedan eller kontakta mig på GitHub. Lycka till med kodningen, och njut av att förvandla råa områden till polerade Excel‑tabeller!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

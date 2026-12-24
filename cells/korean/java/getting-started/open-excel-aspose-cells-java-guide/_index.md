@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 파일을 여는 방법
 
 Java 애플리케이션에서 Excel 파일을 원활하게 조작하고 싶으신가요? 스프레드시트에서 데이터를 읽거나, 수정하거나, 분석할 때 Java용 Aspose.Cells 라이브러리는 강력한 솔루션을 제공합니다. 이 종합 가이드는 Java에서 Aspose.Cells를 사용하여 Excel 파일을 여는 방법을 안내하며, 효율성과 기능을 극대화합니다.
@@ -146,11 +139,3 @@ Aspose.Cells for Java를 사용하여 Excel 파일을 열고 조작하면 애플
    - Aspose.Cells는 적절한 메서드 호출을 사용하여 파일의 잠금을 해제할 수 있습니다.
 
 자세한 내용은 다음을 참조하세요. [Aspose 문서](https://reference.aspose.com/cells/java/) 이 강력한 라이브러리에 대한 이해를 넓힐 수 있는 추가 리소스를 탐색해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Hogyan írjunk dátumot Excelbe C#-ban – Teljes programozási útmutat�
 url: /hu/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írjunk dátumot Excel-be C#-ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan írjunk dátumot Excel** cellákba C#-ból anélkül, hogy a karakterlánc formátumokkal küzdenél? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor a japán császári naptár vagy más helyspecifikus dátumok kerülnek a táblázataikba. A jó hír? Néhány kódsorral **beállíthatod a cella érték dátumát** helyesen, és a teljes munkafüzet létrehozható, betölthető és menthető a .NET projektedből.
@@ -255,8 +251,3 @@ Ha elakadsz, hagyj megjegyzést alább, vagy böngészd az Aspose.Cells dokument
 - [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Mesteri munkafüzet műveletek az Aspose.Cells .NET-ben: Excel fájlok betöltése és a cella előzmények hatékony nyomon követése](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

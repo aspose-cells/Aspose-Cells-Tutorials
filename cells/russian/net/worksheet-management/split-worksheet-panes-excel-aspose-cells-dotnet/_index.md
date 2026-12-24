@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как разделить области листа в Excel с помощью Aspose.Cells .NET
 
 **Улучшите анализ данных, разделив области рабочего листа с помощью Aspose.Cells для .NET**
@@ -181,11 +174,3 @@ Aspose.Cells не требует установки Microsoft Office, что д�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Отправьтесь в путешествие с Aspose.Cells для .NET и измените свой подход к обработке данных Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

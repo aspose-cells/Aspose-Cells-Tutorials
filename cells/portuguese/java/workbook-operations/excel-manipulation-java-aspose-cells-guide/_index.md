@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação do Excel em Java com Aspose.Cells
 
 ## Introdução
@@ -235,11 +228,3 @@ Ao trabalhar com grandes conjuntos de dados ou pastas de trabalho complexas, con
 - **Processamento Paralelo**: Utilize os recursos de simultaneidade do Java para processar grandes conjuntos de dados com mais eficiência.
 
 Ao dominar essas técnicas, você pode melhorar o desempenho e a confiabilidade de suas tarefas de automação do Excel usando o Aspose.Cells em Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

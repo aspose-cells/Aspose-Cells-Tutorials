@@ -59,10 +59,6 @@ title: 使用 C# 向 Excel 添加批注 – 完整逐步指南
 url: /zh/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中向 Excel 添加批注 – 完整分步指南
 
 是否曾想过如何在不手动打开文件的情况下，从 C# 应用程序 **add comment to Excel**？你并不孤单。许多开发者需要以编程方式 **write comment to cell**——无论是用于审计轨迹、审阅者备注，还是动态报告。在本教程中，我们将演示一个使用 Aspose.Cells 的 Smart Marker 功能的完整端到端解决方案，并解释每一步背后的“原因”，帮助你将此模式迁移到自己的项目中。
@@ -325,8 +321,3 @@ A: 实际上，Excel 支持最长 32,767 个字符的批注。Aspose.Cells 也�
 - [在 Excel 中添加带图片的批注](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [使用 Aspose.Cells for Java 向 Excel 批注添加图片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [在 Excel 中添加带图片的批注](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

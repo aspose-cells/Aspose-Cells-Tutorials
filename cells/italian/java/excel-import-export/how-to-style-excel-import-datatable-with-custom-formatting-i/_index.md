@@ -34,10 +34,6 @@ title: Come formattare Excel – Importare DataTable con formattazione personali
 url: /it/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come formattare Excel – Importare DataTable con formattazione personalizzata in Java
 
 Ti sei mai chiesto **come formattare Excel** programmaticamente senza aprire il file manualmente? Non sei l'unico. Molti sviluppatori devono generare report in cui la prima colonna è in grassetto, la seconda mostra date e il resto segue un layout pulito. In questa guida percorreremo un esempio completo e funzionante che **importa una DataTable in Excel**, applica un'intestazione in grassetto, formatta una colonna data e infine **esporta DataTable in XLSX**.  
@@ -218,17 +214,10 @@ Provalo: modifica l'array di stili, aggiungi altre colonne o collega una query r
 
 *Testo alternativo immagine: “Foglio Excel formattato creato con Java e Aspose.Cells, con intestazione in grassetto e colonna data formattata.”*
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

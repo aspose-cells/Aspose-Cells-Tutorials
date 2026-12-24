@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramrendering och konvertering
 
 ## Introduktion
@@ -54,11 +48,3 @@ Lär dig hur du bäddar in ett Excel-diagram i ett Word-dokument med Aspose.Cell
 Lär dig hur du exporterar Excel-diagram till PowerPoint med C# i en steg‑för‑steg‑guide.
 ### [Exportera Excel-diagram som PNG‑bild med C#](./how-to-export-excel-chart-as-a-png-image-with-c/)
 Lär dig hur du exporterar ett Excel-diagram som en PNG‑bild med C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

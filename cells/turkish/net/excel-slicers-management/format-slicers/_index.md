@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Dilimleyicileri Biçimlendirin
 
 ## giriiş
@@ -114,11 +108,3 @@ Bir lisans satın alabilirsiniz [Burada](https://purchase.aspose.com/buy) veya g
 Kesinlikle! Dilimleyiciler, kullanıcıların Excel dosyalarındaki verileri etkileşimli olarak filtrelemesine ve keşfetmesine olanak tanır.
 ### Çalışma kitabımı hangi formatlarda kaydedebilirim?  
 Aspose.Cells, XLSX, XLS ve CSV gibi çeşitli formatları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Comment enregistrer un classeur au format CSV avec un formatage personnal
 url: /fr/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur au format CSV avec un formatage personnalisé en C#
 
 Si vous devez **enregistrer un classeur au format CSV** tout en contrôlant la précision décimale, l'encapsulation des valeurs entre guillemets et la gestion des dates de l'ère japonaise, ce tutoriel vous montre comment le faire avec Aspose.Cells pour .NET. Vous apprendrez à **exporter Excel vers CSV**, **définir le format numérique d'Excel**, et **encapsuler les valeurs CSV entre guillemets** afin que la sortie corresponde aux exigences typiques d'échange de données.
@@ -195,8 +191,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Enregistrer le classeur au format CSV – Guide complet pour exporter Excel vers CSV avec contrôle](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Enregistrer le classeur au format CSV en C# – Exporter Excel vers CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Créer et enregistrer un classeur Excel au format PDF dans ASP.NET avec Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

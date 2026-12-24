@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके पंक्ति और स्तंभ अनुक्रमणिका द्वारा Excel कक्षों तक पहुँचें
 
 ## परिचय
@@ -150,11 +143,3 @@ A5: यह XLS, XLSX, CSV, और अन्य सहित कई प्रा�
 - **मुफ्त परीक्षण**: परीक्षण संस्करण से शुरू करें [डाउनलोड अनुभाग](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: इसके लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: समुदाय में शामिल हों या प्रश्न पूछें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

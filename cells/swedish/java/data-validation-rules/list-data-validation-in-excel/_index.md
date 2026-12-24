@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validering av listadata i Excel
-
 
 ## Introduktion till listdatavalidering i Excel
 
@@ -136,11 +129,3 @@ Ja, Aspose.Cells för Java är mångsidigt och kan hantera både enkla och kompl
 ### Kan jag anpassa utseendet på felmeddelanden i Excel?
 
 Ja, du kan anpassa felmeddelandena som visas när användare anger ogiltiga data. Aspose.Cells för Java låter dig ställa in anpassade felmeddelanden för att ge tydliga instruktioner till användarna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Create an Excel workbook with Aspose.Cells in C# and save as XLSB
 url: /net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create an Excel workbook with Aspose.Cells in C# and save as XLSB
 
 If you need to **create Excel workbook C#** for a reporting routine, you probably also want the file to keep extra metadata such as the report owner. This tutorial shows you how to **set worksheet custom property** and then **save workbook as XLSB** in a single, reproducible workflow.
@@ -218,11 +214,6 @@ Feel free to experiment with different property names, multiple worksheets, or l
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Excel Workbook C# – Add Custom Property & Save XLSB]({{< relref "/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/" >}})
-- [Create Excel Workbook – Add Custom Properties and Save as XLSB]({{< relref "/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/" >}})
-- [How to create Excel workbook C# with custom formatting and save as XLSX]({{< relref "/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Create Excel Workbook C# – Add Custom Property & Save XLSB](../../../cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
+- [Create Excel Workbook – Add Custom Properties and Save as XLSB](../../../cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
+- [How to create Excel workbook C# with custom formatting and save as XLSX](../../../cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)

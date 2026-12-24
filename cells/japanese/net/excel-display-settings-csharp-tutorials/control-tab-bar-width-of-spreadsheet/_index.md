@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スプレッドシートのタブバーの幅を制御する
 
 ## 導入
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells はタブの他のカスタマイズ オプションをサポートしていますか?
 はい、Aspose.Cells for .NET を使用して、タブの色、表示、その他の表示オプションを制御することもできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

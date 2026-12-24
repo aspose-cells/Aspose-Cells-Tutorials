@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Dikdörtgen Denetimi Nasıl Eklenir
 
 Günümüzün hızlı dünyasında, Excel içindeki görevleri otomatikleştirmek zamandan tasarruf sağlayabilir ve hataları önemli ölçüde azaltabilir. Dikdörtgen denetimleri gibi etkileşimli öğeler eklemek kullanıcı etkileşimini ve işlevselliğini artırır. Bu eğitim, Aspose.Cells kullanarak .NET uygulamalarınıza bir dikdörtgen denetimi entegre etmenizde size rehberlik edecektir.
@@ -149,11 +142,3 @@ C5: Kısıtlamalardan kaçınmak için projenizde geçerli bir lisans dosyası a
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek, Aspose.Cells'in dikdörtgen kontrol işlevselliğini .NET uygulamalarınıza etkili bir şekilde entegre etmek için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

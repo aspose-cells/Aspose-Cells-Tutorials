@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 주석이나 도형의 여백 설정
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Cells 라이센스는 여기를 방문하여 구매할 수 있습니다. 
 물론입니다! Aspose.Cells는 .NET 프로젝트에 쉽게 통합되고 API도 직관적입니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 Aspose를 통해 지원을 받을 수 있습니다. [법정](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

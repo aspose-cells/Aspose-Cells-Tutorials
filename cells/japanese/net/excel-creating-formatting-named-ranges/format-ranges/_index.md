@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで範囲を書式設定する
 
 ## 導入
@@ -200,11 +194,3 @@ Aspose.Cellsは、.NET Coreおよび.NET Standardを含む.NET Framework 4.0以�
 
 ### Aspose.Cells の使用中に問題が発生した場合はどうすればよいですか?
 何か問題に直面した場合は、お気軽に [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) コミュニティと Aspose の専門家からのサポートを受けられます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

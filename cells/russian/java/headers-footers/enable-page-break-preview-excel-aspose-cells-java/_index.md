@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как включить предварительный просмотр разрыва страницы в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -192,11 +185,3 @@ workbook.save(dataDir + "PageBreakPreview_out.xls");
 - **Бесплатная пробная версия и временная лицензия:** Протестируйте функции с бесплатной пробной версией или временной лицензией на [эта ссылка](https://releases.aspose.com/cells/java/)
 
 С этим всеобъемлющим руководством вы хорошо подготовлены к использованию Aspose.Cells для Java для эффективного включения предпросмотров разрывов страниц. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

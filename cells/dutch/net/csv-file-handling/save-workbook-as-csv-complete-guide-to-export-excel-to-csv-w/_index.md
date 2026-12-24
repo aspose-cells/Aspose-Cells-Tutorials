@@ -37,10 +37,6 @@ title: Werkmap opslaan als CSV – Complete gids voor het exporteren van Excel n
 url: /nl/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap opslaan als CSV – Complete gids voor Excel exporteren naar CSV met gecontroleerde cijfers
 
 Heb je je ooit afgevraagd **hoe je CSV**‑output kunt beperken wanneer je een Excel‑werkmap exporteert? Misschien heb je geprobeerd **een getal naar een cel te schrijven** en ziet de resulterende CSV er rommelig uit, met een muur van decimalen die je niet nodig hebt. Het goede nieuws is dat je met Aspose.Cells **een werkmap kunt opslaan als CSV** terwijl je nauwkeurig het aantal significante cijfers regelt. In deze tutorial lopen we elke stap door, van het maken van een werkmap tot het configureren van `CsvSaveOptions` zodat het bestand precies de gegevens bevat die je wilt.
@@ -197,17 +193,10 @@ Onthoud: de sleutel­eigenschap is `SignificantDigits`, en die werkt hand‑in�
 
 Heb je meer vragen over Aspose.Cells, CSV‑formattering of data‑exportstrategieën? Laat een reactie achter, en happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑features onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń wiersze w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -112,11 +106,3 @@ Tak! Zamiast odblokowywać kolumny, możesz odblokować poszczególne komórki, 
 Gdy wiersz jest chroniony, program Excel uniemożliwia edycję zablokowanych komórek, chyba że wyłączysz ochronę arkusza.
 ### Czy mogę chronić konkretne zakresy z rzędu?  
 Tak! Możesz zablokować poszczególne zakresy w rzędzie, ustawiając `IsLocked` właściwość dla określonych komórek w zakresie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

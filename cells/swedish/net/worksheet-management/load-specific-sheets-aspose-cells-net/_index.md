@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man laddar specifika ark med Aspose.Cells för .NET
 
 ## Introduktion
@@ -175,12 +168,3 @@ För mer information och resurser, kolla in:
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra Aspose.Cells för .NET idag och frigör den fulla potentialen av Excel-datamanipulation i dina applikationer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

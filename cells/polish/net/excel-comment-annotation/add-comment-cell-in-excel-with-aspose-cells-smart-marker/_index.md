@@ -60,10 +60,6 @@ title: Dodaj komórkę komentarza w Excelu przy użyciu Aspose.Cells Smart Marke
 url: /pl/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj komórkę komentarza w Excelu za pomocą Aspose.Cells Smart Marker
 
 Czy kiedykolwiek potrzebowałeś programowo dodać zawartość **add comment cell** i zastanawiałeś się, jak utrzymać elastyczność tekstu komentarza? Nie jesteś jedynym—wielu programistów napotyka ten problem przy generowaniu raportów, które wymagają notatek recenzentów lub ścieżek audytu. Dobrą wiadomością jest to, że funkcja **Smart Marker** w Aspose.Cells umożliwia łatwe **populate Excel comment** pól w locie.
@@ -232,8 +228,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj obraz do komentarza w Excelu przy użyciu Aspose.Cells dla Java: kompletny przewodnik](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Dodaj obraz do komentarza w Excelu Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Dodaj obraz do komentarza w Excelu Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

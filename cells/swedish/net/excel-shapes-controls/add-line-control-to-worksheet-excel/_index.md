@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till linjekontroll i kalkylblad i Excel
 
 ## Introduktion
@@ -135,11 +129,3 @@ Aspose.Cells är ett betalt bibliotek, men du kan börja med en [gratis provperi
 Absolut! Du kan ställa in färgegenskaperna för linjer med hjälp av linjens `LineColor` egendom.
 ### Var kan jag be om teknisk support?
 Du kan få stöd från [Aspose-forumet](https://forum.aspose.com/c/cells/9) där medlemmar i communityn och Aspose-teamet hjälper användare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

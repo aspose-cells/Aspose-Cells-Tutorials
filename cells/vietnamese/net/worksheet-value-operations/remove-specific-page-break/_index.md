@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa ngắt trang cụ thể khỏi trang tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Hiện tại, Aspose.Cells có sẵn cho .NET, Java và một số ngôn ngữ k
 Có! Bạn có thể tải xuống phiên bản dùng thử miễn phí từ [Trang phát hành Aspose.Cells](https://releases.aspose.com/cells/net/).
 ### Tôi có thể nhận được hỗ trợ như thế nào nếu gặp vấn đề?
 Bạn có thể tiếp cận với [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được trợ giúp giải đáp mọi thắc mắc hoặc vấn đề.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /zh-hant/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 建立可點擊圖像的 Excel
 
 ## 簡介
@@ -248,12 +244,3 @@ workbook.save("AIHyperlinks_out.xls");
 - [如何使用 Aspose.Cells for Java 在 Excel 中建立超連結 - 步驟指南](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 為 Excel 儲存格設定樣式與加入超連結](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 為 Excel 註解加入圖像：完整指南](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

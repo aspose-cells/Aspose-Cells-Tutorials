@@ -54,10 +54,6 @@ title: Excel çalışma kitabı oluştur ve C#'ta dosyaya kaydet
 url: /tr/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel çalışma kitabı oluşturun ve C#’ta dosyaya kaydedin
 
 Eğer **excel çalışma kitabı oluşturmak** istiyorsanız, bu öğretici Aspose.Cells kullanarak C#’ta nasıl yapılacağını gösterir. Çalışma kitabını oluşturmanın yanı sıra **çalışma kitabını dosyaya kaydetme** ve **excel dosyasını programlı olarak oluşturma** nasıl yapılır da gösterilir.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

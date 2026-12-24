@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Регистрация и вызов функции из надстройки в Excel
 
 ## Введение
@@ -113,11 +107,3 @@ Console.WriteLine("RegisterAndCallFuncFromAddIn executed successfully.");
 Да! Вы можете зарегистрировать несколько функций из одного и того же файла надстройки, используя `RegisterAddInFunction` метод.
 ### Где я могу найти дополнительную документацию по Aspose.Cells?  
 Вы можете изучить их подробную документацию на сайте. [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

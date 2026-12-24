@@ -47,10 +47,6 @@ title: PythonでExcelにラムダを書く方法 – ステップバイステッ
 url: /ja/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでExcelにLambdaを書く方法 – ステップバイステップガイド
 
 Ever wondered **how to write lambda** in an Excel formula when you’re automating spreadsheets from Python? You’re not alone. Many developers hit a wall trying to combine the power of Excel’s new dynamic array functions with a Python‑driven workflow. In this tutorial we’ll walk through a complete, runnable example that shows you exactly that — plus we’ll touch on **create excel workbook python**, **how to read cells**, and the handy **how to use byrow** pattern.
@@ -213,8 +209,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して定義名なしで Excel ワークブックをロードする方法](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells .NET を使用して Excel でブックスコープの名前付き範囲を作成する方法](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

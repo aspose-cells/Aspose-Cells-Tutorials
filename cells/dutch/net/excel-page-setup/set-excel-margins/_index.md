@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-marges instellen
 
 ## Invoering
@@ -147,11 +141,3 @@ Helaas zijn de marge-instellingen doorgaans van toepassing op het gehele werkbla
 
 ### In welke formaten kan ik mijn Excel-bestand opslaan?
 Aspose.Cells ondersteunt verschillende formaten, waaronder XLS, XLSX, CSV en PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

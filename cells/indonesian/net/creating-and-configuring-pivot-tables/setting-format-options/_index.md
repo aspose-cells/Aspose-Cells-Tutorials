@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Opsi Format Tabel Pivot di .NET
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Ya, Aspose.Cells memungkinkan Anda membuat, memodifikasi, dan memanipulasi Tabel
 Aspose.Cells adalah pustaka berbayar, tetapi uji coba gratis tersedia.
 ### Di mana saya dapat menemukan lebih banyak dokumentasi Aspose.Cells?
 Nézd meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) untuk panduan dan contoh yang mendalam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

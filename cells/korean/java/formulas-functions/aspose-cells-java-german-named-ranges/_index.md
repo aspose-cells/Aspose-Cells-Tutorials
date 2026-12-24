@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 독일어 로케일에서 명명된 범위 수식 관리
 
 ## 소개
@@ -163,11 +156,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면 다음 팁을 
 - **구입**: 광범위한 사용을 위해 전체 라이센스를 취득하는 것을 고려하십시오. [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 테스트 기능 [무료 체험](https://releases.aspose.com/cells/java/) 또는 얻다 [임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에 가입하여 지원을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

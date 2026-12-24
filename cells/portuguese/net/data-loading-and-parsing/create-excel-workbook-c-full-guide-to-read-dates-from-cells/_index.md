@@ -49,10 +49,6 @@ title: Criar Pasta de Trabalho Excel C# – Guia Completo para Ler Datas das Cé
 url: /pt/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Guia Completo para Ler Datas de Células
 
 Já precisou **create Excel workbook C#** mas não tinha certeza de como extrair uma data de uma célula? Você não está sozinho. Seja ingerindo dados legados, construindo uma ferramenta de relatório ou apenas automatizando uma planilha, lidar com datas corretamente pode ser uma dor de cabeça—especialmente quando a origem usa um calendário não gregoriano.
@@ -276,8 +272,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

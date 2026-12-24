@@ -22,10 +22,6 @@ title: Create smart marker collection – Complete C# Guide
 url: /net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create smart marker collection – Complete C# Guide
 
 Ever needed to **create smart marker collection** in a spreadsheet but weren’t sure where to start? You’re not alone; many developers hit the same wall when they first play with Aspose.Cells’ SmartMarkers feature. The good news? It’s pretty straightforward once you see the pattern, and I’m going to walk you through it step‑by‑step.
@@ -234,8 +230,3 @@ Feel free to drop a comment if you hit any snags, or share how you’ve leverage
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Create smart marker collection diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

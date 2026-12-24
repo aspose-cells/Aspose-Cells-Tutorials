@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -184,11 +177,3 @@ As next steps, consider exploring other features of Aspose.Cells, such as data m
 - **Free Trial:** [Get Started with a Free Trial](https://releases.aspose.com/cells/java/)
 - **Temporary License:** [Request Temporarily](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

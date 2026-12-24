@@ -34,10 +34,6 @@ title: Vytvořte Excel sešit s funkcí EXPAND – kompletní průvodce
 url: /cs/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu s funkcí EXPAND – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **create excel workbook** programově a nechat jedinou formulí vyplnit celou tabulku? Nejste jediní. V mnoha scénářích reportování nebo exportu dat potřebujete umístit sešit do složky Stahování uživatele, posypat buňky formulí a nechat ji automaticky vyhodnotit.  
@@ -211,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

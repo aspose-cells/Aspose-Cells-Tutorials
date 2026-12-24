@@ -20,10 +20,6 @@ title: C#で文字列をDateTimeに変換 – Excelで日付を書き込み・�
 url: /ja/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 文字列をDateTimeに変換 – Excelで日付を書き込み・読み取り（C#）
 
 Excel ファイルを扱う際に **文字列を DateTime に変換** したことがありますか？たとえば外部システムから `"R3/04/01"` という形式の日付が渡され、これを正しい `DateTime` オブジェクトに変換したいときです。解決策はとてもシンプルで、数行のコードと「数式計算を強制」する小技だけで実現できます。
@@ -180,8 +176,3 @@ class ExcelDateDemo
 ぜひ試してみてください。入力文字列を変えてみたり、ロケールを変えてみたり、列全体にロジックを拡張したりしてみましょう。基本をマスターすれば、Excel の日付操作は簡単です。
 
 **次のステップ** – **セルの書式設定**、**カスタム数値書式の使用**、**Web API 用にストリームへエクスポート** などの関連トピックを探求してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

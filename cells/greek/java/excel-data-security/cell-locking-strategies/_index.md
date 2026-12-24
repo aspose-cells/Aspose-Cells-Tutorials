@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Στρατηγικές κλειδώματος κελιών
-
 
 ## Εισαγωγή
 
@@ -140,11 +133,3 @@ worksheet.protect(ProtectionType.ALL);
 ### Πώς μπορώ να δοκιμάσω τις στρατηγικές κλειδώματος κελιών μου;
 
 Για να διασφαλίσετε την αποτελεσματικότητα των στρατηγικών κλειδώματος κελιών σας, δοκιμάστε τις διεξοδικά με διάφορα σενάρια και ρόλους χρηστών. Επαληθεύστε ότι οι κανόνες κλειδώματος σας συμμορφώνονται με τους στόχους ασφάλειας δεδομένων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

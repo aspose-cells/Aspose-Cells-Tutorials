@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με δυναμικές αναφορές Excel με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ range.setRefersTo(
 - **Φόρουμ υποστήριξης:** [Κάντε ερωτήσεις](https://forum.aspose.com/c/cells/9)
 
 Βυθιστείτε στον κόσμο των δυναμικών αναφορών Excel με το Aspose.Cells για Java και ξεκλειδώστε νέες δυνατότητες στη διαχείριση δεδομένων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

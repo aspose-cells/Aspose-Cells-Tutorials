@@ -51,10 +51,6 @@ title: 在 C# 中建立 PNG 樞紐圖像 – 完整逐步指南
 url: /zh-hant/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 PNG 樞紐分析圖像 – 完整逐步指南
 
 想要直接從 Excel 工作簿使用 C# **建立 PNG 樞紐分析圖像** 嗎？在本教學中，我們將示範如何 **匯出樞紐分析表圖像**、將 **樞紐分析表渲染為 PNG**，以及 **儲存樞紐圖像**，只需三行程式碼。  
@@ -251,8 +247,3 @@ output/
 - [使用 Aspose.Cells for .NET 在 Excel 中建立樞紐分析表](/cells/english/net/pivot-tables/create-pivot-table/)
 - [在 Aspose.Cells .NET 中為樞紐分析表建立切片器](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [以程式方式在 .NET 中建立新樞紐分析表](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

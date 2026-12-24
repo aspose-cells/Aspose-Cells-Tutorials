@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания и стилизации рабочих книг Excel с помощью Aspose.Cells для Java
 В современном мире, где все основано на данных, эффективное управление электронными таблицами имеет решающее значение. Если вы хотите автоматизировать или улучшить свои задачи Excel с помощью Java, "Aspose.Cells for Java" предоставляет мощный инструментарий. Это руководство проведет вас через создание и стилизацию рабочих книг Excel путем добавления и настройки текстовых полей с предустановленными стилями WordArt.
 
@@ -168,11 +161,3 @@ tb.getFont().setSize(44);
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Cells бесплатно](https://releases.aspose.com/cells/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

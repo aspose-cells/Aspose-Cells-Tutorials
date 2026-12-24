@@ -5,13 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriels de démarrage d'Aspose.Cells pour les développeurs Java
 
 Commencez votre apprentissage avec ces tutoriels essentiels sur Aspose.Cells qui vous guident à travers l'installation, la configuration des licences et la création de vos premiers documents Excel en Java. Nos guides, adaptés aux débutants, expliquent comment configurer votre environnement de développement, initialiser la bibliothèque Aspose.Cells et effectuer des opérations fondamentales sur une feuille de calcul. Suivez ces tutoriels pour maîtriser rapidement les bases et vous préparer à des tâches d'automatisation Excel plus avancées dans vos applications Java.
@@ -22,7 +15,6 @@ Commencez votre apprentissage avec ces tutoriels essentiels sur Aspose.Cells qui
 - Mise en œuvre étape par étape avec des exemples de code complets
 - Meilleures pratiques et techniques d'optimisation
 - Solutions aux défis courants lors du démarrage
-
 
 ## Tutoriels disponibles
 
@@ -81,12 +73,3 @@ Apprenez à créer un classeur Excel avec licence Aspose.Cells en Java, incluant
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: GridJs에서 행 삽입하는 방법 – 여러 행을 빠르게 추가�
 url: /ko/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs에서 행 삽입하기 – 여러 행을 빠르게 추가하기
 
 영원히 끊임없이 반복되는 루프를 작성하지 않고 GridJs 데이터 그리드에 **행을 삽입하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 엔터프라이즈 앱에서 대량 가져오기, 템플릿, 혹은 향후 데이터를 위한 자리표시자를 위해 공간을 만들어야 하는 순간에 직면하게 됩니다. 좋은 소식은? GridJs가 무거운 작업을 대신 수행해 주는 단일 메서드를 제공합니다.
@@ -203,8 +199,3 @@ namespace GridJsDemo
 다음 단계로는 이 기술을 CSV 파일을 통한 대량 데이터 가져오기와 결합하거나, 사용자 입력에 따라 조건부 행 생성을 실험해 보세요. 행 삭제, 정렬, 조건부 서식 적용 등에 관심이 있다면 동일한 API 영역에서 자연스럽게 확장할 수 있습니다.
 
 행복한 코딩 되시고, 그리드가 언제나 완벽한 크기를 유지하길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

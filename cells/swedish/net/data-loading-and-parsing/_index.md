@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filinläsning och -analys
 
 ## Introduktion
@@ -75,11 +69,3 @@ Lär dig hur du skapar Excel-filer från JSON-data i C# med en detaljerad steg�
 Lär dig hur du skapar en Excel-arbetsbok i C# och läser datumvärden från celler med Aspose.Cells för .NET.
 ### [Analysera japanskt era-datum i C# – Komplett guide](./parse-japanese-era-date-in-c-complete-guide/)
 Lär dig hur du tolkar japanska era-datum i C# med Aspose.Cells för .NET i denna kompletta steg-för-steg-guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

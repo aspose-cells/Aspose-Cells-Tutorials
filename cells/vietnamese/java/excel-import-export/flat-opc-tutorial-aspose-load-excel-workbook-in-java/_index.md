@@ -48,10 +48,6 @@ title: 'Hướng dẫn Flat OPC Aspose: Tải Workbook Excel trong Java'
 url: /vi/java/excel-import-export/flat-opc-tutorial-aspose-load-excel-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Flat OPC Aspose – Tải Workbook Excel trong Java
 
 Bạn có bao giờ tự hỏi làm thế nào để **flat opc tutorial aspose** các tệp Excel của mình mà không phải vật lộn với các tệp zip không? Bạn không phải là người duy nhất. Nhiều nhà phát triển Java cần một biểu diễn chỉ XML sạch sẽ của bảng tính để kiểm soát phiên bản hoặc so sánh tự động, và Aspose Cells giúp việc này trở nên dễ dàng.
@@ -189,8 +185,3 @@ Chúng tôi đã đi qua một **flat opc tutorial aspose** cho thấy cách **l
 - [Tạo một Excel Workbook bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Cách tạo và xuất Excel ra HTML bằng Aspose.Cells Java | Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

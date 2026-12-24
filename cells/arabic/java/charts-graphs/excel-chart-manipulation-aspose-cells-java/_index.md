@@ -65,10 +65,6 @@ url: /ar/java/charts-graphs/excel-chart-manipulation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة معالجة مخططات Excel في Java باستخدام Aspose.Cells
 
 ## المقدمة
@@ -261,10 +257,3 @@ A: زر [التوثيق الرسمي](https://reference.aspose.com/cells/java/) 
 - [أتمتة الوصول إلى مخططات Excel باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [كيفية إنشاء مخطط Excel مع خط الاتجاه وتصديره كصورة باستخدام Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

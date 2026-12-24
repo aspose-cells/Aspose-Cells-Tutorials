@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-pagina-einden
 
 ## Invoering
@@ -35,11 +29,3 @@ Wat als je alleen bepaalde pagina-einden wilt verwijderen? Dat is waar onze tuto
 | [Excel Pagina-einden toevoegen](./excel-add-page-breaks/) | Leer hoe u eenvoudig pagina-einden toevoegt in Excel met Aspose.Cells voor .NET in deze stapsgewijze handleiding. Stroomlijn uw spreadsheets. |  
 | [Excel Alle pagina-einden wissen](./excel-clear-all-page-breaks/) | Ontdek een eenvoudige handleiding om alle pagina-einden in Excel te verwijderen met Aspose.Cells voor .NET. Volg onze stapsgewijze handleiding voor snelle resultaten. |  
 | [Excel Specifieke pagina-einde verwijderen](./excel-remove-specific-page-break/) | Leer eenvoudig hoe u specifieke pagina-einden uit Excel-bestanden verwijdert met Aspose.Cells voor .NET in deze uitgebreide, stapsgewijze handleiding. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

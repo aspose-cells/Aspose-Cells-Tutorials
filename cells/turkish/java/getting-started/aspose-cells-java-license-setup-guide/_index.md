@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Lisansı Nasıl Uygulanır ve Doğrulanır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -196,11 +189,3 @@ Bu çözümleri projelerinizde uygulamaya hazır mısınız? Şuraya gidin: [Asp
 - **Satın almak**Satın alma seçeneklerini ve yükseltme yollarını keşfedin [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz denemeye başlayın veya sağlanan bağlantılar aracılığıyla geçici lisans talebinde bulunun.
 - **Destek**: Yardıma mı ihtiyacınız var? [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) başvuracağınız kaynaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

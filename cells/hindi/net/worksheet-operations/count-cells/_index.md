@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में कोशिकाओं की संख्या गिनें
 
 ## परिचय
@@ -83,12 +77,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 आप अधिक जानकारी यहां पा सकते हैं [Aspose दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/cells/net/).
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप यहां सहायता पा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

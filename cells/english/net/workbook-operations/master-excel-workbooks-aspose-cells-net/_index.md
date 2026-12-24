@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Excel Workbooks with Aspose.Cells .NET
 ## How to Create and Manage Excel Workbooks Using Aspose.Cells .NET
 ### Introduction
@@ -152,12 +145,3 @@ Ready to take the next step? Try implementing these solutions in your applicatio
    - Besides XLSX, it supports various formats including CSV, PDF, and more, providing flexibility in output options.
 5. **How do I troubleshoot issues with formulas not calculating correctly?**
    - Ensure all references are correct, use `book.CalculateFormula()` to force recalculation, and check for errors in formula syntax.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

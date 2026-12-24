@@ -22,10 +22,6 @@ title: Создать новую рабочую книгу в C# – доба�
 url: /ru/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги Excel в C# – Добавление формулы и сохранение файла
 
 Задумывались ли вы когда‑нибудь, как **создать новые объекты workbook** из кода, не открывая Excel? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно «на лету» сгенерировать таблицу — возможно, для отчёта, экспорта или быстрой выгрузки данных.  
@@ -228,8 +224,3 @@ Workbook saved to C:\Temp\ExpandFormula.xlsx
 Что дальше? Попробуйте заменить константный массив ссылкой на диапазон, поэкспериментируйте с различными размерами `EXPAND`, либо соедините несколько формул на разных листах. Та же схема работает и для диаграмм, стилей, и даже сводных таблиц — так что исследуйте дальше.
 
 Если возникли трудности, оставляйте комментарий ниже. Приятного кодинга и наслаждайтесь мощью программного Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

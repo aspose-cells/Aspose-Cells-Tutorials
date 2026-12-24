@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 修改 Excel 中的 VBA 代码
 
 ## 介绍
@@ -180,12 +173,3 @@ Console.WriteLine("Is reloaded VBA signed: " + isReloadedSignatureValid);
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 有了这些资源，您就能在 .NET 应用程序中充分发挥 Aspose.Cells 的强大功能了。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

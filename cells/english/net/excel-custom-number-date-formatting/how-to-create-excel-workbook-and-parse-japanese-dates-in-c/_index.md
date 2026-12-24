@@ -34,10 +34,6 @@ title: How to create Excel workbook and parse Japanese dates in C#
 url: /net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Excel workbook and parse Japanese dates in C#
 
 If you need to **create Excel workbook** from scratch, this guide shows you exactly how. You’ll learn to **set cell value** with a Japanese era date string, **apply custom format** that understands the era, and finally **read date cell** to obtain a .NET `DateTime`. The complete example works with the latest Aspose.Cells for .NET, so you can copy‑paste the code into any C# project.
@@ -187,17 +183,10 @@ You now know how to **create Excel workbook**, **set cell value** with a Japanes
 
 Next, explore related topics such as **formatting multiple date columns**, **working with other cultural calendars**, or **exporting the workbook to PDF**. Each extension builds on the same principles covered here, so you can adapt the solution to a wide range of localization scenarios. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

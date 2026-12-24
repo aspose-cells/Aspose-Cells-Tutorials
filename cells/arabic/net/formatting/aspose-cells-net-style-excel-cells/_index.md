@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصميم خلايا Excel بسهولة باستخدام Aspose.Cells .NET: دليل كامل لمطوري C#
 
 اكتشف كيفية تبسيط عملية تصميم خلايا Excel باستخدام Aspose.Cells لـ .NET، مما يعزز المظهر والوظائف في جداول البيانات الخاصة بك.
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "/outputSetBorderAroundEachCell.xlsx");
 - **يدعم**:تواصل مع المجتمع أو اطلب المساعدة على منتدى Aspose. 
 
 ابدأ بتحويل ملفات Excel الخاصة بك اليوم باستخدام Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

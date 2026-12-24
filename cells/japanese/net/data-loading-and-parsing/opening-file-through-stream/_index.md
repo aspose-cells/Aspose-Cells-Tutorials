@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ストリーム経由でファイルを開く
 
 ## 導入
@@ -78,11 +72,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても開発者
 もちろんです！ [無料トライアル](https://releases.aspose.com/) それがあなたのニーズを満たすかどうかを確認してください。
 ### Aspose.Cells を購入するにはどうすればよいですか?
 Aspose.Cellsは以下から直接購入できます。 [購入リンク](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

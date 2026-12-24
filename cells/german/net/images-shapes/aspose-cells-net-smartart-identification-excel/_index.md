@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So identifizieren Sie SmartArt in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -156,12 +149,3 @@ Wir empfehlen Ihnen, diese Lösung zu implementieren und zu sehen, wie sie Ihren
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 
 Wir hoffen, dieses Tutorial war hilfreich. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

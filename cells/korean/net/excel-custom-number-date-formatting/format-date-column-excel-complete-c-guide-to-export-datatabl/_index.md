@@ -52,10 +52,6 @@ title: Excel 날짜 열 서식 지정 – DataTable 내보내기를 위한 완�
 url: /ko/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Date Column Excel – Complete C# Guide to Export DataTable
 
 데이터베이스에서 데이터를 가져올 때 **format date column Excel**을 해야 하는데 셀에 원시 타임스탬프가 표시된 적 있나요? 당신만 그런 것이 아닙니다. 많은 비즈니스 앱에서 기본 내보내기는 `2024‑03‑15 00:00:00` 같은 `DateTime` 값을 그대로 덤프하는데, 이런 잡동사니는 원하지 않죠.  
@@ -309,8 +305,3 @@ public class ExcelExporter
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

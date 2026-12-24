@@ -51,10 +51,6 @@ title: 使用 Aspose.Cells Java 從清單建立工作表 – 完整指南
 url: /zh-hant/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Java 從清單建立工作表 – 完整指南
 
 有沒有想過 **從清單建立工作表**，卻不需要寫上百行樣板程式碼？你並不是唯一有此疑問的人。當你需要為每筆訂單、發票或資料列建立全新的工作表時，手動操作簡直是噩夢。好消息是，Aspose.Cells for Java 讓這件事變得輕而易舉，甚至可以在需要時讓引擎 **allow duplicate sheet names**。
@@ -290,8 +286,3 @@ public class DuplicateDetailSheetDemo {
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

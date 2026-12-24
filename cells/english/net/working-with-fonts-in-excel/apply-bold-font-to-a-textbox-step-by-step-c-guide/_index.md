@@ -22,10 +22,6 @@ title: Apply Bold Font to a Textbox – Step‑by‑Step C# Guide
 url: /net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Bold Font to a Textbox – Complete C# Tutorial
 
 Ever needed to **apply bold font** to a textbox but weren’t sure where to start? You’re not alone. In many UI frameworks the API feels a bit scattered, and the word “bold” can hide behind properties like `Bold`, `Weight`, or even a separate `FontStyle` enum.  
@@ -231,8 +227,3 @@ Ready for the next challenge? Try combining this technique with:
 Experiment, iterate, and let your UI speak louder with bold text where it counts. Happy coding!  
 
 ![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

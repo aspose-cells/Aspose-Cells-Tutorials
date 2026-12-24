@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement d'un fichier texte avec un séparateur personnalisé
 
 ## Introduction
@@ -87,11 +81,3 @@ Oui ! Vous pouvez créer, modifier et enregistrer des fichiers Excel existants 
 Vérifiez les chemins d'accès à vos fichiers et assurez-vous que vos fichiers Excel ne sont pas ouverts dans un autre programme. Si le problème persiste, vous pouvez demander de l'aide sur le site [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Puis-je enregistrer dans d’autres formats que CSV ?
 Absolument ! Aspose.Cells prend en charge différents formats, dont XLSX, XLS et même PDF. Il vous suffit de modifier l'extension du fichier lors de l'enregistrement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

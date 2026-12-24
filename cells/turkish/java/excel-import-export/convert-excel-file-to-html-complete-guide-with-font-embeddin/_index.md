@@ -57,10 +57,6 @@ title: Excel Dosyasını HTML'ye Dönüştür – Yazı Tipi Gömme ile Tam Kıl
 url: /tr/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını HTML'ye Dönüştürme – Yazı Tipi Gömme ile Tam Kılavuz
 
 Hiç **Excel dosyasını HTML'ye dönüştürmek** gerekti ve tarayıcıda yazı tiplerinin bozulacağından endişe ettiniz mi? Yalnız değilsiniz. Birçok raporlama senaryosunda düzen Excel'de mükemmel, ancak HTML çıktısı genel yazı tipleriyle gelir ve tasarımı bozar.  
@@ -271,8 +267,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.Cells Java Kullanarak Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Aspose.Cells for .NET Kullanarak Araç İpuçlarıyla Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Excel Dosyasını HTML'ye Kaydederken Yorumları Dışa Aktarma](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何使用 C# 將 Excel 轉換為 PNG – 逐步教學
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-convert-excel-to-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 將 Excel 轉換為 PNG – 步驟指南
 
 如果您需要以程式方式 **convert Excel to PNG**，本指南將示範如何使用 Aspose.Cells for .NET 完成。無論您是在構建報告服務或自動化儀表板，您都將學會匯出 Excel 範圍、將結果儲存為 PNG 檔案，並處理常見的邊緣情況。
@@ -237,7 +233,6 @@ Successfully converted Excel to PNG: C:\Temp\Pivot.png
 
 ---
 
-
 ## 接下來您可以學習什麼？
 
 以下教學與本指南所示技術緊密相關，能進一步深化您的應用。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在專案中探索替代實作方式。
@@ -245,8 +240,3 @@ Successfully converted Excel to PNG: C:\Temp\Pivot.png
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Convert Excel to PNG, TIFF, and PDF in Java using Aspose.Cells](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
 - [Mastering Aspose.Cells Java: Convert Excel to PNG with a Custom Stream Provider](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

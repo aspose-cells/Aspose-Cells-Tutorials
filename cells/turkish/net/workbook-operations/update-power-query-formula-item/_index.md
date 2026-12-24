@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabında Power Query Formül Öğesini Güncelle
 
 ## giriiş
@@ -90,12 +84,3 @@ Açıklanan işlem Power Query öğelerinin güncellenmesine odaklanır, bu nede
 Kapsamlı rehberlik ve örnekler için belgeleri kontrol edin. Ziyaret edin [belgeleme](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells ile ilgili hataları veya sorunları nasıl bildirebilirim?
 Karşılaştığınız herhangi bir sorunla ilgili yardım almak için desteklenen forumlarına ulaşabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

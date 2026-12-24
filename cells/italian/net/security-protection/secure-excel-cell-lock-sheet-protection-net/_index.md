@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come bloccare le celle e proteggere i fogli in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -147,11 +140,3 @@ In questo tutorial abbiamo spiegato come bloccare singole celle e proteggere int
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Implementa queste funzionalità oggi stesso e migliora la sicurezza delle tue cartelle di lavoro Excel utilizzando Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

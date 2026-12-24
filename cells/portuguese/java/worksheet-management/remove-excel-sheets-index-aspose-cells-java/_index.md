@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Remoção eficiente de planilhas do Excel por índice com Aspose.Cells para Java
 ## Introdução
 Gerenciar pastas de trabalho do Excel programaticamente pode ser desafiador, especialmente quando você precisa remover planilhas desnecessárias com eficiência. Este tutorial demonstra como usar **Aspose.Cells para Java** para remover planilhas pelo índice de forma rápida e eficaz.
@@ -135,11 +128,3 @@ Para guias e documentação mais abrangentes:
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/cells/9)
 Esperamos que este tutorial capacite você a aproveitar todo o potencial do Aspose.Cells para Java em suas tarefas de gerenciamento de dados. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

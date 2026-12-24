@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatage personnalisé des nombres et des dates dans Excel
 
 ## Introduction
@@ -70,25 +66,11 @@ Apprenez à créer un classeur Excel et à analyser les dates du calendrier japo
 ### [Définir le format numérique d'une cellule et convertir les dates japonaises en C#](./set-cell-number-format-and-convert-japanese-dates-in-c/)
 Apprenez à définir le format numérique d'une cellule et à convertir des dates du calendrier japonais en C# avec Aspose.Cells.
 
-
-
-
-
-
-
-
 ### [Définir le format monétaire lors de l'importation de données dans Excel avec C#](./set-currency-format-while-importing-data-into-excel-using-c/)
 Apprenez à appliquer un format monétaire aux données importées dans Excel en C# avec Aspose.Cells.
 
 ### [Définir le format personnalisé d'une cellule en C# – Guide complet pour écrire et lire des dates dans Excel](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 Apprenez à appliquer et lire des formats de date personnalisés dans Excel avec Aspose.Cells pour .NET en C#.
-
-
-
-
-
-
-
 
 ### [Convertir une chaîne en DateTime en C# – Écrire et lire des dates dans Excel](./convert-string-to-datetime-in-c-write-read-dates-in-excel/)
 Apprenez à convertir des chaînes en objets DateTime et à écrire/lire des dates dans Excel avec Aspose.Cells pour .NET.
@@ -109,10 +91,3 @@ Apprenez à convertir les dates du calendrier japonais en C# avec Aspose.Cells g
 ### [Analyser DateTime avec le règne de l'empereur japonais en C# – Guide complet](./parse-datetime-with-japanese-emperor-reign-using-aspose-cell/)
 
 ### [Comment utiliser CultureInfo du calendrier japonais en C# pour écrire des dates dans Excel](./how-to-use-japanese-calendar-cultureinfo-in-c-to-write-dates/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

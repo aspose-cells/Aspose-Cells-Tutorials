@@ -29,10 +29,6 @@ title: C#でExcelブックを作成 – カスタム数値形式を適用
 url: /ja/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel ワークブックを作成 – カスタム数値書式を適用
 
 C# で Excel ワークブックを作成するのは思ったより簡単です。このガイドでは、カスタム数値書式の適用、セルを指数表記にフォーマット、プログラムからセルのスタイルを設定、そして最終的にワークブックを xlsx ファイルとして保存する手順を順に解説します。
@@ -228,8 +224,3 @@ class Program
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

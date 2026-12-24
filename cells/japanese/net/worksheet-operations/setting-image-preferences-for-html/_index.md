@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET で HTML の画像設定を行う
 
 ## 導入
@@ -159,11 +153,3 @@ Aspose.Cells は、PNG、JPEG、BMP など、複数の画像形式のエクス�
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 
 サポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティとサポート チームがお手伝いします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

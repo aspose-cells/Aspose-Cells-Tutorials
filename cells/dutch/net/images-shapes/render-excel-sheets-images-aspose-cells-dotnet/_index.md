@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel-sheets naar afbeeldingen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -173,12 +166,3 @@ Volgende stappen kunnen bestaan uit het integreren van deze mogelijkheden in gro
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het weergeven van uw Excel-gegevens als afbeeldingen en ontdek nieuwe mogelijkheden voor het delen en presenteren van uw inzichten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

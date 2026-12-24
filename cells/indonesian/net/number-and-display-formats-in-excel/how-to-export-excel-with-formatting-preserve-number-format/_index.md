@@ -24,10 +24,6 @@ title: Cara Mengekspor Excel dengan Pemformatan – Pertahankan Format Angka
 url: /id/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Excel dengan Pemformatan – Mempertahankan Format Angka
 
 Pernah bertanya-tanya **bagaimana cara mengekspor data Excel** sambil mempertahankan tampilan setiap sel persis seperti yang Anda lihat di workbook? Mungkin Anda perlu mengirimkan laporan ke klien, mengisi kontrol grid, atau sekadar menyimpan nilai-nilai ke dalam basis data. Masalah yang sering muncul adalah hilangnya pemformatan angka atau rumus yang berubah menjadi string mentah.  
@@ -247,8 +243,3 @@ Dari sini Anda dapat:
 Silakan bereksperimen dengan format berbeda (mata uang, persentase) dan blok data yang lebih besar. Jika Anda menemukan kejanggalan, kembali ke tabel **kesalahan umum** – tabel tersebut mencakup masalah paling sering terjadi saat Anda **mengekspor excel dengan pemformatan**.
 
 Selamat coding, semoga spreadsheet yang Anda ekspor selalu tampak sehalus aslinya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

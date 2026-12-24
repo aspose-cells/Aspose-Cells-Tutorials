@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podział paneli w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -81,12 +75,3 @@ Oczywiście! Ustawiając różne aktywne komórki, możesz utworzyć podziały p
 Tak, użyj `RemoveSplit()` metoda usuwania podzielonych paneli z arkusza kalkulacyjnego.
 ### Czy potrzebuję licencji, aby korzystać z Aspose.Cells?  
 Tak, chociaż możesz wypróbować Aspose.Cells z bezpłatną wersją próbną, licencja jest wymagana do nieograniczonego dostępu. Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

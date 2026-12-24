@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορίστε τη συμβατότητα του αρχείου Excel μέσω προγραμματισμού στο .NET
 
 ## Εισαγωγή
@@ -248,11 +242,3 @@ wb.Save(dataDir + "SpecifyCompatibility_out.xlsx", SaveFormat.Xlsx);
 
 ### Μπορώ να προσαρμόσω τη μορφοποίηση κελιών πέρα από το ύψος και το πλάτος της γραμμής;  
 Απολύτως! Το Aspose.Cells επιτρέπει εκτεταμένη μορφοποίηση κελιών. Μπορείτε να αλλάξετε στυλ γραμματοσειράς, χρώματα, περιγράμματα, μορφές αριθμών και πολλά άλλα μέσω του `Style` τάξη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

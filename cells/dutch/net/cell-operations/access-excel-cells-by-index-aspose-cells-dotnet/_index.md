@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegang tot Excel-cellen via rij- en kolomindex met Aspose.Cells voor .NET
 
 ## Invoering
@@ -150,11 +143,3 @@ A5: Het ondersteunt een breed scala aan formaten, waaronder XLS, XLSX, CSV en me
 - **Gratis proefperiode**: Begin met de proefversie vanaf [Downloads-sectie](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: Solliciteer [hier](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Word lid van de community of stel je vragen op [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

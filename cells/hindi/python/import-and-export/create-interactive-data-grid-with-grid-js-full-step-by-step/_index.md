@@ -43,10 +43,6 @@ title: Grid.js के साथ इंटरैक्टिव डेटा ग�
 url: /hi/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grid.js के साथ इंटरैक्टिव डेटा ग्रिड बनाएं – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि कैसे **इंटरैक्टिव डेटा ग्रिड** बनाया जाए जो उपयोगकर्ताओं को बिना बैकएंड लिखे सॉर्ट, सर्च और पेजिंग करने देता है? आप अकेले नहीं हैं। कई डैशबोर्ड्स में सबसे बड़ी समस्या स्थैतिक JSON डंप को एक सुगम, सर्चेबल टेबल में बदलना है—ऐसा कुछ जो स्प्रेडशीट जैसा सहज लगे लेकिन पूरी तरह ब्राउज़र में चले।
@@ -205,8 +201,6 @@ fetch('grid_data.json')
 
 नीचे पूरा HTML फ़ाइल है जिसे आप `index.html` के रूप में सहेज सकते हैं। इसे ब्राउज़र में खोलें, और आप एक पूरी तरह कार्यशील **create interactive data grid** डेमो देखेंगे जिसमें **display JSON data table** सॉर्टिंग, सर्चिंग और हेल्प बटन के साथ होगा।
 
-
-
 ## अब आपको आगे क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -214,8 +208,3 @@ fetch('grid_data.json')
 - [Java के लिए Aspose.Cells के साथ Excel डेटा वैलिडेशन लिस्ट कैसे बनाएं: चरण‑दर‑चरण गाइड](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [.NET के लिए Aspose.Cells का उपयोग करके Excel में चेकबॉक्स कैसे बनाएं | डेटा वैलिडेशन ट्यूटोरियल](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Java के लिए Aspose.Cells का उपयोग करके Excel में XML डेटा बनाएं और इम्पोर्ट करें](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

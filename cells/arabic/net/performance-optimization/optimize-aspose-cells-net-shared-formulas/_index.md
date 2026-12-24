@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين عمليات Excel في .NET باستخدام Aspose.Cells: إتقان الصيغ المشتركة
 
 ## مقدمة
@@ -169,12 +162,3 @@ wb.Save(outputDir + "outputApplySharedFormula.xlsx");
 - منتدى الدعم: [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتطبيق هذه التقنيات في مشروعك التالي لترى كيف يمكن لـ Aspose.Cells تعزيز قدرات معالجة البيانات لديك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

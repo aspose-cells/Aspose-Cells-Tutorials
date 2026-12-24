@@ -57,10 +57,6 @@ title: Excel-Arbeitsmappe mit Python erstellen, bedingte Formatierung und Zellhi
 url: /de/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe mit Python erstellen mit bedingter Formatierung und Zellhintergrundfarbe
 
 Wenn Sie schnell **create Excel workbook python** benötigen, zeigt Ihnen dieser Leitfaden genau, wie es geht. Sie sehen ein vollständiges, ausführbares Beispiel, das **excel conditional formatting python** hinzufügt, die **cell background color python** ändert und **format cells date python** für eine „Yesterday“-Markierung.
@@ -288,8 +284,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsmappe mit Python erstellen – Komplett‑Leitfaden mit Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Excel‑Arbeitsmappe erstellen und als PDF in ASP.NET mit Aspose.Cells speichern](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel‑Arbeitsmappe als ODS mit Aspose.Cells für .NET erstellen und speichern](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

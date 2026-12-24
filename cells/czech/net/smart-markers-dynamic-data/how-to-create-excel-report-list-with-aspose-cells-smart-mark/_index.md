@@ -56,10 +56,6 @@ title: Jak vytvořit seznam excelových reportů pomocí chytrých značek Aspos
 url: /cs/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit seznam excelových zpráv pomocí Aspose.Cells smart markers
 
 Pokud potřebujete **vytvořit seznam excelových zpráv** z vnořených dat objednávek, tento tutoriál vám poskytne připravené řešení k okamžitému spuštění. Uvidíte, jak **exportovat objednávky do Excelu** pomocí Aspose.Cells smart markers, takže celý proces skončí jediným voláním metody.
@@ -291,8 +287,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

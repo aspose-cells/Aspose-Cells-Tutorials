@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # รักษาความปลอดภัยเวิร์กบุ๊ก Excel ของคุณด้วย Aspose.Cells ใน Java
 
 ## วิธีการสร้างและป้องกันการเขียนเวิร์กบุ๊กด้วยผู้เขียนโดยใช้ Aspose.Cells Java
@@ -134,11 +127,3 @@ wb.save(outDir + "/outputSpecifyAuthorWhileWriteProtectingWorkbook.xlsx");
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come verificare la password di un file Excel crittografato utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -201,11 +194,3 @@ Pronti ad approfondire? Provate a implementare la soluzione ed esplorate le vast
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, dovresti essere pronto a gestire file Excel crittografati nelle tue applicazioni .NET utilizzando Aspose.Cells. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

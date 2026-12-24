@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # एक्सेल वर्कशीट में थ्रेडेड टिप्पणियाँ पढ़ने के लिए Aspose.Cells .NET को कैसे लागू करें
 
 ## परिचय
@@ -131,11 +124,3 @@ Aspose.Cells का उपयोग करते समय .NET की सर्
 - **खरीदना**लाइसेंसिंग विकल्पों के लिए, यहां जाएं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**परीक्षण संस्करण के साथ शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

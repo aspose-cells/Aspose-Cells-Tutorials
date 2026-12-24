@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger planilha do Excel
 
 ## Introdução
@@ -133,11 +127,3 @@ Você pode proteger vários elementos, incluindo todas as alterações, formata�
 
 ### Onde posso encontrar mais exemplos?
 Você pode explorar documentação detalhada e exemplos [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

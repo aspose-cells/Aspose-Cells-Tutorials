@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Könyvtárak beállítása és munkafüzetek létrehozása az Aspose.Cells .NET használatával
 
 A modern szoftverfejlesztésben a fájlkönyvtárak hatékony kezelése és az Excel-munkafüzetek létrehozásának automatizálása alapvető készségek az adatfeldolgozási feladatokhoz. Ez az oktatóanyag végigvezeti Önt a könyvtárak programozott létrehozásán és az Aspose.Cells for .NET használatán Excel-munkafüzetek létrehozásához és kezeléséhez a Microsoft Office telepítése nélkül.
@@ -244,11 +237,3 @@ Ismereteid elmélyítéséhez tekintsd át ezeket a forrásokat:
 - **Ingyenes próbaverzió**: [Aspose.Cells ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

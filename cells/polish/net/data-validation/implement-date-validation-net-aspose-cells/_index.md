@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć walidację daty w .NET za pomocą Aspose.Cells
 ## Walidacja danych w aplikacjach .NET przy użyciu Aspose.Cells
 
@@ -172,11 +165,3 @@ A5: Tak, zintegruj to z logiką zaplecza w celu dynamicznej walidacji danych wpr
 - **Bezpłatna wersja próbna:** Zacznij eksperymentować z bezpłatną wersją próbną [Tutaj](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję, aby zapoznać się ze wszystkimi funkcjami [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Forum wsparcia:** przypadku dalszych pytań dołącz do dyskusji społeczności [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

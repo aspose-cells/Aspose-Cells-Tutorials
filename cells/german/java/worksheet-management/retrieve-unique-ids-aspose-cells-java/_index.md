@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Abrufen eindeutiger Arbeitsblatt-IDs mit Aspose.Cells für Java
 
 ## Einführung
@@ -185,12 +178,3 @@ Für weitere Informationen:
 - **Support-Forum**: [Aspose Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Nutzen Sie noch heute Aspose.Cells für Java, um Ihre Möglichkeiten zur Excel-Datenbearbeitung zu verbessern!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

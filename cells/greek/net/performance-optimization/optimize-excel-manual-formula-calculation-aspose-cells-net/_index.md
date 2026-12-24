@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποιήστε το Excel με μη αυτόματο υπολογισμό τύπου χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -155,11 +148,3 @@ workbook.Save(outputDir + "new_workbook.xlsx", SaveFormat.Xlsx);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Αυτό το σεμινάριο στοχεύει να παρέχει μια σταθερή βάση για τη βελτιστοποίηση βιβλίων εργασίας του Excel χρησιμοποιώντας το Aspose.Cells, δίνοντάς σας τη δυνατότητα να βελτιώσετε την απόδοση και τη λειτουργικότητα των εφαρμογών σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

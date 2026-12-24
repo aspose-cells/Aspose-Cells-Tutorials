@@ -52,10 +52,6 @@ title: C#에서 Excel을 PDF로 변환하기 – 완전한 프로그래밍 가�
 url: /ko/net/conversion-to-pdf/convert-excel-to-pdf-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel을 PDF로 변환 – 완전 프로그래밍 가이드
 
 Excel을 빠르게 **PDF로 변환**해야 한다면, 이 가이드는 Aspose.Cells for .NET을 사용하여 정확히 어떻게 하는지 보여줍니다. 보고 엔진, 청구 시스템, 혹은 문서 보관 서비스를 구축하든, **워크북을 PDF로 내보내기**와 장기 보존을 위한 PDF/A‑1b 준수 파일 생성 방법을 배울 수 있습니다.
@@ -234,8 +230,3 @@ pdfOptions.ImageQuality = 80; // reduces size while keeping decent quality
 - [Aspose.Cells for .NET을 사용하여 Excel을 PDF/A로 변환하는 방법 (포괄 가이드)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel 슬라이서를 PDF로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

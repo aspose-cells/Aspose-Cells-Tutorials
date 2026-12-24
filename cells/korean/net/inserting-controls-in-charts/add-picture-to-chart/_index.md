@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에 그림 추가
 
 ## 소개
@@ -166,11 +160,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하�
 
 ### 더 많은 예를 어디서 볼 수 있나요?
 확인해 보세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 더 자세한 예와 기능을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

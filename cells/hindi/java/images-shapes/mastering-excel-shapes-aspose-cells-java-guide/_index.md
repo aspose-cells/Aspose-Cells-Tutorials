@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में Excel आकृतियों में महारत हासिल करना: एक संपूर्ण गाइड
 
 ## परिचय
@@ -192,11 +185,3 @@ Aspose.Cells की अधिक उन्नत सुविधाओं का
 - **मुफ्त परीक्षण**आज ही निःशुल्क परीक्षण के साथ प्रयोग शुरू करें।
 - **अस्थायी लाइसेंस**: सुविधाओं तक अस्थायी पूर्ण पहुंच के लिए आवेदन करें।
 - **सहयता मंच**: चर्चा में शामिल हों और मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

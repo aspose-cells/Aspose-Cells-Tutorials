@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブック デザイナーで ICellsDataTableDataSource を使用する
 
 ## 導入
@@ -141,11 +135,3 @@ Aspose.Cellsは無料トライアルを提供していますが、フルアク�
 もちろんです！ `CustomerList` プログラムを実行する前に追加のエントリを入力します。
 ### 困ったときはどこでサポートを受けられますか?  
 Asposeには [サポートフォーラム](https://forum.aspose.com/c/cells/9) ユーザーはここで質問し、コミュニティや Aspose チームから支援を受けることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

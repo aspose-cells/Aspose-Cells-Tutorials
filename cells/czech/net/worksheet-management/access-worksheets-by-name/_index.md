@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k pracovním listům podle názvu pomocí Aspose.Cells
 
 ## Zavedení
@@ -82,12 +76,3 @@ Použijte `foreach` smyčka pro iterování `workbook.Worksheets` a zkontrolujte
 Rozhodně! Aspose.Cells podporuje .NET Core, .NET Framework a .NET Standard.
 ### Mohu upravovat formátování buněk pomocí Aspose.Cells?
 Ano, Aspose.Cells nabízí rozsáhlé možnosti formátování buněk, včetně stylu písma, barvy, ohraničení a dalších.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

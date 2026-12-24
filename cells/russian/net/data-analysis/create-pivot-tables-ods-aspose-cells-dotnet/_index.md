@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание сводных таблиц в файлах ODS с помощью Aspose.Cells .NET: пошаговое руководство
 
 ## Введение
@@ -175,12 +168,3 @@ Console.WriteLine("PivotTableSaveInODS executed successfully.");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда у вас есть инструменты и знания, начните создавать динамические сводные таблицы в файлах ODS с помощью Aspose.Cells для .NET уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

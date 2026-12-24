@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Administrando conexiones de libros de Excel
 
 ## Introducción
@@ -205,11 +198,3 @@ Al trabajar con libros de trabajo grandes o numerosas conexiones, tenga en cuent
 - Optimice el uso de la memoria cerrando rápidamente los objetos no utilizados.
 - Procese los datos en fragmentos si trabaja con conjuntos de datos masivos.
 - Actualice periódicamente Aspose.Cells para Java para beneficiarse de las mejoras de rendimiento y las correcciones de errores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

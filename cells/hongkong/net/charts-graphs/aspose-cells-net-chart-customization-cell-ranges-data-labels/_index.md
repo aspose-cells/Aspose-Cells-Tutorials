@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握圖表自訂：將儲存格範圍顯示為資料標籤
 
 ## 介紹
@@ -164,11 +157,3 @@ Console.WriteLine("ShowCellRangeAsDataLabels executed successfully.");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 深入了解所提供的文件和資源，進一步提升您使用 Aspose.Cells for .NET 的技能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

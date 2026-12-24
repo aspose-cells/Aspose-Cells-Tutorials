@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ile Excel PivotTable'larda Ustalaşma: Veri Analizi için Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -188,11 +181,3 @@ A5: Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk de
 - **Satın almak**: Tüm özelliklerin kilidini açmak için tam lisansı edinin [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Aspose.Cells'i şu şekilde deneyin: [Ücretsiz Deneme](https://releases.aspose.com/cells/java/).
 - **Geçici Lisans**: Kapsamlı testler için güvenli geçici erişim [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

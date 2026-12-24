@@ -25,10 +25,6 @@ title: lưu docx thành txt – Chuyển đổi Word sang txt dễ dàng với A
 url: /vi/net/conversion-and-rendering/save-docx-as-txt-convert-word-to-txt-easily-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lưu docx thành txt – Hướng dẫn đầy đủ chuyển Word sang txt bằng C#
 
 Bạn đã bao giờ cần **save docx as txt** nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất. Trong nhiều dự án, chúng ta phải chuyển một tài liệu Word phong phú thành tệp văn bản thuần để lập chỉ mục, ghi log, hoặc hiển thị đơn giản, và thực hiện đúng cách sẽ tiết kiệm thời gian và tránh rắc rối.  
@@ -227,8 +223,3 @@ Bạn đã có một giải pháp toàn diện, đầu‑tới‑cuối để **
 Dù bạn cần định dạng số khoa học, hỗ trợ Unicode, hoặc xử lý batch, các mẫu trên bao phủ hầu hết các kịch bản phổ biến. Tiếp theo, bạn có thể khám phá chuyển đổi sang các định dạng văn bản thuần khác (như CSV) hoặc tích hợp logic này vào một web API cung cấp phiên bản văn bản của các tệp DOCX đã tải lên.  
 
 Có một cách tiếp cận bạn muốn chia sẻ? Có thể bạn đã gặp một tính năng lạ của Word mà không chuyển đổi sang txt một cách suôn sẻ—hãy để lại bình luận bên dưới, và chúng ta sẽ cùng giải quyết. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

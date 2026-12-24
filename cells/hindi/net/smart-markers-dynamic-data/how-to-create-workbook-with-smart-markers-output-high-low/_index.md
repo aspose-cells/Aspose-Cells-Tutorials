@@ -24,10 +24,6 @@ title: स्मार्ट मार्कर्स के साथ वर्
 url: /hi/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers के साथ Workbook कैसे बनाएं – Output High Low
 
 क्या आपने कभी सोचा है **कैसे workbook बनाएं** जो स्वचालित रूप से तय करे कि कोई मान “High” है या “Low”? शायद आप एक वित्तीय डैशबोर्ड बना रहे हैं और आपको यह लॉजिक सीधे Excel फ़ाइल में चाहिए। इस ट्यूटोरियल में हम बिल्कुल यही करेंगे—Aspose.Cells के smart markers का उपयोग करके **output high low** मान, **create Excel programmatically**, और अंत में **save workbook xlsx** को वितरण के लिए सहेजेंगे।
@@ -183,8 +179,3 @@ workbook.Save("report.csv", SaveFormat.Csv);
 - **स्टाइलिंग जोड़ें** – `Style` ऑब्जेक्ट्स से “High” सेल को लाल, “Low” सेल को हरा रंग दें।  
 
 बिना डर के प्रयोग करें, चीज़ें तोड़ें, और सवालों के साथ वापस आएँ। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

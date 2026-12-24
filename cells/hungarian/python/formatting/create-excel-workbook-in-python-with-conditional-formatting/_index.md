@@ -37,10 +37,6 @@ title: Excel munkafüzet létrehozása Pythonban feltételes formázással
 url: /hu/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Pythonban feltételes formázással
 
 Ha **Excel munkafüzetet kell létrehozni Pythonban** egy jelentési feladathoz, ez az útmutató megmutatja, hogyan generálj egy munkafüzetet, és alkalmazz egy feltételes formázási szabályt, amely kiemeli a tegnapi dátumokat. Meg fogod látni a pontos kódot, hogy miért van minden sor, és hogyan lehet a megoldást más dátumtartományokra adaptálni.
@@ -229,8 +225,6 @@ Amikor megnyitod a `TimePeriodExample.xlsx` fájlt:
 
 Ha szeretnéd a formázást Excel megnyitása nélkül ellenőrizni, a mentés után megvizsgálhatod egy cella stílusát:
 
-
-
 ## Mi a következő tanulnivaló?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -238,8 +232,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

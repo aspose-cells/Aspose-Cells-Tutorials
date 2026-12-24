@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: importare oggetti personalizzati in celle unite
 
 ## Introduzione
@@ -187,11 +180,3 @@ Seguendo questa guida, hai imparato come importare efficacemente oggetti persona
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Buona programmazione ed esplora tutte le potenzialità di Aspose.Cells per le tue applicazioni .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

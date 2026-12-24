@@ -54,10 +54,6 @@ title: วิธีฝังฟอนต์ในการแปลง Excel เ
 url: /th/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ในการแปลง Excel เป็น SVG
 
 เคยสงสัย **วิธีฝังฟอนต์** ขณะแปลงเวิร์กบุ๊ก Excel เป็นภาพ SVG หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหาเมื่อ SVG ที่ได้สูญเสียสไตล์ฟอนต์เดิมหรือไม่มีตัวเลือกการแปรรูป ตัวข่าวดีคือด้วยไม่กี่บรรทัดของโค้ดคุณสามารถรักษา glyph ทุกตัวให้เหมือนกับที่ปรากฏในสเปรดชีตได้
@@ -172,8 +168,3 @@ imageOptions.setFontConfigs(fontConfigs);
 - [แปลง Excel เป็น SVG ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [วิธีดึงฟอนต์จากไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [วิธีตั้งค่าสไตล์ฟอนต์ใน Excel ด้วย Aspose.Cells สำหรับ .NET (คู่มือขั้นตอนต่อขั้นตอน)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

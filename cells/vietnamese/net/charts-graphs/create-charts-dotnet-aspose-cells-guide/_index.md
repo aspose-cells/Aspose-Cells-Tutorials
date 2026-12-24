@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo biểu đồ trong .NET với Aspose.Cells: Hướng dẫn từng bước
 
 Trong thế giới dữ liệu ngày nay, trực quan hóa thông tin hiệu quả là chìa khóa để đưa ra quyết định sáng suốt. Cho dù bạn là nhà phát triển muốn cải thiện ứng dụng hay nhà phân tích kinh doanh muốn trình bày thông tin chi tiết về dữ liệu một cách hấp dẫn, việc tạo biểu đồ theo chương trình có thể mang tính chuyển đổi. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để tạo và tùy chỉnh biểu đồ hiệu quả trong sổ làm việc Excel.
@@ -226,11 +219,3 @@ A2: Bạn có thể cài đặt nó thông qua NuGet Package Manager hoặc .NET
 
 **Câu hỏi 3: Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?**
 A3: Có, nhưng có giới hạn. Bạn có thể bắt đầu dùng thử miễn phí để đánh giá khả năng của nó.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

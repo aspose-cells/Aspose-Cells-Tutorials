@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML-pad ophalen uit lijstobjecttabel met Aspose.Cells
 
 ## Invoering
@@ -84,11 +78,3 @@ Ja, met Aspose.Cells kunt u XML-gegevens in Excel-bestanden beheren en wijzigen,
 Ja, Aspose.Cells is volledig compatibel met .NET Core, .NET Framework en diverse andere platforms, waardoor het veelzijdig is voor verschillende projecten.
 ### Heb ik een licentie nodig om Aspose.Cells voor .NET te gebruiken?
 Ja, Aspose.Cells vereist een licentie voor productiegebruik. U kunt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) of koop een volledige licentie van de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

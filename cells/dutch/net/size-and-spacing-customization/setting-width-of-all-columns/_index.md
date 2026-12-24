@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Breedte van alle kolommen instellen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -89,11 +83,3 @@ Ja! Aspose.Cells ondersteunt meerdere Excel-bestandsindelingen, waaronder .xlsx,
 Absoluut! Je kunt de gratis proefversie bekijken op [deze link](https://releases.aspose.com/).
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt contact opnemen voor ondersteuning via de [Aspose-forum](https://forum.aspose.com/c/cells/9), waar een behulpzame community en team klaar staan om u te helpen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

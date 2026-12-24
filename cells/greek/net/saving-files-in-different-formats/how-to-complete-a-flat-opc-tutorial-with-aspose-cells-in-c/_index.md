@@ -54,10 +54,6 @@ title: Πώς να ολοκληρώσετε ένα flat OPC tutorial με το A
 url: /el/net/saving-files-in-different-formats/how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Οδηγός Flat OPC – αποθήκευση ενός βιβλίου εργασίας Excel ως Flat OPC χρησιμοποιώντας το Aspose.Cells
 
 Αν ψάχνετε για έναν **flat OPC tutorial**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να **φορτώσετε ένα βιβλίο εργασίας Excel** και να το εξάγετε στη μορφή αρχείου Flat OPC με το Aspose.Cells για C#. Είτε χρειάζεστε μια ελαφριά, βασισμένη σε XML αναπαράσταση ενός αρχείου XLSX για έλεγχο εκδόσεων ή προσαρμοσμένη επεξεργασία, τα παρακάτω βήματα σας παρέχουν μια πλήρη, εκτελέσιμη λύση.
@@ -244,8 +240,3 @@ namespace FlatOpcDemo
 - [Πώς να φορτώσετε ένα βιβλίο εργασίας Excel χωρίς ορισμένα ονόματα χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Φόρτωση αρχείων Excel χωρίς μακροεντολές VBA χρησιμοποιώντας το Aspose.Cells για .NET | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

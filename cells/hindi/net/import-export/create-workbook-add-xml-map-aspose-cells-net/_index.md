@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके वर्कबुक कैसे बनाएं और उसके अंदर XML मैप कैसे जोड़ें
 
 ## परिचय
@@ -185,11 +178,3 @@ wb.Save(outputDir + "outputAddXmlMapInsideWorkbook.xlsx");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों का उपयोग करके, आप Aspose.Cells की कार्यक्षमताओं का और अधिक अन्वेषण कर सकते हैं और .NET अनुप्रयोगों में अपनी डेटा प्रबंधन क्षमताओं को बढ़ा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

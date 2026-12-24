@@ -7,12 +7,6 @@ weight: 11
 url: /net/workbook-settings/find-maximum-supported-rows-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Find Max Rows and Columns Supported by XLS and XLSX Formats
 
 ## Introduction
@@ -86,12 +80,3 @@ The maximum number of rows supported by the XLSX (Excel 2007 and later) format i
 The maximum number of columns supported by the XLSX (Excel 2007 and later) format is 16,384.
 ### Can I use the Aspose.Cells for .NET library to work with other Excel file formats?
 Yes, the Aspose.Cells for .NET library supports a wide range of Excel file formats, including XLS, XLSX, ODS, and more. You can explore the [documentation](https://reference.aspose.com/cells/net/) to learn about the available features and functionalities.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

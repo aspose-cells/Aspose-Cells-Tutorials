@@ -32,10 +32,6 @@ title: Πώς να μετονομάσετε φύλλο εργασίας σε C# 
 url: /el/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετονομάσετε Worksheet σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετονομάσετε worksheet** προγραμματιστικά χωρίς να ανοίξετε το Excel; Δεν είστε ο μόνος. Πολλοί προγραμματιστές χρειάζονται να δημιουργούν αναφορές άμεσα, και το πρώτο που ρωτούν είναι πώς να μετονομάσουν worksheet σε κάτι με νόημα όπως “Report”. Σε αυτόν τον οδηγό θα περάσουμε από ένα πλήρες, εκτελέσιμο παράδειγμα που σας δείχνει πώς να μετονομάσετε worksheet, συν λίγες επιπλέον τεχνικές όπως η δημιουργία Excel workbook, ο καθορισμός του ονόματος του worksheet, και ακόμη η δημιουργία ενός report worksheet που μπορεί να επαναχρησιμοποιηθεί αργότερα.
@@ -229,8 +225,3 @@ namespace WorksheetDemo
 - [Πώς να Χωρίσετε τα Pane του Worksheet στο Excel Χρησιμοποιώντας Aspose.Cells .NET για Βελτιωμένη Ανάλυση Δεδομένων](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Ορισμός Χρωμάτων Καρτέλας Worksheet στο Excel Χρησιμοποιώντας Aspose.Cells .NET - Ένας Πλήρης Οδηγός](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Πώς να Ελέγξετε την Προστασία Κωδικού Worksheet στο Excel χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

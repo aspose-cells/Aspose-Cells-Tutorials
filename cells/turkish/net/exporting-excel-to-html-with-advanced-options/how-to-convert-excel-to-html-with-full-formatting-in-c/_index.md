@@ -35,10 +35,6 @@ title: C# ile tam formatlamalı Excel'i HTML'ye nasıl dönüştürürsünüz
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Tam Biçimlendirme ile C#'ta HTML'ye Dönüştürme
 
 Eğer hücre stillerini, dondurulmuş bölmeleri ve formülleri bozmadan **Excel'i HTML'ye dönüştürmeniz** gerekiyorsa, bu kılavuz size eksiksiz bir çözüm gösterir. Aspose.Cells kullanarak **workbook'u HTML olarak kaydetmeyi** öğreneceksiniz, bu da Excel otomasyonu için güvenilir bir kütüphanedir.
@@ -201,8 +197,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Excel'i HTML'ye Dışa Aktarma – C#'ta Dondurulmuş Bölmeleri Korumak](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel'i HTML olarak Kaydet – Biçimlendirme ile Excel Dışa Aktarmanın Tam Kılavuzu](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabı ve Çalışma Sayfası Özelliklerini HTML'ye Dışa Aktarma](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

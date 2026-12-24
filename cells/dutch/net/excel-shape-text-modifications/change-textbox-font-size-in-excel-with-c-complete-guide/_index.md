@@ -48,10 +48,6 @@ title: Tekstvaklettergrootte wijzigen in Excel met C# – Complete gids
 url: /nl/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekstvaklettergrootte wijzigen in Excel met C# – Complete gids
 
 Moet je **change textbox font size** in een Excel-werkblad vanuit C#? Je bent op de juiste plek. Of je nu rapporten genereert, een dashboard bouwt, of gewoon een sjabloon aanpast, het aanpassen van het uiterlijk van een tekstvak kan je spreadsheet er veel professioneler uit laten zien.
@@ -248,8 +244,3 @@ Als je de voorkeur geeft aan een snelle visuele hint, stel je dan het volgende d
 - [Lettergrootte wijzigen in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Hoe de lettergrootte in Excel-cellen aanpassen met Aspose.Cells .NET | Complete gids](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Hoe letterstijlen instellen in Excel met Aspose.Cells voor .NET (Stapsgewijze gids)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

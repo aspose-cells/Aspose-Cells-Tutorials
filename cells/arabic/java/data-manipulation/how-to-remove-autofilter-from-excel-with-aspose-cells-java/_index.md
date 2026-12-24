@@ -37,10 +37,6 @@ title: كيفية إزالة الفلتر التلقائي من Excel باستخ
 url: /ar/java/data-manipulation/how-to-remove-autofilter-from-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إزالة الفلتر التلقائي من Excel باستخدام Aspose.Cells Java
 
 إذا كنت بحاجة إلى إزالة الفلتر التلقائي من Excel، يوضح هذا الدليل الخطوات الدقيقة التي يمكنك اتباعها باستخدام Aspose.Cells for Java. ستتعرف على كيفية مسح الفلتر التلقائي في المصنف، حذف الفلتر المرتبط بجدول Excel، وحفظ النتيجة دون فقدان البيانات.
@@ -214,8 +210,3 @@ System.out.println("Filter present? " + hasFilter); // should print false
 - [مسح واجهة الفلتر في Excel باستخدام C# – إزالة زر AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [تنفيذ فلتر 'ينتهي بـ' في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [تنفيذ AutoFilter 'يبدأ بـ' في Excel باستخدام Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ενσωμάτωση του .NET DataTable με τους έξυπνους δείκτες Aspose.Cells: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -176,12 +169,3 @@ workbook.Save(System.IO.Path.Combine(outputDir, "output.xlsx"), SaveFormat.Xlsx)
 - **Λήψη**: [Εκδόσεις Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Αγορά Άδειας Χρήσης**: [Αγοράστε το Aspose.Cells](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Αποκτήστε Δωρεάν Δοκιμή](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

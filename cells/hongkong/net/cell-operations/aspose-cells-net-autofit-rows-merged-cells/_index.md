@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握合併儲存格中的自動調整行
 
 ## 介紹
@@ -209,11 +202,3 @@ Aspose.Cells透過優化記憶體使用和處理速度來有效處理大型資�
 - **免費試用**：透過免費試用版下載來測試功能。
 - **臨時執照**：申請擴展測試能力。
 - **支援**：加入討論或尋求協助 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

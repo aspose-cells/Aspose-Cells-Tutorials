@@ -55,10 +55,6 @@ title: วิธีสร้างชีตจากรายการใน Jav
 url: /th/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผ่นงานจากรายการใน Java ด้วย Smart Markers
 
 หากคุณต้องการ **create sheets from list** ในแอปพลิเคชัน Java คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมใช้งานโดยตรง โดยใช้ Aspose.Cells Smart Markers คุณสามารถ **repeat sheet** เทมเพลตสำหรับแต่ละอ็อบเจ็กต์ในคอลเลกชัน, **automate sheet creation**, และ **populate Excel workbook** โดยไม่ต้องใช้ลูปด้วยตนเอง
@@ -285,8 +281,3 @@ Happy coding, and enjoy the power of Smart Markers for Excel automation!
 - [Create detail sheets in Java with Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Create Excel Workbook with Smart Markers – Java Guide](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

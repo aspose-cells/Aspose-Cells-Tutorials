@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai cài đặt bảo vệ trang tính trong .NET bằng Aspose.Cells
 ## Giới thiệu
 Quản lý dữ liệu nhạy cảm trong bảng tính là rất quan trọng để ngăn chặn các sửa đổi hoặc xóa không mong muốn. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng **Aspose.Cells cho .NET** để bảo mật bảng tính Excel của bạn một cách hiệu quả, đảm bảo chỉ những người dùng được ủy quyền mới có thể thực hiện thay đổi trong khi vẫn cho phép thực hiện các hành động cụ thể.
@@ -137,11 +130,3 @@ A5: Triển khai các khối try-catch xung quanh các hoạt động của tệ
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

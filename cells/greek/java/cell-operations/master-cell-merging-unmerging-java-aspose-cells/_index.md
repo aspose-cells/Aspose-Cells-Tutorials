@@ -12,12 +12,6 @@ url: /el/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ενσωματωμένη κεφαλίδα excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -237,11 +231,3 @@ workbook.save(outDir + "UnMURangeofCells_out.xlsx");
 **Τελευταία Ενημέρωση:** 2026-03-28  
 **Δοκιμασμένο Με:** Aspose.Cells 25.3 (Java)  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

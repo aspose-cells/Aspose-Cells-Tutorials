@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondi righe e colonne in Aspose.Cells .NET
 
 ## Introduzione
@@ -102,11 +96,3 @@ No, nascondere righe o colonne le rende solo invisibili. I dati rimangono intatt
 Sì, scorrendo attraverso il `Worksheets` raccolta nella cartella di lavoro, è possibile applicare azioni per nascondere e visualizzare più fogli.
 ### Ho bisogno di una licenza per utilizzare Aspose.Cells per .NET?  
 Aspose offre un'opzione di licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/) se vuoi provarlo. Per una licenza completa, controlla il [dettagli sui prezzi](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

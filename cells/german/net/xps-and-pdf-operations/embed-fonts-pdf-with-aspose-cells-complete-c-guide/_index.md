@@ -31,10 +31,6 @@ title: Schriftarten in PDF einbetten mit Aspose.Cells – Vollständiger C#‑Le
 url: /de/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einbetten von Schriftarten in PDF mit Aspose.Cells – Vollständige C#‑Anleitung
 
 Haben Sie sich jemals gefragt, wie man **embed fonts PDF** einbettet, wenn Sie ein Excel‑Arbeitsbuch mit Aspose.Cells konvertieren? Sie sind nicht allein — viele Entwickler stoßen auf das Problem, dass das erzeugte PDF auf Rechnern, auf denen die Quellschriftarten nicht installiert sind, falsch aussieht.  
@@ -227,8 +223,6 @@ Da der Cache der Pivot‑Tabelle im Arbeitsblatt lebt, bricht das Kopieren der Z
 
 Wenn wir alles zusammenfügen, erhalten Sie das vollständige Programm, das Sie in eine Konsolen‑App einfügen und sofort ausführen können:
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -236,8 +230,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriftarten speichern mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Wie man Excel‑Diagramme mit Aspose.Cells für .NET nach PDF exportiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Wie man Excel‑Slicer mit Aspose.Cells für .NET nach PDF exportiert](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

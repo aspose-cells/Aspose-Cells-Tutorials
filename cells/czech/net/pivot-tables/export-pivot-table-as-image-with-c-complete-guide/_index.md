@@ -61,10 +61,6 @@ title: Export kontingenční tabulky jako obrázek v C# – kompletní průvodce
 url: /cs/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat kontingenční tabulku jako obrázek pomocí C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **exportovat kontingenční tabulku jako obrázek** přímo z Excel sešitu, aniž byste museli pořizovat snímek obrazovky? Nejste v tom sami. V mnoha scénářích reportování – například automatizované dashboardy nebo přílohy e‑mailů – je mít ostrý obrázek kontingenční tabulky mnohem pohodlnější než surový soubor `.xlsx`.
@@ -263,8 +259,3 @@ Máte další otázky nebo složitý scénář? Zanechte komentář níže a š�
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET \| Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

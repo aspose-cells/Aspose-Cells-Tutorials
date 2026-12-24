@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้งาน Aspose.Cells: การจัดการสมุดงาน Excel ใน Java
 
 ## การแนะนำ
@@ -171,12 +164,3 @@ try {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 คู่มือฉบับสมบูรณ์นี้จะช่วยให้คุณมีความรู้ที่จำเป็นในการจัดการไฟล์ Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java เริ่มสำรวจศักยภาพทั้งหมดของคู่มือนี้ได้แล้ววันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

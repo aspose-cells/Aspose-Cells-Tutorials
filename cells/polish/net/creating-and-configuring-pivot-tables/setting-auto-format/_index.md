@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie automatycznego formatowania tabeli przestawnej programowo w .NET
 
 ## Wstęp
@@ -99,11 +93,3 @@ Oczywiście! Możesz zacząć od bezpłatnej wersji próbnej dostępnej [Tutaj](
 Sprawdź, czy tabela przestawna jest poprawnie odwołana i czy istnieje typ automatycznego formatowania — w przeciwnym razie mogą zostać przywrócone ustawienia domyślne.
 ### Czy mogę zautomatyzować ten proces za pomocą zaplanowanych zadań?
 Tak! Włączając ten kod do zaplanowanego zadania, możesz regularnie automatyzować generowanie i formatowanie raportów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

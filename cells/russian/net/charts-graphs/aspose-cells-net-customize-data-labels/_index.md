@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка меток данных Excel с помощью Aspose.Cells .NET
 
 Раскройте весь потенциал ваших диаграмм Excel, освоив настройку меток данных с помощью Aspose.Cells для .NET. Это руководство проведет вас через загрузку рабочих книг, доступ к рабочим листам и диаграммам и улучшение меток данных с помощью форматированного текста для улучшения представления данных.
@@ -167,11 +160,3 @@ A5: Официальная документация по адресу [Доку�
 - **Бесплатная пробная версия**: [Бесплатная пробная версия Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

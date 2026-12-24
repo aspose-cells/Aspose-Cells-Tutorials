@@ -27,10 +27,6 @@ title: 將工作簿儲存至檔案 – 完整 Java 複製 Excel 範圍指南
 url: /zh-hant/java/workbook-operations/save-workbook-to-file-complete-java-guide-for-copying-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存活頁簿至檔案 – 完整的 Java 複製 Excel 範圍指南
 
 有沒有想過在使用 Java 操作 Excel 時，**save workbook to file** 後該怎麼做？你並不是唯一有此疑問的人——開發者常常需要複製工作表、搬移樞紐分析表，或只是把一塊儲存格從一個檔案搬到另一個檔案。
@@ -231,7 +227,6 @@ designer.process();
 
 祝程式開發愉快！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在專案中探索其他實作方式。
@@ -239,8 +234,3 @@ designer.process();
 - [Master Excel File Manipulation Using Aspose.Cells for Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση εμφάνισης γραφήματος
 
 ## Εισαγωγή
@@ -52,11 +46,3 @@
 Μάθετε πώς να ορίζετε τίτλους και άξονες σε γραφήματα χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον αναλυτικό οδηγό, ο οποίος περιλαμβάνει παραδείγματα κώδικα και συμβουλές.
 ### [πώς να διατηρήσετε τα γραφήματα – διατήρηση μορφοποίησης γραφήματος στο PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Μάθετε πώς να διατηρήσετε τη μορφοποίηση των γραφημάτων στο PowerPoint χρησιμοποιώντας C# και Aspose.Slides.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

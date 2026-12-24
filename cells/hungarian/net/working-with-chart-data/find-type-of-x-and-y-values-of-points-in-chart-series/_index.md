@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pontok X és Y értékeinek típusának meghatározása diagramsorozatokban
 
 ## Bevezetés
@@ -143,11 +137,3 @@ A támogatást a következőn keresztül veheti igénybe: [Aspose fórum](https:
 
 ### Van ideiglenes licenc az Aspose.Cells-hez?
 Igen, kérhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) szabadon értékelni a terméket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

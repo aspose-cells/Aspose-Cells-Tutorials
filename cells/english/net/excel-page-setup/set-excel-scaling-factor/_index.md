@@ -7,12 +7,6 @@ weight: 180
 url: /net/excel-page-setup/set-excel-scaling-factor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Excel Scaling Factor
 
 ## Introduction
@@ -134,11 +128,3 @@ The documentation can be found [here](https://reference.aspose.com/cells/net/).
 
 ### How can I obtain technical support for Aspose.Cells?  
 You can reach out for assistance via the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

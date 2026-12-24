@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как эффективно импортировать массивы в книгу Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -191,11 +184,3 @@ A: Ознакомьтесь с базовыми концепциями Java и �
 - [Скачать Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Информация о бесплатной пробной версии и временной лицензии](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

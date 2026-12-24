@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meerdere rijen en kolommen verbergen in Aspose.Cells .NET
 
 ## Invoering
@@ -109,11 +103,3 @@ Nee, het verbergen van rijen of kolommen heeft geen invloed op de bestandsgroott
 Aspose.Cells ondersteunt verschillende bestandsformaten, waaronder XLS, XLSX, CSV en meer. Bekijk de [documentatie](https://reference.aspose.com/cells/net/) voor de volledige lijst.
 ### Hoe kan ik Aspose.Cells gratis uitproberen?  
 U kunt een [gratis proefperiode](https://releases.aspose.com/) of een aanvraag indienen voor een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

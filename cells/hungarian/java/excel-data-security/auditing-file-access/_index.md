@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlhozzáférés naplózása
-
 
 ## Bevezetés a fájlhozzáférés naplózásába
 
@@ -135,11 +128,3 @@ Szűrési logikát valósíthat meg a `FileAccessLogger` osztály. A naplófájl
 ### Milyen más műveleteket naplózhatok a fájlok megnyitásán és mentésén kívül?
 
 Meghosszabbíthatod a `ExcelFileManager` osztály más műveletek, például fájlok szerkesztése, törlése vagy megosztása naplózására, az alkalmazás igényeitől függően.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

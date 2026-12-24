@@ -66,10 +66,6 @@ url: /pt/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar hyperlink Excel usando Aspose.Cells para Java – guia passo a passo
 
 ## Introdução
@@ -241,10 +237,3 @@ A5: Verifique se a referência da célula e a URL estão corretas. Se os problem
 - [Criar uma pasta de trabalho Excel usando Aspose.Cells em Java: Um guia passo a passo](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Como criar e formatar células Excel usando Aspose.Cells para Java: Um guia passo a passo](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Como adicionar hyperlink a imagens no Excel usando Aspose.Cells para Java](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

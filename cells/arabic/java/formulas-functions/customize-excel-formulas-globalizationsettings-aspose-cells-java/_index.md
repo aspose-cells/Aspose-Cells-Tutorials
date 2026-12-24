@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص صيغ Excel باستخدام GlobalizationSettings باستخدام Aspose.Cells لـ Java
 ## مقدمة
 في عالمنا المعولم اليوم، يجب أن تتكيف البرامج بسلاسة مع مختلف اللغات والمناطق. عند العمل مع جداول البيانات في جافا باستخدام Aspose.Cells، قد تحتاج إلى مطابقة أسماء الصيغ مع متطلبات التوطين. يرشدك هذا البرنامج التعليمي خلال تخصيص صيغ Excel من خلال تنفيذ `GlobalizationSettings` في Aspose.Cells لـ Java.
@@ -147,11 +140,3 @@ public class WorkbookFormulaLocalization {
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 استفد من هذه الموارد لتعزيز فهمك ومهاراتك في استخدام Aspose.Cells لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

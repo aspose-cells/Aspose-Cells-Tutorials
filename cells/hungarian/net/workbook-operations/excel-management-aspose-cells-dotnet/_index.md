@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlkezelés elsajátítása .NET-ben az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -153,11 +146,3 @@ Próbálja ki a megoldás bevezetését még ma, és nézze meg, hogyan egyszer�
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose kiadások](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**Ideiglenes engedély igénylése a következőn keresztül: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási és közösségi fórum**Csatlakozzon a beszélgetésekhez és kapjon támogatást a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

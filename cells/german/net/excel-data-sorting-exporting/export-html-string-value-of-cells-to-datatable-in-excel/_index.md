@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportieren Sie den HTML-String-Wert von Zellen in die DataTable in Excel
 
 ## Einführung
@@ -142,11 +136,3 @@ Absolut! Sie können anpassen `ExportTableOptions` um Ihren spezifischen Anforde
 
 ### Wo finde ich ausführlichere Dokumentation zu Aspose.Cells?  
 Umfangreiche Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

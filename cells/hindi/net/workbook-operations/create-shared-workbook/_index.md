@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके साझा कार्यपुस्तिका बनाएँ
 
 ## परिचय
@@ -89,11 +83,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 बिल्कुल! Aspose.Cells को बड़े डेटा सेट को कुशलतापूर्वक संभालने के लिए डिज़ाइन किया गया है।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?  
 आप सहायता फ़ोरम तक पहुँच सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

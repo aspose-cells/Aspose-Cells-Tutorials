@@ -22,10 +22,6 @@ title: วิธีคัดลอกแผ่นงานใน C# ด้วย
 url: /th/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอก Worksheet ใน C# ด้วย Aspose.Cells – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **how to copy worksheet** ใน C# โดยไม่สูญเสีย Pivot Table หรือสูตรใดเลยหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องทำสำเนาแผ่นงานโดยยังคงรักษาข้อมูลทั้งหมดไว้ครบถ้วน ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชันเชิงปฏิบัติแบบครบวงจร ที่ไม่เพียงคัดลอกข้อมูล แต่ยังคง **copy worksheet pivot table**, จัดการ **copy cell range**, และแสดง **add new worksheet code** ที่คุณต้องการ
@@ -259,8 +255,3 @@ class Program
 
 **Q: โค้ดนี้ทำงานกับไฟล์ .xlsx ที่สร้างโดย Excel 2019 หรือไม่?**  
 A: ทำได้แน่นอน Aspose.Cells รองรับรูปแบบ Excel สมัยใหม่ทั้งหมด ดังนั้นโค้ดเดียวกันจึงทำงานได้กับไฟล์ `.xlsx`, `.xlsm` และแม้แต่ไฟล์ `.xls` เก่า
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

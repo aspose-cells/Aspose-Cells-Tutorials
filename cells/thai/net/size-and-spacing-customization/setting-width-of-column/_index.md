@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดความกว้างของคอลัมน์ใน Excel ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -77,12 +71,3 @@ fstream.Close();
 หากต้องการตั้งค่าความกว้างของแถว คุณสามารถใช้ `SetRowHeight` วิธีการแทน `SetColumnWidth` วิธี.
 ### มีวิธีซ่อนคอลัมน์ในไฟล์ Excel โดยใช้ Aspose.Cells หรือไม่
 ใช่ คุณสามารถซ่อนคอลัมน์ได้โดยตั้งความกว้างเป็น 0 โดยใช้ `SetColumnWidth` วิธี.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

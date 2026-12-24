@@ -50,10 +50,6 @@ title: Como Vincular Planilhas no Excel com SmartMarker – Guia Passo a Passo
 url: /pt/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Vincular Planilhas no Excel com SmartMarker – Guia Passo a Passo
 
 Já se perguntou **como vincular planilhas** no Excel sem copiar linhas manualmente ou escrever loops infinitos em VBA? Você não está sozinho. A maioria dos desenvolvedores encontra um obstáculo quando precisa de um relatório mestre‑detalhe limpo que permaneça sincronizado à medida que os dados mudam. A boa notícia? O SmartMarkerProcessor faz o trabalho pesado por você, transformando algumas linhas de C# em uma pasta de trabalho mestre‑detalhe completa.
@@ -217,8 +213,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 Juntando tudo, aqui está um programa completo, pronto para copiar e colar, que você pode executar imediatamente.
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -226,8 +220,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Fórmulas de Link Externo Mestre no Excel Usando Aspose.Cells para Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Planilhas Excel Dinâmicas Mestre em Java com Aspose.Cells: Um Guia Abrangente](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Relatórios Excel Dinâmicos Mestre Usando Aspose.Cells Java: Intervalos Nomeados e Fórmulas Complexas](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

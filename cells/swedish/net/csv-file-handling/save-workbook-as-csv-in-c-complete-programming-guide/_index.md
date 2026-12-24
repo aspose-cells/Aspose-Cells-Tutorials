@@ -31,10 +31,6 @@ title: Spara arbetsbok som CSV i C# – Komplett programmeringsguide
 url: /sv/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara arbetsbok som CSV i C# – Komplett programmeringsguide
 
 Har du någonsin undrat hur man **save workbook as CSV** utan att förlora värdefull numerisk precision? Du är inte ensam. I många rapporteringspipeline dyker behovet av att **export worksheet to CSV** upp dagligen, och utvecklare kämpar ofta för att behålla decimalerna intakta.  
@@ -288,7 +284,6 @@ Total,9876.54
 
 ## Slutsats
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -296,8 +291,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

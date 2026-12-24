@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel の OLE オブジェクトを更新する方法
 
 ## 導入
@@ -168,11 +161,3 @@ Aspose.Cells を使用する場合は、パフォーマンスを最適化する�
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、Excelブック内のOLEオブジェクトを効率的に管理・更新できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

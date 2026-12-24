@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stillerle Çalışma ve Nesneleri Biçimlendirme
 
 ## giriiş
@@ -233,11 +227,3 @@ Verilerinizin görünürlüğünü artırmak için yazı tipi ayarları, renkler
 
 ### Aspose.Cells için desteği nereden bulabilirim?  
 Destek almak için: [Aspose forumu](https://forum.aspose.com/c/cells/9) Herhangi bir sorunla karşılaşırsanız veya sorularınız varsa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

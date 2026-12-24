@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein PDF-Lesezeichen für ein Diagrammblatt in Aspose.Cells
 
 ## Einführung
@@ -126,11 +120,3 @@ Aspose.Cells bietet zwar eine kostenlose Testversion an, für die volle Funktion
 Absolut! Sie können Lesezeichen für beliebig viele Blätter erstellen, indem Sie im Code einer ähnlichen Struktur folgen.
 ### Wo finde ich weitere Hilfe?
 Sie können sich die [Aspose-Community-Supportforum](https://forum.aspose.com/c/cells/9) bei Problemen oder Fragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

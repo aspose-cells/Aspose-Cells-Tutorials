@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić obraz tła w arkuszu Excela za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -196,11 +189,3 @@ Więcej informacji i zasobów na temat Aspose.Cells dla .NET:
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Ten kompleksowy przewodnik powinien pomóc Ci pomyślnie zaimplementować funkcję ustawiania obrazu tła w arkuszu Excela przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

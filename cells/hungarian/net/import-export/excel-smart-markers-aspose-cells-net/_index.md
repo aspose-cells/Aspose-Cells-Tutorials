@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel intelligens jelölők megvalósítása Aspose.Cells for .NET segítségével
 
 Fedezze fel, hogyan inicializálhat könnyedén egy új Excel-munkafüzetet és dolgozhat fel intelligens jelölőket az Aspose.Cells for .NET segítségével. Ez az oktatóanyag végigvezeti Önt az Excel-fájlok beállításán, adatmegadásán és mentésén.
@@ -182,11 +175,3 @@ Készen állsz az Excel-feladataid automatizálására? Implementáld az Aspose.
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

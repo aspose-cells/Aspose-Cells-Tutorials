@@ -53,12 +53,6 @@ url: /ar/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير الروابط التشعبية في Excel باستخدام Java – معالجة ملفات متعددة
 
 عند الحاجة إلى **تحرير الروابط التشعبية في Excel باستخدام Java** عبر مجموعة من المصنفات، فإن القيام بذلك يدويًا عرضة للأخطاء ويستغرق وقتًا طويلاً. سواءً كنت تقوم بترحيل موقع ويب مؤسسي، أو إصلاح عناوين URL قديمة، أو تنظيف الروابط المعطلة بعد ترحيل البيانات، يتيح لك Aspose.Cells لـ Java تحميل كائنات مصنف Excel برمجيًا، تعديل عناوين الروابط، وإزالة الروابط المعطلة بأمان—كل ذلك في تشغيل آلي واحد. يوضح هذا الدليل سير العمل بالكامل، من إعداد المشروع إلى حفظ الملفات المحدثة.
@@ -272,17 +266,8 @@ dataDir + "EHOfWorksheet_out.xlsx";
 **تم الاختبار مع:** Aspose.Cells 25.3 لـ Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إتقان Aspose.Cells لـ Java: تحميل وتعديل مصنفات Excel بكفاءة](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [إتقان Aspose.Cells لـ Java: تحميل وحفظ ملفات Excel بكفاءة](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [استخراج URL من Excel باستخدام Aspose.Cells لـ Java – تحميل اتصالات البيانات](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta Rita Objektgränser med Aspose.Cells
-
 
 ## Introduktion
 
@@ -162,11 +155,3 @@ Du kan utforska fler exempel och detaljerad dokumentation på deras webbplats p�
 
 ### Hur kan jag få support för Aspose.Cells?
 För support, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) där du kan ställa frågor och få hjälp från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

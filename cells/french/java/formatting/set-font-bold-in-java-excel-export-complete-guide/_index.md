@@ -55,10 +55,6 @@ title: Définir le texte en gras dans l'export Excel Java – Guide complet
 url: /fr/java/formatting/set-font-bold-in-java-excel-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la police en gras dans l'exportation Excel Java – Guide complet
 
 Vous vous êtes déjà demandé **comment mettre la police en gras** pour des colonnes spécifiques lors de l'**importation de fichiers Excel datatable** ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'une feuille de calcul bien stylisée sans ajuster manuellement chaque cellule. La bonne nouvelle ? En quelques lignes de Java, vous pouvez importer un `DataTable`, appliquer des polices en gras, et même ajouter un peu de **code de mise en forme conditionnelle** — le tout de manière programmatique.
@@ -331,8 +327,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Automatiser la mise en forme conditionnelle Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [Comment implémenter des paramètres de police personnalisés dans Aspose.Cells Java pour le formatage Excel](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
 - [Définir la taille de police dans Excel avec Aspose.Cells Java – Guide complet](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

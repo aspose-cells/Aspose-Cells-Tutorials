@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Gestalten von Arbeitsmappen mit Aspose.Cells .NET meistern
 
 ## Einführung
@@ -234,11 +227,3 @@ Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Lösungen umz
 - **Herunterladen**: Zugriff auf die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/net/).
 - **Kauf- und Testlizenzen**: Entdecken Sie Kaufoptionen und Testlizenzen auf [Aspose Kauf](https://purchase.aspose.com/buy) Und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) Seiten.
 - **Support-Forum**: Nehmen Sie an Diskussionen teil oder stellen Sie Fragen im [Aspose Support-Community](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

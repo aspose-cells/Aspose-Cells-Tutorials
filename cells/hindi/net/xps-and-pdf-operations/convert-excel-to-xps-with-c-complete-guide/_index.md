@@ -22,10 +22,6 @@ title: C# के साथ एक्सेल को XPS में बदले�
 url: /hi/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel को XPS में बदलें – पूर्ण गाइड
 
 क्या आपको कभी **Excel को XPS में बदलने** की जरूरत पड़ी लेकिन शुरू कहाँ से करें, पता नहीं चला? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब उन्हें रिपोर्ट्स के लिए प्रिंटेबल, डिवाइस‑इंडिपेंडेंट फॉर्मेट चाहिए। अच्छी खबर? कुछ ही C# लाइनों और सही लाइब्रेरी के साथ, `.xlsx` को `.xps` में बदलना काफी आसान है।
@@ -223,8 +219,3 @@ A: इसे 64‑बिट प्रोसेस में लोड करे�
 *क्या आप अपने दस्तावेज़ वर्कफ़्लो को स्वचालित करने के लिए तैयार हैं? नीचे टिप्पणी छोड़ें, अपना उपयोग‑केस साझा करें, या साइडबार में लिंक किए गए GitHub गिस्ट को फ़ोर्क करें। कोडिंग का आनंद लें!*
 
 ![Excel को XPS में बदलने का आरेख](placeholder-image.png "Excel → XPS रूपांतरण प्रवाह दिखाने वाला आरेख")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

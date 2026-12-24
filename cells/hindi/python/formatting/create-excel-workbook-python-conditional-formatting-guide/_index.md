@@ -48,10 +48,6 @@ title: Python के साथ Excel वर्कबुक बनाएं – �
 url: /hi/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक Python बनाएं – कंडीशनल फ़ॉर्मेटिंग गाइड
 
 क्या आपने कभी सोचा है कि **create Excel workbook Python** को शुरू से कैसे बनाएं और UI खोले बिना इसे परिपूर्ण दिखाएँ? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें **set cell background color** या प्रोग्रामेटिकली डेट‑आधारित स्टाइल लागू करनी होती है।  
@@ -265,8 +261,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

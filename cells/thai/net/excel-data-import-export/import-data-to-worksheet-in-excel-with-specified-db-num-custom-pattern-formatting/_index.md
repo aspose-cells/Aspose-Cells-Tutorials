@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำเข้าข้อมูลสู่ Excel ด้วยการจัดรูปแบบรูปแบบตัวเลข DB แบบกำหนดเอง
 
 ## การแนะนำ
@@ -170,11 +164,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ รวมถึ
 
 ### ฉันสามารถหาความช่วยเหลือเพิ่มเติมได้ที่ไหน  
 หากคุณต้องการความช่วยเหลือ โปรดเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือจากชุมชนและผู้เชี่ยวชาญ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

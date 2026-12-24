@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres liniowy z znacznikami danych
 
 ## Wstęp
@@ -204,11 +198,3 @@ Tak, możesz eksportować wykresy bezpośrednio jako obrazy, korzystając z `Cha
 
 ### Czy Aspose.Cells obsługuje wykresy 3D?  
 Tak, Aspose.Cells obsługuje szeroką gamę typów wykresów, w tym wykresy 3D.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

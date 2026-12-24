@@ -22,10 +22,6 @@ title: Criar nova pasta de trabalho em C# – Guia passo a passo
 url: /pt/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar nova planilha em C# – Guia passo a passo
 
 Quer **criar nova planilha em C#** sem perder a cabeça? Neste tutorial vamos percorrer todo o processo, desde **adicionar uma linha de cabeçalho** até **registrar uma mensagem de erro** quando algo der errado. Seja você quem está automatizando um pipeline de relatórios ou apenas precisa de uma planilha rápida para uma tarefa pontual, os passos abaixo vão te levar lá rapidamente.
@@ -188,8 +184,3 @@ Acabamos de mostrar como **criar nova workbook** em C#, **adicionar linha de cab
 Teste o código, ajuste os nomes dos cabeçalhos ou adicione mais folhas — o que for adequado ao seu cenário. Em seguida, você pode explorar formatação de células, inserção de fórmulas ou exportação para CSV. Esses tópicos se estendem naturalmente ao que cobrimos aqui, então sinta‑se à vontade para aprofundar.
 
 Tem dúvidas sobre uma biblioteca específica ou precisa de ajuda para adaptar isso ao .NET 6? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

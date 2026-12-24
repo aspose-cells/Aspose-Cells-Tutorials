@@ -67,10 +67,6 @@ title: Export Excel do PowerPointu pomocí Aspose.Cells – kompletní programov
 url: /cs/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel do PowerPointu pomocí Aspose.Cells – kompletní programovací průvodce
 
 Pokud potřebujete **exportovat Excel do PowerPointu** programově, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Cells pro .NET. Také se naučíte, jak **vypočítat Excelové vzorce v kódu**, kopírovat kontingenční tabulky bez ztráty definic a použít novou funkci Office‑365 EXPAND pro dynamické pole.
@@ -218,7 +214,6 @@ Neváhejte experimentovat s různými rozsahy, prozkoumat další funkce Office�
 
 ---
 
-
 ## Co byste se měli učit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -226,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Automatizace exportu dat z Excelu pomocí Aspose.Cells pro .NET&#58; Průvodce krok za krokem](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Jak exportovat grafy Excelu do PDF pomocí Aspose.Cells pro .NET&#58; Průvodce krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Export buněk Excelu do obrázku pomocí Aspose.Cells .NET&#58; Průvodce krok za krokem](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

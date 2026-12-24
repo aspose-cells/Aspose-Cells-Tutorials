@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la conversion HTML vers Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -172,11 +165,3 @@ A : Assurez-vous que `AutoFitRows` et `AutoFitColumns` sont utilisés pour optim
 Pour obtenir de l'aide supplémentaire, pensez à visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9). 
 
 Essayez d’implémenter ces techniques dans votre prochain projet pour découvrir de première main toutes les fonctionnalités d’Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

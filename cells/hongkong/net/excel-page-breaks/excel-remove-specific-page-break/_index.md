@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 刪除特定分頁符
 
 ## 介紹
@@ -126,11 +120,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 
 ### Aspose.Cells 是免費工具嗎？  
 Aspose.Cells 提供免費試用，但要獲得完整功能，您需要購買許可證。你可以查看一下 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

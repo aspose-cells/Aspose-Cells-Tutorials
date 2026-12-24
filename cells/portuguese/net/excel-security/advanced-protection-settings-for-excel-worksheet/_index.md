@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurações avançadas de proteção para planilha do Excel
 
 ## Introdução
@@ -166,11 +160,3 @@ Você precisará usar o método apropriado para remover ou modificar as configur
 
 ### Existe um fórum de suporte para o Aspose.Cells?
 Com certeza! Você pode encontrar suporte e recursos da comunidade no [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

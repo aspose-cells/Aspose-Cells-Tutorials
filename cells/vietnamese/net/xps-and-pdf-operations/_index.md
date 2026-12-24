@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt động XPS và PDF
 
 ## Giới thiệu
@@ -54,11 +48,3 @@ Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang XPS bằng C# v
 Hướng dẫn chi tiết cách bật phông chữ trong quá trình chuyển đổi tệp Excel sang XPS bằng Aspose.Cells cho .NET.
 ### [Cách chuyển đổi Excel sang XPS trong C# bằng Aspose.Cells](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang XPS bằng C# sử dụng Aspose.Cells, kèm ví dụ mã thực tế.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

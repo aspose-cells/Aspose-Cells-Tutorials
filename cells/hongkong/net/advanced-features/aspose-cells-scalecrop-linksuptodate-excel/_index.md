@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的 ScaleCrop 和 LinksUpToDate
 
 ## 介紹
@@ -161,12 +154,3 @@ Console.WriteLine("SettingScaleCropAndLinksUpToDateProperties executed successfu
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即踏上掌握 Aspose.Cells .NET 的旅程，徹底改變您以程式設計方式處理 Excel 檔案的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

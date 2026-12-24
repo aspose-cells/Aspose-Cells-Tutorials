@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Прервать или отменить расчет формулы рабочей книги
 
 ## Введение
@@ -89,12 +83,3 @@ wb.CalculateFormula(opts);
 Да! Вы можете применять различную логику и вычисления в зависимости от потребностей вашего приложения, включая условия прерывания вычислений, как показано в этом руководстве.
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете получить поддержку через форум Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: บันทึก Excel เป็น HTML – คู่มือ C# ฉ�
 url: /th/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as HTML – Complete C# Guide
 
 เคยต้อง **บันทึก Excel เป็น HTML** แต่ไม่แน่ใจว่าจะใช้ API ตัวไหนไหม? คุณไม่ได้อยู่คนเดียว นักพัฒนาจำนวนมากมองไฟล์ `.xlsx` แล้วสงสัยว่าจะทำให้มันแสดงบนเว็บอย่างไร แล้วก็พบว่าการใช้กล่องโต้ตอบ “บันทึกเป็น” ปกติไม่สามารถใช้ได้ในบริการแบบ headless  
@@ -243,8 +239,3 @@ You now have a reliable, **save Excel as HTML** recipe that works for single‑s
 Feel free to experiment with the options—maybe turn off embedded images and serve them separately, or tweak the CSS to match your site’s theme. If you run into trouble, the Aspose.Cells documentation and community forums are excellent resources.
 
 Happy coding, and enjoy turning spreadsheets into sleek web pages!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

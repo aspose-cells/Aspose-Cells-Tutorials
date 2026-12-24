@@ -65,10 +65,6 @@ title: บันทึกเวิร์กบุ๊กเป็น XLSX – ส
 url: /th/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Workbook เป็น XLSX – สร้าง XLSX จาก JSON
 
 เคยต้องการ **save workbook as xlsx** แต่มีเพียงข้อมูล JSON อยู่เท่านั้นหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ไม่ว่าคุณจะดึงข้อมูลจาก API, อ่านไฟล์ config, หรือแค่ทดลองสร้างรายงาน Excel ที่ขับเคลื่อนด้วยข้อมูล การแปลง JSON ให้เป็นสเปรดชีตที่เป็นระเบียบเป็นความต้องการที่พบบ่อย
@@ -243,8 +239,3 @@ A: ใช้เมธอด `SmartMarkerProcessor.setCustomFieldNames` เพื
 - [วิธีบันทึกไฟล์ XLSX ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยขั้นตอน](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [วิธีบันทึก Excel Workbook ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

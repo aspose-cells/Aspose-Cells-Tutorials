@@ -52,10 +52,6 @@ title: สร้างอินสแตนซ์ GridJsOptions – กำหน
 url: /th/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง GridJsOptions Instance – กำหนดค่า Grid Options ด้วย JavaScript
 
 เคยสงสัยไหมว่าจะแนวทางการ **create GridJsOptions instance** อย่างไรโดยไม่ต้องค้นหาเอกสารที่กระ散? คุณไม่ได้เป็นคนเดียว เมื่อคุณต้องการตารางที่เรียบหรูและสามารถเรียงลำดับได้บนหน้าเว็บ การเชี่ยวชาญวิธีการ **configure grid options JavaScript** เป็นขั้นตอนแรกสู่ UI ที่ดูดี
@@ -242,8 +238,3 @@ grid.render(document.getElementById("grid-wrapper"));
 - [วิธีสร้างและกำหนดค่า Excel Workbooks ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [วิธีสร้างและจัดรูปแบบ Excel Tables ด้วย Aspose.Cells for .NET | คู่มือขั้นตอนโดยละเอียด](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [วิธีสร้างและฟอร์แมต Excel Cells ด้วย Aspose.Cells for Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

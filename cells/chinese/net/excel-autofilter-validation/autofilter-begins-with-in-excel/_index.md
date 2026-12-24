@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的自动筛选以...开头
 
 ## 介绍
@@ -155,11 +149,3 @@ Console.WriteLine("AutofilterBeginsWith executed successfully.\r\n");
 
 ### 在哪里可以找到有关 Aspose.Cells for .NET 的更多信息？  
 您可以查看文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

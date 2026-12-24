@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggere e scrivere la tabella con la query dell'origine dati
 
 ## Introduzione
@@ -97,11 +91,3 @@ Sebbene Aspose.Cells sia specializzato nei file Excel, Aspose offre diverse altr
 Puoi trovare la documentazione completa [Qui](https://reference.aspose.com/cells/net/).
 ### Come posso ottenere supporto per Aspose.Cells?  
 Per qualsiasi domanda o problema, puoi visitare il forum di supporto di Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

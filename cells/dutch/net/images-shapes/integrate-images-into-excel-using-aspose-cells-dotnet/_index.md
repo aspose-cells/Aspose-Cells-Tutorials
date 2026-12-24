@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen integreren in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -204,12 +197,3 @@ A5: Veelvoorkomende afbeeldingformaten zoals JPEG, PNG en BMP kunnen met Aspose.
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Door deze bronnen te verkennen, kunt u uw begrip verdiepen en uw implementaties met Aspose.Cells voor .NET verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

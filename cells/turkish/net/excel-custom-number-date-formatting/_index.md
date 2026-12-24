@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Özel Sayı ve Tarih Biçimlendirmesi
 
 ## giriiş
@@ -78,22 +74,8 @@ Bu kapsamlı rehberde, C# kullanarak Excel'den ISO tarih formatına dönüştür
 ### [Aspose.Cells ile Japon İmparatorluk Dönemi Kullanarak DateTime Ayrıştırma](./parse-datetime-with-japanese-emperor-reign-using-aspose-cell/)
 Aspose.Cells kullanarak Japon imparatorluk dönemi takvimine göre DateTime değerlerini nasıl ayrıştıracağınızı öğrenin.
 
-
-
-
-
-
-
-
 ### [C#'ta Hücre Özel Biçimini Ayarlama – Excel'de Tarih Yazma ve Okuma İçin Tam Kılavuz](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 ### [C#'ta Hücre Sayı Biçimini Ayarlama ve Japon Tarihlerini Dönüştürme](./set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-
-
-
-
-
-
 
 ### [C#'ta Dizeyi DateTime'ye Dönüştürme – Excel'de Tarih Yazma ve Okuma](./convert-string-to-datetime-in-c-write-read-dates-in-excel/)
 ### [C#'ta çalışma kitabı oluşturma ve dizeyi tarihe dönüştürme](./how-to-create-workbook-and-convert-string-to-date-in-c/)
@@ -102,10 +84,3 @@ Aspose.Cells kullanarak Japon imparatorluk dönemi takvimine göre DateTime değ
 ### [Excel'de Tarih Sütununu Biçimlendirme – DataTable'ı Dışa Aktarmak için Tam C# Kılavuzu](./format-date-column-excel-complete-c-guide-to-export-datatabl/)
 ### [C#'ta Japon Takvim Dönüşümü – Tam Kılavuz](./japanese-calendar-conversion-in-c-full-guide/)
 ### [C#'ta Japon takvim CultureInfo kullanarak tarihleri Excel'e yazma](./how-to-use-japanese-calendar-cultureinfo-in-c-to-write-dates/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

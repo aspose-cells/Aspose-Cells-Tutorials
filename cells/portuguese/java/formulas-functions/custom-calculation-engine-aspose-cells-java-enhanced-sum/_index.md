@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Título: Implementando um mecanismo de cálculo personalizado no Aspose.Cells Java: aprimore sua funcionalidade SUM
 
 ## Introdução
@@ -219,11 +212,3 @@ Como próximos passos, considere explorar recursos mais avançados do Aspose.Cel
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Agora que você domina a implementação de um mecanismo de cálculo personalizado no Aspose.Cells Java, coloque suas habilidades à prova e comece a otimizar suas planilhas como nunca antes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

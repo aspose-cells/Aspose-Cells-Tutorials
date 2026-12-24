@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák hozzáadása a Microsoft Excel képletfigyelő ablakához
 
 ## Bevezetés
@@ -156,12 +150,3 @@ Részletes dokumentációt az Aspose.Cells oldalon talál. [itt](https://referen
 
 ### Hogyan jelenthetek problémákat vagy kérhetek támogatást az Aspose.Cells-hez?  
 Segítséget kérhetsz az Aspose közösségtől a következő címen: [Támogatási fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

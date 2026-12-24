@@ -45,10 +45,6 @@ title: Excel-Arbeitsmappe mit C# erstellen – Komplettanleitung mit Aspose.Cell
 url: /de/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit C# erstellen – Vollständiger Leitfaden mit Aspose.Cells
 
 Haben Sie jemals **Excel-Arbeitsmappe C#** von Grund auf erstellen müssen und sich gefragt, wie Sie Live‑Formeln einfügen können, ohne Excel selbst zu öffnen? Sie sind nicht allein. Egal, ob Sie eine Reporting‑Engine, einen Rechnungsgenerator bauen oder einfach Datenverarbeitung automatisieren, das Beherrschen, wie man **Excel‑Formeln** programmgesteuert **schreibt**, spart Stunden manueller Arbeit.
@@ -254,8 +250,3 @@ Experimentieren Sie gern und zögern Sie nicht, einen Kommentar zu hinterlassen,
 - [Formeln in Excel mit Aspose.Cells .NET anzeigen: Ein umfassender Leitfaden für effizientes Arbeitsmappen‑Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Wie man arbeitsmappen‑bezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

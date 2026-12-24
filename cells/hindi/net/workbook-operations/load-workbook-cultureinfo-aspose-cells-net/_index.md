@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके विशिष्ट CultureInfo संख्या प्रारूप के साथ कार्यपुस्तिका कैसे लोड करें
 
 ## परिचय
@@ -167,11 +160,3 @@ using (var workbook = new Workbook(inputStream, options))
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही .NET के लिए Aspose.Cells के साथ अपनी यात्रा शुरू करें और आत्मविश्वास के साथ क्षेत्रीय स्वरूपण चुनौतियों का सामना करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

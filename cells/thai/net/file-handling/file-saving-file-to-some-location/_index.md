@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกไฟล์ไปยังบางตำแหน่ง
 
 ## การแนะนำ
@@ -111,12 +105,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 แน่นอน! คุณสามารถค้นหาความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถซื้อ Aspose.Cells ได้จากที่ไหน?
 คุณสามารถซื้อใบอนุญาต Aspose.Cells ได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

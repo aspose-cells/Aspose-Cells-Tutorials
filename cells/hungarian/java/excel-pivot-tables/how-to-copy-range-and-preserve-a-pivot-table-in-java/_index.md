@@ -74,10 +74,6 @@ title: Hogyan másolhatunk tartományt és megőrizhetjük a pivot táblát Java
 url: /hu/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másolhatunk tartományt és megőrizhetünk egy pivot táblát Java-ban
 
 Ha **how to copy range** tartalmazó tartományt kell másolnia, amely pivot táblát tartalmaz, ez az útmutató megbízható módot mutat a pivot érintetlen megtartására. Sok fejlesztőnek problémát okoz a pivot elvesztése az adatok exportálásakor, de az alábbi megközelítés lehetővé teszi, hogy **copy pivot table** adatokat másoljon anélkül, hogy a funkcionalitását megsértené. A tutorial végére képes lesz **preserve pivot table** struktúrát, **export pivot table** fájlokat készíteni, és megérteni, hogyan **how to preserve pivot** különböző helyzetekben.
@@ -266,8 +262,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشف ما إذا كان مشروع VBA محميًا باستخدام Aspose.Cells
 
 ## مقدمة
@@ -81,11 +75,3 @@ Aspose.Cells هي مكتبة .NET قوية مصممة لإنشاء جداول ب
 يقدم Aspose.Cells نسخة تجريبية مجانية، ولكن يجب شراء ترخيص للاستخدام طويل الأمد. يمكنك الاطلاع على [خيارات التسعير هنا](https://purchase.aspose.com/buy).
 ### أين يمكنني العثور على مزيد من الدعم؟  
 يمكنك التواصل مع مجتمع الدعم لـ Aspose.Cells [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

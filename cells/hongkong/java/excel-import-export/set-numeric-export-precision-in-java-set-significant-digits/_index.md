@@ -41,10 +41,6 @@ title: 在 Java 中設定數值匯出精度：設定有效位數
 url: /zh-hant/java/excel-import-export/set-numeric-export-precision-in-java-set-significant-digits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中設定數值匯出精度：設定有效位數
 
 有沒有想過在 Java 產生試算表時，如何設定數值匯出的精度？你並不是唯一遇到這個問題的人——開發者常常因為數字被意外四捨五入而卡關。好消息是，只要知道要調整哪個設定，這件事其實非常簡單。
@@ -205,8 +201,3 @@ public class ExportPrecisionDemo {
 - [如何使用 Aspose.Cells for Java 設定 Excel 文件版本](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells Java：設定 Excel 檔案 HTML 轉換的圖像偏好](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [如何使用 Aspose.Cells for Java 設定 Excel 頁面邊距：完整指南](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

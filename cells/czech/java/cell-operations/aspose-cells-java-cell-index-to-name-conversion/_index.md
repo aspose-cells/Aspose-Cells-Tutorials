@@ -70,10 +70,6 @@ url: /cs/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod indexů buněk na názvy pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -260,12 +256,3 @@ A: Aspose poskytuje vyhrazené [fórum podpory](https://forum.aspose.com/c/cells
 - [Přístup k buňkám Excel podle indexu v Aspose.Cells pro Java : Kompletní průvodce](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [Převod řádkových a sloupcových indexů buněk Excel pomocí Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Převod CSV do Excelu s Aspose.Cells pro Java – Průvodce operacemi se sešitem a buňkami](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

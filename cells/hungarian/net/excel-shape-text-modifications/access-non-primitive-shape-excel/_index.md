@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés a nem primitív alakzathoz az Excelben
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Igen, ingyenes próbaverziót szerezhet a weboldalukról, hogy felfedezhesse a f
 Az Aspose.Cells hatékony funkciókat kínál az Excel-táblázatok programozott kezeléséhez anélkül, hogy az Excelt telepíteni kellene a gépünkre.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Segítséget és támogatást kaphatsz az Aspose közösségi fórumon [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

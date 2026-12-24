@@ -32,10 +32,6 @@ title: 'Excel REDUCE फ़ंक्शन का उदाहरण: Python क
 url: /hi/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE फ़ंक्शन उदाहरण: Python के साथ फैक्टोरियल की गणना
 
 क्या आपने कभी सोचा है कि VBA मैक्रोज़ से जूझे बिना एक साफ़ **Excel REDUCE function example** कैसे प्राप्त किया जाए? आप अकेले नहीं हैं। इस गाइड में हम REDUCE फ़ंक्शन को SEQUENCE फ़ंक्शन के साथ उपयोग करके फैक्टोरियल की गणना करेंगे—सभी कुछ एक Python स्क्रिप्ट से जो Excel वर्कबुक से संवाद करती है।
@@ -156,8 +152,3 @@ print(worksheet.cells["B1"].value)  # → 5040
 - [Excel IF फ़ंक्शन का उपयोग कैसे करें](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF फ़ंक्शन का उपयोग कैसे करें](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF फ़ंक्शन का उपयोग कैसे करें](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

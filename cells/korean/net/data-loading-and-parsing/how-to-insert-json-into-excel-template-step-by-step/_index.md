@@ -22,10 +22,6 @@ title: JSON을 Excel 템플릿에 삽입하는 방법 – 단계별
 url: /ko/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 템플릿에 JSON 삽입하는 방법 – 완전 가이드
 
 엑셀 템플릿에 **JSON을 삽입하는 방법**을 고민해 본 적 있나요? 복잡한 코드를 여러 줄 작성하지 않아도 됩니다. 여러분만 그런 것이 아닙니다. 많은 개발자들이 동적 데이터(예: 사람 목록)를 미리 디자인된 워크북에 넣어야 할 때 난관에 부딪힙니다. 좋은 소식은? 몇 가지 간단한 단계만으로 Excel 템플릿을 로드하고 원시 JSON을 주입하면 SmartMarker 엔진이 무거운 작업을 처리합니다.
@@ -188,8 +184,3 @@ namespace JsonIntoExcelDemo
 템플릿 로드부터 최종 워크북 저장까지 **Excel 템플릿에 JSON을 삽입하는 방법**을 단계별로 살펴보았습니다. 이제 **load excel template**, **how to populate workbook**, **populate workbook from json**을 한 흐름으로 보여주는 견고하고 프로덕션에 바로 사용할 수 있는 코드 조각을 갖게 되었습니다.
 
 코드를 실행해 보고 JSON 페이로드를 수정해 보세요. Aspose.Cells가 무거운 작업을 처리해 줍니다. 문제가 발생하면 “흔히 발생하는 문제와 프로 팁” 표를 다시 확인하거나 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel với Aspose.Cells .NET: Tạo, định dạng và lưu sổ làm việc
 
 ## Giới thiệu
@@ -199,12 +192,3 @@ Trong suốt hướng dẫn này, bạn đã học cách tạo sổ làm việc 
 - **Tải về**: Bắt đầu với Aspose.Cells bằng cách sử dụng [trang phát hành](https://releases.aspose.com/cells/net/)
 - **Mua**: Khám phá các tùy chọn cấp phép trên [trang mua hàng](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Tải xuống bản dùng thử để kiểm tra các tính năng tại [Aspose phát hành](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

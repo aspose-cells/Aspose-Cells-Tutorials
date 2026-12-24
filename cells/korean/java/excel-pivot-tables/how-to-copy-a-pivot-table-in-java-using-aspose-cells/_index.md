@@ -31,10 +31,6 @@ title: Aspose.Cells를 사용하여 Java에서 피벗 테이블 복사하는 방
 url: /ko/java/excel-pivot-tables/how-to-copy-a-pivot-table-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Cells를 사용하여 피벗 테이블 복사하는 방법
 
 한 워크북에서 다른 워크북으로 **copy pivot table**을 복사해야 하는 경우, 이 가이드는 Aspose.Cells for Java를 사용하여 정확히 수행하는 방법을 보여줍니다. 이 솔루션은 만든 모든 피벗에 대해 작동하며, 피벗 정의를 수동으로 재작성하지 않고도 보존합니다.
@@ -186,8 +182,3 @@ public class CopyPivotTable {
 - [Java에서 피벗 테이블 복사 – 유지 및 PPTX로 내보내기](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [Aspose.Cells for Java를 사용한 Excel 피벗 테이블 소스 업데이트 방법&#58; 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells Java를 활용한 Excel 피벗 테이블 조작&#58; 종합 가이드](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

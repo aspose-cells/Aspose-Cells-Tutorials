@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में पिवट टेबल्स में महारत हासिल करना
 
 ## परिचय
@@ -247,11 +240,3 @@ public class SaveWorkbook {
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का पालन करके, आपको अपने डेटा-संचालित प्रोजेक्ट्स में Aspose.Cells for Java की शक्तिशाली सुविधाओं का लाभ उठाने के लिए अच्छी तरह से तैयार होना चाहिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

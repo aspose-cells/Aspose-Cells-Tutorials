@@ -33,10 +33,6 @@ title: Egyedi helyi menü hozzáadása Pythonban – Teljes útmutató
 url: /hu/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni helyi menü hozzáadása Pythonban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **adj hozzá egyéni helyi menüt** a Pythonból kiszolgált táblázat‑rácshoz? Lehet, hogy szükséged van egy gyors „Mark as Reviewed” (Megjelölés felülvizsgáltként) gombra, amely megjelenik, amikor a felhasználó jobb‑kattint egy cellára, beír egy értéket az Excel‑cellába, majd elmenti a frissített munkafüzetet – mindezt anélkül, hogy elhagynád a webes felületet.  
@@ -273,8 +269,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Egysoros idézőjel előtag megőrzése a cellaérték vagy tartomány Excelben](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Egysoros idézőjel előtag megőrzése a cellaérték vagy tartomány Excelben (német)](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Egysoros idézőjel előtag megőrzése a cellaérték vagy tartomány Excelben (francia)](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

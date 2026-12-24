@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidávání komentářů do tabulek aplikace Excel pomocí Aspose.Cells .NET: Podrobný návod
 
 Zvýšení přehlednosti v excelových tabulkách je klíčové pro efektivní správu dat a reporting. Tento tutoriál vás provede přidáváním komentářů k tabulkám nebo seznamům objektů v excelových souborech pomocí Aspose.Cells .NET a zajistí, že prezentace dat bude jasná a informativní.
@@ -135,11 +128,3 @@ Experimentujte s těmito koncepty a zjistěte, jak se hodí do vašich projektů
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

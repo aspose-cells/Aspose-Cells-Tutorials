@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้างรายงาน Excel แบบไดนามิกและการกำหนดค่าบุ๊กมาร์ก PDF ด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -197,11 +190,3 @@ workbook.save(outDir + "WorkbookWithBookmarks.pdf", options);
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [ดาวน์โหลด Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/pricing/aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

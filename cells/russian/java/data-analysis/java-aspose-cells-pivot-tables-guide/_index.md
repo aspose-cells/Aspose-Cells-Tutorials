@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение сводных таблиц в Java с помощью Aspose.Cells
 
 ## Введение
@@ -218,11 +211,3 @@ A: Загружайте только необходимые рабочие ли�
 
 **В: Какие типичные ошибки возникают при настройке сводных таблиц в Java с использованием Aspose.Cells?
 А:** Убедитесь, что заданы правильные индексы и позиции, чтобы избежать ошибок в расчетах. Всегда проверяйте свои конфигурации с помощью образцов данных, прежде чем применять их в рабочих книгах производства.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

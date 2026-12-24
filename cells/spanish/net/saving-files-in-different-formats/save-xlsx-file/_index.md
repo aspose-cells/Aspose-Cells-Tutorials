@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar archivo XLSX
 
 ## Introducción
@@ -89,11 +83,3 @@ Sí, necesita una licencia válida para uso comercial, pero hay una prueba gratu
 Si no está en un entorno web, puede simplemente guardar el libro de trabajo en una ruta de archivo sin usar el `HttpResponse`.
 ### ¿Dónde puedo encontrar ayuda adicional?
 Puedes acceder a la [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) Para cualquier duda o problema.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

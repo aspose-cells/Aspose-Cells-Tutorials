@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得整個 Excel 範圍的位址、儲存格計數和偏移量
 
 ## 介紹
@@ -130,11 +124,3 @@ Aspose.Cells for .NET 是一個用於在 .NET 應用程式中管理 Excel 檔案
 您可以檢查 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 以取得詳細指南和 API 參考。
 ### 我如何獲得 Aspose.Cells 的支援？  
 如需支援和諮詢，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 您可以在那裡找到社區和支援團隊的幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

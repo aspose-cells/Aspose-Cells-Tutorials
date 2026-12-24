@@ -10,10 +10,6 @@ keywords:
 - programmatic row insertion Excel
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert Multiple Rows Excel Using Aspose.Cells for Java
 
 Excel is a widely used tool for data manipulation and analysis, but manual tasks like **insert multiple rows Excel** can be time‑consuming and error‑prone. This tutorial demonstrates how to automate this process efficiently using **Aspose.Cells for Java**, giving you a reliable way to handle **excel automation java** scenarios.
@@ -161,11 +157,3 @@ A: Include the Maven/Gradle dependency, configure the license as a bean, and use
 - [Free Trial Downloads](https://releases.aspose.com/cells/java/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Cách làm tròn số khi chuyển Excel sang PDF – Hướng dẫn C# �
 url: /vi/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Làm Tròn Số Khi Chuyển Đổi Excel Sang PDF – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách làm tròn số** khi chuyển một workbook Excel sang PDF chưa? Bạn không phải là người duy nhất—các nhà phát triển thường cần giữ cho các con số tài chính gọn gàng hoặc dữ liệu khoa học dễ đọc, và việc chuyển đổi mặc định có thể để lại cho bạn một bức tường các chữ số thập phân khó quản lý.  
@@ -253,8 +249,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

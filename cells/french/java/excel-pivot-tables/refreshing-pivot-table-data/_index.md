@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualisation des données du tableau croisé dynamique
-
 
 Les tableaux croisés dynamiques sont des outils puissants pour l'analyse de données, permettant de synthétiser et de visualiser des ensembles de données complexes. Cependant, pour en tirer le meilleur parti, il est essentiel de maintenir vos données à jour. Dans ce guide étape par étape, nous vous montrerons comment actualiser les données d'un tableau croisé dynamique avec Aspose.Cells pour Java.
 
@@ -92,11 +85,3 @@ L'actualisation des données d'un tableau croisé dynamique dans Aspose.Cells po
    - Oui, vous pouvez programmer des actualisations automatiques des données à l'aide d'Aspose.Cells et des bibliothèques de planification Java. Cela vous permet de maintenir vos tableaux croisés dynamiques à jour sans intervention manuelle.
 
 Vous savez désormais actualiser les données d'un tableau croisé dynamique dans Aspose.Cells pour Java. Préservez la précision de vos analyses et prenez des décisions éclairées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn điều khiển vào biểu đồ
 
 ## Giới thiệu
@@ -48,11 +42,3 @@ Tìm hiểu cách dễ dàng thêm hình ảnh vào biểu đồ Excel bằng As
 Tìm hiểu cách thêm TextBox vào biểu đồ trong Excel bằng Aspose.Cells cho .NET. Nâng cao khả năng trực quan hóa dữ liệu của bạn một cách dễ dàng.
 ### [Chèn hộp kiểm vào bảng biểu đồ](./insert-checkbox-in-chart-sheet/)
 Tìm hiểu cách chèn hộp kiểm dễ dàng vào biểu đồ Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

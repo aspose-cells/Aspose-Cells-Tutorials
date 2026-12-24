@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη νέου φύλλου στο Excel - Εκμάθηση C#
 
 ## Εισαγωγή
@@ -134,11 +128,3 @@ workbook.Save(dataDir + "output.out.xls");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες και υποστήριξη;  
 Μπορείτε να εξερευνήσετε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για λεπτομερείς οδηγούς και γίνετε μέλος της υποστήριξης της κοινότητας [δικαστήριο](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

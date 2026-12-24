@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 从 Excel 文件中提取字体
 
 ## 介绍
@@ -138,11 +131,3 @@ foreach (var font in fonts)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 探索这些资源，加深您对 Aspose.Cells for .NET 的理解，并增强您的项目。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

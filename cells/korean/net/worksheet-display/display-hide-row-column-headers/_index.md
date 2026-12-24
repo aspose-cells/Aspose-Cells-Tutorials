@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 행 및 열 머리글 표시 또는 숨기기
 
 ## 소개
@@ -140,11 +134,3 @@ Aspose.Cells와 관련된 더 자세한 내용과 방법을 알아보실 수 있
 
 ### 문제나 버그가 발생하면 어떻게 해야 하나요?
 Aspose.Cells를 사용하는 동안 문제가 발생하면 전담자에게 도움을 요청할 수 있습니다. [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come sbloccare e proteggere i fogli di lavoro di Excel utilizzando Aspose.Cells per .NET
 Sfrutta appieno il potenziale dei tuoi fogli di calcolo Excel imparando a sbloccare colonne, bloccare righe e proteggere i fogli di lavoro utilizzando Aspose.Cells per .NET. Questa guida completa ti guiderà nell'implementazione efficace di queste funzionalità, garantendo flessibilità e sicurezza nelle tue attività di gestione dei dati.
 
@@ -191,11 +184,3 @@ Per ulteriori letture e risorse:
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare l'automazione di Excel con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása az Aspose.Cells .NET segítségével: Átfogó oktatóanyag
 
 ## Bevezetés
@@ -242,12 +235,3 @@ Most már megtanultad, hogyan automatizálhatod az ismétlődő feladatokat Exce
 - "Excel automatizálás Aspose.Cells segítségével"
 - "Aspose.Cells .NET"
 - "Intelligens jelölőfeldolgozás Excelben"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

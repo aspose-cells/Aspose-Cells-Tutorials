@@ -22,10 +22,6 @@ title: एक्सेल शीट्स का स्वचालित ना
 url: /hi/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto Name Excel Sheets – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि **ऑटो नेम एक्सेल शीट्स** कैसे करें बिना वह लूप लिखे जो प्रत्येक टैब को मैन्युअली रीनेम करता है? आप अकेले नहीं हैं। कई रिपोर्टिंग प्रोजेक्ट्स में रनटाइम पर शीट की संख्या बढ़ती है, और नामों को व्यवस्थित रखना एक बड़ी समस्या बन जाता है। अच्छी खबर? Aspose.Cells के **SmartMarkers** के साथ आप लाइब्रेरी को नामकरण संभालने दे सकते हैं, और यह आपको **शीट्स कैसे जेनरेट करें** भी दिखाता है।
@@ -254,8 +250,3 @@ class AutoNameExcelSheetsDemo
 अब आप Aspose.Cells SmartMarkers का उपयोग करके **ऑटो नेम एक्सेल शीट्स** कैसे करें, जानते हैं, और साथ ही C# में **शीट्स कैसे जेनरेट करें** का एक ठोस पैटर्न देख चुके हैं। मुख्य विचार सरल है: `SmartMarkerOptions.DetailSheetNewName` कॉन्फ़िगर करें, एक कलेक्शन फीड करें, और लाइब्रेरी बाकी काम संभाल लेगी। यह बायलरप्लेट लूप्स को खत्म करता है, यूनिक नाम गारंटी देता है, और स्केलेबल है।
 
 अगला कदम तैयार है? डेटा सोर्स को `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

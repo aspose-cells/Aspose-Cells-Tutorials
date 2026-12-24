@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ชื่อเรื่อง: การนำการแปลภาษาแผนภูมิแบบกำหนดเองไปใช้ใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -196,11 +189,3 @@ public void localizeChart(Chart chart) {
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณเพื่อระบุตำแหน่งของแผนภูมิได้อย่างมีประสิทธิผลด้วย Aspose.Cells ช่วยเพิ่มขอบเขตและผลกระทบของแอปพลิเคชัน Java ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

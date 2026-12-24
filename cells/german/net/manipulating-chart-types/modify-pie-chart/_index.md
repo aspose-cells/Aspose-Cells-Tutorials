@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kreisdiagramm ändern
 
 ## Einführung
@@ -183,11 +177,3 @@ Sie finden Unterstützung in den Aspose-Foren, wo Community-Mitglieder und Aspos
 
 ### Muss ich Microsoft Excel installiert haben, um Aspose.Cells zu verwenden?  
 Nein, Aspose.Cells funktioniert unabhängig von Microsoft Excel. Sie müssen es nicht auf Ihrem System installieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

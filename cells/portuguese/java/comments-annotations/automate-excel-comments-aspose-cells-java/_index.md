@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize comentários do Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -194,11 +187,3 @@ Os próximos passos incluem explorar recursos mais avançados do Aspose.Cells, c
 - **Apoiar**: [Fóruns Aspose para Assistência](https://forum.aspose.com/c/cells/9)
 
 Embarque hoje mesmo em sua jornada para dominar o Aspose.Cells para Java e simplifique seus fluxos de trabalho do Excel com facilidade!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji skoroszytami i tabelami przestawnymi za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -208,12 +201,3 @@ Gotowy na głębsze nurkowanie? Odwiedź [Dokumentacja Aspose](https://reference
    - Oczywiście! Dobrze integruje się z różnymi środowiskami i frameworkami Java.
 
 Dowiedz się więcej na [Oficjalne zasoby Aspose](https://releases.aspose.com/cells/java/) a jeśli potrzebujesz pomocy, nie wahaj się zapytać społeczności na ich stronie [forum wsparcia](https://forum.aspose.com/c/cells/9). Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

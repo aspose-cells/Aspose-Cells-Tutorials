@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Opsi Cetak Excel dengan Aspose.Cells .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -215,11 +208,3 @@ A: Ya, cukup akses lembar kerja yang diinginkan dan terapkan pengaturan cetak se
 
 **T: Bagaimana cara menangani file Excel berukuran besar dengan Aspose.Cells?**
 A: Memecah tugas pemrosesan atau menambah sumber daya sistem untuk mengelola file yang lebih besar secara efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

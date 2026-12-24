@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление листа Excel по имени Учебник C#
 
 ## Введение
@@ -117,11 +111,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### Где я могу найти больше ресурсов по Aspose.Cells?
 Вы можете ознакомиться с подробным [документация](https://reference.aspose.com/cells/net/) доступны для изучения дополнительных функций и возможностей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

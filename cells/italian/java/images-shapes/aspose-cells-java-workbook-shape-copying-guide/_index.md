@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipolazione di cartelle di lavoro principali e copia di forme con Aspose.Cells per Java
 
 ## Introduzione
@@ -183,11 +176,3 @@ Aspose.Cells per Java può essere utilizzato in vari scenari:
 Quando si lavora con cartelle di lavoro di grandi dimensioni o forme complesse:
 - Ottimizza l'utilizzo della memoria sfruttando le API di streaming di Aspose.Cells per gestire in modo efficiente file di grandi dimensioni.
 - Ridurre al minimo il numero di operazioni di formatura raggruppandole ove possibile, riducendo così i tempi di elaborazione e il consumo di risorse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

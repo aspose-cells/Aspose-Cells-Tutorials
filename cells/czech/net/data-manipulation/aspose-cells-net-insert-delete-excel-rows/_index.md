@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Efektivní vkládání a mazání řádků v Excelu
 
 ## Zavedení
@@ -167,11 +160,3 @@ Pro další zkoumání zvažte ponoření se do dalších funkcí nabízených A
 - **Licence k zakoupení:** Pro komerční použití zvažte zakoupení licence [zde](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence:** Začněte s bezplatnou zkušební verzí nebo si požádejte o dočasnou licenci [zde](https://releases.aspose.com/cells/net/) a [zde](https://purchase.aspose.com/temporary-license/), v uvedeném pořadí.
 - **Podpora:** Pro pomoc navštivte fórum Aspose na adrese [Podpora Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przeczytaj Efekt świecenia kształtu w programie Excel
 
 ## Wstęp
@@ -91,11 +85,3 @@ Bardziej szczegółową dokumentację można znaleźć na stronie [Podaj stronę
 Możesz szukać pomocy na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
 ### Czy istnieje sposób na uzyskanie tymczasowej licencji na Aspose.Cells?  
 Tak! Możesz uzyskać tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

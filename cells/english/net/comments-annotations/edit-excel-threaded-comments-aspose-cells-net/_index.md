@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Edit Excel Threaded Comments Using Aspose.Cells .NET
 
 In today's fast-paced business environment, effective collaboration is key. Often, team members leave comments within shared Excel files to clarify data points or suggest changes—leading to a clutter of threaded comments in crucial cells. If you're looking for an efficient way to manage and edit these threaded comments programmatically, Aspose.Cells .NET offers a powerful solution. This tutorial will guide you through editing threaded comments in Excel using Aspose.Cells for .NET.
@@ -199,11 +192,3 @@ Editing threaded comments in Excel with Aspose.Cells simplifies collaboration an
 - **Support:** Engage with other developers and get support on the [Aspose forum](https://forum.aspose.com/c/cells/9).
 
 By following this guide, you'll be well-equipped to leverage Aspose.Cells .NET for enhancing your Excel-based applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

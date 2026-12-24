@@ -49,10 +49,6 @@ title: 如何使用 Aspose.Cells Java 安全地重新命名 Excel 表格
 url: /zh-hant/java/tables-structured-references/how-to-safely-rename-excel-table-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Cells Java 中安全地重新命名 Excel 表格
 
 如果您需要 **重新命名 Excel 表格** 而不產生工作簿層級的命名衝突，本指南將一步步示範在 Java 中的正確做法。Aspose.Cells 會偵測名稱衝突並拋出例外，您必須妥善處理此情況以維持工作簿的穩定性。
@@ -233,8 +229,3 @@ Rename prevented: Name 'SalesData' already exists in the workbook.
 - [Master Excel Query Table Management Using Aspose.Cells in Java: A Comprehensive Guide](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Query Table Management Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

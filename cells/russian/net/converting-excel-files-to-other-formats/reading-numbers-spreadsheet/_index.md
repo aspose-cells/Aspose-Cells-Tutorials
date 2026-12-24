@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение числовых таблиц программным способом в .NET
 
 ## Введение
@@ -89,11 +83,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Убедитесь, что вы используете правильные параметры загрузки и что путь к файлу указан правильно. Для получения дополнительной поддержки посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
 ### Как получить временную лицензию для Aspose.Cells?  
 Вы можете подать заявление на получение временной лицензии [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

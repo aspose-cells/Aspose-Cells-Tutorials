@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA-code in Excel wijzigen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -180,12 +173,3 @@ Door deze handleiding te volgen, kunt u VBA-handtekeningen in Excel-bestanden co
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze hulpmiddelen bent u goed toegerust om de kracht van Aspose.Cells in uw .NET-toepassingen te benutten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

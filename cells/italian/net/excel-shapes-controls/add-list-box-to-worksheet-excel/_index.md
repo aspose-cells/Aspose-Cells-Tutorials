@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi casella di riepilogo al foglio di lavoro in Excel
 
 ## Introduzione
@@ -115,11 +109,3 @@ Assolutamente! Aspose.Cells consente di personalizzare l'aspetto della casella d
 Sì, basta cambiare il `LinkedCell` proprietà a qualsiasi altra cella in cui si desidera visualizzare il valore selezionato.
 ### Come posso aggiungere altri elementi alla casella di riepilogo?  
 Basta aggiornare l'intervallo di input inserendo più valori nelle celle specificate e la casella di riepilogo verrà aggiornata automaticamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

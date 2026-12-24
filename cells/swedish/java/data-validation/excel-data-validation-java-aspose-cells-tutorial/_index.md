@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-datavalidering i Java med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -195,11 +188,3 @@ A5: Använd distinkta `Validation` objekt med anpassade meddelanden skräddarsyd
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska gärna dessa resurser och kom igång med Aspose.Cells för Java idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

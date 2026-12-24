@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer les onglets de la feuille de calcul
 
 ## Introduction
@@ -123,11 +117,3 @@ Non, le masquage des onglets est spécifique aux formats de fichiers Excel comme
 
 ### Aspose.Cells est-il le meilleur outil pour manipuler des fichiers Excel par programmation ?  
 Aspose.Cells est l'une des bibliothèques les plus puissantes pour manipuler des fichiers Excel dans .NET. Elle offre un large éventail de fonctionnalités et fonctionne sans nécessiter l'installation de Microsoft Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

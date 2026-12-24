@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar u ocultar encabezados de filas y columnas en la hoja de cálculo
 
 ## Introducción
@@ -140,11 +134,3 @@ Puede explorar más detalles y métodos relacionados con Aspose.Cells en [Págin
 
 ### ¿Qué pasa si encuentro problemas o errores?
 Si tiene algún problema al usar Aspose.Cells, puede solicitar ayuda en su sitio web dedicado. [Foro de soporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

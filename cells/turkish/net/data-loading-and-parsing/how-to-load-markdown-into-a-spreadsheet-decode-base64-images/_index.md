@@ -22,10 +22,6 @@ title: Markdown'ı Bir Elektronik Tabloya Nasıl Yüklenir – Base64 Görseller
 url: /tr/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown'ı bir Elektronik Tabloya Yükleme – Base64 Görselleri Çözme
 
 **Markdown'ı bir elektronik tabloya yükleme**, belgeleri analiz, filtreleme veya teknik olmayan paydaşlarla paylaşılabilecek verilere dönüştürmeniz gerektiğinde sık karşılaşılan bir zorluktur. Markdown'ınızda Base64 dizeleri olarak depolanmış gömülü resimler varsa, içe aktarma sırasında base64 görselleri çözmek isteyeceksiniz, böylece çalışma kitabı bozuk metin yerine gerçek resimleri gösterir.
@@ -182,8 +178,3 @@ Artık **markdown'ı bir elektronik tabloya nasıl yüklersiniz**, **base64 gör
 Bir sonraki adıma hazır mısınız? Oluşturulan çalışma sayfalarına özel stil eklemeyi deneyin, farklı başlık seviyeleriyle oynayın veya veri akışları için çalışma kitabını CSV'ye dışa aktarmayı keşfedin. Yeni öğrendiğiniz kavramlar—markdown yükleme, Base64 görselleri işleme ve çalışma sayfalarını sayma—birçok otomasyon senaryosu için temel yapı taşlarıdır.
 
 Kodlamaktan keyif alın, ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

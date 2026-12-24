@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование спарклайнов
 
 ## Введение
@@ -175,11 +169,3 @@ Console.WriteLine("UsingSparklines executed successfully.");
 
 ### Есть ли бесплатная пробная версия?
 Да, вы можете загрузить бесплатную пробную версию Aspose.Cells [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

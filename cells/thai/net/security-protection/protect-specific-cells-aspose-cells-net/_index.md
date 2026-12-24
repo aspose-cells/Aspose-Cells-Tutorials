@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการปกป้องเซลล์เฉพาะใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การรักษาความปลอดภัยข้อมูลที่ละเอียดอ่อนภายในไฟล์ Excel ถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะจัดการบันทึกทางการเงินหรือข้อมูลส่วนบุคคล การปกป้องเซลล์เฉพาะจากการเปลี่ยนแปลงที่ไม่ได้รับอนุญาตจะช่วยให้มั่นใจได้ถึงความลับ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อปกป้องเซลล์เฉพาะในเวิร์กชีตของคุณอย่างมีประสิทธิภาพ
@@ -170,12 +163,3 @@ A: ใช่แล้ว ได้รับการออกแบบมาเ�
 - **สนับสนุน**- [ฟอรั่มชุมชน](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณนำการป้องกันข้อมูลที่แข็งแกร่งไปใช้กับไฟล์ Excel ได้ ลองใช้และสำรวจศักยภาพทั้งหมดของ Aspose.Cells สำหรับ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

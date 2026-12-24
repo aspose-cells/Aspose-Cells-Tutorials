@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τεχνικές απόκρυψης δεδομένων
-
 
 ## Εισαγωγή
 
@@ -131,11 +124,3 @@ rangeToShuffle.shuffle();
 ### Πώς μπορώ να μάθω περισσότερα σχετικά με τις βέλτιστες πρακτικές απόκρυψης δεδομένων;
 
 Για να διερευνήσετε τις βέλτιστες πρακτικές για την απόκρυψη δεδομένων και την ασφάλεια δεδομένων, εξετάστε το ενδεχόμενο να ανατρέξετε σε οδηγίες που αφορούν τον συγκεκριμένο κλάδο και να συμβουλευτείτε ειδικούς σε θέματα ασφάλειας δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

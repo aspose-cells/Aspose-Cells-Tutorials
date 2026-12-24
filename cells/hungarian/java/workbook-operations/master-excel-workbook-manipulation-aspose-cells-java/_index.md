@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet-manipuláció mestere Java nyelven az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -237,11 +230,3 @@ Ebben az útmutatóban az Aspose.Cells Java-ban való használatának alapjait v
 
 1. **Hogyan telepíthetem az Aspose.Cells-t Java-hoz?**
    - Használj Mavent vagy Gradle-t, hogy közvetlenül a repositoryból beilleszd a projektedbe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizando temas do Excel programaticamente
 
 ## Introdução
@@ -96,11 +90,3 @@ Não! Você pode criar quantos temas personalizados quiser. Só não se esqueça
 Você pode salvá-lo em vários formatos, como XLSX, XLS, CSV e muito mais!
 ### Onde posso encontrar documentação sobre o Aspose.Cells?  
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

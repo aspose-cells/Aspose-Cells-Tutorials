@@ -47,10 +47,6 @@ title: Buat Workbook Baru di C# – Salin Tabel Pivot
 url: /id/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Baru di C# – Salin Tabel Pivot
 
 Pernahkah Anda perlu **create new workbook** di C# hanya untuk memindahkan sebagian data yang mencakup tabel pivot? Anda bukan satu-satunya. Dalam banyak alur pelaporan Anda mengambil beberapa baris, mungkin beberapa kolom, dan Anda mengharapkan pivot tetap persis seperti semula—tanpa referensi yang rusak, tanpa perhitungan yang hilang.  
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

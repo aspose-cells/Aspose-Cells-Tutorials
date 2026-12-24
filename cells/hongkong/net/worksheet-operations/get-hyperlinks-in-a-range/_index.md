@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中取得一定範圍內的超鏈接
 
 ## 介紹
@@ -113,11 +107,3 @@ Aspose.Cells 是一個用於操作 Excel 檔案的 .NET 程式庫，無需在您
 建議具備 C# 或 .NET 的基本程式設計知識，以有效利用該程式庫。
 ### 如果我遇到 Aspose.Cells 問題，如何獲得支援？
 您可以造訪支援論壇 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

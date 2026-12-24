@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين عامل التكبير/التصغير في ورقة العمل باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -146,12 +139,3 @@ workbook.save(outDir + "ZoomFactor_out.xls");
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 ابدأ اليوم في تحسين التعامل مع ملفات Excel الخاصة بك من خلال الاستفادة من الميزات القوية لـ Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

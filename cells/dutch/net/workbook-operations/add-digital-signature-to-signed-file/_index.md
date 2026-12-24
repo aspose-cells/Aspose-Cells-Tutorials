@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitale handtekening toevoegen aan ondertekend Excel-bestand
 
 ## Invoering
@@ -111,12 +105,3 @@ Absoluut! Je kunt een zelfondertekend certificaat maken voor ontwikkelings- en t
 Als u probeert een digitale handtekening toe te voegen aan een document dat nog niet is ondertekend, lukt dat zonder problemen. De originele handtekening zal echter niet aanwezig zijn.
 ### Waar kan ik meer informatie vinden over Aspose.Cells?
 Je kunt de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en API-referenties.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

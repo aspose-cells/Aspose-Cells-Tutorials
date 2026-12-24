@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: Excel-rijen efficiënt invoegen en verwijderen
 
 ## Invoering
@@ -167,11 +160,3 @@ Voor verdere verkenning kunt u ook de andere functies van Aspose.Cells bekijken 
 - **Licentie kopen:** Voor commercieel gebruik kunt u overwegen een licentie aan te schaffen [hier](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie:** Begin met een gratis proefperiode of vraag een tijdelijke licentie aan [hier](https://releases.aspose.com/cells/net/) En [hier](https://purchase.aspose.com/temporary-license/), respectievelijk.
 - **Steun:** Voor hulp kunt u terecht op het Aspose-forum op [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

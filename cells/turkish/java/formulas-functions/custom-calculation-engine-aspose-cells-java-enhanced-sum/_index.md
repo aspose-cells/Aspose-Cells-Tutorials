@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Başlık: Aspose.Cells Java'da Özel Bir Hesaplama Motoru Uygulama: SUM İşlevselliğinizi Geliştirin
 
 ## giriiş
@@ -219,11 +212,3 @@ Bir sonraki adım olarak Aspose.Cells'in daha gelişmiş özelliklerini keşfetm
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Artık Aspose.Cells Java'da özel bir hesaplama motorunun uygulanmasında ustalaştığınıza göre, becerilerinizi test edin ve elektronik tablolarınızı daha önce hiç olmadığı gibi optimize etmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Como aplicar um formato numérico personalizado no Excel com Java
 url: /pt/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como aplicar um custom number format no Excel com Java
 
 Se você precisa aplicar um **custom number format** a uma coluna em uma planilha Excel, este guia mostra exatamente como fazer isso usando Java. Seja gerando relatórios financeiros ou exportando dados contábeis, formatar a primeira coluna como moeda torna a saída imediatamente legível.
@@ -274,8 +270,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Definir Formato Numérico Excel em Java – Guia Completo](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Aplicar Formato Numérico Excel em Java – Guia Completo Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Como criar uma pasta de trabalho Excel com formato de moeda e fonte em negrito em Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SEO açısından zengin bir Eğitim Oluşturun: Aspose.Cells Java ile Çalışma Kitabı Renklerini Özelleştirme
 
 ## giriiş
@@ -226,11 +219,3 @@ Bu özelleştirmeleri projelerinizde uygulamayı deneyin ve veri sunumunuzu ne k
 - [Destek Forumu](https://forum.aspose.com/c/cells/9) 
 
 Aspose.Cells ile yolculuğunuza bugün başlayın ve elektronik tablo verilerini işleme şeklinizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

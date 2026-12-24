@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Slicer-items bijwerken met Aspose.Cells voor .NET
 
 ## Invoering
@@ -204,12 +197,3 @@ Om de functies van Aspose.Cells verder te verkennen of dieper in de mogelijkhede
 - **Gratis proefperiode**Test functies uit met een gratis proefversie door te downloaden van [Aspose-downloads](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan ter evaluatie op [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Krijg toegang tot ondersteuning via het Aspose-forum of neem contact op met hun klantenservice.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

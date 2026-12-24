@@ -24,10 +24,6 @@ title: C#'ta Çalışma Kitabını Nasıl Hesaplayabilirsiniz – Sıralama ve F
 url: /tr/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Çalışma Kitabı Nasıl Hesaplanır – Sıralama & Formül Rehberi
 
 Excel’i açmadan **çalışma kitabı** değerlerini anlık olarak hesaplamayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok otomasyon senaryosunda bir Excel dosyası oluşturup, içine sayılar ekleyip, bunları sıralayıp, sonuçları .NET uygulamanıza programlı bir şekilde geri çekmeniz gerekir.  
@@ -214,8 +210,3 @@ Sırada ne var? `FILTER`, `UNIQUE` gibi diğer fonksiyonlarla veya `WorksheetFun
 Denemeler yapın—sayıları değiştirin, aralığı genişletin veya birden fazla formülü zincirleyin. Otomasyon, hızlı yineleme demektir ve artık üzerine inşa edebileceğiniz sağlam bir temele sahipsiniz.
 
 İyi kodlamalar, ve çalışma kitaplarınız her zaman beklediğiniz gibi hesaplansın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

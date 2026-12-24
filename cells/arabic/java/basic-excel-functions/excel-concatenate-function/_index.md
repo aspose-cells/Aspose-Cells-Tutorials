@@ -85,12 +85,6 @@ url: /ar/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دمج سلاسل النص في Excel باستخدام Aspose.Cells for Java
 
 في هذا البرنامج التعليمي ستتعلم كيفية **دمج سلاسل النص في Excel** باستخدام مكتبة **Aspose.Cells for Java** القوية. سنستعرض إنشاء مصنف Excel في Java، كتابة صيغة `CONCATENATE`، تطبيق الدالة، إعادة حساب الصيغ، وأخيرًا حفظ الملف. في النهاية ستحصل على مقتطف قابل لإعادة الاستخدام يمكنك إدراجه في أي مشروع Java يحتاج إلى معالجة نصوص Excel.
@@ -211,11 +205,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [دروس صيغ ووظائف Excel لـ Aspose.Cells Java](/cells/java/formulas-functions/)
 - [حساب صيغ Excel Java: تحسين باستخدام Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

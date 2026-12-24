@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komentar & Anotasi Excel di Aspose.Cells untuk .NET
 
 Komentar dan anotasi sangat penting untuk kerja kolaboratif pada dokumen Excel, menyediakan konteks, umpan balik, dan penjelasan dalam spreadsheet. Aspose.Cells untuk .NET menawarkan kemampuan komprehensif untuk menambahkan, mengedit, dan mengelola komentar secara terprogram, yang memungkinkan pengembang untuk mengimplementasikan fitur tinjauan dokumen dan anotasi dalam aplikasi mereka. Tutorial ini memandu Anda dalam bekerja dengan komentar dan diskusi berulir dalam file Excel.
@@ -19,7 +12,6 @@ Komentar dan anotasi sangat penting untuk kerja kolaboratif pada dokumen Excel, 
 Anda akan mempelajari cara membuat dan memformat komentar sel dengan teks khusus, informasi penulis, dan pengaturan visibilitas, bekerja dengan komentar berulir modern untuk diskusi multi-orang, mengedit komentar yang ada untuk memperbarui umpan balik, dan mengekstrak informasi komentar untuk pelacakan tinjauan. Kemampuan anotasi ini memungkinkan aplikasi untuk mengimplementasikan alur kerja tinjauan dokumen, melacak perubahan, menyediakan bantuan kontekstual, dan memfasilitasi kolaborasi tim dalam file Excel.
 
 Baik Anda sedang membangun sistem dokumen kolaboratif, menerapkan proses peninjauan, atau menambahkan panduan kontekstual ke lembar kerja, tutorial ini menyediakan contoh praktis untuk mengelola komentar dan anotasi Excel secara efektif dalam aplikasi .NET Anda tanpa memerlukan Microsoft Excel.
-
 
 ## Tutorial Komentar & Anotasi
 ### [Menambahkan Komentar ke Tabel Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Pelajari cara membaca komentar berulir dari file Excel secara efisien menggunaka
 
 ### [Hapus Komentar Berulir dari File Excel Menggunakan Aspose.Cells untuk .NET](./remove-threaded-comments-aspose-cells-net)
 Pelajari cara menghapus komentar berulir dari buku kerja Excel secara efisien menggunakan Aspose.Cells untuk .NET. Panduan ini mencakup kiat penyiapan, penerapan, dan kinerja.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

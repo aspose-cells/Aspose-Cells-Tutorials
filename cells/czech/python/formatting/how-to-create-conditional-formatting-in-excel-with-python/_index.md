@@ -36,10 +36,6 @@ title: Jak vytvořit podmíněné formátování v Excelu pomocí Pythonu
 url: /cs/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit podmíněné formátování v Excelu pomocí Pythonu
 
 Pokud potřebujete **vytvořit podmíněné formátování** v souboru Excel při práci v Pythonu, tento návod vám ukáže přesně, jak na to. Naučíte se **vytvořit excel workbook python**‑styl, definovat rozsah formátování a zvýraznit data, aniž byste opustili IDE.
@@ -208,8 +204,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

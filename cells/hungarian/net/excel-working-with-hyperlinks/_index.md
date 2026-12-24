@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozások használata az Excelben
 
 ## Bevezetés
@@ -35,11 +29,3 @@ Tanuld meg, hogyan adhatsz hozzá külső fájlhivatkozásokat az Excelben az As
 Tanuld meg, hogyan adhatsz hozzá belső hivatkozásokat az Excel-táblázatok celláihoz az Aspose.Cells for .NET segítségével. Javítsd a táblázataid navigációját könnyedén.
 ### [Link hozzáadása URL-hez az Excelben](./add-link-to-url/)
 Fedezd fel, hogyan adhatsz hozzá egyszerűen URL-hivatkozást Excelben az Aspose.Cells for .NET használatával ebből a részletes oktatóanyagból. Egyszerűsítsd a táblázataidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

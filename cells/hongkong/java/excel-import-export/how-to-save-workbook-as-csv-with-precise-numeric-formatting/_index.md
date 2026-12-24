@@ -35,10 +35,6 @@ title: 如何在 Java 中將工作簿另存為 CSV 並保留精確的數值格�
 url: /zh-hant/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將工作簿另存為 CSV 並保持精確的數值格式
 
 如果您需要 **save workbook as CSV** 並將數值控制在可接受的範圍內，本指南將一步步說明如何完成。無論是將 Excel 匯出為 CSV 供下游資料管線使用，或是將工作簿轉換為 CSV 以供報表使用，以下步驟提供完整、可直接執行的解決方案。
@@ -216,8 +212,3 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 - [將工作簿另存為 CSV – 完整 Java 教學：Export Excel to CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [使用 Aspose.Cells for Java 將工作簿另存為 CSV – 步驟說明](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [使用 Aspose.Cells for Java 載入並另存為 CSV 的完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

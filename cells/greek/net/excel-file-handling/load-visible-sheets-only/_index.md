@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση μόνο ορατών φύλλων από αρχείο Excel
 
 ## Εισαγωγή
@@ -111,12 +105,3 @@ Console.WriteLine("Sheet2: A1: {0}", loadWorkbook.Worksheets["Sheet2"].Cells["A1
 Ο [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) παρέχει ολοκληρωμένες πληροφορίες για όλα τα χαρακτηριστικά.
 ### Πώς μπορώ να αγοράσω το Aspose.Cells;
 Μπορείτε εύκολα [αγοράστε το Aspose.Cells](https://purchase.aspose.com/buy) από τη σελίδα αγορών τους.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

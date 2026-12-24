@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -181,11 +174,3 @@ Ready to get started? Implement this solution in your next project and experienc
 - **Free Trial and Temporary License**: Access free trials and request temporary licenses for testing at their respective pages.
 
 By following this tutorial, you're now equipped to handle complex Excel file operations with ease using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

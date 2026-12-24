@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل جداول Excel إلى نطاقات باستخدام Aspose.Cells Java: دليل شامل
 
 ## مقدمة
@@ -174,12 +167,3 @@ wb.save(outDir + "ConvertTableToRange_out.xlsx");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 استخدم Aspose.Cells لمشاريع Java الخاصة بك وقم بتبسيط كيفية إدارة ملفات Excel اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

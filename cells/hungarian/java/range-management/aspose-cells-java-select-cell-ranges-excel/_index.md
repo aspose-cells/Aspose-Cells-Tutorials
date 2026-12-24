@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan jelöljünk ki cellatartományokat Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -148,11 +141,3 @@ További kutatáshoz próbáljon meg különböző adattípusokat manipulálni, 
 - **Támogatási fórum:** [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Sajátítsd el az Excel-manipuláció mesteri szintjét az Aspose.Cells for Java segítségével, és hozd ki az adatvezérelt alkalmazásaidban rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

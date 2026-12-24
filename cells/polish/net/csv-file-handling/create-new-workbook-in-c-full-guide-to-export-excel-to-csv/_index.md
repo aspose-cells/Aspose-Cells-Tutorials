@@ -32,10 +32,6 @@ title: Utwórz nowy skoroszyt w C# – Kompletny przewodnik eksportu Excela do C
 url: /pl/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt w C# – Pełny przewodnik po eksporcie Excel do CSV
 
 Kiedykolwiek potrzebowałeś **create new workbook** w C#, ale nie byłeś pewien, jak wstawić małą liczbę do komórki i następnie wyeksportować ją jako czysty CSV? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy zajmują się automatyzacją Excel i formatami wymiany danych.
@@ -190,8 +186,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET \| Przewodnik krok po kroku](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

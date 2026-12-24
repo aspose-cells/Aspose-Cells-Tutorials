@@ -25,10 +25,6 @@ title: Criar PowerPoint a partir do Excel – Guia passo a passo
 url: /pt/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar PowerPoint a partir do Excel – Guia de Programação Completo
 
 Já precisou **criar PowerPoint a partir do Excel** mas não sabia qual API chamar? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando querem transformar planilhas em apresentações sem copiar e colar manualmente.  
@@ -188,8 +184,3 @@ A partir daqui você pode explorar:
 - Integrar o código em uma API ASP.NET Core para que os usuários possam enviar um arquivo Excel e receber um PPTX instantaneamente.
 
 Experimente, ajuste o tamanho do slide, adicione um título personalizado—há muito espaço para tornar a saída realmente sua. Tem perguntas ou encontrou algum problema? Deixe um comentário abaixo e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

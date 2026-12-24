@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel चार्ट लेजेंड को संशोधित करें
 ## एक व्यापक गाइड
 .NET के लिए Aspose.Cells के साथ Excel चार्ट लेजेंड को आसानी से संशोधित करने की शक्ति अनलॉक करें। यह व्यापक गाइड आपको मौजूदा वर्कबुक लोड करने, विशिष्ट चार्ट और वर्कशीट तक पहुँचने, लेजेंड प्रॉपर्टीज़ को बदलने और अपने परिवर्तनों को सहेजने के बारे में बताएगी। इस मज़बूत लाइब्रेरी का उपयोग करके जावा में अपने डेटा विज़ुअलाइज़ेशन कौशल को बढ़ाने का तरीका जानें।
@@ -160,11 +153,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 खुश कोडिंग, और Aspose.Cells के साथ अपने एक्सेल फ़ाइल हेरफेर को बढ़ाने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

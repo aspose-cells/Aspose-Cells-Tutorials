@@ -21,10 +21,6 @@ title: 如何将 Excel 单元格的字体复制到文本框 – 步骤指南
 url: /zh/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Excel 单元格复制字体到 TextBox – 完整 C# 教程
 
 是否曾需要**复制字体**从电子表格单元格，并让 UI 文本框看起来完全一致？你并不是唯一遇到这种情况的人。在许多报表工具或自定义仪表板中，你会发现自己从 Excel 中提取数据，然后尝试保持视觉一致性——字体族、大小和颜色——不变。  
@@ -256,8 +252,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 还有其他问题吗？留下评论或探索相关主题，如“动态 Excel‑到‑UI 绑定”和“主题感知颜色转换”。祝编码愉快！
 
 ![如何复制字体示例](placeholder-image.jpg "如何从 Excel 单元格复制字体到 TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

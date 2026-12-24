@@ -21,10 +21,6 @@ title: C#でExcelワークブックを作成する – ステップバイステ�
 url: /ja/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックを C# で作成 – ステップバイステップガイド
 
 **Excel workbook C#** のコードで数式を書き込み、ファイルを保存する方法が分からずに困ったことはありませんか？ あなたは一人ではありません。このチュートリアルでは、人気の Aspose.Cells ライブラリを使用して **how to use expand**、**how to calculate cotangent**、そして正確に **how to write formula to cell** を実演する、完全に実行可能なサンプルを順を追って解説します。最後には、Excel で開いてすぐに結果が確認できる .xlsx が手に入ります。
@@ -213,8 +209,3 @@ public class ExcelDemo
 * ワークブックを PDF や CSV にエクスポートしてレポートパイプラインに組み込む。
 
 これらのアイデアを試し、他の Excel 関数でも実験し、オートメーションに重い処理を任せましょう。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

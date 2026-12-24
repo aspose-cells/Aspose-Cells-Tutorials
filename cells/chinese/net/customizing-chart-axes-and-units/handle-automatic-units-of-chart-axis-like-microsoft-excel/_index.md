@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 像 Microsoft Excel 一样处理图表轴的自动单位
 
 ## 介绍
@@ -160,11 +154,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于创建、操作和转换 
 
 ### 如果我遇到问题，我可以在哪里找到支持？
 您可以向 Aspose 社区寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

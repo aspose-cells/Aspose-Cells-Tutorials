@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Excel-táblázatok formázása és választógombok hozzáadása
 
 ## Bevezetés
@@ -200,11 +193,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és formázha
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatók és API-referenciák találhatók a következő címen: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

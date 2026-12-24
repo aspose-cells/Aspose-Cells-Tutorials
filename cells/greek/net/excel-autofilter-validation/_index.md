@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματο φίλτρο και επικύρωση Excel
 
 ## Εισαγωγή
@@ -59,10 +55,3 @@
 Μάθετε πώς να αφαιρέσετε το AutoFilter από το Excel χρησιμοποιώντας C# και Aspose.Cells με αυτόν τον ολοκληρωμένο οδηγό.
 ### [Αφαίρεση Αυτόματου Φίλτρου στο Excel με C# – βήμα‑βήμα οδηγός](./remove-autofilter-in-excel-with-c-step-by-step-guide/)
 Μάθετε πώς να αφαιρέσετε το αυτόματο φίλτρο από το Excel βήμα‑βήμα, χρησιμοποιώντας Aspose.Cells σε .NET με C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

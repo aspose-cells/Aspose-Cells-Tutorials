@@ -60,10 +60,6 @@ title: Cách sao chép phạm vi trong Java với Aspose.Cells
 url: /vi/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép phạm vi trong Java với Aspose.Cells
 
 Nếu bạn cần **cách sao chép phạm vi** trong Java, Aspose.Cells làm cho công việc trở nên đơn giản. Cho dù bạn đang di chuyển một khối ô thông thường hay một bảng tổng hợp đầy đủ tính năng, thư viện sẽ xử lý thao tác sao chép đồng thời giữ nguyên công thức, kiểu dáng và bộ nhớ đệm pivot. Trong hướng dẫn này, bạn sẽ học cách **sao chép bảng tổng hợp**, **nhân bản bảng tổng hợp**, và thậm chí **xuất bảng tổng hợp** sang một workbook mới với đầy đủ định dạng.
@@ -270,8 +266,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Cập Nhật Nguồn Bảng Tổng Hợp Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Tối Ưu Tải Bảng Tổng Hợp trong Java bằng Aspose.Cells – Hướng Dẫn Toàn Diện](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Cách Sao Chép Bảng Tổng Hợp trong C# – Chuyển Excel sang PPTX, Sao Chép Phạm Vi & Tạo Hộp Văn Bản](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

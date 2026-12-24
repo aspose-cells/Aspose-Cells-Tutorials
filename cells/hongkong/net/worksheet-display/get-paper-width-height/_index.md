@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得工作表列印的紙張寬度和高度
 
 ## 介紹
@@ -91,12 +85,3 @@ Aspose.Cells 提供試用版，您可以使用它來探索其功能。如需長�
 Aspose.Cells 支援各種紙張尺寸，包括 A2、A3、A4、Letter 等。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多資源或支援？
 您可以檢查 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區幫助和 [文件](https://reference.aspose.com/cells/net/) 用於教學和參考資料。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

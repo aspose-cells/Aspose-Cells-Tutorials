@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ وتأكيد صحة التوقيعات الرقمية في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -155,12 +148,3 @@ foreach (DigitalSignature ds in signedWorkbook.DigitalSignatures)
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا لتنفيذ التواقيع الرقمية والتحقق منها في .NET باستخدام Aspose.Cells بفعالية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

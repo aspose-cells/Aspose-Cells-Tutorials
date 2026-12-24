@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la automatización de Excel: Creando gráficos y formas en libros de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -171,12 +164,3 @@ En este tutorial, aprendió a automatizar la creación de libros de Excel e inte
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, ya está preparado para crear sofisticados libros de Excel con Aspose.Cells para .NET. ¡Empiece a explorar y ampliar sus capacidades de automatización hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

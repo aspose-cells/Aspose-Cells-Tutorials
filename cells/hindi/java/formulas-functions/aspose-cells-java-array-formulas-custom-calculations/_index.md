@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ ऐरे फ़ार्मुलों और कस्टम गणनाओं में महारत हासिल करना
 
 ## परिचय
@@ -233,11 +226,3 @@ workbook.save(outDir + "output.pdf");
 - [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - [Java के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/java/)
 - [लाइसेंस खरीदें](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

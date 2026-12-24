@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controleren of een celwaarde een specifiek aangepast getalformaat heeft
 
 ## Invoering
@@ -147,11 +141,3 @@ Aspose.Cells ondersteunt voornamelijk .NET-talen zoals C# en VB.NET.
 
 ### Hoe kan ik een probleem melden of ondersteuning krijgen?
 U kunt vragen stellen of problemen melden op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

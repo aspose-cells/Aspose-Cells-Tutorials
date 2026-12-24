@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Hücrelerine Dizinle Erişim
 
 .NET için Aspose.Cells kullanarak satır ve sütun dizinleriyle Excel hücrelerine erişim hakkında bu kapsamlı kılavuza hoş geldiniz. Excel dosyalarından programlı olarak veri işlemek veya çıkarmak istiyorsanız, bu eğitim size gerekli araçları ve teknikleri sağlayacaktır.
@@ -131,11 +124,3 @@ A: Tüm dosyaları belleğe yüklemek yerine, verileri parçalar halinde işleme
 - **Destek Forumu:** Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
 
 Aspose.Cells for .NET ile yolculuğunuza bugün başlayın ve uygulamalarınızda Excel dosyalarını kullanma biçiminizde devrim yaratın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

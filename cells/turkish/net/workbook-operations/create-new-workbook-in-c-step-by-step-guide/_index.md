@@ -23,10 +23,6 @@ title: C#'ta yeni çalışma kitabı oluşturma – Adım adım rehber
 url: /tr/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta yeni çalışma kitabı oluşturma – Adım Adım Kılavuz
 
 Saçınızı yolmadan **C#'ta yeni bir çalışma kitabı oluşturmak** ister misiniz? Bu öğreticide **başlık satırı eklemek**ten bir şeyler ters gittiğinde **hata mesajı kaydetmeye** kadar tüm süreci adım adım göstereceğiz. İster bir raporlama hattını otomatikleştiriyor olun, ister tek seferlik bir görev için hızlı bir tabloya ihtiyacınız olsun, aşağıdaki adımlar sizi hızlıca hedefe ulaştıracak.
@@ -175,8 +171,3 @@ Size C#'ta **yeni bir çalışma kitabı oluşturmanın**, **başlık satırı e
 Kodu deneyin, başlık adlarını değiştirin veya daha fazla sayfa ekleyin—senaryonuza uyan her şey. Sonrasında hücre biçimlendirmeyi, formül eklemeyi veya CSV'ye dışa aktarmayı keşfedebilirsiniz. Bu konular, burada ele aldıklarımızın doğal bir uzantısıdır, bu yüzden derinlemesine dalmaktan çekinmeyin.  
 
 Belirli bir kütüphane hakkında sorularınız mı var ya da bunu .NET 6'ya uyarlamakta yardıma mı ihtiyacınız var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

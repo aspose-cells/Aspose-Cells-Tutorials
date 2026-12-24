@@ -7,12 +7,6 @@ weight: 18
 url: /net/excel-formulas-and-calculation-options/processing-data-using-built-in-functions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processing Data Using Built-In Functions in Excel
 
 ## Introduction
@@ -115,11 +109,3 @@ The complete documentation can be found [here](https://reference.aspose.com/cell
 No, Aspose.Cells operates independently from Microsoft Excel.
 ### How can I support a query regarding Aspose.Cells?
 You can post your questions in the [Aspose support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

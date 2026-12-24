@@ -29,10 +29,6 @@ title: Cara Menggunakan WRAPCOLS di Java – Panduan Lengkap untuk Konversi Matr
 url: /id/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan WRAPCOLS di Java – Panduan Lengkap untuk Konversi Matriks
 
 Pernah bertanya-tanya **bagaimana cara menggunakan WRAPCOLS** ketika Anda perlu mengubah daftar nilai datar menjadi tabel yang rapi? Mungkin Anda pernah mencoba menulis rumus secara manual dan terjebak dengan kesalahan “#VALUE!” yang menakutkan. Dalam tutorial ini kami akan membimbing Anda melalui langkah‑langkah tepat untuk menulis rumus ke sel, memaksa perhitungan rumus, dan akhirnya membaca kembali hasil string—semua menggunakan Aspose.Cells untuk Java.
@@ -194,8 +190,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengonversi Nama Sel Excel ke Indeks Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Cara Memilih Rentang Sel di Excel Menggunakan Aspose.Cells untuk Java (Panduan 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [Cara Menetapkan Sel Aktif di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

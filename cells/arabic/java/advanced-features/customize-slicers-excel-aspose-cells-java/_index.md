@@ -79,10 +79,6 @@ url: /ar/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان تخصيص مقطع Excel باستخدام Aspose.Cells للـ Java
 
 ## المقدمة
@@ -323,11 +319,3 @@ workbook.save("outputChangeSlicerProperties.xlsx", SaveFormat.XLSX);
 - [حفظ ملف Excel Java وتحديث المقاطع باستخدام Aspose.Cells للـ Java](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [كيفية تحديث مصنفات Excel في Java باستخدام Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [كيفية استخدام Aspose.Cells للـ Java – إضافة زر إلى Excel](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

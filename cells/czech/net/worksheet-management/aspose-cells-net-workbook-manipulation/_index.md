@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí práce se sešity a listy pomocí Aspose.Cells pro .NET
 
 Efektivně spravujte sešity aplikace Excel ve svých aplikacích .NET pomocí výkonné knihovny Aspose.Cells. Tato komplexní příručka vás provede vytvářením nových sešitů, přístupem k listům, správou oblastí buněk, vkládáním hodnot, zalamováním textu, automatickým přizpůsobením řádků a ukládáním sešitů.
@@ -192,11 +185,3 @@ Aspose.Cells podporuje různé formáty tabulek, jako například CSV, ODS atd.
 - **Bezplatná zkušební verze:** [Získejte bezplatnou zkušební verzi](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Fórum komunity Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

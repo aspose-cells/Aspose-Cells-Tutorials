@@ -24,10 +24,6 @@ title: Filter-UI in Excel wissen met C# – AutoFilter‑knop verwijderen
 url: /nl/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clear filter UI in Excel met C# – Verwijder de AutoFilter‑knop
 
 Heb je ooit de **clear filter UI** in een Excel‑blad moeten verwijderen, maar wist je niet welke regel code die kleine vervolgkeuzepijl verbergt? Je bent niet de enige. De filterknop kan storend zijn wanneer je een rapport naar eindgebruikers stuurt die de weergave nooit hoeven aan te passen.  
@@ -227,8 +223,3 @@ Voer `dotnet add package EPPlus --version 6.0.8` (of de nieuwste) uit vóór het
 ## Conclusie
 
 We hebben je net laten zien **hoe je AutoFilter verwijdert** en **clear filter UI** toepast in een Excel‑werkboek met C#. De drie‑regelige kern (`AutoFilter = null;`, `ShowHeader = true;`) doet het zware werk, terwijl de omliggende boilerplate de oplossing compleet maakt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: วิธีสร้างสมุดงาน Excel ด้วย Smart
 url: /th/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง excel workbook ด้วย smart markers สำหรับ dynamic excel report
 
 หากคุณต้องการ **create excel workbook** อย่างโปรแกรมเมติก คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน โดยการใช้ smart markers คุณสามารถ **insert data into excel** โดยไม่ต้องเขียนโค้ด cell‑by‑cell ซึ่งทำให้การสร้าง **dynamic excel report** ทำได้อย่างรวดเร็วและดูแลรักษาง่าย
@@ -207,8 +203,3 @@ Smart markers ต้องการแหล่งข้อมูลที่โ
 - [สร้าง Excel workbook อย่างโปรแกรมเมติกโดยใช้ Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [สร้าง Excel Workbook C# – คู่มือเต็มสำหรับการแทรกอาเรย์ลงในเซลล์](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [สร้าง Excel Workbook และเขียนข้อมูลใน C# – คู่มือเต็มขั้นตอนต่อขั้นตอน](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

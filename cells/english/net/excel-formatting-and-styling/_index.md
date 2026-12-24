@@ -7,12 +7,6 @@ weight: 21
 url: /net/excel-formatting-and-styling/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Formatting and Styling
 
 ## Introduction
@@ -82,11 +76,3 @@ Learn how to wrap long text in Excel cells with Aspose.Cells for .NET in this ea
 Learn how to style columns in Excel using C# and import a DataTable with Aspose.Cells for .NET. Step-by-step guide.
 ### [Create cell style in C# – How to apply style to a cell and center text](./create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/)
 Learn how to create a cell style in C# with Aspose.Cells for .NET and center text in Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

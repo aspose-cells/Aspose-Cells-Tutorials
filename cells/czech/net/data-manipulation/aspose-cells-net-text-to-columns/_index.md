@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést text do sloupců v .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -161,12 +154,3 @@ Vyzkoušejte to a uvidíte, jak vám tato funkce může zefektivnit zpracování
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Pokud máte další dotazy nebo potřebujete pomoc s Aspose.Cells, neváhejte se obrátit na fórum podpory. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

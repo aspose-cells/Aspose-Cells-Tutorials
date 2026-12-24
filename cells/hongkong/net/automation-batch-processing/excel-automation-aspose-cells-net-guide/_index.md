@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 自動化
 
 ## 介紹
@@ -225,11 +218,3 @@ Aspose.Cells for .NET可以整合到各種實際場景：
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以加深您的理解並使用 Aspose.Cells for .NET 來增強您的 Excel 自動化專案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

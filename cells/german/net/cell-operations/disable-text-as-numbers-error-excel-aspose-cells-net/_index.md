@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Deaktivieren Sie die Fehlerprüfung „Text als Zahlen“ in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -175,12 +168,3 @@ A5: Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) 
 - **Kostenlose Testversion**: Probieren Sie es mit einem [Kostenlose Testlizenz](https://releases.aspose.com/cells/net/)
 
 Beginnen Sie noch heute mit der Implementierung von Aspose.Cells für .NET, um Ihre Excel-Automatisierungsaufgaben zu optimieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ url: /hi/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Aspose.Cells for Java के साथ स्लाइसर कैसे जोड़ें
 
 ## परिचय
@@ -351,11 +347,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Aspose.Cells for Java के साथ Excel वर्कबुक और स्लाइसर प्रबंधित करें&#58; एक व्यापक गाइड](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel में पिवट टेबल्स में महारत&#58; डेटा विश्लेषण के लिए एक व्यापक गाइड](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Aspose.Cells in Java का उपयोग करके Excel वर्कबुक लोड करते समय डेटा को प्रभावी ढंग से फ़िल्टर कैसे करें](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

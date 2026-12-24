@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiera former mellan Excel-ark med Aspose.Cells för .NET: En komplett guide
 
 ## Introduktion
@@ -146,11 +139,3 @@ Redo att tillämpa det du har lärt dig? Försök att implementera dessa teknike
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Utforska dessa resurser för mer avancerade funktioner och support!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

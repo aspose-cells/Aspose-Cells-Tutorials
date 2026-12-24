@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membaca Label Sumbu setelah Menghitung Bagan
 
 ## Bevezetés
@@ -153,11 +147,3 @@ Anda dapat mengunjungi forum Aspose untuk mendapatkan dukungan [itt](https://for
 
 ### Bisakah saya mendapatkan lisensi sementara?
 Ya! Aspose menawarkan lisensi sementara yang dapat Anda minta dari [ezt a linket](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

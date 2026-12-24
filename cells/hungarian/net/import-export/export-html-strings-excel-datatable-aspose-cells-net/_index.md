@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML-karakterláncok exportálása Excelből DataTable-be az Aspose.Cells for .NET használatával
 ## Bevezetés
 Szeretnéd zökkenőmentesen konvertálni az Excel táblázat adatait webbarát formátumokba? `Aspose.Cells` A .NET-hez készült könyvtár leegyszerűsíti ezt a folyamatot. Ez a lépésről lépésre bemutatja, hogyan exportálhatja az Excel-fájlban található cellák HTML-karakterlánc-értékeit egy DataTable-ba az Aspose.Cells for .NET használatával. A végére jártas lesz az adatok Excel és webkompatibilis formátumok közötti átalakításában.
@@ -130,11 +123,3 @@ További információkért látogasson el a következő oldalra: `ExportTableOpt
 - **Ingyenes próbaverzió**: [Próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

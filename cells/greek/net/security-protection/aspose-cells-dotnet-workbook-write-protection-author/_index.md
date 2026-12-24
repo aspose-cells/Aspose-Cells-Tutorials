@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ασφαλή βιβλία εργασίας Excel σε .NET με Aspose.Cells: Υλοποίηση προστασίας εγγραφής και απόδοσης συντάκτη
 
 ## Εισαγωγή
@@ -164,11 +157,3 @@ A5: Ναι, ενσωματώνεται άψογα με διάφορα στοιχ
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας για να ασφαλίσετε και να διαχειριστείτε αποτελεσματικά βιβλία εργασίας του Excel με το Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

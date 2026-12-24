@@ -7,12 +7,6 @@ weight: 30
 url: /net/excel-worksheet-csharp-tutorials/delete-excel-worksheet-by-index-csharp-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Excel Worksheet By Index C# Tutorial
 
 ## Introduction
@@ -135,11 +129,3 @@ If you haven’t saved the workbook after deleting it, you can simply reopen the
 
 ### Where can I find more detailed documentation on Aspose.Cells?
 You can check the documentation [here](https://reference.aspose.com/cells/net/) for comprehensive guides and additional features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

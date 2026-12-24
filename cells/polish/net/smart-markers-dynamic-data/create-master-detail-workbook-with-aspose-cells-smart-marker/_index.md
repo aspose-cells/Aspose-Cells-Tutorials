@@ -29,10 +29,6 @@ title: Utwórz skoroszyt Master‑Detail przy użyciu Aspose.Cells Smart Marker
 url: /pl/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Master‑Detail przy użyciu Aspose.Cells Smart Marker
 
 Czy kiedykolwiek potrzebowałeś **utworzyć skoroszyt master‑detail**, ale utknąłeś w miejscu, w którym trzeba duplikować arkusze dla każdego wiersza danych? Nie jesteś sam. W wielu scenariuszach raportowych kończysz pisząc powtarzalny VBA lub ręcznie kopiując‑wklejając, co jest podatne na błędy i czasochłonne.  
@@ -264,7 +260,6 @@ namespace MasterDetailDemo
 
 ## Podsumowanie
 
-
 ## Co warto się nauczyć dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, pomagające opanować dodatkowe funkcje API i eksplorować alternatywne podejścia w własnych projektach.
@@ -272,8 +267,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Tworzenie skoroszytu Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Zaawansowana manipulacja plikami Excel przy użyciu Aspose.Cells dla Javy | Przewodnik po operacjach na skoroszytach](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Automatyzacja Excel z Aspose.Cells Java: tworzenie skoroszytu master oraz kontrola widoczności kolumn/wierszy](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

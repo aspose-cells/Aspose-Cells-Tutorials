@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Zellen mit regulären Ausdrücken finden
 
 ### Einführung
@@ -159,11 +152,3 @@ Bereit für den nächsten Schritt? Versuchen Sie, diese Techniken in Ihren Proje
 - **Kostenlose Testversion:** Starten Sie Ihre kostenlose Testversion durch Herunterladen von [Kostenlose Aspose-Testversionen](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz:** Beantragen Sie eine vorläufige Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Treten Sie dem Aspose-Community-Forum bei unter [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

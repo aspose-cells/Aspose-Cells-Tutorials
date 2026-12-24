@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace dynamických vzorců a ComboBoxů v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -173,12 +166,3 @@ Naučili jste se, jak vytvářet pojmenované oblasti, přidávat kombinace sezn
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato příručka vám umožní snadno vytvářet dynamické a interaktivní sestavy v Excelu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

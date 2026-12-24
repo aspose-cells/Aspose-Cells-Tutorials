@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте замену текста в Excel с помощью Aspose.Cells Java
 ## Введение
 Устали от ручного поиска и замены текста в больших таблицах? Автоматизация этой задачи может сэкономить вам время и уменьшить количество ошибок, особенно при фокусировке на определенных диапазонах ячеек. Это руководство проведет вас через использование мощного `Aspose.Cells for Java` библиотека для эффективного поиска и замены текста в определенных областях на листе Excel.
@@ -124,11 +117,3 @@ workbook.save("SRDataInRange_out.xlsx");
 - [Варианты покупки](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и лицензирование](https://purchase.aspose.com/temporary-license/)
 По любым вопросам посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9). Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

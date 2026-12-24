@@ -22,10 +22,6 @@ title: Pivot'i yenileme ve Excel'e resim ekleme – Tam Rehber
 url: /tr/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot'i nasıl yenileyeceğiniz ve Excel'e resim nasıl ekleyeceğiniz – Tam Kılavuz
 
 Kaynak veri değiştiğinde **pivot'i nasıl yenileyeceğinizi** ve ardından aynı sayfaya yeni bir grafik veya tablo resmini nasıl ekleyeceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama hattında veri bir veritabanında bulunur, pivot tablosu bu veriyi çeker ve son Excel dosyasının en son sayıları bir resim olarak göstermesi gerekir—böylece sonraki kullanıcılar kaynağı yanlışlıkla düzenleyemez.
@@ -234,8 +230,3 @@ C: Kesinlikle. `sheet.Pictures.Add(row, column, pivotImg)` kullanın; `row` ve `
 Denemekten çekinmeyin—PNG'yi JPEG'e değiştirin, DPI'yi ayarlayın veya birden fazla resim ekleyin. Temel fikir aynı kalır: veriyi taze tutun, görüntü olarak yakalayın ve ihtiyacınız olan yere yerleştirin.
 
 İyi kodlamalar! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

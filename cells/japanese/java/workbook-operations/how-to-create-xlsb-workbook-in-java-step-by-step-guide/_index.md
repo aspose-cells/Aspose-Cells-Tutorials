@@ -32,10 +32,6 @@ title: JavaでXLSBワークブックを作成する方法 – ステップバイ
 url: /ja/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で XLSB ワークブックを作成する方法 – ステップバイステップ ガイド
 
 **Java で XLSB ワークブックを作成**したい場合は、このチュートリアルで Aspose.Cells を使用した正確な手順をご紹介します。また、**ワークブックを XLSB として保存**しながらカスタム ワークシート プロパティを追加する方法も学べるので、ファイルを下流処理やレポート作成にすぐ利用できます。
@@ -179,7 +175,6 @@ Excel で `CustomProps.xlsb` を開くと、**ファイル → 情報 → プロ
 
 これで **Java で XLSB ワークブックを作成**し、**ワークブックを XLSB として保存**しながらカスタム ワークシート プロパティを埋め込む方法が分かりました。このエンドツーエンドの例は、Aspose.Cells を使った Java ベースの Excel 自動化に必要な基本的なワークフローを示しています。プロジェクトの要件に合わせて、数式、チャート、追加シートなどを自由に拡張してください。
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
@@ -187,8 +182,3 @@ Excel で `CustomProps.xlsb` を開くと、**ファイル → 情報 → プロ
 - [How to save xlsb files with custom properties using Aspose.Cells for Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Create new workbook Aspose – add custom property Excel and save as XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Create Excel workbook Java using Aspose.Cells – Complete Guide](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Jak generować dynamiczne nazwy arkuszy w Excelu przy użyciu Javy
 url: /pl/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generować dynamiczne nazwy arkuszy w Excelu przy użyciu Javy
 
 Jeśli potrzebujesz **dynamic sheet names** podczas wypełniania szablonu Excela w Javie, ten przewodnik poprowadzi Cię przez cały proces. Zobaczysz, jak *generate multiple sheets* z kolekcji danych oraz jak każdy arkusz automatycznie otrzymuje unikalną nazwę. Po zakończeniu będziesz mieć działający przykład, który tworzy arkusze z danych i zapisuje wynik z pożądaną konwencją nazewnictwa.
@@ -217,8 +213,3 @@ Następujące samouczki obejmują tematy ściśle powiązane, które rozwijają 
 - [Mistrzowskie dynamiczne arkusze Excel w Javie z Aspose.Cells: Kompletny przewodnik](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamiczne arkusze Excel – przewodnik Aspose Cells Java](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamiczne arkusze Excel – przewodnik Aspose Cells Java](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

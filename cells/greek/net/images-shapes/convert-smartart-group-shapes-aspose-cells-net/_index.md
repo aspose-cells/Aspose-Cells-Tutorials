@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή SmartArt σε σχήματα ομάδας στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -154,11 +147,3 @@ Console.WriteLine("Is Group Shape After Conversion: " + sh.GetResultOfSmartArt()
 - Αγορά: [Αγοράστε το Aspose.Cells](https://purchase.aspose.com/buy)
 - Δωρεάν δοκιμή: [Λήψη δοκιμαστικής έκδοσης](https://releases.aspose.com/cells/net/)
 - Προσωρινή Άδεια: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Zapisz skoroszyt jako CSV w C# – Kompletny przewodnik programistyczny
 url: /pl/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako CSV w C# – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **save workbook as CSV** bez utraty cennej precyzji numerycznej? Nie jesteś jedyny. W wielu pipeline'ach raportowych codziennie pojawia się potrzeba **export worksheet to CSV**, a programiści często walczą, aby zachować miejsca dziesiętne.  
@@ -288,7 +284,6 @@ Total,9876.54
 
 ## Zakończenie
 
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -296,8 +291,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

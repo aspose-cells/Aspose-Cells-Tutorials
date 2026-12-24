@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการ Excel ใน .NET โดยใช้ Aspose.Cells: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -186,11 +179,3 @@ Aspose.Cells สำหรับ .NET นำเสนอแอปพลิเค�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การสำรวจทรัพยากรเหล่านี้จะช่วยให้คุณเข้าใจและเข้าใจ Aspose.Cells สำหรับ .NET ได้ดียิ่งขึ้น เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

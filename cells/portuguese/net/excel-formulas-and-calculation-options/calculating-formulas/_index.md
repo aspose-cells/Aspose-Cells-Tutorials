@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculando Fórmulas no Excel Programaticamente
 
 ## Introdução
@@ -118,11 +112,3 @@ Com certeza! Você pode obter um teste gratuito [aqui](https://releases.aspose.c
 Sim, o Aspose.Cells permite que você carregue arquivos Excel existentes e os modifique conforme necessário.
 ### Onde posso encontrar mais documentação sobre o Aspose.Cells para .NET?
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Lépésről lépésre útmut
 url: /hu/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C# – Teljes programozási útmutató
 
 Szükséged volt már **excel workbook c#** létrehozására „repülő” módon, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a falba, amikor először automatizálja a jelentéseket. Ebben az útmutatóban pontosan megmutatjuk, hogyan hozhatsz létre **excel workbook c#**-t az Aspose.Cells segítségével, hogyan alkalmazz feltételes formázást, hogyan importálj datatable‑t Excelbe, és végül hogyan mentsd a munkafüzetet xlsx formátumban.  
@@ -219,8 +215,3 @@ Nyugodtan kísérletezz különböző feltételes szabályokkal, színekkel, vag
 ---
 
 *Készen állsz kipróbálni? Szerezd be a kódot, futtasd, és nyisd meg a generált `SmartMarkersConditional.xlsx` fájlt. Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alul – jó kódolást!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

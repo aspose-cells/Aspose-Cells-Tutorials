@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TextBox-Steuerelemente in Excel bearbeiten
 
 ## Einführung
@@ -100,11 +94,3 @@ Ja, Aspose.Cells ermöglicht Ihnen das Hinzufügen neuer Textfelder mit dem `Add
 Ja, Sie müssen eine Lizenz erwerben, aber Aspose bietet auch eine [kostenlose Testversion](https://releases.aspose.com/).
 ### Kann ich Aspose.Cells mit anderen Programmiersprachen außer C# verwenden?
 Ja, Aspose.Cells kann mit jeder .NET-unterstützten Sprache verwendet werden, beispielsweise VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

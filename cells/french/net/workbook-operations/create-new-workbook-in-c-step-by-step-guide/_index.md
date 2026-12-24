@@ -23,10 +23,6 @@ title: Créer un nouveau classeur en C# – Guide étape par étape
 url: /fr/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur en C# – Guide étape par étape
 
 Vous voulez **créer un nouveau classeur en C#** sans vous arracher les cheveux ? Dans ce tutoriel, nous parcourrons l’ensemble du processus, de **l’ajout d’une ligne d’en‑tête** à **l’enregistrement d’un message d’erreur** lorsqu’un problème survient. Que vous automatisiez un pipeline de rapports ou que vous ayez simplement besoin d’une feuille de calcul rapide pour une tâche ponctuelle, les étapes ci‑dessous vous y amèneront rapidement.
@@ -189,8 +185,3 @@ Nous venons de vous montrer comment **créer un nouveau classeur** en C#, **ajou
 Testez le code, modifiez les noms d’en‑tête, ou ajoutez d’autres feuilles—selon votre scénario. Ensuite, vous pourrez explorer le formatage des cellules, l’insertion de formules, ou l’exportation en CSV. Ces sujets découlent naturellement de ce que nous avons couvert ici, alors n’hésitez pas à aller plus loin.
 
 Des questions sur une bibliothèque spécifique ou besoin d’aide pour adapter cela à .NET 6 ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

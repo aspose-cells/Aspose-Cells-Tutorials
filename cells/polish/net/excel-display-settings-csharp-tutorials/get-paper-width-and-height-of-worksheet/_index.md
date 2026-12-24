@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz szerokość papieru i wysokość arkusza kalkulacyjnego
 
 ## Wstęp
@@ -114,11 +108,3 @@ Pomocna jest podstawowa znajomość kodowania, jednak dla łatwiejszego zrozumie
 
 ### Gdzie mogę znaleźć więcej przykładów?
 Ten [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) oferuje bogactwo przykładów i samouczków.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

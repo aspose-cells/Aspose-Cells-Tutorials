@@ -47,10 +47,6 @@ title: 使用 C# 從表格產生 HTML – 完整指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從表格建立 HTML – 完整指南
 
 有沒有想過如何從 Excel 活頁簿內的 **create HTML from table** 資料建立 HTML？也許你需要在網頁上嵌入類似試算表的表格，或只是想快速分享一個唯讀的檢視而不需要龐大的 Excel 檔案。在本教學中，我們將一步步示範一個實用的端對端解決方案，**exports excel table html**、**converts excel table html**，最後 **saves excel table html** 為磁碟上的檔案——只需幾行 C# 程式碼。
@@ -224,8 +220,3 @@ class Program
 - [如何使用 Aspose.Cells for .NET 匯出帶格線的 Excel 為 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 匯出相似邊框樣式的 Excel 為 HTML](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [如何使用 Aspose.Cells for .NET 將 Excel 檔案轉換為 HTML：隱藏重疊內容](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

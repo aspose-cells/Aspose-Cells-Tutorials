@@ -30,10 +30,6 @@ title: Maak master‑detailwerkmap met Aspose.Cells (Java)
 url: /nl/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak master‑detail werkmap met Aspose.Cells (Java)
 
 Als je een **master‑detail werkmap** wilt **maken** in Java, ben je hier aan het juiste adres. Of je nu een verkoop‑dashboard, een factuurgenerator of een ander rapportagetool bouwt dat een master‑detail weergave vereist, deze gids leidt je stap voor stap door het volledige proces—geen poespas, alleen solide, uitvoerbare code.
@@ -197,17 +193,10 @@ Probeer nu de volgende uitbreidingen:
 
 De concepten van **master‑
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Master Excel File Manipulation Using Aspose.Cells for Java | Workbook Operations Guide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

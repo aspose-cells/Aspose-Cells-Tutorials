@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm số hàng và cột tối đa được hỗ trợ bởi định dạng XLS và XLSX
 
 ## Giới thiệu
@@ -86,12 +80,3 @@ Số hàng tối đa được định dạng XLSX (Excel 2007 trở lên) hỗ t
 Số cột tối đa được định dạng XLSX (Excel 2007 trở lên) hỗ trợ là 16.384.
 ### Tôi có thể sử dụng thư viện Aspose.Cells cho .NET để làm việc với các định dạng tệp Excel khác không?
 Có, thư viện Aspose.Cells for .NET hỗ trợ nhiều định dạng tệp Excel, bao gồm XLS, XLSX, ODS, v.v. Bạn có thể khám phá [tài liệu](https://reference.aspose.com/cells/net/) để tìm hiểu về các tính năng và chức năng có sẵn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

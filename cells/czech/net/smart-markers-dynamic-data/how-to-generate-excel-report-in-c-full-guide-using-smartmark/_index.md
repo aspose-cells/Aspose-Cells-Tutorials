@@ -24,10 +24,6 @@ title: Jak vygenerovat Excel report v C# – Kompletní průvodce s použitím S
 url: /cs/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vygenerovat Excel report v C# – Kompletní průvodce s použitím SmartMarker
 
 Už jste se někdy zamýšleli **jak vygenerovat Excel report** v C# bez psaní nekonečného kódu buňka‑po‑buňce? Nejste v tom sami. Většina vývojářů narazí na problém, když potřebují vylepšený, více‑listový report, který odráží vztahy master‑detail – například objednávky a položky – a nechtějí pokaždé znovu vymýšlet kolo.
@@ -276,8 +272,3 @@ Dále můžete zkusit:
 - Automatizovat **c# excel automation** pipeline, která tahá data z API nebo databází.
 
 Vyzkoušejte to, upravte šablonu a sledujte, jak rychle můžete proměnit surová data v elegantní Excel report. Máte otázky nebo zajímavý případ použití? Zanechte komentář níže – šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

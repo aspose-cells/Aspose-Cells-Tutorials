@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 從 Excel 中提取圖像：開發人員指南
 
 ## 介紹
@@ -165,12 +158,3 @@ pic.toImage(outDir + "/" + fileName, printoption);
 - **購買**： [購買 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證**： [下載和許可](https://releases.aspose.com/cells/java/) / [臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

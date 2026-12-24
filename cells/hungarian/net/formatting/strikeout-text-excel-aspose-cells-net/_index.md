@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan alkalmazzunk áthúzott szöveget Excelben az Aspose.Cells .NET és a C# használatával
 
 ## Bevezetés
@@ -168,11 +161,3 @@ V: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) hogy meg
 - **Ingyenes próbaverzió**Próbáld ki az Aspose.Cells-t ingyenes próbaverzióval [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése a következőn keresztül: [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

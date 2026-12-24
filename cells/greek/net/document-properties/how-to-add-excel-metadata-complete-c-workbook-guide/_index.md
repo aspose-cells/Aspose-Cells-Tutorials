@@ -46,10 +46,6 @@ title: Πώς να Προσθέσετε Μεταδεδομένα στο Excel �
 url: /el/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Μεταδεδομένα Excel – Πλήρης Οδηγός Εργασίας C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε μεταδεδομένα Excel** σε ένα αρχείο χωρίς να ανοίξετε το φύλλο εργασίας χειροκίνητα; Δεν είστε ο μόνος που σκεπάζει το κεφάλι του για αυτό. Σε πολλές επιχειρηματικές εφαρμογές χρειάζεται να ετικετοποιήσετε ένα βιβλίο εργασίας με στοιχεία όπως αναγνωριστικό έργου, όνομα ιδιοκτήτη ή αριθμό έκδοσης, και η προγραμματιστική προσθήκη εξοικονομεί ώρες επαναλαμβανόμενης εργασίας.
@@ -224,7 +220,6 @@ namespace ExcelMetadataDemo
 
 ![Στιγμιότυπο οθόνης που δείχνει τις ιδιότητες αρχείου Excel με προσαρμοσμένα μεταδεδομένα – πώς να προσθέσετε μεταδεδομένα excel](/images/excel-metadata-screenshot.png "πώς να προσθέσετε μεταδεδομένα excel")
 
-
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική Σας
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -232,8 +227,3 @@ namespace ExcelMetadataDemo
 - [Προσθήκη Φύλλου Excel σε Υπάρχον Βιβλίο Εργασίας C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε και Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως SVG Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

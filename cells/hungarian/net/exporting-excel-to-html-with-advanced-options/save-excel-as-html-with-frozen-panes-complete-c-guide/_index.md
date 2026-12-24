@@ -24,10 +24,6 @@ title: Excel mentése HTML‑ként rögzített ablaktáblákkal – Teljes C# ú
 url: /hu/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése HTML‑ként – Teljes C# útmutató
 
 Valaha is szükséged volt **Excel mentése HTML‑ként**, de aggódtál, hogy a befagyasztott sorok vagy oszlopok eltűnnek? Nem vagy egyedül. Ebben az útmutatóban végigvezetünk a **hogyan exportáljuk az Excel HTML‑t** úgy, hogy megőrizzük ezeket a hasznos befagyasztott paneleket, a népszerű Aspose.Cells .NET könyvtár használatával.
@@ -244,8 +240,3 @@ class FullExportDemo
 ```
 
 Futtasd a programot (`dotnet run`), és a következőt kapod:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

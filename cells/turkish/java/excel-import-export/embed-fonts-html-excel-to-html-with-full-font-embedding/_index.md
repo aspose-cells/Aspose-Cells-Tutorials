@@ -61,10 +61,6 @@ title: Yazı Tiplerini Göm HTML – Excel'den HTML'ye Tam Yazı Tipi Gömme
 url: /tr/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yazı Tiplerini Gömme HTML – Excel Çalışma Kitaplarını HTML'ye Dönüştürme Tam Kılavuzu
 
 Hiç **embed fonts HTML** nasıl yapılır diye merak ettiniz mi, böylece Excel sayfanız tarayıcıda tam olarak aynı görünsün? Yalnız değilsiniz. Excel'den HTML üretirken yazı tiplerini gömmediğinizde sonuç genellikle pikselli görünür, özellikle orijinal çalışma kitabı özel ya da sistem dışı fontlar kullanıyorsa.  
@@ -265,8 +261,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

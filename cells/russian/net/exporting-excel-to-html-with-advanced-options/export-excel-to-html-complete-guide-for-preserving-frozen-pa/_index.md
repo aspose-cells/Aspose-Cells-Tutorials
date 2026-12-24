@@ -72,10 +72,6 @@ title: Экспорт Excel в HTML — Полное руководство п�
 url: /ru/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт Excel в HTML – Полное руководство по сохранению замороженных областей
 
 Когда‑то вам нужно было **экспортировать Excel в HTML**, но вы боялись, что замороженные строки исчезнут в браузере? Вы не одиноки. Во многих дашбордах отчётов верхние строки‑заголовки остаются видимыми при прокрутке, и потеря этого поведения делает интерфейс «сломанным». Хорошие новости: несколько строк кода на C# позволяют **конвертировать xlsx в HTML**, сохранить замороженные области и получить чистый файл, готовый к отображению в браузере.
@@ -321,8 +317,3 @@ namespace ExcelToHtmlDemo
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

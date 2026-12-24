@@ -73,10 +73,6 @@ title: Exportar Excel para HTML – Guia Completo para Preservar Painéis Congel
 url: /pt/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Excel para HTML – Guia Completo para Preservar Painéis Congelados
 
 Já precisou **exportar Excel para HTML** mas ficou preocupado que suas linhas congeladas desaparecessem no navegador? Você não está sozinho. Em muitos painéis de relatórios, aquelas linhas de cabeçalho superiores permanecem visíveis enquanto você rola, e perder esse comportamento faz a UI parecer quebrada. A boa notícia? Com algumas linhas de C# você pode **converter xlsx para HTML**, manter esses painéis congelados e obter um arquivo limpo, pronto para o navegador.
@@ -322,8 +318,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

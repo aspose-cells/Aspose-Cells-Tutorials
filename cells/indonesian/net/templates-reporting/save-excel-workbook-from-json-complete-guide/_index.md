@@ -24,10 +24,6 @@ title: Menyimpan Workbook Excel dari JSON – Panduan Lengkap
 url: /id/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Workbook Excel dari JSON – Panduan Lengkap
 
 Pernah membutuhkan **menyimpan workbook Excel** yang didorong oleh data JSON dinamis? Anda tidak sendirian. Dalam banyak skenario pelaporan data berada di layanan web, namun pengguna bisnis tetap menginginkan file Excel yang rapi—lengkap dengan tata letak templat dan lembar detail terpisah untuk setiap record.
@@ -229,8 +225,3 @@ Punya pertanyaan atau ingin berbagi variasi Anda? Tinggalkan komentar di bawah�
 ![Diagram alur kerja SmartMarker yang menunjukkan JSON → Processor → Lembar Bernomor (simpan workbook excel)](image-placeholder.png){alt="contoh menyimpan workbook excel"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

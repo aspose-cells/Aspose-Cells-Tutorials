@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellák egyesítése és formázása Excelben az Aspose.Cells for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -171,12 +164,3 @@ Ebben az útmutatóban azt tárgyaltuk, hogyan lehet hatékonyan egyesíteni és
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Használja ki az Aspose.Cells for Java erejét a következő Excel-projektjében, és alakítsa át könnyedén az adatkezelését!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع أحداث رسم الكائنات في Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -190,12 +183,3 @@ void Run() throws Exception {
 - **منتدى الدعم:** [اطرح الأسئلة](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتنفيذ هذه الميزات اليوم وشاهد التحول في قدرات التعامل مع Excel لديك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

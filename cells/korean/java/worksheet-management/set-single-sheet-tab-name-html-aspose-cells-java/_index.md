@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 HTML에서 단일 시트 탭 이름을 설정하는 방법
 
 ## 소개
@@ -176,11 +169,3 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 - **라이센스 구매:** 정식 라이센스를 취득하세요 [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험판 및 임시 라이센스:** 무료 체험판으로 시작하거나 임시 라이센스를 요청하세요. [Aspose 라이센스](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** 토론에 참여하고 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

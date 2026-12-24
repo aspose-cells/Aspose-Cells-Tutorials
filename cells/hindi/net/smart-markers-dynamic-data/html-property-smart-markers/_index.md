@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्कर Aspose.Cells .NET में HTML प्रॉपर्टी का उपयोग करें
 
 ## परिचय
@@ -91,11 +85,3 @@ Aspose.Cells एक्सेल फाइलों के प्रबंधन 
 यह मुख्य रूप से XLS, XLSX और CSV जैसे एक्सेल प्रारूपों के साथ काम करता है।
 ### क्या Aspose.Cells के लिए ग्राहक सहायता उपलब्ध है?
 हां, आप यहां से सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε υδατογραφήματα στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 Στον σημερινό ψηφιακό κόσμο, η προστασία των ευαίσθητων δεδομένων σας είναι ζωτικής σημασίας κατά την κοινή χρήση εγγράφων όπως υπολογιστικά φύλλα. Η προσθήκη υδατογραφημάτων—μια διακριτική αλλά ισχυρή οπτική ένδειξη—μπορεί να υποδηλώνει εμπιστευτικότητα ή ιδιοκτησία. Αυτός ο περιεκτικός οδηγός σας καθοδηγεί στη χρήση του Aspose.Cells για .NET για την προσθήκη και προσαρμογή εφέ κειμένου υδατογραφήματος σε φύλλα Excel.
@@ -171,12 +164,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY\output_out.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Τώρα που έχετε τις γνώσεις, ήρθε η ώρα να εφαρμόσετε αυτές τις τεχνικές στην πράξη και να ασφαλίσετε αποτελεσματικά τα έγγραφα Excel σας!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

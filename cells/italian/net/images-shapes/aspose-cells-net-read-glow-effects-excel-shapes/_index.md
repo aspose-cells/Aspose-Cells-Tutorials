@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come leggere e manipolare gli effetti bagliore nelle forme di Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -162,11 +155,3 @@ Prova a implementare queste tecniche nei tuoi progetti per vedere come semplific
 - [Ottieni una prova gratuita](https://releases.aspose.com/cells/net/)
 - [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

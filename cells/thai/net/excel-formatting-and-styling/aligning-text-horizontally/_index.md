@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดตำแหน่งข้อความในแนวนอนในเซลล์ Excel
 
 ## การแนะนำ
@@ -96,11 +90,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 Aspose.Cells รองรับรูปแบบ Excel หลากหลาย รวมถึง XLS, XLSX และอื่นๆ อีกมากมาย
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถค้นหาความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose.Cells](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

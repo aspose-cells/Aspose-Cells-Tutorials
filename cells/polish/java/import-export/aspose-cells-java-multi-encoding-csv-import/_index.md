@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ładowanie plików CSV z wieloma kodowaniami za pomocą Aspose.Cells Java
 ## Import i eksport
 ### Opanowanie importu danych: bezproblemowa obsługa plików CSV z wieloma kodami przy użyciu Aspose.Cells dla języka Java
@@ -150,11 +143,3 @@ Wypróbuj to rozwiązanie już dziś i usprawnij proces importowania danych!
 - **Wsparcie**: [Wsparcie forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells już dziś i opanuj sztukę wydajnej obsługi złożonych danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

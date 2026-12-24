@@ -14,12 +14,6 @@ url: /fr/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment trouver les liens externes cachés dans les classeurs Excel à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -212,11 +206,3 @@ R : Chargez le classeur avec le mot de passe en utilisant `Workbook(String fil
 **Dernière mise à jour :** 2026-05-03  
 **Testé avec :** Aspose.Cells for Java 25.3  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

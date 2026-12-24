@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do formátu XPS pomocí Aspose.Cells pro Javu: Podrobný návod
 
 Hledáte způsob, jak automatizovat převod dokumentů aplikace Excel do formátu XPS? Ať už jde o archivační účely nebo zajištění kompatibility napříč platformami, použití Aspose.Cells pro Javu může tento proces zefektivnit. Tento tutoriál vás provede kroky pro snadný převod souborů aplikace Excel do formátu XPS. Jeho sledováním se naučíte, jak:
@@ -171,11 +164,3 @@ Nyní jste se naučili, jak převádět soubory Excelu do formátu XPS pomocí n
 - **Fórum podpory:** [Pomoc komunity](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje a prohloubete své znalosti a schopnosti s Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie XLSX-Dateien mit Aspose.Cells Java: Ein vollständiger Leitfaden für Entwickler
 
 ## Einführung
@@ -148,12 +141,3 @@ Um die Möglichkeiten von Aspose.Cells weiter zu erkunden, sollten Sie sich mit 
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem umfassenden Leitfaden sind Sie bereit, das volle Potenzial von Aspose.Cells Java in Ihren Projekten auszuschöpfen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพการตั้งค่าการกู้คืนอัตโนมัติของสมุดงานด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -139,11 +132,3 @@ A5: เยี่ยมชม [ฟอรั่มสนับสนุนขอ�
 - **ดาวน์โหลด Aspose.Cells:** รับเวอร์ชันล่าสุดได้จาก [หน้าการเปิดตัวของ Aspose](https://releases-aspose.com/cells/net/).
 - **การซื้อและการออกใบอนุญาต:** สำหรับการเข้าถึงแบบเต็ม กรุณาเยี่ยมชม [หน้าการซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** เริ่มต้นด้วยการทดลองใช้ฟรีหรือรับใบอนุญาตชั่วคราวได้ที่ [หน้าการอนุญาตสิทธิ์ของ Aspose](https://releases-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

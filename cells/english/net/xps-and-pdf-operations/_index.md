@@ -7,12 +7,6 @@ weight: 36
 url: /net/xps-and-pdf-operations/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS and PDF Operations
 
 ## Introduction
@@ -54,11 +48,3 @@ Learn how to save an Excel workbook as XPS in C# using Aspose.Cells for .NET wit
 Learn how to convert Excel files to XPS in C# with a comprehensive step‑by‑step guide using Aspose.Cells.
 ### [How to Enable Fonts When Converting Excel to XPS – Complete Guide](./how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/)
 Learn how to enable fonts during Excel to XPS conversion using Aspose.Cells for .NET, ensuring proper font rendering in the output.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

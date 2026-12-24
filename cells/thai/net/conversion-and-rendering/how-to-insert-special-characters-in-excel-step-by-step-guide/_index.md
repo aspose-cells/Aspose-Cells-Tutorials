@@ -40,10 +40,6 @@ title: วิธีแทรกอักขระพิเศษใน Excel –
 url: /th/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรกอักขระพิเศษใน Excel – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีแทรกอักขระพิเศษใน Excel** โดยไม่ต้องคัดลอก‑วางจากเว็บเพจหรือไม่? คุณไม่ได้เป็นคนเดียวที่ต้องการเช่นนั้น ในหลาย ๆ สถานการณ์การรายงานคุณอาจต้องการโน้ตดนตรี, สัญลักษณ์เครื่องหมายการค้า, หรือแม้แต่ตัวเลือกการแปรผัน (variation selector) อยู่ในเซลล์เดียว แล้วคุณอาจต้องการแชร์แผ่นงานนั้นเป็นกราฟิกแบบเวกเตอร์  
@@ -254,17 +250,10 @@ Exported SVG: C:\Temp\Variations.svg
 
 ![วิธีแทรกอักขระพิเศษใน excel ตัวอย่าง](https://example.com/images/unicode-excel.png "วิธีแทรกอักขระพิเศษใน excel ตัวอย่าง")
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

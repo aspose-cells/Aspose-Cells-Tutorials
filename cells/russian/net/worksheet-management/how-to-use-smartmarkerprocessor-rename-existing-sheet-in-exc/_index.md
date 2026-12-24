@@ -48,10 +48,6 @@ title: Как использовать SmartMarkerProcessor – переимен
 url: /ru/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать SmartMarkerProcessor – Переименовать существующий лист в Excel
 
 Вы когда‑нибудь задумывались **как использовать SmartMarkerProcessor** для переименования существующего листа во время заполнения данными? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда их шаблон уже содержит лист “Detail”, а движок SmartMarker пытается создать ещё один с тем же именем. Хорошая новость? С помощью нескольких строк кода вы можете **автоматизировать переименование листов Excel** без нарушения рабочего процесса.
@@ -285,8 +281,3 @@ Worksheets after processing:
 - [Как объединять и переименовывать листы Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Как изменить идентификаторы листов Excel в .NET с помощью Aspose.Cells: подробное руководство](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [Как использовать Aspose.Cells для .NET для группировки строк и столбцов в Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

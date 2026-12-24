@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Pengaturan Pengaturan Halaman Dari Lembar Kerja Lain
 
 ## Bevezetés
@@ -158,11 +152,3 @@ A támogatást a következőn keresztül veheti igénybe: [Aspose fórum](https:
 
 ### Kaphatok ideiglenes licencet az Aspose.Cells-hez?  
 Tentu saja! Anda dapat meminta [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) untuk mengevaluasi produk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

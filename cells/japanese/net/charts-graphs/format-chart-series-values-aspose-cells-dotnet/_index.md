@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel のグラフ系列の値を書式設定する方法
 
 ## 導入
@@ -183,11 +176,3 @@ A5: 詳細なガイドとコードサンプルについては、 [Aspose ドキ�
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのリソースがあれば、Aspose.Cells for .NET をプロジェクトで活用する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

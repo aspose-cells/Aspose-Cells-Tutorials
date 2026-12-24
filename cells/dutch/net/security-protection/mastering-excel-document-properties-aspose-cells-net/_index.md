@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-documenteigenschappen onder de knie krijgen met Aspose.Cells voor .NET
 
 In de huidige datagedreven wereld kan het beheren van documenteigenschappen in Excel de organisatie en toegankelijkheid aanzienlijk verbeteren. Deze tutorial leert je hoe je aangepaste documenteigenschappen kunt toevoegen en ophalen met behulp van **Aspose.Cells voor .NET**—een krachtige bibliotheek die is ontworpen om uw Excel-bestandsbeheermogelijkheden te verbeteren.
@@ -176,11 +169,3 @@ A5: Hoewel deze gids zich richt op aangepaste eigenschappen, gebruik `workbook.B
 - **Steun**: Doe mee met de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor ondersteuning en begeleiding van de gemeenschap.
 
 Wanneer u deze mogelijkheden onder de knie krijgt, bent u goed toegerust om geavanceerde Excel-bestandsbeheertaken uit te voeren met Aspose.Cells met .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

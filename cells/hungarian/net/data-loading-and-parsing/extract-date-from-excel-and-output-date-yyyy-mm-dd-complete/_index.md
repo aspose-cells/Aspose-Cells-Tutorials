@@ -23,10 +23,6 @@ title: Dátum kinyerése Excelből és yyyy‑mm‑dd formátumú dátum kiírá
 url: /hu/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum kinyerése Excelből – Hogyan adjon ki yyyy‑mm‑dd formátumú dátumot ISO formátumban
 
 Valaha szükséged volt **extract date from Excel**, de nem tudtad, hogyan kezeld a japán korszak dátumokat vagy hogyan kapj egy tiszta `yyyy‑mm‑dd` karakterláncot? Nem vagy egyedül. Sok adat‑migrációs projektben a forrás munkafüzet a japán császári naptárat használja, és a downstream rendszer egy ISO‑kompatibilis dátumot vár, például `2024-04-01`.  
@@ -223,8 +219,3 @@ Az alábbi gyors diagram szemlélteti az adatáramlást – az Excel cellától 
 Mindezt lefedtük, ami a **extract date from Excel**‑hez szükséges, a japán korszak értékek kezeléséhez, és a **output date yyyy‑mm‑dd**‑hez, hogy megfeleljen a **display date iso format**‑nak, amelyet a modern API-k kedvelnek. A megoldás önálló, bármely .NET verzióval működik, amely támogatja az Aspose.Cells-et, és egyetlen soros módosítással kiterjeszthető más naptárakra.
 
 Van más naptár a fejedben? Vagy esetleg több oszlopból húzol dátumokat? Nyugodtan módosítsd az `ExtractIsoDate` segédfüggvényt, vagy hagyj egy megjegyzést alább. Boldog kódolást, és legyenek a dátumaid mindig tökéletes ISO szinkronban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

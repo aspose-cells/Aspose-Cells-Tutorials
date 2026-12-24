@@ -57,10 +57,6 @@ title: C# में Excel टेम्पलेट को प्रोसेस 
 url: /hi/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel टेम्पलेट को प्रोसेस करने और C# में शीट्स को स्वचालित रूप से नाम देने का तरीका
 
 यदि आपको .NET एप्लिकेशन में **Excel टेम्पलेट को प्रोसेस** करने की आवश्यकता है, तो यह गाइड वर्कबुक बनाने और **शीट्स को स्वचालित रूप से नाम देने** का विश्वसनीय तरीका दिखाता है। GroupDocs.Parser के `SmartMarkerProcessor` का उपयोग करके आप डेटा को टेम्पलेट से बाइंड कर सकते हैं, ऑन‑द‑फ्लाई डिटेल शीट्स बना सकते हैं, और मैन्युअल रीनेमिंग के बिना वर्कबुक को व्यवस्थित रख सकते हैं।
@@ -298,8 +294,3 @@ class ExcelTemplateProcessor
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

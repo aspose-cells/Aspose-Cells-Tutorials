@@ -46,10 +46,6 @@ title: Excel तालिका से पंक्तियों को हट
 url: /hi/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel तालिका से पंक्तियों को हटाएँ – पूर्ण C# गाइड
 
 यदि आपको .NET प्रोजेक्ट में **delete rows from Excel table** है, तो यह ट्यूटोरियल इसे करने का एक विश्वसनीय तरीका दिखाता है। चाहे आप आयातित डेटा को साफ़ कर रहे हों या रिपोर्ट को छोटा कर रहे हों, आप देखेंगे कि Excel में डेटा पंक्तियों को कैसे हटाया जाए जबकि API स्वचालित रूप से **protect header row excel** को आकस्मिक हटाने से बचाता है।
@@ -213,8 +209,3 @@ Deletion prevented: Cannot delete the header row of a table.
 - [Aspose.Cells .NET के साथ Excel में कई पंक्तियों को हटाना: डेटा हेरफेर के लिए एक व्यापक गाइड](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET के साथ Excel में पंक्तियों को सम्मिलित और हटाना: एक व्यापक गाइड](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [डेटा सफ़ाई के लिए Aspose.Cells .NET का उपयोग करके Excel में खाली पंक्तियों को हटाना](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szeletelők frissítése az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -111,11 +105,3 @@ Természetesen! Végigmehetsz rajta `Slicers` gyűjtemény, és a módosítások
 Igen, támogatást találhatsz és kapcsolatba léphetsz a közösséggel a következőn keresztül: [Aspose fórum](https://forum.aspose.com/c/cells/9).
 ### Milyen formátumban menthetem el a munkafüzetemet?
 Az Aspose.Cells számos formátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

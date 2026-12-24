@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření desetinných dat v Excelu
 
 ## Zavedení
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Představte si sešit jako prázdné plátno pro vaše data. V tomto okamžiku nemá žádný obsah, ale je připraven k malování.
 
 ## Krok 4: Vytvořte a zpřístupněte pracovní list
-
 
 Nyní si vytvořme pracovní list a otevřeme první list v sešitu:
 
@@ -218,11 +211,3 @@ S Aspose.Cells můžete ověřovat různé datové typy včetně celých čísel
 
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Můžete si prohlédnout rozsáhlou dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

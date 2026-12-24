@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Unlock the Power of Aspose.Cells .NET: A Guide to Locking and Unlocking Cells in Excel Workbooks
 
 ## Introduction
@@ -236,11 +229,3 @@ Ready to implement these solutions? Try it out and see how Aspose.Cells for .NET
 - [Free Trial Version](https://releases.aspose.com/cells/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

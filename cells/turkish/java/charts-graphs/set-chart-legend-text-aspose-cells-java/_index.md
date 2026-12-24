@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Grafik Efsane Metni Nasıl Ayarlanır
 ## Tablolar ve Grafikler
 
@@ -150,11 +143,3 @@ Artık, Java için Aspose.Cells kullanarak grafik açıklamalarını özelleşti
 - **Satın almak**: Üretim amaçlı kullanım için lisans satın alın [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Ücretsiz deneme veya geçici lisansla özellikleri değerlendirin.
 - **Destek**Yardım için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

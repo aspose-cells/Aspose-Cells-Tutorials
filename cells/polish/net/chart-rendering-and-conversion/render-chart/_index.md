@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykres renderowania
 
 ## Wstęp
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Te przestrzenie nazw zapewnią Ci dostęp do funkcjonalności oferowanej przez bibliotekę Aspose.Cells, umożliwiając bezproblemowe tworzenie i manipulowanie wykresami.
-
 
 Teraz, gdy omówiliśmy już wymagania wstępne i importy, zagłębmy się w szczegóły renderowania wykresu! Podzielimy to na jasne, łatwe do opanowania kroki.
 
@@ -187,11 +180,3 @@ Wsparcie społeczności i zasoby można znaleźć na stronie [Forum wsparcia Asp
 
 ### Czy potrzebuję licencji, aby korzystać z Aspose.Cells?
 Tak, do dalszego korzystania z usługi po zakończeniu okresu próbnego wymagana jest licencja, ale możesz ubiegać się o licencję tymczasową [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

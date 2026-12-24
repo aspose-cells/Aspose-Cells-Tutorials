@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till ett WordArt-vattenstämpel i ett Excel-kalkylblad med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -187,11 +180,3 @@ A: Det finns inga uttryckliga gränser, men prestandan kan försämras med över
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Ta nästa steg i din Excel-automatiseringsresa med Aspose.Cells för .NET och utforska dess omfattande funktioner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

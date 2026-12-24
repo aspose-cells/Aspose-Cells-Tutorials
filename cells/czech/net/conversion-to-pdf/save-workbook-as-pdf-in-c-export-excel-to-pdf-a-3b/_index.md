@@ -22,10 +22,6 @@ title: Uložte sešit jako PDF v C# – Exportujte Excel do PDF/A‑3b
 url: /cs/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako PDF v C# – Export Excel do PDF/A‑3b
 
 Potřebujete **uložit sešit jako PDF** z aplikace v C#? Jste na správném místě. Ať už budujete reporting engine, fakturační systém, nebo jen potřebujete rychle převést soubor `.xlsx` na profesionální PDF, tento tutoriál vás provede celým procesem.
@@ -236,8 +232,3 @@ class PdfAExportDemo
 ## Závěr
 
 Právě jsme ukázali, jak **save workbook as PDF** pomocí C#, pokrývajíc vše od základního toku **convert xlsx to pdf** až po pokročilejší scénář **embed XMP metadata pdf** pro shodu s PDF/A‑3b.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

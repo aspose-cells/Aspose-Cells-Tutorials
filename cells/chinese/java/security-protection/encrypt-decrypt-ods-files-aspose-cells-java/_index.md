@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 加密和解密 ODS 文件
 
 在当今数据驱动的世界中，保护敏感信息至关重要。无论您处理的是财务报告还是个人数据，确保文件安全至关重要。本指南将指导您使用 Aspose.Cells for Java（一个功能强大的库，可简化这些任务）加密和解密 ODS 文件的过程。
@@ -172,11 +165,3 @@ encrypted.save(outDir + "/outputDecryptedODSFile.ods");
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您将能够使用 Aspose.Cells 在 Java 应用程序中实现文件加密和解密。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace zmrazených panelů v pracovním listu
 
 ## Zavedení
@@ -102,11 +96,3 @@ Rozhodně! Zavolejte `FreezePanes` metodu znovu s novými parametry pro aktualiz
 Ano, zmrazené panely budou zachovány ve většině formátů aplikace Excel (např. XLS, XLSX) podporovaných službou Aspose.Cells.
 ### Mohu rozmrazit panely?
 Chcete-li odstranit zmrazené panely, jednoduše zavolejte `UnfreezePanes()` na pracovním listu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

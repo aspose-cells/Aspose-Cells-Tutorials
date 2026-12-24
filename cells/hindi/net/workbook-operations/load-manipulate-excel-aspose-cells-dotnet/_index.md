@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel फ़ाइल प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -236,11 +229,3 @@ Aspose.Cells की आगे की क्षमताओं का पता �
 
 1. **मैं बड़ी एक्सेल फ़ाइलों को कैसे संभालूँ?**
    - बड़े डेटासेट को कुशलतापूर्वक प्रबंधित करने के लिए बैच प्रोसेसिंग और एसिंक्रोनस विधियों का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

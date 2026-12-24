@@ -31,10 +31,6 @@ title: إنشاء مصنف إكسل برمجيًا باستخدام العلام
 url: /ar/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel برمجيًا باستخدام Smart Markers
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel برمجيًا**، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك باستخدام Aspose.Cells .NET. ستكتشف أيضًا **كيفية إنشاء عدة أوراق تفصيلية** من مصدر بيانات واحد وأخيرًا **حفظ المصنف كملف xlsx** دون أي خطوات يدوية.  
@@ -249,8 +245,3 @@ namespace ExcelSmartMarkerDemo
 - [إنشاء مصنف Excel C# – إضافة تعليق وحفظ كـ XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [إنشاء مصنف جديد في C# – إضافة صيغة وحفظ ملف Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [إنشاء مصنف Excel C# – إدراج JSON وحفظ كـ XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

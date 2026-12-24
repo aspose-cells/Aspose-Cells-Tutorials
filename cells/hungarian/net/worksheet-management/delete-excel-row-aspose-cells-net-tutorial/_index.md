@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan töröljünk egy Excel sort az Aspose.Cells .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -194,11 +187,3 @@ Az Aspose.Cells képességeinek további felfedezéséhez érdemes áttanulmány
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Kiadások oldala](https://releases.aspose.com/cells/net/).
 - **Vásárlás és licencelés**Látogatás [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy) további információkért.
 - **Ingyenes próbaverzió és ideiglenes licenc**Kezdje ingyenes próbaverzióval, vagy szerezzen ideiglenes licencet a következő címen: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

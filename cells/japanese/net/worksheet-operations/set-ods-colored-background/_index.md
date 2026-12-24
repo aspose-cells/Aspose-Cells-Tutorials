@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS ファイルで色付きの背景を設定する
 
 ## 導入
@@ -105,11 +99,3 @@ Aspose.Cells は、Excel スプレッドシートを簡単に作成、操作、�
 もちろんです！Aspose.Cellsの無料トライアルは、 [Aspose.Cells トライアルページ](https://releases。aspose.com/).
 ### Aspose.Cells で作成できるファイルの種類は何ですか?
 XLSX、XLS、ODS など、さまざまなスプレッドシート形式を作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

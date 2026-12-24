@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 允许用户编辑 Excel 工作表中的范围
 
 ## 介绍
@@ -150,11 +144,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于处理 Excel 文件，提
 
 ### 在哪里可以找到有关 Aspose.Cells 的更多信息？
 您可以检查 [文档](https://reference.aspose.com/cells/net/) 以获得详细的指南和参考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

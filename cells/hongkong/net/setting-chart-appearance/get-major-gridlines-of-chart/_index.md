@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得圖表的主要網格線
 
 ## 介紹
@@ -173,11 +167,3 @@ Aspose.Cells for .NET 是一個用於操作 Excel 電子表格的強大 API，�
 
 ### Aspose.Cells 有免費試用版嗎？
 是的！您可以從以下網址下載試用 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit seznam pro ověření dat v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -203,11 +196,3 @@ Tato příručka vám pomohla vytvořit seznam pro ověření dat v excelovém l
 - **Nákup:** Získejte licenci prostřednictvím [Nákupní portál Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze:** Vyzkoušejte si funkce s bezplatnou zkušební verzí na webu Aspose.
 - **Dočasná licence:** Požádejte o dočasnou licenci pro prodloužené vyhodnocení na [Stránka s licencí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

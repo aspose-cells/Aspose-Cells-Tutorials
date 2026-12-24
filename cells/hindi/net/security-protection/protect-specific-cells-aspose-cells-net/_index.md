@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में विशिष्ट कक्षों को कैसे सुरक्षित करें
 
 आज की डेटा-संचालित दुनिया में, एक्सेल फ़ाइलों के भीतर संवेदनशील जानकारी को सुरक्षित रखना आवश्यक है। चाहे आप वित्तीय रिकॉर्ड या व्यक्तिगत डेटा प्रबंधित कर रहे हों, अनधिकृत परिवर्तनों से विशिष्ट कोशिकाओं को सुरक्षित रखना गोपनीयता सुनिश्चित करता है। यह ट्यूटोरियल आपको अपने वर्कशीट में विशिष्ट कोशिकाओं को प्रभावी ढंग से सुरक्षित रखने के लिए .NET के लिए Aspose.Cells का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -170,12 +163,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **सहायता**: [सामुदायिक मंच](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह गाइड आपको अपनी Excel फ़ाइलों में मज़बूत डेटा सुरक्षा लागू करने में सक्षम बनाएगी। इसे आज़माएँ और .NET के लिए Aspose.Cells की पूरी क्षमता का पता लगाएँ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

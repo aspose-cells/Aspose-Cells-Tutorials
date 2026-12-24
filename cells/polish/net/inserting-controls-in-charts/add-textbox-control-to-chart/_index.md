@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kontrolkę TextBox do wykresu
 
 ## Wstęp
@@ -166,11 +160,3 @@ Możesz uzyskać dostęp do kompleksowej dokumentacji [Tutaj](https://reference.
 
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 Możesz szukać pomocy na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: Jak exportovat PDF z Excelu – kompletní průvodce ukládáním sešitu
 url: /cs/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat PDF z Excelu – Kompletní průvodce ukládáním sešitu jako PDF
 
 Už jste se někdy zamýšleli, **jak exportovat PDF** přímo ze sešitu Excelu, aniž byste museli používat třetí strany a online nástroje? Nejste sami. V mnoha firemních aplikacích potřebujete během okamžiku převést tabulku na profesionálně vypadající PDF a provedení toho programově ušetří spoustu ruční práce.
@@ -235,8 +231,3 @@ Následující tutoriály se věnují úzce souvisejícím tématům, která sta
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

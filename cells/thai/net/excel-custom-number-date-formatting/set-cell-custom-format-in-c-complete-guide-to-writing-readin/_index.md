@@ -23,10 +23,6 @@ title: ตั้งค่ารูปแบบเซลล์แบบกำห�
 url: /th/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปแบบเซลล์แบบกำหนดเอง – เขียนและอ่านวันที่ใน Excel ด้วย C#
 
 เคยต้องการ **ตั้งค่ารูปแบบเซลล์แบบกำหนดเอง** ในไฟล์ Excel จาก C# แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในเครื่องมือรายงานหรือยูทิลิตี้การส่งออกข้อมูลหลาย ๆ ตัว วันที่ต้องแสดงในภาษาท้องถิ่นเฉพาะ—เช่น วันที่ตามยุคญี่ปุ่น, ปฏิทินการเงิน, หรือสตริง ISO‑8601.  
@@ -199,8 +195,3 @@ foreach (var culture in cultures)
 - ลอง **อ่านไฟล์ CSV ขนาดใหญ่** และแปลงเป็น Excel ด้วยตรรกะการจัดการวันที่เดียวกัน.  
 
 อย่าลังเลที่จะทดลองกับภาษาท้องถิ่นต่าง ๆ, รูปแบบกำหนดเอง, หรือแม้แต่โซนเวลา หากคุณเจอปัญหาใด ๆ แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

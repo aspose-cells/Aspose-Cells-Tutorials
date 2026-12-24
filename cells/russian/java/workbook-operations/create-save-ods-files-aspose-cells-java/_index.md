@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и сохранение файлов ODS с помощью Aspose.Cells для Java
 
 ## Как создавать и сохранять ODS-файлы с помощью Aspose.Cells для Java: руководство разработчика
@@ -210,11 +203,3 @@ A5: Да, Aspose.Cells можно легко интегрировать с ра�
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells для Java уже сегодня и упростите свои задачи по управлению электронными таблицами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

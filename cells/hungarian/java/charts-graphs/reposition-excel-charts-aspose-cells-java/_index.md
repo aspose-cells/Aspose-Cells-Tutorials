@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel diagramok áthelyezése Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -174,11 +167,3 @@ Ebben az oktatóanyagban bemutattuk, hogyan helyezhet át diagramokat egy Excel-
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés**: A legújabb verziók elérése innen: [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás és ingyenes próbaverzió**: Kezdje el próbaverzióval vagy vásárlással a következőn keresztül: [Aspose weboldala](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

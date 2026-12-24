@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: imposta la larghezza delle colonne in pixel
 
 ## Introduzione
@@ -177,12 +170,3 @@ Pronti a mettere in pratica queste tecniche? Immergetevi nei vostri progetti con
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Sfrutta la potenza di Aspose.Cells per Java e trasforma subito la gestione dei tuoi documenti Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

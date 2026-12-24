@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiowanie obrazów pomiędzy arkuszami w programie Excel przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -203,11 +196,3 @@ Aby lepiej zrozumieć istotę Aspose.Cells, zapoznaj się z innymi funkcjami teg
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Eksplorując te zasoby, możesz zagłębić się w Aspose.Cells dla Java i zwiększyć możliwości automatyzacji Excela. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

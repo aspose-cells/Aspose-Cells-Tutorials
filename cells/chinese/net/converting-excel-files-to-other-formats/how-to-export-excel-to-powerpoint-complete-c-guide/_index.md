@@ -65,10 +65,6 @@ title: 如何将 Excel 导出到 PowerPoint – 完整 C# 指南
 url: /zh/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Excel 导出到 PowerPoint – 完整 C# 指南
 
 是否曾想过 **如何将 Excel** 数据直接导入 PowerPoint 幻灯片而不失去格式？你并不是唯一有此需求的人。在许多报告流程中，瓶颈在于将 Excel 工作簿中的图表和表格搬到精美的幻灯片中。好消息是，只需几行 C# 代码，你就可以 **将 Excel 转换为 PowerPoint**，生成可完全编辑的 PPTX，甚至保留图表的细节。
@@ -276,8 +272,3 @@ presentation.SlideSize.Size = SlideSizeType.Widescreen;
 - [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 图表导出为 PDF：分步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Αφαίρεση του AutoFilter από το Excel – Πλήρης Ο�
 url: /el/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση του AutoFilter από το Excel – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **remove AutoFilter from Excel** αλλά δεν ήσασταν σίγουροι ποια κλήση API το απενεργοποιεί πραγματικά; Δεν είστε μόνοι. Σε πολλές αλυσίδες αναφορών η διεπαφή φίλτρου εμποδίζει την επεξεργασία των επόμενων βημάτων, οπότε η αφαίρεσή της είναι συχνή απαίτηση. Σε αυτό το tutorial θα περάσουμε από μια σύντομη, έτοιμη για παραγωγή λύση που όχι μόνο δείχνει **how to delete AutoFilter**, αλλά εξηγεί επίσης **turn off AutoFilter Excel** φίλτρα στυλ, και πώς να **clear Excel table filter** εντελώς.
@@ -224,8 +220,3 @@ class RemoveAutoFilterDemo
 ---
 
 ![Στιγμιότυπο οθόνης που δείχνει ένα φύλλο Excel χωρίς αναπτυσσόμενα φίλτρα – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

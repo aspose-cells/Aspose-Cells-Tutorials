@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa utsnitt för pivottabell i Aspose.Cells .NET
 
 ## Introduktion
@@ -107,11 +101,3 @@ Aspose.Cells är ett betalt bibliotek, men du kan prova det gratis under provper
 Du kan kontrollera [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för mer information.
 ### Finns det något sätt att få support för Aspose.Cells?
 Absolut! Du kan kontakta oss för support på [Asposes forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

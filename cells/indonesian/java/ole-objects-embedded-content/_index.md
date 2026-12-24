@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Objek OLE Excel dan Konten Tertanam untuk Aspose.Cells Java
 
 Kuasai komponen dokumen yang kompleks dengan tutorial Aspose.Cells kami untuk objek OLE dan konten tertanam di Java. Panduan terperinci ini menunjukkan cara memasukkan, mengekstrak, dan memanipulasi objek tertanam, mengelola file yang ditautkan, dan bekerja dengan dokumen gabungan secara terprogram. Setiap tutorial mencakup contoh kode Java yang berfungsi yang menunjukkan cara mengimplementasikan dokumen Excel yang kaya yang berisi konten tertanam dari berbagai sumber, menyempurnakan lembar kerja Anda dengan elemen multimedia dan interaktif.
@@ -22,7 +15,6 @@ Kuasai komponen dokumen yang kompleks dengan tutorial Aspose.Cells kami untuk ob
 - Implementasi langkah demi langkah dengan contoh kode lengkap
 - Praktik terbaik dan teknik pengoptimalan
 - Solusi untuk tantangan umum dalam objek ole & konten tertanam
-
 
 ## Tutorial yang Tersedia
 
@@ -57,12 +49,3 @@ Pelajari cara menyematkan font dalam dokumen saat mengekspor ke HTML, XPS, atau 
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

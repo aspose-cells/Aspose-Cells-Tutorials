@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление именованными диапазонами в Excel
 
 ## Введение
@@ -32,11 +26,3 @@
 Узнайте, как копировать именованные диапазоны в Excel с помощью Aspose.Cells для .NET с помощью нашего подробного пошагового руководства. Идеально подходит для новичков.
 ### [Удалить именованный диапазон в Excel](./remove-named-range/)
 Узнайте, как удалить именованные диапазоны в Excel с помощью Aspose.Cells для .NET, с помощью подробных пошаговых инструкций.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

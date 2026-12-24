@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में स्लाइसर को फॉर्मेट करें
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 बिल्कुल! स्लाइसर उपयोगकर्ताओं को आपकी एक्सेल फ़ाइलों के भीतर डेटा को इंटरैक्टिव रूप से फ़िल्टर करने और एक्सप्लोर करने की अनुमति देता है।
 ### मैं अपनी कार्यपुस्तिका को किस प्रारूप में सहेज सकता हूँ?  
 Aspose.Cells विभिन्न प्रारूपों जैसे XLSX, XLS, और CSV आदि का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

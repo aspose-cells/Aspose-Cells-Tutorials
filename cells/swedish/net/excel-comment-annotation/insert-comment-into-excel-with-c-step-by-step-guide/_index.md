@@ -75,10 +75,6 @@ title: Infoga kommentar i Excel med C# – steg‑för‑steg‑guide
 url: /sv/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga kommentar i Excel med C# – steg‑för‑steg‑guide
 
 Om du behöver **insert comment into Excel** från en C#‑applikation, visar den här guiden en komplett, färdig‑att‑köra‑lösning. Genom att använda en återanvändbar arbetsboksmall kan du **populate Excel template** celler, lägga till en kommentar med en smart marker, och slutligen **save Excel file C#**‑stil utan manuell redigering.
@@ -292,8 +288,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Lägg till kommentar i Excel – Hur man fyller i en Excel‑mall med smarta markörer i](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Hur man infogar bilder i Excel med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Hur man infogar en länkad bild i Excel med Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

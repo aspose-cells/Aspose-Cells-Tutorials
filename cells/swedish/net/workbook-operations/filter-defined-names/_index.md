@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtrera definierade namn vid inläsning av arbetsbok
 
 ## Introduktion
@@ -89,12 +83,3 @@ Absolut! Aspose.Cells är utmärkt för att skapa, modifiera, konvertera och arb
 Ja! Du kan prova Aspose.Cells gratis med deras testversion tillgänglig. [här](https://releases.aspose.com/).
 ### Var kan jag hitta support för Aspose.Cells?  
 Du kan hitta stöd och engagera dig i communityn på Aspose-forumet. [här](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

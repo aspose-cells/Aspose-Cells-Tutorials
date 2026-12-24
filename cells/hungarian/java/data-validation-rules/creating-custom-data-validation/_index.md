@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni adatellenőrzés létrehozása
-
 
 ## Bevezetés
 
@@ -114,11 +107,3 @@ A hibaüzenetet testreszabhatja a következő módosításával: `setErrorMessag
 ### Az Aspose.Cells for Java működik különböző formátumú Excel fájlokkal?
 
 Igen, az Aspose.Cells for Java számos Excel fájlformátumot támogat, beleértve az XLS, XLSX, XLSM és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

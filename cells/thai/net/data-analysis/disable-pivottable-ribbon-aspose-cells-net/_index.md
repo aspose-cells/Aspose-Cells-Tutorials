@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีปิดใช้งาน Ribbon ตารางสรุปข้อมูลด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -182,11 +175,3 @@ A: ใช่ ทำซ้ำผ่านตารางสรุปข้อม�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์ ลองนำโซลูชันเหล่านี้ไปใช้ในโครงการของคุณและศึกษาเพิ่มเติมด้วย Aspose.Cells สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

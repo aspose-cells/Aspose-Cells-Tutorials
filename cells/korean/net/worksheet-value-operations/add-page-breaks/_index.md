@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트에 페이지 나누기 추가
 
 ## 소개
@@ -80,12 +74,3 @@ Excel에서 페이지 나누기 추가 기능은 대용량 데이터 세트를 �
 Aspose.Cells는 콘텐츠 크기에 따라 페이지 나누기를 자동으로 추가하는 기능을 제공하지 않지만, 행/열 수에 따라 나누기가 발생해야 하는 위치를 프로그래밍 방식으로 계산할 수 있습니다.
 ### 특정 셀 범위를 기준으로 페이지 나누기를 설정할 수 있나요?
 네, "A1"이나 "B15"와 같이 해당 셀 참조를 제공하여 모든 셀이나 범위에 대한 페이지 나누기를 지정할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

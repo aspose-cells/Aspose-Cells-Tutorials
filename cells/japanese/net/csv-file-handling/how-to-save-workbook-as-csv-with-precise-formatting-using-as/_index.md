@@ -32,10 +32,6 @@ title: Aspose.Cells を使用して、正確な書式設定でブックを CSV �
 url: /ja/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して、正確な書式設定でワークブックを CSV として保存する方法
 
 If you need to **save workbook as CSV** while preserving only a specific number of significant digits, this guide shows you exactly how. You’ll learn to configure **CSV export options**, set the **significant digits** count, and generate a clean numeric CSV file in just a few lines of C#.
@@ -217,8 +213,3 @@ namespace CsvExportDemo
 - [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

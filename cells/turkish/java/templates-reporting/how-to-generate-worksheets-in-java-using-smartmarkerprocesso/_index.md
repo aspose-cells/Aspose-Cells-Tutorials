@@ -56,10 +56,6 @@ title: SmartMarkerProcessor kullanarak Java’da çalışma sayfaları nasıl ol
 url: /tr/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da SmartMarkerProcessor Kullanarak Çalışma Sayfaları Nasıl Oluşturulur
 
 Excel dosyasında **çalışma sayfaları nasıl oluşturulur** ihtiyacınız varsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. İlk iki cümlenin sonunda, nesneler koleksiyonundan çalışma sayfaları ve dinamik excel sayfaları nasıl oluşturulacağını anlayacak ve tek bir metod çağrısıyla excel oluşturmayı otomatikleştiren çalışan bir kod örneğine sahip olacaksınız.
@@ -244,8 +240,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Java ile Excel'de Dinamik Sayfa Adları Nasıl Oluşturulur](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Şablondan Excel Oluşturma ve Tekrarlanan Sayfalar Üretme](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Excel Smart Markers ile Rapor Oluşturma – Tam Java Kılavuzu](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Como Arredondar Números ao Converter Excel para PDF – Guia Completo em
 url: /pt/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Arredondar Números ao Converter Excel para PDF – Guia Completo em C#
 
 Já se perguntou **como arredondar números** ao converter uma pasta de trabalho do Excel para PDF? Você não está sozinho — desenvolvedores frequentemente precisam manter as cifras financeiras organizadas ou os dados científicos legíveis, e a conversão padrão pode deixar você com uma parede de decimais difíceis de lidar.  
@@ -252,8 +248,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como Converter Excel para PDF/A Usando Aspose.Cells para .NET (Guia Abrangente)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Como Exportar Gráficos do Excel para PDF Usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Como Salvar Páginas Específicas de um Arquivo Excel como PDF Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

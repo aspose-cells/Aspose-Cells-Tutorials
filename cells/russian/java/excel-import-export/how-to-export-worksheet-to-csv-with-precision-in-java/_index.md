@@ -56,10 +56,6 @@ title: Как экспортировать рабочий лист в CSV с т�
 url: /ru/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт листа в CSV с точностью в Java
 
 Если вам нужно **экспортировать лист в CSV**, контролируя количество значимых цифр, это руководство покажет, как сделать это с помощью Aspose.Cells for Java. Вы узнаете, как загрузить файл Excel, задать требуемую точность и **сохранить книгу как CSV** в несколько простых шагов.
@@ -218,7 +214,6 @@ Aspose.Cells обрабатывает файл частями, снижая по
 
 Happy coding, and enjoy the precision‑controlled CSV exports!
 
-
 ## What Should You Learn Next?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
@@ -226,8 +221,3 @@ Happy coding, and enjoy the precision‑controlled CSV exports!
 - [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Как экспортировать CSV с Java – установить значимые цифры и экспортировать диапазон в CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Обрезка и сохранение файлов Excel как CSV с помощью Aspose.Cells в Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

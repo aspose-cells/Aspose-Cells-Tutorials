@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel باستخدام Aspose.Cells لـ Java: إدارة الخصائص وحفظ الملفات
 
 ## مقدمة
@@ -206,12 +199,3 @@ A3: تأكد من كتابة أسماء الخصائص بشكل صحيح وتد�
 - **منتدى الدعم**: [انضم إلى المجتمع](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ Java واكتشف إمكانيات جديدة في أتمتة Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

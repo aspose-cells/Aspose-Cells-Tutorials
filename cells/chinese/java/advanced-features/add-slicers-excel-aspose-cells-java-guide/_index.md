@@ -72,10 +72,6 @@ url: /zh/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Aspose.Cells for Java 添加切片器
 
 ## 介绍
@@ -274,14 +270,6 @@ A: 使用 `worksheet.getSlicers().removeAt(index)`，其中 `index` 对应切片
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -359,11 +347,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [使用 Aspose.Cells for Java 管理 Excel 工作簿和切片器：全面指南](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 精通 Excel 数据透视表：数据分析全面指南](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [使用 Aspose.Cells for Java 高效过滤数据并加载 Excel 工作簿的技巧](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

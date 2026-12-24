@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verrouiller une cellule dans une feuille de calcul Excel
 
 ## Introduction
@@ -121,11 +115,3 @@ Absolument ! Vous pouvez déverrouiller des cellules en définissant `IsLocked` 
 
 ### Aspose.Cells est-il gratuit à utiliser ?
 Aspose.Cells propose un essai gratuit. Cependant, pour une utilisation continue, vous devez acheter une licence. Visitez le site [Page d'achat Aspose](https://purchase.aspose.com/buy) pour plus de détails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

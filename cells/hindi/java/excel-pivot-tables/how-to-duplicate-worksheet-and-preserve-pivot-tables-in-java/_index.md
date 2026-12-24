@@ -50,10 +50,6 @@ title: जावा में वर्कशीट को डुप्लिक
 url: /hi/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में वर्कशीट को डुप्लिकेट कैसे करें और पिवट टेबल्स को संरक्षित रखें
 
 वर्कशीट को डुप्लिकेट करते समय उसकी पिवट टेबल को अपरिवर्तित रखना Excel रिपोर्टिंग को ऑटोमेट करने पर अक्सर आवश्यक होता है। यह गाइड आपको Aspose.Cells for Java का उपयोग करके पिवट को नई वर्कबुक में कॉपी करने का तरीका दिखाता है, और साथ ही जब आप शीट से वर्कबुक बनाते हैं तो पिवट को संरक्षित रखने के बारे में भी बताता है।
@@ -211,7 +207,6 @@ public class CopyPivotTable {
         Workbook createdFromSheet =
 ```
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
@@ -219,8 +214,3 @@ public class CopyPivotTable {
 - [Aspose.Cells for Java का उपयोग करके Excel में पिवट टेबल्स कैसे बनाएं: एक व्यापक गाइड](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel पिवट टेबल स्रोत को कैसे अपडेट करें: एक व्यापक गाइड](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके पिवट टेबल्स में स्लाइसर कैसे लागू करें: एक व्यापक गाइड](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

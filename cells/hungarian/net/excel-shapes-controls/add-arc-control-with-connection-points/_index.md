@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ívvezérlés hozzáadása csatlakozási pontokkal
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Az Aspose.Cells.Drawing névtérben elérhető különböző osztályokat haszn�
 Különböző Excel formátumokat hozhat létre és kezelhet, beleértve az XLS, XLSX, CSV és egyebeket.
 ### Elérhető technikai támogatás az Aspose.Cells-hez?
 Természetesen! Hozzáférhetsz a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Hoe lettertypen insluiten bij het converteren van Excel naar PDF – Comp
 url: /nl/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij het converteren van Excel naar PDF – Complete gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt inbedden** zodat je Excel‑naar‑PDF-conversie er op elke machine precies hetzelfde uitziet? Je bent niet de enige. Ontbrekende lettertypen zijn de stille schuldigen die een perfect opgemaakte spreadsheet veranderen in een rommelige puinhoop zodra deze in een PDF‑viewer terechtkomt.  
@@ -223,8 +219,3 @@ Probeer het: embed een aangepast bedrijfslettertype, experimenteer met subset‑
 - Bekijk **PDF/A‑compliance** als je archief‑kwaliteit PDF's nodig hebt.  
 
 Heb je meer vragen of een lastig randgeval? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

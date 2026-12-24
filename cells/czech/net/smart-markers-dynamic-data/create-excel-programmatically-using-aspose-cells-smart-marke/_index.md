@@ -32,10 +32,6 @@ title: Vytvořte Excel programově pomocí Aspose.Cells Smart Markers
 url: /cs/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excelu programově pomocí Aspose.Cells Smart Markers
 
 Už jste se někdy zamýšleli, jak **vytvořit Excel programově** bez toho, abyste se topili v nudném kódu po buňkách? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží *zapsat obsah Excel souboru*, který se musí přizpůsobit měnícím se datovým sadám. Dobrá zpráva? **Smart markers** v Aspose.Cells vám umožní definovat vzorec jednou a nechat knihovnu doplnit čísla za vás.  
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Naplnění Excelu daty pomocí Aspose.Cells a Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Jak implementovat Aspose.Cells Smart Markers v C# pro dynamické Excel reportování](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generování dynamických Excel reportů pomocí Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

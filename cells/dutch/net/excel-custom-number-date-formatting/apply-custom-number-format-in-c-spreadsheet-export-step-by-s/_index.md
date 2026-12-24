@@ -23,10 +23,6 @@ title: Pas aangepaste getalnotatie toe in C# spreadsheet‑export – Stapsgewij
 url: /nl/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste getalnotatie toepassen in C# Spreadsheet-export – Volledige tutorial
 
 Heb je ooit **aangepaste getalnotatie** moeten toepassen op een cel en vervolgens die opgemaakte string uit een spreadsheet moeten halen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze ontdekken dat de ruwe waarde wordt geretourneerd in plaats van de mooie, locale‑bewuste string die ze verwachten. In deze gids laten we je precies zien hoe je getallen in spreadsheetcellen formatteert en hoe je de celwaarde exporteert als een opgemaakte string met behulp van een populaire C# spreadsheet‑bibliotheek.
@@ -207,8 +203,3 @@ Je weet nu hoe je **aangepaste getalnotatie** kunt toepassen op een spreadsheet�
 Klaar voor de volgende uitdaging? Probeer deze techniek te combineren met **hoe numerieke cellen te formatteren** voor datums, valutatekens of voorwaardelijke opmaak. Of verken het exporteren van meerdere cellen als CSV terwijl je elke cel‑aangepaste notatie behoudt. De mogelijkheden zijn eindeloos, en met deze basisprincipes heb je een solide fundament.
 
 Veel plezier met coderen, en vergeet niet te experimenteren—soms komen de beste oplossingen naar voren wanneer je de notatiestring net een beetje aanpast!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

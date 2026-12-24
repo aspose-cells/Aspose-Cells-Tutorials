@@ -54,10 +54,6 @@ title: Konversi docx ke svg – Panduan Lengkap untuk Menyimpan Word sebagai SVG
 url: /id/net/conversion-and-rendering/convert-docx-to-svg-full-guide-for-saving-word-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi docx ke svg – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernah bertanya‑tanya bagaimana cara **mengonversi docx ke svg** tanpa harus berurusan dengan konverter pihak ketiga? Anda tidak sendirian. Banyak pengembang perlu mengubah file Word menjadi SVG yang bersih dan dapat diskalakan untuk grafik yang ramah web, dan solusinya sebenarnya cukup sederhana dengan Aspose.Words untuk .NET.
@@ -262,17 +258,10 @@ Silakan bereksperimen—ubah properti `SvgSaveOptions`, kaitkan callback untuk p
 
 Masih ada pertanyaan tentang **how to embed fonts in SVG** atau butuh bantuan dengan konversi skala besar? Tinggalkan komentar atau lihat dokumentasi Aspose.Words untuk opsi kustomisasi yang lebih mendalam. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

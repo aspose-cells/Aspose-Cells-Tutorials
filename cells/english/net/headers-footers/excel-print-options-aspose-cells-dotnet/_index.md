@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Print Options Mastery with Aspose.Cells .NET: A Comprehensive Guide
 
 ## Introduction
@@ -220,11 +213,3 @@ A: Yes, simply access the desired worksheet and apply the print settings as show
 
 **Q: How do I handle large Excel files with Aspose.Cells?**
 A: Break down processing tasks or increase system resources to manage larger files effectively.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammtypen bearbeiten
 
 ## Einführung
@@ -55,11 +49,3 @@ Erfahren Sie, wie Sie Microsoft-Designfarben mit Aspose.Cells für .NET in Diagr
 Erfahren Sie in dieser ausführlichen Schritt-für-Schritt-Anleitung, wie Sie Liniendiagramme in Excel mit Aspose.Cells für .NET ändern.
 ### [Kreisdiagramm ändern](./modify-pie-chart/)
 Nutzen Sie die Leistungsfähigkeit von Aspose.Cells für .NET, um Ihre Excel-Kreisdiagramme mühelos zu bearbeiten. Folgen Sie diesem Tutorial für eine Schritt-für-Schritt-Anleitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

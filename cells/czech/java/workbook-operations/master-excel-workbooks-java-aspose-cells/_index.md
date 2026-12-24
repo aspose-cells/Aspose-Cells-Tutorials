@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte Aspose.Cells v Javě: Načítání, ukládání sešitů Excelu a přístup k tvarům pracovních listů
 
 ## Zavedení
@@ -196,11 +189,3 @@ Jako další kroky zvažte hlouběji se ponořit do pokročilejších funkcí ne
 - **Podpora**Připojte se ke komunitě a ptejte se na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Jste připraveni implementovat své řešení? Postupujte podle těchto kroků, prozkoumejte dostupné zdroje a začněte vylepšovat své Java aplikace s Aspose.Cells ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

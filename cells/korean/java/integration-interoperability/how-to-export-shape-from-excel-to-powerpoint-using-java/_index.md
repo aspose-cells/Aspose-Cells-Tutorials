@@ -50,10 +50,6 @@ title: Java를 사용하여 Excel에서 PowerPoint로 도형 내보내는 방법
 url: /ko/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Excel에서 PowerPoint로 도형을 내보내는 방법
 
 Excel 워크북에 있는 **도형을 내보내는 방법**을 PowerPoint 슬라이드에 삽입하고 싶다면, 이 가이드는 정확한 단계들을 보여줍니다. **Excel 차트** 객체를 **PowerPoint 도형**으로 변환하고, 최종적으로 **도형 PPTX 저장** 옵션을 사용해 저장하는 과정을 확인할 수 있습니다.
@@ -225,8 +221,3 @@ Microsoft PowerPoint에서 `shape.pptx`를 열면 원본 Excel 차트(또는 텍
 - [How to export shape with ShapeExportOptions in Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [How to export Excel sheet to PowerPoint with Aspose.Cells in Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [How to Export Charts from Excel to PowerPoint – Full Java Guide](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

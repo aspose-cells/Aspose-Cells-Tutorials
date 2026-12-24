@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách đặt tên một tab trang tính duy nhất trong HTML bằng cách sử dụng Aspose.Cells Java
 
 ## Giới thiệu
@@ -176,11 +169,3 @@ Hãy thử giải pháp này để xem nó có thể hợp lý hóa quy trình l
 - **Mua giấy phép:** Có được giấy phép đầy đủ từ [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép tạm thời:** Bắt đầu với bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời tại [Giấy phép Aspose](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** Tham gia thảo luận và nhận trợ giúp về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

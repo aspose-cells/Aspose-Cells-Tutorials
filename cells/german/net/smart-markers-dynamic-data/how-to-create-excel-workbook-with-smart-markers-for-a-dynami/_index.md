@@ -34,10 +34,6 @@ title: Wie man eine Excel-Arbeitsmappe mit Smart Markern für einen dynamischen 
 url: /de/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine excel-Arbeitsmappe mit smart markers für einen dynamischen excel-Bericht erstellt
 
 Wenn Sie **excel workbook** programmgesteuert erstellen müssen, zeigt Ihnen dieser Leitfaden genau, wie. Durch die Verwendung von smart markers können Sie **insert data into excel** ohne Code Zelle für Zelle schreiben, was das Erzeugen eines **dynamic excel report** schnell und wartbar macht.
@@ -214,8 +210,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsmappe programmgesteuert mit Smart Markers erstellen](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Excel-Arbeitsmappe C# – Vollständiger Leitfaden zum Einfügen von Arrays in Zellen](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Excel-Arbeitsmappe erstellen und Daten in C# schreiben – Vollständiger Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la mise en page Excel avec Aspose.Cells .NET
 
 Dans un monde où les données sont omniprésentes, présenter efficacement l'information est crucial. Que vous créiez des rapports ou prépariez des documents pour l'impression, définir les bonnes options de mise en page peut améliorer considérablement la lisibilité et le professionnalisme. Avec Aspose.Cells pour .NET, vous bénéficiez de puissantes fonctionnalités pour ajuster l'orientation de votre feuille de calcul, répartir le contenu sur plusieurs pages, définir des formats de papier personnalisés, et bien plus encore. Dans ce tutoriel, nous découvrirons comment utiliser ces fonctionnalités pour optimiser vos documents Excel avec Aspose.Cells dans un environnement .NET.
@@ -175,11 +168,3 @@ R : Non, Aspose.Cells offre une personnalisation étendue pour diverses exigence
 - [Informations sur l'essai gratuit et la licence temporaire](https://releases.aspose.com/cells/net/)
 
 En suivant ce guide, vous pouvez améliorer vos documents Excel grâce aux puissantes fonctionnalités de mise en page d'Aspose.Cells pour .NET. Explorez ces options pour simplifier la préparation de vos documents !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

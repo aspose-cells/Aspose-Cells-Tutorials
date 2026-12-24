@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัดและวางเซลล์ภายในเวิร์กชีต
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี อ
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมได้ [ที่นี่](https://reference.aspose.com/cells/net/) สำหรับคุณลักษณะและตัวอย่างเพิ่มเติม
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?  
 หากคุณต้องการความช่วยเหลือ คุณสามารถติดต่อเราได้ตลอดเวลา [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อความช่วยเหลือจากชุมชนและผู้เชี่ยวชาญ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

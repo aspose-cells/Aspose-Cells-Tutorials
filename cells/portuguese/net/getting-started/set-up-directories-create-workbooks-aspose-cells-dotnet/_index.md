@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como configurar diretórios e criar pastas de trabalho usando Aspose.Cells .NET
 
 No desenvolvimento de software moderno, gerenciar diretórios de arquivos com eficiência e automatizar a criação de pastas de trabalho do Excel são habilidades essenciais para tarefas de processamento de dados. Este tutorial orienta você na criação de diretórios programaticamente e no uso do Aspose.Cells para .NET para criar e manipular pastas de trabalho do Excel sem a necessidade de instalar o Microsoft Office.
@@ -244,11 +237,3 @@ Explore estes recursos para aprofundar seu conhecimento:
 - **Teste grátis**: [Teste gratuito do Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

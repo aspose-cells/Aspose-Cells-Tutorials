@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在.NET中使用Aspose.Cells高效載入Excel文件
 
 Excel 檔案可能非常龐大，包含各種資料類型和格式選項，從而減慢載入時間。和 **Aspose.Cells for .NET**，您可以透過選擇性地僅載入文件的必要部分（例如特定工作表或儲存格資料）來克服這個問題。本教學將指導您使用 LoadFilter 選項來優化 .NET 應用程式中的 Excel 檔案處理。
@@ -153,11 +146,3 @@ Aspose.Cells 是一個庫，可讓您在 .NET 應用程式中處理 Excel 文件
 - **購買許可證**：探索購買選項 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用**：使用免費試用版試用 Aspose.Cells 功能 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **支援**：如有任何疑問，請訪問 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

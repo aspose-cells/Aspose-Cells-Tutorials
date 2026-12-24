@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer une fonction de valeur statique personnalisée dans Aspose.Cells Java
 
 ## Introduction
@@ -179,12 +172,3 @@ Dans ce tutoriel, nous avons exploré comment étendre le `AbstractCalculationEn
 ## Section FAQ
 1. **Qu'est-ce qu'Aspose.Cells pour Java ?**
    - Une bibliothèque qui permet aux développeurs de créer, modifier et convertir des fichiers Excel par programmation.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

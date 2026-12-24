@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-gegevensvalidatie in Java onder de knie krijgen met Aspose.Cells
 ## Invoering
 Het waarborgen van gegevensintegriteit is cruciaal bij het beheren van complexe datasets in Excel. Ongeldige of inconsistente gegevens kunnen leiden tot fouten in de analyse en besluitvorming. Aspose.Cells voor Java is een krachtige bibliotheek waarmee u Excel-taken rechtstreeks vanuit uw Java-applicaties kunt automatiseren. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells om werkmappen te laden, werkbladen te openen, validatieregels te beheren, celgebieden voor validaties te definiëren en wijzigingen op te slaan – allemaal met gemak.
@@ -147,12 +140,3 @@ Je hebt geleerd hoe je Excel-werkmappen laadt, werkbladen opent, validatieregels
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 Deze handleiding helpt u bij het implementeren van Excel-validaties met Aspose.Cells in Java-applicaties. Voor verdere vragen kunt u de FAQ raadplegen of contact opnemen met de supportcommunity van Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

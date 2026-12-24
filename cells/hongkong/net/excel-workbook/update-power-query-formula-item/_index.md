@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更新 Power Query 公式項
 
 ## 介紹
@@ -131,11 +125,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 
 ### 我如何獲得 Aspose.Cells 的支援？
 您可以透過以下方式獲得支持 [Aspose 論壇](https://forum.aspose.com/c/cells/9)，您可以在這裡提出問題並從社區和 Aspose 團隊中找到答案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Excel में पासवर्ड जोड़ें – पूर्
 url: /hi/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में पासवर्ड जोड़ें – पूर्ण शीट प्रोटेक्शन गाइड
 
 क्या आपने कभी सोचा है कि **Excel में पासवर्ड कैसे जोड़ें** बिना सिरदर्द के? आप अकेले नहीं हैं—कई डेवलपर्स को स्प्रेडशीट में संवेदनशील डेटा को लॉक करने की ज़रूरत पड़ती है। अच्छी खबर? कुछ ही C# लाइनों और Aspose.Cells के साथ आप शीट प्रोटेक्शन सक्षम कर सकते हैं, अपनी ज़रूरत के अनुसार Excel शीट प्रोटेक्शन विकल्प चुन सकते हैं, और एक सुगम उपयोगकर्ता अनुभव के लिए चयनित अनलॉक्ड सेल्स भी अनुमति दे सकते हैं।
@@ -213,8 +209,3 @@ class ProtectSheetDemo
 ---
 
 *हैप्पी कोडिंग! यदि इस गाइड ने आपको Excel में पासवर्ड जोड़ने में मदद की, तो कमेंट्स में बताएं या अपने खुद के ट्वीक शेयर करें। जितना हम साथ सीखेंगे, उतनी ही सुरक्षित हमारी स्प्रेडशीट्स बनेंगी।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

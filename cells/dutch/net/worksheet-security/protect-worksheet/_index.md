@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bescherm het hele werkblad met Aspose.Cells
 
 ## Invoering
@@ -90,11 +84,3 @@ Absoluut! U kunt verschillende soorten beveiliging toepassen (zoals het uitschak
 U kunt door de werkbladen in uw werkmap bladeren en op elk werkblad afzonderlijk beveiliging toepassen.
 ### Hoe test ik of een werkblad beveiligd is?  
 U kunt controleren of een werkblad is beveiligd door de `IsProtected` eigendom van de `Worksheet` klas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

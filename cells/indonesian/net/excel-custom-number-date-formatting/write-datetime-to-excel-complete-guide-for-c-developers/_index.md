@@ -23,10 +23,6 @@ title: Menulis datetime ke Excel – Panduan Lengkap untuk Pengembang C#
 url: /id/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menulis datetime ke Excel – Panduan Lengkap untuk Pengembang C#
 
 Pernah perlu **menulis datetime ke Excel** tetapi tidak yakin panggilan API mana yang sebenarnya menyimpan tanggal Excel yang tepat? Anda tidak sendirian. Dalam banyak alat perusahaan kita harus menaruh `DateTime` C# ke dalam spreadsheet, dan hasilnya harus berperilaku seperti tanggal Excel yang sesungguhnya—dapat diurutkan, difilter, dan siap untuk pivot table.  
@@ -180,8 +176,3 @@ Dengan empat langkah ini Anda dapat dengan aman **menyisipkan tanggal ke workshe
 Silakan bereksperimen—ganti era Jepang dengan kalender Gregorian, ubah sel target, atau output ke format file lain (CSV, ODS). Ide dasarnya tetap sama: parse, konversi, dan **menulis datetime ke Excel** dengan percaya diri.
 
 Selamat coding, semoga spreadsheet Anda selalu dapat diurutkan dengan benar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

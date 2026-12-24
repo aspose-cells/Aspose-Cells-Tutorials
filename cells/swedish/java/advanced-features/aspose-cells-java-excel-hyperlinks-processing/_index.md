@@ -50,10 +50,6 @@ url: /sv/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man extraherar hyperlänkar från Excel – avancerad hantering
 
 I dagens datadrivna värld är **hur man extraherar hyperlänkar från Excel** snabbt och pålitligt ett grundläggande krav för alla som automatiserar Excel‑rapportering. Oavsett om du bygger en finansiell instrumentpanel, ett datamigrationsverktyg eller en dokumentgenereringstjänst, kan hantering av arbetsböcker fyllda med hyperlänkar vara en vanlig utmaning. I den här handledningen lär du dig hur du laddar en Excel‑arbetsbok, får åtkomst till dess arbetsblad och **hämtar hyperlänkar från Excel** med Aspose.Cells för Java. När du är klar är du redo att integrera hyperlänkshantering i dina egna applikationer och till och med **batch‑processa Excel‑filer** för storskaliga scenarier.
@@ -273,10 +269,3 @@ Om du har fler frågor, besök gärna [Aspose support forum](https://forum.aspos
 - [Hur man lägger till hyperlänk i Excel med Aspose.Cells för Java – Steg‑för‑steg‑guide](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Bearbeta stora Excel‑filer: Hantera hyperlänkar via Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Hur man hittar dolda externa länkar i Excel‑arbetsböcker med Aspose.Cells för Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

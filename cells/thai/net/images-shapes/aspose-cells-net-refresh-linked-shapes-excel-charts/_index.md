@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells .NET: รีเฟรชรูปร่างที่เชื่อมโยงของแผนภูมิ Excel อย่างมีประสิทธิภาพด้วย C#
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ workbook.Save(outputDir + "outputRefreshValueOfLinkedShapes.pdf", SaveFormat.Pdf
 - [ดาวน์โหลด Aspose.Cells สำหรับ .NET](https://releases.aspose.com/cells/net/)
 - [ซื้อใบอนุญาต Aspose.Cells](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

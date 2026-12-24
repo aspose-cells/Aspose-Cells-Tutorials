@@ -39,10 +39,6 @@ title: Hogyan távolítsuk el az automatikus szűrőt az Excelből az Aspose.Cel
 url: /hu/java/data-manipulation/how-to-remove-autofilter-from-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan távolítsuk el az autofiltert az Excelből az Aspose.Cells Java-val
 
 Ha el kell távolítania az autofiltert az Excelből, ez az útmutató pontos lépéseket mutat be, amelyeket az Aspose.Cells for Java segítségével követhet. Megmutatjuk, hogyan törölje az autofiltert a munkafüzetben, hogyan szüntesse meg a szűrőt egy Excel‑táblához kapcsolódóan, és hogyan mentse el az eredményt adatvesztés nélkül.
@@ -211,17 +207,10 @@ A következő lépések, amelyeket érdemes felfedezni:
 
 Nyugodtan kísérletezzen különböző munkafüzet‑struktúrákkal, és ossza meg tapasztalatait a megjegyzésekben. Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljesen működő kódpéldákat lépés‑ről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [Implement AutoFilter 'Begins With' in Excel using Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

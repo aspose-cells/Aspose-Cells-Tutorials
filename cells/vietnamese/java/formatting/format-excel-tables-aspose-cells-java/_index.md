@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ định dạng bảng Excel với Aspose.Cells cho Java
 
 Trong thời đại hiện đại, việc quản lý và trình bày dữ liệu hiệu quả là rất quan trọng đối với các chuyên gia trong nhiều lĩnh vực khác nhau. Cho dù bạn là nhà phân tích hay nhà phát triển, việc tạo các bảng có cấu trúc và hấp dẫn về mặt trực quan trong Excel có thể cải thiện đáng kể tính rõ ràng của báo cáo của bạn. Hướng dẫn này sẽ hướng dẫn bạn định dạng ListObject trong Excel bằng thư viện Aspose.Cells mạnh mẽ dành cho Java. Bằng cách thành thạo các kỹ thuật này, bạn sẽ có thể tự động hóa các tác vụ tạo và định dạng bảng một cách dễ dàng.
@@ -218,11 +211,3 @@ Bạn đã học cách thiết lập và sử dụng Aspose.Cells for Java để
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu triển khai các kỹ thuật này vào dự án của bạn và xem Aspose.Cells có thể biến đổi các tác vụ quản lý dữ liệu Excel của bạn như thế nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

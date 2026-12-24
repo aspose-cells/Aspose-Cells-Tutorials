@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập sổ làm việc
 
 ## Giới thiệu
@@ -54,11 +48,3 @@ Khám phá cách xử lý các công thức phạm vi được đặt tên bằn
 Khám phá cách tạo sổ làm việc tiếng Nhật trong C# bằng Aspose.Cells cho .NET với hướng dẫn chi tiết từng bước.
 ### [Bật phân tích thời đại Nhật Bản trong C# với Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Khám phá cách bật tính năng phân tích thời đại Nhật Bản trong Aspose.Cells cho .NET bằng C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

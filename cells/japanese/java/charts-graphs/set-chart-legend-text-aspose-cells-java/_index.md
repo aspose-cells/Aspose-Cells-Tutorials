@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Javaでグラフの凡例テキストを設定する方法
 ## チャートとグラフ
 
@@ -150,11 +143,3 @@ public class Feature_SetTextOfChartLegend {
 - **購入**実稼働環境で使用するライセンスを購入する [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**無料トライアルまたは一時ライセンスで機能を評価します。
 - **サポート**ヘルプが必要な場合は、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

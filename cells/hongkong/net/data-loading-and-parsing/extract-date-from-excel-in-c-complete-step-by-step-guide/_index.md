@@ -21,10 +21,6 @@ title: 從 Excel 中提取日期（C#）——完整逐步指南
 url: /zh-hant/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 提取日期 – 完整程式教學
 
 是否曾需要 **從 Excel 提取日期**，卻不確定要如何處理特定文化的格式？你並不孤單。無論是從日文試算表中抓取財務期間，或只是為報表管線正規化日期，關鍵在於正確載入活頁簿、讀取正確的儲存格，並告訴 .NET 使用哪種文化。
@@ -211,8 +207,3 @@ A: 當然可以。遍歷範圍 `Cells["A1:A100"]`，在迴圈內套用相同的 
 ---  
 
 ![Extract date from Excel example](image.png "Extract date from Excel"){: alt="extract date from excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

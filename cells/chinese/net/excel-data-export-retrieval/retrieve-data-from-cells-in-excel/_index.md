@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 单元格中检索数据
 
 ## 介绍
@@ -46,7 +40,6 @@ using System;
 
 第一步是定义 Excel 文件所在文档目录的路径。这很重要，因为它告诉应用程序在哪里找到您要处理的文件。
 
-
 ```csharp
 // 文档目录的路径。
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ string dataDir = "Your Document Directory";
 ## 步骤 2：打开现有工作簿
 
 现在您已经设置了文档目录，下一步是打开您要使用的工作簿（Excel 文件）。
-
 
 ```csharp
 // 打开现有工作簿
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 打开工作簿后，您需要访问要从中检索数据的特定工作表。在本例中，我们将访问第一个工作表。
 
-
 ```csharp
 // 访问第一个工作表
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 ## 步骤 4：循环遍历单元格
 
 现在您有了工作表，是时候循环遍历每个单元格来检索数据了。这就是奇迹发生的地方！
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员创建、操作和转换 Exc
 
 ### 有临时执照吗？  
 是的，Aspose 提供临时许可证以供评估。您可以了解更多信息 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

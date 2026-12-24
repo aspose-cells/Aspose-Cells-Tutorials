@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel のワークシート間でページ設定をコピーする
 
 ## 導入
@@ -179,11 +172,3 @@ System.out.println("Page setup copied successfully.");
 - **無料トライアル:** [無料トライアルを始める](https://releases.aspose.com/cells/java/)
 - **一時ライセンス:** [一時的にリクエストする](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose コミュニティ サポート](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

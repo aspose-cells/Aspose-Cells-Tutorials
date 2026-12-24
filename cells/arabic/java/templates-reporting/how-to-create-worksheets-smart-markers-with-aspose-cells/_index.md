@@ -69,10 +69,6 @@ title: كيفية إنشاء علامات ذكية في أوراق العمل ب
 url: /ar/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء علامات ذكية لأوراق العمل باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **إنشاء علامات ذكية لأوراق العمل** في مصنف Java، يوضح لك هذا الدليل الخطوات الدقيقة للقيام بذلك باستخدام Aspose.Cells. سترى كيفية تكوين `SmartMarkerOptions` بحيث يحصل كل ورقة تفصيلية على اسم فريد ومتوقع.
@@ -255,8 +251,3 @@ public class DuplicateDetailSheetNames {
 - [إتقان Aspose.Cells Java: استخدام العلامات الذكية للبيانات الديناميكية في أوراق العمل](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [إنشاء مخططات ديناميكية باستخدام العلامات الذكية في Aspose.Cells for Java | دليل خطوة بخطوة](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markers Worksheets](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /es/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear encabezado combinado en Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -237,11 +231,3 @@ R: Después de combinar, recupera la celda superior izquierda y modifica su prop
 **Última actualización:** 2026-03-28  
 **Probado con:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

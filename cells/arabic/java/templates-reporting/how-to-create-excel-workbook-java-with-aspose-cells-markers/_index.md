@@ -69,10 +69,6 @@ title: كيفية إنشاء مصنف Excel في Java باستخدام علام�
 url: /ar/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel باستخدام Java وعلامات Aspose.Cells
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel باستخدام Java** يكتب مصفوفة JSON في خلية واحدة، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. باستخدام علامات Aspose.Cells الذكية يمكنك معالجة المصفوفة بأكملها كقيمة واحدة، مما يجنب الحلقات اليدوية والكتابة خلية بخلية.
@@ -230,8 +226,3 @@ workbook.save("JsonSingleValue.xlsx");
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [تصدير مصنف Excel كصورة باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

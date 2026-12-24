@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här infogar du OLE-objekt med Aspose.Cells .NET: En omfattande guide
 
 ## Introduktion
@@ -198,11 +191,3 @@ Redo att prova det? Implementera den här lösningen i ditt nästa projekt för 
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här handledningen är utformad för att vägleda dig genom nyanserna i att infoga OLE-objekt med Aspose.Cells för .NET, och ger både teknisk djupgående och praktiska insikter. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: C# में सेल में टिप्पणी जोड़ें
 url: /hi/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सेल पर टिप्पणी जोड़ें – डेटा से Excel बनाएं
 
 क्या आपको कभी **add comment to cell** की ज़रूरत पड़ी है जबकि आप C# में स्वचालित रूप से एक Excel फ़ाइल बना रहे हों? आप अकेले नहीं हैं जो डेटा‑ड्रिवेन रिपोर्ट्स को संभालते हुए उन छोटे नोट्स को ठीक वहीँ दिखाना चाहते हैं जहाँ उनका होना चाहिए। अच्छी खबर यह है कि कुछ ही लाइनों के कोड से आप **generate Excel from data** और **save workbook as xlsx** दोनों कर सकते हैं बिना किसी परेशानी के।
@@ -179,8 +175,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

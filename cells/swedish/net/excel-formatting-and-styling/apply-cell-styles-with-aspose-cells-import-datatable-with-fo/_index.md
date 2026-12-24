@@ -57,10 +57,6 @@ title: Applicera cellstilar med Aspose.Cells – Importera DataTable med formate
 url: /sv/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicera cellstilar med Aspose.Cells – Importera DataTable med formatering
 
 Har du någonsin undrat hur du **applikerar cellstilar** när du hämtar en `DataTable` till ett Excel‑blad? Du är inte ensam. I många rapporteringsscenarier vill du att data ska se bra ut direkt – utan manuell formatering i efterhand. Den goda nyheten är att Aspose.Cells gör det enkelt att **importera med formatering** så att dina rader kan vara röda eller blå, fetstilta eller vad du än önskar.
@@ -276,8 +272,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Apply Text Shadow in Excel Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

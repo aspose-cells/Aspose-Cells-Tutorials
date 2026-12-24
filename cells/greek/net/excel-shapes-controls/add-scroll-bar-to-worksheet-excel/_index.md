@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη γραμμής κύλισης σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -147,11 +141,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Το Aspose.Cells υποστηρίζει κυρίως γλώσσες προγραμματισμού .NET, συμπεριλαμβανομένων των C# και VB.NET.
 ### Πού μπορώ να βρω βοήθεια αν αντιμετωπίσω προβλήματα;
 Μπορείτε να ζητήσετε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για οποιεσδήποτε ερωτήσεις ή ανησυχίες έχετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Cómo desactivar AutoFilter en Excel con Java – Guía completa
 url: /es/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo desactivar AutoFilter en Excel con Java – Guía completa
 
 ¿Alguna vez te has preguntado **cómo desactivar AutoFilter en Excel** cuando automatizas hojas de cálculo desde Java? Tal vez hayas importado un libro de trabajo y solo veas ese molesto botón de filtro desplegable en cada tabla, y prefieras mantener la hoja limpia para los usuarios finales. En este tutorial te mostraremos exactamente eso: eliminar el botón de filtro de una tabla de Excel mientras también te mostramos la mejor manera de **cargar un libro de Excel usando Java**. Sin rodeos, solo una solución práctica y ejecutable.
@@ -260,8 +256,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo filtrar datos de manera eficiente al cargar libros de Excel usando Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Cómo cargar archivos Excel sin gráficos usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Cómo cargar y guardar Excel como CSV usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

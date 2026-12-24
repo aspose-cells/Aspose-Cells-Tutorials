@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition de la couleur de police dans Excel
 
 ## Introduction
@@ -122,11 +116,3 @@ Absolument ! Aspose.Cells est compatible avec divers frameworks, dont .NET Core
 La documentation propose une multitude d'exemples et de guides. Vous pouvez la consulter. [ici](https://reference.aspose.com/cells/net/).
 ### Et si j'ai besoin d'aide ?  
 Si vous rencontrez des problèmes, vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

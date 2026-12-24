@@ -24,10 +24,6 @@ title: How to Load Template and Create Excel Report with SmartMarker
 url: /hi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेम्प्लेट लोड करने और SmartMarker के साथ Excel रिपोर्ट बनाने का तरीका
 
 क्या आप कभी सोचते थे **how to load template** और इसे कुछ ही C# लाइनों में एक परिष्कृत Excel रिपोर्ट में बदलना चाहते हैं? आप अकेले नहीं हैं—कई डेवलपर्स को रिपोर्टिंग को स्वचालित करने की पहली कोशिश में यही समस्या आती है। अच्छी खबर यह है कि Aspose.Cells SmartMarker के साथ आप **process excel template** फ़ाइलों को प्रोसेस कर सकते हैं, आवश्यकता पड़ने पर शीट्स को स्वचालित रूप से रीनेम कर सकते हैं, और बिना Excel खोले ही एक तैयार वर्कबुक बना सकते हैं।
@@ -245,8 +241,3 @@ class ExcelReportGenerator
 कोई सवाल है, या कोई कठिन किनारा‑केस मिला? नीचे कमेंट करें—आइए बातचीत जारी रखें। हैप्पी कोडिंग!
 
 ![SmartMarker का उपयोग करके Excel में टेम्प्लेट लोड करने का तरीका](/images/how-to-load-template-excel.png "टेम्प्लेट लोड करने का तरीका")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

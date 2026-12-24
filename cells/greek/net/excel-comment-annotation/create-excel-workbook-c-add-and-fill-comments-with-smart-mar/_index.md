@@ -25,10 +25,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# – Προ�
 url: /el/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel C# – Προσθήκη και Συμπλήρωση Σχολίων με Smart Markers
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε βιβλίο εργασίας Excel C#** και αναρωτηθήκατε πώς να ενσωματώσετε ένα σχόλιο που ενημερώνεται αυτόματα; Δεν είστε ο μόνος. Σε πολλές περιπτώσεις αναφορών θέλετε ένα σχόλιο κελιού που να λέει *«Δημιουργήθηκε από την Alice στις 2024‑07‑15»* χωρίς να κωδικοποιείτε σκληρά το όνομα ή την ημερομηνία κάθε φορά.  
@@ -245,8 +241,3 @@ A: Ανακτήστε το στοχευόμενο φύλλο (`workbook.Workshee
 Μόλις περάσαμε όλη τη διαδικασία του **create excel workbook c#**, **add comment to excel**, και **fill excel comment** χρησιμοποιώντας Smart Markers. Η λύση είναι συμπαγής, επαναχρησιμοποιήσιμη και έτοιμη για παραγωγή.  
 
 Δοκιμάστε την, προσαρμόστε τα placeholders και αφήστε τη βιβλιοθήκη να κάνει το δύσκολο μέρος. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω—καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

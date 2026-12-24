@@ -55,10 +55,6 @@ title: Hoe Excel opslaan als PPT met bewerkbare tekstvakken in C#
 url: /nl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel opslaan als PPT met bewerkbare tekstvakken in C#
 
 Als je **Excel wilt opslaan als PPT** en elke tekstvak en vorm bewerkbaar wilt houden, laat deze gids je precies zien hoe. Met Aspose.Cells voor .NET kun je **Excel naar PowerPoint converteren** in een paar regels code, waarbij de oorspronkelijke lay‑out behouden blijft zodat de resulterende presentatie in PowerPoint kan worden bewerkt zonder verlies van objecten.
@@ -211,8 +207,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

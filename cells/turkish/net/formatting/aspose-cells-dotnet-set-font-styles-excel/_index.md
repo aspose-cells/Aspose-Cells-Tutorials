@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'de Yazı Tipi Stilleri Nasıl Ayarlanır
 
 ## giriiş
@@ -173,11 +166,3 @@ Excel dosyalarınızı yükseltmeye hazır mısınız? Bugün Aspose.Cells ile d
 - **Ücretsiz Deneme**: Özellikleri sınırlama olmaksızın deneyin. [Buradan Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**:Deneme sürenizi geçici lisansla uzatın. [Şimdi Başvur](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Sorularınız ve tartışmalarınız için topluluğa katılın. [Forumu ziyaret edin](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

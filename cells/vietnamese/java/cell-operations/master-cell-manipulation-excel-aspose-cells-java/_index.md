@@ -11,12 +11,6 @@ url: /vi/java/cell-operations/master-cell-manipulation-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Cắt Ô trong Excel bằng Aspose.Cells cho Java
 
 Việc xử lý hiệu quả các bảng tính lớn là một nhiệm vụ quan trọng đối với các nhà phát triển làm việc với dữ liệu hàng ngày. Trong hướng dẫn này, bạn sẽ khám phá **cách cắt ô** nhanh chóng và đáng tin cậy bằng cách sử dụng Aspose.Cells cho Java, giúp bạn **tối ưu hóa các tệp Excel lớn** mà không cần thao tác sao chép‑dán thủ công.
@@ -155,11 +149,3 @@ A: Chắc chắn. Nó cung cấp các thao tác thread‑safe, hỗ trợ đa d�
 **Cập nhật lần cuối:** 2026-03-20  
 **Được kiểm tra với:** Aspose.Cells 25.3 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

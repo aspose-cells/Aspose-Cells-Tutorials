@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ύψους γραμμής στο Excel με το Aspose.Cells
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ fstream.Close();
 Απολύτως! Το Aspose.Cells έχει σχεδιαστεί για να χειρίζεται μια ποικιλία εφαρμογών, συμπεριλαμβανομένης της επεξεργασίας από την πλευρά του διακομιστή.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Μπορείτε να δείτε την λεπτομερή τεκμηρίωση για το Aspose.Cells [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

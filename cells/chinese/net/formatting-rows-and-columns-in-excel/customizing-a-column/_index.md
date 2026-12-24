@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义列的格式设置
 
 ## 介绍
@@ -127,11 +121,3 @@ Aspose.Cells for .NET 是一个库，允许开发人员以编程方式创建、�
 是的，Aspose.Cells for .NET 同时支持 .NET Framework 和 .NET Core。
 ### 我可以在购买之前试用 Aspose.Cells 吗？  
 是的，你可以得到 [免费试用](https://releases.aspose.com/) 或请求 [临时执照](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

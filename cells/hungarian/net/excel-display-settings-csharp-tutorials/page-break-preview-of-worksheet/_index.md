@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap oldaltörés előnézete
 
 ## Bevezetés
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Új C# fájl létrehozása
 
 Nyisd meg a Visual Studio vagy IDE környezetedet, és hozz létre egy új C# fájlt, ha még nem tetted meg. Ide fogjuk írni a megvalósítási kódot.
-
 
 Most pedig bontsuk le a kódot, amely lehetővé teszi az oldaltörés előnézetének engedélyezését Excel fájlokban lépésről lépésre.
 
@@ -135,11 +128,3 @@ Természetesen! Segítséget kérhetsz a következőn keresztül: [Aspose támog
 
 ### Alkalmazhatok oldaltörés-előnézetet több munkalapon?
 Igen, végiglépkedhet a munkafüzet munkalapjain, és ugyanazt a tulajdonságot alkalmazhatja mindegyikre külön-külön.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

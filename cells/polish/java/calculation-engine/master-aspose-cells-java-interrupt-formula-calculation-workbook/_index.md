@@ -49,12 +49,6 @@ url: /pl/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calc
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie Aspose.Cells Java: Jak przerwać obliczanie formuł w skoroszytach Excel
 
 ## Wprowadzenie
@@ -211,11 +205,3 @@ W tym samouczku nauczyłeś się, jak **interrupt excel calculation java** przy 
 - [Mistrzowska optymalizacja skoroszytu Excel z Aspose.Cells Java: wydajność i ulepszenia VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
 - [Zapisz plik Excel w Java z Aspose.Cells – Mistrzowska automatyzacja skoroszytu](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Mistrzowska obsługa operacji skoroszytu Excel z Aspose.Cells Java: kompleksowy przewodnik dla programistów](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

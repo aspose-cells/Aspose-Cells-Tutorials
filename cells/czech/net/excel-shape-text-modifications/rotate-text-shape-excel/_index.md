@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otočení textu s tvarem v Excelu
 
 ## Zavedení
@@ -116,11 +110,3 @@ Ano, tuto funkcionalitu lze použít i pro starší formáty podporované služb
 Můžete si prohlédnout komplexní [dokumentace](https://reference.aspose.com/cells/net/) pro více informací.
 ### Jak získám podporu pro Aspose.Cells?
 O podporu můžete požádat na adrese [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

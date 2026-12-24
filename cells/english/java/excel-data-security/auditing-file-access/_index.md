@@ -7,14 +7,7 @@ weight: 16
 url: /java/excel-data-security/auditing-file-access/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auditing File Access
-
 
 ## Introduction to Auditing File Access
 
@@ -135,11 +128,3 @@ You can implement filtering logic in the `FileAccessLogger` class. Add condition
 ### What other actions can I log besides opening and saving files?
 
 You can extend the `ExcelFileManager` class to log other actions such as editing, deleting, or sharing files, depending on your application's requirements.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

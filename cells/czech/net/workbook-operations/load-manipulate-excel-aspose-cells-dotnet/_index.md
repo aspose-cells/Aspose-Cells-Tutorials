@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy souborů v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -236,11 +229,3 @@ Prozkoumejte další možnosti Aspose.Cells na [dokumentace](https://reference.a
 
 1. **Jak zpracuji velké soubory aplikace Excel?**
    - Využívejte dávkové zpracování a asynchronní metody pro efektivní správu velkých datových sad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение сортировки данных Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -212,11 +205,3 @@ Aspose.Cells можно интегрировать с другими систе�
 - **Форум поддержки**: [Поддержка Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Следуя этому подробному руководству, вы сможете уверенно реализовать и оптимизировать сортировку данных Excel в своих приложениях Java с помощью Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

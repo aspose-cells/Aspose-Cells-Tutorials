@@ -20,10 +20,6 @@ title: C#でピボットテーブルをPNGにエクスポートする方法 – 
 url: /ja/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でピボットを PNG にエクスポートする方法 – 完全チュートリアル
 
 Excel シートから **ピボットをエクスポート** して鮮明な PNG ファイルにしたいと思ったことはありませんか？ あなただけではありません。開発者はレポートやダッシュボード、メール添付用にピボットテーブルの視覚的なイメージが必要になることが多いです。朗報です！ Aspose.Cells を使えば、Excel ワークブックを読み込み、最初のピボットテーブルを画像に変換し、数行の C# コードで **ピボット画像を保存** できます。
@@ -236,8 +232,3 @@ Pivot exported successfully → YOUR_DIRECTORY\pivot.png
 ---
 
 ![ピボットエクスポート例出力](assets/pivot-export-example.png "ピボットエクスポート例出力")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

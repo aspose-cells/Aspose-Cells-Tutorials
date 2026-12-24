@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : insérer et supprimer efficacement des lignes Excel
 
 ## Introduction
@@ -167,11 +160,3 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans d'autres f
 - **Licence d'achat :** Pour une utilisation commerciale, pensez à acheter une licence [ici](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire :** Commencez par un essai gratuit ou demandez une licence temporaire [ici](https://releases.aspose.com/cells/net/) et [ici](https://purchase.aspose.com/temporary-license/), respectivement.
 - **Soutien:** Pour obtenir de l'aide, visitez le forum Aspose à l'adresse [Assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

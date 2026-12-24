@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando as operações da pasta de trabalho do Excel com Aspose.Cells Java: um guia completo para desenvolvedores
 
 ## Introdução
@@ -199,11 +192,3 @@ O Aspose.Cells Java oferece versatilidade em diversos domínios. Aqui estão alg
 3. **Sistemas de Gestão de Documentos**: Implementar recursos para gerar e gerenciar documentos baseados no Excel dentro de sistemas empresariais de forma integrada.
 4. **Ferramentas educacionais**: Desenvolver aplicativos para educadores automatizarem folhas de notas ou criarem materiais de aprendizagem personalizados.
 5. **Gestão de Estoque**: Use pastas de trabalho para manter e atualizar registros de inventário dinamicamente, integrando-os com bancos de dados existentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

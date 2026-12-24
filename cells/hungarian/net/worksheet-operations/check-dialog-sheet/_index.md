@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ellenőrizze, hogy a Munkalap párbeszédlap-e
 
 ## Bevezetés
@@ -133,12 +127,3 @@ Ellenőrizze a kódban megadott fájl elérési útját, és győződjön meg ar
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Segítséget kaphatsz a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

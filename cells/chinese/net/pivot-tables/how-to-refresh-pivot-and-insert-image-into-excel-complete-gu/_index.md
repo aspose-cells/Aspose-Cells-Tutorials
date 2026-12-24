@@ -20,10 +20,6 @@ title: 如何刷新数据透视表并在 Excel 中插入图片 – 完整指南
 url: /zh/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何刷新数据透视表并将图像插入 Excel – 完整指南
 
 是否曾想过 **如何刷新数据透视表** 当源数据发生变化时，然后将最新的图表或表格图像直接放入同一工作表中？你并不是唯一有此需求的人。在许多报表流程中，数据存放在数据库中，数据透视表读取这些数据，最终的 Excel 文件需要以图片形式展示最新的数值——这样下游用户就无法意外编辑源数据。
@@ -232,8 +228,3 @@ namespace ExcelPivotImageDemo
 尽情实验吧——替换 PNG 为 JPEG、修改 DPI，或添加多张图片。核心思路不变：保持数据最新，将其捕获为图像，并嵌入到需要的位置。
 
 祝编码愉快！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

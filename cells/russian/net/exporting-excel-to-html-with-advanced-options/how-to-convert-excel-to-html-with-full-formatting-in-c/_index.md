@@ -35,10 +35,6 @@ title: Как конвертировать Excel в HTML с полным фор�
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как конвертировать Excel в HTML с полным форматированием на C#
 
 Если вам нужно **конвертировать Excel в HTML**, сохраняя стили ячеек, замороженные области и формулы без изменений, это руководство покажет полное решение. Вы узнаете, как **сохранить книгу как HTML** с помощью Aspose.Cells, надежной библиотеки для автоматизации Excel.
@@ -199,8 +195,3 @@ namespace ExcelToHtmlDemo
 - [Как экспортировать Excel в HTML – Сохранить замороженные области в C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Сохранить Excel как HTML – Полное руководство по экспорту Excel с форматированием](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Экспорт свойств книги и листов Excel в HTML с использованием Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

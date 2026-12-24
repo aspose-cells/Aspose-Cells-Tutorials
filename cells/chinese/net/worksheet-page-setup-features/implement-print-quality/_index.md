@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 实现工作表的打印质量
 
 ## 介绍
@@ -78,12 +72,3 @@ Aspose.Cells 是一个 .NET 库，旨在创建、操作和转换 Excel 文件，
 是的！如有疑问或需要支持，您可以访问 [Aspose.Cells论坛](https://forum。aspose.com/c/cells/9).
 ### 如何获得临时执照？
 您可以申请临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

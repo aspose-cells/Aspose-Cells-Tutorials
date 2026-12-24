@@ -25,10 +25,6 @@ title: Atur Area Cetak di Excel dan Ekspor ke PowerPoint – Panduan Langkah dem
 url: /id/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Area Cetak di Excel dan Ekspor ke PowerPoint – Tutorial Pemrograman Lengkap
 
 Pernahkah Anda perlu **set print area** di lembar kerja Excel dan kemudian mengubah bagian itu menjadi slide PowerPoint? Anda tidak sendirian. Dalam banyak alur pelaporan, data yang dicetak dengan rapi juga harus muncul dalam presentasi, seringkali dengan baris pertama diulang sebagai judul. Kabar baik? Dengan beberapa baris C# Anda dapat **convert excel to powerpoint**, menjaga semua kotak teks dapat diedit, dan bahkan **repeat title row** secara otomatis.
@@ -179,8 +175,3 @@ Kami telah membahas cara **set print area** di worksheet Excel, mengulang baris 
 Siap untuk langkah berikutnya? Cobalah mengotomatisasi konversi batch puluhan laporan, atau tambahkan tata letak slide khusus menggunakan PowerPoint SDK setelah ekspor. Langit adalah batasnya—bereksperimen, pecahkan masalah, dan nikmati kekuatan pembuatan dokumen secara programatik.
 
 Jika tutorial ini berguna bagi Anda, bagikan, tinggalkan komentar dengan modifikasi Anda, atau jelajahi panduan lain kami tentang **export excel to pptx** dan topik otomasi terkait. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

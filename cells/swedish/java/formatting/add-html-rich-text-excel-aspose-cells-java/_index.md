@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till HTML-rik text i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -149,12 +142,3 @@ A: Även om HTML kan formatera text, kan du överväga att använda Excels inbyg
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Omfamna kraften i Aspose.Cells för Java för att omvandla din Excel-datahantering och presentation. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

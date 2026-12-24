@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบและกรองข้อมูล Excel
 
 ## การแนะนำ
@@ -32,11 +26,3 @@ Excel เป็นเครื่องมือที่ทรงพลัง�
 เรียนรู้วิธีใช้ตัวกรองขั้นสูงใน Excel โดยใช้ C# และ Aspose.Cells พร้อมคู่มือทีละขั้นตอนเพื่อการใช้งานที่ง่ายดาย
 ### [เพิ่มพื้นที่ตรวจสอบลงในเซลล์ใน Excel](./add-validation-area-to-cells-in-excel/)
 เรียนรู้การเพิ่มพื้นที่ตรวจสอบใน Excel โดยใช้ Aspose.Cells สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอนของเรา ปรับปรุงความสมบูรณ์ของข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

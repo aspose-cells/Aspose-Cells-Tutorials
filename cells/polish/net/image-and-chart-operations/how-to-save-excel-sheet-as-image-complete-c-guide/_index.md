@@ -76,10 +76,6 @@ title: Jak zapisać arkusz Excel jako obraz – Kompletny przewodnik C#
 url: /pl/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać arkusz Excel jako obraz – Kompletny przewodnik C#
 
 Jeśli kiedykolwiek zastanawiałeś się **jak zapisać arkusz Excel jako obraz**, jesteś we właściwym miejscu. Niezależnie od tego, czy potrzebujesz szybkiego zrzutu ekranu do raportu, czy chcesz osadzić wykres na stronie internetowej, przekształcenie arkusza Excel w PNG jest zaskakująco proste przy użyciu odpowiedniej biblioteki. W tym samouczku omówimy także, jak **wyeksportować tabelę przestawną jako obraz**, jak **zapisać skoroszyt jako png**, a nawet jak **przekształcić zakres Excel w obraz** w przypadkach brzegowych.
@@ -293,8 +289,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

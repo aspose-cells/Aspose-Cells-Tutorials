@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar archivo de Excel en formato xlsb de 2007
 
 ## Introducción
@@ -75,11 +69,3 @@ El formato xls es más antiguo y se basa en la estructura de archivos binarios, 
 Puede comprar una licencia directamente desde el [Página de compra de Aspose](https://purchase.aspose.com/buy).
 ### ¿Cómo puedo buscar ayuda para problemas con Aspose.Cells?
 Si tiene algún problema o preguntas, no dude en visitar el [foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

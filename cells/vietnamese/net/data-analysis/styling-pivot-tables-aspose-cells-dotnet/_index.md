@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo và định dạng ô bảng Pivot với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -186,11 +179,3 @@ Hãy thử triển khai giải pháp này vào dự án tiếp theo của bạn 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể sử dụng Aspose.Cells cho .NET một cách hiệu quả để nâng cao khả năng trình bày và chức năng của các bảng trục. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

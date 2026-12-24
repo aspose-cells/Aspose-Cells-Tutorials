@@ -50,10 +50,6 @@ title: Menyalin Workbook di C# – Mengekspor Tabel ke Lembar Kerja Lain
 url: /id/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Workbook di C# – Ekspor Tabel ke Worksheet Lain
 
 Pernah bertanya-tanya bagaimana cara **copy workbook in C#** sambil memindahkan rentang data tertentu ke lembar baru? Anda tidak sendirian. Banyak pengembang mengalami kendala ini saat mengotomatiskan laporan, faktur, atau migrasi data. Kabar baiknya? Dengan beberapa baris kode Aspose.Cells Anda dapat menduplikasi workbook dan **export table to another worksheet** dalam satu alur kerja yang rapi.
@@ -193,7 +189,6 @@ Cobalah, sesuaikan rentangnya, dan lihat bagaimana teknik ini menyederhanakan pi
 
 ![Diagram contoh copy workbook di C#](https://example.com/images/copy-workbook-diagram.png "Contoh copy workbook di C# yang menunjukkan langkah sumber, ekspor, dan tujuan")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -201,8 +196,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Salin Worksheet dari Satu Workbook ke Workbook Lain menggunakan Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Salin Sheet dalam Workbook Menggunakan Aspose.Cells untuk .NET - Panduan Langkah-demi-Langkah](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Salin Data dalam Workbook menggunakan Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

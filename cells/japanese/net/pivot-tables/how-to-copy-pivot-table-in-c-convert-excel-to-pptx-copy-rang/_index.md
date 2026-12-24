@@ -22,10 +22,6 @@ title: C#でピボットテーブルをコピーする方法 – ExcelをPPTXに
 url: /ja/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でピボットテーブルをコピーする方法 – 完全な Excel から PPTX ガイド
 
 ワークブック間でピボットテーブルをコピーする方法は、Excel 主導のレポートを自動化する際によくある質問です。このチュートリアルでは、**Aspose.Cells for .NET** を使用した 3 つの実践シナリオを解説します：ピボットテーブル範囲のコピー、編集可能なテキストボックス付きのワークシートを PPTX ファイルにエクスポート、Smart Markers を使って JSON 配列を単一セルに埋め込む方法です。
@@ -227,8 +223,3 @@ A: はい。各ワークシートをループし、同じ `ImageOrPrintOptions` 
 
 **Q: JSON 配列にネストされたオブジェクトが含まれる場合はどうすればよいですか？**  
 A: `ArrayAsSingle = false` に設定し、ネストされたオブジェクトを反復処理するカスタムテンプレートを使用します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie Excel in Java mit Aspose.Cells in PDF: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -195,11 +188,3 @@ A5: Häufige Probleme sind falsche Dateipfade, unzureichende Berechtigungen oder
 - **Kaufen:** [Aspose-Produkte kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Testen Sie Aspose Cells kostenlos](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

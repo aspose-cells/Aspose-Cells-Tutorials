@@ -24,10 +24,6 @@ title: नया वर्कबुक बनाएं – पूर्ण स�
 url: /hi/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया वर्कबुक बनाएं – पूर्ण सटीकता के साथ Excel को TXT में निर्यात करें
 
 क्या आपको कभी C# में **create new workbook** बनाकर डेटा को साधारण‑पाठ फ़ाइल में डालने की ज़रूरत पड़ी है? शायद आप किसी लेगेसी सिस्टम से रिपोर्ट निकाल रहे हैं और नीचे की टूल केवल `.txt` फ़ीड स्वीकार करती है। अच्छी खबर? आपको संख्यात्मक सटीकता का बलिदान नहीं करना पड़ेगा, और आपको CSV स्ट्रिंग्स को हाथ से बनाना भी नहीं पड़ेगा।
@@ -201,8 +197,3 @@ txtSaveOptions.EnableCache = true; // writes data in chunks to reduce memory foo
 यदि आप साथ रहे हैं, तो अब आप बिल्कुल जानते हैं कि **create new workbook** कैसे करें, उसे भरें, और **save worksheet as txt** कैसे करें जबकि आप जिस भी दशमलव अंक को चाहते हैं उसे बरकरार रखें। यह कोड का एक छोटा टुकड़ा है, लेकिन यह एक आश्चर्यजनक रूप से सामान्य समस्या को हल करता है जब लेगेसी पाइपलाइन प्लेन‑टेक्स्ट इनपुट की मांग करती हैं।
 
 इसे आज़माएँ, विकल्पों को समायोजित करें, और डेटा को बिल्कुल उसी तरह प्रवाहित होने दें जैसा आप चाहते हैं। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

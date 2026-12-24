@@ -55,10 +55,6 @@ title: Cara menduplikasi pivot di Java menggunakan Aspose.Cells
 url: /id/java/excel-pivot-tables/how-to-duplicate-pivot-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggandakan pivot di Java menggunakan Aspose.Cells
 
 Jika Anda perlu **how to duplicate pivot** dalam aplikasi Java, panduan ini menunjukkan langkah‑langkah tepatnya. Dengan memuat workbook Excel, mendefinisikan area sel pivot, dan menyalin rentang tersebut ke workbook baru, Anda dapat memindahkan tabel pivot tanpa kehilangan definisi atau datanya.
@@ -239,8 +235,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Mengelompokkan Field Pivot dalam Workbook Excel Menggunakan Aspose.Cells untuk Java - Panduan Komprehensif](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

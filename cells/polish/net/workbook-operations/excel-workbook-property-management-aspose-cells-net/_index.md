@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania niestandardowymi właściwościami skoroszytu programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -174,11 +167,3 @@ A5: Aspose.Cells bezproblemowo obsługuje zarówno starsze (.xls), jak i nowocze
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.Cells za darmo w ramach okresu próbnego [ten link](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na pełny dostęp z [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do społeczności i poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

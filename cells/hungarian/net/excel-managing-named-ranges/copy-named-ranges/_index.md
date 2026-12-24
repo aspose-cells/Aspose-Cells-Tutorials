@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elnevezett tartományok másolása Excelben
 
 ## Bevezetés
@@ -121,11 +115,3 @@ Az Aspose.Cells különböző verziókat kínál különböző nyelvekhez, bele�
 Meglátogathatod a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért vagy kérdések feltevéséhez.
 ### Hol találom a dokumentációt?
 A [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) átfogó tájékoztatást nyújt az összes elérhető osztályról és módszerről.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

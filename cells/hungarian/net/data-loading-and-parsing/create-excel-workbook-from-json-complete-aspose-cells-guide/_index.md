@@ -25,10 +25,6 @@ title: Excel munkafüzet létrehozása JSON‑ból – Teljes Aspose.Cells útmu
 url: /hu/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása JSON-ból – Teljes Aspose.Cells útmutató
 
 Valaha szükséged volt **Excel munkafüzet** létrehozására egy JSON darabból, de nem tudtad, hol kezdjed? Nem vagy egyedül. Sok fejlesztő ugyanebben a helyzetben van, amikor JSON adatot kap, és egy rendezett táblázatra van szüksége jelentéshez vagy adatcseréhez.  
@@ -253,8 +249,3 @@ Készen állsz a következő lépésre? Próbáld ki egy beágyazott JSON objekt
 Ha kérdésed van vagy elakadsz, hagyj egy megjegyzést alább. Boldog kódolást, és élvezd a JSON szép táblázatokká alakítását! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

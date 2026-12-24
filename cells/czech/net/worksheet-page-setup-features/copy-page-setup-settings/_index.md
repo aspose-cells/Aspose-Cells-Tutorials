@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování nastavení stránky ze zdrojového do cílového listu
 
 ## Zavedení
@@ -92,11 +86,3 @@ Technickou podporu můžete získat prostřednictvím [Fórum podpory Aspose](ht
 Ano, pokud chcete otestovat všechny možnosti Aspose.Cells, můžete požádat o [dočasná licence](https://purchase.aspose.com/temporary-license/) používat knihovnu po omezenou dobu.
 ### Mohu si přizpůsobit možnosti nastavení stránky?
 Rozhodně! Aspose.Cells nabízí širokou škálu možností pro přizpůsobení nastavení stránky – včetně okrajů, záhlaví, zápatí a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение сводных таблиц Excel с помощью Aspose.Cells в Java: полное руководство по анализу данных
 
 ## Введение
@@ -188,11 +181,3 @@ A5: Посетите [Форум Aspose](https://forum.aspose.com/c/cells/9) д�
 - **Покупка**: Получите полную лицензию, чтобы разблокировать все функции на [Страница покупки Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: Протестируйте Aspose.Cells с их [Бесплатная пробная версия](https://releases.aspose.com/cells/java/).
 - **Временная лицензия**: Безопасный временный доступ для комплексного тестирования на [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

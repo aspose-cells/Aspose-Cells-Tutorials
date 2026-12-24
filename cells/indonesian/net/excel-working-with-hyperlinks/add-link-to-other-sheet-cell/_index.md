@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Tautan ke Sel Lembar Lain di Excel
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Tidak, Aspose.Cells beroperasi secara independen dari Microsoft Excel.
 Tentu saja! Anda dapat membuat beberapa hyperlink yang mengarah ke lembar yang berbeda menggunakan pendekatan yang sama.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Anda dapat menghubungi komunitas Aspose untuk mendapatkan dukungan [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

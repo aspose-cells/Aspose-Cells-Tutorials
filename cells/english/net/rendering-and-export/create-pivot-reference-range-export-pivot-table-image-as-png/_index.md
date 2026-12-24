@@ -22,10 +22,6 @@ title: Create Pivot Reference Range – Export Pivot Table Image as PNG
 url: /net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Pivot Reference Range – Export Pivot Table Image as PNG
 
 Need to **create pivot reference range** in an Excel workbook using C#? You can also **export pivot table image** and **save Excel range as png** with just a few lines of code. In my experience, turning a live pivot into a static image is a handy way to embed analytics into reports, emails, or dashboards without pulling the whole workbook along.
@@ -228,8 +224,3 @@ You’ve just learned how to **create pivot reference range**, **export pivot ta
 From here you can explore batch exporting, different image formats (SVG, JPEG), or even embedding the PNG into PDFs or Word docs. The sky’s the limit once you have the pivot captured as a static graphic.
 
 Got questions or a tricky scenario? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#로 Excel 워크북 만들기 – 조건부 서식이 포함된 단계�
 url: /ko/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 C# 만들기 – 완전 프로그래밍 튜토리얼
 
 실시간으로 **create excel workbook c#** 를 만들어야 할 때, 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 처음으로 보고서를 자동화할 때 이 장벽에 부딪힙니다. 이 가이드에서는 Aspose.Cells를 사용해 **create excel workbook c#** 하는 방법, 조건부 서식을 적용하는 방법, datatable을 excel에 import하는 방법, 그리고 최종적으로 워크북을 xlsx로 저장하는 방법을 정확히 보여드립니다.  
@@ -216,8 +212,3 @@ class SmartMarkerConditionalDemo
 ---
 
 *직접 해보고 싶으신가요? 코드를 가져가 실행하고 생성된 `SmartMarkersConditional.xlsx` 를 열어보세요. 문제가 발생하면 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

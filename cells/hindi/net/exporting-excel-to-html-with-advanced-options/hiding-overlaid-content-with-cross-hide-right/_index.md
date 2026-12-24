@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में सहेजते समय क्रॉस हाइड राइट के साथ ओवरलेड सामग्री को छिपाना
 
 ## परिचय
@@ -88,11 +82,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 आप यहां पर सहायता पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) जहाँ आप प्रश्न पूछ सकते हैं और अनुभव साझा कर सकते हैं।
 ### मैं Aspose.Cells कैसे खरीदूं?
 आप Aspose.Cells को यहाँ जाकर खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

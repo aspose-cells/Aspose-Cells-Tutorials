@@ -37,10 +37,6 @@ title: C# में EXPAND फ़ंक्शन के साथ Excel वर�
 url: /hi/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में EXPAND फ़ंक्शन के साथ Excel वर्कबुक कैसे बनाएं
 
 यदि आपको प्रोग्रामेटिक रूप से **Excel वर्कबुक** बनानी है, तो यह गाइड आपको एक पूर्ण, तुरंत चलने वाला समाधान दिखाता है। आप देखेंगे कि कैसे **कॉलम को संख्याओं से भरें**, **EXPAND** फ़ंक्शन को क्षैतिज रूप से डेटा फैलाने के लिए लागू करें, **फ़ॉर्मूला गणना को मजबूर करें**, और अंत में **वर्कबुक को XLSX के रूप में सहेजें**।  
@@ -210,8 +206,3 @@ class Program
 - [C# में Excel के साथ कॉटैन्जेंट कैसे गणना करें – वर्कबुक बनाएं, EXPAND उपयोग करें](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [C# में WRAPCOLS का उपयोग कैसे करें – Wrap फ़ंक्शन के साथ Excel वर्कबुक बनाएं](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

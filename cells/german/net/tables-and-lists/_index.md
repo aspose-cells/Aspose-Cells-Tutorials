@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen und Listen
 
 ## Einführung
@@ -66,10 +62,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET den Tabellenkopf entfernen und 
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Tabelle in Excel per C# umbenennen – einfach und Schritt für Schritt.
 ### [Mehrere Zeilen in Word löschen – Komplettanleitung zum Entfernen von Tabellenzeilen](./delete-multiple-rows-word-complete-guide-to-removing-table-r/)
 Erfahren Sie, wie Sie mit Aspose.Words für .NET mehrere Zeilen aus einer Tabelle entfernen – Schritt für Schritt erklärt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

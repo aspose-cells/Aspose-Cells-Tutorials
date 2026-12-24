@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: 차트 데이터 없이 통합 문서 로드
 
 오늘날과 같은 데이터 중심 환경에서 데이터 처리 워크플로를 간소화하려는 기업에게 Excel 통합 문서를 효율적으로 관리하는 것은 매우 중요합니다. 하지만 대용량 Excel 파일을 로드하는 것은 리소스 소모가 많고 불필요할 수 있으며, 특히 차트와 같이 통합 문서의 모든 요소가 필요하지 않은 경우에는 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 활용하여 차트 데이터를 제외하고 Excel 통합 문서를 로드하는 방법을 안내합니다. 이 기능은 성능과 효율성을 크게 향상시켜 줍니다.
@@ -165,11 +158,3 @@ workbook.Save(OutputDir + "outputLoadTemplateWithoutCharts.pdf", SaveFormat.Pdf)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 사용하여 애플리케이션의 데이터 처리 기능을 향상하는 다음 단계를 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

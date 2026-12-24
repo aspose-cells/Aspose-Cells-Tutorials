@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení oblasti tisku v Excelu
 
 ## Zavedení
@@ -123,11 +117,3 @@ Komplexní dokumentace je k dispozici na [Dokumentační stránka Aspose.Cells](
 
 ### Jak mohu získat podporu pro Aspose.Cells?
 V případě jakýchkoli dotazů nebo problémů se můžete obrátit na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

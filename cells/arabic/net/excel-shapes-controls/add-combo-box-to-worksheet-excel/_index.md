@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مربع التحرير والسرد إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -146,11 +140,3 @@ workbook.Save(dataDir + "book1.out.xls");
 لا، لا يوجد حد صارم؛ يمكنك إضافة عدد لا حصر له من المربعات المشتركة التي يتطلبها مشروعك.
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

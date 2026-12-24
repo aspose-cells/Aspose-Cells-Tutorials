@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn Hàng và Cột trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -102,11 +96,3 @@ Không, việc ẩn hàng hoặc cột chỉ làm cho chúng trở nên vô hìn
 Có, bằng cách lặp qua `Worksheets` bộ sưu tập trong sổ làm việc, bạn có thể áp dụng các hành động ẩn và hiện cho nhiều trang tính.
 ### Tôi có cần giấy phép để sử dụng Aspose.Cells cho .NET không?  
 Aspose cung cấp tùy chọn cấp phép tạm thời [đây](https://purchase.aspose.com/temporary-license/) nếu bạn muốn dùng thử. Để có giấy phép đầy đủ, hãy kiểm tra [chi tiết giá cả](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

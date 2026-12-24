@@ -11,12 +11,6 @@ url: /vi/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi kích thước nhãn trong biểu đồ Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -220,11 +214,3 @@ A: Chắc chắn. Áp dụng cùng lời gọi `setResizeShapeToFitText(true)` s
 **Cập nhật lần cuối:** 2026-03-31  
 **Kiểm tra với:** Aspose.Cells 25.3 for Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo sổ làm việc và đóng gói văn bản trong Aspose.Cells cho Java
 
 Bạn có muốn khai thác sức mạnh của Aspose.Cells for Java để tạo sổ làm việc Excel động không? Hướng dẫn này sẽ hướng dẫn bạn cách tạo sổ làm việc, cấu hình trang tính, điều chỉnh kích thước ô, thêm văn bản với ngắt dòng rõ ràng, tạo kiểu cho ô để ngắt dòng và lưu công việc của bạn—tất cả đều sử dụng Aspose.Cells. Đến cuối hướng dẫn này, bạn sẽ được trang bị để tận dụng hiệu quả các tính năng này trong các ứng dụng Java của mình.
@@ -218,11 +211,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo sổ làm vi�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được chuẩn bị tốt để triển khai các chức năng Excel mạnh mẽ bằng Aspose.Cells for Java trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

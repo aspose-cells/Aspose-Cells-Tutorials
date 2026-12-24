@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le style des lignes et des colonnes dans Excel avec Aspose.Cells .NET : un guide complet pour les développeurs
 ## Introduction
 Vous souhaitez transformer la mise en forme des lignes et des colonnes de vos fichiers Excel avec C# ? Fatigué des tâches de mise en forme manuelles et répétitives qui nuisent à votre productivité ? Ce guide complet résout ce problème en exploitant la puissance d'Aspose.Cells pour .NET. En maîtrisant cet outil, vous pouvez automatiser les opérations de style sans effort.
@@ -161,11 +154,3 @@ A5 : Utilisez les capacités de traitement de données d’Aspose, telles que l
 - **Essai gratuit**: [Essayez Aspose.Cells gratuitement](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

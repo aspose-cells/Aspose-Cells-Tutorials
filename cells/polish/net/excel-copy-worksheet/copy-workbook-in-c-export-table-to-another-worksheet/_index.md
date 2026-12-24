@@ -50,10 +50,6 @@ title: Kopiowanie skoroszytu w C# – eksport tabeli do innego arkusza
 url: /pl/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie skoroszytu w C# – Eksport tabeli do innego arkusza
 
 Zastanawiałeś się kiedyś, jak **skopiować skoroszyt w C#**, jednocześnie przenosząc określony zakres danych do nowego arkusza? Nie jesteś sam. Wielu programistów napotyka ten problem przy automatyzacji raportów, faktur czy migracji danych. Dobra wiadomość? Kilka linii kodu Aspose.Cells pozwala zarówno zduplikować skoroszyt, jak i **wyeksportować tabelę do innego arkusza** w jednym, schludnym procesie.
@@ -195,17 +191,10 @@ Wypróbuj, zmodyfikuj zakres i zobacz, jak ta technika upraszcza Twoje pipeline�
 
 ![Copy workbook in C# example diagram](https://example.com/images/copy-workbook-diagram.png "Copy workbook in C# example showing source, export, and destination steps")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

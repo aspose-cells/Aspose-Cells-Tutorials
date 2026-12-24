@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Полное руководство по созданию и форматированию рабочих книг с помощью Aspose.Cells для Java
 
 ## Введение
@@ -188,11 +181,3 @@ Aspose.Cells для Java открывает многочисленные воз�
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/) 
 
 Отправьтесь в путешествие с Aspose.Cells для Java и раскройте весь потенциал автоматизации Excel в своих приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके इंडेक्स द्वारा वर्कशीट्स हटाएँ
 
 ## परिचय
@@ -87,12 +81,3 @@ fstream.Close();
 हां, Aspose.Cells XLSX, CSV और PDF सहित कई फ़ाइल स्वरूपों को संभाल सकता है।
 ### मैं Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?  
 आप प्राप्त कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) मूल्यांकन के लिए, जो सीमित समय के लिए पूर्ण कार्यक्षमता प्रदान करता है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

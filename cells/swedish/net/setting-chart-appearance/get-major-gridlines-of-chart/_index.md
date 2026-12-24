@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta större rutnät i diagrammet
 
 ## Introduktion
@@ -173,11 +167,3 @@ Du kan hitta omfattande dokumentation på [Asposes referenssida](https://referen
 
 ### Finns det en gratis provversion av Aspose.Cells?
 Ja! Du kan prova det genom att ladda ner det från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Cómo copiar tablas dinámicas entre libros de Excel en Java
 url: /es/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar tablas dinámicas entre libros de Excel en Java
 
 Si necesitas **how to copy pivot** tablas de un archivo Excel a otro, esta guía te brinda una solución lista para ejecutar. Al final de las dos primeras frases sabrás exactamente qué llamadas a la API preservan la definición de la tabla dinámica mientras se copia el rango de datos.
@@ -259,8 +255,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: una guía completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cómo copiar múltiples columnas en Excel usando Aspose.Cells Java: una guía completa](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copiar imágenes entre hojas en Excel usando Aspose.Cells para Java: una guía completa](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

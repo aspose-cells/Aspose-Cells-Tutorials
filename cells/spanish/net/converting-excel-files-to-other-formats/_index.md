@@ -7,10 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversión de archivos de Excel a otros formatos
 
 ## Introducción
@@ -110,15 +106,10 @@ Aprenda a monitorizar el progreso de la conversión de TIFF mediante programaci�
 ### [Cómo convertir Excel a PNG con C# – guía paso a paso](./how-to-convert-excel-to-png-with-c-step-by-step-guide/)
 Aprenda a convertir archivos de Excel a imágenes PNG usando Aspose.Cells para .NET con una guía paso a paso en C#.
 
-
-
-
 ### [Cómo crear PowerPoint a partir de Excel usando Aspose.Cells](./how-to-create-powerpoint-from-excel-using-aspose-cells/)
 Aprenda a crear presentaciones PowerPoint a partir de archivos Excel usando Aspose.Cells para .NET paso a paso.
 ### [Cómo envolver celdas y convertir Excel a PowerPoint en C#](./how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
 Aprenda a envolver celdas y convertir un libro de Excel a una presentación PowerPoint usando Aspose.Cells para .NET en C#.
-
-
 
 ### [Guardar Excel como DOCX con C# – Guía completa paso a paso](./save-excel-as-docx-with-c-complete-step-by-step-guide/)
 Aprenda a guardar un libro de Excel como archivo DOCX usando C# y Aspose.Cells, con ejemplos detallados paso a paso.
@@ -167,10 +158,3 @@ Aprenda a convertir un archivo de Excel a PowerPoint y definir el área de impre
 Aprenda a guardar hojas de Excel como archivos de texto (TXT) usando Aspose.Cells con esta guía paso a paso.
 ### [Cómo guardar Excel como TXT usando Aspose.Cells en C#](./how-to-save-excel-as-txt-using-aspose-cells-in-c/)
 Aprenda a guardar hojas de Excel como archivos TXT usando Aspose.Cells para .NET con esta guía paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

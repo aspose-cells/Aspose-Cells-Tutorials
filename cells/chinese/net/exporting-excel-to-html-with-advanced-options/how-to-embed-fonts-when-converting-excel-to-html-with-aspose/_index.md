@@ -49,10 +49,6 @@ title: 使用 Aspose.Cells 将 Excel 转换为 HTML 时如何嵌入字体
 url: /zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将字体嵌入到 Excel 转 HTML 的过程（使用 Aspose.Cells）
 
 在将 Excel 工作簿转换为 HTML 时嵌入字体，对于在不同浏览器中保持原始外观至关重要。如果你需要在转换 Excel 为 HTML 时保留自定义字体，本指南将完整演示整个过程。你还将了解如何导出 Excel 为 HTML，以及为什么在 HTML 中嵌入字体对于一致渲染很重要。
@@ -228,7 +224,6 @@ class ExcelToHtmlWithEmbeddedFonts
 
 祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，每篇资源都提供完整的可运行代码示例和逐步解释，帮助你掌握更多 API 功能并在项目中探索替代实现方案。
@@ -236,8 +231,3 @@ class ExcelToHtmlWithEmbeddedFonts
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

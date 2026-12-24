@@ -62,10 +62,6 @@ url: /de/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Excel-Diagramm als Bild speichert und 3D‑Kuchendiagramme in Java erstellt
 
 ## Einführung in 3D‑Diagramme
@@ -190,13 +186,6 @@ A: Ja. Verwenden Sie `chart.toImage("chart.pdf", ImageFormat.getPdf())` oder spe
 - [aspose cells java – Excel‑Diagramm mit Anmerkungen erstellen](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Datenbeschriftungen zu Excel‑Diagramm mit Aspose.Cells Java hinzufügen](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -241,10 +230,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

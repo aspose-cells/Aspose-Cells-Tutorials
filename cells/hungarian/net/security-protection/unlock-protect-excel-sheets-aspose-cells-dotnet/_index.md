@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok feloldása és védelme az Aspose.Cells segítségével C#-ban: Teljes körű útmutató
 
 ## Bevezetés
@@ -200,11 +193,3 @@ Következő lépésként fedezze fel az Aspose.Cells fejlettebb funkcióit, vagy
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaajánlat](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Cara menyegarkan workbook Excel di Java menggunakan Aspose.Cells
 url: /id/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyegarkan workbook Excel di Java menggunakan Aspose.Cells
 
 Jika Anda perlu **cara menyegarkan file Excel** secara programatis, panduan ini menunjukkan cara melakukannya menggunakan Java dan Aspose.Cells. Pada akhir tutorial Anda akan tahu cara memuat workbook Excel, memicu perhitungan ulang seluruh formula, dan menyimpan hasil yang telah disegarkan—semua dalam beberapa langkah singkat.
@@ -222,8 +218,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Membuka File Excel Menggunakan Aspose.Cells untuk Java&#58; Panduan Lengkap](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Cara Memuat File Excel Tanpa Grafik Menggunakan Aspose.Cells untuk Java&#58; Panduan Komprehensif](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Cara Menyimpan Workbook Excel di Java Menggunakan Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

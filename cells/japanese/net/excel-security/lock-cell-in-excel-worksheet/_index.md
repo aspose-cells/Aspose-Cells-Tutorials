@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークシートのセルをロックする
 
 ## 導入
@@ -121,11 +115,3 @@ Aspose.Cells for .NET を使用して Excel ワークシートのセルをロッ
 
 ### Aspose.Cells は無料で使用できますか?
 Aspose.Cellsは無料トライアルを提供しています。ただし、継続してご利用いただくにはライセンスをご購入いただく必要があります。 [Aspose 購入ページ](https://purchase.aspose.com/buy) 詳細についてはこちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

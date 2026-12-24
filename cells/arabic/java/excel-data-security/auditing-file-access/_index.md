@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تدقيق الوصول إلى الملفات
-
 
 ## مقدمة حول تدقيق الوصول إلى الملفات
 
@@ -135,11 +128,3 @@ public class Main {
 ### ما هي الإجراءات الأخرى التي يمكنني تسجيلها بالإضافة إلى فتح الملفات وحفظها؟
 
 يمكنك تمديد `ExcelFileManager` فئة لتسجيل إجراءات أخرى مثل تحرير الملفات أو حذفها أو مشاركتها، اعتمادًا على متطلبات تطبيقك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

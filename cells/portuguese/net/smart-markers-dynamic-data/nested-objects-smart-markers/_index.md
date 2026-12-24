@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipule objetos aninhados com marcadores inteligentes Aspose.Cells
 
 ## Introdução
@@ -103,11 +97,3 @@ Você pode tentar um [teste gratuito aqui](https://releases.aspose.com/) antes d
 Sinta-se à vontade para acessar o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para quaisquer dúvidas.
 ### Posso lidar com estruturas de dados aninhadas complexas?  
 Com certeza! O Aspose.Cells foi projetado para lidar com objetos aninhados complexos de forma eficiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

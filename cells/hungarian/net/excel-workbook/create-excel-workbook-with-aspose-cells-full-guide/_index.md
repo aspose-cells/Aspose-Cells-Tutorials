@@ -32,10 +32,6 @@ title: Excel munkafüzet létrehozása az Aspose.Cells segítségével – Telje
 url: /hu/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása – Teljes Aspose.Cells útmutató
 
 Próbált már **create excel workbook** programozottan, és elakadt, amikor a kimenet egyszerűnek tűnt, vagy a PDF elveszítette a betűtípusokat? Ön nem egyedül van. Sok valós projektben – gondoljunk havi értékesítési jelentésekre vagy automatizált pénzügyi műszerfalakra – szükség van egy kifinomult táblázatra **és** egy olyan PDF-re, amely tiszteletben tartja a vállalati arculatot.
@@ -237,8 +233,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

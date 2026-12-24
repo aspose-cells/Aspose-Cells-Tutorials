@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแผ่นงาน Excel เป็นภาพ TIFF โดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 การแปลงเวิร์กชีต Excel เป็นรูปภาพถือเป็นสิ่งสำคัญสำหรับการแชร์ข้อมูลระหว่างแพลตฟอร์มต่างๆ ในขณะที่ยังคงรักษาความสม่ำเสมอของการจัดรูปแบบ บทช่วยสอนนี้จะสาธิตวิธีการใช้ Aspose.Cells สำหรับ .NET เพื่อแปลงเวิร์กชีต Excel เป็นรูปภาพ TIFF คุณภาพสูง
@@ -147,11 +140,3 @@ sr.ToImage(pageIndex, RunExamples.Get_OutputDirectory() + @"outputWorksheetToAnI
 - [เวอร์ชันทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Vytvořte PowerPoint z Excelu – průvodce krok za krokem
 url: /cs/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PowerPointu z Excelu – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **vytvořit PowerPoint z Excelu**, ale nebyli jste si jisti, kterou API zavolat? Nejste v tom sami. Mnoho vývojářů narazí na problém, když chtějí převést tabulky na prezentace bez ručního kopírování a vkládání.  
@@ -187,8 +183,3 @@ Od semene můžete dále zkoumat:
 - Integraci kódu do ASP.NET Core API, aby uživatelé mohli nahrát Excel soubor a okamžitě získat PPTX.
 
 Vyzkoušejte to, upravte velikost snímku, přidejte vlastní titul — je spousta prostoru, jak výstup udělat opravdu svým. Máte otázky nebo narazíte na problém? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

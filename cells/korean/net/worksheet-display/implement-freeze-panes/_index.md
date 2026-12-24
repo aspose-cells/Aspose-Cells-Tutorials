@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 고정 창 구현
 
 ## 소개
@@ -102,11 +96,3 @@ Aspose.Cells는 예외를 발생시키므로 값이 워크시트의 범위 내�
 네, Aspose.Cells에서 지원하는 대부분의 Excel 형식(예: XLS, XLSX)에서는 고정 창이 보존됩니다.
 ### 유리창의 얼린 부분을 다시 녹일 수 있나요?
 동결된 유리창을 제거하려면 전화하세요. `UnfreezePanes()` 워크시트에.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

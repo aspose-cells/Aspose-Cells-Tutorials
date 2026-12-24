@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása Java-ban az Aspose.Cells használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -225,11 +218,3 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java)
 - [Aspose.Cells Java GitHub adattárhoz](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

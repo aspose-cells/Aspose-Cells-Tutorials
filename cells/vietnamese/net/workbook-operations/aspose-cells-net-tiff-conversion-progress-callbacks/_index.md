@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa chuyển đổi Excel sang TIFF với Aspose.Cells .NET và Progress Callbacks
 ## Giới thiệu
 Bạn có muốn chuyển đổi hiệu quả các tệp Excel thành hình ảnh TIFF chất lượng cao trong khi theo dõi tiến trình chuyển đổi không? Hướng dẫn này hoàn hảo cho bạn! Trong thế giới dữ liệu ngày nay, việc quản lý chuyển đổi tài liệu có thể là một thách thức. Tuy nhiên, với các công cụ và kỹ thuật phù hợp, nó trở nên liền mạch và hiệu quả.
@@ -136,11 +129,3 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Hãy 
 - **Tải về**: Nhận phiên bản mới nhất từ [Phát hành](https://releases.aspose.com/cells/net/)
 - **Mua**: Tìm hiểu về các tùy chọn mua hàng [đây](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí & Giấy phép**: Hãy dùng thử Aspose.Cells với bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời tại [Mua Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

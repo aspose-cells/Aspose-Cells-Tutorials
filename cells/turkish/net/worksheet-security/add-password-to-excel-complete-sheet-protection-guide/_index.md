@@ -24,10 +24,6 @@ title: Excel'e Şifre Ekle – Tam Sayfa Koruma Kılavuzu
 url: /tr/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel’e Şifre Ekle – Tam Sayfa Koruma Kılavuzu
 
 Hiç **Excel’e şifre ekle**mek istediğinizde saçlarınızı yolmak zorunda kaldınız mı? Tek başınıza değilsiniz—birçok geliştirici, elektronik tablolardaki hassas verileri kilitlemek zorunda kaldığında bir engelle karşılaşıyor. İyi haber? Birkaç satır C# ve Aspose.Cells ile sayfa korumasını etkinleştirebilir, ihtiyacınız olan tam Excel sayfa koruma seçeneklerini seçebilir ve daha sorunsuz bir kullanıcı deneyimi için seçili kilitsiz hücrelere izin verebilirsiniz.
@@ -214,8 +210,3 @@ Denemeler yapın—belki tüm raporlama paketini, belki sadece tek bir gizli say
 ---
 
 *Kodlamanız keyifli olsun! Bu kılavuz Excel’e şifre eklemenize yardımcı olduysa, yorumlarda bize bildirin ya da kendi düzenlemelerinizi paylaşın. Birlikte ne kadar çok şey öğrenirsek, elektronik tablolarımız o kadar güvenli olur.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

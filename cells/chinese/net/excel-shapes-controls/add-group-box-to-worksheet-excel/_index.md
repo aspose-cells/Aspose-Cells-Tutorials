@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将组框添加到工作表
 
 ## 介绍
@@ -151,11 +145,3 @@ Aspose.Cells 是一个用于管理 Excel 文件的 .NET 库，支持以编程方
 是的！您可以访问以下网址免费试用 [Aspose 免费试用](https://releases。aspose.com/).
 ### 在哪里可以找到有关 Aspose.Cells 的更多资源或支持？
 这 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 是寻求帮助和与社区分享知识的绝佳场所。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

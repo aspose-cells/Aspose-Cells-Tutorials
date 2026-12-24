@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET'te Aspose.Cells Geri Aramalarıyla Excel Uyarı İşleme
 
 ## giriiş
@@ -179,12 +172,3 @@ Uygulamanızı geliştirmeye hazır mısınız? Aspose.Cells belgelerine daha de
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'i kullanarak, etkili uyarı yönetimiyle Excel dosya işleme yeteneklerinizi önemli ölçüde iyileştirebilirsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

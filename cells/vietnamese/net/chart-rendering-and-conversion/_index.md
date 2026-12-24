@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ kết xuất và chuyển đổi
 
 ## Giới thiệu
@@ -53,11 +47,3 @@ Hướng dẫn chi tiết cách xuất biểu đồ Excel sang PowerPoint bằng
 Học cách nhúng biểu đồ Excel vào tài liệu Word bằng Aspose.Cells cho .NET qua các bước chi tiết và ví dụ thực tế.
 ### [Xuất biểu đồ Excel sang PowerPoint bằng C#](./how-to-export-excel-charts-to-powerpoint-using-c/)
 Hướng dẫn chi tiết cách xuất biểu đồ Excel sang PowerPoint bằng C# sử dụng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

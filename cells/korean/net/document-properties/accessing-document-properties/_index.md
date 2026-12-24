@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 문서 속성에 액세스하기
 
 ## 소개
@@ -78,11 +72,3 @@ Aspose.Cells for .NET은 .NET 애플리케이션에서 Excel 파일을 만들고
 예, 포럼 및 문서를 포함한 광범위한 지원 리소스에 액세스할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 받을 수 있나요?
 제품 평가를 위한 임시 라이센스를 신청하려면 여기를 방문하세요. [이 링크](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

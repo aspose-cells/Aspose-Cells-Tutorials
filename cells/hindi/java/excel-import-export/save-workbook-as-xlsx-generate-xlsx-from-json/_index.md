@@ -66,10 +66,6 @@ title: वर्कबुक को XLSX के रूप में सहेज
 url: /hi/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक को XLSX के रूप में सहेजें – JSON से XLSX जेनरेट करें
 
 क्या आपको कभी **save workbook as xlsx** करने की ज़रूरत पड़ी है लेकिन आपके पास केवल JSON डेटा ही उपलब्ध था? आप अकेले नहीं हैं जो इस समस्या का सामना कर रहे हैं। चाहे आप API प्रतिक्रियाएँ ले रहे हों, कॉन्फ़िग फ़ाइल पढ़ रहे हों, या सिर्फ डेटा‑ड्रिवेन Excel रिपोर्ट के साथ प्रयोग कर रहे हों, JSON को एक साफ़ स्प्रेडशीट में बदलना अक्सर माँगा जाता है।
@@ -244,8 +240,3 @@ A: `SmartMarkerProcessor.setCustomFieldNames` मेथड का उपयो�
 - [Aspose.Cells for .NET का उपयोग करके XLSX फ़ाइलें कैसे सहेजें: चरण‑दर‑चरण गाइड](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [Aspose.Cells का उपयोग करके जावा में Excel वर्कबुक कैसे सहेजें](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में कैसे बनाएं और सहेजें](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

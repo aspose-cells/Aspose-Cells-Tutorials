@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abaikan Kesalahan dalam Rendering Excel ke PDF dengan Aspose.Cells
 
 ## Bevezetés
@@ -84,11 +78,3 @@ Anda bisa mendapatkan lisensi sementara [itt](https://purchase.aspose.com/tempor
 Jika terjadi perilaku yang tidak diharapkan, konsultasikan dengan [Aspose támogatási fórumok](https://forum.aspose.com/c/cells/9) untuk panduan atau bantuan.
 ### Apakah ada versi uji coba gratis Aspose.Cells yang tersedia?
 Ya! Anda dapat mencoba Aspose.Cells secara gratis dengan mengunduhnya [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

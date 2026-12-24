@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξάγετε γραμμές δεδομένων Excel ως εικόνες χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -211,11 +204,3 @@ workbook.save(outDir + "/databar.xlsx", SaveFormat.XLSX);
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/java/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Υποστήριξη Κοινότητας](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

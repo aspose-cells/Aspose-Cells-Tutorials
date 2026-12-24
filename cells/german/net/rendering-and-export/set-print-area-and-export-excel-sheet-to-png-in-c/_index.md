@@ -36,10 +36,6 @@ title: Druckbereich festlegen und Excel‑Blatt als PNG exportieren in C#
 url: /de/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Druckbereich festlegen und Excel‑Blatt nach PNG exportieren in C#
 
 Wenn Sie **den Druckbereich festlegen** müssen, bevor Sie ein Excel‑Blatt nach PNG exportieren, zeigt Ihnen diese Anleitung, wie das geht. Sie sehen ein vollständiges C#‑Beispiel, das die Bildexportoptionen konfiguriert, den Druckbereich des Arbeitsblatts anpasst und das Ergebnis als Bild speichert.
@@ -202,8 +198,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in dieser An
 - [Wie man Excel nach PNG exportiert – vollständige Schritt‑für‑Schritt‑Anleitung](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [Wie man einen Excel‑Bereich als Bild mit C# und Aspose.Cells exportiert](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [Excel‑Blatt nach PNG – Pivot‑Tabelle als PNG in C# exportieren](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

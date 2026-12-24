@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中格式化选定字符
 
 ## 介绍
@@ -96,11 +90,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，它允许您创建、操作和�
 您可以查看 [文档](https://reference.aspose.com/cells/net/) 以获得更深入的示例和教程。
 ### 如何获得 Aspose.Cells 的临时许可证？
 您可以通过此获取临时许可证 [临时许可证链接](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

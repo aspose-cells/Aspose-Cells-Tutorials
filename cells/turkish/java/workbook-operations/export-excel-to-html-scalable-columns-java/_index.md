@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel'i Ölçeklenebilir Sütunlarla HTML'ye Nasıl Aktarabilirsiniz
 
 ## giriiş
@@ -209,11 +202,3 @@ Daha fazla araştırma ve belge için şu adresi ziyaret edin: [Java için Aspos
 - **Destek**: https://forum.aspose.com/c/hücreler/9
 
 Aspose.Cells for Java ile Excel dosya düzenlemelerinde ustalaşma yolculuğunuza başlayın ve veri sunumunuzu bugün geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

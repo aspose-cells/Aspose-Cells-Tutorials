@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ширина панели вкладок управления электронной таблицей
 
 ## Введение
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Поддерживает ли Aspose.Cells другие параметры настройки вкладок?
 Да, вы также можете управлять цветом вкладки, видимостью и другими параметрами отображения с помощью Aspose.Cells для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

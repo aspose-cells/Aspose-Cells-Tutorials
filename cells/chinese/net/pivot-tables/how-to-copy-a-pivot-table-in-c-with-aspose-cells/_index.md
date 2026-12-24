@@ -33,10 +33,6 @@ title: 如何在 C# 中使用 Aspose.Cells 复制数据透视表
 url: /zh/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Cells 复制数据透视表
 
 如果您需要 **复制数据透视表** 从一个工作表到另一个工作表，学习 **如何在 C# 中复制数据透视表** 使用 Aspose.Cells 可以为您节省大量手动操作的时间。该方法还能 **复制带格式的行**、保持数据透视缓存完整，甚至在需要独立文件时 **将数据透视表导出到新工作簿**。
@@ -250,8 +246,3 @@ namespace PivotTableCopyDemo
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

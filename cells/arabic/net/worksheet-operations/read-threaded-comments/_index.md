@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة التعليقات المترابطة في ورقة العمل
 
 ## مقدمة
@@ -92,12 +86,3 @@ Aspose.Cells هي مكتبة قوية لإنشاء مستندات Excel ومعا
 بالتأكيد! يمكنك طرح الأسئلة والحصول على المساعدة في [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني شراء Aspose.Cells؟
 إذا قررت شراء Aspose.Cells، يمكنك القيام بذلك [هنا](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

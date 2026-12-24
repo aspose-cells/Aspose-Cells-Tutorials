@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Dinamik Açılır Listeler
-
 
 ## Excel'de Dinamik Açılır Listelere Giriş
 
@@ -113,11 +106,3 @@ Evet, kullanıcıların dinamik açılır listelerle etkileşime girmesine izin 
 ### Açılır listedeki öğe sayısında herhangi bir sınırlama var mı?
 
 Açılır listedeki öğelerin sayısı Excel'in maksimum çalışma sayfası boyutuyla sınırlıdır. Ancak, kullanıcı deneyimini geliştirmek için listeyi öz ve bağlamla alakalı tutmak iyi bir uygulamadır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

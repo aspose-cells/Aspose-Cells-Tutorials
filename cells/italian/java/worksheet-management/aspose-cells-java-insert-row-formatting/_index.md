@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Inserisci riga con formattazione utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -158,11 +151,3 @@ In questo tutorial, abbiamo esplorato come inserire una riga con formattazione i
 - **Supporto**: [Forum di Aspose](https://forum.aspose.com/c/cells/9)
 
 Pronti a implementare questa soluzione nella vostra applicazione Java? Provatela e scoprite come Aspose.Cells può semplificare la manipolazione dei file Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

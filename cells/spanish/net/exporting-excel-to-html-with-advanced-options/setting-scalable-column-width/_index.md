@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración programática del ancho de columna escalable en Excel
 
 ## Introducción
@@ -103,11 +97,3 @@ Puede comprar una licencia directamente de Aspose en su [página de compra](http
 Además de HTML, ¡puedes convertir archivos de Excel a formatos como XLSX, CSV, PDF y más!
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede obtener ayuda visitando Aspose [foro](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

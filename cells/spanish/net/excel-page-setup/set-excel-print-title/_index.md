@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer título de impresión de Excel
 
 ## Introducción
@@ -141,11 +135,3 @@ Admite una variedad de formatos, incluidos XLS, XLSX, CSV y más.
 
 ### ¿Dónde puedo encontrar más información?
 Puedes explorar la documentación [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

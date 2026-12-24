@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد ما إذا كان حجم ورقة العمل تلقائيًا
 
 ## مقدمة
@@ -119,11 +113,3 @@ Aspose.Cells عبارة عن مكتبة .NET مصممة لإدارة ملفات 
 
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟
 يمكنك العثور على وثائق ودروس تعليمية شاملة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

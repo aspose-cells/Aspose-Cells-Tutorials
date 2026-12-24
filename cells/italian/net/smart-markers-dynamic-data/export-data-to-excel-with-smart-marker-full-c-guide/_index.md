@@ -56,10 +56,6 @@ title: Esporta dati in Excel con Smart Marker – Guida completa C#
 url: /it/net/smart-markers-dynamic-data/export-data-to-excel-with-smart-marker-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta dati in Excel con Smart Marker – Guida completa in C#
 
 Ti sei mai chiesto come **esportare dati in Excel** senza lottare con COM interop o loop infiniti? Non sei il solo. In molte applicazioni aziendali il punto dolente più grande è trasformare una collezione di oggetti in un foglio di calcolo rifinito—pensate a fatture, elenchi di inventario o dashboard di vendite.  
@@ -209,8 +205,3 @@ Buon coding, e che i tuoi fogli di calcolo siano sempre privi di errori!
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step-by-Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Retrieve Data from Excel Cells Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

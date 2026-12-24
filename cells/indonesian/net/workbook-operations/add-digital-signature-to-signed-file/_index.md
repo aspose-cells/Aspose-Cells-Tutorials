@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitális aláírás hozzáadása aláírt Excel fájlhoz
 
 ## Bevezetés
@@ -111,12 +105,3 @@ Természetesen! Létrehozhatsz önaláírt tanúsítványt fejlesztési és tesz
 Ha egy még alá nem írt dokumentumhoz próbál digitális aláírást hozzáadni, az problémamentesen fog működni, de az eredeti aláírás nem lesz jelen.
 ### Hol találok több információt az Aspose.Cells-ről?
 Ellenőrizheti a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

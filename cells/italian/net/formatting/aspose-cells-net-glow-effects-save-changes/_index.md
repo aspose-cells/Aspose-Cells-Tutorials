@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare gli effetti bagliore di Excel con Aspose.Cells .NET: guida passo passo
 
 ## Introduzione
@@ -175,12 +168,3 @@ Per ulteriori approfondimenti, ti consigliamo di leggere più a fondo la vasta d
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida, sarai pronto a migliorare i tuoi file Excel utilizzando Aspose.Cells per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

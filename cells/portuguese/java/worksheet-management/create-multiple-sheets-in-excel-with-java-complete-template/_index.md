@@ -32,10 +32,6 @@ title: Crie várias planilhas no Excel com Java – Guia completo baseado em mod
 url: /pt/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Várias Planilhas no Excel com Java – Guia Completo Baseado em Modelo
 
 Já precisou **criar várias planilhas** em uma pasta de trabalho do Excel a partir de uma aplicação Java, mas não sabia por onde começar? Você não está sozinho. Seja construindo um mecanismo de relatórios, uma utilidade de exportação de dados, ou apenas tentando automatizar uma tarefa tediosa de planilha, dominar como *exportar dados para planilhas* pode economizar horas de trabalho manual.
@@ -280,8 +276,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Criar e Acessar Planilhas Excel, Adicionar Marcadores PDF Usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Exportar Planilhas Excel para Imagens Usando Aspose.Cells para Java - Um Guia Abrangente](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

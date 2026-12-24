@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen und Zugreifen auf Textfelder in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -193,11 +186,3 @@ Experimentieren Sie, indem Sie diese Techniken in Ihre Projekte integrieren, ode
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um mit Aspose.Cells für .NET Textfelder in Ihren Excel-Arbeitsmappen hinzuzufügen und zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

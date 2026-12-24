@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zapisywać pliki Excela w różnych formatach za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -174,11 +167,3 @@ Gotowy, aby zacząć zapisywać swoje skoroszyty w różnych formatach? Wypróbu
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells Java i zmień sposób zarządzania plikami Excela w różnych formatach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

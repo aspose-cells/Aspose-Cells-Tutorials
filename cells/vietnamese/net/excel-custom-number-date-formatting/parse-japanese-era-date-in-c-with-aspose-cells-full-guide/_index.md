@@ -61,10 +61,6 @@ title: Phân tích ngày theo niên hiệu Nhật Bản trong C# với Aspose.Ce
 url: /vi/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích ngày theo thời đại Nhật Bản trong C# với Aspose.Cells – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **parse japanese era date** chuỗi trực tiếp từ một bảng Excel chưa? Có thể bạn đang lấy dữ liệu từ một hệ thống cũ vẫn sử dụng “令和3年5月12日” và bạn muốn một `DateTime` sạch sẽ để chạy báo cáo. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ hoàn chỉnh, sẵn sàng chạy, chuyển những chuỗi theo thời đại đó thành các ngày C# đúng chuẩn—không cần đoán mò.
@@ -274,8 +270,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách triển khai xác thực ngày trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Thay đổi hệ thống ngày Excel sang 1904 bằng Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Chuyển đổi Excel sang PDF hiệu quả với định dạng ngày tùy chỉnh bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

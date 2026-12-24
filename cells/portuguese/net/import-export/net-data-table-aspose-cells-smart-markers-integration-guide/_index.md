@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrar .NET DataTable com marcadores inteligentes Aspose.Cells: guia passo a passo
 
 ## Introdução
@@ -176,12 +169,3 @@ Para uma exploração mais aprofundada, considere experimentar modelos mais comp
 - **Download**: [Lançamentos do Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licença de compra**: [Compre Aspose.Cells](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Obtenha um teste gratuito](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

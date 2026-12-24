@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pangkas Spasi Berlebihan dari HTML dengan Aspose.Cells untuk .NET
 
 ## Cara Membersihkan Impor Data HTML ke Excel Menggunakan Aspose.Cells untuk .NET
@@ -173,12 +166,3 @@ A: Tentu saja! Aspose.Cells mendukung berbagai format termasuk CSV, PDF, dan ban
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan sumber daya ini, Anda diperlengkapi dengan baik untuk menguasai impor dan manipulasi data menggunakan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

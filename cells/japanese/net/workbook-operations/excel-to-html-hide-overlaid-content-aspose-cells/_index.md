@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel ファイルを HTML に変換する方法: オーバーレイされたコンテンツを非表示にする
 
 今日のデータドリブンな世界では、複雑なExcelファイルをHTMLなどのWeb対応フォーマットに変換することが不可欠です。このチュートリアルでは、Aspose.Cells for .NETを使用してExcelファイルを読み込み、HTMLとして保存する方法に焦点を当て、特定の要素を非表示にすることでオーバーレイされたコンテンツを管理する方法を学びます。 `HtmlSaveOptions` この機能を実現することで、変換されたファイルは見た目も美しく、機能的になります。
@@ -140,11 +133,3 @@ A: 購入時に提供された手順に従って、プロジェクト環境内�
 - **無料トライアル:** [Aspose Cells 無料トライアル](https://releases.aspose.com/cells/net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

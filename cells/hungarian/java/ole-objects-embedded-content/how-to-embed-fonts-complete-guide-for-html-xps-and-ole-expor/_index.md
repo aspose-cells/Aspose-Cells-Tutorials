@@ -25,10 +25,6 @@ title: Betűtípusok beágyazása – Teljes útmutató HTML, XPS és OLE export
 url: /hu/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kell betűtípusokat beágyazni – Teljes útmutató HTML, XPS és OLE exporthoz
 
 Gondolkodtál már azon, **hogyan kell betűtípusokat beágyazni**, amikor egy Excel munkafüzetet weboldallá vagy nyomtatható dokumentummá alakítasz? Nem vagy egyedül. Sok fejlesztő szembesül azzal a problémával, hogy a kimenet a saját gépén rendben néz ki, de másik gépen hibás, mert a szükséges betűtípusok hiányoznak.  
@@ -228,8 +224,3 @@ Egy új munkafüzet (`smartMarkerResult.xlsx`), ahol a sablonhelyettesítők a v
 1. Nyisd meg az `embeddedFonts.html` fájlt Chrome‑ban vagy Firefox‑ban. A táblázatnak a beágyazott betűtípussal (pl. Arial) kell megjelenni, még akkor is, ha az a gépen nincs telepítve.  
 2. Nyisd meg a `withVariations.xps` fájlt a Windows XPS Viewer‑ben. Az emoji‑k, például 👍, helyesen kell, hogy megjelenjenek.  
 3. Nyisd meg az `oleEditable.pptx` fájlt PowerPoint‑ban. Dupla‑kattints az OLE alakzatra;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Java 中的 Aspose.Cells 打开并检索 XLSX 文件中的文件名
 ## 介绍
 在 Java 应用程序中处理 Microsoft Excel 文件可能颇具挑战性，尤其是在处理像 XLSX 这样复杂的格式时。本教程将介绍强大的 Java Aspose.Cells 库，指导您如何打开 Excel 2007 (XLSX) 文件并获取其文件名。
@@ -133,11 +126,3 @@ String fileName = workbook4.getFileName();
 - [免费试用版](https://releases.aspose.com/cells/java/)
 - [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Tạo Sổ làm việc Excel trong Java – Hướng dẫn chi tiết t�
 url: /vi/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel trong Java – Hướng Dẫn Chi Tiết Từng Bước
 
 Bạn đã bao giờ cần **tạo workbook Excel** từ đầu trong Java nhưng không biết bắt đầu từ đâu? Bạn không cô đơn. Nhiều lập trình viên gặp khó khăn khi yêu cầu đầu tiên là “xuất giá trị ô” sau khi áp dụng công thức phức tạp. Trong tutorial này, chúng ta sẽ đi qua một ví dụ thực tế cho thấy cách **đặt công thức Excel**, chuyển **mảng thành phạm vi Excel**, và cuối cùng **xuất giá trị ô** bằng hàm mạnh mẽ `WRAPROWS`.
@@ -230,8 +226,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

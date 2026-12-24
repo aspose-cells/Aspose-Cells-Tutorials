@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok hatékony betöltése az Aspose.Cells használatával .NET-ben
 
 Az Excel fájlok hatalmasak lehetnek, és a betöltési időt lassító adattípusok és formázási beállítások széles skáláját tartalmazhatják. **Aspose.Cells .NET-hez**, ezt úgy küszöbölheti ki, hogy szelektíven csak a fájl szükséges részeit tölti be, például bizonyos munkalapokat vagy cellaadatokat. Ez az oktatóanyag bemutatja, hogyan használhatja a LoadFilter beállításait az Excel-fájlok .NET-alkalmazásokban történő kezelésének optimalizálásához.
@@ -153,11 +146,3 @@ Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-
 - **Licenc vásárlása**: Fedezze fel a vásárlási lehetőségeket a következő helyen: [Aspose Vásárlási oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Próbálja ki az Aspose.Cells funkcióit az ingyenes próbaverzióval a következő címen: [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tüm Excel Aralığı için Adres, Hücre Sayısı ve Ofseti Alın
 
 ## giriiş
@@ -130,11 +124,3 @@ Evet, EPPlus ve ClosedXML gibi alternatif kütüphaneler var, ancak Aspose.Cells
 Kontrol edebilirsiniz [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve API referansları için.
 ### Aspose.Cells için nasıl destek alabilirim?  
 Destek ve sorularınız için şu adresi ziyaret edin: [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve destek ekibinden yardım alabileceğiniz yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

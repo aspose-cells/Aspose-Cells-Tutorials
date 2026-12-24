@@ -30,10 +30,6 @@ title: Создание шаблона рабочей книги с Aspose.Cells
 url: /ru/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание шаблона рабочей книги с Aspose.Cells – Полное руководство
 
 Вы когда‑нибудь задумывались, как **create workbook template**, который может волшебным образом расширяться для каждого отдела, региона или продуктовой линии? Вы не одиноки. Во многих сценариях отчётности вам нужен один файл Excel, который повторяет лист для каждой строки данных — подумайте о ежемесячных листах продаж или штатных расписаниях.  
@@ -240,8 +236,3 @@ Department: Finance    Employees: 12
 - [Как загрузить книгу Excel без определённых имён, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Как загрузить книгу Excel и установить размеры печати, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Создание книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Как создать дублирующие листы деталей в
 url: /ru/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать дублирующие листы деталей в Aspose.Cells для Java
 
 Если вам нужно **создать дублирующие листы деталей** в рабочей книге Excel, Aspose.Cells for Java делает это простым. В этом руководстве показано, как разрешить дублирование имён листов при генерации листов деталей с помощью SmartMarkerProcessor, чтобы вы могли получить рабочую книгу, содержащую несколько листов с одинаковым именем.
@@ -210,8 +206,3 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 - [Создание и доступ к листам Excel, добавление PDF‑закладок с помощью Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Создание доступа к листам Excel, добавление PDF‑закладок Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Создание доступа к листам Excel, добавление PDF‑закладок Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

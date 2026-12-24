@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het onder de knie krijgen van het maken van mappen en het opmaken van vormen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -222,11 +215,3 @@ In deze tutorial hebben we onderzocht hoe Java effectief kan worden geïntegreer
 
 3. **Kan ik de stijl van het streepje aanpassen buiten de vooraf gedefinieerde opties in Aspose.Cells?**
    - Er zijn standaardstijlen zoals effen of gestreept, maar voor aanpassingen is mogelijk aanvullende logica nodig buiten de ingebouwde methoden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

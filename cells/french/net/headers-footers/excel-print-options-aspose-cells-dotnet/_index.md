@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrise des options d'impression Excel avec Aspose.Cells .NET : un guide complet
 
 ## Introduction
@@ -215,11 +208,3 @@ R : Oui, accédez simplement à la feuille de calcul souhaitée et appliquez les
 
 **Q : Comment gérer des fichiers Excel volumineux avec Aspose.Cells ?**
 A : Décomposez les tâches de traitement ou augmentez les ressources système pour gérer efficacement les fichiers plus volumineux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

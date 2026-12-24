@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Keamanan & Perlindungan Excel di Aspose.Cells untuk .NET
 
 Mengamankan data spreadsheet yang sensitif merupakan persyaratan penting bagi banyak aplikasi bisnis. Aspose.Cells untuk .NET menyediakan kemampuan yang tangguh untuk menerapkan berbagai langkah keamanan yang melindungi dokumen Excel dari akses dan modifikasi yang tidak sah. Tutorial ini menunjukkan cara menerapkan solusi keamanan komprehensif secara terprogram yang melindungi konten spreadsheet Anda sekaligus mempertahankan akses yang sesuai bagi pengguna yang berwenang.
@@ -19,7 +12,6 @@ Mengamankan data spreadsheet yang sensitif merupakan persyaratan penting bagi ba
 Anda akan mempelajari teknik untuk mengenkripsi buku kerja dengan kata sandi yang kuat, menerapkan tanda tangan digital untuk autentikasi dan verifikasi integritas, menerapkan perlindungan lembar kerja untuk mencegah perubahan struktural, mengunci sel tertentu sambil mengizinkan sel lain untuk diedit, mengamankan proyek VBA dari gangguan, dan mengelola izin dokumen. Fitur keamanan ini memungkinkan aplikasi untuk memenuhi persyaratan kepatuhan, melindungi kekayaan intelektual, dan menjaga kerahasiaan data saat berbagi dokumen Excel.
 
 Apakah Anda perlu mengamankan lembar kerja keuangan, melindungi templat laporan, menerapkan kontrol akses berbasis peran, atau memastikan keaslian dokumen, tutorial ini menyediakan panduan praktis untuk menerapkan langkah-langkah keamanan Excel secara efektif dalam aplikasi .NET Anda.
-
 
 ## Tutorial Keamanan & Perlindungan
 
@@ -130,13 +122,3 @@ Kód oktatóanyag az Aspose.Cells Nethez
 
 ### [Munkalapjelszavak ellenőrzése és védelme az Aspose.Cells for .NET használatával](./verify-password-protection-aspose-cells-net)
 Ismerje meg, hogyan ellenőrizheti az Excel-munkafüzetek jelszavas védelmét az Aspose.Cells for .NET használatával. Ez az útmutató a beállítást, a megvalósítást és a hibaelhárítást ismerteti.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel: creazione e gestione di formule con Aspose.Cells .NET
 
 ## Introduzione
@@ -203,11 +196,3 @@ Pronti a mettere in pratica le vostre nuove conoscenze? Provate a implementare u
 - **Supporto:** Hai bisogno di aiuto? Dai un'occhiata a [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9). 
 
 Intraprendi oggi stesso il tuo percorso di automazione di Excel con Aspose.Cells e trasforma in modo efficiente il tuo modo di gestire i dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

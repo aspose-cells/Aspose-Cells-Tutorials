@@ -25,10 +25,6 @@ title: Εξαγωγή ημερομηνίας από το Excel σε C# – Πλ�
 url: /el/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ημερομηνίας από το Excel – Πλήρης Προγραμματιστική Επίδειξη
 
 Κάποτε χρειάστηκε να **εξάγετε ημερομηνία από το Excel** αλλά δεν ήξερες πώς να διαχειριστείς μορφές που εξαρτώνται από τον πολιτισμό; Δεν είσαι μόνος/η. Είτε εξάγεις μια οικονομική περίοδο από ένα ιαπωνικό φύλλο εργασίας είτε απλώς κανονικοποιείς ημερομηνίες για μια αλυσίδα αναφορών, το κόλπο είναι να φορτώσεις σωστά το βιβλίο εργασίας, να διαβάσεις το σωστό κελί και να πεις στο .NET ποιος πολιτισμός θα χρησιμοποιηθεί.
@@ -215,8 +211,3 @@ class ExcelDateExtractor
 ---  
 
 ![Παράδειγμα εξαγωγής ημερομηνίας από το Excel](image.png "Εξαγωγή ημερομηνίας από το Excel"){: alt="εξαγωγή ημερομηνίας από το excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

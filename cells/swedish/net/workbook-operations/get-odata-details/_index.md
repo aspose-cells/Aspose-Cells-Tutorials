@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta OData-detaljer från arbetsboken med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -86,11 +80,3 @@ Ja! Du kan prova Aspose.Cells gratis. Gå bara till [gratis provsida](https://re
 Om du behöver hjälp är det bästa stället att besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9), där du kan ställa frågor och få kontakt med andra användare.
 ### Kan jag använda Aspose.Cells för kommersiella ändamål?  
 Ja, det kan du! Tänk bara på att du måste köpa en licens. Du kan kontrollera prisalternativen på [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

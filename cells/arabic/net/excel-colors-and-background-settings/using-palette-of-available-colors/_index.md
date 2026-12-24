@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام لوحة الألوان المتاحة في Excel
 
 ## مقدمة
@@ -148,11 +142,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Auto);
 
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 قم بزيارة Aspose.Cells للحصول على وثائق .NET ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) للحصول على معلومات موسعة وأمثلة التعليمات البرمجية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

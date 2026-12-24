@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar configurações de configuração de página de outra planilha
 
 ## Introdução
@@ -158,11 +152,3 @@ Você pode acessar o suporte através do [Fórum Aspose](https://forum.aspose.co
 
 ### Posso obter uma licença temporária para o Aspose.Cells?  
 Com certeza! Você pode solicitar um [licença temporária](https://purchase.aspose.com/temporary-license/) para avaliar o produto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: HTML'de Yazı Tiplerini Nasıl Gömülür – C# ile Excel'i HTML'ye Dön
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'de Yazı Tipi Gömme – C# ile Excel'i HTML'ye Dönüştürme
 
 Ever wondered **how to embed fonts in HTML** so that your Excel‑to‑HTML conversion looks pixel‑perfect? You're not the only one. When you export a workbook to HTML, the default behavior is to reference the system fonts, which can break the layout on machines that don’t have those fonts installed.  
@@ -201,8 +197,3 @@ Next, you might explore **create HTML from Excel** for multiple worksheets, or d
 Give it a try, tweak the options, and let the embedded fonts do the heavy lifting. If you hit any snags, drop a comment—happy coding!  
 
 ![HTML'de yazı tiplerini gömme örneği](https://example.com/images/embed-fonts.png "HTML'de yazı tiplerini gömme")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

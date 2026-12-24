@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Calculer les pages d'un classeur et d'une feuille de calcul avec Aspose.Cells Java
 
 Dans le monde numérique actuel, en constante évolution, gérer efficacement ses documents est crucial. Que vous soyez développeur ou analyste de données, connaître le nombre de pages de votre classeur ou de votre feuille de calcul est un atout précieux. Grâce à la puissance d'Aspose.Cells pour Java, le calcul du nombre de pages devient fluide, vous permettant d'optimiser la gestion et la présentation de vos documents. Ce tutoriel vous guide dans la mise en œuvre d'une fonctionnalité permettant de calculer et d'imprimer le nombre total de pages d'un classeur et de ses feuilles de calcul à l'aide d'Aspose.Cells Java.
@@ -195,11 +188,3 @@ A5 : Oui, Aspose.Cells peut être facilement intégré dans des projets utilisa
 - **Essai gratuit**: [Commencez par un essai gratuit](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

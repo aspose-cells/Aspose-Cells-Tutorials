@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här visar du rader och kolumner i Excel med Aspose.Cells i Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -230,12 +223,3 @@ Nästa steg inkluderar att utforska fler funktioner i Aspose.Cells och integrera
 
 **F5: Hur kan jag felsöka vanliga problem när jag arbetar med Aspose.Cells?**
 - Hänvisa till deras [dokumentation](https://reference.aspose.com/cells/java) och communityforum för stöd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

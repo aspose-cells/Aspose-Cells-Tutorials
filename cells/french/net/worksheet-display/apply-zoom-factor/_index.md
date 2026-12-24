@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Appliquer le facteur de zoom à la feuille de calcul
 
 ## Introduction
@@ -137,13 +131,3 @@ Bien que vous puissiez utiliser un essai gratuit, une licence est requise pour u
 
 ### Où puis-je trouver une assistance supplémentaire ?  
 Vous pouvez trouver du soutien sur le forum Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

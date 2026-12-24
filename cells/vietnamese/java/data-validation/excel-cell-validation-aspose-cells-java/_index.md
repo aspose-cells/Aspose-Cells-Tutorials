@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ xác thực ô Excel với Aspose.Cells Java
 
 ## Giới thiệu
@@ -211,11 +204,3 @@ Khi làm việc với các tệp Excel lớn hoặc các quy tắc xác thực p
 - Tối ưu hóa việc tải và thao tác bảng tính bằng cách giới hạn số ô được xử lý cùng một lúc.
 - Sử dụng cấu trúc dữ liệu hiệu quả để quản lý các quy tắc xác thực.
 - Tạo hồ sơ cho ứng dụng của bạn để xác định điểm nghẽn và tối ưu hóa cho phù hợp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

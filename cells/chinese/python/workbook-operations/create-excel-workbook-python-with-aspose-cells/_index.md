@@ -30,10 +30,6 @@ title: 使用 Aspose.Cells 在 Python 中创建 Excel 工作簿
 url: /zh/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 创建 Excel 工作簿（Python）
 
 有没有想过如何 **create Excel workbook python** 而不必与 COM 对象搏斗或使用 CSV 小技巧？你并不孤单。在许多数据密集型项目中，你需要一种干净、可编程的方式来生成电子表格、写入数字行，并让 Excel 完成繁重的工作——比如用一个公式求列和。
@@ -194,7 +190,6 @@ workbook.save("column_sums.xlsx")
 
 有问题或有趣的改进想法吗？在评论区分享吧，我很乐意看到大家如何扩展此模式。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你在已有技术之上进一步深入。每篇资源都包含完整可运行的代码示例和逐步解释，帮助你掌握更多 API 功能并探索项目中的替代实现方式。
@@ -202,8 +197,3 @@ workbook.save("column_sums.xlsx")
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

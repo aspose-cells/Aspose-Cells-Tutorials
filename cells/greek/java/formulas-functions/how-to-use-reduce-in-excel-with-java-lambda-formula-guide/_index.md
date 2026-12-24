@@ -51,10 +51,6 @@ title: Πώς να χρησιμοποιήσετε το Reduce στο Excel με 
 url: /el/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε τη Reduce στο Excel με Java – Οδηγός Τύπου Lambda
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε τη reduce** στο Excel όταν γράφετε κώδικα Java; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες προσπαθώντας να συνδυάσουν τις νέες λειτουργίες δυναμικών πινάκων του Excel με αυτοματοποίηση βασισμένη σε Java, και η απάντηση δεν είναι τόσο ασαφής όσο φαίνεται αρχικά.
@@ -234,8 +230,3 @@ reduceCell.setFormula("=REDUCE(1, A1:A5, LAMBDA(acc, x, acc * x))");
 - [Κατάκτηση Aspose.Cells Java: Πώς να Διακόψετε τον Υπολογισμό Τύπων σε Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Πώς να Μετατρέψετε Ονόματα Κελιών Excel σε Δείκτες Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε & Διαμορφώσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

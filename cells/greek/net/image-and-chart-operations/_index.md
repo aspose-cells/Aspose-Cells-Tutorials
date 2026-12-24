@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λειτουργίες εικόνας και γραφήματος
 
 ## Εισαγωγή
@@ -47,11 +41,3 @@
 Μάθετε πώς να μετατρέψετε αρχεία Excel σε εικόνες PNG με το Aspose.Cells, ακολουθώντας έναν πλήρη βήμα‑βήμα οδηγό.
 ### [Πώς να εξάγετε μια περιοχή Excel ως εικόνα με C# και Aspose.Cells](./how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 Μάθετε πώς να εξάγετε μια περιοχή Excel ως εικόνα χρησιμοποιώντας C# και Aspose.Cells, ακολουθώντας έναν απλό οδηγό βήμα‑βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

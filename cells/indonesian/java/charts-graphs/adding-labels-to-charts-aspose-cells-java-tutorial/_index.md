@@ -11,12 +11,6 @@ url: /id/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Komprehensif: Menambahkan Label ke Grafik Excel dengan Aspose Cells untuk Java
 
 ## Pendahuluan
@@ -178,11 +172,3 @@ Jelajahi lebih lanjut tentang Aspose Cells untuk Java:
 **Terakhir Diperbarui:** 2026-03-31  
 **Diuji Dengan:** Aspose Cells 25.3 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

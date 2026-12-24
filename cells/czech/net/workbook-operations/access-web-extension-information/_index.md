@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k informacím o webovém rozšíření Excelu pomocí Aspose.Cells
 
 ## Zavedení
@@ -102,11 +96,3 @@ Rozhodně! Aspose.Cells dokáže zpracovat různé datové typy, jako jsou vzorc
 Můžete prozkoumat [dokumentace](https://reference.aspose.com/cells/net/) pro podrobné návody a zdroje.
 ### Je k dispozici bezplatná zkušební verze pro Aspose.Cells?
 Ano! Můžete získat bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

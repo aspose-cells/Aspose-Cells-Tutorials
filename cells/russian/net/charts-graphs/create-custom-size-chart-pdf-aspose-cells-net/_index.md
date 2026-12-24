@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание PDF-файла с диаграммой нестандартного размера с помощью Aspose.Cells .NET: пошаговое руководство
 
 ## Введение
@@ -138,11 +131,3 @@ Aspose.Cells позволяет использовать различные пр
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы протестировать функции.
 - **Временная лицензия:** Подайте заявку на временный доступ для полной оценки Aspose.Cells.
 - **Поддерживать:** По любым вопросам посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

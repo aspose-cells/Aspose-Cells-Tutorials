@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa och formatera Excel-diagram med Aspose.Cells för Java
 
 ## Introduktion
@@ -243,11 +236,3 @@ Redo att ta dina Excel-kunskaper till nästa nivå? Försök att implementera de
 
 - **Dokumentation**: [Aspose.Cells för Java-referens](https://reference.aspose.com/cells/java/)
 - **Ladda ner**: [Aspose.Cells för Java nedladdningssida](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

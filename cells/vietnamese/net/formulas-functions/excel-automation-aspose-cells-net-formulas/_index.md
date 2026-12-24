@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tự động hóa Excel: Tạo và quản lý công thức với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -203,11 +196,3 @@ Sẵn sàng áp dụng kiến thức mới vào thực tế? Hãy thử triển 
 - **Ủng hộ:** Cần giúp đỡ? Kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9). 
 
 Hãy bắt đầu hành trình tự động hóa Excel của bạn ngay hôm nay với Aspose.Cells và thay đổi cách bạn xử lý dữ liệu một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

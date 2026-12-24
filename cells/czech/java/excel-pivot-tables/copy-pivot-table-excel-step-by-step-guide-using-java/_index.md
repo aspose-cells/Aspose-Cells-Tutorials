@@ -51,10 +51,6 @@ title: Kopírování kontingenční tabulky v Excelu – krok za krokem s Java
 url: /cs/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování kontingenční tabulky v Excelu – Java tutoriál
 
 Už jste se někdy zamysleli, jak **copy pivot table excel** soubory zkopírovat bez ztráty podkladových datových spojení? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží přesunout kontingenční tabulku z jednoho sešitu do druhého, a skončí s statickým rozsahem nebo poškozeným odkazem.
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

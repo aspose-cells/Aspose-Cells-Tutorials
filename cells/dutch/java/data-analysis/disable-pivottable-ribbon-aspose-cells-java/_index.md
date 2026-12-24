@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het draaitabellint in Excel uitschakelen met Aspose.Cells voor Java
 
 In de huidige datagedreven omgeving is het beheren en analyseren van grote datasets essentieel. Vaak werkt u hiervoor met Excel-bestanden die draaitabellen bevatten – een krachtige tool voor het samenvatten van complexe informatie. Soms wilt u uw Excel-interface echter stroomlijnen door het lint van de draaitabel uit te schakelen met Aspose.Cells voor Java. Deze tutorial begeleidt u door het proces om dit te bereiken.
@@ -163,12 +156,3 @@ A5: Bezoek [Officiële documentatie van Aspose](https://reference.aspose.com/cel
 - **Gratis proefperiode:** [Aspose Cells gratis proefperiode](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforums:** [Stel vragen op het Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Vytvořit nový list v C# – Kompletní průvodce dynamickými maticový
 url: /cs/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového listu v C# – Kompletní průvodce dynamickými polemi
 
 Už jste se někdy zamysleli, jak **vytvořit nový list** v C# bez ručního otevírání Excelu? Nejste v tom sami. Mnoho vývojářů potřebuje generovat reporty, řadit data za běhu a odeslat výsledek jako soubor .xlsx – vše z kódu.  
@@ -268,8 +264,3 @@ Vyzkoušejte to, upravte zdrojovou oblast, vyměňte `SORT` za `FILTER` nebo nas
 - [Jak vytvořit a uložit Excel workbook jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit Excel workbook jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Jak vytvořit a stylovat Excel tabulky pomocí Aspose.Cells pro .NET | Průvodce krok za krokem](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

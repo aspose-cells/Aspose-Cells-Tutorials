@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De opmaak van draaitabellen in .NET onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -161,12 +154,3 @@ Klaar om dit in de praktijk te brengen? Probeer het eens uit en zie hoe het je E
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met Aspose.Cells kunt u de Excel-bewerkingsmogelijkheden van uw .NET-applicatie naar een hoger niveau tillen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

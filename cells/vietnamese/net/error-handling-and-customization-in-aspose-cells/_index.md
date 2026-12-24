@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý lỗi và tùy chỉnh trong Aspose.Cells
 
 ## Giới thiệu
@@ -36,11 +30,3 @@ Lỗi trong quá trình chuyển đổi tài liệu có thể gây khó chịu v
 Tìm hiểu cách chuyển đổi tiện ích bổ sung Office trong Excel sang PDF bằng Aspose.Cells cho .NET. Làm theo hướng dẫn từng bước của chúng tôi để chuyển đổi tài liệu hiệu quả.
 ### [Bỏ qua lỗi khi chuyển đổi Excel sang PDF bằng Aspose.Cells](./ignore-errors-while-rendering/)
 Chuyển đổi Excel sang PDF trong C# dễ dàng bằng Aspose.Cells, đồng thời bỏ qua lỗi chuyển đổi và hợp lý hóa quy trình làm việc của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

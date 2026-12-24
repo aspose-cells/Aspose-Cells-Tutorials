@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的合并和取消合并单元格
 
 ## 介绍
@@ -28,11 +22,3 @@
 ## Excel 教程：合并和取消合并单元格
 ### [在 Excel 中取消合并单元格](./unmerge-merged-cells/)
 使用 Aspose.Cells for .NET 轻松取消合并 Excel 中的单元格。按照我们的分步指南创建更优质的电子表格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでスマートアートをグループ図形に変換する
 
 ## 導入
@@ -103,11 +97,3 @@ Aspose.Cellsは無料トライアルを提供していますが、継続して�
 はい、役立つリソースとサポートを見つけることができます [ここ](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells を NuGet パッケージとしてダウンロードできますか?
 はい、NuGet パッケージ マネージャーを介してプロジェクトに簡単に追加できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

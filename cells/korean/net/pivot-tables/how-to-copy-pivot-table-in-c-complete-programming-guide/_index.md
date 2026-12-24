@@ -66,10 +66,6 @@ title: C#에서 피벗 테이블 복사하는 방법 – 완전 프로그래밍 
 url: /ko/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗 테이블 복사하는 방법 – 완전 프로그래밍 가이드
 
 Ever wondered **how to copy pivot table** from one Excel file to another without losing the underlying data model? You're not the only one. In many reporting pipelines you need to duplicate a pivot table, ship it to a client, or stash it in an archive—basically any scenario where the same analysis lives in a different workbook.  
@@ -260,8 +256,3 @@ Pivot table successfully copied! File saved at: YOUR_DIRECTORY/CopyWithPivot.xls
 - [Aspose.Cells for .NET을 사용하여 피벗 테이블 원본 데이터를 변경하는 방법 | 데이터 분석 가이드](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel 피벗 테이블 호환성을 관리하는 방법 | 데이터 분석 가이드](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 피벗 테이블 만들기](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

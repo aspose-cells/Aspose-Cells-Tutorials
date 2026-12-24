@@ -33,10 +33,6 @@ title: วิธีจำกัดจำนวนหลักสำคัญใ�
 url: /th/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีจำกัดจำนวนหลักสำคัญใน Excel ด้วย Java
 
 หากคุณต้องการ **จำกัดจำนวนหลักสำคัญใน Excel** สำหรับชุดข้อมูลขนาดใหญ่ คำแนะนำนี้จะแสดงวิธีแก้ไขแบบครบวงจร คุณจะได้เห็นวิธีปัดเศษตัวเลขให้มีจำนวนหลักสำคัญคงที่ ทำให้เวิร์กชีตของคุณเป็นระเบียบ และหลีกเลี่ยงข้อผิดพลาดจากการคำนวณต่อไป
@@ -228,17 +224,10 @@ System.out.println("Rounded value: " + testCell.getDoubleValue());
 
 *คุณได้เรียนรู้วิธีจำกัดจำนวนหลักสำคัญใน Excel ด้วย Java และ Aspose.Cells แล้ว ใช้ขั้นตอนเหล่านี้ ปรับความแม่นยำให้เหมาะกับโดเมนของคุณ และเพลิดเพลินกับสเปรดชีตที่เป็นระเบียบ*
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

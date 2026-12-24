@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Bir Excel Dosyasının Dilini Nasıl Belirleyebilirsiniz
 Günümüzün küresel iş ortamında, belgeleri birden fazla dilde yönetmek hayati önem taşır. İster uluslararası paydaşlar için raporlar hazırlıyor olun, ister yerel düzenlemelere uyumu sağlıyor olun, Excel dosyalarınızın dilini ayarlamak basit ama önemli bir görev olabilir. Bu kılavuz, bir Excel dosyasının dilini zahmetsizce belirlemek için Aspose.Cells for .NET'i kullanma konusunda size yol gösterecektir.
 
@@ -141,11 +134,3 @@ Daha detaylı bilgi ve gelişmiş özellikler için aşağıdaki kaynaklara bak�
 - **Ücretsiz Deneme**: [Aspose.Cells'i Ücretsiz Deneyin](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

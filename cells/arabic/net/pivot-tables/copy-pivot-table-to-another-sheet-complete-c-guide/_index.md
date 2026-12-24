@@ -29,10 +29,6 @@ title: نسخ جدول محوري إلى ورقة أخرى – دليل C# ال�
 url: /ar/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ جدول محوري إلى ورقة أخرى – دليل C# الكامل
 
 هل احتجت يومًا إلى **نسخ جدول محوري إلى ورقة أخرى** لكنك كنت قلقًا من فقدان أدوات التقطيع، الحقول المحسوبة، أو التنسيق؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عند أتمتة تقارير Excel، والإحباط حقيقي. في هذا الدليل سنستعرض حلاً نظيفًا وشاملًا ي **يحافظ على الجدول المحوري** تمامًا كما هو.
@@ -196,8 +192,3 @@ class Program
 - [كيفية تغيير مصدر بيانات الجدول المحوري باستخدام Aspose.Cells لـ .NET | دليل تحليل البيانات](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [إتقان تنسيق الجداول المحورية في .NET باستخدام Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [الوصول إلى مصادر البيانات الخارجية للجداول المحورية في .NET باستخدام Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

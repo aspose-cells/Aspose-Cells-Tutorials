@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 透過索引存取 Excel 儲存格
 
 在資料操作領域，以程式設計方式存取 Excel 檔案中的特定儲存格對於自動產生報表或整合來自各種來源的資料等任務至關重要。本教學將指導您使用 Aspose.Cells for Java 透過行和列索引有效地存取單元格。最後，您將能夠熟練地在 Java 應用程式中利用 Aspose.Cells。
@@ -176,12 +169,3 @@ public class UsingRowAndColumnIndexOfCell {
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過學習本教程，您將能夠順利掌握 Aspose.Cells for Java。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: كيفية تغليف الخلايا وتحويل Excel إلى PowerPoint
 url: /ar/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية التفاف الخلايا وتحويل Excel إلى PowerPoint باستخدام C#
 
 إذا كنت بحاجة إلى **how to wrap cells** في ورقة Excel ثم تحويل تلك الورقة إلى عرض تقديمي PowerPoint، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. بحلول نهاية الجملتين الأوليين ستعرف بالضبط أي استدعاءات API تقوم باللف وأي طريقة تحفظ الملف كملف PPTX.
@@ -194,8 +190,3 @@ dotnet run
 - [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [كيفية التفاف النص في Excel باستخدام Aspose.Cells for .NET | درس تنسيق](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [تصدير خصائص دفتر عمل Excel وورقة العمل إلى HTML باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 데이터 검증 만들기
-
 
 ## 소개
 
@@ -114,11 +107,3 @@ Aspose.Cells for Java는 다음 웹사이트에서 다운로드할 수 있습니
 ### Aspose.Cells for Java는 다양한 형식의 Excel 파일을 처리할 수 있나요?
 
 네, Aspose.Cells for Java는 XLS, XLSX, XLSM 등 다양한 Excel 파일 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

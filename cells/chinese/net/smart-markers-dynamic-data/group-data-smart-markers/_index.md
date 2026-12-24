@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中使用智能标记对数据进行分组
 
 ## 介绍
@@ -132,11 +126,3 @@ wd.Workbook.Save(dataDir + "output.xlsx");
 当然！您可以下载免费试用版 [这里](https://releases。aspose.com/).
 ### 我如何获得 Aspose.Cells 的支持？
 如有任何疑问或问题，您可以访问支持论坛 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

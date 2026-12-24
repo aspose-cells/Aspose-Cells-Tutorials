@@ -22,10 +22,6 @@ title: C#에서 워크북을 만들고 문자열을 날짜로 변환하는 방�
 url: /ko/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북을 만들고 문자열을 날짜로 변환하는 방법
 
 일반 텍스트인 `"R3-04-01"`을 실제 `DateTime` 값으로 바꾸는 **워크북을 만드는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다—레거시 시스템이나 사용자 입력에서 데이터를 가져올 때 많은 개발자가 이 문제에 직면합니다. 좋은 소식은? C#과 Aspose.Cells 몇 줄만으로 손쉽게 처리할 수 있으며, 수동 파싱이 필요 없습니다.
@@ -185,8 +181,3 @@ targetCell.PutValue(cleaned);
 레벨업 준비가 되셨나요? 사용자 정의 번호 형식(`Number = 22`)을 적용해 `yyyy-mm-dd` 형태로 날짜를 표시하거나, 더 복잡한 시나리오를 위해 Aspose.Cells의 `DateTimeConversion` 유틸리티를 탐색해 보세요.
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

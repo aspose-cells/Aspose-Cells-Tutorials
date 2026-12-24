@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange författare vid skrivskydd av arbetsbok med Aspose.Cells
 
 ## Introduktion
@@ -85,12 +79,3 @@ Du kan ansöka om en tillfällig licens via [Aspose webbplats](https://purchase.
 Ja, Aspose.Cells är kompatibelt med olika .NET-applikationer, inklusive skrivbords-, webb- och tjänsteorienterade projekt.
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?
 Omfattande dokumentation finns tillgänglig på [Aspose.Cells referensguide](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

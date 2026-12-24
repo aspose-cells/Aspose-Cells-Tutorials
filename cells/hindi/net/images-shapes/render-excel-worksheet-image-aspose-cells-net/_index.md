@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कशीट को छवि में बदलें
 
 एक्सेल एक शक्तिशाली उपकरण है, लेकिन कभी-कभी आपको प्रेजेंटेशन या रिपोर्ट के लिए अपनी वर्कशीट को इमेज फॉर्म में रखने की आवश्यकता होती है। इस व्यापक गाइड में, हम आपको दिखाएंगे कि .NET के लिए Aspose.Cells का उपयोग करके एक्सेल वर्कशीट को इमेज में कैसे बदला जाए। इस ट्यूटोरियल के अंत तक, आप जान जाएँगे कि अपनी डेटा विज़ुअलाइज़ेशन क्षमताओं को बढ़ाने के लिए Aspose.Cells का उपयोग कैसे करें।
@@ -167,11 +160,3 @@ bmp.Save(outputDir + "outputRenderWorksheetToGraphicContext.png", System.Drawing
 - **मुफ्त परीक्षण**: [निःशुल्क संस्करण आज़माएँ](https://releases.aspose.com/cells/net/)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपकी एक्सेल डेटा हैंडलिंग क्षमताओं को बढ़ाने के लिए .NET के लिए Aspose.Cells का प्रभावी ढंग से उपयोग करने में आपकी मदद करेगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

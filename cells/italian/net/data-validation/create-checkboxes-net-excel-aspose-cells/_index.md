@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare caselle di controllo in Excel utilizzando Aspose.Cells per .NET
 ## Tutorial sulla convalida dei dati
 
@@ -138,11 +131,3 @@ In questa guida abbiamo spiegato come migliorare i file Excel con caselle di con
 - [Versione di prova gratuita](https://releases.aspose.com/cells/net/)
 - [Acquisizione di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

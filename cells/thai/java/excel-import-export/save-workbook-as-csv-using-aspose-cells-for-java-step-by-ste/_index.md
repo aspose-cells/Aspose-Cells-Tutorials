@@ -33,10 +33,6 @@ title: บันทึกเวิร์กบุ๊กเป็น CSV ด้�
 url: /th/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกเวิร์กบุ๊กเป็น CSV ด้วย Aspose.Cells สำหรับ Java – คู่มือขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **บันทึกเวิร์กบุ๊กเป็น CSV** อย่างรวดเร็วและเชื่อถือได้ บทแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมดด้วย Aspose.Cells สำหรับ Java ไม่ว่าคุณจะกำลังสร้าง data‑pipeline, สร้างรายงานสำหรับระบบ downstream, หรือแค่ต้องการตัวแทนข้อความแบบพกพาของไฟล์ Excel คุณจะได้เรียนรู้วิธี **export Excel to CSV**, บังคับให้ทุกเซลล์ถูกจัดเป็นสตริง, และแม้กระทั่งใช้การแปลงแบบกำหนดเองเช่นการทำให้ค่าทั้งหมดเป็นตัวพิมพ์ใหญ่
@@ -230,8 +226,3 @@ ID,NAME,DATE,AMOUNT
 - [วิธีโหลดและบันทึก Excel เป็น CSV ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [ตัดและบันทึกไฟล์ Excel เป็น CSV ด้วย Aspose.Cells ใน Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [วิธีบันทึกเวิร์กบุ๊ก Excel ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

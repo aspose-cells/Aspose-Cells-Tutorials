@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Zeichen- und Zellenformatierung
 
 ## Einführung
@@ -36,11 +30,3 @@ Stellen Sie sich vor, Sie arbeiten an einem Verkaufsbericht und möchten, dass d
 Erfahren Sie in unserem Schritt-für-Schritt-Tutorial, wie Sie ausgewählte Zeichen in Excel mit Aspose.Cells für .NET formatieren.
 ### [Programmgesteuertes Aktivieren einer Zelle in Excel](./making-a-cell-active/)
 Erfahren Sie in diesem umfassenden Handbuch, wie Sie mit Aspose.Cells für .NET programmgesteuert eine aktive Zelle in Excel festlegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

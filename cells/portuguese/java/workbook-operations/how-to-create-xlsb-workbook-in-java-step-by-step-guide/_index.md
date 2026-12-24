@@ -36,10 +36,6 @@ title: Como criar uma pasta de trabalho XLSB em Java – guia passo a passo
 url: /pt/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho XLSB em Java – guia passo a passo
 
 Se você precisa **criar uma pasta de trabalho XLSB em Java**, este tutorial mostra os passos exatos para fazê‑lo com Aspose.Cells. Você também aprenderá como **salvar a pasta de trabalho como XLSB** adicionando propriedades personalizadas à planilha, de modo que o arquivo esteja pronto para processamento posterior ou geração de relatórios.
@@ -190,8 +186,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Como salvar arquivos xlsb com propriedades personalizadas usando Aspose.Cells para Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Criar nova pasta de trabalho Aspose – adicionar propriedade personalizada ao Excel e salvar como XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Criar pasta de trabalho Excel em Java usando Aspose.Cells – Guia completo](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Jak opakovat list v Excelu pomocí SmartMarkerProcessor
 url: /cs/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak opakovat list v Excelu pomocí SmartMarkerProcessor
 
 Pokud potřebujete **how to repeat worksheet** při generování Excel reportů, tento průvodce vám ukáže kompletní, spustitelné řešení. Na konci tutoriálu budete schopni **populate Excel with array** data, **generate multiple worksheets** a **populate worksheet from list** pomocí knihovny SmartMarkerProcessor.
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak opakovat listy – Kompletní průvodce pro automatizaci Excelu](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Vytvořit list pro položku – Jak opakovat list v C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Jak rozšířit pole v Excelu a naplnit šablonu](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

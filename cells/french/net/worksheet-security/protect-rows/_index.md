@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger les lignes d'une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -112,11 +106,3 @@ Oui ! Au lieu de déverrouiller les colonnes, vous pouvez déverrouiller les ce
 Lorsqu'une ligne est protégée, Excel empêche toute modification des cellules verrouillées, sauf si vous supprimez la protection de la feuille.
 ### Puis-je protéger des plages spécifiques d'affilée ?  
 Oui ! Vous pouvez verrouiller des plages individuelles d'affilée en définissant le `IsLocked` propriété pour des cellules spécifiques dans la plage.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ονόματος γραμματοσειράς στο Excel χρησιμοποιώντας το Aspose.Cells
 
 Ο ορισμός του ονόματος γραμματοσειράς σε ένα αρχείο Excel είναι απαραίτητος για τη διατήρηση μιας επαγγελματικής και συνεπούς μορφής εγγράφου. Με το Aspose.Cells για .NET, μπορείτε εύκολα να δημιουργήσετε ένα βιβλίο εργασίας Excel, να προσθέσετε ένα φύλλο εργασίας και να τροποποιήσετε στυλ κελιών. Αυτό το σεμινάριο σας καθοδηγεί στη διαδικασία ορισμού ενός προσαρμοσμένου ονόματος γραμματοσειράς για ένα συγκεκριμένο κελί σε C#. Ακολουθήστε τον οδηγό βήμα προς βήμα και βελτιώστε εύκολα τη μορφοποίηση του εγγράφου Excel.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-name" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 
 Για να χρησιμοποιήσετε το Aspose.Cells για .NET, ακολουθήστε τα εξής βήματα:  
@@ -49,11 +38,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

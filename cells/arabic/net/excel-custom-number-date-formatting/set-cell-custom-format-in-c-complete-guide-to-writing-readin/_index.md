@@ -22,10 +22,6 @@ title: تعيين تنسيق مخصص للخلية في C# – دليل شامل
 url: /ar/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تنسيق مخصص للخلية – كتابة وقراءة التواريخ في Excel باستخدام C#
 
 ## ما ستتعلمه
@@ -192,8 +188,3 @@ foreach (var culture in cultures)
 - جرّب **قراءة ملفات CSV الكبيرة** وتحويلها إلى Excel باستخدام نفس منطق معالجة التواريخ.  
 
 لا تتردد في تجربة مناطق مختلفة، أنماط مخصصة، أو حتى مناطق زمنية. إذا واجهت أي مشاكل، اترك تعليقًا أدناه — برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

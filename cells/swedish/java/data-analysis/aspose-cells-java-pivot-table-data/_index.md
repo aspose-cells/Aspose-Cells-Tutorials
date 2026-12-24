@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells för Java: Åtkomst till pivottabelldata i Excel-filer
 
 ## Introduktion
@@ -180,11 +173,3 @@ Utforska vidare genom att fördjupa dig i ytterligare funktioner och möjlighete
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/java/)
 
 Fördjupa dig i Aspose.Cells, utöka dina Java-kunskaper och revolutionera hur du interagerar med Excel-data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Laddar och exporterar Excels utskriftsområde till HTML
 
 ## Introduktion
@@ -228,11 +221,3 @@ Redo att implementera dessa lösningar? Fördjupa dig i dokumentationen från [A
 - **Gratis provperiod:** Få tillgång till testlicenser för att testa funktioner på [Aspose Gratis Testperioder](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens:** Begär en tillfällig licens för utökad utvärdering på [Licenssida](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Få hjälp från communityn eller Asposes supportteam på deras [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

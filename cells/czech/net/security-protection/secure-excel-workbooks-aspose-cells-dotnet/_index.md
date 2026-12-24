@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zabezpečit sešity aplikace Excel pomocí Aspose.Cells pro .NET: Komplexní průvodce
 Získejte snadný přístup k zabezpečení sdílených sešitů aplikace Excel pomocí nástroje Aspose.Cells pro .NET. V této příručce se naučíte, jak chránit a odemykat sešity, spravovat vlastnosti a optimalizovat výkon.
 
@@ -148,11 +141,3 @@ Pro další rozšíření vašich odborných znalostí:
 - **Stáhnout:** Získejte přístup k nejnovějším verzím Aspose.Cells pro .NET [zde](https://releases.aspose.com/cells/net/).
 - **Licence k zakoupení:** Zakupte si plnou licenci a odemkněte všechny funkce bez omezení.
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí a otestujte si možnosti Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

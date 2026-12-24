@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握数组公式和自定义计算
 
 ## 介绍
@@ -233,11 +226,3 @@ workbook.save(outDir + "output.pdf");
 - [Aspose.Cells文档](https://reference.aspose.com/cells/java/)
 - [下载 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [购买许可证](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

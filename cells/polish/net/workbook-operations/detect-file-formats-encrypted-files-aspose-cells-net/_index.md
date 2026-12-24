@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wykrywać formaty plików szyfrowanych plików Excela za pomocą Aspose.Cells dla .NET
 ## Wstęp
 dzisiejszym świecie opartym na danych bezpieczne przetwarzanie zaszyfrowanych plików jest powszechnym wyzwaniem, z którym mierzą się deweloperzy i specjaliści IT. Niezależnie od tego, czy chodzi o zapewnienie poufności poufnych informacji, czy weryfikację formatu zaszyfrowanego dokumentu pod kątem zgodności z innym oprogramowaniem, zadania te mogą być złożone. Aspose.Cells for .NET upraszcza te procesy.
@@ -146,11 +139,3 @@ Zbadaliśmy, jak wykrywać format zaszyfrowanych plików Excela za pomocą Aspos
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

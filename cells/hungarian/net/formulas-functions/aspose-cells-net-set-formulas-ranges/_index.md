@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálása az Aspose.Cells .NET segítségével: Képletek beállítása tartományokban
 
 ## Bevezetés
@@ -181,12 +174,3 @@ A5: Igen, látogassa meg [Aspose Fórum](https://forum.aspose.com/c/cells/9) a k
 - **Támogatás**Segítség kérése az Aspose fórumon
 
 Implementáld ezt a megoldást, és fedezd fel, hogyan alakíthatja át az Aspose.Cells az adatkezelési feladataidat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

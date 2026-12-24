@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị và ẩn thanh cuộn của trang tính
 
 ## Giới thiệu
@@ -48,7 +42,6 @@ Bây giờ, chúng ta hãy chia nhỏ nhiệm vụ thành các bước dễ th�
 
 Đây là nơi bạn chỉ định đường dẫn đến tệp Excel mà bạn muốn làm việc.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Thay thế `YOUR DOCUMENT DIRECTORY` với đường dẫn thực tế nơi tệ
 ## Bước 2: Tạo luồng tệp
 
 Tại đây, bạn tạo một luồng tệp để đọc tệp Excel.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ Các `FileStream` lớp cho phép bạn đọc và ghi vào tệp. Trong trườ
 
 Tiếp theo, bạn cần tạo một `Workbook` đối tượng đại diện cho tệp Excel của bạn trong mã.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Cái này `Workbook` Đối tượng này hiện lưu trữ toàn bộ dữ li�
 ## Bước 4: Ẩn thanh cuộn dọc
 
 Bây giờ đến phần thú vị! Bạn có thể ẩn thanh cuộn dọc để tạo giao diện gọn gàng hơn.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Bằng cách thiết lập `IsVScrollBarVisible` ĐẾN `false`, thanh cuộn d�
 
 Giống như thanh cuộn dọc, bạn cũng có thể ẩn thanh cuộn ngang.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ workbook.Settings.IsHScrollBarVisible = false;
 
 Sau khi thay đổi cài đặt hiển thị, bạn cần lưu lại thay đổi. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Mã này lưu sổ làm việc đã sửa đổi dưới một tên mới (`outp
 ## Bước 7: Đóng luồng tập tin
 
 Cuối cùng, hãy luôn nhớ đóng các luồng tệp để giải phóng tài nguyên hệ thống.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Kiểm tra [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) �
 
 ### Tôi phải làm sao nếu gặp sự cố khi sử dụng Aspose.Cells?  
 Bạn có thể tìm kiếm sự trợ giúp hoặc báo cáo sự cố trong diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

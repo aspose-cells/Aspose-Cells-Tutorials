@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato y apariencia de tablas dinámicas mediante programación en .NET
 
 ## Introducción
@@ -109,11 +103,3 @@ Aspose.Cells proporciona varios estilos predefinidos, a los que se puede acceder
 Puede crear una tabla dinámica en Excel utilizando la pestaña "Insertar" en la barra de herramientas y seleccionando "Tabla dinámica" de las opciones.
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?
 Puede encontrar ayuda en el foro de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

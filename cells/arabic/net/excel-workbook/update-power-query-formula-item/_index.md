@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث عنصر صيغة Power Query
 
 ## مقدمة
@@ -131,11 +125,3 @@ Aspose.Cells هي مكتبة قوية للتعامل مع ملفات Excel في 
 
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الوصول إلى الدعم من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9)، حيث يمكنك طرح الأسئلة والعثور على إجابات من المجتمع وفريق Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

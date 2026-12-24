@@ -24,10 +24,6 @@ title: Как экспортировать Pivot в PNG в C# — пошагов
 url: /ru/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как экспортировать сводную таблицу в PNG в C# – Полный учебник
 
 Когда‑нибудь задавались вопросом, **как экспортировать сводную таблицу** из листа Excel в чёткий PNG‑файл? Вы не одиноки — разработчикам часто нужен быстрый визуальный образ сводной таблицы для отчётов, панелей мониторинга или вложений в электронную почту. Хорошая новость? С помощью Aspose.Cells вы можете загрузить книгу Excel, получить первую сводную таблицу, превратить её в изображение и **сохранить изображение сводной таблицы** всего за несколько строк кода C#.
@@ -240,8 +236,3 @@ Pivot exported successfully → YOUR_DIRECTORY\pivot.png
 ---
 
 ![пример вывода экспорта сводной таблицы](assets/pivot-export-example.png "пример вывода экспорта сводной таблицы")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 목록 개체 서식 지정
 
 ## 소개
@@ -113,11 +107,3 @@ Aspose.Cells는 다양한 `TableStyleType` 표 스타일 옵션. 다음과 같�
 물론입니다! 다음을 사용하여 사용자 지정 수식을 설정할 수 있습니다. `ListColumn.TotalsCalculation` 합계, 평균 또는 사용자 정의 수식과 같은 특정 계산을 적용하는 속성입니다.
 ### Excel이 설치되지 않은 상태에서 Excel 파일을 자동화할 수 있나요?
 네, Aspose.Cells는 코드를 실행하는 서버나 컴퓨터에 Microsoft Excel을 설치할 필요가 없는 독립형 API입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

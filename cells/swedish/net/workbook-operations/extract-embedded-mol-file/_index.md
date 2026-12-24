@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera inbäddad Mol-fil från arbetsbok
 
 ## Introduktion
@@ -99,11 +93,3 @@ Ja, så länge filformatet stöds av Aspose.Cells.
 Absolut! Du kan automatisera den här processen genom att placera koden i en schemalagd uppgift eller ett skript.
 ### Var kan jag hitta ytterligare dokumentation om Aspose.Cells?
 Du kan kolla in [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för mer information och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

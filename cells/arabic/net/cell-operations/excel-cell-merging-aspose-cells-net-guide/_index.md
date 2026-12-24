@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية دمج خلايا Excel باستخدام Aspose.Cells .NET: دليل المطور
 
 يُعدّ إكسل أداةً أساسيةً لإدارة البيانات وتحليلها. يُحسّن دمج الخلايا عرض البيانات، مما يجعلها أكثر سهولةً في القراءة وتنظيمًا. يُرشدك هذا الدليل إلى كيفية دمج الخلايا في ورقة عمل إكسل باستخدام Aspose.Cells for .NET، وهي مكتبة فعّالة تُبسّط العمل مع جداول البيانات برمجيًا.
@@ -163,11 +156,3 @@ if (!isExists)
 - **منتدى الدعم**:انضم إلى المناقشات واحصل على المساعدة بشأن [منتديات أسبوزي](https://forum.aspose.com/c/cells/9)
 
 هل أنت مستعد للتجربة؟ حمّل Aspose.Cells اليوم وابدأ بتحسين ملفات Excel برمجيًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

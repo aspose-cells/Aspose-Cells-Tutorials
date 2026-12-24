@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tisk listu s dalšími nastaveními
 
 ## Zavedení
@@ -97,11 +91,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro přístup ke všem fu
 Nastavení a možnosti tisku můžete upravit pomocí `ImageOrPrintOptions` a `PrinterSettings` třídy dle vašich požadavků.
 ### Kde najdu podporu pro Aspose.Cells?  
 Pomoc od komunity Aspose můžete vyhledat na jejich webových stránkách. [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

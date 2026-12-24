@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan másoljunk egyetlen sort Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -170,11 +163,3 @@ V5: A nagy fájlok és az összetett műveletek növelhetik a memóriahasználat
 - **Támogatási fórum**: [Aspose.Cells Fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd az Aspose.Cells for Java megértését, és kiaknázd az Excel-manipulációban rejlő összes lehetőséget az alkalmazásaidban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

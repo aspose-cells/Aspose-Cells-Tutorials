@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Veri Çıkarmada Ustalaşma: Excel Hücrelerinden Veri Almak İçin Aspose.Cells for .NET Kullanımı
 
 ## giriiş
@@ -190,12 +183,3 @@ A: Ziyaret [Aspose Belgeleri](https://reference.aspose.com/cells/net/) ve kapsam
 - **Ücretsiz Deneme**: [Aspose.Cells Ücretsiz Denemeler](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

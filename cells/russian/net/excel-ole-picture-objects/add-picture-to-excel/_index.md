@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить изображение на лист Excel
 
 ## Введение
@@ -94,11 +88,3 @@ workbook.Save(dataDir + "output.xls"); // Сохранить в указанно
 Убедитесь, что путь к образу указан правильно и файл изображения находится в указанном каталоге.
 ### Можно ли размещать изображения в нескольких ячейках?
 Да! Вы можете расположить изображения так, чтобы они охватывали несколько ячеек, указав нужные индексы строк и столбцов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel exporteren naar HTML met rasterlijnen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -181,12 +174,3 @@ Voor verdere informatie over Aspose.Cells .NET kunt u de volgende bronnen raadpl
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Veel plezier met coderen en geniet van de kracht van Aspose.Cells voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

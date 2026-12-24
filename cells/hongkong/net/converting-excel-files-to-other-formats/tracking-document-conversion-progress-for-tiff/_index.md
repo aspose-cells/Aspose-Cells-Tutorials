@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式追蹤 TIFF 文件轉換進度
 
 ## 介紹
@@ -114,11 +108,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓您以程式設計方式操作 Exc
 您可以訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和 Aspose 團隊的幫助。
 ### 如何開始使用 Aspose.Cells？  
 您可以下載庫並查看 [文件](https://reference.aspose.com/cells/net/) 用於教程和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

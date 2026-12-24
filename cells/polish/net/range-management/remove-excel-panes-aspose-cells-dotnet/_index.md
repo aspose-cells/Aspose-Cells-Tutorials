@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak usunąć panele w programie Excel za pomocą Aspose.Cells dla .NET (przewodnik C#)
 
 ## Wstęp
@@ -173,12 +166,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak usuwać panele z
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując możliwości Aspose.Cells dla .NET, możesz wznieść obsługę plików Excel na nowe wyżyny. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

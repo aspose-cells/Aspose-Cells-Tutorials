@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Date Validation in .NET with Aspose.Cells
 ## Data Validation in .NET Applications Using Aspose.Cells
 
@@ -177,11 +170,3 @@ A5: Yes, integrate it within your backend logic for dynamic user input validatio
 - **Free Trial:** Start experimenting with a free trial [here](https://releases.aspose.com/cells/net/).
 - **Temporary License:** Apply for a temporary license to explore full features [here](https://purchase.aspose.com/temporary-license/).
 - **Support Forum:** For further questions, join the community discussions [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

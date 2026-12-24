@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Aralıkları Biçimlendir
 
 ## giriiş
@@ -200,11 +194,3 @@ Aspose.Cells, .NET Core ve .NET Standard dahil olmak üzere .NET Framework 4.0 v
 
 ### Aspose.Cells kullanırken sorunlarla karşılaşırsam ne yapmalıyım?
 Herhangi bir zorlukla karşılaşırsanız, lütfen şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluktan ve Aspose uzmanlarından yardım isteyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

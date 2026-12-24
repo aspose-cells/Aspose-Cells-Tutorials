@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 中的错误处理和自定义
 
 ## 介绍
@@ -36,11 +30,3 @@
 了解如何使用 Aspose.Cells for .NET 将 Excel 中的 Office 插件渲染为 PDF。按照我们的分步教程，实现高效的文档转换。
 ### [使用 Aspose.Cells 忽略 Excel 到 PDF 渲染中的错误](./ignore-errors-while-rendering/)
 使用 Aspose.Cells 轻松地在 C# 中将 Excel 转换为 PDF，同时忽略转换错误，并简化您的工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

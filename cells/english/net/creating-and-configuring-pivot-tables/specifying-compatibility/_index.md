@@ -7,12 +7,6 @@ weight: 23
 url: /net/creating-and-configuring-pivot-tables/specifying-compatibility/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specify Compatibility of Excel File Programmatically in .NET
 
 ## Introduction
@@ -248,11 +242,3 @@ You can use the `StringValue` property of a `Cell` object to get the content of 
 
 ### Can I customize cell formatting beyond row height and width?  
 Absolutely! Aspose.Cells allows for extensive cell formatting. You can change font styles, colors, borders, number formats, and much more through the `Style` class.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

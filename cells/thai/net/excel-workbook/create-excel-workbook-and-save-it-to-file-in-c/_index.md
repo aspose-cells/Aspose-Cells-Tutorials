@@ -52,10 +52,6 @@ title: สร้าง workbook Excel และบันทึกลงไฟล
 url: /th/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง excel workbook และบันทึกลงไฟล์ใน C#
 
 หากคุณต้องการ **create excel workbook** ตั้งแต่ต้น บทแนะนำนี้จะแสดงวิธีทำใน C# โดยใช้ Aspose.Cells คุณจะได้เห็นตัวอย่างสั้น ๆ ครบวงจรที่ไม่เพียงสร้าง workbook เท่านั้น แต่ยัง **save workbook to file** และสาธิตวิธี **create excel file programmatically**  
@@ -220,8 +216,3 @@ else
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)  
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)  
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

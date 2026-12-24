@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und speichern Sie eine Excel-Arbeitsmappe mit Aspose.Cells .NET
 
 ## Einführung
@@ -172,11 +165,3 @@ A5: Besuchen Sie die offizielle Dokumentation unter [Aspose.Cells-Dokumentation]
 - **Unterstützung**: Nehmen Sie an Diskussionen teil über [Aspose Forum](https://forum.aspose.com/c/cells/9) für die Unterstützung der Gemeinschaft. 
 
 Begeben Sie sich noch heute auf die Reise, um dynamische Excel-Lösungen mit Aspose.Cells für .NET zu erstellen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

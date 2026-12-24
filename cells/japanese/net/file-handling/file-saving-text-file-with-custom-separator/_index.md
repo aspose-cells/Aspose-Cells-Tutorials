@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタムセパレータを使用してテキストファイルを保存する
 
 ## 導入
@@ -87,11 +81,3 @@ wb.Save(dataDir + "output.csv", options);
 ファイルパスを確認し、Excelファイルが他のプログラムで開かれていないことを確認してください。問題が解決しない場合は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### CSV以外の形式で保存できますか？
 はい、もちろんです！Aspose.CellsはXLSX、XLS、さらにはPDFなど、様々な形式をサポートしています。保存時にファイル拡張子を変更するだけで大丈夫です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

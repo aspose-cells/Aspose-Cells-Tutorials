@@ -35,10 +35,6 @@ title: Cara mengekspor Excel ke PNG – panduan langkah demi langkah lengkap
 url: /id/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor Excel ke PNG – panduan lengkap langkah demi langkah
 
 Jika Anda perlu **mengekspor Excel ke PNG**, panduan ini akan memandu Anda melalui seluruh proses menggunakan Aspose.Cells untuk .NET. Baik Anda ingin **menyimpan rentang Excel sebagai gambar**, menyematkan gambar lembar kerja dalam laporan, atau **mengekspor gambar tabel pivot** untuk dasbor, langkah‑langkah di bawah ini memberikan solusi siap‑jalankan.
@@ -224,8 +220,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Cara Mengekspor Lembar Kerja Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Mengekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Cara Mengekspor Sel Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

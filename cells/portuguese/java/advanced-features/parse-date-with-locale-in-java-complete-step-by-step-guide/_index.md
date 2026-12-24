@@ -60,10 +60,6 @@ title: Analisar Data com Locale em Java – Guia Completo Passo a Passo
 url: /pt/java/advanced-features/parse-date-with-locale-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisar Data com Localidade em Java – Guia Completo Passo a Passo
 
 Já precisou **analisar data com localidade** em Java mas não sabia quais classes usar? Você não está sozinho — lidar com calendários não gregorianos ou formatos regionais pode parecer decifrar uma linguagem secreta. Neste tutorial vamos percorrer um exemplo do mundo real: transformar uma string de era japonesa como `R5/04/01` em um objeto `Date` gregoriano padrão `2023‑04‑01`. Ao final, você terá um padrão reutilizável para qualquer formato de data específico de localidade.
@@ -251,8 +247,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem a
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und speichern Sie eine Excel-Arbeitsmappe als SVG mit Aspose.Cells für Java
 
 ## Einführung
@@ -164,11 +157,3 @@ Dieses Tutorial behandelte das Erstellen und Bearbeiten von Arbeitsmappen mit As
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Cách Nhúng Phông Chữ Vào PDF Bằng C# – Hướng Dẫn Toàn Di�
 url: /vi/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Nhúng Phông chữ vào PDF bằng C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ vào PDF** khi xuất một workbook Excel từ C# chưa? Bạn không phải là người duy nhất. Các glyph bị thiếu, các fallback không mong muốn, và những cảnh báo “không tìm thấy phông chữ” đáng sợ có thể biến một báo cáo hoàn hảo thành một mớ hỗn độn.  
@@ -279,8 +275,3 @@ Nếu bạn gặp bất kỳ khó khăn nào, hãy để lại bình luận bên
 - [Lưu Workbook Excel dưới dạng PDF với Phông Chữ Tùy Chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Cách Xuất Biểu Đồ Excel sang PDF Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Lưu Workbook Excel PDF Phông Chữ Tùy Chỉnh Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

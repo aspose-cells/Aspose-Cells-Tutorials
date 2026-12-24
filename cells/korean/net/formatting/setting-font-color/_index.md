@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Aspose.Cells를 사용하여 Excel 셀의 글꼴 색상 설정
   
 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel 셀의 글꼴 색을 설정하는 방법을 보여줍니다. Excel 통합 문서를 만들고, 워크시트를 추가하고, 셀 값과 스타일을 수정하고, 사용자 지정 글꼴 색을 적용하는 방법을 배웁니다. 이 단계를 따라 하면 C#을 사용하여 Excel 파일의 셀 서식을 프로그래밍 방식으로 제어할 수 있습니다. 이는 특히 보고서 생성, 중요한 데이터 강조 표시, 스프레드시트 가독성 향상에 유용합니다.  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 .NET에서 Aspose.Cells를 사용하려면 다음 단계를 따르세요.  
 
@@ -50,11 +39,3 @@
 라이센스를 구매하려면 다음으로 이동하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).  
 전체 문서는 다음을 방문하세요. [.NET용 Aspose.Cells 문서](https://docs.aspose.com/cells/net/).  
 전체 API 참조를 살펴보려면 다음을 확인하세요. [.NET API 참조용 Aspose.Cells](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

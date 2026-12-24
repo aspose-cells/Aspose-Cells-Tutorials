@@ -21,10 +21,6 @@ title: 新規Excelブックの作成 – ピボットテーブルのコピーと
 url: /ja/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しい Excel ワークブックの作成 – ピボットテーブルのコピーと複製
 
 既存のファイルから複雑なピボットテーブルを引き継いだ **新しい Excel ワークブックを作成** したことがありますか？ 同じ壁にぶつかる開発者は多いです。C# と Aspose.Cells ライブラリを数行書くだけで、**ピボットのコピー方法** をすばやく実現し、**ピボットテーブルを複製** し、**ワークブックを新規保存** できます。Excel を手動で開く必要はありません。
@@ -196,8 +192,3 @@ C# と Aspose.Cells を使って **新しい Excel ワークブックを作成**
 * ワークブックを PDF や CSV にエクスポートして下流システムへ渡す
 
 ぜひ実装して範囲を調整し、レポート作成の手間を自動化してください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

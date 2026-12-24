@@ -23,10 +23,6 @@ title: C#でExcelの列をスタイル設定する方法 – DataTableのイン�
 url: /ja/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel の列にスタイルを適用する方法 – DataTable のインポート
 
 Excel のワークシートで `DataTable` から直接データを取得しながら、**列にスタイルを適用する方法**を考えたことはありませんか？ あなただけではありません。多くの開発者は、インポート後に各セルを手動で操作せずに、最初の列は赤、2 列目は青といった簡単な色付けが必要になると壁にぶつかります。  
@@ -261,8 +257,3 @@ class Program
 - **条件付き書式** を使用して値を動的にハイライトする（“color second column excel” と関連）。  
 - 単一の `DataTable` セットから複数のワークシートをエクスポートする（月次ダッシュボードに最適）。  
 - **CSV → DataTable** 変換と組み合わせてエンドツーエンドの...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

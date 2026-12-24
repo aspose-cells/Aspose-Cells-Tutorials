@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat grafy z Excelu do PDF pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -153,12 +146,3 @@ Prozkoumejte další funkce Aspose.Cells, jako je vytváření nových grafů ne
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a zefektivnili proces implementace. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

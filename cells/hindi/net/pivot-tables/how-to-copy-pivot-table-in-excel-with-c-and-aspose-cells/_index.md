@@ -37,10 +37,6 @@ title: C# और Aspose.Cells के साथ Excel में पिवट ट�
 url: /hi/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# और Aspose.Cells के साथ Excel में Pivot Table कैसे कॉपी करें
 
 यदि आपको एक वर्कबुक से दूसरी वर्कबुक में **pivot table** कॉपी करनी है, तो यह ट्यूटोरियल एक पूर्ण, चलने योग्य समाधान दिखाता है। आप देखेंगे कि स्रोत फ़ाइल को कैसे लोड करें, वह रेंज कैसे परिभाषित करें जिसमें पिवट है, पंक्तियों (पिवट परिभाषा सहित) को कैसे कॉपी करें, और परिणाम को कैसे सहेजें। चाहे आप रिपोर्टिंग पाइपलाइन को ऑटोमेट कर रहे हों या माइग्रेशन टूल बना रहे हों, नीचे दिए गए चरणों से आप कुछ ही C# लाइनों में पिवट टेबल को डुप्लिकेट कर सकते हैं।
@@ -248,7 +244,6 @@ class Program
 
 ---
 
-
 ## What Should You Learn Next?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -256,8 +251,3 @@ class Program
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [copy rows excel – Preserve Pivot Table While Duplicating Rows](/cells/english/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

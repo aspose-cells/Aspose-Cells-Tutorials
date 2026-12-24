@@ -24,10 +24,6 @@ title: Jak wyeksportować pivot do PNG w C# – Przewodnik krok po kroku
 url: /pl/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak wyeksportować tabelę przestawną do PNG w C# – Kompletny tutorial
 
 Zastanawiałeś się kiedyś **jak wyeksportować tabelę przestawną** z arkusza Excel jako wyraźny plik PNG? Nie jesteś sam — programiści często potrzebują szybkiego obrazu tabeli przestawnej do raportów, pulpitów nawigacyjnych lub załączników e‑mail. Dobra wiadomość? Dzięki Aspose.Cells możesz wczytać skoroszyt Excel, pobrać pierwszą tabelę przestawną, przekształcić ją w obraz i **zapisać obraz tabeli przestawnej** w kilku linijkach C#.
@@ -240,8 +236,3 @@ Wypróbuj te pomysły i pozwól obrazom mówić w Twoim kolejnym dashboardzie.
 ---
 
 ![jak wyeksportować tabelę przestawną przykład wyjścia](assets/pivot-export-example.png "jak wyeksportować tabelę przestawną przykład wyjścia")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Comment exporter une plage Excel en image en Java avec Aspose.Cells
 url: /fr/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter une plage Excel en image en Java avec Aspose.Cells
 
 Si vous devez **exporter une plage Excel en image**, ce tutoriel vous guide à travers une solution Java complète utilisant la bibliothèque Aspose.Cells. Vous apprendrez également comment **exporter des cellules sélectionnées en image** et comment **enregistrer une feuille de calcul Excel en image** à des fins de reporting ou de documentation.
@@ -254,8 +250,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Exporter un classeur Excel en image avec Aspose.Cells pour Java : guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Comment créer un graphique Excel avec ligne de tendance et l’exporter en image avec Aspose.Cells pour Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Exporter des cellules Excel en image avec Aspose.Cells .NET : guide étape par étape](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

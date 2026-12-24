@@ -54,10 +54,6 @@ title: 如何在 Java 中使用 SmartMarkerProcessor 生成工作表
 url: /zh/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 SmartMarkerProcessor 在 Java 中生成工作表
 
 如果您需要在 Excel 文件中 **how to generate worksheets**，本指南为您提供一个完整、可直接运行的解决方案。阅读前两句话后，您将了解如何从对象集合生成工作表和动态 Excel 表，并拥有一个只需一次方法调用即可自动化 Excel 创建的可运行代码示例。
@@ -244,8 +240,3 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 - [如何使用 Java 在 Excel 中生成动态工作表名称](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [如何从模板创建 Excel 并生成重复工作表](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [如何使用 Excel Smart Markers 生成报告 – 完整 Java 指南](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

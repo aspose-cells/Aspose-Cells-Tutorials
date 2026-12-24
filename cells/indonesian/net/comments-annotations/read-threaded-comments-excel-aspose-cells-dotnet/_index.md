@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membaca Komentar Berulir di Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -141,12 +134,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang jelas tentang cara memba
 - **Támogatás:** Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
 
 Dengan panduan lengkap ini, Anda kini siap untuk meningkatkan kemampuan penanganan Excel menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

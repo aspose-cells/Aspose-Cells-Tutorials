@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-werkmap laden en printerformaten instellen met Aspose.Cells voor .NET
 ## Invoering
 Wilt u rapporten genereren uit Excel-gegevens en deze rechtstreeks vanuit uw .NET-applicatie aanpassen aan specifieke afdrukvereisten? Deze uitgebreide handleiding begeleidt u bij het gebruik van de krachtige **Aspose.Cells voor .NET** bibliotheek. Je leert hoe je werkmappen laadt vanuit geheugenstromen, aangepaste printerformaten instelt, zoals A3 of A5, en ze exporteert naar PDF-formaat – allemaal zonder je ontwikkelomgeving te verlaten.
@@ -141,11 +134,3 @@ A: Aspose.Cells kan grote werkmappen efficiënt verwerken, maar zorg ervoor dat 
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, kunt u de kracht van Aspose.Cells benutten om Excel-gegevens efficiënt te beheren en af te drukken met aangepaste instellingen in uw .NET-toepassingen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

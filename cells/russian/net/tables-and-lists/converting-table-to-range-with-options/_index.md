@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать таблицу в диапазон с параметрами
 
 ## Введение
@@ -86,11 +80,3 @@ Aspose.Cells — мощная библиотека, предназначенна
 Конечно! Благодаря богатой документации и многочисленным примерам новички смогут быстро освоить использование библиотеки.
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете найти массу знаний, задать вопросы и пообщаться с сообществом в [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

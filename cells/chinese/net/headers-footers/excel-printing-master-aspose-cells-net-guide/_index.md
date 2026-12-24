@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells for .NET 进行 Excel 打印：综合指南
 
 ## 介绍
@@ -171,11 +164,3 @@ using Aspose.Cells;
 - **购买**：通过以下方式获取许可证 [Aspose 的购买门户](https://purchase。aspose.com/buy).
 - **免费试用**：免费试用其功能 [下载页面](https://releases。aspose.com/cells/net/).
 - **临时执照**：通过 [临时许可证页面](https://purchase。aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

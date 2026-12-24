@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить книгу ODS и добавить графические фоны в Aspose.Cells для .NET
 
 ## Введение
@@ -174,11 +167,3 @@ A5: Используйте `Workbook` методы класса для уста�
 - **Бесплатная пробная версия**: [Релизы Aspose для .NET](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запрос временной лицензии Aspose](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan exportálhatunk Excelt HTML-be rácsvonalakkal az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -181,12 +174,3 @@ Az Aspose.Cells .NET további megismeréséhez vegye figyelembe ezeket a forrás
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Jó kódolást, és élvezd az Aspose.Cells for .NET erejét!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

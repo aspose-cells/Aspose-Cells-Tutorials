@@ -73,10 +73,6 @@ title: Jak zkopírovat oblast a zachovat kontingenční tabulku v Javě
 url: /cs/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat oblast a zachovat kontingenční tabulku v Javě
 
 Pokud potřebujete **how to copy range** obsahující kontingenční tabulku, tento průvodce vám ukáže spolehlivý způsob, jak zachovat kontingenční tabulku neporušenou. Mnoho vývojářů má problém se ztrátou kontingenční tabulky při exportu dat, ale níže uvedený přístup vám umožní **copy pivot table** data bez narušení její funkčnosti. Na konci tohoto tutoriálu budete schopni **preserve pivot table** strukturu, **export pivot table** soubory a pochopit **how to preserve pivot** v různých scénářích.
@@ -265,8 +261,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Kopírovat kontingenční tabulku v Javě – Zachovat ji, Exportovat do PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Jak exportovat kontingenční tabulku jako obrázek v C# – Krok za krokem](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

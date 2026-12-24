@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier les polices d'Extrême-Orient et latines dans Excel
 
 ## Introduction
@@ -107,11 +101,3 @@ Oui, Aspose propose un essai gratuit. Vous pouvez [téléchargez-le ici](https:/
 Vous pouvez demander de l'aide et trouver des ressources précieuses sur le [Forums Aspose](https://forum.aspose.com/c/cells/9).
 ### Où puis-je acheter Aspose.Cells ?
 Vous pouvez acheter Aspose.Cells directement auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

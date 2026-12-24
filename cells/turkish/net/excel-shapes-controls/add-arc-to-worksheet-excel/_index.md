@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Yay Ekleme
 
 ## giriiş
@@ -121,11 +115,3 @@ Evet, Aspose.Cells'i kullanarak deneyebilirsiniz [Ücretsiz Deneme](https://rele
 Aspose.Cells, C#, VB.NET ve daha fazlası dahil olmak üzere birden fazla dili destekler.
 ### Aspose.Cells için desteği nereden alabilirim?
 Destek almak için: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

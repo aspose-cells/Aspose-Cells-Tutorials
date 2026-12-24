@@ -45,10 +45,6 @@ title: Cách đọc ngày trong Excel từ các ô trong Java bằng Aspose.Cell
 url: /vi/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đọc ngày Excel từ các ô trong Java bằng Aspose.Cells
 
 Nếu bạn cần **cách đọc Excel** các giá trị được lưu dưới dạng chuỗi niên hiệu Nhật Bản, bạn đang ở đúng nơi. Nhiều workbook cũ chứa ngày như “Reiwa 3/04/01”, và việc trích xuất một `java.time.LocalDateTime` chính xác có thể giống như giải một mật mã. Aspose.Cells for Java hiểu các ký hiệu niên hiệu này, và nó cũng cho phép bạn **ghi giá trị vào excel** mà không mất định dạng. Trong hướng dẫn này, bạn sẽ nhận được một quy trình đầy đủ, từng bước một mà bạn có thể dán vào bất kỳ dự án Maven nào ngay hôm nay.
@@ -278,11 +274,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [aspose cells performance: Retrieve Excel Cell Data with Java](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Change Excel 1904 date system with Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Master Java File Handling with Aspose.Cells: Read, Write & Process Data Efficiently](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

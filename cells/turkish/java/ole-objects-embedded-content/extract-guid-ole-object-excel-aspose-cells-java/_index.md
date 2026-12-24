@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de Aspose.Cells for Java ile OLE Nesnesinden GUID Nasıl Çıkarılır
 
 ## giriiş
@@ -192,12 +185,3 @@ A5: Ziyaret [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topluluk 
 - **Satın almak**: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Deneme İndirmeleri](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

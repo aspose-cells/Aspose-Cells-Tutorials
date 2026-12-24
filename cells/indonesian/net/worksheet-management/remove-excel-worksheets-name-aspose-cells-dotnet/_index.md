@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan távolítsunk el Excel munkalapokat név szerint az Aspose.Cells használatával .NET-ben
 
 ## Bevezetés
@@ -160,11 +153,3 @@ A4: Igen, de először fel kell oldania a munkafüzetet a helyes jelszó megadá
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells for .NET használatával hatékonyan kezelheted az Excel fájlokat és egyszerűsítheted az adatműveleteket. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

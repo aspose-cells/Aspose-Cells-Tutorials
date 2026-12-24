@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сортировка и экспорт данных Excel
 
 ## Введение
@@ -36,11 +30,3 @@
 В этом подробном руководстве вы узнаете, как сортировать данные в Excel, используя настраиваемый список сортировки с помощью Aspose.Cells для .NET.
 ### [Экспорт строковых значений ячеек HTML в DataTable в Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Узнайте, как экспортировать строковые значения HTML из ячеек Excel в DataTable с помощью Aspose.Cells для .NET в простом пошаговом руководстве.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

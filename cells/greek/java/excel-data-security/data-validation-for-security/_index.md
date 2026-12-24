@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση Δεδομένων για Ασφάλεια
-
 
 ## Εισαγωγή
 
@@ -154,11 +147,3 @@ workbook.protect(ProtectionType.ALL);
 ### Ποιες είναι μερικές προηγμένες τεχνικές επικύρωσης δεδομένων;
 
 Οι προηγμένες τεχνικές περιλαμβάνουν διαδοχικές αναπτυσσόμενες λίστες και χρήση τύπων για επικύρωση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

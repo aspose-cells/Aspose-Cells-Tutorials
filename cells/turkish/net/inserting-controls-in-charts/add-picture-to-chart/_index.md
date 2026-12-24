@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabloya Resim Ekle
 
 ## giriiş
@@ -166,11 +160,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak tüm özellikler için lisans gereki
 
 ### Daha fazla örneği nerede bulabilirim?
 Şuna bir göz atın: [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Daha detaylı örnekler ve işlevler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

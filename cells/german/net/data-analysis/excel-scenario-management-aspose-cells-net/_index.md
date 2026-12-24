@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Szenariomanagement mit Aspose.Cells für .NET meistern
 
 ## Einführung
@@ -157,12 +150,3 @@ Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/cells/n
 - **Support-Forum**: Engagieren Sie sich mit der Community auf [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9) 
 
 Mit diesem Leitfaden sind Sie bestens gerüstet, um Aspose.Cells für .NET in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

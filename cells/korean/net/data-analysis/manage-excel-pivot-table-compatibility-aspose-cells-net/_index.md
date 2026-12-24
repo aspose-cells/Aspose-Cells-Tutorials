@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 피벗 테이블 호환성을 관리하는 방법
 ## 소개
 Excel 파일 작업 시 다양한 Excel 버전이나 플랫폼에서 피벗 테이블을 처리할 때 호환성 문제가 발생하는 경우가 많습니다. Excel 2003과 같은 이전 버전과 최신 버전 간의 데이터 처리 방식 차이로 인해 문제가 발생할 수 있습니다. 이 가이드에서는 Aspose.Cells for .NET을 사용하여 이러한 문제를 해결하는 방법을 보여줍니다.
@@ -163,12 +156,3 @@ A: 확인하세요 `IsExcel2003Compatible` 설정; 텍스트가 잘릴지 여부
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for .NET으로 Excel 파일 관리의 기본을 익혀보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schutz des Schutzblatts mit Aspose.Cells aufheben
 
 ## Einführung
@@ -96,12 +90,3 @@ Absolut! Aspose.Cells ist kompatibel mit VB.NET, F# und anderen .NET-Sprachen. I
 Bei einem falschen Kennwort wird eine Ausnahme ausgelöst, um unbefugten Zugriff zu verhindern. Stellen Sie sicher, dass das angegebene Kennwort mit dem Kennwort zum Schutz des Blatts übereinstimmt.
 ### Ist Aspose.Cells mit verschiedenen Excel-Dateiformaten kompatibel?  
 Ja, Aspose.Cells unterstützt verschiedene Excel-Formate, darunter XLSX, XLS und XLSM, und bietet Ihnen Flexibilität bei der Arbeit mit verschiedenen Dateitypen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

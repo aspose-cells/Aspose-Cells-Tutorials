@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les tableaux croisés dynamiques en Java avec Aspose.Cells
 
 ## Introduction
@@ -218,11 +211,3 @@ A : Chargez uniquement les feuilles de calcul nécessaires ou utilisez des API 
 
 **Q : Quels sont les pièges courants lors de la configuration de tableaux croisés dynamiques en Java à l’aide d’Aspose.Cells ?
 UN:** Assurez-vous que les index et les positions sont correctement définis pour éviter les erreurs de calcul. Testez toujours vos configurations avec des exemples de données avant de les appliquer aux classeurs de production.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

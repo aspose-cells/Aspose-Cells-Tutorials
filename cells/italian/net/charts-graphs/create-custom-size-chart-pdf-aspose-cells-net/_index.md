@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea un PDF con tabella delle taglie personalizzata con Aspose.Cells .NET: guida passo passo
 
 ## Introduzione
@@ -138,11 +131,3 @@ Pronti ad approfondire? Provate a implementare queste tecniche nei vostri proget
 - **Prova gratuita:** Inizia con una prova gratuita per testare le funzionalità.
 - **Licenza temporanea:** Richiedi l'accesso temporaneo per valutare Aspose.Cells in modo completo.
 - **Supporto:** Per qualsiasi domanda, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

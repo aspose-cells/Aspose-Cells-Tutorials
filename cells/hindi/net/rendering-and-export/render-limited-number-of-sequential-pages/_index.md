@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में अनुक्रमिक पृष्ठ प्रस्तुत करें
 
 ## परिचय
@@ -105,11 +99,3 @@ Aspose.Cells कई प्रारूपों का समर्थन कर
 हाँ, `ImageOrPrintOptions` कस्टम रिज़ॉल्यूशन के लिए DPI सेट करने की अनुमति देता है `HorizontalResolution` और `VerticalResolution`.
 ### यदि मुझे पृष्ठ का केवल एक भाग ही प्रस्तुत करना हो तो क्या होगा?  
 आप इसका उपयोग कर सकते हैं `PrintArea` संपत्ति में `PageSetup` किसी कार्यपत्रक पर प्रस्तुत करने के लिए विशिष्ट क्षेत्रों को परिभाषित करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

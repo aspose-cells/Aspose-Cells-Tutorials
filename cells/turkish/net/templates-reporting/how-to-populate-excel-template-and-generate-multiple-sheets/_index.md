@@ -49,10 +49,6 @@ title: Aspose.Cells ile Excel şablonunu doldurma ve birden fazla sayfa oluştur
 url: /tr/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel şablonunu doldurma ve birden fazla sayfa oluşturma
 
 Dinamik veri ile **Excel şablonunu doldurmanız** gerektiğinde, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm gösterir. Aspose.Cells’ın Smart Marker motorunu kullanarak **birden fazla sayfa oluşturabilir**, **Aspose çalışma kitabını** kaydedebilir ve manuel kopyalama ya da VBA makroları olmadan tam bir **master‑detail raporu** üretebilirsiniz.
@@ -283,8 +279,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta master detail raporu oluşturma – SmartMarker ile Excel şablonunu doldurma](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [C# ve Aspose.Cells ile şablondan Excel oluşturma](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Excel Şablonunu Doldurma](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

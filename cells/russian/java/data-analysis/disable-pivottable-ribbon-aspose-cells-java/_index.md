@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как отключить ленту сводной таблицы в Excel с помощью Aspose.Cells для Java
 
 В сегодняшней среде, управляемой данными, управление и анализ больших наборов данных являются необходимыми. Часто это подразумевает работу с файлами Excel, которые включают сводные таблицы — мощный инструмент для обобщения сложной информации. Однако бывают случаи, когда вам может понадобиться оптимизировать интерфейс Excel, отключив ленту сводных таблиц с помощью Aspose.Cells для Java. Это руководство проведет вас через процесс достижения именно этого.
@@ -163,12 +156,3 @@ A4: Конечно, вы можете программно создавать и
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форумы поддержки:** [Задавайте вопросы на форуме Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

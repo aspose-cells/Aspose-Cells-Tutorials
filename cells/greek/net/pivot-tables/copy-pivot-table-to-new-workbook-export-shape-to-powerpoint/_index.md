@@ -70,10 +70,6 @@ title: Αντιγραφή πίνακα Pivot σε νέο βιβλίο εργασ
 url: /el/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή πίνακα pivot σε νέο βιβλίο εργασίας, εξαγωγή σχήματος σε PowerPoint
 
 Αν χρειάζεστε **copy pivot table to new workbook** διατηρώντας τη λειτουργικότητά του, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells. Θα δείτε επίσης τον πιο γρήγορο τρόπο για **export an editable shape to PowerPoint**, ώστε το πλαίσιο κειμένου να παραμένει επεξεργάσιμο μετά τη μετατροπή.
@@ -235,8 +231,3 @@ workbook.Save("YOUR_DIRECTORY/Presentation.pptx", SaveFormat.Pptx);
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

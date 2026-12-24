@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 로드하고 액세스하는 방법: 완전한 가이드
 
 오늘날의 데이터 중심 세상에서 Excel 파일을 효율적으로 관리하고 처리하는 것은 기업과 개발자 모두에게 매우 중요합니다. .NET 애플리케이션에서 Excel 통합 문서의 로딩 및 액세스를 자동화하려는 경우 이 가이드를 통해 다음 방법을 안내해 드립니다. **.NET용 Aspose.Cells** 바로 그 목적을 달성하기 위해서입니다. 디렉터리에서 Excel 통합 문서를 로드하고, 해당 워크시트에 접근하고, 고유 식별자를 검색하는 방법을 배우게 됩니다.
@@ -161,11 +154,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 데이터 처리 프로젝트에서 Aspose.Cells for .NET을 완벽하게 활용하는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

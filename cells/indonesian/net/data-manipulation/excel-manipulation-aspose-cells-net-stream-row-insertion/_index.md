@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi File Excel dengan Aspose.Cells .NET: Pembuatan Aliran & Penyisipan Baris
 
 Dalam dunia yang digerakkan oleh data saat ini, menangani file Excel secara terprogram merupakan tugas umum yang dihadapi banyak pengembang. Baik Anda mengotomatiskan laporan atau mengintegrasikan sistem, mengelola dokumen Excel secara efisien dapat menjadi tantangan tanpa alat yang tepat. Tutorial ini akan memandu Anda memanfaatkan pustaka Aspose.Cells for .NET yang canggih untuk membuat aliran file dan menyisipkan baris dengan opsi pemformatan dalam file Excel.
@@ -208,12 +201,3 @@ Cobalah menerapkan solusi ini pada proyek Anda dan lihat perbedaannya!
 - **Vásárlás és próba**:Akses berbagai pilihan lisensi melalui [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ingyenes próbaverziók](https://releases.aspose.com/cells/net/).
 
 Untuk dukungan lebih lanjut, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9)Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

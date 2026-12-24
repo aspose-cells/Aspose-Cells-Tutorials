@@ -59,10 +59,6 @@ title: Hogyan kapcsoljuk ki az automatikus szűrőt Excelben Java-val – Teljes
 url: /hu/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kapcsoljuk ki az automatikus szűrőt Excelben Java-val – Teljes útmutató
 
 Ever wondered **hogyan kapcsoljuk ki az automatikus szűrőt** in an Excel workbook without opening the file manually? You're not the only one. In many automation pipelines we need to *excel auto filter eltávolítása* rows, clean up dropdown arrows, or simply ship a clean copy of a report. The good news? With a few lines of Java you can disable the filter on any table, and the result is a tidy spreadsheet ready for distribution.
@@ -240,8 +236,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan szűrjünk üres cellákat Excelben Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Hogyan szűrjünk hatékonyan adatokat Excel munkafüzetek betöltésekor Aspose.Cells használatával Java-ban](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Rejtett sor indexek lekérése az automatikus szűrő frissítése után Excelben](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

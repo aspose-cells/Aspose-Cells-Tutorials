@@ -50,10 +50,6 @@ title: Tạo file Excel bằng Java – Hướng dẫn toàn diện với địn
 url: /vi/java/excel-import-export/create-excel-file-java-full-guide-with-row-styling-and-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo File Excel Java – Hướng Dẫn Toàn Diện với Định Dạng Hàng và Xuất XLSX
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create excel file java** trông chuyên nghiệp ngay từ đầu chưa? Bạn không đơn độc—các nhà phát triển thường cần một cách nhanh chóng để biến dữ liệu dạng bảng thành một bảng tính được định dạng đẹp mà không phải mở Excel thủ công. Trong hướng dẫn này, chúng ta sẽ đi qua một giải pháp hoàn chỉnh: lấy dữ liệu từ một `DataTable`, áp dụng **alternating row shading excel**, và cuối cùng **save workbook as xlsx**. Khi kết thúc, bạn sẽ có một đoạn mã có thể tái sử dụng và chèn vào bất kỳ dự án Java nào.
@@ -245,17 +241,10 @@ Mỗi chủ đề trên đều dựa trên nền tảng chúng ta đã xây dự
 
 *Happy coding! Nếu bạn gặp bất kỳ khó khăn nào hoặc có ý tưởng cải tiến, hãy để lại bình luận bên dưới. Hãy cùng nhau duy trì cuộc trò chuyện.*
 
-
 ## What Should You Learn Next?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã nguồn đầy đủ hoạt động cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Set Excel Row Heights Using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
 - [How to Create Excel File Java and Style It with Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

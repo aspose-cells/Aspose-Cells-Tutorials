@@ -24,10 +24,6 @@ title: Crear un nuevo libro de trabajo en C# – Guía paso a paso
 url: /es/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un nuevo libro de trabajo en C# – Guía paso a paso
 
 ¿Quieres **crear un nuevo libro de trabajo en C#** sin volverte loco? En este tutorial recorreremos todo el proceso, desde **agregar una fila de encabezado** hasta **registrar un mensaje de error** cuando algo salga mal. Ya sea que estés automatizando una canalización de informes o simplemente necesites una hoja de cálculo rápida para una tarea puntual, los pasos a continuación te llevarán allí rápidamente.
@@ -192,8 +188,3 @@ Acabamos de mostrarte cómo **crear un nuevo libro de trabajo** en C#, **agregar
 Ejecuta el código, ajusta los nombres de los encabezados, o agrega más hojas—lo que sea adecuado para tu escenario. Luego podrías explorar el formato de celdas, la inserción de fórmulas o la exportación a CSV. esos temas se extienden naturalmente de lo que cubrimos aquí, así que siéntete libre de profundizar.
 
 ¿Tienes preguntas sobre una biblioteca específica o necesitas ayuda para adaptar esto a .NET 6? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

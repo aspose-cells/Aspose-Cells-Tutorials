@@ -34,10 +34,6 @@ title: Hur man sparar arbetsbok som CSV med exakt formatering med Aspose.Cells
 url: /sv/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du sparar arbetsbok som CSV med exakt formatering med Aspose.Cells
 
 Om du behöver **save workbook as CSV** medan du bevarar endast ett specifikt antal signifikanta siffror, visar den här guiden exakt hur. Du kommer att lära dig att konfigurera **CSV export options**, ange antalet **significant digits**, och generera en ren numerisk CSV‑fil på bara några rader C#.
@@ -219,8 +215,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Spara arbetsbok till text‑CSV‑format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Hur du laddar och sparar Excel som CSV med Aspose.Cells för Java: En omfattande guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trimma & spara Excel‑filer som CSV med Aspose.Cells i Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

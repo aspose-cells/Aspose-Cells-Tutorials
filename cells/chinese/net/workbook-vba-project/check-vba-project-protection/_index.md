@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检查 VBA 项目是否受到保护并锁定以供查看
 
 ## 介绍
@@ -72,12 +66,3 @@ Aspose.Cells 支持多种编程语言，包括 C#、VB.NET 和 .NET 框架内的
 您可以通过访问购买 Aspose.Cells [购买页面](https://purchase。aspose.com/buy).
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 如有任何疑问或问题，请访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 获得专业帮助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

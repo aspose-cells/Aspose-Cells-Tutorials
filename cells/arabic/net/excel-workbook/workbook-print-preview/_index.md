@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معاينة طباعة المصنف
 
 ## مقدمة
@@ -149,11 +143,3 @@ Aspose.Cells هي مكتبة قوية للتعامل مع تنسيقات ملف�
 
 ### ماذا لو واجهت مشاكل أثناء استخدام Aspose.Cells؟
 إذا واجهت أي مشاكل أو كان لديك أسئلة، فيمكنك طلب الدعم من خلال منتدى Aspose: [دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

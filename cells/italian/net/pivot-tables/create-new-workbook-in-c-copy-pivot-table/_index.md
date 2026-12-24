@@ -47,10 +47,6 @@ title: Crea nuova cartella di lavoro in C# – Copia tabella pivot
 url: /it/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea nuovo workbook in C# – Copia tabella pivot
 
 Ever needed to **create new workbook** in C# just to move a slice of data that includes a pivot table? You're not the only one. In many reporting pipelines you grab a handful of rows, maybe a few columns, and you expect the pivot to stay exactly as it was—no broken references, no missing calculations.  
@@ -247,8 +243,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Crea una nuova tabella pivot programmaticamente in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [Come modificare i dati di origine della tabella pivot usando Aspose.Cells per .NET | Guida all'analisi dei dati](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Come gestire la compatibilità delle tabelle pivot Excel con Aspose.Cells per .NET | Guida all'analisi dei dati](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

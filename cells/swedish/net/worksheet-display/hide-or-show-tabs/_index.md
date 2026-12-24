@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj eller visa flikar i kalkylblad med Aspose.Cells
 
 ## Introduktion
@@ -129,11 +123,3 @@ Absolut! Du kan få tillgång till en [gratis provperiod](https://releases.aspos
 
 ### Hur kan jag få support om jag stöter på problem?
 Du kan söka hjälp från det dedikerade supportforumet som finns [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

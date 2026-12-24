@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot táblák elsajátítása Excelben az Aspose.Cells for Java használatával: Átfogó útmutató az adatelemzéshez
 
 ## Pivot táblák betöltése, mentése és módosítása Excelben az Aspose.Cells for Java használatával
@@ -175,12 +168,3 @@ Következő lépésként érdemes lehet az Aspose.Cells további funkcióit is f
 
 ## Erőforrás
 - [Aspose.Cells Java-dokumentációhoz](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

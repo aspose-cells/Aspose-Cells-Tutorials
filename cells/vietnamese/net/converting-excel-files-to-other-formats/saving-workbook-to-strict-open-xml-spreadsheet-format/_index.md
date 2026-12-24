@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu sổ làm việc theo định dạng bảng tính Open XML nghiêm ngặt trong .NET
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Bạn có thể kiểm tra tài liệu để biết hướng dẫn chi tiết v�
 Nếu bạn có thắc mắc hoặc cần hỗ trợ, bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể lưu bảng tính ở nhiều định dạng khác nhau không?
 Chắc chắn rồi! Aspose.Cells cho phép bạn lưu sổ làm việc của mình ở nhiều định dạng khác nhau như PDF, CSV, v.v., tùy thuộc vào nhu cầu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

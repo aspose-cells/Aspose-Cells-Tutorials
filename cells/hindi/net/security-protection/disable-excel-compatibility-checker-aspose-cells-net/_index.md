@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel संगतता परीक्षक को अक्षम कैसे करें
 
 ## परिचय
@@ -175,12 +168,3 @@ A5: निर्देशिका अनुमतियों की जाँ�
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for .NET के साथ Excel फ़ाइल प्रबंधन को सुव्यवस्थित करने की अपनी यात्रा शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

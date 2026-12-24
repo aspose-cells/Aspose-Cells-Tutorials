@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantering av CSV-filer
 
 ## Introduktion
@@ -81,10 +75,3 @@ Lär dig hur du sparar en arbetsbok som CSV och applicerar cellformatering med A
 Lär dig hur du sparar en arbetsbok som CSV i C# med Aspose.Cells för .NET. En komplett guide för utvecklare.
 ### [Spara arbetsbok som CSV med anpassad formatering i C#](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 Lär dig hur du sparar en arbetsbok som CSV med anpassad formatering i C# med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

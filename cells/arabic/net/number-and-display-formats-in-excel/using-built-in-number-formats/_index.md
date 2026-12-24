@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام تنسيقات الأرقام المضمنة في Excel برمجيًا
 
 ## مقدمة
@@ -124,12 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 يمكنك استخدام `Range` كائن لتحديد خلايا متعددة وتطبيق الأنماط عليها جميعًا مرة واحدة.
 ### هل أحتاج إلى تثبيت Microsoft Excel لاستخدام Aspose.Cells؟
 لا، يعمل Aspose.Cells بشكل مستقل عن Microsoft Excel، لذا لا تحتاج إلى تثبيت Excel على جهازك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

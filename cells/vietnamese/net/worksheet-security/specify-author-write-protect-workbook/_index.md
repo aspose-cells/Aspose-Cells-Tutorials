@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định Tác giả khi Viết Bảo vệ Sổ làm việc bằng Aspose.Cells
 
 ## Giới thiệu
@@ -85,12 +79,3 @@ Bạn có thể yêu cầu giấy phép tạm thời thông qua [Trang web Aspos
 Có, Aspose.Cells tương thích với nhiều ứng dụng .NET, bao gồm máy tính để bàn, web và các dự án hướng dịch vụ.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Tài liệu toàn diện có sẵn tại [Hướng dẫn tham khảo Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

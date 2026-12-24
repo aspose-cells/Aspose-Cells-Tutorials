@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Autoriser l'utilisateur à modifier les plages dans une feuille de calcul Excel
 
 ## Introduction
@@ -150,11 +144,3 @@ Oui, Aspose propose un essai gratuit que vous pouvez utiliser pour explorer les 
 
 ### Où puis-je trouver plus d'informations sur Aspose.Cells ?
 Vous pouvez vérifier le [documentation](https://reference.aspose.com/cells/net/) pour des guides et des références détaillés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

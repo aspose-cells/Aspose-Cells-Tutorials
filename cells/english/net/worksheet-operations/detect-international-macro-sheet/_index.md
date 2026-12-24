@@ -7,12 +7,6 @@ weight: 13
 url: /net/worksheet-operations/detect-international-macro-sheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detect International Macro Sheet in Workbook
 
 ## Introduction
@@ -84,11 +78,3 @@ Yes, you can find the complete documentation for Aspose.Cells [here](https://ref
 Aspose.Cells supports various Excel formats, including `.xls`, `.xlsx`, `.xlsm`, `.csv`, and more.
 ### Where can I get support for Aspose.Cells?
 You can access support through the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

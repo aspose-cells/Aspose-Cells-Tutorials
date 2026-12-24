@@ -38,10 +38,6 @@ title: Aspose.Cells ile Excel'i TXT'ye nasıl dışa aktarır ve ondalık hassas
 url: /tr/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i TXT'ye Aktarmak ve Aspose.Cells ile Ondalık Hassasiyetini Kontrol Etmek
 
 Eğer **Excel'i TXT'ye aktarmanız** ve çıktının belirli bir ondalık basamak sayısına uymasını sağlamak istiyorsanız, bu kılavuz tam bir çözüm sunar. Ondalık basamakları nasıl sınırlayacağınızı, anlamlı basamakları nasıl koruyacağınızı ve Aspose.Cells Java kütüphanesini kullanarak **workbook'u TXT olarak kaydetmeyi** göreceksiniz.
@@ -187,8 +183,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java Kullanarak Excel'i HTML'ye Oluşturma ve Aktarma | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel'i Metin Olarak Kaydet – Excel'i TXT'ye Aktarmak İçin Tam C# Kılavuzu](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Aspose.Cells for Java Kullanarak Excel Workbook'u Görüntü Olarak Aktarma: Adım Adım Kılavuz](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

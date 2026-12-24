@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的資料透視表
 **使用 Aspose.Cells for Java 建立和修改資料透視表**
 
@@ -172,11 +165,3 @@ workbook.save(outDir + "ConsolidationFunctions_out.xlsx");
 - **下載：** [Aspose Cells 發布](https://releases.aspose.com/cells/java/)
 - **購買和試用：** [Aspose 購買和免費試用](https://purchase.aspose.com/buy)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

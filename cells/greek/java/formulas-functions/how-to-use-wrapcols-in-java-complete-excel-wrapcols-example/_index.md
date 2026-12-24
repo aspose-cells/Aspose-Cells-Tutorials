@@ -53,10 +53,6 @@ title: Πώς να χρησιμοποιήσετε το WRAPCOLS σε Java – Π
 url: /el/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το WRAPCOLS σε Java – Πλήρες Παράδειγμα Excel WRAPCOLS
 
 Έχετε αναρωτηθεί **πώς να χρησιμοποιήσετε το WRAPCOLS** όταν χρειάζεται να μετατρέψετε έναν απλό πίνακα σε μια τακτοποιημένη λίστα στο Excel; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες όταν βλέπουν για πρώτη φορά τη συνάρτηση `WRAPCOLS` και σκέφτονται: «Πώς θα γράψω αυτή τη φόρμουλα σε ένα κελί από τη Java;» Τα καλά νέα; Είναι αρκετά απλό μόλις γνωρίζετε τα σωστά βήματα.
@@ -240,7 +236,6 @@ public class WrapColsDemo {
 
 ![πώς να χρησιμοποιήσετε το wrapcols παράδειγμα](/images/wrapcols-demo.png "πώς να χρησιμοποιήσετε το wrapcols σε Java – στιγμιότυπο δεδομένων που έχουν ριχτεί")
 
-
 ## Τι Πρέπει Να Μάθετε Στη Σύντομη Μελλοντική
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικές θεματικές που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση στα δικά σας έργα.
@@ -248,8 +243,3 @@ public class WrapColsDemo {
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

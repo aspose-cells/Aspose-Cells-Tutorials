@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazioni di protezione avanzate per il foglio di lavoro Excel
 
 ## Introduzione
@@ -166,11 +160,3 @@ Se si conosce la password impostata per il foglio di lavoro, sarà necessario ut
 
 ### Esiste un forum di supporto per Aspose.Cells?
 Assolutamente! Puoi trovare supporto e risorse della comunità su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

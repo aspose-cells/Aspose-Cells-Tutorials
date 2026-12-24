@@ -23,10 +23,6 @@ title: एक्सेल से पॉवरपॉइंट बनाएं –
 url: /hi/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से PowerPoint बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी **Excel से PowerPoint बनाना** पड़ा है लेकिन यह नहीं पता था कि कौन सी लाइब्रेरी आपके चार्ट्स को एडिटेबल रखेगी? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आप एक स्प्रेडशीट को स्लाइड डेक में बदलना चाहेंगे बिना बाद में टेक्स्ट बॉक्स को संशोधित करने की क्षमता खोए। यह गाइड आपको बिल्कुल दिखाता है कि **Excel को PowerPoint में कैसे बदलें** Aspose.Cells और Aspose.Slides का उपयोग करके, साथ ही **वर्कशीट को इमेज के रूप में एक्सपोर्ट** करने और अंत में **प्रेजेंटेशन को PPTX के रूप में सेव** करने का तरीका।
@@ -230,8 +226,3 @@ namespace ExcelToPowerPointDemo
 - **Advanced styling:** Aspose.Slides के माध्यम से कस्टम स्लाइड बैकग्राउंड, ट्रांज़िशन या एनीमेशन लागू करें।
 
 बिना झिझक प्रयोग करें—DPI बदलें, `ShapeType.Ellipse` को सर्कुलर पिक्चर फ्रेम से बदलें, या एक स्लाइड में कई इमेज एम्बेड करें। जब आपके पास प्रोग्रामेटिक कंट्रोल हो तो संभावनाएँ असीमित हैं  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

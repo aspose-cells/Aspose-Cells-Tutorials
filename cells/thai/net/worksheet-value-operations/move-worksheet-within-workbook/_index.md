@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ย้ายเวิร์กชีตภายในเวิร์กบุ๊กโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -91,11 +85,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 Aspose.Cells รองรับรูปแบบ Excel ต่างๆ รวมถึง XLS, XLSX, CSV และอื่นๆ อีกมากมาย
 ### มี Aspose.Cells เวอร์ชันฟรีหรือไม่  
 ใช่ Aspose.Cells นำเสนอเวอร์ชันทดลองใช้งานฟรีซึ่งคุณสามารถทดลองใช้ก่อนซื้อได้ ตรวจสอบ [ลิงค์ทดลองใช้ฟรี](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

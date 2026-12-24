@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのスケール係数を設定する
 
 ## 導入
@@ -134,11 +128,3 @@ Aspose.Cells for .NET は、.NET アプリケーションで Excel ファイル�
 
 ### Aspose.Cells のテクニカル サポートを受けるにはどうすればよいですか?  
 サポートが必要な場合は、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

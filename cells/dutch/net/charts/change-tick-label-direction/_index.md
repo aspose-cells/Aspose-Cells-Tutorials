@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig de richting van het label van een grafiek in Excel met Aspose.Cells 
 
 Dit voorbeeld laat zien hoe u de richting van de maatstreeplabels in een Excel-werkblad kunt aanpassen met Aspose.Cells voor .NET. Door de tekstrichting van de maatstreeplabels op de categorie-as aan te passen, kunt u de leesbaarheid van grafiekgegevens verbeteren. De code laadt een bestaande Excel-werkmap, opent het eerste werkblad, haalt de grafiek op, stelt de richting van de maatstreeplabels in op horizontaal en slaat vervolgens de gewijzigde werkmap op. Deze aanpak garandeert nauwkeurige controle over de richting van de grafieklabels in uw .NET-toepassingen. 
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-tick-label-direction" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Om dit voorbeeld uit te voeren, volgt u deze stappen:  
 
@@ -45,11 +34,3 @@ Voor een gratis proefperiode, bezoek [Aspose gratis proefperiode](https://releas
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

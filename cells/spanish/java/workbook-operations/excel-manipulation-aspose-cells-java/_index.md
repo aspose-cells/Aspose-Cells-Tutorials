@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cargar e iterar filas de Excel con Aspose.Cells en Java
 
 ## Introducción
@@ -172,12 +165,3 @@ Has aprendido a cargar e iterar filas en un archivo de Excel con Aspose.Cells pa
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Al explorar estos recursos, podrá profundizar su comprensión de Aspose.Cells y sus capacidades. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

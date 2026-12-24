@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج كائن OLE من Excel
 
 ## مقدمة
@@ -120,11 +114,3 @@ else
 يمكنك تثبيت Aspose.Cells عن طريق تنزيله من موقعهم [صفحة الإصدار](https://releases.aspose.com/cells/net/).
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم لـ Aspose.Cells على [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

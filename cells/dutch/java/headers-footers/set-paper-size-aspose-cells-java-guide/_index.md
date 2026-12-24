@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoofdpapierformaat instellen in Aspose.Cells Java: kop- en voetteksten eenvoudig configureren
 
 ## Papierformaat instellen met Aspose.Cells Java: een handleiding voor ontwikkelaars
@@ -222,11 +215,3 @@ Ontdek vervolgens meer functies van Aspose.Cells of duik in geavanceerde configu
 **Verder lezen:**
 - [Aspose.Cells-documentatie](https://docs.aspose.com/cells/java/)
 - [Basisprincipes van Java-programmering](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

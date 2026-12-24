@@ -53,10 +53,6 @@ title: C#で凍結ペイン付きのxlsxをHTMLにエクスポートする方法
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で凍結ペイン付きの xlsx を html にエクスポートする方法
 
 元の凍結ペインを保持したまま **export xlsx to html** が必要な場合、本ガイドでは完全な実行可能なソリューションを示します。凍結ペインを保持する重要性、保存オプションの設定方法、生成される HTML の見た目が分かります。
@@ -233,8 +229,3 @@ Export finished. HTML saved to: C:\Exports\frozen.html
 - [C# で Excel を HTML にエクスポート – 凍結ペインを保持する方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Aspose.Cells for .NET を使用してグリッドライン付きで Excel を HTML にエクスポートする方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel の HTML へのエクスポート：完全ガイド](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

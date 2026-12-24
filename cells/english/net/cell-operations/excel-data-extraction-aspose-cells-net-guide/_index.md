@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Data Extraction: A Comprehensive Guide Using Aspose.Cells for .NET
 
 ## Introduction
@@ -194,11 +187,3 @@ Ensure cell values are compatible with `Double` type conversions and handle exce
 
 **2. Can I export non-numeric data using Aspose.Cells?**
 Yes, use appropriate data types or convert them to strings for compatibility.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

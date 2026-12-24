@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ PDF với kích thước trang mong muốn
 
 ## Giới thiệu
@@ -147,11 +141,3 @@ Bạn có thể tìm kiếm sự trợ giúp từ cộng đồng Aspose trên [d
 
 ### Tôi có thể mua Aspose.Cells như thế nào?  
 Bạn có thể mua Aspose.Cells từ [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

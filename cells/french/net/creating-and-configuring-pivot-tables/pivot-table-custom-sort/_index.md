@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tri personnalisé des tableaux croisés dynamiques par programmation dans .NET
 
 ## Introduction
@@ -136,11 +130,3 @@ Oui ! Vous pouvez l'essayer gratuitement en visitant le [Lien d'essai gratuit](h
 Absolument ! Vous pouvez ajouter et trier plusieurs champs selon vos besoins.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 La communauté est assez active et vous pouvez poser des questions sur leur forum [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

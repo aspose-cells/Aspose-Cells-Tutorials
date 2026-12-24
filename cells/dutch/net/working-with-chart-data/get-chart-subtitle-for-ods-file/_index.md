@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiek-ondertitel voor ODS-bestand ophalen
 
 ## Invoering
@@ -143,11 +137,3 @@ kunt een tijdelijke licentie voor evaluatiedoeleinden aanvragen via het Aspose-a
 
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 Ondersteuning is beschikbaar via het Aspose-forum, waar u vragen kunt stellen en bestaande oplossingen kunt vinden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

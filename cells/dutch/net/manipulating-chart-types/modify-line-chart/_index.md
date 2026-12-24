@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijndiagram wijzigen
 
 ## Invoering
@@ -166,11 +160,3 @@ Bekijk de documentatie [hier](https://reference.aspose.com/cells/net/).
 
 ### Wat moet ik doen als ik een probleem tegenkom bij het gebruik van Aspose.Cells?
 Zorg ervoor dat u hulp zoekt in het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

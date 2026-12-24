@@ -57,10 +57,6 @@ title: Excel-diagram exportálása PowerPointba C#-val – teljes Aspose.Cells �
 url: /hu/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel diagram PowerPointba C#‑val – teljes Aspose.Cells útmutató
 
 Ha **Excel diagramot kell exportálni PowerPointba**, ez a bemutató megmutatja, hogyan teheti ezt meg Aspose.Cells és Aspose.Slides segítségével C#‑ban. Teljesen szerkeszthető PPTX‑et kap, amely megőrzi a diagram adatait és alakjait, így a konverzió készen áll a további tervezési munkára.
@@ -276,8 +272,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

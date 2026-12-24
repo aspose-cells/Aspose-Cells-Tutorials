@@ -37,10 +37,6 @@ title: Μετατροπή Excel σε PowerPoint και ορισμός περιο
 url: /el/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Excel σε PowerPoint και ορισμός περιοχής εκτύπωσης
 
 Αν χρειάζεστε **convert Excel to PowerPoint**, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε C#. Ορίζοντας πρώτα μια περιοχή εκτύπωσης, ελέγχετε ποια κελιά εμφανίζονται σε κάθε διαφάνεια, και το τελικό αρχείο PPTX ταιριάζει με τις προσδοκίες σας για τη διάταξη. Η λύση απαντά επίσης στο “how to export Excel” και στο “how to set print area” χρησιμοποιώντας τον ίδιο κώδικα.
@@ -245,8 +241,3 @@ namespace ExcelToPowerPointDemo
 - [Πώς να ορίσετε περιοχή εκτύπωσης στο Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ορισμός περιοχής εκτύπωσης στο Excel και εξαγωγή σε PowerPoint – Οδηγός βήμα‑βήμα](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Ορισμός περιοχής εκτύπωσης Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

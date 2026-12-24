@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man identifierar internationella makroark med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -184,12 +177,3 @@ För mer information och resurser, se:
 - [Support- och communityforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här omfattande guiden är du väl rustad för att implementera internationell makroarksdetektering i dina .NET-applikationer med Aspose.Cells. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

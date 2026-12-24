@@ -58,10 +58,6 @@ title: วิธีดึงคุณสมบัติกำหนดเอง�
 url: /th/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการดึง custom property java ด้วย Aspose.Cells
 
 หากคุณต้องการ **get custom property java** สำหรับไฟล์ XLSB workbook, บทแนะนำนี้จะแสดงวิธีแก้ไขแบบครบถ้วน เราจะอธิบายขั้นตอนการ **retrieve custom property value** จาก worksheet ด้วย Aspose.Cells for Java.
@@ -231,8 +227,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [วิธีการส่งออก Custom Excel Properties ไปเป็น PDF ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [การจัดการ Custom Property ของ Excel Workbook ด้วย Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [วิธีสร้าง Custom Static Value Function ใน Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

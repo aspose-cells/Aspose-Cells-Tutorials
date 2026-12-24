@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatisasi Excel di Java: Memuat Buku Kerja & Menerapkan Rumus Bersama dengan Aspose.Cells
 
 ## Bevezetés
@@ -171,12 +164,3 @@ Siap untuk mempraktikkan keterampilan ini? Terapkan solusi ini dalam proyek Anda
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai otomatisasi Excel dengan Aspose.Cells Java dan ubah cara Anda menangani data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة تعليقات Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -194,11 +187,3 @@ Aspose.Cells لجافا لا يقتصر دوره على إضافة التعلي�
 - **يدعم**: [منتديات Aspose للمساعدة](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان Aspose.Cells for Java اليوم وقم بتبسيط سير عمل Excel الخاص بك بسهولة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

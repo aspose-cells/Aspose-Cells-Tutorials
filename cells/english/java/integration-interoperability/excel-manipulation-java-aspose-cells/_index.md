@@ -15,12 +15,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automate Excel with Java - Create Tables & Interactive Charts using Aspose.Cells
 
 **Unlock the power of Java to automate Excel tasks!** This comprehensive tutorial guides you through using Aspose.Cells for Java to programmatically create professional Excel tables and generate dynamic, interactive charts from your data. Learn how to streamline your workflows and enhance your data visualization capabilities.
@@ -295,12 +289,3 @@ By mastering these techniques, you can significantly streamline your Excel-based
 * **Aspose.Cells for Java Documentation:** [https://docs.aspose.com/cells/java/](https://docs.aspose.com/cells/java/)
 * **Aspose.Cells for Java API Reference:** [https://reference.aspose.com/cells/java](https://reference.aspose.com/cells/java)
 * **Aspose.Cells for Java GitHub Examples:** [https://github.com/aspose-cells/Aspose.Cells-for-Java](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

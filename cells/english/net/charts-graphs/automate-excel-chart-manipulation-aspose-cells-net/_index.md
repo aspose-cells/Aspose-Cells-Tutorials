@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Chart Manipulation with Aspose.Cells .NET: A Comprehensive Guide
 
 ## Introduction
@@ -178,12 +171,3 @@ For further exploration of Aspose.Cells capabilities:
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Dive into these resources to deepen your understanding and enhance your applications with Aspose.Cells. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

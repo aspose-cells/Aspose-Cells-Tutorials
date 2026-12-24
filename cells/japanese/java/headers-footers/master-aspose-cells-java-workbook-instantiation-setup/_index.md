@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java をマスターする: Excel ワークブックのインスタンス化とページ設定の構成
 
 ## 導入
@@ -203,11 +196,3 @@ Aspose.Cells は、基本的なワークブックの操作を超えた多彩な�
 - **ダウンロード：** 最新バージョンを入手するには [Asposeのダウンロードページ](https://releases。aspose.com/cells/java/).
 - **購入：** ライセンスを直接取得するには [Asposeの購入ポータル](https://purchase。aspose.com/buy).
 - **無料トライアル:** 無料トライアルで機能をお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

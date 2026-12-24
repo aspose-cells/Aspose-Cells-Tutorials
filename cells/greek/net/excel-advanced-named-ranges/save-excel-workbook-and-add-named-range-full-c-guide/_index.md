@@ -33,10 +33,6 @@ title: Αποθήκευση βιβλίου εργασίας Excel και προ�
 url: /el/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Βιβλίου Excel και Προσθήκη Ονομαστικής Περιοχής – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **αποθηκεύσετε ένα βιβλίο Excel** μετά από λίγες προσαρμοσμένες ονομασίες στο φύλλο; Δεν είστε μόνοι. Σε πολλά εργαλεία αναφοράς ή εφαρμογές που βασίζονται σε δεδομένα, δημιουργούμε μια ονομαστική περιοχή, την αναφερόμαστε σε τύπους και, τέλος, αποθηκεύουμε τις αλλαγές στο δίσκο.  
@@ -205,17 +201,10 @@ class Program
 
 *Έτοιμοι να αυτοματοποιήσετε τις αναφορές Excel σας; Αφήστε σχόλιο, μοιραστείτε τις προσαρμογές σας, ή κάντε fork το repo στο GitHub. Καλό coding!*
 
-
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική Σας Διαδρομή;
-
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη κώδικα με βήμα‑βήμα επεξηγήσεις για να κυριαρχήσετε επιπλέον δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
 
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

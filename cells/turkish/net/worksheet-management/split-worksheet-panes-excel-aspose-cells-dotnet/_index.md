@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Çalışma Sayfası Bölmeleri Nasıl Bölünür
 
 **Aspose.Cells for .NET ile Çalışma Sayfası Bölmelerini Bölerek Veri Analizinizi Geliştirin**
@@ -181,11 +174,3 @@ Aspose.Cells, Microsoft Office'in kurulu olmasını gerektirmez ve bu sayede Exc
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile yolculuğunuza başlayın ve Excel verilerini işleme şeklinizde devrim yaratın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

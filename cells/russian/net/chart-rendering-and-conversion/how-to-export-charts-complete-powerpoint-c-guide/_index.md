@@ -55,10 +55,6 @@ title: Как экспортировать диаграммы — Полное �
 url: /ru/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать диаграммы – Полное руководство по PowerPoint на C#
 
 Когда‑нибудь задавались вопросом **как экспортировать диаграммы** из презентации PowerPoint, не теряя возможность их последующего редактирования? Вы не одиноки. Во многих конвейерах отчетности данные диаграмм находятся внутри PPTX, и после передачи файла получателю часто нужно подправить значение или изменить подпись. Хорошая новость в том, что с помощью нескольких строк C# вы можете сохранить возможность редактирования и даже экспортировать встроенные OLE‑объекты одновременно.
@@ -231,8 +227,3 @@ foreach (ISlide slide in presentation.Slides)
 - [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Как преобразовать диаграммы Excel в SVG с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Как применить темы к диаграммам Excel с помощью Aspose.Cells .NET: пошаговое руководство](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

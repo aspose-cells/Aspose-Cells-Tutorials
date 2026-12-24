@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # पिवट टेबल बनाना और कॉन्फ़िगर करना
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Cells का उपयोग करके .NET में पिवट ट
 
 ### [C# में पिवट बनाना – Aspose.Cells के साथ पूर्ण गाइड](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
 Aspose.Cells का उपयोग करके C# में पिवट टेबल बनाने के सभी चरणों को सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

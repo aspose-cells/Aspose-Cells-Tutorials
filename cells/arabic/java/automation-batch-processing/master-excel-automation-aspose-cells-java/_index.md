@@ -68,12 +68,6 @@ url: /ar/java/automation-batch-processing/master-excel-automation-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel Java – ملفات كبيرة مع Aspose.Cells
 
 في هذا البرنامج التعليمي ستتعلم كيفية **إنشاء مصنف Excel Java** أثناء التعامل بكفاءة مع جداول البيانات الضخمة. إدارة ملفات Excel برمجياً يمكن أن تكون تحديًا، خاصة عندما تحتاج إلى **التعامل مع ملفات Excel الكبيرة**. باستخدام الأداة المناسبة—**Aspose.Cells for Java**—يمكنك أتمتة إنشاء وتعديل وحماية المصنفات بثقة. سنستعرض إنشاء مصنف Excel، توليد ملف فارغ، وتأمينه بكلمة مرور، مع مراعاة الأداء للبيانات الكبيرة.
@@ -243,16 +237,8 @@ public class UnprotectSharedWorkbook {
 **تم الاختبار مع:** Aspose.Cells for Java 25.3  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [معالجة ملفات Excel الكبيرة بكفاءة في Java باستخدام Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [إتقان إدارة المصنفات في Aspose.Cells for Java&#58; إدارة إصدارات Excel والصيغ بكفاءة](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [أتمتة Excel باستخدام Aspose.Cells Java&#58; إدارة خصائص المصنف وحفظ الملفات بكفاءة](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

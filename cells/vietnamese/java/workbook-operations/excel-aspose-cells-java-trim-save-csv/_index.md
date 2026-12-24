@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cắt & Lưu Tệp Excel dưới dạng CSV Sử dụng Aspose.Cells trong Java
 
 Trong môi trường dữ liệu ngày nay, việc quản lý và chuyển đổi hiệu quả các tệp Excel sang định dạng CSV là điều cần thiết để xử lý và tích hợp dữ liệu liền mạch. Hướng dẫn này sẽ hướng dẫn bạn sử dụng thư viện Aspose.Cells trong Java để tải sổ làm việc Excel, cắt các hàng và cột trống không cần thiết và lưu dưới dạng tệp CSV, tất cả mà không ảnh hưởng đến hiệu suất hoặc độ chính xác.
@@ -154,11 +147,3 @@ Chúng tôi đã khám phá cách tận dụng các tính năng mạnh mẽ củ
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

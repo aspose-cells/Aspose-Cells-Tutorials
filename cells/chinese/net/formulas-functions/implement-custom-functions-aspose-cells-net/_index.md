@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells for .NET 中实现自定义函数：综合指南
 
 ## 介绍
@@ -192,11 +185,3 @@ public class UsingAbstractCalculationEngineFeature
 
 **问：如果我的自定义函数需要访问外部数据源怎么办？**
 答：确保您的逻辑考虑到访问这些源时的潜在延迟和错误处理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

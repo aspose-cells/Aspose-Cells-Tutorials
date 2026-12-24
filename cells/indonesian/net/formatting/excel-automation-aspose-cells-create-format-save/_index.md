@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel dengan Aspose.Cells .NET: Membuat, Memformat, dan Menyimpan Buku Kerja
 
 ## Bevezetés
@@ -199,12 +192,3 @@ Untuk menjelajahi lebih jauh fitur-fitur Aspose.Cells, pertimbangkan untuk menye
 - **Letöltés**: Memulai Aspose.Cells menggunakan [kiadások oldala](https://releases.aspose.com/cells/net/)
 - **Vásárlás**: Jelajahi opsi lisensi di [vásárlási oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Unduh uji coba untuk menguji fitur di [Aspose kiadások](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

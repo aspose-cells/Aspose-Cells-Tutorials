@@ -36,10 +36,6 @@ title: How to use Aspose.Cells to delete rows in an Excel table while keeping th
 url: /net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use Aspose.Cells to delete rows in an Excel table while keeping the header
 
 If you need to **aspose cells delete rows** from a table but keep the header row, this guide shows a complete, runnable solution. You will see why a direct call to `ListObject.DeleteRows` fails when the table is protected, and how to work around that limitation without compromising data integrity.
@@ -265,17 +261,10 @@ You now have a complete, production‑ready solution for **aspose cells delete r
 
 *Next steps* – Explore related topics such as **delete rows excel table** with filters, merging cells after row removal, or using Aspose.Cells to copy tables between workbooks. Each of these builds on the core concepts demonstrated here and deepens your mastery of Excel automation with Aspose.Cells.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

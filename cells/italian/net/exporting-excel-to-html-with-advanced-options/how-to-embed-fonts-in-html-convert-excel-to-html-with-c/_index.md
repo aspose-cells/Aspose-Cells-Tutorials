@@ -23,10 +23,6 @@ title: Come incorporare i font in HTML – Converti Excel in HTML con C#
 url: /it/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font in HTML – Convertire Excel in HTML con C#
 
 Ti sei mai chiesto **come incorporare i font in HTML** in modo che la tua conversione da Excel a HTML sia pixel‑perfect? Non sei l'unico. Quando esporti una cartella di lavoro in HTML, il comportamento predefinito è fare riferimento ai font di sistema, il che può rompere il layout su macchine che non hanno quei font installati.  
@@ -201,8 +197,3 @@ Successivamente, potresti esplorare **creare HTML da Excel** per più fogli di l
 Provalo, modifica le opzioni e lascia che i font incorporati facciano il lavoro pesante. Se incontri problemi, lascia un commento—buona programmazione!  
 
 ![How to embed fonts in HTML example](https://example.com/images/embed-fonts.png "How to embed fonts in HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

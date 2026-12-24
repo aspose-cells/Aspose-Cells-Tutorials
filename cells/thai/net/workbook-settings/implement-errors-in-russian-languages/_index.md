@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำข้อผิดพลาดและค่าบูลีนไปใช้ในภาษารัสเซียหรือภาษาอื่น ๆ
 
 ## การแนะนำ
@@ -110,12 +104,3 @@ public class ImplementErrorsAndBooleanValueInRussianOrAnyOtherLanguage
 ใช่ครับ `GlobalizationSettings` คลาสเป็นคุณลักษณะทั่วไปในผลิตภัณฑ์ Aspose ต่างๆ รวมถึง Aspose.Cells สำหรับ .NET, Aspose.Cells สำหรับ .NET และ Aspose.PDF สำหรับ .NET คุณสามารถสร้างคลาสการตั้งค่าทั่วโลกที่กำหนดเองได้ในลักษณะเดียวกันและใช้กับผลิตภัณฑ์ Aspose อื่นๆ เพื่อให้แน่ใจว่าประสบการณ์ด้านภาษาจะสอดคล้องกันในแอปพลิเคชันของคุณ
 ### ฉันสามารถหาข้อมูลและทรัพยากรเพิ่มเติมเกี่ยวกับ Aspose.Cells สำหรับ .NET ได้จากที่ใด
 คุณสามารถค้นหาข้อมูลเพิ่มเติมและทรัพยากรบน Aspose.Cells สำหรับ .NET ได้ที่ [เว็บไซต์เอกสารประกอบ Aspose](https://reference.aspose.com/cells/net/)ที่นี่ คุณจะพบข้อมูลอ้างอิง API โดยละเอียด คู่มือผู้ใช้ ตัวอย่าง และทรัพยากรที่มีประโยชน์อื่นๆ เพื่อช่วยเหลือคุณในการเดินทางการพัฒนาของคุณ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

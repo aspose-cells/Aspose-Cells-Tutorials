@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 从工作簿获取 OData 详细信息
 
 ## 介绍
@@ -86,11 +80,3 @@ Aspose.Cells 是一个强大的 .NET 库，允许开发人员创建、操作和�
 如果你需要帮助，最好的去处是 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)，您可以在此提问并与其他用户联系。
 ### 我可以将 Aspose.Cells 用于商业用途吗？  
 是的，你可以！但请记住，你需要购买许可证。你可以查看 [购买页面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

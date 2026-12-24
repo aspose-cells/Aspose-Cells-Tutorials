@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET Excel munkafüzetek globalizálása oroszul az Aspose.Cells használatával
 
 ## Bevezetés
@@ -205,11 +198,3 @@ Készen áll a megvalósításra? Próbálja ki ezt a megoldást a következő p
 
 5. **Hol kaphatok támogatást, ha problémákba ütközöm az Aspose.Cells használatával?**
    Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi és szakmai támogatásért a közös kihívások megoldásában.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

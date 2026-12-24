@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Безопасность Excel
 
 ## Введение
@@ -35,18 +29,9 @@
 
 В заключение, мои коллеги-энтузиасты Excel, мир Aspose.Cells для .NET полон потенциалов, которые ждут своего раскрытия. Наши тщательно разработанные руководства — ваш ключ к освоению этих инструментов. Приятного обучения, и не забудьте проверить ссылки для получения более подробных инструкций!
 
-
 ## Учебники 
 | Название | Описание |
 | --- | --- |
 | [Расширенные настройки защиты для листа Excel](./advanced-protection-settings-for-excel-worksheet/) Защитите свои данные Excel с помощью расширенных настроек защиты с помощью Aspose.Cells для .NET! Изучите пошаговую реализацию элементов управления в этом всеобъемлющем руководстве. |  
 | [Блокировка ячейки на листе Excel](./lock-cell-in-excel-worksheet/) | Научитесь блокировать ячейки в листах Excel с помощью Aspose.Cells для .NET. Простое пошаговое руководство по безопасному управлению данными. |  
 | [Укажите автора при защите книги Excel от записи](./specify-author-while-write-protecting-excel-workbook/) | Узнайте, как защитить от записи книгу Excel, указав автора с помощью Aspose.Cells для .NET, в этом пошаговом руководстве. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

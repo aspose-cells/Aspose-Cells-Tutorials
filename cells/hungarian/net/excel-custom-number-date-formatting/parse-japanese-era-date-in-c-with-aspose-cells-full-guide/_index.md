@@ -61,10 +61,6 @@ title: Japán korszak dátumának feldolgozása C#‑ban az Aspose.Cells segíts
 url: /hu/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japán era dátum feldolgozása C#-ban az Aspose.Cells segítségével – Teljes útmutató
 
 Valaha is szükséged volt **parse japanese era date** karakterláncok közvetlenül egy Excel‑lapból történő feldolgozására? Lehet, hogy egy örökölt rendszerből húzod az adatokat, amely még mindig a “令和3年5月12日” formátumot használja, és egy tiszta `DateTime`‑ra van szükséged a jelentésekhez. Ebben az útmutatóban egy teljes, azonnal futtatható példán keresztül mutatjuk be, hogyan alakíthatók ezek az era‑stílusú karakterláncok megfelelő C# dátumokká – találgatás nélkül.
@@ -272,8 +268,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan valósíts meg dátumvalidációt .NET‑ben az Aspose.Cells használatával: Átfogó útmutató](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Excel dátumrendszer 1904‑re módosítása Aspose.Cells .NET‑tel](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Hatékony Excel‑PDF konvertálás egyedi dátumformátumokkal az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

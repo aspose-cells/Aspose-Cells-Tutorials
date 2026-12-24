@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Activar una celda mediante programación en Excel
 
 ## Introducción
@@ -115,12 +109,3 @@ Sí, puedes abrir y modificar archivos Excel existentes con Aspose.Cells con la 
 No, Aspose.Cells funciona independientemente de Microsoft Excel, lo que le permite crear y manipular archivos de Excel en cualquier servidor o entorno.
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede acceder al soporte para Aspose.Cells a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9), donde podrás hacer preguntas y compartir experiencias con otros usuarios.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

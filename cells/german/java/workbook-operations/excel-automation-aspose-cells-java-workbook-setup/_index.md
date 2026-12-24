@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Seitenkonfiguration von Arbeitsmappen und Arbeitsblättern mit Aspose.Cells Java
 
 ## Einführung
@@ -176,12 +169,3 @@ A5: Entdecken Sie die umfassende [Dokumentation](https://reference.aspose.com/ce
 - **Unterstützung**: https://forum.aspose.com/c/cells/9
 
 Jetzt sind Sie an der Reihe, diese leistungsstarken Funktionen mit Aspose.Cells in Ihren Java-Projekten zu experimentieren und zu implementieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

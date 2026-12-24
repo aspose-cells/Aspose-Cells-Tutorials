@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar enlace a otra celda de hoja en Excel
 
 ## Introducción
@@ -109,11 +103,3 @@ No, Aspose.Cells funciona independientemente de Microsoft Excel.
 ¡Por supuesto! Puedes crear varios hipervínculos que apunten a diferentes hojas con el mismo método.
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?  
 Puede comunicarse con la comunidad Aspose para obtener ayuda. [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

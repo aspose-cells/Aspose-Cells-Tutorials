@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chiều cao của tất cả các hàng trong Excel với Aspose.Cells
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Chắc chắn rồi! Bạn có thể thiết lập chiều cao cho các hàng c�
 Có, Aspose.Cells có thể được sử dụng trong bất kỳ nền tảng .NET nào, khiến nó trở nên linh hoạt cho nhiều tình huống ứng dụng khác nhau.
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Bạn có thể tìm kiếm sự trợ giúp hoặc đặt câu hỏi trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) dành riêng cho người dùng Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

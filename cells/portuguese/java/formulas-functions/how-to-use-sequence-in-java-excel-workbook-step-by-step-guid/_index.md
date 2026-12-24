@@ -44,10 +44,6 @@ title: Como usar SEQUENCE em uma planilha Excel Java – Guia passo a passo
 url: /pt/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar SEQUENCE no Excel com Java – Guia passo a passo
 
 Já se perguntou **como usar sequence** para preencher um intervalo de células sem escrever um loop? Você não está sozinho. No Excel moderno, a função `SEQUENCE` cria um intervalo de transbordamento de números e, com Java, você pode levar esse poder direto para uma pasta de trabalho.  
@@ -219,8 +215,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

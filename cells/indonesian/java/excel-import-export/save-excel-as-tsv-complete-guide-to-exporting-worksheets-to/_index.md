@@ -43,10 +43,6 @@ title: Simpan Excel sebagai TSV – Panduan Lengkap Mengekspor Lembar Kerja ke T
 url: /id/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Excel sebagai TSV – Panduan Lengkap Mengekspor Worksheet ke Teks
 
 Pernah membutuhkan untuk **save Excel as TSV** tetapi tidak yakin panggilan API mana yang harus digunakan? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka mencoba mengubah spreadsheet menjadi file ber‑delimiter tab untuk pemrosesan lanjutan. Kabar baiknya? Dengan beberapa baris Java dan Aspose.Cells Anda dapat mengekspor worksheet ke teks, mengekspor sheet plain text, dan bahkan mengekspor Excel data string tanpa kesulitan.
@@ -267,8 +263,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengekspor Data Excel ke HTML5 Menggunakan Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Ekspor Data Excel Tanpa Usaha menggunakan Aspose.Cells untuk Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

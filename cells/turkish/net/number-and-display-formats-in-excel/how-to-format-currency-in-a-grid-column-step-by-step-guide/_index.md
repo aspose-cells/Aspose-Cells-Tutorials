@@ -25,10 +25,6 @@ title: Bir Grid Sütununda Para Birimini Nasıl Biçimlendirebilirsiniz – Adı
 url: /tr/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grid Sütununda Para Birimini Biçimlendirme – Tam Programlama Öğreticisi
 
 Hiç **para birimini nasıl biçimlendireceğinizi** bir grid sütununda saçınızı yolmadan merak ettiniz mi? Tek başınıza değilsiniz. `1234.5` gibi sade bir sayıya bakıp, sihirli bir şekilde `$1,234.50` olarak görünmesini istediğinizde, cevap genellikle sadece birkaç satır yapılandırmadan ibarettir.  
@@ -215,8 +211,3 @@ If you’re ready to take this further, try:
 
 - **Dynamic cultures** – format dizesini kullanıcının yerel ayarına göre değiştir.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

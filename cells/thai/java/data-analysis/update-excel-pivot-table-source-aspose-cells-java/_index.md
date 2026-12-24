@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีอัปเดตแหล่งข้อมูลตารางสรุปข้อมูล Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -201,11 +194,3 @@ public class ChangeSourceData {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยทรัพยากรเหล่านี้และคู่มือที่ครอบคลุมนี้ คุณก็พร้อมที่จะจัดการกับการเปลี่ยนแปลงข้อมูลต้นฉบับของตารางสรุปข้อมูลอย่างมีประสิทธิภาพโดยใช้ Aspose.Cells ใน Java แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

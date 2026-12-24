@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir o texto da legenda do gráfico em Aspose.Cells Java
 ## Gráficos e tabelas
 
@@ -150,11 +143,3 @@ Agora, você já deve estar familiarizado com a personalização de legendas de 
 - **Comprar**: Compre uma licença para uso de produção em [Aspose Compra](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária**: Avalie os recursos com uma avaliação gratuita ou licença temporária.
 - **Apoiar**:Para obter ajuda, visite o [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

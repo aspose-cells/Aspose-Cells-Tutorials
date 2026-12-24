@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s efekty podskriptů v Excelu
 
 ## Zavedení
@@ -108,11 +102,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro delší používání
 Pomoc a dotazy můžete najít na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak získám dočasnou licenci pro Aspose.Cells?
 O dočasnou licenci můžete požádat prostřednictvím [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

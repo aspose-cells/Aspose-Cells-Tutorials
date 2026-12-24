@@ -53,10 +53,6 @@ title: Đọc ngày từ Excel trong Java với Aspose.Cells – hướng dẫn 
 url: /vi/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc ngày từ Excel trong Java với Aspose.Cells – hướng dẫn đầy đủ
 
 Nếu bạn cần **đọc ngày từ Excel** các bảng tính chứa chuỗi thời đại Nhật Bản, bạn đã đến đúng nơi. Trong nhiều bảng tính kế toán hoặc chính phủ cũ, ngày được lưu dưới dạng “令和3年5月10日”, và việc chuyển đổi chúng sang `LocalDateTime` chuẩn của Gregorian có thể gây lỗi. Hướng dẫn này sẽ chỉ cho bạn, từng bước, cách bật phân tích nhận thức thời đại, đọc giá trị ô, và **trích xuất datetime từ Excel** bằng Aspose.Cells cho Java.
@@ -276,11 +272,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Phân tích ngày theo thời đại Nhật Bản từ Excel trong Java – Hướng dẫn đầy đủ](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Đọc tệp Excel Java với Aspose.Cells – Hướng dẫn toàn diện](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Lưu workbook Excel bằng Aspose.Cells cho Java – Hướng dẫn toàn diện](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

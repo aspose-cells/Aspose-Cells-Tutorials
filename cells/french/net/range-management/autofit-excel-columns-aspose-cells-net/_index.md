@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajuster automatiquement les colonnes Excel avec Aspose.Cells pour .NET
 ## Introduction
 Fatigué d'ajuster manuellement la largeur des colonnes dans vos fichiers Excel ? Découvrez une solution efficace avec Aspose.Cells pour .NET pour ajuster automatiquement les colonnes dans une plage spécifique. Ce tutoriel simplifie votre flux de travail, que vous traitiez de grands ensembles de données ou que vous ayez besoin d'ajustements précis.
@@ -121,11 +114,3 @@ A5 : Vérifiez les erreurs courantes dans les chemins d'accès aux fichiers ou 
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 Bénéficiez de la puissance de l'automatisation avec Aspose.Cells pour .NET et faites passer votre gestion de fichiers Excel au niveau supérieur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

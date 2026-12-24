@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データ検証の入力メッセージ
-
 
 ## データ検証入門
 
@@ -151,11 +144,3 @@ Aspose.Cells for Java は、カスタム数式やカスケード検証など、�
 ### Aspose.Cells for Java の詳細情報はどこで入手できますか?
 
 Aspose.Cells for Javaとその機能の詳細については、次のドキュメントを参照してください。 [ここ](https://reference。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

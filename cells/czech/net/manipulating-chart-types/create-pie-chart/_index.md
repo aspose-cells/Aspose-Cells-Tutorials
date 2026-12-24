@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit koláčový graf
 
 ## Zavedení
@@ -205,11 +199,3 @@ Ano, na každý řez můžete použít různé barvy nastavením `IsColorVaried`
 
 ### Mohu automatizovat generování více grafů v jednom sešitu?
 Ano, v jednom souboru aplikace Excel můžete vytvořit a upravit libovolný počet grafů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

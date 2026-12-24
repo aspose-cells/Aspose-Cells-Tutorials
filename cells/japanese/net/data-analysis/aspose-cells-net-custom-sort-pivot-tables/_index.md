@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用したピボットテーブルでのカスタム並べ替え
 
 ## 導入
@@ -165,11 +158,3 @@ Aspose.Cells の詳細情報とドキュメントについては、以下を参�
 - **一時ライセンス**一時ライセンスを取得して、評価のために全機能のロックを解除します。 [Aspose 一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells .NET を使いこなして、Excel データ操作スキルを今すぐ向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

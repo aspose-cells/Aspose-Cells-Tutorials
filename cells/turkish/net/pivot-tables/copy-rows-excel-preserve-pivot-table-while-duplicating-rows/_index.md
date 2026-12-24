@@ -23,10 +23,6 @@ title: Excel'de satırları kopyala – Satırları çoğaltırken Pivot Tablosu
 url: /tr/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – Pivot Tablosunu Kopyalarken Satırları Çoğaltma
 
 Ever needed to **copy rows excel** while keeping the pivot table intact? In this tutorial we’ll walk through a complete, runnable solution that shows you **how to copy rows**, keep the **preserve pivot table** behavior alive, and even **duplicate rows with pivot** across sheets using Aspose.Cells for .NET.
@@ -197,8 +193,3 @@ Bir sonraki meydan okumaya hazır mısınız? Kodu şu şekilde genişletmeyi de
 Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da GitHub'ta bana mesaj atın. Kodlamaktan keyif alın ve Excel'i manuel olarak sürüklemek yerine kazandığınız zamanı değerlendirin!
 
 <img src="copy-rows-excel.png" alt="copy rows excel diyagramı" style="max-width:100%; height:auto;" />
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

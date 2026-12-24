@@ -24,10 +24,6 @@ title: Wie man Pivot in C# erstellt – Vollständiger Leitfaden mit Aspose.Cell
 url: /de/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pivot-Tabellen in C# erstellt – Komplettes Aspose.Cells‑Tutorial
 
 Haben Sie sich schon einmal gefragt, **wie man Pivot‑Tabellen** in C# erstellt, ohne sich mit COM‑Interop herumzuschlagen? Sie sind nicht allein. In vielen datengetriebenen Anwendungen benötigen wir eine schnelle Möglichkeit, rohe Verkaufszahlen in eine übersichtliche Zusammenfassung zu verwandeln, und Aspose.Cells macht das zum Kinderspiel.  
@@ -249,8 +245,3 @@ Speichern Sie die Datei, führen Sie sie aus und öffnen Sie die erzeugte **Pivo
 ## Fazit
 
 Wir haben behandelt, **wie man Pivot‑Tabellen** programmgesteuert erstellt, wie man **Daten hinzufügt**, wie man **das Aktualisieren aktiviert** und schließlich, wie man **die Arbeitsmappe als xlsx speichert** mit Aspose.Cells. Der Code
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

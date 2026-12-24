@@ -30,10 +30,6 @@ title: GridJs에 맞춤형 컨텍스트 메뉴 추가 – 완전 가이드
 url: /ko/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs에 사용자 정의 컨텍스트 메뉴 추가 – 완전 가이드
 
 GridJs 컴포넌트에 **사용자 정의 컨텍스트 메뉴**를 추가하고 싶으신가요? 이 튜토리얼에서는 바로 그 방법을 단계별로 안내하고, **CSV 파일 Blob 다운로드**를 이용해 **그리드를 CSV로 내보내는** 방법을 보여드립니다. 빠른 관리 패널을 만들든, 본격적인 보고 대시보드를 구축하든, 사용자가 오른쪽 클릭 메뉴로 데이터를 CSV로 추출할 수 있다면 생산성이 크게 향상됩니다.
@@ -276,17 +272,10 @@ def index():
     <head>
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load Csv Files Custom Parsers Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Csv Export Java Code](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

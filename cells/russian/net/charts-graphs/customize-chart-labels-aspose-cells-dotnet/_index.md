@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка меток диаграмм Excel с помощью Aspose.Cells для .NET: полное руководство
 
 ## Введение
@@ -152,12 +145,3 @@ Console.WriteLine("CustomTextForLabels executed successfully.");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/net/)
 
 Погрузитесь в мир автоматизированных решений Excel с Aspose.Cells и расширьте свои возможности представления данных уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين مصنفات Excel باستخدام Aspose.Cells .NET: إدارة الأنماط وتصدير HTML
 
 ## مقدمة
@@ -206,11 +199,3 @@ Workbook workbook = new Workbook();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتحسين ملفات Excel الخاصة بك باستخدام Aspose.Cells لـ .NET اليوم وقم بترقية قدرات إدارة البيانات لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

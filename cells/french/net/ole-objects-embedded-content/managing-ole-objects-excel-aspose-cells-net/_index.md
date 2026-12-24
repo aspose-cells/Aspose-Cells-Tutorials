@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide de gestion des objets OLE dans Excel avec Aspose.Cells pour .NET
 
 ## Comment obtenir et définir l'identifiant de classe des objets OLE incorporés avec Aspose.Cells pour .NET
@@ -158,11 +151,3 @@ En suivant ce guide, vous avez appris à gérer efficacement les objets OLE inco
 - **Essai gratuit**: Téléchargez des versions d'essai pour tester les fonctionnalités d'Aspose.Cells [ici](https://releases.aspose.com/cells/net/).
 - **Permis temporaire**: Demander une licence temporaire à des fins d'évaluation [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Pour obtenir de l'aide supplémentaire, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

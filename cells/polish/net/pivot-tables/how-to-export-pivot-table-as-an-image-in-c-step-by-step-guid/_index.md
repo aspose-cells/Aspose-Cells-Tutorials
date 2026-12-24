@@ -25,10 +25,6 @@ title: Jak wyeksportować tabelę przestawną jako obraz w C# – przewodnik kro
 url: /pl/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować tabelę przestawną jako obraz w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak wyeksportować tabelę przestawną jako obraz w C#** bez używania zewnętrznych narzędzi do zrzutów ekranu? Nie jesteś jedyny — programiści często potrzebują czystego obrazu wykresu przestawnego, aby osadzić go w plikach PDF, stronach internetowych lub raportach e‑mailowych. Dobra wiadomość? Kilka linijek kodu pozwala pobrać tabelę przestawną bezpośrednio z pliku Excel i zapisać ją jako PNG.
@@ -279,8 +275,3 @@ Wszystkie te rozszerzenia opierają się na tych samych podstawowych koncepcjach
 Omówiliśmy wszystko, co musisz wiedzieć o **jak wyeksportować tabelę przestawną jako obraz w C#**: wczytanie skoroszytu, wyodrębnienie zakresu tabeli przestawnej i zapisanie go jako pliku graficznego. Pełny, gotowy do uruchomienia przykład powyżej pokazuje dokładne kroki, wyjaśnia „dlaczego” każdego wywołania i wskazuje typowe pułapki.
 
 Wypróbuj to na własnych plikach Excel, dostosuj rozdzielczość lub przetwarzaj wiele tabel — możliwości są spore.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

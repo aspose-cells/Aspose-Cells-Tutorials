@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-pagina-instelling
 
 ## Invoering
@@ -60,7 +54,6 @@ De juiste opmaak van uw Excel-documenten kan vaak het verschil maken tussen een 
 
 Met zoveel tutorials binnen handbereik hoeft het beheersen van Aspose.Cells voor .NET geen lastige opgave te zijn. Elke handleiding is ontworpen om duidelijkheid te bieden en praktische oplossingen te bieden die je vaardigheden in spreadsheetbeheer verbeteren. Van afdrukinstellingen tot pagina-afmetingen, elke tutorial brengt je dichter bij het worden van een Excel-professional. Dus, ben je klaar om je spreadsheets de upgrade te geven die ze verdienen? Begin vandaag nog met het verkennen van onze tutorials en ontgrendel het potentieel van je databeheer! 
 
-
 ## Zelfstudies 
 | Titel | Beschrijving |
 | --- | --- |
@@ -82,11 +75,3 @@ Met zoveel tutorials binnen handbereik hoeft het beheersen van Aspose.Cells voor
 | [Excel-afdrukkwaliteit instellen](./set-excel-print-quality/) Leer hoe u de afdrukkwaliteit van Excel instelt met Aspose.Cells voor .NET met onze stapsgewijze handleiding. Eenvoudige coderingstechnieken voor betere afdrukresultaten. |  
 | [Excel-afdruktitel instellen](./set-excel-print-title/) | Leer hoe u efficiënt Excel-afdruktitels instelt met Aspose.Cells voor .NET. Stroomlijn uw afdrukproces met onze stapsgewijze handleiding. |  
 | [Excel-schaalfactor instellen](./set-excel-scaling-factor/) | Leer hoe u eenvoudig Excel-bestanden kunt bewerken en de schaalfactor kunt aanpassen met Aspose.Cells voor .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

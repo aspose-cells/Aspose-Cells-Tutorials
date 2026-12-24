@@ -44,10 +44,6 @@ title: Как оценить формулу с помощью умных мар�
 url: /ru/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислять формулы с помощью Smart Markers – Полное руководство
 
 Вы когда‑нибудь задумывались **как вычислять формулу** внутри шаблона Excel без ручного открытия файла? Вы не одиноки. Во многих сценариях отчетности нам нужно, чтобы таблица вычисляла числа «на лету», и самый простой способ — позволить Aspose.Cells выполнять расчёт с помощью smart markers.  
@@ -202,8 +198,3 @@ namespace SmartMarkerFormulaDemo
 - [Как реализовать Aspose.Cells Smart Markers в C# для динамической отчетности Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Использование динамических формул в Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Оценка IsBlank с помощью Smart Markers в Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand opslaan in 97-2003-indeling
 
 ## Invoering
@@ -81,11 +75,3 @@ Ja, u kunt het uitproberen met een gratis proefperiode die beschikbaar is [hier]
 U kunt Excel-bestanden opslaan in verschillende formaten, zoals XLS, XLSX, CSV, PDF en meer.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 Bezoek de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) om hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Simpan Workbook Baru di Java – Tutorial Menyalin Rentang Antara Workboo
 url: /id/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save New Workbook in Java – Copy Range Between Workbooks Tutorial
 
 Pernahkah Anda perlu **save new workbook** setelah memindahkan data dari satu file Excel ke file lainnya, tetapi tidak yakin bagaimana menjaga gaya asli? Anda tidak sendirian. Dalam banyak aplikasi perusahaan kami harus **transfer Excel range** dari templat ke file yang dihasilkan pengguna, dan triknya adalah memastikan format tetap terjaga selama proses.
@@ -212,8 +208,3 @@ Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang d
 - [Cara Mengimplementasikan Named Range dengan Workbook Scope di Aspose.Cells Java untuk Manajemen Data Excel yang Ditingkatkan](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Simpan Workbook Excel dengan Aspose.Cells untuk Java – Panduan Lengkap](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Simpan File Excel Java dengan Aspose.Cells – Menguasai Otomatisasi Workbook](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

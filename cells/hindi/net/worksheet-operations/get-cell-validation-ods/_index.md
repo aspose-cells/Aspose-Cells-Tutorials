@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS फ़ाइल में सेल सत्यापन प्राप्त करें
 
 ## परिचय
@@ -85,12 +79,3 @@ Aspose.Cells मुख्यतः .NET भाषाओं का समर्�
 आप सामुदायिक मंच पर सहायता पा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### मैं ODS फ़ाइल में सेल सत्यापन कैसे लागू करूँ?
 आप इसका उपयोग करके सत्यापन लागू कर सकते हैं `Validation` की संपत्ति `Cell` Aspose.Cells लाइब्रेरी में क्लास.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

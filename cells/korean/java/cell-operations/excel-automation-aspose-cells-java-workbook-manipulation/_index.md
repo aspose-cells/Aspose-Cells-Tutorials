@@ -11,12 +11,6 @@ url: /ko/java/cell-operations/excel-automation-aspose-cells-java-workbook-manipu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 값으로 셀 찾기 (Aspose.Cells Java 사용): 워크북 생성 및 고급 셀 조작
 
 ## 소개
@@ -253,11 +247,3 @@ A: 예, 프로덕션 배포에는 상업용 라이선스가 필요합니다. 평
 **마지막 업데이트:** 2026-03-20  
 **테스트 환경:** Aspose.Cells 25.3 (Java)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /cs/java/advanced-features/aspose-cells-java-excel-external-data-connection
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření datových připojení Excel pomocí Aspose.Cells pro Java
 
 V moderních aplikacích zaměřených na data **vytváříte datová připojení Excel** programově, abyste mohli načítat živá data z databází přímo do sešitů. Přidání Maven závislosti Aspose.Cells vám poskytne jediné, dobře zdokumentované API, které zvládne vše od výpisu existujících připojení po získání úplných řetězců připojení – vše bez nutnosti Microsoft Office na serveru. Tento tutoriál vás provede nastavením, načítáním a praktickým použitím, takže můžete Excel s vaším SQL backendem integrovat s jistotou.
@@ -262,11 +258,3 @@ A: Platná licence Aspose.Cells odstraňuje omezení evaluační verze a umožň
 - [Extrahovat URL z Excelu pomocí Aspose.Cells pro Java – Načíst datová připojení](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
 - [Aspose.Cells Java: Ovládání Excelových připojení sešitu pro integraci a analýzu dat](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Upravit datová připojení Excel pomocí Aspose.Cells pro Java – Průvodce krok za krokem](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

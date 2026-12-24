@@ -35,10 +35,6 @@ title: Convert Excel to PowerPoint and set print area
 url: /net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Excel to PowerPoint and set print area
 
 If you need to **convert Excel to PowerPoint**, this guide shows you exactly how to do it in C#. By defining a print area first, you control which cells appear on each slide, and the final PPTX file matches your layout expectations. The solution also answers “how to export Excel” and “how to set print area” using the same code base.
@@ -238,17 +234,10 @@ Open the file in PowerPoint to verify that the layout matches the defined print 
 
 You now know how to **convert Excel to PowerPoint** while precisely **set print area excel** using Aspose.Cells in C#. The tutorial covered **how to export Excel**, demonstrated **how to set print area**, and showed the full **convert excel to pptx**
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

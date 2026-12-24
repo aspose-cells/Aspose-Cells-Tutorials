@@ -61,12 +61,6 @@ url: /vi/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thực hiện vlookup với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -191,17 +185,8 @@ Có, Excel cung cấp nhiều hàm như HLOOKUP, INDEX MATCH và XLOOKUP như 
 **Kiểm tra với:** Aspose.Cells for Java 23.12  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cách Truy Xuất Dữ Liệu Từ Các Ô Excel Sử Dụng Aspose.Cells Java: Hướng Dẫn Toàn Diện](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Tự Động Sắp Xếp Dữ Liệu Excel Trong Java Với Aspose.Cells: Hướng Dẫn Toàn Diện](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [Trích Xuất URL Từ Excel Với Aspose.Cells cho Java – Tải Dữ Liệu Kết Nối](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Gestión y transmisión de archivos de Excel en Java
 
 En el mundo actual, impulsado por los datos, la gestión y manipulación eficiente de archivos de Excel es una habilidad crucial para los desarrolladores. Este tutorial le guiará en el uso de Aspose.Cells .NET para administrar hojas de Excel con Java, centrándose en la eliminación de hojas de cálculo por índice y la gestión eficaz de flujos de archivos.
@@ -168,11 +161,3 @@ Al dominar estas funciones de Aspose.Cells .NET con Java, podrá mejorar su capa
 - **Compra y prueba gratuita**:Explore las opciones de licencia y comience con una prueba gratuita en [Compra de Aspose](https://purchase.aspose.com/buy)
 
 Lleve la gestión de sus archivos de Excel al siguiente nivel aprovechando Aspose.Cells para .NET en sus aplicaciones Java hoy mismo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

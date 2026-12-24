@@ -49,10 +49,6 @@ title: Πώς να αντιγράψετε πίνακα Pivot σε Java με το
 url: /el/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε έναν πίνακα Pivot σε Java με Aspose.Cells – βήμα‑βήμα οδηγός
 
 Αν χρειάζεστε **πώς να αντιγράψετε έναν πίνακα Pivot** σε μια εφαρμογή Java, αυτός ο οδηγός σας καθοδηγεί βήμα προς βήμα. Είτε δημιουργείτε μια μηχανή αναφορών είτε αυτοματοποιείτε τη μεταφορά δεδομένων, θα δείτε πώς να αντιγράψετε μια περιοχή σε νέο φύλλο διατηρώντας τον ορισμό και τα δεδομένα του πίνακα Pivot.
@@ -236,8 +232,3 @@ sourceRange.copy(destinationSheet.getCells().createRange("A1"), opt);
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

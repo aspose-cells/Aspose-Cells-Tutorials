@@ -12,12 +12,6 @@ url: /sv/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Excel‑cellrad‑kolumn‑index med Aspose.Cells för Java
 
 ## Introduction
@@ -197,11 +191,3 @@ Du har nu ett tydligt, produktionsklart sätt att omvandla vilket Excel‑cellna
 - [Gratis provversion](https://releases.aspose.com/cells/java/)  
 - [Temporär licens](https://purchase.aspose.com/temporary-license/)  
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

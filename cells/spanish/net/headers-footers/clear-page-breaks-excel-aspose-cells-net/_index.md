@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo borrar saltos de página en Excel con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -149,11 +142,3 @@ Te animamos a probar esta solución y a explorar las amplias capacidades de Aspo
 - **Foro de soporte:** [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al aprovechar Aspose.Cells para .NET, mejore la gestión de archivos de Excel y garantice una presentación de datos perfecta en sus proyectos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

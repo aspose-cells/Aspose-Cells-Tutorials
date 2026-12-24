@@ -66,10 +66,6 @@ title: How to Copy Pivot Table in Java – Complete Aspose.Cells Guide
 url: /java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Copy Pivot Table in Java – Complete Aspose.Cells Guide
 
 Ever wondered **how to copy pivot table** from one Excel workbook to another using Java? The good news is that Aspose.Cells makes it a breeze to **copy range between workbooks** while preserving every detail of the pivot.  
@@ -283,17 +279,10 @@ A: Not directly. The pivot cache lives inside the workbook; removing the source 
 
 You now have a clear, end‑to‑end answer to **how to copy pivot table** in Java using Aspose.Cells. By loading the source workbook, defining the pivot’s range, and leveraging `copyRange`, you can effortlessly **copy range between workbooks** while ensuring the pivot stays
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

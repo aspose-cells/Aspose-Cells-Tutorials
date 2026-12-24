@@ -24,10 +24,6 @@ title: Comment calculer un classeur en C# – Guide du tri et des formules
 url: /fr/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment calculer un classeur en C# – Guide de tri et de formule
 
 Vous vous êtes déjà demandé **comment calculer un classeur** à la volée sans ouvrir Excel ? Vous n'êtes pas seul. Dans de nombreux scénarios d'automatisation, vous devez créer un fichier Excel, y déposer quelques nombres, les trier, et récupérer les résultats dans votre application .NET—tout cela de façon programmatique.  
@@ -214,8 +210,3 @@ Et ensuite ? Essayez de combiner cela avec d’autres fonctions comme `FILTER`
 N’hésitez pas à expérimenter—remplacez les nombres, modifiez la plage, ou enchaînez plusieurs formules. L’automatisation consiste à itérer rapidement, et vous disposez maintenant d’une base solide sur laquelle construire.
 
 Bon codage, et que vos classeurs calculent toujours exactement comme vous l’attendez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

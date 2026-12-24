@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 용지 크기 관리
 
 ## 소개
@@ -128,11 +122,3 @@ Aspose.Cells는 상용 라이브러리이지만 무료 체험판을 제공합니
 
 ### Aspose.Cells에 대한 추가 리소스와 지원은 어디에서 찾을 수 있나요?
 자세한 내용은 다음에서 확인할 수 있습니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 또는 방문하세요 [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

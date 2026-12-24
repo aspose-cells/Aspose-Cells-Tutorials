@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiser les sous-totaux Excel en Java avec Aspose.Cells
 ## Introduction
 La gestion de grands ensembles de données nécessite souvent une synthèse efficace des données. L'application de sous-totaux par programmation est une méthode efficace pour y parvenir, notamment avec des feuilles de calcul Java. Ce tutoriel vous guidera dans l'automatisation de l'ajout de sous-totaux dans des fichiers Excel à l'aide de **Aspose.Cells pour Java**En tirant parti de l'API robuste d'Aspose.Cells, rationalisez vos tâches d'analyse de données directement depuis vos applications Java.
@@ -150,11 +143,3 @@ Assurez-vous que votre zone de cellule est correctement définie et que vous ave
 - **Essai gratuit**: [Essai gratuit d'Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

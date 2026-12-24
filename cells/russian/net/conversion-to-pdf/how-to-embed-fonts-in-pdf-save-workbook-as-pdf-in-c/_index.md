@@ -24,10 +24,6 @@ title: Как встроить шрифты в PDF — Сохранить раб
 url: /ru/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты в PDF – Сохранить книгу Excel как PDF в C#
 
 Когда‑то задавались вопросом **как встраивать шрифты**, экспортируя таблицу Excel в PDF? Вы не одиноки. Многие разработчики сталкиваются с неприятным предупреждением «отсутствует шрифт» после сохранения книги как PDF, а затем обнаруживают, что полученный файл выглядит неправильно на другом компьютере.  
@@ -221,8 +217,3 @@ namespace PdfExportDemo
 Мы рассмотрели **как встраивать шрифты** при **сохранении книги как pdf** с помощью Aspose.Cells, прошли каждую строку кода и объяснили, почему встраивание важно для надёжного **convert excel to pdf** процесса. Теперь вы знаете, как **export spreadsheet to pdf**, проверять встраивание и справляться с типичными граничными случаями, такими как пользовательские шрифты или большие книги.  
 
 Далее вы можете исследовать добавление заголовков/нижних колонтитулов, защиту PDF паролем или пакетную обработку нескольких книг за один запуск. Каждый
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

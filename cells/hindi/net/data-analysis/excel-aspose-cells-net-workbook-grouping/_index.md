@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel में कार्यपुस्तिका समूहीकरण और सारांशीकरण में महारत हासिल करें
 
 डेटा विश्लेषण के लिए एक्सेल एक अपरिहार्य उपकरण है, लेकिन बड़े डेटासेट का प्रबंधन चुनौतीपूर्ण हो सकता है। .NET के लिए Aspose.Cells के साथ, आप आसानी से कार्यपुस्तिकाओं को आरंभ कर सकते हैं, पंक्तियों या स्तंभों को समूहीकृत कर सकते हैं, सारांश स्तंभ सेट कर सकते हैं, और अपनी फ़ाइलों को कुशलतापूर्वक सहेज सकते हैं। यह मार्गदर्शिका आपको अपने एक्सेल फ़ाइल प्रबंधन को बढ़ाने के लिए इन सुविधाओं के बारे में बताएगी।
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "/output.xls");
 ---
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइल हेरफेर में महारत हासिल करने के अपने रास्ते पर हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

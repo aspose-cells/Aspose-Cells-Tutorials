@@ -34,10 +34,6 @@ title: 使用 Python 创建 Excel 工作簿 – 完整指南与条件格式
 url: /zh/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 Python – 完整指南与条件格式化
 
 是否曾想过如何编写 **create excel workbook python** 脚本，使其在不手动打开 Excel 的情况下也能呈现出精致的效果？你并不孤单。在许多数据驱动的项目中，我们需要生成电子表格、为单元格着色，甚至标记落在特定范围内的日期——这一切都可以仅通过纯 Python 代码实现。
@@ -202,7 +198,6 @@ print(f"Workbook saved to: {output_path}")
 
 有关于特定使用场景的问题吗？在下方留言吧，祝编码愉快！
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -210,8 +205,3 @@ print(f"Workbook saved to: {output_path}")
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

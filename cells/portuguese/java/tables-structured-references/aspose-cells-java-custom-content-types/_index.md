@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar propriedades de tipo de conteúdo personalizadas a pastas de trabalho do Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -192,11 +185,3 @@ Visite-os [documentação](https://reference.aspose.com/cells/java/) para guias 
 - **Teste grátis**: https://releases.aspose.com/cells/java/
 - **Licença Temporária**: https://purchase.aspose.com/temporary-license/
 - **Apoiar**: https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

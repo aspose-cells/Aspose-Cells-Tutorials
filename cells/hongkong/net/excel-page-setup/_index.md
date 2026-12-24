@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 頁面設定
 
 ## 介紹
@@ -60,7 +54,6 @@ Aspose.Cells for .NET 是開發人員處理 Excel 檔案的強大工具。它提
 
 有了這麼多的教程，掌握 Aspose.Cells for .NET 並不一定是一項艱鉅的任務。每份指南都旨在提供清晰且實用的解決方案，以增強您的電子表格管理技能。從列印設定到頁面尺寸，每個教學課程都讓您更接近成為 Excel 專家。那麼，您準備好對您的電子表格進行應有的升級了嗎？立即開始探索我們的教程並釋放資料管理的潛力！ 
 
-
 ## 教學 
 |標題 |描述 |
 | --- | --- |
@@ -82,11 +75,3 @@ Aspose.Cells for .NET 是開發人員處理 Excel 檔案的強大工具。它提
 | [設定 Excel 列印品質](./set-excel-print-quality/) |透過我們的逐步指南了解如何使用 Aspose.Cells for .NET 設定 Excel 列印品質。簡單的編碼技術可獲得更好的列印效果。 |  
 | [設定 Excel 列印標題](./set-excel-print-title/) |學習使用 Aspose.Cells for .NET 有效地設定 Excel 列印標題。透過我們的逐步指南簡化您的列印流程。 |  
 | [設定 Excel 縮放因子](./set-excel-scaling-factor/) |學習使用 Aspose.Cells for .NET 輕鬆操作 Excel 檔案並自訂縮放因子。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

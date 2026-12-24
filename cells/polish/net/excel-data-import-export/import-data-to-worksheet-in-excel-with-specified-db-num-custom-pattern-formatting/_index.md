@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importuj dane do programu Excel z niestandardowym wzorcem formatowania numerów baz danych
 
 ## Wstęp
@@ -170,11 +164,3 @@ Aspose.Cells obsługuje wiele formatów, w tym XLSX, XLS, CSV, PDF i wiele innyc
 
 ### Gdzie mogę znaleźć więcej wsparcia?  
 Jeśli potrzebujesz pomocy, odwiedź ich stronę [forum wsparcia](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od społeczności i ekspertów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

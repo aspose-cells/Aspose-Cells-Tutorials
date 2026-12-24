@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق مصنفات العمل في Java باستخدام Aspose.Cells: دليل كامل
 
 ## مقدمة
@@ -220,11 +213,3 @@ public class Main {
 
 ## خاتمة
 خلال هذا البرنامج التعليمي، تعلمت كيفية إنشاء مستندات Excel وتنسيقها باستخدام Aspose.Cells لجافا. بإتقان هذه التقنيات، يمكنك تحسين قدرة تطبيقك بشكل ملحوظ على التعامل مع مهام جداول البيانات المعقدة بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

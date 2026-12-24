@@ -24,10 +24,6 @@ title: Automatyzacja generowania faktur – dynamiczne nazewnictwo arkuszy i pow
 url: /pl/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyzacja generowania faktur – dynamiczne nazewnictwo arkuszy i powielanie w C#
 
 Zastanawiałeś się kiedyś, jak **zautomatyzować generowanie faktur** bez ręcznego kopiowania arkuszy dla każdego zamówienia? Nie jesteś sam. Wielu programistów napotyka problem, gdy potrzebny jest oddzielny arkusz dla każdej faktury, a jednocześnie nazwa arkusza ma odzwierciedlać numer zamówienia. W tym samouczku rozwiążemy ten problem, wykorzystując `SmartMarkerProcessor` z SmartMarker i pokażemy, **jak dynamicznie nazwać arkusze**, a także **jak powielać arkusz** dla każdego rekordu. Po zakończeniu będziesz mieć gotowy do uruchomienia przykład w C#, który tworzy skoroszyt, w którym każda faktura znajduje się na własnej, ładnie nazwanej karcie.
@@ -294,8 +290,3 @@ Właśnie **zautomatyzowaliśmy generowanie faktur**, wykorzystując funkcję po
 Od pobierania danych, przez przygotowanie szablonu, konfigurację `SmartMarkerOptions`, po obsługę przypadków brzegowych — masz teraz kompletną, gotową do uruchomienia implementację. Następnie spróbuj dodać tabele pozycji, zastosować formatowanie warunkowe lub wyeksportować te same dane do PDF, aby uzyskać w pełni zautomatyzowany proces rozliczeniowy.
 
 Gotowy na kolejny poziom? Zapoznaj się z powiązanymi tematami, takimi jak „masowy eksport Excel z Aspose.Cells”, „konwersja arkuszy do PDF” czy „wysyłanie wygenerowanych faktur e‑mailem bezpośrednio z C#”. Nie ma granic — powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

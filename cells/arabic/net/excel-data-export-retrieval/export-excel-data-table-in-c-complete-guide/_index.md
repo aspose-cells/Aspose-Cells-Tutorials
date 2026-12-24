@@ -23,10 +23,6 @@ title: تصدير جدول بيانات إكسل في C# – دليل شامل
 url: /ar/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير جدول بيانات Excel – دليل C# كامل
 
 هل تحتاج إلى **export excel data table** من مصنف إلى `DataTable` في .NET؟ أنت في المكان الصحيح—هذا الدليل يوضح لك بالضبط كيفية القيام بذلك، مع الحفاظ على رؤوس الأعمدة، وتحديد عدد المنازل العشرية، واستخراج أول 100 صف فقط.  
@@ -206,8 +202,3 @@ class ExportExcelDemo
 |----------|--------|
 | **ماذا لو كانت ورقتي تحتوي على خلايا مدمجة؟** | `ExportDataTable` يقوم بتسوية الخلايا المدمجة بأخذ قيمة الخلية العليا‑اليسرى. إذا كنت بحاجة إلى معالجة مخصصة، قم بفك الدمج أولاً أو اقرأ كائنات `Cell` الخام. |
 | **هل يمكنني التصدير إلى `DataSet` بدلاً من ذلك؟** | نعم—استخدم `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

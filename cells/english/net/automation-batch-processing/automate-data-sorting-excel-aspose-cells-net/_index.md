@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Data Sorting in Excel with Aspose.Cells for .NET
 
 ## Introduction
@@ -184,11 +177,3 @@ After sorting, use Aspose.Cells' `FormatCondition` objects to apply styles based
 - **Support Forum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you’re well-equipped to harness the full potential of Aspose.Cells for .NET in your Excel-related projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

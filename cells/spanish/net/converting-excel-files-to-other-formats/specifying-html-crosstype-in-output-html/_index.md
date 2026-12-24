@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificación de HTML CrossType en la salida HTML mediante programación en .NET
 
 ## Introducción
@@ -95,11 +89,3 @@ Puede instalar Aspose.Cells a través del Administrador de paquetes NuGet en Vis
 Puede encontrar documentación completa en Aspose.Cells [aquí](https://reference.aspose.com/cells/net/).
 ### ¿Qué debo hacer si encuentro un error al guardar el archivo HTML?  
 Asegúrese de que las rutas de directorio sean correctas y de tener permisos de escritura en el directorio de salida. Si el problema persiste, consulte el foro de soporte de Aspose para obtener ayuda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel PowerQuery の数式にアクセスして処理する
 
 データ管理と分析の分野では、Excelブックから洞察を引き出すことが不可欠です。データソースの複雑化が進むにつれ、Excelファイルに埋め込まれたPowerQueryの数式を扱う専門家は少なくありません。このチュートリアルでは、こうした作業を簡素化するために設計された強力なライブラリであるAspose.Cells for Javaを使用して、これらの数式にアクセスし、処理する方法を説明します。
@@ -170,11 +163,3 @@ Aspose.Cellsは豊富な機能を提供していますが、常に [ドキュメ
 - **ドキュメント**Aspose.Cellsの機能の詳細については、 [参考文献:](https://reference。aspose.com/cells/java/).
 - **ダウンロード**Aspose.Cellsの最新バージョンを入手するには、 [releases.aspose.com](https://releases。aspose.com/cells/java/).
 - **購入**ライセンスを購入するか、試用版をリクエストしてください [購入.aspose.com](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

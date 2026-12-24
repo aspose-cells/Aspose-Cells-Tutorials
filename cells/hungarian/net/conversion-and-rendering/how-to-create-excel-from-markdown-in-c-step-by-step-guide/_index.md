@@ -53,10 +53,6 @@ title: Excel létrehozása Markdownból C#‑ban – lépésről lépésre útmu
 url: /hu/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel-t Markdown-ból C#‑ban – lépésről lépésre útmutató
 
 Ha **Excel-t szeretne létrehozni Markdown-ból**, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megtanulja, hogyan **olvasson be egy markdown fájlt**, **konvertálja a markdownot Excel-be**, és végül **mentse el Excel fájlként** az Aspose.Cells for .NET könyvtár segítségével.
@@ -290,8 +286,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Markdown konvertálása Excel-be – Teljes C# útmutató](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
 - [Hogyan töltsünk be markdownot Excel-be – Teljes C# útmutató](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
 - [Hogyan töltsünk be markdownot Excel-be – Markdown fájl importálása Aspose.Cells-szel](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

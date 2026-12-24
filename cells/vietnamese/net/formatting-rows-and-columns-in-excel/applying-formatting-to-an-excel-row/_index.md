@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng định dạng cho một hàng Excel theo chương trình
 
 ## Giới thiệu
@@ -123,12 +117,3 @@ Bạn có thể lặp qua nhiều hàng bằng cách sử dụng `for` lặp l�
 Có, tương tự như các hàng, bạn có thể truy cập các cột bằng cách sử dụng `Columns` bộ sưu tập và áp dụng kiểu cho chúng.
 ### Tôi có thể sử dụng Aspose.Cells với các ứng dụng .NET Core không?  
 Có, Aspose.Cells hoàn toàn tương thích với .NET Core, cho phép bạn sử dụng trên nhiều nền tảng khác nhau.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

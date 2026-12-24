@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में पेज ब्रेक जोड़ें
 
 ## परिचय
@@ -80,12 +74,3 @@ workbook.Save(dataDir + "AddingPageBreaks_out.xls");
 Aspose.Cells सामग्री आकार के आधार पर पृष्ठ विराम जोड़ने के लिए कोई स्वचालित सुविधा प्रदान नहीं करता है, लेकिन आप प्रोग्रामेटिक रूप से गणना कर सकते हैं कि पंक्ति/स्तंभ गणना के आधार पर कहां विराम होना चाहिए।
 ### क्या मैं कक्षों की विशिष्ट श्रेणी के आधार पर पृष्ठ विराम सेट कर सकता हूँ?
 हां, आप किसी भी सेल या श्रेणी के लिए संबंधित सेल संदर्भ, जैसे "A1" या "B15" प्रदान करके पृष्ठ विराम निर्दिष्ट कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

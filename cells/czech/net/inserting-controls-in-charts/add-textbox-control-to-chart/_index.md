@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat ovládací prvek TextBox do grafu
 
 ## Zavedení
@@ -166,11 +160,3 @@ Můžete získat přístup k komplexní dokumentaci [zde](https://reference.aspo
 
 ### Jak získám podporu, pokud narazím na problémy?
 Pomoc můžete vyhledat prostřednictvím fóra podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

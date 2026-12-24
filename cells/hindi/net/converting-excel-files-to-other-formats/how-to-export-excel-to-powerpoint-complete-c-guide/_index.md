@@ -66,10 +66,6 @@ title: Excel को PowerPoint में निर्यात कैसे क�
 url: /hi/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PowerPoint में निर्यात कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **how to export Excel** डेटा को सीधे PowerPoint डेक में फॉर्मेटिंग खोए बिना निर्यात करने के बारे में? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में, बाधा Excel वर्कबुक से चार्ट और टेबल को एक सुगम स्लाइड डेक में ले जाना है। अच्छी खबर? केवल कुछ ही C# लाइनों के साथ आप **convert Excel to PowerPoint** कर सकते हैं, एक पूरी तरह से संपादन योग्य PPTX जेनरेट कर सकते हैं, और यहां तक कि चार्ट की सटीकता को भी बनाए रख सकते हैं।
@@ -277,8 +273,3 @@ A: ओपन‑सोर्स लाइब्रेरी जैसे EPPlus E
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

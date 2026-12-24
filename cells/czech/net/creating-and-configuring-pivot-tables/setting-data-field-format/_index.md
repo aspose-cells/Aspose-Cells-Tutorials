@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové nastavení formátu datových polí v .NET
 
 ## Zavedení
@@ -119,11 +113,3 @@ Podporuje různé formáty včetně XLS, XLSX, CSV a dalších.
 Máte několik možností! Licenci si můžete zakoupit na [Koupit stránku](https://purchase.aspose.com/buy)Alternativně, a [Dočasná licence](https://purchase.aspose.com/temporary-license/) je také k dispozici.
 ### Kde mohu najít podporu, pokud mám problémy?
 Podporu u nich najdete [Fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

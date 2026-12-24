@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में अधिकतम प्रदर्शन रेंज तक पहुँचें
 
 ## परिचय
@@ -175,12 +168,3 @@ A5: एकीकरण कार्यों के लिए आवश्यक
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही .NET के लिए Aspose.Cells के साथ संभावनाओं की खोज शुरू करें और अपने एक्सेल स्वचालन को अगले स्तर तक ले जाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

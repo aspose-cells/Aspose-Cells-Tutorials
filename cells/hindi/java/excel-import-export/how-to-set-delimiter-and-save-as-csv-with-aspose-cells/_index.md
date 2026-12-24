@@ -61,10 +61,6 @@ title: Aspose.Cells के साथ डिलिमिटर सेट कर�
 url: /hi/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ डिलिमिटर सेट करना और CSV के रूप में सहेजना कैसे करें
 
 यदि आपको Excel वर्कबुक से डेटा निर्यात करते समय **how to set delimiter** चाहिए, तो यह गाइड Aspose.Cells for Java का उपयोग करके एक पूर्ण, अंत‑से‑अंत समाधान दिखाता है। आप सीखेंगे कि CSV डिलिमिटर कैसे कॉन्फ़िगर करें, महत्वपूर्ण अंकों की संख्या कैसे सीमित करें, CSV स्ट्रिंग निर्यात करें, और वर्कबुक लोड करने के बाद डायनेमिक‑ऐरे फ़ॉर्मूले को रीफ़्रेश कैसे करें।
@@ -307,8 +303,3 @@ public class AsposeCsvFullDemo {
 - [Aspose.Cells for Java का उपयोग करके Excel को CSV के रूप में लोड और सहेजना: एक व्यापक गाइड](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells for Java का उपयोग करके CSV फ़ाइल लोड करना: एक व्यापक गाइड](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [Aspose.Cells के साथ Java में कस्टम पार्सर्स का उपयोग करके CSV फ़ाइलें लोड करना](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

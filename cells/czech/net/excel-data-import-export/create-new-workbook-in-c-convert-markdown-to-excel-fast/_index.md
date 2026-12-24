@@ -49,10 +49,6 @@ title: Vytvořit nový sešit v C# – Rychle převést Markdown do Excelu
 url: /cs/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte nový sešit v C# – Rychle převádějte Markdown do Excelu
 
 Už jste se někdy zamysleli, jak **vytvořit nový sešit** ze zdroje Markdown, aniž byste si trhali vlasy? Nejste v tom sami. Převést jednoduchý soubor `.md` na plnohodnotný list Excelu je překvapivě častá potřeba – pomyslete na týdenní zprávy, newslettery založené na datech nebo dokonce rychlý rozpočtový sledovač.  
@@ -293,15 +289,8 @@ class MarkdownToExcel
 
 **Očekávaný výstup** (konzole):
 
-
-
 ## Související tutoriály
 
 - [Jak vytvořit a konfigurovat Excel sešity s Aspose.Cells .NET: Průvodce krok za krokem](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Převést Excel do Markdownu s Aspose.Cells .NET: Komplexní průvodce](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Jak importovat pole do Excelu pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

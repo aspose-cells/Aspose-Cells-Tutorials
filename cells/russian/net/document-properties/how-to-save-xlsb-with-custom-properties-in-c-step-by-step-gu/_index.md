@@ -23,10 +23,6 @@ title: Как сохранить XLSB с пользовательскими св
 url: /ru/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить XLSB с пользовательскими свойствами в C# – Пошаговое руководство
 
 Когда‑нибудь задумывались **как сохранить XLSB**, сохранив при этом дополнительные метаданные, привязанные к листу? Вы не одиноки. Во многих корпоративных сценариях нужен бинарный файл Excel, который всё ещё содержит ваши собственные пары ключ/значение — например, идентификатор контракта, флаг обработки или тег версии.  
@@ -225,8 +221,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 Попробуйте эти идеи, и вы быстро станете главным специалистом по автоматизации Excel в своей команде. Есть вопросы или сложный сценарий? Оставляйте комментарий ниже, и удачной разработки!  
 
 ![Как сохранить XLSB с пользовательским свойством](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

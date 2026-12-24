@@ -28,10 +28,6 @@ title: Excel-werkboek maken C# – Beperk significante cijfers in Excel
 url: /nl/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken C# – Significante cijfers beperken in Excel
 
 Heb je ooit **create excel workbook c#** moeten doen, maar wist je niet goed hoe je de getallen netjes houdt? Je bent niet de enige. Wanneer je een ruwe double in een cel zet, laat Excel graag elke decimale plaats zien – geweldig voor wetenschappers, maar minder geschikt voor zakelijke rapporten.  
@@ -156,17 +152,10 @@ Voel je vrij om het voorbeeld aan te passen, er grafieken aan toe te voegen, of 
 
 Happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies te beheersen en alternatieve implementatie‑aanpakken in je eigen projecten te verkennen.
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

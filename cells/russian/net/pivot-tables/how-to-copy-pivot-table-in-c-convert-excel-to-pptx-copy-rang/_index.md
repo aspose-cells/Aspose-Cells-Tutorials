@@ -27,10 +27,6 @@ title: Как скопировать сводную таблицу в C# – п
 url: /ru/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать сводную таблицу в C# – Полное руководство по Excel в PPTX
 
 Как скопировать сводную таблицу из одной книги в другую – частый вопрос при автоматизации отчетов на основе Excel. В этом руководстве мы рассмотрим три реальных сценария с использованием **Aspose.Cells for .NET**: копирование диапазона со сводной таблицей, экспорт листа в файл PPTX с редактируемым текстовым полем и заполнение одной ячейки массивом JSON через Smart Markers.  
@@ -246,8 +242,3 @@ class SmartMarkerDemo
 
 **В: Что делать, если мой массив JSON содержит вложенные объекты?**  
 О: Установите `ArrayAsSingle = false` и используйте пользовательский шаблон, который будет итерировать вложенные структуры.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

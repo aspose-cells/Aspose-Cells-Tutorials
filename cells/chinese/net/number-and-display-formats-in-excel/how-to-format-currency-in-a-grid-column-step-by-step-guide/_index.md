@@ -20,10 +20,6 @@ title: 如何在网格列中格式化货币 – 步骤指南
 url: /zh/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在网格列中格式化货币 – 完整编程教程
 
 是否曾经想过 **如何在网格列中格式化货币**，却感到头疼不已？你并不是唯一的。面对一个普通的数字比如 `1234.5`，希望它能神奇地显示为 `$1,234.50`，答案通常只需要几行配置。
@@ -224,8 +220,3 @@ Formatted Currency Grid:
 
 - **Dynamic cultures** – 根据用户的地区动态切换格式字符串。  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

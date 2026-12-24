@@ -61,10 +61,6 @@ title: تحويل إكسل إلى وورد – دليل جافا الكامل (2
 url: /ar/java/excel-import-export/convert-excel-to-word-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Excel إلى Word – دليل Java الكامل (2026)
 
 هل تساءلت يومًا كيف **تحويل Excel إلى Word** دون فتح التطبيقين يدويًا؟ لست الوحيد—المطورون يحتاجون باستمرار إلى تحويل جداول البيانات إلى تقارير Word مصقولة، خاصةً عند أتمتة سير عمل الأعمال.
@@ -323,8 +319,3 @@ Conversion complete! File saved at: YOUR_DIRECTORY/output.docx
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Convert Excel Worksheet to JPEG in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

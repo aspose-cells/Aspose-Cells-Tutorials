@@ -34,10 +34,6 @@ title: Cách chuyển đổi Excel sang HTML với đầy đủ định dạng t
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi Excel sang HTML với đầy đủ định dạng trong C#
 
 Nếu bạn cần **convert Excel to HTML** trong khi giữ nguyên kiểu ô, các pane cố định và công thức, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh. Bạn sẽ học cách **save workbook as HTML** bằng Aspose.Cells, một thư viện đáng tin cậy cho việc tự động hóa Excel.
@@ -198,8 +194,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 - [Cách xuất Excel sang HTML – Bảo tồn các pane cố định trong C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Lưu Excel dưới dạng HTML – Hướng dẫn đầy đủ xuất Excel với định dạng](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Xuất thuộc tính Workbook và Worksheet của Excel sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

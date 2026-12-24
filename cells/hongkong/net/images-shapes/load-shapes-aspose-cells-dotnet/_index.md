@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 實現高效能形狀加載
 
 ## 介紹
@@ -135,11 +128,3 @@ document.Save(outputDir + "sampleFilterChars_out.pdf", SaveFormat.Pdf);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過掌握這些技術，您可以顯著增強 .NET 應用程式中的 Excel 文件處理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

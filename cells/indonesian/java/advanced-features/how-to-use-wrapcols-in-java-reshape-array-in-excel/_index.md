@@ -35,10 +35,6 @@ title: Cara menggunakan wrapcols di Java – mengubah bentuk array di Excel
 url: /id/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menggunakan wrapcols di Java – mengubah bentuk array di Excel
 
 Jika Anda perlu **how to use wrapcols** untuk mengubah daftar nilai datar menjadi rentang multi‑baris, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat **excel wrapcols example** yang mengubah array 1‑D menjadi blok 3‑baris × 2‑kolom, dan Anda akan belajar cara **save workbook to file** dengan Aspose.Cells.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuka File Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Cara Membuat dan Menggabungkan Workbook Excel Menggunakan Aspose.Cells untuk Java | Panduan Lengkap](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Cara Merender Lembar Excel menjadi Gambar Menggunakan Aspose.Cells untuk Java (Operasi Workbook)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

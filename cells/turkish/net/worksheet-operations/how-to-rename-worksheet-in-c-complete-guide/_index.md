@@ -32,10 +32,6 @@ title: C#'ta Çalışma Sayfasını Yeniden Adlandırma – Tam Kılavuz
 url: /tr/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Çalışma Sayfasını Yeniden Adlandırma – Tam Kılavuz
 
 Excel'i açmadan programlı olarak **how to rename worksheet** merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici anlık raporlar üretmek zorunda ve ilk sordukları şey, çalışma sayfasını “Report” gibi anlamlı bir isimle nasıl yeniden adlandıracaklarıdır. Bu rehberde, **how to rename worksheet** gösteren tam, çalıştırılabilir bir örnek üzerinden ilerleyecek, ayrıca Excel çalışma kitabı oluşturma, çalışma sayfası adını ayarlama ve hatta daha sonra tekrar kullanılabilecek bir rapor çalışma sayfası oluşturma gibi birkaç ekstra ipucu da paylaşacağız.
@@ -213,8 +209,3 @@ Herhangi bir sorunla—örneğin “invalid sheet name” hatası veya çift say
 - [Aspose.Cells .NET Kullanarak Excel'de Çalışma Sayfası Bölmelerini Bölme – Gelişmiş Veri Analizi için](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Aspose.Cells .NET Kullanarak Excel'de Çalışma Sayfası Sekme Renklerini Ayarlama – Kapsamlı Rehber](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Aspose.Cells for .NET Kullanarak Excel'de Çalışma Sayfası Parola Korumasını Kontrol Etme](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

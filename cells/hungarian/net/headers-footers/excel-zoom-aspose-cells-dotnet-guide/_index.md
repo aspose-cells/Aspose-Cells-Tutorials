@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkalap nagyításának beállítása az Aspose.Cells for .NET használatával
 
 Szeretnéd feljavítani az Excel-fájljaid bemutatóit a munkalap nagyításának módosításával? Ez az útmutató bemutatja, hogyan módosíthatod könnyedén a munkalapok nagyítási tényezőjét a hatékony Aspose.Cells könyvtár segítségével egy .NET környezetben, így adataid könnyebben hozzáférhetőek és vizuálisan vonzóbbak lesznek.
@@ -159,11 +152,3 @@ V5: A nagyítási szintek jellemzően 10% és 400% között mozognak. A megfelel
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

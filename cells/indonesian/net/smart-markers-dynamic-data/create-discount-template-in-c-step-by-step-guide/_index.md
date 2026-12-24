@@ -23,10 +23,6 @@ title: Buat Template Diskon di C# – Panduan Langkah demi Langkah
 url: /id/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Template Diskon – Panduan Lengkap C#
 
 Pernah membutuhkan **create discount template** untuk laporan penjualan tetapi tidak yakin bagaimana cara memasukkan angka-angka secara otomatis ke dalam spreadsheet? Anda tidak sendirian. Dalam tutorial ini kami akan menunjukkan secara tepat cara **create discount template**, kemudian **apply discount in spreadsheet** pada sel, **inject data into template**, dan bahkan **define variable prefix** untuk smart marker Anda—semua dengan kode C# yang bersih.
@@ -232,8 +228,3 @@ Siap ke level berikutnya? Coba:
 Ekstensi tersebut mempertahankan gagasan inti sambil memperluas kegunaan template diskon Anda.
 
 Ada pertanyaan atau contoh penggunaan yang menarik? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

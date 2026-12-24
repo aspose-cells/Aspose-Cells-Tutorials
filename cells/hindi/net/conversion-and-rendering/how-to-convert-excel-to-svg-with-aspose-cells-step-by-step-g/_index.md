@@ -54,10 +54,6 @@ title: Aspose.Cells के साथ Excel को SVG में कैसे ब
 url: /hi/net/conversion-and-rendering/how-to-convert-excel-to-svg-with-aspose-cells-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को SVG में बदलने के लिए Aspose.Cells – चरण‑दर‑चरण गाइड
 
 यदि आपको **Excel को SVG में बदलने** की आवश्यकता है, तो यह गाइड आपको Aspose.Cells का उपयोग करके Excel वर्कशीट को SVG इमेज के रूप में निर्यात करने का सटीक तरीका दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो Excel फ़ाइल को SVG के रूप में सहेजता है और प्रत्येक सेटिंग के महत्व को समझाता है।
@@ -303,8 +299,3 @@ Export completed. SVG files created:
 - [Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

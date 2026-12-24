@@ -7,12 +7,6 @@ url: /ar/java/cell-operations/
 weight: 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل النص إلى أرقام في Excel – دروس معالجة الخلايا لـ Aspose.Cells Java
 
 توفر دروس عمليات الخلايا إرشادات عملية وعملية للعمل مع جداول Excel في Java. سواء كنت بحاجة إلى **convert text to numbers Excel**, retrieve Excel data Java, insert multiple rows java, set column width java, أو ترجمة فهرس خلية إلى اسم، ستجد أمثلة خطوة بخطوة توضح بالضبط كيفية إنجاز كل مهمة باستخدام Aspose.Cells for Java. كل دليل يتضمن كود Java جاهز للتنفيذ، نصائح أفضل الممارسات، وسيناريوهات واقعية لتتمكن من بناء حلول جداول بيانات قوية بسرعة.
@@ -99,11 +93,3 @@ weight: 4
 **آخر تحديث:** 2026-02-19  
 **تم الاختبار مع:** Aspose.Cells for Java (latest release)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

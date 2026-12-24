@@ -29,10 +29,6 @@ title: Zapisz skoroszyt Excel i dodaj nazwany zakres – pełny przewodnik C#
 url: /pl/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt Excel i dodaj zakres nazwany – Pełny przewodnik C#
 
 Czy kiedykolwiek potrzebowałeś **zapisania skoroszytu Excel** po dodaniu kilku własnych nazw w arkuszu? Nie jesteś sam. W wielu narzędziach raportujących lub aplikacjach opartych na danych tworzymy zakres nazwany, odwołujemy się do niego w formułach i ostatecznie zapisujemy zmiany na dysku.  
@@ -208,8 +204,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

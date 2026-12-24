@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Deseni Programatik Olarak Ayarlama
 
 ## giriiş
@@ -102,11 +96,3 @@ Aspose.Cells'i kullanarak XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çe
 Kesinlikle! Herhangi bir sorunla karşılaşırsanız Aspose topluluğundan yardım isteyebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### Farklı hücre aralıklarına farklı desenler nasıl uygulayabilirim?
 Birden fazla tanımlayabilirsiniz `CellArea` nesneleri seçin ve her alana gerektiği gibi farklı koşullu biçimlendirme kuralları ve stilleri uygulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

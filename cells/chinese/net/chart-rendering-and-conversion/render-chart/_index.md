@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渲染图表
 
 ## 介绍
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 这些命名空间将为您提供对 Aspose.Cells 库所提供的功能的访问，让您无缝地创建和操作图表。
-
 
 现在我们已经介绍了先决条件和导入内容，让我们深入探讨渲染图表的细节！我们将把它分解成清晰易懂的步骤。
 
@@ -187,11 +180,3 @@ chart.ToPdf(outputDir + "outputChartRendering.pdf");
 
 ### 我需要许可证才能使用 Aspose.Cells 吗？
 是的，试用期结束后继续使用需要许可证，但您可以申请临时许可证 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

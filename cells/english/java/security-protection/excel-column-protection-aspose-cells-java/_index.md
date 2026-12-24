@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Column Protection with Aspose.Cells for Java
 
 Unlock the full potential of your Excel workbooks by mastering column protection features with Aspose.Cells for Java. This comprehensive guide will walk you through unlocking and locking columns, as well as protecting entire worksheets.
@@ -228,11 +221,3 @@ By mastering Aspose.Cells for Java, you've learned how to unlock and lock column
 - [Download Latest Version](https://releases.aspose.com/cells/java/)
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial Pack](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells cho .NET: Các thao tác Excel trở nên dễ dàng
 
 ## Bắt đầu với Aspose.Cells cho .NET
@@ -200,12 +193,3 @@ Bây giờ bạn đã biết cách tận dụng Aspose.Cells cho .NET để tìm
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy thử triển khai các giải pháp này ngay hôm nay và xem chúng có thể hợp lý hóa các tác vụ liên quan đến Excel của bạn trong .NET như thế nào!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

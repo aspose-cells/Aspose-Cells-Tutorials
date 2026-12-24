@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freigegebene Arbeitsmappe mit Kennwort schützen oder Schutz aufheben
 
 ## Einführung
@@ -126,11 +120,3 @@ Aspose.Cells unterstützt hauptsächlich .NET, bietet aber auch Bibliotheken fü
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Sie können über das Support-Forum Hilfe erhalten: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

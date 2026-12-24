@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afficher une page vierge si rien n'est à imprimer dans Aspose.Cells
 
 ## Introduction
@@ -87,11 +81,3 @@ Vous pouvez acheter Aspose.Cells auprès du [page d'achat](https://purchase.aspo
 Oui, vous pouvez acquérir une licence temporaire pour Aspose.Cells [ici](https://purchase.aspose.com/temporary-license/).
 ### Que dois-je faire si je rencontre des problèmes ?  
 Vérifiez le [forum d'assistance](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide auprès de la communauté ou contactez le support Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

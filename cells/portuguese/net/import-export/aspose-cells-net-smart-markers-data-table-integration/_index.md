@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: Marcadores Inteligentes e Integração com DataTable
 
 ## Introdução
@@ -211,11 +204,3 @@ A: Visita [Página de licenciamento da Aspose](https://purchase.aspose.com/tempo
 - **Download**: Obtenha a versão mais recente do Aspose.Cells em [este link](https://releases.aspose.com/cells/net/).
 - **Comprar**: Explore as opções de licenciamento em [Página de compras da Aspose](https://purchase.aspose.com/buy).
 - **Teste grátis**: Comece com um teste gratuito para explorar os recursos [aqui](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

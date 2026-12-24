@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Enregistrez des classeurs Excel dans plusieurs formats avec Aspose.Cells .NET : un guide complet
 ## Introduction
 Vous avez du mal à convertir des classeurs Excel en formats PDF, HTML ou d'anciennes versions d'Excel ? Dans les systèmes interconnectés d'aujourd'hui, une conversion fluide des fichiers est essentielle pour des flux de travail efficaces. Ce guide complet vous explique comment utiliser Aspose.Cells pour .NET, une bibliothèque puissante conçue pour gérer ces tâches en toute simplicité.
@@ -180,11 +173,3 @@ Ce tutoriel vous a montré comment exploiter Aspose.Cells pour .NET pour enregis
 - **Télécharger:** [Aspose.Cells publie](https://releases.aspose.com/cells/net/)
 - **Achat:** [Acheter Aspose.Cells](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Obtenez un essai gratuit d'Aspose.Cells](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET'te Gelişmiş Sunumla Excel'i HTML'ye Dönüştürün
 
 Günümüzün veri odaklı dünyasında, bilgileri açık ve çekici bir şekilde sunmak hayati önem taşır. Eğer bir Excel dosyasını profesyonel görünümünü kaybetmeden web dostu bir biçime dönüştürme zorluğuyla karşı karşıya kaldıysanız, o zaman bu eğitim tam size göre. Aspose.Cells for .NET'i kullanarak, gelişmiş sunum seçenekleriyle kusursuz dönüşüm elde edebilirsiniz.
@@ -148,11 +141,3 @@ C5: Evet, Excel'den HTML'e dönüşümleri otomatikleştirmek için .NET çözü
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel verilerinizi görsel olarak çekici HTML belgelerine dönüştürmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

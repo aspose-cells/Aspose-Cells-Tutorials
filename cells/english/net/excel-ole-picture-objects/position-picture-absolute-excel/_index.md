@@ -7,12 +7,6 @@ weight: 13
 url: /net/excel-ole-picture-objects/position-picture-absolute-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Position Picture (Absolute) in Excel
 
 ## Introduction
@@ -95,11 +89,3 @@ Aspose.Cells is a commercial product, but you can start with a free trial availa
 You can apply for a temporary license via the [temporary license page](https://purchase.aspose.com/temporary-license/) provided by Aspose.
 ### Where can I find more examples and documentation?
 The [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) contains extensive resources, including code examples and more detailed features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

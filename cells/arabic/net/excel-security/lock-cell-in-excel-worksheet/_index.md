@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قفل الخلية في ورقة عمل Excel
 
 ## مقدمة
@@ -121,11 +115,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### هل استخدام Aspose.Cells مجاني؟
 يقدم Aspose.Cells نسخة تجريبية مجانية للمستخدمين. مع ذلك، للاستخدام المستمر، يلزمك شراء ترخيص. تفضل بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/buy) لمزيد من التفاصيل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

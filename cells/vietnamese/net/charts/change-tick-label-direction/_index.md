@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi hướng nhãn đánh dấu biểu đồ trong Excel bằng Aspose.Cells 
 
 Ví dụ này minh họa cách sửa đổi hướng của nhãn tích biểu đồ trong bảng tính Excel bằng Aspose.Cells cho .NET. Bằng cách điều chỉnh hướng văn bản của nhãn tích trục danh mục, bạn có thể cải thiện khả năng đọc dữ liệu biểu đồ. Mã này tải sổ làm việc Excel hiện có, truy cập vào bảng tính đầu tiên, truy xuất biểu đồ, đặt hướng nhãn tích thành ngang, sau đó lưu sổ làm việc đã sửa đổi. Phương pháp này đảm bảo kiểm soát chính xác hướng nhãn biểu đồ trong các ứng dụng .NET của bạn. 
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-tick-label-direction" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 Để chạy ví dụ này, hãy làm theo các bước sau:  
 
@@ -45,11 +34,3 @@ Ví dụ này minh họa cách sửa đổi hướng của nhãn tích biểu đ
 Để mua giấy phép, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy).  
 Để có tài liệu đầy đủ, hãy truy cập [Tài liệu Aspose.Cells cho .NET](https://docs.aspose.com/cells/net/).  
 Để khám phá tài liệu tham khảo API đầy đủ, hãy xem [Tài liệu tham khảo API Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

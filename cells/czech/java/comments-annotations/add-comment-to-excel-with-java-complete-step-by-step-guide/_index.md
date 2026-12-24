@@ -26,10 +26,6 @@ title: Přidání komentáře do Excelu pomocí Javy – kompletní průvodce kr
 url: /cs/java/comments-annotations/add-comment-to-excel-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání komentáře do Excelu pomocí Javy – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **add comment to Excel** z Java aplikace, ale nebyli jste si jisti, kde začít? Nejste jediní — vývojáři se neustále ptají: „Jak mohu zapsat komentář do buňky, aniž bych ručně otevíral Excel?“ Dobrou zprávou je, že pomocí Smart Markers v Aspose.Cells for Java můžete toto automatizovat během několika řádků. V tomto tutoriálu projdeme kompletní, spustitelný příklad, který **adds comment to Excel** a vysvětlí každý detail kódu.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Přidání obrázku do komentáře Excelu s Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Přidání obrázku do komentáře Excelu Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Přidání obrázku do komentáře Excelu Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

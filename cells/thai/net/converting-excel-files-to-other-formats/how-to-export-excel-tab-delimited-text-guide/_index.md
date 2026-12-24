@@ -23,10 +23,6 @@ title: วิธีส่งออก Excel – คู่มือข้อค�
 url: /th/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก Excel – คำแนะนำเต็ม C# 
 
 เคยสงสัยไหมว่า **วิธีการส่งออก excel** ข้อมูลเป็นไฟล์ข้อความธรรมดาโดยไม่สูญเสียรูปแบบ? บางทีคุณอาจต้องการ TSV (ค่าที่คั่นด้วยแท็บ) อย่างรวดเร็วสำหรับสายงานข้อมูล, หรือคุณกำลังส่งข้อมูลให้ระบบเก่าที่อ่านได้เฉพาะ `.txt` เท่านั้น. ไม่ว่ากรณีใด คุณก็ไม่ได้อยู่คนเดียว—นักพัฒนามักเจออุปสรรคนี้เมื่อนำข้อมูลออกจากสเปรดชีต.
@@ -222,8 +218,3 @@ namespace ExcelToTxtDemo
 <img src="export-excel.png" alt="ตัวอย่างวิธีส่งออก excel" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中建立命名儲存格區域
 
 ## 介紹
@@ -153,11 +147,3 @@ Aspose.Cells 主要支援 .NET 語言，如 C#、VB.NET 等。
 
 ### 在哪裡可以找到 Aspose.Cells 的其他文件？
 您可以在 [Aspose.Cells文件頁面](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

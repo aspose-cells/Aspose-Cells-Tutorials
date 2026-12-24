@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Technieken voor gegevensmaskering
-
 
 ## Invoering
 
@@ -131,11 +124,3 @@ De prestatie-impact van datamaskering hangt grotendeels af van de complexiteit v
 ### Hoe kan ik meer te weten komen over best practices voor gegevensmaskering?
 
 Voor best practices voor gegevensmaskering en gegevensbeveiliging kunt u branchespecifieke richtlijnen raadplegen en experts op het gebied van gegevensbeveiliging raadplegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

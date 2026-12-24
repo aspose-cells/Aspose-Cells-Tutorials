@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells implementálása: Excel munkafüzet-manipuláció Java nyelven
 
 ## Bevezetés
@@ -171,12 +164,3 @@ Fedezze fel az Aspose.Cells további funkcióit, például a diagramkezelést va
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az átfogó útmutató felvértezi Önt az Excel-fájlok hatékony kezeléséhez szükséges ismeretekkel az Aspose.Cells for Java segítségével. Kezdje el felfedezni a benne rejlő összes lehetőséget még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe kolommen opmaken in Excel met C# – DataTable importeren
 url: /nl/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe kolommen opmaken in Excel met C# – DataTable importeren
 
 Heb je je ooit afgevraagd **hoe je kolommen kunt opmaken** in een Excel-werkblad terwijl je gegevens rechtstreeks uit een `DataTable` haalt? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze snel een kleurensprank moeten toevoegen—bijvoorbeeld rood voor de eerste kolom, blauw voor de tweede—zonder handmatig elke cel na de import aan te passen.  
@@ -276,8 +272,3 @@ De aanpak schaalt: voeg meer `Style`‑objecten toe voor extra kolommen, pas sta
 - Gebruik **conditional formatting** om waarden dynamisch te markeren (gerelateerd aan “color second column excel”).  
 - Exporteer meerdere werkbladen uit één `DataTable`‑set (handig voor maandelijkse dashboards).  
 - Combineer dit met **CSV → DataTable** conversie om een end‑to‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

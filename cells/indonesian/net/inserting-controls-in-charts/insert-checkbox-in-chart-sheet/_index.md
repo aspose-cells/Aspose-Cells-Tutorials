@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Kotak Centang di Lembar Bagan
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Anda dapat membeli Aspose.Cells dari mereka [vásárlási link](https://purchase
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?  
 Aspose menyediakan forum dukungan tempat Anda dapat mengajukan pertanyaan dan menemukan solusi. Lihat forum mereka [halaman dukungan](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

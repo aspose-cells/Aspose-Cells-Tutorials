@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfigurowanie odstępu między wierszami pola tekstowego za pomocą Aspose.Cells .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -157,11 +150,3 @@ Kolejne kroki mogą obejmować integrację tych technik z większymi procesami p
 
 5. **Jak sformatować tekst w kształcie?**
    - Uzyskaj dostęp do `TextBody` właściwość kształtu umożliwiająca modyfikację właściwości tekstu, takich jak odstępy między wierszami, jak pokazano w tym samouczku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

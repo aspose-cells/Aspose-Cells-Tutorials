@@ -25,10 +25,6 @@ title: Excel‑Arbeitsmappe aus JSON erstellen – Schritt‑für‑Schritt‑An
 url: /de/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe aus JSON erstellen – Vollständiges C#-Tutorial
 
 Haben Sie jemals **eine Excel-Arbeitsmappe** aus einer JSON‑Payload erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein; viele Entwickler stoßen an diese Grenze, wenn sie API‑Daten in eine übersichtliche Tabelle verwandeln wollen. Die gute Nachricht? Mit ein paar Zeilen C# und Aspose.Cells können Sie **json nach xlsx exportieren**, **Excel aus json generieren** und **Excel aus json befüllen**, ohne Drittanbieter‑Konverter zu jonglieren.
@@ -260,8 +256,3 @@ Sie wissen jetzt, **wie man eine Excel‑Arbeitsmappe** aus einem JSON‑String 
 Nächste Schritte? Ersetzen Sie das statische JSON durch einen API‑Aufruf, fügen Sie eine bedingte Formatierung basierend auf den Punktzahlen hinzu oder erzeugen Sie mehrere Blätter für verschiedene Datenbereiche. Das gleiche Muster funktioniert für CSV, XML oder sogar Datenbank‑Ergebnissets – ändern Sie einfach den Quell‑String und passen Sie den SmartMarker‑Token an.
 
 Viel Spaß beim Programmieren, und mögen Ihre Tabellen immer ordentlich sein!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

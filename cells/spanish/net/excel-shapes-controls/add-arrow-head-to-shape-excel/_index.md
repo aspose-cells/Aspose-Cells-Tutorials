@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar punta de flecha a una forma en Excel
 
 ## Introducción
@@ -127,11 +121,3 @@ No, Aspose.Cells es una biblioteca independiente. Asegúrate de referenciarla co
 ¡Por supuesto! Aspose.Cells admite diversas formas, como rectángulos, elipses y más.
 ### ¿Dónde puedo encontrar documentación adicional?
 Puede encontrar documentación completa sobre el uso de Aspose.Cells para .NET [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

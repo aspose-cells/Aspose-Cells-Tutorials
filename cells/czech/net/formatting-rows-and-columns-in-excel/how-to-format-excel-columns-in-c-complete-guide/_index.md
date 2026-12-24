@@ -30,10 +30,6 @@ title: Jak formátovat sloupce v Excelu v C# – Kompletní průvodce
 url: /cs/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak formátovat sloupce v Excelu v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak formátovat sloupce v Excelu** v C# bez toho, abyste si trhali vlasy? Nejste v tom sami. Ať už generujete prodejní report nebo vypouštíte výpis z databáze do tabulky, úprava sloupců tak, aby vypadaly úhledně, může být rozdílem mezi „meh“ a „wow“.
@@ -222,8 +218,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (krok za krokem)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Jak vytvořit a konfigurovat Excel Workbooks s Aspose.Cells .NET : Krok za krokem](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Jak vytvořit a stylovat Excel Tabulky pomocí Aspose.Cells pro .NET | Krok‑za‑krokem](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

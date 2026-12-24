@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizace sešitů v Excelu
-
 
 ## Zavedení
 V tomto tutoriálu se podíváme na to, jak automatizovat operace s excelovým sešitem pomocí knihovny Aspose.Cells pro Javu. Aspose.Cells je výkonné Java API, které umožňuje programově vytvářet, manipulovat a spravovat excelové soubory.
@@ -112,11 +105,3 @@ Zde jsou některé běžné otázky týkající se automatizace sešitů v Excel
    Dokumentaci k API si můžete prohlédnout na adrese [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) pro podrobné informace a ukázky kódu.
 
 Neváhejte prozkoumat pokročilejší funkce a možnosti Aspose.Cells pro Javu a přizpůsobit je vašim potřebám automatizace Excelu. Pokud máte jakékoli konkrétní dotazy nebo potřebujete další pomoc, neváhejte se zeptat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

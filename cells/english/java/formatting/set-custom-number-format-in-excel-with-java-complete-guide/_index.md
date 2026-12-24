@@ -51,10 +51,6 @@ title: Set Custom Number Format in Excel with Java – Complete Guide
 url: /java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Custom Number Format in Excel with Java – Complete Guide
 
 Ever needed to **set custom number format** in an Excel sheet while working in Java? You’re not the only one. Whether you’re building a reporting engine or just trying to display Japanese era dates correctly, mastering this trick saves you countless hours of post‑processing. In this tutorial we’ll walk through a real‑world example that **creates Excel workbook Java**, applies a locale‑specific format, recalculates formulas, and finally **gets DateTime from cell** to **output datetime value**.
@@ -260,14 +256,8 @@ public class MinimalDemo {
 
 ## What Should You Learn Next?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Mastering Data Presentation in Excel&#58; Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

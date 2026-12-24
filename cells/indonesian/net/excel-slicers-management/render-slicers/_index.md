@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Slicer di Aspose.Cells .NET
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Ya! Anda dapat memulai dengan uji coba gratis yang tersedia [itt](https://releas
 Ya, Anda dapat mengatur area cetak ke rentang yang mencakup beberapa pemotong dan merendernya bersama-sama.
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Közösségi támogatást kaphatsz a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

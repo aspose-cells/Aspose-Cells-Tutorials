@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo establecer el nombre de una pestaña en una hoja HTML usando Aspose.Cells Java
 
 ## Introducción
@@ -176,11 +169,3 @@ Este tutorial proporciona una guía detallada sobre el uso de Aspose.Cells Java 
 - **Licencia de compra:** Obtenga una licencia completa de [Compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal:** Comience con una prueba gratuita o solicite una licencia temporal en [Licencias Aspose](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** Únase a las discusiones y obtenga ayuda sobre el [Foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Cómo copiar un rango en Java – Copiar tabla dinámica con Aspose.Cells
 url: /es/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar un rango en Java – Copiar tabla dinámica con Aspose.Cells
 
 ¿Alguna vez te has preguntado **cómo copiar un rango** de un libro de Excel a otro sin perder la integridad de la tabla dinámica? No eres el único. En muchos flujos de informes la necesidad de *duplicar un rango de Excel* mientras se preserva la lógica de la tabla dinámica es un dolor de cabeza diario. Afortunadamente, Aspose.Cells for Java lo hace muy fácil, y en este tutorial recorreremos un ejemplo completo y ejecutable que también te muestra cómo **cargar un libro de Excel**, copiar una tabla dinámica y guardar el resultado.
@@ -257,8 +253,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo implementar un rango nombrado con alcance de libro en Aspose.Cells Java para una mejor gestión de datos en Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Cómo copiar múltiples columnas en Excel usando Aspose.Cells Java: una guía completa](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET copiar datos de rango](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

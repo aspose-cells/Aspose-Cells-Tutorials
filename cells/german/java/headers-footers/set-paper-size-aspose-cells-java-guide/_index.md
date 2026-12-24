@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master-Papiergrößen-Setup in Aspose.Cells Java: Kopf- und Fußzeilen einfach konfigurieren
 
 ## So legen Sie die Papiergröße mit Aspose.Cells Java fest: Ein Entwicklerhandbuch
@@ -222,11 +215,3 @@ Entdecken Sie als Nächstes weitere Funktionen von Aspose.Cells oder tauchen Sie
 **Weiterführende Literatur:**
 - [Aspose.Cells-Dokumentation](https://docs.aspose.com/cells/java/)
 - [Grundlagen der Java-Programmierung](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

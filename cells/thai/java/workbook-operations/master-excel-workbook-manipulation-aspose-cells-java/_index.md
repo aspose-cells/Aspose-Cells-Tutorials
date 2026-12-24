@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # จัดการเวิร์กบุ๊ก Excel อย่างเชี่ยวชาญด้วย Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -237,11 +230,3 @@ Aspose.Cells สำหรับ Java สามารถใช้งานได�
 
 1. **ฉันจะติดตั้ง Aspose.Cells สำหรับ Java ได้อย่างไร?**
    - ใช้ Maven หรือ Gradle เพื่อรวมไว้ในโปรเจ็กต์ของคุณโดยตรงจากที่เก็บ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

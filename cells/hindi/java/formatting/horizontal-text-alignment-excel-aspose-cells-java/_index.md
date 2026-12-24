@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में क्षैतिज टेक्स्ट संरेखण कैसे सेट करें
 
 ## परिचय
@@ -190,11 +183,3 @@ workbook.save("TAHorizontal_out.xls");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 जावा अनुप्रयोगों में अपनी एक्सेल हैंडलिंग क्षमताओं को बढ़ाने के लिए इन संसाधनों का पता लगाना शुरू करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

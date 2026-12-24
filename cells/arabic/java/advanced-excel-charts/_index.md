@@ -57,10 +57,6 @@ url: /ar/java/advanced-excel-charts/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة الرسوم المتحركة إلى مخططات Excel باستخدام Java
 
 في بيئة اليوم المعتمدة على البيانات، يمنحك تعلم **إضافة الرسوم المتحركة إلى مخططات Excel** باستخدام Java القدرة على تحويل جداول البيانات الثابتة إلى مرئيات قصصية جذابة. باستخدام Aspose.Cells for Java، يمكنك إنشاء وتنسيق و**إضافة الرسوم المتحركة إلى دفاتر عمل Excel** برمجيًا دون الحاجة إلى فتح الملف في Microsoft Office. يوضح هذا البرنامج التعليمي المفاهيم والفوائد والتنفيذ خطوة بخطوة لإنشاء **مخططات Excel متحركة** تُعجب أصحاب المصلحة وتُؤتمت عملية إنشاء التقارير.
@@ -173,11 +169,3 @@ weight: 15
 - [إنشاء دفاتر عمل ومخططات Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [إنشاء مخططات Excel ديناميكية باستخدام Aspose.Cells Java: دليل شامل للمطورين](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [كيفية إضافة تسميات إلى مخططات Excel باستخدام Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

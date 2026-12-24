@@ -22,10 +22,6 @@ title: إنشاء مصنف إكسل C# – دليل خطوة بخطوة لكتا
 url: /ar/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel C# – كتابة التواريخ وحفظه كـ XLSX
 
 هل احتجت يوماً إلى **create Excel workbook C#** من الصفر ولم تكن متأكدًا من كيفية الحصول على قيمة تاريخ صحيحة في خلية؟ لست وحدك. في العديد من تطبيقات الأعمال، أول شيء تقوم به هو إخراج جدول بيانات، وفي اللحظة التي تحاول فيها إدراج تاريخ ياباني حسب العصر يطرح الـ API مشكلة.  
@@ -233,8 +229,3 @@ class Program
 هل أنت مستعد للخطوة التالية؟ جرّب تصدير جدول بيانات كامل، إضافة صيغ، أو إنشاء مخططات—كل ذلك باستخدام نفس API الخاص بـ Aspose.Cells. إذا واجهت أي مشاكل، فإن مجتمع Aspose نشط، والوثائق الرسمية تقدم شروحات أعمق حول التنسيق، الجداول المحورية، والمزيد.
 
 برمجة سعيدة، ولتفتح جداولك دائمًا دون أي تحذير “We found a problem”! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

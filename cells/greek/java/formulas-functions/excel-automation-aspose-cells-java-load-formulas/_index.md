@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποίηση Excel σε Java: Φόρτωση βιβλίων εργασίας και εφαρμογή κοινόχρηστων τύπων με το Aspose.Cells
 
 ## Εισαγωγή
@@ -171,12 +164,3 @@ workbook.save(outDir + "/SSharedFormula_out.xlsx", SaveFormat.XLSX);
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας προς την τελειοποίηση του αυτοματισμού του Excel με το Aspose.Cells Java και μεταμορφώστε τον τρόπο που χειρίζεστε τα δεδομένα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

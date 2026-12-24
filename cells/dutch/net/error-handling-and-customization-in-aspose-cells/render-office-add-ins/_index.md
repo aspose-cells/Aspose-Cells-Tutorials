@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Office-invoegtoepassingen in Excel naar PDF met Aspose.Cells
 
 ## Invoering
@@ -80,11 +74,3 @@ Hoewel u de proefversie kunt gebruiken, kunt u ook een tijdelijke licentie aansc
 Controleer of u de Aspose.Cells-naamruimte zonder fouten kunt importeren. U kunt ook de [documentatie](https://reference.aspose.com/cells/net/) voor meer details.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt hulp krijgen van de Aspose-community en het ondersteuningsforum dat zich op deze website bevindt. [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

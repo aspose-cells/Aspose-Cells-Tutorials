@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhập tin nhắn trong Xác thực dữ liệu
-
 
 ## Giới thiệu về Xác thực dữ liệu
 
@@ -151,11 +144,3 @@ Có, bạn có thể thiết lập các thông báo lỗi khác nhau cho các qu
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells cho Java ở đâu?
 
 Để biết thêm thông tin về Aspose.Cells for Java và các tính năng của nó, bạn có thể truy cập tài liệu tại [đây](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

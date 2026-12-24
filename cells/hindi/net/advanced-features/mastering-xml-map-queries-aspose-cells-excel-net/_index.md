@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में XML मैप क्वेरीज़ में महारत हासिल करना
 
 आज के डेटा-संचालित परिदृश्य में, एक्सेल स्प्रेडशीट के भीतर XML डेटा को कुशलतापूर्वक संभालना और क्वेरी करना व्यवसायों और डेवलपर्स दोनों के लिए महत्वपूर्ण है। Aspose.Cells लाइब्रेरी C# का उपयोग करके आपके .NET अनुप्रयोगों में XML मैप्स को सहजता से एकीकृत करने और क्वेरी करने के लिए एक मजबूत समाधान प्रदान करती है। यह व्यापक मार्गदर्शिका आपको .NET के लिए Aspose.Cells के साथ XML मैप क्वेरी को लागू करने की प्रक्रिया से गुजारेगी, जिससे आप डेटा प्रबंधन में शक्तिशाली क्षमताओं को अनलॉक कर सकेंगे।
@@ -152,11 +145,3 @@ Aspose.Cells और बड़े डेटासेट के साथ का�
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 इस व्यापक गाइड के साथ, अब आप अपनी परियोजनाओं में .NET के लिए Aspose.Cells का लाभ उठाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

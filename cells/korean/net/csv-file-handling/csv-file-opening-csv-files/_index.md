@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSV 파일 열기
 
 ## 소개
@@ -76,11 +70,3 @@ Aspose.Cells는 XLSX, XLS, ODS 등 다양한 형식을 지원합니다! [선적 
 당신은 그들의 탐색할 수 있습니다 [지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하거나 다른 사용자와 소통하고 싶을 때 사용하세요. 참여하기 좋은 훌륭한 커뮤니티입니다!
 ### Aspose.Cells를 사용하기로 결정했다면 어디서 구매할 수 있나요?
 Aspose.Cells를 구매하려면 다음을 방문하세요. [이 링크](https://purchase.aspose.com/buy) 다양한 라이센스 옵션에 대해서.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

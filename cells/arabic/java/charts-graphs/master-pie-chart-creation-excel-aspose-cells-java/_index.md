@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مخططات دائرية في Excel باستخدام Aspose.Cells لـ Java
 ## مقدمة
 إنشاء مخططات دائرية جذابة وغنية بالمعلومات في Excel يُحوّل البيانات الخام إلى رؤى قيّمة، مما يُمكّنك من اتخاذ قرارات عمل مدروسة بسرعة. هل تواجه صعوبة في استخدام ميزات Microsoft Excel المدمجة أو تبحث عن حل قابل للتطوير يتكامل بسلاسة مع تطبيقات Java؟ Aspose.Cells for Java هنا لمساعدتك.
@@ -178,11 +171,3 @@ workbook.save(outDir + "/HTCPChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
    - بالتأكيد! يمكنك إنشاء مخططات شريطية ومخططات خطية وغيرها عن طريق تعديل `ChartType`.
 3. **كيف أتعامل مع مجموعات البيانات الكبيرة في Excel باستخدام Java؟**
    - استخدم تقنيات تحميل البيانات الفعالة وفكر في البث المباشر للملفات الكبيرة جدًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

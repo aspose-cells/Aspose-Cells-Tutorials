@@ -86,12 +86,6 @@ url: /hu/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelben szövegkaraktersorok egyesítése az Aspose.Cells for Java segítségével
 
 Ebben az útmutatóban megtanulja, hogyan **egyesíti a szövegkaraktersorokat Excelben** a hatékony **Aspose.Cells for Java** könyvtár segítségével. Lépésről lépésre végigvezetjük egy Excel munkafüzet létrehozásán Java-ban, egy `CONCATENATE` képlet írásán, a függvény alkalmazásán, a képletek újraszámolásán, és végül a fájl mentésén. A végére egy újrahasználható kódrészletet kap, amelyet bármely Java projektbe beilleszthet, amelynek Excel szöveget kell manipulálnia.
@@ -213,11 +207,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Excel képletek és függvények útmutatói az Aspose.Cells Java-hoz](/cells/java/formulas-functions/)
 - [Excel képletek számítása Java: optimalizálás az Aspose.Cells-szel](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről lépésre útmutató](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

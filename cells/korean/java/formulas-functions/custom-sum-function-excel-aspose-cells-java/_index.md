@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용한 Excel의 사용자 정의 SUM 함수: 계산 향상
 
 ## 소개
@@ -139,11 +132,3 @@ Aspose.Cells의 기능을 더 자세히 알아보려면 다른 기능을 실험�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells for Java를 사용해보시고 데이터 처리 작업에서 새로운 잠재력을 발견해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

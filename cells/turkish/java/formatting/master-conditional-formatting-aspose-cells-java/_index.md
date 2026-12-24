@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'yı Uygulayın: Formüllerle Koşullu Biçimlendirmede Ustalaşma
 
 ## giriiş
@@ -232,11 +225,3 @@ C: Evet, akış API'sini kullanmak büyük veri kümeleri için bellek kullanım
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu adımları ve kaynakları takip ederek, projelerinizde Aspose.Cells for Java'yı etkili bir şekilde uygulamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

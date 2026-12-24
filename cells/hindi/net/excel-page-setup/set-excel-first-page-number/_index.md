@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल प्रथम पृष्ठ संख्या सेट करें
 
 ## परिचय
@@ -125,11 +119,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसे आप�
 
 ### क्या मैं क्लाउड वातावरण में Aspose.Cells का उपयोग कर सकता हूँ?
 हां, Aspose.Cells को किसी भी .NET अनुप्रयोग में एकीकृत किया जा सकता है, जिसमें क्लाउड-आधारित सेटअप भी शामिल है, जब तक .NET रनटाइम समर्थित है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

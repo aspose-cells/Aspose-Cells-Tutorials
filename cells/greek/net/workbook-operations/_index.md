@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λειτουργίες βιβλίου εργασίας Aspose.Cells
 
 ## Εισαγωγή
@@ -599,13 +593,3 @@
 
 ### [Δημιουργία νέου βιβλίου εργασίας σε C# – Πλήρης Οδηγός Προγραμματισμού](./create-new-workbook-in-c-complete-programming-guide/)
 Μάθετε πώς να δημιουργήσετε ένα νέο βιβλίο εργασίας Excel σε C# με το Aspose.Cells, ακολουθώντας έναν πλήρη βήμα‑προς‑βήμα οδηγό.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

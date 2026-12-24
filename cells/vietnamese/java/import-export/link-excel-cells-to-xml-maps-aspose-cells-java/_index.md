@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách liên kết các ô Excel với bản đồ XML bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ A5: Có, sau khi mua giấy phép. Bản dùng thử miễn phí cho phép đán
 - **Dùng thử miễn phí:** [Tải xuống phiên bản miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời:** [Nhận Giấy phép tạm thời của bạn](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-pagina-oriëntatie instellen
 
 ## Invoering
@@ -115,11 +109,3 @@ U kunt een tijdelijke vergunning aanvragen bij [hier](https://purchase.aspose.co
 
 ### Kan Aspose.Cells grote Excel-bestanden verwerken?
 Ja, Aspose.Cells is geoptimaliseerd voor het verwerken van grote bestanden en kan verschillende bewerkingen efficiënt uitvoeren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un intervallo di celle denominato in Excel
 
 ## Introduzione
@@ -153,11 +147,3 @@ Aspose.Cells supporta principalmente linguaggi .NET come C#, VB.NET e altri.
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Puoi trovare ampia documentazione ed esempi su [Pagina di documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

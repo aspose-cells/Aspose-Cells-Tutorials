@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # रेंडरिंग के लिए वर्कशीट में कस्टम पेपर आकार लागू करें
 
 ## परिचय
@@ -95,11 +89,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 Aspose.Cells निःशुल्क परीक्षण प्रदान करता है; हालाँकि, परीक्षण अवधि से आगे भी उपयोग जारी रखने के लिए लाइसेंस खरीदना आवश्यक है। आप और अधिक जानकारी प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/buy).
 ### यदि मुझे कोई समस्या आती है तो मुझे सहायता कहां से मिल सकती है?
 आप समर्थन प्राप्त कर सकते हैं और समुदाय के साथ जुड़ सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak formátovat měnu ve sloupci mřížky – krok za krokem
 url: /cs/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak formátovat měnu ve sloupci Grid – Kompletní programovací tutoriál
 
 Už jste se někdy zamysleli **jak formátovat měnu** ve sloupci mřížky, aniž byste si trhali vlasy? Nejste v tom sami. Když se díváte na obyčejné číslo jako `1234.5` a přejete si, aby se magicky zobrazilo jako `$1,234.50`, odpověď je obvykle jen několik řádků konfigurace.  
@@ -228,8 +224,3 @@ Pokud jste připraveni posunout to dál, vyzkoušejte:
 
 - **Dynamické kultury** – přepněte formátovací řetězec podle uživatelovy lokality.  
 - **Podmíněné
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

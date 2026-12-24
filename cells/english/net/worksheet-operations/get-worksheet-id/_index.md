@@ -7,12 +7,6 @@ weight: 18
 url: /net/worksheet-operations/get-worksheet-id/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Unique ID of Worksheet
 
 ## Introduction
@@ -85,11 +79,3 @@ Absolutely! Aspose.Cells operates independently and does not require Excel to be
 You can work with various Excel formats, including XLSX, XLS, CSV, and more.
 ### Is there a free trial available for Aspose.Cells?
 Yes! You can try it out for free before purchasing a license. Check out the free trial [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าการป้องกันขั้นสูงสำหรับเวิร์กชีต Excel
 
 ## การแนะนำ
@@ -166,11 +160,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังท�
 
 ### มีฟอรัมสนับสนุนสำหรับ Aspose.Cells หรือไม่
 แน่นอน! คุณสามารถค้นหาการสนับสนุนชุมชนและทรัพยากรได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

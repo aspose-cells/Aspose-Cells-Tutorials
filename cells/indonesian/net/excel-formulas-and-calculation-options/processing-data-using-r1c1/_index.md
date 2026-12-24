@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memproses Data Menggunakan R1C1 di Excel
 
 ## Bevezetés 
@@ -79,11 +73,3 @@ Aspose.Cells menawarkan uji coba gratis, tetapi untuk penggunaan jangka panjang,
 Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) untuk contoh dan tutorial yang komprehensif.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat mengajukan pertanyaan dan mencari dukungan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: SmartMarkerProcessor を使用して Excel のワークシートを繰り
 url: /ja/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでSmartMarkerProcessorを使用してワークシートを繰り返す方法
 
 Excelレポートを生成する際に **how to repeat worksheet** が必要な場合、このガイドでは完全で実行可能なソリューションを示します。チュートリアルの最後までに、SmartMarkerProcessorライブラリを使用して **populate Excel with array** データの **populate worksheet from list**、**generate multiple worksheets** ができるようになります。
@@ -263,8 +259,3 @@ class Program
 - [ワークシートの繰り返し方法 – Excel自動化の完全ガイド](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [アイテムごとにワークシートを作成 – C#でワークシートを繰り返す方法](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Excelで配列を展開しテンプレートに入力する方法](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

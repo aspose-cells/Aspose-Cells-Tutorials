@@ -59,10 +59,6 @@ title: Πώς να διαχειριστείτε τις προσαρμοσμέν�
 url: /el/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel custom properties tutorial – πλήρης οδηγός για προγραμματιστές C#
 
 Αν χρειάζεστε να αποθηκεύσετε μεταδεδομένα όπως ονόματα αξιολογητών, αριθμούς εκδόσεων ή αναγνωριστικά έργου μέσα σε ένα βιβλίο εργασίας Excel, αυτό το **excel custom properties tutorial** σας δείχνει ακριβώς πώς να το κάνετε με C#. Στο τέλος του οδηγού θα μπορείτε να προσθέσετε, να ανακτήσετε και να διατηρήσετε προσαρμοσμένες ιδιότητες σε ένα αρχείο *.xlsb* χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells.
@@ -259,8 +255,3 @@ namespace ExcelCustomPropertiesDemo
 - [Δημιουργία βιβλίου εργασίας Excel – Προσθήκη προσαρμοσμένων ιδιοτήτων και αποθήκευση ως XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Πώς να προσπελάσετε προσαρμοσμένες ιδιότητες εγγράφου σε Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Κατακτήστε τις προσαρμοσμένες ιδιότητες Excel χρησιμοποιώντας Aspose.Cells .NET για βελτιωμένη διαχείριση δεδομένων](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

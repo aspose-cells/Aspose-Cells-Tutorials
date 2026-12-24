@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के साथ Aspose.Cells का उपयोग करके Excel में छवियाँ कैसे जोड़ें
 
 ## परिचय
@@ -186,12 +179,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **सहायता:** [Aspose फ़ोरम समर्थन](https://forum.aspose.com/c/cells/9)
 
 अपने अगले प्रोजेक्ट में इस समाधान को लागू करने का प्रयास करें और देखें कि आप Aspose.Cells for Java के साथ Excel फ़ाइलों में छवि प्रविष्टि को स्वचालित करके कितना समय बचा सकते हैं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

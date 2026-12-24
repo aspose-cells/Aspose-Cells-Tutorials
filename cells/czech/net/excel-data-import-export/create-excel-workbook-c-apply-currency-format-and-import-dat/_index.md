@@ -24,10 +24,6 @@ title: Vytvořit Excel sešit v C# – použít formát měny a importovat DataT
 url: /cs/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu C# – Použití formátu měny a import DataTable
 
 Už jste někdy potřebovali **vytvořit Excel sešit C#**, který už vypadá jako profesionální zpráva? Možná taháte prodejní čísla z databáze a chcete, aby sloupec s cenou zobrazoval dolary, aniž byste museli ručně upravovat Excel. Zní to povědomě? Nejste v tom sami – většina vývojářů narazí na tento problém, když poprvé automatizují export do Excelu.
@@ -278,8 +274,3 @@ Odtud můžete dál zkoumat:
 Vyzkoušejte to a rychle se stanete osobou, na kterou se tým obrací s Excel reporty. Máte vlastní tip nebo trik? Napište komentář níže – šťastné kódování!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

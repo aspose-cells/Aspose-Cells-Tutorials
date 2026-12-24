@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как задать комментарии к объектам списка Excel с помощью Aspose.Cells для Java
 
 В сфере управления данными эффективное аннотирование электронных таблиц необходимо для ясности и совместной работы. Если вы столкнулись с трудностями при добавлении комментариев непосредственно к определенным объектам в рабочей книге Excel с помощью Java, это руководство вам поможет. Мы рассмотрим, как устанавливать комментарии для объектов таблиц или списков в рабочей книге Excel с помощью Aspose.Cells для Java — вашего комплексного решения для расширенных манипуляций с Excel.
@@ -171,11 +164,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/ModifiedWorkbook_out.xlsx", com.aspose.cell
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, продолжая свое путешествие с Aspose.Cells для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

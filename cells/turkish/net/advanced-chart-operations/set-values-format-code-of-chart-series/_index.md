@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Serisinin Değer Biçimi Kodunu Ayarla
 
 ## giriiş
@@ -157,11 +151,3 @@ Kesinlikle! Aspose.Cells, sıfırdan grafik oluşturma ve özelleştirme için s
 
 ### Excel dosyalarını kaydederken hangi formatlar destekleniyor?
 Aspose.Cells, XLSX, XLS, CSV, PDF ve daha fazlası dahil olmak üzere çok çeşitli formatları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

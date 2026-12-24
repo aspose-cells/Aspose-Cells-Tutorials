@@ -47,10 +47,6 @@ title: Cara Menyimpan PPTX dari Excel – Panduan Lengkap Mengekspor Lembar Exce
 url: /id/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan PPTX dari Excel – Panduan Lengkap Mengekspor Sheet Excel ke PowerPoint
 
 Pernah bertanya-tanya **cara menyimpan pptx** langsung dari workbook Excel tanpa harus melakukan copy‑paste yang rumit? Anda tidak sendirian. Banyak pengembang menemui kendala ketika harus mengubah spreadsheet yang kaya data menjadi deck presentasi yang siap pakai, dan cara manual dengan cepat menjadi pemborosan waktu.
@@ -272,17 +268,10 @@ Jika panduan ini membantu Anda menguasai proses **cara menyimpan pptx**, beri je
 
 ---
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

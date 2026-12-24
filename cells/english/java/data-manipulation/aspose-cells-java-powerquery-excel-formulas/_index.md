@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Access and Process Excel PowerQuery Formulas Using Aspose.Cells Java
 
 In the realm of data management and analytics, extracting insights from Excel workbooks is crucial. With increasing complexity in data sources, professionals often struggle with embedded PowerQuery formulas in Excel files. This tutorial will guide you through accessing and processing these formulas using Aspose.Cells for Java, a powerful library designed to simplify such tasks.
@@ -175,11 +168,3 @@ Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community suppo
 - **Documentation**: Learn more about Aspose.Cells features at [reference.aspose.com](https://reference.aspose.com/cells/java/).
 - **Download**: Get the latest version of Aspose.Cells from [releases.aspose.com](https://releases.aspose.com/cells/java/).
 - **Purchase**: Buy a license or request a trial at [purchase.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

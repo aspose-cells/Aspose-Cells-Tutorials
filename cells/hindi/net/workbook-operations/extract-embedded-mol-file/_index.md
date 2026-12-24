@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका से एम्बेडेड MOL फ़ाइल निकालें
 
 ## परिचय
@@ -99,11 +93,3 @@ Aspose.Cells एक वाणिज्यिक पुस्तकालय ह�
 बिल्कुल! आप कोड को शेड्यूल किए गए कार्य या स्क्रिप्ट में रखकर इस प्रक्रिया को स्वचालित कर सकते हैं।
 ### मैं Aspose.Cells पर आगे का दस्तावेज़ कहां पा सकता हूं?
 आप इसकी जांच कर सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) अधिक जानकारी और उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

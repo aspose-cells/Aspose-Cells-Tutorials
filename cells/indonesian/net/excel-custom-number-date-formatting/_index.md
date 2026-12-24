@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan Nomor dan Tanggal Kustom Excel
 
 ## Bevezetés
@@ -55,18 +51,12 @@ Pelajari cara mengurai tanggal era Jepang di C# menggunakan Aspose.Cells dengan 
 ### [Cara membuat workbook Excel dan mengurai tanggal Jepang di C#](./how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
 Pelajari cara membuat workbook Excel dan mengurai tanggal era Jepang menggunakan C# dengan Aspose.Cells.
 
-
-
-
 ### [Parse DateTime dengan Reign Kaisar Jepang menggunakan Aspose.Cells](./parse-datetime-with-japanese-emperor-reign-using-aspose-cell/)
 Pelajari cara mengurai nilai DateTime yang menggunakan era kaisar Jepang di Excel dengan Aspose.Cells untuk .NET.
 ### [Cara Membuat Workbook Excel C# dengan Pemformatan Angka Kustom](./how-to-create-excel-workbook-c-with-custom-number-formatting/)
 Panduan langkah demi langkah untuk membuat workbook Excel di C# dan menerapkan format angka kustom menggunakan Aspose.Cells.
 ### [Cara Mengonversi Tanggal Era Jepang ke Gregorian di C#](./how-to-convert-japanese-era-date-to-gregorian-in-c/)
 Pelajari cara mengonversi tanggal era Jepang menjadi tanggal Gregorian menggunakan C# dan Aspose.Cells dalam panduan langkah demi langkah.
-
-
-
 
 ### [Set Format Kustom Sel di C# – Panduan Lengkap Menulis & Membaca Tanggal di Excel](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 Pelajari cara mengatur format kustom sel di C# serta menulis dan membaca tanggal di Excel dengan panduan lengkap ini.
@@ -102,10 +92,3 @@ Pelajari cara mengonversi kalender Jepang di C# dengan panduan lengkap ini.
 
 ### [Atur format mata uang saat mengimpor data ke Excel menggunakan C#](./set-currency-format-while-importing-data-into-excel-using-c/)
 Pelajari cara mengatur format mata uang saat mengimpor data ke file Excel menggunakan C# dengan Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

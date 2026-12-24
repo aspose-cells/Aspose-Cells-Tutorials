@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διακοπή μετατροπής ή φόρτωσης χρησιμοποιώντας την Παρακολούθηση διακοπών
 
 ## Εισαγωγή
@@ -126,11 +120,3 @@ public static void Run()
 ### Θα επηρεάσει η διακοπή της διαδικασίας την απόδοση;  
 Ο αντίκτυπος είναι ελάχιστος και είναι εξαιρετικά ωφέλιμος για τη διαχείριση διεργασιών μεγάλης διάρκειας.
 Για περισσότερες πληροφορίες, ανατρέξτε στο [Τεκμηρίωση Aspose.Cells για .NET](https://reference.aspose.com/cells/net/). Αν χρειάζεστε βοήθεια, δείτε το [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9) ή αποκτήστε ένα [Δωρεάν δοκιμή](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

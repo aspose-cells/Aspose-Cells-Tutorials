@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 存取 Web 擴充資訊
 
 ## 介紹
@@ -131,11 +125,3 @@ Aspose.Cells 支援多種語言，包括 C#、VB.NET 和 ASP.NET。
 
 ### 可以免費試用 Aspose.Cells 嗎？
 絕對地！您可以透過造訪獲得免費試用 [此連結](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

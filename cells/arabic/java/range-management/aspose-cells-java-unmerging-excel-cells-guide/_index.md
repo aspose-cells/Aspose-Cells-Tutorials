@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إلغاء دمج الخلايا في Excel باستخدام Aspose.Cells لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -151,11 +144,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للاختبار الموسع من [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 
 مع هذا الدليل، ستكون جاهزًا تمامًا للتعامل مع عمليات Excel في Java باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

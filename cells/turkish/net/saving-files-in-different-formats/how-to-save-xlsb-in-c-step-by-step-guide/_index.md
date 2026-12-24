@@ -22,10 +22,6 @@ title: C#'de XLSB Nasıl Kaydedilir – Adım Adım Rehber
 url: /tr/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta XLSB Nasıl Kaydedilir – Tam Programlama Öğreticisi
 
 Hiç **C#'ta XLSB nasıl kaydedilir** diye düşük seviyeli dosya akışlarıyla uğraşmadan merak ettiniz mi? Yalnız değilsiniz. Birçok kurumsal uygulamada kompakt bir ikili çalışma kitabına ihtiyacımız var ve en hızlı yol, bir kütüphanenin ağır işi halletmesine izin vermek.
@@ -158,8 +154,3 @@ Kodu çalıştırın, dosyayı açın ve eklediğiniz özelliği görün. İşte
 Sonraki adımlar? Daha fazla çalışma sayfası ekleyin, hücreleri veriyle doldurun veya diğer özellik türleriyle (tarih, sayı, Boolean) deney yapın. Ayrıca aynı `Workbook` nesnesi üzerine grafikler, formüller veya parola koruması eklemek için **write Excel C#** tekniklerini keşfedebilirsiniz.
 
 Excel otomasyonu hakkında daha fazla sorunuz varsa ya da bir XLSB dosyasına resim eklemeyi görmek istiyorsanız, yorum bırakın ve mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

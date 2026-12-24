@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Adlandırılmış Aralıklar Oluşturma ve Biçimlendirme
 
 ## giriiş
@@ -44,11 +38,3 @@ Tüm bunları toparlamak gerekirse, Aspose.Cells for .NET, Excel'de adlandırıl
 Bu adım adım kılavuzla Aspose.Cells for .NET kullanarak Excel'de adlandırılmış bir hücre aralığını nasıl kolayca oluşturacağınızı öğrenin. Veri yönetiminizi kolaylaştırın.
 ### [Excel'de Aralıkları Biçimlendir](./format-ranges/)
 Kapsamlı adım adım kılavuzumuzla .NET için Aspose.Cells'i kullanarak Excel'de aralıkları biçimlendirme sanatında ustalaşın. Veri sunumunuzu yükseltin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

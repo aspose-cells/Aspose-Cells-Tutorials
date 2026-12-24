@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D-indeling toepassen op grafiek
 
 ## Invoering
@@ -220,11 +214,3 @@ Ja, u kunt verschillende effecten toepassen, zoals schaduwen, kleurovergangen en
 
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 Voor ondersteuning kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor hulp en bijstand aan de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

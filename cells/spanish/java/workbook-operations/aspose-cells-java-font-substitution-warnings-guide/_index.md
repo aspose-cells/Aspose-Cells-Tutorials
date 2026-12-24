@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestión de advertencias de sustitución de fuentes en Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -171,11 +164,3 @@ Los próximos pasos podrían incluir la exploración de otros tipos de advertenc
 - **Documentación:** Explora referencias API detalladas en [Documentación de Aspose Cells](https://reference.aspose.com/cells/java/).
 - **Descargar biblioteca:** Acceda a las últimas versiones de Aspose.Cells desde [Lanzamientos de Aspose](https://releases.aspose.com/cells/java/).
 - **Compra y Licencia:** Obtenga su licencia o pruebe la versión de prueba gratuita a través de [Compra de Aspose](https://purchase.aspose.com/buy) o [Prueba gratuita de Aspose](https://releases.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

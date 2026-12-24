@@ -59,10 +59,6 @@ title: Come spostare una tabella pivot in un altro foglio in C# usando Aspose.Ce
 url: /it/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come spostare una tabella pivot in un altro foglio in C# usando Aspose.Cells
 
 Se hai bisogno di **spostare una tabella pivot in un altro foglio** in un file .xlsx, questa guida ti mostra i passaggi esatti. Imparerai anche come **caricare un workbook Excel C#** con Aspose.Cells, copiare la tabella pivot associata e salvare il risultato senza perdere alcuna connessione dati.
@@ -284,8 +280,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γράφημα απόδοσης
 
 ## Εισαγωγή
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Αυτοί οι χώροι ονομάτων θα σας παρέχουν πρόσβαση στη λειτουργικότητα που προσφέρεται από τη βιβλιοθήκη Aspose.Cells, επιτρέποντάς σας να δημιουργείτε και να χειρίζεστε τα γραφήματά σας απρόσκοπτα.
-
 
 Τώρα που καλύψαμε τις προϋποθέσεις και τις εισαγωγές, ας εμβαθύνουμε στις λεπτομέρειες της απόδοσης ενός γραφήματος! Θα το αναλύσουμε σε σαφή και διαχειρίσιμα βήματα.
 
@@ -187,11 +180,3 @@ chart.ToPdf(outputDir + "outputChartRendering.pdf");
 
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Cells;
 Ναι, απαιτείται άδεια χρήσης για συνεχή χρήση μετά τη δοκιμαστική περίοδο, αλλά μπορείτε να υποβάλετε αίτηση για προσωρινή άδεια χρήσης. [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

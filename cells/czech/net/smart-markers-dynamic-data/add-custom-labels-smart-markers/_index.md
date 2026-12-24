@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vlastních popisků pomocí inteligentních značek v Aspose.Cells
 
 ## Zavedení
@@ -91,11 +85,3 @@ Aspose.Cells pro .NET můžete nainstalovat pomocí správce balíčků NuGet ve
 Ano, Aspose.Cells pro .NET nabízí [bezplatná zkušební verze](https://releases.aspose.com/) což vám umožní vyhodnotit vlastnosti a funkčnost knihovny před provedením nákupu.
 ### Kde najdu více informací a podpory pro Aspose.Cells pro .NET?
 Můžete najít [dokumentace](https://reference.aspose.com/cells/net/) a [podpora fóra](https://forum.aspose.com/c/cells/9) pro Aspose.Cells pro .NET na webových stránkách Aspose. Kromě toho si můžete zakoupit [licence](https://purchase.aspose.com/buy) nebo [požádat o dočasnou licenci](https://purchase.aspose.com/temporary-license/) pokud potřebujete knihovnu použít v komerčním projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

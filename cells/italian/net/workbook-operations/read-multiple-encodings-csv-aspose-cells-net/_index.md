@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come leggere file CSV con codifiche multiple utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -207,11 +200,3 @@ Per approfondire ulteriormente, potresti valutare di esplorare altre funzionalit
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Ci auguriamo che questo tutorial vi aiuti a gestire i file CSV con codifiche multiple in modo più efficace. Per ulteriori domande, non esitate a contattarci sul forum di Aspose o a consultare la nostra documentazione completa per ulteriori approfondimenti e supporto. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

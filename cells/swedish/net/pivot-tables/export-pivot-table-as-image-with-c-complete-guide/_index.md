@@ -59,10 +59,6 @@ title: Exportera pivottabell som bild med C# – Komplett guide
 url: /sv/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera pivottabell som bild med C# – Komplett guide
 
 Har du någonsin undrat hur man **exportera pivottabell som bild** direkt från en Excel-arbetsbok utan att ta en skärmdump? Du är inte ensam. I många rapporteringsscenarier—tänk automatiska instrumentpaneler eller e‑postbilagor—är det mycket bekvämare att ha en skarp bild av en pivottabell än en rå `.xlsx`‑fil.  
@@ -261,8 +257,3 @@ Har du fler frågor eller ett knepigt scenario? Lämna en kommentar nedan, och l
 - [Skapa en pivottabell i Excel med Aspose.Cells för .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Hur man ändrar pivottabellens källdata med Aspose.Cells för .NET | Dataanalysguide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Behärska pivottabellformatering i .NET med Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

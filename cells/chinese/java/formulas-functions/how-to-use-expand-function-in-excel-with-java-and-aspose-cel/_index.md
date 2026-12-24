@@ -34,10 +34,6 @@ title: 如何在 Excel 中使用 Java 和 Aspose.Cells 的 expand 函数
 url: /zh/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 EXPAND 函数（Java 与 Aspose.Cells）
 
 如果您需要在 Java 中生成电子表格时 **使用 Excel 的 EXPAND 函数**，本指南将为您展示完整步骤。您将看到如何创建工作簿、插入 `EXPAND` 动态数组公式、强制计算以及读取结果——全部使用 Aspose.Cells for Java。
@@ -199,8 +195,3 @@ A1 = 42
 - [使用 Java 在 Excel 中展开数组 – 步骤指南](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Java 动态数组公式：创建 Excel 工作簿并计算所有公式](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [如何在 Java Excel 工作簿中使用 SEQUENCE – 步骤指南](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

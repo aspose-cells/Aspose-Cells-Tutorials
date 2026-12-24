@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ कुशल Excel डेटा प्रबंधन: ODS फ़ाइलों में डेटा लोड, एक्सेस और सत्यापित करें
 
 ## परिचय
@@ -149,11 +142,3 @@ Aspose.Cells की विशेषताओं का और अधिक प�
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.Cells के साथ Excel डेटा प्रबंधन में महारत हासिल करने के अपने रास्ते पर अच्छी तरह से आगे बढ़ेंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

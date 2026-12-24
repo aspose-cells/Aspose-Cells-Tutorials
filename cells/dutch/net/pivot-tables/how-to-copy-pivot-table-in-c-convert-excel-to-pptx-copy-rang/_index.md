@@ -26,10 +26,6 @@ title: Hoe een draaitabel te kopiëren in C# – Excel naar PPTX converteren, be
 url: /nl/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te kopiëren in C# – Complete Excel‑naar‑PPTX‑gids
 
 Hoe een draaitabel van het ene werkboek naar het andere te kopiëren is een veelgestelde vraag wanneer je Excel‑gedreven rapporten automatiseert. In deze tutorial lopen we drie real‑world scenario's door met **Aspose.Cells for .NET**: een draaitabelbereik kopiëren, een werkblad exporteren naar een PPTX‑bestand met een bewerkbare tekstvak, en een enkele cel vullen met een JSON‑array via Smart Markers.  
@@ -243,8 +239,3 @@ A: Ja. Loop door elk werkblad, roep `Save` aan met dezelfde `ImageOrPrintOptions
 
 **V: Wat als mijn JSON‑array geneste objecten bevat?**  
 A: Stel `ArrayAsSingle = false` in en gebruik een aangepast sjabloon dat iterates over
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

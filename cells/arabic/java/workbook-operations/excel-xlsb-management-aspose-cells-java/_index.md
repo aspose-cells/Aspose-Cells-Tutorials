@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة ملفات Excel XLSB باستخدام Aspose.Cells في Java
 يمكنك إدارة ملفات Excel الخاصة بك بسهولة من خلال تعلم كيفية تحميل وتعديل اتصالات قاعدة البيانات بتنسيق XLSB باستخدام Aspose.Cells for Java.
 
@@ -162,12 +155,3 @@ wb.save(outDir + "/outputExternalConnection_XLSB.xlsb", SaveFormat.AUTO);
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/cells/java/)
 
 استكشف هذه الموارد لتعميق فهمك لـ Aspose.Cells في Java. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

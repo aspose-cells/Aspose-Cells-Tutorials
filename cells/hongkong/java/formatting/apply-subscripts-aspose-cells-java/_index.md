@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中套用下標
 
 在當今數據驅動的世界中，清晰準確地呈現資訊至關重要。開發人員在自動執行 Excel 任務時面臨的一個常見挑戰是以程式設計方式在儲存格中套用特殊文字格式（如下標或上標）。本綜合指南將向您展示如何使用 Java 中的 Aspose.Cells 函式庫輕鬆套用下標格式。
@@ -148,11 +141,3 @@ workbook.save(dataDir + "ASubscript_out.xls");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 嘗試使用 Aspose.Cells for Java 來解鎖強大的 Excel 自動化功能，並毫不猶豫地探索其全面的文件以獲得進一步的見解。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

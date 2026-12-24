@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิคการปิดบังข้อมูล
-
 
 ## การแนะนำ
 
@@ -131,11 +124,3 @@ Aspose.Cells มุ่งเป้าไปที่ Java เป็นหลั�
 ### ฉันจะเรียนรู้เพิ่มเติมเกี่ยวกับแนวทางปฏิบัติที่ดีที่สุดในการปกปิดข้อมูลได้อย่างไร
 
 หากต้องการสำรวจแนวทางปฏิบัติที่ดีที่สุดสำหรับการปิดบังข้อมูลและความปลอดภัยของข้อมูล โปรดพิจารณาดูแนวปฏิบัติเฉพาะอุตสาหกรรมและขอคำปรึกษาจากผู้เชี่ยวชาญด้านความปลอดภัยของข้อมูล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Δημιουργία νέου βιβλίου εργασίας C# – Οδ
 url: /el/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου βιβλίου εργασίας C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **create new workbook C#** χωρίς να παλεύετε με το COM interop; Δεν είστε μόνοι. Σε πολλά έργα χρειάζεται να δημιουργήσετε ένα αρχείο Excel άμεσα, να προσθέσετε έναν δυναμικό τύπο πίνακα και να έχετε όλα να ανανεώνονται αυτόματα.  
@@ -190,8 +186,3 @@ namespace WorkbookDemo
 ---  
 
 *Αν βρήκατε αυτόν τον οδηγό χρήσιμο, σκεφτείτε να δώσετε αστέρι στο αποθετήριο, να το μοιραστείτε με συναδέλφους, ή να αφήσετε ένα σχόλιο παρακάτω. Η ανατροφοδότησή σας τροφοδοτεί μελλοντικούς οδηγούς!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

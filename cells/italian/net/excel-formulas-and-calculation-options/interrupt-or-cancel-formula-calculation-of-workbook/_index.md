@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interrompere o annullare il calcolo della formula della cartella di lavoro
 
 ## Introduzione
@@ -89,12 +83,3 @@ Assolutamente no! Aspose.Cells fornisce un'eccellente documentazione ed esempi p
 Sì! Puoi applicare diverse logiche e calcoli in base alle esigenze della tua applicazione, incluse le condizioni per l'interruzione dei calcoli, come mostrato in questo tutorial.
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi ottenere supporto tramite il forum Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

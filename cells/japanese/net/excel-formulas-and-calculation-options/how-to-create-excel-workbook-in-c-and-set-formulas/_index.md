@@ -32,10 +32,6 @@ title: C#でExcelブックを作成し、数式を設定する方法
 url: /ja/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel ワークブックを作成し、数式を設定する方法
 
 **C# で Excel ワークブックを作成**し、セルに数式を書き込むコードが必要な場合は、このガイドが手順をすべて示します。ワークシートに数式を設定する方法、組み込みの PI 関数の使用方法、角度の余接（cotangent）を計算する方法を、Aspose.Cells を使って解説します。
@@ -175,8 +171,3 @@ Cotangent of PI/4 = 1
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

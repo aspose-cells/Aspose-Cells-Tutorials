@@ -37,10 +37,6 @@ title: Jak zapisać plik Excel jako DOCX przy użyciu Aspose.Cells w C#
 url: /pl/java/integration-interoperability/how-to-save-excel-as-docx-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Excel jako DOCX przy użyciu Aspose.Cells w C#
 
 Jeśli potrzebujesz **zapisać Excel jako DOCX**, ten przewodnik przeprowadzi Cię krok po kroku przez wymagane w C# działania. Niezależnie od tego, czy chcesz **konwertować Excel na Word** w celu dalszej edycji, czy osadzić wykres Excel w raporcie Word, poniższe rozwiązanie obsługuje oba scenariusze przy minimalnym kodzie.
@@ -242,8 +238,6 @@ class Program
 
 ### Expected console output
 
-
-
 ## What Should You Learn Next?
 
 Kolejne samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
@@ -251,8 +245,3 @@ Kolejne samouczki dotyczą ściśle powiązanych tematów, które rozwijają tec
 - [Jak konwertować pliki Excel do DOCX przy użyciu Aspose.Cells dla .NET w C#](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Tworzenie i zapisywanie skoroszytu Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Jak tworzyć i zapisywać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

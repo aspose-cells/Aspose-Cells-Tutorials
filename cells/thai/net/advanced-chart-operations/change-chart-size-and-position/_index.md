@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนขนาดและตำแหน่งของแผนภูมิ
 
 ## การแนะนำ
@@ -139,11 +133,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### มีใบอนุญาตชั่วคราวให้ใช้หรือไม่?  
 ใช่ คุณสามารถขอรับใบอนุญาตชั่วคราวเพื่อประเมิน Aspose.Cells ได้ในช่วงระยะเวลาสั้นๆ ซึ่งสามารถใช้ได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Druckqualität festlegen
 
 ## Einführung
@@ -117,11 +111,3 @@ Ja, eine höhere Druckqualität führt normalerweise zu größeren Dateien, lief
 
 ### Wo finde ich weitere Ressourcen zu Aspose.Cells?  
 Sie können die Dokumentation erkunden [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

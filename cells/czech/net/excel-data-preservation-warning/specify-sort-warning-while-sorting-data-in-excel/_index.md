@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadejte varování řazení při řazení dat v Excelu
 
 ## Zavedení
@@ -153,11 +147,3 @@ Rozhodně! Můžete si vyzkoušet bezplatnou zkušební verzi. [zde](https://rel
 
 ### Jak mohu získat podporu pro Aspose.Cells?  
 Pomoc můžete získat na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

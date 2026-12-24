@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa dynamiska diagram i .NET med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -183,11 +176,3 @@ Se till att du har skrivbehörighet för din utdatakatalog. Kontrollera filsökv
 - [Ladda ner Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Börja med en gratis provperiod](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

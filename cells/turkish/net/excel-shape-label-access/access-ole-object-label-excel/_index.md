@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de OLE Nesne Etiketine Erişim
 
 ## giriiş
@@ -131,11 +125,3 @@ Evet! Deneyebilirsin [Burada](https://releases.aspose.com/).
 Kesinlikle! Döngüye girebilirsin `ws.OleObjects` Bir çalışma sayfasındaki tüm gömülü OLE nesnelerine erişmek için.
 ### Aspose.Cells için lisans nasıl satın alabilirim?  
 Lisansı doğrudan şu adresten satın alabilirsiniz: [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

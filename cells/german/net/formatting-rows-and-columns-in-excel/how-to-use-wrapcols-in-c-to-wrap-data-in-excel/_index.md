@@ -36,10 +36,6 @@ title: Wie man wrapcols in C# verwendet, um Daten in Excel zu umbrechen
 url: /de/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man wrapcols in C# verwendet, um Daten in Excel zu umbrechen
 
 Wenn Sie **how to use wrapcols** benötigen, um eine vertikale Liste in mehrere Spalten umzustrukturieren, zeigt Ihnen dieser Leitfaden die genauen Schritte. Sie lernen außerdem, wie Sie **calculate Excel formulas** ausführen, sodass das Ergebnis in der Datei gespeichert wird, die Sie speichern.
@@ -201,8 +197,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 
 - [Wie man WRAPCOLS in C# für Excel‑Arrays und das Speichern von Arbeitsmappen verwendet](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [Wie man eine Excel‑Arbeitsmappe erstellt und Daten mit WRAPCOLS in C# aufteilt](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

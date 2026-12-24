@@ -31,10 +31,6 @@ title: hoe lettertypen insluiten bij het converteren van Excel naar PDF met Java
 url: /nl/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe lettertypen inbedden bij het converteren van Excel naar PDF met Java
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt inbedden** zodat je PDF er precies uitziet als het originele Excel‑blad op elke computer? Je bent niet de enige—veel ontwikkelaars lopen tegen het probleem aan dat de gegenereerde PDF terugvalt op standaardlettertypen, waardoor de lay-out kapot gaat. Het goede nieuws is dat je met een paar regels Aspose.Cells Java‑code **Excel naar PDF kunt converteren** en elk lettertype intact houdt.
@@ -216,7 +212,6 @@ Voel je vrij om een reactie achter te laten als je vragen hebt, of deel hoe je d
 
 ![Diagram showing the flow of how to embed fonts while converting Excel to PDF using Java](https://example.com/images/how-to-embed-fonts-flow.png "how to embed fonts flow diagram")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -224,8 +219,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar PDF te converteren in Java met Aspose.Cells: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Hoe lettertypen te laden en te extraheren uit Excel‑bestanden met Aspose.Cells Java: Een volledige gids](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Excel naar geoptimaliseerde PDF converteren met Aspose.Cells Java: Een stapsgewijze handleiding](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

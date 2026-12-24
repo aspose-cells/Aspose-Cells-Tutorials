@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm văn bản nghệ thuật chữ bằng cách sử dụng Aspose.Cells .NET Built-In Styles
 
 ## Giới thiệu
@@ -145,11 +138,3 @@ Sẵn sàng để cải thiện tài liệu Excel của bạn? Hãy khám phá [
 - **Diễn đàn hỗ trợ**:Tham gia cộng đồng tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình tạo ra các tài liệu Excel tuyệt đẹp ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

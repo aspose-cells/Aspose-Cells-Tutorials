@@ -62,12 +62,6 @@ url: /ko/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 파일 읽기 Java – Aspose.Cells와 함께하는 워크북 셀 조작 마스터
 
 ## 소개
@@ -264,17 +258,8 @@ A: 예—`workbook.save("report.pdf", SaveFormat.Pdf)` 를 호출하면 Aspose.C
 **테스트 대상:** Aspose.Cells for Java 25.3  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells Java와 함께하는 Excel 워크북 작업 마스터링: 개발자를 위한 종합 가이드](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [Aspose.Cells Java를 활용한 Excel 워크북 관리 마스터: 종합 가이드](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [Aspose.Cells for Java와 함께하는 Excel 셀 스타일링 마스터: 종합 가이드](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

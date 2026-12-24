@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở tập tin FODS
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Chắc chắn rồi! Aspose.Cells hỗ trợ cả .NET Framework và .NET Core.
 Bạn có thể truy cập vào tài liệu đầy đủ [đây](https://reference.aspose.com/cells/net/).
 ### Tôi phải làm gì nếu gặp lỗi khi mở tệp FODS?
 Kiểm tra đường dẫn tệp, đảm bảo nó tồn tại và xác minh rằng nó không bị hỏng. Bạn cũng có thể yêu cầu trợ giúp trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

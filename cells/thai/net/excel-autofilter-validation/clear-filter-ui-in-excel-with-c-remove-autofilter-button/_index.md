@@ -23,10 +23,6 @@ title: เคลียร์ UI ตัวกรองใน Excel ด้วย C
 url: /th/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clear filter UI in Excel with C# – Remove AutoFilter Button
 
 เคยต้องการ **clear filter UI** ในแผ่น Excel แต่ไม่แน่ใจว่าบรรทัดโค้ดใดที่จริง ๆ แล้วซ่อนลูกศรดรอป‑ดาวน์เล็ก ๆ นั้นหรือไม่? คุณไม่ได้เป็นคนเดียว ปุ่มตัวกรองอาจเป็นสิ่งที่ทำให้ดูรบกวนเมื่อคุณส่งรายงานให้ผู้ใช้ปลายทางที่ไม่ต้องการเปลี่ยนมุมมองเลย  
@@ -226,8 +222,3 @@ namespace ExcelFilterCleaner
 ## Conclusion
 
 เราได้แสดงให้คุณเห็น **how to remove AutoFilter** และ **clear filter UI** ใน workbook ของ Excel ด้วย C# ส่วนแกนหลักสามบรรทัด (`AutoFilter = null;`, `ShowHeader = true;`) ทำหน้าที่หลัก, ส่วนโค้ดส่วนอื่นช่วยให้วิธีแก้ดูเป็นมืออาชีพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

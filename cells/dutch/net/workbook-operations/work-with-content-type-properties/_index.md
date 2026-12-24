@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met inhoudstype-eigenschappen van werkmap
 
 ## Invoering
@@ -85,11 +79,3 @@ U kunt Aspose.Cells kopen door de website te bezoeken [aankooplink hier](https:/
 Absoluut! Je kunt de gratis proefperiode bekijken op [deze link](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 Voor ondersteuningsvragen kunt u contact opnemen met de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

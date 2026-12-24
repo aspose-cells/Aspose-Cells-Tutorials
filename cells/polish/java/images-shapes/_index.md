@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Samouczki dotyczące obrazów i kształtów w programie Excel dla Aspose.Cells Java
 
 Nasze samouczki dotyczące obrazów i kształtów pokazują, jak ulepszyć arkusze kalkulacyjne programu Excel za pomocą elementów wizualnych przy użyciu Aspose.Cells w Javie. Te praktyczne przewodniki przeprowadzą Cię przez wstawianie i formatowanie obrazów, tworzenie niestandardowych kształtów, wdrażanie diagramów i zarządzanie obiektami rysunkowymi w arkuszach kalkulacyjnych. Każdy samouczek zawiera szczegółowe przykłady kodu Java dla typowych scenariuszy ulepszeń wizualnych, pomagając Ci tworzyć bardziej angażujące aplikacje arkuszy kalkulacyjnych, które skutecznie łączą dane z elementami graficznymi.
@@ -22,7 +15,6 @@ Nasze samouczki dotyczące obrazów i kształtów pokazują, jak ulepszyć arkus
 - Implementacja krok po kroku z kompletnymi przykładami kodu
 - Najlepsze praktyki i techniki optymalizacji
 - Rozwiązania typowych problemów z obrazami i kształtami
-
 
 ## Dostępne samouczki
 
@@ -148,12 +140,3 @@ Dowiedz się, jak wyeksportować wybrany zakres arkusza Excela jako obraz przy u
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java/)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

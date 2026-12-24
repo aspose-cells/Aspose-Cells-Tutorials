@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effizientes Laden von Excel-Dateien ohne Diagramme mit Aspose.Cells .NET
 
 ## Einführung
@@ -179,11 +172,3 @@ Sind Sie bereit, Ihre Excel-Verarbeitung zu optimieren? Probieren Sie die Implem
 - **Dokumentation**: Entdecken Sie ausführliche Anleitungen unter [Aspose.Cells .NET-Dokumentation](https://reference.aspose.com/cells/net/).
 - **Laden Sie Aspose.Cells herunter**: Holen Sie sich die neueste Version von [Seite „Veröffentlichungen“](https://releases.aspose.com/cells/net/).
 - **Lizenz erwerben**: Kaufen Sie eine Lizenz für den vollständigen Zugriff auf [Asposes Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

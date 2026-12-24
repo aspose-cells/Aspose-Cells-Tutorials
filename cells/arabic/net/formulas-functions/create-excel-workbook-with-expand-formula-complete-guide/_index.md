@@ -33,10 +33,6 @@ title: إنشاء مصنف إكسل باستخدام دالة EXPAND – دل�
 url: /ar/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel باستخدام دالة EXPAND – دليل كامل
 
 هل تساءلت يومًا كيف **create excel workbook** برمجيًا وتسمح لصيغة واحدة بملء جدول كامل لك؟ لست وحدك. في العديد من سيناريوهات التقارير أو تصدير البيانات تحتاج إلى وضع دفتر عمل في مجلد التنزيلات الخاص بالمستخدم، وتوزيع صيغة على الخلايا، وجعلها تُقيم تلقائيًا.  
@@ -226,8 +222,3 @@ class Program
 - [كيفية إنشاء نطاقات مسماة محلية لدفتر العمل في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء دفتر عمل وتعيين روابط خارجية](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [كيفية تحميل دفتر عمل Excel وتعيين أحجام الطباعة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

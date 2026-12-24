@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel: إنشاء المخططات والأشكال في مصنفات Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -171,12 +164,3 @@ workbook.Save(outputDir + "/AddCheckboxToChart_out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لإنشاء مصنفات Excel متطورة باستخدام Aspose.Cells لـ .NET. ابدأ باستكشاف قدرات الأتمتة لديك وتوسيعها اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

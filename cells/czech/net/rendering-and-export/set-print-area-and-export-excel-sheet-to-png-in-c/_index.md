@@ -35,10 +35,6 @@ title: Nastavte oblast tisku a exportujte list Excelu do PNG v C#
 url: /cs/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte oblast tisku a exportujte list Excelu do PNG v C#
 
 Pokud potřebujete **nastavit oblast tisku** před exportem listu Excelu do PNG, tento průvodce vám ukáže, jak na to. Uvidíte kompletní příklad v C#, který konfiguruje možnosti exportu obrázku, upravuje oblast tisku listu a uloží výsledek jako obrázek.
@@ -201,8 +197,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel do PNG – kompletní krok za krokem průvodce](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [Jak exportovat oblast Excelu jako obrázek pomocí C# a Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [list Excel do PNG – Export kontingenční tabulky jako PNG v C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

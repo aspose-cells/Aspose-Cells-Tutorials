@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการตารางแบบสอบถาม Excel ด้วย Aspose.Cells ใน Java
 
 การจัดการตารางแบบสอบถามภายในไฟล์ Excel อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับนักพัฒนาที่ทำงานกับแหล่งข้อมูลแบบไดนามิกหรือการสร้างรายงานอัตโนมัติ บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการอ่านและเขียนตารางแบบสอบถาม Excel โดยใช้ Aspose.Cells สำหรับ Java ซึ่งจะช่วยเสริมทักษะการจัดการข้อมูลของคุณ
@@ -199,11 +192,3 @@ System.out.println("Preserve Formatting: " + preserveFormatting);
 - **ใบอนุญาตชั่วคราว:** รับมันได้ผ่านทาง [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 
 สนุกกับการเขียนโค้ดและเพลิดเพลินกับการจัดการข้อมูล Excel แบบมืออาชีพด้วย Aspose.Cells สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение и экспорт файлов Excel с параметрами
 
 ## Введение
@@ -47,13 +43,6 @@ Aspose.Cells for .NET предоставляет разработчикам мо
 ### [Как использовать FlatOpcSaveOptions в C# – Полное руководство](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 Подробное руководство по использованию FlatOpcSaveOptions в C# для сохранения файлов Excel с настройками OPC.
 
-
-
-
-
-
-
-
 ### [Как сохранить рабочую книгу в C# – Полное руководство по очистке фильтров и экспорту Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 Узнайте, как программно сохранять книгу, удалять фильтры и экспортировать данные Excel с помощью Aspose.Cells для .NET.
 ### [Сохранить книгу Excel из JSON – Полное руководство C#](./save-excel-workbook-from-json-complete-c-guide/)
@@ -68,10 +57,3 @@ Aspose.Cells for .NET предоставляет разработчикам мо
 Узнайте, как создать файл xlsb с пользовательскими свойствами листа в C# с помощью Aspose.Cells.
 ### [Как создать книгу Excel в C# и сохранить как XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
 Узнайте, как создать книгу Excel в C# и сохранить её в формате XLSB с помощью Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

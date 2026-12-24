@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động thay thế văn bản Excel bằng Aspose.Cells Java
 ## Giới thiệu
 Bạn đã chán việc tìm kiếm và thay thế văn bản thủ công trên các bảng tính lớn? Tự động hóa tác vụ này có thể giúp bạn tiết kiệm thời gian và giảm lỗi, đặc biệt là khi tập trung vào các phạm vi ô cụ thể. Hướng dẫn này hướng dẫn bạn cách sử dụng công cụ mạnh mẽ `Aspose.Cells for Java` thư viện để tìm kiếm và thay thế văn bản hiệu quả trong các khu vực được xác định trong bảng tính Excel.
@@ -124,11 +117,3 @@ Hãy hành động ngay hôm nay bằng cách dùng thử giải pháp để s�
 - [Tùy chọn mua hàng](https://purchase.aspose.com/buy)
 - [Dùng thử và cấp phép miễn phí](https://purchase.aspose.com/temporary-license/)
 Đối với bất kỳ thắc mắc nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9). Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Excel को HTML में परिवर्तित करें – 
 url: /hi/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में बदलें – Aspose.Cells का उपयोग करके पूर्ण गाइड
 
 क्या आप कभी सोचते रहे हैं कि **Excel को HTML में कैसे बदलें** बिना आपके मूल शीट की लुक‑एंड‑फील खोए? आप अकेले नहीं हैं। कई डेवलपर्स को स्प्रेडशीट्स को वेब‑रेडी पेजेज़ में बदलने का भरोसेमंद तरीका चाहिए, खासकर जब वे फ्रोज़न पेन जैसी सुविधाओं को बरकरार रखना चाहते हैं।
@@ -273,8 +269,3 @@ A: `ExportCssSeparately = true` और `ExportImagesAsBase64 = false` का उ
 - [Aspose.Cells for .NET का उपयोग करके ग्रिड लाइन्स के साथ Excel को HTML में एक्सपोर्ट कैसे करें](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET&#58; टूलटिप्स के साथ Excel को HTML में बदलें – चरण‑दर‑चरण गाइड](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Aspose.Cells .NET&#58; HTML को Excel में बदलें – व्यापक गाइड](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε τον τύπο σχήματος των ετικετών δεδομένων σε γραφήματα χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -151,11 +144,3 @@ wb.Save(outputDir + "/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή σήμερα στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**Αξιολογήστε πλήρως το Aspose.Cells αποκτώντας μια προσωρινή άδεια από [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

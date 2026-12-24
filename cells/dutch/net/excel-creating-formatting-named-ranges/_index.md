@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benoemde bereiken maken en opmaken in Excel
 
 ## Invoering
@@ -44,11 +38,3 @@ Kortom, Aspose.Cells voor .NET biedt krachtige tools om benoemde bereiken effect
 Leer hoe u eenvoudig een benoemd cellenbereik in Excel kunt maken met Aspose.Cells voor .NET met deze stapsgewijze handleiding. Stroomlijn uw gegevensbeheer.
 ### [Bereiken opmaken in Excel](./format-ranges/)
 Beheers de kunst van het opmaken van bereiken in Excel met Aspose.Cells voor .NET met onze uitgebreide stapsgewijze handleiding. Verbeter uw datapresentatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

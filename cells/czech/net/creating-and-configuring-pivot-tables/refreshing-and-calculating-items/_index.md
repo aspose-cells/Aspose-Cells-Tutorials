@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obnovení a výpočet položek v kontingenční tabulce v .NET
 
 ## Zavedení
@@ -86,11 +80,3 @@ Komplexní dokumentaci naleznete na [Referenční stránka Aspose](https://refer
 Aspose.Cells podporuje různé formáty, včetně XLSX, XLS, CSV, PDF a dalších.
 ### Jak získám podporu pro Aspose.Cells?
 Pomoc můžete vyhledat na komunitních fórech dostupných pro Aspose.Cells. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

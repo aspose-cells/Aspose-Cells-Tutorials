@@ -60,10 +60,6 @@ title: Jak wyeksportować wykresy Excel do PowerPoint przy użyciu C#
 url: /pl/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować wykresy Excel do PowerPoint przy użyciu C#
 
 Jeśli potrzebujesz **wyeksportować wykresy Excel do PowerPoint**, ten przewodnik poprowadzi Cię przez kompletną, gotową do uruchomienia rozwiązanie. Niezależnie od tego, czy tworzysz pulpit nawigacyjny raportowy, czy automatyzujesz zestawy slajdów, zobaczysz, jak kilka linii kodu C# utrzymuje kształty wykresów w pełni edytowalne po konwersji.
@@ -227,8 +223,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Eksport wykresu Excel do PowerPoint przy użyciu C# – kompletny przewodnik Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [Jak wyeksportować Excel do PowerPoint przy użyciu C# – kompletny przewodnik](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [Jak wyeksportować kształty z Excela do PowerPoint – kompletny przewodnik](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

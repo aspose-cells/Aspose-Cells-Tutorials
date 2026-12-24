@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Seitenumbrüche hinzufügen
 
 ## Einführung
@@ -127,11 +121,3 @@ Sie können Dateien je nach Bedarf in Formaten wie .xls, .xlsx, .csv und mehrere
 ### Gibt es eine Community für Aspose-Support?
 
 Auf jeden Fall! Sie können das Aspose-Community-Forum für Support und Diskussionen nutzen. [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

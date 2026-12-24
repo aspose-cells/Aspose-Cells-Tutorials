@@ -24,10 +24,6 @@ title: C# ile Excel’de Sütunları Stil Verme – DataTable’ı İçe Aktarma
 url: /tr/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Sütunları C# ile Nasıl Stilize Edilir – DataTable'ı İçe Aktarma
 
 Hiç **sütunları nasıl stilize edeceğinizi** bir Excel çalışma sayfasında doğrudan bir `DataTable`'dan veri çekerken merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, hızlı bir renk dokunuşuna ihtiyaç duyduklarında—belki ilk sütun kırmızı, ikinci sütun mavi—içe aktarmadan sonra her hücreyi manuel olarak ayarlamadan bir engelle karşılaşıyor.  
@@ -264,8 +260,3 @@ Yaklaşım ölçeklenebilir: ek sütunlar için daha fazla `Style` nesnesi ekley
 - Değerleri dinamik olarak vurgulamak için **conditional formatting** kullanın (“color second column excel” ile bağlantılı).  
 - Tek bir `DataTable` kümesinden birden fazla çalışma sayfası dışa aktarın (aylık panolar için harika).  
 - Bunu **CSV → DataTable** dönüşümüyle birleştirerek uç‑uç bir çözüm oluşturun
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

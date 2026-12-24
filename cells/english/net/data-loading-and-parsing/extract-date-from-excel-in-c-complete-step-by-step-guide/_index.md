@@ -23,10 +23,6 @@ title: Extract date from Excel in C# – Complete Step‑by‑Step Guide
 url: /net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract date from Excel – Full Programming Walkthrough
 
 Ever needed to **extract date from Excel** but weren’t sure how to handle culture‑specific formats? You’re not alone. Whether you’re pulling a fiscal period from a Japanese spreadsheet or simply normalizing dates for a reporting pipeline, the trick is to load the workbook correctly, read the right cell, and tell .NET which culture to use.
@@ -213,8 +209,3 @@ Happy coding, and may every spreadsheet you encounter yield clean, correctly‑p
 ---  
 
 ![Extract date from Excel example](image.png "Extract date from Excel"){: alt="extract date from excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

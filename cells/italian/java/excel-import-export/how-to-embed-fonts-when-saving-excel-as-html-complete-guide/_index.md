@@ -54,10 +54,6 @@ title: Come incorporare i font quando si salva Excel in HTML – guida completa
 url: /it/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font durante il salvataggio di Excel come HTML – guida completa
 
 Se hai bisogno di **come incorporare i font** durante l'esportazione di una cartella di lavoro Excel in HTML, questa guida ti mostra i passaggi esatti. L'incorporamento dei font garantisce che il file HTML generato mostri la stessa tipografia del foglio di lavoro originale, anche su sistemi che non dispongono dei caratteri richiesti. Imparerai anche come **abilitare l'incorporamento dei font** usando Aspose.Cells per Java, un modo affidabile per **salvare Excel HTML** con piena fedeltà visiva.
@@ -218,8 +214,3 @@ Le seguenti guide trattano argomenti strettamente correlati che si basano sulle 
 - [Come incorporare i font durante il salvataggio di Excel in HTML con Aspose.Cells per C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Come usare wrapcols e incorporare i font salvando Excel in HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Come incorporare i font in HTML quando si salva una cartella di lavoro](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

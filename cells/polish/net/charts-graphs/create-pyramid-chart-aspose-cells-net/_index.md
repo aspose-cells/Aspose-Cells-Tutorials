@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie wykresu piramidalnego w programie Excel przy użyciu Aspose.Cells dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -181,11 +174,3 @@ Tak, Aspose.Cells obsługuje eksportowanie danych do różnych formatów, takich
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells for .NET już dziś i zmień sposób, w jaki obsługujesz wizualizację danych w programie Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

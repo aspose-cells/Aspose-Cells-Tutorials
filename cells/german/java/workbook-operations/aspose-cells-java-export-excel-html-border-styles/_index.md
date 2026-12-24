@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportieren Sie Excel nach HTML und behalten Sie dabei die Rahmenstile bei, indem Sie Aspose.Cells für Java verwenden.
 
 ## Einführung
@@ -208,11 +201,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösungen in Ihren 
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Referenzseite von Aspose](https://reference.aspose.com/cells/java/).
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/java/).
 - **Kaufen**: Kaufen Sie eine Lizenz bei [Aspose-Kaufseite](https://purchase.aspose.com/temporary-license/) für den Langzeitgebrauch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

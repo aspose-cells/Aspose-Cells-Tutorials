@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создавайте защищенные PDF-файлы из Excel с помощью Aspose.Cells для Java
 ## Введение
 В сегодняшнюю цифровую эпоху защита конфиденциальной информации имеет решающее значение. Независимо от того, являетесь ли вы владельцем бизнеса или разработчиком, обрабатывающим конфиденциальные данные, обеспечение безопасности ваших документов имеет первостепенное значение. В этом руководстве рассматривается проблема создания защищенных PDF-файлов из файлов Excel с помощью Aspose.Cells для Java. Интегрируя эту мощную библиотеку в свои проекты, вы можете защитить свои документы с помощью надежных функций безопасности, таких как защита паролем и ограничения разрешений.
@@ -160,11 +153,3 @@ A5: Конечно! Эту функциональность можно легк�
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo insertar imágenes y añadir líneas de firma en Excel con Aspose.Cells para .NET
 
 En la era digital actual, automatizar los flujos de trabajo de documentos es crucial para los desarrolladores que buscan aumentar su productividad. Ya sea que genere facturas, informes o contratos, incrustar imágenes y líneas de firma en libros de Excel puede optimizar significativamente sus procesos. Este tutorial le guiará en el uso de Aspose.Cells para .NET, una potente biblioteca, para insertar una imagen en un libro y añadir una línea de firma digital de forma eficiente.
@@ -153,11 +146,3 @@ R: Hay una versión de prueba disponible, pero para obtener una funcionalidad co
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al seguir esta guía, habrás dado el primer paso para dominar la automatización de documentos con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

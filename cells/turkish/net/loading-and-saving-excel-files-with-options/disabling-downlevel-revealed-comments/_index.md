@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'ye Kaydederken Alt Düzeyde Ortaya Çıkan Yorumları Devre Dışı Bırakma
 
 ## giriiş
@@ -87,11 +81,3 @@ Geçici lisans başvurusunu, aşağıdaki adresi ziyaret ederek kolayca yapabili
 Hayır, alt düzeydeki ortaya çıkan yorumları devre dışı bırakmak HTML çıktısının görsel görünümünü etkilemez. Sadece eski tarayıcılar için tasarlanmış ekstra bilgilerin açığa çıkmasını engeller.
 ### Çalışma kitabını HTML dışında başka formatlarda da kaydedebilir miyim?
 Evet, Aspose.Cells PDF, CSV ve TXT gibi çeşitli çıktı biçimlerini destekler. Daha fazla seçeneği keşfetmek için [belgeleme](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

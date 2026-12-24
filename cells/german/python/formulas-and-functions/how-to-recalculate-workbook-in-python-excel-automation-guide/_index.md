@@ -52,10 +52,6 @@ title: Wie man ein Arbeitsbuch in Python neu berechnet – Leitfaden zur Excel�
 url: /de/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsbuch in Python neu berechnet – Excel-Automatisierungsleitfaden
 
 Haben Sie sich jemals gefragt, **wie man ein Arbeitsbuch neu berechnet**, nachdem Sie eine Formel in ein Blatt eingefügt haben? Sie sind nicht allein. In vielen realen Projekten schieben Sie Daten aus Python, streuen eine ausgefallene MAP/LAMBDA‑Kombination in Excel und starren dann auf ein veraltetes Blatt, weil die Engine die Berechnung nie ausgeführt hat.  
@@ -221,8 +217,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Excel‑Arbeitsbuch als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Wie man ein Excel‑Arbeitsbuch ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Wie man ein Excel‑Arbeitsbuch lädt und Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

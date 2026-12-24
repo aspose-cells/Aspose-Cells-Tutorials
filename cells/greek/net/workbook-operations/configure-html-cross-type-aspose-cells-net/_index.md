@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ρυθμίσετε τις παραμέτρους HTML Cross-Type στο Aspose.Cells .NET για μετατροπή Excel σε HTML
 
 ## Εισαγωγή
@@ -192,12 +185,3 @@ wb.Save(outputDir + "out_FitToCell.htm", opts4);
 
 - **Απόδειξη με έγγραφα:** [Τεκμηρίωση για το Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Λήψη:** [Λήψη Aspose.Cells για .NET](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

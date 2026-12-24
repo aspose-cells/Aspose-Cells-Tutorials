@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolommen in werkbladen beveiligen met Aspose.Cells
 
 ## Invoering
@@ -118,12 +112,3 @@ Om de bescherming te verwijderen, belt u eenvoudig `sheet.Unprotect()`U kunt een
 Ja, u kunt een wachtwoord als parameter doorgeven aan `sheet.Protect("yourPassword")` om ervoor te zorgen dat alleen geautoriseerde gebruikers de beveiliging van het blad kunnen opheffen.
 ### Is het mogelijk om individuele cellen te beschermen in plaats van hele kolommen?  
 Ja, u kunt afzonderlijke cellen vergrendelen door de stijl van elke cel te wijzigen en de vergrendelingseigenschap erop toe te passen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

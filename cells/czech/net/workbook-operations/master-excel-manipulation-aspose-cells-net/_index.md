@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte manipulaci s excelovými soubory pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -133,11 +126,3 @@ A: Optimalizujte využití paměti pečlivou správou objektů sešitu a použit
 - **Nákup a licencování**: [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**Prozkoumejte funkce předtím, než se zavážete k dočasné licenci.
 - **Podpora**V případě dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

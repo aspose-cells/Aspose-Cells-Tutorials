@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger columnas en una hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -118,12 +112,3 @@ Para eliminar la protección, simplemente llame `sheet.Unprotect()`Puede pasar u
 Sí, puedes pasar una contraseña como parámetro a `sheet.Protect("yourPassword")` para garantizar que sólo los usuarios autorizados puedan desproteger la hoja.
 ### ¿Es posible proteger celdas individuales en lugar de columnas enteras?  
 Sí, puedes bloquear celdas individuales accediendo al estilo de cada celda y aplicándoles la propiedad de bloqueo.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

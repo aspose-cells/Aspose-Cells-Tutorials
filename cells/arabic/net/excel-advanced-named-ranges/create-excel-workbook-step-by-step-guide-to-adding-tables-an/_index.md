@@ -23,10 +23,6 @@ title: إنشاء مصنف إكسل – دليل خطوة بخطوة لإضاف�
 url: /ar/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel – دليل C# الكامل للجداول والتسمية
 
 هل احتجت يوماً إلى **إنشاء دفتر عمل Excel** برمجياً وتساءلت لماذا يتصادم اسم جدولك فجأة مع نطاق مسمى؟ لست وحدك. في العديد من مشاريع الأتمتة، عندما تحاول إعطاء جدول معرفًا ودودًا، يطرح Excel *خطأ نطاق مسمى* يوقف العملية بأكملها.
@@ -186,8 +182,3 @@ System.ArgumentException: A name with the identifier "SalesData" already exists.
 ---
 
 *برمجة سعيدة، ولتظل دفاتر عملك خالية من التعارضات!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

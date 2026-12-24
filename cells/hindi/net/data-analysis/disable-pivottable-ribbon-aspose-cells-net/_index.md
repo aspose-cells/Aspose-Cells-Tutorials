@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ पिवट टेबल रिबन को अक्षम कैसे करें
 
 ## परिचय
@@ -182,11 +175,3 @@ Aspose.Cells के साथ काम करते समय, प्रदर�
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह ट्यूटोरियल मददगार रहा होगा। अपने प्रोजेक्ट में इन समाधानों को लागू करने का प्रयास करें और .NET के लिए Aspose.Cells के साथ आगे की खोज करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

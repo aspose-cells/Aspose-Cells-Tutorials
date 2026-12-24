@@ -35,10 +35,6 @@ title: Excel में प्रिंट एरिया कैसे सेट
 url: /hi/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में प्रिंट एरिया कैसे सेट करें और PNG निर्यात करें
 
 यदि आपको इमेज बनाने से पहले **set print area excel** सेट करने की आवश्यकता है, तो यह गाइड आपको ठीक-ठीक बताता है कि इसे कैसे करें। आप सीखेंगे **how to export png** फ़ाइलें एक विशिष्ट रेंज से, **save range as image**, और **add picture to worksheet** को एकल, दोहराने योग्य वर्कफ़्लो में।
@@ -194,8 +190,3 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 - [Excel में प्रिंट एरिया सेट करें और PowerPoint में निर्यात करें – चरण‑दर‑चरण गाइड](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Aspose.Cells Java के साथ Excel प्रिंट एरिया को HTML में निर्यात करें](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में प्रिंट एरिया कैसे सेट करें](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

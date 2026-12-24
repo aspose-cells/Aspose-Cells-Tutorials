@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό βιβλίων εργασίας και φύλλων εργασίας με το Aspose.Cells για .NET
 
 Χειριστείτε αποτελεσματικά βιβλία εργασίας του Excel στις εφαρμογές .NET σας χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Cells. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη δημιουργία νέων βιβλίων εργασίας, στην πρόσβαση σε φύλλα εργασίας, στη διαχείριση περιοχών κελιών, στην εισαγωγή τιμών, στην εφαρμογή αναδίπλωσης κειμένου, στην αυτόματη προσαρμογή γραμμών και στην αποθήκευση βιβλίων εργασίας.
@@ -192,11 +185,3 @@ wb.Save(outputDir + "/outputAutoFitRowsMergedCells.xlsx");
 - **Δωρεάν δοκιμή:** [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Φόρουμ Κοινότητας Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

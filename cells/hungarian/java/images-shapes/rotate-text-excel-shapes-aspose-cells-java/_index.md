@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Szöveg elforgatása alakzatokkal Excelben
 
 ## Bevezetés
@@ -199,11 +192,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan manipulálhatjuk az alakzat
 - Ideiglenes jogosítvány: [Aspose licenc](https://purchase.aspose.com/temporary-license/)
 
 Kísérletezz ezekkel a technikákkal, és emeld az Excel dokumentumok manipulációját a következő szintre az Aspose.Cells for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

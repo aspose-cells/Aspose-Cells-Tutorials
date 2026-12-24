@@ -43,10 +43,6 @@ title: Uložte Excel jako TSV – Kompletní průvodce exportem listů do textu
 url: /cs/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as TSV – Complete Guide to Exporting Worksheets to Text
 
 Už jste někdy potřebovali **save Excel as TSV**, ale nebyli jste si jisti, kterou API volání použít? Nejste sami. Mnoho vývojářů narazí na problém, když se snaží převést tabulku na soubor s oddělovačem tabulátorů pro následné zpracování. Dobrá zpráva? S několika řádky Java a Aspose.Cells můžete exportovat list do textu, exportovat list jako čistý text a dokonce exportovat Excel data string bez potíží.
@@ -251,8 +247,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

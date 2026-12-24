@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить подзаголовок диаграммы для файла ODS
 
 ## Введение
@@ -143,11 +137,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 
 ### Где я могу найти поддержку Aspose.Cells?
 Поддержка доступна на форуме Aspose, где вы можете задать вопросы и найти существующие решения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

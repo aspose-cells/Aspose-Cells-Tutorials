@@ -68,12 +68,6 @@ schemas:
       to release native memory.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Automate Excel Smart Markers with Aspose.Cells for Java
 
 ## Introduction
@@ -230,17 +224,8 @@ A: While Aspose.Cells handles large files efficiently, you should process only r
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Mastering Aspose.Cells for Java: Load and Save Excel Files Efficiently](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Mastering Aspose.Cells Java: Implement Smart Markers & Formulas for Excel Automation](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Creating Dynamic Excel Reports Using Aspose.Cells Java and Smart Markers](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

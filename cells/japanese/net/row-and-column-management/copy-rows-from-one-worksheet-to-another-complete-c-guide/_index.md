@@ -48,10 +48,6 @@ title: ワークシート間で行をコピーする – 完全なC#ガイド
 url: /ja/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシート間で行をコピーする – 完全な C# ガイド
 
 **ワークシート間で行をコピー**したいことはありませんか？ しかし、数式やピボットテーブルをそのまま保つ方法が分からない…という方は多いでしょう。多くのレポートパイプラインでは、マスターシートからデータの一部を取得し、下流処理用に新しいブックに投入する必要があります。良いニュースは、Aspose.Cells を使えばプログラムで実行でき、操作は数行で完了します。
@@ -222,8 +218,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Copy Rows in Excel Using Aspose.Cells for .NET&#58; A C# Guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

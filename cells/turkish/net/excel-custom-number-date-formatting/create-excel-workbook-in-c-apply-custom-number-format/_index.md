@@ -33,10 +33,6 @@ title: C# ile Excel Çalışma Kitabı Oluştur – Özel Sayı Biçimi Uygula
 url: /tr/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Excel Çalışma Kitabı Oluşturma – Özel Sayı Biçimi Uygulama
 
 C# ile excel çalışma kitabı oluşturmak düşündüğünüzden çok daha kolay. Bu rehberde size özel bir sayı biçimi uygulamayı, bir hücreyi bilimsel gösterimde biçimlendirmeyi, hücre stilini programatik olarak ayarlamayı ve sonunda çalışma kitabını bir xlsx dosyasına kaydetmeyi adım adım göstereceğiz.
@@ -232,8 +228,3 @@ Sıfırdan **excel çalışma kitabı oluşturduk**, **özel sayı biçimi uygul
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

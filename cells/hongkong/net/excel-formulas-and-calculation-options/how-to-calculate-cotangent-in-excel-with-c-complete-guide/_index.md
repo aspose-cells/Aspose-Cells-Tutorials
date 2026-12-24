@@ -29,10 +29,6 @@ title: 如何在 Excel 中使用 C# 計算餘切 – 完整指南
 url: /zh-hant/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 計算餘切 – 完整指南
 
 有沒有想過 **如何在 Excel 工作表中從 C# 程式碼計算餘切**？你並不是唯一遇到這個問題的人——開發報表工具或科學計算器的開發者常常會碰到這個障礙。在本教學中，我們將透過一個實作範例，示範如何 **建立 Excel 活頁簿**、**設定儲存格公式**、**寫入陣列公式**，最後 **取得儲存格值**——全部使用 Aspose.Cells 完成。
@@ -175,7 +171,6 @@ Cotangent of π/4: 1
 
 ---
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化你所學的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或在專案中探索不同的實作方式。
@@ -183,8 +178,3 @@ Cotangent of π/4: 1
 - [如何使用 Aspose.Cells for .NET 依名稱存取 Excel 儲存格：一步步指南](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 以像素調整 Excel 儲存格大小](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 建立活頁簿範圍的命名區域](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

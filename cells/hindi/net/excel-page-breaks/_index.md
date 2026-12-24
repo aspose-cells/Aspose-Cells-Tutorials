@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल पेज ब्रेक्स
 
 ## परिचय
@@ -35,11 +29,3 @@
 | [एक्सेल पेज ब्रेक जोड़ें](./excel-add-page-breaks/) | इस चरण-दर-चरण मार्गदर्शिका में .NET के लिए Aspose.Cells का उपयोग करके Excel में आसानी से पेज ब्रेक जोड़ना सीखें। अपनी स्प्रेडशीट को सुव्यवस्थित करें। |  
 | [एक्सेल सभी पेज ब्रेक साफ़ करें](./excel-clear-all-page-breaks/) | .NET के लिए Aspose.Cells का उपयोग करके Excel में सभी पेज ब्रेक को साफ़ करने के लिए एक सरल गाइड खोजें। त्वरित परिणामों के लिए हमारे चरण-दर-चरण ट्यूटोरियल का पालन करें। |  
 | [एक्सेल विशिष्ट पेज ब्रेक हटाएँ](./excel-remove-specific-page-break/) | इस व्यापक, चरण-दर-चरण मार्गदर्शिका में .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों से विशिष्ट पृष्ठ विराम को आसानी से निकालना सीखें। |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

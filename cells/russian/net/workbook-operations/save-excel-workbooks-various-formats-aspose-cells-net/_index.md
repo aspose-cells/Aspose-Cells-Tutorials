@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Сохранение книг Excel в различных форматах с помощью Aspose.Cells .NET: подробное руководство
 ## Введение
 Пытаетесь преобразовать книги Excel в форматы PDF, HTML или более старые версии Excel? В современных взаимосвязанных системах бесшовное преобразование файлов жизненно важно для эффективных рабочих процессов. Это всеобъемлющее руководство покажет вам, как использовать Aspose.Cells для .NET — мощную библиотеку, разработанную для легкого решения этих задач.
@@ -180,11 +173,3 @@ Workbook workbook = new Workbook();
 - **Скачать:** [Релизы Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Покупка:** [Купить Aspose.Cells](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Получите бесплатную пробную версию Aspose.Cells](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

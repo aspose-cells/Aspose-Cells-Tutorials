@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déplacer une feuille de calcul dans un classeur à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -91,11 +85,3 @@ Oui, vous pouvez déplacer une feuille de calcul vers n'importe quelle position 
 Aspose.Cells prend en charge divers formats Excel, notamment XLS, XLSX, CSV et bien d'autres.
 ### Existe-t-il une version gratuite d'Aspose.Cells ?  
 Oui, Aspose.Cells propose une version d'essai gratuite que vous pouvez tester avant d'acheter. Consultez la [Lien d'essai gratuit](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

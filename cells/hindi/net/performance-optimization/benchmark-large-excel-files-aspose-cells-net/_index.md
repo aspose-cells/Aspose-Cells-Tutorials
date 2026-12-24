@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके बड़ी Excel फ़ाइल लोडिंग की बेंचमार्किंग
 
 ## परिचय
@@ -192,12 +185,3 @@ Aspose.Cells डेटाबेस या वेब सेवाओं के �
 - **सहयता मंच:** [Aspose सहायता पर जाएँ](https://forum.aspose.com/c/cells/9)
 
 अब जब आप .NET के लिए Aspose.Cells का उपयोग करके बड़ी Excel फ़ाइलों को बेंचमार्क करने के ज्ञान से लैस हैं, तो इसे आज़माएं और देखें कि यह आपके डेटा प्रोसेसिंग कार्यों को कैसे सुव्यवस्थित कर सकता है!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

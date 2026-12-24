@@ -53,10 +53,6 @@ title: Hoe datum in Excel te parseren met C# – Complete gids
 url: /nl/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe datum te parseren in Excel met C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe je een datum** kunt parseren die in een Excel-werkblad is opgeslagen zonder handmatig te rommelen met tekenreeksconversies? Je bent niet de enige. Of je nu Japanse fiscale data, Europese maand‑dag combinaties, of een andere locale‑specifieke tekenreeks ophaalt, het krijgen van een betrouwbare `DateTime` in C# kan aanvoelen als het najagen van een bewegend doel.  
@@ -260,8 +256,3 @@ Heb je een eigenzinnig datumformaat dat je niet kunt kraken? Laat een reactie ac
 - [Excel aangepaste getal- en datumopmaak](/cells/english/net/excel-custom-number-date-formatting/)
 - [Meesterschap in gegevenspresentatie in Excel: getal- en aangepaste datumopmaak met Aspose.Cells voor Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel aangepaste getal datumopmaak](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: วิธีโหลด Markdown ไปยังสเปรดชีต
 url: /th/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด Markdown ไปยังสเปรดชีต – ถอดรหัสรูปภาพ Base64
 
 **How to load markdown into a spreadsheet** เป็นอุปสรรคที่พบบ่อยเมื่อคุณต้องการแปลงเอกสารเป็นข้อมูลที่สามารถวิเคราะห์, กรอง, หรือแชร์กับผู้มีส่วนได้ส่วนเสียที่ไม่ใช่เทคนิคได้ หาก Markdown ของคุณมีรูปภาพฝังอยู่ในรูปแบบสตริง Base64 คุณจะต้องถอดรหัสรูปภาพ Base64 ระหว่างการนำเข้าเพื่อให้เวิร์กบุ๊กแสดงรูปภาพจริงแทนข้อความที่อ่านไม่ออก
@@ -181,8 +177,3 @@ foreach (Picture pic in workbook.Worksheets[0].Pictures)
 พร้อมก้าวต่อไปหรือยัง? ลองเพิ่มสไตล์แบบกำหนดเองให้ Worksheet ที่สร้างขึ้น, ทดลองกับระดับหัวข้อที่ต่างกัน, หรือสำรวจการส่งออกเวิร์กบุ๊กเป็น CSV เพื่อใช้ในสายงานข้อมูลต่อไป แนวคิดที่คุณเพิ่งเชี่ยวชาญ—การโหลด Markdown, การจัดการรูปภาพ Base64, และการนับ Worksheet—เป็นบล็อกพื้นฐานสำหรับหลาย ๆ สถานการณ์อัตโนมัติ
 
 ขอให้เขียนโค้ดสนุกนะครับ, และอย่าลังเลที่จะคอมเมนต์หากเจออุปสรรคใด ๆ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

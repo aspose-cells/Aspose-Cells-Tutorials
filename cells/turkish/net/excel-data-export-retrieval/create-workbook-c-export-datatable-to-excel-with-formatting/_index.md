@@ -23,10 +23,6 @@ title: Çalışma Kitabı Oluştur C# – DataTable'ı Biçimlendirme ile Excel'
 url: /tr/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Workbook Oluşturma C# – DataTable'ı Biçimlendirilmiş Excel'e Aktarma
 
 Hiç **create workbook C#** yapıp bir `DataTable`'ı özel stil ile Excel'e aktarmanız gerekti mi? Yalnız değilsiniz. Birçok iş uygulamasında, teknik olmayan bir kullanıcının anında açıp anlayabileceği güzel biçimlendirilmiş bir elektronik tablo çıkarmak gerekir.  
@@ -288,8 +284,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

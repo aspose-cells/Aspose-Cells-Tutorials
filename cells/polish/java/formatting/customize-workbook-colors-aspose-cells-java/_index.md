@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Utwórz samouczek bogaty w SEO: dostosowywanie kolorów skoroszytu za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -226,11 +219,3 @@ Spróbuj wdrożyć te dostosowania w swoich projektach i zobacz, jak podniosą p
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9) 
 
 Rozpocznij przygodę z Aspose.Cells już dziś i zmień sposób, w jaki przetwarzasz dane z arkusza kalkulacyjnego!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

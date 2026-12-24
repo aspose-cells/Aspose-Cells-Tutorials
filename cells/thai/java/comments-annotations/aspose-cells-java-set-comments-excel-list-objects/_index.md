@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตั้งค่าความคิดเห็นบนวัตถุรายการ Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ในแวดวงการจัดการข้อมูล การใส่คำอธิบายประกอบในสเปรดชีตอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญเพื่อความชัดเจนและการทำงานร่วมกัน หากคุณประสบปัญหาในการเพิ่มคำอธิบายประกอบลงในอ็อบเจ็กต์เฉพาะภายในเวิร์กบุ๊ก Excel โดยใช้ Java คู่มือนี้จะช่วยคุณได้ เราจะมาสำรวจวิธีตั้งค่าคำอธิบายประกอบสำหรับอ็อบเจ็กต์ตารางหรือรายการในเวิร์กชีต Excel ด้วย Aspose.Cells สำหรับ Java ซึ่งเป็นโซลูชันที่ครอบคลุมสำหรับการจัดการ Excel ขั้นสูง
@@ -171,11 +164,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/ModifiedWorkbook_out.xlsx", com.aspose.cell
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้ในขณะที่คุณเดินทางต่อไปกับ Aspose.Cells สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

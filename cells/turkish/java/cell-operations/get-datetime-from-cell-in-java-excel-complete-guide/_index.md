@@ -46,10 +46,6 @@ title: Aspose.Cells kullanarak Java'da hücrelerden Excel tarihlerini okuma
 url: /tr/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Cells Kullanarak Hücrelerdeki Excel Tarihlerini Okuma
 
 Japon era dizgileri olarak depolanmış **how to read Excel** değerlerini okumanız gerekiyorsa, doğru yerdesiniz. Birçok eski çalışma kitabı “Reiwa 3/04/01” gibi tarihleri içerir ve uygun bir `java.time.LocalDateTime` elde etmek bir şifreyi çözmek gibi hissettirebilir. Aspose.Cells for Java bu era notasyonlarını anlar ve ayrıca **write value to excel** hücrelerine biçim kaybı olmadan yazmanıza izin verir. Bu rehberde, bugün herhangi bir Maven projesine yapıştırabileceğiniz eksiksiz, adım‑adım bir yürütme bulacaksınız.
@@ -267,10 +263,3 @@ Aşağıdaki eğitimler, bu kılavuzda gösterilen tekniklere dayalı olarak yak
 - [aspose cells performansı: Java ile Excel Hücre Verilerini Getirme](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Aspose.Cells for Java ile Excel 1904 tarih sistemini değiştirme](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Aspose.Cells ile Java Dosya İşlemlerinde Ustalık: Verileri Okuma, Yazma ve Verimli İşleme](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar área de impressão da planilha
 
 ## Introdução
@@ -82,11 +76,3 @@ Sim, o Aspose.Cells para .NET é compatível com os ambientes .NET Framework e .
 Com certeza. Cada planilha tem sua própria `PageSetup` propriedades, permitindo que você defina áreas de impressão exclusivas para cada uma.
 ### Como obtenho uma avaliação gratuita do Aspose.Cells?  
 Você pode obter um teste gratuito [aqui](https://releases.aspose.com/) ou solicitar um [licença temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

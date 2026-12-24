@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập căn chỉnh văn bản trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -165,11 +158,3 @@ A: Khám phá [Tài liệu Aspose](https://reference.aspose.com/cells/net/) đ�
 - **Diễn đàn hỗ trợ:** [Diễn đàn Aspose Cells](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có kiến thức về căn chỉnh văn bản trong Excel bằng Aspose.Cells cho .NET, hãy áp dụng những kỹ năng này vào các dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

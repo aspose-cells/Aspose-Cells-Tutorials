@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So passen Sie ein Textfeld in Excel-Diagrammen mit Aspose.Cells für .NET an
 
 ## Einführung
@@ -156,12 +149,3 @@ Zur weiteren Erkundung:
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Mit diesen Schritten sind Sie auf dem besten Weg, Aspose.Cells für .NET effektiv zu nutzen und Ihre Excel-Diagrammpräsentationen mit benutzerdefinierten Textfeld-Steuerelementen zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

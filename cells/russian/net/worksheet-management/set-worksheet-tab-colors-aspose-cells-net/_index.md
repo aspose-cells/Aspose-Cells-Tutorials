@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с Excel с помощью Aspose.Cells .NET: настройка цветов вкладок рабочих листов
 
 ## Введение
@@ -165,12 +158,3 @@ workbook.Save(outputDir + "outputSetWorksheetTabColor.xlsx");
 - **Форум поддержки:** [Присоединяйтесь к обсуждению](https://forum.aspose.com/c/cells/9)
 
 Удачного вам кодирования, и пусть ваши файлы Excel будут блестеть ясностью и организованностью!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Unlock and Protect Worksheet Rows in Excel with Aspose.Cells for Java
 
 ## Introduction
@@ -185,11 +178,3 @@ A5: The free trial allows full access but adds a watermark. Request a temporary 
 - **Download**: Latest version from [Aspose's download page](https://releases.aspose.com/cells/java/).
 - **Purchase**: Buy a license directly through [Aspose's purchase portal](https://purchase.aspose.com/buy) for uninterrupted access.
 - **Support**: Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for any questions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

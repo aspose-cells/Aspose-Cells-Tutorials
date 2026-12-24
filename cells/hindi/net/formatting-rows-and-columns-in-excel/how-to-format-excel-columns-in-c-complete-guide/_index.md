@@ -31,10 +31,6 @@ title: C# में Excel कॉलम को फॉर्मेट कैसे
 url: /hi/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel कॉलम को फॉर्मेट कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी **Excel कॉलम को फॉर्मेट कैसे करें** C# में, बिना सिरदर्द के, सोचा है? आप अकेले नहीं हैं। चाहे आप एक बिक्री रिपोर्ट बना रहे हों या डेटाबेस डंप को स्प्रेडशीट में डाल रहे हों, कॉलम को साफ‑सुथरा दिखाना “meh” और “wow” के बीच का अंतर बना सकता है।
@@ -223,8 +219,3 @@ Console.WriteLine($"Workbook saved to: {outputPath}");
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

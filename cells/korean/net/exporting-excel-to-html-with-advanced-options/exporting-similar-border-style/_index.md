@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 유사한 테두리 스타일을 프로그래밍 방식으로 내보내기
 
 ## 소개
@@ -90,11 +84,3 @@ Aspose.Cells는 Excel 파일을 관리하기 위한 강력한 .NET 라이브러�
 지원은 다음을 통해 제공됩니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회 지원을 위해.
 ### Aspose.Cells를 어떻게 다운로드하나요?
 에서 직접 다운로드할 수 있습니다. [Aspose.Cells 릴리스 페이지](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

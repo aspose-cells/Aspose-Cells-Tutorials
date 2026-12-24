@@ -27,10 +27,6 @@ title: 在HTML中嵌入字体 – 使用 Aspose.Cells 将 Excel 工作簿导出�
 url: /zh/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在HTML中嵌入字体 – 使用 Aspose.Cells 将 Excel 工作簿导出为 HTML
 
 有没有想过在导出 Excel 工作表时如何 **在 HTML 中嵌入字体**？你并不是唯一的困惑者。许多开发者在生成的 HTML 中看到通用的无衬线字体，而不是原始的 Excel 样式时会卡住。好消息是，只需几行代码就可以 **将工作簿保存为 HTML** 并保持所有字体完整。
@@ -171,7 +167,6 @@ saveOptions.CssClassPrefix = "myExcel_";
 
 祝编码愉快，愿你的 HTML 永远与原始 Excel 表格保持一致！
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在自己的项目中进一步掌握 API 功能并探索替代实现方式。
@@ -179,8 +174,3 @@ saveOptions.CssClassPrefix = "myExcel_";
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET \| Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

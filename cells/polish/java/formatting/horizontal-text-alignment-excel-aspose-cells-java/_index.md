@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić poziome wyrównanie tekstu w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -190,11 +183,3 @@ Gotowy pójść o krok dalej? Wdróż te techniki w swoim kolejnym projekcie!
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zacznij eksplorować te zasoby, aby zwiększyć swoje możliwości obsługi Excela w aplikacjach Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

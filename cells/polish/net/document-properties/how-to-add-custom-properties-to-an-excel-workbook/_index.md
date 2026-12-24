@@ -47,10 +47,6 @@ title: Jak dodać niestandardowe właściwości do skoroszytu Excel
 url: /pl/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać własne właściwości do skoroszytu Excel
 
 Jeśli potrzebujesz **dodać własne właściwości** do skoroszytu Excel, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Cells for .NET. Dowiesz się również, jak dodać identyfikator projektu, ustawić nazwę recenzenta oraz później **odczytać własne właściwości** z pliku.
@@ -275,8 +271,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel – Dodaj własne właściwości i zapisz jako XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Jak uzyskać dostęp do własnych właściwości dokumentu w Excelu przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Opanuj własne właściwości Excel przy użyciu Aspose.Cells .NET dla zaawansowanego zarządzania danymi](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

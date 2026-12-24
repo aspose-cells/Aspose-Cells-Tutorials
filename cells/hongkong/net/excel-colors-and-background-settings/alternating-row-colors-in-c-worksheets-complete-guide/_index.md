@@ -51,10 +51,6 @@ title: C# 工作表交錯列色彩完整指南
 url: /zh-hant/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 工作表中交替列顏色 – 完整指南
 
 有沒有想過如何透過 **交替列顏色** 讓你的 Excel 匯出看起來更精緻？你並不孤單——開發者常常問如何在不寫上千行程式碼的情況下 *為列加入背景顏色*。  
@@ -222,8 +218,3 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 - [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

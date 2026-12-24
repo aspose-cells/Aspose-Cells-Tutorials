@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 인쇄용 .NET 통합 문서를 구성하고 저장하는 방법: FitToPages 가이드
 
 ## 소개
@@ -179,11 +172,3 @@ A5: Aspose 지원 포럼은 다음에서 이용 가능합니다. [Aspose 포럼]
 - **구입**: 전체 액세스를 위해 방문하세요 [Aspose 구매](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 체험판으로 시작하거나 임시 라이센스를 요청하세요. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움이 필요하신가요? 커뮤니티 토론에 참여하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

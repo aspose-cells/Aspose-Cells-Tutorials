@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して暗号化された Excel ファイルのファイル形式を検出する方法
 ## 導入
 今日のデータドリブンな世界において、暗号化されたファイルの安全な取り扱いは、開発者やITプロフェッショナルが直面する共通の課題です。機密情報の機密性を確保する場合も、暗号化されたドキュメントのフォーマットを検証し、他のソフトウェアとの互換性を確保する場合も、これらのタスクは複雑になりがちです。Aspose.Cells for .NETは、これらのプロセスを簡素化します。
@@ -146,11 +139,3 @@ Excelファイルの処理を簡素化する強力なライブラリであるAsp
 - [無料トライアル](https://releases.aspose.com/cells/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: GridJs में स्पेल चेक सक्षम करें �
 url: /hi/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs में स्पेल चेक सक्षम करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आप कभी **स्पेल चेक कैसे सक्षम करें** के बारे में सोचते रहे हैं, बिना अनगिनत दस्तावेज़ों में खोए? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम उन सटीक चरणों को दिखाएंगे जिनसे आप स्पेल‑चेक चालू कर सकते हैं, सिंटैक्स चेक सक्षम कर सकते हैं, स्पेल‑चेक की भाषा सेट कर सकते हैं, और अंत में क्लाइंट कॉन्फ़िगरेशन JSON निकाल सकते हैं ताकि आप सेटिंग्स का निरीक्षण या स्थायी रूप से सहेज सकें।
@@ -283,7 +279,6 @@ python gridjs_helpers.py
 
 ![Screenshot of GridJs settings panel with spell check enabled](https://example.com/images/enable-spell-check.png "Enable spell check in GridJs settings")
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -291,8 +286,3 @@ python gridjs_helpers.py
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [How to Check VBA Project Locks in Excel Files Using Aspose.Cells for .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

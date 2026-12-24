@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अतिरिक्त सेटिंग्स के साथ शीट प्रिंट करें
 
 ## परिचय
@@ -97,11 +91,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 आप प्रिंट सेटिंग्स और विकल्पों को इसके माध्यम से समायोजित कर सकते हैं `ImageOrPrintOptions` और `PrinterSettings` आपकी आवश्यकताओं के अनुसार कक्षाएं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?  
 आप उनके वेबसाइट पर जाकर Aspose समुदाय से सहायता ले सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

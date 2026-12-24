@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Foglio di lavoro di copia Excel
 
 ## Introduzione
@@ -47,11 +41,3 @@ Aspose.Cells per .NET offre potenti funzionalità per la manipolazione di file E
 | [Crea fogli di dettaglio duplicati in Excel usando C#](./create-duplicated-detail-sheets-in-excel-using-c/) | Scopri come creare fogli di dettaglio duplicati in Excel con C# usando Aspose.Cells per .NET. |
 | [Copia cartella di lavoro in C# – Esporta tabella in un altro foglio](./copy-workbook-in-c-export-table-to-another-worksheet/) | Scopri come copiare una cartella di lavoro ed esportare una tabella in un altro foglio usando Aspose.Cells per .NET. |  
 | [Copia foglio di lavoro con pivot in C# usando Aspose.Cells](./copy-worksheet-with-pivot-in-c-using-aspose-cells/) | Scopri come copiare un foglio di lavoro con una tabella pivot in C# usando Aspose.Cells per .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

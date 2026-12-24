@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel को HTML में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 एक्सेल स्प्रेडशीट डेटा विश्लेषण के लिए महत्वपूर्ण हैं, लेकिन जानकारी साझा करने के लिए अक्सर उन्हें HTML जैसे अधिक सुलभ प्रारूप में परिवर्तित करने की आवश्यकता होती है। यह मार्गदर्शिका आपको दिखाएगी कि जावा के लिए Aspose.Cells का उपयोग करके एक्सेल फ़ाइल को HTML में कैसे परिवर्तित किया जाए, जबकि इसकी प्रस्तुति गुणवत्ता को संरक्षित किया जाए।
@@ -137,11 +130,3 @@ Aspose.Cells को एकीकृत करने से सहज रूप�
 - **डाउनलोड करना**: [Aspose.Cells विज्ञप्ति](https://releases.aspose.com/cells/java/)
 - **खरीद और लाइसेंसिंग**: [Aspose.Cells खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [Aspose.Cells मुक्त रिलीज](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

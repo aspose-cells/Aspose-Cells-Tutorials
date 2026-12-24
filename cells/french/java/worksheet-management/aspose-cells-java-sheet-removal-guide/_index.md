@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titre : Maîtriser la suppression de feuilles avec Aspose.Cells Java : un guide complet
 
 ## Introduction
@@ -195,11 +188,3 @@ Vous savez maintenant comment supprimer une feuille de calcul par son nom grâce
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez parfaitement équipé pour gérer efficacement vos feuilles Excel avec Aspose.Cells en Java. Commencez dès aujourd'hui à l'utiliser et découvrez comment il peut améliorer vos projets !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

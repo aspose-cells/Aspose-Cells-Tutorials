@@ -29,10 +29,6 @@ title: 'Python: actualizar celda de Excel: guía completa con desplazamiento de 
 url: /es/python/import-and-export/python-update-excel-cell-full-guide-with-left-shift-bits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python Update Excel Cell – Tutorial Completo Paso a Paso
 
 ¿Alguna vez necesitaste **python update excel cell** valores desde un script pero no sabías por dónde empezar? No estás solo. Ya sea que estés construyendo una canalización de datos o simplemente automatizando un pequeño informe, poder escribir en Excel y ejecutar una fórmula **left shift bits excel** puede ahorrarte mucho trabajo manual.
@@ -213,8 +209,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo acceder a una celda de Excel por nombre usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Conversión de referencias de celdas de Excel usando Aspose.Cells .NET: Guía completa](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [Domina la manipulación de celdas de libro con Aspose.Cells en Java: Guía completa de automatización de Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vytvoření nového sešitu v C# – krok za krokem průvodce s rozšiřu
 url: /cs/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **create new workbook C#** provést bez boje s COM interop? Nejste v tom sami. V mnoha projektech potřebujete během běhu vytvořit soubor Excel, vložit do něj dynamický pole‑formulář a nechat vše automaticky aktualizovat.  
@@ -189,8 +185,3 @@ Jste připraveni na další krok? Zkuste nahradit statické `5` odkazem na buňk
 ---  
 
 *Pokud vám tento tutoriál přišel užitečný, zvažte přidání hvězdičky do repozitáře, sdílení s kolegy nebo zanechání komentáře níže. Vaše zpětná vazba pohání budoucí návody!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

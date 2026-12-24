@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση και απόκρυψη γραμμών κύλισης του φύλλου εργασίας
 
 ## Εισαγωγή
@@ -48,7 +42,6 @@ using Aspose.Cells;
 
 Εδώ καθορίζετε τη διαδρομή προς το αρχείο Excel με το οποίο θέλετε να εργαστείτε.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 ## Βήμα 2: Δημιουργήστε μια ροή αρχείων
 
 Εδώ, δημιουργείτε μια ροή αρχείων για να διαβάσετε το αρχείο Excel.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 
 Στη συνέχεια, πρέπει να δημιουργήσετε ένα `Workbook` αντικείμενο που αντιπροσωπεύει το αρχείο Excel σας στον κώδικα.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Workbook workbook = new Workbook(fstream);
 ## Βήμα 4: Απόκρυψη της κατακόρυφης γραμμής κύλισης
 
 Τώρα έρχεται το διασκεδαστικό κομμάτι! Μπορείτε να κρύψετε την κάθετη γραμμή κύλισης για να δημιουργήσετε μια πιο καθαρή διεπαφή.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ workbook.Settings.IsVScrollBarVisible = false;
 
 Όπως και με την κατακόρυφη κύλιση, μπορείτε επίσης να αποκρύψετε την οριζόντια γραμμή κύλισης.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ workbook.Settings.IsHScrollBarVisible = false;
 
 Αφού αλλάξετε τις ρυθμίσεις ορατότητας, πρέπει να αποθηκεύσετε τις αλλαγές σας. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ workbook.Save(dataDir + "output.xls");
 ## Βήμα 7: Κλείστε τη ροή αρχείων
 
 Τέλος, να θυμάστε πάντα να κλείνετε τις ροές αρχείων σας για να ελευθερώνετε πόρους συστήματος.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ fstream.Close();
 
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.Cells;  
 Μπορείτε να ζητήσετε βοήθεια ή να αναφέρετε προβλήματα στο φόρουμ υποστήριξης του Aspose. [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

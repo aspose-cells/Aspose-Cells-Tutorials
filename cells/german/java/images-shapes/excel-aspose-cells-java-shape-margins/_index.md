@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So passen Sie Formränder in Excel mit Aspose.Cells für Java an
 
 ## Einführung
@@ -209,12 +202,3 @@ Erwägen Sie als nächste Schritte, erweiterte Funktionen von Aspose.Cells zu er
 - **Dokumentation**: Entdecken Sie detaillierte Anleitungen unter [Aspose.Cells Java-Dokumentation](https://reference.aspose.com/cells/java/)
 - **Herunterladen**: Holen Sie sich die neuesten Versionen von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/java/)
 - **Kaufen**: Um eine Lizenz zu kaufen, besuchen Sie die offizielle Website von Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

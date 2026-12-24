@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Calcola le pagine della cartella di lavoro e del foglio di lavoro con Aspose.Cells Java
 
 Nel frenetico mondo digitale di oggi, gestire efficacemente i documenti è fondamentale. Che tu sia uno sviluppatore o un analista di dati, sapere quante pagine occupa la tua cartella di lavoro o il tuo foglio di lavoro può essere prezioso. Grazie alla potenza di Aspose.Cells per Java, calcolare il numero di pagine diventa semplice, consentendoti di ottimizzare la gestione e la presentazione dei documenti. Questo tutorial ti guiderà nell'implementazione di una funzionalità che calcola e stampa il numero totale di pagine di una cartella di lavoro e dei relativi fogli di lavoro utilizzando Aspose.Cells Java.
@@ -195,11 +188,3 @@ R5: Sì, Aspose.Cells può essere facilmente integrato nei progetti utilizzando 
 - **Prova gratuita**: [Inizia con una prova gratuita](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

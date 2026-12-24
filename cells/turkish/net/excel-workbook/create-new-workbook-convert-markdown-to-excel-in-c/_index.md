@@ -25,10 +25,6 @@ title: Yeni Çalışma Kitabı Oluştur – C#'ta Markdown'ı Excel'e Dönüşt�
 url: /tr/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Çalışma Kitabı Oluştur – Markdown'ı C#'ta Excel'e Dönüştür
 
 Düz metin kaynağından **yeni bir çalışma kitabı** oluşturmanız ve bu verileri kopyala‑yapıştırmadan Excel'e nasıl alacağınızı merak etmeniz oldu mu? Tek başınıza değilsiniz. Birçok projede—rapor oluşturucular, veri‑göç script'leri veya basit not alma araçları—etrafta bir Markdown dosyası bulunur ve nihai teslimat olarak düzenli bir `.xlsx` dosyası isteriz.  
@@ -200,8 +196,3 @@ Bir sonraki adıma hazır mısınız? Bu rutini bir dosya‑izleyiciyle zincirle
 Bir dönüşüm ya da sorun paylaşmak ister misiniz? Aşağıya bir yorum bırakın, sohbeti sürdürelim. Mutlu kodlamalar!  
 
 ![Yeni çalışma kitabı örnek ekran görüntüsü](https://example.com/assets/create-new-workbook.png "Yeni çalışma kitabı örneği")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

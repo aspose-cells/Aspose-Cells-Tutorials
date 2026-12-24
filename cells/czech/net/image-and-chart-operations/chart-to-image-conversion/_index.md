@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod grafu na obrázek v .NET
 
 ## Zavedení
@@ -127,11 +121,3 @@ Ano, Aspose.Cells umožňuje ovládat rozlišení a kvalitu obrazu při exportu 
 Ano, v sešitu můžete procházet více grafů a všechny je převést na obrázky pomocí několika řádků kódu.
 ### Existuje omezení počtu grafů, které mohu převést?
 Aspose.Cells nemá žádná inherentní omezení, ale zpracování velkého množství dat může záviset na paměti a výkonu vašeho systému.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

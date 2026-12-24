@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Power Query-formule-item in werkmap bijwerken
 
 ## Invoering
@@ -90,12 +84,3 @@ Het beschreven proces is gericht op het bijwerken van Power Query-items. Als dez
 Raadpleeg de documentatie voor uitgebreide richtlijnen en voorbeelden. Bezoek de [documentatie](https://reference.aspose.com/cells/net/).
 ### Hoe meld ik bugs of problemen met Aspose.Cells?
 U kunt contact opnemen met het ondersteuningsforum voor hulp bij eventuele problemen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

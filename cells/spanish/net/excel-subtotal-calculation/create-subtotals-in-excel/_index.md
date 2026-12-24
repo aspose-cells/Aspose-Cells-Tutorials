@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear subtotales en Excel
 
 ## Introducción
@@ -90,11 +84,3 @@ Sí, necesita descargar y agregar la biblioteca Aspose.Cells a su proyecto .NET.
 Puede [Pruebe una versión de prueba gratuita](https://releases.aspose.com/) de Aspose.Cells para explorar sus características antes de decidirse a comprarlo.
 ### ¿Qué opciones de soporte están disponibles?
 Para cualquier problema, puede visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda y compartir conocimientos con una comunidad de usuarios y desarrolladores.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

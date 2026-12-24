@@ -24,10 +24,6 @@ title: Crea cartella di lavoro Excel C# – Genera XLSX da JSON
 url: /it/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro Excel C# – Genera XLSX da JSON
 
 Hai mai dovuto **creare excel workbook c#** da un payload JSON e ti sei chiesto perché il processo sembra ingombrante? Non sei solo. In questo tutorial vedremo una soluzione pulita, end‑to‑end, che **genera excel from json** e ti permette di **save workbook as xlsx** con poche righe di codice.
@@ -208,8 +204,3 @@ Ora sai come **create excel workbook c#**, alimentarlo con JSON e **save workboo
 Prova ad aggiungere una riga di intestazione, applicare stili alle celle o caricare un template pre‑progettato per rendere l'output più curato. Potresti anche esplorare l'esportazione di più fogli alimentando un oggetto JSON che contiene array per ciascun foglio—perfetto per compiti **convert json to spreadsheet** che coinvolgono relazioni master‑detail.
 
 Sentiti libero di modificare il codice, sperimentare con dataset più grandi e condividere i tuoi risultati. Buon coding e divertiti a trasformare JSON in splendide cartelle di lavoro Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

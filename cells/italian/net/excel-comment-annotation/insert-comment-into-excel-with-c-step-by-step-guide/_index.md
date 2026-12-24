@@ -76,10 +76,6 @@ title: Inserisci commento in Excel con C# – guida passo passo
 url: /it/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserire commento in Excel con C# – guida passo‑passo
 
 Se hai bisogno di **inserire commento in Excel** da un'applicazione C#, questa guida ti mostra una soluzione completa, pronta all'uso. Utilizzando un modello di cartella di lavoro riutilizzabile puoi **popolare il modello Excel** nelle celle, aggiungere un commento con uno smart marker e infine **salvare il file Excel in C#** senza modifiche manuali.
@@ -301,8 +297,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Aggiungi commento Excel – Come popolare un modello Excel con Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Come inserire immagini in Excel usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Come inserire un'immagine collegata in Excel usando Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

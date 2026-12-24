@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells for .NET 中設定 ODS 工作簿並新增圖形背景
 
 ## 介紹
@@ -174,11 +167,3 @@ A5：使用 `Workbook` 類別方法來設定各種屬性，如作者姓名、標
 - **免費試用**： [Aspose 發布 .NET 版本](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [Aspose 臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace HTML mezer a automatické přizpůsobení sloupců v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -203,11 +196,3 @@ Jste připraveni posunout své Java projekty na další úroveň? Vyzkoušejte t
 ## Zdroje
 - [Dokumentace k Aspose.Cells v Javě](https://reference.aspose.com/cells/java/)
 - [Stáhněte si Aspose.Cells pro Javu](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

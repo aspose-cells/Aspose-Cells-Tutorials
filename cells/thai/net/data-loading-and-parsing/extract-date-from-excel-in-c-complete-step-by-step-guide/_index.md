@@ -23,10 +23,6 @@ title: สกัดวันที่จาก Excel ด้วย C# – คู�
 url: /th/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงวันที่จาก Excel – การสาธิตการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยต้อง **extract date from Excel** แต่ไม่แน่ใจว่าจะจัดการรูปแบบที่ขึ้นกับวัฒนธรรมอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะดึงช่วงเวลาการเงินจากสเปรดชีตญี่ปุ่นหรือเพียงแค่ทำให้วันที่เป็นรูปแบบเดียวกันสำหรับสายงานรายงาน เทคนิคคือการโหลดเวิร์กบุ๊กอย่างถูกต้อง อ่านเซลล์ที่ต้องการ และบอก .NET ว่าจะใช้วัฒนธรรมใด
@@ -213,8 +209,3 @@ A: แน่นอน วนลูปช่วงที่ต้องการ�
 ---  
 
 ![Extract date from Excel example](image.png "ดึงวันที่จาก Excel"){: alt="ดึงวันที่จาก Excel"}  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

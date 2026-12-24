@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So importieren Sie eine DataTable in ein Excel-Arbeitsblatt mit Aspose.Cells für .NET
 
 ## Einführung
@@ -184,12 +177,3 @@ Weitere Informationen und erweiterte Funktionen finden Sie unter:
 - [Kostenlose Testversion und temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Wenn Sie Fragen haben, wenden Sie sich bitte an die [Aspose Support Forum](https://forum.aspose.com/c/cells/9). Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

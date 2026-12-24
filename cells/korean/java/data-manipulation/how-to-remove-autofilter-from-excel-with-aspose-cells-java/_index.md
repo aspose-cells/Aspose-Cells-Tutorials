@@ -35,10 +35,6 @@ title: Aspose.Cells Java를 사용하여 Excel에서 자동 필터를 제거하�
 url: /ko/java/data-manipulation/how-to-remove-autofilter-from-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java를 사용하여 Excel에서 자동 필터 제거하는 방법
 
 Excel에서 자동 필터를 제거해야 할 경우, 이 가이드는 Aspose.Cells for Java를 사용하여 따라 할 수 있는 정확한 단계들을 보여줍니다. 워크북에서 자동 필터를 지우고, Excel 테이블에 연결된 필터를 삭제하며, 데이터를 손실 없이 결과를 저장하는 방법을 확인할 수 있습니다.
@@ -207,17 +203,10 @@ System.out.println("Filter present? " + hasFilter); // should print false
 
 다양한 워크북 구조를 실험해보고, 결과를 댓글에 공유해 주세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Implement 'Ends With' Autofilter in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [Implement AutoFilter 'Begins With' in Excel using Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

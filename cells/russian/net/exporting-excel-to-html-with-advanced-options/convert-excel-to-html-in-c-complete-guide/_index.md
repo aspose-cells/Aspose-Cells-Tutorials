@@ -48,10 +48,6 @@ title: Конвертировать Excel в HTML на C# – Полное ру
 url: /ru/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация Excel в HTML на C# – Полное руководство
 
 Когда‑нибудь вам нужно было **конвертировать Excel в HTML** в .NET‑приложении, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда хотят отобразить данные таблицы на веб‑странице без использования тяжёлых клиентских библиотек.  
@@ -247,8 +243,3 @@ Workbook successfully converted to HTML at: YOUR_DIRECTORY\output.html
 - [Как конвертировать файлы Excel в HTML с помощью Aspose.Cells для .NET: скрытие наложенного контента](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Конвертация Excel в HTML с подсказками с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Конвертация HTML в Excel с помощью Aspose.Cells .NET: полное руководство](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

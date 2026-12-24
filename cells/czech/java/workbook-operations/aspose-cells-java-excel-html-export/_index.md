@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření a export souborů Excelu do HTML pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -172,11 +165,3 @@ tomto tutoriálu jste se naučili, jak využít sílu Aspose.Cells pro Javu k vy
 - **Dokumentace:** Více se dozvíte na [Dokumentační stránka Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Stáhnout knihovnu:** Získejte nejnovější verzi z [Stránka ke stažení od Aspose](https://releases.aspose.com/cells/java/).
 - **Licence k zakoupení:** Prozkoumejte možnosti licencování na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

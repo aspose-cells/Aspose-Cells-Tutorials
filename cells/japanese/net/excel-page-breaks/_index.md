@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel の改ページ
 
 ## 導入
@@ -35,11 +29,3 @@ Excelファイルを印刷する際には、改ページが不可欠です。改
 | [Excelで改ページを追加する](./excel-add-page-breaks/) このステップバイステップガイドでは、Aspose.Cells for .NET を使用して Excel に簡単に改ページを追加する方法を学びます。スプレッドシートを効率化しましょう。 |  
 | [Excel すべての改ページをクリア](./excel-clear-all-page-breaks/) Aspose.Cells for .NETを使ってExcelのすべての改ページをクリアする簡単なガイドをご覧ください。ステップバイステップのチュートリアルに従って、すぐに結果を得ることができます。 |  
 | [Excel 特定のページ区切りを削除する](./excel-remove-specific-page-break/) この包括的なステップバイステップ ガイドでは、Aspose.Cells for .NET を使用して Excel ファイルから特定のページ区切りを削除する方法を簡単に学習できます。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

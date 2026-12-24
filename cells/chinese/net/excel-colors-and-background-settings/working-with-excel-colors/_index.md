@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式使用 Excel 颜色
 
 ## 介绍
@@ -158,11 +152,3 @@ Aspose.Cells 是一个功能强大的库，允许开发人员以编程方式创�
 
 ### 我可以获得 Aspose.Cells 的临时许可证吗？
 是的，Aspose 允许您获取临时许可证以进行评估。您可以找到它 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

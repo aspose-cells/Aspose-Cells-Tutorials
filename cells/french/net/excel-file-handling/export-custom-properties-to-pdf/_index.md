@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter des propriétés personnalisées au format PDF à partir d'Excel
 
 ## Introduction
@@ -100,11 +94,3 @@ Une licence est requise pour une utilisation commerciale, mais vous pouvez égal
 Vous pouvez trouver du soutien communautaire et poser des questions sur le forum Aspose [ici](https://forum.aspose.com/c/cells/9).
 ### Puis-je personnaliser la sortie PDF enregistrée ?
 Absolument ! Le `PdfSaveOptions` La classe fournit diverses propriétés qui permettent une personnalisation détaillée de la sortie PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

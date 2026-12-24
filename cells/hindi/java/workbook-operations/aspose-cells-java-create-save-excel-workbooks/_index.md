@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Excel वर्कबुक बनाएं और सहेजें - एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -202,11 +195,3 @@ Aspose.Cells की क्षमताओं को और गहराई स�
 
 2. **क्या मैं Maven/Gradle के अलावा अन्य बिल्ड टूल्स के साथ Aspose.Cells का उपयोग कर सकता हूँ?**
    - हां, आप JAR फ़ाइलों को मैन्युअल रूप से डाउनलोड कर सकते हैं और अपने प्रोजेक्ट के क्लासपाथ में जोड़ सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

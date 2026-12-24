@@ -50,10 +50,6 @@ title: Hogyan konvertáljunk JSON-t Excelbe C#-ban egyetlen vesszővel elválasz
 url: /hu/net/conversion-and-rendering/how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk JSON-t Excel-be C#-ban egyetlen vesszővel elválasztott cellával
 
 Ha **JSON-t Excel-be** kell konvertálni egy C# projektben, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megtanulod, hogyan **load JSON file C#**, **deserialize JSON string array**, és **save JSON as Excel**, ahol a teljes tömb egy **vesszővel elválasztott Excel cellában** jelenik meg. A megközelítés az Aspose.Cells Smart Marker funkcióját használja, amely megszünteti a manuális ciklusokat és a kódot tömörnek tartja.
@@ -254,8 +250,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [json adat Excel-be – Teljes útmutató a JSON tömb Excel-be konvertálásához](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
 - [JSON konvertálása Excel-be C#‑val – Lépésről‑lépésre útmutató](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Excel munkafüzet létrehozása C#‑ban – JSON beszúrása és mentése XLSX‑ként](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

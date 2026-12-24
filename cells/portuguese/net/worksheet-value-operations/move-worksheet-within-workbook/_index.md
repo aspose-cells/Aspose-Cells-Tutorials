@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover planilha dentro da pasta de trabalho usando Aspose.Cells
 
 ## Introdução
@@ -91,11 +85,3 @@ Sim, você pode mover uma planilha para qualquer posição na pasta de trabalho 
 Aspose.Cells suporta vários formatos do Excel, incluindo XLS, XLSX, CSV e muitos outros.
 ### Existe uma versão gratuita do Aspose.Cells?  
 Sim, o Aspose.Cells oferece uma versão de teste gratuita que você pode explorar antes de comprar. Confira [Link de teste gratuito](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

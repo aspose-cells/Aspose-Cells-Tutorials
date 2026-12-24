@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中轻松移动 Excel 工作表：综合指南
 ## 介绍
 在当今数据驱动的世界中，高效管理 Excel 工作簿对于开发人员自动化报表或将 Excel 文件集成到应用程序中至关重要。本教程将向您展示如何使用 Aspose.Cells for Java 高效地加载、访问、移动和保存 Excel 工作表。
@@ -129,11 +122,3 @@ A5：是的，您可以通过以下方式获得支持 [Aspose 论坛](https://fo
 - **购买：** 购买许可证 [现在](https://purchase.aspose.com/buy)
 - **免费试用：** 开始免费试用，探索功能 [这里](https://releases.aspose.com/cells/java/)
 - **临时执照：** 获取完整功能的临时许可证 [这里](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

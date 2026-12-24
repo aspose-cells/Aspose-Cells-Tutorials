@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Şekilde Doku Olarak Resim Döşeme
 
 ## giriiş
@@ -92,11 +86,3 @@ Kesinlikle! Excel belgenizdeki çeşitli şekillere farklı dokular uygulamak i�
 Herhangi bir sorun veya sorunuz varsa Aspose'un destek forumundan yardım alabilirsiniz.
 ### Aspose.Cells için lisansı nereden satın alabilirim?
 Lisansı doğrudan şu adresten satın alabilirsiniz: [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

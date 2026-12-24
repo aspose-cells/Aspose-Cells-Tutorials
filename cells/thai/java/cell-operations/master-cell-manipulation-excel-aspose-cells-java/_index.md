@@ -11,12 +11,6 @@ url: /th/java/cell-operations/master-cell-manipulation-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตัดเซลล์ใน Excel ด้วย Aspose.Cells สำหรับ Java
 
 การจัดการสเปรดชีตขนาดใหญ่อย่างมีประสิทธิภาพเป็นงานสำคัญสำหรับนักพัฒนาที่ทำงานกับข้อมูลทุกวัน ในคู่มือนี้ คุณจะได้ค้นพบ **วิธีตัดเซลล์** อย่างรวดเร็วและเชื่อถือได้โดยใช้ Aspose.Cells สำหรับ Java ซึ่งช่วยให้คุณ **ปรับแต่งไฟล์ Excel ขนาดใหญ่** ได้โดยไม่ต้องทำการคัดลอก‑วางด้วยตนเอง.
@@ -155,11 +149,3 @@ A: แน่นอน. มันให้การดำเนินการแ
 **อัปเดตล่าสุด:** 2026-03-20  
 **ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

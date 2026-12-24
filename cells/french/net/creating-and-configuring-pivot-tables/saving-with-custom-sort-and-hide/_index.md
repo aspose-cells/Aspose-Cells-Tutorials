@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement de tableaux croisés dynamiques avec tri et masquage personnalisés dans .NET
 
 ## Introduction
@@ -116,11 +110,3 @@ Vous pouvez demander un permis temporaire via le [page de licence temporaire](ht
 Pour toute question ou problème, vous pouvez visiter le [Forum Aspose](https://forum.aspose.com/c/cells/9), où vous trouverez le soutien de la communauté et de l'équipe Aspose.
 ### Existe-t-il un essai gratuit disponible pour Aspose.Cells ?
 Oui ! Vous pouvez télécharger une version d'essai gratuite d'Aspose.Cells pour tester ses fonctionnalités avant de l'acheter. Visitez le [page d'essai gratuite](https://releases.aspose.com/) pour commencer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

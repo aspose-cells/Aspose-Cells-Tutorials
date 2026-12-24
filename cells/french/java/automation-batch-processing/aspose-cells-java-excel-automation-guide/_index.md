@@ -12,12 +12,6 @@ url: /fr/java/automation-batch-processing/aspose-cells-java-excel-automation-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une plage nommée Excel avec Aspose Cells Java
 
 ## Introduction
@@ -237,11 +231,3 @@ R : Oui, elle est pure Java et fonctionne sous Windows, Linux et macOS avec n'im
 **Dernière mise à jour :** 2026-03-04  
 **Testé avec :** Aspose.Cells 25.3 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

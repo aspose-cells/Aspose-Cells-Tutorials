@@ -37,10 +37,6 @@ title: Cara menyalin rentang dari Excel dan mengekspornya ke PowerPoint mengguna
 url: /id/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin rentang dari Excel dan mengekspornya ke PowerPoint menggunakan Java
 
 Jika Anda perlu **how to copy range** dari sebuah workbook Excel dan kemudian **export excel to PowerPoint**, panduan ini memberikan solusi lengkap yang siap dijalankan. Anda akan melihat secara tepat cara menyalin rentang yang berisi pivot‑table, membuat worksheet baru untuk salinan, dan akhirnya **convert Excel to PPTX** dengan satu pemanggilan metode.
@@ -229,8 +225,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Export Excel to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

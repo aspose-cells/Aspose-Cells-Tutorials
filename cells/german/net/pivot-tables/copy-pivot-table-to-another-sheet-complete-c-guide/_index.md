@@ -30,10 +30,6 @@ title: Pivot‑Tabelle in ein anderes Blatt kopieren – Vollständiger C#‑Lei
 url: /de/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot‑Tabelle in ein anderes Blatt kopieren – Vollständiger C#‑Leitfaden
 
 Haben Sie schon einmal **eine Pivot‑Tabelle in ein anderes Blatt kopieren** müssen, waren sich aber Sorgen, dass Sie dabei Slicer, berechnete Felder oder Formatierungen verlieren? Sie sind nicht allein. Viele Entwickler stoßen bei der Automatisierung von Excel‑Berichten auf dieses Problem, und die Frustration ist real. In diesem Leitfaden zeigen wir Ihnen eine saubere, durchgängige Lösung, die **die Pivot‑Tabelle** exakt so erhält, wie sie erscheint.
@@ -196,14 +192,8 @@ Experimentieren Sie gern mit unterschiedlichen Quellbereichen oder kombinieren S
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Wie man die Datenquelle einer Pivot‑Tabelle mit Aspose.Cells for .NET ändert | Datenanalyse‑Leitfaden](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Pivot‑Tabellen‑Formatierung in .NET mit Aspose.Cells meistern](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Zugriff auf externe Datenquellen von Pivot‑Tabellen in .NET mit Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

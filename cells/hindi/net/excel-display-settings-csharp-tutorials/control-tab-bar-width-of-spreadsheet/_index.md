@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्प्रेडशीट के टैब बार की चौड़ाई नियंत्रित करें
 
 ## परिचय
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### क्या Aspose.Cells टैब के लिए अन्य अनुकूलन विकल्पों का समर्थन करता है?
 हां, आप .NET के लिए Aspose.Cells का उपयोग करके टैब रंग, दृश्यता और अन्य प्रदर्शन विकल्पों को भी नियंत्रित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

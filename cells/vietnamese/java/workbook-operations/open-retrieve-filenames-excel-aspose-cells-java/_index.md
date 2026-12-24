@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở và lấy tên tệp từ tệp XLSX bằng Aspose.Cells trong Java
 ## Giới thiệu
 Xử lý các tệp Microsoft Excel trong các ứng dụng Java có thể là một thách thức, đặc biệt là khi xử lý các định dạng phức tạp như XLSX. Hướng dẫn này giới thiệu thư viện Aspose.Cells mạnh mẽ dành cho Java, hướng dẫn bạn cách mở tệp Excel 2007 (XLSX) và lấy tên tệp của tệp đó.
@@ -133,11 +126,3 @@ Sẵn sàng để tiến xa hơn? Hãy thử nghiệm các khả năng khác nha
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

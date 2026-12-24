@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Zwischensummenanwendung und Gliederungssteuerung mit Aspose.Cells .NET
 
 ## Einführung
@@ -171,12 +164,3 @@ Experimentieren Sie mit verschiedenen Konsolidierungsfunktionen oder passen Sie 
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Implementieren Sie Aspose.Cells noch heute in Ihren .NET-Projekten und profitieren Sie von den Vorteilen der automatisierten Excel-Datenverwaltung. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

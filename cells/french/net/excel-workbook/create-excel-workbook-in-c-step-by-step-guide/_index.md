@@ -24,10 +24,6 @@ title: Créer un classeur Excel en C# – Guide étape par étape
 url: /fr/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel en C# – Guide étape par étape
 
 Vous avez déjà eu besoin de **create Excel workbook** en C# pour un outil de reporting, mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul—de nombreux développeurs rencontrent le même obstacle lorsqu'ils essaient pour la première fois d'automatiser des feuilles de calcul. La bonne nouvelle, c'est qu'avec quelques lignes de code, vous pouvez créer un classeur, contrôler l'affichage des nombres, écrire une valeur dans une cellule et enregistrer le fichier sur le disque.  
@@ -197,8 +193,3 @@ Vous savez maintenant comment **create Excel workbook** en C#, contrôler la pr�
 Prêt pour l'étape suivante ? Essayez de remplacer la dépendance Aspose.Cells par EPPlus et observez les différences d'API, ou expérimentez le style (polices, couleurs) pour rendre les feuilles générées prêtes pour la production. Le monde de **c# generate excel file** est vaste, et vous venez de faire le premier pas, le plus important.
 
 Bon codage, et que vos feuilles de calcul restent toujours parfaitement précises !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Objevte maximální počet řádků a sloupců v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -172,11 +165,3 @@ Přestože je Aspose.Cells vysoce efektivní, extrémně velké datové sady moh
 ## Zdroje
 - **Dokumentace:** [Dokumentace k Aspose.Cells pro .NET](https://reference.aspose.com/cells/net/)
 - **Stáhnout:** [Získejte nejnovější verzi](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

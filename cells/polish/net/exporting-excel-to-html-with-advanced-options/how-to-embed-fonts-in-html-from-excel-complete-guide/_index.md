@@ -25,10 +25,6 @@ title: Jak osadzić czcionki w HTML z Excela – Kompletny przewodnik
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w HTML z Excela – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki** w pliku HTML generowanym z skoroszytu Excel? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy wyeksportowany HTML wygląda dobrze na ich komputerze, ale traci oryginalną typografię na innym urządzeniu. Dobra wiadomość? Rozwiązanie jest dość proste przy użyciu Aspose.Cells i możesz mieć czcionki wbudowane bezpośrednio w wynikowy HTML.
@@ -196,8 +192,3 @@ W tym przewodniku omówiliśmy **jak osadzić czcionki** w HTML podczas **ekspor
 - **Dynamiczne generowanie HTML w ASP.NET Core** – strumieniuj HTML bezpośrednio do przeglądarki, omijając system plików.
 
 Śmiało eksperymentuj z opcjami, zostaw komentarz, jeśli napotkasz problem, i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

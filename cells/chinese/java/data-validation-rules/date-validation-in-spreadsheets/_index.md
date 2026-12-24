@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 电子表格中的日期验证
-
 
 ## 介绍
 
@@ -115,11 +108,3 @@ workbook.save("updated_excel_file.xlsx");
 ### 在哪里可以找到更多 Aspose.Cells for Java 的资源和示例？
 
 您可以参考 [Aspose.Cells for Java API参考](https://reference.aspose.com/cells/java/) 以获得全面的文档和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hledání a aktualizace vnořených nebo podřízených pivotních tabulek v .NET
 
 ## Zavedení
@@ -94,11 +88,3 @@ Rozhodně! Kromě kontingenčních tabulek můžete mimo jiné manipulovat s gra
 Základní znalost C# nebo .NET je výhodou pro efektivní využití Aspose.Cells.
 ### Jak získám pomoc, když narazím na problémy?
 Můžete zkontrolovat [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) o pomoc od komunity nebo podporu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

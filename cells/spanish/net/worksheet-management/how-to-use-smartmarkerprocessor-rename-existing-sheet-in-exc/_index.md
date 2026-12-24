@@ -48,10 +48,6 @@ title: Cómo usar SmartMarkerProcessor – Renombrar hoja existente en Excel
 url: /es/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar SmartMarkerProcessor – Renombrar una hoja existente en Excel
 
 ¿Alguna vez te has preguntado **cómo usar SmartMarkerProcessor** para renombrar una hoja existente mientras rellenas datos? No eres el único. Muchos desarrolladores se topan con un problema cuando su plantilla ya contiene una hoja de cálculo “Detail” y el motor SmartMarker intenta crear otra con el mismo nombre. ¿La buena noticia? Con unas pocas líneas de código puedes **automatizar el renombrado de hojas de Excel** sin romper tu flujo de trabajo.
@@ -286,14 +282,8 @@ Siéntete libre de experimentar—tal vez crees una hoja “Report_2024_Q1” qu
 
 ¡Feliz codificación, y que tus archivos Excel siempre permanezcan organizados!
 
-
 ## ¿Qué deberías aprender a continuación?
 
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Change Excel Sheet IDs in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

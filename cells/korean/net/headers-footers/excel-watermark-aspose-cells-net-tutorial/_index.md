@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에 워터마크를 추가하는 방법
 
 오늘날의 디지털 세상에서 스프레드시트와 같은 문서를 공유할 때 민감한 데이터를 보호하는 것은 매우 중요합니다. 미묘하지만 강력한 시각적 신호인 워터마크를 추가하면 기밀 유지 또는 소유권을 나타낼 수 있습니다. 이 종합 가이드는 Aspose.Cells for .NET을 사용하여 Excel 시트에 워터마크 텍스트 효과를 추가하고 사용자 지정하는 방법을 안내합니다.
@@ -171,12 +164,3 @@ Aspose.Cells for .NET을 사용하여 Excel 시트에 워터마크를 추가하�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이제 지식을 갖추었으니, 이 기술을 실제로 적용하여 Excel 문서를 효과적으로 보호할 때입니다!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

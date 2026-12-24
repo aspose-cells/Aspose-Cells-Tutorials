@@ -23,10 +23,6 @@ title: मार्कडाउन को लोड कैसे करें �
 url: /hi/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे लोड करें Markdown और इसे Excel में बदलें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है **कैसे लोड करें markdown** और तुरंत उससे एक Excel फ़ाइल प्राप्त करें? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें दस्तावेज़, रिपोर्ट, या यहाँ तक कि साधारण नोट्स जो Markdown में लिखे हों, को एक स्प्रेडशीट में बदलना पड़ता है जिसे बिज़नेस यूज़र्स आसानी से हेर-फ़ेर कर सकें।  
@@ -239,8 +235,3 @@ foreach (Cell cell in wb.Worksheets[0].Cells)
 बिना झिझक प्रयोग करें, अपने निष्कर्ष साझा करें, या कमेंट्स में प्रश्न पूछें। कोडिंग का आनंद लें, और अपने markdown को शक्तिशाली स्प्रेडशीट्स में बदलें!  
 
 ![Diagram showing how a markdown file flows through MarkdownLoadOptions into a Workbook and finally an Excel file – illustrating how to load markdown and convert it to Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 如何在 C# 中儲存 XLSB 並新增自訂文件屬性
 url: /zh-hant/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存 XLSB 並新增自訂文件屬性
 
 有沒有想過 **如何儲存 XLSB** 而不會失去你辛苦加入的中繼資料？你並不是唯一有此疑問的人。在許多報表流程中，二進位的 XLSB 格式是必備的，因為它速度極快且檔案緊湊，但開發者在需要附加額外資訊時（例如專案 ID、審核標記或版本戳記）常常會卡關。
@@ -205,8 +201,3 @@ class Program
 - [如何在 Excel 中使用 Aspose.Cells for .NET 存取自訂文件屬性](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [如何使用 Aspose.Cells for Java 將自訂 Excel 屬性匯出為 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells Java 為 Excel 活頁簿新增自訂內容類型屬性](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

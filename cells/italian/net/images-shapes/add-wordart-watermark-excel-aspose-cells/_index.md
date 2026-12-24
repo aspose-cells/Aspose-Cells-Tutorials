@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere una filigrana WordArt a un foglio di lavoro Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -187,11 +180,3 @@ R: Non ci sono limiti espliciti, ma le prestazioni potrebbero peggiorare con for
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Fai il passo successivo nel tuo percorso di automazione di Excel con Aspose.Cells per .NET ed esplora le sue funzionalità complete. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

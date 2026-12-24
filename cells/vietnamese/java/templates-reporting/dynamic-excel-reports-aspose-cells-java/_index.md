@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ báo cáo Excel động với Aspose.Cells Java
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ Sẵn sàng triển khai những gì bạn đã học? Hãy bắt đầu xây d�
 - **Diễn đàn hỗ trợ:** [Đặt câu hỏi](https://forum.aspose.com/c/cells/9)
 
 Khám phá thế giới báo cáo Excel động với Aspose.Cells for Java và mở khóa tiềm năng mới trong quản lý dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověřování dat pro zabezpečení
-
 
 ## Zavedení
 
@@ -154,11 +147,3 @@ Ano, můžete si vytvořit vlastní pravidla pro ověřování dat pomocí Aspos
 ### Jaké jsou některé pokročilé techniky ověřování dat?
 
 Mezi pokročilé techniky patří kaskádování rozevíracích seznamů a používání vzorců pro ověřování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

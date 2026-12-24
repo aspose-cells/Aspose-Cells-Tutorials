@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका में अंतर्राष्ट्रीय मैक्रो शीट का पता लगाएं
 
 ## परिचय
@@ -84,11 +78,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 Aspose.Cells विभिन्न Excel प्रारूपों का समर्थन करता है, जिनमें शामिल हैं `.xls`, `.xlsx`, `.xlsm`, `.csv`, और अधिक।
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप Aspose फ़ोरम के माध्यम से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

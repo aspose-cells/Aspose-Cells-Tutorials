@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Arbeitsmappen- und Formmanipulation in Java mit Aspose.Cells meistern
 
 ## Einf√ºhrung
@@ -203,11 +196,3 @@ Sind Sie bereit, Ihre Java-basierten Excel-Automatisierungskenntnisse auf die n√
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)
 - [Laden Sie Aspose.Cells herunter](https://releases.aspose.com/cells/java/)
 - [Erwerben Sie eine Lizenz](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

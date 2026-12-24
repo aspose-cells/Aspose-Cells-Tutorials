@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SmartArt grafikák frissítésének automatizálása Excelben az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -175,11 +168,3 @@ A5: Látogatás [Az Aspose dokumentációja](https://reference.aspose.com/cells/
 - **Licenc vásárlása**: Fontolja meg licenc vásárlását a funkciók teljes eléréséhez.
 - **Ingyenes próbaverzió**Teszteld az Aspose.Cells-t egy ingyenes próbaverzióval, amely elérhető a weboldalukon.
 - **Támogatási fórumok**Csatlakozz a beszélgetésekhez és kérj segítséget a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Utwórz skoroszyt Excel w C# – zastosuj format waluty i zaimportuj Data
 url: /pl/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel C# – Zastosowanie formatu walutowego i importowanie DataTable
 
 Kiedykolwiek potrzebowałeś **create Excel workbook C#**, który od razu wygląda jak dopracowany raport? Może pobierasz liczby sprzedaży z bazy danych i chcesz, aby kolumna z ceną wyświetlała się w dolarach bez ręcznego formatowania w Excelu. Brzmi znajomo? Nie jesteś sam — większość programistów napotyka ten problem, gdy po raz pierwszy automatyzuje eksport do Excela.
@@ -278,8 +274,3 @@ Od tego momentu możesz eksplorować:
 Spróbuj tych pomysłów, a szybko zostaniesz osobą, do której zespół zwróci się po raporty w Excelu. Masz własny pomysł, którym chcesz się podzielić? zostaw komentarz poniżej — miłego kodowania!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

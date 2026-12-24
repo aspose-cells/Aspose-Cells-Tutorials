@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Đối tượng Excel OLE & Nội dung nhúng trong Aspose.Cells .NET
 
 Làm việc với các đối tượng OLE (Liên kết và Nhúng đối tượng) và nội dung nhúng là điều cần thiết để tạo các tài liệu Excel phong phú, tương tác. Aspose.Cells for .NET cung cấp các khả năng mạnh mẽ để quản lý các thành phần này theo chương trình với độ chính xác và linh hoạt. Các hướng dẫn này sẽ hướng dẫn bạn cách nhúng nhiều loại tệp khác nhau, trích xuất các đối tượng OLE, quản lý các phần XML tùy chỉnh và xử lý các điều khiển ActiveX trong sổ làm việc Excel của bạn.
@@ -19,7 +12,6 @@ Làm việc với các đối tượng OLE (Liên kết và Nhúng đối tượ
 Công nghệ OLE cho phép bạn kết hợp nhiều loại nội dung khác nhau—chẳng hạn như tệp âm thanh, tài liệu hoặc ứng dụng—trực tiếp vào bảng tính của bạn trong khi vẫn duy trì chức năng ban đầu của chúng. Bằng cách thành thạo các kỹ thuật này, bạn sẽ tạo ra các tài liệu Excel động và tương tác hơn, cải thiện trình bày dữ liệu và hợp lý hóa quy trình làm việc của tài liệu. Cho dù bạn cần nhúng tệp WAV, trích xuất các đối tượng nhúng hay thao tác các phần XML tùy chỉnh, Aspose.Cells for .NET cung cấp các giải pháp toàn diện để tự động hóa các quy trình này mà không cần cài đặt Microsoft Excel.
 
 Thực hiện theo các hướng dẫn từng bước sau đây để tìm hiểu cách làm việc liền mạch với các đối tượng OLE, nội dung nhúng, tệp được liên kết và tệp đính kèm trong các ứng dụng .NET của bạn.
-
 
 ## Hướng dẫn về Đối tượng OLE & Nội dung nhúng
 
@@ -55,13 +47,3 @@ Tìm hiểu cách dễ dàng xóa các điều khiển ActiveX khỏi Excel bằ
 
 ### [Cập nhật ActiveX ComboBox trong Excel bằng Aspose.Cells cho .NET - Hướng dẫn từng bước](./update-active-x-combobox-aspose-cells-dotnet)
 Tìm hiểu cách cập nhật điều khiển ActiveX ComboBox trong Excel bằng Aspose.Cells cho .NET với hướng dẫn toàn diện này. Lý tưởng cho các nhà phát triển cần giải pháp dữ liệu động.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

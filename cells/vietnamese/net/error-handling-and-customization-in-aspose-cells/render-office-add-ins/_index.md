@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết xuất Office Add-in trong Excel thành PDF với Aspose.Cells
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Trong khi bạn có thể sử dụng phiên bản dùng thử, bạn cũng có 
 Kiểm tra xem bạn có thể nhập không gian tên Aspose.Cells mà không có lỗi không. Bạn cũng có thể tham khảo [tài liệu](https://reference.aspose.com/cells/net/) để biết thêm chi tiết.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được sự hỗ trợ từ cộng đồng Aspose và diễn đàn hỗ trợ tại [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

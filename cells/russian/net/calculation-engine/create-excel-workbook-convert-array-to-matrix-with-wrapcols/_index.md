@@ -23,10 +23,6 @@ title: Создать книгу Excel — Преобразовать масс�
 url: /ru/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook – Преобразование массива в матрицу с помощью WRAPCOLS
 
 Когда‑нибудь вам нужно было **create Excel workbook** с нуля и вдруг столкнуться с проблемой при попытке изменить форму данных? Вы не одиноки. Многие разработчики берут простой массив, только чтобы обнаружить, что Excel ожидает правильный двумерный диапазон.  
@@ -191,8 +187,3 @@ class Program
 ---
 
 **Итог:** Теперь у вас есть лаконичный, полностью функциональный способ создать файл Excel, преобразовать плоские данные с помощью `WRAPCOLS`, убедиться, что значения вычислены, и записать результат на диск. Возьмите код, измените массив, и пусть ваша следующая задача экспорта данных будет проще простого. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

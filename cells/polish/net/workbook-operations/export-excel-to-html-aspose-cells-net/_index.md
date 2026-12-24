@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportuj Excela do HTML bez skryptów ramek za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -160,12 +153,3 @@ Gotowy, aby to wypróbować? Wdróż te kroki w swoim projekcie i zobacz różni
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki tym zasobom jesteś przygotowany, aby stawić czoła wszelkim wyzwaniom i w pełni wykorzystać Aspose.Cells dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

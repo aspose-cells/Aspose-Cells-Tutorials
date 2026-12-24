@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java für Webabfragen in Excel beherrschen
 
 ## Einführung
@@ -177,11 +170,3 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung in Ihrem nächsten
 - **Kostenlose Testversion:** [Probieren Sie es aus](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Treten Sie der Community bei](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkalapok egyesítése Excelben az Aspose.Cells for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -169,12 +162,3 @@ Készen állsz arra, hogy továbbfejlesszed automatizálási készségeidet? Pr�
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells for .NET segítségével még ma, és aknázd ki az Excel automatizálásában rejlő összes lehetőséget!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

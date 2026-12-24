@@ -31,10 +31,6 @@ title: Создание книги с мастер‑деталью с помо�
 url: /ru/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание книги мастера‑детали с Aspose.Cells (Java)
 
 Если вам нужно **создать книгу мастера‑детали** на Java, вы попали по адресу. Будь то панель продаж, генератор счетов или любой инструмент отчётности, требующий представления «мастер‑деталь», это руководство проведёт вас через весь процесс — без лишних слов, только рабочий код.
@@ -198,17 +194,10 @@ public class MasterDetailExample {
 
 Концепции **мастер‑
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Создание рабочей книги Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Мастер‑управление файлами Excel с Aspose.Cells для Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET pro podmíněné formátování v Excelu
 
 ## Zavedení
@@ -180,12 +173,3 @@ Gratulujeme! Naučili jste se, jak pomocí Aspose.Cells pro .NET přidat do soub
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte používat Aspose.Cells ještě dnes a zefektivnite procesy zpracování dat v Excelu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

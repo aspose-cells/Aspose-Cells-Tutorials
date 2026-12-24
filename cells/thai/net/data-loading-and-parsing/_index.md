@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การโหลดและการแยกไฟล์
 
 ## การแนะนำ
@@ -75,11 +69,3 @@
 เรียนรู้วิธีสร้างไฟล์ Excel ด้วย C# และอ่านวันที่จากเซลล์โดยใช้ Aspose.Cells สำหรับ .NET อย่างละเอียด
 ### [การแปลงวันที่ตามยุคญี่ปุ่นใน C# – คู่มือฉบับสมบูรณ์](./parse-japanese-era-date-in-c-complete-guide/)
 เรียนรู้วิธีแปลงและจัดการวันที่ตามระบบยุคญี่ปุ่นใน C# ด้วย Aspose.Cells อย่างละเอียดและครบถ้วน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Δημιουργία νέου βιβλίου εργασίας και εξ
 url: /el/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Workbook – Εξαγωγή Excel σε TXT με Ακριβή Μορφοποίηση Αριθμών
 
 Έχετε αναρωτηθεί ποτέ πώς να **create new workbook** αντικείμενα σε C# και να τα αποθηκεύετε αμέσως σε ένα αρχείο απλού κειμένου; Δεν είστε οι μόνοι. Σε πολλές περιπτώσεις pipelines δεδομένων χρειάζεται να **export Excel to TXT** διατηρώντας τους αριθμούς αναγνώσιμους, πράγμα που σημαίνει περιορισμό του αριθμού των ψηφίων που εμφανίζονται μετά το δεκαδικό σημείο.  
@@ -217,8 +213,3 @@ class Program
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

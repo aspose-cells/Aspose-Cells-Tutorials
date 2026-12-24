@@ -31,10 +31,6 @@ title: Voorwaardelijke opmaak maken in Excel met Aspose.Cells – Stapsgewijze h
 url: /nl/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak voorwaardelijke opmaak in Excel met Aspose.Cells – Stapsgewijze gids
 
 Heb je je ooit afgevraagd hoe je **voorwaardelijke opmaak** in een Excel‑bestand kunt **maken** zonder de UI te openen? Je bent niet de enige. Veel ontwikkelaars moeten **excel‑workbooks** on‑the‑fly **maken**, en dit programmatically bespaart uren handmatig werk. In deze tutorial laten we je precies zien hoe je **voorwaardelijke opmaak** **maakt**, cellen stijlt, en zelfs de topwaarden rangschikt – alles met de krachtige Aspose.Cells‑bibliotheek voor .NET.
@@ -249,8 +245,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

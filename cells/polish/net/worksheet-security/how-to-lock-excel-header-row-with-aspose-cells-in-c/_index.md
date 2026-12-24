@@ -49,10 +49,6 @@ title: Jak zablokować wiersz nagłówka w Excelu przy użyciu Aspose.Cells w C#
 url: /pl/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zablokować wiersz nagłówka w Excelu przy użyciu Aspose.Cells w C#
 
 Jeśli potrzebujesz **zablokować wiersz nagłówka w Excelu**, aby użytkownicy nie mogli edytować tytułów kolumn, ten przewodnik pokaże Ci dokładne kroki. Zobaczysz, jak chronić nagłówek tabeli, zweryfikować ochronę oraz **zapisać chroniony skoroszyt** bez dodatkowej konfiguracji.
@@ -205,8 +201,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Aspose Cells Usuń wiersze – Ochrona wiersza nagłówka w Excelu](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [jak usunąć wiersze w Excelu przy użyciu C# – ochrona nagłówka tabeli](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Jak zablokować komórki i chronić arkusze w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

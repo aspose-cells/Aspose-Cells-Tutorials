@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Retrieve Aspose.Cells Version in Java: A Step-by-Step Guide
 
 ## Introduction
@@ -153,12 +146,3 @@ You've now learned how to check the version of the Aspose.Cells library in a Jav
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this guide has been helpful. For more information and assistance, don't hesitate to reach out through the support forums or explore further documentation available on Aspose's website. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

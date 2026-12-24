@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de Aspose.Cells Java: Implementación de SmartMarkers con la clase Person para informes dinámicos de Excel
 
 ## Introducción
@@ -200,12 +193,3 @@ Ahora ya dominas cómo implementar un `Person` Clase con Aspose.Cells que usa Sm
 - [Apoyo](https://forum.aspose.com/c/cells/9)
 
 ¡Da el siguiente paso y comienza a implementar Aspose.Cells en tus proyectos hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

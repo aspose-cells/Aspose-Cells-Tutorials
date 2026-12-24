@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo mover un rango de celdas en Excel usando Aspose.Cells .NET
 
 ## Introducción
@@ -196,11 +189,3 @@ Explore otras funciones de Aspose.Cells, como cálculos de fórmulas, gráficos 
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, ya podrá usar Aspose.Cells para .NET eficazmente en sus proyectos. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

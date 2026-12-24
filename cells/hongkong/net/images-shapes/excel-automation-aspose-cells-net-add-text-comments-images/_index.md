@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 自動化：在 Excel 儲存格中新增文字、註解和圖像
 
 在當今以資料驅動的世界中，在 Microsoft Excel 中自動執行任務可以節省寶貴的時間並提高工作效率。無論您是希望簡化資料處理的開發人員，還是追求效率的辦公室專業人員，掌握 Excel 自動化都至關重要。本教學將引導您使用 Aspose.Cells for .NET 輕鬆地在 Excel 儲存格中新增文字、註解和圖像。
@@ -199,11 +192,3 @@ workbook.Save(outputDir + "outputAddPictureToExcelComment.xlsx", Aspose.Cells.Sa
 - **支援**：加入社群論壇以獲得支持和討論。 [造訪支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過本指南，您可以使用 Aspose.Cells for .NET 來增強您的 Excel 自動化任務。立即開始實施這些功能，您將看到生產力的顯著提升！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

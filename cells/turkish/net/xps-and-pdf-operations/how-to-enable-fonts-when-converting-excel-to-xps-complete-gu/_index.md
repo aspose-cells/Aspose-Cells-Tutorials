@@ -53,10 +53,6 @@ title: Excel'i XPS'ye Dönüştürürken Yazı Tiplerini Nasıl Etkinleştirirsi
 url: /tr/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i XPS'ye Dönüştürürken Yazı Tiplerini Etkinleştirme – Tam Kılavuz
 
 Hiç **yazı tiplerini nasıl etkinleştireceğinizi** merak ettiniz mi, böylece Excel‑to‑XPS dönüşümünüz orijinal çalışma kitabı gibi görünür? Tek başınıza değilsiniz. Birçok geliştirici, ortaya çıkan XPS dosyasının özel yazı tipi varyasyonlarını kaybetmesiyle karşılaşıyor ve belge mat görünüyor.  
@@ -193,14 +189,8 @@ Daha gelişmiş senaryolar hakkında sorularınız mı var—ör. hedef makinede
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgili konuları derinleştirir. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım kod örnekleri içerir.
 
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

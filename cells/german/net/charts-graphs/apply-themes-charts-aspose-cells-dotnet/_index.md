@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wenden Sie mit Aspose.Cells .NET Designs auf Excel-Diagramme an
 
 ## Einführung
@@ -154,11 +147,3 @@ Beginnen Sie noch heute mit der Umsetzung dieser Techniken!
 - **Herunterladen**: Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/net/).
 - **Kaufen**: Sichern Sie sich eine Lizenz zur Weiternutzung durch [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie Aspose.Cells mit einer kostenlosen Testversion oder einer temporären Lizenz unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/cells/net/) Und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

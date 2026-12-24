@@ -44,10 +44,6 @@ title: Werkboek opslaan als XLSX in Java – Complete programmeergids
 url: /nl/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap opslaan als XLSX in Java – Complete Programmeergids
 
 Heb je ooit moeten **werkmap opslaan als XLSX** vanuit een Java‑applicatie, maar wist je niet waar je moest beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst Excel‑rapporten willen automatiseren.  
@@ -249,17 +245,10 @@ Dat is de volledige pijplijn, end‑to‑end, zonder externe Excel‑installatie
 
 Heb je meer ideeën? Laat een reactie achter, of fork de snippet op GitHub en deel je verbeteringen. Veel plezier met coderen, en moge je Excel‑automatisering soepel en foutloos verlopen!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe Excel‑werkmap opslaan in Java met Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Hoe een Excel‑werkmap maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

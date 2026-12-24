@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel Grafiklerinin Yeniden Konumlandırılması
 
 ## giriiş
@@ -174,11 +167,3 @@ Bu eğitimde, Aspose.Cells for Java kullanarak Excel çalışma kitabındaki gra
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/java/).
 - **İndirmek**: En son sürümlere şuradan erişin: [Aspose Sürümleri](https://releases.aspose.com/cells/java/).
 - **Satın Al ve Ücretsiz Deneme**: Denemeye başlayın veya satın alın [Aspose'un web sitesi](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

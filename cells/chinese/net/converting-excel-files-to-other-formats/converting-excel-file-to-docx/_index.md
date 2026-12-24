@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式将 Excel 文件转换为 DOCX
 
 ## 介绍
@@ -125,11 +119,3 @@ Console.WriteLine("ConvertExcelFileToDocx executed successfully.");
 
 ### Excel 文件布局是否影响 DOCX 转换？
 转换过程中，Excel 文件的布局会尽可能保留。但是，复杂的格式可能需要在转换后进行一些手动调整。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

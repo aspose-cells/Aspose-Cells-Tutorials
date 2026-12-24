@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keuzerondje toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -141,11 +135,3 @@ De gekoppelde cel (bijv. A1) toont de index van het geselecteerde keuzerondje. U
 Nee, er is geen vaste limiet aan het aantal keuzerondjes dat je kunt toevoegen. Het is echter wel belangrijk om de interface gebruiksvriendelijk te houden.
 ### Kan ik Aspose.Cells gebruiken met andere programmeertalen?  
 Ja, Aspose.Cells ondersteunt meerdere programmeertalen, waaronder Java. Maar deze tutorial richt zich specifiek op .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

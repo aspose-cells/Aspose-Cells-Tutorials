@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء المجاميع الفرعية في Excel باستخدام Aspose.Cells لـ Java: دليل شامل
 
 يُعد إنشاء المجاميع الفرعية في مصنف Excel أمرًا بالغ الأهمية لتلخيص مجموعات البيانات الكبيرة بكفاءة. باستخدام مكتبة Aspose.Cells القوية لجافا، يمكنك أتمتة هذه العملية برمجيًا. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لإنشاء المجاميع الفرعية في تطبيقات جافا.
@@ -154,11 +147,3 @@ System.out.println("Process completed successfully");
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون الآن جاهزًا تمامًا لدمج وظائف المجموع الفرعي في تطبيقات جافا باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

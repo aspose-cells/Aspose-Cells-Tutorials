@@ -33,10 +33,6 @@ title: إنشاء نطاق مسمى واكتشاف اسم مكرر في إكسل
 url: /ar/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء نطاق مسمى واكتشاف الاسم المكرر في Excel
 
 إذا كنت بحاجة إلى **إنشاء نطاق مسمى** في مصنف Excel وتريد تجنب تصادم الأسماء، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Cells for Java. ستتعلم **إضافة نطاق مسمى**، **إنشاء جدول Excel**، **تعيين اسم الجدول**، و**اكتشاف أخطاء الاسم المكرر** في مثال واحد متكامل.
@@ -218,8 +214,3 @@ Happy coding!
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

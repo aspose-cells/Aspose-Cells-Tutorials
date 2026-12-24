@@ -21,10 +21,6 @@ title: 如何在 C# 中儲存工作簿 – 完整清除篩選與匯出 Excel 指
 url: /zh-hant/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存工作簿 – 完整指南：清除篩選與匯出 Excel
 
 你有沒有想過在清除那些惱人的篩選箭頭之後 **how to save workbook**？你並不孤單。許多開發者在需要以程式方式移除篩選、在 C# 中讀取 Excel 檔案，然後在不遺失資料的情況下保存變更時，常會卡關。好消息是？只要掌握正確步驟，其實相當簡單。
@@ -221,8 +217,3 @@ namespace ExcelFilterDemo
 有任何問題或棘手的 Excel 情境嗎？在下方留言，我們一起排除。祝程式開發愉快！  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Java と Aspose.Cells を使用して Excel から txt をエクスポー
 url: /ja/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelからJavaとAspose.Cellsを使用してtxtをエクスポートする方法
 
 Excelブックから **txtをエクスポートする方法** が必要な場合、このガイドは完全なソリューションを提供します。 有意数字の設定方法、保持方法、そして最終的に数行のJavaコードでブックをtxtとして保存する方法が分かります。
@@ -239,8 +235,3 @@ txtOptions.setEnableMemoryOptimization(true);
 - [Excelをtxtとして保存 – 有意数字で数値をエクスポートする完全なC#ガイド](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Javaで有意数字を制限してExcelをTXTにエクスポートする方法](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [カスタムセル区切り文字の設定 – ExcelテーブルをTXTにエクスポート](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

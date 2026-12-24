@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren Sie benutzerdefinierte Papiergrößen im Arbeitsblatt zum Rendern
 
 ## Einführung
@@ -95,11 +89,3 @@ Sie können Ihre Arbeitsmappe in verschiedenen Formaten speichern, darunter unte
 Aspose.Cells bietet eine kostenlose Testversion an. Für die weitere Nutzung nach Ablauf der Testphase ist jedoch der Erwerb einer Lizenz erforderlich. Weitere Informationen finden Sie hier. [Hier](https://purchase.aspose.com/buy).
 ### Wo erhalte ich Unterstützung, wenn Probleme auftreten?
 Sie können Unterstützung erhalten und sich mit der Community austauschen auf der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

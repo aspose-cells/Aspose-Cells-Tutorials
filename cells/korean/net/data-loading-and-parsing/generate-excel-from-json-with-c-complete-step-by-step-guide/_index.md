@@ -29,10 +29,6 @@ title: C#로 JSON에서 Excel 생성 – 완전 단계별 가이드
 url: /ko/net/data-loading-and-parsing/generate-excel-from-json-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 로 JSON에서 Excel 생성 – 단계별 완벽 가이드
 
 Excel을 직접 열지 않고 **JSON에서 Excel을 생성**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 API 응답, 설정 파일, 혹은 간단한 데이터 덤프를 빠르고 안정적으로, 사용자 개입 없이 바로 사용할 수 있는 스프레드시트로 변환해야 합니다.  
@@ -252,8 +248,3 @@ processor.ApplyJson(flatJson);
 - [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [ASP.NET에서 Aspose.Cells를 이용해 Excel 워크북을 PDF로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells Java를 사용해 JSON 데이터를 Excel로 가져오기: 종합 가이드](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

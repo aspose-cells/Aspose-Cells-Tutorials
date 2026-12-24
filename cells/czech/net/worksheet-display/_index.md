@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazení pracovního listu
 
 ## Zavedení
@@ -80,11 +74,3 @@ Naučte se v tomto komplexním návodu krok za krokem, jak odstranit panely z li
 Naučte se, jak rozdělit panely listu pomocí Aspose.Cells pro .NET v podrobném návodu. Ideální pro vylepšenou analýzu dat a přizpůsobení zobrazení.
 ### [Použít faktor přiblížení na pracovní list](./apply-zoom-factor/)
 Naučte se upravovat faktor přiblížení excelových listů pomocí Aspose.Cells pro .NET. Podrobný návod pro lepší čitelnost a prezentaci dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

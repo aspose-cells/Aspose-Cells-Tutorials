@@ -28,10 +28,6 @@ title: 如何在 C# 中寫入 Excel 日期 – 完整程式設計指南
 url: /zh-hant/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中寫入 Excel 日期 – 完整程式指南
 
 有沒有想過 **如何在 Excel 中寫入日期** 欄位而不必與字串格式糾纏？你並不孤單。許多開發者在日本皇帝曆或其他特定語系的日期悄悄出現在試算表時卡住了。好消息是，只要幾行程式碼，你就能正確 **設定儲存格日期值**，而且整個活頁簿可以在 .NET 專案內完成建立、載入與儲存。
@@ -267,8 +263,3 @@ namespace ExcelDateDemo
 - [如何載入 Excel 活頁簿並設定列印尺寸（使用 Aspose.Cells for .NET）](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [如何建立並儲存 Excel 活頁簿為 ODS（使用 Aspose.Cells for .NET）](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [精通 Aspose.Cells .NET 活頁簿操作：有效載入 Excel 檔案與追蹤儲存格前置關係](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

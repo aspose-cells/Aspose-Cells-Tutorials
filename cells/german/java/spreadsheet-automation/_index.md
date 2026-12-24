@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellenkalkulationsautomatisierung
-
 
 Entdecken Sie die Leistungsfähigkeit von Aspose.Cells für Java in unseren Tutorials zur Tabellenkalkulationsautomatisierung. Lernen Sie, Datenaufgaben zu optimieren, Tabellenkalkulationen zu bearbeiten und mühelos Berichte zu erstellen.
 
@@ -77,11 +70,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für Java ein Array in Excel erweitern, i
 Erfahren Sie, wie Sie mit Aspose.Cells benutzerdefinierte Eigenschaften zu einer Arbeitsmappe hinzufügen und sie im XLSB-Format speichern.
 ### [Wie man Arbeitsblätter aus einer Liste in Java mit Smart Markers erstellt](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Erfahren Sie, wie Sie mithilfe von Smart Markers in Aspose.Cells für Java Arbeitsblätter aus einer Datenliste automatisch generieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

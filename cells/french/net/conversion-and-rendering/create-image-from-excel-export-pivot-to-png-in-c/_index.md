@@ -26,10 +26,6 @@ title: Créer une image à partir d’Excel – Exporter le tableau croisé dyna
 url: /fr/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une image à partir d’Excel – Exporter un tableau croisé dynamique en PNG avec C#
 
 Vous avez déjà eu besoin de **créer une image à partir d’Excel** sans savoir quelle API utiliser ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce blocage lorsqu'ils essaient de transformer un tableau croisé dynamique dynamique en PNG partageable.  
@@ -251,8 +247,3 @@ Vous disposez maintenant d’une recette solide, de bout en bout, pour **créer 
 Prochaines étapes ? Essayez de chaîner cet exportateur avec un service de messagerie pour envoyer automatiquement le PNG, ou expérimentez `ImageOrPrintOptions` pour générer des PDF à la place des PNG. Le même schéma fonctionne pour les tâches **convert excel to image** dans de nombreux formats.
 
 Des questions supplémentaires ? Laissez un commentaire, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

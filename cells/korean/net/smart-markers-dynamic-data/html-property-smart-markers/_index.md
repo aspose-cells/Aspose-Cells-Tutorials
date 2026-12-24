@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 스마트 마커의 HTML 속성 사용
 
 ## 소개
@@ -91,11 +85,3 @@ Aspose.Cells는 Excel 파일을 관리하기 위한 .NET 라이브러리로, 사
 주로 XLS, XLSX, CSV와 같은 Excel 형식에서 작동합니다.
 ### Aspose.Cells에 대한 고객 지원이 있나요?
 네, 다음에서 지원을 받을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

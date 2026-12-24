@@ -33,10 +33,6 @@ title: Hoe Excel opslaan als PowerPoint met C# en Aspose.Cells
 url: /nl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel op te slaan als PowerPoint met C# en Aspose.Cells
 
 Als je **Excel als PowerPoint wilt opslaan** in een .NET‑project, laat deze gids je een complete, kant‑klaar oplossing zien. Je ziet hoe je een XLSX‑werkmap laadt, elke tekstvak op het blad bewerkbaar maakt, en het resultaat exporteert naar een PPTX‑bestand — allemaal met slechts een paar regels C#.
@@ -205,8 +201,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een volledige gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hoe een draaitabel te kopiëren in C# – Excel naar PPTX converteren, bereik kopiëren & tekstvak maken](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Hoe Excel‑bestanden op te slaan in meerdere formaten met Aspose.Cells .NET (2023 gids)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

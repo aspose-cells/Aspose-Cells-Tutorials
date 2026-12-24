@@ -56,10 +56,6 @@ title: Vložení fontů do PDF – Kompletní C# průvodce exportem Excelu do PD
 url: /cs/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení fontů do PDF – Kompletní C# průvodce exportem Excelu do PDF
 
 Už jste se někdy zamýšleli, jak **vložit fonty do PDF**, když převádíte list Excelu do PDF pomocí C#? Nejste sami. Mnoho vývojářů narazí na problém, když vygenerované PDF přejde na výchozí fonty, čímž se rozbije rozvržení, do kterého vložili tolik úsilí.  
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit Excel sešit jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Uložit Excel sešit PDF s vlastními fonty Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Uložit Excel sešit PDF s vlastními fonty Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

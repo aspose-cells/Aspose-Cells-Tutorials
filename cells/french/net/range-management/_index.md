@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion des plages avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -163,11 +156,3 @@ Gérer ce que les utilisateurs peuvent voir :
 - **Autoriser les plages de modification**: Définir des zones modifiables spécifiques dans les feuilles de calcul protégées
 
 En maîtrisant ces techniques avancées de gestion de plage, vous pouvez créer des solutions d’automatisation Excel plus efficaces qui fonctionnent avec des groupes logiques de données plutôt qu’avec des cellules individuelles, réduisant ainsi la complexité du code et améliorant les performances.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

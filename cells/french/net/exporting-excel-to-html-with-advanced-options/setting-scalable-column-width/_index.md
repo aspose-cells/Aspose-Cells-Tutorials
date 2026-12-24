@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition de la largeur de colonne évolutive par programmation dans Excel
 
 ## Introduction
@@ -103,11 +97,3 @@ Vous pouvez acheter une licence directement auprès d'Aspose sur leur [page d'ac
 Outre HTML, vous pouvez convertir des fichiers Excel en formats tels que XLSX, CSV, PDF et bien plus encore !
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide en visitant l'Aspose [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

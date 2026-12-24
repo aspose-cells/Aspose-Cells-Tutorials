@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsunk be egyéni papírméretet az Aspose.Cells .NET-ben PDF rendereléshez
 ## Bevezetés
 Nehezen megy az alapértelmezett papírméretek használata munkalapok PDF-be renderelésekor .NET könyvtárak használatával? Az Aspose.Cells for .NET segítségével testreszabhatja a papírméreteket az adott üzleti vagy nyomtatási igényeknek megfelelően. Ez az oktatóanyag végigvezeti Önt egy egyéni papírméret beállításán a munkalapok rendereléséhez.
@@ -144,11 +137,3 @@ Készen állsz kipróbálni? Kezdd el az egyéni papírméret-beállítások be�
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 Vegye át az irányítást dokumentumai renderelése felett az Aspose.Cells segítségével, és kezdje el optimalizálni munkafolyamatát még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

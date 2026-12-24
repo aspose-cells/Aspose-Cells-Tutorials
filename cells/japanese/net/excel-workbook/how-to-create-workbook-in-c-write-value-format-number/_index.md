@@ -20,10 +20,6 @@ title: C#でワークブックを作成する方法 – 値の書き込みと数
 url: /ja/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でワークブックを作成する方法 – 値の書き込みと数値の書式設定
 
 C# でワークブックを作成することは、Excel ファイルをリアルタイムで生成する必要があるときの一般的な作業です。このガイドでは、セルに値を書き込む方法とセルの数値書式を設定する方法を順を追って説明し、最終的なシートをきれいに見せる方法をご紹介します。
@@ -222,8 +218,3 @@ A: Yes. Use `Cells["A:A"]` to get the whole column and then `SetStyle`.
 次は、日付やパーセンテージ、条件付き書式などの **format cell number** を探求してみてください。すべては本ガイドで扱った原則に基づいています。Aspose.Cells のドキュメントでさらに高度なスタイリングオプションを確認したり、複数のワークシートを単一のワークブックに結合してリッチなレポートを作成したりしてみましょう。
 
 Happy coding, and remember: a well‑formatted spreadsheet is just
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

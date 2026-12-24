@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの表示設定
 
 ## 導入
@@ -69,11 +63,3 @@ Aspose.Cells for .NET に関するこれらの洞察に満ちたチュートリ�
 | [ワークシートの改ページプレビュー](./page-break-preview-of-worksheet/) 簡単なステップバイステップのチュートリアルを通じて、Aspose.Cells for .NET を使用して Excel ワークシートで改ページ プレビューを有効にする方法を学習します。 |  
 | [ワークシートのペインを削除する](./remove-panes-of-worksheet/) ステップバイステップ ガイドを使用して、Aspose.Cells for .NET を使用して Excel ワークシートからペインを簡単に削除する方法を学びます。 |  
 | [ワークシートの分割ペイン](./split-panes-of-worksheet/) Aspose.Cells for .NETでワークシートペインを分割する方法をステップバイステップガイドで学びましょう。この簡単なチュートリアルでExcelファイルのナビゲーションを改善しましょう。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

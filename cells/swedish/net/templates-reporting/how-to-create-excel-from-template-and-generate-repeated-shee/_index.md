@@ -34,10 +34,6 @@ title: Hur man skapar Excel från mall och genererar upprepade blad
 url: /sv/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Excel från mall och genererar upprepade blad
 
 Om du behöver **create Excel from template** och automatiskt duplicera ett kalkylblad för varje rad i ett `DataSet`, visar den här handledningen exakt hur. Med Aspose.Cells smarta markörer kan du **export dataset to sheets**, upprepa kalkylbladet och sluta med en arbetsbok som innehåller **multiple worksheets** utan att skriva någon loopkod själv.
@@ -228,8 +224,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Skapa och spara Excel‑arbetsböcker – En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Skapa och anpassa Excel‑arbetsböcker med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

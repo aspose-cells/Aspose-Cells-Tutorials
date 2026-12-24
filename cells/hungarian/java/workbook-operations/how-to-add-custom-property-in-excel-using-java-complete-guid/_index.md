@@ -66,10 +66,6 @@ title: Egyéni tulajdonság hozzáadása az Excelhez Java használatával – Te
 url: /hu/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá egyéni tulajdonságot az Excelhez Java használatával – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan adjunk hozzá egyéni tulajdonságot** egy Excel munkafüzethez Java-ból? Lehet, hogy egy jelentéskészítő motoron dolgozol, és minden fájlt egy projektazonosítóval, verziószámmal vagy bármilyen metaadatokkal szeretnél ellátni, amelyeket a későbbi folyamatod be tud olvasni. A jó hír? Elég egyszerű, ha már a megfelelő könyvtárad van a kezedben.
@@ -248,8 +244,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan exportáljunk egyéni Excel tulajdonságokat PDF-be az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Egyéni tartalomtípus tulajdonságok hozzáadása Excel munkafüzetekhez az Aspose.Cells Java használatával](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Hatékony Excel‑PDF konvertálás egyéni dátumformátumokkal az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

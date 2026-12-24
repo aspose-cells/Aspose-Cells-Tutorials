@@ -32,10 +32,6 @@ title: Docker hämta senaste avbilden och kör container med portmappning
 url: /sv/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image och kör container med portmappning
 
 Har du någonsin undrat hur man **docker pull latest image** och omedelbart får en tjänst som lyssnar på din maskin? Du är inte ensam—många utvecklare stöter på det problemet när de först startar en container. Den goda nyheten? Det är en barnlek när du känner till de exakta kommandona.
@@ -191,8 +187,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man lägger till en bild i ett diagram med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Excel till bildkonvertering i Java: En steg‑för‑steg‑guide med Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Exportera Excel‑arbetsbok som bild med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak uložit sešit jako CSV s přesným formátováním pomocí Aspose.Ce
 url: /cs/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit jako CSV s přesným formátováním pomocí Aspose.Cells
 
 Pokud potřebujete **uložit sešit jako CSV** a zachovat pouze konkrétní počet významných číslic, tento návod vám ukáže přesně jak na to. Naučíte se nakonfigurovat **možnosti exportu CSV**, nastavit počet **významných číslic** a vygenerovat čistý číselný CSV soubor během několika řádků C#.
@@ -219,8 +215,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

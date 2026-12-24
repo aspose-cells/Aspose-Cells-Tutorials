@@ -55,10 +55,6 @@ title: Vytvoření Excel sešitu v Pythonu – Kompletní průvodce stylováním
 url: /cs/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel Workbook Python – Kompletní průvodce stylováním a podmíněným formátováním
 
 Už jste se někdy zamysleli, jak **create Excel workbook Python** od nuly bez otevírání Excelu? Nejste v tom sami. Mnoho vývojářů potřebuje generovat zprávy, dashboardy nebo i jednoduché datové záznamy za běhu a provádění toho programově šetří hodiny ruční práce.
@@ -343,7 +339,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy ve vašich vlastních projektech.
@@ -351,8 +346,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Automatizace Excelu s Aspose.Cells .NET: Vytvoření sešitu a nastavení externích odkazů](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Mistrovství ve formátování buněk Excelu a správě sešitu s Aspose.Cells pro .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Automatizace Excelu: Vytvoření sešitu a přidání ListBoxu pomocí Aspose.Cells pro .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

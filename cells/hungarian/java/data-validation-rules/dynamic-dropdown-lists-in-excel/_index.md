@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus legördülő listák Excelben
-
 
 ## Bevezetés a dinamikus legördülő listákba az Excelben
 
@@ -113,11 +106,3 @@ Igen, védheti a munkalapot, miközben továbbra is engedélyezheti a felhaszná
 ### Vannak-e korlátozások a legördülő listában szereplő elemek számára vonatkozóan?
 
 legördülő listában szereplő elemek számát az Excel maximális munkalapmérete korlátozza. Azonban jó gyakorlat, ha a lista tömör és a kontextushoz kapcsolódó a felhasználói élmény javítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

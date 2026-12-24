@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa Excel-teman programmatiskt
 
 ## Introduktion
@@ -96,11 +90,3 @@ Nej! Du kan skapa så många anpassade teman som behövs. Se bara till att namng
 Du kan spara den i olika format som XLSX, XLS, CSV och mer!
 ### Var kan jag hitta dokumentation om Aspose.Cells?  
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

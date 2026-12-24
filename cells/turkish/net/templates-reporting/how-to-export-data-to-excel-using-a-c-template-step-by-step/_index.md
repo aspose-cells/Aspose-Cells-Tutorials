@@ -57,10 +57,6 @@ title: C# şablonu kullanarak verileri Excel'e nasıl dışa aktarılır – ad�
 url: /tr/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# şablonu kullanarak Excel'e veri dışa aktarma – adım adım kılavuz
 
 Bir .NET uygulamasından **Excel'e veri dışa aktarmanız** gerekiyorsa, bu kılavuz uçtan uca çalışan tam bir çözüm gösterir. Smart Marker etiketlerini zaten içeren bir Excel şablonu yükleyerek **Excel oluşturmayı otomatikleştirebilir** ve hücre hücre kod yazmadan şık bir **employee report Excel** oluşturabilirsiniz.
@@ -282,8 +278,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Veriyi Excel'e Dışa Aktarma: Dizi Kullanarak Şablonu Doldurma C#'ta](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Veriyi Excel'e Dışa Aktarma – Smart ile Excel Şablonunu Doldurma Tam Kılavuzu](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [Şablonu Yükleme ve SmartMarker ile Excel Raporu Oluşturma](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

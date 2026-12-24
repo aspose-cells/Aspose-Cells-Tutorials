@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تتبع تقدم تحويل المستندات لـ TIFF برمجيًا في .NET
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.Cells هي مكتبة .NET تسمح لك بمعالجة ملفات Excel 
 يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة من المجتمع وفريق Aspose.
 ### كيف أبدأ مع Aspose.Cells؟  
 يمكنك تنزيل المكتبة والاطلاع عليها [التوثيق](https://reference.aspose.com/cells/net/) للحصول على دروس تعليمية وأمثلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

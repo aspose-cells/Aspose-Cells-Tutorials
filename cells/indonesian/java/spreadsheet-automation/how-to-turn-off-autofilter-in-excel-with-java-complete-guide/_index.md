@@ -47,10 +47,6 @@ title: Cara Menonaktifkan AutoFilter di Excel dengan Java – Panduan Lengkap
 url: /id/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mematikan AutoFilter di Excel dengan Java – Panduan Lengkap
 
 Pernah bertanya-tanya **how to turn off AutoFilter in Excel** saat Anda mengotomatisasi spreadsheet dari Java? Mungkin Anda telah mengimpor sebuah workbook, hanya untuk melihat tombol filter drop‑down yang mengganggu tetap muncul di setiap tabel, dan Anda lebih suka menjaga lembar terlihat bersih bagi pengguna akhir. Dalam tutorial ini kami akan membahas hal tersebut—menghapus tombol filter dari tabel Excel sekaligus menunjukkan cara terbaik untuk **load Excel workbook using Java**. Tanpa basa‑basi, hanya solusi praktis yang dapat dijalankan.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik yang terkait erat dan membangun pada teknik yang
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

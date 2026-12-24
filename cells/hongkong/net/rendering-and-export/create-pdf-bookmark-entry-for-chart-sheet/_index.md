@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中為圖表工作表建立 PDF 書籤
 
 ## 介紹
@@ -126,11 +120,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，專為處理 Excel 檔案
 絕對地！您可以按照程式碼中的類似結構為任意數量的工作表建立書籤。
 ### 我可以在哪裡找到更多幫助？
 您可以查看 [Aspose 社群支援論壇](https://forum.aspose.com/c/cells/9) 如有任何問題或疑問。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

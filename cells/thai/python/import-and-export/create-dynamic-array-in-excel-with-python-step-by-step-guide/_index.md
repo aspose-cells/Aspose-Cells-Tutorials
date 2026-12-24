@@ -31,10 +31,6 @@ title: สร้างอาร์เรย์ไดนามิกใน Excel 
 url: /th/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Dynamic Array ใน Excel ด้วย Python – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **สร้าง dynamic array** สูตรใน Excel อย่างไรโดยไม่ต้องออกจากสคริปต์ Python ของคุณ? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะทำอัตโนมัติรายงานประจำเดือนหรือสร้าง data‑engine ขนาดเล็ก การที่สามารถใส่สูตร `SEQUENCE` ลงในเวิร์กบุ๊ก, คำนวณใหม่, และดึงช่วง spill กลับมาใน Python ได้ถือเป็นการเปลี่ยนเกมอย่างแท้จริง
@@ -213,8 +209,3 @@ Matrix values:
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití parametru vzorce v poli Smart Marker Aspose.Cells
 
 ## Zavedení
@@ -114,12 +108,3 @@ Ano, Aspose.Cells můžete používat zdarma s přístupem k zkušební verzi. [
 Můžete vytvářet, manipulovat a ukládat různé formáty souborů aplikace Excel, včetně XLSX, XLS, CSV a dalších.
 ### Kde mohu získat podporu pro Aspose.Cells?  
 Pro podporu navštivte [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

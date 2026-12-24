@@ -58,10 +58,6 @@ title: Word-dokumentum mentése PDF-ként – Teljes C# útmutató
 url: /hu/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word dokumentum mentése PDF‑ként – Teljes C# útmutató
 
 Valaha is elgondolkodtál, hogyan **mentheted a Word dokumentumot PDF‑ként** anélkül, hogy megnyitnád a Microsoft Word‑öt? Nem vagy egyedül. Sok automatizálási folyamatban megbízható, fej‑ nélküli módra van szükség, hogy egy `.docx` fájlt PDF‑vé alakítsunk, és C#‑ban ez meglepően egyszerű, ha a megfelelő könyvtárat használod.
@@ -323,8 +319,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan menthetünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

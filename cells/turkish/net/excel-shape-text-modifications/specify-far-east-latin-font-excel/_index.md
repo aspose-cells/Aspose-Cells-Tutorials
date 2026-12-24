@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Uzak Doğu ve Latin Fontunu Belirleyin
 
 ## giriiş
@@ -107,11 +101,3 @@ Evet, Aspose ücretsiz deneme sunuyor. [buradan indirin](https://releases.aspose
 Destek isteyebilir ve değerli kaynaklar bulabilirsiniz. [Aspose forumları](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells'i nereden satın alabilirim?
 Aspose.Cells'i doğrudan şu adresten satın alabilirsiniz: [Aspose web sitesi](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

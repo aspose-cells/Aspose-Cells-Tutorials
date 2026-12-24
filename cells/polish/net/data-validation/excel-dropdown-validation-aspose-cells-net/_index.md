@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie walidacji rozwijanej listy w programie Excel za pomocą Aspose.Cells .NET
 
 W świecie podejmowania decyzji na podstawie danych zapewnienie integralności danych jest kluczowe. Jednym z powszechnych wyzwań, z jakimi mierzą się deweloperzy, jest zarządzanie i sprawdzanie poprawności danych wprowadzanych przez użytkownika w arkuszach kalkulacyjnych programu Excel. Ten samouczek przeprowadzi Cię przez proces korzystania z Aspose.Cells dla .NET w celu wydajnego sprawdzania poprawności w rozwijanych menu programu Excel, zwiększając niezawodność Twoich aplikacji.
@@ -182,11 +175,3 @@ Gotowy do wdrożenia tych rozwiązań? Zacznij od pobrania niezbędnych plików 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla .NET, możesz zapewnić solidną walidację list rozwijanych programu Excel, zachowując wysoką jakość danych i wydajność aplikacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

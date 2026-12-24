@@ -25,10 +25,6 @@ title: Utwórz skoroszyt Excel w C# – Przewodnik krok po kroku, jak zapisywać
 url: /pl/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel C# – Zapisz daty i zapisz jako XLSX
 
 Czy kiedykolwiek musiałeś **utworzyć skoroszyt Excel C#** od podstaw i nie wiedziałeś, jak wstawić prawidłową wartość daty do komórki? Nie jesteś sam. W wielu aplikacjach biznesowych pierwszą rzeczą jest wygenerowanie arkusza kalkulacyjnego, a w momencie, gdy próbujesz wstawić datę w japońskim erze, API rzuca kłopotliwy błąd.  
@@ -236,8 +232,3 @@ Przeszliśmy przez kompletny scenariusz **utworzenia skoroszytu Excel C#**: inic
 Gotowy na kolejny krok? Spróbuj wyeksportować całą tabelę danych, dodać formuły lub generować wykresy – wszystko przy użyciu tego samego API Aspose.Cells. Jeśli napotkasz problemy, społeczność wokół Aspose jest aktywna, a oficjalna dokumentacja oferuje głębsze omówienia stylów, tabel przestawnych i nie tylko.
 
 Miłego kodowania i niech Twoje arkusze zawsze otwierają się bez komunikatu „Znaleźliśmy problem”! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

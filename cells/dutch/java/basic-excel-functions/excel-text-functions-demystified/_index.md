@@ -72,12 +72,6 @@ url: /nl/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe cellen samenvoegen met Excel-tekstfuncties in Java
 
 In deze tutorial ontdek je **hoe cellen samen te voegen** en werk je met andere essentiële Excel-tekstfuncties door gebruik te maken van de Aspose.Cells for Java API. Of je nu namen wilt samenvoegen, dynamische URL's wilt bouwen, of geïmporteerde gegevens wilt opschonen, het beheersen van deze functies maakt je spreadsheets veel krachtiger en je Java-code schoner.
@@ -276,12 +270,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Hoe tekst naar getallen converteren in Excel met Aspose.Cells voor Java](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Beheers werkmapcelmanipulatie met Aspose.Cells in Java: Een complete gids voor Excel‑automatisering](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Beheers Excel‑add‑in‑functies met Aspose.Cells voor Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

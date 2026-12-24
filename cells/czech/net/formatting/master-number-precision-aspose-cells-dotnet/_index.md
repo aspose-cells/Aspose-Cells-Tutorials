@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí přesnosti čísel: Nastavení platných číslic pomocí Aspose.Cells .NET
 
 Už vás nebaví potýkat se s nekonzistentní přesností čísel při práci s excelovými soubory? Ať už se jedná o chyby zaokrouhlování nebo nadměrný počet číslic v tabulkách, udržování přesných číselných dat je v mnoha aplikacích klíčové. Tento tutoriál vás provede používáním Aspose.Cells pro .NET k nastavení počtu platných číslic v excelových souborech a zajistí tak přesnou a čistou reprezentaci dat.
@@ -169,11 +162,3 @@ Zkuste tato řešení implementovat ve svých projektech ještě dnes a zachovat
 - **Podpora**https://forum.aspose.com/c/cells/9
 
 Implementací těchto kroků získáte důkladné znalosti o práci s platnými číslicemi v souborech Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

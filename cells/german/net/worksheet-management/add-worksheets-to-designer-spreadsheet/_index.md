@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Aspose.Cells Arbeitsblätter zur Designer-Tabelle hinzu
 
 ## Einführung
@@ -103,12 +97,3 @@ Ja, Sie können die Position angeben, indem Sie das `Insert` Methode statt `Add(
 Absolut! Stellen Sie einfach die `Name` Eigentum der `Worksheet` Einwände gegen den neuen Namen.
 ### 5. Ist für Aspose.Cells die Installation von Microsoft Excel erforderlich?
 Nein, Aspose.Cells ist eine eigenständige Bibliothek, daher muss Excel nicht auf Ihrem Computer installiert sein.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

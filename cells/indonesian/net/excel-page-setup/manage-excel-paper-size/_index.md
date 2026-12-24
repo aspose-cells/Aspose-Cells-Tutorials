@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Ukuran Kertas Excel
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Anda dapat membungkus kode Anda dalam blok try-catch untuk menangani pengecualia
 
 ### Di mana saya dapat menemukan sumber daya dan dukungan tambahan untuk Aspose.Cells?
 Anda dapat menemukan informasi lebih lanjut di [dokumentáció](https://reference.aspose.com/cells/net/) vagy látogassa meg a [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

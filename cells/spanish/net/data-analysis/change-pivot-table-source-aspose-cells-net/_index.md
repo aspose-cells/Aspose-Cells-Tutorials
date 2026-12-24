@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo cambiar los datos de origen de una tabla dinámica con Aspose.Cells para .NET
 
 En el mundo actual, dominado por los datos, administrar y actualizar archivos de Excel mediante programación puede ahorrarle incontables horas que, de otro modo, se dedicarían a actualizaciones manuales. Este tutorial le guía para cambiar los datos de origen en una tabla dinámica mediante la biblioteca Aspose.Cells para .NET, una potente herramienta para automatizar tareas de Excel.
@@ -191,12 +184,3 @@ A: Valide sus nuevos datos antes de aplicarlos, asegurándose de que ningún cam
 - **Prueba gratuita**: [Comience con una prueba gratuita](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

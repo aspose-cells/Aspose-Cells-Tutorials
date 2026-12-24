@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация пользовательских вычислений в Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -170,11 +163,3 @@ public class ImplementDirectCalculationOfCustomFunction
 - **Скачать:** Получите свой экземпляр здесь [эта ссылка](https://releases.aspose.com/cells/net/).
 - **Покупка:** Для получения полной информации о лицензиях посетите сайт [Страница покупок Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия:** Доступ к пробным и временным вариантам лицензирования на [страница загрузок](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

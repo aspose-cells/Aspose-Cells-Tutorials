@@ -26,10 +26,6 @@ title: Crea intervallo di riferimento pivot – Esporta immagine della tabella p
 url: /it/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Intervallo di Riferimento Pivot – Esporta Immagine della Tabella Pivot come PNG
 
 Hai bisogno di **creare un intervallo di riferimento pivot** in una cartella di lavoro Excel usando C#? Puoi anche **esportare l'immagine della tabella pivot** e **salvare l'intervallo Excel come png** con poche righe di codice. Nella mia esperienza, trasformare un pivot attivo in un'immagine statica è un modo pratico per incorporare analisi in report, email o dashboard senza dover includere l'intera cartella di lavoro.
@@ -232,8 +228,3 @@ Hai appena imparato come **creare un intervallo di riferimento pivot**, **esport
 Da qui puoi esplorare l'esportazione batch, formati immagine diversi (SVG, JPEG) o persino incorporare il PNG in PDF o documenti Word. Il cielo è il limite una volta che hai catturato il pivot come grafica statica.
 
 Hai domande o uno scenario complesso? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

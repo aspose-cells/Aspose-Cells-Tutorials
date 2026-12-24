@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل لإنشاء وتنسيق المصنفات باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -188,11 +181,3 @@ String rawValue = cell.getStringValue(CellValueFormatStrategy.NONE);
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) 
 
 ابدأ رحلتك مع Aspose.Cells لـ Java واكتشف الإمكانات الكاملة لأتمتة Excel في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε ε
 url: /el/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Γραμματοσειρές σε Εξαγωγές Excel με C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί **πώς να ενσωματώσετε γραμματοσειρές** σε μια εξαγωγή Excel ώστε το αποτέλεσμα να φαίνεται ακριβώς το ίδιο σε κάθε μηχάνημα; Δεν είστε ο μόνος. Όταν στέλνετε ένα φύλλο εργασίας σε έναν πελάτη που δεν έχει εγκατεστημένες τις ίδιες γραμματοσειρές, το έγγραφο μπορεί να εμφανιστεί χαραγμένο, ειδικά αν περιέχει ειδικούς χαρακτήρες Unicode. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια πρακτική λύση που όχι μόνο δείχνει **πώς να ενσωματώσετε γραμματοσειρές**, αλλά καλύπτει επίσης **export excel to svg**, **how to write unicode**, και **how to export xps** χρησιμοποιώντας το Aspose.Cells.
@@ -174,8 +170,3 @@ namespace FontEmbeddingDemo
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να ενσωματώσετε μια προσαρμοσμένη TrueType γραμματοσειρά που δεν είναι εγκατεστημένη στον server, ή πειραματιστείτε με εξαγωγή σε PDF διατηρώντας τις ενσωματωμένες γραμματοσειρές. Και οι δύο διαδρομές βασίζονται στις ίδιες αρχές που εξερευνήσαμε εδώ.
 
 Καλή προγραμματιστική δουλειά, και ας είναι τα εξαγόμενα έγγραφά σας πάντα pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

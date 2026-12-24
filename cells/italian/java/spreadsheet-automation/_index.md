@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automazione dei fogli di calcolo
-
 
 Scopri la potenza di Aspose.Cells per Java nei nostri tutorial sull'automazione dei fogli di calcolo. Impara a semplificare le attività relative ai dati, a manipolare fogli di calcolo e a generare report senza sforzo.
 
@@ -77,11 +70,3 @@ Scopri come rimuovere l'autofiltro da una tabella Excel usando Aspose.Cells per 
 Scopri come aggiungere proprietà personalizzate a un file Excel e salvarlo in formato XLSB usando Aspose.Cells per Java.
 ### [Come creare fogli da un elenco in Java usando Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Scopri come generare più fogli Excel da una lista di oggetti Java usando Smart Markers di Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elemek frissítése és kiszámítása a .NET pivot táblájában
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Igen! Letölthet egy [ingyenes próba](https://releases.aspose.com/) vásárlás
 Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, XLS, CSV, PDF és egyebeket.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Segítséget kérhet az Aspose.Cells közösségi fórumain. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

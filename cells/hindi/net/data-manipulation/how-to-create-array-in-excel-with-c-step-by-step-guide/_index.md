@@ -23,10 +23,6 @@ title: C# के साथ Excel में एरे कैसे बनाए�
 url: /hi/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ array कैसे बनाएं – चरण-दर-चरण गाइड
 
 क्या आप कभी सोचते रहे हैं कि C# का उपयोग करके Excel में **how to create array** कैसे बनाएं बिना दस्तावेज़ों में घंटों खोदे? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें एक डायनेमिक स्पिल रेंज, एक तेज़ त्रिकोणमितीय मान, या बस एक साफ़ XLSX फ़ाइल डिस्क पर सहेजनी होती है। इस ट्यूटोरियल में हम इस समस्या को तुरंत हल करेंगे—एक छोटा वर्कबुक बनाकर जो एक विस्तारित array फ़ॉर्मूला लिखता है, एक कोटैन्जेंट गणना जोड़ता है, और सब कुछ XLSX फ़ाइल के रूप में सहेजता है।  
@@ -209,8 +205,3 @@ Aspose.Cells वर्कबुक की लोकेल का सम्मा
 4. `SaveFormat.Xlsx` के साथ परिणाम को सहेजें ताकि फ़ाइल सार्वभौमिक रूप से पढ़ी जा सके।
 
 अगले चरण के लिए तैयार हैं? `COT(PI()/4)` को बदलकर देखें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

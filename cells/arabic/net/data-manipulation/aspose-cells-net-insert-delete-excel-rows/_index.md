@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: إدراج وحذف صفوف Excel بكفاءة
 
 ## مقدمة
@@ -167,11 +160,3 @@ PM> NuGet\Install-Package Aspose.Cells
 - **رخصة الشراء:** للاستخدام التجاري، فكر في شراء ترخيص [هنا](https://purchase.aspose.com/buy).
 - **النسخة التجريبية المجانية والترخيص المؤقت:** ابدأ بفترة تجريبية مجانية أو اطلب ترخيصًا مؤقتًا [هنا](https://releases.aspose.com/cells/net/) و [هنا](https://purchase.aspose.com/temporary-license/)، على التوالى.
 - **يدعم:** للحصول على المساعدة، قم بزيارة منتدى Aspose على [دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

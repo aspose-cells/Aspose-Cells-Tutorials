@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassa pivottabelletiketter i .NET med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -207,11 +200,3 @@ A5: Kontakta Aspose-supporten med dina nuvarande licensuppgifter för att utfors
 - **Ladda ner:** [Aspose.Cells Nedladdningar](https://releases.aspose.com/cells/net/)
 - **Köpa:** [Köp Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Starta en gratis provperiod](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi SmartArt thành Group Shapes trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -154,11 +147,3 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn và xe
 - Mua: [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - Dùng thử miễn phí: [Tải xuống phiên bản dùng thử](https://releases.aspose.com/cells/net/)
 - Giấy phép tạm thời: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

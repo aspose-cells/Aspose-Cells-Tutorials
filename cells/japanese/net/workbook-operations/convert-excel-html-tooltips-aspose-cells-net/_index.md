@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel ファイルをツールヒント付きのインタラクティブな HTML に変換する
 
 ## 導入
@@ -149,11 +142,3 @@ Aspose.Cells for .NET を使用して、Excel ファイルをツールチップ�
 - **無料トライアル**限られた機能で機能をテストする [Aspose トライアル](https://releases。aspose.com/cells/net/).
 - **臨時免許申請**全機能への一時的なアクセスを申請します。
 - **サポートフォーラム**ディスカッションに参加してコミュニティから助けを得る [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

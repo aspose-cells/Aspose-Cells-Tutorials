@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí pivotních tabulek v Javě s Aspose.Cells
 
 ## Zavedení
@@ -185,12 +178,3 @@ Zvládnutím Aspose.Cells pro Javu můžete automatizovat složité úlohy zahrn
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto průvodce získáte dovednosti potřebné k efektivnímu používání Aspose.Cells pro Javu při zpracování dat. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

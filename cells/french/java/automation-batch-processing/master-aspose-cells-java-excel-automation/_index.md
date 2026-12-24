@@ -74,10 +74,6 @@ url: /fr/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment traiter par lots des fichiers Excel avec Aspose.Cells et Java
 
 Dans les pipelines de données modernes, **batch process excel files** est une exigence courante—que vous deviez générer des rapports mensuels, migrer des classeurs hérités ou appliquer la même macro VBA à des milliers de feuilles de calcul. Aspose.Cells for Java vous permet d'automatiser chaque étape sans installer Microsoft Office, vous offrant un contrôle complet, d'une simple application console à un micro‑service cloud‑native. Dans ce tutoriel, vous verrez comment afficher la version de la bibliothèque, créer des classeurs à partir de zéro, charger des fichiers contenant des macros VBA et des formulaires utilisateur, copier des feuilles de calcul, copier les éléments du projet VBA, transférer les modules VBA, et enfin enregistrer les fichiers mis à jour. Tout cela fonctionne sur n'importe quel OS supportant Java 8+.
@@ -302,12 +298,6 @@ R : Une licence unique couvre tous les environnements où la bibliothèque est
 **Testé avec :** Aspose.Cells 25.3 for Java  
 **Auteur :** Aspose  
 
-
-
-
-
-
-
 ```java
    // Load the Aspose.Cells for Java library
    import com.aspose.cells.*;
@@ -330,11 +320,3 @@ R : Une licence unique couvre tous les environnements où la bibliothèque est
 - [Traiter plusieurs fichiers Excel – Modifier les hyperliens avec Aspose.Cells Java](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [Maîtriser l'automatisation Excel avec Aspose.Cells for Java : guide complet](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [Maîtriser l'optimisation des classeurs Excel avec Aspose.Cells Java : performances et améliorations VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'e Başlarken
 
 ## giriiş
@@ -65,12 +58,3 @@ Aspose.Cells for .NET kullanarak Excel çalışma kitaplarını başlatmak ve al
 
 ### [Aspose.Cells .NET ile Dizinleri Ayarlayın ve Çalışma Kitapları Oluşturun](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Proje dizinlerinizi düzgün bir şekilde nasıl yapılandıracağınızı ve .NET için Aspose.Cells kullanarak Excel çalışma kitaplarını programatik olarak nasıl oluşturacağınızı öğrenin. Bu eğitim, .NET uygulamalarında dosya organizasyonu ve çalışma kitabı yönetimi için en iyi uygulamaları gösterir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

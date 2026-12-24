@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer et afficher une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -93,11 +87,3 @@ Absolument ! Vous pouvez implémenter la logique C# pour déterminer si une feu
 Vous pouvez simplement vérifier le `IsVisible` propriété d'une feuille de calcul. Si elle renvoie `false`, la feuille de calcul est masquée.
 ### Où puis-je obtenir de l'aide pour les problèmes liés à Aspose.Cells ?
 Pour tout problème ou question, vous pouvez visiter le [Forum d'assistance Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

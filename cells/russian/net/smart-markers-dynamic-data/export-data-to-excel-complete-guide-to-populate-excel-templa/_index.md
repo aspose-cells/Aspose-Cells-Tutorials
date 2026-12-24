@@ -45,10 +45,6 @@ title: Экспорт данных в Excel — Полное руководст�
 url: /ru/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт данных в Excel – Полный пошаговый гид со Smart Markers
 
 Когда‑нибудь задумывались, как **экспортировать данные в Excel** без написания сотни строк шаблонного кода? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно заполнить готовый шаблон таблицы иерархическими данными — например, отчёты master‑detail, счета‑фактуры или сводки заказов. Хорошая новость? С помощью Smart Markers от Aspose.Cells вы можете **заполнить шаблон Excel** одним вызовом, автоматически **добавить лист деталей** и, наконец, **сохранить книгу xlsx** без лишних хлопот.
@@ -212,8 +208,3 @@ workbook.Save("filled-report.xlsx", SaveFormat.Xlsx);
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

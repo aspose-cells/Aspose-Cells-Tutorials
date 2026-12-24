@@ -47,10 +47,6 @@ title: Написать формулу массива в C# – Полное �
 url: /ru/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Написание массивной формулы в C# – Полное руководство по программированию
 
 Когда‑то вам нужно было **написать массивную формулу** в C#, но вы не знали, как заставить Excel вывести аккуратно оформленный список? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда пытаются *создать массивные результаты* в Excel без открытия пользовательского интерфейса. В этом руководстве мы пройдём через лаконичный, сквозной пример, который **пишет массивную формулу**, **вычисляет ячейку Excel**, и **разбивает список по столбцам**, чтобы **создать 2‑столбцовый массив**, который можно сохранить и проверить.
@@ -219,17 +215,10 @@ range.Calculate();
 
 Попробуйте, измените количество столбцов, подключите свои данные и наблюдайте, как Excel берёт на себя тяжёлую работу. Приятного кодинга!
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

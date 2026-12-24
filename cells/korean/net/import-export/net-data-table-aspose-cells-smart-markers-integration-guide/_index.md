@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET DataTable과 Aspose.Cells 스마트 마커 통합: 단계별 가이드
 
 ## 소개
@@ -176,12 +169,3 @@ Aspose.Cells를 사용하여 성능을 최적화하려면:
 - **다운로드**: [Aspose.Cells 출시](https://releases.aspose.com/cells/net/)
 - **라이센스 구매**: [Aspose.Cells 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [무료 체험판 받기](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

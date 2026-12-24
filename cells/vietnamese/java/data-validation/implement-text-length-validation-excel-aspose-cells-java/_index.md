@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai xác thực độ dài văn bản trong Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước
 
 Chào mừng bạn đến với hướng dẫn toàn diện này về cách tận dụng thư viện Aspose.Cells trong Java để triển khai xác thực độ dài văn bản trong sổ làm việc Excel. Hướng dẫn này sẽ giúp bạn quản lý dữ liệu nhập hiệu quả bằng cách đảm bảo dữ liệu đầu vào của người dùng tuân thủ các ràng buộc về độ dài văn bản đã chỉ định, do đó tăng cường tính toàn vẹn của dữ liệu và giảm lỗi.
@@ -193,11 +186,3 @@ Hãy thoải mái khám phá thêm các tính năng của Aspose.Cells, chẳng 
 
 **Câu hỏi 4: Tôi có thể áp dụng nhiều loại xác thực trong một bảng tính không?**
 - Có, Aspose.Cells hỗ trợ nhiều loại xác thực dữ liệu khác nhau, cho phép bạn áp dụng nhiều quy tắc khác nhau trên toàn bộ sổ làm việc của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

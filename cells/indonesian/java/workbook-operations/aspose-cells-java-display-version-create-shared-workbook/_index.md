@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Menampilkan Versi dan Membuat Buku Kerja Bersama
 
 Apakah Anda ingin memanfaatkan sepenuhnya kekuatan file Excel dalam aplikasi Java Anda? Berjuang untuk melacak versi pustaka atau mengelola buku kerja bersama secara efisien? Tutorial ini akan memandu Anda menggunakan Aspose.Cells untuk Java untuk menampilkan versinya dan membuat buku kerja bersama, memastikan Anda dapat sepenuhnya memanfaatkan alat yang hebat ini.
@@ -175,11 +168,3 @@ V: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk ba
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Dengan mengikuti panduan ini, Anda kini siap untuk mengintegrasikan dan memanfaatkan Aspose.Cells for Java secara efisien dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

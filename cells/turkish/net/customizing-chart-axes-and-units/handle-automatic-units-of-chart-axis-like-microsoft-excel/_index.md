@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Excel gibi Grafik Ekseninin Otomatik Birimlerini Yönetin
 
 ## giriiş
@@ -160,11 +154,3 @@ Kesinlikle! Aspose.Cells, XLSX, HTML ve resimler gibi çeşitli formatları dest
 
 ### Sorun yaşarsam nereden destek alabilirim?
 Aspose topluluğundan yardım isteyebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

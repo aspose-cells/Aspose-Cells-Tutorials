@@ -53,10 +53,6 @@ title: Munkafüzet mentése XLSX formátumban Smart Markerrel – Rendelések ex
 url: /hu/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet mentése XLSX formátumban Smart Markerrel – Rendelések exportálása Excelbe
 
 Valaha szükséged volt **save workbook as xlsx** funkcióra, de nem tudtad, hogyan alakítsd a rendelések gyűjteményét rendezett Excel lapokká? Nem vagy egyedül. Sok jelentéskészítési helyzetben az adatok objektumokban élnek, és egy kifinomult táblázatot szeretnél anélkül, hogy kézzel állítanád össze a sorokat és oszlopokat.  
@@ -306,8 +302,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

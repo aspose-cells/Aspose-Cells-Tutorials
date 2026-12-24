@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Название: Реализация пользовательского вычислительного движка в Aspose.Cells Java: улучшение функциональности SUM
 
 ## Введение
@@ -219,11 +212,3 @@ public class CustomCalculationEngineDemo {
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда вы освоили реализацию пользовательского вычислительного движка в Aspose.Cells Java, проверьте свои навыки и начните оптимизировать свои электронные таблицы, как никогда раньше!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

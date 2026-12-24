@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avancerade datavalideringstekniker
-
 
 ## Introduktion
 
@@ -111,11 +104,3 @@ Ja, du kan definiera rullgardinsmenyer med fördefinierade alternativ för valid
 ### Var kan jag hitta mer dokumentation om Aspose.Cells för Java?
 
 Du hittar detaljerad dokumentation och referenser på [Aspose.Cells för Java API-referenser](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

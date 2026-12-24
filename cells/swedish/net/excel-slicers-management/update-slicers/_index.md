@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera utsnitt i Aspose.Cells .NET
 
 ## Introduktion
@@ -111,11 +105,3 @@ Absolut! Du kan loopa igenom `Slicers` samling och tillämpa ändringar på fler
 Ja, du kan hitta stöd och få kontakt med samhället genom [Aspose-forumet](https://forum.aspose.com/c/cells/9).
 ### I vilka format kan jag spara min arbetsbok?
 Aspose.Cells stöder olika format inklusive XLS, XLSX, CSV och mer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

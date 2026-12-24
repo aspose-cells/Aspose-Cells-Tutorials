@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลบแผ่นงาน Excel โดยใช้ดัชนี C# บทช่วยสอน
 
 ## การแนะนำ
@@ -135,11 +129,3 @@ Aspose.Cells คือไลบรารี .NET ที่ให้ความ�
 
 ### ฉันสามารถหาเอกสารโดยละเอียดเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 คุณสามารถตรวจสอบเอกสารได้ [ที่นี่](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำที่ครอบคลุมและคุณลักษณะเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

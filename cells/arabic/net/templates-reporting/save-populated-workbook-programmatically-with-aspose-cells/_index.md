@@ -50,10 +50,6 @@ title: حفظ دفتر عمل مملوء برمجيًا باستخدام Aspose.
 url: /ar/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر عمل مملوء برمجياً – دليل C# الكامل
 
 هل تساءلت يوماً كيف **تحفظ دفتر عمل مملوء برمجياً** دون فتح Excel يدوياً؟ لست وحدك—العديد من المطورين يحتاجون إلى طريقة موثوقة **لإنشاء تقرير Excel من قالب** للفواتير أو لوحات التحكم أو سجلات التدقيق.  
@@ -268,7 +264,6 @@ namespace ExcelReportDemo
 
 جرّبه، عدّل القالب، وشاهد أتمتة Excel تصبح سهلة. هل لديك أسئلة أو تريد مشاركة تعديل مميز؟ اترك تعليقًا أدناه—برمجة سعيدة!
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -276,8 +271,3 @@ namespace ExcelReportDemo
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

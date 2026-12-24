@@ -53,10 +53,6 @@ title: Java と Aspose.Cells で wrapcols を使用する方法
 url: /ja/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Cells で wrapcols を使用する方法
 
 Excel ブック内のデータを **how to use wrapcols** で再構成する必要がある場合、このチュートリアルで全手順を示します。WRAPCOLS 関数が縦方向の範囲を列に変換し、リストを横並びに表示できる様子が分かります。
@@ -213,8 +209,3 @@ Java だけで **convert range to columns** 操作を完全に実行したい場
 - [Java で wrapcols を使用してリストを複数列に変換する方法](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [Java で WRAPCOLS を使用する方法 – Excel 配列数式の完全ガイド](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Java で WRAPCOLS を使用する方法 – 完全な Excel WRAPCOLS 例](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

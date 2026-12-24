@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование встроенных числовых форматов в Excel программным способом
 
 ## Введение
@@ -124,12 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Вы можете использовать `Range` объект, позволяющий выбрать несколько ячеек и применить стили ко всем ним одновременно.
 ### Нужно ли устанавливать Microsoft Excel для использования Aspose.Cells?
 Нет, Aspose.Cells работает независимо от Microsoft Excel, поэтому вам не нужно устанавливать Excel на вашем компьютере.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

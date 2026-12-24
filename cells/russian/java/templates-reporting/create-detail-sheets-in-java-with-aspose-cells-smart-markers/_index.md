@@ -62,10 +62,6 @@ title: Создание листов деталей в Java с помощью у
 url: /ru/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание листов деталей в Java с помощью умных маркеров Aspose.Cells
 
 Если вам нужно **создавать листы деталей** в Java‑приложении, этот учебник покажет, как сделать это с помощью умных маркеров Aspose.Cells. Вы увидите полностью готовый, исполняемый пример, который **java create worksheets**, получает **sheet name from field** и **process data source** всего в нескольких строках кода.
@@ -255,7 +251,6 @@ public class DuplicateDetailSheets {
             "A
 ```
 
-
 ## Что изучать дальше?
 
 Следующие учебники охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в своих проектах.
@@ -263,8 +258,3 @@ public class DuplicateDetailSheets {
 - [Создать динамические диаграммы с умными маркерами в Aspose.Cells для Java | Пошаговое руководство](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Создать и получить доступ к листам Excel, добавить PDF‑закладки с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Как создать и объединить книги Excel с помощью Aspose.Cells для Java | Полное руководство](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

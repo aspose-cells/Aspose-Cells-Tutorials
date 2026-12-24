@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells elsajátítása Java-ban: Megosztott képletek kezelése és verzióinformációk megjelenítése
 
 A mai adatvezérelt világban az összetett Excel-munkafüzetek hatékony kezelése kritikus feladat sok fejlesztő számára. Akár kiterjedt adathalmazokat, akár bonyolult képleteket kezel, az olyan hatékony könyvtárak, mint az Aspose.Cells for Java, jelentősen leegyszerűsíthetik a munkafolyamatot. Ez az átfogó útmutató végigvezeti Önt az Aspose.Cells használatán a megosztott képletek kezelésében és a verzióinformációk megjelenítésében, biztosítva, hogy az Excel-manipulációi hatékonyak és eredményesek legyenek.
@@ -204,12 +197,3 @@ A további felfedezéshez érdemes lehet mélyebben is elmerülni az Aspose.Cell
 - **Ingyenes próbaverzió**Tesztelje a funkciókat ingyenes próbaverzióval a következő címen: [Aspose kiadások](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**Ideiglenes engedélyt kell kérnie a következő címen: [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**Kérjen segítséget más felhasználóktól és az Aspose szakértőitől a támogatási fórumon
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

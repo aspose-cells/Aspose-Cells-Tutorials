@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة البيانات الشرطية
-
 
 ## مقدمة إلى Aspose.Cells لـ Java
 
@@ -114,11 +107,3 @@ workbook.save("ConditionalValidationExample.xlsx");
 ### هل هناك أي قيود على التحقق من صحة البيانات الشرطية في Aspose.Cells لـ Java؟
 
 على الرغم من أن Aspose.Cells for Java يوفر ميزات قوية للتحقق من صحة البيانات، فمن الضروري مراجعة الوثائق بحثًا عن أي قيود أو اعتبارات محددة عند تنفيذ قواعد التحقق المعقدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Hur man byter namn på kalkylblad i C# – Komplett guide
 url: /sv/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man byter namn på kalkylblad i C# – Komplett guide
 
 Har du någonsin funderat **hur man byter namn på kalkylblad** programatiskt utan att öppna Excel? Du är inte ensam. Många utvecklare behöver generera rapporter i farten, och den första frågan de ställer är hur man byter namn på kalkylblad till något meningsfullt som “Report”. I den här guiden går vi igenom ett komplett, körbart exempel som visar hur du byter namn på kalkylblad, samt några extra knep som att skapa en Excel‑arbetsbok, sätta kalkylbladsnamn och till och med skapa ett rapport‑kalkylblad som kan återanvändas senare.
@@ -228,8 +224,3 @@ Om du stöter på några problem—kanske ett “invalid sheet name”-fel eller
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

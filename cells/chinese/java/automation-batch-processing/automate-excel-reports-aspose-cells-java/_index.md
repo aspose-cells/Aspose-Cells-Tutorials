@@ -11,12 +11,6 @@ url: /zh/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # 构建 KPI 仪表板 Excel – 交通灯图标 使用 Aspose.Cells Java  
 
 Excel 仍然是 KPI 仪表板的首选工具，但手动添加交通灯图标、调整列宽以及保持文件性能是一大难题。在本教程中，您将使用 Aspose.Cells for Java 从零构建 KPI 仪表板 Excel，学习如何动态配置列宽、应用条件格式图标，并高效处理大型 Excel 文件。完成后，您将拥有一个可通过一行 Java 代码保存的生产就绪工作簿。  
@@ -223,11 +217,3 @@ A5: 遍历每列的单元格，计算最大字符长度，然后使用 `setColum
 **最后更新：** 2026-04-21  
 **测试环境：** Aspose.Cells Java 25.3  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

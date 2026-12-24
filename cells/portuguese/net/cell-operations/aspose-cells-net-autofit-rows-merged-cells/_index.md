@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o ajuste automático de linhas em células mescladas usando Aspose.Cells para .NET
 
 ## Introdução
@@ -209,11 +202,3 @@ Siga nosso guia de configuração e explore [Documentação Aspose](https://refe
 - **Teste grátis**: Teste os recursos com o download de avaliação gratuito.
 - **Licença Temporária**: Solicite recursos de teste estendidos.
 - **Apoiar**: Participe de discussões ou procure ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

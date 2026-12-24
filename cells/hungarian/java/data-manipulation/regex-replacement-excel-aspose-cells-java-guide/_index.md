@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Regex csere végrehajtása Excelben az Aspose.Cells for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -171,11 +164,3 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Cells for J
 - Ingyenes próbaverzió: [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - Ideiglenes engedély: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Отображение сводных таблиц с помощью Aspose.Cells Java: компактные, структурные и табличные формы
 
 ## Введение
@@ -185,12 +178,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/TabularForm.xlsx");
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/) 
 
 Попробуйте реализовать эти решения в своих проектах и изучите мощные возможности Aspose.Cells Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

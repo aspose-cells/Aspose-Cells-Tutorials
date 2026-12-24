@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk aláírási sort egy képhez Excelben Java és Aspose.Cells használatával
 
 ## Bevezetés
@@ -175,12 +168,3 @@ Javasoljuk, hogy próbálja ki ezen megoldások megvalósítását, és nézze m
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose referencia](https://reference.aspose.com/cells/java/).
 - **Könyvtár letöltése:** Hozzáférés a legújabb verziókhoz innen: [Kiadások oldala](https://releases.aspose.com/cells/java/).
 - **Licenc vásárlása:** Látogatás [Vásároljon Aspose sejteket](https://purchase.aspose.com/buy) hogy megszerezd az állandó jogosítványodat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

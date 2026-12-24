@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # اختبار أداء تحميل ملفات Excel الكبيرة باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -192,12 +185,3 @@ namespace Aspose.Cells.Examples.CSharp.KnowledgeBase.Benchmarking
 - **منتدى الدعم:** [قم بزيارة دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 الآن بعد أن أصبحت لديك المعرفة اللازمة لمعايرة ملفات Excel الكبيرة باستخدام Aspose.Cells لـ .NET، جرّبها وشاهد كيف يمكنها تبسيط مهام معالجة البيانات لديك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

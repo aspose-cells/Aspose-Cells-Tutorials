@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chiều rộng của tất cả các cột trong trang tính với Aspose.Cells
 
 ## Giới thiệu
@@ -90,12 +84,3 @@ Có, Aspose cung cấp một [dùng thử miễn phí](https://releases.aspose.c
 Bạn có thể mua Aspose.Cells cho .NET trực tiếp từ [Trang web Aspose](https://purchase.aspose.com/buy).
 ### Tôi có thể tìm thêm thông tin và hỗ trợ cho Aspose.Cells cho .NET ở đâu?
 Bạn có thể tìm thấy [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) trên trang web Aspose và nếu bạn cần thêm bất kỳ sự hỗ trợ nào, bạn có thể liên hệ với [Nhóm hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Criar nova pasta de trabalho em C# – Carregar Excel com calendário jap
 url: /pt/net/loading-and-saving-excel-files-with-options/create-new-workbook-in-c-load-excel-with-japanese-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho em C# – Carregar Excel com Calendário Japonês
 
 Já precisou **criar nova pasta de trabalho** em C# mas não sabia como fazer o Excel respeitar o calendário japonês? Você não está sozinho. Em muitos cenários corporativos você receberá planilhas que armazenam datas no sistema de eras japonesas, e extrair essas datas corretamente pode parecer decifrar uma linguagem secreta.
@@ -230,8 +226,3 @@ Agora você sabe como **criar nova pasta de trabalho**, **como carregar excel** 
 Sinta-se à vontade para experimentar — troque `CalendarType.Japanese` por `CalendarType.Hijri` ou `CalendarType.Gregorian` e veja o mesmo código se adaptar automaticamente. Se encontrar algum problema, deixe um comentário abaixo ou consulte a documentação do Aspose.Cells para aprofundar nos detalhes da API.
 
 Boa codificação, e aproveite transformar aquelas misteriosas datas de era japonesa em valores .NET `DateTime` limpos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

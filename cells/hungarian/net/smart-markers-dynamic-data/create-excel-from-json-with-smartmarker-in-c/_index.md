@@ -49,10 +49,6 @@ title: Excel létrehozása JSON‑ból SmartMarkerrel C#‑ban
 url: /hu/net/smart-markers-dynamic-data/create-excel-from-json-with-smartmarker-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel létrehozása JSON-ból SmartMarker-rel C#-ban
 
 Ha **Excel-t kell létrehozni JSON-ból** egy .NET projektben, ez az útmutató egy teljes, futtatható megoldást mutat be. Az Aspose.Cells Smart Marker processzor használatával **JSON-t konvertálhat Excel-be**, beágyazhatja a JSON karakterláncot közvetlenül egy cellába, és **xlsx munkafüzetet menthet** anélkül, hogy kézi elemző kódot írna.
@@ -258,8 +254,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Save Excel Workbook from JSON – Complete Guide](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar y ocultar encabezados de fila y columna de la hoja de cálculo
 
 ## Introducción
@@ -133,11 +127,3 @@ Sí, Aspose brinda soporte a través de sus foros, a los que puedes acceder [aqu
 
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Cells?  
 Puede solicitar una licencia temporal para fines de evaluación en [este enlace](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

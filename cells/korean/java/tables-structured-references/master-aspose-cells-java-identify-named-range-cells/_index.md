@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 튜토리얼: Aspose.Cells Java를 사용하여 명명된 범위의 셀 식별하기
 
 ## 소개
@@ -198,11 +191,3 @@ public class IdentifyRangeCells {
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells와 함께 여정을 시작하고 Java 애플리케이션을 새로운 차원으로 끌어올리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

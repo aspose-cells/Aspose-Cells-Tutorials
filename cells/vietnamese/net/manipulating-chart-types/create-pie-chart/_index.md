@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ hình tròn
 
 ## Giới thiệu
@@ -205,11 +199,3 @@ Có, bạn có thể áp dụng các màu khác nhau cho mỗi lát cắt bằng
 
 ### Tôi có thể tự động tạo nhiều biểu đồ trong một bảng tính không?
 Có, bạn có thể tạo và tùy chỉnh nhiều biểu đồ tùy theo nhu cầu trong một tệp Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して名前でワークシートを削除する
 
 ## 導入
@@ -85,11 +79,3 @@ workbook.Save(dataDir + "output.out.xls");
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?
 臨時免許証は、 [Aspose 購入ページ](https://purchase。aspose.com/temporary-license/).
 Aspose.Cells for .NET を使用します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

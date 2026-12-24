@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 글꼴 크기 변경
 
 ## 소개
@@ -123,11 +117,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 만들고 조작�
 XLS, XLSX, CSV 등 다양한 형식으로 저장할 수 있습니다.
 ### Aspose.Cells는 어디에서 구매할 수 있나요?
 라이센스는 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

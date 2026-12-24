@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalización de ejes y unidades de gráficos
 
 ## Introducción
@@ -33,11 +27,3 @@ Ahora que domina el manejo de las unidades automáticas, es hora de abordar otro
 ¡Aprenda a gestionar las unidades automáticas de los ejes de gráficos en Excel como un profesional con Aspose.Cells para .NET! Incluye tutorial paso a paso.
 ### [Leer las etiquetas de los ejes después de calcular el gráfico](./read-axis-labels-after-calculating-chart/)
 Desbloquea tu potencial con Aspose.Cells para .NET. Aprende a leer fácilmente las etiquetas de los ejes de los gráficos con nuestra guía detallada paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

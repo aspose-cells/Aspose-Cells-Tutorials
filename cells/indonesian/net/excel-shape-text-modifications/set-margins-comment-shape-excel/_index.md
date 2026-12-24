@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Margin untuk Komentar atau Bentuk di Excel
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Anda dapat membeli lisensi Aspose.Cells dengan mengunjungi ini [vásárlási lin
 Tentu saja! Aspose.Cells mudah diintegrasikan ke dalam proyek .NET, dan API-nya mudah dipahami.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan melalui Aspose [fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

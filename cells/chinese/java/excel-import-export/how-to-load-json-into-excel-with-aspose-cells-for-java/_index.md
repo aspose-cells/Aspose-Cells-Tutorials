@@ -49,10 +49,6 @@ title: 如何使用 Aspose.Cells for Java 将 JSON 加载到 Excel
 url: /zh/java/excel-import-export/how-to-load-json-into-excel-with-aspose-cells-for-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 将 JSON 加载到 Excel 中
 
 如果您需要 **将 JSON 加载到 Excel**，本教程将向您展示一种使用 Aspose.Cells for Java 的可靠方法。您将看到如何从 JSON 生成 XLSX、从 JSON 填充 Excel，最后 **将工作簿保存为 XLSX**——全部在一个独立的程序中完成。
@@ -241,8 +237,3 @@ public class JsonToExcelDemo {
 - [从 JSON 创建 Excel 工作簿 – 完整 Aspose.Cells 指南](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [创建 Excel 工作簿 C# – 插入 JSON 并保存为 XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
 - [从 JSON 保存 Excel 工作簿 – 完整指南](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

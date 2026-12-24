@@ -24,10 +24,6 @@ title: Excel munkafüzet mentése JSON‑ból – Teljes útmutató
 url: /hu/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel Workbook JSON-ból – Teljes útmutató
 
 Valaha szükséged volt már **save Excel workbook**-ra, amely dinamikus JSON adatokból származik? Nem vagy egyedül. Sok jelentési helyzetben az adatok egy webszolgáltatásban élnek, de az üzleti felhasználók még mindig egy kifinomult Excel fájlt szeretnének — sablonelrendezéssel és egy külön részletlapokkal minden rekordhoz.
@@ -211,8 +207,3 @@ Van kérdésed vagy szeretnéd megosztani a saját variációidat? Hagyj egy meg
 ![SmartMarker munkafolyamat diagramja, amely a JSON → Processor → Numbered Sheets (save excel workbook) mutatja](image-placeholder.png){alt="save excel workbook példa"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man länkar Excel-celler till XML-kartor med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -156,11 +149,3 @@ A5: Ja, efter att du har köpt en licens. Den kostnadsfria provperioden tillåte
 - **Gratis provperiod:** [Ladda ner gratisversionen](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens:** [Skaffa din tillfälliga licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Hur man beräknar arbetsbok i C# – Sorterings- och formelguide
 url: /sv/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så beräknar du arbetsbok i C# – Sorterings‑ och formelguide
 
 Har du någonsin undrat **hur man beräknar arbetsbok**‑värden i farten utan att öppna Excel? Du är inte ensam. I många automationsscenario behöver du skapa en Excel‑fil, lägga in några siffror, sortera dem och hämta resultaten tillbaka till din .NET‑app—allt programatiskt.  
@@ -213,8 +209,3 @@ Vad blir nästa steg? Prova att kombinera detta med andra funktioner som `FILTER
 Känn dig fri att experimentera—byt ut siffrorna, ändra området eller kedja flera formler tillsammans. Automation handlar om att iterera snabbt, och nu har du en solid grund att bygga vidare på.
 
 Lycka till med kodandet, och må dina arbetsböcker alltid beräkna exakt som du förväntar dig!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Αποθήκευση βιβλίου εργασίας ως PDF με το A
 url: /el/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση βιβλίου εργασίας ως pdf – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε βιβλίο εργασίας ως pdf** αλλά δεν ήσασταν σίγουροι ποια βιβλιοθήκη θα διατηρήσει τους αριθμούς σας ακριβείς; Δεν είστε μόνοι. Σε πολλά έργα πρέπει να μετατρέψουμε δεδομένα Excel σε ένα επαγγελματικό PDF, και η σωστή προσέγγιση εξοικονομεί ώρες εντοπισμού σφαλμάτων.  
@@ -239,8 +235,3 @@ class Program
 *Καλό προγραμματισμό! Αν αντιμετωπίσατε προβλήματα, αφήστε ένα σχόλιο παρακάτω και θα τα λύσουμε μαζί.*
 
 ![στιγμιότυπο αποθήκευσης βιβλίου εργασίας ως pdf](/images/save-workbook-as-pdf.png){alt="παράδειγμα αποθήκευσης βιβλίου εργασίας ως pdf που δείχνει το παραγόμενο αρχείο PDF"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

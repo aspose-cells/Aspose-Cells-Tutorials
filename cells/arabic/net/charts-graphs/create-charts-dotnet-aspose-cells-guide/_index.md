@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مخططات بيانية في .NET باستخدام Aspose.Cells: دليل خطوة بخطوة
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ التصور الفعّال للمعلومات أساسيًا لاتخاذ قرارات مدروسة. سواء كنت مطورًا يسعى إلى تحسين التطبيقات أو محلل أعمال يسعى إلى عرض رؤى البيانات بشكل جذاب، فإن إنشاء المخططات برمجيًا يُمكن أن يُحدث نقلة نوعية. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells for .NET لإنشاء المخططات وتخصيصها بكفاءة في مصنفات Excel.
@@ -226,11 +219,3 @@ A1: إنها مكتبة تسمح للمطورين بإنشاء ملفات Excel 
 
 **س3: هل يمكنني استخدام Aspose.Cells بدون ترخيص؟**
 ج٣: نعم، ولكن مع بعض القيود. يمكنك البدء بفترة تجريبية مجانية لتقييم إمكانياته.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

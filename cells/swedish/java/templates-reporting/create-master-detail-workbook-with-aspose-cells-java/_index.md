@@ -31,10 +31,6 @@ title: Skapa master‑detail‑arbetsbok med Aspose.Cells (Java)
 url: /sv/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa master‑detail arbetsbok med Aspose.Cells (Java)
 
 Om du behöver **skapa master‑detail arbetsbok** i Java, har du kommit till rätt ställe. Oavsett om du bygger en försäljningsdashboard, en fakturagenerator eller något rapportverktyg som kräver en master‑detail‑vy, så guidar den här handledningen dig genom hela processen—utan onödig information, bara solid, körbar kod.
@@ -203,8 +199,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Behärska Excel‑filmanipulering med Aspose.Cells för Java \| Arbetsbok‑operationsguide](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Arbetsbok‑operationsguide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

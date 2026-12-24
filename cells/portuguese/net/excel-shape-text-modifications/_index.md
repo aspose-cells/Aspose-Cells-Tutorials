@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificações de forma e texto do Excel
 
 ## Introdução
@@ -72,11 +66,3 @@ Aprenda como atualizar objetos OLE no Excel usando o Aspose.Cells para .NET com 
 Aprenda a deixar o texto de uma caixa de texto em negrito no Excel usando Aspose.Cells para .NET com C#. Guia passo a passo incluído.
 ### [Alterar o Tamanho da Fonte da Caixa de Texto no Excel com C# – Guia Completo](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 Aprenda a mudar o tamanho da fonte em caixas de texto no Excel usando Aspose.Cells para .NET com C# em um guia passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

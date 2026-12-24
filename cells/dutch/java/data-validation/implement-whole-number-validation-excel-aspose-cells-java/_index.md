@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementeer validatie van gehele getallen in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -187,11 +180,3 @@ Volgende stappen kunnen bestaan uit het verkennen van andere typen gegevensvalid
 - **Gratis proefperiode:** https://releases.aspose.com/cells/java/
 - **Tijdelijke licentie:** https://purchase.aspose.com/tijdelijke-licentie/
 - **Steun:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar las búsquedas de celdas en Excel con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -160,11 +153,3 @@ Ahora que ha aprendido a buscar eficazmente celdas que contienen números y cade
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía, ya está preparado para aprovechar al máximo el potencial de Aspose.Cells para .NET al buscar y gestionar datos en archivos de Excel. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

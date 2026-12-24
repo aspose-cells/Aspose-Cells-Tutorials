@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 工作簿
 ## 如何使用 Aspose.Cells .NET 创建和管理 Excel 工作簿
 ### 介绍
@@ -147,12 +140,3 @@ Aspose.Cells for .NET 在实际应用中提供了极大的灵活性：
    - 除了 XLSX，它还支持各种格式，包括 CSV、PDF 等，为输出选项提供了灵活性。
 5. **如何解决公式计算不正确的问题？**
    - 确保所有引用正确，使用 `book.CalculateFormula()` 强制重新计算，并检查公式语法中的错误。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja rozmiaru pliku Excel za pomocą poziomów kompresji Aspose.Cells .NET
 
 ## Wstęp
@@ -184,12 +177,3 @@ A5: Oczywiście. Użyj skryptów lub z łatwością zintegruj je z istniejącymi
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Przenieś zarządzanie plikami Excel na wyższy poziom dzięki Aspose.Cells .NET i ciesz się bezproblemową, zoptymalizowaną wydajnością. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

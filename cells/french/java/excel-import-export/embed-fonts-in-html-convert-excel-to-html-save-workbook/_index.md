@@ -51,10 +51,6 @@ title: Intégrer des polices dans HTML – Convertir Excel en HTML et enregistre
 url: /fr/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer des polices dans HTML – Convertir Excel en HTML & Enregistrer le classeur
 
 Vous avez déjà eu besoin d'**intégrer des polices dans HTML** lorsque vous *convertissez Excel en HTML* ? Peut‑être construisez‑vous un portail de reporting et les polices web par défaut ne sont pas suffisantes. La bonne nouvelle, c’est que vous n’avez pas à vous contenter d’un rendu fade et générique—Aspose.Cells vous permet d’inclure les polices exactes que vous avez utilisées dans la feuille de calcul directement dans le fichier HTML généré.
@@ -239,8 +235,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

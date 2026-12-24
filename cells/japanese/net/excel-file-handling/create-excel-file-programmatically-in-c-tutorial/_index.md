@@ -33,10 +33,6 @@ title: C#でプログラム的にExcelファイルを作成する – チュー�
 url: /ja/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でプログラム的にExcelファイルを作成する – チュートリアル
 
 プログラムで **Excelファイルを作成** する必要がある場合、C# の数行のコードで実現できます。このガイドでは、Aspose.Cells を使用して Excel ワークブックを生成し、**DateTime.ParseExact カスタム形式** を使って和暦日付を解析し、その日付をワークシートのセルに書き込み、最後に **C# スタイルで Excel ファイルを保存** する方法を示します。最後には、正しく変換されたグレゴリオ暦の日付を含む *.xlsx* ファイルがすぐに使える状態になります。
@@ -200,8 +196,3 @@ class Program
 - [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel ファイルの特定ページを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet létrehozása és mentése az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -172,11 +165,3 @@ A5: Látogassa meg a hivatalos dokumentációjukat a következő címen: [Aspose
 - **Támogatás**Csatlakozz a beszélgetésekhez a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért. 
 
 Kezdje el útját dinamikus Excel-megoldások létrehozásával az Aspose.Cells for .NET segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

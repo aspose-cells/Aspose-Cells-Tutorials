@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเข้าถึงช่วงที่มีชื่อใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 การเข้าถึงช่วงข้อมูลเฉพาะอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญเมื่อต้องจัดการกับสเปรดชีตที่ซับซ้อน ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติหรือดึงข้อมูลเชิงลึก การระบุช่วงข้อมูลที่มีชื่อก็ถือเป็นสิ่งสำคัญ คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อเข้าถึงและจัดการช่วงข้อมูลที่มีชื่อเฉพาะในไฟล์ Excel โดยใช้ C# เมื่ออ่านบทช่วยสอนนี้จบ คุณจะสามารถปรับกระบวนการทำงานสเปรดชีตของคุณได้อย่างง่ายดาย
@@ -133,11 +126,3 @@ Workbook workbook = new Workbook("your-excel-file.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ก้าวสู่โลกแห่งการทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells และปลดล็อกระดับใหม่ของประสิทธิภาพการทำงาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

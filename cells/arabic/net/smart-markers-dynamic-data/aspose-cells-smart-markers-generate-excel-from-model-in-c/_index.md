@@ -49,10 +49,6 @@ title: 'علامات Aspose Cells الذكية: إنشاء Excel من النمو
 url: /ar/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: توليد Excel من نموذج في C#
 
 هل تساءلت يومًا كيف يمكن لـ **aspose cells smart markers** تحويل كائن C# بسيط إلى مصنف Excel مكتمل؟ لست وحدك. عندما تحتاج إلى *c# generate excel file* بسرعة—مثلًا لتقرير شهري أو قائمة موظفين—تكون العلامات الذكية هي السر الذي يوفر عليك الحلقات المتكررة وتعيينات الخلية‑ب‑خلية.
@@ -292,8 +288,3 @@ worksheet.Cells["A1:B1"].SetStyle(headerStyle);
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers & DataTable Integration for Efficient Data Management in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

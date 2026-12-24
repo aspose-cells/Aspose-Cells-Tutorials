@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestand openen met alleen gegevens
 
 ## Invoering
@@ -83,11 +77,3 @@ Aspose.Cells is een commercieel product, maar u kunt het uitproberen met een gra
 Aanvullende voorbeelden en tutorials vindt u in de Aspose.Cells-documentatie.
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 Voor ondersteuning kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9) om hulp te krijgen van de community of de ondersteuningskanalen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een achtergrondafbeelding instellen in Excel met Aspose.Cells Java
 
 ## Invoering
@@ -163,12 +156,3 @@ In deze tutorial hebben we uitgelegd hoe je een achtergrondafbeelding voor een E
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) 
 
 Duik in Aspose.Cells Java en ontgrendel vandaag nog de krachtige mogelijkheden voor het manipuleren van spreadsheets!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

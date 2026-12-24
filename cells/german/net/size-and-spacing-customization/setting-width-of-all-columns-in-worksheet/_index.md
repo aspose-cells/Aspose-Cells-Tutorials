@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Legen Sie die Breite aller Spalten im Arbeitsblatt mit Aspose.Cells fest
 
 ## Einführung
@@ -90,12 +84,3 @@ Ja, Aspose bietet eine [kostenlose Testversion](https://releases.aspose.com/) f�
 Sie können Aspose.Cells für .NET direkt von der [Aspose-Website](https://purchase.aspose.com/buy).
 ### Wo finde ich weitere Informationen und Support zu Aspose.Cells für .NET?
 Sie finden die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) auf der Aspose-Website, und wenn Sie weitere Hilfe benötigen, können Sie sich an die [Aspose.Cells-Supportteam](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

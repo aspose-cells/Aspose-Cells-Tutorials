@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML に保存するときに、オーバーレイされたコンテンツを Cross Hide Right で非表示にする
 
 ## 導入
@@ -88,11 +82,3 @@ Aspose.Cellsは、Excelファイルの操作用に設計された強力な.NET�
 サポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 質問したり経験を共有したりできる場所です。
 ### Aspose.Cells を購入するにはどうすればよいですか?
 Aspose.Cellsは、以下のサイトからご購入いただけます。 [購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

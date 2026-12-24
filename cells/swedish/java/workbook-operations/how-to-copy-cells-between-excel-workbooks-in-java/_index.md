@@ -59,10 +59,6 @@ title: Hur du kopierar celler mellan Excel‑arbetsböcker i Java
 url: /sv/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kopierar celler mellan Excel‑arbetsböcker i Java
 
 Om du behöver **kopiera celler** från en Excel‑arbetsbok till en annan med Java, visar den här guiden ett pålitligt sätt att göra det. Du kommer att lära dig hur du **läser in Excel‑arbetsbok Java**, kopierar ett område som kan innehålla en pivottabell och slutligen **sparar arbetsboksfil** med de kopierade data.
@@ -270,17 +266,10 @@ Du vet nu **hur man kopierar celler** mellan Excel‑arbetsböcker i Java, hur m
 
 * Använd **copy range between workbooks** för att slå ihop flera rapporter till
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Save New Workbook in Java – Copy Range Between Workbooks Tutorial](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [How to copy pivot tables between Excel workbooks in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

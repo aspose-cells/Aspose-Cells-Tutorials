@@ -62,10 +62,6 @@ title: Ορισμός μορφής αριθμού κελιού και μετατ
 url: /el/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορίστε μορφή αριθμού κελιού και μετατρέψτε ιαπωνικές ημερομηνίες σε C#
 
 Αν χρειάζεται να **ορίσετε μορφή αριθμού κελιού** σε ένα έργο αυτοματοποίησης Excel με C#, αυτός ο οδηγός σας δείχνει πώς να **εφαρμόσετε μορφή ημερομηνίας Excel** και να πραγματοποιήσετε **μετατροπή ημερομηνίας Excel σε C#** για ημερομηνίες ιαπωνικής εποχής. Θα λάβετε ένα πλήρες, εκτελέσιμο παράδειγμα που μετατρέπει μια συμβολοσειρά εποχής Reiwa (π.χ., `R3/04/01`) στην Γρηγοριανή ημερομηνία `2021‑04‑01`.
@@ -244,8 +240,3 @@ wb.CalculateFormula();
 - [ορισμός μορφής ημερομηνίας Excel σε C# – Πλήρης Οδηγός Βήμα-βήμα](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [Πώς να εφαρμόσετε μορφή αριθμού στο Excel με Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [Πώς να εφαρμόσετε προσαρμοσμένη μορφή αριθμού στο Excel σε C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

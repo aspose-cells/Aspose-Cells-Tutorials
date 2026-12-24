@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ HTML को Excel में रूपान्तरित करने में महारत हासिल करें
 
 ## परिचय
@@ -172,11 +165,3 @@ wb.Save(outputDir + "outputDivTagsLayout.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 अधिक सहायता के लिए कृपया यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9). 
 
 .NET के लिए Aspose.Cells की पूर्ण क्षमताओं का प्रत्यक्ष अनुभव करने के लिए अपनी अगली परियोजना में इन तकनीकों को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Data and Chart Integration in Excel with Aspose.Cells for .NET
 
 ## Introduction
@@ -214,12 +207,3 @@ Consider exploring further by delving into more advanced features or integrating
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Dive into Aspose.Cells for .NET and start transforming your Excel workflows today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

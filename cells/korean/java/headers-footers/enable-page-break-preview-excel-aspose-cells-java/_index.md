@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 페이지 나누기 미리 보기를 활성화하는 방법
 
 ## 소개
@@ -192,11 +185,3 @@ Java에서 Aspose.Cells를 사용하는 동안 성능을 최적화하려면:
 - **무료 체험판 및 임시 라이센스:** 무료 평가판이나 임시 라이선스로 기능을 테스트해 보세요. [이 링크](https://releases.aspose.com/cells/java/)
 
 이 포괄적인 가이드를 통해 Aspose.Cells for Java를 활용하여 페이지 나누기 미리보기를 효과적으로 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

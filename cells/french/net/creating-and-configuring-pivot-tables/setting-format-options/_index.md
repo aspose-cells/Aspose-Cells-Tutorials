@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition des options de format du tableau croisé dynamique dans .NET
 
 ## Introduction
@@ -112,11 +106,3 @@ Oui, Aspose.Cells vous permet de créer, modifier et manipuler des tableaux croi
 Aspose.Cells est une bibliothèque payante, mais un essai gratuit est disponible.
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?
 Découvrez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des guides et des exemples détaillés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

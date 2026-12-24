@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Bölmelerini Böl
 
 ## giriiş
@@ -114,11 +108,3 @@ Evet, `Split()` yöntem hem XLS hem de XLSX formatları için çalışır.
 
 ### Lisans olmadan Aspose.Cells'i kullanabilir miyim?  
 Evet, ancak sınırlamaları da var. Tam bir deneyim için, bir [geçici](https://purchase.aspose.com/tempveyaary-license/) or [ücretli lisans](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

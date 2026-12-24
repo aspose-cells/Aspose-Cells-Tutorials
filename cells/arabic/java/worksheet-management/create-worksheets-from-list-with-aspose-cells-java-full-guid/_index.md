@@ -53,10 +53,6 @@ title: إنشاء أوراق عمل من قائمة باستخدام Aspose.Cell
 url: /ar/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أوراق عمل من قائمة باستخدام Aspose.Cells Java – دليل كامل
 
 هل تساءلت يومًا كيف **إنشاء أوراق عمل من قائمة** دون كتابة مئات الأسطر من الشيفرة المتكررة؟ لست وحدك. عندما تحتاج إلى ورقة جديدة لكل طلب أو فاتورة أو صف بيانات، يصبح التنفيذ اليدوي كابوسًا. الخبر السار؟ Aspose.Cells for Java يجعل الأمر سهلًا للغاية، ويمكنك حتى تمكين المحرك **السماح بأسماء الأوراق المكررة** عندما يتناسب ذلك مع سيناريوك.
@@ -285,7 +281,6 @@ public class DuplicateDetailSheetDemo {
 
 ما الخطوة التالية؟ جرّب إضافة صور، تطبيق أنماط الخلايا، أو إنشاء أوراق ملخص تجمع البيانات عبر جميع الأوراق المولدة. يمكنك أيضًا استكشاف ميزة **SmartMarker conditional formatting** لتسليط الضوء
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -293,8 +288,3 @@ public class DuplicateDetailSheetDemo {
 - [إنشاء دفتر عمل Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [إنشاء وتخصيص دفاتر عمل Excel باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [إخفاء أوراق عمل Excel باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

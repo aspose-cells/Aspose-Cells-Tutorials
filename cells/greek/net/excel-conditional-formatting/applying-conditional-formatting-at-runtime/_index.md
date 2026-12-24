@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή μορφοποίησης υπό όρους κατά τον χρόνο εκτέλεσης στο Excel
 
 ## Εισαγωγή
@@ -159,12 +153,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Cells;
 Ναι, απαιτείται άδεια για εμπορική χρήση, αλλά μπορείτε να ζητήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

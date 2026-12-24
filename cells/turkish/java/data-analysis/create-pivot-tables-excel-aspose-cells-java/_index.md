@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Excel'de Pivot Tablolar Nasıl Oluşturulur
 
 ## giriiş
@@ -211,11 +204,3 @@ Sonraki adımlar arasında farklı veri kümeleriyle denemeler yapmak ve raporla
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license)
 - [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

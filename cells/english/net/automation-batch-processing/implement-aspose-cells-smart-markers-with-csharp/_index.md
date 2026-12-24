@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Aspose.Cells Smart Markers with C# for Dynamic Excel Reporting
 
 ## Introduction
@@ -165,11 +158,3 @@ A5: Absolutely. You can use various Aspose.Cells features to style and format th
 - **Support**: [Aspose Forum - Cells Section](https://forum.aspose.com/c/cells/9)
 
 Dive into Aspose.Cells .NET and start transforming how you handle Excel documents today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

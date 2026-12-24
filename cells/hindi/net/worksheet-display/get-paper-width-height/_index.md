@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट प्रिंटिंग के लिए पेपर की चौड़ाई और ऊंचाई प्राप्त करें
 
 ## परिचय
@@ -91,12 +85,3 @@ Aspose.Cells एक परीक्षण संस्करण प्रदा�
 Aspose.Cells विभिन्न पेपर आकारों का समर्थन करता है जिसमें A2, A3, A4, Letter और कई अन्य शामिल हैं।
 ### मैं Aspose.Cells के लिए अधिक संसाधन या समर्थन कहां पा सकता हूं?
 आप जाँच कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सामुदायिक सहायता के लिए और [प्रलेखन](https://reference.aspose.com/cells/net/) ट्यूटोरियल और संदर्भ सामग्री के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

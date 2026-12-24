@@ -49,10 +49,6 @@ title: Créer un fichier Excel à partir de JSON avec SmartMarker en C#
 url: /fr/net/smart-markers-dynamic-data/create-excel-from-json-with-smartmarker-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un fichier Excel à partir de JSON avec SmartMarker en C#
 
 Si vous devez **créer un Excel à partir de JSON** dans un projet .NET, ce guide présente une solution complète et exécutable. En utilisant le processeur Smart Marker d’Aspose.Cells, vous pouvez **convertir du JSON en Excel**, insérer la chaîne JSON directement dans une cellule et **enregistrer le classeur au format xlsx** sans écrire de code de parsing manuel.
@@ -256,8 +252,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create Excel from JSON with Aspose.Cells Smart Marker](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Save Excel Workbook from JSON – Complete Guide](/cells/english/net/templates-reporting/save-excel-workbook-from-json-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية عرض جداول بيانات Excel كصور باستخدام Aspose.Cells لـ Java
 ## مقدمة
 هل تواجه صعوبة في عرض بيانات Excel في تطبيقات Java؟ سيُعلّمك هذا الدليل كيفية تحويل جداول بيانات Excel إلى صور باستخدام مكتبة Aspose.Cells القوية لـ Java. سواءً كنت مطورًا تُحسّن وظائف التقارير أو ترغب في دمج مرئيات Excel بسلاسة، سيُرشدك هذا البرنامج التعليمي خلال كل خطوة.
@@ -145,11 +138,3 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 - **نسخة تجريبية مجانية:** [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 بفضل هذه الأدوات والنصائح، ستكون في طريقك إلى إتقان عرض جداول بيانات Excel في Java باستخدام Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

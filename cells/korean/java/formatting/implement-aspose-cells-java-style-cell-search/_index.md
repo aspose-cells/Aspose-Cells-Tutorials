@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells 구현: Excel에서 스타일 기반 셀 검색 마스터하기
 
 ## 소개
@@ -191,12 +184,3 @@ A4: 셀 스타일이 정확히 일치하고 워크시트가 올바르게 로드�
 A5: 사용하세요 `save()` 방법에 대한 `Workbook` 출력 경로를 지정하는 객체입니다.
 
 추가 리소스를 보려면 다음을 방문하세요. [Aspose 공식 문서](https://reference.aspose.com/cells/java/)또는 특정 질문이 있는 경우 해당 담당자에게 문의하세요. [지원 포럼](https://forum.aspose.com/c/cells/9)즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

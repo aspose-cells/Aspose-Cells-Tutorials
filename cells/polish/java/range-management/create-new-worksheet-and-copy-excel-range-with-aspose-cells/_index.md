@@ -51,10 +51,6 @@ title: Utwórz nowy arkusz i skopiuj zakres Excela przy użyciu Aspose.Cells
 url: /pl/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy arkusz i skopiuj zakres Excel przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **create new worksheet** i przenieść dane w pliku Excel, Aspose.Cells ułatwia to. Ten przewodnik pokazuje dokładnie, jak skopiować zakres Excel z jednego arkusza do drugiego, zachowując wszystkie tabele przestawne znajdujące się w zakresie.
@@ -220,8 +216,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger ou déprotéger le classeur partagé par mot de passe
 
 ## Introduction
@@ -87,11 +81,3 @@ Bien que ce didacticiel soit axé sur .NET, Aspose.Cells est également disponib
 Vous pouvez trouver plus d'exemples et une documentation détaillée sur le [Page de documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Que dois-je faire si je rencontre des problèmes d’assistance ?
 Si vous rencontrez des difficultés, n'hésitez pas à visiter le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien de la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automation med Aspose.Cells .NET: Skapa en arbetsbok och ange externa länkar
 
 ## Introduktion
@@ -232,12 +225,3 @@ Se till att alla sökvägar och arknamn är korrekta och dubbelkolla din formels
 Utforska dessa resurser för att fördjupa din förståelse av Aspose.Cells funktioner. För ytterligare hjälp, gå med i [Aspose-forumet](https://forum.aspose.com/c/cells/9) och få kontakt med andra användare och experter.
 
 Med den här omfattande guiden är du väl rustad att utnyttja Aspose.Cells för .NET i dina Excel-automationsprojekt!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

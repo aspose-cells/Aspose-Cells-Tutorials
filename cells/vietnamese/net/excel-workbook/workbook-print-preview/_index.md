@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bản xem trước khi in của sổ làm việc
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Bạn có thể khám phá tài liệu mở rộng tại [Tài liệu Aspose.Cel
 
 ### Tôi phải làm sao nếu gặp sự cố khi sử dụng Aspose.Cells?
 Nếu bạn gặp bất kỳ vấn đề hoặc có thắc mắc nào, bạn có thể tìm kiếm sự hỗ trợ thông qua diễn đàn Aspose: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

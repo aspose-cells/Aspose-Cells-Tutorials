@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xades Signature támogatás
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Az Aspose.Cells a .NET keretrendszer különböző verzióit támogatja. Ellenő
 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Meglátogathatod a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért és segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

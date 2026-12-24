@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formuła bezpośredniego obliczenia w programie Excel programowo
 
 ## Wstęp
@@ -93,11 +87,3 @@ Choć pomocne, nie jest to absolutnie konieczne. Używanie Aspose.Cells pozwala 
 Można znaleźć kompleksową dokumentację [Tutaj](https://reference.aspose.com/cells/net/).
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Jeśli potrzebujesz wsparcia, skontaktuj się z nami za pośrednictwem ich [forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

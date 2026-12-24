@@ -24,10 +24,6 @@ title: Skapa Excel‑arbetsbok C# – Steg‑för‑steg‑guide
 url: /sv/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel Workbook C# – Steg‑för‑steg guide
 
 Har du någonsin behövt **create Excel workbook C#** kod som skriver formler och sparar filen, men var osäker på var du ska börja? Du är inte ensam. I den här handledningen går vi igenom ett komplett, körbart exempel som visar **how to use expand**, **how to calculate cotangent**, och exakt **how to write formula to cell** med det populära Aspose.Cells‑biblioteket. I slutet har du en .xlsx som du kan öppna i Excel och se resultaten omedelbart.
@@ -200,8 +196,3 @@ Nästa steg kan vara att utforska:
 * Exportera arbetsboken till PDF eller CSV för rapporteringspipelines.
 
 Prova dessa idéer, experimentera med andra Excel‑funktioner, och låt automatiseringen göra det tunga arbetet. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

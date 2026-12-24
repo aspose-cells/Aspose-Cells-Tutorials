@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfügen von Steuerelementen in Diagramme
 
 ## Einführung
@@ -48,11 +42,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET ganz einfach Bilder zu Excel-Di
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET ein Textfeld zu Diagrammen in Excel hinzufügen. Optimieren Sie mühelos Ihre Datenvisualisierung.
 ### [Kontrollkästchen in Diagrammblatt einfügen](./insert-checkbox-in-chart-sheet/)
 Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET ganz einfach ein Kontrollkästchen in ein Excel-Diagrammblatt einfügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получите ширину и высоту бумаги для печати рабочего листа
 
 ## Введение
@@ -91,12 +85,3 @@ Aspose.Cells предлагает пробную версию, которую в
 Aspose.Cells поддерживает различные размеры бумаги, включая A2, A3, A4, Letter и многие другие.
 ### Где я могу найти дополнительные ресурсы или поддержку для Aspose.Cells?
 Вы можете проверить [Форум Aspose](https://forum.aspose.com/c/cells/9) для помощи обществу и [документация](https://reference.aspose.com/cells/net/) для учебных пособий и справочных материалов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Crear libro de trabajo a partir de una plantilla en C# – Guía paso a p
 url: /es/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de trabajo a partir de una plantilla en C# – Guía completa de programación
 
 ¿Alguna vez necesitaste **crear un libro de trabajo a partir de una plantilla** pero no sabías por dónde empezar? Tal vez tengas una hoja de cálculo en blanco, una factura pre‑formateada o un volcado de datos que deseas reutilizar una y otra vez. En este tutorial veremos exactamente eso: cómo generar un nuevo archivo Excel a partir de una plantilla existente, copiar un rango al estilo Excel, guardar el resultado como archivo XLSX e incluso exportarlo a PDF, todo con Aspose.Cells en C#.
@@ -196,8 +192,3 @@ A continuación, podrías explorar:
 - **Transmisión de libros de trabajo grandes** para evitar alto consumo de memoria (`Workbook.LoadOptions` con `MemoryOptimization`)
 
 Siéntete libre de experimentar con esas ideas y comparte con la comunidad cómo te funciona. ¡Feliz codificación, y que tus hojas de cálculo siempre estén ordenadas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

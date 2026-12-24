@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové využití barev motivů v Excelu
 
 ## Zavedení
@@ -125,11 +119,3 @@ Ne, Aspose.Cells funguje nezávisle na Excelu, což vám umožňuje pracovat s t
 Ano, můžete také nastavit vlastní barvy RGB nebo HEX, ale použití barev motivů zajišťuje kompatibilitu s předdefinovanými motivy aplikace Excel.
 ### Jak získám bezplatnou zkušební verzi Aspose.Cells?
 Bezplatnou zkušební verzi můžete získat od [Bezplatná zkušební verze Aspose.Cells](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

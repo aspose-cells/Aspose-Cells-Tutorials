@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zaimportować DataGrid do skoroszytu programu Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -185,11 +178,3 @@ Aby lepiej poznać możliwości pakietu Aspose.Cells, zapoznaj się z jego obsze
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla .NET, możesz znacznie zwiększyć zdolność swojej aplikacji do interakcji z plikami Excel, zapewniając solidne rozwiązanie dla potrzeb eksportu danych i raportowania. Spróbuj wdrożyć ten przewodnik w swoim projekcie już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

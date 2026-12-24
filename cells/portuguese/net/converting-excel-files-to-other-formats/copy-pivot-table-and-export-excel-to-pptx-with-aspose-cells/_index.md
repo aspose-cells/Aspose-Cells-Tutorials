@@ -36,10 +36,6 @@ title: Copiar tabela dinâmica e exportar Excel para PPTX com Aspose.Cells
 url: /pt/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar tabela dinâmica e exportar Excel para PPTX com Aspose.Cells
 
 Se você precisa copiar uma tabela dinâmica de uma planilha para outra e, em seguida, exportar o arquivo Excel para uma apresentação PowerPoint, este guia mostra como fazer isso. Usando Aspose.Cells, você pode gerar um PPTX editável e salvar a pasta de trabalho como PPTX em apenas algumas linhas de código C#.
@@ -188,17 +184,10 @@ Ao dominar **copiar tabela dinâmica**, **exportar excel para pptx** e **gerar p
 
 ---
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Como copiar tabela dinâmica em C# – Converter Excel para PPTX, copiar intervalo e criar caixa de texto](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Criar nova pasta de trabalho Excel – Copiar e duplicar tabela dinâmica](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Criar uma tabela dinâmica no Excel usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

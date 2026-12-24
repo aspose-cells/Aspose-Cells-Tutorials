@@ -50,10 +50,6 @@ title: Как включить шрифты при конвертации Excel 
 url: /ru/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как включить шрифты при конвертации Excel в XPS – Полное руководство
 
 Вы когда‑нибудь задумывались **как включить шрифты**, чтобы ваша конвертация Excel‑в‑XPS выглядела точно так же, как оригинальная рабочая книга? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда полученный XPS‑файл теряет пользовательские варианты шрифтов, делая документ тусклым.  
@@ -195,8 +191,3 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 - [Как задать стили шрифтов в Excel с помощью Aspose.Cells for .NET (пошаговое руководство)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Как извлечь шрифты из файлов Excel с помощью Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Как конвертировать листы Excel в изображения с помощью Aspose.Cells .NET (пошаговое руководство)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

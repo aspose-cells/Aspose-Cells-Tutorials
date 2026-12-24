@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Objetos OLE e de imagem do Excel
 
 ## Introdução
@@ -46,11 +40,3 @@ Aprenda como posicionar imagens de forma absoluta no Excel usando o Aspose.Cells
 Aprenda a posicionar imagens proporcionalmente no Excel usando o Aspose.Cells para .NET. Deixe suas planilhas visualmente mais atraentes.
 ### [Célula de imagem de referência no Excel](./reference-picture-cell-excel/)
 Aprenda a referenciar uma célula de imagem no Excel usando o Aspose.Cells para .NET com este tutorial passo a passo. Aprimore suas planilhas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

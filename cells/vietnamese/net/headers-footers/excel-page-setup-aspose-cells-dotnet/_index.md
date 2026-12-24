@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thiết lập trang Excel với Aspose.Cells .NET
 
 Trong thế giới dữ liệu ngày nay, việc trình bày thông tin hiệu quả là rất quan trọng. Cho dù bạn đang tạo báo cáo hay chuẩn bị tài liệu để in, việc thiết lập đúng tùy chọn thiết lập trang có thể cải thiện đáng kể khả năng đọc và tính chuyên nghiệp. Với Aspose.Cells for .NET, bạn có được khả năng mạnh mẽ để điều chỉnh hướng trang của bảng tính, điều chỉnh nội dung trên nhiều trang, thiết lập kích thước giấy tùy chỉnh, v.v. Trong hướng dẫn này, chúng ta sẽ khám phá cách sử dụng các tính năng này để tối ưu hóa tài liệu Excel của bạn bằng Aspose.Cells trong môi trường .NET.
@@ -175,11 +168,3 @@ A: Không, Aspose.Cells cung cấp khả năng tùy chỉnh mở rộng cho nhi�
 - [Thông tin về bản dùng thử miễn phí và giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể cải thiện tài liệu Excel của mình bằng các tính năng thiết lập trang mạnh mẽ của Aspose.Cells for .NET. Khám phá các tùy chọn này để hợp lý hóa quy trình chuẩn bị tài liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 转换为 PDF
 
 ## 介绍
@@ -78,11 +72,3 @@
 了解如何在保存 PDF 时正确处理字体变体选择器，确保文档显示完整且兼容各种设备。
 ### [使用动态数组创建 Excel 工作簿并保存为 PDF](./create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/)
 通过本教程，学习如何使用 Aspose.Cells 在 .NET 中创建包含动态数组的 Excel 工作簿并将其保存为 PDF。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

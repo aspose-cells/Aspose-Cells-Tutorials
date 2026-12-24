@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Exportieren von Excel-Dateien in HTML mit Aspose.Cells Java
 
 ## Einführung
@@ -172,11 +165,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Leistungsfähigkeit von Aspose
 - **Dokumentation:** Erfahren Sie mehr unter [Aspose.Cells-Dokumentationsseite](https://reference.aspose.com/cells/java/).
 - **Download-Bibliothek:** Holen Sie sich die neueste Version von [Asposes Downloadseite](https://releases.aspose.com/cells/java/).
 - **Kauflizenz:** Entdecken Sie Lizenzierungsoptionen unter [Asposes Kaufseite](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

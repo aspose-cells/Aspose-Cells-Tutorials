@@ -35,10 +35,6 @@ title: Jak uložit sešit jako CSV s vlastním formátováním v C#
 url: /cs/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit jako CSV s vlastním formátováním v C#
 
 Pokud potřebujete **uložit sešit jako CSV** a zároveň kontrolovat přesnost desetinných míst, uvozovat hodnoty a pracovat s daty v japonském kalendáři, tento tutoriál vám ukáže, jak na to s Aspose.Cells pro .NET. Naučíte se **exportovat Excel do CSV**, **nastavit číselný formát v Excelu** a **uvozovat hodnoty v CSV**, aby výstup odpovídal běžným požadavkům na výměnu dat.
@@ -194,8 +190,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit sešit jako CSV – Kompletní průvodce exportem Excel do CSV s kontrolou](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Uložit sešit jako CSV v C# – Export Excel do CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Vytvořit a uložit Excel sešit jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

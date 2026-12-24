@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Implementierung einer benutzerdefinierten Berechnungs-Engine in Aspose.Cells Java: Verbessern Sie Ihre SUM-Funktionalität
 
 ## Einführung
@@ -219,11 +212,3 @@ Erwägen Sie als nächste Schritte, erweiterte Funktionen von Aspose.Cells zu er
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Nachdem Sie nun die Implementierung einer benutzerdefinierten Berechnungs-Engine in Aspose.Cells Java beherrschen, stellen Sie Ihre Fähigkeiten auf die Probe und beginnen Sie mit der Optimierung Ihrer Tabellenkalkulationen wie nie zuvor!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

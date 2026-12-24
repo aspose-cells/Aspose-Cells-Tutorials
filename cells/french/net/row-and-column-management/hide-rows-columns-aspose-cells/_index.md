@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer les lignes et les colonnes dans Aspose.Cells .NET
 
 ## Introduction
@@ -102,11 +96,3 @@ Non, masquer des lignes ou des colonnes les rend uniquement invisibles. Les donn
 Oui, en parcourant le `Worksheets` collection dans le classeur, vous pouvez appliquer des actions de masquage et d'affichage à plusieurs feuilles.
 ### Ai-je besoin d’une licence pour utiliser Aspose.Cells pour .NET ?  
 Aspose propose une option de licence temporaire [ici](https://purchase.aspose.com/temporary-license/) si vous souhaitez l'essayer. Pour une licence complète, consultez le [détails des prix](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

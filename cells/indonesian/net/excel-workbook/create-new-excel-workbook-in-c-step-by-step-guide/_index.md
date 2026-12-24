@@ -22,10 +22,6 @@ title: Buat buku kerja Excel baru di C# – Panduan Langkah demi Langkah
 url: /id/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat workbook Excel baru di C# – Panduan Pemrograman Lengkap
 
 Pernah perlu **create new Excel workbook** dari kode dan tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami kebuntuan saat mengotomatiskan laporan atau membangun pipeline data. Dalam tutorial ini kami akan menunjukkan secara tepat cara **create new Excel workbook**, menulis beberapa rumus keren, dan kemudian **save workbook to file** untuk inspeksi selanjutnya.  
@@ -196,8 +192,3 @@ Semua ini berdiri sendiri, berjalan pada runtime .NET terbaru apa pun, dan hanya
 Silakan bereksperimen—ganti argumen `SEQUENCE`, coba sudut berbeda untuk `COT`, atau gabungkan dengan pembuatan diagram. Langit adalah batasnya ketika Anda dapat **create new Excel workbook** secara programatik.
 
 *Selamat coding! Jika Anda mengalami kendala, tinggalkan komentar di bawah atau hubungi saya di Twitter @YourHandle. Saya akan dengan senang hati membantu.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

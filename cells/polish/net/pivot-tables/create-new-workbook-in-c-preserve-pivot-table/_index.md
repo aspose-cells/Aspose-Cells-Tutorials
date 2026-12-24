@@ -23,10 +23,6 @@ title: Utwórz nowy skoroszyt w C# – zachowaj tabelę przestawną
 url: /pl/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt w C# – Zachowaj tabelę przestawną
 
 Czy kiedykolwiek potrzebowałeś **create new workbook** w C#, który zawiera dokładną kopię tabeli przestawnej z innego pliku? Nie jesteś jedyny. W wielu procesach raportowania tabela przestawna jest sercem analizy, a utrata jej definicji przy przenoszeniu danych to koszmar.
@@ -183,8 +179,3 @@ Właśnie pokazaliśmy, jak **create new workbook** w C# i **copy pivot table**,
 Kolejne kroki? Spróbuj zmienić kopiowany zakres, aby obejmował wykresy odwołujące się do tej samej tabeli przestawnej, lub poeksperymentuj z `PasteOptions`, aby dokładnie zachować formatowanie. Ten sam wzorzec działa dla innych obiektów Aspose.Cells, takich jak tabele i nazwy zakresów, więc możesz go swobodnie rozbudować.
 
 Masz problem, z którym się mierzysz — może tabela przestawna pobierająca dane z zewnętrznej bazy, albo skoroszyt w chmurze? Dodaj komentarz poniżej, a rozwiążemy go razem. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

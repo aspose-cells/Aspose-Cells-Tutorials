@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер Aspose.Cells Java: загрузка, сохранение рабочих книг Excel и доступ к формам рабочих листов
 
 ## Введение
@@ -196,11 +189,3 @@ Aspose.Cells Java позволяет создавать множество ре�
 - **Поддерживать**: Присоединяйтесь к сообществу и задавайте вопросы на [Форум Aspose](https://forum.aspose.com/c/cells/9).
 
 Готовы внедрить свое решение? Выполните эти шаги, изучите предоставленные ресурсы и начните улучшать свои приложения Java с помощью Aspose.Cells уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

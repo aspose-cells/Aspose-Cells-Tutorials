@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديث عنصر تحكم ComboBox ActiveX باستخدام Aspose.Cells لـ .NET
 هل تواجه صعوبة في تحديث عناصر تحكم ActiveX داخل ملفات Excel برمجيًا؟ سيوضح لك هذا الدليل خطوة بخطوة كيفية تحديث عنصر تحكم ComboBox باستخدام Aspose.Cells لـ .NET، مما يضمن قدرة تطبيقك على التعامل مع البيانات الديناميكية بكفاءة.
 
@@ -172,11 +165,3 @@ A5: على الرغم من تنوعها الكبير، تأكد من أن الإ
 - **نسخة تجريبية مجانية**: [إصدار Aspose المجاني](https://releases.aspose.com/cells/net/)
 - **طلب ترخيص مؤقت**: [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

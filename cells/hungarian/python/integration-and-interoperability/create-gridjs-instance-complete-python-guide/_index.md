@@ -31,10 +31,6 @@ title: GridJs példány létrehozása – Teljes Python útmutató
 url: /hu/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs példány létrehozása – Teljes Python útmutató
 
 Valaha is elgondolkodtál, hogyan **create gridjs instance**-t hozhatsz létre Pythonból anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Akár adminisztrációs irányítópultot, termékkatalógust vagy gyors áttekintésű táblázatot építesz, a GridJs elindítása az első akadály.  
@@ -249,8 +245,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Egyedi méretű diagram PDF létrehozása az Aspose.Cells .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [Hogyan hozzunk létre egy egyedi statikus érték függvényt az Aspose.Cells Java-ban](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

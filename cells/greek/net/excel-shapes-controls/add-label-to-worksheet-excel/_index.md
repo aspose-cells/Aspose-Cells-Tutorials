@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη ετικέτας σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -104,11 +98,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Ναι, μπορείτε να προσαρμόσετε τη γραμματοσειρά, το μέγεθος και το χρώμα του κειμένου της ετικέτας, καθώς και τα στυλ φόντου και περιγράμματος.
 ### Πώς μπορώ να χειριστώ σφάλματα κατά την αποθήκευση του βιβλίου εργασίας;
 Βεβαιωθείτε ότι ο κατάλογος στον οποίο αποθηκεύετε υπάρχει και ότι έχετε δικαιώματα εγγραφής. Μπορείτε επίσης να χειριστείτε εξαιρέσεις στον κώδικά σας για να εντοπίσετε τυχόν προβλήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

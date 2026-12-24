@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: creare e salvare cartelle di lavoro di Excel - Una guida passo passo
 
 ## Introduzione
@@ -202,11 +195,3 @@ Per approfondire le potenzialità di Aspose.Cells, valuta la possibilità di esp
 
 2. **Posso usare Aspose.Cells con altri strumenti di compilazione oltre a Maven/Gradle?**
    - Sì, puoi scaricare manualmente e aggiungere i file JAR al classpath del tuo progetto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

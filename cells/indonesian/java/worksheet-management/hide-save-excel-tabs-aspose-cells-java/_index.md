@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Menyembunyikan dan Menyimpan Tab Excel dengan Mudah
 
 ## Bevezetés
@@ -165,12 +158,3 @@ Siap untuk melangkah ke tahap berikutnya? Jelajahi lebih banyak fitur Aspose.Cel
 - [Támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda dapat mengelola dan menyesuaikan berkas Excel secara efektif menggunakan Aspose.Cells untuk Java. Cobalah menerapkan solusi ini dalam proyek Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

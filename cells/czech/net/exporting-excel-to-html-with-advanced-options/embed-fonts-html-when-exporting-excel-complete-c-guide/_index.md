@@ -24,10 +24,6 @@ title: Vkládání fontů do HTML při exportu z Excelu – Kompletní C# průvo
 url: /cs/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts html při exportu Excel – Kompletní průvodce C#
 
 Už jste někdy potřebovali **embed fonts html** při převodu sešitu Excel na webovou stránku? Nejste v tom sami — mnoho vývojářů narazí na problém, kdy vygenerované HTML vypadá na jejich počítači dobře, ale na jiném prohlížeči ztrácí přesnou typografii. Dobrá zpráva? S několika řádky C# a Aspose.Cells můžete **export excel html**, který nese původní písma přímo v souboru.
@@ -191,8 +187,3 @@ Nyní máte kompletní end‑to‑end řešení pro **embed fonts html** při pr
 Co dál? Zkuste exportovat více listů do jedné HTML stránky, experimentujte s různými možnostmi zpracování obrázků (`HtmlSaveOptions.ImageFormat`) nebo zkombinujte toto s konverzí do PDF, abyste nabídli jak webové, tak tiskové formáty. Možnosti jsou neomezené a nyní máte pod rukama základní techniku.  
 
 Šťastné programování a neváhejte zanechat komentář, pokud narazíte na potíže!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

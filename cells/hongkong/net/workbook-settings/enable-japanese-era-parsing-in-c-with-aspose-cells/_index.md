@@ -27,10 +27,6 @@ title: 在 C# 中使用 Aspose.Cells 啟用日本年號解析
 url: /zh-hant/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中使用 Aspose.Cells 啟用日本紀元解析
 
 曾經需要在為日本客戶產生 Excel 檔案時 **啟用日本紀元解析** 嗎？你並非唯一遇到此問題的人——許多開發者在資料中出現傳統日本曆（令和、平成等）時會卡關。好消息是 Aspose.Cells 讓辨識這些紀元日期並將其轉換為標準公曆值變得輕而易舉。
@@ -188,8 +184,3 @@ class EnableJapaneseEraParsingDemo
 - [Load Excel Workbooks with Culture-Specific Dates using Aspose.Cells for .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Load Workbook Culture Specific Dates Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

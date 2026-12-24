@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera egenskapen Länk till innehållsdokument i .NET
 
 ## Introduktion
@@ -152,11 +146,3 @@ Ja, men gratisversionen har begränsningar. Du kan få en [tillfällig licens](h
 
 ### Kan jag använda den här funktionen med andra dokumentformat som CSV?
 Nej, den här funktionen är specifikt för Excel-filer, eftersom CSV-filer inte stöder anpassade dokumentegenskaper.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

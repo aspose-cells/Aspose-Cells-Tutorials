@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des hyperliens d'image dans les classeurs .NET à l'aide d'Aspose.Cells pour une meilleure interactivité
 
 ## Introduction
@@ -216,12 +209,3 @@ Pour une exploration plus approfondie :
 - **Forums de soutien :** [Forum communautaire Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce guide complet vous fournit les outils nécessaires pour utiliser efficacement Aspose.Cells pour .NET dans vos applications. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Créer un classeur Excel en Python – Guide complet
 url: /fr/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec Python – Guide complet
 
 Vous vous êtes déjà demandé comment **create Excel workbook python**‑style sans ouvrir Excel vous-même ? Peut‑être devez‑vous convertir une liste de températures en Celsius en valeurs Fahrenheit à la volée, et vous préférez ne pas copier‑coller les formules manuellement. Dans ce tutoriel, nous résoudrons exactement cela : vous verrez comment créer un fichier Excel, insérer une colonne de données Celsius, puis **convert celsius to fahrenheit** avec une formule élégante qui utilise la **MAP function** et une **lambda**.
@@ -213,8 +209,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java \| Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

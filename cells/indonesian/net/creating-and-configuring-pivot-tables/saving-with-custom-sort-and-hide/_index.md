@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan Tabel Pivot dengan Sortiran Kustom dan Sembunyikan di .NET
 
 ## Bevezetés
@@ -116,11 +110,3 @@ Ideiglenes engedélyt igényelhet a következő címen: [ideiglenes licencoldal]
 Untuk pertanyaan atau masalah apa pun, Anda dapat mengunjungi [Aspose fórum](https://forum.aspose.com/c/cells/9), tempat Anda akan menemukan dukungan dari komunitas dan tim Aspose.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?
 Ya! Anda dapat mengunduh versi uji coba gratis Aspose.Cells untuk menguji fitur-fiturnya sebelum melakukan pembelian. Kunjungi [ingyenes próbaoldal](https://releases.aspose.com/) hogy elkezdhessük.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

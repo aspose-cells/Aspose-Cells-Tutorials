@@ -58,10 +58,6 @@ title: Excel'i SVG'ye Nasıl Dışa Aktarılır – Tam Java Rehberi
 url: /tr/java/excel-import-export/how-to-export-excel-to-svg-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i SVG'ye Nasıl Dışa Aktarılır – Tam Java Rehberi
 
 Hiç **Excel'i SVG'ye nasıl dışa aktaracağınızı** üçüncü taraf dönüştürücülerle uğraşmadan merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, raporlar, panolar veya web‑hazır grafikler için elektronik tablo verilerinin temiz bir vektör temsiline ihtiyaç duyar. İyi haber? Aspose.Cells for Java ile **Excel'den SVG oluşturabilirsiniz** sadece birkaç satır kodla—manuel ayarlama gerekmez.
@@ -282,8 +278,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Excel Grafiklerini SVG Olarak Dışa Aktarmak – Aspose.Cells Java ile Ölçeklenebilir Vektör Grafikler](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Excel Grafiklerini SVG’ye Dönüştürmek – Aspose.Cells Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Excel Workbook’u SVG Olarak Oluşturma ve Kaydetme – Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

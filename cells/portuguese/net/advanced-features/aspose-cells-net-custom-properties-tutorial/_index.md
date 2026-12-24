@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando propriedades personalizadas em pastas de trabalho Aspose.Cells.NET
 
 No mundo atual, orientado por dados, a capacidade de personalizar e gerenciar pastas de trabalho do Excel com eficiência é crucial para empresas e desenvolvedores. Seja para aprimorar a organização de dados ou adicionar metadados específicos às suas planilhas, dominar propriedades personalizadas em pastas de trabalho .NET usando o Aspose.Cells pode ser um divisor de águas. Neste tutorial, guiaremos você pela adição de propriedades personalizadas simples e de Data/Hora a uma pasta de trabalho do Excel com o Aspose.Cells para .NET.
@@ -186,11 +179,3 @@ Experimente implementar essas soluções hoje mesmo para otimizar seus fluxos de
 - **Apoiar**: [Junte-se ao Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para explorar estes recursos para tópicos mais avançados e obter suporte da comunidade. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

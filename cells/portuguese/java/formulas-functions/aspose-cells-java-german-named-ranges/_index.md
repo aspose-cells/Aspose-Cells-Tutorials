@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gerenciar fórmulas de intervalo nomeado em alemão com Aspose.Cells Java
 
 ## Introdução
@@ -163,11 +156,3 @@ Para aprimorar suas habilidades, explore recursos mais avançados do Aspose.Cell
 - **Comprar**: Considere adquirir uma licença completa para uso extensivo em [Aspose Compra](https://purchase.aspose.com/buy).
 - **Teste gratuito e licença temporária**: Teste recursos com um [teste gratuito](https://releases.aspose.com/cells/java/) ou obter um [licença temporária](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade e obtenha suporte em [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

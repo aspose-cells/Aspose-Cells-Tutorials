@@ -37,10 +37,6 @@ title: Hoe maak je een voorwaardelijke opmaakregel voor datums in Python
 url: /nl/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe maak je een voorwaardelijke opmaakregel voor datums in Python
 
 Als je een **create conditional formatting rule** wilt maken die reageert op datums, laat deze gids je precies zien hoe je dit doet met Aspose.Cells voor Python. Of je nu een rapportagedashboard of een geautomatiseerde spreadsheet bouwt, je ziet hoe je de datums van gisteren kunt markeren, een aangepaste achtergrondkleur kunt toepassen, en **auto fit column** breedtes kunt aanpassen zodat het resultaat er gepolijst uitziet.
@@ -227,8 +223,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

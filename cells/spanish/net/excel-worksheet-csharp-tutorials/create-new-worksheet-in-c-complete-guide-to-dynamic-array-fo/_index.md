@@ -47,10 +47,6 @@ title: Crear una nueva hoja de cálculo en C# – Guía completa de fórmulas de
 url: /es/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una nueva hoja de cálculo en C# – Guía completa de fórmulas de matrices dinámicas
 
 ¿Alguna vez te has preguntado cómo **crear una nueva hoja de cálculo** en C# sin abrir Excel manualmente? No eres el único. Muchos desarrolladores necesitan generar informes, ordenar datos al vuelo y enviar el resultado como un archivo .xlsx, todo desde código.  
@@ -271,8 +267,3 @@ Pruébalo, ajusta el rango de origen, cambia `SORT` por `FILTER`, o canaliza la 
 - [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Crear y guardar un libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Cómo crear y dar estilo a tablas de Excel usando Aspose.Cells para .NET | Guía paso a paso](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

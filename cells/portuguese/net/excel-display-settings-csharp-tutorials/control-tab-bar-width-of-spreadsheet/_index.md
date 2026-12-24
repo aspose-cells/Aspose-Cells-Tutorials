@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Barra de guias de controle de largura da planilha
 
 ## Introdução
@@ -115,11 +109,3 @@ Simplesmente reinicie `workbook.Settings.SheetTabBarWidth` ao seu valor padrão 
 
 ### O Aspose.Cells suporta outras opções de personalização para as guias?
 Sim, você também pode controlar a cor da guia, a visibilidade e outras opções de exibição usando o Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

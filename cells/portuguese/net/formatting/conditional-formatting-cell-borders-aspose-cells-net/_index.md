@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Definir bordas de células condicionais no .NET usando Aspose.Cells
 
 Na área de gerenciamento de dados, apresentar informações com clareza é crucial. A formatação condicional permite distinguir visualmente dados específicos sem esforço usando o Aspose.Cells para .NET. Seja na preparação de relatórios ou na análise de planilhas, definir bordas de células condicionalmente aumenta a eficiência e o apelo visual.
@@ -152,11 +145,3 @@ Você aprendeu a aplicar formatação condicional com bordas tracejadas no Excel
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você pode usar efetivamente o Aspose.Cells para aprimorar seus arquivos do Excel com formatação condicional, melhorando a visibilidade dos dados e os processos de tomada de decisão.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar anpassade funktioner i Aspose.Cells för .NET: En omfattande guide
 
 ## Introduktion
@@ -192,11 +185,3 @@ A: Anpassade funktioner som skapats med Aspose.Cells är specifika för bibliote
 
 **F: Vad händer om min anpassade funktion behöver åtkomst till externa datakällor?**
 A: Se till att din logik tar hänsyn till potentiell latens och felhantering vid åtkomst till dessa källor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

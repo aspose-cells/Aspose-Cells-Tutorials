@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild zum Excel-Arbeitsblatt hinzufügen
 
 ## Einführung
@@ -94,11 +88,3 @@ Ja! Sie können Aspose.Cells vor dem Kauf kostenlos testen. Überprüfen Sie ein
 Stellen Sie sicher, dass der Bildpfad korrekt ist und sich die Bilddatei im angegebenen Verzeichnis befindet.
 ### Kann ich Bilder über mehrere Zellen hinweg platzieren?
 Ja! Sie können Bilder so positionieren, dass sie mehrere Zellen abdecken, indem Sie die gewünschten Zeilen- und Spaltenindizes angeben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

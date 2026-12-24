@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren einer Tabelle in einen Bereich in Excel
 
 ## Einführung
@@ -75,12 +69,3 @@ Absolut! Sie können in der Excel-Datei auch nach der Konvertierung vorhandener 
 Ausführliche Dokumentationen und Beispiele finden Sie auf der [Aspose.Cells-Dokumentationsseite](https://reference.aspose.com/cells/net/).
 ### Was passiert, wenn bei der Verwendung von Aspose.Cells ein Problem auftritt?
 Sie können Unterstützung suchen, indem Sie das Aspose-Forum besuchen, um Hilfe und Einblicke zu erhalten [Hier](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

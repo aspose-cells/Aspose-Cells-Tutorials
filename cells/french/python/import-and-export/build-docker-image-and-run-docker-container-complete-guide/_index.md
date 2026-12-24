@@ -50,10 +50,6 @@ title: Construire une image Docker et exécuter un conteneur Docker – Guide co
 url: /fr/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Construire une image Docker et exécuter un conteneur Docker – Guide complet
 
 Vous êtes-vous déjà demandé comment **build docker image** pour une application web simple et la faire fonctionner sans accroc ? Vous n’êtes pas seul — de nombreux développeurs rencontrent le même obstacle lorsqu’ils s’initient à la containerisation. Dans ce tutoriel, nous parcourrons l’ensemble du processus, de l’écriture d’un Dockerfile à l’exposition du bon port, jusqu’à l’utilisation de `docker run` pour mapper ce port à votre hôte. À la fin, vous saurez exactement comment **run docker container** avec un mappage de port correct, et vous comprendrez pourquoi exposer un port dans Docker est important.
@@ -281,17 +277,10 @@ Et après ? Essayez de remplacer l’application Flask par un binaire Go, ajou
 
 Bon containerisation
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

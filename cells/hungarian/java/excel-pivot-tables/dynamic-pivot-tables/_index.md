@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus pivot táblázatok
-
 
 A pivot táblák hatékony eszközök az adatelemzésben, lehetővé téve az adatok táblázatban történő összegzését és kezelését. Ebben az oktatóanyagban megvizsgáljuk, hogyan hozhatunk létre dinamikus pivot táblákat az Aspose.Cells for Java API használatával.
 
@@ -109,11 +102,3 @@ Igen, szűrőket alkalmazhat a kimutatástáblákra bizonyos adathalmazok megjel
 ### 5. kérdés: Az Aspose.Cells támogatja az Excel speciális pivot tábla funkcióit?
 
 Igen, az Aspose.Cells széleskörű támogatást nyújt az Excel speciális pivot tábla funkcióihoz, lehetővé téve összetett pivot táblák létrehozását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

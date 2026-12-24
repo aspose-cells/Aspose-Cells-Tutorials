@@ -60,10 +60,6 @@ title: Jak vložit písma do SVG z Excelu – Kompletní Java průvodce
 url: /cs/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do SVG z Excelu – Kompletní Java průvodce
 
 Jak vložit písma do SVG z Excel sešitu je častá otázka mezi vývojáři, kteří potřebují ostrou, škálovatelnou grafiku pro web. Ať už převádíte prodejní dashboard na vektorovou ilustraci, nebo jen chcete, aby vaše grafy založené na Excelu vypadaly v prohlížeči identicky, správné zacházení s písmy je klíčové. V tomto tutoriálu projdeme **export Excel to SVG** a zajistíme, že každý glyf zůstane vložený, takže výsledný soubor bude skutečně samostatný.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod Excelu do SVG pomocí Aspose.Cells pro .NET: průvodce krok za krokem](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Převod listů Excelu do SVG pomocí Aspose.Cells Java: komplexní průvodce](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [Jak převést grafy Excelu do SVG pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: 'excel to pptx: Teljes Java útmutató a szerkeszthető alakzatok export�
 url: /hu/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Teljes Java útmutató szerkeszthető alakzatok exportálásához
 
 Gondoltad már, hogyan lehet **excel to pptx** anélkül, hogy elveszítenéd a szövegdobozok későbbi szerkeszthetőségét? Lehet, hogy már elkészítetted a jelentés munkafüzetet Excelben, hozzáadtál néhány diagramot, és most ezeket a vizuális elemeket egy PowerPoint prezentációba szeretnéd, amelyet a csapatod azonnal módosíthat. A jó hír? Programozottan megteheted az Aspose Cells és az Aspose Slides segítségével, és megőrzöd a szerkeszthető szövegdobozokat, átalakítod a diagram alakzatát, sőt beágyazod a képeket pptx is.
@@ -227,8 +223,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk Excel-t PowerPointba Aspose.Cells for .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hogyan adjunk hozzá és érjünk el szövegdobozokat Excelben Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Hogyan konvertáljunk Excel munkalapokat képekké Aspose.Cells .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

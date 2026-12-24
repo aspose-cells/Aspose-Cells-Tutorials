@@ -33,10 +33,6 @@ title: كيفية استخدام Aspose في Java – إنشاء مصنف Excel 
 url: /ar/java/formulas-functions/how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام Aspose في Java – إنشاء دفتر عمل Excel مع وظائف جديدة
 
 إذا كنت بحاجة إلى **how to use Aspose** للـ Java لإنشاء ملفات Excel، يوضح هذا الدليل سير العمل الكامل. ستتعلم كيفية **create Excel workbook Java** الكود الذي يُدرج أحدث وظائف Excel، بما في ذلك **use lambda function java** داخل صيغة `REDUCE` و **calculate cot function**.
@@ -225,8 +221,3 @@ public class NewFunctionsDemo {
 - [كيفية استخدام Aspose Cells – دروس محرك Excel للـ Java](/cells/english/java/calculation-engine/)
 - [كيفية إنشاء دالة قيمة ثابتة مخصصة في Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
 - [Aspose.Cells للـ Java: كيفية إنشاء وتنسيق دفاتر عمل Excel بفعالية](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

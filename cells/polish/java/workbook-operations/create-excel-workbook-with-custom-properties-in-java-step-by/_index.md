@@ -39,10 +39,6 @@ title: Utwórz skoroszyt Excel z własnymi właściwościami w Javie – przewod
 url: /pl/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel z własnymi właściwościami w Javie – przewodnik krok po kroku
 
 Jeśli potrzebujesz **create Excel workbook** programowo, ten tutorial pokaże Ci dokładnie, jak to zrobić. Zobaczysz, jak dodać własną właściwość, taką jak autor, zapisać plik jako skoroszyt XLSB i zweryfikować, że właściwość pozostaje.  
@@ -243,8 +239,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

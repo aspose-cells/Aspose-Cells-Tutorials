@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إدراج الصور في Excel باستخدام Java و Aspose.Cells
 
 ## مقدمة
@@ -235,11 +228,3 @@ A4: تأكد من وجود مسارات الدليل والحصول على أذ�
 
 **س5: هل يمكن لـ Aspose.Cells التعامل مع تنسيقات الصور المختلفة؟**
 ج5: نعم، فهو يدعم تنسيقات مختلفة بما في ذلك JPEG، PNG، BMP، GIF، وغيرها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

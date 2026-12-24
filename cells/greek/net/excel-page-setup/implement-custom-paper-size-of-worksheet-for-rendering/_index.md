@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή προσαρμοσμένου μεγέθους χαρτιού φύλλου εργασίας για απόδοση
 
 ## Εισαγωγή
@@ -145,11 +139,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 
 ### Μπορώ να προσαρμόσω άλλες πτυχές του φύλλου εργασίας με το Aspose.Cells;
 Απολύτως! Το Aspose.Cells προσφέρει ένα ισχυρό σύνολο λειτουργιών για την προσαρμογή φύλλων εργασίας, όπως στυλ, τύπους και πολλά άλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

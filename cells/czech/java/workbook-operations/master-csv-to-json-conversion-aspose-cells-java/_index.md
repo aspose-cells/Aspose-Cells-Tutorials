@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní převod CSV do JSON pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -177,11 +170,3 @@ Neváhejte experimentovat a rozšiřovat tento základ tak, aby vyhovoval vašim
 - [Bezplatný zkušební přístup](https://releases.aspose.com/cells/java/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory komunity](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

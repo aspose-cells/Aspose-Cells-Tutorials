@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung meistern mit Aspose.Cells Java: Daten laden und finden
 
 ## Einführung
@@ -162,12 +155,3 @@ Sie sollten nun problemlos Excel-Dateien in Arbeitsmappen laden und mit Aspose.C
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute mit Aspose.Cells für Java auf Ihre Reise zur effizienten Excel-Automatisierung!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validación de datos decimales en Excel
 
 ## Introducción
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Piense en un libro de trabajo como un lienzo en blanco para sus datos. En este punto, no tiene contenido, pero está listo para ser pintado.
 
 ## Paso 4: Crear y acceder a la hoja de trabajo
-
 
 Ahora, creemos una hoja de trabajo y accedamos a la primera hoja del libro:
 
@@ -218,11 +211,3 @@ Con Aspose.Cells, puede validar varios tipos de datos, incluidos números entero
 
 ### ¿Dónde puedo encontrar más documentación de Aspose.Cells?
 Puede explorar la extensa documentación [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

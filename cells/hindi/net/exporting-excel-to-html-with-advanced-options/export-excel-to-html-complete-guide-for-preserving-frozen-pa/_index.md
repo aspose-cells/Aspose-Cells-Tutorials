@@ -73,10 +73,6 @@ title: Excel को HTML में निर्यात करें – फ्
 url: /hi/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में निर्यात करें – फ्रोज़न पेन को संरक्षित करने के लिए पूर्ण गाइड
 
 क्या आपको कभी **Excel को HTML में निर्यात** करना पड़ा और आप चिंतित थे कि आपके फ्रोज़न पंक्तियाँ ब्राउज़र में गायब हो जाएँगी? आप अकेले नहीं हैं। कई रिपोर्टिंग डैशबोर्ड में, शीर्ष‑स्तरीय हेडर पंक्तियाँ स्क्रॉल करते समय दृश्यमान रहती हैं, और यह व्यवहार खो जाने से UI टूटे‑से लगता है। अच्छी खबर? कुछ ही C# लाइनों के साथ आप **xlsx को HTML में बदल** सकते हैं, फ्रोज़न पेन को रख सकते हैं, और एक साफ़, ब्राउज़र‑तैयार फ़ाइल प्राप्त कर सकते हैं।
@@ -322,8 +318,3 @@ namespace ExcelToHtmlDemo
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

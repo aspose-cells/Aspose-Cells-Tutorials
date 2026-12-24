@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận dạng thẻ tự đóng theo chương trình trong Excel
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Có, bạn có thể sử dụng một [phiên bản dùng thử miễn phí t�
 Có, Aspose.Cells tương thích với nhiều phiên bản .NET, bao gồm .NET Core.
 ### Làm thế nào tôi có thể mua giấy phép cho Aspose.Cells?  
 Bạn có thể [mua giấy phép ở đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

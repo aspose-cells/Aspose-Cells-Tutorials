@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie automatyzacji programu Excel: tworzenie wykresów i kształtów w skoroszytach programu Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -171,12 +164,3 @@ W tym samouczku dowiedziałeś się, jak zautomatyzować tworzenie skoroszytów 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony w umiejętności tworzenia zaawansowanych skoroszytów programu Excel przy użyciu Aspose.Cells dla .NET. Zacznij eksplorować i rozszerzać swoje możliwości automatyzacji już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

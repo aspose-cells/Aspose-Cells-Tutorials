@@ -25,10 +25,6 @@ title: Skapa Excel‑arbetsbok – Steg‑för‑steg‑guide för att lägga ti
 url: /sv/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok – Komplett C#‑guide till tabeller och namngivning
 
 Har du någonsin behövt **skapa excel workbook** programatiskt och undrat varför ditt tabellnamn plötsligt kolliderar med ett namngivet område? Du är inte ensam. I många automationsprojekt, så snart du försöker ge en tabell en vänlig identifierare, kastar Excel ett *named range error* som stoppar hela processen.
@@ -188,8 +184,3 @@ Känn dig fri att experimentera – ändra området, lägg till fler tabeller el
 ---
 
 *Lycka till med kodandet, och må dina arbetsböcker aldrig kollidera igen!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

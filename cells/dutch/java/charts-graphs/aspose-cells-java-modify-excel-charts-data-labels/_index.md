@@ -65,12 +65,6 @@ url: /nl/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe grafiekgegevenslabels te wijzigen en Excel-grafieken te bewerken met Aspose.Cells voor Java
 
 ## Inleiding
@@ -271,17 +265,8 @@ Verken deze links om uw expertise te verdiepen en aanvullende grafiek‑gerelate
 **Getest met:** Aspose.Cells 24.12 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Hoe grafiekgegevenslabels automatisch te schalen in Excel met Aspose.Cells voor Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Hoe labels toe te voegen aan Excel-grafieken met Aspose.Cells voor Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Beheers Aspose.Cells Java voor Excel-grafiekaanpassing: Een volledige gids](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie formatu pola danych programowo w .NET
 
 ## Wstęp
@@ -119,11 +113,3 @@ Obsługuje różne formaty, w tym XLS, XLSX, CSV i inne.
 Masz kilka opcji! Możesz kupić licencję na [Kup stronę](https://purchase.aspose.com/buy)Alternatywnie, [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/) jest również dostępny.
 ### Gdzie mogę znaleźć pomoc, jeśli mam problemy?
 Możesz znaleźć u nich wsparcie [Forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में सेल को लॉक कैसे करें और शीट को सुरक्षित कैसे करें
 
 ## परिचय
@@ -147,11 +140,3 @@ workbook.Save(outputDir + "/output.xlsx");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इन सुविधाओं को आज ही लागू करें और .NET के लिए Aspose.Cells का उपयोग करके अपनी Excel कार्यपुस्तिकाओं की सुरक्षा बढ़ाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

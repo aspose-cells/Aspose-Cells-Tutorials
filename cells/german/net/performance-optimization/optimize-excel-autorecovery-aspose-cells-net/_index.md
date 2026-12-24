@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimieren Sie die AutoRecovery-Einstellungen für Arbeitsmappen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -139,11 +132,3 @@ A5: Besuch [Asposes Support-Forum](https://forum.aspose.com/c/cells/9) für Comm
 - **Laden Sie Aspose.Cells herunter:** Holen Sie sich die neueste Version von [Asposes Release-Seite](https://releases.aspose.com/cells/net/).
 - **Kauf und Lizenzierung:** Für vollständigen Zugriff besuchen Sie [Asposes Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz:** Beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie eine temporäre Lizenz unter [Lizenzierungsseite von Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Warna Font di File Excel .NET Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Untuk informasi dan sumber daya yang lebih rinci tentang Aspose.Cells untuk .NET
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan Aspose.Cells for .NET, Anda dapat meningkatkan fungsionalitas dan tampilan file Excel secara signifikan. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

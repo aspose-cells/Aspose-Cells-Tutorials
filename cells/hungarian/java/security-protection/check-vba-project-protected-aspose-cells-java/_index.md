@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan ellenőrizhető, hogy egy VBA-projekt védett-e Excelben az Aspose.Cells for Java használatával?
 
 ## Bevezetés
@@ -150,11 +143,3 @@ A5: Figyelje szorosan az erőforrás-felhasználást, és optimalizálja a kódj
 - **Ingyenes próbaverzió**Próbálja ki a funkciókat ingyenes próbaverzióval [itt](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése a következőn keresztül: [ezt a linket](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Segítségre van szüksége? Keresse fel a következő elérhetőségeken: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

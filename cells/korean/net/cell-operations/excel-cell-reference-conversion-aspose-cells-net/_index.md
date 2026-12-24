@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 셀 참조 변환 마스터하기
 
 ## 소개
@@ -156,11 +149,3 @@ Aspose.Cells for .NET과 관련된 자세한 정보와 도구는 다음 리소�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells를 사용하여 Excel 작업을 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitung Warna yang Dipilih oleh MS Excel Secara Terprogram
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Ya, Aspose.Cells tersedia untuk berbagai platform, termasuk Java, C++, dan Andro
 Anda dapat mengunduh uji coba gratis Aspose.Cells untuk .NET dari [itt](https://releases.aspose.com/).
 ### Hogyan kezelhetek nagy Excel fájlokat az Aspose.Cells segítségével?
 Aspose.Cells dioptimalkan untuk kinerja, bahkan saat menangani file besar. Anda dapat memanfaatkan API streaming untuk menangani data besar secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

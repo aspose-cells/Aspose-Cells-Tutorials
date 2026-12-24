@@ -25,10 +25,6 @@ title: Copia righe Excel – Conserva la tabella pivot durante la duplicazione d
 url: /it/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – Conserva la Tabella Pivot Durante la Duplicazione delle Righe
 
 Mai avuto bisogno di **copy rows excel** mantenendo intatta la tabella pivot? In questo tutorial ti mostreremo una soluzione completa e funzionante che ti spiega **how to copy rows**, mantiene attivo il comportamento **preserve pivot table** e persino **duplicate rows with pivot** tra i fogli usando Aspose.Cells per .NET.
@@ -219,8 +215,3 @@ Se incontri problemi, lascia un commento qui sotto o contattami su GitHub. Buon 
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

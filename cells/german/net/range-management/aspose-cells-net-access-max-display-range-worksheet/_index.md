@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Greifen Sie mit Aspose.Cells für .NET auf den maximalen Anzeigebereich in Excel zu
 
 ## Einführung
@@ -175,12 +168,3 @@ A5: Verwenden Sie die umfangreiche API von Aspose.Cells, um Daten nach Bedarf f�
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie noch heute die Möglichkeiten von Aspose.Cells für .NET und bringen Sie Ihre Excel-Automatisierung auf die nächste Stufe!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

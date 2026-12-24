@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató ComboBox vezérlőelemek hozzáadásához .NET-ben az Aspose.Cells használatával
 
 ### Bevezetés
@@ -183,11 +176,3 @@ Készen állsz arra, hogy ezeket a megoldásokat saját projektjeidben is megval
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az átfogó útmutató felvértezi Önt a ComboBox vezérlők hatékony megvalósításához .NET alkalmazásaiban az Aspose.Cells használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

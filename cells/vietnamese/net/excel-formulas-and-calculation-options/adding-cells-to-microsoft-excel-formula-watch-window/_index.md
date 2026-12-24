@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm ô vào cửa sổ theo dõi công thức Microsoft Excel
 
 ## Giới thiệu
@@ -156,12 +150,3 @@ Bạn có thể tìm thấy tài liệu chi tiết về Aspose.Cells [đây](htt
 
 ### Tôi có thể báo cáo sự cố hoặc tìm kiếm hỗ trợ cho Aspose.Cells bằng cách nào?  
 Bạn có thể nhận được sự trợ giúp từ cộng đồng Aspose trong [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

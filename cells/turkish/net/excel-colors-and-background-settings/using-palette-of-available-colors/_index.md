@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Mevcut Renklerin Paletini Kullanma
 
 ## giriiş
@@ -148,11 +142,3 @@ Elbette! Değiştirebilirsiniz `Style` nesnenin `BackgroundColor` Arka plan reng
 
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 Aspose.Cells for .NET belgelerini ziyaret edin ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) kapsamlı bilgi ve kod örnekleri için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

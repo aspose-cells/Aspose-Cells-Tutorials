@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서 암호화 방법
-
 
 ## 통합 문서 암호화 방법 소개
 
@@ -104,11 +97,3 @@ Aspose.Cells for Java는 AES-128과 같은 강력한 암호화 알고리즘을 �
 ### Aspose.Cells for Java는 다른 파일 형식에 대한 암호화를 지원합니까?
 
 Aspose.Cells for Java는 주로 Excel 통합 문서에 중점을 두지만, 다른 파일 형식에 대한 암호화 지원도 제공할 수 있습니다. 자세한 내용은 설명서를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

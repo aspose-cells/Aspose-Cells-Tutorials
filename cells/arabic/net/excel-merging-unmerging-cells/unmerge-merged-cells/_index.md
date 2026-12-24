@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلغاء دمج الخلايا المدمجة في Excel
 
 ## مقدمة
@@ -151,11 +145,3 @@ Aspose.Cells هي مكتبة قوية لإنشاء مستندات Excel ومعا
 
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟  
 يمكنك استكشاف الوثائق الكاملة على [صفحة مرجع Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

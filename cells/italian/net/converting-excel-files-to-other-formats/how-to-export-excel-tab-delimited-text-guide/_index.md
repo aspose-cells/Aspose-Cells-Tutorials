@@ -24,10 +24,6 @@ title: Come esportare Excel – Guida al testo delimitato da tabulazioni
 url: /it/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come esportare excel – Tutorial completo C#
 
 Ti sei mai chiesto **come esportare excel** in un file di testo semplice senza perdere la formattazione? Forse ti serve rapidamente un TSV (valori separati da tabulazione) per una pipeline di dati, o stai alimentando un sistema legacy che legge solo `.txt`. In ogni caso, non sei solo: gli sviluppatori si imbattono spesso in questo ostacolo quando devono estrarre dati da fogli di calcolo.
@@ -223,8 +219,3 @@ Mettilo alla prova, modifica il delimitatore e lascia che i dati fluiscano dove 
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Xuất Excel sang PowerPoint với Aspose.Cells – hướng dẫn lập 
 url: /vi/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang PowerPoint với Aspose.Cells – hướng dẫn lập trình đầy đủ
 
 Nếu bạn cần **xuất Excel sang PowerPoint** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Cells cho .NET. Bạn cũng sẽ học cách **tính toán công thức Excel trong mã**, sao chép bảng pivot mà không mất định nghĩa, và sử dụng hàm Office‑365 EXPAND mới cho các mảng động.
@@ -218,17 +214,10 @@ Hãy tự do thử nghiệm với các vùng dữ liệu khác nhau, khám phá 
 
 ---
 
-
 ## Bạn nên học gì tiếp theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Automate Excel Data Export Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

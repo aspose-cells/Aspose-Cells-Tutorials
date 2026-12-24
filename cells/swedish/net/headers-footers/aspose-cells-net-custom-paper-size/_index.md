@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ställer in en anpassad pappersstorlek i Aspose.Cells .NET för PDF-rendering
 ## Introduktion
 Har du problem med standardpappersstorlekarna när du renderar kalkylblad till PDF-filer med .NET-bibliotek? Med Aspose.Cells för .NET kan du anpassa pappersdimensioner för att möta specifika affärs- eller utskriftskrav. Den här handledningen guidar dig genom att ställa in en anpassad pappersstorlek för kalkylbladsrendering.
@@ -144,11 +137,3 @@ Redo att prova själv? Börja implementera dina anpassade pappersstorleksinstäl
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 Ta kontroll över din dokumentrendering med Aspose.Cells och börja optimera ditt arbetsflöde idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

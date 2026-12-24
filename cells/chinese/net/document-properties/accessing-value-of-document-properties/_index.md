@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中访问文档属性的值
 
 ## 介绍
@@ -91,11 +85,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于创建、操作和转换 
 文档属性可以是多种类型，包括字符串、数字、日期和布尔值。
 ### Aspose.Cells 有免费试用版吗？
 当然！您可以访问以下链接获取免费试用选项 [此链接](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

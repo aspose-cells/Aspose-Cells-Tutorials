@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i Kullanan Çalışma Kitabında XAdESSignature Desteği
 
 ## giriiş
@@ -106,11 +100,3 @@ Evet, Aspose.Cells öncelikli olarak Excel dosyalarıyla çalışır, ancak çe�
 Kesinlikle! Ücretsiz deneme alabilirsiniz [Burada](https://releases.aspose.com/).
 ### Daha fazla örnek ve öğreticiyi nerede bulabilirim?
 Daha fazla örnek ve ayrıntılı belgeleri şu adreste inceleyebilirsiniz: [Aspose.Cells web sitesi](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

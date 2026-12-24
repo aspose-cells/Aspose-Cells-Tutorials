@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฟังก์ชั่นการรวมโปรแกรมใน .NET
 
 ## การแนะนำ
@@ -99,11 +93,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 แน่นอน! คุณสามารถขอความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Cells ได้จากที่ใด
 คุณสามารถซื้อใบอนุญาตได้ [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

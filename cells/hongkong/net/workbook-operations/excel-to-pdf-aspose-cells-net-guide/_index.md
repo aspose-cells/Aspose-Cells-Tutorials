@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將 Excel 轉換為 PDF：逐步指南
 
 ## 介紹
@@ -175,11 +168,3 @@ t2.Join();
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 將 Aspose.Cells 納入您的項目，您可以解鎖強大的文件處理功能。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

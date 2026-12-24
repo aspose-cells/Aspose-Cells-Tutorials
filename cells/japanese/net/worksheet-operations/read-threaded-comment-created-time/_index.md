@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシート内のスレッドコメントの作成時刻を読み取る
 
 ## 導入
@@ -92,11 +86,3 @@ Aspose.Cells for .NET は、開発者が .NET アプリケーションで Excel 
 もちろんです！セル参照は `GetThreadedComments` 任意のセルからコメントにアクセスする方法。
 ### Aspose.Cells のサポートはどこで受けられますか?
 サポートについては、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

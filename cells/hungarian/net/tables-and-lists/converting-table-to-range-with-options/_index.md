@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat konvertálása tartomnyá opciókkal
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Bár letölthet egy ingyenes próbaverziót a funkcióinak kipróbálásához, a
 Abszolút! A gazdag dokumentációnak és a számos példának köszönhetően a kezdők gyorsan megszokhatják a könyvtár használatát.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Rengeteg tudásra lelhetsz, kérdéseket tehetsz fel és kapcsolatba léphetsz a közösséggel a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

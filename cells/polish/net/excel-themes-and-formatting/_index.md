@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Motywy i formatowanie programu Excel
 
 ## Wstęp
@@ -38,11 +32,3 @@ Dowiedz się, jak programowo dostosowywać motywy programu Excel za pomocą Aspo
 Dowiedz się, jak uzyskać i ustawić kolory motywu w programie Excel za pomocą Aspose.Cells dla .NET dzięki temu łatwemu do naśladowania samouczkowi. Zawiera kompletny przewodnik krok po kroku i przykłady kodu.
 ### [Programowe wykorzystanie kolorów motywu w programie Excel](./utilizing-theme-colors/)
 Dowiedz się, jak programowo stosować kolory motywu w programie Excel, używając Aspose.Cells dla .NET. Postępuj zgodnie z naszym szczegółowym przewodnikiem z przykładami kodu i instrukcjami krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

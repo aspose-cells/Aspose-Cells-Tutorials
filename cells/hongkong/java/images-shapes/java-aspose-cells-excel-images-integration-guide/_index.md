@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Java 中的 Aspose.Cells 和映像建立 Excel 工作簿
 
 ## 介紹
@@ -207,12 +200,3 @@ class Person {
 ## 結論
 
 透過遵循本指南，您已經學習如何使用 Java 和 Aspose.Cells 將圖像整合到 Excel 工作簿中。這種技術對於透過視覺內容增強報告和簡報非常有價值。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

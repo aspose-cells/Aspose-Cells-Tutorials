@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot táblacellák létrehozása és formázása az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -186,11 +179,3 @@ Próbáld ki ezt a megoldást a következő projektedben, és nézd meg, hogyan 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezt az útmutatót követve hatékonyan használhatod az Aspose.Cells for .NET-et a pivot tábláid megjelenítésének és funkcionalitásának javítására. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

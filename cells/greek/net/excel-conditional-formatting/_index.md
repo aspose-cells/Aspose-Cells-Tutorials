@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση υπό όρους του Excel
 
 ## Εισαγωγή
@@ -25,8 +19,6 @@
 
 Θέλετε να εξερευνήσετε περισσότερα παραδείγματα; Βουτήξτε στο [εφαρμογή μορφοποίησης υπό όρους κατά τον χρόνο εκτέλεσης στο Excel](./applying-conditional-formatting-at-runtime/) οδηγός για να κατακτήσετε αυτό το χαρακτηριστικό.
 
-
-
 ## Εκπαιδευτικά σεμινάρια μορφοποίησης υπό όρους στο Excel
 ### [Εφαρμογή μορφοποίησης υπό όρους κατά τον χρόνο εκτέλεσης στο Excel](./applying-conditional-formatting-at-runtime/)
 Μάθετε πώς να εφαρμόζετε μορφοποίηση υπό όρους κατά τον χρόνο εκτέλεσης στο Excel με το Aspose.Cells για .NET σε αυτόν τον ολοκληρωμένο οδηγό βήμα προς βήμα.
@@ -35,11 +27,3 @@
 Μάθετε πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel με C# και να εφαρμόσετε μορφοποίηση υπό όρους σε αυτόν τον οδηγό βήμα‑βήμα.
 ### [Δημιουργία μορφοποίησης υπό όρους στο Excel με το Aspose.Cells – Οδηγός βήμα προς βήμα](./create-conditional-formatting-in-excel-with-aspose-cells-ste/)
 Μάθετε πώς να δημιουργήσετε μορφοποίηση υπό όρους στο Excel χρησιμοποιώντας το Aspose.Cells σε έναν πλήρη οδηγό βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

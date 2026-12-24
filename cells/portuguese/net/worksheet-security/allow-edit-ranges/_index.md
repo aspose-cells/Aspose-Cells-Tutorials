@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Permitir que usuários editem intervalos na planilha usando Aspose.Cells
 
 ## Introdução
@@ -106,11 +100,3 @@ Com certeza. Cada `ProtectedRange` pode ter sua própria senha exclusiva, dando 
 Se você não definir intervalos editáveis, a planilha inteira não poderá ser editada depois de protegida.
 ### O intervalo protegido é visível para outros usuários?
 Não, a proteção é interna. Os usuários só serão solicitados a inserir uma senha se tentarem editar a área protegida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

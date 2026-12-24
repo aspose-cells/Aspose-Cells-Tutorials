@@ -59,10 +59,6 @@ title: Cara mendapatkan properti khusus Java menggunakan Aspose.Cells
 url: /id/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mendapatkan custom property java menggunakan Aspose.Cells
 
 Jika Anda perlu **get custom property java** untuk workbook XLSB, tutorial ini menunjukkan solusi lengkap. Kami akan menjelaskan cara **retrieve custom property value** dari sebuah worksheet menggunakan Aspose.Cells untuk Java.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengekspor Custom Excel Properties ke PDF Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Manajemen Custom Property Workbook Excel Menggunakan Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Cara Membuat Fungsi Nilai Statis Kustom di Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

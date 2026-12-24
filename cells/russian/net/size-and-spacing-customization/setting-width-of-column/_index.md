@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка ширины столбца в Excel с помощью Aspose.Cells
 
 ## Введение
@@ -77,12 +71,3 @@ fstream.Close();
 Чтобы задать ширину строки, вы можете использовать `SetRowHeight` метод вместо `SetColumnWidth` метод.
 ### Есть ли способ скрыть столбец в файле Excel с помощью Aspose.Cells?
 Да, вы можете скрыть столбец, установив его ширину на 0 с помощью `SetColumnWidth` метод.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

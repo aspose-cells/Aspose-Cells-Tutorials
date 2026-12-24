@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Integrierte Zahlenformate in Excel programmgesteuert verwenden
 
 ## Einführung
@@ -124,12 +118,3 @@ Absolut! Sie können Stile auf ganze Zeilen oder Spalten anwenden, indem Sie `Ro
 Sie können die `Range` Objekt, um mehrere Zellen auszuwählen und Stile auf alle gleichzeitig anzuwenden.
 ### Muss Microsoft Excel installiert sein, um Aspose.Cells zu verwenden?
 Nein, Aspose.Cells funktioniert unabhängig von Microsoft Excel, Sie müssen Excel also nicht auf Ihrem Computer installiert haben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

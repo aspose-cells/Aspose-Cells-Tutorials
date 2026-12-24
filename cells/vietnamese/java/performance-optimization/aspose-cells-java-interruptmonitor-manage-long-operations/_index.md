@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý các hoạt động dài trong Java với Aspose.Cells InterruptMonitor
 
 ## Giới thiệu
@@ -169,12 +162,3 @@ A5: Tích hợp liền mạch thông qua API, hỗ trợ các thư viện và kh
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Với hướng dẫn này, bạn sẽ được trang bị để quản lý các hoạt động dài trong Java bằng Aspose.Cells một cách hiệu quả. Chúc bạn viết code vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

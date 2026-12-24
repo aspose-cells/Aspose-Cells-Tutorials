@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαχείριση μακρών λειτουργιών σε Java με το Aspose.Cells InterruptMonitor
 
 ## Εισαγωγή
@@ -169,12 +162,3 @@ A5: Ενσωματώνεται άψογα μέσω του API του, υποστ
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 
 Με αυτόν τον οδηγό, είστε εξοπλισμένοι για να διαχειρίζεστε αποτελεσματικά μεγάλες λειτουργίες σε Java χρησιμοποιώντας το Aspose.Cells. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

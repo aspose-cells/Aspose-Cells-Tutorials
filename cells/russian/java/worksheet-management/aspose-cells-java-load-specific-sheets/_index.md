@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная загрузка определенных листов с помощью Aspose.Cells для Java
 
 ## Введение
@@ -203,12 +196,3 @@ Workbook workbook = new Workbook("path/to/your/excel/file.xlsx", loadOptions);
 - **Бесплатная пробная версия**: [Начните здесь](https://releases.aspose.com/cells/java/)
 - **Временная лицензия**: [Подать заявку сейчас](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум сообщества](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

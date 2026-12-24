@@ -73,10 +73,6 @@ url: /hu/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel átalakítása PNG formátumba Java-ban egy egyedi adatfolyam-szolgáltatóval
 
 A modern adat‑központú alkalmazásokban az **excel to png java** konverzió gyakori követelmény a táblázatok web‑barát pillanatképeinek előállításához. Akár egy munkalap képét szeretné beágyazni egy műszerfalba, egy statikus jelentést e‑mailben küldeni, vagy egy vizuális rekordot archiválni, az Aspose.Cells for Java egyszerűvé teszi a folyamatot. Ez a bemutató megmutatja, hogyan valósíthat meg egy egyedi adatfolyam-szolgáltatót, hogy a kapcsolt képek bármilyen forrásból – fájlrendszer, adatbázis vagy felhő tároló – legyenek feloldva, miközben a munkafüzetet magas minőségű PNG‑ként exportálja.
@@ -208,14 +204,6 @@ Ha további segítségre van szüksége, látogassa meg az [Aspose support forum
 **Tesztelve:** Aspose.Cells 25.3 (Java)  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -279,11 +267,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Egyedi adatfolyam-szolgáltató inicializálása a hatékony fájlkezeléshez](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Egyedi betöltési szűrők megvalósítása és Excel lapok exportálása képként](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Java Excel betöltés optimalizálása az Aspose.Cells segítségével: Egyedi munkalap-szűrők megvalósítása a teljesítmény javításához](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

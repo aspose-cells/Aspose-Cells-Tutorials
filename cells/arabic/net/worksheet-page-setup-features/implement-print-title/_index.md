@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ عنوان الطباعة في ورقة العمل
 
 ## مقدمة
@@ -79,11 +73,3 @@ workbook.Save(dataDir + "SetPrintTitle_out.xls");
 يمكنك تنزيله من [هذا الرابط](https://releases.aspose.com/cells/net/).
 ### هل هناك طريقة للحصول على الدعم لـ Aspose.Cells؟
 نعم، للحصول على الدعم، يمكنك زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

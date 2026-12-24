@@ -55,10 +55,6 @@ title: Aspose.CellsでXLSXをHTMLに変換する際にフォントをHTMLに埋�
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX を HTML に変換する際のフォント埋め込み方法
 
 Excel を HTML に変換する際に **embed fonts html** が必要な場合、本ガイドでは正確な手順を示します。**convert xlsx to html** の方法と、カスタムフォントをブラウザ上で追加の CSS トリックなしに表示させる方法が分かります。
@@ -249,8 +245,3 @@ Aspose.Cells を使用して **convert xlsx to html** する際に **embed fonts
 - [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [How to Embed Fonts in HTML from Excel – Full Guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

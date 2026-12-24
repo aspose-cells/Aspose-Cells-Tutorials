@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: إنشاء مصنفات Excel وتصميمها برمجيًا
 
 في بيئة الأعمال الحالية المعتمدة على البيانات، يُمكن لأتمتة مهام Excel أن تُحسّن الكفاءة والإنتاجية بشكل ملحوظ. باستخدام Aspose.Cells لـ .NET، يُمكنك إنشاء ملفات Excel وتنسيقها برمجيًا، مما يُوفر الوقت ويضمن الاتساق في سير عملك. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لإدارة مصنفات Excel بدقة.
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "styled_workbook.xlsx");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

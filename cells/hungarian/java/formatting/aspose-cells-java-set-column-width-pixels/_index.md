@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Oszlopszélesség beállítása pixelben
 
 ## Bevezetés
@@ -177,12 +170,3 @@ Készen állsz alkalmazni ezeket a technikákat? Vágj bele magabiztosan a proje
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ragadd magadhoz az Aspose.Cells for Java erejét, és alakítsd át Excel dokumentumkezelésedet még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

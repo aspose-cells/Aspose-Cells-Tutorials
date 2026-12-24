@@ -55,10 +55,6 @@ title: إنشاء دفتر عمل جديد باستخدام Aspose – إضاف�
 url: /ar/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف جديد Aspose – إضافة خاصية مخصصة Excel وحفظه كـ XLSB
 
 إذا كنت بحاجة إلى **create new workbook Aspose** في تطبيق Java، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعلم **add custom property Excel**، استرجاع القيمة، و**save workbook as XLSB** دون فقدان أي بيانات وصفية.
@@ -227,8 +223,3 @@ public class CustomPropertiesXlsb {
 - [إنشاء وحفظ مصنف Excel باستخدام Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

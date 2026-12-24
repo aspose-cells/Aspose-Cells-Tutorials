@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire le fichier Mol intégré du classeur
 
 ## Introduction
@@ -99,11 +93,3 @@ Oui, tant que le format de fichier est pris en charge par Aspose.Cells.
 Absolument ! Vous pouvez automatiser ce processus en plaçant le code dans une tâche planifiée ou un script.
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?
 Vous pouvez consulter le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour plus de détails et d'exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

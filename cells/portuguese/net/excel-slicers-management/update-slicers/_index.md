@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atualizar Slicers no Aspose.Cells .NET
 
 ## Introdução
@@ -111,11 +105,3 @@ Com certeza! Você pode percorrer o `Slicers` coleta e aplica alterações em v�
 Sim, você pode encontrar suporte e se conectar com a comunidade por meio do [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 ### Em quais formatos posso salvar minha pasta de trabalho?
 O Aspose.Cells suporta vários formatos, incluindo XLS, XLSX, CSV e muito mais!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

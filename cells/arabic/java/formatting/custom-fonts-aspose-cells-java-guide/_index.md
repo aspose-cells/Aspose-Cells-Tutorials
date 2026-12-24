@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ الخطوط المخصصة في Aspose.Cells لـ Java: ضمان عرض متناسق للمصنفات
 
 ## مقدمة
@@ -200,11 +193,3 @@ public class SaveWorkbookAsPDF {
 
 4. **كيف أقوم بتحديث Aspose.Cells في Maven؟**
    - تغيير رقم الإصدار في جهازك `pom.xml` الملف إلى الإصدار الأحدث وتحديث التبعيات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

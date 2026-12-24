@@ -37,10 +37,6 @@ title: Bereik kopiëren tussen werkboeken in Java – stap‑voor‑stap gids
 url: /nl/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereik tussen werkboeken kopiëren in Java – stapsgewijze handleiding
 
 Als je **een bereik tussen werkboeken** in Java moet kopiëren, biedt Aspose.Cells een nette API die complexe objecten zoals draaitabellen en afbeeldingen afhandelt. Deze tutorial laat zien hoe je **een draaitabel‑werkboek kopieert**, **een afbeelding exporteert naar PowerPoint**, en **AutoFilter verwijdert uit een Excel‑tabel**, terwijl de code gemakkelijk leesbaar en onderhoudbaar blijft.
@@ -225,8 +221,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Afbeeldingen tussen werkbladen kopiëren in Excel met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Pagina‑instellingen kopiëren tussen werkbladen in Excel met Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel‑werkbladen kopiëren tussen werkboeken](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

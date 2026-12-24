@@ -56,10 +56,6 @@ title: Terapkan Warna Baris Bergantian di Excel dengan C# – Panduan Lengkap
 url: /id/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Warna Baris Bergantian di Excel dengan C# – Panduan Lengkap
 
 Pernahkah Anda perlu **apply alternating row colors** saat mengekspor `DataTable` C# ke Excel? Anda bukan satu-satunya—para pengembang terus menanyakan cara membuat spreadsheet tersebut tampak rapi tanpa harus mengutak‑atik Excel secara manual setelahnya. Kabar baiknya? Anda dapat melakukannya secara programatis hanya dengan beberapa baris kode.
@@ -301,8 +297,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

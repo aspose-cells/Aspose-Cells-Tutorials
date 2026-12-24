@@ -22,10 +22,6 @@ title: إنشاء مصنف إكسل – إضافة خصائص مخصصة وحف�
 url: /ar/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel – إضافة خصائص مخصصة وحفظه كـ XLSB
 
 هل احتجت يومًا إلى **إنشاء مصنف Excel** برمجيًا مع الحفاظ على بعض البيانات الوصفية المرفقة؟ ربما تقوم ببناء محرك تقارير يضع معرف التقرير، اسم المؤلف، أو رقم الإصدار على كل ملف. في هذه الحالة، سيوفر لك تعلم كيفية **إضافة خصائص مخصصة** أثناء **تعيين اسم ورقة العمل** وأخيرًا **حفظه كـ XLSB** الكثير من المعالجة اليدوية بعد الإنشاء.
@@ -238,8 +234,3 @@ namespace ExcelDemo
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="إنشاء مصنف Excel مع خصائص مخصصة"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

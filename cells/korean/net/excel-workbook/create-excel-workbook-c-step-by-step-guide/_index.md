@@ -22,10 +22,6 @@ title: C#로 Excel 워크북 만들기 – 단계별 가이드
 url: /ko/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 C# 만들기 – 단계별 가이드
 
 공식들을 쓰고 파일을 저장하는 **create Excel workbook C#** 코드를 작성해야 할 때가 있었지만 어디서 시작해야 할지 몰랐던 적이 있나요? 혼자가 아닙니다. 이 튜토리얼에서는 인기 있는 Aspose.Cells 라이브러리를 사용하여 **how to use expand**, **how to calculate cotangent**, 그리고 정확히 **how to write formula to cell**을 보여주는 완전하고 실행 가능한 예제를 단계별로 살펴보겠습니다. 끝까지 진행하면 Excel에서 바로 열어 결과를 확인할 수 있는 .xlsx 파일을 얻게 됩니다.
@@ -212,8 +208,3 @@ public class ExcelDemo
 * 보고 파이프라인을 위한 워크북을 PDF 또는 CSV로 내보내기.
 
 위 아이디어들을 시도해보고, 다른 Excel 함수들을 실험해보며 자동화가 무거운 작업을 대신하도록 하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

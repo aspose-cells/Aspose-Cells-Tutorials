@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang TIFF bằng Aspose.Cells cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -145,11 +138,3 @@ Bạn đã sẵn sàng thực hiện chưa? Hãy truy cập các nguồn tài ng
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Việc triển khai giải pháp này có thể cải thiện đáng kể khả năng của các ứng dụng .NET, đảm bảo bạn có một công cụ mạnh mẽ để chuyển đổi sổ làm việc Excel sang hình ảnh TIFF một cách dễ dàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

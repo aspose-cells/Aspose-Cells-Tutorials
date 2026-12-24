@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إدراج الصور في Excel باستخدام Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ تحسين التقارير والعروض التقديمية باستخدام الصور ضرورةً شائعة. سواءً كنت تُنشئ تقارير مبيعات أو خطط مشاريع في Excel، يُمكن لتضمين الصور أن يُحسّن جودة مستنداتك بشكل ملحوظ. يُرشدك هذا البرنامج التعليمي خلال تنزيل صورة من رابط URL باستخدام Java وإدراجها في مُصنّف Excel باستخدام Aspose.Cells for .NET. باتباع هذا الدليل، ستتعلم كيفية أتمتة تخصيص المستندات بكفاءة.
@@ -164,11 +157,3 @@ A3: بالتأكيد، يسمح Aspose.Cells بخيارات وضع مفصلة ب
 
 **س4: ماذا يجب أن أفعل إذا فشلت عملية تنزيل الصورة أو إدراجها؟**
 ج٤: طبّق آليات معالجة الأخطاء في الكود الخاص بك. تحقق من اتصال الشبكة بحثًا عن مشاكل في التنزيل، وتأكد من توافق تنسيق الصورة قبل إدراجها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

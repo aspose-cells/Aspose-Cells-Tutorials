@@ -56,10 +56,6 @@ title: สร้างไฟล์ Excel ด้วย Python พร้อมก�
 url: /th/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel workbook python พร้อมการจัดรูปแบบตามเงื่อนไขและสีพื้นหลังของเซลล์
 
 หากคุณต้องการ **create Excel workbook python** อย่างรวดเร็ว คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน คุณจะได้เห็นตัวอย่างที่สมบูรณ์และสามารถรันได้ ซึ่งเพิ่ม **excel conditional formatting python**, เปลี่ยน **cell background color python**, และ **format cells date python** เพื่อไฮไลท์ “Yesterday”.
@@ -289,8 +285,3 @@ Workbook saved to YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [สร้าง Excel Workbook Python – คู่มือเต็มด้วย Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

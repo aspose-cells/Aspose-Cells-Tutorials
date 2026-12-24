@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment utiliser une image comme texture à l'intérieur de formes avec Aspose.Cells .NET
 
 ## Introduction
@@ -150,11 +143,3 @@ Dans ce tutoriel, nous avons découvert comment utiliser Aspose.Cells pour .NET 
 - **Licence d'achat :** [Acheter Aspose.Cells](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire :** [Essayez gratuitement ou obtenez une licence temporaire](https://releases.aspose.com/cells/net/)
 - **Forum d'assistance :** [Assistance communautaire Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

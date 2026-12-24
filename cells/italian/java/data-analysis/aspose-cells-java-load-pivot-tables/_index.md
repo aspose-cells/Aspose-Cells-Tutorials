@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: caricare e accedere in modo efficiente alle tabelle pivot in Excel
 
 ## Introduzione
@@ -199,11 +192,3 @@ R1: Per i file di grandi dimensioni, valutare l'ottimizzazione dell'utilizzo del
 
 **D2: Posso utilizzare Aspose.Cells per Java con i servizi cloud?**
 R2: Sì, Aspose.Cells può essere integrato in applicazioni ospitate su diverse piattaforme cloud.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

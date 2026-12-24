@@ -39,10 +39,6 @@ title: Excel munkafüzet létrehozása egyedi tulajdonságokkal Java‑ban – l
 url: /hu/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása egyedi tulajdonságokkal Java‑ban – lépésről‑lépésre útmutató
 
 Ha programozott módon **Excel munkafüzetet** kell létrehoznod, ez a tutorial pontosan megmutatja, hogyan. Látni fogod, hogyan adhatunk hozzá egy egyedi tulajdonságot, például egy szerzőt, hogyan menthetjük a fájlt XLSB munkafüzetként, és hogyan ellenőrizhetjük, hogy a tulajdonság megmarad.
@@ -241,8 +237,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Excel munkafüzet létrehozása és címkék hozzáadása Aspose.Cells for Java-val](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Hogyan hozzunk létre és exportáljunk Excel‑t HTML‑be Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hogyan adjunk hozzá munkalapokat Excelben Aspose.Cells for Java‑val&#58; Teljes útmutató](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

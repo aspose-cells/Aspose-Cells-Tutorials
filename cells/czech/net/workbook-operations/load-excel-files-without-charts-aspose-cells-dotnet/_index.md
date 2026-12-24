@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní načítání souborů Excelu bez grafů pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -179,11 +172,3 @@ Jste připraveni začít optimalizovat zpracování Excelu? Zkuste implementovat
 - **Dokumentace**Prozkoumejte podrobné průvodce na [Dokumentace k Aspose.Cells .NET](https://reference.aspose.com/cells/net/).
 - **Stáhnout Aspose.Cells**Získejte nejnovější verzi z [Stránka s vydáními](https://releases.aspose.com/cells/net/).
 - **Zakoupit licenci**Zakupte si licenci pro plný přístup na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

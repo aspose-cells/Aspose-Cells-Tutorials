@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Diagrammbeschriftungen mit Aspose.Cells für .NET anpassen: Eine vollständige Anleitung
 
 ## Einführung
@@ -152,12 +145,3 @@ Nächste Schritte? Entdecken Sie mehr über die Funktionen von Aspose.Cells, ind
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/cells/net/)
 
 Tauchen Sie mit Aspose.Cells in die Welt der automatisierten Excel-Lösungen ein und verbessern Sie noch heute Ihre Datenpräsentationsmöglichkeiten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

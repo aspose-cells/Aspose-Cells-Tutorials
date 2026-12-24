@@ -58,10 +58,6 @@ title: C#에서 워크북 저장 방법 – 완전 프로그래밍 가이드
 url: /ko/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북 저장하는 방법 – 완전 프로그래밍 가이드
 
 프로그래밍으로 변경한 후 **워크북을 저장하는 방법**이 궁금하셨나요? Excel 시트를 로드하고 몇 개의 셀을 수정한 뒤, 최신 수식 결과를 잃지 않고 파일을 디스크에 다시 저장해야 할 때가 있죠. 좋은 소식은? Aspose.Cells와 같은 강력한 라이브러리를 사용하면 꽤 간단합니다.
@@ -192,8 +188,3 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 - [Aspose.Cells .NET을 사용해 Excel 파일을 여러 형식으로 저장하는 방법 (2023 가이드)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Aspose.Cells for .NET을 사용해 정의된 이름 없이 Excel 워크북 로드하는 방법](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel 파일의 특정 페이지를 PDF로 저장하는 방법](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

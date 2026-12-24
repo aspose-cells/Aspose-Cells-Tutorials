@@ -25,10 +25,6 @@ title: Mester‑részlet jelentés létrehozása C#‑ban – Excel sablon felt�
 url: /hu/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mester‑részlet jelentés létrehozása C#‑ban – Excel sablon feltöltése SmartMarker‑rel
 
 Valaha szükséged volt **create master detail report** létrehozására C#‑ban, de nem tudtad, hogyan juttasd az adatokat egy Excel fájlba? Nem vagy egyedül. Ebben az útmutatóban lépésről lépésre bemutatjuk, hogyan **populate Excel template**, **merge data into Excel**, és **load Excel workbook C#**‑stílusban, hogy egy kifinomult master‑detail jelentést kapj, amely készen áll a terjesztésre.
@@ -267,8 +263,3 @@ Futtasd a programot, nyisd meg az `output.xlsx`‑t, és a master‑detail adato
 ## Következtetés
 
 Most már tudod, **how to create master detail report** C#‑ban az Aspose.Cells SmartMarker használatával, az adatforrás felépítésétől a **loading Excel workbook C#**, **populating Excel template**, és végül
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中自訂資料透視表全球化和 PDF 匯出
 
 ## 介紹
@@ -188,12 +181,3 @@ Workbook workbook = new Workbook("path/to/excel/file.xlsx");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for Java 邁出資料管理之旅的下一步！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

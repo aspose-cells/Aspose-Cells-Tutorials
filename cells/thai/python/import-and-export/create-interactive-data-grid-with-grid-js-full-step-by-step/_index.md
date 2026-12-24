@@ -42,10 +42,6 @@ title: สร้างกริดข้อมูลเชิงโต้ตอ�
 url: /th/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตารางข้อมูลแบบโต้ตอบด้วย Grid.js – คู่มือเต็มขั้นตอน
 
 เคยสงสัยไหมว่า **การสร้างตารางข้อมูลแบบโต้ตอบ** ที่ให้ผู้ใช้เรียงลำดับ, ค้นหา, และแบ่งหน้าแถวได้โดยไม่ต้องเขียน backend? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในหลาย ๆ แดชบอร์ด จุดเจ็บปวดที่ใหญ่ที่สุดคือการเปลี่ยนไฟล์ JSON แบบคงที่ให้เป็นตารางที่ลื่นไหลและสามารถค้นหาได้—เหมือนสเปรดชีตแต่ทำงานทั้งหมดในเบราว์เซอร์
@@ -206,8 +202,6 @@ fetch('grid_data.json')
 
 ด้านล่างเป็นไฟล์ HTML สมบูรณ์ที่คุณสามารถบันทึกเป็น `index.html` เปิดในเบราว์เซอร์และจะเห็นการสาธิต **การสร้างตารางข้อมูลแบบโต้ตอบ** ที่ **แสดงตารางข้อมูล JSON** พร้อมการเรียงลำดับ, ค้นหา, และปุ่มช่วยเหลือ
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -215,8 +209,3 @@ fetch('grid_data.json')
 - [วิธีสร้างรายการตรวจสอบข้อมูลใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอน](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [วิธีสร้างกล่องทำเครื่องหมายใน Excel ด้วย Aspose.Cells สำหรับ .NET | บทเรียนการตรวจสอบข้อมูล](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [สร้างและนำเข้า XML ไปยัง Excel ด้วย Aspose.Cells สำหรับ Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

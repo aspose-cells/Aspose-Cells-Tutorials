@@ -34,10 +34,6 @@ title: Java로 Excel에서 첫 두 행 고정하기 – 완전 가이드
 url: /ko/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Java로 첫 두 행 고정 – 완전 가이드
 
 프로그래밍으로 보고서를 생성하면서 Excel 시트에서 **첫 두 행을 고정**해야 했던 적이 있나요? 혼자가 아닙니다—헤더 행을 스크롤해서 지나가면 컨텍스트를 잃는 것보다 더 답답한 일은 없습니다. 좋은 소식은 Aspose.Cells for Java를 사용하면 상단 행을 고정할 수 있을 뿐만 아니라 **워크북을 HTML로 저장**하여 고정된 상태가 웹 뷰에서도 유지된다는 점입니다.
@@ -221,8 +217,3 @@ public class HtmlFreezeTopRows {
 - [Java를 사용한 Excel에서 창 고정 방법 – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Aspose.Cells Java를 사용해 Excel을 HTML로 생성 및 내보내기 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells Java를 사용해 Excel을 HTML로 변환: 단계별 가이드](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sloučení a odpojení buněk v Excelu
 
 ## Zavedení
@@ -28,11 +22,3 @@ V našem tutoriálu na téma [rozpojení sloučených buněk v Excelu](./unmerge
 ## Sloučení a rozpojení buněk v Excelu – tutoriály
 ### [Zrušení sloučení buněk v Excelu](./unmerge-merged-cells/)
 Snadno rozdělte sloučené buňky v Excelu pomocí Aspose.Cells pro .NET. Postupujte podle našeho podrobného návodu a vytvořte lepší tabulky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

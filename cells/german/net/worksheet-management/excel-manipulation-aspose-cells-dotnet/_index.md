@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Tabellenmanipulation mit Aspose.Cells .NET meistern: Arbeitsblätter innerhalb und zwischen Arbeitsmappen kopieren und verschieben
 
 ## Einführung
@@ -196,12 +189,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, wie z. B. Datenmanipulations-
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/cells/net/)
 - [Downloads](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

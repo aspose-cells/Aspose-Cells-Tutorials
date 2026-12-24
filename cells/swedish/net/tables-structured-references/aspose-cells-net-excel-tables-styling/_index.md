@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och formaterar Excel-tabeller med Aspose.Cells för .NET
 
 ## Introduktion
@@ -202,12 +195,3 @@ Redo att testa det? Börja implementera dessa lösningar i dina projekt idag!
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden har du tagit ett viktigt steg mot att bemästra Aspose.Cells för .NET. Utforska vidare för att frigöra dess fulla potential!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

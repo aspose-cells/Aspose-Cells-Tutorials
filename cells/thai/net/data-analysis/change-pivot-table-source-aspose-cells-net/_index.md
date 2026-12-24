@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเปลี่ยนข้อมูลต้นฉบับของตารางสรุปข้อมูลโดยใช้ Aspose.Cells สำหรับ .NET
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญ การจัดการและอัปเดตไฟล์ Excel ด้วยโปรแกรมจะช่วยประหยัดเวลาได้หลายชั่วโมง ซึ่งปกติแล้วจะต้องเสียไปกับการอัปเดตด้วยตนเอง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเปลี่ยนแปลงข้อมูลต้นฉบับในตารางสรุปข้อมูลโดยใช้ไลบรารี Aspose.Cells สำหรับ .NET ซึ่งเป็นเครื่องมืออันทรงพลังสำหรับการทำงานอัตโนมัติของ Excel
@@ -191,12 +184,3 @@ A: การทดลองใช้ฟรีจะมีลายน้ำแ�
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

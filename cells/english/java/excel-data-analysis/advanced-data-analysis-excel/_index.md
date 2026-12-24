@@ -7,14 +7,7 @@ weight: 12
 url: /java/excel-data-analysis/advanced-data-analysis-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Advanced Data Analysis Excel
-
 
 ## Introduction
 
@@ -208,11 +201,3 @@ Yes, you can automate Excel tasks, including running macros, using Aspose.Cells 
 ### What formats can I export my analysis results to?
 
 Aspose.Cells for Java supports exporting analysis results to various formats, including PDF and CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

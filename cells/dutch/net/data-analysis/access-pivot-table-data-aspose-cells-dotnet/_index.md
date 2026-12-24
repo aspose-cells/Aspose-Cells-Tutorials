@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegang tot externe gegevensbronnen in draaitabellen in .NET met behulp van Aspose.Cells
 
 ## Invoering
@@ -142,12 +135,3 @@ A5: Controleer je bestandspaden en netwerkrechten. Raadpleeg de documentatie of 
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het beheersen van gegevensmanipulatie met Aspose.Cells voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

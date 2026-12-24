@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 피벗 테이블 리본을 비활성화하는 방법
 
 ## 소개
@@ -182,11 +175,3 @@ A: 예, 각 워크시트의 피벗 테이블을 반복하고 설정합니다. `E
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼이 도움이 되었기를 바랍니다. 여러분의 프로젝트에 이 솔루션들을 직접 구현해 보고 Aspose.Cells for .NET을 더욱 깊이 있게 탐구해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

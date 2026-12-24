@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định ô trong phạm vi được đặt tên trong Excel
 
 ## Giới thiệu
@@ -135,11 +129,3 @@ Mặc dù không bắt buộc, nhưng việc có kiến thức cơ bản về C#
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?
 Kiểm tra [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

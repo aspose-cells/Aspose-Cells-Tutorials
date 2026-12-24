@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 自动化：向 Excel 单元格添加文本、注释和图像
 
 在当今数据驱动的世界中，在 Microsoft Excel 中自动执行任务可以节省宝贵的时间并提高生产力。无论您是希望简化数据处理的开发人员，还是追求效率的办公专业人员，掌握 Excel 自动化都至关重要。本教程将指导您使用 Aspose.Cells for .NET 轻松地向 Excel 单元格添加文本、注释和图像。
@@ -199,11 +192,3 @@ workbook.Save(outputDir + "outputAddPictureToExcelComment.xlsx", Aspose.Cells.Sa
 - **支持**：加入社区论坛以获得支持和讨论。 [访问支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过本指南，您将能够使用 Aspose.Cells for .NET 增强您的 Excel 自动化任务。立即开始实施这些功能，显著提升您的生产力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Cómo redondear números de Excel en C# – guía completa de programaci�
 url: /es/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo redondear números de Excel en C# – guía completa de programación
 
 Si necesitas **cómo redondear números de Excel** en un flujo de trabajo automatizado, esta guía te muestra los pasos exactos. Usando Aspose.Cells for .NET puedes **cargar un libro de Excel C#**, definir la cantidad de **dígitos significativos Excel** que debe conservar, y luego **exportar Excel con precisión** a un nuevo archivo.  
@@ -258,8 +254,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo cargar HTML en Excel con Aspose.Cells for .NET: Guía de precisión](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Cómo cargar un libro de Excel y establecer tamaños de impresora usando Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Cómo cargar un libro de Excel sin nombres definidos usando Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

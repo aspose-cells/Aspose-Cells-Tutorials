@@ -37,12 +37,6 @@ url: /es/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar segmentador a tabla dinámica en Excel usando Aspose.Cells para Java
 
 ## Introducción
@@ -213,17 +207,8 @@ En este tutorial aprendiste a **add slicer to pivot** en Excel usando Aspose.Cel
 **Probado con:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Domina Aspose.Cells para Java: Carga y acceso eficiente a tablas dinámicas en Excel](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Guardar archivo de Excel Java y actualizar segmentadores con Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Actualizar segmentador de Excel y personalizar con Aspose.Cells para Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

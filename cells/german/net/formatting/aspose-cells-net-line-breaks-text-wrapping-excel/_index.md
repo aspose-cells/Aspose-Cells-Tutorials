@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren Sie Zeilenumbrüche und Textumbrüche in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -163,11 +156,3 @@ Experimentieren Sie zur weiteren Erkundung mit verschiedenen in Aspose.Cells ver
 - **Kauflizenz:** Erkunden Sie die Lizenzierungsoptionen auf ihren [Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz:** Testen Sie unverbindlich die Funktionen unter [Abschnitt zur temporären Lizenz von Aspose](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung:** Treten Sie dem Community-Forum bei, um Unterstützung und Diskussionen zu Aspose.Cells zu erhalten. [Forumseite](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

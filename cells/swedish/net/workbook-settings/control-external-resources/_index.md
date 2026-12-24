@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Styr externa resurser med hjälp av arbetsboksinställningar
 
 ## Introduktion
@@ -118,12 +112,3 @@ Ja! Du kan få tillgång till en gratis provperiod av Aspose.Cells från deras [
 Aspose.Cells stöder olika Excel-format, inklusive XLS, XLSX, CSV och fler.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan besöka Asposes supportforum på [Aspose-forumet](https://forum.aspose.com/c/cells/9) för hjälp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

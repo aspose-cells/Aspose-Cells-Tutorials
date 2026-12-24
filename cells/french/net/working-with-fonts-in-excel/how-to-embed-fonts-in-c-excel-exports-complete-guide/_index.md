@@ -26,10 +26,6 @@ title: Comment intégrer des polices dans les exportations Excel C# – Guide co
 url: /fr/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices dans les exportations Excel C# – Guide complet
 
 Vous êtes‑vous déjà demandé **comment intégrer des polices** dans une exportation Excel afin que le résultat ait exactement le même aspect sur chaque machine ? Vous n'êtes pas le seul. Lorsque vous envoyez une feuille de calcul à un client qui n’a pas les mêmes polices installées, le document peut apparaître brouillé, surtout s’il contient des symboles Unicode spéciaux. Dans ce tutoriel, nous parcourrons une solution pratique qui montre non seulement **comment intégrer des polices**, mais couvre également **export excel to svg**, **how to write unicode** et **how to export xps** en utilisant Aspose.Cells.  
@@ -175,8 +171,3 @@ Nous avons couvert **how to embed fonts** dans les exportations XPS et SVG, dém
 Prêt pour le prochain défi ? Essayez d’intégrer une police TrueType personnalisée qui n’est pas installée sur le serveur, ou expérimentez l’exportation vers PDF tout en préservant les polices intégrées. Les deux voies s’appuient sur les mêmes principes que nous avons explorés ici.
 
 Bon codage, et que vos documents exportés soient toujours d’une précision pixel‑parfaite !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

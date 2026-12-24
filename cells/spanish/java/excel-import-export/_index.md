@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importación y exportación de Excel
-
 
 ## Introducción a la importación y exportación de Excel con Aspose.Cells para Java:
 
@@ -30,7 +23,6 @@ Al dominar la importación y exportación de Excel con Aspose.Cells para Java, a
 
 ## Tutoriales de importación y exportación de Excel
 ### [How to export Excel to PPTX with editable shapes](./how-to-export-excel-to-pptx-with-editable-shapes/)
-
 
 ### [Importación masiva de datos de Excel](./bulk-data-import-excel/)
 Aprenda a importar datos en masa desde Excel con la API de Aspose.Cells para Java. Optimice el procesamiento de datos con esta guía paso a paso.
@@ -56,7 +48,6 @@ Aprenda a crear archivos PDF desde un libro de trabajo usando Aspose.Cells para 
 Aprenda a exportar archivos XLSX a CSV con Aspose.Cells para Java. Guía paso a paso con código fuente para una conversión fluida.
 ### [Cómo exportar CSV desde celdas de Excel – Guía completa](./how-to-export-csv-from-excel-cells-complete-guide/)
 Aprenda a exportar datos a formato CSV desde celdas de Excel con Aspose.Cells para Java. Guía paso a paso con código fuente.
-
 
 ### [Convertir Excel a PDF – Guía completa de Java con Aspose.Cells](./convert-excel-to-pdf-complete-java-guide-with-aspose-cells/)
 Aprenda a convertir archivos de Excel a PDF usando Aspose.Cells para Java. Guía paso a paso con ejemplos de código.
@@ -137,11 +128,3 @@ Aprenda a exportar presentaciones PPTX desde Excel usando Aspose.Cells para Java
 Aprenda a convertir hojas de cálculo Excel a formato SVG con Aspose.Cells para Java. Guía paso a paso con ejemplos de código.
 
 ### [Cómo exportar txt desde Excel usando Java y Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

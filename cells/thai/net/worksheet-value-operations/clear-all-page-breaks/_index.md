@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ล้างการแบ่งหน้าทั้งหมดจากเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "ClearAllPageBreaks_out.xls");
 แน่นอน! Aspose.Cells ช่วยให้คุณสามารถเพิ่มตัวแบ่งหน้ากลับเข้ามาได้เมื่อใดก็ตามที่ต้องการโดยใช้วิธีการเช่น `AddHorizontalPageBreak` และ `AddVerticalPageBreak`-
 ### Aspose.Cells รองรับการเปลี่ยนแปลงการจัดรูปแบบอื่น ๆ หรือไม่  
 ใช่ Aspose.Cells มอบ API ที่แข็งแกร่งสำหรับการจัดการไฟล์ Excel รวมถึงการออกแบบ การจัดรูปแบบ และการทำงานกับสูตรที่ซับซ้อน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

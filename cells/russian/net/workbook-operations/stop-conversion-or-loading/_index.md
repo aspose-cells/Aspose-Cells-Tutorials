@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Остановка преобразования или загрузки с помощью монитора прерываний
 
 ## Введение
@@ -126,11 +120,3 @@ Thread.Sleep() создает задержку перед запуском пр�
 ### Повлияет ли прерывание процесса на производительность?  
 Влияние минимально, но оно очень полезно для управления длительными процессами.
 Для получения более подробной информации см. [Документация Aspose.Cells для .NET](https://reference.aspose.com/cells/net/). Если вам нужна помощь, ознакомьтесь с [Форум поддержки](https://forum.aspose.com/c/cells/9) или получить [Бесплатная пробная версия](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας – 
 url: /el/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα Workbook – Φόντο ανοιχτό μπλε, Εισαγωγή δεδομένων
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε ένα workbook** σε C# που να φαίνεται λίγο πιο ωραίο κατευθείαν από το κουτί; Ίσως έχετε τραβήξει ένα `DataTable` από μια βάση δεδομένων και είστε κουρασμένοι από τα απλά, λευκά κελιά προεπιλογής. Σε αυτό το tutorial θα περάσουμε από τη δημιουργία ενός νέου workbook, την προσθήκη φόντου ανοιχτό μπλε σε μια στήλη, και την εισαγωγή δεδομένων με κεφαλίδες — όλα χρησιμοποιώντας το προεπιλεγμένο στυλ που παρέχει το Excel.
@@ -193,8 +189,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Full Working Example (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

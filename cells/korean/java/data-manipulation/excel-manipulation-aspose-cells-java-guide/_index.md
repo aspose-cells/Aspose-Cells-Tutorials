@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel 파일 조작 마스터하기
 ## 소개
 Excel 파일을 프로그래밍 방식으로 다루는 것은 어려울 수 있습니다. 특히 문서를 로드하거나 저장하고 워크시트 내에서 도형을 관리하는 작업과 같은 경우에는 더욱 그렇습니다. 강력한 Java 기반 Aspose.Cells 라이브러리를 사용하면 이러한 과제를 쉽고 효율적으로 처리할 수 있습니다. 이 튜토리얼에서는 Java용 Aspose.Cells를 사용하여 Excel 파일을 로드하고 저장하고 스프레드시트 내에서 도형의 Z-order 위치를 조정하는 방법을 안내합니다.
@@ -161,11 +154,3 @@ Z 순서 위치를 제어하여 명확성을 보장하고 조직도의 모양 �
 - **무료 체험:** [무료 체험판 시작하기](https://releases.aspose.com/cells/java/)
 - **임시 면허:** [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 셀 지원](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

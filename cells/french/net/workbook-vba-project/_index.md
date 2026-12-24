@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Projet VBA de classeur
 
 ## Introduction
@@ -44,11 +38,3 @@ Apprenez à copier efficacement le concepteur de formulaires utilisateur de macr
 Apprenez à vérifier l'état de protection d'un projet VBA dans Excel avec Aspose.Cells pour .NET, de la création à la vérification. Guide simple avec exemples de code.
 ### [Protégez par mot de passe le projet VBA du classeur Excel à l'aide d'Aspose.Cells](./password-protect-vba-project/)
 Protégez facilement votre projet VBA dans Excel avec un mot de passe grâce à Aspose.Cells pour .NET. Suivez ce guide étape par étape pour une sécurité renforcée.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowane operacje na zakresach nazwanych w programie Excel
 
 ## Wstęp
@@ -46,11 +40,3 @@ Dowiedz się, jak zapisać skoroszyt Excel i dodać zakres nazwany przy użyciu 
 Dowiedz się, jak w C# utworzyć nowy skoroszyt Excel, dodać zakres nazwany oraz ustawić nazwę tabeli przy użyciu Aspose.Cells.
 ### [Jak zmienić nazwę w Excelu w C# i uniknąć konfliktów nazw tabel](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Dowiedz się, jak w C# zmienić nazwę w Excelu i uniknąć konfliktów nazw tabel przy użyciu Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

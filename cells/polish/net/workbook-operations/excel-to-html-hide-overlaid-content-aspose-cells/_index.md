@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak konwertować pliki Excela do HTML za pomocą Aspose.Cells dla .NET: ukrywanie nałożonej zawartości
 
 W dzisiejszym świecie zorientowanym na dane konwersja złożonych plików Excela do formatów przyjaznych dla sieci, takich jak HTML, jest niezbędna. Ten samouczek koncentruje się na użyciu Aspose.Cells dla .NET do ładowania pliku Excela i zapisywania go jako HTML, a jednocześnie zarządzania nakładaną zawartością poprzez ukrywanie określonych elementów. Dowiesz się, jak skonfigurować `HtmlSaveOptions` aby osiągnąć tę funkcjonalność, należy zadbać o to, aby przekonwertowane pliki były zarówno atrakcyjne wizualnie, jak i funkcjonalne.
@@ -140,11 +133,3 @@ A: Postępuj zgodnie z instrukcjami dołączonymi do zakupionego produktu, aby s
 - **Bezpłatna wersja próbna:** [Aspose Cells Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

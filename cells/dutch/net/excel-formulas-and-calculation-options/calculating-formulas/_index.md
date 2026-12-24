@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formules in Excel programmatisch berekenen
 
 ## Invoering
@@ -118,11 +112,3 @@ Absoluut! Je kunt een gratis proefperiode krijgen. [hier](https://releases.aspos
 Ja, met Aspose.Cells kunt u bestaande Excel-bestanden laden en indien nodig wijzigen.
 ### Waar kan ik meer documentatie vinden over Aspose.Cells voor .NET?
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

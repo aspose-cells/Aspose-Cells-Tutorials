@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Tabloyu PDF'ye Dönüştür
 
 ## giriiş
@@ -104,11 +98,3 @@ Herhangi bir sorunla karşılaşırsanız, şu adresi ziyaret edebilirsiniz: [As
 Evet, Aspose.Cells, XLS/XLSX'in yanı sıra CSV, PDF, HTML ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 ### Aspose.Cells için lisans satın alabilir miyim?
 Kesinlikle! Yapabilirsin [lisans satın al](https://purchase.aspose.com/buy) Tam sürüm avantajları için Aspose web sitesine bakın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

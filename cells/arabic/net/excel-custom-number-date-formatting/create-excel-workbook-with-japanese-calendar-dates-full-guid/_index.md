@@ -48,10 +48,6 @@ title: إنشاء مصنف إكسل بتواريخ التقويم اليابان
 url: /ar/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel مع تواريخ التقويم الياباني – دليل كامل
 
 هل احتجت يوماً إلى **create Excel workbook** يحترم تقويم العصور الياباني؟ لست وحدك—الكثير من المطورين يواجهون صعوبة عندما يحاولون تحليل تواريخ مثل “令和3年5月1日” وإدخالها في جدول بيانات. الخبر السار؟ الأمر سهل جداً بمجرد معرفة الخطوات الصحيحة.
@@ -248,8 +244,3 @@ Happy coding, and may your spreadsheets always show the right era!
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

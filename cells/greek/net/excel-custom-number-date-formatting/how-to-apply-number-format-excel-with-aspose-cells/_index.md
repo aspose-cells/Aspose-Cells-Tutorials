@@ -36,10 +36,6 @@ title: Πώς να εφαρμόσετε μορφή αριθμού στο Excel �
 url: /el/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εφαρμόσετε μορφή αριθμού στο Excel με Aspose.Cells
 
 Αν χρειάζεστε να **εφαρμόσετε μορφή αριθμού στο Excel** κατά τη φόρτωση δεδομένων από ένα `DataTable`, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε επίσης πώς να **ορίσετε μορφή ημερομηνίας στο Excel**, **ορίσετε μορφή νομίσματος στο Excel**, και **διατηρήσετε τη γραμμή κεφαλίδας στο Excel** κατά την εισαγωγή, ώστε το τελικό φύλλο εργασίας να φαίνεται επαγγελματικό χωρίς επιπλέον επεξεργασία.
@@ -223,8 +219,3 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 - [εφαρμογή μορφής αριθμού excel – Οδηγός βήμα‑βήμα για τη μορφοποίηση στηλών](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Δημιουργία βιβλίου εργασίας Excel C# – Εφαρμογή μορφής νομίσματος και εισαγωγή DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Ορισμός μορφής ημερομηνίας στο Excel με C# – Πλήρης οδηγός μορφοποίησης εισαγωγής](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

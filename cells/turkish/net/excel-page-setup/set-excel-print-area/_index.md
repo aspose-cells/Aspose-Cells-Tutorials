@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Yazdırma Alanını Ayarla
 
 ## giriiş
@@ -123,11 +117,3 @@ Kapsamlı dokümantasyon şu adreste mevcuttur: [Aspose.Cells dokümantasyon sit
 
 ### Aspose.Cells için nasıl destek alabilirim?
 Herhangi bir soru veya sorun için bize ulaşabilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

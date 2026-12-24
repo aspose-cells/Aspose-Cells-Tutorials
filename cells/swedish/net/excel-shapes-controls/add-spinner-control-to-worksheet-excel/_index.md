@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till spinnerkontroll i kalkylblad i Excel
 
 ## Introduktion
@@ -128,11 +122,3 @@ Aspose.Cells erbjuder en gratis provperiod, men en betald licens krävs för pro
 För support, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) där du kan ställa frågor och få svar.
 ### Är det möjligt att lägga till flera Spinners i samma arbetsblad?
 Absolut! Du kan lägga till så många spinnare som behövs genom att följa samma steg för varje kontroll.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

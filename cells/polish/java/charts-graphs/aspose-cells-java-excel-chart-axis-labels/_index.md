@@ -12,12 +12,6 @@ url: /pl/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa dużych plików Excel – wyodrębnianie etykiet osi za pomocą Aspose
 
 ## Wprowadzenie
@@ -181,11 +175,3 @@ Masz teraz kompletną, gotową do produkcji metodę **obsługi dużych plików E
 **Ostatnia aktualizacja:** 2026-04-08  
 **Testowano z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

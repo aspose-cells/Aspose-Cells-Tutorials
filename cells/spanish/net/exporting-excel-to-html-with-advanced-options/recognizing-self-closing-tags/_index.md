@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconocimiento programático de etiquetas de cierre automático en Excel
 
 ## Introducción
@@ -83,11 +77,3 @@ Para obtener ayuda, visite el sitio [Foro de Aspose](https://forum.aspose.com/c/
 Sí, Aspose.Cells tiene compatibilidad con múltiples versiones de .NET, incluido .NET Core.
 ### ¿Cómo puedo comprar una licencia para Aspose.Cells?  
 Puede [compre una licencia aquí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahovat objekt OLE z Excelu
 
 ## Zavedení
@@ -120,11 +114,3 @@ Ano, Aspose.Cells umí spravovat různé objekty OLE, včetně dokumentů Word, 
 Aspose.Cells si můžete nainstalovat stažením z jejich webových stránek. [stránka s vydáním](https://releases.aspose.com/cells/net/).
 ### Kde najdu podporu pro Aspose.Cells?
 Podporu pro Aspose.Cells můžete získat na jejich [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

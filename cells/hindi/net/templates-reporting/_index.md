@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल टेम्पलेट्स और रिपोर्ट जनरेशन
 
 ## परिचय
@@ -94,11 +88,3 @@ C# में Aspose.Cells का उपयोग करके टेम्पल
 
 ### [Aspose.Cells के साथ Excel टेम्पलेट भरें और कई शीट्स उत्पन्न करें](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Aspose.Cells का उपयोग करके Excel टेम्पलेट को डेटा से भरें और स्वचालित रूप से कई शीट्स बनाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Excel から PowerPoint へエクスポート – 完全 C# ガイド
 url: /ja/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PowerPoint にエクスポート – 完全 C# ガイド
 
 **Excel を PowerPoint にエクスポート**したいですか？ここが正解です。週次の営業デッキを作成する場合でも、レポートパイプラインを自動化する場合でも、Excel のワークシートを PowerPoint のスライドデッキに変換すれば、コピー＆ペースト作業に費やす時間を何時間も削減できます。  
@@ -238,8 +234,3 @@ A: 完全に対応しています。Aspose.Cells は純粋な .NET ライブラ�
 コードを実行して印刷領域を調整すれば、Excel のデータが魔法のように PowerPoint に現れます—手動のコピー＆ペーストは不要です。問題が発生したら Aspose.Cells のドキュメントを確認するか、下のコメント欄に質問を残してください。Happy coding!  
 
 ![Diagram showing export excel to powerpoint workflow](/images/export-excel-to-powerpoint.png "export excel to powerpoint workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

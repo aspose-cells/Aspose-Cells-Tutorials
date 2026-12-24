@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление нескольких строк в Aspose.Cells .NET
 
 ## Введение
@@ -98,11 +92,3 @@ fstream.Close();
 Да, вам нужна действующая лицензия для коммерческого использования. Вы можете купить ее или попробовать [временная лицензия](https://purchase.aspose.com/temporary-license/) если вы оцениваете библиотеку.
 ### Как отменить удаление, если я случайно удалил не те строки?  
 В Aspose.Cells нет встроенной функции отмены. Лучше всего сохранить резервную копию исходного файла перед внесением любых изменений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

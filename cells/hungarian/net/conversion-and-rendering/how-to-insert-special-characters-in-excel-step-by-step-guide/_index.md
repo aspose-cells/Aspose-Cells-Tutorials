@@ -42,10 +42,6 @@ title: Hogyan illessz be speciális karaktereket az Excelben – Lépésről lé
 url: /hu/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan szúrjunk be speciális karaktereket az Excelben – Teljes C# útmutató
 
 Valaha is elgondolkodtál **hogyan szúrj be speciális karaktereket az Excelben** anélkül, hogy egy weboldalról másolnál‑beillesztenél? Nem vagy egyedül. Sok jelentéskészítési helyzetben egy hangjegyre, egy védjegy jelre vagy akár egy variációválasztóra van szükség egy cellán belül, és aztán lehet, hogy vektorgrafikaként szeretnéd megosztani a táblázatot.  
@@ -256,7 +252,6 @@ További kérdésed van a **Unicode karakterek használatáról Excel cellákban
 
 ![hogyan szúrjunk be speciális karaktereket az excel példában](https://example.com/images/unicode-excel.png "hogyan szúrjunk be speciális karaktereket az excel példában")
 
-
 ## Mit érdemes még tanulni?
 
 A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -264,8 +259,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG‑ként az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hogyan exportáljunk Excel diagramokat SVG‑ként az Aspose.Cells Java segítségével a skálázható vektorgrafikához](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Hogyan konvertáljunk Excel diagramokat SVG‑be az Aspose.Cells Java használatával](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

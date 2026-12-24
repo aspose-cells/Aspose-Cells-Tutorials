@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Negeer fouten bij het renderen van Excel naar PDF met Aspose.Cells
 
 ## Invoering
@@ -84,11 +78,3 @@ U kunt een tijdelijke licentie krijgen [hier](https://purchase.aspose.com/tempor
 Als er onverwacht gedrag optreedt, raadpleeg dan de [Aspose-ondersteuningsforums](https://forum.aspose.com/c/cells/9) voor begeleiding of assistentie.
 ### Is er een gratis proefversie van Aspose.Cells beschikbaar?
 Ja! Je kunt Aspose.Cells gratis uitproberen door het te downloaden. [hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

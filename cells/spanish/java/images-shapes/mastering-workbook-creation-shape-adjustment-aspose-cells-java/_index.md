@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la creación de libros de trabajo y el ajuste de formas con Aspose.Cells Java
 
 ## Introducción
@@ -177,12 +170,3 @@ Este tutorial muestra cómo crear un libro de trabajo, acceder a hojas de cálcu
 - **Prueba gratuita**: [Empieza aquí](https://releases.aspose.com/cells/java/)
 - **Licencia temporal**: [Obtenga su licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

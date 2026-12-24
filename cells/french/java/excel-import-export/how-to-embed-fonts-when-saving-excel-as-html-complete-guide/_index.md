@@ -57,10 +57,6 @@ title: Comment intégrer des polices lors de l’enregistrement d’Excel en HTM
 url: /fr/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices lors de l'enregistrement d'Excel en HTML – guide complet
 
 Si vous devez **intégrer des polices** lors de l'exportation d'un classeur Excel vers HTML, ce guide vous montre les étapes exactes. L'intégration des polices garantit que le fichier HTML généré affiche la même typographie que le classeur original, même sur des systèmes qui ne disposent pas des polices requises. Vous apprendrez également comment **activer l'intégration des polices** en utilisant Aspose.Cells for Java, une méthode fiable pour **enregistrer Excel en HTML** avec une fidélité visuelle complète.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment intégrer des polices lors de l'enregistrement d'Excel en HTML avec Aspose.Cells pour C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Comment utiliser wrapcols et intégrer des polices lors de l'enregistrement d'Excel en HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Comment intégrer des polices en HTML lors de l'enregistrement d'un classeur](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

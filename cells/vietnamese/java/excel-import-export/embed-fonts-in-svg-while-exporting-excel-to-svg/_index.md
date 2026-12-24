@@ -52,10 +52,6 @@ title: Nhúng phông chữ vào SVG khi xuất Excel sang SVG
 url: /vi/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng phông chữ vào SVG khi xuất Excel sang SVG
 
 Nếu bạn cần **nhúng phông chữ vào SVG khi xuất Excel sang SVG**, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng Aspose.Cells for Java. Chúng tôi cũng sẽ đề cập đến cách **đặt vùng in**, **đặt tùy chọn in**, và **sử dụng hàm WRAPCOLS** để định dạng dữ liệu mà không làm mất bố cục.
@@ -224,8 +220,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách Đặt Vùng In trong Excel Sử dụng Aspose.Cells cho .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

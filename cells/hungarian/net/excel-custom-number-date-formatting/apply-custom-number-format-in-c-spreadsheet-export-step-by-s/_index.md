@@ -24,10 +24,6 @@ title: Egyéni számformátum alkalmazása C# táblázat exportálásnál – L�
 url: /hu/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni számformátum alkalmazása C# táblázat exportálásban – Teljes útmutató
 
 Valaha is szükséged volt **egyéni számformátum alkalmazására** egy cellára, majd a formázott karakterlánc kinyerésére egy táblázatból? Nem vagy egyedül. Sok fejlesztő akad el, amikor azt tapasztalja, hogy a nyers érték jelenik meg ahelyett, hogy a szép, helyi beállításoknak megfelelő karakterlánc lenne. Ebben az útmutatóban pontosan megmutatjuk, hogyan formázzuk a számot a táblázat celláiban, és hogyan exportáljuk a cella értékét formázott karakterláncként egy népszerű C# táblázatkönyvtár segítségével.
@@ -206,8 +202,3 @@ Most már tudod, hogyan **alkalmazz egyéni számformátumot** egy táblázat ce
 Készen állsz a következő kihívásra? Próbáld meg kombinálni ezt a technikát a **numerikus cellák formázásával** dátumok, pénznemjelek vagy feltételes formázás esetén. Vagy fedezd fel, hogyan exportálj több cellát CSV‑ként, miközben megőrzöd minden cella egyéni formátumát. A lehetőségek végtelenek, és ezekkel az alapokkal szilárd alapot építettél.
 
 Boldog kódolást, és ne feledd a kísérletezést – néha a legjobb megoldások akkor jönnek elő, amikor egy kicsit módosítod a formátum karakterláncot!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

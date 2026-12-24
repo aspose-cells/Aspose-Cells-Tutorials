@@ -69,10 +69,6 @@ title: Cara membuat smart marker pada lembar kerja dengan Aspose.Cells
 url: /id/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat smart markers pada lembar kerja dengan Aspose.Cells
 
 Jika Anda perlu **membuat smart markers pada lembar kerja** dalam workbook Java, panduan ini menunjukkan langkah‑langkah tepat untuk melakukannya dengan Aspose.Cells. Anda akan melihat cara mengonfigurasi `SmartMarkerOptions` sehingga setiap lembar detail mendapatkan nama yang unik dan dapat diprediksi.
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Mastering Aspose.Cells Java: Utilize Smart Markers for Dynamic Data in Worksheets](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Create Dynamic Charts with Smart Markers in Aspose.Cells for Java | Step-by-Step Guide](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markers Worksheets](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

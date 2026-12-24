@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγκεντρωτικοί Πίνακες Excel
 
 Οι Συγκεντρωτικοί Πίνακες του Excel είναι ισχυρά εργαλεία για την ανάλυση και την αναφορά δεδομένων. Με το Aspose.Cells για Java, μπορείτε να αξιοποιήσετε πλήρως τις δυνατότητές τους και να γίνετε ειδικός στους Συγκεντρωτικούς Πίνακες. Σε αυτό το σεμινάριο, θα σας καθοδηγήσουμε στις βασικές έννοιες και λειτουργίες.
@@ -95,11 +89,3 @@
 
 ### [Πώς να αντιγράψετε συγκεντρωτικούς πίνακες χρησιμοποιώντας Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 Μάθετε πώς να αντιγράψετε συγκεντρωτικούς πίνακες σε Java με Aspose.Cells, βήμα‑βήμα οδηγίες και παραδείγματα κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

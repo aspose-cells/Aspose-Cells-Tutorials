@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 计算图表后读取轴标签
 
 ## 介绍
@@ -153,11 +147,3 @@ Aspose.Cells 是一个功能强大的 .NET Excel 文件处理库，提供读取�
 
 ### 我可以获得临时执照吗？
 是的！Aspose 提供临时许可证，您可以申请 [此链接](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

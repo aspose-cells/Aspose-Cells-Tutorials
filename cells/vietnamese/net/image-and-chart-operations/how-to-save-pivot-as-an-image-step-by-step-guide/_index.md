@@ -21,10 +21,6 @@ title: Cách Lưu Pivot Thành Hình Ảnh – Hướng Dẫn Từng Bước
 url: /vi/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Pivot dưới Dạng Hình Ảnh – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **how to save pivot** trực tiếp từ một bảng tính Excel mà không cần mở file thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, bảng pivot là hình ảnh cuối cùng, và bước tiếp theo—nhúng nó vào PDF, gửi email, hoặc đưa lên dashboard—cần một hình ảnh tĩnh. Tin tốt là gì? Chỉ với một vài lời gọi API, bạn có thể **how to save pivot** mà không cần tương tác giao diện người dùng.
@@ -249,8 +245,3 @@ Bước tiếp theo? Hãy thử nhúng PNG đã tạo vào PDF bằng Aspose.PDF
 Có câu hỏi về các trường hợp đặc biệt, giấy phép, hoặc hiệu năng? Hãy để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ! 
 
 ![how to save pivot](/images/pivot-save-example.png "how to save pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

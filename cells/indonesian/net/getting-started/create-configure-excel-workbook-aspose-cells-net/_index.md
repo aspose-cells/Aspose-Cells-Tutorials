@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Mengonfigurasi Buku Kerja Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -158,12 +151,3 @@ Anda telah mempelajari cara membuat dan mengonfigurasi buku kerja Excel mengguna
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menerapkan solusi ini dalam proyek Anda, dan manfaatkan Aspose.Cells untuk .NET untuk menyederhanakan tugas manajemen file Excel Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

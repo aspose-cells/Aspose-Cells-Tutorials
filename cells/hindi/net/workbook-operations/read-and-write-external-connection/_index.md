@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB फ़ाइल का बाहरी कनेक्शन पढ़ें और लिखें
 
 ## परिचय
@@ -131,11 +125,3 @@ XLSB फ़ाइल एक बाइनरी एक्सेल फ़ाइ�
 
 ### क्या मुझे Aspose.Cells के लिए अस्थायी लाइसेंस मिल सकता है?  
 हाँ, Aspose एक प्रदान करता है [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) उन उपयोगकर्ताओं के लिए जो खरीदने से पहले सॉफ़्टवेयर का मूल्यांकन करना चाहते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

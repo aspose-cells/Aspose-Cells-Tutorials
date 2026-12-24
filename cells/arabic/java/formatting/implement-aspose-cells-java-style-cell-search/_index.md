@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ Aspose.Cells لـ Java: إتقان البحث عن الخلايا بناءً على الأنماط في Excel
 
 ## مقدمة
@@ -191,12 +184,3 @@ A1: Aspose.Cells for Java عبارة عن مكتبة قوية لقراءة مل�
 أ5: استخدم `save()` طريقة على `Workbook` الكائن، الذي يحدد مسار الإخراج.
 
 لمزيد من الموارد، يمكنك زيارة [الوثائق الرسمية لـ Aspose](https://reference.aspose.com/cells/java/)أو إذا كانت لديك أسئلة محددة، تواصل معهم [منتدى الدعم](https://forum.aspose.com/c/cells/9).برمجة سعيدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

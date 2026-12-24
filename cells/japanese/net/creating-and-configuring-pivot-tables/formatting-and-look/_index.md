@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的にピボット テーブルの書式と外観を設定する
 
 ## 導入
@@ -109,11 +103,3 @@ Aspose.Cellsは様々な定義済みのスタイルを提供しており、以�
 Excel でピボット テーブルを作成するには、ツールバーの「挿入」タブを使用し、オプションから「ピボットテーブル」を選択します。
 ### Aspose.Cells のサポートはどこで受けられますか?
 Asposeフォーラムでサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

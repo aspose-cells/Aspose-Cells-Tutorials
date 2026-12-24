@@ -56,10 +56,6 @@ title: Excel munkafüzet létrehozása Pythonban – Teljes lépésről‑lépé
 url: /hu/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Python‑ban – Teljes lépésről‑lépésre útmutató
 
 Szükséged van **create Excel workbook python** stílusra? Ebben az útmutatóban végigvezetünk egy munkafüzet felépítésén az elejétől, **add formula to cell**, **concatenate a range with commas**, **calculate workbook formulas**, és végül **read cell value python**.  
@@ -249,8 +245,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Excel automatizálás: Munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells használatával .NET‑hez](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Hogyan hozzunk létre és exportáljunk Excel-t HTML‑re Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel automatizálás: Munkafüzet létrehozása és ListBox hozzáadása Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

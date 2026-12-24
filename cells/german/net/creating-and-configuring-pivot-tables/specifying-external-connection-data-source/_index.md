@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Angeben der externen Verbindungsdatenquelle in .NET
 
 ## Einführung
@@ -90,11 +84,3 @@ Absolut! Sie können Hilfe von der Aspose-Community erhalten über deren [Suppor
 Ja! Aspose.Cells bietet Funktionen zum Lesen, Ändern und Erstellen von Pivot-Tabellen sowie zur Interaktion mit externen Datenquellen.
 ### Wie kann ich eine temporäre Lizenz für Aspose.Cells erhalten?  
 Sie können sich bewerben für [vorläufige Lizenz hier](https://purchase.aspose.com/temporary-license/) zu Auswertungszwecken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

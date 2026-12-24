@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comprobar si la hoja de trabajo es una hoja de diálogo
 
 ## Introducción
@@ -133,12 +127,3 @@ Verifique nuevamente la ruta del archivo especificada en su código y asegúrese
 
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?  
 Puede obtener ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

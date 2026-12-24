@@ -21,10 +21,6 @@ title: How to Load Markdown into a Spreadsheet – Decode Base64 Images
 url: /net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Load Markdown into a Spreadsheet – Decode Base64 Images
 
 **How to load markdown into a spreadsheet** is a common hurdle when you need to turn documentation into data that can be analysed, filtered, or shared with non‑technical stakeholders. If your markdown contains embedded pictures that are stored as Base64 strings, you’ll want to decode base64 images during the import so the workbook shows the actual pictures instead of garbled text.
@@ -181,8 +177,3 @@ You now know **how to load markdown** into a spreadsheet, **decode base64 images
 Ready for the next step? Try adding custom styling to the generated worksheets, experiment with different heading levels, or explore exporting the workbook to CSV for downstream data pipelines. The concepts you’ve just mastered—loading markdown, handling Base64 images, and counting worksheets—are building blocks for many automation scenarios.
 
 Happy coding, and feel free to drop a comment if you hit any snags!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

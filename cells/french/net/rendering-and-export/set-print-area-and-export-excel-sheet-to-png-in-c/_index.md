@@ -37,10 +37,6 @@ title: Définir la zone d'impression et exporter la feuille Excel en PNG en C#
 url: /fr/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la zone d’impression et exporter une feuille Excel en PNG avec C#
 
 Si vous devez **définir la zone d’impression** avant d’exporter une feuille Excel en PNG, ce guide vous montre comment procéder. Vous verrez un exemple complet en C# qui configure les options d’exportation d’image, ajuste la zone d’impression de la feuille de calcul et enregistre le résultat sous forme d’image.
@@ -203,8 +199,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment exporter Excel en PNG – guide complet étape par étape](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [Comment exporter une plage Excel en image avec C# et Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [Feuille Excel en PNG – Exporter un tableau croisé dynamique en PNG avec C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

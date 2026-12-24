@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zachování přesnosti pro velká čísla pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -151,11 +144,3 @@ Chcete-li pokračovat v prozkoumávání toho, co Aspose.Cells nabízí, zvažte
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na svou cestu s Aspose.Cells ještě dnes a zajistěte si numerickou přesnost ve všech svých projektech!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

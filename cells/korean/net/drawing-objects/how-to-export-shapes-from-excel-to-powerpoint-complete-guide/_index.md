@@ -64,10 +64,6 @@ title: Excel에서 PowerPoint로 도형을 내보내는 방법 – 완전 가이
 url: /ko/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 PowerPoint로 도형 내보내기 – 완전 가이드
 
 Excel 파일에서 **도형을 내보내는 방법**을 궁금해 본 적 있나요? 그리고 PowerPoint 데크에서 편집 가능하게 유지하는 방법도요? 당신만 그런 것이 아닙니다. 보고 파이프라인을 구축하든, 단순히 스프레드시트를 프레젠테이션으로 빠르게 변환해야 하든, **워크시트를 PowerPoint로 변환**하면서 도형 편집 가능성을 잃지 않는 기능은 수시간의 수작업을 절약해 줍니다.
@@ -273,8 +269,3 @@ Exported worksheet with editable shapes.
 - [Aspose.Cells Java를 사용하여 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 셀을 이미지로 내보내는 방법](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [Aspose.Cells Java를 사용하여 Excel 차트를 SVG(확장 가능한 벡터 그래픽)로 내보내는 방법](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

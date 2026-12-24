@@ -49,10 +49,6 @@ title: ลบแถวในแผ่นงานด้วย Java – คู่
 url: /th/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบแถวใน worksheet – คำแนะนำ Java ฉบับเต็ม
 
 เคยต้องการ **ลบแถวใน worksheet** แต่เจออุปสรรคเพราะส่วนหัวของตารางไม่ยอมย้าย? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การทำอัตโนมัติของ Excel แถวแรกเป็นส่วนหนึ่งของตารางที่มีโครงสร้าง และการเรียก `deleteRows` อย่างไม่ระมัดระวังจะทำให้เกิดข้อยกเว้นหรือเพียงแค่ปล่อยให้ส่วนหัวคงอยู่โดยไม่ถูกลบ.  
@@ -274,8 +270,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

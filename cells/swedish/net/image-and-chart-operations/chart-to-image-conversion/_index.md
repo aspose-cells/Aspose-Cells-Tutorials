@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertering av diagram till bild i .NET
 
 ## Introduktion
@@ -127,11 +121,3 @@ Ja, Aspose.Cells låter dig styra bildupplösning och kvalitetsinställningar n�
 Ja, du kan loopa igenom flera diagram i en arbetsbok och konvertera dem alla till bilder med bara några få rader kod.
 ### Finns det en gräns för hur många diagram jag kan konvertera?
 Det finns ingen inneboende begränsning som Aspose.Cells ställer, men bearbetning av stora mängder data kan bero på systemets minne och prestanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace zalamování textu v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -220,11 +213,3 @@ A5: Pomoc můžete vyhledat na fóru Aspose, kde vám členové komunity a odbor
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte všechny nástroje a znalosti, zkuste implementovat zalamování textu ve svých projektech v Excelu pomocí Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

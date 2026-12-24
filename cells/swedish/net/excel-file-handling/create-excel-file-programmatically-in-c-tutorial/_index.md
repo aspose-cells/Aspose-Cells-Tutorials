@@ -35,10 +35,6 @@ title: Skapa Excel‑fil programatiskt i C# – handledning
 url: /sv/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel‑fil programatiskt i C# – handledning
 
 Om du behöver **skapa Excel‑fil programatiskt** kan du göra det med några få rader C#‑kod. Denna guide visar hur du genererar en Excel‑arbetsbok med Aspose.Cells, parsar ett japanskt era‑datum med en **DateTime.ParseExact‑anpassad format**, skriver det datumet till en kalkylblads‑cell och slutligen **sparar Excel‑filen i C#‑stil**. I slutet har du en färdig *.xlsx*-fil som innehåller ett korrekt konverterat gregorianskt datum.
@@ -204,8 +200,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Hur man skapar och sparar en Excel‑arbetsbok som SVG med Aspose.Cells för Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

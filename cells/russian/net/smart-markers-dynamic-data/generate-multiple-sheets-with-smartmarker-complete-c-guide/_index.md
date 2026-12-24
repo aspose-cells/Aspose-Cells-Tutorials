@@ -45,10 +45,6 @@ title: Создание нескольких листов с помощью Smar
 url: /ru/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание нескольких листов с помощью SmartMarker – Полное руководство на C#
 
 Когда‑то вам нужно **создать несколько листов** из одного шаблона, но вы не знали, как сделать процесс действительно динамичным? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при автоматизации Excel. К счастью, движок **SmartMarker** из Aspose.Cells делает **создание динамических листов** простым делом, без написания низкоуровневого кода с циклами.
@@ -249,17 +245,10 @@ Generated sheets:
 
 ![Диаграмма, показывающая поток от массива данных → обработки SmartMarker → нескольких листов](/images/generate-multiple-sheets-diagram.png "generate multiple sheets using SmartMarker")
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются темы, тесно связанные с техниками, продемонстрированными в этом гайде. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Как объединить и переименовать листы Excel с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Как объединить листы Excel в один текстовый файл с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Конвертация листов Excel в PDF с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

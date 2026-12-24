@@ -24,10 +24,6 @@ title: Как создать массив в Excel с помощью C# – п�
 url: /ru/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать массив в Excel с помощью C# – Пошаговое руководство
 
 Когда‑нибудь задавались вопросом, **как создать массив** в Excel с помощью C# без того, чтобы тратить часы на изучение документации? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен динамический spill‑диапазон, быстрое тригонометрическое значение или просто чистый XLSX‑файл, сохранённый на диск. В этом руководстве мы сразу решим эту задачу — построив небольшую рабочую книгу, которая записывает расширяющуюся формулу массива, вставляет расчёт котангенса и сохраняет всё как XLSX‑файл.  
@@ -210,8 +206,3 @@ Aspose.Cells учитывает локаль рабочей книги. Если
 4. Сохраняйте результат с помощью `SaveFormat.Xlsx`, чтобы получить файл, читаемый везде.
 
 Готовы к следующему шагу? Попробуйте заменить `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

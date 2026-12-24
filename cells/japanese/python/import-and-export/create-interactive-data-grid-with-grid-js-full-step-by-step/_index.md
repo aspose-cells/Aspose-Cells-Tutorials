@@ -41,10 +41,6 @@ title: Grid.jsでインタラクティブなデータグリッドを作成する
 url: /ja/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grid.jsでインタラクティブなデータグリッドを作成する – 完全ステップバイステップガイド
 
 バックエンドを書かずに、ユーザーが行をソート、検索、ページングできる **インタラクティブなデータグリッド** を作成する方法を考えたことはありませんか？ あなたは一人ではありません。多くのダッシュボードで最大の課題は、静的な JSON ダンプをスムーズで検索可能なテーブルに変換することです――スプレッドシートのように滑らかで、完全にブラウザ上で動作します。
@@ -268,7 +264,6 @@ fetch('grid_data.json')
 </html
 ```
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、プロジェクトで代替実装アプローチを探求したりするのに役立ちます。
@@ -276,8 +271,3 @@ fetch('grid_data.json')
 - [Java 用 Aspose.Cells で Excel データ検証リストを作成する方法：ステップバイステップガイド](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [.NET 用 Aspose.Cells で Excel にチェックボックスを作成する方法 | データ検証チュートリアル](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Java 用 Aspose.Cells で Excel に XML データを作成・インポートする](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

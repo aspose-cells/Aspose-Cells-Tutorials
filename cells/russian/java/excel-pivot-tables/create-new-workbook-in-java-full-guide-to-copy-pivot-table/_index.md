@@ -51,10 +51,6 @@ title: Создать новую рабочую книгу в Java – Полн�
 url: /ru/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги в Java – Полное руководство по копированию сводной таблицы
 
 Когда‑нибудь задумывались, как **create new workbook** в Java, сохранив сложную сводную таблицу? Вы не одиноки в этом вопросе. Во многих отчетных приложениях необходимо переместить сводную таблицу из исходного файла в новую книгу, возможно, чтобы отправить её клиенту или выполнить дальнейшие расчёты. Хорошая новость: с помощью нескольких строк кода вы можете сделать именно это — без ручного копирования‑вставки.
@@ -248,8 +244,3 @@ Pivot table copied successfully!
 - [Как создавать сводные таблицы в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Как обновлять источник сводной таблицы Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Как создавать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгами](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

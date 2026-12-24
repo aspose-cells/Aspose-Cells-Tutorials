@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere opzioni di salvataggio HTML agli stili degli elementi della tabella
 
 ## Introduzione
@@ -105,11 +99,3 @@ Sì! Puoi scorrere un intervallo di celle e applicare stili in modo simile a qua
 Assolutamente! Puoi prenderne uno [prova gratuita qui](https://releases.aspose.com/) per testare la libreria.
 ### Posso pubblicare domande su Aspose.Cells?  
 Sì, puoi ottenere supporto dalla comunità pubblicando le tue domande su [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

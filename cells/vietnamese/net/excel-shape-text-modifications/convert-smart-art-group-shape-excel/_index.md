@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Smart Art thành Group Shape trong Excel
 
 ## Giới thiệu
@@ -103,11 +97,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để tiếp tục
 Có, bạn có thể tìm thấy các nguồn tài nguyên và hỗ trợ hữu ích [đây](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể tải xuống Aspose.Cells dưới dạng gói NuGet không?
 Có, bạn có thể dễ dàng thêm nó vào dự án của mình thông qua NuGet Package Manager.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

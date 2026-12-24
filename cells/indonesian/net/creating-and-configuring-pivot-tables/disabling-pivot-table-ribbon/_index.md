@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nonaktifkan Pita Tabel Pivot Secara Terprogram di .NET
 
 ## Bevezet√©s
@@ -93,11 +87,3 @@ Tentu saja! Anda dapat mengajukan pertanyaan dan mendapatkan saran di Aspose [f√
 Aspose.Cells mendukung banyak format termasuk XLS, XLSX, ODS, dan masih banyak lagi.
 ### Bagaimana saya bisa memperoleh lisensi sementara untuk Aspose.Cells?
 Anda dapat memperoleh lisensi sementara dengan mengunjungi [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

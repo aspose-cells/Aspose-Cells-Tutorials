@@ -25,10 +25,6 @@ title: Excel सेल से फ़ॉन्ट को TextBox में कॉ
 url: /hi/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे Excel सेल से फ़ॉन्ट को TextBox में कॉपी करें – पूरा C# ट्यूटोरियल
 
 क्या आपको कभी **फ़ॉन्ट कॉपी** करना पड़ा है किसी स्प्रेडशीट सेल से और UI टेक्स्ट बॉक्स को बिल्कुल वही दिखाना पड़ा है? आप अकेले नहीं हैं। कई रिपोर्टिंग टूल्स या कस्टम डैशबोर्ड्स में आप अक्सर Excel से डेटा निकालते हैं और फिर फ़ॉन्ट फ़ैमिली, साइज और colour जैसी विज़ुअल फ़िडेलिटी को बरकरार रखने की कोशिश करते हैं।  
@@ -278,8 +274,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 ---
 
 ![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Pivot tabloyu çalışma sayfalarını koruyarak nasıl kopyalarım?
 url: /tr/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tabloyu kopyalarken çalışma sayfalarını koruma
 
 Bir çalışma kitabından diğerine temel pivot önbelleğini kaybetmeden **how to copy pivot table** yapmanız gerekiyorsa, bu kılavuz hazır‑çalıştır çözüm sunar. Ayrıca **copy worksheet with pivot** ve **save workbook as pptx** işlemlerinin düzenlenebilir metin kutularını koruyarak nasıl yapılacağını göreceksiniz. Tüm örnekler en son Aspose.Cells for .NET kullanılarak hazırlanmıştır, böylece kodu herhangi bir C# projesine ekleyebilir ve anında sonuçları görebilirsiniz.
@@ -326,8 +322,3 @@ Bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsa
 - [Yeni Çalışma Kitabı Oluştur – Pivot Tablosu İçeren Çalışma Sayfasını Kopyalama](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [C# ile Pivot Tabloyu Kopyalama – Excel'i PPTX'e Dönüştürme, Aralık Kopyalama ve Metin Kutusu Oluşturma](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Aspose.Cells for .NET Kullanarak Çalışma Kitabı İçinde Sayfaları Kopyalama - Adım Adım Kılavuz](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

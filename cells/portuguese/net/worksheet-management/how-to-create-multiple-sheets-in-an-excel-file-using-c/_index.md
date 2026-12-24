@@ -53,10 +53,6 @@ title: Como criar várias planilhas em um arquivo Excel usando C#
 url: /pt/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar várias planilhas em um arquivo Excel usando C#
 
 Se você precisa **criar várias planilhas** em uma pasta de trabalho Excel a partir de C#, este tutorial oferece uma solução pronta‑para‑executar. Ao final do guia você terá um programa que gera uma planilha mestre, cria planilhas de detalhe via smart markers e salva o resultado como um arquivo **XLSX** — enquanto lida com segurança com **nomes de planilhas duplicados**.
@@ -247,8 +243,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar Pasta de Trabalho Excel C# – Guia passo a passo para escrever datas e salvar como XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Criar Nova Pasta de Trabalho em C# – Adicionar Fórmula e Salvar Arquivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Criar pasta de trabalho excel e salvá-la em arquivo em C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Jak osadzić czcionki w HTML przy zapisywaniu skoroszytu
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w HTML przy zapisywaniu skoroszytu
 
 Jeśli potrzebujesz **jak osadzić czcionki w HTML** podczas eksportowania arkusza kalkulacyjnego, ten samouczek pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Niezależnie od tego, czy budujesz portal raportowy, czy widok analityki po stronie klienta, osadzanie czcionek zapewnia, że renderowany HTML wygląda dokładnie tak jak oryginalny skoroszyt, bez względu na zainstalowane czcionki u odbiorcy.
@@ -291,8 +287,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak osadzić czcionki w HTML – Kompletny przewodnik C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Jak wyeksportować Excel do HTML – Przewodnik krok po kroku](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Jak osadzić czcionki w PDF – Zapisz skoroszyt jako PDF w C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 获取绘制对象边界
-
 
 ## 介绍
 
@@ -162,11 +155,3 @@ Aspose.Cells 支持各种格式，包括 XLSX、XLS、CSV、PDF 等。
 
 ### 我如何获得 Aspose.Cells 的支持？
 如需支持，请访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 您可以在这里提出问题并获得社区的帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

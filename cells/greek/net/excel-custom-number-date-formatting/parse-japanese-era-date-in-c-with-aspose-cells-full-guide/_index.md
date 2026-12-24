@@ -60,10 +60,6 @@ title: Ανάλυση ημερομηνίας ιαπωνικής εποχής σ�
 url: /el/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση ημερομηνίας ιαπωνικής εποχής σε C# με Aspose.Cells – Πλήρης Οδηγός
 
 Ποτέ χρειάστηκε να **αναλύσετε ημερομηνίες ιαπωνικής εποχής** απευθείας από ένα φύλλο Excel; Ίσως εξάγετε δεδομένα από ένα παλαιό σύστημα που εξακολουθεί να χρησιμοποιεί «令和3年5月12日» και θέλετε ένα καθαρό `DateTime` για να τρέξετε αναφορές. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που μετατρέπει αυτές τις συμβολοσειρές σε σωστές ημερομηνίες C# — χωρίς εικασίες.
@@ -273,8 +269,3 @@ Boom—**parse japanese era date** ολοκληρώθηκε, και έχετε �
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

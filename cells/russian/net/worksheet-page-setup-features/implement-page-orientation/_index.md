@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать ориентацию страницы на рабочем листе
 
 ## Введение
@@ -83,12 +77,3 @@ Aspose.Cells поддерживает несколько версий .NET, вк
 Для получения поддержки вы можете посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) где сообщество и команда могут вам помочь.
 ### Где я могу найти полную документацию?
 Вы можете найти подробную документацию по Aspose.Cells [здесь](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

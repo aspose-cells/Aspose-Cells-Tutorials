@@ -11,12 +11,6 @@ url: /th/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงดัชนีแถวคอลัมน์ของเซลล์ Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## Introduction
@@ -196,11 +190,3 @@ A: The trial version includes full functionality, but a commercial license is re
 - [Free Trial](https://releases.aspose.com/cells/java/)  
 - [Temporary License](https://purchase.aspose.com/temporary-license/)  
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

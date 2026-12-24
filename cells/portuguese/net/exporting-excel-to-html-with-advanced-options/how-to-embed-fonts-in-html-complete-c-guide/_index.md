@@ -22,10 +22,6 @@ title: Como Incorporar Fontes em HTML – Guia Completo de C#
 url: /pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes em HTML – Guia Completo em C#
 
 Já se perguntou **como incorporar fontes em HTML** ao exportar uma pasta de trabalho do Excel? Você não está sozinho. Muitos desenvolvedores esbarram quando o HTML gerado parece perfeito na máquina deles, mas perde a tipografia em outro dispositivo. A boa notícia? Com Aspose.Cells para .NET você pode incorporar os arquivos de fonte diretamente na saída HTML — nada de glifos ausentes.
@@ -212,8 +208,3 @@ Cobremos **como incorporar fontes em HTML** usando Aspose.Cells, demonstramos a 
 Pronto para o próximo passo? Experimente trocar a fonte incorporada por uma tipografia personalizada da sua marca, ou teste o modo de incorporação **Subset** para manter seu HTML leve. O mesmo padrão funciona para PDFs, imagens e até exportações CSV — basta mudar a classe `SaveOptions`.
 
 Tem mais dúvidas sobre incorporação de fontes, manipulação de fórmulas ou truques de área de impressão? Deixe um comentário abaixo ou me procure nos fóruns da comunidade Aspose. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Globalizar libros de Excel .NET en ruso con Aspose.Cells
 
 ## Introducción
@@ -205,11 +198,3 @@ En este tutorial, aprendió a implementar la configuración de globalización de
 
 5. **¿Dónde puedo obtener ayuda si tengo problemas con Aspose.Cells?**
    Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para el apoyo comunitario y profesional en desafíos comunes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

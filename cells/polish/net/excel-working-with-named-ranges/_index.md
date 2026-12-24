@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Praca z zakresami nazwanymi w programie Excel
 
 ## Wstęp
@@ -38,11 +32,3 @@ Odblokuj moc programu Excel, uzyskując dostęp do nazwanych zakresów za pomoc�
 Dowiedz się, jak uzyskać dostęp do określonych nazwanych zakresów w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego kompleksowego samouczka krok po kroku i przykładowego kodu.
 ### [Zdefiniuj zakres nazwany w Excelu w C# – utwórz skoroszyt](./define-named-range-in-excel-with-c-create-workbook/)
 Dowiedz się, jak zdefiniować zakres nazwany w Excelu przy użyciu C# i utworzyć nowy skoroszyt przy pomocy Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

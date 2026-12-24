@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bảng tính Excel vào bảng tính hiện có Hướng dẫn C#
 
 ## Giới thiệu
@@ -152,11 +146,3 @@ Bạn có thể tìm thấy sự hỗ trợ và đặt câu hỏi trên [diễn 
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể yêu cầu giấy phép tạm thời từ trang web của Aspose [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells एकीकरण के साथ जावा उत्पाद वर्ग को कैसे कार्यान्वित करें
 
 ## परिचय
@@ -209,11 +202,3 @@ class Product implements Serializable {
 
 **प्रश्न 4:** मैं Aspose.Cells का उपयोग करके Excel में डेटा आउटपुट को कैसे अनुकूलित करूं?
 - **ए4:** संख्याओं, पाठ, आदि को प्रारूपित करने के लिए Aspose.Cells द्वारा प्रदान किए गए सेल स्टाइलिंग विकल्पों का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

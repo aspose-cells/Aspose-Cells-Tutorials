@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ các ô cụ thể trong bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -106,11 +100,3 @@ Có, Aspose.Cells cho phép bạn khóa toàn bộ hàng hoặc cột bằng cá
 Để bỏ bảo vệ một bảng tính, hãy sử dụng `Unprotect()` phương pháp, tùy chọn cung cấp mật khẩu nếu có mật khẩu được đặt trong quá trình bảo vệ.
 ### Tôi có thể sử dụng Aspose.Cells cho các thao tác Excel khác, chẳng hạn như thêm công thức hoặc biểu đồ không?
 Chắc chắn rồi! Aspose.Cells là một thư viện mạnh mẽ cho phép bạn thực hiện nhiều thao tác Excel, bao gồm thêm công thức, tạo biểu đồ và nhiều hơn nữa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

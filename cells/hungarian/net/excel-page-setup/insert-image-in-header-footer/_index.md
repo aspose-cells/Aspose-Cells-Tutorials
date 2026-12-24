@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép beszúrása a fejlécbe és a láblécbe
 
 ## Bevezetés
@@ -157,11 +151,3 @@ Győződjön meg arról, hogy a kép elérési útja helyes, és hogy a fájl l�
 
 ### Hol találok további dokumentációt az Aspose.Cells-hez?
 Részletes dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

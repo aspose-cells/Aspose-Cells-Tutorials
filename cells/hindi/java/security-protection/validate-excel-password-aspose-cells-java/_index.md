@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells का उपयोग करके Excel पासवर्ड को कैसे सत्यापित करें
 
 **Excel सुरक्षा की शक्ति अनलॉक करें: Aspose.Cells Java में महारत हासिल करें**
@@ -183,11 +176,3 @@ A5: पर जाएँ [Aspose.Cells दस्तावेज़ीकरण](h
 - **सहायता**: https://forum.aspose.com/c/cells/9
 
 अपनी समझ को गहरा करने और जावा परियोजनाओं में Aspose.Cells के अपने कार्यान्वयन को बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

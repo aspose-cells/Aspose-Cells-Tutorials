@@ -58,10 +58,6 @@ title: วิธีคัดลอกช่วงใน Java ด้วย Aspose
 url: /th/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกช่วงใน Java ด้วย Aspose.Cells
 
 หากคุณต้องการ **how to copy range** ใน Java, Aspose.Cells ทำให้ภารกิจนี้ง่ายขึ้น ไม่ว่าคุณจะย้ายบล็อกเซลล์ทั่วไปหรือพีโวท์เทเบิลที่เต็มรูปแบบ, ไลบรารีจะจัดการการคัดลอกโดยคงสูตร, สไตล์, และแคชพีโวท์ไว้ครบถ้วน ในคู่มือนี้คุณจะได้เรียนรู้การ **copy pivot table**, **duplicate pivot table**, และแม้กระทั่ง **export pivot table** ไปยังเวิร์กบุ๊กใหม่พร้อมการจัดรูปแบบเต็มรูปแบบ
@@ -268,8 +264,3 @@ public class CopyRangeDemo {
 - [วิธีอัปเดตแหล่งข้อมูลพีโวท์เทเบิลใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือเชิงลึก](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [เพิ่มประสิทธิภาพการโหลดพีโวท์เทเบิลใน Java ด้วย Aspose.Cells – คู่มือเชิงลึก](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [วิธีคัดลอกพีโวท์เทเบิลใน C# – แปลง Excel เป็น PPTX, คัดลอกช่วง & สร้าง Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

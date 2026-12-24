@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teljes munkalap védelme az Aspose.Cells használatával
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Természetesen! Különböző típusú védelmet alkalmazhatsz (például szerke
 A munkafüzetben végiglépkedhet a munkalapokon, és egyenként alkalmazhat védelmet mindegyikre.
 ### Hogyan ellenőrizhetem, hogy egy munkalap védett-e?  
 A munkalap védettségét a következőképpen ellenőrizheti: `IsProtected` a tulajdona `Worksheet` osztály.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

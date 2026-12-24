@@ -30,10 +30,6 @@ title: Создание Excel‑книги с динамическим форм�
 url: /ru/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook с динамическим форматированием в Java – Полное руководство
 
 Когда‑нибудь задавались вопросом, как **create excel workbook** программно, применяя *conditional* числовые форматы? Возможно, вы разрабатываете движок отчётности, который должен подсвечивать цены выше определённого порога, или вам просто нужно генерировать счета без ручных правок. Хорошие новости: с несколькими строками кода на Java и Aspose.Cells вы можете сделать именно это — без пользовательского интерфейса Excel.
@@ -244,8 +240,3 @@ public class Main {
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

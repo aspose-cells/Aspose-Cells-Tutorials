@@ -7,17 +7,9 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة Excel باستخدام Java
 
-
 أصبحت أتمتة Excel في Java سهلة للغاية مع Aspose.Cells، وهي مكتبة متعددة الاستخدامات تتيح لك التعامل مع ملفات Excel برمجيًا. في هذا الدليل، سنغطي مهام أتمتة Excel المختلفة مع أمثلة من الكود المصدري.
-
 
 ## 1. المقدمة
 
@@ -126,11 +118,3 @@ worksheet.getCells().get("A1").setStyle(style);
 ---
 
 سيمنحك هذا الدليل المفصل، مع أمثلة على أكواد المصدر، أساسًا متينًا لأتمتة Excel في Java باستخدام Aspose.Cells. نتمنى لك برمجةً ممتعةً وأتمتةً لمهام Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

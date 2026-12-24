@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rij- en kolombeheer
 
 ## Invoering
@@ -94,13 +90,6 @@ Leer hoe u met Aspose.Cells dynamisch rijen kunt toevoegen om items in Excel te 
 ### [Hoe rijen invoegen in GridJs – Meerdere rijen efficiënt toevoegen aan het raster](./how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/)
 Leer hoe u meerdere rijen efficiënt kunt toevoegen aan een GridJs‑grid met eenvoudige codevoorbeelden.
 
-
-
-
-
-
-
-
 ### [Rijen uit Excel-tabel verwijderen met C# – Stapsgewijze handleiding](./delete-rows-excel-table-with-c-step-by-step-guide/)
 Leer hoe u rijen uit een Excel‑tabel verwijdert met C# in een duidelijke, stap‑voor‑stap handleiding.
 ### [Hoe WRAPCOLS te gebruiken: Een tweekolomsindeling maken in C#](./how-to-use-wrapcols-create-a-two-column-layout-in-c/)
@@ -121,10 +110,3 @@ Leer hoe u met C# cellen in een Excel-werkblad omhoog verschuift met Aspose.Cell
 Leer hoe u rijen uit een Excel‑tabel verwijdert met C# via een stapsgewijze handleiding.
 ### [Hoe rijen uit Excel-tabel verwijderen met C#](./how-to-delete-rows-from-excel-table-with-c/)
 Leer hoe u rijen uit een Excel‑tabel verwijdert met Aspose.Cells via C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

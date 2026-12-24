@@ -47,10 +47,6 @@ title: Δημιουργία νέου βιβλίου εργασίας σε C# –
 url: /el/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Αντιγραφή Πίνακα Pivot
 
 Ποτέ χρειάστηκε να **δημιουργήσετε νέο βιβλίο εργασίας** σε C# μόνο για να μετακινήσετε ένα τμήμα δεδομένων που περιλαμβάνει πίνακα pivot; Δεν είστε οι μόνοι. Σε πολλές αλυσίδες αναφορών παίρνετε μερικές γραμμές, ίσως μερικές στήλες, και περιμένετε ο pivot να παραμείνει ακριβώς όπως ήταν — χωρίς σπασμένες αναφορές, χωρίς ελλιπείς υπολογισμούς.  
@@ -261,8 +257,3 @@ namespace PivotCopyUtility
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

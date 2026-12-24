@@ -41,10 +41,6 @@ title: วิธีแปลง XLSX เป็น PNG – คู่มือ C# 
 url: /th/net/conversion-and-rendering/how-to-convert-xlsx-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลง XLSX เป็น PNG – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีแปลง xlsx เป็น png** โดยไม่ต้องเปิด Excel ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—เช่น ตัวสร้างรายงาน, แดชบอร์ด, หรืออีเมลอัตโนมัติ—คุณต้องการภาพสแนปช็อตของช่วงข้อมูลในสเปรดชีต และการทำแบบโปรแกรมเมติกจะช่วยประหยัดเวลามาก
@@ -260,8 +256,3 @@ imgOptions.Margin = new MarginInfo(5, 5, 5, 5);
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

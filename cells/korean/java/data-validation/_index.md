@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 위한 Excel 데이터 유효성 검사 튜토리얼
 
 데이터 검증 튜토리얼은 Aspose.Cells for Java를 사용하여 Excel 스프레드시트에서 데이터 무결성을 보장하는 방법을 보여줍니다. 이 단계별 가이드는 다양한 검증 규칙을 만들고, 입력 메시지를 사용자 지정하고, 오류 알림을 구성하고, 검증 동작을 프로그래밍 방식으로 제어하는 방법을 알려줍니다. 각 튜토리얼에는 일반적인 검증 시나리오에 대한 완전한 Java 코드 예제가 포함되어 있어, 잘못된 입력을 방지하면서 사용자가 올바른 데이터를 입력하도록 유도하는 애플리케이션을 구축하는 데 도움이 됩니다.
@@ -22,7 +15,6 @@
 - 완전한 코드 예제를 통한 단계별 구현
 - 모범 사례 및 최적화 기술
 - 데이터 검증의 일반적인 과제에 대한 솔루션
-
 
 ## 사용 가능한 튜토리얼
 
@@ -56,8 +48,6 @@ Aspose.Cells for Java를 사용하여 Excel에서 오류 검사 옵션을 관리
 ### [Java용 Aspose.Cells를 사용하여 Excel 드롭다운의 유효성을 검사하는 방법](./validate-excel-dropdowns-aspose-cells-java/)
 Aspose.Cells for Java를 사용하여 Excel 셀의 드롭다운 목록을 검증하는 방법을 알아보세요. 포괄적인 가이드를 통해 데이터 검증 프로세스를 간소화하세요.
 
-
-
 ## 추가 자료
 
 - [Java용 Aspose.Cells 문서](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@ Aspose.Cells for Java를 사용하여 Excel 셀의 드롭다운 목록을 검증
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java/)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

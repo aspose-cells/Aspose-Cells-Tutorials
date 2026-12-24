@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel में पंक्तियाँ कैसे डालें और भरें: एक व्यापक गाइड
 
 ## परिचय
@@ -175,12 +168,3 @@ TimeSpan time = end - start;
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells में गोता लगाएँ और अपनी परियोजनाओं में Excel फ़ाइल हेरफेर की पूरी क्षमता को अनलॉक करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

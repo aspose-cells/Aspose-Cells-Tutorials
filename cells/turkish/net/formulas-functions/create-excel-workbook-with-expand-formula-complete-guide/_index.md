@@ -35,10 +35,6 @@ title: EXPAND Formülü ile Excel Çalışma Kitabı Oluşturma – Tam Rehber
 url: /tr/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXPAND Formülü ile Excel Çalışma Kitabı Oluşturma – Tam Kılavuz
 
 Programlı olarak **create excel workbook** oluşturmanın ve tek bir formülün tüm bir tabloyu doldurmasını hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama veya veri‑dışa aktarma senaryosunda bir çalışma kitabını kullanıcının İndirilenler klasörüne bırakmanız, hücrelere bir formül serpiştirmeniz ve bunun otomatik olarak değerlendirilmesini sağlamanız gerekir.  
@@ -231,8 +227,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

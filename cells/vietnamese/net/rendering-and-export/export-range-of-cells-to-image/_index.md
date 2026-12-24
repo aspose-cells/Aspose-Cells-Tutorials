@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Phạm vi Ô sang Hình ảnh với Aspose.Cells
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Mặc dù Aspose.Cells khá mạnh mẽ, nhưng phạm vi cực lớn có thể 
 Hoàn toàn có thể! Bạn có thể tích hợp mã này vào các ứng dụng hoặc tập lệnh lớn hơn để tự động hóa các tác vụ Excel của mình.
 ### Tôi có thể nhận được hỗ trợ bổ sung ở đâu?
 Để được hỗ trợ thêm, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

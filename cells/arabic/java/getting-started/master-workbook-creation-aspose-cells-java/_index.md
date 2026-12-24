@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء المصنفات وتغليف النصوص في Aspose.Cells لـ Java
 
 هل ترغب في الاستفادة من إمكانيات Aspose.Cells في جافا لإنشاء مصنفات إكسل ديناميكية؟ سيرشدك هذا البرنامج التعليمي خلال إنشاء مصنف، وتكوين أوراق العمل، وتعديل أبعاد الخلايا، وإضافة نص مع فواصل أسطر واضحة، وتصميم الخلايا لتغليف النص، وحفظ عملك - كل ذلك باستخدام Aspose.Cells. بنهاية هذا الدليل، ستكون قادرًا على الاستفادة من هذه الميزات بفعالية في تطبيقات جافا.
@@ -218,11 +211,3 @@ wb.save(outDir + "/UseExplicitLineBreaks_out.xls", FileFormatType.EXCEL_97_TO_20
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون مستعدًا تمامًا لتطبيق وظائف Excel الفعّالة باستخدام Aspose.Cells for Java في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

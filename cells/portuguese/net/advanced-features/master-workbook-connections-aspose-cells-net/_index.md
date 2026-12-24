@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Conexões de pasta de trabalho mestre com Aspose.Cells para .NET: Tratamento avançado de dados no Excel
 
 ## Introdução
@@ -230,11 +223,3 @@ Agora você já domina como carregar pastas de trabalho do Excel e inspecionar s
 - **Teste grátis**: [Recursos de teste](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

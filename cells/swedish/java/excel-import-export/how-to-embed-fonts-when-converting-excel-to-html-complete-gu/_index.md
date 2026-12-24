@@ -48,10 +48,6 @@ title: Så bäddar du in teckensnitt när du konverterar Excel till HTML – Kom
 url: /sv/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så bäddar du in typsnitt när du konverterar Excel till HTML – Komplett guide
 
 Har du någonsin funderat **hur man bäddar in typsnitt** så att din Excel‑genererade HTML ser exakt ut som det ursprungliga kalkylbladet? Du är inte ensam. När du konverterar en Excel‑fil till HTML släpper standardbeteendet ofta de anpassade teckensnitten, vilket gör att sidan ser tråkig och felaktig ut. Den goda nyheten? Med några rader Java kan du bevara dessa typsnitt, så att HTML‑utdata blir pixel‑perfekt.
@@ -206,8 +202,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man laddar och extraherar typsnitt från Excel‑filer med Aspose.Cells Java: En komplett guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: Hur man ställer in bildpreferenser för HTML‑konvertering av Excel‑filer](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

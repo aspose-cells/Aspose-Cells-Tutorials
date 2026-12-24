@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Microsoft Excel का उन्नत फ़िल्टर लागू करें
 
 ## परिचय
@@ -45,7 +39,6 @@ using Aspose.Cells;
 ```
 
 एक बार जब आप ऐसा कर लेंगे, तो आप कोडिंग शुरू करने के लिए तैयार हैं।
-
 
 ## चरण 1: अपनी स्रोत कार्यपुस्तिका लोड करें
 
@@ -112,11 +105,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 
 ### मैं Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त करूं?
 आप उनके खरीद पृष्ठ से अस्थायी लाइसेंस का अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

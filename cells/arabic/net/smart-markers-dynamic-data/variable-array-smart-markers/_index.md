@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ مصفوفة متغيرة باستخدام العلامات الذكية Aspose.Cells
 
 ## مقدمة
@@ -94,12 +88,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 يمكنك العثور على الدعم على [منتدى Aspose](https://forum.aspose.com/c/cells/9)حيث يمكن للمجتمع والموظفين مساعدتك في استفسارك.
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.Cells؟  
 نعم، يمكنك تجربة Aspose.Cells مجانًا عن طريق تنزيل النسخة التجريبية الخاصة به! [تحميله هنا](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

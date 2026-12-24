@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Stylizowanie arkuszy Excela i dodawanie przycisków radiowych
 
 ## Wstęp
@@ -200,11 +193,3 @@ W tym samouczku przyjrzeliśmy się, jak utworzyć i stylizować arkusz kalkulac
 
 ## Zasoby
 - **Dokumentacja**:Kompleksowe przewodniki i odniesienia do API można znaleźć na stronie [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中新增指向其他工作表儲存格的連結
 
 ## 介紹
@@ -109,11 +103,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，無需使用 Microsoft Ex
 絕對地！您可以使用相同的方法建立指向不同工作表的多個超連結。
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？  
 您可以聯絡 Aspose 社群尋求支持 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,12 +75,6 @@ url: /th/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญ Aspose.Cells สำหรับ Java: การใช้งานเอนจินการคำนวณแบบกำหนดเอง
 
 ## บทนำ
@@ -291,17 +285,8 @@ public void run() {
 **ทดสอบด้วย:** Aspose.Cells for Java 25.3  
 **ผู้เขียน:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [ฟังก์ชัน SUM แบบกำหนดเองใน Excel ด้วย Aspose.Cells Java: ปรับปรุงการคำนวณของคุณ](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [วิธีสร้างและจัดรูปแบบเซลล์ Excel ด้วย Aspose.Cells for Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [การใช้งานฟอนต์ที่กำหนดเองใน Aspose.Cells for Java: คู่มือครบถ้วนสำหรับการแสดงผลเวิร์กบุ๊กที่สอดคล้อง](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

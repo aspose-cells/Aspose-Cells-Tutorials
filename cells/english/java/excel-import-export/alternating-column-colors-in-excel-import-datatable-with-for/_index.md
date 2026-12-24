@@ -75,10 +75,6 @@ title: Alternating Column Colors in Excel – Import DataTable with Formatting
 url: /java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alternating Column Colors in Excel – Import DataTable with Formatting
 
 Ever wondered how to give your Excel export a splash of visual polish without leaving the code? **Alternating column colors** is a quick way to make large tables readable, and you can do it while you **import datatable to excel**. In this tutorial we’ll walk through a complete Java solution that not only brings your data into a worksheet but also applies a blue‑green font pattern column‑by‑column.
@@ -265,17 +261,10 @@ Next, consider experimenting with:
 
 Feel free to adapt the pattern to your own reporting pipeline—once you’ve mastered the basics, the sky’s the limit. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

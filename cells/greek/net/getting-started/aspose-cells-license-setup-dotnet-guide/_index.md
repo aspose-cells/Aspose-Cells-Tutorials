@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ρυθμίσετε και να επαληθεύσετε μια άδεια χρήσης Aspose.Cells σε .NET
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ PM> NuGet\Install-Package Aspose.Cells
 - **Προσωρινή Άδεια:** [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 
 Μη διστάσετε να εξερευνήσετε αυτούς τους πόρους και να ξεκινήσετε την εφαρμογή του Aspose.Cells στα έργα σας σήμερα κιόλας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

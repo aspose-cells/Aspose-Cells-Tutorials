@@ -66,10 +66,6 @@ title: Python에서 Aspose.Cells GridJs로 행 합계 구하기
 url: /ko/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 Aspose.Cells GridJs를 사용하여 행 합계 구하기
 
 거대한 Excel 시트에서 **how to sum row**를 브라우저가 멈추지 않게 수행하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—빅 데이터 그리드는 순식간에 느려질 수 있습니다. 좋은 소식은? Aspose.Cells GridJs를 사용하면 행을 지연 로드하고, 사용자 정의 GridJs 컨텍스트 메뉴를 추가하며, 브라우저에서 바로 행 합계를 즉시 계산할 수 있습니다.  
@@ -282,8 +278,3 @@ print(grid_config_json)   # export GridJs JSON
 - [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

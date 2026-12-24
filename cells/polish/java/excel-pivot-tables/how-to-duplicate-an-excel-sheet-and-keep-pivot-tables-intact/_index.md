@@ -60,10 +60,6 @@ title: Jak skopiować arkusz Excela i zachować nienaruszone tabele przestawne w
 url: /pl/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zduplikować arkusz Excel i zachować tabele przestawne w Java
 
 Jeśli potrzebujesz **zduplikować arkusz Excel** z zachowaniem wszystkich tabel przestawnych, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Zobaczysz zwięzłe rozwiązanie, które kopiuje arkusz, kopiuje określony zakres i nawet kopiuje tabelę przestawną do innego skoroszytu — wszystko w czystej Javie przy użyciu Aspose.Cells.
@@ -216,8 +212,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Jak zduplikować arkusz i zachować tabele przestawne w Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [Jak skopiować tabelę przestawną w Java – kompletny przewodnik Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Jak skopiować zakres i zachować tabelę przestawną w Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

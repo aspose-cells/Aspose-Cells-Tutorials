@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के साथ Aspose.Cells में कस्टम पिवट टेबल सॉर्टिंग को लागू करना
 
 ## परिचय
@@ -184,11 +177,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज Aspose.Cells का अन्वेषण शुरू करें और जावा के साथ अपनी डेटा हेरफेर क्षमताओं को बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

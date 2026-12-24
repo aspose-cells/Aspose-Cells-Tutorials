@@ -48,10 +48,6 @@ title: كيفية تكرار ورقة العمل في إكسل باستخدام 
 url: /ar/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكرار ورقة العمل في Excel باستخدام SmartMarkerProcessor
 
 إذا كنت بحاجة إلى **how to repeat worksheet** عند إنشاء تقارير Excel، فإن هذا الدليل يوضح لك حلاً كاملاً وقابلاً للتنفيذ. بنهاية البرنامج التعليمي ستتمكن من **populate Excel with array** البيانات، **generate multiple worksheets**، و **populate worksheet from list** باستخدام مكتبة SmartMarkerProcessor.
@@ -255,8 +251,3 @@ class Program
 - [كيفية تكرار أوراق العمل – دليل كامل لأتمتة Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [إنشاء ورقة عمل لكل عنصر – كيفية تكرار ورقة العمل في C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [كيفية توسيع المصفوفة في Excel وتعبئة قالب](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Enregistrer un nouveau classeur en Java – Tutoriel de copie de plage en
 url: /fr/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un nouveau classeur en Java – Copier une plage entre classeurs Tutoriel
 
 Vous avez déjà eu besoin d'**enregistrer un nouveau classeur** après avoir déplacé des données d'un fichier Excel à un autre, mais vous ne saviez pas comment conserver le style original ? Vous n'êtes pas seul. Dans de nombreuses applications d'entreprise, nous devons **transférer une plage Excel** d'un modèle vers un fichier généré par l'utilisateur, et l'astuce consiste à s'assurer que le formatage survive au déplacement.
@@ -211,8 +207,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment implémenter une plage nommée avec portée du classeur dans Aspose.Cells Java pour une meilleure gestion des données Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Enregistrer un classeur Excel avec Aspose.Cells pour Java – Guide complet](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Enregistrer un fichier Excel Java avec Aspose.Cells – Maîtriser l'automatisation des classeurs](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

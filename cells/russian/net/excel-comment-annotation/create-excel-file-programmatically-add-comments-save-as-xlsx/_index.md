@@ -24,10 +24,6 @@ title: Создание Excel‑файла программно – добавл
 url: /ru/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel‑файла программно – Полное руководство
 
 Когда‑нибудь вам нужно было **create Excel file programmatically**, но вы не знали, с чего начать? Возможно, вы уставились на пустой лист и подумали: *«Как добавить комментарий в B2, не открывая Excel?»* Вы не одиноки. В этом руководстве мы пройдём все шаги по созданию файла `.xlsx`, добавлению комментария в ячейку с помощью Smart Markers и окончательному сохранению результата на диск.
@@ -193,8 +189,3 @@ class Program
 Мы только что прошли весь цикл **creating an Excel file programmatically**, от загрузки шаблона, **adding a comment to a cell**, использования **Smart Markers**, до окончательного **saving the workbook as XLSX**. Код короткий, концепции понятны, и вы можете адаптировать его под любой сценарий автоматизации — будь то отчёты QA, финансовые сводки или ежедневные дашборды.
 
 Попробуйте, измените текст комментария, попробуйте коллекцию маркеров и посмотрите, как быстро можно генерировать отшлифованные Excel‑файлы, не открывая интерфейс. Если возникнут проблемы, оставьте комментарий ниже; приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 在 HTML 中設定單一工作表標籤名稱
 
 ## 介紹
@@ -176,11 +169,3 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 - **購買許可證：** 取得完整許可證 [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可證：** 開始免費試用或申請臨時許可證 [Aspose 許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** 加入討論並獲得協助 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

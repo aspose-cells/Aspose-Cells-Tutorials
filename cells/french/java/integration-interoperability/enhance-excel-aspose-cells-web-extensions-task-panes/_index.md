@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment améliorer vos classeurs Excel avec Aspose.Cells Java : ajout d'une extension Web et d'un volet des tâches
 
 ## Introduction
@@ -206,12 +199,3 @@ Vérifiez Aspose [forum d'assistance](https://forum.aspose.com/c/cells/9) pour d
 - **Essai gratuit et licence temporaire**: Évaluez et testez avec les licences disponibles sur [Téléchargements d'Aspose](https://releases.aspose.com/cells/java/) et [Permis temporaire](https://purchase.aspose.com/temporary-license/).
 
 Ce guide vous permet d'intégrer de puissantes extensions Web et des volets de tâches dans vos classeurs Excel, améliorant ainsi les fonctionnalités et l'efficacité du flux de travail à l'aide d'Aspose.Cells pour Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

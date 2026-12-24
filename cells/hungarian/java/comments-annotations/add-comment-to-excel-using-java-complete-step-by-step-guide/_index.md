@@ -49,10 +49,6 @@ title: Megjegyzés hozzáadása Excelhez Java-val – Teljes lépésről lépés
 url: /hu/java/comments-annotations/add-comment-to-excel-using-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjegyzés hozzáadása Excelhez Java‑val – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **megjegyzés hozzáadására Excelhez** egy Java alkalmazásból, de nem tudtad, hol kezdjed? Nem vagy egyedül – a fejlesztők gyakran kérdezik: „Hogyan tudok programozottan megjegyzést beszúrni anélkül, hogy manuálisan megnyitnám a fájlt?” A jó hír, hogy az Aspose.Cells segítségével mindezt néhány sorban megteheted.
@@ -230,8 +226,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java&#58; Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

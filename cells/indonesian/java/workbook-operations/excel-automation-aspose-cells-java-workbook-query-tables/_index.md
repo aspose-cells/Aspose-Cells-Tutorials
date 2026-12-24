@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel dengan Aspose.Cells Java: Memuat Buku Kerja dan Mengambil Hasil Tabel Kueri
 
 ## Bevezetés
@@ -186,12 +179,3 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah menerapkan solusi ini dalam pr
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Manfaatkan kekuatan otomatisasi dengan Aspose.Cells Java dan ubah cara Anda berinteraksi dengan file Excel di aplikasi Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

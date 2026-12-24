@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 통합 문서 사용자 정의 속성 관리 마스터하기
 
 ## 소개
@@ -174,11 +167,3 @@ A5: Aspose.Cells는 기존(.xls) 및 최신(.xlsx) Excel 형식을 모두 원활
 - **무료 체험**: 무료 체험판을 통해 Aspose.Cells를 사용해 보세요. [이 링크](https://releases.aspose.com/cells/net/).
 - **임시 면허**전체 액세스를 위한 임시 라이센스를 얻으십시오. [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에 가입하여 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

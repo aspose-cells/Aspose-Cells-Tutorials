@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल अन्य कार्यपुस्तिका से कार्यपत्रक की प्रतिलिपि बनाएँ
 
 ## परिचय
@@ -149,11 +143,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 
 ### क्या Aspose.Cells उपयोगकर्ताओं के लिए कोई समर्थन उपलब्ध है?  
 बिल्कुल! आप यहाँ से सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

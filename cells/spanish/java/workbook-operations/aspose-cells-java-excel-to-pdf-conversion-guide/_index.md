@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Carga y conversión de libros de Excel a PDF
 
 ## Introducción
@@ -172,11 +165,3 @@ R: ¡Por supuesto! Puedes iterar fácilmente sobre una colección de archivos de
 
 **P: ¿Cómo puedo manejar diferentes configuraciones regionales o formatos de números al convertir a PDF?**
 A: Aspose.Cells admite varias configuraciones regionales, que puedes configurar durante la operación de guardado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

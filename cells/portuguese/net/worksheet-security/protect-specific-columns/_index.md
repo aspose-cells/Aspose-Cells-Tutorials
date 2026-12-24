@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteja colunas específicas na planilha usando Aspose.Cells
 
 ## Introdução
@@ -109,12 +103,3 @@ Sim, você pode aplicar proteção a células individuais modificando o estilo d
 Sim, você pode percorrer um intervalo de células ou colunas e desbloqueá-las da mesma forma que desbloqueamos todas as colunas na planilha.
 ### Posso aplicar diferentes configurações de proteção a diferentes colunas?
 Sim, você pode aplicar diferentes configurações de proteção a diferentes colunas ou células usando uma combinação de estilos e sinalizadores de proteção.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

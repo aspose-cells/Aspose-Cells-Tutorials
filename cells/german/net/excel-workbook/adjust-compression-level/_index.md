@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komprimierungsstufe anpassen
 
 ## Einführung
@@ -155,11 +149,3 @@ Aspose.Cells unterstützt mehrere Komprimierungsstufen von Stufe 1 (geringste Ko
 
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie erhalten Unterstützung und können Fragen stellen auf der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

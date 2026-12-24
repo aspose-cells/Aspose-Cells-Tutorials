@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatmegőrzés és figyelmeztetés
 
 ## Bevezetés
@@ -40,11 +34,3 @@ Ez az oktatóanyag végigvezet a rendezési figyelmeztetések Aspose.Cells for .
 Tanulja meg, hogyan őrizheti meg az aposztróf előtagokat az Excel cellákban az Aspose.Cells for .NET használatával ezzel az egyszerű, lépésről lépésre haladó oktatóanyaggal.
 ### [Rendezési figyelmeztetés megadása az adatok rendezésekor Excelben](./specify-sort-warning-while-sorting-data-in-excel/)
 Rendezze könnyedén az Excel-adatokat az Aspose.Cells for .NET segítségével. Ismerje meg az Excel-adatok hatékony kezelésének lépésről lépésre haladó stratégiáit ebben az átfogó oktatóanyagban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

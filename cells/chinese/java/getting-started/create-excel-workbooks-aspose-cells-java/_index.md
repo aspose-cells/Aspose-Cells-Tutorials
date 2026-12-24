@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 创建和设置 Excel 工作簿的样式
 
 ## 介绍
@@ -199,12 +192,3 @@ Aspose.Cells for Java 功能多样，可以集成到各种实际场景中：
 - **支持论坛：** [Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 有了这份全面的指南，您现在可以在项目中充分发挥 Aspose.Cells for Java 的潜力了。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

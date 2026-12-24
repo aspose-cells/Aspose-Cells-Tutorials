@@ -22,10 +22,6 @@ title: C#에서 새 워크북 만들기 – 수식 추가 및 엑셀 파일 저�
 url: /ko/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크북 만들기 – 수식 추가 및 Excel 파일 저장
 
 코드만으로 **create new workbook** 객체를 만들고 Excel을 전혀 열지 않아도 된다고 생각해 본 적 있나요? 여러분만 그런 것이 아닙니다. 보고서, 내보내기, 혹은 빠른 데이터 덤프를 위해 스프레드시트를 즉석에서 생성해야 할 때 많은 개발자들이 난관에 봉착합니다.  
@@ -228,8 +224,3 @@ Workbook saved to C:\Temp\ExpandFormula.xlsx
 다음 단계는? 상수 배열을 범위 참조로 바꾸어 보거나, `EXPAND` 차원을 다양하게 실험해 보세요. 여러 시트에 걸쳐 수식을 연결하거나 차트, 스타일, 피벗 테이블까지 동일한 패턴을 적용할 수 있습니다—계속 탐구해 보세요.
 
 문제가 발생하면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되시고, 프로그래밍 Excel의 힘을 만끽하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

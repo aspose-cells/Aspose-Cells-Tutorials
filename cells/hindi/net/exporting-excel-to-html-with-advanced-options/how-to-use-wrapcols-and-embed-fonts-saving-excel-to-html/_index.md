@@ -37,10 +37,6 @@ title: Excel को HTML में सहेजते समय wrapcols का 
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # wrapcols का उपयोग और फ़ॉन्ट एम्बेड करके Excel को HTML में सहेजना
 
 यदि आपको Aspose.Cells फ़ॉर्मूला में **wrapcols का उपयोग कैसे करें** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। आप यह भी सीखेंगे कि **HTML में फ़ॉन्ट कैसे एम्बेड करें** और **Excel को HTML के रूप में सहेजें** ताकि आउटपुट सभी ब्राउज़रों में समान दिखे।  
@@ -145,8 +141,3 @@ class HtmlExportDemo
 - [C# में WRAPCOLS का उपयोग – Wrap फ़ंक्शन्स के साथ Excel वर्कबुक बनाना](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [HTML में फ़ॉन्ट एम्बेड करना – C# के साथ Excel को HTML में बदलना](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Aspose.Cells for .NET का उपयोग करके Excel फ़ाइलों को HTML में बदलना: ओवरले कंटेंट को छिपाना](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

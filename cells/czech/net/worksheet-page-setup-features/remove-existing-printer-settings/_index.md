@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání existujících nastavení tiskárny z pracovních listů
 
 ## Zavedení
@@ -114,11 +108,3 @@ Ano! Jak jsme si ukázali v tutoriálu, nastavení můžete odebrat cyklicky v k
 Ne, odstranění nastavení tiskárny neovlivní skutečná data ve vašich listech.
 ### Kde mohu najít pomoc ohledně Aspose.Cells?
 Podporu a zdroje komunity najdete na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

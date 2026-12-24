@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص سمات Excel باستخدام Aspose.Cells .NET: دليل شامل للمبرمجين
 
 ## مقدمة
@@ -156,11 +149,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - **نسخة تجريبية مجانية:** ابدأ بإصدار تجريبي لتقييم الميزات في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/net/)
 
 يُمكن لتطبيق سمات مُخصصة في Excel باستخدام Aspose.Cells لـ .NET أن يُحدث نقلة نوعية في عرض بياناتك. جرّبه ولاحظ الفرق في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

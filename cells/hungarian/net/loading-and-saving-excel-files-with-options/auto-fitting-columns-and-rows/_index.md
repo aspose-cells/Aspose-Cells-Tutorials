@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopok és sorok automatikus illesztése HTML betöltésekor a munkafüzetben
 
 ## Bevezetés
@@ -88,11 +82,3 @@ HTML betöltése után az Aspose.Cells kiterjedt stílusbeállításaival alkalm
 Igen, az Aspose.Cells for .NET támogatja a .NET Framework 4.0-s és újabb verzióit.
 ### Betölthetek más típusú tartalmat is az Excelbe a HTML-en kívül az Aspose.Cells használatával?
 Igen, az Aspose.Cells támogatja a különféle formátumok, például CSV, JSON és XML betöltését az Excelbe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

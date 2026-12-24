@@ -51,10 +51,6 @@ title: 如何在 C# 中创建带有自定义工作表属性的 xlsb 文件
 url: /zh/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用自定义工作表属性创建 xlsb 文件
 
 如果您需要以编程方式 **create xlsb file**，本指南提供完整的解决方案。您将看到 **how to add properties** 到 Excel 工作表，然后使用 Aspose.Cells **save workbook as xlsb**。这些步骤适用于 .NET 6 及更高版本，且无需手动安装 Excel。
@@ -178,8 +174,3 @@ workbook.Save("CustomPropsExplicit.xlsb", options);
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

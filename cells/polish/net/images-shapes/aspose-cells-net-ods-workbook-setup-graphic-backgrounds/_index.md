@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak skonfigurować skoroszyt ODS i dodać tła graficzne w Aspose.Cells dla .NET
 
 ## Wstęp
@@ -174,11 +167,3 @@ A5: Użyj `Workbook` metody klasy służące do ustawiania różnych właściwo�
 - **Bezpłatna wersja próbna**: [Aspose wydaje wersję dla .NET](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Wniosek o tymczasową licencję Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

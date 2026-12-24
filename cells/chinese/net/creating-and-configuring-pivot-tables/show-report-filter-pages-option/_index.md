@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中显示报告过滤页面选项
 
 ## 介绍
@@ -110,11 +104,3 @@ Aspose.Cells 是一个适用于 .NET 应用程序的多功能库，它允许您�
 您可以通过以下方式获得支持 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 ### 我可以在哪里购买 Aspose.Cells？
 您可以直接在他们的 [网站](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

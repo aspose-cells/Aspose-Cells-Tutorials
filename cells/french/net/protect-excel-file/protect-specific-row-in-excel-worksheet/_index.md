@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger une ligne spécifique dans une feuille de calcul Excel
 
 ## Introduction
@@ -158,11 +152,3 @@ Non, Aspose.Cells est une bibliothèque .NET et peut fonctionner hors ligne une 
 
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?  
 Pour toute demande de renseignements ou d'assistance, vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

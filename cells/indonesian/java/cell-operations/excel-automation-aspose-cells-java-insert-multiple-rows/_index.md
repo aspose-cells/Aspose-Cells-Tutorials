@@ -14,12 +14,6 @@ url: /id/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Beberapa Baris Excel Menggunakan Aspose.Cells untuk Java
 
 Excel adalah alat yang banyak digunakan untuk manipulasi dan analisis data, tetapi tugas manual seperti **insert multiple rows Excel** dapat memakan waktu dan rawan kesalahan. Tutorial ini menunjukkan cara mengotomatisasi proses ini secara efisien menggunakan **Aspose.Cells for Java**, memberikan Anda cara yang dapat diandalkan untuk menangani skenario **excel automation java**.
@@ -167,11 +161,3 @@ A: Sertakan dependensi Maven/Gradle, konfigurasikan lisensi sebagai bean, dan gu
 - [Free Trial Downloads](https://releases.aspose.com/cells/java/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

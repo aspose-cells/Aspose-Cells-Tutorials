@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية قراءة ملفات CSV ذات ترميزات متعددة باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -207,11 +200,3 @@ Console.WriteLine("Workbook saved successfully.");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يُمكّنك هذا البرنامج التعليمي من التعامل مع ملفات CSV ذات الترميزات المتعددة بفعالية أكبر. إذا كانت لديك أي أسئلة أخرى، فلا تتردد في التواصل معنا عبر منتدى Aspose أو تصفح وثائقنا الشاملة للحصول على مزيد من المعلومات والدعم. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの色設定とカスタマイズ
 
 ## 導入
@@ -28,11 +22,3 @@ Excelの魅力的な機能の一つに条件付き書式があります。Excel�
 ## Excel の色設定とカスタマイズチュートリアル
 ### [MS Excel で選択された色をプログラムで計算する](./compute-color-chosen-by-ms-excel/)
 Aspose.Cells for .NET を使用して、MS Excel によって選択された色を計算する方法を学びます。このステップバイステップガイドに従って、Excel の条件付き書式の色にプログラムからアクセスします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

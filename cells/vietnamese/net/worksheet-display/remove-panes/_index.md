@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Panes khỏi Worksheet bằng Aspose.Cells
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Có, bằng cách lặp qua nhiều bảng tính và áp dụng `RemoveSplit()` 
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9) để đặt câu hỏi và nhận trợ giúp từ các chuyên gia.
 ### Aspose.Cells có hoạt động với .NET Core không?  
 Có, Aspose.Cells tương thích với cả .NET Core và .NET Framework, khiến nó trở nên linh hoạt cho nhiều thiết lập dự án khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

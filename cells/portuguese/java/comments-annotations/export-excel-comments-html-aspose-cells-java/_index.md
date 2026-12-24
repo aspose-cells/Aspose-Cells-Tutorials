@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como exportar comentários do Excel para HTML usando Aspose.Cells para Java
 
 ## Introdução
@@ -202,11 +195,3 @@ Pronto para experimentar? Implemente esta solução hoje mesmo!
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Este guia abrangente foi criado para ajudar você a implementar a funcionalidade de exportação de comentários de forma eficaz, garantindo que seus aplicativos ofereçam experiências aprimoradas ao usuário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

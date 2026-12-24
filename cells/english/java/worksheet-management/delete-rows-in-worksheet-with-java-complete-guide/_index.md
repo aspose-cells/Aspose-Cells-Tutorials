@@ -49,10 +49,6 @@ title: Delete rows in worksheet with Java – Complete Guide
 url: /java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete rows in worksheet – Complete Java Tutorial
 
 Ever needed to **delete rows in worksheet** but hit a wall because the table header refuses to budge? You're not the only one. In many Excel automation scenarios the first row belongs to a structured table, and a naïve call to `deleteRows` throws an exception or simply leaves the header untouched.  
@@ -267,17 +263,10 @@ We’ve covered three reliable ways to **delete rows in worksheet** while handli
 
 Next steps? Try combining these techniques with conditional logic—delete rows only when a certain column contains “Inactive”, or batch‑process multiple
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

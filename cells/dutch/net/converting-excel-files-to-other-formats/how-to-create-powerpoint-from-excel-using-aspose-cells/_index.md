@@ -53,10 +53,6 @@ title: Hoe PowerPoint te maken vanuit Excel met Aspose.Cells
 url: /nl/net/converting-excel-files-to-other-formats/how-to-create-powerpoint-from-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PowerPoint maken vanuit Excel met Aspose.Cells
 
 Als je PowerPoint wilt maken vanuit Excel, laat deze gids je een beknopte, end‑to‑end oplossing zien. Je ziet hoe je een draaitabel kopieert, een geselecteerd bereik exporteert en het resultaat opslaat als een PPTX‑bestand met slechts een paar regels C#.
@@ -206,8 +202,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe draaitabel te kopiëren in C# – Excel naar PPTX converteren, bereik kopiëren & tekstvak maken](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Nieuwe werkmap maken – Hoe een werkblad met een draaitabel te kopiëren](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Hoe Excel‑bestanden te maken en op te slaan met Aspose.Cells voor .NET: Een volledige gids](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

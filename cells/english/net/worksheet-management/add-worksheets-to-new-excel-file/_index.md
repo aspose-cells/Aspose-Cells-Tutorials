@@ -7,12 +7,6 @@ weight: 12
 url: /net/worksheet-management/add-worksheets-to-new-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Worksheets to New Excel File using Aspose.Cells
 
 ## Introduction
@@ -109,11 +103,3 @@ Yes, but the trial version has limitations. For full functionality, apply for a 
 Use `worksheet.Name = "New Name";` to give each worksheet a custom name.
 ### 5. Where can I get support if I encounter issues?
 For any issues, check out the [Aspose.Cells support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

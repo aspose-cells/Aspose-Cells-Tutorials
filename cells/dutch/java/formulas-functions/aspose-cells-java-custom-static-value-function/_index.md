@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een aangepaste statische waardefunctie maken in Aspose.Cells Java
 
 ## Invoering
@@ -179,12 +172,3 @@ In deze tutorial hebben we onderzocht hoe je de `AbstractCalculationEngine` in A
 ## FAQ-sectie
 1. **Wat is Aspose.Cells voor Java?**
    - Een bibliotheek waarmee ontwikkelaars programmatisch Excel-bestanden kunnen maken, wijzigen en converteren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

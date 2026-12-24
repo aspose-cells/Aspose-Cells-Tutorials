@@ -47,10 +47,6 @@ title: كيفية نسخ جدول محوري في Java باستخدام Aspose.C
 url: /ar/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري في Java باستخدام Aspose.Cells – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **how to copy pivot table** في تطبيق Java، فإن هذا الدليل يوضح لك الخطوات الدقيقة. سواءً كنت تبني محرك تقارير أو تقوم بأتمتة ترحيل البيانات، سترى كيفية نسخ النطاق إلى ورقة جديدة مع الحفاظ على تعريف جدول المحور وبياناته.
@@ -232,8 +228,3 @@ sourceRange.copy(destinationSheet.getCells().createRange("A1"), opt);
 - [كيفية نسخ النطاق والحفاظ على جدول محوري في Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [إنشاء مصنف جديد في Java – دليل كامل لنسخ جدول محوري](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [نسخ جدول محوري بين المصنفات – دليل Java خطوة بخطوة](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την ανάλυση βιβλίων εργασίας και φύλλων εργασίας σε Java με το Aspose.Cells
 
 ## Εισαγωγή
@@ -207,11 +200,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 **Ε2: Πώς μπορώ να χειριστώ αποτελεσματικά μεγάλα βιβλία εργασίας;**
 Εξετάστε το ενδεχόμενο χρήσης API ροής και ανάλυσης της επεξεργασίας σε μικρότερες εργασίες για την αποτελεσματική διαχείριση της χρήσης μνήμης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

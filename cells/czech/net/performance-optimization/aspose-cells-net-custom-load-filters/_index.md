@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte titulek s bohatým SEO efektem:
 **Optimalizace načítání sešitu pomocí vlastních filtrů pomocí Aspose.Cells .NET**
 
@@ -211,11 +204,3 @@ Další kroky:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu byste měli být dobře vybaveni k implementaci efektivního a selektivního načítání sešitů aplikace Excel pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

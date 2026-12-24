@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató a beágyazott pivot táblák frissítéséhez és kiszámításához az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Ebben az útmutatóban megtanultad, hogyan kezelheted hatékonyan a beágyazott 
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezt az átfogó útmutatót követve felkészült leszel az összetett Excel adatkezelési feladatok elvégzésére az Aspose.Cells for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

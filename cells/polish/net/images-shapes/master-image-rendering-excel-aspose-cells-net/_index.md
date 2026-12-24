@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Główne renderowanie obrazu w programie Excel przy użyciu Aspose.Cells dla .NET
 
 ## Jak ustawić format pikseli i renderować obrazy za pomocą Aspose.Cells dla .NET
@@ -161,12 +154,3 @@ Opanowałeś już konfigurację Aspose.Cells dla .NET w celu kontrolowania rende
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Możesz swobodnie eksperymentować z kodem i konfiguracjami, aby dopasować je do swoich konkretnych potrzeb, i nie wahaj się skontaktować z nami na forach Aspose, jeśli napotkasz jakiekolwiek problemy. Szczęśliwego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

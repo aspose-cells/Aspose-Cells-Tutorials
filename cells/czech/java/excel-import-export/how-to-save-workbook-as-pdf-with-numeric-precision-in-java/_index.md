@@ -33,10 +33,6 @@ title: Jak uložit sešit jako PDF s číselnou přesností v Javě
 url: /cs/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit jako PDF s číselnou přesností v Javě
 
 Pokud potřebujete **save workbook as PDF** a zároveň zachovat přesný číselný formát, tento návod vám ukáže, jak na to. Naučíte se **export excel to pdf**, ovládat počet významných číslic a zajistit, aby výsledné PDF odpovídalo přesnosti vaší tabulky.
@@ -160,8 +156,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [How to Set PDF Options in C# – Export Excel to PDF with Full Control](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Save Workbook as PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # タイトル: Aspose.Cells を使用して Java でカスタム チャートのローカリゼーションを実装する
 
 ## 導入
@@ -196,11 +189,3 @@ public void localizeChart(Chart chart) {
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells を使用してチャートを効果的にローカライズし、Java アプリケーションの範囲と影響度を高める旅に乗り出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

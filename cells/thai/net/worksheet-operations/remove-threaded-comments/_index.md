@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบความคิดเห็นแบบเธรดจากเวิร์กชีต
 
 ## การแนะนำ
@@ -92,12 +86,3 @@ Aspose.Cells รองรับความคิดเห็นแบบเธ�
 ใช่ Aspose.Cells สามารถใช้งานได้กับ Excel ทุกเวอร์ชัน รวมถึงรูปแบบเก่าๆ เช่น XLS และ XLSX รุ่นใหม่กว่า
 ### ไลบรารีนี้รองรับมัลติเธรดหรือไม่?
 Aspose.Cells ถูกออกแบบมาเพื่อการใช้งานเธรดเดียวเป็นหลัก แต่คุณสามารถนำเธรดไปใช้งานในลอจิกของแอปพลิเคชันของคุณได้หากจำเป็น
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

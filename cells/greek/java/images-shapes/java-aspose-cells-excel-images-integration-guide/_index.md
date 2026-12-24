@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel με Aspose.Cells και εικόνες σε Java
 
 ## Εισαγωγή
@@ -207,12 +200,3 @@ class Person {
 ## Σύναψη
 
 Ακολουθώντας αυτόν τον οδηγό, μάθατε πώς να ενσωματώνετε εικόνες σε βιβλία εργασίας του Excel χρησιμοποιώντας Java και Aspose.Cells. Αυτή η τεχνική είναι ανεκτίμητη για την ενίσχυση αναφορών και παρουσιάσεων με οπτικό περιεχόμενο.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

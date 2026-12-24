@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren Sie Fehler und Boolesche Werte in Russisch oder anderen Sprachen
 
 ## Einführung
@@ -110,12 +104,3 @@ Zur Erweiterung der `RussianGlobalization` Klasse, um mehr Fehlerwerte und Boole
 Ja, die `GlobalizationSettings` Die Klasse ist ein gemeinsames Feature verschiedener Aspose-Produkte, darunter Aspose.Cells für .NET, Aspose.Cells für .NET und Aspose.PDF für .NET. Sie können eine ähnliche benutzerdefinierte Klasse für Globalisierungseinstellungen erstellen und sie mit anderen Aspose-Produkten verwenden, um eine einheitliche Spracherfahrung in Ihren Anwendungen zu gewährleisten.
 ### Wo finde ich weitere Informationen und Ressourcen zu Aspose.Cells für .NET?
 Weitere Informationen und Ressourcen zu Aspose.Cells für .NET finden Sie auf der [Aspose-Dokumentationswebsite](https://reference.aspose.com/cells/net/). Hier finden Sie detaillierte API-Referenzen, Benutzerhandbücher, Beispiele und andere hilfreiche Ressourcen, die Sie bei Ihrer Entwicklung unterstützen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

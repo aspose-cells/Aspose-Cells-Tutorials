@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία κελιών και περιοχών σε φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -104,11 +98,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 Απολύτως! Μπορείτε να προσθέσετε όσα επεξεργάσιμα εύρη χρειάζεστε καλώντας `allowRanges.Add()` πολλές φορές.
 ### Ποιες άλλες δυνατότητες ασφαλείας προσφέρει το Aspose.Cells;
 Το Aspose.Cells υποστηρίζει διάφορες λειτουργίες ασφαλείας, όπως κρυπτογράφηση βιβλίου εργασίας, ορισμό κωδικών πρόσβασης αρχείων και προστασία κελιών και φύλλων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

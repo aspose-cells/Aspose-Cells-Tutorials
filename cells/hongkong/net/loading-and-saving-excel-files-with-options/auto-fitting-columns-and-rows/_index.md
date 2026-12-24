@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作簿中載入 HTML 時自動調整列和行
 
 ## 介紹
@@ -88,11 +82,3 @@ wb.Save(dataDir + "outputWith_AutoFitColsAndRows.xlsx");
 是的，Aspose.Cells for .NET 支援 .NET Framework 4.0 及更高版本。
 ### 我可以使用 Aspose.Cells 將 HTML 以外的其他類型的內容載入到 Excel 中嗎？
 是的，Aspose.Cells 支援將各種格式（如 CSV、JSON 和 XML）載入到 Excel 中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

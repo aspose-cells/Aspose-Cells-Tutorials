@@ -51,10 +51,6 @@ title: 在將 Excel 匯出為 SVG 時嵌入字型於 SVG
 url: /zh-hant/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在匯出 Excel 為 SVG 時嵌入字型於 SVG 中
 
 如果您需要 **在匯出 Excel 為 SVG 時嵌入字型於 SVG**，本教學將向您展示如何使用 Aspose.Cells for Java 完成此操作。我們還會說明如何 **設定列印區域**、**設定列印選項**，以及 **使用 WRAPCOLS 函數** 來格式化資料而不失去版面配置。
@@ -223,8 +219,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [如何在 Excel 中使用 Aspose.Cells for .NET 設定列印區域](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [在 Excel 中設定列印區域 – Aspose Cells .NET](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [在 Excel 中設定列印區域 – Aspose Cells .NET](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

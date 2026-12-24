@@ -7,12 +7,6 @@ weight: 60
 url: /net/excel-display-settings-csharp-tutorials/display-tab-of-spreadsheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Display Tab Of Spreadsheet
 
 ## Introduction
@@ -101,11 +95,3 @@ Yes, Aspose.Cells supports converting Excel files to various formats like PDF, H
 
 ### Is there a free trial for Aspose.Cells?
 Yes, you can download a [free trial here](https://releases.aspose.com/) to explore the full features of Aspose.Cells before purchasing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

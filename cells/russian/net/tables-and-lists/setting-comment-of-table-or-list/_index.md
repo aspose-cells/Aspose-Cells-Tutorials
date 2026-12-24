@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить комментарий к таблице или списку в Excel
 
 ## Введение
@@ -86,12 +80,3 @@ Aspose.Cells для .NET — мощная библиотека для созда
 Конечно! Вы можете обратиться за помощью на их форум поддержки [здесь](https://forum.aspose.com/c/cells/9).
 ### Где я могу найти более подробную информацию о возможностях Aspose.Cells?  
 Для получения полной документации перейдите по ссылке [Страница документации Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

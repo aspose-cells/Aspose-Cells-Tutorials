@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Classificação do formato de exibição de dados da tabela dinâmica em .NET
 
 ## Introdução
@@ -107,11 +101,3 @@ Sim, o Aspose.Cells fornece recursos robustos para criar e gerenciar Tabelas Din
 Você pode consultar o abrangente [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para obter orientações detalhadas e referências de API.
 ### E se eu tiver problemas?
 Se você enfrentar algum problema, sinta-se à vontade para entrar em contato com a comunidade e oferecer suporte no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

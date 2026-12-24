@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET'te Hücre Birleştirme ve Şekillendirmede Ustalaşma: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -224,11 +217,3 @@ C4: Doğrudan önizlemeler mevcut olmasa da, değişiklikleri doğrulamak için 
 
 **S5: Aspose.Cells ile büyük veri kümelerini verimli bir şekilde nasıl yönetebilirim?**
 C5: Büyük veri kümeleriyle en iyi performansı elde etmek için, veri akışı işleme gibi bellek açısından verimli teknikleri kullanmayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Excel ke PDF dalam .NET
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Ya, Anda dapat menggunakan versi uji coba gratis yang tersedia [itt](https://rel
 Selain PDF, Anda dapat menyimpan dalam format seperti XLSX, CSV, dan banyak lagi!
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Hivatkozhat a [dokumentáció itt](https://reference.aspose.com/cells/net/) untuk informasi lebih mendalam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

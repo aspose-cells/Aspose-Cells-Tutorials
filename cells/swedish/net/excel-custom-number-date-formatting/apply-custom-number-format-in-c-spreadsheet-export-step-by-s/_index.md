@@ -23,10 +23,6 @@ title: Använd anpassat talformat i C#‑export av kalkylblad – Steg‑för‑
 url: /sv/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Custom Number Format in C# Spreadsheet Export – Complete Tutorial
 
 Har du någonsin behövt **apply custom number format** på en cell och sedan hämta den formaterade strängen från ett kalkylblad? Du är inte ensam. Många utvecklare fastnar när de upptäcker att det råa värdet returneras istället för den snygga, lokalanpassade strängen de förväntar sig. I den här guiden visar vi exakt hur du formaterar tal i kalkylblads‑celler och hur du exporterar cellvärdet som en formaterad sträng med ett populärt C#‑kalkylbladsbibliotek.
@@ -207,8 +203,3 @@ Du vet nu hur du **apply custom number format** på en kalkylblads‑cell, **for
 Redo för nästa utmaning? Prova att kombinera tekniken med **how to format numeric cell** för datum, valutasymboler eller villkorlig formatering. Eller utforska att exportera flera celler som CSV samtidigt som du bevarar varje cells custom format. Himlen är gränsen, och med dessa grunder har du en solid plattform.
 
 Lycka till med kodandet, och glöm inte att experimentera – ibland dyker de bästa svaren upp när du justerar formatsträngen lite grann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

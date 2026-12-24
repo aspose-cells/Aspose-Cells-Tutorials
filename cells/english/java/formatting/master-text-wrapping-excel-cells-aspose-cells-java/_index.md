@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Wrap Text in Excel Cells Using Aspose.Cells for Java: A Complete Guide
 
 ## Introduction
@@ -183,11 +176,3 @@ Ready to put this knowledge into practice? Experiment by creating a sample workb
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial and Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

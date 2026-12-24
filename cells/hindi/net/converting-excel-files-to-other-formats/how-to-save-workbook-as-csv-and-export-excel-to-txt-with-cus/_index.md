@@ -38,10 +38,6 @@ title: C# में वर्कबुक को CSV के रूप में 
 url: /hi/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कबुक को CSV के रूप में सहेजना और कस्टम फॉर्मेटिंग के साथ Excel को TXT में एक्सपोर्ट करना
 
 यदि आपको **save workbook as CSV** करने की आवश्यकता है जबकि साथ ही एक वर्कशीट को प्लेन‑टेक्स्ट के रूप में एक्सपोर्ट करना और कस्टम नंबर फॉर्मेट लागू करना है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने‑योग्य समाधान दिखाता है। आप देखेंगे कि कैसे संख्यात्मक प्रिसीजन को बनाए रखें, प्रत्येक सेल वैल्यू को अपरकेस में बदलें, और जापानी‑इरा डेट्स को हैंडल करें—सब Aspose.Cells for .NET के साथ।
@@ -260,8 +256,3 @@ Japanese era date formatted: 4/1/2021
 - [वर्कबुक को टेक्स्ट CSV फ़ॉर्मेट में सहेजें](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [वर्कबुक को टेक्स्ट CSV फ़ॉर्मेट में सहेजें](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [वर्कबुक को टेक्स्ट CSV फ़ॉर्मेट में सहेजें](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

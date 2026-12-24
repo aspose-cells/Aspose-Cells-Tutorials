@@ -21,10 +21,6 @@ title: 如何使用 SmartMarker 在 JSON 中替換變數 – 完整指南
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 JSON 中使用 SmartMarker 替換變數 – 完整指南
 
 有沒有想過在 JSON 負載中**替換變數**而不需要自行編寫解析器？你並不孤單。在許多整合情境——例如發票、定價引擎或動態設定檔——你需要注入執行時值、套用簡單條件，甚至可能進行快速乘法。本教學將完整示範如何使用 SmartMarker 函式庫**替換變數**，同時保持 JSON 的整潔與可讀性。
@@ -226,8 +222,3 @@ Generated JSON:
 - 比較其他模板函式庫（例如 Handlebars.NET），特別是當你需要更豐富語法時。
 
 有任何問題或特定使用情境想討論嗎？在下方留言，我們一起排除疑難。祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

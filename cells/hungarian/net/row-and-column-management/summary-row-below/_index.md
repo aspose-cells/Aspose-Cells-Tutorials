@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozz létre összegző sort az alábbi Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -80,12 +74,3 @@ Természetesen! Annyi sort csoportosíthatsz, amennyire szükséged van. Csak á
 Különböző formátumokat támogat, beleértve az XLSX-et, XLS-t, CSV-t és egyebeket.
 ### Hol találok további információt az Aspose.Cells-ről?  
 Meglátogathatod a [dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 캡슐화된 데이터 객체 구현
 
 ## 소개
@@ -219,11 +212,3 @@ Aspose.Cells 및 캡슐화된 데이터 객체를 사용하는 경우:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 더 많은 정보와 지원을 원하시면 이러한 리소스를 탐색해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

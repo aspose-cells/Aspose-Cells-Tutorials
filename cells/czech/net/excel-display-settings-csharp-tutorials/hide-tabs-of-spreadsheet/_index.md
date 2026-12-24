@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt záložky tabulky
 
 ## Zavedení
@@ -123,11 +117,3 @@ Ne, skrytí záložek je specifické pro formáty souborů Excelu, jako napřík
 
 ### Je Aspose.Cells nejlepším nástrojem pro programovou manipulaci s Excelovými soubory?  
 Aspose.Cells je jednou z nejvýkonnějších knihoven pro manipulaci s excelovými soubory v .NET. Nabízí širokou škálu funkcí a funguje bez nutnosti instalace Microsoft Excelu na počítači.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

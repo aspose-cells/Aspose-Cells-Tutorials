@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как обновить элемент управления ActiveX ComboBox с помощью Aspose.Cells для .NET
 У вас возникли проблемы с программным обновлением элементов управления ActiveX в файлах Excel? Это пошаговое руководство покажет вам, как обновить элемент управления ComboBox с помощью Aspose.Cells для .NET, гарантируя, что ваше приложение сможет эффективно обрабатывать динамические данные.
 
@@ -172,11 +165,3 @@ A5: Несмотря на всю свою универсальность, убе
 - **Бесплатная пробная версия**: [Бесплатный релиз Aspose](https://releases.aspose.com/cells/net/)
 - **Запрос на временную лицензию**: [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

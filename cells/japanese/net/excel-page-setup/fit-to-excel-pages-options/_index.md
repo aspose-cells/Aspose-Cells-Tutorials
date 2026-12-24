@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ページに合わせるオプション
 
 ## 導入
@@ -115,11 +109,3 @@ Asposeは、他のユーザーとサポートを受けたり、問題につい�
 
 ### Aspose.Cells の一時ライセンスを取得できますか?
 はい、Asposeは一時ライセンスのオプションを提供しており、リクエストすることができます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

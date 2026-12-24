@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Filtering and Retrieving Hidden Row Indices
 
 In today's data-driven world, working efficiently with Excel files is crucial for businesses and developers alike. Whether you're automating reports or analyzing datasets, the ability to manipulate Excel spreadsheets programmatically can save countless hours. This tutorial will guide you through using Aspose.Cells .NET to apply filters and retrieve hidden row indices in an efficient manner.
@@ -179,11 +172,3 @@ Ready to take it further? Explore more features of Aspose.Cells by diving into t
 - **Purchase & Trial**: For licensing, visit [Aspose Purchase](https://purchase.aspose.com/buy) and try with a [Free Trial License](https://releases.aspose.com/cells/net/)
 
 Embark on your journey to master Excel data manipulation using Aspose.Cells for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xoay văn bản có hình dạng trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -138,11 +131,3 @@ A: Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/
 - **Ủng hộ**: Đối với bất kỳ thắc mắc nào, hãy truy cập diễn đàn hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 Hãy bắt tay vào cải thiện tài liệu Excel của bạn ngay hôm nay bằng cách tận dụng Aspose.Cells cho .NET và khám phá những khả năng mới trong việc trình bày dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

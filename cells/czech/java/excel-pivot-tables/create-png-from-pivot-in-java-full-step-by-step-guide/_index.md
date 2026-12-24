@@ -46,10 +46,6 @@ title: Vytvořte PNG z Pivot v Javě – Kompletní krok za krokem průvodce
 url: /cs/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření PNG z kontingenční tabulky v Javě – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamysleli, jak **vytvořit PNG z kontingenční tabulky** bez ručního otevírání Excelu? Možná potřebujete vložit kontingenční graf do zprávy, nebo vytváříte dashboard, který načítá živá data ze souboru .xlsx. Dobrou zprávou je, že se nemusíte zabývat COM objekty nebo zachytáváním obrazovky – Java to dokáže čistě.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Excel sešitu jako obrázek pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Přizpůsobení globalizace kontingenční tabulky a exportu PDF v Javě s Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [Jak spravovat kompatibilitu kontingenční tabulky Excel s Aspose.Cells pro .NET \| Průvodce analýzou dat](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

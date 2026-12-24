@@ -23,10 +23,6 @@ title: Jak utworzyć skoroszyt w C# – zapisywanie wartości i formatowanie lic
 url: /pl/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt w C# – zapisywanie wartości i formatowanie liczb
 
 Tworzenie skoroszytu w C# to powszechne zadanie, gdy trzeba generować pliki Excel „w locie”. W tym przewodniku pokażemy, jak zapisać wartość w komórce i sformatować liczbę, aby końcowy arkusz wyglądał profesjonalnie.
@@ -225,8 +221,3 @@ Teraz wiesz, **jak utworzyć obiekt skoroszytu** w C#, **zapisać wartość w ko
 Następnie możesz zgłębić **formatowanie liczb** dla dat, procentów lub formatowanie warunkowe – każdy z tych tematów opiera się na tych samych zasadach, które omówiliśmy. Zagłęb się w dokumentację Aspose.Cells, aby poznać bardziej zaawansowane opcje stylizacji, lub spróbuj połączyć wiele arkuszy w jednym skoroszycie, aby uzyskać bogatsze raporty.
 
 Miłego kodowania, i pamiętaj: dobrze sformatowany arkusz kalkulacyjny to po prostu
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

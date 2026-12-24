@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить размеры страницы рабочего листа
 
 ## Введение
@@ -85,11 +79,3 @@ Console.WriteLine("PaperLetter: " + sheet.PageSetup.PaperWidth + "x" + sheet.Pag
 Хотя Aspose.Cells не предлагает графический предварительный просмотр, вы можете программно настраивать макеты и использовать предварительный просмотр печати в Excel.
 ### Как установить Aspose.Cells для .NET?  
 Вы можете установить Aspose.Cells с помощью диспетчера пакетов NuGet в Visual Studio или загрузить DLL с сайта [Страница загрузки Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

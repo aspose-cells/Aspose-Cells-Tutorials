@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een Excel-grafiek met Aspose.Cells voor .NET
 Dit voorbeeld laat zien hoe u een Excel-werkmap maakt, deze vult met voorbeeldgegevens en een kolomdiagram genereert met Aspose.Cells voor .NET. De stapsgewijze handleiding behandelt het maken van een werkmap, het toevoegen van gegevens, het instellen van categorielabels en het configureren van de grafiek. Aspose.Cells biedt een krachtige API voor het automatiseren van het maken en bewerken van Excel-bestanden in .NET-applicaties, waardoor het eenvoudig is om programmatisch dynamische grafieken te genereren.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 
 Volg deze stappen om Aspose.Cells voor .NET te gebruiken:  
@@ -46,11 +35,3 @@ Volg deze stappen om Aspose.Cells voor .NET te gebruiken:
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar dados dentro da pasta de trabalho usando Aspose.Cells
 
 ## Introdução
@@ -80,11 +74,3 @@ Com certeza! O Aspose.Cells suporta ambientes .NET Framework e .NET Core.
 O `AddCopy` O método preserva todo o conteúdo e formatação, para que a planilha copiada fique exatamente igual à original.
 ### E se eu quiser copiar uma planilha para uma pasta de trabalho diferente?
 Você pode usar o `Copy` método com uma referência a outra pasta de trabalho, como `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

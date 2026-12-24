@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblatt „Verschieben“
 
 ## Einführung
@@ -136,11 +130,3 @@ Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) um Fr
 
 ### Kann ich mit Aspose.Cells Excel-Berichte erstellen?
 Ja! Aspose.Cells bietet leistungsstarke Funktionen zum nahtlosen Erstellen und Generieren komplexer Excel-Berichte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

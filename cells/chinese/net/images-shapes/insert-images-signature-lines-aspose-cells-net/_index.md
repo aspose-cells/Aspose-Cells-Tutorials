@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中插入图像和添加签名行
 
 在当今的数字时代，自动化文档工作流程对于旨在提高生产力的开发人员至关重要。无论您是生成发票、报告还是合同，将图像和签名行嵌入 Excel 工作簿都可以显著简化您的流程。本教程将指导您使用功能强大的 Aspose.Cells for .NET 库，高效地将图像插入工作簿并添加数字签名行。
@@ -153,11 +146,3 @@ Aspose.Cells for .NET 不仅仅能插入图像和签名。以下是一些实际�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南，您已迈出了使用 Aspose.Cells for .NET 实现文档自动化的第一步。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

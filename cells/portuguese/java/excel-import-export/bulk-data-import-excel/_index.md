@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importação de dados em massa do Excel
-
 
 Neste guia completo, mostraremos o processo de importação em massa de dados do Excel usando a poderosa API Aspose.Cells para Java. Seja para lidar com um grande conjunto de dados ou apenas para otimizar o processamento de dados, este tutorial passo a passo com exemplos de código-fonte ajudará você a atingir seus objetivos com eficiência.
 
@@ -101,11 +94,3 @@ Com certeza! O Aspose.Cells para Java suporta importação e exportação de dad
 Sim, revise as informações de licenciamento no site da Aspose para obter detalhes sobre licenciamento e preços.
 
 Sinta-se à vontade para explorar mais e adaptar os exemplos de código para atender às suas necessidades específicas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt động của bảng tính
 
 ## Giới thiệu
@@ -78,11 +72,3 @@ Mở khóa sức mạnh của Excel với Aspose.Cells cho .NET. Tìm hiểu cá
 Khám phá cách tạo các worksheet trong Excel một cách động bằng Aspose.Cells cho .NET với hướng dẫn chi tiết từng bước.
 ### [Tạo Worksheet cho mỗi mục – Cách lặp lại Worksheet trong C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Hướng dẫn tạo một worksheet cho mỗi mục và lặp lại worksheet trong C# bằng Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

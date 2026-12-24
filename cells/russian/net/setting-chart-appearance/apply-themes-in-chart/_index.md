@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить темы в диаграмме
 
 ## Введение
@@ -170,11 +164,3 @@ Aspose.Cells поддерживает различные цвета тем, вк
 
 ### Где я могу получить поддержку по Aspose.Cells?
 Вы можете получить поддержку и взаимодействовать с сообществом пользователей. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

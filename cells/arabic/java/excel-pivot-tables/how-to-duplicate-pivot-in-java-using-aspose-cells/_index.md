@@ -55,10 +55,6 @@ title: كيفية تكرار الجدول المحوري في Java باستخد�
 url: /ar/java/excel-pivot-tables/how-to-duplicate-pivot-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكرار Pivot في Java باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **كيفية تكرار Pivot** في تطبيق Java، يوضح لك هذا الدليل الخطوات الدقيقة. من خلال تحميل مصنف Excel، وتعريف نطاق خلايا الـ Pivot، ونسخ ذلك النطاق إلى مصنف جديد، يمكنك نقل جدول Pivot دون فقدان تعريفه أو بياناته.
@@ -241,8 +237,3 @@ public class DuplicatePivotExample {
 - [كيفية إنشاء جداول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [تجميع حقول Pivot في مصنفات Excel باستخدام Aspose.Cells for Java - دليل شامل](/cells/english/java/data-analysis/aspose-cells-java-group-pivot-fields-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

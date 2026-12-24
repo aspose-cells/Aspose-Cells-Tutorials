@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer las etiquetas de los ejes después de calcular el gráfico
 
 ## Introducción
@@ -153,11 +147,3 @@ Puede visitar el foro de Aspose para obtener ayuda. [aquí](https://forum.aspose
 
 ### ¿Puedo obtener una licencia temporal?
 ¡Sí! Aspose ofrece una licencia temporal que puedes solicitar. [este enlace](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

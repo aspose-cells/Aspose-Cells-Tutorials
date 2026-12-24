@@ -23,10 +23,6 @@ title: Utwórz nowy skoroszyt i wyeksportuj Excel do TXT z precyzją
 url: /pl/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt – Eksportuj Excel do TXT z precyzyjnym formatowaniem liczb
 
 Zastanawiałeś się kiedyś, jak **create new workbook** obiekty w C# i natychmiast zapisać je do pliku tekstowego? Nie jesteś jedyny. W wielu scenariuszach pipeline danych musimy **export Excel to TXT**, zachowując czytelność liczb, co oznacza ograniczenie liczby cyfr po przecinku.  
@@ -217,8 +213,3 @@ Użyliśmy nowej instancji **create new workbook**, wypełniliśmy ją danymi i 
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

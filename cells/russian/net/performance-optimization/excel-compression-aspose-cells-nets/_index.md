@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте размер файла Excel с помощью уровней сжатия Aspose.Cells .NET
 
 ## Введение
@@ -184,12 +177,3 @@ A5: Конечно, используйте скрипты или легко ин
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Поднимите управление файлами Excel на новый уровень с помощью Aspose.Cells .NET и наслаждайтесь безупречной оптимизированной производительностью. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

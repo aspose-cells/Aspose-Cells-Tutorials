@@ -35,10 +35,6 @@ title: SmartMarkerOptions ArrayAsSingle konfigurálása C#‑ban JSON tömbök e
 url: /hu/net/smart-markers-dynamic-data/configure-smartmarkeroptions-arrayassingle-in-c-for-json-arr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerOptions ArrayAsSingle beállítása C#-ban JSON tömbökhöz
 
 Ha **SmartMarkerOptions ArrayAsSingle** beállítására van szükséged az Aspose.Cells segítségével Excel fájlok generálása közben, ez az útmutató pontosan megmutatja, hogyan kell ezt megtenni. Megmutatjuk, hogyan tartható egy JSON tömb érintetlenül egy cellában, ahelyett, hogy elemei több sorra szétosztódnának.
@@ -231,8 +227,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel munkafüzet létrehozása JSON-ból – Teljes Aspose.Cells útmutató](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Excel munkafüzet létrehozása és konfigurálása Aspose Cells .NET](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és konfigurálása Aspose Cells .NET](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

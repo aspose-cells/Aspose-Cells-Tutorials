@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาประเภทค่า X และ Y ในจุดแผนภูมิโดยใช้ Aspose.Cells  
 
 ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีการกำหนดประเภทของค่า X และ Y สำหรับจุดแผนภูมิในไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET ซึ่งมีประโยชน์เมื่อวิเคราะห์ข้อมูลแผนภูมิแบบไดนามิกภายในแอปพลิเคชัน .NET เราจะเริ่มต้นด้วยการโหลดไฟล์ Excel ที่มีแผนภูมิ เข้าถึงเวิร์กชีตและแผนภูมิ คำนวณข้อมูลแผนภูมิ และแยกประเภทค่าจากจุดข้อมูลที่ระบุ ในที่สุด เราจะพิมพ์ค่าเหล่านี้ไปยังคอนโซลเพื่อยืนยัน  
@@ -19,11 +13,6 @@ Aspose.Cells สำหรับ .NET ช่วยให้การทำงา�
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 
 หากต้องการใช้ Aspose.Cells สำหรับ .NET ในโปรเจ็กต์ของคุณ ให้ทำตามขั้นตอนเหล่านี้:  
@@ -58,11 +47,3 @@ using Aspose.Cells.Charts;
 หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).  
 สำหรับเอกสารประกอบทั้งหมด กรุณาเยี่ยมชม [เอกสาร Aspose.Cells สำหรับ .NET](https://docs-aspose.com/cells/net/).  
 หากต้องการสำรวจข้อมูลอ้างอิง API แบบเต็ม โปรดดู [เอกสารอ้างอิง API Aspose.Cells สำหรับ .NET](https://reference-aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

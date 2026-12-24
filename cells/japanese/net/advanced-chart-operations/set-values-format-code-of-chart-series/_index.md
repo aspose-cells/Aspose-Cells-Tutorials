@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフ系列の値の書式コードを設定する
 
 ## 導入
@@ -157,11 +151,3 @@ Aspose.Cells for .NET は、開発者が .NET アプリケーションを使用�
 
 ### Excel ファイルを保存するときにサポートされる形式は何ですか?
 Aspose.Cells は、XLSX、XLS、CSV、PDF など、幅広い形式をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversión de archivos de Excel a Markdown mediante programación en .NET
 
 ## Introducción
@@ -96,11 +90,3 @@ Aspose.Cells ofrece una prueba gratuita, pero para disfrutar de todas las funcio
 Por supuesto. Puedes recorrer varios archivos de Excel en un directorio y convertirlos a Markdown o a cualquier otro formato.
 ### ¿La biblioteca admite formatos de Excel más antiguos?  
 Sí, admite formatos más antiguos como `.xls` así como otros más nuevos como `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

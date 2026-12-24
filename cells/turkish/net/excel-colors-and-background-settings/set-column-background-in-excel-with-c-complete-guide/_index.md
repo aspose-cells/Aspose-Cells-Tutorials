@@ -54,10 +54,6 @@ title: C# ile Excel'de Sütun Arka Planını Ayarlama – Tam Rehber
 url: /tr/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Sütun Arka Planını C# ile Ayarlama – Tam Kılavuz
 
 Hiç **Excel çalışma sayfasında bir sütunun arka planını** C# üzerinden ayarlamanız gerekti ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici, elektronik tabloyu programatik olarak biçimlendirmeye ilk kez çalıştığında bu sorunu yaşıyor. İyi haber? Sadece birkaç satır kodla **belirli bir sütunu biçimlendirebilir**, **excel sütun arka plan rengi** değiştirebilir ve hatta **import datatable excel** işlemini tek bir akıcı adımda gerçekleştirebilirsiniz.
@@ -276,8 +272,3 @@ Renkleri, stil dizisini genişletmeyi veya kendi veri kaynağınızı bağlamay�
 - [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

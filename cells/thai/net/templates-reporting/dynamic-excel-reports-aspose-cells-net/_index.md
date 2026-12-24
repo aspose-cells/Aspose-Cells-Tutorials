@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างรายงาน Excel แบบไดนามิกด้วย Smart Markers และแผนภูมิโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ A3: ความท้าทาย ได้แก่ การใช้หน�
 - **สนับสนุน**: หากมีข้อสงสัย โปรดไปที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
 
 ตอนนี้คุณได้รับความรู้เหล่านี้แล้ว นำคุณลักษณะเหล่านี้ไปใช้ในโครงการของคุณเพื่อปรับปรุงการรายงานข้อมูล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

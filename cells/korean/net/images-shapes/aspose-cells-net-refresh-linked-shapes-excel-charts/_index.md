@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: C#을 사용하여 Excel 차트와 연결된 모양을 효율적으로 새로 고치기
 
 ## 소개
@@ -183,11 +176,3 @@ Excel 실력을 한 단계 끌어올릴 준비가 되셨나요? 오늘 바로 �
 - [Aspose.Cells for .NET 다운로드](https://releases.aspose.com/cells/net/)
 - [Aspose.Cells 라이선스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

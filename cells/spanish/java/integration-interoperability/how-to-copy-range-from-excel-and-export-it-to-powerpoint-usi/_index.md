@@ -35,10 +35,6 @@ title: Cómo copiar un rango de Excel y exportarlo a PowerPoint usando Java
 url: /es/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar un rango de Excel y exportarlo a PowerPoint usando Java
 
 Si necesitas **how to copy range** de un libro de Excel y luego **export excel to PowerPoint**, esta guía te brinda una solución completa y lista para ejecutar. Verás exactamente cómo copiar un rango que contiene una tabla dinámica, crear una nueva hoja de cálculo para la copia y, finalmente, **convert Excel to PPTX** con una única llamada a método.
@@ -227,8 +223,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo exportar Excel a PowerPoint – Guía paso a paso](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Cómo copiar múltiples columnas en Excel usando Aspose.Cells Java: Guía completa](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Cómo convertir Excel a PowerPoint usando Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

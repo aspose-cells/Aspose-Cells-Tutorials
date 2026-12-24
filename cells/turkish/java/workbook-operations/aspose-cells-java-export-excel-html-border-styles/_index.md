@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Kenarlık Stillerini Koruyarak Excel'i HTML'ye Aktarma
 
 ## giriiş
@@ -208,11 +201,3 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri bugün projelerinizde uyg
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose'un Referans Sitesi](https://reference.aspose.com/cells/java/).
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/cells/java/).
 - **Satın almak**: Lisans satın al [Aspose Satın Alma Sayfası](https://purchase.aspose.com/temporary-license/) Uzun süreli kullanım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

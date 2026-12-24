@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：自动打印 Excel 工作表中的标题
 
 ## 介绍
@@ -168,12 +161,3 @@ workbook.Save(outputDir + "/SetPrintTitle_out.xls");
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 既然你已经掌握了相关知识，何不尝试一下这个功能，看看它如何改变你的 Excel 文档管理？祝你编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

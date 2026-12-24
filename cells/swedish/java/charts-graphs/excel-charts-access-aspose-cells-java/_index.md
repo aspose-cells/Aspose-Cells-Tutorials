@@ -62,10 +62,6 @@ url: /sv/java/charts-graphs/excel-charts-access-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs in Excel-arbetsbok java och automatisera diagramåtkomst
 
 ## Introduktion
@@ -230,12 +226,3 @@ A: Besök den [officiella dokumentationen](https://reference.aspose.com/cells/ja
 - [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Skapa dynamiska Excel‑diagram med Aspose.Cells Java: En omfattande guide för utvecklare](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Anpassa Excel‑diagramdatamärkningar med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

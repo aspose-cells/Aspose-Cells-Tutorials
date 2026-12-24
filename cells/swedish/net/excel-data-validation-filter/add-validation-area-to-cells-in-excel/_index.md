@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till valideringsområde till celler i Excel
 
 ## Introduktion
@@ -134,11 +128,3 @@ Aspose erbjuder bibliotek för olika programmeringsspråk, inklusive C#, Java, P
 
 ### Var kan jag få support för Aspose.Cells?
 Du kan söka hjälp via deras [supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

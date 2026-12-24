@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automação do Excel com Aspose.Cells .NET: Operações de Pasta de Trabalho e Globalização
 
 ## Introdução
@@ -186,12 +179,3 @@ As próximas etapas podem incluir a integração dessas tarefas de automação e
 - Apoiar: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para explorar esses recursos e buscar suporte, se necessário. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

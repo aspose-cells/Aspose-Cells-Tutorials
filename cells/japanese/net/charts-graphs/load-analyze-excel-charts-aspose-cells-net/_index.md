@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel グラフを読み込み、分析する
 
 ## 導入
@@ -169,11 +162,3 @@ Aspose.Cellsを他のシステムと統合したり、豊富な機能セット�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET を使用して Excel データ操作をマスターし、データ分析とレポートの新たな可能性を解き放ちましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

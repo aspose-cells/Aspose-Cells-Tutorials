@@ -52,10 +52,6 @@ title: Crea una nuova cartella di lavoro in Java – Guida completa per copiare 
 url: /it/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo Workbook in Java – Guida completa per copiare la tabella pivot
 
 Ti sei mai chiesto come **create new workbook** in Java mantenendo intatta una tabella pivot complessa? Non sei l'unico a grattarsi la testa per questo. In molte applicazioni di reporting è necessario spostare una pivot da un file di origine a un nuovo workbook, magari per inviarla a un cliente o per eseguire ulteriori calcoli. La buona notizia? Con poche righe di codice puoi fare esattamente questo—senza dover copiare e incollare manualmente.
@@ -247,8 +243,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come creare tabelle pivot in Excel usando Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Come aggiornare l'origine della tabella pivot Excel con Aspose.Cells per Java: Guida completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida alle operazioni del Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells में महारत हासिल करें: डायनेमिक पिवट टेबल्स के साथ अपनी एक्सेल वर्कबुक को बेहतर बनाएं
 
 ## परिचय
@@ -212,11 +205,3 @@ A5: पर जाएँ [Aspose.Cells दस्तावेज़ीकरण](h
 - **सहायता**: [सामुदायिक मंच](https://forum.aspose.com/c/cells/9)
 
 कोडिंग का आनंद लें, और Aspose.Cells for Java के साथ और अधिक जानने के लिए स्वतंत्र महसूस करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

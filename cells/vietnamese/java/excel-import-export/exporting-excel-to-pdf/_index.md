@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang PDF
-
 
 Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình xuất tệp Excel sang tài liệu PDF bằng thư viện Aspose.Cells for Java. Thư viện này cho phép các nhà phát triển Java làm việc với các tệp Excel theo chương trình và cung cấp hỗ trợ mạnh mẽ cho nhiều định dạng tệp khác nhau, bao gồm PDF. Bằng cách làm theo các bước chi tiết này, bạn sẽ hiểu sâu hơn về cách chuyển đổi tệp Excel sang định dạng PDF một cách liền mạch.
 
@@ -108,11 +101,3 @@ Mặc dù Aspose.Cells được tối ưu hóa để xử lý hiệu quả các 
 Câu hỏi 5: Tôi có thể tìm thêm tài liệu và ví dụ về Aspose.Cells ở đâu?
 
 Khám phá tài liệu API Aspose.Cells tại [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) để có tài liệu toàn diện và nhiều ví dụ giúp mở rộng kiến thức của bạn hơn nữa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

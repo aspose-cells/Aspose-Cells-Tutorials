@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة صورة الخلفية لـ ODS
 
 ## مقدمة
@@ -98,11 +92,3 @@ Console.WriteLine("ReadODSBackground executed successfully.");
 بالتأكيد! يدعم Aspose.Cells العديد من التنسيقات مثل XLS وXLSX وCSV وغيرها.
 ### أين يمكنني العثور على المساعدة إذا واجهت مشكلة؟
 يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة من المجتمع والمطورين.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้การตั้งค่าการป้องกันเวิร์กชีตใน .NET โดยใช้ Aspose.Cells
 ## การแนะนำ
 การจัดการข้อมูลที่ละเอียดอ่อนในสเปรดชีตเป็นสิ่งสำคัญเพื่อป้องกันการแก้ไขหรือการลบที่ไม่ได้ตั้งใจ คู่มือที่ครอบคลุมนี้จะแสดงวิธีใช้ **Aspose.Cells สำหรับ .NET** เพื่อรักษาความปลอดภัยแผ่นงาน Excel ของคุณอย่างมีประสิทธิภาพ โดยให้แน่ใจว่าเฉพาะผู้ใช้ที่ได้รับอนุญาตเท่านั้นที่สามารถทำการเปลี่ยนแปลงได้ และอนุญาตให้ดำเนินการบางอย่างได้
@@ -137,11 +130,3 @@ A5: นำบล็อก try-catch มาใช้งานรอบการ�
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/cells/net/)
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

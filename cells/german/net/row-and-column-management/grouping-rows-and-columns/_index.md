@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppieren Sie Zeilen und Spalten in Excel mit Aspose.Cells
 
 ## Einführung
@@ -106,12 +100,3 @@ Absolut. Rufen Sie die `GroupRows` oder `GroupColumns` -Methode für jeden Berei
 Ja, obwohl eine Testversion verfügbar ist, benötigen Sie eine Lizenz, um den vollen Funktionsumfang freizuschalten. Sie können eine temporäre Lizenz erhalten [Hier](https://purchase.aspose.com/temporary-license/).
 ### Kann ich Zeilen und Spalten mit bedingter Logik gruppieren?  
 Ja! Sie können eine bedingte Gruppierung erstellen, indem Sie vor der Gruppierung eine Logik in Ihren Code integrieren, die von den Daten in jeder Zeile oder Spalte abhängt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

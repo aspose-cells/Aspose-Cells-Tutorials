@@ -22,10 +22,6 @@ title: إنشاء مصنف جديد في C# – إضافة صيغة وحفظ م�
 url: /ar/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف جديد في C# – إضافة صيغة وحفظ ملف Excel
 
 هل تساءلت يومًا كيف يمكنك **إنشاء مصنف جديد** من الشيفرة دون فتح Excel مطلقًا؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى إنشاء جدول بيانات سريعًا — ربما لتقرير، أو تصدير، أو تفريغ بيانات سريع.  
@@ -228,8 +224,3 @@ Workbook saved to C:\Temp\ExpandFormula.xlsx
 ما التالي؟ جرّب استبدال المصفوفة الثابتة بمرجع نطاق، واختبر أبعاد `EXPAND` المختلفة، أو ربط صيغ متعددة عبر الأوراق. النمط نفسه يعمل مع المخططات، التنسيق، وحتى جداول Pivot — لذا استمر في الاستكشاف.
 
 إذا واجهت أي مشاكل، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بقوة Excel البرمجية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

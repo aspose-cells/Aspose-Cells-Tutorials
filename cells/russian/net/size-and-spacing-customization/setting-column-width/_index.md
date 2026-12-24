@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка ширины столбца в пикселях с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -90,12 +84,3 @@ Console.WriteLine("SetColumnWidthInPixels executed successfully.");
 Aspose.Cells в первую очередь разработан для языков .NET, но также имеет версии для Java, Android и других платформ.
 ### Есть ли способ отменить внесенные мной изменения?
 Если вы сохраните изменения в новом файле, оригинал останется неизменным. Всегда сохраняйте резервные копии при внесении изменений.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

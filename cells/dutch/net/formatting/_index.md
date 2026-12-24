@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-opmaak met Aspose.Cells voor .NET
 
 ## Invoering
@@ -38,23 +31,6 @@ Met deze tutorials leert u het volgende:
 - Optimaliseer de opmaak voor betere prestaties
 
 ## Populaire opmaakhandleidingen
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Randen toevoegen aan een bereik in Excel met Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Kleuren en achtergronden toepassen in Excel met Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Cellen samenvoegen in Excel met Aspose.Cells voor .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Letterkleur instellen in Excel-cellen met Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Lettertypenaam instellen in Excel met Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Lettergrootte instellen in Excel met Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Horizontale tekstuitlijning in Excel met Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Tekst in Excel-cellen omwikkelen met Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Alle opmaaktutorials
 
@@ -273,11 +249,3 @@ Leer hoe u aangepaste getalnotaties implementeert en valideert met Aspose.Cells 
 
 ### [Tekst in Excel omwikkelen met Aspose.Cells voor .NET | Opmaakhandleiding](./wrap-text-excel-aspose-cells-net)
 Leer hoe u tekst in Excel-bestanden kunt teruglopen met Aspose.Cells voor .NET. Hiermee zorgt u voor professionele opmaak en verbeterde leesbaarheid doordat de celinhoud zichtbaar blijft zonder dat de kolombreedte wordt vergroot.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

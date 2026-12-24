@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers Excel-werkmapmanipulatie in Java met Aspose.Cells
 
 ## Invoering
@@ -237,11 +230,3 @@ In deze handleiding hebben we de basisprincipes van Aspose.Cells voor Java bespr
 
 1. **Hoe installeer ik Aspose.Cells voor Java?**
    - Gebruik Maven of Gradle om het rechtstreeks vanuit de repository in uw project op te nemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

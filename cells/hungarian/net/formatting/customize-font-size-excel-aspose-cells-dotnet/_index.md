@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan testreszabhatjuk a betűméretet az Excel cellákban az Aspose.Cells .NET használatával | Teljes útmutató
 ## Bevezetés
 Szeretnéd javítani Excel-fájljaid olvashatóságát és vizuális vonzerejét a betűméretek programozott testreszabásával? Akár fejlesztő, akár irodai szakember vagy, az Aspose.Cells for .NET segítségével az Excel-cellákon belüli adott betűméretek beállításának megtanulása egyszerűsítheti a munkafolyamatodat. Ez az oktatóanyag a dokumentumok esztétikájának közvetlenül a kódon keresztüli kezelésének gyakori kihívásával foglalkozik. 
@@ -131,11 +124,3 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezeket a megoldásokat a
 - [Ideiglenes engedély információk](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 Az útmutató követésével hatékonyan és eredményesen fejlesztheted Excel-fájljaidat az Aspose.Cells for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

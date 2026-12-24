@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione della larghezza scalabile delle colonne a livello di programmazione in Excel
 
 ## Introduzione
@@ -103,11 +97,3 @@ Puoi acquistare una licenza direttamente da Aspose sul loro [pagina di acquisto]
 Oltre all'HTML, puoi convertire i file Excel in formati come XLSX, CSV, PDF e altro ancora!
 ### Come posso ottenere supporto per Aspose.Cells?
 Puoi ottenere supporto visitando Aspose [foro](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

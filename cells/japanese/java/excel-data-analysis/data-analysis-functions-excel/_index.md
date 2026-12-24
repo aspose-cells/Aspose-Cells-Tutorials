@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データ分析関数 Excel
-
 
 ## Aspose.Cells for Java を使用した Excel のデータ分析関数の紹介
 
@@ -115,11 +108,3 @@ worksheet.getAutoFilter().filter(1, "Filter Condition 2");
 ### より高度な例やリソースはどこで見つかりますか?
 
 Aspose.Cells for Javaのより高度な例、チュートリアル、リソースについては、 [Aspose.Cells for Java ドキュメント](https://reference.aspose.com/cells/java/)Aspose.Cells を使用して Excel データ分析をマスターするのに役立つ豊富な情報が見つかります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

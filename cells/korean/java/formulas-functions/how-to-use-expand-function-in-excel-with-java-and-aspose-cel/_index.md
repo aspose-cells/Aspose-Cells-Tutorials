@@ -34,10 +34,6 @@ title: Java와 Aspose.Cells를 사용하여 Excel에서 expand 함수 사용 방
 url: /ko/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 Aspose.Cells를 사용한 Excel에서 expand 함수 사용 방법
 
 Java로 스프레드시트를 생성하면서 **Excel에서 expand 함수를 사용**해야 한다면, 이 가이드는 정확한 단계들을 보여줍니다. 워크북을 생성하고, `EXPAND` 동적 배열 수식을 삽입하고, 계산을 강제 수행하며, 결과를 읽는 방법을 Aspose.Cells for Java와 함께 확인할 수 있습니다.
@@ -199,8 +195,3 @@ Excel에서 파일을 확인하고 싶다면 디스크에 저장합니다. 저�
 - [Java와 함께 Excel에서 배열 확장 – 단계별 가이드](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Java에서 동적 배열 수식 – Excel 워크북 생성 및 모든 수식 계산](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [Java Excel 워크북에서 SEQUENCE 사용 방법 – 단계별 가이드](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

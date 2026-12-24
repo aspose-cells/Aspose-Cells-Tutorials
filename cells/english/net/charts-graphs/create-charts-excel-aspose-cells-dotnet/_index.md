@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create Charts in Excel Using Aspose.Cells for .NET: A Developer's Guide
 
 ## Introduction
@@ -241,11 +234,3 @@ Implement these techniques in your next project and see how they can streamline 
    - Yes, it supports a wide range of chart types including column, line, pie, and more.
 4. **What programming languages can be used with Aspose.Cells?**
    - It primarily supports C# and VB.NET but also offers APIs for Java, Python, and other languages.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

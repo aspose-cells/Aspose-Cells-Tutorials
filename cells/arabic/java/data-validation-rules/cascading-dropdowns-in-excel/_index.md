@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # القوائم المنسدلة المتتالية في Excel
-
 
 ## مقدمة إلى القوائم المنسدلة المتتالية في Excel
 
@@ -128,11 +121,3 @@ countrySheet.getCells().setCellObserver(new ICellObserver() {
 ### أين يمكنني العثور على المزيد من الموارد والوثائق الخاصة بـ Aspose.Cells for Java؟
 
 يمكنك الوصول إلى الوثائق والموارد الشاملة لـ Aspose.Cells for Java على [هنا](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

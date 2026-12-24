@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie uma pasta de trabalho do Excel com um gráfico de pizza usando Aspose.Cells .NET
 
 ## Introdução
@@ -234,11 +227,3 @@ Criar pastas de trabalho do Excel com gráficos de pizza usando o Aspose.Cells p
 - "Aspose.Cells para .NET"
 - "Criar pasta de trabalho do Excel"
 - "Gráfico de pizza do Excel"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

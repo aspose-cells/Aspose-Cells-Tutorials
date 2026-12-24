@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie die Sprache einer Excel-Datei mit Aspose.Cells .NET fest
 Im heutigen globalen Geschäftsumfeld ist die Verwaltung mehrsprachiger Dokumente unerlässlich. Ob Sie Berichte für internationale Stakeholder erstellen oder die Einhaltung lokaler Vorschriften sicherstellen – die Spracheinstellung Ihrer Excel-Dateien kann eine einfache, aber wichtige Aufgabe sein. Diese Anleitung führt Sie durch die Verwendung von Aspose.Cells für .NET, um die Sprache einer Excel-Datei mühelos festzulegen.
 
@@ -141,11 +134,3 @@ Ausführlichere Informationen und erweiterte Funktionen finden Sie in den folgen
 - **Kostenlose Testversion**: [Testen Sie Aspose.Cells kostenlos](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

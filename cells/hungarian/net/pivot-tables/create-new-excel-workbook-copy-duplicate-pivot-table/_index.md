@@ -25,10 +25,6 @@ title: Új Excel munkafüzet létrehozása – Pivot tábla másolása és dupli
 url: /hu/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása
 
 Valaha szükséged volt **új Excel munkafüzet létrehozására**, amely átviszi egy összetett pivot táblát egy meglévő fájlból? Nem vagy egyedül – sok fejlesztő szembesül ezzel a problémával a jelentéskészítő csővezetékek automatizálásakor. A jó hír, hogy néhány C# sorral és az Aspose.Cells könyvtárral gyorsan **hogyan másoljuk a pivotot**, **pivot tábla duplikálása**, és **munkafüzet mentése újként** végezhető, anélkül, hogy manuálisan megnyitnád az Excelt.
@@ -200,8 +196,3 @@ Legközelebb érdemes lehet:
 * A munkafüzet exportálása PDF‑be vagy CSV‑be az alrendszerek számára.
 
 Próbáld ki, finomítsd a tartományt, és hagyd, hogy az automatizálás leveszi a nehéz munkát a jelentéskészítő folyamatodról. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

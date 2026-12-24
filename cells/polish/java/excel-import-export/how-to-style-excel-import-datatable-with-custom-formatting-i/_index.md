@@ -34,10 +34,6 @@ title: Jak stylizować Excel – importowanie DataTable z niestandardowym format
 url: /pl/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stylować Excel – Importowanie DataTable z niestandardowym formatowaniem w Javie
 
 Zastanawiałeś się kiedyś, **jak stylować Excel** arkusze programowo, bez ręcznego otwierania pliku? Nie jesteś sam. Wielu programistów musi generować raporty, w których pierwsza kolumna jest pogrubiona, druga wyświetla daty, a pozostałe mają przejrzysty układ. W tym przewodniku przeprowadzimy Cię przez kompletny, działający przykład, który **importuje DataTable do Excela**, stosuje pogrubiony nagłówek, formatuje kolumnę z datą i w końcu **eksportuje DataTable do XLSX**.  
@@ -222,8 +218,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

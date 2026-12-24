@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevírání souborů pomocí cesty
 
 ## Zavedení
@@ -86,11 +80,3 @@ Rozhodně! Můžete jich vytvořit více `Workbook` objekty pro různé soubory 
 Aspose.Cells umí otevírat soubory .xls, .xlsx, .csv a další formáty aplikace Excel.
 ### Kde najdu dokumentaci k Aspose.Cells?
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

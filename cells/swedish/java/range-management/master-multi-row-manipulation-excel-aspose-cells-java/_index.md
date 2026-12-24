@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra manipulation av flera rader i Excel med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -195,11 +188,3 @@ A5: Spara och öppna din arbetsbok i Excel för att visuellt granska ändringarn
 - **Stöd**Vid eventuella problem, kontakta oss via [Aspose-forumet](https://forum.aspose.com/c/cells/9).
 
 Utforska dessa resurser för att fördjupa din förståelse och dina förmågor med Aspose.Cells för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

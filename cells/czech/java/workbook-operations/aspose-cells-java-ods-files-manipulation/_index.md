@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě pro soubory ODS: Komplexní průvodce operacemi se sešity
 
 ## Zavedení
@@ -234,11 +227,3 @@ Při práci s Aspose.Cells v Javě zvažte následující tipy pro optimalizaci 
 ## Závěr
 
 Nyní jste zvládli načítání a manipulaci se soubory ODS pomocí Aspose.Cells pro Javu. Od přístupu k pracovním listům až po extrakci detailů na pozadí jste vybaveni k vylepšení svých aplikací pomocí sofistikovaných funkcí pro zpracování tabulkových procesorů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

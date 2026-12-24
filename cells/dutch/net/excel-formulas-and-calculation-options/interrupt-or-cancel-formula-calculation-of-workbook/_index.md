@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formuleberekening van werkmap onderbreken of annuleren
 
 ## Invoering
@@ -89,12 +83,3 @@ Helemaal niet! Aspose.Cells biedt uitstekende documentatie en voorbeelden om u t
 Jazeker! U kunt verschillende logica's en berekeningen toepassen op basis van de behoeften van uw toepassing, inclusief voorwaarden voor het onderbreken van berekeningen zoals getoond in deze tutorial.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuning krijgen via het Aspose-forum [hier](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

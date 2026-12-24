@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer une colonne dans Aspose.Cells .NET
 
 ## Introduction
@@ -91,11 +85,3 @@ Il n'y a pas de fonction d'annulation intégrée, mais vous pouvez créer une sa
 La suppression d'une colonne décale les colonnes restantes vers la gauche, ce qui peut avoir un impact sur les références ou les formules.
 ### Est-il possible de supprimer des lignes au lieu de colonnes ?  
 Absolument ! Utilisez `DeleteRow()` pour supprimer des lignes de manière similaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

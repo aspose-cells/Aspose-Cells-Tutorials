@@ -35,10 +35,6 @@ title: Πώς να επεκτείνετε έναν πίνακα στο Excel κ�
 url: /el/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεκτείνετε έναν πίνακα στο Excel και να συμπληρώσετε ένα πρότυπο
 
 Αν χρειάζεστε **πώς να επεκτείνετε έναν πίνακα** στο Excel ενώ συμπληρώνετε ένα προ‑σχεδιασμένο πρότυπο, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, ολοκληρωμένη λύση. Χρησιμοποιώντας τη συνάρτηση `EXPAND` μαζί με τα Smart Markers του Aspose.Cells, μπορείτε να μετατρέψετε μια μοναδική αναφορά κελιού σε περιοχή 5 × 5 και να αντικαταστήσετε αυτόματα δείκτες όπως `{IsActive}` με ζωντανά δεδομένα.
@@ -196,8 +192,3 @@ Workbook saved successfully.
 - [Εξαγωγή δεδομένων σε Excel: Συμπλήρωση προτύπου από έναν πίνακα σε C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Πώς να δημιουργήσετε πίνακα στο Excel με C# – Οδηγός βήμα‑βήμα](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Επεξεργασία δεδομένων χρησιμοποιώντας τη λειτουργία Array στο Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

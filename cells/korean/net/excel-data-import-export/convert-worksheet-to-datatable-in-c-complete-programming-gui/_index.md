@@ -28,10 +28,6 @@ title: C#에서 워크시트를 DataTable로 변환하기 – 완전 프로그�
 url: /ko/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Worksheet를 DataTable로 변환하기 – 완전 프로그래밍 가이드
 
 워크시트를 **DataTable로 변환**해야 하는데 어떤 API를 호출해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 보고서를 자동화하거나 Excel 데이터를 데이터베이스에 넣을 때 이 문제에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드만으로 Excel 파일을 `DataTable`로 읽어 들이고 LINQ 쿼리, 대량 삽입 등 다음 작업을 바로 수행할 수 있다는 것입니다.
@@ -232,8 +228,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

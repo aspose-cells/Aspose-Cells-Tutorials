@@ -37,10 +37,6 @@ title: Создание Excel‑книги в Python – Полное руко�
 url: /ru/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook Python – Полное руководство с условным форматированием
 
 Вы когда‑нибудь задумывались, как писать скрипты **create excel workbook python**, которые выглядят отшлифованными, не открывая Excel вручную? Вы не одиноки. Во многих проектах, основанных на данных, нам нужно генерировать таблицы, раскрашивать ячейки и даже помечать даты, попадающие в определённый диапазон — всё это с помощью чистого кода Python.
@@ -212,8 +208,3 @@ print(f"Workbook saved to: {output_path}")
 - [Автоматизация Excel с Aspose.Cells .NET: создание рабочей книги и установка внешних ссылок](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Создание и сохранение Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Создание и сохранение Excel Workbook Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

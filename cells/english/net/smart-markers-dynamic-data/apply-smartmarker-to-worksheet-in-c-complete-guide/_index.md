@@ -43,10 +43,6 @@ title: Apply SmartMarker to Worksheet in C# – Complete Guide
 url: /net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply SmartMarker to Worksheet in C# – Complete Guide
 
 Ever wondered how to **apply SmartMarker to worksheet** without wrestling with low‑level cell references? You're not the only one. In many reporting scenarios, you have a master‑detail data model and you need the spreadsheet to expand automatically—exactly what SmartMarker shines at.
@@ -235,17 +231,10 @@ Feel free to experiment with the code, swap out the data source for a database q
 
 *Happy coding! If you hit a snag or have a clever variation to share, drop a comment below. We'll keep the conversation going.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel Automation in .NET: Using Aspose.Cells for FileStream Creation and Worksheet Protection](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

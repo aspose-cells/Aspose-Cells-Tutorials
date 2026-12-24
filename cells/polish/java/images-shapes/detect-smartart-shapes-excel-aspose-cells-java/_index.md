@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wykrywać kształty SmartArt w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -179,11 +172,3 @@ W tym samouczku nauczyłeś się, jak wykrywać kształty SmartArt w plikach Exc
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

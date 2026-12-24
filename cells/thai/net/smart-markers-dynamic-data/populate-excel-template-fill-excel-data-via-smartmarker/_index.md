@@ -42,10 +42,6 @@ title: เติมข้อมูลเทมเพลต Excel – เติ�
 url: /th/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เติมเทมเพลต Excel – เติมข้อมูล Excel ผ่าน SmartMarker
 
 เคยต้องการ **populate Excel template** แต่ไม่แน่ใจว่าจะทำให้เป็นอัตโนมัติอย่างไร? ในบทแนะนำนี้เราจะแสดงวิธี **fill Excel with data** โดยใช้ Aspose.Cells SmartMarker—เครื่องมือที่เปลี่ยนเวิร์กบุ๊กแบบคงที่ให้เป็นตัวสร้างรายงานแบบไดนามิก
@@ -218,15 +214,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 ด้านล่างเป็นโปรแกรมเต็มรูปแบบที่เป็นอิสระซึ่งคุณสามารถคัดลอกและวางลงในแอปคอนโซลได้. มันรวมถึงคำสั่ง using ทั้งหมด, การเตรียมข้อมูล, การประมวลผล, และการบันทึก
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 - [เติมข้อมูล Excel ด้วย Aspose.Cells และ Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [วิธีเติมเซลล์ Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละขั้นตอน](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [อัตโนมัติการส่งออกข้อมูล Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนที่ละขั้นตอน](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

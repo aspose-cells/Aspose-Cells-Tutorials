@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός επιλογών μορφοποίησης του Συγκεντρωτικού Πίνακα στο .NET
 
 ## Εισαγωγή
@@ -112,11 +106,3 @@ workbook.Save(dataDir + "output.xls");
 Το Aspose.Cells είναι μια βιβλιοθήκη επί πληρωμή, αλλά διατίθεται μια δωρεάν δοκιμαστική έκδοση.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;
 Δείτε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για αναλυτικούς οδηγούς και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

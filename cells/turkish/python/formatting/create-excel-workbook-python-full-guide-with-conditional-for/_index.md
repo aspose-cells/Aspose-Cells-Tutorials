@@ -37,10 +37,6 @@ title: Python ile Excel Çalışma Kitabı Oluşturma – Koşullu Biçimlendirm
 url: /tr/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Python Oluşturma – Koşullu Biçimlendirme ile Tam Kılavuz
 
 Hiç **create excel workbook python** betikleriyle Excel'i manuel olarak açmadan şık görünümler elde etmeyi düşündünüz mü? Yalnız değilsiniz. Birçok veri odaklı projede elektronik tablolar oluşturmalı, hücreleri renk kodlamalı ve belirli bir aralıktaki tarihleri işaretlemeliyiz—hepsi saf Python kodundan.
@@ -212,8 +208,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

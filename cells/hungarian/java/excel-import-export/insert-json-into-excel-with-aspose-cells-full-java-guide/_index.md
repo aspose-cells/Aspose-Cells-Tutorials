@@ -35,10 +35,6 @@ title: JSON beillesztése Excelbe az Aspose Cells segítségével – Teljes Jav
 url: /hu/java/excel-import-export/insert-json-into-excel-with-aspose-cells-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON beillesztése Excelbe – Teljes Java oktatóanyag az Aspose.Cells segítségével
 
 Gondoltad már, hogyan **JSON-t illeszthetsz be Excelbe** anélkül, hogy CSV elemzőt írnál vagy manuálisan másolnád a cellákat? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy JSON payload‑ot – mondjuk egy felhasználók listáját – kell közvetlenül egy szépen formázott táblázatba tölteni. A jó hír? Az Aspose.Cells for Java és egy okos funkció, az *smart markers*, segítségével az egész folyamat néhány sor kóddá redukálódik.
@@ -215,8 +211,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [JSON adat importálása Excelbe Aspose.Cells Java-val: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Hatékony JSON importálás Excelbe Aspose.Cells for Java-val: Átfogó útmutató](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Hogyan illesszünk be sorokat Excel munkafüzetekbe Aspose.Cells for Java használatával](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

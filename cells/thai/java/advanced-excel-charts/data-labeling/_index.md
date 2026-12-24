@@ -62,12 +62,6 @@ url: /th/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง PDF จาก Excel Workbook และเพิ่มป้ายกำกับด้วย Aspose.Cells for Java
 
 ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีสร้าง PDF จากไฟล์ Excel** อย่างเป็นโปรแกรมโดยใช้ Aspose.Cells for Java เราจะอธิบายขั้นตอนการสร้าง Excel workbook ใหม่, เพิ่มแถวหัวเรื่อง, ทำป้ายกำกับคอลัมน์, แทรกรูปภาพ, และสุดท้ายส่งออกแผ่นงานเป็นเอกสาร PDF การทำป้ายกำกับที่เหมาะสมจะเปลี่ยนตัวเลขดิบให้เป็นข้อมูลที่มีความหมาย ทำให้สเปรดชีตของคุณอ่านง่ายขึ้น, วิเคราะห์ได้ดีขึ้น, และแชร์กับผู้มีส่วนได้ส่วนเสียได้ง่ายขึ้น
@@ -247,12 +241,3 @@ workbook.save("labeled_data.pdf");
 - [สร้างและเข้าถึงแผ่น Excel, เพิ่มบุ๊กมาร์ค PDF ด้วย Aspose.Cells for Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [บันทึกไฟล์ Excel ด้วย Java ด้วย Aspose.Cells – การทำออโต้เมชัน Workbook อย่างชำนาญ](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

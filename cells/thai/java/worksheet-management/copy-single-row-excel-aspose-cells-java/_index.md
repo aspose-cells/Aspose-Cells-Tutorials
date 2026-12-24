@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการคัดลอกแถวเดียวใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -170,11 +163,3 @@ A5: ไฟล์ขนาดใหญ่และการดำเนินก�
 - **ฟอรั่มสนับสนุน**- [ฟอรั่ม Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อให้คุณเข้าใจ Aspose.Cells สำหรับ Java ได้อย่างลึกซึ้งยิ่งขึ้น และปลดล็อกศักยภาพทั้งหมดของการจัดการ Excel ในแอปพลิเคชันของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

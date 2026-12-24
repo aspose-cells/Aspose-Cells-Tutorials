@@ -51,10 +51,6 @@ title: บันทึกเวิร์กบุ๊กเป็น CSV – ค�
 url: /th/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Workbook เป็น CSV – คู่มือ Java ฉบับสมบูรณ์สำหรับการส่งออก Excel เป็น CSV
 
 เคยต้องการ **save workbook as csv** แต่เจอปัญหาเรื่องการปัดเศษหรือไม่? คุณไม่ได้เป็นคนเดียว เมื่อคุณส่งออก Excel เป็น CSV จำนวนทศนิยมที่เกินมักทำให้รายงานที่ดูเรียบร้อยกลายเป็นความยุ่งยากของตัวเลข.  
@@ -271,8 +267,3 @@ public class CsvExportDemo {
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

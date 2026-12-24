@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbetsboksinställningar
 
 ## Introduktion
@@ -54,11 +48,3 @@ Upptäck hur du hanterar formler för namngivna områden i tysk språkinställni
 Lär dig att skapa en japansk Excel-arbetsbok i C# med Aspose.Cells för .NET genom en detaljerad steg‑för‑steg‑guide.
 ### [Aktivera japansk era‑parsing i C# med Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Lär dig hur du aktiverar tolkning av japanska era‑datum i C#‑applikationer med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

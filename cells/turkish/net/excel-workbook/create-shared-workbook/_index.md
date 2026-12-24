@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paylaşılan Çalışma Kitabı Oluştur
 
 ## giriiş
@@ -125,11 +119,3 @@ Destek bulabilir ve soru sorabilirsiniz. [Aspose.Cells Destek Forumu](https://fo
 
 ### Aspose.Cells'i kullanmaya nasıl başlarım?
 Kütüphaneyi şu adresten indirerek başlayın: [Aspose.Cells İndirmeleri](https://releases.aspose.com/cells/net/) sayfasına gidin ve bu kılavuzda belirtilen kurulum adımlarını izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

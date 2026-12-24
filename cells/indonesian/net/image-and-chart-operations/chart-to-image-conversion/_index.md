@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Bagan ke Gambar dalam .NET
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Ya, Aspose.Cells memungkinkan Anda mengontrol resolusi gambar dan pengaturan kua
 Ya, Anda dapat membuat pengulangan pada beberapa bagan dalam satu buku kerja dan mengonversinya menjadi gambar hanya dalam beberapa baris kode.
 ### Apakah ada batasan jumlah grafik yang dapat saya konversi?
 Tidak ada batasan bawaan yang diberlakukan oleh Aspose.Cells, tetapi pemrosesan data dalam jumlah besar mungkin bergantung pada kemampuan memori dan kinerja sistem Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

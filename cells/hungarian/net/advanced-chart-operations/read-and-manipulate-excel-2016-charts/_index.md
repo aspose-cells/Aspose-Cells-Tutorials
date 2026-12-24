@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 2016 diagramok olvasása és kezelése
 
 ## Bevezetés
@@ -150,11 +144,3 @@ Igen, az Aspose ingyenes próbaverziót kínál, amelyhez hozzáférhet [itt](ht
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Támogatást és közösségi beszélgetéseket találhatsz az Aspose fórumon. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine la manipulación de múltiples filas en Excel con Aspose.Cells Java
 
 ## Introducción
@@ -195,11 +188,3 @@ A5: Guarde y abra su libro de trabajo en Excel para inspeccionar visualmente los
 - **Apoyo**:Para cualquier problema, comuníquese a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
 
 Explora estos recursos para profundizar tu comprensión y habilidades con Aspose.Cells para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

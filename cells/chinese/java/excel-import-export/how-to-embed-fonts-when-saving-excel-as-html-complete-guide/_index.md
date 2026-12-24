@@ -51,10 +51,6 @@ title: 在将 Excel 保存为 HTML 时如何嵌入字体 – 完整指南
 url: /zh/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在将 Excel 保存为 HTML 时嵌入字体 – 完整指南
 
 如果您需要在将 Excel 工作簿导出为 HTML 时 **嵌入字体**，本指南将向您展示具体步骤。嵌入字体可确保生成的 HTML 文件在排版上与原始工作簿保持一致，即使在缺少相应字体的系统上也是如此。您还将学习如何使用 Aspose.Cells for Java **启用字体嵌入**，这是一种可靠的 **保存 Excel 为 HTML** 并保持完整视觉保真度的方法。
@@ -215,8 +211,3 @@ Aspose.Cells 只能嵌入 JVM 能够定位的字体。如果收到类似 *“Fon
 - [如何在使用 Aspose.Cells for C# 将 Excel 保存为 HTML 时嵌入字体](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [如何使用 wrapcols 并嵌入字体将 Excel 保存为 HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [在保存工作簿为 HTML 时如何嵌入字体](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Erstellen eines bedingten Zellwerts mit Aspose.Cells Smart Marker
 url: /de/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bedingten Zellenwert mit Aspose.Cells Smart Marker erstellen
 
 Haben Sie sich jemals gefragt, wie man **einen bedingten Zellenwert** in einer Excel‑Datei erstellt, ohne eine Million Zeilen VBA zu schreiben? Sie sind nicht allein. Viele Entwickler müssen Vorlagen basierend auf Geschäftsregeln füllen – denken Sie an „Premium“ vs. „Standard“-Preisgestaltung – und dabei die Excel‑Arbeitsmappe sauber und wartbar halten.
@@ -251,14 +247,8 @@ namespace ConditionalCellDemo
 
 Ausführen
 
-
 ## Verwandte Tutorials
 
 - [Dynamische Excel‑Berichte mit Aspose.Cells .NET Smart Markers generieren](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Excel mit Daten füllen mithilfe von Aspose.Cells und Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Wie man mit Aspose.Cells für .NET auf eine Excel‑Zelle per Name zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

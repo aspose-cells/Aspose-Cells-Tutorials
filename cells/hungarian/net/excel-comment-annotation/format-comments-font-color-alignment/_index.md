@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázó megjegyzések - Betűtípus, Szín, Igazítás
 
 ## Bevezetés
@@ -137,11 +131,3 @@ Igen, az Aspose.Cells különféle formátumokat támogat, például XLSX, XLSM,
 Igen, programozottan is végigmehetsz egy cellatartományon, és megjegyzéseket fűzhetsz hozzá, a jelen oktatóanyagban ismertetett hasonló megközelítéssel.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Támogatásért látogassa meg az Aspose fórumot [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

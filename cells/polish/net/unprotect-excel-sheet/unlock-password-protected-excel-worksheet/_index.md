@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odblokuj chroniony hasłem arkusz kalkulacyjny programu Excel
 
 ## Wstęp
@@ -154,11 +148,3 @@ Możesz zainstalować go za pomocą NuGet lub pobrać bezpośrednio ze strony [T
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?  
 Wsparcie społecznościowe można znaleźć na stronie [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

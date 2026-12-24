@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การส่งออกสตริง HTML จาก Excel ไปยัง DataTable โดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 คุณกำลังมองหาวิธีแปลงข้อมูลจากสเปรดชีต Excel เป็นรูปแบบที่ใช้งานบนเว็บได้อย่างราบรื่นหรือไม่ `Aspose.Cells` ไลบรารีสำหรับ .NET ช่วยให้กระบวนการนี้ง่ายขึ้น คำแนะนำทีละขั้นตอนนี้จะแนะนำคุณเกี่ยวกับการส่งออกค่าสตริง HTML ของเซลล์ในไฟล์ Excel ไปยัง DataTable โดยใช้ Aspose.Cells สำหรับ .NET เมื่อเสร็จสิ้น คุณจะมีความชำนาญในการแปลงข้อมูลระหว่าง Excel และรูปแบบที่เข้ากันได้กับเว็บ
@@ -130,11 +123,3 @@ Aspose.Cells จะประเมินสูตรและส่งออก�
 - **ทดลองใช้งานฟรี**- [เวอร์ชันทดลองใช้](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Hoe een bereik uit te breiden in Excel met Java
 url: /nl/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een bereik uit te breiden in Excel met Java
 
 Als je **hoe je een bereik kunt uitbreiden** in een Excel-werkblad vanuit Java, biedt deze gids een complete, uitvoerbare oplossing. Je ziet hoe je Excel‑berekeningen kunt automatiseren, een Excel‑bestand kunt lezen met Java, en de `EXPAND`‑functie kunt toepassen zonder je IDE te verlaten.
@@ -177,8 +173,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 
 - [Hoe de expand‑functie te gebruiken in Java Excel verwerking](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [Hoe Expand te gebruiken in Java – Complete Excel‑gids](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

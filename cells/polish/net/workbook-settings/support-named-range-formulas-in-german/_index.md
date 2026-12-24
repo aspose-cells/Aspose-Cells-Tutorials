@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa formuł zakresów nazwanych w ustawieniach regionalnych języka niemieckiego
 
 ## Wstęp
@@ -81,11 +75,3 @@ Tak, Aspose.Cells dla .NET udostępnia metody konwersji formuł między różnym
 Tak, Aspose.Cells for .NET to potężna biblioteka, która umożliwia programowe tworzenie, odczytywanie i modyfikowanie plików Excel. Możesz wykonywać szeroki zakres operacji, takich jak tworzenie arkuszy kalkulacyjnych, formatowanie komórek i stosowanie formuł i funkcji.
 ### Gdzie mogę znaleźć więcej materiałów i pomocy technicznej na temat Aspose.Cells dla .NET?
 Dokumentację Aspose.Cells dla .NET można znaleźć na stronie [Strona internetowa dokumentacji Aspose](https://reference.aspose.com/cells/net/)Dodatkowo możesz pobrać najnowszą wersję biblioteki ze strony [Strona pobierania Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/). Jeśli potrzebujesz dalszej pomocy lub masz jakieś pytania, możesz skontaktować się z zespołem wsparcia Aspose za pośrednictwem [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beviteli üzenet az adatellenőrzés során
-
 
 ## Bevezetés az adatérvényesítésbe
 
@@ -151,11 +144,3 @@ Igen, az Aspose.Cells for Java programban beállíthat különböző hibaüzenet
 ### Hol találok további információt az Aspose.Cells for Java-ról?
 
 Az Aspose.Cells for Java programról és annak funkcióiról további információt a dokumentációban talál a következő címen: [itt](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

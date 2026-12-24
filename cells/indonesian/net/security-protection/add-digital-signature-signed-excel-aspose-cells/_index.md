@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Tanda Tangan Digital ke File Excel yang Sudah Ditandatangani Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -164,12 +157,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Cobalah menerapkan solusi
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan sumber daya ini, Anda siap untuk mulai mengintegrasikan tanda tangan digital ke dalam berkas Excel Anda menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel을 PDF/A-1a로 변환
 
 ## 소개
@@ -168,11 +161,3 @@ A5: 네, Aspose.Cells는 PDF 문서의 모양과 메타데이터를 사용자 �
 - **무료 체험**: ~로 시작하다 [무료 체험판 라이센스](https://releases.aspose.com/cells/net/) 기능을 테스트해 보세요.
 - **임시 면허**: 더 많은 시간을 신청하세요 [임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에 가입하여 질문을 올려보세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

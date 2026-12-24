@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Threaded-Kommentare im Arbeitsblatt hinzufügen
 
 ## Einführung
@@ -79,11 +73,3 @@ Während Sie Aspose.Cells mit einer kostenlosen Testversion ausprobieren können
 Nachdem Sie Kommentare hinzugefügt haben, können Sie diese anzeigen, indem Sie mit der Maus über die Zelle fahren, in der der Kommentar platziert ist, oder über den Kommentarbereich.
 ### Wo finde ich weitere Informationen zu Aspose.Cells?  
 Weitere Informationen finden Sie im [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für weitere Informationen und ausführliche Beispiele.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

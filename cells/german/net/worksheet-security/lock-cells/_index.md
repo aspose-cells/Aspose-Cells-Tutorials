@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sperren Sie Zellen im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Entwicklungsumgebung: Dieses Tutorial setzt voraus, dass Sie eine .NET-Entwicklungsumgebung (z. B. Visual Studio) verwenden. Stellen Sie sicher, dass diese eingerichtet und für die Ausführung von C#-Code bereit ist.
 
 3. Lizenz-Setup (optional): Obwohl Aspose.Cells mit einer kostenlosen Testversion verwendet werden kann, benötigen Sie für die volle Funktionalität eine Lizenz. Sie erhalten eine [vorläufige Lizenz hier](https://purchase.aspose.com/temporary-license/) wenn Sie den kompletten Funktionsumfang testen möchten.
-
 
 ## Pakete importieren
 
@@ -116,11 +109,9 @@ Dieser Code:
 - Speichert die Arbeitsmappe mit den gesperrten Zellen in einer neuen Datei mit dem Namen `output.xlsx` im angegebenen Verzeichnis.
 - Wenn Sie die Originaldatei überschreiben möchten, können Sie stattdessen den ursprünglichen Dateinamen verwenden.
 
-
 ## Abschluss
 
 Und das war’s! Sie haben erfolgreich bestimmte Zellen in einem Arbeitsblatt mit Aspose.Cells für .NET gesperrt. Mit diesen Schritten schützen Sie wichtige Daten in Ihren Excel-Dateien und stellen sicher, dass nur die von Ihnen ausgewählten Zellen bearbeitet werden können. Aspose.Cells ermöglicht das einfache Hinzufügen dieser Funktionalität mit minimalem Code und macht Ihre Dokumente sicherer und professioneller.
-
 
 ## Häufig gestellte Fragen
 
@@ -138,12 +129,3 @@ Sie können einstellen `IsLocked` Zu `false` Klicken Sie auf den Stil der Zelle,
 
 ### Ist es möglich, das Arbeitsblatt mit einem Passwort zu schützen?
 Ja, Aspose.Cells ermöglicht Ihnen, beim Schutz des Arbeitsblatts ein Kennwort hinzuzufügen und so eine zusätzliche Sicherheitsebene hinzuzufügen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stílusok és objektumok formázása
 
 ## Bevezetés
@@ -233,11 +227,3 @@ Különböző stílusokat alkalmazhat, beleértve a betűtípus-beállításokat
 
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Támogatást kaphatsz a következőn keresztül: [Aspose fórum](https://forum.aspose.com/c/cells/9) ha bármilyen problémába ütközik, vagy kérdése van.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

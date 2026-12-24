@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET Excel 자동화 마스터하기: Aspose.Cells를 사용하여 하이퍼링크 추가
 
 ## 소개
@@ -199,11 +192,3 @@ Aspose.Cells의 추가 기능을 살펴보거나 이 솔루션을 더 큰 프로
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 자료들을 활용하면 Aspose.Cells를 활용한 Excel 자동화를 더욱 심도 있게 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

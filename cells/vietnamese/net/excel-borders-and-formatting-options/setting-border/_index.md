@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập đường viền theo chương trình trong Excel
 
 ## Giới thiệu
@@ -157,11 +151,3 @@ Chắc chắn rồi! Bạn có thể truy cập tài liệu toàn diện [đây]
 
 ### Tôi có thể nhận được hỗ trợ ở đâu nếu gặp vấn đề?  
 Bạn có thể truy cập diễn đàn hỗ trợ Aspose để được giải đáp mọi thắc mắc hoặc vấn đề bạn gặp phải: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

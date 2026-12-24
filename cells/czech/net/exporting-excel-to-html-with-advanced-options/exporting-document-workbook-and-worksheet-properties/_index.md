@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export vlastností sešitu dokumentu a listu v HTML
 
 ## Zavedení
@@ -144,11 +138,3 @@ Aspose.Cells podporuje různé formáty včetně PDF, CSV, XML a dalších.
 
 ### Je k dispozici zkušební verze?  
 Ano, můžete získat bezplatnou zkušební verzi Aspose.Cells z [webové stránky](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

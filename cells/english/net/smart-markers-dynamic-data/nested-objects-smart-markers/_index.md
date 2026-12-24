@@ -7,12 +7,6 @@ weight: 22
 url: /net/smart-markers-dynamic-data/nested-objects-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handle Nested Objects with Smart Markers Aspose.Cells
 
 ## Introduction
@@ -103,11 +97,3 @@ You can try a [free trial here](https://releases.aspose.com/) before making a pu
 Feel free to access the [Aspose support forum](https://forum.aspose.com/c/cells/9) for any queries.
 ### Can I handle complex nested data structures?  
 Absolutely! Aspose.Cells is designed to handle complex nested objects efficiently.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

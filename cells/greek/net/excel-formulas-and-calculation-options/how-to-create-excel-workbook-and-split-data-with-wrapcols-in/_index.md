@@ -59,10 +59,6 @@ title: Πώς να δημιουργήσετε ένα βιβλίο εργασία
 url: /el/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας Excel και να χωρίσετε δεδομένα με WRAPCOLS σε C#
 
 Αν χρειάζεστε να **δημιουργήσετε βιβλίο εργασίας Excel** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε και πώς να **χωρίσετε δεδομένα πίνακα** σε στήλες χρησιμοποιώντας τη συνάρτηση `WRAPCOLS`. Θα λάβετε ένα πλήρες, εκτελέσιμο παράδειγμα που παράγει ένα αρχείο `.xlsx` με τα δεδομένα κατανεμημένα σε τρεις στήλες.
@@ -257,8 +253,3 @@ class ExcelWrapColsDemo
 - [Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία βιβλίου εργασίας Excel με συναρτήσεις περιτύλιξης](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Δημιουργία βιβλίου εργασίας Excel – Μετατροπή πίνακα σε μήτρα με WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Δημιουργία βιβλίου εργασίας Excel C# – Οδηγός βήμα‑βήμα](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

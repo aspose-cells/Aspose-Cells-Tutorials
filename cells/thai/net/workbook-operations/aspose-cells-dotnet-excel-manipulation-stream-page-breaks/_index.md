@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการไฟล์ Excel ของ .NET ด้วย Aspose.Cells: สตรีมและการแบ่งหน้า
 
 ในสาขาการพัฒนาซอฟต์แวร์ที่มีการเปลี่ยนแปลงตลอดเวลา การเชี่ยวชาญการจัดการไฟล์ Excel ด้วยโปรแกรมถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังสร้างรายงาน ประมวลผลข้อมูลอัตโนมัติ หรือผสานรวมระบบที่ซับซ้อน การจัดการไฟล์ Excel อย่างมีประสิทธิภาพจะช่วยประหยัดเวลาได้เป็นจำนวนมาก คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อเปิดไฟล์ Excel ผ่าน FileStream และจัดการการแบ่งหน้าเวิร์กชีต ซึ่งจะช่วยเปลี่ยนแนวทางของคุณในการจัดการ Excel ให้เป็นระบบอัตโนมัติ
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "/output.xls");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณจัดการกับไฟล์ Excel ได้อย่างมั่นใจ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

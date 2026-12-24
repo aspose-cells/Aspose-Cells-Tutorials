@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลงแผ่นงาน Excel เป็นรูปแบบ XPS โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -190,11 +183,3 @@ A5: เยี่ยมชม [หน้าใบอนุญาตชั่ว�
 - **ซื้อ:** ซื้อลิขสิทธิ์โดยตรงผ่าน [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy) หากจำเป็น
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อประเมินความสามารถของซอฟต์แวร์ได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/cells/java/).
 - **สนับสนุน:** เข้าร่วมการสนทนาและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में टाइल चित्र को बनावट के रूप में आकार दें
 
 ## परिचय
@@ -92,11 +86,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसका उ�
 आप अपनी किसी भी समस्या या प्रश्न के समाधान के लिए Aspose के सहायता फोरम से सहायता ले सकते हैं।
 ### मैं Aspose.Cells के लिए लाइसेंस कहां से खरीद सकता हूं?
 आप सीधे लाइसेंस खरीद सकते हैं [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

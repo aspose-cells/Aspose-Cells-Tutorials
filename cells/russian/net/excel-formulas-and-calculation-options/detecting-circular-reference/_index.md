@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программное обнаружение циклических ссылок в Excel
 
 ## Введение
@@ -125,11 +119,3 @@ public class CircularMonitor : AbstractCalculationMonitor
 Да, Aspose.Cells предлагает бесплатную пробную версию, которую вы можете использовать для изучения ее возможностей.
 ### Где я могу найти более подробную информацию об Aspose.Cells?
 Вы можете посетить [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения подробной информации и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vytvořit styl buňky v C# – Jak použít styl na buňku a zarovnat tex
 url: /cs/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření stylu buňky v C# – Kompletní průvodce aplikací stylů a centrováním textu
 
 Už jste někdy potřebovali **vytvořit styl buňky** v listu Excel, ale nevedeli ste, kde začít? Nejste sami. V mnoha automatizačních projektech je schopnost **aplikovat styl na buňku** rozdílem mezi nudnou tabulkou a profesionální zprávou.  
@@ -245,8 +241,3 @@ Pokud vás zajímají další kroky, zkuste:
 Pamatujte, že stylování je stejně o čitelnosti jako o estetice. Experimentujte, iterujte a brzy budou vaše tabulky vypadat tak profesionálně jako váš kód.
 
 *Šťastné programování!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

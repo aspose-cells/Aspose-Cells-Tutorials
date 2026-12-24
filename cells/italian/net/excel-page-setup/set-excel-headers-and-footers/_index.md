@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta intestazioni e piè di pagina di Excel
 
 ## Introduzione
@@ -167,11 +161,3 @@ Puoi consultare la documentazione dettagliata su [Documentazione di Aspose.Cells
 
 ### Come posso ottenere supporto per Aspose.Cells?
 Per supporto, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

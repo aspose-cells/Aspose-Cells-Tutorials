@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用智能标记 Aspose.Cells 实现变量数组
 
 ## 介绍
@@ -94,12 +88,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员在其 .NET 应用程序中�
 您可以在 [Aspose 论坛](https://forum.aspose.com/c/cells/9)，社区和工作人员可以在这里帮助您解答疑问。
 ### Aspose.Cells 有免费试用版吗？  
 是的，您可以免费下载试用版来试用 Aspose.Cells！ [点击此处下载](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

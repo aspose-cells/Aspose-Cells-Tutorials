@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้คุณสมบัติที่กำหนดเองในสมุดงาน Aspose.Cells.NET
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน ความสามารถในการปรับแต่งและจัดการเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและนักพัฒนา ไม่ว่าคุณจะต้องการปรับปรุงการจัดระเบียบข้อมูลหรือเพิ่มข้อมูลเมตาเฉพาะลงในสเปรดชีตของคุณ การเรียนรู้คุณสมบัติแบบกำหนดเองในเวิร์กบุ๊ก .NET โดยใช้ Aspose.Cells จะช่วยเปลี่ยนเกมได้ ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับการเพิ่มคุณสมบัติแบบกำหนดเองที่เรียบง่ายและ DateTime ลงในเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells สำหรับ .NET
@@ -186,11 +179,3 @@ workbook.Save(outputPath);
 - **สนับสนุน**- [เข้าร่วมฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 อย่าลังเลที่จะสำรวจแหล่งข้อมูลเหล่านี้เพื่อดูหัวข้อขั้นสูงและการสนับสนุนจากชุมชน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

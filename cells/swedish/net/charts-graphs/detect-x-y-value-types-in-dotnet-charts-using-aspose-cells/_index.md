@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Identifiera X- och Y-värdetyper i .NET-diagram med hjälp av Aspose.Cells: En omfattande guide
 ## Introduktion
 Att förstå den exakta karaktären hos ditt diagrams datapunkter är avgörande för datavisualisering. Oavsett om du är affärsanalytiker eller utvecklare kan det påverka analys- och beslutsprocesserna att veta om ditt diagrams X- och Y-värden är datum, kategorier eller siffror. Den här guiden guidar dig genom hur du använder Aspose.Cells för .NET för att effektivt identifiera dessa värdetyper i Excel-diagram.
@@ -121,11 +114,3 @@ Besök [Asposes supportforum](https://forum.aspose.com/c/cells/9) för hjälp fr
 - **Köp licenser**Läs mer om att köpa en licens eller få en gratis provperiod på [Aspose-köp](https://purchase.aspose.com/buy)
 - **Support och forum**Få ytterligare hjälp via communitysupport och forum.
 Med dessa resurser är du redo att förbättra dina datavisualiseringsmöjligheter med hjälp av Aspose.Cells i .NET-applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

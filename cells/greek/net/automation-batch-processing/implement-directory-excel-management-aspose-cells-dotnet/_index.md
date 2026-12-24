@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Directory & Excel Management με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - **Λήψη:** [Λήψη του Aspose.Cells για .NET](https://releases.aspose.com/cells/net/)
 - **Αγορά και δοκιμή:** Εξερευνήστε τις επιλογές αγοράς ή κατεβάστε μια δωρεάν δοκιμαστική έκδοση στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy)
 - **Προσωρινή Άδεια:** Υποβάλετε αίτηση για προσωρινή άδεια στις [Ιστότοπος του Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

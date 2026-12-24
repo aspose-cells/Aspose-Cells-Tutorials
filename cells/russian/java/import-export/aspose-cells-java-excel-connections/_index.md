@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: управление подключениями к книгам Excel
 
 ## Введение
@@ -205,11 +198,3 @@ public class PrintRelatedListObjects {
 - Оптимизируйте использование памяти, своевременно закрывая неиспользуемые объекты.
 - При работе с большими наборами данных обрабатывайте данные по частям.
 - Регулярно обновляйте Aspose.Cells для Java, чтобы воспользоваться улучшениями производительности и исправлениями ошибок.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

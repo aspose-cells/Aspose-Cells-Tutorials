@@ -84,10 +84,6 @@ title: 如何在 Aspose.Cells 中使用 WRAPCOLS – 完整的 Java 示例
 url: /zh/java/formatting/how-to-use-wrapcols-in-aspose-cells-complete-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Cells 中使用 WRAPCOLS – 完整 Java 示例
 
 是否曾经好奇 **如何使用 WRAPCOLS** 在 Excel 中将平铺列表重新排列为整齐的列布局？你并不是唯一遇到这个问题的人。许多 Java 开发者在使用 Aspose.Cells 生成报表时都会碰到同样的难题。好消息是？解决方案只需几行代码，下面就会展示完整的 **Excel WRAPCOLS 示例**，以及配套的 **WRAPROWS** 技巧、公式计算方式，以及 **将工作簿保存为 XLSX** 的方法。
@@ -284,8 +280,3 @@ A: 会。Aspose.Cells 支持超过 500 种函数，包括最新的动态数组�
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

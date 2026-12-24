@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειριστή συμβάντων προσαρμοσμένου DrawObject στο Aspose.Cells .NET
 
 Βελτιώστε την απόδοση του εγγράφου Excel σας εφαρμόζοντας έναν προσαρμοσμένο χειριστή συμβάντων DrawObject στο Aspose.Cells για .NET. Αυτό το σεμινάριο σας καθοδηγεί στη δημιουργία ενός προσαρμοσμένου χειριστή για την επεξεργασία και προσαρμογή λειτουργιών σχεδίασης, εστιάζοντας σε κελιά και εικόνες.
@@ -170,11 +163,3 @@ public static void Run()
 - [Αποκτήστε μια δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

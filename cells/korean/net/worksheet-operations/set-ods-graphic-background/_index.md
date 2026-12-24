@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS 파일에 그래픽 배경 설정
 
 ## 소개
@@ -162,12 +156,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 계속 사용하려면 라�
 
 ### Aspose.Cells에 대한 지원이 있나요?
 네, 다음에서 지원을 찾을 수 있습니다. [Aspose.Cells 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

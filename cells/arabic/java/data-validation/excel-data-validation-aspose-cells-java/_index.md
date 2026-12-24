@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء قائمة التحقق من صحة البيانات في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -203,11 +196,3 @@ System.out.println("Process completed successfully.");
 - **شراء:** احصل على ترخيص عبر [بوابة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** اختبر الميزات باستخدام نسخة تجريبية مجانية على موقع Aspose.
 - **رخصة مؤقتة:** طلب ترخيص مؤقت للتقييم الموسع في [صفحة الترخيص](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

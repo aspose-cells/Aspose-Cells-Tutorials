@@ -29,10 +29,6 @@ title: Excel munkafüzet létrehozása dinamikus formázással Java-ban – Telj
 url: /hu/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása dinamikus formázással Java‑ban – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre excel munkafüzetet** programozottan, miközben *feltételes* számformátumokat alkalmazol? Lehet, hogy egy jelentéskészítő motoron dolgozol, amelynek ki kell emelnie a bizonyos küszöbérték feletti árakat, vagy egyszerűen csak számlákat kell generálnod manuális beavatkozás nélkül. A jó hír? Néhány Java sorral és az Aspose.Cells segítségével pontosan ezt megteheted – Excel felhasználói felület nélkül.
@@ -243,8 +239,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozhatsz létre és menthetsz Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

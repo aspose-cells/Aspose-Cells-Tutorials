@@ -23,10 +23,6 @@ title: Crear objeto de datos maestros – Guía paso a paso para generar la hoja
 url: /es/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear objeto de datos maestro – Tutorial completo
 
 ¿Alguna vez necesitaste **crear objeto de datos maestro** para una hoja de cálculo de Excel pero no sabías cómo enlazarlo a una hoja de detalle SmartMarker? No estás solo. En muchos escenarios de informes, el objeto maestro impulsa una hoja de detalle dinámica, y lograr la conexión correcta puede sentirse como armar un rompecabezas sin la imagen.  
@@ -210,8 +206,3 @@ A partir de aquí podrías explorar:
 - Exportar el libro generado a PDF con `workbook.SaveAsPdf(...)`
 
 Siéntete libre de experimentar, romper cosas y luego volver a ensamblarlas. Esa es la forma más rápida de dominar la automatización de hojas de cálculo. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dostosować rozmiar komórki programu Excel w pikselach za pomocą Aspose.Cells dla .NET
 
 Witamy w tym kompleksowym przewodniku po dostosowywaniu rozmiaru komórki w pikselach za pomocą Aspose.Cells dla .NET. Udoskonal układ arkusza kalkulacyjnego do prezentacji lub raportów, opanowując dynamiczne zmienianie rozmiaru.
@@ -147,11 +140,3 @@ O: Chociaż Aspose.Cells sprawnie obsługuje duże teksty, obsługa wyjątkowo d
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/cells/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

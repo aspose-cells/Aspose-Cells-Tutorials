@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells Kullanarak XLSX Dosyalarından Dosya Adlarını Açma ve Alma
 ## giriiş
 Microsoft Excel dosyalarını Java uygulamaları içinde işlemek, özellikle XLSX gibi karmaşık formatlarla uğraşırken zorlayıcı olabilir. Bu eğitim, Java için güçlü Aspose.Cells kütüphanesini tanıtarak, bir Excel 2007 (XLSX) dosyasını açmanız ve dosya adını almanız konusunda size rehberlik eder.
@@ -133,11 +126,3 @@ Daha ileri gitmeye hazır mısınız? Aspose.Cells'in farklı yeteneklerini dene
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

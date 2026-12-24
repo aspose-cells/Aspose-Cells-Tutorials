@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Creation and PivotTable Consolidation with Aspose.Cells .NET for Data Analysis
 
 Unlock the potential of Aspose.Cells .NET by creating workbooks from existing Excel files and applying powerful consolidation functions like Average and DistinctCount. This comprehensive guide will take you through each step, enhancing your data manipulation skills in a .NET environment.
@@ -201,11 +194,3 @@ Ready to take your Excel automation to the next level? Try implementing these so
 - **Download:** [Aspose.Cells Releases](https://releases.aspose.com/cells/net/)
 - **Purchase a License:** [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial & Temporary License:** [Aspose Free Trial](https://releases.aspose.com/cells/net/), [Temporary License](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

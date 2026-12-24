@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells cho Java: Kiểm tra phiên bản và giới hạn Excel
 
 ## Giới thiệu
@@ -185,12 +178,3 @@ Ghé thăm chính thức [Tài liệu Aspose](https://reference.aspose.com/cells
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu tham khảo Aspose Cells for Java](https://reference.aspose.com/cells/java/)
 - **Tải về**: [Aspose Cells phát hành](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

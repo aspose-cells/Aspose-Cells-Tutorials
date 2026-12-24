@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonversi Teks ke Kolom di .NET Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -161,12 +154,3 @@ Cobalah dan lihat bagaimana fungsi ini dapat memperlancar tugas pemrosesan data 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jangan ragu untuk menghubungi forum dukungan jika Anda memiliki pertanyaan lebih lanjut atau memerlukan bantuan dengan Aspose.Cells. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

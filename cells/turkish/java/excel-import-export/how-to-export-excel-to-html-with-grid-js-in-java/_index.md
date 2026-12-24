@@ -63,10 +63,6 @@ title: Java'da Grid.js ile Excel'i HTML'ye nasıl dışa aktarılır
 url: /tr/java/excel-import-export/how-to-export-excel-to-html-with-grid-js-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Grid.js ile Java'da HTML'ye Nasıl Dışa Aktarılır
 
 Web‑hazır, etkileşimli bir görünüm için **Excel'i HTML'ye dışa aktar**manız gerekiyorsa, bu kılavuz Java ile bunu tam olarak nasıl yapacağınızı gösterir. Aspose.Cells kütüphanesini Grid.js render seçenekleriyle birlikte kullanarak, standart bir `.xlsx` çalışma kitabını sıralama, sayfalama ve ortak düzenleme destekleyen tam işlevsel bir HTML sayfasına dönüştürebilirsiniz.
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak ilgil
 - [Aspose.Cells for Java kullanarak Kenar Çizgileri Stillerini Korumak Şeklinde Excel'i HTML'ye Dışa Aktarma](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [IStreamProvider & Aspose.Cells for Java kullanarak Excel'i HTML'ye Dışa Aktarma: Kapsamlı Bir Kılavuz](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
 - [Aspose.Cells Java kullanarak Excel Verilerini HTML5'e Dışa Aktarma](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác các loại biểu đồ
 
 ## Giới thiệu
@@ -55,11 +49,3 @@ Học cách áp dụng màu chủ đề Microsoft trong chuỗi biểu đồ b�
 Tìm hiểu cách sửa đổi biểu đồ đường trong Excel bằng Aspose.Cells cho .NET với hướng dẫn chi tiết từng bước này.
 ### [Sửa đổi biểu đồ hình tròn](./modify-pie-chart/)
 Mở khóa sức mạnh của Aspose.Cells cho .NET để sửa đổi biểu đồ hình tròn Excel của bạn một cách dễ dàng. Làm theo hướng dẫn này để biết hướng dẫn từng bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

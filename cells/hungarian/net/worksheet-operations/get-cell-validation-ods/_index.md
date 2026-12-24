@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellaérvényesítés lekérése ODS-fájlban
 
 ## Bevezetés
@@ -85,12 +79,3 @@ Az Aspose.Cells elsősorban a .NET nyelveket támogatja, beleértve a C#-t és a
 Segítséget találhatsz a közösségi fórumon [itt](https://forum.aspose.com/c/cells/9).
 ### Hogyan alkalmazhatok cellaérvényesítést egy ODS fájlban?
 Az érvényesítést a következővel alkalmazhatja: `Validation` a tulajdona `Cell` osztály az Aspose.Cells könyvtárban.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

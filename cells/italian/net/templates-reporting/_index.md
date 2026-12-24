@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modelli Excel e generazione di report
 
 ## Introduzione
@@ -88,11 +82,3 @@ Scopri come creare file Excel da un modello predefinito usando C# e Aspose.Cells
 
 ### [Come popolare un modello Excel e generare più fogli con Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets/)
 Scopri come popolare un modello Excel e creare più fogli automaticamente usando Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

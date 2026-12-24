@@ -49,10 +49,6 @@ title: Hogyan ágyazzunk be betűtípusokat HTML-be egy munkafüzet mentésekor
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzuk be a betűtípusokat HTML-be a munkafüzet mentésekor
 
 Ha **hogyan ágyazzuk be a betűtípusokat HTML-be** kell a táblázat exportálása során, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Akár jelentésportált, akár kliensoldali analitikai nézetet épít, a betűtípusok beágyazása garantálja, hogy a megjelenített HTML pontosan úgy néz ki, mint az eredeti munkafüzet, függetlenül a néző által telepített betűtípusoktól.
@@ -293,8 +289,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan ágyazzuk be a betűtípusokat HTML‑ben – Teljes C# útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Hogyan exportáljunk Excel‑t HTML‑be – Lépésről‑lépésre útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Hogyan ágyazzuk be a betűtípusokat PDF‑be – Munkafüzet mentése PDF‑ként C#‑ban](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

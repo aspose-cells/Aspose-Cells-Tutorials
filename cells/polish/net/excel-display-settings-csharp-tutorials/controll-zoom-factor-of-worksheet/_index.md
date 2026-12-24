@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontroluj współczynnik powiększenia arkusza kalkulacyjnego
 
 ## Wstęp
@@ -160,11 +154,3 @@ Można go pobrać z [ten link](https://releases.aspose.com/cells/net/).
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Wsparcie jest dostępne na forum społeczności [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

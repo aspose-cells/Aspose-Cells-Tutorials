@@ -24,10 +24,6 @@ title: Xóa AutoFilter khỏi Excel – Hướng dẫn C# toàn diện
 url: /vi/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa AutoFilter khỏi Excel – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **remove AutoFilter from Excel** nhưng không chắc gọi API nào thực sự tắt nó không? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, giao diện bộ lọc gây cản trở cho việc xử lý downstream, vì vậy việc xóa sạch nó là một yêu cầu phổ biến. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp ngắn gọn, sẵn sàng cho sản xuất, không chỉ cho thấy **how to delete AutoFilter**, mà còn giải thích **turn off AutoFilter Excel** kiểu bộ lọc, và cách **clear Excel table filter** hoàn toàn.
@@ -224,8 +220,3 @@ Có câu hỏi, hoặc phát hiện một trường hợp chúng tôi chưa đ�
 ---
 
 ![Screenshot showing an Excel sheet without any filter dropdowns – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

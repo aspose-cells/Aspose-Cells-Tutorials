@@ -68,10 +68,6 @@ title: Python में Aspose.Cells GridJs के साथ पंक्ति 
 url: /hi/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells GridJs के साथ Python में Row का योग कैसे करें
 
 क्या आपने कभी **row का योग कैसे करें** बड़े Excel शीट में ब्राउज़र को धीमा किए बिना करने के बारे में सोचा है? आप अकेले नहीं हैं—बड़े डेटा ग्रिड्स एक पल में सुस्त हो सकते हैं। अच्छी खबर? Aspose.Cells GridJs के साथ आप पंक्तियों को लेज़ी लोड कर सकते हैं, एक कस्टम GridJs कॉन्टेक्स्ट मेन्यू जोड़ सकते हैं, और ब्राउज़र में ही तुरंत पंक्ति का कुल निकाल सकते हैं।  
@@ -277,7 +273,6 @@ print(grid_config_json)   # export GridJs JSON
 
 क्या आपके पास कोई नया ट्विस्ट है? शायद फ़िल्टर के बाद केवल दृश्यमान पंक्तियों का योग, या समूहित पंक्तियों का योग? नीचे कमेंट करें, और बातचीत जारी रखें। कोडिंग का आनंद लें!
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकें।
@@ -285,8 +280,3 @@ print(grid_config_json)   # export GridJs JSON
 - [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

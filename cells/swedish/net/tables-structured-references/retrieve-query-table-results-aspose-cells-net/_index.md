@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här hämtar du resultat från frågetabeller med Aspose.Cells för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -161,11 +154,3 @@ Redo att implementera det du har lärt dig? Försök att skapa ett litet projekt
 - **Ansökan om tillfällig licens**Ansök om tillfällig licens på [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/)
 
 Ge dig ut på din resa med Aspose.Cells .NET och lås upp nya möjligheter inom Excel-datamanipulation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

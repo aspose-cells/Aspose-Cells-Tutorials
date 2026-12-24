@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ضبط هوامش الشكل في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -209,12 +202,3 @@ public class SaveExcelFile {
 - **التوثيق**:استكشف الأدلة التفصيلية في [توثيق Aspose.Cells في Java](https://reference.aspose.com/cells/java/)
 - **تحميل**:احصل على أحدث الإصدارات من [إصدارات Aspose](https://releases.aspose.com/cells/java/)
 - **شراء**:لشراء ترخيص، قم بزيارة الموقع الرسمي لـ Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

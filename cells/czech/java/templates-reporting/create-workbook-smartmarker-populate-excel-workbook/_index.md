@@ -38,10 +38,6 @@ title: Vytvořit sešit SmartMarker – naplnit Excelový sešit
 url: /cs/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Workbook SmartMarker – Naplnění Excel sešitu
 
 Už jste někdy potřebovali **vytvořit workbook smartmarker** logiku, ale nevedeli jste, kde začít? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku při generování Excel souborů za běhu. Dobrá zpráva? Je to ve skutečnosti celkem jednoduché, jakmile pochopíte dva základní koncepty: inicializaci sešitu podporujícího SmartMarker a následné naplnění daty, aby se buňky *populate Excel workbook* automaticky vyplnily.
@@ -174,8 +170,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

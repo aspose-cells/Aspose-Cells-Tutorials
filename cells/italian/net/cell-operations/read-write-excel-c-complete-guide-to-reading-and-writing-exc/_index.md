@@ -25,10 +25,6 @@ title: Lettura e Scrittura di Excel C# – Guida Completa alla Lettura e Scrittu
 url: /it/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Guida Completa alla Lettura e Scrittura di Celle Excel
 
 Hai mai provato a **read write Excel C#** e ti sei ritrovato con un'eccezione criptica o una data non corrispondente? Non sei solo. Molti sviluppatori inciampano quando devono estrarre una data dell'era giapponese da un foglio di lavoro e poi memorizzare un corretto `DateTime` nella stessa cella.  
@@ -240,8 +236,3 @@ Hai appena padroneggiato **read write Excel C#** imparando a **read excel cell v
 Qual è il prossimo passo? Prova a estendere lo script per elaborare un'intera colonna di date dell'era, o esplora le ricche opzioni di formattazione di Aspose.Cells per stilizzare le celle di output. Potresti anche sperimentare con altre librerie come EPPlus o ClosedXML—la maggior parte della logica rimane la stessa, solo le chiamate API differiscono.
 
 Hai domande o uno scenario Excel complesso? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

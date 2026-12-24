@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ενημερώσετε στοιχεία του Excel Slicer χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -204,12 +197,3 @@ wb.Save(outputDir + "outputUpdatingSlicer.xlsx", SaveFormat.Xlsx);
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμαστική έκδοση κατεβάζοντάς την από [Λήψεις Aspose](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας για αξιολόγηση στο [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Αποκτήστε πρόσβαση στην υποστήριξη μέσω του φόρουμ Aspose ή επικοινωνήστε με την εξυπηρέτηση πελατών τους.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

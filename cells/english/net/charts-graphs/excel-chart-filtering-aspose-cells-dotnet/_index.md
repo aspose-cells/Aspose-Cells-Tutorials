@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Filter Charts from Excel Workbooks Using Aspose.Cells .NET for Enhanced Data Processing
 
 ## Introduction
@@ -170,11 +163,3 @@ Regularly visit the [Aspose documentation](https://reference.aspose.com/cells/ne
 - **Documentation:** Explore guides at [Aspose Documentation](https://reference.aspose.com/cells/net/).
 - **Download:** Get the latest Aspose.Cells version from [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Purchase & Trial:** Consider a purchase or free trial via [Aspose Purchase](https://purchase.aspose.com/buy) and [Free Trial](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

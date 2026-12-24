@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Импорт и экспорт данных Excel
 
 ## Введение
@@ -65,11 +59,3 @@
 Узнайте, как импортировать данные JSON в Excel с помощью Aspose.Cells для .NET в полном пошаговом руководстве.
 ### [Преобразование JSON в XLSX на C# – полное пошаговое руководство](./convert-json-to-xlsx-in-c-complete-step-by-step-guide/)
 Узнайте, как преобразовать JSON в файл XLSX с помощью C# и Aspose.Cells, следуя полному пошаговому руководству.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

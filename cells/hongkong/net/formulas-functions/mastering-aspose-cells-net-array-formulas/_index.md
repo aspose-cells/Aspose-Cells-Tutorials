@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的陣列公式：綜合指南
 
 ## 介紹
@@ -149,11 +142,3 @@ Aspose.Cells 與其他系統無縫集成，增強了其滿足不同業務需求�
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells 之旅，釋放 .NET 中電子表格自動化的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

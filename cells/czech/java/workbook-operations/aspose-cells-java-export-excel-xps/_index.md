@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export z Excelu do XPS pomocí Aspose.Cells pro Javu: Podrobný návod
 
 ## Zavedení
@@ -185,12 +178,3 @@ Připraveni to vyzkoušet? Ponořte se do toho [Dokumentace k Aspose.Cells](http
 - **Fórum podpory:** [Podpora buněk Aspose](https://forum.aspose.com/c/cells/9)
 
 S tímto průvodcem jste dobře vybaveni k zahájení převodu souborů Excelu pomocí Aspose.Cells v Javě. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

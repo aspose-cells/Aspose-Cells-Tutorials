@@ -49,10 +49,6 @@ title: Copiar libro de trabajo en C# – Exportar tabla a otra hoja
 url: /es/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar Libro de Trabajo en C# – Exportar Tabla a Otra Hoja de Cálculo
 
 ¿Alguna vez te has preguntado cómo **copy workbook in C#** mientras también mueves un rango específico de datos a una nueva hoja? No estás solo. Muchos desarrolladores se topan con este problema al automatizar informes, facturas o migraciones de datos. ¿La buena noticia? Con unas pocas líneas de código de Aspose.Cells puedes duplicar el libro de trabajo y **export table to another worksheet** en un único flujo de trabajo ordenado.
@@ -199,8 +195,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

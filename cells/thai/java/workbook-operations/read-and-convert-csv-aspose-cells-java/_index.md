@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การอ่านและการแปลงไฟล์ CSV อย่างมีประสิทธิภาพด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -157,11 +150,3 @@ A5: เยี่ยมชม [ฟอรั่มสนับสนุน Aspose]
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีจาก [การเปิดตัว Aspose](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวเพื่อการทดสอบขยายเวลาผ่าน [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** รับความช่วยเหลือและการสนับสนุนจากชุมชนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

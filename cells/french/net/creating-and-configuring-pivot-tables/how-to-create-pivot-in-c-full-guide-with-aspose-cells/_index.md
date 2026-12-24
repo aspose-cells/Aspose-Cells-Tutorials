@@ -24,10 +24,6 @@ title: Comment créer un tableau croisé dynamique en C# – Guide complet avec 
 url: /fr/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un tableau croisé dynamique en C# – Tutoriel complet Aspose.Cells
 
 Vous êtes‑vous déjà demandé **comment créer un tableau croisé dynamique** en C# sans vous battre avec l’interop COM ? Vous n'êtes pas le seul. Dans de nombreuses applications axées sur les données, nous avons besoin d’une méthode rapide pour transformer des chiffres de ventes bruts en un résumé propre, et Aspose.Cells rend cela très simple.  
@@ -249,8 +245,3 @@ Enregistrez le fichier, exécutez‑le, et ouvrez le **PivotRefresh.xlsx** gén�
 ## Conclusion
 
 Nous avons couvert **comment créer des tableaux croisés dynamiques** de façon programmatique, comment **ajouter des données**, comment **activer le rafraîchissement**, et enfin comment **enregistrer le classeur au format xlsx** en utilisant Aspose.Cells. Le code
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

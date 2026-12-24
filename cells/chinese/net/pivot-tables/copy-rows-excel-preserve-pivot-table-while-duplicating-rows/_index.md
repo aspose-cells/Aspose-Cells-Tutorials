@@ -20,10 +20,6 @@ title: 复制 Excel 行 – 在复制行时保留数据透视表
 url: /zh/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 复制 Excel 行 – 在复制行时保留数据透视表
 
 是否曾经需要 **复制 Excel 行** 同时保持数据透视表完整？在本教程中，我们将演示一个完整、可运行的解决方案，展示 **如何复制行**、保持 **保留数据透视表** 的行为，并且还能在工作表之间 **使用数据透视表复制行**，使用 Aspose.Cells for .NET 实现。
@@ -214,8 +210,3 @@ public class PivotCopyDemo
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

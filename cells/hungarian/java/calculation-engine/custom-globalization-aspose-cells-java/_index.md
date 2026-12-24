@@ -47,12 +47,6 @@ url: /hu/java/calculation-engine/custom-globalization-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adhat hozzá globalizációt Java-ban az Aspose.Cells használatával
 
 ## Bevezetés
@@ -267,11 +261,3 @@ A: Negligibly. The library looks up the string only when rendering cell values, 
 - [Aspose.Cells Java: Egyedi számítási motor útmutató](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Hogyan használja az Aspose Cells-et – Excel motor oktatóanyagok Java-hoz](/cells/java/calculation-engine/)
 - [Aspose Cells Maven függőség – Excel adatkapcsolatok kezelése az Aspose.Cells segítségével Java-ban](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

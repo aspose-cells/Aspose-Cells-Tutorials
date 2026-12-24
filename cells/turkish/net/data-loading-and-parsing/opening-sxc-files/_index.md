@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SXC Dosyalarını Açma
 
 ## giriiş
@@ -95,11 +89,3 @@ Aspose.Cells premium bir üründür ve ücretsiz denemeler mevcut olsa da, süre
 Evet! SXC dosyasını bir Çalışma Kitabı nesnesine yüklediğinizde, hücrelerdeki verileri kolayca işleyebilirsiniz.
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?
 Daha fazla ayrıntı ve gelişmiş işlevler için şuraya bakın: [belgeleme](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

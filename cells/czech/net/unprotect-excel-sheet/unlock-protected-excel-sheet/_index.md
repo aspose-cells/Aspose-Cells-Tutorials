@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odemknout chráněný excelový list
 
 ## Zavedení
@@ -134,11 +128,3 @@ Rozhodně! Po odemčení můžete sešit uložit v různých formátech změnou 
 
 ### Kde najdu další tutoriály k Aspose.Cells?
 Můžete zkontrolovat [Dokumentace Aspose](https://reference.aspose.com/cells/net/) pro podrobné návody a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

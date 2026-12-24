@@ -25,10 +25,6 @@ title: Créer un classeur Excel en C# – Ajouter et remplir les commentaires av
 url: /fr/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Ajouter et remplir des commentaires avec les Smart Markers
 
 Vous avez déjà eu besoin de **créer un classeur Excel C#** et vous vous êtes demandé comment insérer un commentaire qui se met à jour automatiquement ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, vous souhaitez un commentaire de cellule qui indique *« Créé par Alice le 15‑07‑2024 »* sans coder en dur le nom ou la date à chaque fois.  
@@ -245,8 +241,3 @@ Expérimentez avec les extraits, changez la source de données, et vous maîtris
 Nous venons de parcourir l’ensemble du processus de **create excel workbook c#**, **add comment to excel** et **fill excel comment** en utilisant les Smart Markers. La solution est compacte, réutilisable et prête pour la production.  
 
 Essayez, ajustez les espaces réservés, et laissez la bibliothèque faire le gros du travail. Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous — bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

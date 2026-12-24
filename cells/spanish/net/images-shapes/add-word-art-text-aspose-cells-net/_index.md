@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar texto de Word Art usando los estilos integrados de Aspose.Cells .NET
 
 ## Introducción
@@ -145,11 +138,3 @@ Ya dominas la adición de texto de Word Art con estilos integrados en archivos d
 - **Foro de soporte**:Interactúe con la comunidad en [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárcate en tu viaje para crear impresionantes documentos de Excel hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

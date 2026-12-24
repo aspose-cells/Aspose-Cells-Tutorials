@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Reading & Converting CSV Files with Aspose.Cells Java
 
 ## Introduction
@@ -162,11 +155,3 @@ A5: Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) to ask 
 - **Free Trial:** Start with a free trial from [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Temporary License:** Obtain a temporary license for extended testing via [Temporary License Page](https://purchase.aspose.com/temporary-license/).
 - **Support:** Get help and community support at the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

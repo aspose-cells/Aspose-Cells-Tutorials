@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come caricare file CSV utilizzando parser personalizzati in Java con Aspose.Cells
 
 ## Introduzione
@@ -242,12 +235,3 @@ Per continuare a esplorare ciò che Aspose.Cells può offrire, prendi in conside
 
 5. **Dove posso trovare supporto se riscontro problemi?**
    - Visita il [Forum Aspose](https://forum.aspose.com/) per ricevere assistenza dagli esperti della comunità.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

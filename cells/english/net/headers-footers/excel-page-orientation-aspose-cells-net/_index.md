@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Page Orientation in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -189,11 +182,3 @@ For further information on using Aspose.Cells for .NET:
 - [Purchase Options](https://purchase.aspose.com/buy)
 - [Free Trial Access](https://releases.aspose.com/cells/net/)
 - [Temporary License Information](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

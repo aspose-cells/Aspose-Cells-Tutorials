@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorials zu Excel-Bildern und -Formen für Aspose.Cells Java
 
 Unsere Bild- und Form-Tutorials zeigen Ihnen, wie Sie Excel-Tabellen mit Aspose.Cells in Java um visuelle Elemente erweitern. Diese praktischen Anleitungen führen Sie durch das Einfügen und Formatieren von Bildern, das Erstellen benutzerdefinierter Formen, das Implementieren von Diagrammen und das Verwalten von Zeichenobjekten in Arbeitsblättern. Jedes Tutorial enthält detaillierte Java-Codebeispiele für gängige Szenarien zur visuellen Verbesserung und hilft Ihnen, ansprechendere Tabellenkalkulationsanwendungen zu erstellen, die Daten effektiv mit grafischen Elementen kombinieren.
@@ -22,7 +15,6 @@ Unsere Bild- und Form-Tutorials zeigen Ihnen, wie Sie Excel-Tabellen mit Aspose.
 - Schrittweise Implementierung mit vollständigen Codebeispielen
 - Best Practices und Optimierungstechniken
 - Lösungen für häufige Herausforderungen bei Bildern und Formen
-
 
 ## Verfügbare Tutorials
 
@@ -148,12 +140,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für Java ein PNG-Bild aus einem definier
 - [Laden Sie Aspose.Cells für Java herunter](https://releases.aspose.com/cells/java/)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

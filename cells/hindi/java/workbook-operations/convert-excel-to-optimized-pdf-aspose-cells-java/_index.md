@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel को अनुकूलित PDF में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -154,11 +147,3 @@ try {
 - [सहायता](https://forum.aspose.com/c/cells/9)
 
 Java के लिए Aspose.Cells के साथ प्रयोग करके अपनी विकास यात्रा में अगला कदम उठाएं, और आज ही अपनी Excel को PDF रूपांतरण प्रक्रियाओं में उन्नत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

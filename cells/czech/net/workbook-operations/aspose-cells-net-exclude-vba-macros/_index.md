@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Načítání souborů Excelu bez maker VBA pomocí Aspose.Cells pro .NET | Průvodce operacemi sešitu
 
 ## Zavedení
@@ -169,12 +162,3 @@ Další informace a nástroje naleznete na těchto odkazech:
 - **Bezplatná zkušební verze a dočasná licence:** [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)
 
 Zapojte se do komunity a podpořte ji prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9) Máte-li jakékoli dotazy nebo se chcete podělit o své zkušenosti, rádi vám programování udělá radost!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

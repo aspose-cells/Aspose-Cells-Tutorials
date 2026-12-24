@@ -62,10 +62,6 @@ title: Πώς να αποθηκεύσετε το βιβλίο εργασίας �
 url: /el/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα βιβλίο εργασίας ως CSV και να μορφοποιήσετε τα κελιά
 
 Αν χρειάζεστε να **αποθηκεύσετε ένα βιβλίο εργασίας ως CSV** διατηρώντας την αριθμητική ακρίβεια, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείξουμε επίσης πώς να **προσθέσετε αποστρόφιο σε τιμές κελιών** και **ορίσετε CultureInfo ja-JP** για ημερομηνίες ιαπωνικής εποχής, όλα με Aspose.Cells .NET.
@@ -268,8 +264,3 @@ class Program
 
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Aspose.Cells로 PDF에 폰트 포함하기 – 완전 C# 가이드
 url: /ko/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells로 PDF에 폰트 포함 – 완전 C# 가이드
 
 Excel 워크북을 Aspose.Cells로 변환할 때 **PDF에 폰트 포함** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—많은 개발자들이 원본 폰트가 설치되지 않은 컴퓨터에서 생성된 PDF가 잘못 표시되는 문제에 부딪힙니다.  
@@ -225,8 +221,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 모든 내용을 하나로 합치면, 바로 콘솔 앱에 넣어 실행할 수 있는 완전한 프로그램이 됩니다:
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -234,8 +228,3 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 - [Aspose.Cells for .NET를 사용하여 사용자 지정 폰트로 Excel 워크북을 PDF로 저장](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용하여 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET를 사용하여 Excel 슬라이서를 PDF로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

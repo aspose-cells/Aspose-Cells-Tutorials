@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: Odczyt i zapis danych tabeli za pomocą QueryTable DataSource
 
 ## Wstęp
@@ -173,11 +166,3 @@ W celu dalszych badań i rozwiązywania problemów:
 - [Wsparcie społeczności](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz na dobrej drodze do wykorzystania pełnej mocy Aspose.Cells dla .NET w zarządzaniu plikami Excela ze źródłami danych zapytań. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

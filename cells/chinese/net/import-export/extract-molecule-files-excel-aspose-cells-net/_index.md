@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 从 Excel 中提取嵌入的分子文件
 
 ## 介绍
@@ -171,12 +164,3 @@ Aspose 提供全面的文档和支持论坛社区，您可以在那里寻求帮�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 希望本指南对您有所帮助。尝试实施该解决方案，并进一步探索如何使用 Aspose.Cells for .NET 增强您的数据处理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

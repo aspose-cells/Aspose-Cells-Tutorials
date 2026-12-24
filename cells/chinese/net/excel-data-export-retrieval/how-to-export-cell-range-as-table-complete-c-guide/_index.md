@@ -33,10 +33,6 @@ title: 如何将单元格范围导出为表格 – 完整 C# 指南
 url: /zh/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何导出单元格范围为表格 – 完整 C# 指南
 
 是否曾经想过 **如何导出单元格范围为表格**，却因为格式问题抓狂？你并不是唯一的遇到这种情况的人。无论是将数据输送到报告管道，还是仅仅需要快速的 CSV‑style 导出，掌握导出过程都能为你节省大量手动复制粘贴的时间。
@@ -207,8 +203,3 @@ class ExportCellRangeDemo
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

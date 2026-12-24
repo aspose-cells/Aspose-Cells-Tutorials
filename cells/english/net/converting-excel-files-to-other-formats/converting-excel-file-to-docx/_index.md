@@ -7,12 +7,6 @@ weight: 11
 url: /net/converting-excel-files-to-other-formats/converting-excel-file-to-docx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converting Excel File to DOCX Programmatically in .NET
 
 ## Introduction
@@ -125,11 +119,3 @@ Yes, you can save the output to a stream instead of saving it as a file. This is
 
 ### Does the Excel file layout affect the DOCX conversion?
 The layout of the Excel file is retained as much as possible during conversion. However, complex formatting may require some manual adjustment after conversion.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger com senha ou desproteger pasta de trabalho compartilhada
 
 ## Introdução
@@ -126,11 +120,3 @@ O Aspose.Cells oferece suporte principalmente a .NET, mas também possui bibliot
 
 ### Como obtenho suporte para o Aspose.Cells?
 Você pode pedir ajuda por meio do fórum de suporte: [Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

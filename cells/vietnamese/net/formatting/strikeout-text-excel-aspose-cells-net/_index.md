@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách áp dụng gạch ngang văn bản trong Excel bằng Aspose.Cells .NET với C#
 
 ## Giới thiệu
@@ -168,11 +161,3 @@ A: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để ch
 - **Dùng thử miễn phí**: Hãy thử Aspose.Cells với bản dùng thử miễn phí của họ [đây](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời thông qua [trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Nếu có bất kỳ câu hỏi nào, hãy truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

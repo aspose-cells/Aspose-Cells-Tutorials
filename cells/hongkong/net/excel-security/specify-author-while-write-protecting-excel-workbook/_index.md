@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 寫入保護 Excel 工作簿時指定作者
 
 ## 介紹
@@ -119,11 +113,3 @@ Aspose.Cells 是一個付費庫，但您可以在有限的時間內免費試用�
 
 ### 如果我需要支援該怎麼辦？  
 對於疑問和故障排除，Aspose 社群非常有幫助。您可以訪問他們的 [支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

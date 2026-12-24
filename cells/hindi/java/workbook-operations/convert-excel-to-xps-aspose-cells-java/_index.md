@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel को XPS प्रारूप में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 क्या आप अपने एक्सेल दस्तावेज़ों को XPS प्रारूप में स्वचालित रूप से परिवर्तित करना चाहते हैं? चाहे यह अभिलेखीय उद्देश्यों के लिए हो या क्रॉस-प्लेटफ़ॉर्म संगतता सुनिश्चित करने के लिए, जावा के लिए Aspose.Cells का उपयोग करके इस प्रक्रिया को सुव्यवस्थित किया जा सकता है। यह ट्यूटोरियल आपको एक्सेल फ़ाइलों को आसानी से XPS प्रारूप में बदलने के चरणों के माध्यम से मार्गदर्शन करेगा। साथ चलने से, आप सीखेंगे कि कैसे:
@@ -171,11 +164,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY" + "/ConvertingToXPS_out.xps", SaveFormat.X
 - **सहयता मंच:** [सामुदायिक सहायता](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ अपनी समझ और क्षमताओं को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

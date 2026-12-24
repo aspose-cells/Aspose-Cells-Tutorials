@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Use Aspose.Cells for .NET to Check VBA Project Locks in Excel Files
 
 ## Introduction
@@ -158,11 +151,3 @@ For more detailed information:
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources as you begin your journey with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

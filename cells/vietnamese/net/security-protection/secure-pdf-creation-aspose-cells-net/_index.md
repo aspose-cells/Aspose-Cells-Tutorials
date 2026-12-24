@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo một tài liệu PDF an toàn với Aspose.Cells cho .NET
 ## Giới thiệu
 Trong kỷ nguyên số, việc bảo vệ thông tin nhạy cảm là tối quan trọng. Nhiều doanh nghiệp phải phân phối tài liệu một cách an toàn để ngăn chặn truy cập trái phép và vi phạm dữ liệu. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để tạo tài liệu PDF an toàn với bảo vệ bằng mật khẩu, cho phép kiểm soát những người có thể xem, sửa đổi hoặc in tài liệu của bạn.
@@ -144,11 +137,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspos
 - **Mua:** [Mua đăng ký Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

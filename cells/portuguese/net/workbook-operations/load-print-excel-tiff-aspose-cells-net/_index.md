@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar e imprimir pastas de trabalho do Excel como TIFF usando Aspose.Cells para .NET
 
 ## Introdução
@@ -180,12 +173,3 @@ Experimente implementar essas soluções hoje mesmo e veja como elas podem revol
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para entrar em contato no fórum se tiver mais dúvidas ou precisar de ajuda com o Aspose.Cells para .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

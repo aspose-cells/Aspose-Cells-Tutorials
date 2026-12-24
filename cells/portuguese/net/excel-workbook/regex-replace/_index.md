@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Substituição de Regex
 
 ## Introdução
@@ -141,11 +135,3 @@ Sim, você pode criar padrões regex mais complexos para corresponder a vários 
 
 ### Onde posso encontrar mais exemplos e documentação para Aspose.Cells?  
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

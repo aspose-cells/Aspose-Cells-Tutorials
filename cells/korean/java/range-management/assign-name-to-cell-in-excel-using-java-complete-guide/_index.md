@@ -44,10 +44,6 @@ title: Java를 사용하여 Excel 셀에 이름 지정 – 완전 가이드
 url: /ko/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀에 이름 지정하기 – 완전 가이드
 
 UI를 열지 않고 **셀에 이름을 지정**하는 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 수식이나 다른 코드가 친숙한 식별자를 통해 셀을 참조할 수 있도록 프로그래밍 방식으로 단일 셀에 태그를 붙이는 방법을 필요로 합니다. 이번 튜토리얼에서는 셀에 이름을 지정할 뿐만 아니라 **Excel에 이름이 지정된 범위 추가**, **이름이 지정된 셀 생성**, 그리고 **워크북을 XLSX로 저장**하는 방법을 보여주는 깔끔한 Java 솔루션을 단계별로 살펴보겠습니다.
@@ -210,17 +206,10 @@ public class NamedCellDemo {
 
 이 가이드에서 우리는
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 자료에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Aspose.Cells for Java를 사용하여 Excel 셀 이름을 인덱스로 변환하는 방법: 단계별 가이드](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells Java로 워크북 셀 조작 마스터하기: Excel 자동화 완전 가이드](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells Java로 Excel 워크북 및 셀 반복하기: 개발자 가이드](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

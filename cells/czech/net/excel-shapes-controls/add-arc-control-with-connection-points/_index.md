@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání ovládání oblouku s body připojení
 
 ## Zavedení
@@ -115,11 +109,3 @@ Můžete použít různé třídy dostupné v oboru názvů Aspose.Cells.Drawing
 Můžete vytvářet a manipulovat s různými formáty aplikace Excel, včetně XLS, XLSX, CSV a dalších.
 ### Je pro Aspose.Cells k dispozici technická podpora?
 Rozhodně! Můžete přistupovat k [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

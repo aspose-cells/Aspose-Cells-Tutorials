@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassung von Größe und Abstand
 
 ## Einführung
@@ -62,11 +56,3 @@ Entfesseln Sie die Leistungsfähigkeit von Aspose.Cells für .NET und erfahren S
 Erfahren Sie, wie Sie die Spaltenbreite in einer Excel-Datei mithilfe der Aspose.Cells-Bibliothek für .NET festlegen. Folgen Sie unserer Schritt-für-Schritt-Anleitung, um diese Funktionalität einfach in Ihre Anwendungen zu integrieren.
 ### [Legen Sie die Breite aller Spalten mit Aspose.Cells für .NET fest](./setting-width-of-all-columns/)
 Erfahren Sie in unserem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET die Breite aller Spalten in einem Excel-Blatt festlegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration des paramètres d'indentation dans Excel
 
 ## Introduction
@@ -109,11 +103,3 @@ Vous pouvez télécharger la version d'essai gratuite à partir du [Site Aspose]
 Aspose.Cells prend en charge une variété de formats Excel, y compris les anciennes versions comme Excel 97-2003.
 ### Où puis-je trouver plus de documentation ?
 Vous trouverez une documentation complète sur [Page de référence d'Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

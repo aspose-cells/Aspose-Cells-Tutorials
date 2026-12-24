@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การวิเคราะห์ข้อมูลขั้นสูง Excel
-
 
 ## การแนะนำ
 
@@ -208,11 +201,3 @@ workbook.save("data.csv", SaveFormat.CSV);
 ### ฉันสามารถส่งออกผลการวิเคราะห์ของฉันไปเป็นรูปแบบใดได้บ้าง
 
 Aspose.Cells สำหรับ Java รองรับการส่งออกผลการวิเคราะห์ไปยังรูปแบบต่างๆ รวมถึง PDF และ CSV
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

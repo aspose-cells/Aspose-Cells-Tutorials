@@ -7,12 +7,6 @@ weight: 12
 url: /net/inserting-controls-in-charts/add-textbox-control-to-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add TextBox Control to Chart
 
 ## Introduction
@@ -166,11 +160,3 @@ You can access comprehensive documentation [here](https://reference.aspose.com/c
 
 ### How do I get support if I encounter issues?
 You can seek assistance through the Aspose support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

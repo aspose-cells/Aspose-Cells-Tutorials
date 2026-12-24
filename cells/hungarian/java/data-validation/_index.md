@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel adatérvényesítési oktatóanyagok Aspose.Cells Java-hoz
 
 Adatérvényesítési oktatóanyagaink bemutatják, hogyan biztosítható az adatok integritása Excel-táblázatokban az Aspose.Cells for Java használatával. Ezek a lépésről lépésre szóló útmutatók megtanítják, hogyan hozhat létre különféle érvényesítési szabályokat, szabhat testre beviteli üzeneteket, konfigurálhat hibajelzéseket, és hogyan vezérelheti programozottan az érvényesítési viselkedést. Minden oktatóanyag teljes Java-kódpéldákat tartalmaz a gyakori érvényesítési forgatókönyvekhez, segítve olyan alkalmazások létrehozását, amelyek a felhasználókat a helyes adatbevitel felé vezetik, miközben megakadályozzák az érvénytelen bemeneteket.
@@ -22,7 +15,6 @@ Adatérvényesítési oktatóanyagaink bemutatják, hogyan biztosítható az ada
 - Lépésről lépésre történő megvalósítás teljes kódpéldákkal
 - Bevált gyakorlatok és optimalizálási technikák
 - Megoldások az adatvalidáció gyakori kihívásaira
-
 
 ## Elérhető oktatóanyagok
 
@@ -56,8 +48,6 @@ Ismerje meg, hogyan kezelheti a hibaellenőrzési beállításokat az Excelben a
 ### [Hogyan validáljuk az Excel legördülő menüit az Aspose.Cells for Java használatával?](./validate-excel-dropdowns-aspose-cells-java/)
 Tanuld meg, hogyan validálhatod a legördülő listákat az Excel cellákban az Aspose.Cells for Java segítségével. Egyszerűsítsd az adatellenőrzési folyamatot átfogó útmutatónkkal.
 
-
-
 ## További források
 
 - [Aspose.Cells Java-dokumentációhoz](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@ Tanuld meg, hogyan validálhatod a legördülő listákat az Excel cellákban az
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

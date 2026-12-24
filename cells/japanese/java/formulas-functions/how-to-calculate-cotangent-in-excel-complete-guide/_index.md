@@ -64,10 +64,6 @@ title: Excelで余接を計算する方法 – 完全ガイド
 url: /ja/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでCotangentを計算する方法 – 完全ガイド
 
 科学電卓を取り出さずに **Excelでcotangentを計算する方法** を考えたことはありませんか？ あなただけではありません。財務モデルや物理のワークシートを作成する場合でも、単に三角関数で遊ぶのが好きな場合でも、Excelのcotangent関数をマスターすれば大幅に時間を節約できます。
@@ -265,8 +261,3 @@ Cotangent of π/4 (B1): " + cells.get("B1").getStringValue());
 - [Excel IF 関数の使い方](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Aspose.Cells for Java を使用した Excel ドキュメント バージョンの設定方法](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells .NET を使用した Excel ファイルの多言語サポート用言語設定方法](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

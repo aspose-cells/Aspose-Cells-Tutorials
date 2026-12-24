@@ -52,10 +52,6 @@ title: Asposeで新しいワークブックを作成 – カスタムプロパ�
 url: /ja/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しいワークブック Aspose を作成 – カスタム プロパティ Excel を追加して XLSB として保存
 
 If you need to **create new workbook Aspose** in a Java application, this guide shows you exactly how to do it. You will learn to **add custom property Excel**, retrieve the value, and **save workbook as XLSB** without losing any metadata.
@@ -252,8 +248,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose Cells Java で Excel ワークブックを作成・保存](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells for Java で Excel ワークブックを作成しラベルを追加](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyesuaian Otomatis Baris dan Kolom
 
 ## Bevezetés
@@ -50,11 +44,3 @@ Pelajari cara menyesuaikan baris dan kolom secara otomatis di Excel dengan Aspos
 Pelajari cara menyesuaikan otomatis baris untuk sel yang digabungkan menggunakan Aspose.Cells for .NET secara efektif dan tingkatkan keterampilan otomatisasi Excel Anda.
 ### [Mengubah Teks ke Kolom di Aspose.Cells .NET](./convert-text-to-columns/)
 Pelajari cara mengubah teks menjadi kolom dengan mudah menggunakan Aspose.Cells untuk .NET dalam tutorial langkah demi langkah terperinci ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Çalışma Sayfasındaki Sütunları Koru
 
 ## giriiş
@@ -118,12 +112,3 @@ Korumayı kaldırmak için sadece arayın `sheet.Unprotect()`Koruma sırasında 
 Evet, bir parametre olarak bir parola geçirebilirsiniz `sheet.Protect("yourPassword")` yalnızca yetkili kullanıcıların sayfayı korumasını kaldırabilmesini sağlamak için.
 ### Tüm sütunlar yerine tek tek hücreleri korumak mümkün müdür?  
 Evet, her bir hücrenin stiline erişip, kilit özelliğini uygulayarak tek tek hücreleri kilitleyebilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Criar nova pasta de trabalho em C# – Guia completo de programação
 url: /pt/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar nova pasta de trabalho em C# – Guia de Programação Completo
 
 Já precisou **criar nova pasta de trabalho** em C# mas não sabia por onde começar? Você não está sozinho. Seja automatizando um pipeline de relatórios ou apenas brincando com fórmulas do Excel em código, a capacidade de gerar uma pasta de trabalho, inserir fórmulas como `EXPAND` ou `COT`, e então **salvar a pasta de trabalho em um arquivo** é uma habilidade essencial para qualquer desenvolvedor .NET.
@@ -175,8 +171,3 @@ Agora você sabe **como criar novos objetos de pasta de trabalho** em C#, aprove
 Sinta‑se à vontade para experimentar: altere os valores do array, ajuste o ângulo ou escreva o resultado em outra planilha. O céu é o limite quando você combina C# com o motor de fórmulas moderno do Excel.
 
 Feliz codificação, e que suas planilhas sempre calculem corretamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

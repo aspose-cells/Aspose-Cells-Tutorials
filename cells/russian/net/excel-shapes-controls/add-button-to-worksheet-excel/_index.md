@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить кнопку на рабочий лист в Excel
 
 ## Введение
@@ -123,11 +117,3 @@ Aspose.Cells for .NET — это мощная библиотека, котора
 Конечно! Вы можете добавить столько кнопок, сколько вам нужно, вызвав `AddButton` метод несколько раз.
 ### Могу ли я дополнительно настроить внешний вид кнопки?
 Да, вы можете изменить многие свойства, включая цвет фона, стиль границы и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

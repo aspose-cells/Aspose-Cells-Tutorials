@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับเส้นตารางหลักของแผนภูมิ
 
 ## การแนะนำ
@@ -173,11 +167,3 @@ Aspose.Cells สำหรับ .NET เป็น API อันทรงพล�
 
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.Cells หรือไม่
 ใช่ครับ สามารถลองดาวน์โหลดได้จาก [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

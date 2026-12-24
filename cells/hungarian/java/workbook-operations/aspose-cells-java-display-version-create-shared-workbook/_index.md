@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Verzió megjelenítése és megosztott munkafüzet létrehozása
 
 Szeretnéd kihasználni az Excel fájlok teljes erejét a Java alkalmazásaidban? Nehezen tudod nyomon követni a könyvtár verzióit vagy hatékonyan kezelni a megosztott munkafüzeteket? Ez az oktatóanyag végigvezet a Java-ban található Aspose.Cells használatán, amellyel megjelenítheted a verzióját és létrehozhatsz egy megosztott munkafüzetet, biztosítva, hogy teljes mértékben kihasználhasd ezt a hatékony eszközt.
@@ -175,11 +168,3 @@ V: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közöss
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Az útmutató követésével most már képes leszel hatékonyan integrálni és használni az Aspose.Cells for Java-t a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

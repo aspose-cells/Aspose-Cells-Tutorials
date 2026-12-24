@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetl i ukryj linie siatki arkusza kalkulacyjnego
 
 ## Wstęp
@@ -142,11 +136,3 @@ Konieczne byłoby użycie biblioteki Excel Interop, ale Aspose.Cells zapewnia ba
 
 ### Jakie formaty plików obsługuje Aspose.Cells?  
 Aspose.Cells obsługuje szeroką gamę formatów, w tym: `.xls`, `.xlsx`, `.csv`, `.pdf`i wiele więcej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

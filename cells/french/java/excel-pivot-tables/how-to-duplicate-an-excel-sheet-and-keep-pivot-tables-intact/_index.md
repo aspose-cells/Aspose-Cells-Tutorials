@@ -63,10 +63,6 @@ title: Comment dupliquer une feuille Excel et garder les tableaux croisés dynam
 url: /fr/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment dupliquer une feuille Excel tout en conservant les tableaux croisés dynamiques intacts en Java
 
 Si vous devez **dupliquer une feuille Excel** tout en maintenant chaque tableau croisé dynamique actif, ce guide vous montre exactement comment faire. Vous verrez une solution concise qui copie une feuille, copie une plage spécifique, et même copie un tableau croisé dynamique vers un autre classeur — le tout en Java pur avec Aspose.Cells.
@@ -214,14 +210,8 @@ Prêt à explorer davantage ? Essayez d’exporter le classeur dupliqué en PD
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

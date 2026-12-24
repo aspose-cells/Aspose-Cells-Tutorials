@@ -24,10 +24,6 @@ title: كيفية تصدير CSV باستخدام Java – ضبط الأرقام
 url: /ar/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير CSV باستخدام Java – ضبط الأرقام ذات الأهمية وتصدير النطاق إلى CSV
 
 هل تساءلت يومًا **how to export csv** من دفتر عمل Java دون فقدان الدقة العددية؟ ربما جربت `toString()` سريعًا وانتهى بك الأمر إلى فوضى من أخطاء التقريب. هذه مشكلة شائعة، خاصة عندما تحتاج إلى **set significant digits** للبيانات المالية أو النتائج العلمية.  
@@ -261,8 +257,3 @@ Parsed Japanese date: 2021-04-01T00:00:00
 
 - **ماذا لو كان الورقة تستخدم إعدادًا إقليميًا مختلفًا للأرقام؟**  
   اضبط `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` قبل التصدير؛ هذا سيُبدل
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

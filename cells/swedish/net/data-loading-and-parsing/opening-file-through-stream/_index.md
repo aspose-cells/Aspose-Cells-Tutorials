@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öppna filen via Stream
 
 ## Introduktion
@@ -78,11 +72,3 @@ Du kan hitta stöd och hjälp från samhället på [Aspose-forumet](https://foru
 Absolut! Du kan kolla in [gratis provperiod](https://releases.aspose.com/) för att se om den uppfyller dina behov.
 ### Hur kan jag köpa Aspose.Cells?
 Du kan köpa Aspose.Cells direkt från [köplänk](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

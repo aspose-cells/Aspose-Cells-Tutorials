@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου Excel σε μορφή xlsx 2007
 
 ## Εισαγωγή
@@ -67,11 +61,3 @@ workbook.Save(dataDir + "output.xlsx", SaveFormat.Xlsx);
 Ναι, μπορείτε να χρησιμοποιήσετε το Aspose.Cells σε οποιοδήποτε περιβάλλον συμβατό με .NET, όχι μόνο στο Visual Studio.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να έχετε πρόσβαση σε υποστήριξη από την κοινότητα μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

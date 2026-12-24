@@ -51,10 +51,6 @@ title: C# में Excel में कस्टम नंबर फ़ॉर्
 url: /hi/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम नंबर फ़ॉर्मेट एक्सेल कैसे लागू करें
 
 यदि आपको एक **custom number format excel** चाहिए जो विशिष्ट संख्या में महत्वपूर्ण अंकों को दिखाए, तो यह गाइड आपको बिल्कुल बताता है कि इसे C# में कैसे किया जाए। आप देखेंगे कि महत्वपूर्ण अंक कैसे सेट करें, एक Excel वर्कबुक कैसे बनाएं, और वर्कबुक को XLSX फ़ाइल के रूप में कैसे सहेजें—सिर्फ कुछ लाइनों के कोड से।
@@ -206,8 +202,3 @@ ws.Cells["E1"].SetStyle(negStyle);
 - [C# में कस्टम नंबर फ़ॉर्मेट एक्सेल – पूर्ण गाइड](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [C# में Excel वर्कबुक बनाएं – सीमित महत्वपूर्ण अंक Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Aspose.Cells के साथ number format excel कैसे लागू करें](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

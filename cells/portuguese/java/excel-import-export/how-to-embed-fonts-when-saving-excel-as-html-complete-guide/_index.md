@@ -54,10 +54,6 @@ title: Como incorporar fontes ao salvar o Excel como HTML – guia completo
 url: /pt/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como incorporar fontes ao salvar Excel como HTML – guia completo
 
 Se você precisa **como incorporar fontes** ao exportar uma pasta de trabalho do Excel para HTML, este guia mostra os passos exatos. Incorporar fontes garante que o arquivo HTML gerado exiba a mesma tipografia da pasta de trabalho original, mesmo em sistemas que não possuam os tipos de letra necessários. Você também aprenderá como **habilitar a incorporação de fontes** usando Aspose.Cells for Java, uma maneira confiável de **salvar Excel HTML** com fidelidade visual completa.
@@ -218,8 +214,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como incorporar fontes ao salvar Excel para HTML com Aspose.Cells para C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Como usar wrapcols e incorporar fontes ao salvar Excel para HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Como incorporar fontes em HTML ao salvar uma pasta de trabalho](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

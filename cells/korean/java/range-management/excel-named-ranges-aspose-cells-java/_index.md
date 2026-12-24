@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 명명된 범위 마스터하기
 
 Java용 Aspose.Cells를 사용하여 Excel에서 명명된 범위의 힘을 활용하고 데이터 관리 작업을 간소화하세요.
@@ -192,11 +185,3 @@ Aspose.Cells를 기존 Java 애플리케이션, 웹 서비스 또는 독립형 �
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 Aspose.Cells for Java를 사용하여 프로젝트에서 명명된 범위의 강력한 기능을 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

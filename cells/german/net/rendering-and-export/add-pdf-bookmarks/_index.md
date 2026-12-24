@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie PDF-Lesezeichen mit benannten Zielen in Aspose.Cells hinzu
 
 ## Einführung
@@ -117,11 +111,3 @@ Sie können eine Lizenz direkt bei deren [Kaufseite](https://purchase.aspose.com
 Es kann mit verschiedenen Formaten arbeiten, darunter XLSX, XLS, CSV, PDF und viele andere.
 ### Wo bekomme ich Hilfe, wenn ich auf Probleme stoße?
 Unterstützung finden Sie im [Aspose-Foren](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

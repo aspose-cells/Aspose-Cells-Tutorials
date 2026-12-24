@@ -60,10 +60,6 @@ title: Cách xuất Excel sang PowerPoint với Aspose.Cells – hướng dẫn 
 url: /vi/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel sang PowerPoint với Aspose.Cells – hướng dẫn từng bước
 
 Nếu bạn cần **how to export Excel** vào một bản trình chiếu PowerPoint, hướng dẫn này cung cấp một giải pháp hoàn chỉnh, sẵn sàng chạy. Sau hai câu đầu tiên, bạn sẽ biết chính xác các lời gọi API nào chuyển một tệp `.xlsx` thành một `.pptx` có thể chỉnh sửa. Cách tiếp cận này hoạt động với bất kỳ workbook nào chứa biểu đồ, hình ảnh hoặc các hình dạng khác, và chỉ yêu cầu một vài dòng mã Java.
@@ -292,8 +288,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Chuyển Đổi Excel sang PowerPoint Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cách Xuất Excel sang PowerPoint – Hướng Dẫn Từng Bước](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Cách Xuất Excel sang PowerPoint với C# – Hướng Dẫn Toàn Diện](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

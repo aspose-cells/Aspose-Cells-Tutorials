@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση Γενικής Λίστας σε Έξυπνους Δείκτες Aspose.Cells
 
 ## Εισαγωγή
@@ -170,12 +164,3 @@ designer.Workbook.Save(dataDir + "output.xlsx"); // Αποθήκευση στο�
 Οι Έξυπνοι Δείκτες είναι placeholders σε πρότυπα Excel που αντικαθίστανται με πραγματικά δεδομένα κατά την επεξεργασία τους από το Aspose.Cells.
 ### Είναι το Aspose.Cells κατάλληλο για μεγάλα σύνολα δεδομένων;
 Απολύτως! Το Aspose.Cells είναι βελτιστοποιημένο για απόδοση, καθιστώντας το ικανό να χειρίζεται μεγάλα σύνολα δεδομένων αποτελεσματικά.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

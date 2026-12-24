@@ -21,10 +21,6 @@ title: C#で新しいワークブックを作成 – MarkdownをExcelにイン�
 url: /ja/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しいワークブックを作成 – Markdown を Excel にインポート
 
 Markdown ソースから **create new workbook** したいのに、頭を抱えていませんか？ あなたは一人ではありません。プレーンテキストのドキュメントをきれいに整形された Excel シートに変換しようとすると、多くの開発者が壁にぶつかります。特にデータが `.md` ファイルにある場合はなおさらです。  
@@ -276,8 +272,3 @@ class Program
 ぜひ試してみて、書式を調整し、スプレッドシート自動化に任せて作業負荷を軽減してください。質問やインポートできない変わった Markdown があればコメントで教えてくださいね。Happy coding!  
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

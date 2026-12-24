@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vô hiệu hóa kiểm tra lỗi 'Text as Numbers' trong Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -175,12 +168,3 @@ A5: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells
 - **Dùng thử miễn phí**: Hãy thử nó với một [Giấy phép dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 
 Hãy bắt đầu triển khai Aspose.Cells cho .NET ngay hôm nay để hợp lý hóa các tác vụ tự động hóa Excel của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

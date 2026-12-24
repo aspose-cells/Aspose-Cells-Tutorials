@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sta gebruikers toe om bereiken in Excel-werkbladen te bewerken
 
 ## Invoering
@@ -150,11 +144,3 @@ Ja, Aspose biedt een gratis proefperiode aan, zodat u de functies kunt uitprober
 
 ### Waar kan ik meer informatie vinden over Aspose.Cells?
 Je kunt de [documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde handleidingen en referenties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

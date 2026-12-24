@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato intervalli in Excel
 
 ## Introduzione
@@ -200,11 +194,3 @@ Aspose.Cells è compatibile con .NET Framework 4.0 e versioni successive, inclus
 
 ### Cosa devo fare se riscontro problemi durante l'utilizzo di Aspose.Cells?
 Se riscontri delle difficoltà, sentiti libero di visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ricevere aiuto dalla comunità e dagli esperti di Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

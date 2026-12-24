@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยกเลิกการป้องกันแผ่นงาน Excel ง่าย ๆ
 
 ## การแนะนำ
@@ -128,11 +122,3 @@ workbook.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับการใช้ Aspose.Cells ได้จากที่ใด
 คุณสามารถอ้างอิงได้ที่ [เอกสารประกอบ](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำโดยละเอียดและเอกสารอ้างอิง API
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

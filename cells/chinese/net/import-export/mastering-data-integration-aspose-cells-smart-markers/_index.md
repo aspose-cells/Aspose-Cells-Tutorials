@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握数据集成：使用 Aspose.Cells .NET 智能标记
 
 在当今快节奏的商业环境中，高效地管理和呈现数据至关重要。无论您是希望自动化报告生成的开发人员，还是寻求简化工作流程的分析师，将数据集成到 Excel 电子表格都可能充满挑战，尤其是在处理大型数据集时。本教程将指导您使用 Aspose.Cells for .NET，通过智能标记轻松地将数据集成到 Excel 中。
@@ -173,11 +166,3 @@ workbook.Save("output.xlsx", SaveFormat.Xlsx);
 - **支持**：访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助。
 
 按照本指南操作，您现在就可以在项目中有效地利用 Aspose.Cells .NET 智能标记器了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

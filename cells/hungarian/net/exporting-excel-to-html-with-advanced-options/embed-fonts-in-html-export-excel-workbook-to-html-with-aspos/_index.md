@@ -31,10 +31,6 @@ title: Betűtípusok beágyazása HTML-be – Excel munkafüzet exportálása HT
 url: /hu/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása HTML-be – Excel munkafüzet exportálása HTML-be az Aspose.Cells segítségével
 
 Gondolkodtál már azon, hogyan **ágyazz be betűtípusokat HTML-be**, amikor egy Excel‑lapot exportálsz? Nem vagy egyedül. Sok fejlesztő akad el, amikor a generált HTML általános sans‑serif betűtípust mutat az eredeti Excel‑stílus helyett. A jó hír? Néhány kódsorral **mentheted a munkafüzetet HTML‑ként**, és minden betűtípust érintetlenül megtarthatsz.
@@ -182,8 +178,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET \| Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

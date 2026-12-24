@@ -32,10 +32,6 @@ title: Ativar Verificação Ortográfica e Exportar JSON do Excel com GridJs
 url: /pt/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Habilitar Verificação Ortográfica e Exportar JSON do Excel com GridJs
 
 Já precisou **habilitar a verificação ortográfica** em uma interface de planilha baseada na web e se perguntou como obter os dados como JSON ao mesmo tempo? Você não está sozinho. Muitos desenvolvedores encontram o mesmo obstáculo ao tentar **exportar JSON do Excel** de uma pasta de trabalho enquanto mantêm recursos avançados como validação de fórmulas ativos.
@@ -263,17 +259,10 @@ Tem mais perguntas ou uma pasta de trabalho complicada que está lhe dando traba
 
 ![Habilitar verificação ortográfica no GridJs](/images/enable-spell-check-gridjs.png "Captura de tela mostrando verificação ortográfica habilitada na UI do GridJs")
 
-
 ## O que Você Deve Aprender a Seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [Exportar Excel para JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Importar Dados JSON para Excel Usando Aspose.Cells Java: Um Guia Abrangente](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Como Filtrar Dados de Forma Eficiente ao Carregar Pastas de Trabalho Excel Usando Aspose.Cells em Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

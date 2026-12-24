@@ -69,10 +69,6 @@ title: Como criar uma pasta de trabalho Excel em Java com marcadores Aspose.Cell
 url: /pt/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho Excel Java com marcadores Aspose.Cells
 
 Se você precisa **criar uma pasta de trabalho Excel Java** que escreva um array JSON em uma única célula, este tutorial mostra exatamente como fazer. Usando marcadores inteligentes do Aspose.Cells, você pode tratar um array inteiro como um único valor, evitando loops manuais e gravações célula por célula.
@@ -233,8 +229,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Exportar Pasta de Trabalho Excel como Imagem usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Como criar e salvar uma Pasta de Trabalho Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

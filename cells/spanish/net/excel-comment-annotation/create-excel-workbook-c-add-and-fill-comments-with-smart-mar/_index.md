@@ -23,10 +23,6 @@ title: Crear libro de Excel en C# – Añadir y rellenar comentarios con marcado
 url: /es/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel C# – Añadir y Rellenar Comentarios con Marcadores Inteligentes
 
 ¿Alguna vez necesitaste **crear libro de Excel C#** y te preguntaste cómo incrustar un comentario que se actualice automáticamente? No eres el único. En muchos escenarios de informes deseas un comentario de celda que diga *“Created by Alice on 2024‑07‑15”* sin codificar de forma rígida el nombre o la fecha cada vez.  
@@ -243,8 +239,3 @@ Experimenta con los fragmentos, cambia la fuente de datos y dominarás rápidame
 Acabamos de repasar todo el proceso de **crear libro de Excel c#**, **añadir comentario a Excel**, y **rellenar comentario de Excel** usando Marcadores Inteligentes. La solución es compacta, reutilizable y lista para producción.  
 
 Pruébala, ajusta los marcadores de posición y deja que la biblioteca haga el trabajo pesado. Si encuentras algún problema, deja un comentario abajo — ¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

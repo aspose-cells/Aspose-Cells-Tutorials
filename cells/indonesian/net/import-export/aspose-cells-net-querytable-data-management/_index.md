@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Membaca dan Menulis Data Tabel dengan QueryTable DataSource
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Untuk eksplorasi dan pemecahan masalah lebih lanjut:
 - [Dukungan Komunitas](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan dapat memanfaatkan sepenuhnya kekuatan Aspose.Cells untuk .NET dalam mengelola file Excel dengan sumber data kueri. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

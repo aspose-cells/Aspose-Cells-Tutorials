@@ -56,10 +56,6 @@ url: /pl/java/advanced-excel-charts/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać animację do wykresów Excel przy użyciu Javy
 
 W dzisiejszym środowisku napędzanym danymi, nauka **add animation to excel** wykresów w Javie daje Ci moc przekształcania statycznych arkuszy kalkulacyjnych w przekonujące, opowiadające historie wizualizacje. Korzystając z Aspose.Cells for Java, możesz programowo tworzyć, stylizować i **add animation to Excel** skoroszyty bez konieczności otwierania pliku w Microsoft Office. Ten samouczek przeprowadzi Cię przez koncepcje, korzyści i krok po kroku implementację niezbędną do **create animated Excel charts**, które zachwycą interesariuszy i zautomatyzują generowanie raportów.
@@ -171,11 +167,3 @@ Naucz się tworzyć interaktywne wykresy przy użyciu Aspose.Cells for Java. Zwi
 - [Utwórz skoroszyty i wykresy Excel przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [Utwórz dynamiczne wykresy Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik dla programistów](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Jak dodać etykiety do wykresów Excel przy użyciu Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

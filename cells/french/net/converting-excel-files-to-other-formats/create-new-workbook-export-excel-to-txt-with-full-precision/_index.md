@@ -24,10 +24,6 @@ title: Créer un nouveau classeur – Exporter Excel en TXT avec pleine précisi
 url: /fr/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur – Exporter Excel en TXT avec pleine précision
 
 Vous avez déjà eu besoin de **create new workbook** en C# juste pour exporter des données dans un fichier texte ? Peut‑être que vous extrayez un rapport d’un système hérité et que l’outil en aval n’accepte qu’un flux `.txt`. Bonne nouvelle ? Vous n’avez pas à sacrifier la précision numérique, et vous n’avez certainement pas besoin de créer manuellement des chaînes CSV.
@@ -199,8 +195,3 @@ Chacune de ces options repose sur le même schéma `Workbook` → `Worksheet` �
 Si vous avez suivi, vous savez maintenant exactement comment **create new workbook**, le remplir, et **save worksheet as txt** tout en conservant chaque chiffre décimal qui vous importe. C’est un petit morceau de code, mais il résout un problème étonnamment fréquent lorsque les pipelines hérités exigent des entrées texte.
 
 Essayez-le, ajustez les options, et laissez les données circuler exactement comme vous le souhaitez. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

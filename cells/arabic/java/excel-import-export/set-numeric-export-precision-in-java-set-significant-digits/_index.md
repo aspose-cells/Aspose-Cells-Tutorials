@@ -43,10 +43,6 @@ title: 'تحديد دقة تصدير القيم الرقمية في جافا: ت
 url: /ar/java/excel-import-export/set-numeric-export-precision-in-java-set-significant-digits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين دقة التصدير الرقمي في Java: تحديد الأرقام ذات الدلالة
 
 هل تساءلت يومًا كيف يمكنك تعيين دقة التصدير الرقمي عندما تقوم بإنشاء جداول بيانات من Java؟ لست الوحيد—المطورون يواجهون هذه المشكلة عندما تُقرب الأرقام بطرق غير متوقعة. الخبر السار؟ ضبط هذه الدقة سهل جدًا بمجرد معرفة الإعداد الذي يجب تغييره.
@@ -207,8 +203,3 @@ public class ExportPrecisionDemo {
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

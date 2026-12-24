@@ -48,10 +48,6 @@ title: 如何使用 Java 在 Excel 中產生動態工作表名稱
 url: /zh-hant/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中產生 Excel 動態工作表名稱
 
 If you need **dynamic sheet names** when you populate an Excel template in Java, this guide walks you through the complete process. You’ll see how to *generate multiple sheets* from a collection of data, and how each sheet receives a unique name automatically. By the end you’ll have a runnable example that creates sheets from data and saves the result with the desired naming convention.
@@ -251,8 +247,3 @@ The following tutorials cover closely related topics that build on the technique
 - [掌握 Java 中 Aspose.Cells 動態 Excel 工作表：完整指南](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [動態 Excel 工作表 Aspose Cells Java 指南](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [動態 Excel 工作表 Aspose Cells Java 指南](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Create worksheets from list with Aspose.Cells Java – Full Guide
 url: /java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create worksheets from list with Aspose.Cells Java – Full Guide
 
 Ever wondered how to **create worksheets from list** without writing a hundred lines of boilerplate? You’re not the only one. When you need a fresh sheet for each order, invoice, or data row, doing it manually is a nightmare. The good news? Aspose.Cells for Java makes it a piece of cake, and you can even let the engine **allow duplicate sheet names** when that suits your scenario.
@@ -286,17 +282,10 @@ You now know how to **create worksheets from list** using Aspose.Cells for Java,
 
 What’s next? Try adding images, applying cell styles, or generating summary sheets that aggregate data across all generated worksheets. You can also explore the **SmartMarker conditional formatting** feature to highlight
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

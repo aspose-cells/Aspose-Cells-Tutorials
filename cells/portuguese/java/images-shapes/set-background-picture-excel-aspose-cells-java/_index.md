@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Definir uma imagem de fundo no Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -163,12 +156,3 @@ Neste tutorial, exploramos como definir uma imagem de fundo para uma planilha do
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) 
 
 Mergulhe no Aspose.Cells Java e desbloqueie poderosos recursos de manipulação de planilhas hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

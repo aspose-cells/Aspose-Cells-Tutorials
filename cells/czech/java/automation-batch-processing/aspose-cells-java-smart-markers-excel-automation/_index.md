@@ -62,12 +62,6 @@ url: /cs/java/automation-batch-processing/aspose-cells-java-smart-markers-excel-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: Automatizace Excelu pomocí Javy
 
 ## Úvod
@@ -279,11 +273,3 @@ A: Ujistěte se, že název značky přesně odpovídá názvu zdroje dat a že 
 - [Ovládání Aspose.Cells Java: Implementace Smart Markers a vzorců pro automatizaci Excelu](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Mistrovství v Aspose.Cells Java: Vytváření sešitů a využití Smart Markers pro manipulaci s daty](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
 - [Vytváření dynamických Excel reportů pomocí Aspose.Cells Java a Smart Markers](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

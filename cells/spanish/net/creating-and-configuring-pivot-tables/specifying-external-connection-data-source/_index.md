@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo especificar la fuente de datos de una conexión externa en .NET
 
 ## Introducción
@@ -90,11 +84,3 @@ Si bien Aspose.Cells es una biblioteca paga, puedes acceder a una versión de pr
 ¡Sí! Aspose.Cells ofrece funcionalidades para leer, modificar y crear tablas dinámicas, así como para interactuar con fuentes de datos externas.
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Cells?  
 Puedes solicitar una [licencia temporal aquí](https://purchase.aspose.com/temporary-license/) para fines de evaluación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

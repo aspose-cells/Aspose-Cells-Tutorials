@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel पिवट टेबल प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -210,11 +203,3 @@ workbook.save(outDir + "DPTableFromWorksheet_out.xlsx");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही Java के लिए Aspose.Cells की क्षमताओं का अन्वेषण करना शुरू करें और अपनी डेटा प्रबंधन प्रक्रियाओं को उन्नत करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

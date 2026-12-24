@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Применение индексов в Excel с помощью Aspose.Cells для Java
 
 В современном мире, управляемом данными, четкое и точное представление информации имеет решающее значение. Одной из распространенных проблем, с которой сталкиваются разработчики при автоматизации задач Excel, является применение специального форматирования текста, например, нижних или верхних индексов в ячейках программным путем. Это всеобъемлющее руководство покажет вам, как использовать библиотеку Aspose.Cells в Java для легкого применения форматирования нижних индексов.
@@ -148,11 +141,3 @@ workbook.save(dataDir + "ASubscript_out.xls");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Поэкспериментируйте с Aspose.Cells для Java, чтобы раскрыть мощные возможности автоматизации Excel, и не стесняйтесь изучать его подробную документацию для получения дополнительных сведений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

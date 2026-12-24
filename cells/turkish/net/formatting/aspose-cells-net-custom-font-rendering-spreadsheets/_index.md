@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Özel Yazı Tipleriyle Elektronik Tablolar Oluşturun: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -157,11 +150,3 @@ Bu kılavuz, Aspose.Cells .NET kullanarak özel varsayılan yazı tipleriyle ele
 - **Ücretsiz Deneme**: [Aspose Ücretsiz İndirmeler](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

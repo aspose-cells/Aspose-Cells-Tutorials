@@ -41,10 +41,6 @@ title: 在 Java 中開啟 XLSX 檔案 – 載入工作簿與重新計算公式�
 url: /zh-hant/java/calculation-engine/open-xlsx-file-in-java-complete-guide-to-load-workbook-recal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中開啟 XLSX 檔案 – 完整指南：載入工作簿與重新計算公式
 
 是否曾需要在 Java 中 **open XLSX file**，卻不確定該選擇哪個函式庫或如何讓公式自動更新？你並不孤單。許多開發者在嘗試 *read Excel file in Java* 以進行報表或資料遷移時，都會碰到這個問題。
@@ -238,8 +234,3 @@ A: Yes—call `evaluator.evaluateAll()` on the sheet object: `evaluator.evaluate
 - [精通 Aspose.Cells for Java 的 Excel 檔案操作 | 工作簿操作指南](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [精通 Aspose.Cells 在 Java 中的 Excel 檔案操作](/cells/english/java/workbook-operations/excel-file-operations-aspose-cells-java/)
 - [精通 Aspose.Cells 在 Java 中的 Excel XLSB 檔案管理：載入與修改資料庫連線](/cells/english/java/workbook-operations/excel-xlsb-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

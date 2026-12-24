@@ -25,10 +25,6 @@ title: Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Nasıl Gömersiniz – 
 url: /tr/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PDF'ye Dönüştürürken Yazı Tiplerini Gömme – Tam Kılavuz
 
 Her zaman **yazı tiplerinin nasıl gömüleceğini** merak ettiniz mi, böylece Excel‑to‑PDF dönüşümünüz her makinede tam aynı görünsün? Tek başınıza değilsiniz. Eksik yazı tipleri, mükemmel biçimlendirilmiş bir elektronik tabloyu PDF görüntüleyicide karışık bir karmaşaya dönüştüren sessiz suçlulardır.  
@@ -219,8 +215,3 @@ Deneyin: özel bir kurumsal yazı tipini gömeyi deneyin, alt‑küme gömme ile
 - Arşiv‑düzeyi PDF'lere ihtiyacınız varsa **PDF/A uyumluluğunu** inceleyin.  
 
 Daha fazla sorunuz veya zor bir uç durumunuz mu var? Aşağıya yorum bırakın, kodlamanız keyifli olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

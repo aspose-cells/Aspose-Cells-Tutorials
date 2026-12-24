@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboekversleutelingsmethoden
-
 
 ## Inleiding tot werkboekversleutelingsmethoden
 
@@ -104,11 +97,3 @@ Nee, het is niet mogelijk om een versleutelde werkmap te ontsleutelen zonder het
 ### Ondersteunt Aspose.Cells voor Java encryptie voor andere bestandsformaten?
 
 Aspose.Cells voor Java richt zich primair op Excel-werkmappen, maar biedt mogelijk ook encryptieondersteuning voor andere bestandsformaten. Raadpleeg de documentatie voor meer informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

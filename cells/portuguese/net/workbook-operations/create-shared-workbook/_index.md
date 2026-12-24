@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar pasta de trabalho compartilhada usando Aspose.Cells
 
 ## Introdução
@@ -89,11 +83,3 @@ O Aspose.Cells oferece um teste gratuito. No entanto, para continuar usando, ser
 Com certeza! O Aspose.Cells foi projetado para lidar com grandes conjuntos de dados de forma eficiente.
 ### Onde posso obter suporte para o Aspose.Cells?  
 Você pode acessar o fórum de suporte [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

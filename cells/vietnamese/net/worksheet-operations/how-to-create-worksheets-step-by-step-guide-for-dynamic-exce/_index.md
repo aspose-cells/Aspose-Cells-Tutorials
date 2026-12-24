@@ -22,10 +22,6 @@ title: Cách Tạo Bảng Tính – Hướng Dẫn Từng Bước cho Việc T�
 url: /vi/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Worksheet – Hướng Dẫn Toàn Diện C#
 
 Bạn đã bao giờ tự hỏi **cách tạo worksheets** một cách nhanh chóng mà không cần mở Excel thủ công mỗi lần? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần **tạo ra các Excel sheet** từ nguồn dữ liệu và muốn mỗi sheet có một tên có ý nghĩa, động. Tin tốt là gì? Với Aspose.Cells bạn có thể tự động hoá toàn bộ quy trình, **process master sheet**, và cuối cùng **save workbook as XLSX** chỉ trong vài dòng code.
@@ -246,8 +242,3 @@ Mỗi mở rộng này dựa trên cùng một khái niệm **process master she
 Chúng ta đã đi qua toàn bộ quy trình: từ khởi tạo workbook, chèn smart‑marker, cấu hình **dynamic worksheet names**, xử lý master sheet để **tạo Excel sheets**, và cuối cùng **lưu workbook dưới dạng XLSX**. Ví dụ đầy đủ, có thể chạy ngay, và thể hiện các thực hành tốt nhất về hiệu suất và khả năng bảo trì.  
 
 Hãy thử, tùy chỉnh mẫu đặt tên, cung cấp dữ liệu thực tế của doanh nghiệp, và xem tự động hoá Excel của bạn bay cao. Nếu gặp khó khăn, để lại bình luận bên dưới—chúc lập trình vui!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: วิธีบันทึกเวิร์กบุ๊กใน C# –
 url: /th/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Workbook ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยสงสัย **วิธีบันทึก workbook** หลังจากทำการเปลี่ยนแปลงโดยอัตโนมัติหรือไม่? บางทีคุณอาจโหลดไฟล์ Excel, ปรับค่าเซลล์บางส่วน, แล้วต้องการไฟล์กลับไปยังดิสก์—*โดยไม่*สูญเสียผลลัพธ์ของสูตรล่าสุด ข่าวดีคือ? มันค่อนข้างตรงไปตรงมา, โดยเฉพาะเมื่อใช้ไลบรารีที่แข็งแรงอย่าง Aspose.Cells
@@ -207,8 +203,3 @@ Workbook saved successfully at: YOUR_DIRECTORY\calc-done.xlsx
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

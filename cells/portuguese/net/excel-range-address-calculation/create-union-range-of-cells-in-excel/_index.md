@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar intervalo de união de células no Excel
 
 ## Introdução
@@ -88,11 +82,3 @@ Para obter ajuda, você pode visitar o [Fórum Aspose](https://forum.aspose.com/
 Sim! O Aspose.Cells está disponível para diversas linguagens, incluindo Java, Python e outras. Você pode encontrar suporte para a linguagem de sua preferência na documentação do Aspose.
 ### Existe uma maneira de obter uma licença temporária para o Aspose.Cells?
 Sim, você pode obter um [licença temporária](https://purchase.aspose.com/temporary-license/) para fins de avaliação.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tính lại tất cả công thức trong C# – Làm mới Excel
 url: /vi/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính lại Tất cả Công thức trong C# – Làm mới Excel
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tính lại tất cả công thức** trong một workbook Excel mà không cần mở nó thủ công chưa? Bạn không phải là người duy nhất—các nhà phát triển luôn cần một cách để giữ các mảng động và các phép tính khác luôn cập nhật từ mã. Trong tutorial này chúng ta sẽ đi qua chính xác điều đó: tải một tệp Excel, buộc thực hiện việc làm mới toàn bộ công thức, và sau đó lưu hoặc mở lại workbook.  
@@ -244,8 +240,3 @@ Có trường hợp nào chưa được đề cập? Để lại bình luận ho
 <img src="placeholder.png" alt="Recalculate all formulas in Excel workbook using C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

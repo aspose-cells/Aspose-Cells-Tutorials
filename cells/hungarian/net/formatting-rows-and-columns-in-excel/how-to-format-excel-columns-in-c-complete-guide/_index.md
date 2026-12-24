@@ -31,10 +31,6 @@ title: Hogyan formázzuk az Excel oszlopokat C#-ban – Teljes útmutató
 url: /hu/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan formázzuk az Excel oszlopokat C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan formázzuk az Excel oszlopokat** C#‑ban anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Akár egy értékesítési jelentést generálsz, akár egy adatbázis dumpot töltesz egy táblázatba, az oszlopok rendezett megjelenése nagy különbséget jelenthet a „meh” és a „wow” között.
@@ -223,8 +219,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Cara Membuat Gridjs – Panduan Lengkap Grid JavaScript
 url: /id/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Gridjs – Panduan Lengkap JavaScript Grid
 
 Pernah bertanya-tanya **how to create gridjs** dan langsung melihat tabel data yang keren di halaman Anda? Anda bukan satu-satunya. Banyak pengembang mengalami kebuntuan saat pertama kali mencoba menghubungkan Gridjs, terutama pada objek konfigurasi dan pemanggilan render. Kabar baiknya? Ini sebenarnya sangat mudah setelah Anda mengetahui langkah yang tepat.
@@ -269,8 +265,6 @@ Setiap grid beroperasi secara independen, sehingga Anda dapat mencampur batas pa
 
 Berikut adalah file HTML lengkap yang dapat Anda simpan sebagai `gridjs-demo.html` dan buka langsung di browser.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
@@ -278,8 +272,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Aspose.Cells for Java&#58; Cara Membuat dan Memformat Workbook Excel Secara Efisien](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java | Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cara Membuat dan Menggabungkan Workbook Excel Menggunakan Aspose.Cells untuk Java | Panduan Lengkap](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

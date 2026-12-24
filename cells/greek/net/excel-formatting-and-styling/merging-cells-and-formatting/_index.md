@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συγχώνευση κελιών και μορφοποίηση στο Excel
 
 ## Εισαγωγή
@@ -95,11 +89,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Μπορείτε να βρείτε υποστήριξη στο Aspose [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
 ### Υπάρχει προσωρινή άδεια χρήσης για το Aspose.Cells;
 Ναι, μπορείτε να αποκτήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

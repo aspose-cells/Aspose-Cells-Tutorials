@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين صورة خلفية في ورقة Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -196,11 +189,3 @@ workbook.Save(OutputDir + "/outputBackImageSheet.html", SaveFormat.Html);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 سيساعدك هذا الدليل الشامل على تطبيق ميزة تعيين صورة خلفية في ورقة Excel بنجاح باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

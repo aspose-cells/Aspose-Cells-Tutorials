@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη, Επανεμφάνιση Φύλλου Εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ fstream.Close();
 Μπορείτε απλώς να ελέγξετε το `IsVisible` ιδιότητα ενός φύλλου εργασίας. Εάν επιστρέψει `false`, το φύλλο εργασίας είναι κρυφό.
 ### Πού μπορώ να λάβω υποστήριξη για προβλήματα με το Aspose.Cells;
 Για οποιαδήποτε απορία ή πρόβλημα, μπορείτε να επισκεφθείτε την [Φόρουμ υποστήριξης Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

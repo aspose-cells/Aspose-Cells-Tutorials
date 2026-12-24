@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मर्ज किए गए कक्षों के लिए स्वतः फ़िट पंक्तियाँ Aspose.Cells .NET
 
 ## परिचय
@@ -146,11 +140,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 मुख्य रूप से .NET के लिए डिज़ाइन किया गया, Aspose.Cells का उपयोग अन्य .NET संगत भाषाओं जैसे C# और VB.NET के साथ भी किया जा सकता है।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप Aspose फ़ोरम पर सहायता और संसाधन पा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

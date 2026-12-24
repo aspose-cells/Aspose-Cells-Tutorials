@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение инициализации рабочей книги и стилизации подстрочных индексов с помощью Aspose.Cells .NET
 
 В сфере обработки данных создание и стилизация файлов Excel программным способом может оптимизировать рабочие процессы и повысить производительность. Для разработчиков, работающих в экосистеме .NET, Aspose.Cells предоставляет мощное решение для автоматизации этих задач. Это руководство проведет вас через инициализацию рабочей книги и применение стилизации нижнего индекса с помощью Aspose.Cells для .NET.
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "outputSettingSubscriptEffect.xlsx");
 - **Форум поддержки**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните внедрять эти методы в свои приложения .NET и расширьте возможности обработки файлов Excel уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

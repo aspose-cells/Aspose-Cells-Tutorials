@@ -25,10 +25,6 @@ title: Zastosuj pogrubioną czcionkę w polu tekstowym – przewodnik krok po kr
 url: /pl/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosowanie pogrubionej czcionki w polu tekstowym – Kompletny samouczek C#  
 
 Czy kiedykolwiek potrzebowałeś **zastosować pogrubioną czcionkę** w polu tekstowym, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W wielu frameworkach UI API wydaje się nieco rozproszone, a słowo „pogrubiona” może ukrywać się za właściwościami takimi jak `Bold`, `Weight` czy nawet oddzielnym wyliczeniem `FontStyle`.  
@@ -234,8 +230,3 @@ Gotowy na kolejne wyzwanie? Spróbuj połączyć tę technikę z:
 Eksperymentuj, iteruj i pozwól, aby Twój UI przemawiał głośniej dzięki pogrubionemu tekstowi tam, gdzie ma to znaczenie. Szczęśliwego kodowania!  
 
 ![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

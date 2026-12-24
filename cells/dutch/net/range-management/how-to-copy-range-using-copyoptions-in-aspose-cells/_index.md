@@ -58,10 +58,6 @@ title: Hoe een bereik kopiëren met CopyOptions in Aspose.Cells
 url: /nl/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe bereik kopiëren met CopyOptions in Aspose.Cells
 
 Als je **copy range using CopyOptions** in Aspose.Cells moet uitvoeren, laat deze gids je precies zien hoe je een blok cellen dupliceert terwijl alle opmaak en ingesloten draaitabellen intact blijven. Veel ontwikkelaars hebben moeite met het behouden van stijl bij het verplaatsen van gegevens tussen werkbladen, en de `CopyOptions`‑klasse lost dat probleem op zonder extra handmatige stappen.
@@ -263,8 +259,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel Aspose Cells .NET Kopieer Bereik Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Kopieer Bereik Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Kopieer Bereik Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

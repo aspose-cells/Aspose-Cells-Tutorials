@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ एक्सेल प्रिंट क्षेत्रों को स्वचालित करना: एक व्यापक गाइड
 
 ## परिचय
@@ -186,11 +179,3 @@ Aspose.Cells को अन्य प्रणालियों के साथ
 - **सहयता मंच**: [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ Excel प्रसंस्करण को स्वचालित करने और डेटा को संभालने के तरीके को बदलने के लिए अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг и преобразование диаграмм
 
 ## Введение
@@ -54,11 +48,3 @@
 Узнайте, как экспортировать диаграммы Excel в презентацию PowerPoint с помощью C# и Aspose.Cells.
 ### [Как экспортировать диаграмму Excel как PNG‑изображение с C#](./how-to-export-excel-chart-as-a-png-image-with-c/)
 Узнайте, как экспортировать диаграмму Excel в PNG‑изображение с помощью C# и Aspose.Cells, следуя пошаговому руководству.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

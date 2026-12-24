@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Giữ lại dấu phân cách cho các hàng trống trong Excel
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm CSV, XLSX, P
 Bạn có thể tham khảo toàn diện [tài liệu](https://reference.aspose.com/cells/net/) và diễn đàn hỗ trợ cộng đồng [đây](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể xin giấy phép tạm thời cho mục đích đánh giá [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

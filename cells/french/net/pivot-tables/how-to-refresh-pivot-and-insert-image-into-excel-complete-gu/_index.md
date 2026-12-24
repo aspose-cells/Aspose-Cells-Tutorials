@@ -26,10 +26,6 @@ title: Comment actualiser le tableau croisé dynamique et insérer une image dan
 url: /fr/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment rafraîchir un tableau croisé dynamique et insérer une image dans Excel – Guide complet
 
 Vous vous êtes déjà demandé **comment rafraîchir un tableau croisé dynamique** lorsque les données source changent, puis insérer une nouvelle image de graphique ou de tableau directement dans la même feuille ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, les données résident dans une base de données, le tableau croisé dynamique les récupère, et le fichier Excel final doit afficher les derniers chiffres sous forme d'image — afin que les utilisateurs en aval ne puissent pas modifier accidentellement la source.  
@@ -238,8 +234,3 @@ Ensuite, vous pourriez explorer :
 N’hésitez pas à expérimenter — remplacer le PNG par un JPEG, modifier le DPI, ou ajouter plusieurs images. L’idée principale reste la même : garder les données à jour, les capturer sous forme d’image, et les intégrer où vous en avez besoin.
 
 Bon codage ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

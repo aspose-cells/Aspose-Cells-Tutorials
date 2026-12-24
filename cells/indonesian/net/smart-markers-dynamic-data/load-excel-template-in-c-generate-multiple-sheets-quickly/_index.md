@@ -52,10 +52,6 @@ title: Muat Template Excel di C# – Hasilkan Banyak Sheet dengan Cepat
 url: /id/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memuat Template Excel di C# – Menghasilkan Banyak Lembar dengan Cepat
 
 Pernah bertanya-tanya bagaimana cara **load excel template** di C# dan langsung menghasilkan sebuah workbook dengan satu lembar untuk setiap karyawan, pelanggan, atau transaksi? Anda tidak sendirian. Dalam banyak skenario pelaporan, Anda memulai dengan template yang terformat dengan baik, lalu Anda perlu **fill excel with data** dan **generate multiple sheets** tanpa menulis loop yang menyalin worksheet secara manual.
@@ -240,7 +236,6 @@ namespace ExcelSmartMarkerDemo
         public string Department { get; set
 ```
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -248,8 +243,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menggabungkan dan Mengganti Nama Lembar Excel Menggunakan Aspose.Cells untuk .NET : Panduan Langkah demi Langkah](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Cara Mengonversi Lembar Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah demi Langkah)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Cara Mengimpor Data XML ke Excel dengan Aspose.Cells untuk .NET : Panduan Langkah demi Langkah](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

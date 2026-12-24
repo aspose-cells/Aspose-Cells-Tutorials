@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض أو إخفاء رؤوس الصفوف والأعمدة في ورقة العمل
 
 ## مقدمة
@@ -140,11 +134,3 @@ Aspose.Cells مكتبة مدفوعة، ولكن يمكنك تجربتها مجا
 
 ### ماذا لو واجهت مشاكل أو أخطاء؟
 إذا واجهت أي مشاكل أثناء استخدام Aspose.Cells، فيمكنك طلب المساعدة في قسم الدعم المخصص لهم [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

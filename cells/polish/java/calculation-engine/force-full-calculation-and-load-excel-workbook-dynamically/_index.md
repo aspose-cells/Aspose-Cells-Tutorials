@@ -35,10 +35,6 @@ title: Wymuś pełne obliczenia i dynamicznie wczytaj skoroszyt Excel
 url: /pl/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wymuś pełne obliczenia i dynamicznie wczytuj skoroszyt Excel
 
 Jeśli potrzebujesz **wymusić pełne obliczenia** przy pracy z plikami Excel w C#, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Cells. Niezależnie od tego, czy Twój skoroszyt zawiera formuły dynamicznych tablic, funkcje zmienne (volatile) czy własną logikę podobną do VBA, pełna rekalkulacja zapewnia, że każda komórka odzwierciedla najnowsze dane.
@@ -189,17 +185,10 @@ Następnie możesz zgłębić:
 
 Śmiało eksperymentuj z różnymi opcjami kalkulacji i dziel się swoimi odkryciami ze społecznością. Szczęśliwego kodowania!
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [How to force formula calculation in Java with Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to force formula calculation and use lambda in Excel with C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ url: /ru/java/charts-graphs/aspose-cells-java-setup-data-visualization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать данные в Excel в Java с помощью Aspose.Cells
 
 ## Введение
@@ -268,10 +264,3 @@ workbook.save(outDir + "/SettingCategoryData_out.xls", SaveFormat.EXCEL_97_TO_20
 - [Создать книгу Excel с помощью Aspose.Cells в Java: пошаговое руководство](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)  
 - [Как создавать и экспортировать диаграммы в Java с использованием Aspose.Cells: полное руководство](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)  
 - [Автоматизация Excel с Aspose.Cells Java: управление свойствами книги и эффективное сохранение файлов](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

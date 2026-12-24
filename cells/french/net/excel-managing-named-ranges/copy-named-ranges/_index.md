@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier des plages nommées dans Excel
 
 ## Introduction
@@ -121,11 +115,3 @@ Aspose.Cells propose différentes versions pour différents langages, notamment 
 Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide ou pour poser des questions.
 ### Où puis-je trouver la documentation ?
 Le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) fournit des informations complètes sur toutes les classes et méthodes disponibles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

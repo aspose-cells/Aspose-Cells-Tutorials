@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o Aspose.Cells .NET para criação de gráficos: um guia completo para criar gráficos do Excel em C#
 
 ## Introdução
@@ -198,12 +191,3 @@ Este tutorial oferece um guia passo a passo sobre como criar e gerenciar gráfic
 
 ## Recursos
 - **Documentação:** Explore mais em [Documentação oficial da Aspose](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

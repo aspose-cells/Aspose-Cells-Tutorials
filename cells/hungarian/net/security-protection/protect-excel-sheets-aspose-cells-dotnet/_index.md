@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkalap-védelmi beállítások implementálása .NET-ben az Aspose.Cells használatával
 ## Bevezetés
 A táblázatokban található bizalmas adatok kezelése elengedhetetlen a nem kívánt módosítások vagy törlések megelőzése érdekében. Ez az átfogó útmutató bemutatja, hogyan használhatja **Aspose.Cells .NET-hez** az Excel-táblázatok hatékony védelme érdekében, biztosítva, hogy csak a jogosult felhasználók végezhessenek módosításokat, miközben bizonyos műveleteket engedélyeznek.
@@ -137,11 +130,3 @@ V5: Implementáljon try-catch blokkokat a fájlműveletek köré a kivételek sz
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

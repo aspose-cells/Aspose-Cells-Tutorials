@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Baris Kosong di Excel Menggunakan Aspose.Cells .NET untuk Pembersihan Data
 
 ## Bevezetés
@@ -171,11 +164,3 @@ A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/
 - **Ingyenes próbaverzió**: Uji coba fitur dengan uji coba gratis yang tersedia di situs web mereka.
 - **Ideiglenes engedély**: Ajukan permohonan lisensi sementara untuk mengevaluasi fungsionalitas penuh.
 - **Támogatás**: Untuk bantuan lebih lanjut, kunjungi forum dukungan Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

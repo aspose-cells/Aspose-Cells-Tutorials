@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impedire l'esportazione di fogli di lavoro nascosti utilizzando Aspose.Cells Java
 
 Nell'attuale mondo basato sui dati, gestire in modo efficiente i file Excel a livello di programmazione è fondamentale per aziende e sviluppatori. Questo tutorial illustra l'utilizzo di Aspose.Cells per Java per impedire l'esportazione di fogli di lavoro nascosti da un file Excel, garantendo risultati impeccabili.
@@ -177,11 +170,3 @@ A5: Assolutamente. Aspose.Cells gestisce ed esporta in modo efficiente fogli con
 - **Documentazione**: Esplora le guide dettagliate su [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
 - **Scaricamento**: Ottieni l'ultima versione di Aspose.Cells da [Comunicati stampa](https://releases.aspose.com/cells/java/).
 - **Acquistare**: Per l'accesso completo, si consiglia di acquistare una licenza tramite [Acquisto Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: كيفية إنشاء فاتورة باستخدام Aspose.Cells – دل
 url: /ar/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء فاتورة باستخدام Aspose.Cells – دليل برمجي كامل
 
 هل تساءلت يومًا **how to generate invoice** دون الحاجة إلى كتابة الأرقام يدويًا في Excel؟ لست وحدك. في العديد من تطبيقات الأعمال الصغيرة، النقطة المؤلمة هي أخذ قالب فاتورة جاهز، ملء بيانات العميل، وإنتاج ملف XLSX أنيق جاهز للإرسال عبر البريد الإلكتروني.  
@@ -288,8 +284,3 @@ namespace InvoiceGenerator
 - [How to Create and Save Excel Files with Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # डेटा क्लीनअप के लिए Aspose.Cells .NET का उपयोग करके Excel में रिक्त पंक्तियों को कैसे हटाएँ
 
 ## परिचय
@@ -171,11 +164,3 @@ A5: पर जाएँ [Aspose.Cells दस्तावेज़ीकरण](h
 - **मुफ्त परीक्षण**: उनकी वेबसाइट पर उपलब्ध निःशुल्क परीक्षण के साथ सुविधाओं का परीक्षण करें।
 - **अस्थायी लाइसेंस**: पूर्ण कार्यक्षमता का मूल्यांकन करने के लिए अस्थायी लाइसेंस के लिए आवेदन करें।
 - **सहायता**अधिक सहायता के लिए, Aspose सहायता फ़ोरम पर जाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

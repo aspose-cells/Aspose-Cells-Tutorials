@@ -53,10 +53,6 @@ title: Nastavení formátu čísel v Excelu v Javě – Kompletní průvodce
 url: /cs/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátu čísel v Excelu v Javě – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **nastavit formát čísel v Excelu** z Java programu, aniž byste si trhali vlasy? Nejste v tom sami. Ať už vytváříte finanční zprávy nebo ukládáte senzorová data, je nutností, aby se obrovská čísla hezky zobrazila v souboru *.xlsx*.
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nastavit aktivní buňku v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Nastavit aktivní buňku v Excelu](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Nastavit aktivní buňku v Excelu](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

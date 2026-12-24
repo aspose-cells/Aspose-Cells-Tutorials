@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση ενσωματωμένων μορφών αριθμών στο Excel μέσω προγραμματισμού
 
 ## Εισαγωγή
@@ -124,12 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Μπορείτε να χρησιμοποιήσετε το `Range` αντιταχθείτε στην επιλογή πολλών κελιών και στην εφαρμογή στυλ σε όλα ταυτόχρονα.
 ### Χρειάζεται να έχω εγκατεστημένο το Microsoft Excel για να χρησιμοποιήσω το Aspose.Cells;
 Όχι, το Aspose.Cells λειτουργεί ανεξάρτητα από το Microsoft Excel, επομένως δεν χρειάζεται να έχετε εγκατεστημένο το Excel στον υπολογιστή σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

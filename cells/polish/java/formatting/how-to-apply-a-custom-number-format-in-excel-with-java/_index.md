@@ -37,10 +37,6 @@ title: Jak zastosować własny format liczbowy w Excelu przy użyciu Javy
 url: /pl/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zastosować własny format liczbowy w Excelu przy użyciu Javy
 
 Jeśli potrzebujesz **custom number format** kolumny w arkuszu Excel, ten przewodnik pokazuje dokładnie, jak to zrobić przy użyciu Javy. Niezależnie od tego, czy generujesz raporty finansowe, czy eksportujesz dane księgowe, formatowanie pierwszej kolumny jako waluty sprawia, że wynik jest od razu czytelny.
@@ -274,8 +270,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Ustaw format liczbowy w Excelu w Javie – Kompletny przewodnik](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Zastosuj format liczbowy w Excelu w Javie – Kompletny przewodnik Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Jak stworzyć skoroszyt Excel z formatem waluty i pogrubioną czcionką w Javie](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

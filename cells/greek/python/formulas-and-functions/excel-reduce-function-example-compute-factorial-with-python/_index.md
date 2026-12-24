@@ -32,10 +32,6 @@ title: 'Παράδειγμα Συνάρτησης REDUCE στο Excel: Υπολ�
 url: /el/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Παράδειγμα Συνάρτησης Excel REDUCE: Υπολογισμός Παραγοντικού με Python
 
 Έχετε αναρωτηθεί ποτέ πώς να αποκτήσετε ένα καθαρό **Excel REDUCE function example** χωρίς να παλεύετε με μακροεντολές VBA; Δεν είστε μόνοι. Σε αυτόν τον οδηγό θα περάσουμε από τη χρήση της συνάρτησης REDUCE μαζί με τη συνάρτηση SEQUENCE για να υπολογίσουμε ένα παραγοντικό—όλα από ένα σενάριο Python που επικοινωνεί με ένα βιβλίο εργασίας Excel.
@@ -160,8 +156,3 @@ print(worksheet.cells["B1"].value)  # → 5040
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

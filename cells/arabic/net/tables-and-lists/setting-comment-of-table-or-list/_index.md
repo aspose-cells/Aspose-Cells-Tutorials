@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين تعليق على جدول أو قائمة في Excel
 
 ## مقدمة
@@ -86,12 +80,3 @@ Aspose.Cells for .NET هي مكتبة قوية لإنشاء ملفات Excel و�
 بالتأكيد! يمكنك طلب المساعدة من منتدى الدعم الخاص بهم. [هنا](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني العثور على مزيد من التفاصيل حول ميزات Aspose.Cells؟  
 للحصول على توثيق شامل، توجه إلى [صفحة توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

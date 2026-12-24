@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Παγκοσμιοποίηση βιβλίων εργασίας .NET Excel στα Ρωσικά χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -205,11 +198,3 @@ public class ApplyGlobalizationSettingsToWorkbook
 
 5. **Πού μπορώ να λάβω υποστήριξη εάν αντιμετωπίσω προβλήματα με το Aspose.Cells;**
    Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για κοινοτική και επαγγελματική υποστήριξη σε κοινές προκλήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

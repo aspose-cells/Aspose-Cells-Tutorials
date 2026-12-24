@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestire e denominare le caselle di testo in Excel utilizzando Aspose.Cells per Java
 
 Gestire efficacemente le caselle di testo all'interno delle cartelle di lavoro di Excel può semplificare la presentazione dei dati e migliorare l'interazione dell'utente. Questo tutorial ti guiderà nell'utilizzo di Aspose.Cells per Java per gestire e denominare le caselle di testo, un potente strumento per automatizzare la manipolazione dei file Excel.
@@ -193,11 +186,3 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 
 **5. Come posso risolvere gli errori di runtime relativi alle dipendenze mancanti?**
    - Controlla attentamente la configurazione di build del tuo progetto (Maven/Gradle) per assicurarti che tutte le dipendenze Aspose.Cells necessarie siano incluse correttamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

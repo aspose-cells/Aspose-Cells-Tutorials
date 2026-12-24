@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir una imagen en mosaico como textura dentro de formas usando Aspose.Cells .NET
 
 ## Introducción
@@ -150,11 +143,3 @@ En este tutorial, exploramos cómo usar Aspose.Cells para .NET para crear mosaic
 - **Licencia de compra:** [Comprar Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal:** [Pruébelo gratis u obtenga una licencia temporal](https://releases.aspose.com/cells/net/)
 - **Foro de soporte:** [Soporte de la comunidad de Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

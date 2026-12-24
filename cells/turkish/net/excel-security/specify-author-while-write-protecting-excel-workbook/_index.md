@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabını Yazma Sırasında Yazarı Belirleme
 
 ## giriiş
@@ -119,11 +113,3 @@ Kesinlikle! Aspose.Cells, .NET kullanan hem masaüstü hem de web uygulamaların
 
 ### Desteğe ihtiyacım olursa ne yapmalıyım?  
 Sorularınız ve sorun giderme için Aspose topluluğu çok yardımcı olur. Onların sitesini ziyaret edebilirsiniz [destek forumu](https://forum.aspose.com/c/cells/9) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

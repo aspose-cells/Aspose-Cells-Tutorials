@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握資料整合：使用 Aspose.Cells .NET 智慧標記
 
 在當今快節奏的商業環境中，高效管理和呈現數據至關重要。無論您是希望自動產生報告的開發人員，還是尋求簡化工作流程的分析師，將資料整合到 Excel 電子表格中都可能具有挑戰性 - 尤其是在資料集較大的情況下。本教學將引導您使用 Aspose.Cells for .NET 輕鬆地透過智慧標記將資料合併到 Excel 中。
@@ -173,11 +166,3 @@ workbook.Save("output.xlsx", SaveFormat.Xlsx);
 - **支援**：訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
 
 透過遵循本指南，您現在可以在專案中有效地利用 Aspose.Cells .NET Smart Markers。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

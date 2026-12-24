@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديد أوراق الحوار في Excel باستخدام Aspose.Cells .NET: دليل شامل
 
 ## مقدمة
@@ -162,11 +155,3 @@ Console.WriteLine("FindIfWorksheetIsDialogSheet executed successfully.");
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ بإصدار تجريبي مجاني أو اطلب ترخيصًا مؤقتًا من الروابط المخصصة المقدمة.
 
 مع هذا الدليل الشامل، ستكون جاهزًا تمامًا لدمج Aspose.Cells .NET والاستفادة منه بفعالية في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

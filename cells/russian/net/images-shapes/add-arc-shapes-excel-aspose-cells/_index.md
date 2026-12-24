@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить дуговые формы в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -193,12 +186,3 @@ excelbook.Save(outputDir + "/book1.out.xls");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Выведите автоматизацию Excel на новый уровень, экспериментируя с этими мощными функциями `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

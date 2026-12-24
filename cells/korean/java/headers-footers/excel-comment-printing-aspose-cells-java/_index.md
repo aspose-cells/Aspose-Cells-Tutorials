@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 활용한 Java 기반 Excel 주석 인쇄 옵션 마스터하기: 완벽한 가이드
 
 ## 소개
@@ -199,11 +192,3 @@ A5: XLS, XLSX 등 다양한 형식을 지원하여 다양성을 보장합니다.
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 당장 Aspose.Cells Java를 이용해 Excel 주석 인쇄를 완벽하게 익혀보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

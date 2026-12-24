@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ustalaşma: Özel Nesneleri Birleştirilmiş Hücrelere İçe Aktarma
 
 ## giriiş
@@ -187,11 +180,3 @@ Bu kılavuzu takip ederek, Aspose.Cells for .NET kullanarak birleştirilmiş hü
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Keyifli kodlamalar ve .NET uygulamalarınız için Aspose.Cells'in tüm potansiyelini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

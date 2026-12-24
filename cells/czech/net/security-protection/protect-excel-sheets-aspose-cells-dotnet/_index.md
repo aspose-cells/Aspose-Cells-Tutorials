@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat nastavení ochrany pracovního listu v .NET pomocí Aspose.Cells
 ## Zavedení
 Správa citlivých dat v tabulkách je klíčová pro prevenci nechtěných úprav nebo smazání. Tato komplexní příručka vám ukáže, jak je používat **Aspose.Cells pro .NET** efektivně zabezpečit vaše excelové listy a zajistit, aby změny mohli provádět pouze oprávnění uživatelé, a zároveň povolit konkrétní akce.
@@ -137,11 +130,3 @@ A5: Implementujte bloky try-catch kolem operací se soubory pro elegantní sprá
 - [Bezplatný zkušební přístup](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

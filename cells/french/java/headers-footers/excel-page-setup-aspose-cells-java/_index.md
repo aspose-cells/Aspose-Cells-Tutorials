@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la mise en page Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -233,12 +226,3 @@ Prêt à mettre en œuvre cette solution ? Essayez de configurer un fichier Exc
 - Licence temporaire : [Demandez ici](https://purchase.aspose.com/temporary-license/)
 
 Explorez ces ressources pour approfondir votre compréhension et développer vos compétences avec Aspose.Cells pour Java. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

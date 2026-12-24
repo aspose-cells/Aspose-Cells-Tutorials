@@ -25,10 +25,6 @@ title: Créer un classeur Excel – Ajouter des propriétés personnalisées et 
 url: /fr/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel – Ajouter des propriétés personnalisées et enregistrer au format XLSB
 
 Vous avez déjà eu besoin de **create Excel workbook** de façon programmatique tout en conservant des métadonnées associées ? Peut‑être construisez‑vous un moteur de reporting qui associe à chaque fichier un ID de rapport, le nom de l’auteur ou le numéro de version. Dans ce cas, apprendre à **add custom properties** tout en **set worksheet name** et enfin **save as XLSB** vous évitera beaucoup de post‑traitement manuel.
@@ -241,8 +237,3 @@ N’hésitez pas à laisser un commentaire si vous rencontrez des problèmes, ou
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Créer un classeur Excel avec des propriétés personnalisées"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

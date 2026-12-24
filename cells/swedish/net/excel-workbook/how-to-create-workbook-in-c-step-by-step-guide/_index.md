@@ -24,10 +24,6 @@ title: Hur man skapar en arbetsbok i C# – Steg‑för‑steg‑guide
 url: /sv/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar en arbetsbok i C# – Komplett programmeringshandledning
 
 Har du någonsin undrat **how to create workbook** i C# utan att spendera timmar på att leta efter exempel? Du är inte ensam. I många projekt—oavsett om du bygger en rapporteringsmotor, en fakturagenerator eller ett data‑exportverktyg—är förmågan att snabbt skapa en Excel‑fil en verklig produktivitetsökning.
@@ -257,8 +253,3 @@ Manuell looping kräver att du skapar blad, kopierar stilar och hanterar radinde
 * **Pro tip:** Använd meningsfulla bladnamn (`Detail_${MasterId}`) för att göra navigeringen enklare för slutanvändare.  
 * **Watch out for:** Dubbletter av bladnamn när två master‑rader har samma ID. Säkerställ att din master‑nyckel verkligen är unik.  
 * **Performance tip:** Om du genererar tusentals rader, anropa `Workbook.BeginUpdate()` innan bearbetning och `Workbook.EndUpdate`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

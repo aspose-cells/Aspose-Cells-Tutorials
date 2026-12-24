@@ -24,10 +24,6 @@ title: Buat Workbook Excel dari JSON – Panduan Lengkap Aspose.Cells
 url: /id/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel dari JSON – Panduan Lengkap Aspose.Cells
 
 Pernah perlu **create Excel workbook** dari sepotong JSON tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Banyak pengembang mengalami hal yang sama ketika mereka memiliki payload JSON dan membutuhkan spreadsheet rapi untuk pelaporan atau pertukaran data.  
@@ -252,8 +248,3 @@ Siap untuk langkah selanjutnya? Cobalah memasukkan array objek JSON bersarang, t
 Jika Anda memiliki pertanyaan atau mengalami kendala, tinggalkan komentar di bawah. Selamat coding, dan nikmati mengubah JSON menjadi spreadsheet yang indah! 
 
 ![Buat Excel workbook dengan data JSON](/images/create-excel-workbook-json.png "Ilustrasi array JSON yang diubah menjadi lembar Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

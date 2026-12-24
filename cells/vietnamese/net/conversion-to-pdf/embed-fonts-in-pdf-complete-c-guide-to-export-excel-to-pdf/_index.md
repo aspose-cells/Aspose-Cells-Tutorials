@@ -57,10 +57,6 @@ title: Nhúng phông chữ trong PDF – Hướng dẫn C# đầy đủ để xu
 url: /vi/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng Phông chữ vào PDF – Hướng dẫn C# đầy đủ để Xuất Excel sang PDF
 
 Bạn đã bao giờ tự hỏi cách **embed fonts in PDF** khi chuyển một bảng Excel thành PDF từ C# chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi PDF được tạo ra lại sử dụng phông chữ mặc định, làm hỏng bố cục mà họ đã tốn công sức thiết kế.
@@ -244,8 +240,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Lưu Workbook Excel dưới dạng PDF với Phông chữ Tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Lưu Workbook Excel Pdf Phông chữ Tùy chỉnh Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Lưu Workbook Excel Pdf Phông chữ Tùy chỉnh Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

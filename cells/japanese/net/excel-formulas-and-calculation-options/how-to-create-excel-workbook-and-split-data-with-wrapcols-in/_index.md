@@ -53,10 +53,6 @@ title: C#でExcelブックを作成し、WRAPCOLSでデータを分割する方�
 url: /ja/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel ワークブックを作成し、WRAPCOLS でデータを分割する方法
 
 プログラムで **Excel ワークブックを作成** する必要がある場合、このガイドではその手順と `WRAPCOLS` 関数を使用して **配列データを列に分割** する方法を正確に示します。データが 3 列に分配された `.xlsx` ファイルを生成する、完全な実行可能サンプルが手に入ります。
@@ -251,8 +247,3 @@ class ExcelWrapColsDemo
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

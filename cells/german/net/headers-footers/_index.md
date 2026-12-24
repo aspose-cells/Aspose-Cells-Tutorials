@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Kopf- und Fußzeilen in Aspose.Cells für .NET
 
 Professionelle Excel-Dokumente erfordern sorgfältige Gestaltung des Seitenlayouts und der Druckeinstellungen. Aspose.Cells für .NET bietet leistungsstarke Funktionen zur programmgesteuerten Konfiguration von Kopf- und Fußzeilen, Rändern und anderen Seiteneinstellungen, die die Dokumentpräsentation verbessern. Diese Tutorials führen Sie durch die Implementierung umfassender Seitenlayoutlösungen, die dafür sorgen, dass Ihre Tabellen sowohl auf dem Bildschirm als auch im Druck perfekt aussehen.
@@ -19,7 +12,6 @@ Professionelle Excel-Dokumente erfordern sorgfältige Gestaltung des Seitenlayou
 Sie erlernen Techniken zum Erstellen benutzerdefinierter Kopf- und Fußzeilen mit Text, Bildern und dynamischen Feldern, zum Anpassen der Seitenränder für eine optimale Inhaltsdarstellung, zum Festlegen von Druckbereichen für relevante Daten, zum Konfigurieren von Papierformaten für unterschiedliche Ausgabeanforderungen und zum Steuern von Seitenumbrüchen für eine logische Inhaltstrennung. Diese Seiteneinrichtungsfunktionen sind unerlässlich für die Erstellung professioneller Berichte, offizieller Dokumente und druckbarer Tabellen, die in verschiedenen Anzeigeumgebungen ein einheitliches Erscheinungsbild gewährleisten.
 
 Egal, ob Sie Unternehmensberichte mit Markenkopfzeilen erstellen, Finanzberichte mit konsistenten Seitenlayouts vorbereiten oder Datenexporte mit den richtigen Druckeinstellungen generieren müssen, diese Tutorials bieten die praktische Anleitung, die Sie benötigen, um die Seiteneinrichtungsfunktionen von Excel programmgesteuert mit Aspose.Cells für .NET zu beherrschen.
-
 
 ## Tutorials zu Kopf- und Fußzeilen
 
@@ -109,13 +101,3 @@ Erfahren Sie, wie Sie beim Drucken von Excel-Dateien mit Aspose.Cells für .NET 
 
 ### [So legen Sie die Papiergröße in .NET Excel mit Aspose.Cells für präzises Drucken fest](./tutorial-set-paper-size-net-excel-aspose-cells)
 Erfahren Sie, wie Sie mit Aspose.Cells die Papiergrößeneinstellungen in .NET-Excel-Dokumenten anpassen und so präzise Druckformate wie A4 oder Letter sicherstellen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

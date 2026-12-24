@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kryptera och dekryptera ODS-filer med Aspose.Cells för Java
 
 dagens datadrivna värld är det av största vikt att skydda känslig information. Oavsett om du hanterar finansiella rapporter eller personuppgifter är det avgörande att se till att dina filer är skyddade. Den här omfattande guiden guidar dig genom processen att kryptera och dekryptera ODS-filer med Aspose.Cells för Java – ett robust bibliotek som förenklar dessa uppgifter.
@@ -172,11 +165,3 @@ Du har nu lärt dig hur man krypterar och dekrypterar ODS-filer med Aspose.Cells
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du väl rustad för att implementera filkryptering och dekryptering i dina Java-applikationer med Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

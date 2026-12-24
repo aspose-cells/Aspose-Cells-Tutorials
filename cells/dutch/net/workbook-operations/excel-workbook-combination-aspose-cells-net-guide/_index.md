@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen combineren met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -166,11 +159,3 @@ Om uw expertise verder te vergroten, kunt u meer functies van Aspose.Cells verke
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze bronnen te verkennen, kunt u uw begrip en vaardigheid met Aspose.Cells voor .NET vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#でカスタムプロパティ付きXLSBを保存する方法 – ス�
 url: /ja/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でカスタム プロパティ付き XLSB を保存する方法 – ステップバイステップ ガイド
 
 ワークシートに余分なメタデータを付けたまま **XLSB を保存する方法** を考えたことはありますか？ あなただけではありません。多くのエンタープライズシナリオでは、バイナリ Excel ファイルでありながら独自のキー/バリュー ペア（たとえば契約 ID、処理フラグ、バージョン タグ）を保持する必要があります。  
@@ -228,8 +224,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 これらのアイデアを試してみれば、チーム内で Excel 自動化の頼りになる存在になるでしょう。質問や難しいシナリオがあれば、下にコメントを残してください。ハッピーコーディング！  
 
 ![XLSB をカスタム プロパティで保存する方法](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

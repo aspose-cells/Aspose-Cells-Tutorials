@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera Excel-kalkylblad mellan arbetsböcker
 
 ## Introduktion
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Den här enkla kodraden importerar Aspose.Cells-biblioteket, vilket är din inkörsport till all Excel-magi vi ska arbeta med.
-
 
 Nu när du har ställt in allt, låt oss gå igenom processen för att kopiera kalkylblad mellan Excel-arbetsböcker. Varje steg är uppdelat för enkel förståelse. Så även om du är nybörjare på Aspose.Cells kommer du att kunna följa med.
 
@@ -127,11 +120,3 @@ Ja! Aspose.Cells har fullt stöd för kopiering av kalkylblad som innehåller di
 ### Hur kopierar jag ett kalkylblad till en specifik position i den nya arbetsboken?
 
 Du kan ange indexet där det kopierade kalkylbladet ska placeras med hjälp av `Worksheets.AddCopy` metod, vilket ger mer kontroll över vart arket hamnar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

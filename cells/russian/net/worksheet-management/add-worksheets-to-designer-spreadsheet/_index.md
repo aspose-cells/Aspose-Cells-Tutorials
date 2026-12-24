@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте рабочие листы в конструктор электронных таблиц с помощью Aspose.Cells
 
 ## Введение
@@ -103,12 +97,3 @@ fstream.Close();
 Конечно! Просто установите `Name` собственность `Worksheet` возражают против нового названия.
 ### 5. Требуется ли для Aspose.Cells установка Microsoft Excel?
 Нет, Aspose.Cells — это автономная библиотека, поэтому вам не нужно устанавливать Excel на вашем компьютере.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

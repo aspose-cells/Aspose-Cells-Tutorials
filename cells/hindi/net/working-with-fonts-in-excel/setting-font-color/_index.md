@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में फ़ॉन्ट रंग सेट करना
 
 ## परिचय
@@ -122,11 +116,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो आपको 
 दस्तावेज़ में ढेर सारे उदाहरण और मार्गदर्शन दिए गए हैं। आप इसे देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
 ### यदि मुझे सहायता की आवश्यकता हो तो क्या होगा?  
 यदि आपको कोई समस्या आती है, तो आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

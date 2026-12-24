@@ -22,10 +22,6 @@ title: Jak vytvořit pole v Excelu pomocí C# – krok za krokem
 url: /cs/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit pole v Excelu pomocí C# – krok za krokem průvodce
 
 Už jste se někdy zamýšleli **jak vytvořit pole** v Excelu pomocí C# bez trávení hodin prohlížením dokumentace? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují dynamický spill range, rychlou trigonometrickou hodnotu nebo prostě čistý soubor XLSX uložený na disk. V tomto tutoriálu tento problém vyřešíme hned—vytvořením malého sešitu, který zapíše rozšiřující se pole vzorce, vloží výpočet kotangentu a vše uloží jako soubor XLSX.  
@@ -192,8 +188,3 @@ Tady to máte—**jak vytvořit pole** v Excelu pomocí C# od začátku, generov
 4. Uložte výsledek pomocí `SaveFormat.Xlsx`, abyste získali univerzálně čitelný soubor.
 
 Jste připraveni na další krok? Zkuste nahradit `COT(PI()/4)`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

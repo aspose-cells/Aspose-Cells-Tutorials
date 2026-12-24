@@ -55,10 +55,6 @@ title: Создание листов из списка с помощью Aspose.
 url: /ru/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание листов из списка с Aspose.Cells Java – Полное руководство
 
 Когда‑то задумывались, как **создавать листы из списка** без написания сотни строк шаблонного кода? Вы не одиноки. Когда нужен отдельный лист для каждого заказа, счета или строки данных, делать это вручную — настоящий кошмар. Хорошая новость? Aspose.Cells for Java делает это проще простого, и вы даже можете позволить движку **разрешать дублирование имён листов**, если это подходит вашему сценарию.
@@ -289,14 +285,8 @@ public class DuplicateDetailSheetDemo {
 
 ## Что вам стоит изучить дальше?
 
-
 В следующих руководствах рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

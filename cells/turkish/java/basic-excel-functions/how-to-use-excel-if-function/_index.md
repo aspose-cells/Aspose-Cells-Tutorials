@@ -77,12 +77,6 @@ url: /tr/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java ile IF işlevi kullanarak Excel'de notları hesaplama
 
 ## Giriş
@@ -205,12 +199,3 @@ C: Evet. Kütüphane yüksek performanslı formül hesaplaması sunar, 50+ dosya
 - [Aspose.Cells for Java ile Excel Eklenti İşlevlerini Öğrenin](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Java'da Excel Formüllerini Hesaplama: Aspose.Cells ile Optimize Edin](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel'de Veri Sunumunu Ustalıkla Yönetme: Sayı ve Özel Tarih Biçimlendirme Aspose.Cells for Java ile](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

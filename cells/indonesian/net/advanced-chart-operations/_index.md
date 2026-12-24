@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operasi Grafik Lanjutan
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Pelajari cara mengatur data bagan menggunakan Aspose.Cells untuk .NET melalui pa
 Pelajari cara mengatur kode format nilai rangkaian bagan di Aspose.Cells untuk .NET dengan tutorial langkah demi langkah yang terperinci ini. Sempurna untuk pemula.
 ### [Menggunakan Sparklines](./using-sparklines/)
 Pelajari cara menggunakan grafik mini secara efektif di Excel dengan Aspose.Cells for .NET. Panduan langkah demi langkah disertakan untuk pengalaman yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

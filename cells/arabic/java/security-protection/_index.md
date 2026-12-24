@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس تعليمية حول أمان وحماية Excel لـ Aspose.Cells Java
 
 تعلم كيفية تأمين مستندات Excel من خلال دروسنا الشاملة حول أمان Aspose.Cells لمطوري Java. توضح هذه الأدلة التفصيلية كيفية تطبيق حماية كلمة المرور، وتطبيق التوقيعات الرقمية، وإدارة تشفير المستندات، والتحكم في أذونات المستخدمين برمجيًا. يوفر كل درس أمثلة عملية على أكواد Java لحالات الأمان الشائعة، مما يساعدك على بناء تطبيقات تحافظ على سرية البيانات وسلامتها، مع دعم التعاون المناسب في محتوى جداول البيانات.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات الشائعة في مجال الأمن والحماية
-
 
 ## البرامج التعليمية المتاحة
 
@@ -116,8 +108,6 @@
 ### [تنفيذ التوقيعات الرقمية XAdES في Excel باستخدام Aspose.Cells لـ Java: دليل شامل](./xades-digital-signatures-excel-aspose-cells-java/)
 تعرّف على كيفية تأمين مستندات Excel الخاصة بك باستخدام توقيعات XAdES الرقمية باستخدام Aspose.Cells لـ Java. يغطي هذا الدليل الإعداد، وأمثلة التعليمات البرمجية، والتطبيقات العملية.
 
-
-
 ## موارد إضافية
 
 - [توثيق Aspose.Cells لـ Java](https://docs.aspose.com/cells/java/)
@@ -125,12 +115,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

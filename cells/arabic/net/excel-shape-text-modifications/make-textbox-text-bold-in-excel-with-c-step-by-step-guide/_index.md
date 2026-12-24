@@ -21,10 +21,6 @@ title: اجعل نص مربع النص غامقًا في إكسل باستخدا
 url: /ar/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جعل نص الـ TextBox غامق في Excel باستخدام C# – دليل خطوة بخطوة
 
 هل تحتاج إلى **جعل نص الـ TextBox غامق** في ملف Excel باستخدام C#؟ في هذا الدرس سنوضح لك بالضبط كيفية *تحميل دفتر عمل Excel*، **تغيير حجم خط الـ TextBox**، وتنسيق نص الشكل باستخدام Aspose.Cells.  
@@ -210,8 +206,3 @@ class MakeTextboxBoldDemo
 هل لديك تعديل ترغب بمشاركته، أو واجهت خطأ غير متوقع؟ اترك تعليقاً، ولنستمر في النقاش. برمجة سعيدة!
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

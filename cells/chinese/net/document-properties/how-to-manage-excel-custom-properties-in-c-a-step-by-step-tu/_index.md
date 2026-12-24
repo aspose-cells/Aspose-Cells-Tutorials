@@ -54,10 +54,6 @@ title: 如何在 C# 中管理 Excel 自定义属性——一步步教程
 url: /zh/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 自定义属性教程 – C# 开发者完整指南
 
 如果您需要在 Excel 工作簿中存储审阅者姓名、版本号或项目标识等元数据，本 **excel custom properties tutorial** 将向您展示如何使用 C# 完成此操作。阅读完本指南后，您将能够在 *.xlsb* 文件中使用 Aspose.Cells 库添加、检索并持久化自定义属性。
@@ -249,7 +245,6 @@ namespace ExcelCustomPropertiesDemo
 
 尝试不同的属性作用域和数据类型，观察它们在 Excel UI 中的表现。祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖了与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方式。每篇资源均提供完整的可运行代码示例和逐步说明。
@@ -257,8 +252,3 @@ namespace ExcelCustomPropertiesDemo
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação de caixas de texto no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -190,12 +183,3 @@ Considere explorar funcionalidades adicionais, como manipulação de gráficos o
 
 ## Recursos
 - **Documentação**: Explore guias detalhados e 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

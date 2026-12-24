@@ -31,10 +31,6 @@ title: Betűtípusok beágyazása PDF-be az Aspose.Cells segítségével – Tel
 url: /hu/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok beágyazása PDF-be az Aspose.Cells segítségével – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **embed fonts PDF** amikor egy Excel munkafüzetet konvertálsz az Aspose.Cells segítségével? Nem vagy egyedül – sok fejlesztő szembesül a problémával, amikor a generált PDF rosszul jelenik meg olyan gépeken, ahol a forrásbetűtípusok nincsenek telepítve.  
@@ -227,8 +223,6 @@ Mivel a pivot gyorsítótára a munkalapon él, a sorok másolása **nem** szak�
 
 Mindent összevonva, itt a teljes program, amelyet beilleszthetsz egy konzolos alkalmazásba és azonnal futtathatsz:
 
-
-
 ## Mit kellene legközelebb megtanulnod?
 
 A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -236,8 +230,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel munkafüzet mentése PDF-be egyedi betűtípusokkal az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel diagramok exportálása PDF-be az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel szeletelők exportálása PDF-be az Aspose.Cells for .NET segítségével](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

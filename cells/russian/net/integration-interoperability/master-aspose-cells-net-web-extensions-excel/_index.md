@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET для веб-расширений Excel
 
 ## Введение
@@ -179,11 +172,3 @@ foreach (WebExtensionTaskPane taskPane in taskPanes)
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии на [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Запросить временную лицензию на [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям и получайте поддержку на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,12 +65,6 @@ url: /hu/java/automation-batch-processing/aspose-cells-java-excel-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl olvasása Java-val az Aspose.Cells segítségével – Teljes útmutató
 
 ## Bevezetés
@@ -248,17 +242,8 @@ A: Használd a kötegelt frissítéseket, kerüld a felesleges stílusváltoztat
 **Tested With:** Aspose.Cells for Java 25.3 (or later)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel automatizálás Aspose.Cells Java-val: Átfogó útmutató a munkafüzet manipulációhoz](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [Hogyan hozzunk létre és exportáljunk Excel-t HTML-be Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć tabele przestawne w .NET przy użyciu Aspose.Cells: kompleksowy przewodnik
 
 ## Wstęp
@@ -173,12 +166,3 @@ W celu dalszych poszukiwań i uzyskania wsparcia:
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/cells/9) 
 
 Skorzystaj z tych zasobów, aby pogłębić swoje zrozumienie i ulepszyć swoje aplikacje za pomocą Aspose.Cells. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

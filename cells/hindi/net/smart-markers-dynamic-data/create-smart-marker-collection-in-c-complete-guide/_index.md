@@ -22,10 +22,6 @@ title: C# में स्मार्ट मार्कर कलेक्श�
 url: /hi/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्मार्ट मार्कर कलेक्शन बनाएं – पूर्ण C# ट्यूटोरियल
 
 क्या आपको कभी स्प्रेडशीट में **स्मार्ट मार्कर कलेक्शन बनाना** पड़ा है लेकिन आप नहीं जानते थे कि कहाँ से शुरू करें? आप अकेले नहीं हैं—कई डेवलपर्स को वही समस्या आती है जब वे प्रोग्रामेटिकली Excel वर्कशीट में वेरिएबल्स और फॉर्मूले इन्जेक्ट करने की कोशिश करते हैं।  
@@ -249,8 +245,3 @@ A: मार्कर्स लागू करना O(N) है जहाँ N
 अगले कदम के लिए तैयार हैं? डिस्काउंटेड प्राइस के आधार पर कंडीशनल फ़ॉर्मेटिंग जोड़ें, या डिस्काउंट रेट्स को JSON कॉन्फ़िगरेशन फ़ाइल से प्राप्त करें। इन वैरिएशन्स को एक्सप्लोर करने से Aspose.Cells स्मार्ट मार्कर्स में आपकी महारत गहरी होगी और आपका Excel ऑटोमेशन वास्तव में लचीला बन जाएगा।
 
 हैप्पी कोडिंग, और प्रयोग करने में संकोच न करें—स्मार्ट मार्कर्स के साथ आप जो भी ऑटोमेट कर सकते हैं उसकी कोई सीमा नहीं है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

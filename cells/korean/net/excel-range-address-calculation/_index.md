@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 범위 및 주소 계산
 
 ## 소개
@@ -27,17 +21,8 @@ Excel을 프로그래밍 방식으로 사용할 때 범위와 주소를 조작�
 
 다음으로, 범위 조작의 핵심에 대해 알아보겠습니다! 데이터의 바다에서 헤매고, 어디에 있는지 추적하는 데 어려움을 겪은 적이 있으신가요? [전체 Excel 범위에 대한 주소, 셀 개수 및 오프셋 가져오기](./get-address-cell-count-and-offset-for-entire-excel-range/) 이 가이드는 Excel 활용 능력을 향상하는 데 도움을 드리기 위해 제작되었습니다. 특정 범위의 주소를 가져오고, 범위에 포함된 셀의 개수를 세고, 오프셋을 빠르고 정확하게 계산하는 방법을 자세히 설명합니다. 마치 GPS처럼 데이터의 위치를 추측할 필요가 없습니다. 이 가이드를 마치면 이론을 이해하는 데 도움이 될 뿐만 아니라 실제 적용 사례를 통해 직접 실습해 볼 수 있습니다.
 
-
 ## Excel 범위 및 주소 계산 튜토리얼
 ### [Excel에서 셀의 합집합 범위 만들기](./create-union-range-of-cells-in-excel/)
 Aspose.Cells for .NET을 사용하여 Excel에서 셀 합집합 범위를 만드는 간단한 방법을 알아보세요. 프로그래밍 방식으로 Excel 활용 능력을 향상시켜 보세요.
 ### [전체 Excel 범위에 대한 주소, 셀 개수 및 오프셋 가져오기](./get-address-cell-count-and-offset-for-entire-excel-range/)
 Aspose.Cells for .NET을 사용하여 Excel 범위를 조작하는 방법을 알아보세요. 간편한 튜토리얼을 통해 주소, 오프셋 등에 대한 통찰력을 얻으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

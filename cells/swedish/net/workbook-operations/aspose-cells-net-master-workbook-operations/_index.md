@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Workbook Operations i Aspose.Cells .NET: En omfattande guide till att ladda arbetsböcker och spåra cellprecedenser
 
 ## Introduktion
@@ -148,11 +141,3 @@ I den här guiden har vi utforskat hur Aspose.Cells för .NET förenklar Excel-�
 - [Gratis provlicens](https://releases.aspose.com/cells/net/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

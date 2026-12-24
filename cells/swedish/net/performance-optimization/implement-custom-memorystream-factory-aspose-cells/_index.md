@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar en anpassad MemoryStream-fabrik i .NET med Aspose.Cells
 
 ## Introduktion
@@ -199,11 +192,3 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt. Ly
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden kommer du att vara på god väg att bemästra anpassade `MemoryStream` implementeringar i .NET-applikationer med Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

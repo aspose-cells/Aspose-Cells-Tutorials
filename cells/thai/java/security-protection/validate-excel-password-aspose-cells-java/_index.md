@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตรวจสอบรหัสผ่าน Excel โดยใช้ Aspose.Cells ใน Java
 
 **ปลดล็อกพลังของการรักษาความปลอดภัยของ Excel: เชี่ยวชาญ Aspose.Cells Java**
@@ -183,11 +176,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose.Cells]
 - **สนับสนุน**: https://forum.aspose.com/c/cells/9
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและปรับปรุงการใช้งาน Aspose.Cells ในโปรเจ็กต์ Java ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

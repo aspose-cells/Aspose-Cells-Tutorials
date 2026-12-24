@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlla la larghezza della barra delle schede nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -86,12 +80,3 @@ Aspose.Cells è destinato principalmente ai linguaggi .NET, ma dispone di librer
 Collocamento `ShowTabs` su false verranno nascoste tutte le schede dei fogli nella cartella di lavoro, il che può migliorare il layout visivo se non sono necessarie.
 ### Come posso ottenere supporto tecnico per Aspose.Cells?
 Puoi cercare supporto visitando il [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

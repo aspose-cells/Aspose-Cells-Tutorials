@@ -31,10 +31,6 @@ title: Скачать последний образ Docker и запустить
 url: /ru/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image и запуск контейнера с сопоставлением портов
 
 Когда‑нибудь задавались вопросом, как **docker pull latest image** и мгновенно получить сервис, прослушивающий ваш компьютер? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые поднимают контейнер. Хорошая новость? Это проще простого, как только вы знаете точные команды.
@@ -190,8 +186,3 @@ fi
 - [Как добавить изображение в диаграмму с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Преобразование Excel в изображение в Java: пошаговое руководство с использованием Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Экспорт Excel‑книги как изображения с помощью Aspose.Cells для Java: пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

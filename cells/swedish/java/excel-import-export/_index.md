@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Import Export
-
 
 ## Introduktion till Excel-import och -export med Aspose.Cells för Java:
 
@@ -347,11 +340,3 @@ Lär dig hur du bäddar in teckensnitt i SVG-filer från Excel med Aspose.Cells 
 Lär dig hur du exporterar Excel-filer till SVG med Aspose.Cells för Java. Steg‑för‑steg‑guide med kodexempel för vektorbaserad konvertering.
 ### [Hur du bäddar in teckensnitt i SVG från Excel – Komplett Java‑guide](./how-to-embed-fonts-in-svg-from-excel-complete-java-guide/)
 Lär dig hur du bäddar in teckensnitt i SVG-filer från Excel med Aspose.Cells för Java i en komplett steg‑för‑steg‑guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

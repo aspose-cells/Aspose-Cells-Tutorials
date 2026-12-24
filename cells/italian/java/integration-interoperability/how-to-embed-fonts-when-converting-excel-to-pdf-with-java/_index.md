@@ -31,10 +31,6 @@ title: come incorporare i font durante la conversione di Excel in PDF con Java
 url: /it/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # come incorporare i font durante la conversione di Excel in PDF con Java
 
 Ti sei mai chiesto **come incorporare i font** in modo che il tuo PDF abbia esattamente lo stesso aspetto del foglio Excel originale su qualsiasi computer? Non sei solo—molti sviluppatori incontrano il problema in cui il PDF generato ricade sui font predefiniti, rovinando il layout. La buona notizia è che con poche righe di codice Aspose.Cells per Java puoi **convertire Excel in PDF** e mantenere intatto ogni tipo di carattere.
@@ -225,8 +221,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come convertire Excel in PDF in Java usando Aspose.Cells: Guida passo‑passo](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Come caricare ed estrarre i font dai file Excel usando Aspose.Cells Java: Guida completa](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convertire Excel in PDF ottimizzato usando Aspose.Cells Java: Guida passo‑passo](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

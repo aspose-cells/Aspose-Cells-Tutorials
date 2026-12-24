@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Beberapa Baris di Aspose.Cells .NET
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Aspose.Cells adalah produk komersial, tetapi Anda dapat mencobanya secara gratis
 Anda dapat membeli lisensi dari [Vásárlási oldal](https://purchase.aspose.com/buy) atau meminta lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
 ### Di mana saya dapat menemukan informasi dan dukungan lebih lanjut?
 Anda dapat menemukan dokumentasi terperinci [itt](https://reference.aspose.com/cells/net/) dan ajukan pertanyaan di forum dukungan [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

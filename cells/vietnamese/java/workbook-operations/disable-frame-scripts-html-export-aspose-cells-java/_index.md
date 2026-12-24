@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách vô hiệu hóa Frame Scripts và thuộc tính tài liệu trong quá trình xuất HTML bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -156,11 +149,3 @@ Khám phá thêm nhiều tính năng của Aspose.Cells bằng cách kiểm tra 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells ngay hôm nay và cải thiện các ứng dụng Java của bạn bằng cách xử lý dữ liệu Excel một cách liền mạch!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

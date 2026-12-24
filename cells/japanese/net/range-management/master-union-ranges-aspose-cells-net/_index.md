@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用した Excel の範囲の結合
 
 ## 導入
@@ -159,11 +152,3 @@ Aspose.Cells の範囲結合をマスターすると、次のような実用的�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET の旅に乗り出し、アプリケーションで Excel ファイルを処理する方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

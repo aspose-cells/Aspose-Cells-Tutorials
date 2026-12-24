@@ -7,14 +7,7 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल डेटा निर्भरता और गणना
-
 
 ## परिचय
 एक्सेल ऑटोमेशन के सबसे महत्वपूर्ण पहलुओं में से एक डेटा निर्भरता को समझना है - कैसे एक सेल का मान दूसरों से प्रभावित हो सकता है। .NET के लिए Aspose.Cells इन परिदृश्यों को संभालने के लिए उत्कृष्ट कार्यक्षमता प्रदान करता है। चाहे आप सरल गणनाओं या जटिल डेटा-संचालित निर्भरताओं पर काम कर रहे हों, ये ट्यूटोरियल आपकी मदद कर सकते हैं।
@@ -26,11 +19,3 @@
 ## एक्सेल डेटा निर्भरता और गणना ट्यूटोरियल
 ### [एक्सेल में आश्रित कोशिकाओं का अनुरेखण](./tracing-dependent-cells-in-excel/)
 इस आसान ट्यूटोरियल के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में आश्रित कोशिकाओं का पता लगाना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabloyu Seçeneklerle Aralığa Dönüştür
 
 ## giriiş
@@ -86,11 +80,3 @@ Evet! Aspose.Cells, verileri silme, biçimlendirme ve analiz etme gibi çeşitli
 Kesinlikle! Zengin dokümantasyon ve sayısız örnek sayesinde yeni başlayanlar kütüphaneyi kullanmaya hızla alışabilirler.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Burada zengin bir bilgi birikimine ulaşabilir, sorular sorabilir ve toplulukla etkileşim kurabilirsiniz. [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

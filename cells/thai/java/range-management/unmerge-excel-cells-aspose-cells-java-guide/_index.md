@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แยกเซลล์ Excel ใน Java โดยใช้ Aspose.Cells: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ workbook.save("path/to/your/output/file.xlsx");
 - **ทดลองใช้งานฟรี:** เริ่มทดลองใช้งานเวอร์ชันทดลองได้จาก [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว:** สมัครขอขยายเวลาทดสอบได้ทาง [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** มีส่วนร่วมกับชุมชนและรับความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

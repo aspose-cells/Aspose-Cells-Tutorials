@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: การรวมมาร์กเกอร์อัจฉริยะและ DataTable
 
 ## การแนะนำ
@@ -211,11 +204,3 @@ A: ใช่ ด้วยการปรับปรุงโครงสร้�
 - **ดาวน์โหลด**:รับเวอร์ชันล่าสุดของ Aspose.Cells จาก [ลิงค์นี้](https://releases-aspose.com/cells/net/).
 - **ซื้อ**:สำรวจตัวเลือกการออกใบอนุญาตได้ที่ [หน้าการซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจความสามารถ [ที่นี่](https://releases-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

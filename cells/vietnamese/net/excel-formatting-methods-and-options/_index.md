@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phương pháp và tùy chọn định dạng Excel
 
 ## Giới thiệu 
@@ -26,11 +20,3 @@ Một trong những công cụ nổi bật là phương pháp sao chép, rất t
 ## Hướng dẫn về các phương pháp và tùy chọn định dạng Excel
 ### [Sử dụng phương pháp sao chép theo chương trình trong Excel](./using-copy-method/)
 Tìm hiểu cách sử dụng phương pháp sao chép trong Aspose.Cells cho .NET để thao tác các tệp Excel một cách hiệu quả. Có kèm hướng dẫn từng bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

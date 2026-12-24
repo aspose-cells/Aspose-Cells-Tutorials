@@ -22,10 +22,6 @@ title: Como atualizar Pivot em C# – Exportar e inserir como imagem
 url: /pt/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Atualizar Tabela Dinâmica em C# – Exportar e Inserir como Imagem
 
 Atualizar uma tabela dinâmica em C# é um obstáculo frequente quando você está automatizando relatórios do Excel. Neste guia você verá exatamente **como atualizar a tabela dinâmica**, exportá‑la como PNG e inserir essa imagem em um placeholder da planilha — tudo com um único programa executável.
@@ -256,8 +252,3 @@ Agora você sabe **como atualizar a tabela dinâmica** em C#, exportar essa visu
 Pronto para o próximo desafio? Experimente combinar **how to export pivot** com processamento em lote de vários arquivos, ou explore o **refresh pivot table code** para fontes de dados dinâmicas como bancos de dados ou feeds CSV. O mesmo padrão se aplica: carregar, atualizar, exportar, inserir, salvar.
 
 Bom código, e que suas automações Excel permaneçam sempre frescas e perfeitas em imagem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

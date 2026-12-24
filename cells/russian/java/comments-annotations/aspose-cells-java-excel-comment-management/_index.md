@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: эффективное управление комментариями Excel
 
 ## Введение
@@ -172,11 +165,3 @@ Aspose.Cells для Java можно применять в различных с�
    - Да, используя такие методы, как `addThreadedComment(String cellName, String text)` на `CommentCollection`.
 5. **Как эффективно работать с большими рабочими книгами?**
    - Загружайте только необходимые листы и оптимизируйте использование памяти, обрабатывая данные по частям.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,12 +62,6 @@ url: /hu/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hajtsunk végre vlookup-ot az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -194,17 +188,8 @@ A: Bár a VLOOKUP az első egyezést adja vissza, kombinálhatja a `CellsHelper.
 **Tesztelt verzió:** Aspose.Cells for Java 23.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan nyerjünk ki adatokat Excel cellákból az Aspose.Cells Java segítségével: Átfogó útmutató](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Excel adatrendezés automatizálása Java-ban az Aspose.Cells segítségével: Átfogó útmutató](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [URL kinyerése Excelből az Aspose.Cells for Java-val – Adatkapcsolatok betöltése](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

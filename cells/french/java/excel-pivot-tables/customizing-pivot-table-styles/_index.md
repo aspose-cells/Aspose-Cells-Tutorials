@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation des styles de tableau croisé dynamique
-
 
 Les tableaux croisés dynamiques sont des outils puissants pour synthétiser et analyser les données d'une feuille de calcul. Avec l'API Aspose.Cells pour Java, vous pouvez non seulement créer des tableaux croisés dynamiques, mais aussi personnaliser leurs styles pour une présentation visuellement attrayante de vos données. Dans ce guide étape par étape, nous vous montrerons comment y parvenir grâce à des exemples de code source.
 
@@ -89,11 +82,3 @@ La personnalisation des styles de tableaux croisés dynamiques dans l'API Aspose
    Vous pouvez vous référer à la documentation de l'API à l'adresse [Références de l'API Aspose.Cells pour Java](https://reference.aspose.com/cells/java/) pour des informations détaillées.
 
 Vous savez désormais comment créer et personnaliser des styles de tableaux croisés dynamiques dans Aspose.Cells pour Java. Explorez davantage et créez des présentations de données exceptionnelles !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

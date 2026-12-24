@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel'de Şekil Kenar Boşlukları Nasıl Ayarlanır
 
 ## giriiş
@@ -209,12 +202,3 @@ Bir sonraki adım olarak Aspose.Cells'in daha gelişmiş özelliklerini keşfetm
 - **Belgeleme**: Ayrıntılı kılavuzları keşfedin [Aspose.Cells Java Belgeleri](https://reference.aspose.com/cells/java/)
 - **İndirmek**: En son sürümleri şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/cells/java/)
 - **Satın almak**:Lisans satın almak için Aspose'un resmi web sitesini ziyaret edin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výukový program Aspose.Cells v Javě: Přidávání a stylování textových polí v Excelu
 
 V oblasti správy dat je efektivní prezentace informací klíčová. Ať už vytváříte podrobné zprávy nebo interaktivní dashboardy, dobře strukturovaný soubor Excelu může znamenat velký rozdíl. Tato příručka vás provede přidáváním a stylováním textových polí pomocí Aspose.Cells pro Javu – výkonné knihovny, která bezproblémově propojí vaše aplikace se soubory Microsoft Excel.
@@ -189,11 +182,3 @@ Vyzkoušejte tyto techniky implementovat ve svých projektech ještě dnes a za�
 ## Zdroje
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Stáhněte si Aspose.Cells pro Javu](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

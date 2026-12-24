@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie scalania i stylizowania komórek w Aspose.Cells dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -224,11 +217,3 @@ A4: Choć podgląd bezpośredni nie jest dostępny, możesz zapisywać i otwiera
 
 **P5: Jak efektywnie obsługiwać duże zbiory danych za pomocą Aspose.Cells?**
 A5: Aby uzyskać optymalną wydajność w przypadku dużych zbiorów danych, należy rozważyć zastosowanie technik oszczędzających pamięć, takich jak strumieniowe przetwarzanie danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

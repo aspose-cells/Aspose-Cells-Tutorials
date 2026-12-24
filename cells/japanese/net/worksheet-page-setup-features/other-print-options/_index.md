@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートのその他の印刷オプション
 
 ## 導入
@@ -112,11 +106,3 @@ Aspose.Cells は、.NET アプリケーションでプログラムによって E
 Asposeから一時ライセンスを取得できます [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Cells のサポートはどこで見つかりますか?  
 Asposeコミュニティからサポートを受けることができます。 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

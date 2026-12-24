@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Form in Excel nach vorne oder hinten senden
 
 ## Einführung
@@ -117,11 +111,3 @@ Sie können verschiedene Formen wie Rechtecke, Kreise, Linien und Bilder bearbei
 Sie können das Community-Forum für Support oder Fragen besuchen [Hier](https://forum.aspose.com/c/cells/9).
 ### Gibt es eine temporäre Lizenz für Aspose.Cells?  
 Ja, Sie können eine temporäre Lizenz anfordern [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

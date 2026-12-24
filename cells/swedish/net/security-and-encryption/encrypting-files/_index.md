@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kryptera filer i .NET
 
 ## Introduktion
@@ -90,11 +84,3 @@ Ja, du kan ladda ner en gratis provversion från deras [webbplats](https://relea
 Support kan nås via Aspose-forumet på [Aspose-stöd](https://forum.aspose.com/c/cells/9).
 ### Hur köper jag Aspose.Cells?
 Du kan köpa en licens från [köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

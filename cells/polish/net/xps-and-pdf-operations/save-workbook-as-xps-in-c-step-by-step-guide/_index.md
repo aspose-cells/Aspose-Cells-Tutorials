@@ -46,10 +46,6 @@ title: Zapisz skoroszyt jako XPS w C# – Przewodnik krok po kroku
 url: /pl/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako XPS w C# – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek próbowałeś **zapisz skoroszyt jako XPS** i napotkałeś problem, ponieważ dokumentacja była niejasna? Nie jesteś sam. Niezależnie od tego, czy potrzebujesz drukowalnej wersji XPS raportu finansowego, czy po prostu eksperymentujesz z formatami wektorowymi, przekształcenie skoroszytu Excel w dokument XPS jest zaskakująco proste — gdy znasz odpowiednie wywołania API.
@@ -257,8 +253,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Eksportowanie Excel do XPS z Aspose.Cells dla Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Eksportowanie Excel XPS Aspose Cells .NET](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Eksportowanie Excel XPS Aspose Cells .NET](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells का उपयोग करके Excel पेज मार्जिन कैसे सेट करें
 
 ## परिचय
@@ -173,11 +166,3 @@ Aspose.Cells Java के साथ काम करते समय, प्र�
    - यह उच्च प्रदर्शन के साथ व्यापक कार्यक्षमता और विभिन्न एक्सेल प्रारूपों के लिए समर्थन प्रदान करता है, जिससे यह विभिन्न आवश्यकताओं के लिए बहुमुखी बन जाता है।
 5. **मैं अपनी परियोजना में अनुपलब्ध निर्भरताओं से संबंधित त्रुटियों का समाधान कैसे करूँ?**
    - सुनिश्चित करें कि आपके बिल्ड कॉन्फ़िगरेशन (Maven या Gradle) में Aspose.Cells के लिए सही निर्भरता प्रविष्टि शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Ange valutformat vid import av data till Excel med C#
 url: /sv/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in valutformat vid import av data till Excel med C#
 
 Om du behöver **ställa in valutformat** i ett Excel‑arbetsblad visar den här guiden hur du **ställer in talformat** och formaterar kolumnerna medan du utför en **excel‑arbetsbladsimport**. Du får ett komplett, körbart exempel som tilldelar rätt talformat till varje kolumn i en `DataTable` och importerar data med önskad formatering.
@@ -212,8 +208,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## Fullt, körbart exempel
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -221,8 +215,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Skapa Excel‑fil c# – formatera celler och sätt valutformat](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [Hur man formaterar Excel‑kolumner i C# – komplett guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Skapa Excel‑arbetsbok C# – applicera valutformat och importera DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie bestimmte Zellen in einem Excel-Arbeitsblatt
 
 ## Einführung
@@ -158,11 +152,3 @@ Sie können Ihre Excel-Datei in verschiedenen Formaten speichern, darunter XLSX,
 
 ### Wo finde ich ausführlichere Dokumentation zu Aspose.Cells?  
 Weitere Informationen zu Aspose.Cells für .NET finden Sie in der Dokumentation [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

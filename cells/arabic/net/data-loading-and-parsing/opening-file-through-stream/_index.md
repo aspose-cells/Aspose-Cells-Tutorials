@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح الملف من خلال الدفق
 
 ## مقدمة
@@ -78,11 +72,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بقراءة ملف�
 بالتأكيد! يمكنك الاطلاع على [نسخة تجريبية مجانية](https://releases.aspose.com/) لمعرفة ما إذا كان يلبي احتياجاتك.
 ### كيف يمكنني شراء Aspose.Cells؟
 يمكنك شراء Aspose.Cells مباشرة من [رابط الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

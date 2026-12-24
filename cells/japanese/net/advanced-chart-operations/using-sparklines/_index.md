@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スパークラインの使用
 
 ## 導入
@@ -175,11 +169,3 @@ Aspose.Cells for .NETの詳細なドキュメントとサンプルにアクセ�
 
 ### 無料トライアルはありますか？
 はい、Aspose.Cellsの無料試用版をダウンロードできます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Ukuran dan Memposisikan Ulang Bagan Excel dengan Aspose.Cells untuk Java
 ## Cara Memuat, Mengubah Ukuran, dan Memposisikan Ulang Bagan Excel Menggunakan Aspose.Cells untuk Java
 ### Bevezetés
@@ -148,11 +141,3 @@ Langkah selanjutnya dapat mencakup membuat bagan dari awal atau menyesuaikan asp
 - **Vásárlás**:Untuk membeli lisensi, kunjungi [Vásárlási oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Cobalah Aspose.Cells dengan mengunduh uji coba gratis atau mendapatkan lisensi sementara di tautan masing-masing.
 Pelajari sumber daya ini untuk menguasai manipulasi grafik dalam file Excel dengan Aspose.Cells untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

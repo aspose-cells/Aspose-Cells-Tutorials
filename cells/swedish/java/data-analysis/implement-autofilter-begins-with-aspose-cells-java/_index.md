@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar AutoFilter 'Börjar med' med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -187,11 +180,3 @@ För mer detaljerad information och ytterligare resurser:
 - **Stöd:** [Aspose-forum för support](https://forum.aspose.com/c/cells/9)
 
 Med den här guiden är du väl rustad för att börja använda Aspose.Cells i dina Java-applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

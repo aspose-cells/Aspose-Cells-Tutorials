@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrahera inbäddade molekylfiler från Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -168,11 +161,3 @@ Testa att implementera den här extraktionsfunktionen idag och ta dina datahante
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för att fördjupa din förståelse och maximera potentialen hos Aspose.Cells för Java i dina projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

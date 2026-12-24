@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete Blank Columns in Excel Using Aspose.Cells Java
 
 In today's data-driven environment, efficiently managing spreadsheets is crucial for businesses and developers alike. Cleaning up data by removing unnecessary blank columns can significantly enhance your Excel file organization. This comprehensive guide will show you how to use Aspose.Cells with Java to eliminate these unused spaces seamlessly.
@@ -166,12 +159,3 @@ By now, you should have a solid understanding of how to use Aspose.Cells for Jav
 - **Purchase and Licensing:** Learn more about purchasing options at [Aspose Purchase](https://purchase.aspose.com/buy) or obtain a temporary license from [Temporary License Page](https://purchase.aspose.com/temporary-license/).
 - **Free Trial:** Start with a free trial to test features from the [Releases Page](https://releases.aspose.com/cells/java/)
 - **Support:** Engage with community support on the [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

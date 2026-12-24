@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimera minnesanvändningen i .NET Excel-arbetsböcker med Aspose.Cells
 
 ## Introduktion
@@ -160,11 +153,3 @@ Den här handledningen utforskade optimering av minnesanvändning i .NET-arbetsb
 - **Gratis provperiod:** Ladda ner en gratis provperiod från [Aspose-utgåvor](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens:** Ansök om tillfällig licens via [Aspose-köp](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Gå med i gemenskapen och sök hjälp på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

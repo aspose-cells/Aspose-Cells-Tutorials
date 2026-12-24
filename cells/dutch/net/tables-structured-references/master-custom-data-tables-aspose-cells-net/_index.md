@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste gegevenstabellen in Excel onder de knie krijgen met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 In de huidige datagedreven wereld is het efficiënt beheren en presenteren van tabelgegevens in applicaties cruciaal. Of u nu een ontwikkelaar bent die werkt aan business intelligence-tools of financiële modellen bouwt, het beheersen van de programmatische bewerking van Excel-bestanden kan de productiviteit aanzienlijk verhogen. Deze tutorial begeleidt u bij het implementeren van aangepaste gegevenstabellen met Aspose.Cells voor .NET, zodat u deze functionaliteit naadloos in uw projecten kunt integreren.
@@ -229,12 +222,3 @@ U zou nu een goed begrip moeten hebben van hoe u aangepaste datatabellen kunt im
 Voor verdere verkenning en ondersteuning:
 
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

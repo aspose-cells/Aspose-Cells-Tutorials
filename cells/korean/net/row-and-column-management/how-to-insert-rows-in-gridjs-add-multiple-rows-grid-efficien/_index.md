@@ -22,10 +22,6 @@ title: GridJs에서 행 삽입 방법 – 그리드에 여러 행을 효율적�
 url: /ko/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs에서 행 삽입하기 – 다중 행을 효율적으로 추가하는 방법
 
 대용량 GridJs 테이블에 **행을 삽입**하면서 UI가 멈추는 상황을 겪어본 적 있나요? **행을** 하나씩 추가하려다 보니 성능이 급격히 떨어지는 경우도 있죠. 좋은 소식은 GridJs가 배치 API를 제공한다는 점입니다. 이 API를 사용하면 **다중 행을 한 번에** 추가할 수 있어 수백만 개의 항목을 다룰 때도 UI가 부드럽게 유지됩니다.
@@ -252,8 +248,3 @@ namespace GridJsDemo
 다음 단계로 **행 삭제 방법**을 탐구하거나, 배치 편집을 위한 **undo/redo** 구현, 혹은 데이터를 스트리밍으로 제공하는 백엔드 서비스와 GridJs를 연동해 보는 것을 권장합니다. 모두 이번에 배운 개념을 기반으로 합니다.
 
 코드를 자유롭게 실험해 보세요—배치 크기를 바꾸거나, 그리드 시작 부분에 삽입해 보거나, 여러 배치를 하나의 트랜잭션으로 결합해 보는 등 다양한 시도를 통해 대용량 그리드 작업에 익숙해질 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

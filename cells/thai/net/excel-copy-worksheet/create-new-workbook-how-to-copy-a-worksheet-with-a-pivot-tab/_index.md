@@ -22,10 +22,6 @@ title: สร้างสมุดงานใหม่ – วิธีคั�
 url: /th/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook ใหม่ – คัดลอก Worksheet และ Pivot Table ใน C#
 
 เคยต้องการ **create new workbook** ที่มี pivot table ที่เตรียมไว้แล้วโดยไม่ต้องสร้างใหม่จากศูนย์หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณมีไฟล์หลัก (`src.xlsx`) ที่มี pivot ซับซ้อน และคุณต้องการส่งสำเนาที่สะอาด (`dest.xlsx`) ให้กับลูกค้าหรือระบบอื่น ข่าวดีคือ คุณสามารถทำได้เพียงสองบรรทัดของ C#—และคู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด
@@ -247,8 +243,3 @@ namespace CopyPivotDemo
 - ศึกษา `WorkbookDesigner` ของ Aspose.Cells สำหรับการสร้างรายงานแบบเทมเพลต
 
 ลองทำดู ปรับเปลี่ยนเส้นทางไฟล์ แล้วคุณจะเห็นว่าการส่งมอบ workbook ที่สะอาดและพร้อม pivot ทำได้ง่ายแค่ไหน มีคำถามเกี่ยวกับกรณีขอบหรือการลิขสิทธิ์? แสดงความคิดเห็นด้านล่าง แล้วขอให้เขียนโค้ดอย่างสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

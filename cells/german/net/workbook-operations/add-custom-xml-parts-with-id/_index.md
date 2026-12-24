@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie der Arbeitsmappe benutzerdefinierte XML-Teile mit ID hinzu
 
 ## Einführung
@@ -113,12 +107,3 @@ Absolut! Sie können beliebig viele benutzerdefinierte XML-Teile hinzufügen und
 Wenn Sie die IDs nicht kennen, können Sie die `CustomXmlParts` Sammlung, um die verfügbaren Teile und ihre IDs anzuzeigen, sodass sie leichter identifiziert und abgerufen werden können.
 ### Wo finde ich weitere Ressourcen oder Support für Aspose.Cells?  
 Sie können sich die [Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen oder besuchen Sie die [Support-Forum](https://forum.aspose.com/c/cells/9) für die Hilfe der Gemeinschaft.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

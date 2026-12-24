@@ -50,10 +50,6 @@ title: C#를 사용하여 데이터를 Excel에 가져올 때 통화 형식 설�
 url: /ko/net/excel-custom-number-date-formatting/set-currency-format-while-importing-data-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에 데이터를 가져올 때 통화 형식 설정하기
 
 Excel 워크시트에서 **통화 형식**을 설정해야 하는 경우, 이 가이드는 **숫자 형식**을 설정하고 열에 스타일을 적용하면서 **excel 워크시트 가져오기**를 수행하는 방법을 보여줍니다. `DataTable`의 각 열에 올바른 숫자 형식을 할당하고 원하는 스타일로 데이터를 가져오는 완전하고 실행 가능한 예제를 확인할 수 있습니다.
@@ -214,8 +210,6 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 
 ## 전체 실행 가능한 예제
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -223,8 +217,3 @@ columnStyles[1].HorizontalAlignment = TextAlignmentType.Center;
 - [Create excel file c# – style cells and set currency format](/cells/english/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/)
 - [How to Format Excel Columns in C# – Complete Guide](/cells/english/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

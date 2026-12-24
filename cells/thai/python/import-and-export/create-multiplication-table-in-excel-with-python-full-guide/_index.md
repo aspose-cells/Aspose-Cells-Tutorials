@@ -30,10 +30,6 @@ title: สร้างตารางคูณใน Excel ด้วย Python �
 url: /th/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างตารางคูณใน Excel ด้วย Python – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **สร้างตารางคูณ** ใน Excel อย่างไรโดยไม่ต้องพิมพ์แต่ละเซลล์ด้วยตนเอง? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในหลาย ๆ สถานการณ์การรายงานคุณต้องการกริดสินค้า 5×5 (หรือใหญ่กว่านั้น) อย่างรวดเร็ว และการทำด้วยมือเป็นการเสียเวลา  
@@ -204,8 +200,3 @@ Row5     5    10    15    20    25
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

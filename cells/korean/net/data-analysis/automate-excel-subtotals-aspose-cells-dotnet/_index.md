@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET에서 Aspose.Cells를 사용하여 Excel 소계 자동화
 
 ## 소개
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.out.xls");
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9) 
 
 이러한 리소스를 탐색하면 Aspose.Cells에 대한 이해를 심화하고 기능을 확장하여 훨씬 더 복잡한 데이터 처리 요구 사항을 충족할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

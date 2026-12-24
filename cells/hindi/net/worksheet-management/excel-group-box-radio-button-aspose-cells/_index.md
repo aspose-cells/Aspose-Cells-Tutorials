@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में समूह बॉक्स और रेडियो बटन नियंत्रण को क्रियान्वित करना
 
 Excel में इंटरैक्टिव फ़ॉर्म बनाना उपयोगकर्ताओं से संरचित इनपुट को सक्षम करके डेटा प्रविष्टि दक्षता को काफी बढ़ा सकता है। .NET के लिए Aspose.Cells के साथ, आप अपने Excel वर्कशीट में समूह बॉक्स नियंत्रण और रेडियो बटन को सहजता से जोड़ सकते हैं। यह व्यापक गाइड आपको C# का उपयोग करके प्रक्रिया के माध्यम से ले जाएगा।
@@ -146,11 +139,3 @@ excelbook.Save(outputDir + "/GroupedShapes.xls");
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

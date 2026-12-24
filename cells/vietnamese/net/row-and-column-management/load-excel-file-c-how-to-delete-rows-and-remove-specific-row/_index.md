@@ -24,10 +24,6 @@ title: Tải tệp Excel C# – Cách xóa hàng và loại bỏ các hàng cụ
 url: /vi/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải Tệp Excel C# – Cách Xóa Hàng và Loại Bỏ Các Hàng Cụ Thể
 
 Bạn đã bao giờ cần **load Excel file C#** và sau đó loại bỏ các hàng không cần thiết? Có thể bạn đang dọn dẹp một đống dữ liệu, hoặc bạn có một mẫu mà một số hàng phải biến mất trước khi gửi workbook cho khách hàng. Dù sao, vấn đề vẫn giống nhau: bạn có một tệp `.xlsx` nằm trên đĩa, bạn muốn mở nó trong .NET, và bạn cần **delete rows** mà không làm hỏng bất kỳ bảng ẩn hay đối tượng danh sách nào.
@@ -215,8 +211,3 @@ Chúng tôi đã đi qua một kịch bản thực tế của **load excel file 
 Hãy thử trên một bộ dữ liệu thực tế—có thể dọn dẹp báo cáo bán hàng hoặc loại bỏ các hàng thử nghiệm khỏi mẫu. Khi bạn đã quen, hãy thử nghiệm các xóa có điều kiện và các thao tác nhận thức bảng. API đủ mạnh cho cả script đơn giản và các bộ xử lý hàng loạt cấp doanh nghiệp.  
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu bạn gặp bất kỳ khó khăn nào!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

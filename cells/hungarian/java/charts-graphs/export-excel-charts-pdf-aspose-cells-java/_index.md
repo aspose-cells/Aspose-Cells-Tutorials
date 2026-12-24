@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-diagramok exportálása PDF-be az Aspose.Cells for Java használatával: Egyéni oldalméretek útmutatója
 
 Sajátítsd el az Excel-diagramok kiváló minőségű PDF formátumba exportálásának művészetét, miközben megtartod az egyéni oldalméreteket az Aspose.Cells for Java segítségével. Ez az oktatóanyag végigvezet a folyamaton, biztosítva, hogy dokumentumaid vizuálisan vonzóak és professzionálisan formázottak legyenek.
@@ -176,12 +169,3 @@ A: Az optimális eredmény elérése érdekében az Aspose.Cells beállításain
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells for Java segítségével még ma, és alakítsd át az Excel-adatok kezelését szakmai vagy tudományos projektjeidben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

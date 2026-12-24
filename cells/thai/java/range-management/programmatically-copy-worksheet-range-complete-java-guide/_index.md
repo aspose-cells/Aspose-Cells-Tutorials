@@ -52,10 +52,6 @@ title: คัดลอกช่วงแผ่นงานโดยโปรแ�
 url: /th/java/range-management/programmatically-copy-worksheet-range-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกช่วง Worksheet อย่างเป็นโปรแกรม – คู่มือ Java ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **การคัดลอกช่วง worksheet อย่างเป็นโปรแกรม** ทำได้อย่างไรโดยไม่ต้องเปิด Excel ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะต้องทำสำเนารายงาน, คัดลอกแดชบอร์ดที่ขับเคลื่อนด้วย pivot, หรือเพียงแค่ย้ายข้อมูลระหว่างไฟล์ การทำในโค้ดจะช่วยประหยัดเวลาและลดข้อผิดพลาดจากมนุษย์
@@ -287,8 +283,3 @@ public class CopyWorksheetRange {
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copy Excel Columns Efficiently Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 피벗 테이블 리본을 프로그래밍 방식으로 비활성화
 
 ## 소개
@@ -93,11 +87,3 @@ Aspose.Cells는 Excel 파일을 관리하도록 설계된 .NET 라이브러리�
 Aspose.Cells는 XLS, XLSX, ODS 등 다양한 형식을 지원합니다.
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 얻을 수 있나요?
 임시면허증은 다음 사이트를 방문하여 취득할 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

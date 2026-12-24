@@ -57,10 +57,6 @@ title: Jak exportovat data do Excelu pomocí šablony C# – krok za krokem
 url: /cs/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat data do Excelu pomocí šablony C# – krok za krokem průvodce
 
 Pokud potřebujete **exportovat data do Excelu** z .NET aplikace, tento průvodce ukazuje kompletní řešení, které běží od začátku do konce. Načtením šablony Excelu, která již obsahuje značky Smart Marker, můžete **automatizovat generování Excelu** a vytvořit vylepšený **employee report Excel** bez psaní kódu buňka po buňce.
@@ -280,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Export Data to Excel – Complete Guide to Populate Excel Template with Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

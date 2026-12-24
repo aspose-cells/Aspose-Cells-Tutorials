@@ -34,10 +34,6 @@ title: Excel konvertálása PowerPointba C#‑val – Teljes útmutató
 url: /hu/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása PowerPoint-be C#-al – Teljes útmutató
 
 Valaha szükséged volt **Excel konvertálásra PowerPoint-be**, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ütközik ugyanabba a problémába, amikor egy táblázatot szeretne diavetítésévé alakítani manuális adatmásolás nélkül.  
@@ -297,8 +293,3 @@ Van kérdésed a **create powerpoint from excel** kapcsán?
 - [Hogyan konvertáljuk az Excelt PowerPoint-be az Aspose.Cells for .NET segítségével: Teljes útmutató](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel konvertálása PowerPoint-be Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel konvertálása PowerPoint-be Aspose Cells Dotnet](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

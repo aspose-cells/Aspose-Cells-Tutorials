@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formaat en positie van Excel-grafieken wijzigen met Aspose.Cells voor Java
 ## Excel-grafieken laden, formaat wijzigen en herpositioneren met Aspose.Cells voor Java
 ### Invoering
@@ -148,11 +141,3 @@ Volgende stappen kunnen bestaan uit het helemaal opnieuw maken van grafieken of 
 - **Aankoop**: Om een licentie te kopen, ga naar de [Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Probeer Aspose.Cells uit door een gratis proefversie te downloaden of een tijdelijke licentie aan te vragen via de desbetreffende links.
 Duik in deze bronnen om grafiekmanipulaties in Excel-bestanden onder de knie te krijgen met Aspose.Cells voor Java. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

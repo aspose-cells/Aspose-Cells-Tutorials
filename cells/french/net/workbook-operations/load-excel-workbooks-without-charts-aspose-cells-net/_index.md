@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : charger des classeurs sans données de graphique
 
 Dans un monde où les données sont omniprésentes, gérer efficacement les classeurs Excel est crucial pour les entreprises souhaitant optimiser leurs flux de traitement. Cependant, le chargement de fichiers Excel volumineux peut parfois être gourmand en ressources et inutile, surtout lorsque vous n'avez pas besoin de tous les éléments du classeur, comme les graphiques. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour .NET pour charger des classeurs Excel en excluant les données des graphiques, une fonctionnalité qui améliore considérablement les performances et l'efficacité.
@@ -165,11 +158,3 @@ Prêt à l'essayer ? Mettez en œuvre cette solution et constatez comment elle 
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Mettez en œuvre ces étapes pour améliorer les capacités de gestion des données de votre application à l’aide d’Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

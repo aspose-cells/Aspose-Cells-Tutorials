@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET을 사용하여 요약 행 오른쪽 만들기
 
 ## 소개
@@ -94,11 +88,3 @@ Aspose.Cells는 XLS, XLSX, CSV 등 다양한 Excel 형식으로 작업할 수 �
 방문하시면 지원을 받으실 수 있습니다. [Aspose.Cells 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells로 차트를 만들 수 있나요?
 물론입니다! Aspose.Cells는 다양한 차트 생성을 지원하여 데이터를 효과적으로 시각화할 수 있도록 도와줍니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

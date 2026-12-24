@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera diagram
 
 ## Introduktion
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Dessa namnrymder ger dig tillgång till funktionerna som erbjuds av Aspose.Cells-biblioteket, vilket gör att du kan skapa och manipulera dina diagram sömlöst.
-
 
 Nu när vi har gått igenom förutsättningarna och importerna, låt oss dyka ner i detaljerna kring att rendera ett diagram! Vi kommer att dela upp det i tydliga, hanterbara steg.
 
@@ -187,11 +180,3 @@ Du kan hitta stöd och resurser i samhället på [Aspose Supportforum](https://f
 
 ### Behöver jag en licens för att använda Aspose.Cells?
 Ja, en licens krävs för fortsatt användning efter provperioden, men du kan ansöka om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать именованный диапазон ячеек в Excel
 
 ## Введение
@@ -153,11 +147,3 @@ Aspose.Cells в первую очередь поддерживает языки 
 
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Подробную документацию и примеры вы можете найти на сайте [Страница документации Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

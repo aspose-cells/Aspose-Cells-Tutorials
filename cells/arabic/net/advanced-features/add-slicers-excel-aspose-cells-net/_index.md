@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة شرائح إلى جداول Excel باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 حسّن تقارير Excel بإضافة مرشحات بيانات ديناميكية باستخدام أدوات التقطيع. سيوضح لك هذا الدليل الشامل كيفية إضافة أدوات التقطيع إلى جداول Excel برمجيًا باستخدام **Aspose.Cells لـ .NET**، تحويل الأوراق الثابتة إلى لوحات معلومات تفاعلية.
@@ -140,11 +133,3 @@ license.SetLicense("Aspose.Total.NET.lic");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

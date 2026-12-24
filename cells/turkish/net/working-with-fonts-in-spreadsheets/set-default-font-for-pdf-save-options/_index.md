@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF Kaydetme Seçenekleri için Varsayılan Yazı Tipini Ayarla
 
 ## giriiş
@@ -110,11 +104,3 @@ Kesinlikle! Aspose.Cells, Excel dosyalarını resim (PNG, TIFF), HTML, CSV ve da
 Aspose.Cells ticari bir üründür, ancak sınırlı deneme sürümüyle ücretsiz deneyebilirsiniz. Tam işlevsellik için bir lisans satın almanız gerekir.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Aspose.Cells için destek almak için şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9)Diğer kullanıcılar ve geliştiricilerle soru sorabileceğiniz ve fikirlerinizi paylaşabileceğiniz bir yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

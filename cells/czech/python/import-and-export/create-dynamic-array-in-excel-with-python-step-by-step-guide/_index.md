@@ -32,10 +32,6 @@ title: Vytvořte dynamické pole v Excelu pomocí Pythonu – krok za krokem
 url: /cs/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření dynamického pole v Excelu pomocí Pythonu – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **vytvořit dynamické pole** ve vzorcích v Excelu, aniž byste opustili svůj Python skript? Nejste v tom sami. Ať už automatizujete měsíční zprávu nebo stavíte lehký datový engine, možnost vložit vzorec `SEQUENCE` do sešitu, přepočítat a získat spill range zpět do Pythonu je průlom.
@@ -202,8 +198,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -77,12 +77,6 @@ url: /ru/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вычисление оценок в Excel с помощью функции IF в Aspose.Cells для Java
 
 ## Введение
@@ -204,11 +198,3 @@ A: Да. Библиотека обеспечивает высокопроизв�
 - [Освоить функции надстроек Excel с Aspose.Cells для Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Вычисление формул Excel в Java: оптимизация с Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Мастерство представления данных в Excel: числовое и пользовательское форматирование дат с Aspose.Cells для Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

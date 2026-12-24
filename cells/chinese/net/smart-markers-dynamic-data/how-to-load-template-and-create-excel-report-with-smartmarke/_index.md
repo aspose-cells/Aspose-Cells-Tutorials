@@ -21,10 +21,6 @@ title: 如何加载模板并使用 SmartMarker 创建 Excel 报告
 url: /zh/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何加载模板并使用 SmartMarker 创建 Excel 报告
 
 是否曾经想过 **如何加载模板** 并仅用几行 C# 代码将其转换为精美的 Excel 报告？你并不是唯一遇到这个问题的人——许多开发者在首次尝试自动化报表时都会卡住。好消息是，使用 Aspose.Cells SmartMarker，你可以 **处理 excel template** 文件，必要时自动重命名工作表，并在不打开 Excel 的情况下生成完整的工作簿。
@@ -242,8 +238,3 @@ class ExcelReportGenerator
 有问题或发现棘手的边缘案例？在下方留言——让我们一起讨论。祝编码愉快！
 
 ![使用 SmartMarker 在 Excel 中加载模板的方法](/images/how-to-load-template-excel.png "如何加载模板")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

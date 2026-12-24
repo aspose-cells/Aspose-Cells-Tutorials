@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in diagramlinjer
 
 ## Introduktion
@@ -203,11 +197,3 @@ Ja, Aspose stöder olika typer av diagram, inklusive linjediagram, cirkeldiagram
 
 ### Hur får jag en tillfällig licens för Aspose.Cells?  
 Du kan ansöka om en [tillfällig licens](https://purchase.aspose.com/temporary-license/) via Asposes webbplats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

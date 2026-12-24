@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mở khóa & Bảo vệ Trang tính Excel bằng Aspose.Cells trong C#: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -200,11 +193,3 @@ Bước tiếp theo, hãy khám phá thêm các tính năng nâng cao của Aspo
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Khuyến mãi dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

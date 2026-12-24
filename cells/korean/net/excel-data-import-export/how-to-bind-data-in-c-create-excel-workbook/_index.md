@@ -22,10 +22,6 @@ title: C#에서 데이터 바인딩하는 방법 – 엑셀 워크북 만들기
 url: /ko/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 데이터 바인딩하기 – Excel 워크북 만들기
 
 머리카락을 뽑을 정도로 **데이터를 바인딩하는 방법**을 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 수동으로 만들던 Excel 파일과 똑같이 *보이는* 파일을 프로그래밍으로 생성해야 할 때 벽에 부딪히곤 합니다.  
@@ -188,8 +184,3 @@ class WaterfallDemo
 다음 단계가 궁금하신가요? 여러 시리즈를 추가해 보거나, 스택형 차트를 실험해 보거나, 월간 보고서를 자동 생성해 이해관계자에게 이메일로 전송하는 작업을 시도해 보세요. Excel 자동화의 기본을 마스터하면 가능성은 무한합니다.
 
 행복한 코딩 되시고, 스프레드시트가 언제나 완벽히 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

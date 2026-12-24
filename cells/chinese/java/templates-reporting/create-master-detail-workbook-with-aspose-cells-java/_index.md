@@ -28,10 +28,6 @@ title: 使用 Aspose.Cells（Java）创建主从工作簿
 url: /zh/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells (Java) 创建主从工作簿
 
 如果您需要在 Java 中 **创建主从工作簿**，您来对地方了。无论您是在构建销售仪表盘、发票生成器，还是任何需要主从视图的报表工具，本指南将一步步带您完成整个过程——没有冗余，只提供可靠、可运行的代码。
@@ -202,8 +198,3 @@ The concepts of **master‑
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：一步步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 进行 Excel 文件的高级操作 | 工作簿操作指南](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 将 Excel 创建并导出为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

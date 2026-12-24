@@ -36,10 +36,6 @@ title: إنشاء مصنف إكسل بخصائص مخصصة في جافا – د
 url: /ar/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel بخصائص مخصصة في Java – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء مصنف Excel** برمجيًا، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. ستتعرف على كيفية إضافة خاصية مخصصة مثل المؤلف، حفظ الملف كمصنف XLSB، والتحقق من بقاء الخاصية.
@@ -238,8 +234,3 @@ Loaded Author: Alice
 - [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [كيفية إضافة أوراق عمل في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

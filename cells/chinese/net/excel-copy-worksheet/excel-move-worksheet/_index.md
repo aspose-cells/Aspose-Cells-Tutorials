@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 移动工作表
 
 ## 介绍
@@ -136,11 +130,3 @@ Aspose.Cells for .NET 是一个用于以编程方式操作 Excel 电子表格的
 
 ### 我可以使用 Aspose.Cells 生成 Excel 报告吗？
 是的！Aspose.Cells 提供强大的功能，可以无缝创建和生成复杂的 Excel 报告。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

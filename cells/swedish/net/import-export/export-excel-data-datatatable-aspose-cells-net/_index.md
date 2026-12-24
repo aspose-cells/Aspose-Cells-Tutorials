@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportera Excel-data till DataTable med Aspose.Cells för .NET
 
 Hantera Excel-data effektivt genom att exportera dem till ett mer flexibelt DataTable-format med hjälp av Aspose.Cells för .NET. Oavsett om du arbetar med finansiella rapporter, lagerlistor eller någon datauppsättning som lagras i en Excel-fil, visar den här guiden hur du smidigt konverterar dina Excel-data för vidare analys och integration.
@@ -169,11 +162,3 @@ Se till att dina filsökvägar är korrekta, att kalkylbladsindexen finns och gr
 - **Gratis provperiod**: [Prova Aspose Cells gratis](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Ställ frågor på Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

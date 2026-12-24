@@ -65,10 +65,6 @@ title: Excel को PDF में बदलते समय संख्या�
 url: /hi/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PDF में बदलते समय संख्याओं को राउंड कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी **संख्याओं को राउंड कैसे करें** जब आप एक Excel वर्कबुक को PDF में बदलते हैं? आप अकेले नहीं हैं—डेवलपर्स अक्सर वित्तीय आंकड़ों को साफ़ या वैज्ञानिक डेटा को पढ़ने योग्य रखना चाहते हैं, और डिफ़ॉल्ट रूपांतरण आपको बहुत सारे अनियंत्रित दशमलव दे सकता है।  
@@ -238,8 +234,3 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

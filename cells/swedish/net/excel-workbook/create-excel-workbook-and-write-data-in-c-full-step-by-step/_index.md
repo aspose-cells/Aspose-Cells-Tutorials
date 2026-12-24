@@ -51,10 +51,6 @@ title: Skapa Excel‑arbetsbok och skriv data i C# – Fullständig steg‑för�
 url: /sv/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok och skriv data i C# – Full steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **create excel workbook and write data** utan att öppna Excel själv? Du är inte ensam—utvecklare måste ständigt dumpa JSON, loggar eller beräknade resultat direkt i ett kalkylblad. Den goda nyheten? Med några rader C# kan du skapa en Excel‑fil, släppa en JSON‑array i en enda cell och spara filen var du vill.
@@ -263,8 +259,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar och sparar en Excel‑arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Skapa spara Excel‑arbetsbok PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Skapa spara Excel‑arbetsbok Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

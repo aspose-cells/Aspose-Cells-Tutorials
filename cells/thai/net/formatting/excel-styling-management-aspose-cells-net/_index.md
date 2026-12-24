@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การออกแบบและการจัดการ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 **การแนะนำ**
@@ -166,11 +159,3 @@ workbook.save(outputDir + "/book1.out.xlsx");
 - **ดาวน์โหลดห้องสมุด:** เข้าถึงเวอร์ชันล่าสุดของ Aspose.Cells [ที่นี่](https://releases-aspose.com/cells/net/).
 - **ซื้อใบอนุญาต:** รับใบอนุญาตเต็มรูปแบบเพื่อใช้งานอย่างต่อเนื่อง [ที่นี่](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี:** ประเมินคุณสมบัติด้วยการทดลองใช้ฟรีโดยดาวน์โหลด [ที่นี่](https://releases-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Förbättra Excel-visuella element: Använd reflektionseffekter på former med Aspose.Cells för .NET
 
 ## Introduktion
@@ -189,12 +182,3 @@ A5: Besök Aspose-forumet och dokumentationslänkarna som finns i resursavsnitte
 - **Gratis provperiod:** [Prova Aspose gratis](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

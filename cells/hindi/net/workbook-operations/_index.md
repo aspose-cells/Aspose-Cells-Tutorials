@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells कार्यपुस्तिका संचालन
 
 ## परिचय
@@ -599,13 +593,3 @@ C# का उपयोग करके Aspose.Cells के साथ नई Exce
 
 ### [C# में नई कार्यपुस्तिका बनाएं – पूर्ण प्रोग्रामिंग गाइड](./create-new-workbook-in-c-complete-programming-guide/)
 C# का उपयोग करके Aspose.Cells के साथ नई Excel कार्यपुस्तिका बनाने की पूरी प्रक्रिया सीखें। चरण-दर-चरण मार्गदर्शिका।
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

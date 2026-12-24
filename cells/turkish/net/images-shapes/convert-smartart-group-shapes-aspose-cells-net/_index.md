@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de Aspose.Cells .NET Kullanarak SmartArt'ı Grup Şekillerine Dönüştürme
 
 ## giriiş
@@ -154,11 +147,3 @@ Bu teknikleri projelerinizde uygulamaya çalışın ve iş akışınızı ne kad
 - Satın almak: [Aspose.Cells'i satın alın](https://purchase.aspose.com/buy)
 - Ücretsiz Deneme: [Deneme Sürümünü İndirin](https://releases.aspose.com/cells/net/)
 - Geçici Lisans: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

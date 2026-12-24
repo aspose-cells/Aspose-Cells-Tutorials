@@ -24,10 +24,6 @@ title: Hoe Excel met opmaak exporteren – Nummeropmaak behouden
 url: /nl/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel te exporteren met opmaak – Getalnotatie behouden
 
 Heb je je ooit afgevraagd **hoe je Excel**-gegevens kunt exporteren terwijl je elke cel er precies zo uit ziet als in de werkmap? Misschien moet je een rapport naar een klant sturen, een raster‑besturingselement voeden, of gewoon de waarden in een database opslaan. Het knelpunt is meestal het verlies van getalopmaak of formules die in ruwe tekenreeksen veranderen.  
@@ -247,8 +243,3 @@ Vanaf hier kun je:
 Voel je vrij om te experimenteren met verschillende opmaken (valuta, percentages) en grotere gegevensblokken. Als je tegen vreemde problemen aanloopt, raad dan terug naar de tabel met **common pitfalls** – die behandelt de meest voorkomende hickups wanneer je **export excel with formatting**.
 
 Veel programmeerplezier, en moge je geëxporteerde spreadsheets altijd net zo gepolijst eruitzien als de originelen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

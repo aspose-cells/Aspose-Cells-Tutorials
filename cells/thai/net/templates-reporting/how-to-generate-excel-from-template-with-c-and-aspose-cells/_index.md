@@ -33,10 +33,6 @@ title: วิธีสร้างไฟล์ Excel จากเทมเพล
 url: /th/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel จากเทมเพลตใน C# – คู่มือขั้นตอนเต็ม
 
 หากคุณต้องการ **สร้าง Excel จากเทมเพลต** ในโปรเจกต์ .NET นี้เป็นบทแนะนำที่มีโซลูชันพร้อมรัน ใช้ Aspose.Cells Smart Markers เพื่อเติมข้อมูลลงในเวิร์กบุ๊กที่ออกแบบไว้ล่วงหน้าด้วยข้อมูลแบบ master‑detail และสร้างรายงานที่ดูเป็นมืออาชีพโดยไม่ต้องเขียนสูตร Excel เอง
@@ -312,7 +308,6 @@ namespace ExcelTemplateDemo
 
 ลองรันโค้ด ปรับเทมเพลตให้สอดคล้องกับแบรนด์ของคุณ แล้วให้รายงาน Excel ที่สร้างขึ้นเป็นส่วนสำคัญของแอปพลิเคชัน .NET ของคุณ ขอให้เขียนโค้ดสนุก!  
 
-
 ## สิ่งที่คุณควรเรียนต่อ
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -320,8 +315,3 @@ namespace ExcelTemplateDemo
 - [How to generate Excel report by merging an Excel template with Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: Generate Excel from Model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

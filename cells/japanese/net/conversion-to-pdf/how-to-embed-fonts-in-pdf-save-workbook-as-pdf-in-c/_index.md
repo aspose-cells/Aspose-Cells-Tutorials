@@ -21,10 +21,6 @@ title: PDFにフォントを埋め込む方法 – C#でワークブックをPDF
 url: /ja/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF にフォントを埋め込む方法 – C# でブックブックを PDF として保存する
 
 Excel スプレッドシートを PDF にエクスポートするときに **フォントを埋め込む方法** を疑問に思ったことはありませんか？ あなただけではありません。多くの開発者がブックブックを PDF として保存した後に「フォントが見つかりません」という警告に直面し、別のマシンで最終ファイルが正しく表示されないことに気づきます。  
@@ -216,8 +212,3 @@ namespace PdfExportDemo
 Aspose.Cells を使用して **save workbook as pdf** 時に **フォントを埋め込む方法** をカバーし、コードの各行を解説し、信頼性の高い **convert excel to pdf** ワークフローにおいて埋め込みが重要な理由を説明しました。これで **export spreadsheet to pdf** の方法、埋め込みの検証、カスタムフォントや大規模ブックブックといった典型的なエッジケースの対処方法が分かります。  
 
 次のステップとして、ヘッダー/フッターの追加、パスワードで PDF を保護する、または複数のブックブックを一括で処理するなどを検討できるでしょう。Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

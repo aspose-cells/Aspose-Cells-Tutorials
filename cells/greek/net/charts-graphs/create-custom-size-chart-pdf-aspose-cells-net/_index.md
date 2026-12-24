@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργήστε ένα PDF με προσαρμοσμένο διάγραμμα μεγέθους με το Aspose.Cells .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -138,11 +131,3 @@ ch.ToPdf("outputCreateChartPDFWithDesiredPageSize.pdf", 7, 7, 	PageLayoutAlignme
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή για να δοκιμάσετε τις λειτουργίες.
 - **Προσωρινή Άδεια:** Υποβάλετε αίτηση για προσωρινή πρόσβαση για την πλήρη αξιολόγηση του Aspose.Cells.
 - **Υποστήριξη:** Για οποιαδήποτε ερώτηση, επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

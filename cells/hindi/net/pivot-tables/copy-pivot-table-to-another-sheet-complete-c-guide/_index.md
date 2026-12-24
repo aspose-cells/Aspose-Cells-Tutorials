@@ -30,10 +30,6 @@ title: पिवट टेबल को दूसरे शीट में क�
 url: /hi/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कॉपी पिवट टेबल टू अनदर शीट – पूरा C# गाइड
 
 क्या आपको कभी **पिवट टेबल को दूसरे शीट पर कॉपी** करना पड़ा है लेकिन आप स्लाइसर, कैलकुलेटेड फील्ड या फ़ॉर्मेटिंग खोने की चिंता में थे? आप अकेले नहीं हैं। कई डेवलपर्स को एक्सेल रिपोर्ट्स को ऑटोमेट करते समय यही समस्या आती है, और यह निराशा वास्तविक है। इस गाइड में हम एक साफ़, एंड‑टू‑एंड समाधान दिखाएंगे जो **पिवट टेबल को बिल्कुल वैसे ही रखता है** जैसा वह दिखाई देता है।
@@ -194,7 +190,6 @@ class Program
 
 ![Screenshot showing copied pivot table in new sheet](copy-pivot-screenshot.png "copy pivot table to another sheet example")
 
-
 ## अगला क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोचेज़ का अन्वेषण कर सकें।
@@ -202,8 +197,3 @@ class Program
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Access Pivot Table External Data Sources in .NET using Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

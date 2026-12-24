@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai và xác thực định dạng số tùy chỉnh bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -184,12 +177,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9) 
 
 Việc triển khai Aspose.Cells cho .NET không chỉ nâng cao khả năng xử lý tệp Excel của bạn mà còn đảm bảo xác thực mạnh mẽ các định dạng số tùy chỉnh, dẫn đến các ứng dụng đáng tin cậy hơn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

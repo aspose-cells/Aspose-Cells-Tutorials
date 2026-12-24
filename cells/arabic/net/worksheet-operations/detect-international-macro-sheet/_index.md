@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف ورقة الماكرو الدولية في المصنف
 
 ## مقدمة
@@ -84,11 +78,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 يدعم Aspose.Cells تنسيقات Excel المختلفة، بما في ذلك `.xls`، `.xlsx`، `.xlsm`، `.csv`، وأكثر.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الوصول إلى الدعم من خلال منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

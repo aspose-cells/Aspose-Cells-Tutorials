@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงข้อมูลส่วนขยายเว็บ
 
 ## การแนะนำ
@@ -131,11 +125,3 @@ Aspose.Cells รองรับหลายภาษา รวมถึง C#, V
 
 ### ฉันสามารถทดลองใช้ Aspose.Cells ฟรีได้หรือไม่?
 แน่นอน! คุณสามารถทดลองใช้งานฟรีได้โดยเข้าไปที่ [ลิงค์นี้](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

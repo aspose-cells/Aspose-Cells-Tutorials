@@ -72,10 +72,6 @@ title: Marcatore intelligente Range per elaborare dati nidificati in C# – Guid
 url: /it/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marker intelligente di intervallo per elaborare dati nidificati in C# – Tutorial completo  
 
 Ti sei mai chiesto come **range smart marker to process nested data** senza scrivere loop interminabili? Non sei solo. Molti sviluppatori si trovano in difficoltà quando i loro modelli Excel devono riflettere oggetti gerarchici come ordini con righe di articolo.  
@@ -298,8 +294,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Automatizzare cartelle di lavoro Excel con Aspose.Cells .NET: Utilizzare Smart Markers per un'elaborazione efficiente dei dati](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Gestire oggetti nidificati con Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Padroneggiare Aspose.Cells .NET Smart Markers e integrazione DataTable per una gestione efficiente dei dati in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

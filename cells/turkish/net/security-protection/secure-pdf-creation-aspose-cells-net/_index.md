@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Güvenli Bir PDF Belgesi Oluşturun
 ## giriiş
 Dijital çağda hassas bilgileri korumak çok önemlidir. Birçok işletme, yetkisiz erişimi ve veri ihlallerini önlemek için belgeleri güvenli bir şekilde dağıtmalıdır. Bu eğitim, parola korumasıyla güvenli PDF belgeleri oluşturmak için Aspose.Cells for .NET'i kullanarak belgelerinizi kimlerin görüntüleyebileceği, değiştirebileceği veya yazdırabileceği konusunda kontrol sahibi olmanızı sağlar.
@@ -144,11 +137,3 @@ Sonraki adımlar arasında Aspose.Cells'in diğer özelliklerini keşfetmek veya
 - **Satın almak:** [Aspose.Cells Aboneliği Satın Alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Aspose.Cells Ücretsiz Denemeler](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

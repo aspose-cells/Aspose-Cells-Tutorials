@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verwijder overbodige spaties uit HTML met Aspose.Cells voor .NET
 
 ## Hoe u HTML-gegevens kunt opschonen bij het importeren in Excel met Aspose.Cells voor .NET
@@ -173,12 +166,3 @@ A: Absoluut! Aspose.Cells ondersteunt verschillende formaten, waaronder CSV, PDF
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze hulpmiddelen bent u goed toegerust om gegevens te importeren en te bewerken met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

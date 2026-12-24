@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells .NET implementálása az Excel HTML-re optimalizálásához skálázható oszlopokkal
 
 ## Bevezetés
@@ -178,11 +171,3 @@ Készen állsz kipróbálni? Ezeknek a lépéseknek a megvalósítása jelentős
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells for .NET segítségével még ma, és tárd fel az Excel fájlkezelés hatékony lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

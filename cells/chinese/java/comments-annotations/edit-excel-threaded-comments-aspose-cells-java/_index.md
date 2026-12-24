@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 编辑 Excel 线程注释
 
 Excel 对于协作和数据管理至关重要，但以编程方式编辑线程注释可能颇具挑战性。本教程将指导您使用 Aspose.Cells 库，通过 Java 在 Excel 文件中高效编辑线程注释。
@@ -161,12 +154,3 @@ workbook.save(filePath); // 将更改保存回文件
 - **免费试用**： [免费试用 Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

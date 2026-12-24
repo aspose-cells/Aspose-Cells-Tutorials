@@ -24,10 +24,6 @@ title: Hogyan exportáljunk Excelből – Tabulátorral elválasztott szöveg ú
 url: /hu/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan exportáljunk excel – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk excel** adatokat egy egyszerű szövegfájlba anélkül, hogy elveszítenénk a formázást? Lehet, hogy gyors TSV‑re (tabulátorral elválasztott értékek) van szükséged egy adat‑csővezetékhez, vagy egy örökölt rendszernek adsz át, ami csak a `.txt`‑t olvassa. Akárhogy is, nem vagy egyedül – a fejlesztők gyakran ütköznek ebbe a falba, amikor adatot akarnak kivenni a táblázatokból.
@@ -223,8 +219,3 @@ Próbáld ki, módosítsd az elválasztót, és engedd, hogy az adatok bárhová
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

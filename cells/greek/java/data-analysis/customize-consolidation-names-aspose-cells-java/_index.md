@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσαρμόσετε τα ονόματα ενοποίησης στο Aspose.Cells Java
 
 ## Εισαγωγή
@@ -188,11 +181,3 @@ GlobalizationSettings.setInstance(new CustomSettings());
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Εξερευνήστε αυτούς τους πόρους για πρόσθετη καθοδήγηση και υποστήριξη σχετικά με τη χρήση του Aspose.Cells Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

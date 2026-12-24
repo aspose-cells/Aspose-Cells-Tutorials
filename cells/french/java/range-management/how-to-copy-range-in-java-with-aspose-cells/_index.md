@@ -60,10 +60,6 @@ title: Comment copier une plage en Java avec Aspose.Cells
 url: /fr/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment copier une plage en Java avec Aspose.Cells
 
 Si vous avez besoin de **comment copier une plage** en Java, Aspose.Cells rend la tâche simple. Que vous déplaciez un bloc de cellules ordinaire ou un tableau croisé dynamique complet, la bibliothèque gère l'opération de copie tout en conservant les formules, les styles et le cache du tableau croisé dynamique. Dans ce guide, vous apprendrez à **copier un tableau croisé dynamique**, **dupliquer un tableau croisé dynamique**, et même **exporter un tableau croisé dynamique** vers un nouveau classeur avec le formatage complet.
@@ -270,8 +266,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment mettre à jour la source du tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optimiser le chargement des tableaux croisés dynamiques en Java avec Aspose.Cells – guide complet](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Comment copier un tableau croisé dynamique en C# – Convertir Excel en PPTX, copier la plage et créer une zone de texte](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

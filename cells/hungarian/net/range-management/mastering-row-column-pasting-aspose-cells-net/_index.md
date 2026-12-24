@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok és oszlopok beillesztésének elsajátítása .NET-ben az Aspose.Cells segítségével az Excel adatkezeléshez
 
 Nehezen boldogul a hatékony Excel adatkezeléssel a .NET alkalmazásaiban? Fedezze fel, hogyan illeszthet be zökkenőmentesen sorokat és oszlopokat az Aspose.Cells for .NET segítségével. Ez az oktatóanyag olyan speciális lehetőségeket ismertet, mint a `PasteOptions` az optimális adatkezelés érdekében.
@@ -169,11 +162,3 @@ Készen állsz a következő lépésre? Merülj el mélyebben a hivatalos... [do
 - **Vásárlás**: Vásároljon licencet itt: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Töltse le és tesztelje a funkciókat a következő címen: [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: Bővített teszteléshez szerezze be a következőt: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tạo bộ sưu tập marker thông minh – Hướng dẫn C# toàn di�
 url: /vi/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo bộ sưu tập smart marker – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ cần **tạo bộ sưu tập smart marker** trong một bảng tính nhưng không biết bắt đầu từ đâu chưa? Bạn không cô đơn; nhiều nhà phát triển gặp cùng một rào cản khi lần đầu làm việc với tính năng SmartMarkers của Aspose.Cells. Tin tốt là gì? Nó khá đơn giản một khi bạn nắm được mẫu, và tôi sẽ hướng dẫn bạn từng bước.
@@ -234,8 +230,3 @@ Hãy để lại comment nếu gặp khó khăn, hoặc chia sẻ cách bạn đ
 ---
 
 ![Diagram showing how to create smart marker collection in Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Sơ đồ tạo bộ sưu tập smart marker")  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

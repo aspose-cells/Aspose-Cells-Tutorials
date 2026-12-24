@@ -74,10 +74,6 @@ url: /cs/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat slicer do Excelu pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -276,14 +272,6 @@ A: Použijte `worksheet.getSlicers().removeAt(index)`, kde `index` odpovídá po
 **Testováno s:** Aspose.Cells 25.3 pro Java  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -361,11 +349,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Spravovat Excel sešity a slicery pomocí Aspose.Cells pro Java&#58; Kompletní průvodce](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Mistrovství v kontingenčních tabulkách v Excelu pomocí Aspose.Cells pro Java&#58; Kompletní průvodce analýzou dat](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Jak efektivně filtrovat data při načítání Excel sešitů pomocí Aspose.Cells v Javě](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

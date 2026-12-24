@@ -22,10 +22,6 @@ title: Vytvořte soubor Excel programově – přidejte komentáře a uložte ja
 url: /cs/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření souboru Excel programově – Kompletní průvodce
 
 Už jste někdy potřebovali **create Excel file programmatically**, ale nebyli jste si jisti, kde začít? Možná jste zírali na prázdný list a pomysleli si: *„Jak vložit komentář do buňky B2, aniž bych otevřel Excel?“* Nejste v tom sami. V tomto tutoriálu projdeme přesně kroky, jak vytvořit soubor `.xlsx`, posypat buňku komentářem pomocí Smart Markers a nakonec výsledek uložit na disk.
@@ -189,8 +185,3 @@ Všechny tyto položky staví na stejných konceptech, které jsme probírali �
 Právě jsme prošli celým životním cyklem **creating an Excel file programmatically**, od načtení šablony, **přidání komentáře do buňky**, použití **Smart Markers**, až po **uložení sešitu jako XLSX**. Kód je stručný, koncepty jsou jasné a můžete jej přizpůsobit libovolnému automatizačnímu scénáři – ať už jde o QA reporty, finanční souhrny nebo denní dashboardy.
 
 Vyzkoušejte to, upravte text komentáře, vyzkoušejte kolekci markerů a uvidíte, jak rychle můžete generovat profesionální Excel soubory, aniž byste kdy otevřeli UI. Pokud narazíte na problém, zanechte komentář níže; šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 'Java''da Dinamik Dizi Formülleri: Excel Çalışma Kitabı Oluştur ve 
 url: /tr/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Dinamik Dizi Formülleri: Excel Çalışma Kitabı Oluşturma ve Tüm Formülleri Hesaplama
 
 Java'dan Excel otomasyonu yaparken **dinamik dizi formüllerinin** nasıl çalıştığını hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, Excel'i açmadan `EXPAND` veya `REDUCE` gibi karmaşık formülleri bir çalışma kitabına eklemeye çalıştığında bir engelle karşılaşıyor.  
@@ -233,8 +229,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakın ko
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

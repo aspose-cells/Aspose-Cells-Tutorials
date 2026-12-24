@@ -56,10 +56,6 @@ title: تطبيق أنماط الخلايا باستخدام Aspose.Cells – ا
 url: /ar/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق أنماط الخلايا باستخدام Aspose.Cells – استيراد DataTable مع التنسيق
 
 هل تساءلت يومًا كيف **تطبيق أنماط الخلايا** عند سحب `DataTable` إلى ورقة Excel؟ لست وحدك. في العديد من سيناريوهات التقارير تحتاج البيانات أن تبدو جيدة مباشرةً دون الحاجة لتنسيق يدوي لاحقًا. الخبر السار هو أن Aspose.Cells يجعل **استيرادًا مع تنسيق** سهلًا بحيث يمكن أن تكون صفوفك حمراء أو زرقاء، غامقة، أو أي شيء تريده.
@@ -275,8 +271,3 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Apply Text Shadow in Excel Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

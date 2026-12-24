@@ -21,10 +21,6 @@ title: Create Licensed Workbook – Full Aspose.Cells Java Guide
 url: /java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Licensed Workbook – Full Aspose.Cells Java Guide
 
 Ever wondered how to **create licensed workbook** without tripping over licensing errors? You're not the only one—many developers hit that wall when they first touch Aspose.Cells. The good news? The fix is straightforward, and this guide will walk you through it step‑by‑step.
@@ -213,8 +209,3 @@ Next, you might want to explore:
 - Working with large datasets – use `WorkbookDesigner` for templating.
 
 Feel free to experiment, and if you hit any snags, drop a comment below. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

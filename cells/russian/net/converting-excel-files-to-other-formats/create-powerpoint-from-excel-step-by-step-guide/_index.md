@@ -24,10 +24,6 @@ title: Создание PowerPoint из Excel – пошаговое руков
 url: /ru/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PowerPoint из Excel – Полное руководство по программированию
 
 Когда‑то вам нужно **создать PowerPoint из Excel**, но вы не знали, какой API вызвать? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда хотят превратить таблицы в набор слайдов без ручного копирования‑вставки.  
@@ -201,8 +197,3 @@ namespace ExcelToPowerPointDemo
 - Интегрировать код в API ASP.NET Core, чтобы пользователи могли загрузить Excel‑файл и мгновенно получить PPTX.
 
 Попробуйте, поиграйте с размером слайда, добавьте собственный титульный слайд — много возможностей, чтобы сделать результат по‑настоящему вашим. Есть вопросы или возникли сложности? Оставляйте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

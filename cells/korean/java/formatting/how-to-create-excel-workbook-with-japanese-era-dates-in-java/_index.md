@@ -33,10 +33,6 @@ title: Java에서 일본 연호 날짜가 포함된 Excel 워크북 만드는 �
 url: /ko/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 일본 연호 날짜로 Excel 워크북 만들기
 
 일본 연호 날짜를 저장하는 **Excel 워크북을 만들** 필요가 있다면, 이 가이드에서 정확한 단계들을 보여줍니다. 셀을 General 형식으로 지정하고, Excel 셀에 스타일을 적용한 뒤, 최종적으로 **워크북을 XLSX로 저장**하여 날짜가 올바르게 해석되도록 하는 방법을 확인할 수 있습니다.
@@ -197,8 +193,3 @@ Workbook saved successfully to JapaneseEra.xlsx
 - [Excel 워크북 초기화 및 셀 스타일링 (Aspose.Cells Java 사용): 종합 가이드](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη τύπων με ονομασμένο εύρος σε γερμανικές τοπικές ρυθμίσεις
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ Console.WriteLine("SupportNamedRangeFormulasInGermanLocale executed successfully
 Ναι, το Aspose.Cells για .NET είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να δημιουργείτε, να διαβάζετε και να τροποποιείτε αρχεία Excel μέσω προγραμματισμού. Μπορείτε να εκτελέσετε ένα ευρύ φάσμα λειτουργιών, όπως δημιουργία φύλλων εργασίας, μορφοποίηση κελιών και εφαρμογή τύπων και συναρτήσεων.
 ### Πού μπορώ να βρω περισσότερους πόρους και υποστήριξη για το Aspose.Cells για .NET;
 Μπορείτε να βρείτε την τεκμηρίωση για το Aspose.Cells για .NET στον ιστότοπο [Ιστότοπος τεκμηρίωσης Aspose](https://reference.aspose.com/cells/net/)Επιπλέον, μπορείτε να κατεβάσετε την πιο πρόσφατη έκδοση της βιβλιοθήκης από το [Σελίδα λήψης του Aspose.Cells για .NET](https://releases.aspose.com/cells/net/)Εάν χρειάζεστε περαιτέρω βοήθεια ή έχετε οποιεσδήποτε ερωτήσεις, μπορείτε να επικοινωνήσετε με την ομάδα υποστήριξης της Aspose μέσω του [Φόρουμ Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

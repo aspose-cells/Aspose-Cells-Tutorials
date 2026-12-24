@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: bezproblemowe ukrywanie i zapisywanie kart programu Excel
 
 ## Wstęp
@@ -165,12 +158,3 @@ Gotowy na kolejny krok? Odkryj więcej funkcji Aspose.Cells i zintegruj je ze sw
 - [Wsparcie](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie zarządzać i dostosowywać pliki Excela za pomocą Aspose.Cells for Java. Spróbuj wdrożyć te rozwiązania w swoich projektach już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

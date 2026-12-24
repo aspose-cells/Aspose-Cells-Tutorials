@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حدود Excel وخيارات التنسيق
 
 ## مقدمة
@@ -38,11 +32,3 @@
 تعلّم كيفية ضبط الخطوط برمجيًا في Excel باستخدام Aspose.Cells لـ .NET. حسّن جداول بياناتك بخطوط أنيقة.
 ### [ضبط النمط برمجيًا في Excel](./setting-pattern/)
 تعرف على كيفية تعيين الأنماط برمجيًا في Excel باستخدام Aspose.Cells for .NET من خلال هذا البرنامج التعليمي خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

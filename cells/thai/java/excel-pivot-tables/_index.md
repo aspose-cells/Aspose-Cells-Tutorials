@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตารางสรุปข้อมูล Excel
 
 ตารางสรุปข้อมูลของ Excel เป็นเครื่องมือที่มีประสิทธิภาพสำหรับการวิเคราะห์ข้อมูลและการรายงาน ด้วย Aspose.Cells สำหรับ Java คุณสามารถปลดล็อกศักยภาพทั้งหมดและกลายเป็นผู้เชี่ยวชาญตารางสรุปข้อมูล ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับแนวคิดและการดำเนินการที่สำคัญ
@@ -71,11 +65,3 @@ Aspose.Cells สำหรับ Java ช่วยให้คุณสามา�
 เรียนรู้วิธีทำสำเนาตารางสรุปข้อมูลใน Java ด้วย Aspose.Cells เพื่อใช้ซ้ำหรือส่งออกเป็นไฟล์อื่น
 ### [วิธีทำสำเนาตารางสรุปข้อมูลโดยใช้ Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 เรียนรู้วิธีทำสำเนาตารางสรุปข้อมูลใน Java ด้วย Aspose.Cells เพื่อการใช้งานซ้ำหรือส่งออก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

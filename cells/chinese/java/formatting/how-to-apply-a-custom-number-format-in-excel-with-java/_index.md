@@ -32,10 +32,6 @@ title: 如何在 Excel 中使用 Java 应用自定义数字格式
 url: /zh/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Java 应用自定义数字格式
 
 如果您需要在 Excel 工作表中对列进行 **custom number format**（自定义数字格式），本指南将向您展示如何使用 Java 完成此操作。无论是生成财务报告还是导出会计数据，将第一列格式化为货币可以让输出立即易于阅读。
@@ -269,8 +265,3 @@ Next, try:
 - [在 Java 中设置 Excel 数字格式 – 完整指南](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [在 Java 中应用 Excel 数字格式 – 完整 Aspose.Cells 指南](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [如何在 Java 中创建带货币格式和粗体字体的 Excel 工作簿](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

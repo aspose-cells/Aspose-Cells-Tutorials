@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan Peringatan saat Memuat File Excel di .NET
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Anda dapat membeli Aspose.Cells langsung dari mereka [vásárlási oldal](https:
 Anda dapat menangani berbagai peringatan seperti nama yang ditentukan duplikat, peringatan rumus, dan peringatan gaya menggunakan `WarningCallback`.
 ### Di mana saya dapat menemukan dokumentasi tentang Aspose.Cells?
 Anda dapat memeriksa yang komprehensif [dokumentáció itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

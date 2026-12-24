@@ -58,12 +58,6 @@ url: /cs/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání tvorby sešitu a přizpůsobení grafu pomocí Aspose.Cells Java
 
 ## Úvod
@@ -235,17 +229,8 @@ A: Rozhodně—objekty grafu poskytují vlastnosti pro typ, styl, paletu a form�
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvoření Excel sešitu s tlačítkem pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Uložení Excel souboru v Javě s Aspose.Cells – Ovládání automatizace sešitu](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Vytvoření Excel sešitů a grafů s Aspose.Cells pro Java: Komplexní průvodce](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

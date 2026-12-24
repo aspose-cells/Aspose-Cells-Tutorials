@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Экспорт Excel в HTML с сохранением стилей границ с помощью Aspose.Cells для Java
 
 ## Введение
@@ -208,11 +201,3 @@ Aspose.Cells для Java универсален и может использов
 - **Документация**: Изучите подробные руководства на [Справочный сайт Aspose](https://reference.aspose.com/cells/java/).
 - **Скачать**: Получите последнюю версию с сайта [Релизы Aspose](https://releases.aspose.com/cells/java/).
 - **Покупка**: Купить лицензию на [Страница покупки Aspose](https://purchase.aspose.com/temporary-license/) для длительного использования.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

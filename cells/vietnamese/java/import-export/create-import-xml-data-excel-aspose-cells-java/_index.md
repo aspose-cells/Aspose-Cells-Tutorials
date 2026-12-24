@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo & Nhập Dữ liệu XML trong Excel Sử dụng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -171,12 +164,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng bổ su
 - Ghé thăm [Tài liệu Aspose](https://reference.aspose.com/cells/java/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
 
 Hãy bắt đầu tạo các ứng dụng Excel mạnh mẽ với **Aspose.Cells cho Java** Hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

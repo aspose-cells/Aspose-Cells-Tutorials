@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel टिप्पणियाँ स्वचालित करें
 
 ## परिचय
@@ -194,11 +187,3 @@ workbook.save(outDir + "/STheCofTOrListObject_out.xlsx", SaveFormat.XLSX);
 - **सहायता**: [सहायता के लिए Aspose फ़ोरम](https://forum.aspose.com/c/cells/9)
 
 आज ही Java के लिए Aspose.Cells में महारत हासिल करने की अपनी यात्रा शुरू करें और आसानी से अपने एक्सेल वर्कफ़्लो को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

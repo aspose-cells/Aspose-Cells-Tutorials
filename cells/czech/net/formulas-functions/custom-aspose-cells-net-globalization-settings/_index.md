@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení buněčných vzorců pomocí Aspose.Cells .NET
 V dnešním světě založeném na datech je přizpůsobení a lokalizace vzorců v tabulkách klíčová pro firmy působící v různých regionech. Tento tutoriál se zabývá tím, jak využít Aspose.Cells .NET k přizpůsobení nastavení globalizace vzorců buněk, což je výkonná funkce pro vývojáře pracující na vícejazyčných aplikacích.
 
@@ -149,11 +142,3 @@ A5: Další informace a ukázky kódu naleznete v oficiální dokumentaci a na k
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
 
 Nyní byste měli mít solidní představu o tom, jak implementovat a využívat vlastní nastavení globalizace v Aspose.Cells .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Cách tạo workbook Excel trong Python và định dạng ngày
 url: /vi/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo workbook Excel trong Python và định dạng ngày
 
 Nếu bạn cần **tạo workbook Excel Python** và áp dụng các dấu hiệu trực quan dựa trên ngày tháng, hướng dẫn này sẽ chỉ cho bạn các bước chi tiết. Bạn sẽ thấy cách chèn ngày vào các ô Excel, định dạng các ô đó với `mm/dd/yyyy`, tô màu các ô dựa trên ngày, và cuối cùng **lưu workbook dưới dạng XLSX**.
@@ -231,8 +227,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create Excel Workbook Python with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Create Excel Workbook Python – Step‑by‑Step Guide with Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Create Excel Workbook Python – Full Guide with Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

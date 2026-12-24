@@ -53,10 +53,6 @@ title: Αποθήκευση βιβλίου εργασίας ως XLSX με Smart
 url: /el/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Βιβλίου Εργασίας ως XLSX με Smart Marker – Εξαγωγή Παραγγελιών σε Excel
 
 Ποτέ χρειάστηκε να **αποθηκεύσετε βιβλίο εργασίας ως xlsx** αλλά δεν ήξερατε πώς να μετατρέψετε μια συλλογή παραγγελιών σε τακτοποιημένα φύλλα Excel; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφοράς τα δεδομένα ζουν σε αντικείμενα και θέλετε ένα επαγγελματικό υπολογιστικό φύλλο χωρίς να δημιουργείτε χειροκίνητα γραμμές και στήλες.  
@@ -326,8 +322,3 @@ Run the class, locate `
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

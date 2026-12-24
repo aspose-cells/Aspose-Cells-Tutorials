@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurando as configurações de recuo no Excel
 
 ## Introdução
@@ -109,11 +103,3 @@ Você pode baixar a versão de teste gratuita em [Site Aspose](https://releases.
 Aspose.Cells suporta uma variedade de formatos do Excel, incluindo versões mais antigas, como o Excel 97-2003.
 ### Onde posso encontrar mais documentação?
 Você pode encontrar documentação completa em [Página de referência do Aspose](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

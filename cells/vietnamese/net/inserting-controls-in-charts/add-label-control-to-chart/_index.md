@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm điều khiển nhãn vào biểu đồ
 
 ## Giới thiệu
@@ -167,11 +161,3 @@ Nếu bạn đặt loại vị trí là cố định, nó sẽ di chuyển cùng
 
 ### Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Cells ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/cells/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

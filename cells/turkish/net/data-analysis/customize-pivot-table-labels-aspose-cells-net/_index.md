@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET'te Pivot Tablo Etiketlerini Özelleştirme
 
 ## giriiş
@@ -207,11 +200,3 @@ C5: Güncelleme seçeneklerini keşfetmek için mevcut lisans bilgilerinizle Asp
 - **İndirmek:** [Aspose.Cells İndirmeleri](https://releases.aspose.com/cells/net/)
 - **Satın almak:** [Aspose.Cells'i satın alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Ücretsiz Denemeye Başlayın](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

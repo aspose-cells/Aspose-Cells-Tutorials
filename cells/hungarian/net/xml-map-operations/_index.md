@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML térképműveletek
 
 ## Bevezetés
@@ -38,11 +32,3 @@ Ezzel a lépésről lépésre haladó oktatóanyaggal könnyedén megtalálhatja
 Ismerje meg, hogyan kérheti le az XML elérési útját egy listaobjektum-táblából Excelben az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató .NET-fejlesztőknek.
 ### [XML-leképezési útvonalhoz rendelt lekérdezési cellaterületek Aspose.Cells használatával](./query-cell-areas-mapped-to-xml-map-path/)
 Ismerje meg, hogyan kérdezhet le XML-lel leképezett cellaterületeket Excelben az Aspose.Cells for .NET használatával. Ez a lépésről lépésre szóló útmutató segít a strukturált XML-adatok zökkenőmentes kinyerésében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

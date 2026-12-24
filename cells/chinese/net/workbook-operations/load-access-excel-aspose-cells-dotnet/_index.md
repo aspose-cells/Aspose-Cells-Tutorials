@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 加载和访问 Excel 工作簿：完整指南
 
 在当今数据驱动的世界中，高效地管理和处理 Excel 文件对于企业和开发人员都至关重要。如果您希望在 .NET 应用程序中自动加载和访问 Excel 工作簿，本指南将指导您使用 **Aspose.Cells for .NET** 来实现这一点。您将学习如何从目录加载 Excel 工作簿、访问其工作表以及检索唯一标识符。
@@ -161,11 +154,3 @@ Console.WriteLine("Unique Id： " + worksheet.UniqueId);
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您将能够顺利掌握 Aspose.Cells for .NET 在数据处理项目中的应用。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Créer un nouveau classeur en C# – Guide étape par étape
 url: /fr/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur en C# – Guide complet de programmation
 
 Vous avez déjà eu besoin de **create new workbook** en C# mais vous ne saviez pas quels objets toucher en premier ? Vous n'êtes pas seul ; de nombreux développeurs rencontrent ce problème lorsqu'ils automatisent des fichiers Excel. Dans ce tutoriel, nous allons parcourir la création d'un classeur vierge, l'insertion d'un tableau, l'activation du filtre automatique, et enfin **save workbook as xlsx** — le tout avec du code clair et exécutable.
@@ -196,8 +192,3 @@ Nous avons commencé par **create new workbook**, puis nous avons appris **how t
 - **Read existing workbooks** – remplacez `new Workbook()` par `new Workbook("ExistingFile.xlsx")` pour modifier les fichiers à la volée.
 
 N'hésitez pas à expérimenter ces idées, et n'hésitez pas à laisser un commentaire si quelque chose n'est pas clair. Bon codage, et profitez de l'automatisation d'Excel avec C# !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

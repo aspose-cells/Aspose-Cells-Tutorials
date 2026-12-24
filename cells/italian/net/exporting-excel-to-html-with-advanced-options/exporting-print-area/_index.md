@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esportazione dell'area di stampa in HTML in Excel tramite programmazione
 
 ## Introduzione
@@ -104,11 +98,3 @@ Sebbene Aspose.Cells offra una prova gratuita, per continuare a utilizzarlo oltr
 Assolutamente sì! Aspose.Cells offre solide possibilità di automazione per diverse operazioni di Excel.
 ### Dove posso trovare ulteriore assistenza o documentazione?
 Dai un'occhiata al [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) o visitare il [forum di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

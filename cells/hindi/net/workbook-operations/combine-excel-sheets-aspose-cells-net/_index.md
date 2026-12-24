@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके एक्सेल शीट को एकल टेक्स्ट फ़ाइल में कैसे संयोजित करें
 
 ## परिचय
@@ -188,12 +181,3 @@ A5: बिल्कुल। आप सेट कर सकते हैं `opt
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 .NET अनुप्रयोगों में Excel डेटा प्रबंधन में निपुणता प्राप्त करने के लिए इन उपकरणों और तकनीकों का प्रयोग करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

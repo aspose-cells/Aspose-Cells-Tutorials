@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как установить поля страницы Excel с помощью Aspose.Cells в Java
 
 ## Введение
@@ -173,11 +166,3 @@ workbook.save(dataDir);
    - Он предлагает комплексную функциональность в сочетании с высокой производительностью и поддержкой различных форматов Excel, что делает его универсальным для различных нужд.
 5. **Как устранить ошибки, связанные с отсутствием зависимостей в моем проекте?**
    - Убедитесь, что ваша конфигурация сборки (Maven или Gradle) включает правильную запись зависимости для Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μερικό άθροισμα και υπολογισμός Excel
 
 ## Εισαγωγή
@@ -34,11 +28,3 @@
 Μάθετε πώς να δημιουργείτε μερικά αθροίσματα στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτό το εύκολο βήμα προς βήμα σεμινάριο.
 ### [Ανίχνευση προηγούμενων στο Excel](./tracing-precedents-in-excel/)
 Μάθετε πώς να εντοπίζετε προηγούμενα στο Excel με το Aspose.Cells για .NET! Ανακαλύψτε αναλυτικά μαθήματα κώδικα που βελτιώνουν τις δεξιότητές σας σε υπολογιστικά φύλλα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

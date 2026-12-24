@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีแก้ไขความคิดเห็นแบบเธรดของ Excel โดยใช้ Aspose.Cells .NET
 
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน ความร่วมมือที่มีประสิทธิภาพถือเป็นสิ่งสำคัญ สมาชิกในทีมมักจะแสดงความคิดเห็นในไฟล์ Excel ที่ใช้ร่วมกันเพื่อชี้แจงจุดข้อมูลหรือแนะนำการเปลี่ยนแปลง ซึ่งทำให้ความคิดเห็นแบบเธรดในเซลล์ที่สำคัญรกรุงรัง หากคุณกำลังมองหาวิธีที่มีประสิทธิภาพในการจัดการและแก้ไขความคิดเห็นแบบเธรดเหล่านี้ด้วยโปรแกรม Aspose.Cells .NET มีโซลูชันอันทรงพลังให้คุณ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการแก้ไขความคิดเห็นแบบเธรดใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
@@ -192,11 +185,3 @@ workbook.Save(OutputDir + "SavedWorkbook.xlsx");
 - **สนับสนุน:** มีส่วนร่วมกับนักพัฒนาคนอื่น ๆ และรับการสนับสนุนบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้ Aspose.Cells .NET เพื่อปรับปรุงแอปพลิเคชันที่ใช้ Excel ของคุณได้เป็นอย่างดี ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

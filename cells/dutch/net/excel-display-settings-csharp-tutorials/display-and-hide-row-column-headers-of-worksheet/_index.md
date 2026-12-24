@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijkolomkoppen van werkblad weergeven en verbergen
 
 ## Invoering
@@ -133,11 +127,3 @@ Ja, Aspose biedt ondersteuning via hun forums, waartoe u toegang hebt [hier](htt
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells krijgen?  
 U kunt een tijdelijke vergunning voor evaluatiedoeleinden aanvragen bij [deze link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

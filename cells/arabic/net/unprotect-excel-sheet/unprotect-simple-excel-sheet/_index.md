@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلغاء حماية ورقة Excel البسيطة
 
 ## مقدمة
@@ -128,11 +122,3 @@ workbook.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 
 ### أين يمكنني العثور على مزيد من المعلومات حول استخدام Aspose.Cells؟
 يمكنك الرجوع إلى [التوثيق](https://reference.aspose.com/cells/net/) للحصول على إرشادات مفصلة ومراجع API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

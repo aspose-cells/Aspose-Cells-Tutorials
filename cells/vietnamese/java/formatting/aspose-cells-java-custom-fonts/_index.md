@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai cài đặt phông chữ tùy chỉnh trong Aspose.Cells Java cho định dạng Excel
 
 Khám phá cách tích hợp liền mạch các phông chữ tùy chỉnh vào tài liệu Excel của bạn bằng Aspose.Cells for Java. Hướng dẫn này sẽ giúp bạn thiết lập và cấu hình các nguồn phông chữ hiệu quả, đảm bảo các ứng dụng của bạn sử dụng đúng kiểu chữ cần thiết.
@@ -195,12 +188,3 @@ Sẵn sàng triển khai? Hãy bắt đầu bằng cách thiết lập môi trư
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể triển khai cài đặt phông chữ tùy chỉnh trong Aspose.Cells for Java một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor védelme az Excel munkalapon
 
 ## Bevezetés
@@ -142,11 +136,3 @@ Abszolút! Az Aspose.Cells képes munkafüzeteket konvertálni és menteni kül�
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért és közösségi útmutatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

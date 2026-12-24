@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit čárový graf s datovými značkami
 
 ## Zavedení
@@ -204,11 +198,3 @@ Ano, grafy můžete exportovat přímo jako obrázky pomocí `Chart.ToImage` met
 
 ### Podporuje Aspose.Cells 3D grafy?  
 Ano, Aspose.Cells podporuje širokou škálu typů grafů, včetně 3D grafů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

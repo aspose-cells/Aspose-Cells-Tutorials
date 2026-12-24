@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai sắp xếp theo màu ô bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -165,11 +158,3 @@ Sẵn sàng thử chưa? Hãy triển khai giải pháp này vào dự án của
 - **Giấy phép tạm thời:** Đảm bảo giấy phép tạm thời để thử nghiệm và phát triển mở rộng.
 
 Bằng cách sử dụng các tài nguyên này, bạn sẽ có mọi thứ cần thiết để bắt đầu sử dụng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

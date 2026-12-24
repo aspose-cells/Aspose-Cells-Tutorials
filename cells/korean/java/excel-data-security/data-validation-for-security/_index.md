@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 보안을 위한 데이터 검증
-
 
 ## 소개
 
@@ -154,11 +147,3 @@ Java용 Aspose.Cells를 설정하려면 라이브러리를 다운로드하여 Ja
 ### 고급 데이터 검증 기술에는 어떤 것이 있나요?
 
 고급 기술에는 계단형 드롭다운 목록과 유효성 검사를 위한 수식 사용이 포함됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

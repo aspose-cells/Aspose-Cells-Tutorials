@@ -35,10 +35,6 @@ title: Cara menyimpan workbook sebagai CSV dengan format yang tepat menggunakan 
 url: /id/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan workbook sebagai CSV dengan format yang tepat menggunakan Aspose.Cells
 
 Jika Anda perlu **save workbook as CSV** sambil mempertahankan hanya sejumlah digit signifikan tertentu, panduan ini menunjukkan secara tepat caranya. Anda akan belajar mengonfigurasi **CSV export options**, mengatur jumlah **significant digits**, dan menghasilkan file CSV numerik yang bersih hanya dalam beberapa baris C#.
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Simpan Workbook ke Format Text CSV](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Cara Memuat dan Menyimpan Excel sebagai CSV Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Potong & Simpan File Excel sebagai CSV Menggunakan Aspose.Cells di Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

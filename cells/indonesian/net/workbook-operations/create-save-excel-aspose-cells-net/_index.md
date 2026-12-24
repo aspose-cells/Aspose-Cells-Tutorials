@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Útmutató Excel fájlok létrehozásához és mentéséhez az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -165,11 +158,3 @@ Részletesebb segítségért látogassa meg a [Aspose támogatói fórum](https:
 - **Vásárlás:** Érdekli a teljes licenc? Látogasson el hozzánk [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** Igényeljen ideiglenes engedélyt meghosszabbított értékelésre a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

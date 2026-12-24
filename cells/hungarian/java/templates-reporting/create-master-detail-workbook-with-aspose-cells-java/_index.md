@@ -31,10 +31,6 @@ title: Mester‑részlet munkafüzet létrehozása az Aspose.Cells (Java) segít
 url: /hu/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Master‑detail munkafüzet létrehozása Aspose.Cells (Java) segítségével
 
 Ha **master‑detail munkafüzetet** kell létrehoznod Java‑ban, jó helyen jársz. Akár értékesítési irányítópultot, számlagenerátort vagy bármilyen jelentéskészítő eszközt építesz, amelyhez master‑detail nézet szükséges, ez az útmutató végigvezet a teljes folyamaton – felesleges szócséplés nélkül, csak működő, futtatható kód.
@@ -205,8 +201,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek tov
 - [Excel munkafüzet létrehozása Aspose.Cells Java‑val: Lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Mesteri Excel fájlkezelés Aspose.Cells for Java segítségével | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Excel exportálása HTML‑be Aspose.Cells Java‑val | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ url: /vi/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm phụ thuộc Maven Aspose.Cells cho công thức Excel trong Java
 
 Việc tính toán công thức Excel trong Java có thể là một nút thắt hiệu năng, đặc biệt với các sổ làm việc lớn chứa hàng ngàn ô phụ thuộc lẫn nhau. Bằng cách thêm **aspose cells maven dependency**, bạn sẽ truy cập vào engine tính toán mạnh mẽ của Aspose.Cells, cho phép bật chuỗi tính toán, thực hiện đánh giá công thức một lần gọi, và tự động làm mới các ô phụ thuộc. Hướng dẫn này sẽ đưa bạn qua quá trình thiết lập đầy đủ, trình bày bốn tính năng chính, và chỉ cách giữ sổ làm việc của bạn nhanh và chính xác. Để biết thêm chi tiết, xem [official documentation](https://reference.aspose.com/cells/java/).
@@ -263,11 +259,3 @@ A: Bật chuỗi tính toán, xử lý các sheet riêng lẻ, và tăng kích t
 - [Cách sử dụng Aspose Cells – Hướng dẫn Engine Excel cho Java](/cells/java/calculation-engine/)
 - [Làm chủ Aspose.Cells Java: Cách ngắt tính toán công thức trong sổ Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: Hướng dẫn Engine tính toán tùy chỉnh](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

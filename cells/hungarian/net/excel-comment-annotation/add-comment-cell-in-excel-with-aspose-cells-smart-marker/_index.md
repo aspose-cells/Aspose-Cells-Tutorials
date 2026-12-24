@@ -60,10 +60,6 @@ title: Megjegyzés cella hozzáadása Excelben az Aspose.Cells Smart Marker hasz
 url: /hu/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjegyzéscellá hozzáadása Excelben az Aspose.Cells Smart Marker használatával
 
 Valaha is szükséged volt **add comment cell** tartalom programozott hozzáadására, és azon tűnődtél, hogyan tartsd rugalmasan a megjegyzés szövegét? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor olyan jelentéseket generál, amelyeknek felülvizsgáló megjegyzéseket vagy audit nyomvonalakat kell tartalmazniuk. A jó hír, hogy az Aspose.Cells **Smart Marker** funkciója egyszerűvé teszi a **populate Excel comment** mezők dinamikus feltöltését futás közben.
@@ -228,8 +224,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java segítségével: Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Kép hozzáadása Excel megjegyzéshez Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

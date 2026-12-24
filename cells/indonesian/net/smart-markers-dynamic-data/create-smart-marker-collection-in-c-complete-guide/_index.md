@@ -23,10 +23,6 @@ title: Buat Koleksi Penanda Pintar di C# – Panduan Lengkap
 url: /id/net/smart-markers-dynamic-data/create-smart-marker-collection-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Koleksi Smart Marker – Tutorial Lengkap C#
 
 Pernahkah Anda perlu **create smart marker collection** dalam spreadsheet tetapi tidak yakin harus mulai dari mana? Anda bukan satu-satunya—banyak pengembang mengalami hambatan yang sama ketika mereka mencoba menyisipkan variabel dan formula ke dalam lembar kerja Excel secara programatis.  
@@ -250,8 +246,3 @@ Anda kini tahu cara **create smart marker collection** dalam C# dan **define dis
 Siap untuk langkah berikutnya? Cobalah menambahkan pemformatan bersyarat berdasarkan harga setelah diskon, atau ambil tarif diskon dari file konfigurasi JSON. Mengeksplorasi variasi tersebut akan memperdalam penguasaan Anda atas smart marker Aspose.Cells dan membuat otomasi Excel Anda benar‑benar fleksibel.
 
 Selamat coding, dan jangan ragu bereksperimen—tidak ada batasan apa yang dapat Anda otomatisasi dengan smart marker!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

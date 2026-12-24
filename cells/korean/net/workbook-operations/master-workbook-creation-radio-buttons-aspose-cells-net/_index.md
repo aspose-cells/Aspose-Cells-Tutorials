@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 라디오 버튼이 있는 Excel 통합 문서를 만드는 방법
 
 ## 소개
@@ -199,11 +192,3 @@ A: 네, 필요에 따라 드롭다운 목록이나 체크박스를 사용하는 
 더 많은 정보와 자료를 보려면 다음 링크를 방문하세요.
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/net)
 - [Aspose.Cells .NET API 참조](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

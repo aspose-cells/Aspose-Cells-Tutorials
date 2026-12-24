@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak detekovat tvary SmartArt v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -179,11 +172,3 @@ V tomto tutoriálu jste se naučili, jak detekovat tvary SmartArt v souborech Ex
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

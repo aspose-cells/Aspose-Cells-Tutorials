@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zarządzanie długimi operacjami w Javie za pomocą Aspose.Cells InterruptMonitor
 
 ## Wstęp
@@ -169,12 +162,3 @@ A5: Integruje się bezproblemowo za pośrednictwem interfejsu API, obsługując 
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Dzięki temu przewodnikowi będziesz przygotowany do efektywnego zarządzania długimi operacjami w Javie przy użyciu Aspose.Cells. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

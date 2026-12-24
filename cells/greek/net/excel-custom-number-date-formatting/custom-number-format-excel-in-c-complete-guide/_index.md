@@ -25,10 +25,6 @@ title: Προσαρμοσμένη μορφή αριθμού στο Excel με C#
 url: /el/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμοσμένη Μορφή Αριθμών Excel – Full‑Stack C# Tutorial
 
 Έχετε αναρωτηθεί ποτέ πώς να εφαρμόσετε ένα **custom number format excel** στυλ απευθείας από C#; Ίσως έχετε προσπαθήσει να αποβάλετε ένα DataTable σε ένα υπολογιστικό φύλλο μόνο για να δείτε απλούς αριθμούς, χωρίς χρώματα και χωρίς μορφοποίηση νομίσματος. Αυτό είναι ένα κοινό πρόβλημα—ιδιαίτερα όταν χρειάζεστε μια επαγγελματική αναφορά για τα ενδιαφερόμενα μέρη.
@@ -290,8 +286,3 @@ namespace ExcelExportDemo
 ## Συμπέρασμα
 
 Καλύψαμε όλα όσα χρειάζεστε για να **custom number format excel** αρχεία από C#: την ανάκτηση δεδομένων από ένα `DataTable`, **import datatable to excel**, την εφαρμογή **set column background color**, τη χρήση **format column as currency**, και τέλος **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

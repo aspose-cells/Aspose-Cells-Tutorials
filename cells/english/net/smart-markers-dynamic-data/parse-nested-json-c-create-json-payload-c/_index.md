@@ -19,10 +19,6 @@ title: Parse Nested JSON C# – Create JSON Payload C#
 url: /net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Nested JSON C# – Create JSON Payload C#  
 
 Ever needed to **parse nested JSON C#** but weren’t sure where to start? You’re not alone—many developers hit a wall when their data contains arrays inside objects. The good news is that with a few lines of code you can both **create JSON payload C#** and let SmartMarkers walk through the nested structure for you.  
@@ -180,8 +176,3 @@ We’ve walked through a complete **parse nested json c#** example, from **creat
 Feel free to experiment—swap out the `Orders` array for customers, invoices, or any hierarchical data you need to **parse nested json c#**. The pattern stays the same.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

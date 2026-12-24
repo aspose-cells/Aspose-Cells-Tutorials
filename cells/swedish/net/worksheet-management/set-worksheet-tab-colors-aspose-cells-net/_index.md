@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-manipulation med Aspose.Cells .NET: Ställa in färger på kalkylbladsflikar
 
 ## Introduktion
@@ -165,12 +158,3 @@ Du har lärt dig hur du öppnar, får åtkomst till och ändrar Excel-arbetsböc
 - **Supportforum:** [Delta i diskussionen](https://forum.aspose.com/c/cells/9)
 
 Lycka till med kodningen, och låt dina Excel-filer glänsa med tydlighet och organisation!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

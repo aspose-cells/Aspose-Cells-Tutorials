@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Power Query-formules in Excel bijwerken met Aspose.Cells .NET
 
 ### Invoering
@@ -189,11 +182,3 @@ Probeer deze technieken in uw projecten te implementeren om uw Excel-gerelateerd
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze tutorial te volgen, bent u nu in staat om de kracht van Aspose.Cells voor .NET te benutten bij het bijwerken van Power Query-formules. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Skapa GridJs‑instans – Komplett Python‑guide
 url: /sv/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa GridJs-instans – Komplett Python-guide
 
 Har du någonsin undrat hur man **create gridjs instance** från Python utan att dra i håret? Du är inte ensam. Oavsett om du bygger en admin‑dashboard, en produktkatalog eller ett snabbt‑översikts‑kalkylblad, är det första hindret att få GridJs igång.  
@@ -250,8 +246,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Skapa en anpassad storleksdiagram‑PDF med Aspose.Cells .NET: Steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [Hur man skapar en anpassad statisk värdefunktion i Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

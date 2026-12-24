@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'integrazione dei dati: utilizzo dei marcatori intelligenti Aspose.Cells .NET
 
 Nell'attuale contesto aziendale frenetico, gestire e presentare i dati in modo efficiente è fondamentale. Che siate sviluppatori che desiderano automatizzare la generazione di report o analisti che desiderano flussi di lavoro semplificati, integrare i dati nei fogli di calcolo Excel può essere complicato, soprattutto con set di dati di grandi dimensioni. Questo tutorial vi guiderà nell'utilizzo di Aspose.Cells per .NET per integrare facilmente i dati in Excel utilizzando gli Smart Marker.
@@ -173,11 +166,3 @@ Congratulazioni! Ora hai una solida base per integrare i dati in Excel utilizzan
 - **Supporto**: Visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per chiedere aiuto.
 
 Seguendo questa guida, ora sarai pronto a sfruttare al meglio gli Smart Marker .NET di Aspose.Cells nei tuoi progetti. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

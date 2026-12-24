@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf nicht-primitive Formen in Excel
 
 ## Einführung
@@ -128,11 +122,3 @@ Ja, Sie können eine kostenlose Testversion von der Website erhalten, um die Fun
 Aspose.Cells bietet leistungsstarke Funktionen zur programmgesteuerten Bearbeitung von Excel-Tabellen, ohne dass Excel auf Ihrem Computer installiert sein muss.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie können Hilfe und Unterstützung im Aspose-Community-Forum erhalten [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

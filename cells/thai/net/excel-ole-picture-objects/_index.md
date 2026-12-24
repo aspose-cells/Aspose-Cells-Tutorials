@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE และวัตถุรูปภาพ
 
 ## การแนะนำ
@@ -46,11 +40,3 @@
 เรียนรู้วิธีการจัดวางรูปภาพตามสัดส่วนใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ทำให้สเปรดชีตของคุณดูน่าสนใจยิ่งขึ้น
 ### [เซลล์รูปภาพอ้างอิงใน Excel](./reference-picture-cell-excel/)
 เรียนรู้วิธีการอ้างอิงเซลล์รูปภาพใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนแบบทีละขั้นตอนนี้ ปรับปรุงสเปรดชีตของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

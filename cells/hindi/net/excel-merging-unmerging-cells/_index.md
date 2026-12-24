@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सेल मर्ज करना और अनमर्ज करना
 
 ## परिचय
@@ -28,11 +22,3 @@
 ## एक्सेल ट्यूटोरियल में सेल मर्ज करना और अनमर्ज करना
 ### [एक्सेल में मर्ज किए गए कक्षों को अलग करें](./unmerge-merged-cells/)
 .NET के लिए Aspose.Cells का उपयोग करके Excel में मर्ज किए गए सेल को आसानी से अनमर्ज करें। बेहतर स्प्रेडशीट बनाने के लिए हमारे चरण-दर-चरण गाइड का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

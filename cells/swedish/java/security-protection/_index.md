@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handledningar om Excel-säkerhet och -skydd för Aspose.Cells Java
 
 Lär dig säkra Excel-dokument med våra omfattande säkerhetshandledningar i Aspose.Cells för Java-utvecklare. Dessa detaljerade guider visar hur man implementerar lösenordsskydd, tillämpar digitala signaturer, hanterar dokumentkryptering och kontrollerar användarbehörigheter programmatiskt. Varje handledning ger exempel på fungerande Java-kod för vanliga säkerhetsscenarier, vilket hjälper dig att bygga applikationer som upprätthåller datakonfidentialitet och integritet samtidigt som de stöder lämpligt samarbete kring kalkylarksinnehåll.
@@ -22,7 +15,6 @@ Lär dig säkra Excel-dokument med våra omfattande säkerhetshandledningar i As
 - Steg-för-steg-implementering med kompletta kodexempel
 - Bästa praxis och optimeringstekniker
 - Lösningar på vanliga utmaningar inom säkerhet och skydd
-
 
 ## Tillgängliga handledningar
 
@@ -116,8 +108,6 @@ Lär dig hur du validerar digitala signaturer i Excel-filer med Aspose.Cells fö
 ### [Implementera digitala XAdES-signaturer i Excel med Aspose.Cells för Java: En omfattande guide](./xades-digital-signatures-excel-aspose-cells-java/)
 Lär dig hur du säkrar dina Excel-dokument med digitala XAdES-signaturer med Aspose.Cells för Java. Den här guiden behandlar installation, kodexempel och praktiska tillämpningar.
 
-
-
 ## Ytterligare resurser
 
 - [Aspose.Cells för Java-dokumentation](https://docs.aspose.com/cells/java/)
@@ -125,12 +115,3 @@ Lär dig hur du säkrar dina Excel-dokument med digitala XAdES-signaturer med As
 - [Ladda ner Aspose.Cells för Java](https://releases.aspose.com/cells/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

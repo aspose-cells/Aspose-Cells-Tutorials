@@ -56,10 +56,6 @@ title: Utwórz warunkową wartość komórki przy użyciu znacznika Smart Marker
 url: /pl/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz warunkową wartość komórki przy użyciu Aspose.Cells Smart Marker
 
 Zastanawiałeś się kiedyś, jak **utworzyć warunkową wartość komórki** w pliku Excel bez pisania milionów linii VBA? Nie jesteś sam. Wielu programistów musi wypełniać szablony na podstawie reguł biznesowych — pomyśl o cenach „Premium” vs. „Standard” — zachowując jednocześnie czysty i łatwy w utrzymaniu skoroszyt Excel.
@@ -256,8 +252,3 @@ Uruchom
 - [Generuj dynamiczne raporty Excel przy użyciu Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Wypełnij Excel danymi przy użyciu Aspose.Cells i Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Jak uzyskać dostęp do komórki Excel po nazwie przy użyciu Aspose.Cells dla .NET&#58; przewodnik krok po kroku](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

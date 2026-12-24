@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で Excel のディレクトリ作成と図形のスタイル設定をマスターする
 
 ## 導入
@@ -222,11 +215,3 @@ Aspose.Cells で最適なパフォーマンスを得るには:
 
 3. **Aspose.Cells の定義済みオプション以外にダッシュ スタイルをカスタマイズできますか?**
    - 実線や破線などの標準スタイルはありますが、カスタマイズには組み込みメソッド以外の追加ロジックが必要になる場合があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

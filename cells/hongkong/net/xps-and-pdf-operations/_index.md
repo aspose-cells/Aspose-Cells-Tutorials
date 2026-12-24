@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS 和 PDF 操作
 
 ## 介紹
@@ -54,11 +48,3 @@
 了解如何在使用 Aspose.Cells 轉換 Excel 為 XPS 時正確啟用字型，確保文件外觀一致。
 ### [如何使用 Aspose.Cells 在 C# 中將 Excel 轉換為 XPS](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 簡要說明如何使用 Aspose.Cells for .NET 於 C# 將 Excel 檔案轉換為 XPS，提供步驟與程式碼範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: チャートを保持する方法 – PowerPoint C#でチャートの書�
 url: /ja/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートを保持する方法 – PowerPoint C# でチャート書式を保持する
 
 プログラムで PowerPoint ファイルをエクスポートまたは操作する際に、**チャートを保持する方法** を考えたことはありませんか？ クイックセーブを試したら、チャートが静的な画像に変わってしまい、編集可能性が失われた経験があるかもしれません。  
@@ -197,8 +193,3 @@ A: スライドサイズはプレゼンテーションのメタデータに保�
 - [Aspose.Cells for .NET を使用して Excel のチャートを PDF にエクスポートする方法：ステップバイステップ ガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel のチャートを SVG に変換する方法（ステップバイステップ ガイド）](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel にチャートを作成する方法：開発者向けガイド](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

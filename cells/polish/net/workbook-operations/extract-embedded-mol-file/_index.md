@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij osadzony plik Mol z skoroszytu
 
 ## Wstęp
@@ -99,11 +93,3 @@ Tak, pod warunkiem, że format pliku jest obsługiwany przez Aspose.Cells.
 Oczywiście! Możesz zautomatyzować ten proces, umieszczając kod w zaplanowanym zadaniu lub skrypcie.
 ### Gdzie mogę znaleźć dalszą dokumentację dotyczącą Aspose.Cells?
 Możesz sprawdzić [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) po więcej szczegółów i przykładów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

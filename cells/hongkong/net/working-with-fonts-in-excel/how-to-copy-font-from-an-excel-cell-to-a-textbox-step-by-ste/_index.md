@@ -21,10 +21,6 @@ title: 如何將 Excel 儲存格的字型複製到文字方塊 – 逐步指南
 url: /zh-hant/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Excel 儲存格複製字型到 TextBox – 完整 C# 教學
 
 有沒有曾經需要 **複製字型** 從試算表儲存格，並讓 UI 文字方塊看起來完全相同？你並不是唯一遇到這種情況的人。在許多報表工具或自訂儀表板中，你會發現自己從 Excel 抽取資料，然後嘗試保持視覺一致性——字型系列、大小與顏色——完整不變。  
@@ -274,8 +270,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 ---
 
 ![字型複製範例](placeholder-image.jpg "從 Excel 儲存格複製字型到 TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Salvar Excel como txt – Guia completo em C# para exportar números com 
 url: /pt/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Excel como txt – Guia Completo em C# para Exportar Números com Dígitos Significativos
 
 Já precisou **salvar Excel como txt** mas temia que os números perdessem a precisão? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo ao tentar exportar Excel para txt e acabam com casas decimais demais ou um resultado arredondado.  
@@ -260,8 +256,3 @@ Sinta‑se à vontade para deixar um comentário se encontrar algum obstáculo, 
 
 *Imagem: Uma captura de tela do arquivo `Numbers.txt` gerado mostrando valores arredondados.*  
 *Texto alternativo: “Arquivo Numbers.txt exibindo 12350, 0,0001235 e -98800 após salvar Excel como txt com 4 dígitos significativos.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Converti stringa in DateTime in C# – Scrivi e leggi date in Excel
 url: /it/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti Stringa in DateTime – Scrivi e Leggi Date in Excel con C#
 
 Ti è mai capitato di **convertire una stringa in DateTime** mentre lavoravi con file Excel in C#? Forse hai ricevuto una data nel formato `"R3/04/01"` da un sistema esterno e non sei sicuro di come trasformarla in un corretto oggetto `DateTime`. La buona notizia è che la soluzione è piuttosto semplice—basta qualche riga di codice e un piccolo trucco di “forzare il calcolo della formula”.
@@ -182,8 +178,3 @@ Ora disponi di un modello solido, end‑to‑end, per **convertire una stringa i
 Sentiti libero di sperimentare: modifica la stringa di input, prova diversi locali o estendi la logica a un'intera colonna. Quando padroneggerai queste basi, gestire le date in Excel sarà un gioco da ragazzi.
 
 **Prossimi passi** – esplora argomenti correlati come **formattare le celle come date**, **usare formati numerici personalizzati** o **esportare il workbook in uno stream per API web**. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

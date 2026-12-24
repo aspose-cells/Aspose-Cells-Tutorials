@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do CSV pomocí Aspose.Cells .NET
 ## Zavedení
 Máte potíže se správou velkých datových sad v Excelu? Jejich převod do formátu CSV může zjednodušit zpracování a integraci dat. **Aspose.Cells pro .NET** zefektivňuje tento úkol tím, že umožňuje načítat sešity aplikace Excel, převádět je do formátu CSV a ořezávat nepotřebné prázdné řádky nebo sloupce.
@@ -131,11 +124,3 @@ Experimentujte s různými možnostmi úspor, které nabízí `TxtSaveOptions` p
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

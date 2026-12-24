@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells mesterképzés Java-hoz: Stílus és pivot tábla testreszabása
 ## Bevezetés
 Amikor Java használatával Excel-táblázatokban lévő adatokkal dolgozik, a pivot-táblázatok formázása és testreszabása a hétköznapi jelentéseket vizuálisan vonzóvá teheti. Ez az útmutató bemutatja, hogyan használhatja az Aspose.Cells for Java-t egyéni stílusok létrehozására és pivot-táblázatokra való alkalmazására, javítva az olvashatóságot és a professzionális megjelenést.
@@ -177,11 +170,3 @@ Az útmutató követésével megtanultad, hogyan javíthatod Excel-jelentéseide
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกแถวโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -81,11 +75,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 ใช่ Aspose.Cells รองรับ .NET Framework, .NET Core และ .NET Standard ซึ่งให้ความยืดหยุ่นในสภาพแวดล้อม .NET ที่แตกต่างกัน
 ### ฉันต้องมีใบอนุญาตเพื่อใช้ Aspose.Cells สำหรับ .NET หรือไม่?  
 แม้ว่าจะมีรุ่นทดลองใช้งานฟรี [ใบอนุญาตชั่วคราวหรือเต็มรูปแบบ](https://purchase.aspose.com/buy) แนะนำให้ใช้สำหรับการใช้งานเต็มรูปแบบและการลบข้อจำกัดใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

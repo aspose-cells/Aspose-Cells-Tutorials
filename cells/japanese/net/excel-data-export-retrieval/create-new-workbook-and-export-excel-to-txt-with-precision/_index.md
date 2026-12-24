@@ -20,10 +20,6 @@ title: 新規ワークブックを作成し、Excelを正確にTXTにエクス�
 url: /ja/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しいワークブックの作成 – 正確な数値書式で Excel を TXT にエクスポート
 
 C# で **create new workbook** オブジェクトを作成し、すぐにプレーンテキストファイルへダンプしたいと思ったことはありませんか？ あなただけではありません。多くのデータパイプラインシナリオでは、**export Excel to TXT** しつつ数値を読みやすく保つ必要があり、つまり小数点以下に表示される桁数を制限することが求められます。
@@ -214,8 +210,3 @@ class Program
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "C# IDE で create new workbook コードを表示しているスクリーンショット")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

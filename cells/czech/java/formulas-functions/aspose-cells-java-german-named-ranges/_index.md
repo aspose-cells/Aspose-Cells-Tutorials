@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Správa pojmenovaných rozsahových vzorců v německém národním prostředí pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -163,11 +156,3 @@ Chcete-li si své dovednosti dále rozšířit, prozkoumejte pokročilejší fun
 - **Nákup**Zvažte pořízení plné licence pro rozsáhlé použití na adrese [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Otestujte funkce s [bezplatná zkušební verze](https://releases.aspose.com/cells/java/) nebo získat [dočasná licence](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se ke komunitě a získejte podporu na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

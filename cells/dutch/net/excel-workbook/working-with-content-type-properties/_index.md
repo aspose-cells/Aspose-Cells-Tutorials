@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met eigenschappen van inhoudstypen
 
 ## Invoering
@@ -129,11 +123,3 @@ Absoluut! Je kunt complexe objecten toevoegen aan eigenschappen van inhoudstypen
 
 ### Waar kan ik meer documentatie vinden?
 Voor meer gedetailleerde richtlijnen, zie de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

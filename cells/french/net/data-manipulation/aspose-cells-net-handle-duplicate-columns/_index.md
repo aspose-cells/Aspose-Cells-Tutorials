@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion des colonnes en double dans Excel avec Aspose.Cells .NET
 ## Introduction
 Gérer efficacement les données dans les feuilles de calcul est essentiel, notamment pour gérer les doublons dans les fichiers Excel. Automatiser la création de classeurs, la saisie des noms de colonnes, l'insertion de données et l'exportation tout en gérant les doublons peut s'avérer complexe. Heureusement, Aspose.Cells pour .NET offre une solution puissante pour simplifier ces tâches. Dans ce tutoriel, nous allons découvrir comment utiliser Aspose.Cells pour créer des classeurs, gérer les données de manière fluide et gérer efficacement les doublons.
@@ -137,11 +130,3 @@ Dans ce tutoriel, nous avons exploré comment Aspose.Cells pour .NET peut simpli
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

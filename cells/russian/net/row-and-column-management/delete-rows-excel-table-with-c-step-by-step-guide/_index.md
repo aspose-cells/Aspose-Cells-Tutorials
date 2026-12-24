@@ -23,10 +23,6 @@ title: Удаление строк в таблице Excel с помощью C#�
 url: /ru/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление строк из таблицы Excel с помощью C# – Полный учебный материал
 
 Когда‑нибудь нужно было **delete rows excel table** из рабочей книги, но вы не знали, какой вызов API использовать? Вы не одиноки — большинство разработчиков сталкиваются с тем же самым, когда впервые пытаются программно уменьшить таблицу.  
@@ -237,8 +233,3 @@ class Program
 * Автоматизировать массовые обновления в десятках книг с помощью простого цикла `foreach (var file in Directory.GetFiles(...))`.
 
 Есть дополнительные вопросы по автоматизации Excel в C#? Оставляйте комментарий, и давайте продолжать обсуждение. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق خلايا Excel في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -170,12 +163,3 @@ workbook.save(outDir + "/FCUsingStyleObject_out.xls");
 - **منتدى الدعم:** https://forum.aspose.com/c/cells/9
 
 سيساعدك هذا البرنامج التعليمي على البدء بتصميم خلايا Excel بلغة جافا باستخدام Aspose.Cells. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

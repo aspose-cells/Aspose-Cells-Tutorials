@@ -83,10 +83,6 @@ title: Aspose.CellsでWRAPCOLSを使用する方法 – 完全なJava例
 url: /ja/java/formatting/how-to-use-wrapcols-in-aspose-cells-complete-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.CellsでWRAPCOLSを使用する方法 – 完全なJava例
 
 Excelでフラットなリストを整然とした列レイアウトに変換する必要があるとき、**WRAPCOLSの使い方**を疑問に思ったことはありませんか？ あなただけではありません。多くのJava開発者がAspose.Cellsでレポートを生成する際に同じ壁にぶつかります。良いニュースは、解決策は数行のコードで済み、ここに**Excel WRAPCOLSの例**と、付随する**WRAPROWS**テクニック、数式計算、そして**workbookをXLSXとして保存**する方法がすべて示されています。
@@ -283,8 +279,3 @@ A: はい。Aspose.Cellsは500以上の関数をサポートしており、`FILT
 - [Aspose Cellsの使い方 – Java向けExcelエンジンチュートリアル](/cells/english/java/calculation-engine/)
 - [Aspose.Cellsを使用したJavaでのExcelワークブックの保存方法](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Aspose.Cells for JavaでExcelをCSVとして読み込み・保存する方法：包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

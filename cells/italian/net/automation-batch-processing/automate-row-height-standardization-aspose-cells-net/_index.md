@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare l'altezza di tutte le righe in un foglio di lavoro utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -157,12 +150,3 @@ A5: È progettato per gestire in modo efficiente grandi set di dati attraverso t
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire l'uso di Aspose.Cells e migliorare le tue capacità di gestione dei file Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

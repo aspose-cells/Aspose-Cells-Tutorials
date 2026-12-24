@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel に画像ヘッダーを追加する方法 (ヘッダーとフッター)
 
 ## 導入
@@ -163,11 +156,3 @@ Aspose.Cells for Javaを使ってExcelに画像ヘッダーを追加し、スプ
 - 無料トライアル: [無料ダウンロード](https://releases.aspose.com/cells/java/)
 - 一時ライセンス: [一時ライセンスの取得](https://purchase.aspose.com/temporary-license/)
 - サポートフォーラム: [Aspose Cells コミュニティ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックに HTML を読み込む際に列と行を自動調整する
 
 ## 導入
@@ -88,11 +82,3 @@ HTML を読み込んだ後、Aspose.Cells の広範なスタイル設定オプ�
 はい、Aspose.Cells for .NET は .NET Framework 4.0 以降をサポートしています。
 ### Aspose.Cells を使用して、HTML 以外の種類のコンテンツを Excel に読み込むことはできますか?
 はい、Aspose.Cells は、CSV、JSON、XML などのさまざまな形式を Excel に読み込むことをサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

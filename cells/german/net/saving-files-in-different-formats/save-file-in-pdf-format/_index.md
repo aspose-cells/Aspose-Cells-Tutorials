@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datei im PDF-Format speichern
 
 ## Einführung
@@ -90,11 +84,3 @@ Neben PDF können Sie Dateien in verschiedenen Formaten wie XLSX, CSV und HTML s
 Sie erreichen uns über ihre [Support-Forum](https://forum.aspose.com/c/cells/9) um Hilfe.
 ### Wo finde ich weitere Beispiele zur Verwendung von Aspose.Cells?
 Der [Aspose-Dokumentation](https://reference.aspose.com/cells/net/) ist eine hervorragende Ressource für verschiedene Codebeispiele und Tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

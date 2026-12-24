@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中套用儲存格樣式
 
 ## 介紹
@@ -187,11 +180,3 @@ workbook.Save("StyledExcelFile.xls", SaveFormat.Excel97To2003);
 - **支援**： [社群論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以順利掌握使用 Aspose.Cells for .NET 在 Excel 中套用儲存格樣式的方法。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

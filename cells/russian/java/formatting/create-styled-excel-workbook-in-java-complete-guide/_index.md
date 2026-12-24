@@ -35,10 +35,6 @@ title: Создание стилизованной книги Excel в Java –
 url: /ru/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание стилизованной Excel книги в Java – Полное руководство
 
 Когда‑нибудь вам нужно было **create styled excel workbook** из Java, но вы были перегружены деталями форматирования? Вы не одиноки. Будь то извлечение данных из базы данных или экспорт отчёта, добиться нужного вида — символы валют, маски дат, жирные заголовки — может стать хлопотной задачей.  
@@ -255,8 +251,3 @@ Aspose.Cells эффективно обрабатывает миллионы ст
 - [Создать Excel книгу с помощью Aspose.Cells в Java: пошаговое руководство](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Как создать Excel книгу с Aspose.Cells для Java — добавление формы метки](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Создать Excel книгу с кнопкой, используя Aspose.Cells для Java: полное руководство](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 適合 Excel 頁面選項
 
 ## 介紹
@@ -115,11 +109,3 @@ Aspose 提供了一個論壇，您可以在其中獲得支援並與其他用戶�
 
 ### 我可以獲得 Aspose.Cells 的臨時許可證嗎？
 是的，Aspose 提供了臨時許可證選項，您可以申請 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

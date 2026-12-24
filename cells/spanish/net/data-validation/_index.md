@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Validación de datos con Aspose.Cells para .NET
 
 ## Introducción
@@ -136,11 +129,3 @@ Para una implementación de validación eficiente:
 4. **Reglas de validación de documentos**:Mantenga una documentación clara de las validaciones implementadas
 
 Al dominar estas técnicas de validación de datos con Aspose.Cells para .NET, puede crear hojas de cálculo de Excel que guíen a los usuarios hacia el ingreso de datos precisos, eviten errores y mantengan una alta calidad de datos, todo de manera programada sin necesidad de instalar Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

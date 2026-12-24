@@ -63,10 +63,6 @@ title: วิธีลบแถวจากตาราง Excel ด้วย C#
 url: /th/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบแถวจากตาราง Excel ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 หากคุณต้องการ **ลบแถวจากตาราง Excel** ในไฟล์ .xlsx นี้เป็นบทแนะนำที่แสดงวิธีทำอย่างละเอียดด้วย C# คุณจะได้เห็นตัวอย่างสั้น ๆ ที่สามารถรันได้ ซึ่งโหลดเวิร์กบุ๊ก Excel, ลบแถวที่ระบุจากตารางแรก, แล้วบันทึกผลลัพธ์ วิธีนี้ทำงานร่วมกับไลบรารี Aspose.Cells ที่เป็นที่นิยมและสามารถปรับใช้กับ .NET Excel API อื่น ๆ ได้
@@ -271,8 +267,3 @@ foreach (int rowIdx in rowsToRemove)
 - [โหลดไฟล์ Excel C# – วิธีลบแถวและลบแถวเฉพาะ](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับการทำความสะอาดข้อมูล](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

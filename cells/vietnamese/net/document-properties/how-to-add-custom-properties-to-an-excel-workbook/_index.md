@@ -46,10 +46,6 @@ title: Cách thêm thuộc tính tùy chỉnh vào sổ làm việc Excel
 url: /vi/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm thuộc tính tùy chỉnh vào một workbook Excel
 
 Nếu bạn cần **thêm thuộc tính tùy chỉnh** vào một workbook Excel, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác với Aspose.Cells for .NET. Bạn cũng sẽ học cách thêm ID dự án, đặt tên người xem xét, và sau đó **đọc lại các thuộc tính tùy chỉnh** từ tệp.
@@ -274,8 +270,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Workbook Excel – Thêm Thuộc Tính Tùy Chỉnh và Lưu dưới dạng XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Cách Truy Cập Thuộc Tính Tài Liệu Tùy Chỉnh trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Làm Chủ Thuộc Tính Tùy Chỉnh trong Excel bằng Aspose.Cells .NET cho Quản Lý Dữ Liệu Nâng Cao](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

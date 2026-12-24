@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compatibilidad con XAdESSignature en el libro de trabajo mediante Aspose.Cells
 
 ## Introducción
@@ -106,11 +100,3 @@ Sí, Aspose.Cells funciona principalmente con archivos Excel, pero también admi
 ¡Por supuesto! Puedes obtener una prueba gratuita. [aquí](https://releases.aspose.com/).
 ### ¿Dónde puedo encontrar más ejemplos y tutoriales?
 Puede explorar más ejemplos y documentación detallada en [Sitio web de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

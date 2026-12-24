@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ وتنسيق تعليقات Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 قد تكون إدارة ملفات Excel برمجيًا أمرًا صعبًا، خاصةً عند إضافة تعليقات عملية وجذابة. مع Aspose.Cells لـ .NET، يمكنك بسهولة إنشاء مصنفات وإضافة أوراق عمل وإدارة التعليقات بدقة. سيرشدك هذا البرنامج التعليمي خلال عملية تنفيذ تعليقات Excel وتنسيقها باستخدام Aspose.Cells لـ .NET.
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - **تحميل**: [أحدث الإصدارات](https://releases.aspose.com/cells/net/)
 - **الشراء والتجربة**:استكشف الخيارات في [صفحة الشراء](https://purchase.aspose.com/buy) و [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/cells/net/).
 - **إدارة التراخيص**:احصل على ترخيص مؤقت من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

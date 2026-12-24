@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel सेल्स को कैसे मर्ज करें: एक डेवलपर गाइड
 
 डेटा प्रबंधन और विश्लेषण के लिए एक्सेल एक अपरिहार्य उपकरण है। सेल मर्ज करने से डेटा प्रस्तुति में सुधार हो सकता है, जिससे यह अधिक पठनीय और व्यवस्थित हो सकता है। यह गाइड आपको .NET के लिए Aspose.Cells का उपयोग करके एक्सेल वर्कशीट में सेल मर्ज करने के बारे में बताता है, जो एक शक्तिशाली लाइब्रेरी है जो स्प्रेडशीट के साथ प्रोग्रामेटिक रूप से काम करना आसान बनाती है।
@@ -163,11 +156,3 @@ CRM या ERP जैसी प्रणालियों के साथ Aspo
 - **सहयता मंच**: चर्चा में शामिल हों और सहायता प्राप्त करें [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9)
 
 इसे आज़माने के लिए तैयार हैं? आज ही Aspose.Cells डाउनलोड करें और अपनी Excel फ़ाइलों को प्रोग्रामेटिक रूप से बेहतर बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

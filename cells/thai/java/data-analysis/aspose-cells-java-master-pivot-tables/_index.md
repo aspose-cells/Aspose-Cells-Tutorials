@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างตารางสรุปข้อมูลใน Java ด้วย Aspose.Cells
 **สร้างและแก้ไขตารางสรุปข้อมูลโดยใช้ Aspose.Cells สำหรับ Java**
 
@@ -172,11 +165,3 @@ workbook.save(outDir + "ConsolidationFunctions_out.xlsx");
 - **ดาวน์โหลด:** [การเปิดตัวเซลล์ Aspose](https://releases.aspose.com/cells/java/)
 - **การซื้อและทดลองใช้งาน:** [การซื้อ Aspose และทดลองใช้งานฟรี](https://purchase.aspose.com/buy)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: عرض الإصدار وإنشاء مصنف مشترك
 
 هل ترغب في الاستفادة القصوى من إمكانات ملفات Excel في تطبيقات Java؟ هل تواجه صعوبة في تتبع إصدارات المكتبة أو إدارة مصنفات العمل المشتركة بكفاءة؟ سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ Java لعرض إصداره وإنشاء مصنف عمل مشترك، مما يضمن لك الاستفادة الكاملة من هذه الأداة الفعّالة.
@@ -175,11 +168,3 @@ public class CreateSharedWorkbook {
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا لدمج Aspose.Cells for Java واستخدامها بكفاءة في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

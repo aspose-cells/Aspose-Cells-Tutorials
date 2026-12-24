@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir una hoja de cálculo a SVG en .NET
 
 ## Introducción
@@ -133,11 +127,3 @@ Sí, Aspose.Cells requiere una licencia para su uso en producción. Puede obtene
 
 ### ¿Puedo personalizar la salida SVG?
 Sí, puedes modificarlo `ImageOrPrintOptions` para personalizar varios aspectos de la salida SVG, como la resolución y la escala.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

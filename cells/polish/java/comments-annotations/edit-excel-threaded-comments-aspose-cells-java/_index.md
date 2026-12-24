@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Edytuj wątki komentarzy w programie Excel za pomocą Aspose.Cells w Javie
 
 Excel jest niezbędny do współpracy i zarządzania danymi, ale programowa edycja wątków komentarzy może być trudna. Ten samouczek przeprowadzi Cię przez korzystanie z biblioteki Aspose.Cells w celu wydajnej edycji wątków komentarzy w pliku Excela za pomocą Java.
@@ -161,12 +154,3 @@ Jeśli ten samouczek okazał się pomocny, spróbuj wdrożyć te techniki w swoi
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Cells za darmo](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Mehrere Zeilen in Word löschen – Vollständige Anleitung zum Entfernen
 url: /de/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrere Zeilen in Word löschen – Vollständige Anleitung zum Entfernen von Tabellenzeilen
 
 Haben Sie schon einmal **mehrere Zeilen in Word**‑Dokumenten löschen müssen, waren sich aber nicht sicher, welchen API‑Aufruf Sie verwenden sollten? Sie sind nicht allein – die meisten Entwickler stoßen auf dasselbe Problem, wenn sie eine Tabelle kürzen wollen, während die Kopfzeile erhalten bleibt.  
@@ -200,14 +196,8 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar – happy 
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungs‑Ansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Delete Multiple Rows in Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: 使用 C# 在 Excel 中向上移动单元格 – 完整指南
 url: /zh/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 将单元格上移 – 完整指南
 
 是否曾想过在 Excel 文件中删除行后如何 **上移单元格**？你并非唯一有此困惑的人。无论是清理导入的数据还是裁剪庞大的报告，能够在不破坏表格的情况下删除首行是每个 C# 开发者必备的技能。
@@ -240,8 +236,3 @@ class Program
 - [使用 Aspose.Cells .NET 在 Excel 中删除多行&#58; 数据处理综合指南](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 在 Excel 中插入和删除行&#58; 综合指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [使用 Aspose.Cells .NET 在 Excel 中删除空白行&#58; 数据清理指南](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

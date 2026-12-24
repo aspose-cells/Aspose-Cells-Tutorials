@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 테마 색상 가져오기 및 설정
 
 ## 소개
@@ -103,11 +97,3 @@ Aspose.Cells for .NET을 사용하여 Excel 파일의 테마 색상을 변경하
 네, 기본 테마 색상으로 되돌리려면 동일한 GetThemeColor 및 SetThemeColor 메서드를 사용하여 해당 색상을 검색하고 재설정할 수 있습니다.
 ### 여러 통합 문서에 대해 이 프로세스를 자동화할 수 있나요?
 물론입니다! Aspose.Cells를 사용하면 일괄 처리 방식으로 여러 통합 문서에 테마 변경 사항을 프로그래밍 방식으로 적용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

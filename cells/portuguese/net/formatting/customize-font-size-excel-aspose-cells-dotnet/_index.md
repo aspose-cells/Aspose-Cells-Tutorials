@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como personalizar o tamanho da fonte em células do Excel usando Aspose.Cells .NET | Guia completo
 ## Introdução
 Deseja melhorar a legibilidade e o apelo visual dos seus arquivos do Excel personalizando os tamanhos de fonte programaticamente? Seja você um desenvolvedor ou um profissional de escritório, aprender a definir tamanhos de fonte específicos em células do Excel usando o Aspose.Cells para .NET pode otimizar seu fluxo de trabalho. Este tutorial aborda o desafio comum de gerenciar a estética de documentos diretamente por meio do código. 
@@ -131,11 +124,3 @@ Pronto para se aprofundar? Experimente implementar essas soluções em seus proj
 - [Informações sobre licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 Seguindo este guia, você estará preparado para aprimorar seus arquivos do Excel com o Aspose.Cells para .NET de forma eficiente e eficaz. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

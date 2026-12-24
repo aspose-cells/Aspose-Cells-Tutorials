@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Biçimlendirme ve Stillendirme
 
 ## giriiş
@@ -82,11 +76,3 @@ Aspose.Cells for .NET kullanarak DataTable'ı biçimlendirilmiş hücre stilleri
 Aspose.Cells for .NET kullanarak C# ile özel biçimlendirme ekleyip Excel çalışma kitabını XLSX olarak kaydetmeyi öğrenin.
 ### [Excel dosyası oluşturma C# – hücreleri biçimlendirme ve para birimi formatı ayarlama](./create-excel-file-c-style-cells-and-set-currency-format/)
 Aspose.Cells for .NET kullanarak C# ile Excel dosyası oluşturun, hücreleri biçimlendirin ve para birimi formatı uygulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

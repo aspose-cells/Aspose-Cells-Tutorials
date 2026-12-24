@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Font Alt Çizgisi Kullanımı
 
 ## giriiş
@@ -124,11 +118,3 @@ Evet! Aspose, değerlendirme amaçlı ücretsiz deneme ve geçici lisans sunuyor
 Aspose.Cells XLS, XLSX, CSV ve daha birçok formatı destekler.
 ### Aspose.Cells için yardım veya desteği nerede bulabilirim?
 Aspose web sitesinde topluluk desteğine ve forumlara erişebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

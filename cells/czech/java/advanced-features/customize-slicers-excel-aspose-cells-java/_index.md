@@ -80,10 +80,6 @@ url: /cs/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání přizpůsobení sliceru v Excelu pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -326,10 +322,3 @@ Vydejte se na cestu k ovládání přizpůsobení sliceru v Excelu pomocí Aspos
 - [Uložit Excel soubor Java & aktualizovat slicery pomocí Aspose.Cells pro Java](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Jak aktualizovat Excel sešity v Java pomocí Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [Jak použít Aspose.Cells pro Java – Přidat tlačítko do Excelu](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

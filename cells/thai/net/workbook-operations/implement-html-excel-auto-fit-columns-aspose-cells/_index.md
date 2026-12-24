@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้เนื้อหา HTML และคอลัมน์ปรับพอดีอัตโนมัติใน Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -139,11 +132,3 @@ workbook.Save(outputDir + "AutoFittedColumns_out.xlsx");
 - **ทดลองใช้งานฟรี:** https://releases.aspose.com/cells/net/
 - **ใบอนุญาตชั่วคราว:** https://purchase.aspose.com/ใบอนุญาตชั่วคราว/
 - **สนับสนุน:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

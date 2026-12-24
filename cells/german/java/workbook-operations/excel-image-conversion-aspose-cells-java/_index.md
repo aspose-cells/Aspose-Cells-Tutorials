@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Excel-zu-Bild-Konvertierung in Java mit Aspose.Cells
 
 ## Einführung
@@ -141,12 +134,3 @@ Mit Aspose.Cells für Java ist die Konvertierung von Excel-Arbeitsblättern in B
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser umfassenden Anleitung sind Sie nun bereit, Excel-zu-Bild-Konvertierungen in Ihren Java-Projekten mit Aspose.Cells zu implementieren. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

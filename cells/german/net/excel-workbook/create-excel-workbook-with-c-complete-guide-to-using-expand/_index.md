@@ -50,10 +50,6 @@ title: Excel-Arbeitsmappe mit C# erstellen – Vollständige Anleitung zur Verwe
 url: /de/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe mit C# erstellen – Vollständige Anleitung zur Verwendung von EXPAND
 
 Haben Sie sich schon einmal gefragt, wie man **eine Excel‑Arbeitsmappe** von Grund auf mit C# **erstellt**? In diesem Tutorial zeigen wir Ihnen genau das sowie **wie man expand** verwendet, um eine **dynamische Array‑Formel** zu bauen. Außerdem behandeln wir die Schritte zum **Schreiben einer Excel‑Datei** und das **Hinzufügen von Beispieldaten**, sodass Sie das Ergebnis sofort sehen können.  
@@ -200,8 +196,3 @@ Fragen oder ein cooles Anwendungsbeispiel? Hinterlassen Sie einen Kommentar unte
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

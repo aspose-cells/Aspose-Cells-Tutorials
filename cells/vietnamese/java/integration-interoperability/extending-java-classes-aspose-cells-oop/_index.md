@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ phần mở rộng lớp Java với Aspose.Cells
 ## Giới thiệu
 Khi xử lý dữ liệu phức tạp, việc tổ chức các cấu trúc hiệu quả là rất quan trọng. Hướng dẫn này trình bày cách mở rộng các lớp bằng Lập trình hướng đối tượng (OOP) trong Java, tập trung vào `Person` lớp trong các ứng dụng sử dụng **Aspose.Cells cho Java**. Bằng cách kết hợp các nguyên tắc OOP với Aspose.Cells, bạn có thể quản lý và thao tác dữ liệu một cách hiệu quả.
@@ -143,11 +136,3 @@ A5: Bạn có thể bắt đầu bằng bản dùng thử miễn phí nhưng ph�
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

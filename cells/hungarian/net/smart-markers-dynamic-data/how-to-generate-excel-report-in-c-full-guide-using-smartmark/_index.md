@@ -25,10 +25,6 @@ title: Hogyan generáljunk Excel jelentést C#-ban – Teljes útmutató a Smart
 url: /hu/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan generáljunk Excel jelentést C#‑ban – Teljes útmutató a SmartMarker használatával
 
 Gondolkodtál már azon, **hogyan generálj Excel jelentést** C#‑ban anélkül, hogy végtelen cella‑cella kódot írnál? Nem vagy egyedül. A legtöbb fejlesztő szembe ütközik egy akadállyal, amikor egy kifinomult, több lapos jelentésre van szüksége, amely a master‑detail (fő‑részletek) kapcsolatokat tükrözi – gondoljunk a megrendelésekre és a tételsorokra – ugyanakkor nem akarják minden alkalommal újra feltalálni a kereket.
@@ -277,8 +273,3 @@ A következő lépésként érdemes lehet:
 - A **c# excel automation** csővezetékek automatizálása, amelyek API‑kból vagy adatbázisokból húznak adatokat.
 
 Próbáld ki, finomítsd a sablont, és figyeld, milyen gyorsan alakíthatod nyers adatokat egy kifinomult Excel jelentéssé. Van kérdésed vagy egy izgalmas felhasználási eseted? Írj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

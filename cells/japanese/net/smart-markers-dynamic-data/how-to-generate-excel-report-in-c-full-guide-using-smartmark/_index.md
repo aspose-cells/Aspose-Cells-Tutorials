@@ -21,10 +21,6 @@ title: C#でExcelレポートを生成する方法 – SmartMarkerを使用し�
 url: /ja/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelレポートを生成する方法 – SmartMarkerを使用した完全ガイド
 
 セルごとにコードを書き続けることなく、C#で **Excelレポートを生成する方法** を考えたことはありませんか？ あなただけではありません。多くの開発者は、注文と明細のようなマスタ‑詳細関係を反映した洗練されたマルチシートレポートが必要になると壁にぶつかりますが、毎回車輪の再発明はしたくありません。
@@ -253,8 +249,3 @@ C# で **Excelレポートを生成する方法** をエンドツーエンドで
 - API やデータベースからデータを取得する **c# excel automation** パイプラインを自動化する。
 
 ぜひ試してみて、テンプレートを調整し、生データを洗練された Excel レポートに変換できる速さを体感してください。質問や面白いユースケースがあれば、下のコメント欄にどうぞ—ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

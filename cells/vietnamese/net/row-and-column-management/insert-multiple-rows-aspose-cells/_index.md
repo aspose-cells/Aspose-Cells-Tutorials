@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn nhiều hàng vào Aspose.Cells .NET
 
 ## Giới thiệu
@@ -86,11 +80,3 @@ Aspose.Cells là một sản phẩm thương mại, nhưng bạn có thể dùng
 Bạn có thể mua giấy phép từ [Mua trang](https://purchase.aspose.com/buy) hoặc yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm thêm thông tin và hỗ trợ ở đâu?
 Bạn có thể tìm thấy tài liệu chi tiết [đây](https://reference.aspose.com/cells/net/) và đặt câu hỏi trong diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

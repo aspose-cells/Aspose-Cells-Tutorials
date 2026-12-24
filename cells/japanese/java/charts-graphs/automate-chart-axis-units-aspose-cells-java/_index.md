@@ -54,12 +54,6 @@ url: /ja/java/charts-graphs/automate-chart-axis-units-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでチャートをPDFにエクスポートし、軸単位を自動化する
 
 ## はじめに
@@ -224,8 +218,3 @@ A: 固定間隔を定義するには `chart.getCategoryAxis().setMajorUnit(10.0)
 - [Aspose.Cells for Java を使用した Excel チャートの PDF エクスポート：カスタムページサイズガイド](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Java で Aspose.Cells を使用してチャートを作成・エクスポートする完全ガイド](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Aspose.Cells Java を使用した Excel チャート軸ラベル抽出：包括的ガイド](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

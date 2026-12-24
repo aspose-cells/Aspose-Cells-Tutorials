@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Veri İşlemede Ustalaşma: Biçimlendirme ile Çalışma Kitabı ve Veri Tablosu Dışa Aktarımı
 
 ## giriiş
@@ -248,11 +241,3 @@ Daha derine dalmaya hazır mısınız? Bu çözümleri projelerinizde uygulamaya
 
 - **Belgeleme**: [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek**: [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

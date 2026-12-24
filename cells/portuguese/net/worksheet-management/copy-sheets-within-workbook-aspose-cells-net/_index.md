@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como copiar planilhas dentro de uma pasta de trabalho usando Aspose.Cells para .NET
 ## Introdução
 Deseja automatizar e otimizar as operações do Excel em C#? Seja gerenciando grandes conjuntos de dados ou automatizando relatórios, a capacidade de copiar planilhas dentro de uma pasta de trabalho pode aumentar significativamente a produtividade. Essa funcionalidade é crucial quando a replicação e a organização de dados são necessárias sem a edição manual de planilhas. Neste guia, exploraremos como o Aspose.Cells para .NET permite a cópia eficiente de planilhas com base em código.
@@ -127,11 +120,3 @@ Neste tutorial, você aprendeu a usar o Aspose.Cells para .NET para copiar plani
 - **Compra e teste gratuito**Comece com um teste ou adquira uma licença em [Aspose Compra](https://purchase.aspose.com/buy) e [Testes gratuitos](https://releases.aspose.com/cells/net/).
 - **Apoiar**: Junte-se à comunidade em [Fórum Aspose](https://forum.aspose.com/c/cells/9) para qualquer dúvida.
 Embarque hoje mesmo em sua jornada para otimizar as operações do Excel com o Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

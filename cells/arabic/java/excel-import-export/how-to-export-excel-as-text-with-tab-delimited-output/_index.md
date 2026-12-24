@@ -53,10 +53,6 @@ title: كيفية تصدير Excel كنص مع إخراج مفصول بعلام�
 url: /ar/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel كنص مع إخراج مفصول بعلامات جدولة
 
 إذا كنت بحاجة إلى **export Excel as text**، فإن هذا البرنامج التعليمي يشرح لك العملية الكاملة لإنشاء ملف مفصول بعلامات جدولة من دفتر عمل. سواءً كنت تبني خط أنابيب لترحيل البيانات أو تحتاج إلى تفريغ سريع على نمط CSV للمعالجة اللاحقة، فإن الخطوات أدناه تسمح لك **save spreadsheet text** مع تحكم كامل في الفواصل والاقتباس.
@@ -202,8 +198,3 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 - [how to export excel – Tab‑Delimited Text Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

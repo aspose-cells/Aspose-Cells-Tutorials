@@ -22,10 +22,6 @@ title: C#에서 Excel을 CSV로 저장하기 – Xlsx를 CSV로 내보내는 완
 url: /ko/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 CSV로 저장 – 완전한 C# 가이드
 
 Excel을 **CSV로 저장**해야 하는데 어떤 API 호출을 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 데이터 파이프라인을 구축하든, 레거시 시스템에 데이터를 전달하든, 혹은 단순히 텍스트 덤프가 필요하든, `.xlsx` 파일을 `.csv` 파일로 변환하는 일은 많은 개발자에게 흔히 마주치는 난관입니다.
@@ -231,8 +227,3 @@ using (var outStream = new MemoryStream())
 `SignificantDigits`나 구분자를 조정해 보면서 Aspose.Cells API가 일상적인 데이터 내보내기 작업에 얼마나 유연한지 직접 체험해 보세요. 다른 언어나 플랫폼에서 **xlsx를 csv로 내보내기**가 필요하다면 .NET 라이브러리를 Java나 Python 버전으로 교체하면 동일한 개념을 적용할 수 있습니다.
 
 행복한 코딩 되시고, CSV 파일이 언제나 깔끔하고 올바른 포맷으로 다음 단계 데이터 파이프라인에 투입되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

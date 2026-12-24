@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A megosztott képlet maximális sorainak megadása Excelben
 
 ## Bevezetés
@@ -105,11 +99,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a további használathoz lic
 Az Aspose.Cells lehetővé teszi az Excel-fájlok zökkenőmentes kezelését, beleértve a fájlok létrehozását, módosítását és konvertálását anélkül, hogy telepíteni kellene a Microsoft Excelt.
 ### Hol találok további dokumentációt az Aspose.Cells-hez?
 Átfogó dokumentációt böngészhet [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

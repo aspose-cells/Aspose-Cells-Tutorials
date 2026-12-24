@@ -23,10 +23,6 @@ title: Skapa arbetsbok från mall i C# – Steg‑för‑steg guide
 url: /sv/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa arbetsbok från mall i C# – Komplett programmeringsguide
 
 Har du någonsin behövt **create workbook from template** men varit osäker på var du ska börja? Kanske har du ett tomt kalkylblad, en förformaterad faktura eller en data‑dump som du vill återanvända om och om igen. I den här handledningen går vi igenom exakt det – hur du skapar en ny Excel‑fil från en befintlig mall, kopierar ett område i Excel‑stil, sparar resultatet som en XLSX‑fil och till och med exporterar den till PDF – allt med Aspose.Cells i C#.
@@ -193,8 +189,3 @@ Nästa steg, du kan utforska:
 - **Strömning av stora arbetsböcker** för att undvika hög minnesförbrukning (`Workbook.LoadOptions` med `MemoryOptimization`)
 
 Känn dig fri att experimentera med dessa idéer, och låt communityn veta hur det fungerar för dig. Lycka till med kodandet, och må dina kalkylblad alltid vara prydliga!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

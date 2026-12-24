@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyrównywanie i formatowanie danych w programie Excel
 
 ## Wstęp
@@ -40,11 +34,3 @@ Dowiedz się, jak zmienić wyrównanie komórek programu Excel bez utraty format
 
 ### [Jak zawijać tekst w Excelu: Zawijanie tekstu w komórce, automatyczne dopasowanie i zapis](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Dowiedz się, jak zawijać tekst w komórkach programu Excel, automatycznie dopasowywać wysokość wierszy i zapisywać zmiany przy użyciu Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

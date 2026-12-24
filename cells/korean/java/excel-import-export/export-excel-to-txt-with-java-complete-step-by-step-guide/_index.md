@@ -68,10 +68,6 @@ title: Java로 Excel을 TXT로 내보내기 – 완전 단계별 가이드
 url: /ko/java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel을 TXT로 내보내기 – 완전 단계별 가이드
 
 숫자 정밀도를 잃지 않고 **Excel을 TXT로 내보내는 방법**이 궁금하셨나요? 레거시 시스템을 위한 순수 텍스트 덤프가 필요하거나, 특정 유효숫자 개수를 요구하는 과학 파이프라인에 데이터를 공급하고 있을 수도 있습니다. 이 튜토리얼에서는 Aspose.Cells를 사용하여 **전체 실행 가능한 Java 예제**를 단계별로 살펴보며, **유효숫자 설정 방법**, **Excel을 텍스트 파일로 저장**, **워크북을 txt로 저장**하는 방법을 보여드립니다.
@@ -306,8 +302,3 @@ public class ExportExcelToTxtDemo {
 - [Aspose.Cells Java를 사용하여 다양한 형식으로 Excel 파일 저장 방법](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel을 CSV로 로드 및 저장하는 방법: 종합 가이드](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java를 사용하여 Excel을 HTML로 생성 및 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

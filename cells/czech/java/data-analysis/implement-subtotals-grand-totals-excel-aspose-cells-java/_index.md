@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat mezisoučty a celkové součty v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -203,11 +196,3 @@ Chcete-li se blíže seznámit s funkcemi Aspose.Cells, podívejte se na [Dokume
 - [Fórum podpory](https://forum.aspose.com/c/cells/9) 
 
 Využijte sílu Aspose.Cells pro Javu a posuňte automatizaci Excelu na další úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

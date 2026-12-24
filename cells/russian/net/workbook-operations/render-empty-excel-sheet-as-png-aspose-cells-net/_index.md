@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как отобразить пустой рабочий лист в виде изображения PNG с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -160,12 +153,3 @@ sr.ToImage(0, "YOUR_OUTPUT_DIRECTORY\OutputBlankPageWhenNothingToPrint.png");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Воспользуйтесь этими ресурсами, чтобы углубить свое понимание и применение Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

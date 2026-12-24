@@ -72,12 +72,6 @@ url: /de/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Zellen mit Excel-Textfunktionen in Java verkettet
 
 In diesem Tutorial erfahren Sie **wie man Zellen verketten** kann und arbeiten mit anderen wesentlichen Excel-Textfunktionen mithilfe der Aspose.Cells für Java API. Egal, ob Sie Namen zusammenführen, dynamische URLs erstellen oder importierte Daten bereinigen müssen, das Beherrschen dieser Funktionen macht Ihre Tabellenkalkulationen deutlich leistungsfähiger und Ihren Java‑Code sauberer.
@@ -274,12 +268,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Wie man Text in Zahlen in Excel mit Aspose.Cells für Java konvertiert](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Meistern Sie die Arbeitsblatt‑Zellmanipulation mit Aspose.Cells in Java: Ein vollständiger Leitfaden zur Excel‑Automatisierung](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Meistern Sie Excel‑Add‑In‑Funktionen mit Aspose.Cells für Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

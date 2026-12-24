@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 내장 분자 파일을 추출하는 방법
 
 ## 소개
@@ -171,12 +164,3 @@ Aspose는 포괄적인 문서와 지원을 제공하는 포럼 커뮤니티를 �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드가 도움이 되었기를 바랍니다. 솔루션을 구현해 보고 Aspose.Cells for .NET을 사용하여 데이터 처리 역량을 더욱 향상시켜 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

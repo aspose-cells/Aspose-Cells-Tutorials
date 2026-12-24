@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # อ่านความคิดเห็นแบบเธรดใน Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -141,12 +134,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **สนับสนุน:** เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อการสนับสนุนชุมชน
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมแล้วที่จะปรับปรุงความสามารถในการจัดการ Excel ของคุณโดยใช้ Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

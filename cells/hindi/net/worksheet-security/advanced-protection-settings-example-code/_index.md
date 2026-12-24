@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके उदाहरण कोड के साथ उन्नत सुरक्षा सेटिंग्स लागू करें
 
 ## परिचय
@@ -137,12 +131,3 @@ Aspose.Cells एक्सेल फाइलों के प्रबंधन 
 Aspose.Cells XLS, XLSX, CSV, और अन्य सहित विभिन्न प्रारूपों का समर्थन करता है।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप सामुदायिक सहायता तक पहुंच सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

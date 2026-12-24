@@ -36,10 +36,6 @@ title: जावा के साथ एक्सेल में कस्ट�
 url: /hi/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Excel में कस्टम नंबर फ़ॉर्मेट कैसे लागू करें
 
 यदि आपको Excel वर्कशीट में किसी कॉलम को **कस्टम नंबर फ़ॉर्मेट** करना है, तो यह गाइड आपको Java का उपयोग करके इसे बिल्कुल कैसे करना है दिखाएगा। चाहे आप वित्तीय रिपोर्ट बना रहे हों या अकाउंटिंग डेटा एक्सपोर्ट कर रहे हों, पहले कॉलम को मुद्रा (currency) के रूप में फ़ॉर्मेट करने से आउटपुट तुरंत पढ़ने योग्य हो जाता है।
@@ -273,8 +269,3 @@ public class CustomNumberFormatDemo {
 - [Set Number Format Excel in Java – Complete Guide](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Apply Number Format Excel in Java – Complete Aspose.Cells Guide](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [How to create excel workbook with currency format and bold font in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

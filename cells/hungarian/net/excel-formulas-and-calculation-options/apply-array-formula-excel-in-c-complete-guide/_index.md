@@ -51,10 +51,6 @@ title: Excel tömbképlet alkalmazása C#‑ban – Teljes útmutató
 url: /hu/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tömbképlet alkalmazása Excelben C#‑ban – Teljes programozási útmutató
 
 Valaha szükséged volt **apply array formula excel**‑re, de nem tudtad, hogyan csináld C# kódból? Nem vagy egyedül. Sok fejlesztő elakad, amikor egy olyan táblázatot próbál generálni, amely dinamikus tömbképleteket tartalmaz, mint a `EXPAND` vagy a `COT`.
@@ -244,7 +240,6 @@ Nyugodtan kísérletezz—cseréld le az `EXPAND`‑t `SEQUENCE`‑ra, próbálj
 
 Boldog kódolást! 🚀
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészletet tartalmaz lépésről‑lépésre magyarázatokkal, hogy elsajátíthasd a további API funkciókat, és alternatív megvalósítási megközelítéseket fedezhess fel saját projektjeidben.
@@ -252,8 +247,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Excel fájl létrehozása és mentése Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Hogyan menthetünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Hogyan hozhatunk létre és menthetünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

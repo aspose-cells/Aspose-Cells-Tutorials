@@ -13,12 +13,6 @@ url: /zh-hant/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理 Excel DB 連接以建立動態 Excel 儀表板（使用 Aspose.Cells for Java）
 
 在當今以資料為驅動的應用程式中，**管理 Excel DB 連接** 是一項關鍵技能，尤其當您想要建立一個會自動從即時資料庫刷新資料的 **動態 Excel 儀表板** 時。本教學將帶您使用 Aspose.Cells for Java **列出 Excel 資料連接**、取得 **DB 連接詳細資訊**，以及 **修改 Excel DB 連接** 參數，讓您的儀表板在不需手動介入的情況下保持最新。
@@ -201,11 +195,3 @@ A: 使用 `dbConn.setCommand("NEW SQL QUERY")`，然後儲存活頁簿以套用�
 **最後更新：** 2026-03-17  
 **測試環境：** Aspose.Cells for Java 25.3  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

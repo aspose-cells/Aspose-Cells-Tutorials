@@ -53,10 +53,6 @@ title: Πώς να αντιγράψετε ένα φύλλο εργασίας κ�
 url: /el/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε φύλλο εργασίας και να διατηρήσετε πίνακες Pivot σε Java
 
 Η αντιγραφή ενός φύλλου εργασίας ενώ διατηρείται αμετάβλητος ο πίνακας Pivot είναι συχνή ανάγκη όταν αυτοματοποιείτε την αναφορά σε Excel. Αυτός ο οδηγός σας δείχνει πώς να αντιγράψετε έναν πίνακα Pivot σε ένα νέο βιβλίο εργασίας χρησιμοποιώντας το Aspose.Cells for Java, και επίσης καλύπτει πώς να διατηρήσετε τον Pivot όταν δημιουργείτε ένα βιβλίο εργασίας από ένα φύλλο.
@@ -183,8 +179,6 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 
 Παρακάτω βρίσκεται το πλήρες πρόγραμμα που ενσωματώνει όλα τα βήματα που συζητήθηκαν. Αποθηκεύστε το ως `CopyPivotTable.java`, προσαρμόστε τις διαδρομές αρχείων και εκτελέστε το με το αγαπημένο σας IDE ή μέσω `javac`/`java`.
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικά παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -192,8 +186,3 @@ newWorkbook.save("YOUR_DIRECTORY/created_from_sheet.xlsx");
 - [Πώς να δημιουργήσετε πίνακες Pivot στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Πώς να ενημερώσετε την πηγή πίνακα Pivot του Excel με το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Πώς να εφαρμόσετε Slicers σε πίνακες Pivot χρησιμοποιώντας το Aspose.Cells for Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

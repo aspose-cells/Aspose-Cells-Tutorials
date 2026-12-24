@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des feuilles Excel avec Aspose.Cells .NET : copier et déplacer des feuilles de calcul dans et entre des classeurs
 
 ## Introduction
@@ -196,12 +189,3 @@ Explorez d'autres fonctionnalités d'Aspose.Cells, telles que les capacités de 
 ## Ressources
 - [Documentation](https://reference.aspose.com/cells/net/)
 - [Téléchargements](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

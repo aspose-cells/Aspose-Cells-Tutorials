@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memfilter Bagan dari Buku Kerja Excel Menggunakan Aspose.Cells .NET untuk Pemrosesan Data yang Ditingkatkan
 
 ## Bevezetés
@@ -165,11 +158,3 @@ Kunjungi secara rutin [Aspose dokumentáció](https://reference.aspose.com/cells
 - **Dokumentáció:** Fedezze fel az útmutatókat itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 - **Letöltés:** Dapatkan versi Aspose.Cells terbaru dari [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Vásárlás és próbaverzió:** Pertimbangkan pembelian atau uji coba gratis melalui [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

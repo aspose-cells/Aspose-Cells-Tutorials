@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie niestandardowych separatorów dziesiętnych i grup w programie .NET Excel z Aspose.Cells
 
 ## Wstęp
@@ -148,11 +141,3 @@ Dostosowywanie separatorów dziesiętnych i grupowych za pomocą Aspose.Cells dl
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/net/)
 
 Ten kompleksowy przewodnik pomoże Ci skutecznie dostosować separatory dziesiętne i grup w plikach programu Excel za pomocą pakietu Aspose.Cells for .NET, zwiększając Twoje możliwości zarządzania danymi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

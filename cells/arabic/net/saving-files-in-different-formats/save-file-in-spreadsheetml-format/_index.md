@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الملف بتنسيق SpreadsheetML
 
 ## مقدمة
@@ -75,11 +69,3 @@ SpreadsheetML هو تنسيق ملف يعتمد على XML ويستخدم لتم
 يدعم Aspose.Cells بشكل أساسي لغات .NET، بما في ذلك C# وVB.NET.
 ### أين يمكنني العثور على المزيد من الموارد والدعم؟
 يمكنك الوصول إلى النسخة الكاملة [التوثيق](https://reference.aspose.com/cells/net/)أو طلب المساعدة في [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

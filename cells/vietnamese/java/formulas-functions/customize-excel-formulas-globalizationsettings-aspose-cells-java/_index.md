@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tùy chỉnh công thức Excel với GlobalizationSettings sử dụng Aspose.Cells cho Java
 ## Giới thiệu
 Trong thế giới toàn cầu hóa ngày nay, phần mềm phải thích ứng liền mạch trên nhiều ngôn ngữ và khu vực khác nhau. Khi làm việc với bảng tính trong Java bằng Aspose.Cells, bạn có thể gặp phải nhu cầu khớp tên công thức với các yêu cầu bản địa hóa. Hướng dẫn này hướng dẫn bạn cách tùy chỉnh các công thức Excel bằng cách triển khai `GlobalizationSettings` trong Aspose.Cells cho Java.
@@ -147,11 +140,3 @@ Bây giờ, bạn đã hiểu rõ cách tùy chỉnh công thức Excel bằng c
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 Tận dụng các tài nguyên này để nâng cao hơn nữa khả năng hiểu biết và kỹ năng triển khai của bạn với Aspose.Cells for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

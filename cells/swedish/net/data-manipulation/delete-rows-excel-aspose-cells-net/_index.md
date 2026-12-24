@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ta bort flera rader i Excel med Aspose.Cells .NET
 
 ## Introduktion
@@ -139,11 +132,3 @@ För vidare läsning och utforskning:
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Implementera den här lösningen idag och se hur Aspose.Cells för .NET kan förbättra dina datahanteringsmöjligheter i Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

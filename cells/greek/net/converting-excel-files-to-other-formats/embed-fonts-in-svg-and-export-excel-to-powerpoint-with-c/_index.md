@@ -49,10 +49,6 @@ title: Ενσωμάτωση γραμματοσειρών σε SVG και εξα�
 url: /el/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειρών σε SVG και εξαγωγή Excel σε PowerPoint με C#
 
 Αν χρειάζεστε να **ενσωματώσετε γραμματοσειρές σε SVG** ενώ εργάζεστε με αρχεία Excel σε C#, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, ολοκληρωμένη λύση. Θα μάθετε επίσης πώς να **εξάγετε Excel σε PowerPoint**, **αποθηκεύσετε το βιβλίο εργασίας ως SVG**, και **συμπληρώσετε το Excel από JSON** χρησιμοποιώντας το Aspose.Cells for .NET.
@@ -230,8 +226,6 @@ sm.Workbook.Save(@"C:\Output\MasterDetailResult.xlsx");
 
 Παρακάτω υπάρχει μια ελάχιστη εφαρμογή κονσόλας που δείχνει όλα τα τέσσερα σενάρια σε ένα εκτελέσιμο. Μπορείτε να την εκτελέσετε αφού προσαρμόσετε τις διαδρομές αρχείων.
 
-
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που βασίζονται στις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε σε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -239,8 +233,3 @@ sm.Workbook.Save(@"C:\Output\MasterDetailResult.xlsx");
 - [Πώς να ενσωματώσετε γραμματοσειρές σε SVG κατά τη μετατροπή αρχείων Excel σε SVG και PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Αποθήκευση βιβλίου εργασίας Excel ως PDF με προσαρμοσμένες γραμματοσειρές χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Ενσωμάτωση γραμματοσειρών σε HTML – Εξαγωγή βιβλίου εργασίας Excel σε HTML με Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 페이지 나누기 지우기: 포괄적인 가이드
 
 ## 소개
@@ -149,11 +142,3 @@ Excel에서 페이지 나누기를 지우는 실제 사용 사례는 다음과 �
 - **지원 포럼:** [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 .NET용 Aspose.Cells를 활용하면 Excel 파일 관리를 개선하고 프로젝트에서 원활한 데이터 표현을 보장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

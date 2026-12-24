@@ -37,10 +37,6 @@ title: Kopiowanie zakresu między skoroszytami w Javie – przewodnik krok po kr
 url: /pl/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie zakresu między skoroszytami w Javie – przewodnik krok po kroku
 
 Jeśli potrzebujesz **skopiować zakres między skoroszytami** w Javie, Aspose.Cells udostępnia przejrzyste API, które obsługuje złożone obiekty, takie jak tabele przestawne i obrazy. Ten tutorial pokazuje, jak **skopiować skoroszyt z tabelą przestawną**, **wyeksportować obraz do PowerPoint**, oraz **usunąć AutoFilter z tabeli Excel**, zachowując kod czytelny i łatwy w utrzymaniu.
@@ -224,8 +220,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

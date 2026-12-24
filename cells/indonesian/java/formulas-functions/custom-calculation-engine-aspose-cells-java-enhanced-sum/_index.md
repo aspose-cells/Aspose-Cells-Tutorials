@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Judul: Menerapkan Mesin Perhitungan Kustom di Aspose.Cells Java: Meningkatkan Fungsionalitas SUM Anda
 
 ## Bevezetés
@@ -219,11 +212,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Cells 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Sekarang setelah Anda menguasai penerapan mesin kalkulasi khusus di Aspose.Cells Java, uji keterampilan Anda dan mulailah mengoptimalkan spreadsheet Anda seperti belum pernah sebelumnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

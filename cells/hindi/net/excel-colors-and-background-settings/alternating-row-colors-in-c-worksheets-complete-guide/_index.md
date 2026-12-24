@@ -54,10 +54,6 @@ title: C# वर्कशीट्स में वैकल्पिक पं�
 url: /hi/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# वर्कशीट्स में वैकल्पिक पंक्ति रंग – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **वैकल्पिक पंक्ति रंग** का उपयोग करके अपने Excel निर्यात को अधिक परिष्कृत कैसे बनाया जाए? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते रहते हैं कि पंक्तियों में *पृष्ठभूमि रंग* कैसे जोड़ा जाए बिना लाखों पंक्तियों के कोड लिखे।  
@@ -225,8 +221,3 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 - [Aspose.Cells for .NET के साथ वर्कशीट में पंक्ति ऊँचाई सेट करें](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Aspose.Cells for .NET का उपयोग करके Excel सेल नामों को पंक्ति और कॉलम सूचकांकों में बदलें](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Aspose.Cells .NET का उपयोग करके Excel में वर्कशीट टैब रंग सेट करें - एक व्यापक गाइड](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

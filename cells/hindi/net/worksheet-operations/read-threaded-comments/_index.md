@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में थ्रेडेड टिप्पणियाँ पढ़ें
 
 ## परिचय
@@ -92,12 +86,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel दस्त
 बिल्कुल! आप प्रश्न पूछ सकते हैं और सहायता पा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells कहां से खरीद सकता हूं?
 यदि आप Aspose.Cells खरीदने का निर्णय लेते हैं, तो आप ऐसा कर सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

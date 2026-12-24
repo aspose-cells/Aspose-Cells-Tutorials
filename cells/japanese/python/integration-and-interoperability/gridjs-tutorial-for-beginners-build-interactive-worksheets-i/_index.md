@@ -29,10 +29,6 @@ title: 初心者向け gridjs チュートリアル – Pythonでインタラク
 url: /ja/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs 初心者向けチュートリアル – Pythonでインタラクティブなワークシートを作成
 
 JavaScript を一行も書かずに、普通の Excel 風ワークシートを洗練された Web 対応のグリッドに変える方法を考えたことはありませんか？**gridjs tutorial for beginners** がその疑問に答えます。このガイドでは `GridJs` インスタンスを作成し、ワークシートを紐付け、便利な formula‑explanation 機能を有効にし、ツールチップの遅延を微調整し、最後にデバッグや埋め込み用のクライアント側設定 JSON を取得します。
@@ -242,8 +238,3 @@ if __name__ == "__main__":
 - [Aspose Cells Java チュートリアル：数式の表示](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java を使用した Excel の行削除方法 | ガイド＆チュートリアル](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Aspose.Cells for .NET を使用した Excel のチェックボックス作成方法 | データ検証チュートリアル](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

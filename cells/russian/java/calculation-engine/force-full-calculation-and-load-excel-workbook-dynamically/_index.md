@@ -36,10 +36,6 @@ title: Принудительный полный расчёт и динамич�
 url: /ru/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Принудительный полный пересчет и динамическая загрузка книги Excel
 
 Если вам необходимо **принудительно выполнить полный пересчет** при работе с файлами Excel в C#, это руководство покажет, как сделать это с помощью Aspose.Cells. Независимо от того, содержит ли ваша книга динамические массивные формулы, волатильные функции или пользовательскую логику, похожую на VBA, полный пересчет гарантирует, что каждая ячейка отражает актуальные данные.
@@ -197,8 +193,3 @@ A1 after calculation: 42
 - [Как принудительно вычислять формулы в Java с Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [Как загрузить книгу Excel без определённых имён, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Как принудительно вычислять формулы и использовать lambda в Excel с C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

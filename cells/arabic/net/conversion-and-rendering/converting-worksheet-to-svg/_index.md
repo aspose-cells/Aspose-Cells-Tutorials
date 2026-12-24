@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ورقة العمل إلى SVG في .NET
 
 ## مقدمة
@@ -133,11 +127,3 @@ SVG (رسومات متجهية قابلة للتطوير) هو تنسيق متو
 
 ### هل يمكنني تخصيص إخراج SVG؟
 نعم يمكنك تعديل `ImageOrPrintOptions` لتخصيص جوانب مختلفة من مخرجات SVG، مثل الدقة والتدرج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

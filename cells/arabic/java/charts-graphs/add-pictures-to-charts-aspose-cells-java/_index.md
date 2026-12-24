@@ -11,12 +11,6 @@ url: /ar/java/charts-graphs/add-pictures-to-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة صورة إلى مخططات Java باستخدام Aspose.Cells
 
 ## المقدمة
@@ -171,11 +165,3 @@ system.out.println("Picture added to chart successfully.");
 **آخر تحديث:** 2026-03-31  
 **تم الاختبار مع:** Aspose.Cells for Java 25.3  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

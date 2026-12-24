@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie i pozycjonowanie obrazów w programie Excel przy użyciu Aspose.Cells .NET: kompleksowy przewodnik
 
 **Wstęp**
@@ -148,11 +141,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wykorzystać Aspose.Cells do pr
    - Sprawdź, czy ścieżka do katalogu wyjściowego jest prawidłowa i czy posiada uprawnienia do zapisu.
 5. **Czy mogę programowo zmienić rozmiar obrazu?**
    - Tak, użyj właściwości takich jak `picture.WidthScale` I `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

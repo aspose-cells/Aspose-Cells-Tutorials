@@ -23,10 +23,6 @@ title: 'C#로 JSON을 Excel로 내보내기: 완전 프로그래밍 가이드'
 url: /ko/net/excel-data-import-export/export-json-to-excel-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 JSON을 Excel로 내보내기: 완전 프로그래밍 가이드
 
 CSV 파서를 직접 작성하지 않고 **JSON을 Excel로 내보내는** 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 지속적으로 API 응답을 깔끔한 스프레드시트로 변환해야 합니다. 좋은 소식은? 몇 줄의 C# 코드와 강력한 Aspose.Cells 라이브러리만 있으면 **워크북을 xlsx로 저장**, **JSON 배열을 행으로 변환**, 그리고 **JSON에서 Excel을 채우기**를 손쉽게 할 수 있습니다.
@@ -201,8 +197,3 @@ sheet.SmartMarkersProcessor.Process(jsonData);
 다음 단계는? 수식, 차트, 혹은 여러 워크시트를 같은 파일에 추가해 보세요. Aspose.Cells의 풍부한 서식 API를 활용해 원시 데이터를 깔끔한 보고서로 바꾸세요. 그리고 실시간 API에서 JSON을 가져온다면 `HttpClient`로 호출을 감싸고 응답을 바로 프로세서에 전달하면 됩니다.
 
 질문이 있거나 해결하기 어려운 JSON 구조가 있나요? 아래에 댓글을 남겨 주세요—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

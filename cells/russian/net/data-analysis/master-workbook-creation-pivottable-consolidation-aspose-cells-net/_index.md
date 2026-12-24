@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение создания рабочих книг и консолидации сводных таблиц с помощью Aspose.Cells .NET для анализа данных
 
 Раскройте потенциал Aspose.Cells .NET, создавая рабочие книги из существующих файлов Excel и применяя мощные функции консолидации, такие как Average и DistinctCount. Это всеобъемлющее руководство проведет вас через каждый шаг, улучшая ваши навыки манипулирования данными в среде .NET.
@@ -196,11 +189,3 @@ Aspose.Cells для .NET можно использовать в различны
 - **Скачать:** [Релизы Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Приобрести лицензию:** [Купить Aspose.Cells](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** [Бесплатная пробная версия Aspose](https://releases.aspose.com/cells/net/), [Временная лицензия](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

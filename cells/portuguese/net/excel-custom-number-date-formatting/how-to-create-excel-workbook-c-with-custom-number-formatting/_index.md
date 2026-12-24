@@ -54,10 +54,6 @@ title: Como criar uma pasta de trabalho do Excel em C# com formatação numéric
 url: /pt/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar Excel workbook C# com formatação numérica personalizada
 
 Se você precisa **criar excel workbook c#** que exiba números exatamente da maneira que deseja, este guia mostra como fazer isso em alguns passos claros. Você aprenderá a aplicar um formato numérico personalizado, definir casas decimais da célula e, finalmente, **salvar workbook como xlsx** para consumo posterior.
@@ -285,8 +281,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Criar Pasta de Trabalho Excel C# – Aplicar Formato de Moeda e Importar DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Criar Pasta de Trabalho Excel C# – Guia Passo a Passo com Formatação Condicional](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Criar Pasta de Trabalho Excel C# – Adicionar Comentário e Salvar como XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

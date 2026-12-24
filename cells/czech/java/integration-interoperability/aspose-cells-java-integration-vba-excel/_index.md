@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrace VBA v Excelu s Aspose.Cells pro Javu: Podrobný návod
 
 ## Zavedení
@@ -180,12 +173,3 @@ Nyní máte znalosti, jak přidávat moduly VBA do souborů Excelu pomocí Aspos
 - **Dokumentace**Ponořte se do komplexních průvodců na [Referenční příručka k Aspose.Cells v Javě](https://reference.aspose.com/cells/java/).
 - **Stáhnout**Nejnovější verzi Aspose.Cells pro Javu si můžete stáhnout na adrese [Stažení](https://releases.aspose.com/cells/java/).
 - **Nákup**Zakupte si licenci pro nepřetržité používání a přístup k plným funkcím.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

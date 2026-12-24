@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anpassat diagram
 
 ## Introduktion
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Den här raden öppnar det första kalkylbladet (index 0). Aspose.Cells låter dig ha flera kalkylblad, så du kan välja därefter.
 
 ## Steg 4: Lägga till exempeldata i arbetsbladet
-
 
 När kalkylbladet är klart är det dags att lägga till exempeldata i dina celler. En enkel datauppsättning hjälper oss att visualisera diagram mer effektivt.
 
@@ -173,11 +166,3 @@ Ja, du kan få ett tillfälligt körkort från [den här länken](https://purcha
 
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?
 Du kan utforska hela dokumentationen [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

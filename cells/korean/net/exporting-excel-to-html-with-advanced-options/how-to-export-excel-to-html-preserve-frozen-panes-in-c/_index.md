@@ -22,10 +22,6 @@ title: Excel을 HTML로 내보내는 방법 – C#에서 고정 창 유지
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보내기 – C#에서 고정 창 유지하기
 
 Excel을 **HTML** 형식으로 내보내면서 고정된 행이나 열을 유지하고 싶으신가요? 여러분만 그런 것이 아닙니다. 웹사이트에 스프레드시트를 공유해야 할 때, 스크롤을 내리면 헤더가 사라지는 깨진 화면을 원하지 않겠죠.  
@@ -255,8 +251,3 @@ namespace ExcelToHtmlExporter
 **다음 단계:** 사용자 정의 CSS를 실험해 보거나, 특정 워크시트만 내보내는 방법을 시도해 보세요. 혹은 이 로직을 ASP.NET Core API에 통합해 사용자가 XLSX를 업로드하면 즉시 깔끔한 HTML 미리보기를 제공하도록 만들 수 있습니다.  
 
 *freeze panes export* 혹은 다른 Excel‑to‑HTML 이슈에 대한 질문이 있으면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定チャートの外観
 
 ## 導入
@@ -52,11 +46,3 @@ Aspose.Cells for .NET で Excel のグラフ作成の可能性を最大限に引
 コード例とヒントが揃ったこのステップバイステップ ガイドで、Aspose.Cells for .NET を使用してグラフのタイトルと軸を設定する方法を学習します。
 ### [チャートを保持する方法 – PowerPoint C# でチャートの書式設定を保持](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 Aspose.Slides for .NET を使用して、PowerPoint の C# コードでチャートの書式設定を保持する方法をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tham chiếu hình ảnh ô trong Excel
 
 ## Giới thiệu
@@ -112,11 +106,3 @@ Chắc chắn rồi! Bạn có thể nhận được bản dùng thử miễn ph
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, XLS, CSV, PDF, v.v.
 ### Tôi có thể tìm kiếm sự hỗ trợ như thế nào nếu gặp vấn đề?
 Bạn có thể nhận được hỗ trợ thông qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9), nơi cộng đồng và nhân viên Aspose có thể hỗ trợ giải đáp thắc mắc của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

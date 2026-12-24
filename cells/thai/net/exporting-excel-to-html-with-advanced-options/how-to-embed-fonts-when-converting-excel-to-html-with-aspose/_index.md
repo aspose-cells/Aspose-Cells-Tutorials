@@ -51,10 +51,6 @@ title: วิธีฝังฟอนต์เมื่อแปลง Excel เ
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อแปลง Excel เป็น HTML ด้วย Aspose.Cells
 
 การฝังฟอนต์ใน HTML เมื่อแปลงเวิร์กบุ๊ก Excel เป็นสิ่งสำคัญเพื่อรักษารูปลักษณ์เดิมให้คงที่บนเบราว์เซอร์ต่าง ๆ หากคุณต้องการแปลง Excel เป็น HTML พร้อมคงฟอนต์ที่กำหนดเองไว้ คำแนะนำนี้จะแสดงกระบวนการทั้งหมด คุณจะได้เห็นวิธีส่งออก Excel เป็น HTML และเหตุผลที่การฝังฟอนต์ใน HTML มีความสำคัญต่อการแสดงผลที่สอดคล้องกัน
@@ -237,8 +233,3 @@ Happy coding!
 - [วิธีส่งออก Excel เป็น HTML – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [วิธีฝังฟอนต์ใน HTML – คู่มือ C# ฉบับสมบูรณ์](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

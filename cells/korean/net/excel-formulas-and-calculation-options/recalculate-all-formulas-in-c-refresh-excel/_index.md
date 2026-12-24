@@ -22,10 +22,6 @@ title: C#에서 모든 수식 재계산 – Excel 새로 고침
 url: /ko/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 모든 수식 재계산 – Excel 새로 고침
 
 Excel 워크북을 수동으로 열지 않고 **모든 수식을 재계산**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다—개발자들은 동적 배열 및 기타 계산을 코드에서 최신 상태로 유지할 방법이 지속적으로 필요합니다. 이 튜토리얼에서는 바로 그 과정을 단계별로 살펴보겠습니다: Excel 파일을 로드하고, 전체 수식 새로 고침을 강제한 뒤, 워크북을 저장하거나 다시 여는 방법을 다룹니다.  
@@ -244,8 +240,3 @@ Got a scenario that isn’t covered here? Drop a comment or ping me on GitHub. H
 <img src="placeholder.png" alt="C#를 사용하여 Excel 워크북의 모든 수식 재계산" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

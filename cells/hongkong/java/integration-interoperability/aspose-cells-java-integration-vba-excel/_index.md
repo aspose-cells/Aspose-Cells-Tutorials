@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中整合 VBA：逐步指南
 
 ## 介紹
@@ -180,12 +173,3 @@ public class AddVBAModuleAndCode {
 - **文件**：深入了解 [Aspose.Cells Java參考](https://reference。aspose.com/cells/java/).
 - **下載**：造訪最新版本的 Aspose.Cells for Java [下載](https://releases。aspose.com/cells/java/).
 - **購買**：購買許可證以獲得持續使用和完整功能存取。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

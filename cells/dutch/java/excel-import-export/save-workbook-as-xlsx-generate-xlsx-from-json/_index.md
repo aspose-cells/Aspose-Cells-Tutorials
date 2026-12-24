@@ -65,10 +65,6 @@ title: Werkmap opslaan als XLSX – Genereer XLSX vanuit JSON
 url: /nl/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboek opslaan als XLSX – Genereer XLSX vanuit JSON
 
 Heb je ooit **werkboek opslaan als xlsx** moeten doen, maar alleen JSON‑gegevens beschikbaar gehad? Je bent niet de enige die tegen dat obstakel aanloopt. Of je nu API‑reacties ophaalt, een configuratiebestand leest, of gewoon experimenteert met data‑gedreven Excel‑rapporten, JSON omzetten naar een nette spreadsheet is een veelvoorkomende vraag.
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe XLSX‑bestanden opslaan met Aspose.Cells voor .NET: Een stap‑voor‑stap gids](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [Hoe een Excel‑werkboek opslaan in Java met Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Hoe een Excel‑werkboek maken en opslaan als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 피벗 테이블을 만들고 서식을 지정하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -214,12 +207,3 @@ Aspose.Cells for .NET을 사용하여 피벗 테이블을 만들고 서식을 �
 - "Aspose.Cells를 사용하여 피벗 테이블 만들기"
 - "Aspose.Cells를 사용하여 Excel 데이터 서식 지정"
 - "Aspose.Cells를 사용하여 .NET 애플리케이션에서 데이터 분석"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

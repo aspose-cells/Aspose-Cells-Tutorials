@@ -31,10 +31,6 @@ title: Excel तालिका को नाम दें और नामक�
 url: /hi/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel तालिका को नाम दें और नामकरण संघर्ष से बचें
 
 यदि आपको C# प्रोजेक्ट में **Excel तालिका को नाम देना** है, तो यह गाइड आपको सटीक चरण दिखाता है। आप यह भी देखेंगे कि **named range को सही तरीके से कैसे परिभाषित करें** और जब आप **वर्कशीट में तालिका जोड़ते** हैं तो इसका प्रभाव क्या होता है।
@@ -227,8 +223,3 @@ static void AddTableWithUniqueName(Worksheet ws, string baseName, int rows, int 
 - [C# के साथ Excel में तालिका का नाम बदलने का तरीका – चरण‑दर‑चरण गाइड](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Excel में तालिका को रेंज में बदलें](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [C# में पिवट तालिका कॉपी करने का तरीका – Excel को PPTX में बदलें, रेंज कॉपी करें और टेक्स्टबॉक्स बनाएं](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

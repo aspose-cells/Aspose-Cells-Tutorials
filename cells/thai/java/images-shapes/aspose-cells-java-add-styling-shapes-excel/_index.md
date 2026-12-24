@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มและกำหนดรูปแบบรูปร่างใน Excel โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -176,11 +169,3 @@ excelBook.save(outDir + "/StyledRectangle_out.xls");
 - **ดาวน์โหลด:** การเข้าถึง Aspose.Cells เผยแพร่จาก [ที่นี่](https://releases-aspose.com/cells/java/).
 - **ซื้อ:** หากต้องการคุณสมบัติครบถ้วน โปรดพิจารณาซื้อใบอนุญาต [ที่นี่](https://purchase-aspose.com/buy).
 - **สนับสนุน:** ขอความช่วยเหลือเรื่อง [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

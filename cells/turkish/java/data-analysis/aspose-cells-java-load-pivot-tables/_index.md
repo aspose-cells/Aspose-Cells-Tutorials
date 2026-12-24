@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel'de Pivot Tabloları Verimli Şekilde Yükleme ve Erişim
 
 ## giriiş
@@ -199,11 +192,3 @@ C1: Büyük dosyalar için, çalışma kitabının yalnızca gerekli bölümleri
 
 **S2: Java için Aspose.Cells'i bulut hizmetleriyle birlikte kullanabilir miyim?**
 C2: Evet, Aspose.Cells çeşitli bulut platformlarında barındırılan uygulamalara entegre edilebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

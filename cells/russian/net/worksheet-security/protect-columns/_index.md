@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитите столбцы на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -118,12 +112,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Да, вы можете передать пароль в качестве параметра `sheet.Protect("yourPassword")` чтобы гарантировать, что снять защиту листа смогут только авторизованные пользователи.
 ### Можно ли защитить отдельные ячейки, а не целые столбцы?  
 Да, вы можете заблокировать отдельные ячейки, открыв стиль каждой ячейки и применив к ним свойство блокировки.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

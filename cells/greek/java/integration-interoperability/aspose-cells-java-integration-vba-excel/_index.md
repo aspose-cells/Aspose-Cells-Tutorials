@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ενσωμάτωση VBA στο Excel με το Aspose.Cells για Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -180,12 +173,3 @@ public class AddVBAModuleAndCode {
 - **Απόδειξη με έγγραφα**: Βουτήξτε σε ολοκληρωμένους οδηγούς στο [Αναφορά Java για το Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Λήψη**: Αποκτήστε πρόσβαση στην τελευταία έκδοση του Aspose.Cells για Java στη διεύθυνση [Λήψεις](https://releases.aspose.com/cells/java/).
 - **Αγορά**Αγοράστε μια άδεια χρήσης για συνεχή χρήση και πλήρη πρόσβαση σε όλες τις λειτουργίες.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Nastavte název tabulky v Excelu pomocí Javy – kompletní průvodce
 url: /cs/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení názvu tabulky v Excelu pomocí Javy – Kompletní průvodce
 
 Chcete **nastavit název tabulky** v sešitu Excel pomocí Javy? Jste na správném místě. Ať už budujete reportingový engine nebo jen potřebujete přehlednou tabulku, znalost *jak vytvořit tabulku* struktur a *přidat pojmenovaný rozsah* odkazů činí váš kód mnohem udržitelnější.
@@ -213,8 +209,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak implementovat pojmenovaný rozsah s rozsahem na úrovni sešitu v Aspose.Cells Java pro vylepšenou správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Jak nastavit komentáře u objektů seznamu v Excelu pomocí Aspose.Cells pro Java | Krok za krokem](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [Jak aktualizovat zdroj dat kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

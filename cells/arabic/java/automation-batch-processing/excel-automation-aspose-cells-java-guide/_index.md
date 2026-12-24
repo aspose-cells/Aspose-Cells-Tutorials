@@ -53,12 +53,6 @@ url: /ar/java/automation-batch-processing/excel-automation-aspose-cells-java-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أتمتة Excel باستخدام Java و Aspose.Cells: دليل شامل
 
 يمكن لأتمتة Excel باستخدام Java أن تُسرّع بشكل كبير سير العمل القائم على البيانات، وتُزيل الأخطاء اليدوية، وتتيح لك دمج معالجة الجداول مباشرةً في خدمات الخلفية الخاصة بك. في هذا الدرس الشامل ستقوم **إنشاء دفتر عمل Excel**، **تعديل مخطط Excel**، **حفظ دفتر العمل**، وتتعلم أفضل الممارسات للتعامل مع **ملفات Excel الكبيرة** بكفاءة—كل ذلك باستخدام Aspose.Cells for Java.
@@ -258,17 +252,8 @@ class SaveWorkbook {
 **س: أي إصدار من Aspose.Cells يجب أن أستخدمه؟**  
 **ج:** استخدم أحدث إصدار مستقر للاستفادة من تحسينات الأداء، أنواع المخططات الجديدة، وتوسيع دعم الصيغ.  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية إنشاء ودمج دفاتر عمل Excel باستخدام Aspose.Cells for Java | دليل شامل](/cells/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [أتمتة Excel باستخدام Aspose.Cells Java&#58; إنشاء وتعديل دفاتر العمل بسهولة](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [تحسين دفاتر عمل Excel في Java باستخدام Aspose.Cells&#58; دليل الأداء](/cells/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

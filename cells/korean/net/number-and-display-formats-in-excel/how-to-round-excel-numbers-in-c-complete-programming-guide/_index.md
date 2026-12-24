@@ -67,10 +67,6 @@ title: C#에서 Excel 숫자를 반올림하는 방법 – 완전한 프로그�
 url: /ko/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 숫자를 반올림하는 방법 – 완전 프로그래밍 가이드
 
 자동화된 워크플로에서 **Excel 숫자를 반올림하는 방법**이 필요하다면, 이 가이드는 정확한 단계를 보여줍니다. Aspose.Cells for .NET을 사용하면 **C#에서 Excel 워크북 로드**하고, **Excel이 유지해야 할 유효 숫자 자리수**를 정의한 다음, **정밀하게 Excel 내보내기**를 새 파일로 수행할 수 있습니다.  
@@ -258,8 +254,3 @@ A: `SignificantDigits`를 필요한 수로 조정하면 됩니다. 동일한 알
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar controle de arco com pontos de conexão
 
 ## Introdução
@@ -115,11 +109,3 @@ Você pode usar diferentes classes disponíveis no namespace Aspose.Cells.Drawin
 Você pode criar e manipular vários formatos do Excel, incluindo XLS, XLSX, CSV e muito mais.
 ### Há suporte técnico disponível para o Aspose.Cells?
 Com certeza! Você pode acessar o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

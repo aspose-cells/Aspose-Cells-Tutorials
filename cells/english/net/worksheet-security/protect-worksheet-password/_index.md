@@ -7,12 +7,6 @@ weight: 12
 url: /net/worksheet-security/protect-worksheet-password/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Entire Worksheet with Password using Aspose.Cells
 
 ## Introduction
@@ -112,11 +106,3 @@ You can restrict actions like modifying the structure, formatting cells, or even
 Absolutely! You can easily call the `Unprotect` method on the worksheet when you want to lift the protection.
 ### Can I test Aspose.Cells before purchasing?
 Yes! Aspose.Cells offers a [free trial](https://releases.aspose.com/) so you can explore its capabilities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

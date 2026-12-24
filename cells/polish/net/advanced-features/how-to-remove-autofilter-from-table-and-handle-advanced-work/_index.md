@@ -37,10 +37,6 @@ title: Jak usunąć autofilter z tabeli i obsłużyć zaawansowane zadania w sko
 url: /pl/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak usunąć autofilter z tabeli i obsłużyć zaawansowane zadania w skoroszycie w C#
 
 Jeśli potrzebujesz **usunąć autofilter z tabeli** w pliku Excel, ten przewodnik pokazuje dokładne kroki przy użyciu Aspose.Cells for .NET. Zobaczysz także, jak **skopiować zakres do skoroszytu**, **wyeksportować wykresy do PowerPoint**, oraz **zapisać skoroszyt jako pptx**, zachowując edytowalne kształty. Pełny, działający kod jest dołączony, więc możesz go wstawić do swojego projektu i od razu zobaczyć wyniki.
@@ -244,8 +240,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak usunąć autofilter z tabeli w Excelu przy użyciu Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Jak skopiować zakres z Excela i wyeksportować go do PowerPoint przy użyciu Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Jak zapisać PPTX z Excela – Kompletny przewodnik po eksporcie arkusza Excel do PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Raggruppamento efficiente di righe e colonne di Excel in Java utilizzando Aspose.Cells
 
 ## Introduzione
@@ -181,12 +174,3 @@ In questo tutorial, abbiamo illustrato i passaggi per raggruppare e nascondere r
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio con Aspose.Cells per Java e trasforma il modo in cui gestisci i dati Excel nelle tue applicazioni!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

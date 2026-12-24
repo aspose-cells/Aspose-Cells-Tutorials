@@ -24,10 +24,6 @@ title: एक्सेल को निर्यात कैसे करें
 url: /hi/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे एक्सेल निर्यात करें – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है **how to export excel** डेटा को एक साधारण‑टेक्स्ट फ़ाइल में फ़ॉर्मेटिंग खोए बिना निर्यात करने के बारे में? शायद आपको डेटा‑पाइपलाइन के लिए एक तेज़ TSV (टैब‑सेपरेटेड वैल्यूज़) चाहिए, या आप एक लेगेसी सिस्टम को फ़ीड कर रहे हैं जो केवल `.txt` पढ़ता है। किसी भी तरह, आप अकेले नहीं हैं—डेवलपर्स अक्सर स्प्रेडशीट्स से डेटा निकालते समय इस समस्या का सामना करते हैं।
@@ -223,8 +219,3 @@ namespace ExcelToTxtDemo
 <img src="export-excel.png" alt="how to export excel example" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

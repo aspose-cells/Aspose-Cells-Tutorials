@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके विशिष्ट शीट कैसे लोड करें
 
 ## परिचय
@@ -175,12 +168,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही .NET के लिए Aspose.Cells में महारत हासिल करने की अपनी यात्रा शुरू करें, और अपने अनुप्रयोगों में Excel डेटा हेरफेर की पूरी क्षमता को अनलॉक करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

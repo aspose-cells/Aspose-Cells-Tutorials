@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for .NET 中的自定义模式格式：增强 Excel 报告
 
 ## 介绍
@@ -172,12 +165,3 @@ using Aspose.Cells;
 - [免费试用和临时许可证](https://releases.aspose.com/cells/net/)
 
 我们希望本指南能够帮助您高效使用 Aspose.Cells for .NET。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

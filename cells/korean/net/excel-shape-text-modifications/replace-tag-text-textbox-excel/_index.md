@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel의 텍스트 상자에서 태그를 텍스트로 바꾸기
 
 ## 소개
@@ -128,11 +122,3 @@ Aspose.Cells는 주로 텍스트를 처리합니다. 하지만 필요한 경우 
 XLSX, PDF, CSV 등 다양한 형식으로 저장할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 지원을 찾고 질문할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

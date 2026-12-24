@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตรวจจับรูปแบบไฟล์ของไฟล์ Excel ที่เข้ารหัสโดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 ในโลกที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การจัดการไฟล์ที่เข้ารหัสอย่างปลอดภัยถือเป็นความท้าทายทั่วไปที่นักพัฒนาและผู้เชี่ยวชาญด้านไอทีต้องเผชิญ ไม่ว่าจะเป็นการรับรองว่าข้อมูลที่ละเอียดอ่อนยังคงเป็นความลับหรือการตรวจสอบรูปแบบของเอกสารที่เข้ารหัสเพื่อให้เข้ากันได้กับซอฟต์แวร์อื่น งานเหล่านี้อาจมีความซับซ้อน Aspose.Cells สำหรับ .NET ช่วยลดความซับซ้อนของกระบวนการเหล่านี้
@@ -146,11 +139,3 @@ public static void Run()
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

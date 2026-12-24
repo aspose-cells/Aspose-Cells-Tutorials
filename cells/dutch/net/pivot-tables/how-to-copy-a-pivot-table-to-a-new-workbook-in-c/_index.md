@@ -76,10 +76,6 @@ title: Hoe een draaitabel naar een nieuw werkboek kopiëren in C#
 url: /nl/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te kopiëren naar een nieuw werkboek in C#
 
 Als je **how to copy pivot table** van het ene Excel‑bestand naar een nieuw werkboek wilt, laat deze gids je de exacte stappen zien. Je leert hoe je **load excel workbook c#** kunt gebruiken, het bronbereik definieert, en **copy range to new workbook** uitvoert terwijl de draaitabel intact blijft.
@@ -287,8 +283,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

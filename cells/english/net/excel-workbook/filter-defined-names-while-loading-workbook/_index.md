@@ -7,12 +7,6 @@ weight: 100
 url: /net/excel-workbook/filter-defined-names-while-loading-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filter Defined Names While Loading Workbook
 
 ## Introduction
@@ -115,11 +109,3 @@ Yes, you can get a free trial of Aspose.Cells to test its capabilities before pu
 
 ### Where can I find more examples and documentation?
 You can find comprehensive documentation and more examples on the Aspose.Cells reference page [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

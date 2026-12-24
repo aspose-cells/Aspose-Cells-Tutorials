@@ -36,10 +36,6 @@ title: Δημιουργία βιβλίου εργασίας Excel C# και με
 url: /el/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel C# και μετατροπή στήλης σε σειρά
 
 Αν χρειάζεστε **create excel workbook c#** και θέλετε αμέσως να μετατρέψετε μια κατακόρυφη λίστα σε οριζόντια σειρά, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα δείτε ένα πλήρες, έτοιμο‑για‑εκτέλεση παράδειγμα που χρησιμοποιεί το Aspose.Cells, εξαναγκάζει τον τύπο να υπολογιστεί, και αφήνει το βιβλίο εργασίας ρυθμισμένο σε αυτόματο‑υπολογισμό για μελλοντικές αλλαγές.
@@ -233,8 +229,3 @@ namespace ExcelTransposeDemo
 - [Δημιουργία Νέου Βιβλίου Εργασίας σε C# – Προσθήκη Τύπου και Αποθήκευση Αρχείου Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Κατάκτηση Στυλ Γραμμής και Στήλης στο Excel με Aspose.Cells .NET&#58; Ένας Πλήρης Οδηγός για Προγραμματιστές](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Δημιουργία Βιβλίου Εργασίας Excel με Διάγραμμα Πίτας Χρησιμοποιώντας Aspose.Cells .NET - Πλήρης Οδηγός](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

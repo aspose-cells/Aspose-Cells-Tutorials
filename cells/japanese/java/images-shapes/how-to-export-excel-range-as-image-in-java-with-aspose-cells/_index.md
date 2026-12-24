@@ -52,10 +52,6 @@ title: Aspose.Cells を使用して Java で Excel の範囲を画像として�
 url: /ja/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Cells を使用して Excel の範囲を画像としてエクスポートする方法
 
 Excel の範囲を画像として **エクスポート**する必要がある場合、このチュートリアルでは Aspose.Cells ライブラリを使用した完全な Java ソリューションをご案内します。また、**選択したセルを画像としてエクスポート**する方法や、**Excel ワークシートを画像として保存**する方法も学べます。
@@ -253,8 +249,3 @@ System.out.println("Image height: " + img.getHeight() + " px");
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

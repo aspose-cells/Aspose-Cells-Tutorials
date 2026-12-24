@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Einfügen einer Zeile in Aspose.Cells .NET
 
 ## Einführung
@@ -94,11 +88,3 @@ Aspose.Cells unterstützt verschiedene Excel-Dateiformate, darunter XLS, XLSX, C
 Aspose.Cells bietet eine kostenlose Testversion an, für den produktiven Einsatz ist jedoch eine Lizenz erforderlich. Sie erhalten eine [Hier](https://purchase.aspose.com/buy).
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie erhalten Unterstützung und können Fragen stellen im [Aspose.Cells-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

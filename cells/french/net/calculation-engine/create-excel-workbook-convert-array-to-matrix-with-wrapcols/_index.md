@@ -23,10 +23,6 @@ title: Créer un classeur Excel – Convertir un tableau en matrice avec WRAPCOL
 url: /fr/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel – Convertir un tableau en matrice avec WRAPCOLS
 
 Vous avez déjà eu besoin de **créer un classeur Excel** à partir de zéro et vous êtes soudainement bloqué en essayant de remodeler les données ? Vous n'êtes pas seul. De nombreux développeurs utilisent un tableau simple, pour découvrir qu'Excel attend une vraie plage 2‑D.  
@@ -191,8 +187,3 @@ Ces extensions conservent l’idée centrale—**create Excel workbook**, **conv
 ---
 
 **Bottom line:** Vous disposez maintenant d’une méthode concise et entièrement fonctionnelle pour créer un fichier Excel, remodeler des données plates avec `WRAPCOLS`, garantir que les valeurs sont calculées, et écrire le résultat sur le disque. Prenez le code, modifiez le tableau, et laissez votre prochaine tâche d’exportation de données devenir un jeu d’enfant. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

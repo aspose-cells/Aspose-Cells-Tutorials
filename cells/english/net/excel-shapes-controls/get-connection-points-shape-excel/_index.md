@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-shapes-controls/get-connection-points-shape-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Connection Points of Shape in Excel
 
 ## Introduction
@@ -107,11 +101,3 @@ To load an existing file, pass the file path to the `Workbook` constructor, like
 ```csharp
 Workbook workbook = new Workbook("path_to_file.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crear objetos de lista de Excel con Aspose.Cells .NET
 
 Crear hojas de cálculo de Excel dinámicas e interactivas es esencial para el análisis de datos, la generación de informes y la automatización de tareas eficaces. Con Aspose.Cells para .NET, puede agregar objetos de lista, como tablas con totales y filtros, a sus archivos de Excel de forma programática y eficiente. Esta guía paso a paso le mostrará cómo usar Aspose.Cells para crear y manipular objetos de lista en Excel.
@@ -167,12 +160,3 @@ En este tutorial, aprendió a crear y configurar objetos de lista de Excel con A
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/cells/net/)
 
 Explora estos recursos para mejorar tu comprensión y tus capacidades con Aspose.Cells. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

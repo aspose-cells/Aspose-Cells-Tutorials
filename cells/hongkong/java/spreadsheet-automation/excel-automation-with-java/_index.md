@@ -7,17 +7,9 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 實現 Excel 自動化
 
-
 使用 Aspose.Cells，Java 中的 Excel 自動化變得毫不費力，Aspose.Cells 是一個多功能函式庫，可讓您以程式設計方式操作 Excel 檔案。在本指南中，我們將透過原始程式碼範例介紹各種 Excel 自動化任務。
-
 
 ## 1. 簡介
 
@@ -126,11 +118,3 @@ Aspose.Cells for Java 讓您能夠有效率地自動執行 Excel 任務。透過
 ---
 
 本逐步指南包含原始程式碼範例，為您使用 Aspose.Cells 在 Java 中實現 Excel 自動化奠定堅實的基礎。祝您編碼順利，並自動執行 Excel 任務！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

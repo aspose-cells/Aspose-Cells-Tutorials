@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des pointes de flèche dans Excel avec Aspose.Cells pour .NET : guide étape par étape
 
 ## Introduction
@@ -192,11 +185,3 @@ Prochaines étapes ? Expérimentez différentes configurations de lignes et int
 - **Licence d'achat**: Obtenez votre licence complète pour une utilisation commerciale [ici](https://purchase.aspose.com/buy).
 - **Essai gratuit**: Téléchargez une version temporaire pour tester les fonctionnalités sur [Essai gratuit d'Aspose](https://releases.aspose.com/cells/net/).
 - **Soutien**: Pour toute question, rejoignez le forum de la communauté Aspose à [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

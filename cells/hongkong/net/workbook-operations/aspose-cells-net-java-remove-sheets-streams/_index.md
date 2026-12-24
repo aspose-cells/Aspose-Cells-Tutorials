@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：使用 Java 管理和傳輸 Excel 文件
 
 在當今數據驅動的世界中，高效管理和操作 Excel 文件是開發人員的關鍵技能。本教學將指導您使用 Aspose.Cells .NET 透過 Java 管理 Excel 工作表，重點介紹如何透過索引刪除工作表並有效地處理文件流程。
@@ -168,11 +161,3 @@ fstream.close();
 - **購買和免費試用**：探索授權選項並開始免費試用 [Aspose 購買](https://purchase.aspose.com/buy)
 
 立即在您的 Java 應用程式中利用 Aspose.Cells for .NET，將您的 Excel 檔案管理提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

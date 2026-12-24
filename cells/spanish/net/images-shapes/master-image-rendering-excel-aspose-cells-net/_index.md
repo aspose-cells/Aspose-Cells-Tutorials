@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Representación de imágenes maestras en Excel con Aspose.Cells para .NET
 
 ## Cómo configurar el formato de píxeles y renderizar imágenes usando Aspose.Cells para .NET
@@ -161,12 +154,3 @@ Ya domina la configuración de Aspose.Cells para .NET para controlar la represen
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Experimenta con el código y las configuraciones para adaptarlos a tus necesidades específicas. Si tienes algún problema, no dudes en contactarnos en los foros de Aspose. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

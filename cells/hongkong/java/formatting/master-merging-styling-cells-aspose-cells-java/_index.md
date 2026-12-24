@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 合併並設定 Excel 儲存格樣式：綜合指南
 
 ## 介紹
@@ -171,12 +164,3 @@ _worksheet.autoFitRows(options);
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 在您的下一個 Excel 專案中擁抱 Aspose.Cells for Java 的強大功能，輕鬆改變您處理資料的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

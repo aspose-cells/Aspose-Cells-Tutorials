@@ -57,10 +57,6 @@ title: Comment rafraîchir les classeurs Excel en Java à l'aide d'Aspose.Cells
 url: /fr/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment actualiser les classeurs Excel en Java avec Aspose.Cells
 
 Si vous devez **how to refresh Excel** des fichiers de manière programmatique, ce guide vous montre exactement comment le faire en utilisant Java et Aspose.Cells. À la fin du tutoriel, vous saurez comment charger un classeur Excel, déclencher un recalcul complet des formules et enregistrer le résultat actualisé — le tout en quelques étapes concises.
@@ -221,8 +217,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment ouvrir un fichier Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Comment charger des fichiers Excel sans graphiques avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Comment enregistrer un classeur Excel en Java avec Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Werkmap opslaan als XLSX met Smart Marker – Bestellingen exporteren naa
 url: /nl/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboek opslaan als XLSX met Smart Marker – Orders exporteren naar Excel
 
 Heb je ooit **save workbook as xlsx** moeten doen, maar wist je niet hoe je een verzameling orders omtovert tot nette Excel‑bladen? Je bent niet de enige. In veel rapportagescenario's staan de gegevens in objecten, en wil je een gepolijste spreadsheet zonder hand‑crafting rijen en kolommen.  
@@ -304,8 +300,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak een Excel‑werkboek met Aspose.Cells in Java: Een stapsgewijze gids](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel‑werkboek opslaan met Aspose.Cells voor Java – Complete gids](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

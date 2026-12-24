@@ -23,10 +23,6 @@ title: Cara Menyimpan Pivot sebagai Gambar – Panduan Langkah demi Langkah
 url: /id/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Pivot sebagai Gambar – Tutorial Lengkap C#
 
 Pernah bertanya-tanya **how to save pivot** langsung dari lembar kerja Excel tanpa membuka file secara manual? Anda bukan satu-satunya. Dalam banyak alur pelaporan, tabel pivot adalah visual akhir, dan langkah berikutnya—menyematkannya dalam PDF, mengirimkannya lewat email, atau menaruhnya di dashboard—memerlukan gambar statis. Kabar baik? Dengan hanya beberapa panggilan API Anda dapat **how to save pivot** tanpa interaksi UI.
@@ -251,8 +247,3 @@ Langkah selanjutnya? Coba sematkan PNG yang dihasilkan ke dalam PDF menggunakan 
 Ada pertanyaan tentang kasus tepi, lisensi, atau performa? Tinggalkan komentar di bawah, dan selamat coding! 
 
 ![cara menyimpan pivot](/images/pivot-save-example.png "cara menyimpan pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

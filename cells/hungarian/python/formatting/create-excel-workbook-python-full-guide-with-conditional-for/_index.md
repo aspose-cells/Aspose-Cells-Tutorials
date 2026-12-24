@@ -37,10 +37,6 @@ title: Excel munkafüzet létrehozása Pythonban – Teljes útmutató feltétel
 url: /hu/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Pythonban – Teljes útmutató feltételes formázással
 
 Ever wondered how to **create excel workbook python** scripts that look polished without opening Excel manually? You're not alone. In many data‑driven projects we need to generate spreadsheets, color‑code cells, and even flag dates that fall inside a specific range—all from pure Python code.
@@ -214,8 +210,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel automatizálás Aspose.Cells .NET: Munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

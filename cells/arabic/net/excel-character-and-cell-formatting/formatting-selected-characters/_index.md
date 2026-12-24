@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الأحرف المحددة في Excel
 
 ## مقدمة
@@ -96,11 +90,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح لك بإنشاء ملفات
 يمكنك التحقق من [التوثيق](https://reference.aspose.com/cells/net/) لمزيد من الأمثلة والدروس التعليمية المتعمقة.
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟
 يمكنك الحصول على ترخيص مؤقت من خلال هذا [رابط الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajuste de la altura de las filas de Excel con Aspose.Cells para .NET
 
 Presentar la información con claridad en Excel es esencial para una gestión eficaz de datos. Para los desarrolladores que trabajan con .NET, ajustar programáticamente la altura de las filas de Excel puede mejorar la legibilidad y la consistencia del formato. Esta guía ofrece un tutorial paso a paso sobre el uso de Aspose.Cells para .NET para configurar la altura de las filas de Excel de forma eficiente.
@@ -162,12 +155,3 @@ A5: Sí, es totalmente compatible con aplicaciones ASP.NET y se puede utilizar p
 - **Prueba gratuita**: [Introducción a Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

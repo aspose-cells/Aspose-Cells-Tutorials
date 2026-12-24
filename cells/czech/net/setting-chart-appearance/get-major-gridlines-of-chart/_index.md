@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte hlavní mřížku grafu
 
 ## Zavedení
@@ -173,11 +167,3 @@ Komplexní dokumentaci naleznete na [Referenční stránka Aspose](https://refer
 
 ### Je k dispozici bezplatná zkušební verze pro Aspose.Cells?
 Ano! Můžete si to vyzkoušet stažením z [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

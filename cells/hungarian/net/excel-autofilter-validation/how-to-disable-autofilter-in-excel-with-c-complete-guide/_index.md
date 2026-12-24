@@ -47,10 +47,6 @@ title: Hogyan tiltsuk le az autofiltert az Excelben C#-al – teljes útmutató
 url: /hu/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan tiltsuk le az autofiltert Excelben C#‑vel – teljes útmutató
 
 Ha **le szeretné tiltani az autofiltert Excelben**, ez az útmutató pontosan megmutatja, hogyan teheti ezt C#‑ből. Akár egy jelentés tisztításáról van szó a közzététel előtt, akár egy adat‑export csővezeték automatizálásáról, a szűrő eltávolítása biztosítja, hogy a munkalap minden sort megjelenít. Emellett megtanulja, hogyan **távolíthatja el az autofiltert egy Excel táblázatból** egyetlen, megbízható hívással.
@@ -229,8 +225,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [How to remove autofilter from Excel tables using C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [How to Use AutoFilter in C# Excel Automation – Full Step‑by‑Step Guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

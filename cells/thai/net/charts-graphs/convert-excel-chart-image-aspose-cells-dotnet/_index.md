@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแปลงแผนภูมิ Excel เป็นรูปภาพโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -155,11 +148,3 @@ chart.ToImage("outputConvertingColumnChartToImage.jpeg", System.Drawing.Imaging.
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เมื่อทำตามบทช่วยสอนนี้แล้ว คุณจะพร้อมที่จะแปลงแผนภูมิ Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ .NET ได้อย่างราบรื่น ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

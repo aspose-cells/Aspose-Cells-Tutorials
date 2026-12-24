@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งการตั้งค่าการวางแนวสำหรับข้อความใน Excel
 
 ## การแนะนำ
@@ -159,11 +153,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 
 ### จะขอใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้อย่างไร?
 คุณสามารถขอใบอนุญาตชั่วคราวได้ที่หน้าการซื้อ Aspose [ที่นี่](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

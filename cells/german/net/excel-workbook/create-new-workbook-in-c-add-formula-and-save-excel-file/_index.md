@@ -24,10 +24,6 @@ title: Neues Arbeitsbuch in C# erstellen – Formel hinzufügen und Excel-Datei 
 url: /de/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Arbeitsbuch in C# erstellen – Formel hinzufügen und Excel-Datei speichern
 
 Haben Sie sich schon einmal gefragt, wie man **new workbook**‑Objekte aus dem Code heraus erstellt, ohne Excel zu öffnen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie ein Tabellenblatt „on the fly“ erzeugen müssen – sei es für einen Bericht, einen Export oder einen schnellen Daten‑Dump.  
@@ -230,8 +226,3 @@ Sie wissen jetzt, wie man **new workbook** erstellt, **add formula to cell** ein
 Was kommt als Nächstes? Ersetzen Sie das konstante Array durch einen Zellbereich, experimentieren Sie mit unterschiedlichen `EXPAND`‑Dimensionen oder verketten Sie mehrere Formeln über verschiedene Blätter hinweg. Das gleiche Muster funktioniert auch für Diagramme, Formatierungen und sogar Pivot‑Tabellen – also weiter erkunden.
 
 Falls Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden und genießen Sie die Macht der programmgesteuerten Excel‑Verarbeitung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

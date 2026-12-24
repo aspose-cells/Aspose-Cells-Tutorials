@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าการแสดงผลของ Excel
 
 ## การแนะนำ
@@ -69,11 +63,3 @@
 | [การแบ่งหน้าตัวอย่างแผ่นงาน](./page-break-preview-of-worksheet/) | เรียนรู้การใช้ Aspose.Cells สำหรับ .NET เพื่อเปิดใช้งานการแสดงตัวอย่างตัวแบ่งหน้าในเวิร์กชีต Excel ผ่านบทช่วยสอนทีละขั้นตอนง่ายๆ -  
 | [การลบบานหน้าต่างของแผ่นงาน](./remove-panes-of-worksheet/) ค้นพบวิธีการลบบานหน้าต่างออกจากเวิร์กชีต Excel ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET พร้อมคำแนะนำทีละขั้นตอนของเรา  
 - [แบ่งบานหน้าต่างของแผ่นงาน](./split-panes-of-worksheet/) | เรียนรู้วิธีแบ่งแผงเวิร์กชีตใน Aspose.Cells สำหรับ .NET ด้วยคู่มือทีละขั้นตอนของเรา ปรับปรุงการนำทางไฟล์ Excel ด้วยบทช่วยสอนที่ง่ายดายนี้ |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

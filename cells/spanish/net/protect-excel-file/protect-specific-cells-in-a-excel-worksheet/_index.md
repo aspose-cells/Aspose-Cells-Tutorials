@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger celdas específicas en una hoja de cálculo de Excel
 
 ## Introducción
@@ -158,11 +152,3 @@ Puedes guardar tu archivo de Excel en varios formatos, como XLSX, XLS, CSV y má
 
 ### ¿Dónde puedo encontrar documentación más detallada sobre Aspose.Cells?  
 Puede explorar más sobre Aspose.Cells para .NET en la documentación [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

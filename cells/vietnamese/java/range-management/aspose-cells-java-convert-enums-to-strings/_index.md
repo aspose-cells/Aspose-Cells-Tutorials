@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi Enum thành String trong Excel bằng Aspose.Cells cho Java
 ## Giới thiệu
 Xử lý các tệp Excel theo chương trình có thể phức tạp, đặc biệt là khi bạn cần kiểm soát chính xác việc biểu diễn dữ liệu. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells cho Java để hiển thị phiên bản thư viện và chuyển đổi các giá trị enum kiểu chéo HTML thành chuỗi. Các chức năng này nâng cao độ chính xác và tính linh hoạt trong việc quản lý các tệp Excel.
@@ -151,11 +144,3 @@ Bây giờ bạn đã biết cách hiển thị phiên bản Aspose.Cells cho Ja
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

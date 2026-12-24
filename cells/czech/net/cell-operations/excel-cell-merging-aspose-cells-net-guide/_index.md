@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sloučit buňky aplikace Excel pomocí Aspose.Cells .NET: Průvodce pro vývojáře
 
 Excel je nepostradatelný nástroj pro správu a analýzu dat. Sloučení buněk může vylepšit prezentaci dat, učinit je čitelnějšími a lépe organizovanými. Tato příručka vás provede sloučením buněk v listu aplikace Excel pomocí knihovny Aspose.Cells pro .NET, což je výkonná knihovna, která zjednodušuje programovou práci s tabulkami.
@@ -163,11 +156,3 @@ A: Aspose.Cells podporuje různé formáty včetně XLSX, CSV, HTML, PDF atd. Vi
 - **Fórum podpory**Zapojte se do diskusí a získejte pomoc s [Fóra Aspose](https://forum.aspose.com/c/cells/9)
 
 Jste připraveni to vyzkoušet? Stáhněte si Aspose.Cells ještě dnes a začněte programově vylepšovat své soubory Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

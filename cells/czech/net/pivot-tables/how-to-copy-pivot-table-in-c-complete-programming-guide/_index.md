@@ -68,10 +68,6 @@ title: Jak zkopírovat kontingenční tabulku v C# – Kompletní programovací 
 url: /cs/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat kontingenční tabulku v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli **jak zkopírovat kontingenční tabulku** z jednoho souboru Excel do druhého, aniž byste ztratili podkladový datový model? Nejste jediní. V mnoha reportingových řetězcích potřebujete duplikovat kontingenční tabulku, odeslat ji klientovi nebo ji uložit do archivu – v podstatě jakýkoli scénář, kde se stejná analýza nachází v jiném sešitu.  
@@ -260,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak změnit zdrojová data kontingenční tabulky pomocí Aspose.Cells pro .NET | Průvodce analýzou dat](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Jak spravovat kompatibilitu kontingenčních tabulek v Excelu pomocí Aspose.Cells pro .NET | Průvodce analýzou dat](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Vytvořit kontingenční tabulku v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

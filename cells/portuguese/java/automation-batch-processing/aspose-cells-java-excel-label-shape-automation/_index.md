@@ -69,12 +69,6 @@ url: /pt/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Pasta de Trabalho Excel com Aspose.Cells para Java: Adicionando uma Forma de Rótulo
 
 ## Introdução
@@ -285,12 +279,3 @@ Seguindo este guia, você agora tem uma base sólida para **criar pasta de traba
 - [Aspose.Cells Java: Criar e Salvar Pastas de Trabalho Excel - Um Guia Passo a Passo](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)  
 - [Criar uma Pasta de Trabalho Excel com um Botão usando Aspose.Cells para Java: Um Guia Abrangente](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)  
 - [Criar Pasta de Trabalho Excel com Aspose.Cells Java - Guia Completo](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

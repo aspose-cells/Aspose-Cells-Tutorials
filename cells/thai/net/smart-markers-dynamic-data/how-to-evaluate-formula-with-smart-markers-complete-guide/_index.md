@@ -43,10 +43,6 @@ title: วิธีประเมินสูตรด้วย Smart Markers �
 url: /th/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีประเมินสูตรด้วย Smart Markers – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีประเมินสูตร** ภายในเทมเพลต Excel โดยไม่ต้องเปิดไฟล์ด้วยตนเองหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานเราต้องการให้สเปรดชีตคำนวณตัวเลขแบบอัตโนมัติ และวิธีที่ง่ายที่สุดคือให้ Aspose.Cells จัดการคำนวณผ่าน smart markers  
@@ -203,8 +199,3 @@ namespace SmartMarkerFormulaDemo
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Use Dynamic Formulas in Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Evaluate IsBlank with Smart Markers in Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

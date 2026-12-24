@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Entsperren Sie verschlüsselte Excel-Dateien mit Aspose.Cells für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -169,11 +162,3 @@ Wir empfehlen Ihnen, das Gelernte umzusetzen und zu sehen, wie es Ihre Datenmana
 - **Kaufen:** Für den vollständigen Zugriff erwerben Sie eine Lizenz unter [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion:** Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen unverbindlich zu erkunden.
 - **Unterstützung:** Treten Sie der Aspose-Community in ihren Support-Foren bei, um Hilfe und Diskussionen zu erhalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

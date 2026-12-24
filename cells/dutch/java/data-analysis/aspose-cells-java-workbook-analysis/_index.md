@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboek- en werkbladanalyse in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -207,11 +200,3 @@ Ja, u kunt het integreren met cloudservices zoals AWS S3 of Azure Blob Storage d
 
 **V2: Hoe kan ik grote werkmappen efficiënt verwerken?**
 Overweeg het gebruik van streaming-API's en verdeel de verwerking in kleinere taken om het geheugengebruik effectief te beheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

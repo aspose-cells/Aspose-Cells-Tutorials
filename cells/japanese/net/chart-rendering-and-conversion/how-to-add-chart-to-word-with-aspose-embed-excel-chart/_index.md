@@ -61,10 +61,6 @@ title: AsposeでWordにチャートを追加する方法 – Excelチャート�
 url: /ja/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose を使用して Word にチャートを追加する – Excel チャートの埋め込み
 
 **Word にチャートを追加**したい場合、このチュートリアルはすぐに実行できる完全なソリューションを提供します。Excel のチャートを Word ファイルに埋め込み、Excel から Word へチャートをエクスポートし、数行の C# コードだけで **チャート付き Word ドキュメントを保存**する方法を紹介します。
@@ -266,8 +262,3 @@ class AddChartToWord
 - [How to Save DOCX from Excel – Complete Guide to Export Charts to Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Create a Bubble Chart in Excel Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

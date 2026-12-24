@@ -52,10 +52,6 @@ title: 如何在 Excel 中使用 C# 強制公式計算並使用 Lambda
 url: /zh-hant/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中強制公式計算並在 Excel 中使用 Lambda
 
 如果您需要在 C# 中對 Excel 活頁簿**強制公式計算**，本指南將為您展示一個完整、可執行的解決方案。完成本教學後，您還將了解如何**產生 Excel 溢位範圍**、**在 Excel 中使用 Lambda**，以及使用 Aspose.Cells 函式庫在**C# 中使用動態陣列函式**。
@@ -214,8 +210,3 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optimize Excel Workbooks by Setting Manual Formula Calculation in Aspose.Cells for .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

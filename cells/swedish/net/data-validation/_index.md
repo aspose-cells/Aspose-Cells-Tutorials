@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Datavalidering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -136,11 +129,3 @@ För effektiv implementering av validering:
 4. **Regler för dokumentvalidering**Förvara tydlig dokumentation av implementerade valideringar
 
 Genom att bemästra dessa datavalideringstekniker med Aspose.Cells för .NET kan du skapa Excel-kalkylblad som vägleder användare till korrekt datainmatning, förhindrar fel och upprätthåller hög datakvalitet – allt programmatiskt utan att Excel behöver installeras.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

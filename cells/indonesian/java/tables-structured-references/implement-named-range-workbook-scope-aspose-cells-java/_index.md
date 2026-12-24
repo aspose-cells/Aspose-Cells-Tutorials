@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Rentang Bernama dengan Cakupan Buku Kerja Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -149,11 +142,3 @@ A4: Gunakan alat manajemen ketergantungan seperti Maven atau Gradle seperti yang
 A5: Pastikan nama rentang unik dan valid di seluruh buku kerja untuk menghindari konflik.
 
 Untuk informasi lebih lanjut, jelajahi sumber daya yang tersedia di [Aspose letöltések](https://releases.aspose.com/cells/java/) dan pertimbangkan untuk mendapatkan lisensi sementara untuk akses fitur lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

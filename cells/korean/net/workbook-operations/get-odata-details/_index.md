@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 통합 문서에서 OData 세부 정보 가져오기
 
 ## 소개
@@ -86,11 +80,3 @@ Aspose.Cells를 다운로드하여 시작할 수 있습니다. [릴리스 페이
 도움이 필요하면 방문하기 가장 좋은 곳은 다음과 같습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9), 질문을 하고 다른 사용자와 소통할 수 있는 곳입니다.
 ### Aspose.Cells를 상업적 목적으로 사용할 수 있나요?  
 네, 가능합니다! 라이선스를 구매해야 한다는 점만 기억하세요. 가격 옵션은 [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

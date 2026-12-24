@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dönüştürme ve İşleme
 
 ## giriiş
@@ -56,13 +52,6 @@ Aspose.Words ile Word belgelerinizi SVG formatına dönüştürmeyi adım adım 
 ### [HTML'de Font Gömme – .NET Geliştiricileri İçin Tam Kılavuz](./embed-fonts-in-html-complete-guide-for-net-developers/)
 Aspose.Cells ile .NET uygulamalarınızda HTML çıktısına gömülü fontları eklemeyi adım adım öğrenin.
 
-
-
-
-
-
-
-
 ### [Excel sayfasını PNG'ye – C#'ta Pivot Tablosunu PNG Olarak Dışa Aktarma](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Aspose.Cells ile bir pivot tabloyu PNG formatında kaydedin, C# uygulamanızda görsel raporlar oluşturun.
 
@@ -88,10 +77,3 @@ C# kullanarak tek virgül ayrılmış hücredeki JSON verisini Excel dosyasına 
 C# ve Aspose.Cells kullanarak Markdown dosyasını Excel çalışma kitabına dönüştürmeyi adım adım öğrenin.
 ### [Markdown'ı Excel'e Dönüştürme ve Genişletme İşlevini Kullanma](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
 Aspose.Cells ile markdown dosyalarını Excel'e dönüştürüp genişletme işlevini nasıl kullanacağınızı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

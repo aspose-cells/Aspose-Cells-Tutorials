@@ -51,10 +51,6 @@ title: ตั้งค่ารูปแบบตัวเลขใน Excel ด
 url: /th/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปแบบตัวเลขใน Excel ด้วย Java – คู่มือเต็ม
 
 เคยสงสัยไหมว่า **set number format Excel** จากโปรแกรม Java อย่างไรโดยไม่ต้องบีบผม? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างรายงานการเงินหรือบันทึกข้อมูลเซนเซอร์ การทำให้ตัวเลขขนาดใหญ่แสดงผลอย่างสวยงามในไฟล์ *.xlsx* เป็นทักษะที่ต้องมี
@@ -264,17 +260,10 @@ public class ExcelNumberFormatDemo {
 
 *ภาพแสดงขั้นตอนการทำงาน (alt text: “set number format excel workflow diagram showing Java code, scientific notation, and export to xlsx”)*
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่นในโปรเจคของคุณ
 
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

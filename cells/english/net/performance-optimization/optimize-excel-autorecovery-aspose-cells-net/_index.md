@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Workbook AutoRecovery Settings with Aspose.Cells for .NET
 
 ## Introduction
@@ -144,11 +137,3 @@ A5: Visit [Aspose's support forum](https://forum.aspose.com/c/cells/9) for commu
 - **Download Aspose.Cells:** Get the latest version from [Aspose's release page](https://releases.aspose.com/cells/net/).
 - **Purchase and Licensing:** For full access, visit [Aspose's purchase page](https://purchase.aspose.com/buy).
 - **Free Trial and Temporary License:** Start with a free trial or obtain a temporary license at [Aspose's licensing page](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

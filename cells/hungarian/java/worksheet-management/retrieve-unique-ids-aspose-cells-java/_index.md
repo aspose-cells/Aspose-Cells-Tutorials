@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkalap egyedi azonosítóinak lekérése az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Részletesebb információkért:
 - **Támogatási fórum**: [Aspose Cells Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el használni az Aspose.Cells for Java-t még ma, hogy fejlessze Excel adatkezelési képességeit!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

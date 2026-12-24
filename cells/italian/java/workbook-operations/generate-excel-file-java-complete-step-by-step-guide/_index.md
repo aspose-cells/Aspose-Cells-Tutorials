@@ -67,10 +67,6 @@ title: Genera file Excel in Java – Guida completa passo passo
 url: /it/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genera file Excel Java – Guida completa passo‑per‑passo
 
 Ti sei mai chiesto come **generare file Excel Java** senza combattere con le API POI a basso livello? Non sei il solo. Molti sviluppatori si trovano in difficoltà quando devono creare una cartella di lavoro Excel, applicare nuove funzioni e esportarla come *.xlsx* in un unico flusso pulito.  
@@ -256,8 +252,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Come creare ed esportare Excel in HTML con Aspose.Cells Java | Guida alle operazioni su cartelle di lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Salva file Excel Java con Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

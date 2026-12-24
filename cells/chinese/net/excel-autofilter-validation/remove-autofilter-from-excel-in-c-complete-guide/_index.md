@@ -50,10 +50,6 @@ title: 在 C# 中从 Excel 中移除自动筛选 – 完整指南
 url: /zh/net/excel-autofilter-validation/remove-autofilter-from-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 中移除自动筛选 – 完整指南
 
 如果您在编程处理文件时需要 **从 Excel 中移除自动筛选**，本指南将精准演示操作方法。您将学习使用 Aspose.Cells 库最快速地关闭 Excel 筛选、删除 Excel 表格筛选以及清除 Excel 表格自动筛选。
@@ -245,8 +241,3 @@ namespace RemoveExcelAutoFilter
 - [使用 C# 清除 Excel 中的筛选 UI – 移除 AutoFilter 按钮](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中实现 AutoFilter（数据分析指南）](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中实现 Autofilter “EndsWith”](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

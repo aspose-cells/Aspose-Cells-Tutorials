@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Buku Kerja Excel dengan Aspose.Cells dan Gambar di Java
 
 ## Bevezetés
@@ -207,12 +200,3 @@ Saat bekerja dengan Aspose.Cells dan menangani kumpulan data besar atau banyak g
 ## Következtetés
 
 Dengan mengikuti panduan ini, Anda telah mempelajari cara mengintegrasikan gambar ke dalam buku kerja Excel menggunakan Java dan Aspose.Cells. Teknik ini sangat berguna untuk menyempurnakan laporan dan presentasi dengan konten visual.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

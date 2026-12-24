@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personalizar la configuración de orientación del texto en Excel
 
 ## Introducción
@@ -159,11 +153,3 @@ Sí, puedes encontrar una prueba gratuita de Aspose.Cells [aquí](https://releas
 
 ### ¿Cómo obtener una licencia temporal para Aspose.Cells?
 Puede solicitar una licencia temporal en la página de compra de Aspose [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

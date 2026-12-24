@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 進行資料驗證
 
 ## 介紹
@@ -136,11 +129,3 @@ Excel 提供了幾種類型的資料驗證，可以使用 Aspose.Cells 以程式
 4. **文件驗證規則**：保留已實施驗證的清晰文檔
 
 透過掌握 Aspose.Cells for .NET 的資料驗證技術，您可以建立 Excel 電子表格，指導使用者準確輸入資料、防止錯誤並保持高資料品質 - 所有這些都以程式設計方式完成，而無需安裝 Excel。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

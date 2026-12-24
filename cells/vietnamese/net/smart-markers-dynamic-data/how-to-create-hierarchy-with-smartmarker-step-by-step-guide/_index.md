@@ -23,10 +23,6 @@ title: Cách Tạo Cây Phân Cấp với SmartMarker – Hướng Dẫn Từng 
 url: /vi/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Cây Phân Cấp với SmartMarker – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tạo cây phân cấp** trong một mẫu SmartMarker mà không phải đau đầu không? Bạn không phải là người duy nhất. Trong nhiều tình huống báo cáo, bạn cần một mối quan hệ cha‑con — ví dụ như các phòng ban và những người làm việc trong chúng. Tin tốt là SmartMarker làm cho việc này trở nên dễ dàng một cách đáng kể khi bạn biết các bước đúng.
@@ -230,8 +226,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử thay các kiểu ẩn danh 
 ![Sơ đồ tạo cây phân cấp](image.png){alt="Sơ đồ tạo cây phân cấp hiển thị mối quan hệ phòng ban‑nhân viên"}
 
 *Chúc lập trình vui! Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới—tôi sẵn sàng giúp đỡ.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

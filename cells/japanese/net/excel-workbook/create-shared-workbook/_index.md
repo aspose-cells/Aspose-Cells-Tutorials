@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 共有ワークブックを作成する
 
 ## 導入
@@ -125,11 +119,3 @@ Console.WriteLine("CreateSharedWorkbook executed successfully.\r\n");
 
 ### Aspose.Cells の使用を開始するにはどうすればよいですか?
 まずはライブラリをダウンロードしてください [Aspose.Cells のダウンロード](https://releases.aspose.com/cells/net/) ページにアクセスし、このガイドに記載されているインストール手順に従ってください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

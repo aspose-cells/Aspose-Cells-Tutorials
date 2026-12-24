@@ -24,10 +24,6 @@ title: Criar nova pasta de trabalho Excel em C# – Guia passo a passo
 url: /pt/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar nova pasta de trabalho Excel em C# – Guia de Programação Completo
 
 Já precisou **criar nova pasta de trabalho Excel** a partir do código e não sabia por onde começar? Você não está sozinho; muitos desenvolvedores encontram essa barreira ao automatizar relatórios ou construir pipelines de dados. Neste tutorial vamos mostrar exatamente como criar nova pasta de trabalho Excel, escrever algumas fórmulas interessantes e então **salvar a pasta de trabalho em arquivo** para inspeção posterior.  
@@ -200,8 +196,3 @@ Sinta‑se à vontade para experimentar—troque o argumento de `SEQUENCE`, test
 ---
 
 *Feliz codificação! Se encontrou algum problema, deixe um comentário abaixo ou me chame no Twitter @YourHandle. Ficarei feliz em ajudar.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

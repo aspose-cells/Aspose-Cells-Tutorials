@@ -66,10 +66,6 @@ title: Сохранить книгу как XLSX – Сгенерировать
 url: /ru/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить рабочую книгу как XLSX – Генерация XLSX из JSON
 
 Когда‑то вам нужно **сохранить рабочую книгу как xlsx**, но под рукой есть только данные JSON? Вы не одиноки в этой проблеме. Будь то ответы API, конфигурационный файл или просто эксперименты с данными‑ориентированными отчетами Excel, преобразование JSON в аккуратную таблицу – частый запрос.
@@ -240,8 +236,3 @@ A: Используйте метод `SmartMarkerProcessor.setCustomFieldNames` 
 - [How to Save XLSX Files Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

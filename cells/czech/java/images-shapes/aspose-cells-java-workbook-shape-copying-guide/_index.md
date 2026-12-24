@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manipulace s hlavním sešitem a kopírování tvarů pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -183,11 +176,3 @@ Aspose.Cells pro Javu lze použít v různých scénářích:
 Při práci s velkými sešity nebo složitými tvary:
 - Optimalizujte využití paměti využitím streamovacích API od Aspose.Cells pro efektivní zpracování velkých souborů.
 - Minimalizujte počet operací s tvary jejich seskupením, kdekoli je to možné, čímž se zkrátí doba zpracování a spotřeba zdrojů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 中的資料操作
 
 ## 介紹
@@ -211,12 +204,3 @@ Aspose.Cells for Java可以應用在各種實際場景，例如：
 - **購買和許可**：探索購買選項並獲得臨時許可證 [Aspose 的購買頁面](https://purchase。aspose.com/buy).
 
 嘗試一下你今天學到的知識，並且不要猶豫，聯繫 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 如有任何問題或需要協助。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

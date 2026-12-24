@@ -31,10 +31,6 @@ title: Xóa nhiều hàng trong Word – Hướng dẫn toàn diện về việc
 url: /vi/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Nhiều Hàng trong Word – Hướng Dẫn Toàn Diện để Xóa Các Hàng Bảng
 
 Bạn đã bao giờ cần **delete multiple rows word** tài liệu nhưng không chắc nên gọi API nào? Bạn không đơn độc—hầu hết các nhà phát triển đều gặp khó khăn tương tự khi cố gắng giảm bớt một bảng mà vẫn giữ nguyên tiêu đề.  
@@ -206,8 +202,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Delete Multiple Rows in Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

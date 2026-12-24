@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adicionar controle de rótulo a gráficos usando Aspose.Cells para .NET
 
 ## Introdução
@@ -164,12 +157,3 @@ R5: Com certeza. Use lógica condicional no seu código C# para posicionar rótu
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada para dominar a visualização de dados com o Aspose.Cells e eleve a maneira como você apresenta e analisa dados!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

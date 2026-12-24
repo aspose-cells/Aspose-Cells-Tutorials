@@ -24,10 +24,6 @@ title: Πώς να υπολογίσετε το Φύλλο Εργασίας σε 
 url: /el/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Υπολογίσετε το Workbook σε C# – Οδηγός Sort & Formula
 
 Έχετε αναρωτηθεί **πώς να υπολογίσετε τιμές workbook** εν κινήσει χωρίς να ανοίξετε το Excel; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αυτοματοποίησης χρειάζεται να δημιουργήσετε ένα αρχείο Excel, να βάλετε μερικούς αριθμούς, να τα ταξινομήσετε και να πάρετε τα αποτελέσματα πίσω στην εφαρμογή .NET — όλα προγραμματιστικά.  
@@ -214,8 +210,3 @@ public class WorkbookSorter
 Πειραματιστείτε — αλλάξτε τους αριθμούς, τροποποιήστε την περιοχή, ή συνδυάστε πολλαπλούς τύπους. Η αυτοματοποίηση είναι θέμα γρήγορης επανάληψης, και τώρα έχετε μια σταθερή βάση για να χτίσετε πάνω της.
 
 Καλή προγραμματιστική, και τα workbooks σας να υπολογίζονται πάντα ακριβώς όπως περιμένετε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

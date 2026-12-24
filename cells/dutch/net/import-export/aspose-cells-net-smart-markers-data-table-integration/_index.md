@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: slimme markers en datatabelintegratie
 
 ## Invoering
@@ -211,11 +204,3 @@ A: Bezoek [De licentiepagina van Aspose](https://purchase.aspose.com/temporary-l
 - **Download**: Download de nieuwste versie van Aspose.Cells van [deze link](https://releases.aspose.com/cells/net/).
 - **Aankoop**: Ontdek licentieopties op [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Begin met een gratis proefperiode om de mogelijkheden te ontdekken [hier](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

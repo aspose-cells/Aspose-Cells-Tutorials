@@ -28,10 +28,6 @@ title: PythonでワークシートをGridJSにバインドする – 完全ス�
 url: /ja/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bind Worksheet to GridJS in Python – Full Step‑by‑Step Guide
 
 ExcelシートをJavaScriptの複雑な操作なしで **GridJSにバインド** したいと思ったことはありませんか？同じ悩みを持つPython開発者は多いです。`cells` ワークブックと `gridjs` Pythonラッパーを組み合わせれば、Excelシートをすぐにクライアントサイドのテーブルに変換できます。
@@ -221,8 +217,3 @@ print(config_json)   # In a real app, you’d send this to your template or API
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

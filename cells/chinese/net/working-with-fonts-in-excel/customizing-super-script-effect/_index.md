@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中自定义文本的超级脚本效果
 
 ## 介绍
@@ -112,12 +106,3 @@ Aspose.Cells 是一个功能强大的库，允许开发人员以编程方式创�
 您可以参与社区论坛寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
 ### 在哪里可以下载 Aspose.Cells？
 您可以轻松地从网站下载它 [这里](https://releases。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

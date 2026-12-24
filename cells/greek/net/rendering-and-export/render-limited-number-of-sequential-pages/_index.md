@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση διαδοχικών σελίδων στο Aspose.Cells
 
 ## Εισαγωγή
@@ -105,11 +99,3 @@ Console.WriteLine("RenderLimitedNoOfSequentialPages executed successfully.\r\n")
 Ναί, `ImageOrPrintOptions` επιτρέπει τη ρύθμιση DPI για προσαρμοσμένη ανάλυση χρησιμοποιώντας `HorizontalResolution` και `VerticalResolution`.
 ### Τι γίνεται αν χρειάζεται να αποδώσω μόνο ένα μέρος μιας σελίδας;  
 Μπορείτε να χρησιμοποιήσετε το `PrintArea` ιδιοκτησία σε `PageSetup` για να ορίσετε συγκεκριμένες περιοχές σε ένα φύλλο εργασίας για απόδοση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

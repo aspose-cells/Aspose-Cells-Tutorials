@@ -24,10 +24,6 @@ title: Как скопировать диапазон с сводными та
 url: /ru/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как копировать диапазон с сводными таблицами в C# – Полное руководство
 
 Когда‑нибудь задавались вопросом **how to copy range**, содержащий сводную таблицу, не разрывая связь с исходными данными? Вы не одиноки. Во многих реальных проектах я сталкивался с этой проблемой — файлы Excel приходят со сложными сводными таблицами, и требуется переместить их или дублировать данные в другое место.  
@@ -197,8 +193,3 @@ sourceWorksheet.CopyRange("A1:G20", new WorksheetCopyOptions { CopyPivotTables =
 ![Диаграмма, показывающая, как диапазон A1:G20 копируется в A25 на том же листе – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

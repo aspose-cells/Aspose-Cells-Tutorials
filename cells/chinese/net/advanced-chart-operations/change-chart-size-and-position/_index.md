@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改图表大小和位置
 
 ## 介绍
@@ -139,11 +133,3 @@ Aspose.Cells for .NET 是一个功能强大的库，允许开发人员在 .NET �
 
 ### 有临时执照吗？  
 是的，您可以获得临时许可证，以便在短时间内评估 Aspose.Cells，该许可证目前可用 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

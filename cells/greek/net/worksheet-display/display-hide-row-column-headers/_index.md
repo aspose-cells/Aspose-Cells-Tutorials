@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εμφάνιση ή απόκρυψη κεφαλίδων γραμμών και στηλών σε φύλλο εργασίας
 
 ## Εισαγωγή
@@ -140,11 +134,3 @@ fstream.Close();
 
 ### Τι γίνεται αν αντιμετωπίσω προβλήματα ή σφάλματα;
 Εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα κατά τη χρήση του Aspose.Cells, μπορείτε να ζητήσετε βοήθεια στην ειδική τους πλατφόρμα. [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

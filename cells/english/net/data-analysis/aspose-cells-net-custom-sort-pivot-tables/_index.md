@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Custom Sorting in PivotTables with Aspose.Cells for .NET
 
 ## Introduction
@@ -170,11 +163,3 @@ For more detailed information and documentation on Aspose.Cells:
 - **Temporary License**: Obtain a temporary license to unlock full features for evaluation from [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/)
 
 Dive into Aspose.Cells .NET and revolutionize your Excel data manipulation skills today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

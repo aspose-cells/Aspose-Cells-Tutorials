@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Efek Bayangan di Java Menggunakan Aspose.Cells
 
 Sempurnakan bagan dan bentuk Excel Anda dengan menerapkan efek bayangan profesional menggunakan Aspose.Cells untuk Java. Panduan komprehensif ini memandu Anda melalui langkah-langkah yang diperlukan untuk mengubah data Anda menjadi cerita visual yang menarik.
@@ -163,12 +156,3 @@ Kini Anda tahu cara menerapkan efek bayangan menggunakan Aspose.Cells untuk Java
 - **Támogatási fórum**:Berinteraksi dengan komunitas di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan ini memberdayakan Anda untuk menyempurnakan dokumen Excel secara kreatif dan efektif menggunakan Aspose.Cells untuk Java. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Lưu Excel dưới dạng Văn bản – Hướng dẫn C# toàn diện �
 url: /vi/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Excel dưới dạng Văn bản – Hướng dẫn C# Đầy đủ
 
 Bạn đã bao giờ cần **lưu Excel dưới dạng văn bản** nhưng không chắc nên gọi API nào? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi **xuất Excel ra txt** vì các thư viện interop mặc định cồng kềnh và chậm.  
@@ -216,8 +212,3 @@ Hãy thoải mái thử nghiệm—thay đổi dấu phân cách, tinh chỉnh �
 ---
 
 *Chúc lập trình vui! Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc ghé thăm diễn đàn cộng đồng Aspose. Chúng ta cùng nhau tiến bộ.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

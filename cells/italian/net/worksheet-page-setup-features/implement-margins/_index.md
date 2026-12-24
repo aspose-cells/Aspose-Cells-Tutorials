@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementare i margini nel foglio di lavoro
 
 ## Introduzione
@@ -90,11 +84,3 @@ Puoi trovare supporto attraverso il forum Aspose dedicato a [Aspose.Cells](https
 Assolutamente! Aspose.Cells offre ampie opzioni di formattazione, oltre ai margini, inclusi font, colori e bordi.
 ### Come posso acquistare una licenza per Aspose.Cells?  
 Puoi acquistare una licenza direttamente dal [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

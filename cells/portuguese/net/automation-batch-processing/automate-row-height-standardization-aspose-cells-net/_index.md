@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir a altura de todas as linhas em uma planilha usando Aspose.Cells para .NET
 
 ## Introdução
@@ -157,12 +150,3 @@ R5: Ele foi projetado para gerenciar com eficiência grandes conjuntos de dados 
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para se aprofundar no Aspose.Cells e aprimorar seus recursos de gerenciamento de arquivos do Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

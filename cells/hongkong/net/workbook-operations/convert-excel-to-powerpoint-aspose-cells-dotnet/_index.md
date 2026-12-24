@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將 Excel 轉換為 PowerPoint
 
 ## 介紹
@@ -187,12 +180,3 @@ workbook.Save(outputDir + "ConvertedPresentation.pptx", SaveFormat.Pptx);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以更深入地了解 Aspose.Cells 及其功能。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

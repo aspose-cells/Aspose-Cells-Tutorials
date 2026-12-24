@@ -34,10 +34,6 @@ title: EXPAND फ़ॉर्मूला के साथ Excel वर्कब
 url: /hi/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EXPAND फ़ॉर्मूला के साथ Excel वर्कबुक बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि प्रोग्रामेटिकली **create excel workbook** कैसे बनाएं और एक ही फ़ॉर्मूला को पूरी तालिका भरने दें? आप अकेले नहीं हैं। कई रिपोर्टिंग या डेटा‑एक्सपोर्ट परिदृश्यों में आपको उपयोगकर्ता के Downloads फ़ोल्डर में एक वर्कबुक डालना होता है, सेल्स में फ़ॉर्मूला छिड़कना होता है, और उसे स्वचालित रूप से मूल्यांकित होना चाहिए।  
@@ -210,8 +206,3 @@ class Program
 - [Aspose.Cells .NET का उपयोग करके Excel में वर्कबुक स्कोप्ड नेम्ड रेंज कैसे बनाएं](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Aspose.Cells .NET के साथ Excel ऑटोमेशन: वर्कबुक बनाएं और एक्सटर्नल लिंक सेट करें](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक लोड करें और प्रिंटर साइज सेट करें](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

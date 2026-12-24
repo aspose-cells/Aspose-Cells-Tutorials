@@ -56,10 +56,6 @@ title: HTML-opslagopties maken in C# – Volledige gids
 url: /nl/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML Save Options maken in C# – Volledige tutorial
 
 Heb je je ooit afgevraagd hoe je **HTML save options** kunt **maken** die elke lettertype er precies zo uit laten zien als in Excel? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer de geëxporteerde HTML aangepaste lettertypen weglaat, waardoor de pagina er saai uitziet. Het goede nieuws? Met een paar regels C# kun je **alle lettertypen in HTML insluiten** en **werkmap opslaan als HTML** zonder problemen.
@@ -230,8 +226,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Voorvoegen van tabel‑element‑stijlen met Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Standaardlettertype instellen in Excel‑naar‑HTML conversie met Aspose.Cells voor .NET \| Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Excel‑werkmap en werkblad‑eigenschappen exporteren naar HTML met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

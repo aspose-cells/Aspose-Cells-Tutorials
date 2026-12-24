@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं से थ्रेडेड टिप्पणियाँ कैसे हटाएँ
 
 ## परिचय
@@ -181,11 +174,3 @@ workbook.Save(outDir + "ThreadedCommentsSample_Out.xlsx");
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET के साथ Excel फ़ाइल हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और आज अपनी उत्पादकता बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

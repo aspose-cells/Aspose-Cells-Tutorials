@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la formattazione dei dati in Java con Aspose.Cells
 
 Benvenuti a una guida completa progettata per aiutarvi a sfruttare la potenza di Aspose.Cells per Java, concentrandosi sulle funzionalità di formattazione dei dati. Che stiate preparando report finanziari, generando fatture o analizzando set di dati, padroneggiare queste tecniche semplificherà il vostro flusso di lavoro e migliorerà la produttività.
@@ -211,11 +204,3 @@ Con Aspose.Cells, puoi trasformare il modo in cui gestisci i dati di Excel in Ja
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Intraprendi oggi stesso il tuo percorso verso la padronanza di Excel con Aspose.Cells per Java e rivoluziona il modo in cui gestisci i dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Menyalin Tabel Pivot di C# – Panduan Lengkap Langkah demi Langkah
 url: /id/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyalin Tabel Pivot di C# – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **menyalin tabel pivot** dari satu workbook ke workbook lain dan bertanya-tanya apakah logika pivot tetap setelah dipindahkan? Anda bukan satu-satunya. Dalam banyak pipeline pelaporan kami menghasilkan workbook master, lalu mengirimkan salinan ringan yang masih memungkinkan pengguna akhir memotong data. Kabar baik? Dengan beberapa baris C# dan Aspose.Cells Anda dapat melakukan hal itu—tanpa perlu mengutak‑atik manual.
@@ -231,8 +227,3 @@ Kami telah membahas semua yang Anda perlukan untuk **menyalin tabel pivot** meng
 Sekarang Anda tahu *cara menyalin pivot* secara programatis, Anda dapat mengotomatisasi distribusi laporan, membangun generator template, atau mengintegrasikan analitik Excel ke layanan .NET yang lebih besar. Selanjutnya Anda mungkin ingin mengeksplor **ekspor file tabel pivot** ke format lain (PDF, CSV) atau menyematkan workbook ke API web untuk analitik secara langsung.
 
 Ada trik yang ingin Anda bagikan—mungkin menyalin pivot antar versi Excel yang berbeda atau menangani model PowerPivot? Tinggalkan komentar, dan mari teruskan diskusi. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

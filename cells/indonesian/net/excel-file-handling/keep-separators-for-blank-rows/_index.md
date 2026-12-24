@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tetapkan Pemisah untuk Baris Kosong di Excel
 
 ## Bevezetés
@@ -83,11 +77,3 @@ Aspose.Cells mendukung berbagai format termasuk CSV, XLSX, PDF, dan banyak lagi.
 Anda dapat merujuk ke komprehensif [dokumentáció](https://reference.aspose.com/cells/net/) dan forum dukungan komunitas [itt](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Anda dapat memperoleh lisensi sementara untuk tujuan evaluasi [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

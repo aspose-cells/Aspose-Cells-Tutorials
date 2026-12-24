@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte, zda je projekt VBA chráněný a uzamčený pro zobrazení.
 
 ## Zavedení
@@ -72,12 +66,3 @@ Aspose.Cells podporuje více programovacích jazyků včetně C#, VB.NET a dalš
 Aspose.Cells si můžete koupit na [stránka nákupu](https://purchase.aspose.com/buy).
 ### Kde najdu podporu pro Aspose.Cells?
 V případě jakýchkoli dotazů nebo problémů navštivte [Fóra Aspose](https://forum.aspose.com/c/cells/9) aby získali odbornou pomoc.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

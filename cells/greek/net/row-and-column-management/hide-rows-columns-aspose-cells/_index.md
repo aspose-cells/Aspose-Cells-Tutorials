@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόκρυψη γραμμών και στηλών στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -102,11 +96,3 @@ fstream.Close();
 Ναι, κάνοντας επανάληψη μέσω του `Worksheets` συλλογή στο βιβλίο εργασίας, μπορείτε να εφαρμόσετε ενέργειες απόκρυψης και επανεμφάνισης σε πολλά φύλλα εργασίας.
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Cells για .NET;  
 Η Aspose προσφέρει μια προσωρινή επιλογή άδειας χρήσης. [εδώ](https://purchase.aspose.com/temporary-license/) αν θέλετε να το δοκιμάσετε. Για μια πλήρη άδεια χρήσης, ελέγξτε το [λεπτομέρειες τιμολόγησης](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

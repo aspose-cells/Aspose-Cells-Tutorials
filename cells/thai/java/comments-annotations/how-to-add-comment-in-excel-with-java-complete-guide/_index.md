@@ -51,10 +51,6 @@ title: วิธีเพิ่มคอมเมนต์ใน Excel ด้ว
 url: /th/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มคอมเมนต์ใน Excel ด้วย Java – คู่มือเต็ม
 
 เคยสงสัย **วิธีเพิ่มคอมเมนต์** ลงในแผ่น Excel ด้วยโปรแกรมหรือไม่? บางครั้งคุณอาจต้องการใส่โน้ตลงในแต่ละแถว, หรือคุณกำลังทำระบบอัตโนมัติของรายงานที่ต้องมีหมายเหตุจากผู้ตรวจสอบ ไม่ว่ากรณีใด คุณมาถูกที่แล้ว ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนที่จำเป็นเพื่อ **วิธีใช้ markers**, สร้างคอมเมนต์ใน Excel, และสุดท้าย **บันทึก Excel พร้อมคอมเมนต์** — ทั้งหมดด้วยโค้ด Java ที่สะอาดและพร้อมรัน
@@ -253,8 +249,3 @@ try (Connection conn = DriverManager.getConnection(url, user, pass);
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [How to Add a Signature Line to an Image in Excel Using Java and Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [How to Add HTML‑Rich Text in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

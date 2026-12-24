@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo ajustar texto largo dentro de celdas en Excel
 
 ## Introducción
@@ -109,11 +103,3 @@ Puedes buscar ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c
 Aspose.Cells admite varios formatos, incluidos XLSX, CSV y PDF, entre otros.
 ### ¿Dónde puedo encontrar documentación detallada sobre Aspose.Cells?  
 Echa un vistazo a la [documentación](https://reference.aspose.com/cells/net/) Para más información.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

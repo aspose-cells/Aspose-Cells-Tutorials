@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok mentése XLSB formátumban az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -144,12 +137,3 @@ További információ az Aspose.Cells for .NET-ről:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az erőforrásokkal mélyebben belemerülhetsz az Aspose.Cells képességeibe, és egyszerűsítheted az Excelben végzett feldolgozási feladataidat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

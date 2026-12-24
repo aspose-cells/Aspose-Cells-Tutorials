@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة Excel باستخدام Aspose.Cells: تنسيق المصنفات وإدراج الصور
 
 ## إتقان Aspose.Cells .NET: دليل شامل لتصميم المصنفات وإدراج الصور
@@ -198,11 +191,3 @@ workbook.Save(outputDir + "/AddPictureToCell.xlsx");
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 الآن، قم بالمضي قدمًا وتنفيذ الحل الخاص بك باستخدام Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

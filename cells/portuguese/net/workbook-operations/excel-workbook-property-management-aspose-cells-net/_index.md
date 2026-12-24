@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de propriedades personalizadas da pasta de trabalho do Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -174,11 +167,3 @@ R5: O Aspose.Cells oferece suporte aos formatos Excel antigos (.xls) e modernos 
 - **Teste grátis**: Experimente o Aspose.Cells com um teste gratuito via [este link](https://releases.aspose.com/cells/net/).
 - **Licença Temporária**Obtenha uma licença temporária para acesso total em [Página de licença temporária da Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade e busque ajuda no [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

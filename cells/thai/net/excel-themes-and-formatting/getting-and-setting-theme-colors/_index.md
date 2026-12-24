@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรับและการตั้งค่าสีธีมใน Excel
 
 ## การแนะนำ
@@ -103,11 +97,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 ใช่ หากคุณต้องการกลับไปใช้สีธีมเริ่มต้น คุณสามารถดึงข้อมูลและรีเซ็ตได้โดยใช้เมธอด GetThemeColor และ SetThemeColor เดียวกัน
 ### ฉันสามารถทำให้กระบวนการนี้เป็นแบบอัตโนมัติสำหรับสมุดงานหลาย ๆ เล่มได้ไหม
 แน่นอน! Aspose.Cells ช่วยให้คุณสามารถนำการเปลี่ยนแปลงธีมไปใช้กับสมุดงานหลาย ๆ เวิร์กบุ๊กในกระบวนการแบตช์ได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

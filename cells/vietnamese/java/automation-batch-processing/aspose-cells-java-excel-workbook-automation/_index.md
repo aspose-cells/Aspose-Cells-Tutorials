@@ -66,12 +66,6 @@ url: /vi/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Chỉ Số Mũ vào Ô Excel – Lưu Tệp Excel Java với Aspose.Cells
 
 ## Giới thiệu
@@ -265,16 +259,8 @@ A: Diễn đàn [Aspose Support Forum](https://forum.aspose.com/c/cells/9) chín
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Tự động hoá Excel với Aspose.Cells cho Java: Hướng dẫn Workbook & Cell Styling](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Thành thạo thao tác ô Workbook với Aspose.Cells trong Java: Hướng dẫn toàn diện về tự động hoá Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Hướng dẫn tự động hoá Excel và xử lý hàng loạt cho Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

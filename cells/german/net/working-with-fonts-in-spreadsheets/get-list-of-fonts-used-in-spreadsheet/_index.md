@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liste der in der Tabelle verwendeten Schriftarten abrufen
 
 ## Einführung
@@ -75,12 +69,3 @@ Ja, Sie können eine kostenlose Testversion von der [Download-Link](https://rele
 Wenn Sie Hilfe benötigen, [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) ist eine großartige Ressource.
 ### Ist Aspose.Cells mit .NET Core kompatibel?
 Ja, Aspose.Cells ist auch mit .NET Core-Projekten kompatibel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

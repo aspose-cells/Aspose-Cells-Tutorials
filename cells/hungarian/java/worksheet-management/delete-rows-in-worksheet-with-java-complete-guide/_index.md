@@ -51,10 +51,6 @@ title: Sorok törlése a munkalapon Java-val – Teljes útmutató
 url: /hu/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok törlése munkalapon – Teljes Java útmutató
 
 Valaha is szükséged volt **delete rows in worksheet**-re, de akadályba ütköztél, mert a táblázatfejléc nem enged elmozdulni? Nem vagy egyedül. Sok Excel automatizálási esetben az első sor egy strukturált táblához tartozik, és egy naiv `deleteRows` hívás kivételt dob, vagy egyszerűen csak érintetlenül hagyja a fejlécet.  
@@ -274,8 +270,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hatékony sorkezelés Excelben az Aspose.Cells for Java‑val: Sorok beszúrása és törlése](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Hogyan távolítsunk el üres sorokat Excel fájlokból az Aspose.Cells for Java használatával](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Hogyan töröljünk sorokat Excelben az Aspose.Cells for Java segítségével | Útmutató és tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

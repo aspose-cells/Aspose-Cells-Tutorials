@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Pasta Grafiği Veri Etiketlerini Nasıl Değiştirirsiniz: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -159,11 +152,3 @@ A5: Her bir döngüden geçin `NSeries` Tablonuzdaki noktaları değiştirin ve 
 - **Ücretsiz Deneme:** [Ücretsiz Deneme Alın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek:** Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

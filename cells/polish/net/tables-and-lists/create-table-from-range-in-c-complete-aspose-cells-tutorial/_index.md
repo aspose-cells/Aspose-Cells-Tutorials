@@ -23,10 +23,6 @@ title: Utwórz tabelę z zakresu w C# – Kompletny samouczek Aspose.Cells
 url: /pl/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie tabeli z zakresu w C# – Kompletny samouczek Aspose.Cells
 
 Kiedykolwiek potrzebowałeś **create table from range** w C#, ale nie byłeś pewien, jak zamienić zwykły blok danych w w pełni funkcjonalną tabelę Excel? Nie jesteś jedyny. Niezależnie od tego, czy automatyzujesz raporty, generujesz karty wyników, czy po prostu porządkujesz dane do dalszej analizy, opanowanie tej małej sztuczki może zaoszczędzić Ci wiele ręcznej pracy.
@@ -224,8 +220,3 @@ Następnie możesz chcieć zbadać:
 Śmiało eksperymentuj z różnymi zestawami danych, stylami tabel lub nawet wieloma arkuszami. API jest na tyle elastyczne, że poradzi sobie z czymkolwiek, od małej tablicy wyników po ogromny rejestr finansowy.
 
 Masz pytania lub napotkałeś problem? Dodaj komentarz poniżej lub napisz do mnie na GitHubie. Szczęśliwego kodowania i ciesz się przekształcaniem surowych zakresów w dopracowane tabele Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

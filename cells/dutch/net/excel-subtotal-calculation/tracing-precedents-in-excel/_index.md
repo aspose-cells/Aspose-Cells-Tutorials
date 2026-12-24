@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Precedenten traceren in Excel
 
 ## Invoering
@@ -94,12 +88,3 @@ Ja, dat kan; loop gewoon door de `ReferredAreaCollection` om toegang te krijgen 
 Ja, Aspose.Cells ondersteunt .NET Core, zodat u het in verschillende .NET-frameworks kunt gebruiken.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?  
 U kunt hulp krijgen op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

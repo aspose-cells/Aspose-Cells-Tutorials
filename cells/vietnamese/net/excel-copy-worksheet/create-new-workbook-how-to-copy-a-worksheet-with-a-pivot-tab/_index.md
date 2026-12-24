@@ -22,10 +22,6 @@ title: Tạo Sổ làm việc mới – Cách sao chép một trang tính có Pi
 url: /vi/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Làm Việc Mới – Sao Chép Worksheet & Pivot Table trong C#
 
 Bạn đã bao giờ cần **create new workbook** chứa một bảng pivot đã sẵn sàng mà không phải xây dựng lại từ đầu chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo, bạn có một tệp master (`src.xlsx`) với một pivot phức tạp, và bạn muốn gửi một bản sao sạch (`dest.xlsx`) cho khách hàng hoặc hệ thống khác. Tin tốt? Bạn có thể thực hiện chỉ trong hai dòng C#—và hướng dẫn này sẽ chỉ cho bạn cách thực hiện.
@@ -251,8 +247,3 @@ Bây giờ bạn đã biết cách **create new workbook** bằng cách sao ché
 - Khám phá `WorkbookDesigner` của Aspose.Cells để tạo báo cáo dựa trên mẫu.
 
 Hãy thử nghiệm, điều chỉnh các đường dẫn, và xem việc gửi các workbook sạch, sẵn sàng pivot dễ dàng như thế nào. Có câu hỏi về các trường hợp đặc biệt hoặc giấy phép? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

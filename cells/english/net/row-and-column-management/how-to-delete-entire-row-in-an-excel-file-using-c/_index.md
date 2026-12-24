@@ -34,10 +34,6 @@ title: How to delete entire row in an Excel file using C#
 url: /net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete entire row in an Excel file using C#
 
 If you need to **delete entire row** in an Excel workbook, this guide shows you exactly how to do it with C#. Whether you are cleaning up imported data or building a reporting tool, the steps below let you remove a row by its index and save the result without losing other data.
@@ -210,17 +206,10 @@ With this knowledge you can confidently implement **remove row by index** functi
 
 **Next steps**: explore other Aspose.Cells features such as inserting rows, copying ranges, or converting the workbook to PDF—each of which builds on the same `Workbook` and `Worksheet` objects you just mastered. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Delete an Excel Row Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java&#58; Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

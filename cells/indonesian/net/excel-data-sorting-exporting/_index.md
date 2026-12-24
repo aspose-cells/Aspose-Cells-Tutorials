@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyortiran dan Ekspor Data Excel
 
 ## Bevezetés
@@ -36,11 +30,3 @@ A [Tutorial Mengekspor Nilai String HTML dari Sel ke DataTable di Excel](./expor
 Pelajari cara mengurutkan data di Excel menggunakan daftar pengurutan kustom dengan Aspose.Cells untuk .NET dalam tutorial komprehensif ini.
 ### [Ekspor Nilai String HTML dari Sel ke DataTable di Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Pelajari cara mengekspor nilai string HTML dari sel Excel ke DataTable menggunakan Aspose.Cells untuk .NET dalam tutorial langkah demi langkah yang sederhana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

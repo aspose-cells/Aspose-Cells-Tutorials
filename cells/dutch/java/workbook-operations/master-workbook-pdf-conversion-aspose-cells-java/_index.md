@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uitgebreide handleiding voor het converteren van werkboeken naar PDF's met Aspose.Cells Java
 
 ## Invoering
@@ -194,11 +187,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Duik in de [Aspose.Cells-documen
 - **Downloaden:** Krijg toegang tot de nieuwste releases van [Aspose Downloads Pagina](https://releases.aspose.com/cells/java)
 - **Licentie kopen:** Directe aankoopopties beschikbaar bij [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** Ontdek de functies met een gratis proefversie of vraag een tijdelijke licentie aan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

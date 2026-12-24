@@ -32,10 +32,6 @@ title: Lägg till anpassad kontextmeny i GridJs – Komplett guide
 url: /sv/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till anpassad kontextmeny i GridJs – Komplett guide
 
 Vill du **lägga till en anpassad kontextmeny** i en GridJs-komponent? I den här handledningen går vi igenom exakt det och visar dig hur du **exporterar ett rutnät till CSV** med en **nedladdnings-CSV-fil-blob**. Oavsett om du bygger ett snabbt admin‑panel eller en fullständig rapporterings‑dashboard, kan en högerklicksmeny som låter användare hämta data som CSV ge en verklig produktivitetsökning.
@@ -276,7 +272,6 @@ def index():
     <head>
 ```
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -284,8 +279,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Ladda Csv-filer med anpassade parsers Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Csv-export Java-kod](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Exportera Excel Csv tomma rader Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

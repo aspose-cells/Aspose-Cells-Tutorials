@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して円グラフ付きの Excel ブックを作成する
 
 ## 導入
@@ -234,11 +227,3 @@ Aspose.Cells for .NET を使用して円グラフ付きのExcelブックを作�
 - 「Aspose.Cells for .NET」
 - 「Excel ワークブックの作成」
 - 「Excel 円グラフ」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

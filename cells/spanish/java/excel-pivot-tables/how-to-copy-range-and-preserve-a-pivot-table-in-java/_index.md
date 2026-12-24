@@ -73,10 +73,6 @@ title: Cómo copiar un rango y conservar una tabla dinámica en Java
 url: /es/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar un rango y preservar una tabla dinámica en Java
 
 Si necesitas **cómo copiar un rango** que contiene una tabla dinámica, esta guía te muestra una forma fiable de mantener la tabla dinámica intacta. Muchos desarrolladores tienen problemas al perder la tabla dinámica cuando exportan datos, pero el enfoque a continuación te permite **copiar tabla dinámica** sin romper su funcionalidad. Al final de este tutorial podrás **preservar la tabla dinámica**, **exportar la tabla dinámica** y comprender **cómo preservar la tabla dinámica** en diferentes escenarios.
@@ -267,8 +263,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Copiar tabla dinámica en Java – Preservarla, Exportar a PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [Cómo actualizar la fuente de la tabla dinámica de Excel con Aspose.Cells for Java: Guía completa](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Cómo exportar tabla dinámica como imagen en C# – Guía paso a paso](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

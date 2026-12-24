@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importazione ed esportazione Excel
-
 
 ## Introduzione all'importazione ed esportazione di Excel con Aspose.Cells per Java:
 
@@ -191,11 +184,3 @@ Scopri come convertire file xlsx in presentazioni PowerPoint utilizzando Aspose.
 
 ### [Come esportare Excel in HTML con Grid.js in Java](./how-to-export-excel-to-html-with-grid-js-in-java/)
 Scopri come esportare file Excel in HTML utilizzando Grid.js con Java, passo passo con esempi di codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

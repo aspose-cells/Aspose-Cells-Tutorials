@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートのスクロールバーの表示と非表示
 
 ## 導入
@@ -48,7 +42,6 @@ using Aspose.Cells;
 
 ここで、操作する Excel ファイルへのパスを指定します。
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 ## ステップ2: ファイルストリームを作成する
 
 ここでは、Excel ファイルを読み取るためのファイル ストリームを作成します。
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 
 次に、 `Workbook` コード内で Excel ファイルを表すオブジェクト。
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Workbook workbook = new Workbook(fstream);
 ## ステップ4: 垂直スクロールバーを非表示にする
 
 ここからが楽しい部分です！垂直スクロールバーを非表示にして、よりすっきりとしたインターフェースを作成できます。
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ workbook.Settings.IsVScrollBarVisible = false;
 
 垂直スクロールと同様に、水平スクロールバーを非表示にすることもできます。
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ workbook.Settings.IsHScrollBarVisible = false;
 
 表示設定を変更した後は、変更を保存する必要があります。 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ workbook.Save(dataDir + "output.xls");
 ## ステップ7: ファイルストリームを閉じる
 
 最後に、システム リソースを解放するために、必ずファイル ストリームを閉じてください。
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Aspose.Cellsは完全に無料ではありませんが、期間限定で無料�
 
 ### Aspose.Cells の使用中に問題が発生した場合はどうすればよいですか?  
 Aspose サポートフォーラムでヘルプを求めたり、問題を報告したりできます。 [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

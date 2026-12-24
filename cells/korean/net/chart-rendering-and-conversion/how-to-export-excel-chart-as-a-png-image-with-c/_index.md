@@ -33,10 +33,6 @@ title: C#를 사용하여 Excel 차트를 PNG 이미지로 내보내는 방법
 url: /ko/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 차트를 PNG 이미지로 내보내는 방법
 
 Excel 차트를 **포터블 이미지**로 내보내야 할 때, 이 가이드는 완전한 실행 가능한 솔루션을 제공합니다. Aspose.Cells를 사용하면 **Excel 차트 이미지 저장**을 PNG 형식으로 단 3줄의 코드만으로 수행할 수 있으며, 튜토리얼에서는 **이미지 형식 png 설정** 및 **Excel 그림 파일 저장** 방법도 설명합니다.
@@ -202,7 +198,6 @@ using (var ms = new MemoryStream())
 
 즐거운 코딩 되세요!
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 확장하는 내용으로, 단계별 코드 예제와 상세 설명을 제공합니다.
@@ -210,8 +205,3 @@ using (var ms = new MemoryStream())
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [Export Chart as PNG – Complete Guide to Convert Excel to HTML with Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

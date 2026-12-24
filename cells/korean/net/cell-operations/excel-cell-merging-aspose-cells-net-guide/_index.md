@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 셀을 병합하는 방법: 개발자 가이드
 
 Excel은 데이터 관리 및 분석에 필수적인 도구입니다. 셀 병합을 통해 데이터 표현을 개선하고 가독성과 체계성을 높일 수 있습니다. 이 가이드에서는 스프레드시트 작업을 프로그래밍 방식으로 간소화하는 강력한 라이브러리인 Aspose.Cells for .NET을 사용하여 Excel 워크시트의 셀을 병합하는 방법을 안내합니다.
@@ -163,11 +156,3 @@ A: Aspose.Cells는 XLSX, CSV, HTML, PDF 등 다양한 형식을 지원합니다.
 - **지원 포럼**: 토론에 참여하고 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 사용해 볼 준비가 되셨나요? 지금 Aspose.Cells를 다운로드하고 Excel 파일을 프로그래밍 방식으로 개선해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como abrir arquivos TSV usando Aspose.Cells para Java (guia passo a passo)
 
 ## Introdução
@@ -158,11 +151,3 @@ Explore mais recursos do Aspose.Cells para aprimorar ainda mais seus projetos. E
 - [Acesso de teste gratuito](https://releases.aspose.com/cells/java/)
 - [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

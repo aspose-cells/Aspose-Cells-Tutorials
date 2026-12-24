@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 압축 수준으로 Excel 파일 크기 최적화
 
 ## 소개
@@ -184,12 +177,3 @@ A5: 물론입니다. 스크립트를 사용하거나 기존 자동화 워크플�
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET으로 Excel 파일 관리 수준을 한 단계 높이고 매끄럽고 최적화된 성능을 경험해 보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

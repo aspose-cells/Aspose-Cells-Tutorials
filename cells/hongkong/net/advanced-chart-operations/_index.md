@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 進階圖表操作
 
 ## 介紹
@@ -75,11 +69,3 @@ Aspose.Cells for .NET 是您使用程式碼管理、操作和自訂 Excel 圖表
 透過本詳細的逐步教學了解如何在 Aspose.Cells for .NET 中設定圖表系列的值格式代碼。非常適合初學者。
 ### [使用迷你圖](./using-sparklines/)
 了解如何使用 Aspose.Cells for .NET 在 Excel 中有效地使用迷你圖。包含逐步指南以獲得流暢的體驗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

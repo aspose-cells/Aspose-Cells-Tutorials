@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين مصنفات Excel الخاصة بك باستخدام Aspose.Cells: إزالة الأنماط غير المستخدمة
 
 ## مقدمة
@@ -162,11 +155,3 @@ workbook.Save(outputDir + "/outputRemoveUnusedStyles.xlsx");
 - **نسخة تجريبية مجانية**: [البدء](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [تقدم هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Xuất biểu đồ dưới dạng PNG – Hướng dẫn đầy đủ ch
 url: /vi/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất biểu đồ dưới dạng PNG – Hướng dẫn đầy đủ để chuyển đổi Excel sang HTML với Aspose.Cells
 
 Bạn có bao giờ tự hỏi cách **export chart as PNG** trực tiếp từ một workbook Excel đồng thời chuyển toàn bộ sheet thành HTML sạch sẽ, đáp ứng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một báo cáo sẵn sàng cho web hiển thị biểu đồ mà không phải quản lý các tệp hình ảnh riêng biệt. Tin tốt là Aspose.Cells làm cho việc này trở nên dễ dàng.
@@ -295,8 +291,3 @@ Những hướng dẫn sau đây bao gồm các chủ đề liên quan chặt ch
 - [Xuất Excel sang HTML bằng Aspose.Cells cho .NET: Hướng dẫn đầy đủ](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Xuất Excel sang HTML mà không có Frame Scripts bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [Cách xuất Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

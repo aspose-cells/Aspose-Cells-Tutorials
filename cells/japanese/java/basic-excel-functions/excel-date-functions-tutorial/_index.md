@@ -70,12 +70,6 @@ url: /ja/java/basic-excel-functions/excel-date-functions-tutorial/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 日付関数チュートリアル
 
 この包括的なチュートリアルでは、**calculate date difference java** が主な焦点です。Aspose.Cells for Java を使用して Excel の日付関数を操作する方法を、日付の構築から現在の日付の取得、差分の計算、月末の取得まで順に解説します。レポートエンジンの調整やスプレッドシートの自動化を行う際に、これらの手法は時間を節約し、エラーを減らすのに役立ちます。それでは始めましょう！
@@ -267,19 +261,11 @@ A: すべての関数は **Aspose.Cells 23.9** 以降で利用可能です。最
 **Author:** Aspose  
 **Related Resources:** API リファレンス [こちら](https://reference.aspose.com/cells/java/) | 無料トライアルをダウンロード [こちら](https://releases.aspose.com/cells/java/)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Cells Java を使用して Excel の 1904 日付システムをマスターし、効果的なセル操作を実現](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Excel におけるデータプレゼンテーションのマスター：数値とカスタム日付書式設定（Aspose.Cells for Java）](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Aspose.Cells Java 用 Excel の数式と関数のチュートリアル](/cells/java/formulas-functions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Create a date style

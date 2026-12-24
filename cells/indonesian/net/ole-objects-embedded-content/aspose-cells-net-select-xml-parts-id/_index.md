@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Memilih Bagian XML Kustom berdasarkan ID
 
 ## Bevezetés
@@ -200,11 +193,3 @@ Untuk pembelajaran dan dukungan lebih lanjut, pertimbangkan sumber daya berikut:
 - **Támogatási fórum**: Bergabunglah dalam percakapan di [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai Aspose.Cells untuk .NET dan buka kemungkinan baru dalam manajemen data Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

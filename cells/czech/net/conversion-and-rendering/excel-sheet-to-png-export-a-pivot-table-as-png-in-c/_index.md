@@ -24,10 +24,6 @@ title: excelový list do png – Exportovat kontingenční tabulku jako PNG v C#
 url: /cs/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Exportovat kontingenční tabulku jako PNG v C#
 
 Už jste někdy potřebovali převést **excel sheet to png**, ale nebyli jste si jisti, jak zachytit jen samotnou kontingenční tabulku? Nejste v tom sami. V mnoha reportovacích pipelinech je vizualizace kontingenční tabulky hvězdou a export do PNG vám umožní vložit ji do e‑mailů, dashboardů nebo dokumentace, aniž byste museli přenášet celý sešit.
@@ -224,8 +220,3 @@ Co dál? Vyzkoušejte výměnu PNG za vysoké rozlišení PDF (`ImageFormat.Pdf`
 Máte vlastní tip, který byste chtěli sdílet? Zanechte komentář, nebo se pusťte do dalšího tutoriálu, kde prozkoumáme **export worksheet to image** pro snímky celých listů, včetně grafů a podmíněného formátování. Šťastné kódování!  
 
 <img src="pivot.png" alt="excel sheet to png example of pivot table export">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

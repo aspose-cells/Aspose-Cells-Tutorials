@@ -23,10 +23,6 @@ title: Tạo PowerPoint từ Excel – Hướng dẫn C# chi tiết từng bư�
 url: /vi/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PowerPoint từ Excel – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **tạo PowerPoint từ Excel** nhưng không chắc thư viện nào có thể giữ cho biểu đồ của bạn vẫn có thể chỉnh sửa? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo, bạn sẽ muốn biến một bảng tính thành một bộ slide mà không mất khả năng tinh chỉnh các hộp văn bản sau này. Hướng dẫn này sẽ chỉ cho bạn cách **chuyển đổi Excel sang PowerPoint** bằng cách sử dụng Aspose.Cells và Aspose.Slides, đồng thời đề cập cách **xuất worksheet dưới dạng hình ảnh** và cuối cùng **lưu bản trình chiếu dưới dạng PPTX**.
@@ -246,8 +242,3 @@ Bạn đã biết cách **tạo PowerPoint từ Excel** bằng các API mạnh m
 - **Tùy chỉnh nâng cao:** Áp dụng nền slide tùy chỉnh, chuyển động, hoặc animation qua Aspose.Slides.
 
 Hãy thoải mái thử nghiệm — thay đổi DPI, đổi `ShapeType.Ellipse` thành một picture frame dạng vòng tròn, hoặc thậm chí nhúng nhiều hình ảnh vào một slide. Bầu trời là giới hạn khi bạn có quyền kiểm soát lập trình
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

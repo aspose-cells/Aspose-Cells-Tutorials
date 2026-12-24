@@ -61,10 +61,6 @@ title: วิธีคัดลอก Pivot Table ระหว่างเวิ
 url: /th/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกตาราง Pivot ระหว่างเวิร์กบุ๊ก Excel ด้วย Java
 
 หากคุณต้องการ **how to copy pivot** ตารางจากไฟล์ Excel หนึ่งไปยังอีกไฟล์หนึ่ง คู่มือนี้จะให้โซลูชันที่พร้อมใช้งานโดยทันที หลังจากสองประโยคแรกคุณจะทราบได้อย่างชัดเจนว่าเรียกใช้ API ใดที่รักษาการกำหนด Pivot ไว้ขณะคัดลอกช่วงข้อมูล
@@ -257,8 +253,3 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้คุณสมบัติ HTML ใน Smart Markers Aspose.Cells .NET
 
 ## การแนะนำ
@@ -91,11 +85,3 @@ Aspose.Cells คือไลบรารี .NET สำหรับการจ�
 ใช้งานได้กับรูปแบบ Excel เช่น XLS, XLSX และ CSV เป็นหลัก
 ### มีการสนับสนุนลูกค้าสำหรับ Aspose.Cells หรือไม่
 ใช่ คุณสามารถเข้าถึงการสนับสนุนได้จาก [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

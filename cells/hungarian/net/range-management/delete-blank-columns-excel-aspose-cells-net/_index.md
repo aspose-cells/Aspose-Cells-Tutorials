@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Üres oszlopok törlése Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -168,12 +161,3 @@ Részletesebb információkért látogassa meg ezeket a forrásokat:
 - **Ingyenes próbaverzió és ideiglenes licencek**: [Ingyenes próbaverzió vagy ideiglenes licenc beszerzése](https://releases.aspose.com/cells/net/)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells for .NET megértését, és kihasználd a képességeit. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

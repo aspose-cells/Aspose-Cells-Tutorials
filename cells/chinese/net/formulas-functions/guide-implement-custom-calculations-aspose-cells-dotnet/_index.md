@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在 Aspose.Cells for .NET 中实现自定义计算：分步指南
 
 ## 介绍
@@ -170,11 +163,3 @@ public class ImplementDirectCalculationOfCustomFunction
 - **下载：** 获取副本 [此链接](https://releases。aspose.com/cells/net/).
 - **购买：** 如需完整许可证，请访问 [Aspose的购买页面](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证：** 访问试用和临时许可选项 [下载页面](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 隱藏電子表格的標籤
 
 ## 介紹
@@ -123,11 +117,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells 是透過程式設計來操作 Excel 檔案的最佳工具嗎？  
 Aspose.Cells 是 .NET 中處理 Excel 檔案最強大的程式庫之一。它提供了廣泛的功能，並且無需在機器上安裝 Microsoft Excel 即可運行。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

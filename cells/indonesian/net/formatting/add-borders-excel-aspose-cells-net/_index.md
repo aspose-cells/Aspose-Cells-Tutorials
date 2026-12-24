@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Batas ke Rentang Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -164,12 +157,3 @@ A5: Ya, Anda dapat menggunakan versi uji coba untuk mencoba fitur sebelum membel
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memanfaatkan sepenuhnya kekuatan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

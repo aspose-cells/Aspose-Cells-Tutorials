@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra zoomjustering i Excel-arbetsblad med Aspose.Cells för .NET
 
 Vill du förbättra dina Excel-filpresentationer genom att justera zoomfaktorn i kalkylbladet? Den här guiden visar dig hur du enkelt ändrar zoomfaktorn för kalkylblad med hjälp av det kraftfulla Aspose.Cells-biblioteket i en .NET-miljö, vilket gör dina data mer tillgängliga och visuellt tilltalande.
@@ -159,11 +152,3 @@ A5: Zoomnivåerna varierar vanligtvis från 10 % till 400 %. Se till att önskad
 - [Gratis provversion](https://releases.aspose.com/cells/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

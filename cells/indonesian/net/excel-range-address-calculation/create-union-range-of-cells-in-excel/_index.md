@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Rentang Gabungan Sel di Excel
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Untuk bantuan, Anda dapat mengunjungi [Aspose fórum](https://forum.aspose.com/c
 Ya! Aspose.Cells tersedia untuk berbagai bahasa, termasuk Java, Python, dan lainnya. Anda dapat menemukan dukungan untuk bahasa pilihan Anda dalam dokumentasi Aspose.
 ### Apakah ada cara untuk mendapatkan lisensi sementara untuk Aspose.Cells?
 Ya, Anda bisa mendapatkannya [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) értékelési célokra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

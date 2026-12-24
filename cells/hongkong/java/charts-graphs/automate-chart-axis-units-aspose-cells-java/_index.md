@@ -53,12 +53,6 @@ url: /zh-hant/java/charts-graphs/automate-chart-axis-units-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出圖表至 PDF 並自動化軸單位（Java）
 
 ## 簡介
@@ -218,9 +212,3 @@ Aspose.Cells 提供超過 **150** 個可設定的圖表屬性，讓您從顏色�
 - [使用 Aspose.Cells for Java 匯出 Excel 圖表至 PDF：自訂頁面大小指南](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [如何使用 Aspose.Cells 在 Java 中建立與匯出圖表：完整指南](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [使用 Aspose.Cells Java 抽取 Excel 圖表軸標籤：完整指南](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

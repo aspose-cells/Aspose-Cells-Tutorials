@@ -83,12 +83,6 @@ url: /ko/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 자동화 마스터하기: Aspose.Cells Java를 사용하여 Excel 워크북 만들기 및 차트 추가
 
 ## 소개
@@ -331,11 +325,3 @@ A: 영구 라이선스, 구독 라이선스 또는 Aspose 포털을 통해 연�
 - [Aspose.Cells for Java로 워크북 만들기 및 차트 추가: 종합 가이드](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Excel 워크북 생성 및 저장 - 단계별 가이드](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Aspose.Cells Java용 Excel 자동화 및 배치 처리 튜토리얼](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

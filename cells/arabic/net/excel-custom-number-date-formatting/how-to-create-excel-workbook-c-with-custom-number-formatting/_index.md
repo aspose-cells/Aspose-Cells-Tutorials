@@ -52,10 +52,6 @@ title: كيفية إنشاء مصنف إكسل باستخدام C# مع تنسي
 url: /ar/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملف Excel باستخدام C# مع تنسيق أرقام مخصص
 
 إذا كنت بحاجة إلى **إنشاء ملف Excel باستخدام C#** يعرض الأرقام بالضبط كما تريد، يوضح لك هذا الدليل كيفية القيام بذلك في بضع خطوات واضحة. ستتعلم تطبيق تنسيق رقم مخصص، ضبط عدد المنازل العشرية للخلية، وأخيرًا **حفظ الملف بصيغة xlsx** للاستخدام اللاحق.
@@ -283,8 +279,3 @@ namespace ExcelDemo
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide with Conditional Formatting](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

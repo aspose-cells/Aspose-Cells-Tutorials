@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنسيق جداول البيانات المحورية تلقائيًا في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -130,11 +123,3 @@ PM> NuGet\Install-Package Aspose.Cells
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 جرّب هذه الموارد لتعميق فهمك وقدراتك في التعامل مع ملفات Excel برمجيًا باستخدام Aspose.Cells لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенные операции с именованными диапазонами в Excel
 
 ## Введение
@@ -46,11 +40,3 @@
 Узнайте, как присвоить имя таблице Excel и предотвратить конфликты имен с помощью Aspose.Cells для .NET.
 ### [Как переименовать имя Excel в C# и избежать конфликтов имен таблиц](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Узнайте, как переименовать именованный диапазон в Excel с помощью C# и предотвратить конфликты имен таблиц.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

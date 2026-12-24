@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering in .NET onder de knie krijgen met Aspose.Cells: een uitgebreide handleiding
 
 ## Invoering
@@ -192,12 +185,3 @@ Voor meer informatie en ondersteuning:
 - ".NET Excel batchverwerking"
 - "Werkbladen automatiseren met .NET"
 - "Vriesvensters in Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

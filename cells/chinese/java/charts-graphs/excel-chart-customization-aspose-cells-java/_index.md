@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中自定义 Excel 图表
 Excel 图表对于有效的数据可视化至关重要。本教程将指导您使用以下工具自定义 Excel 图表： **Aspose.Cells for Java**，重点是禁用文本换行以增强数据标签的清晰度。
 
@@ -152,11 +145,3 @@ for (int i = 0; i < chart.getNSeries().getCount(); i++) {
 - **支持论坛**： [Aspose.Cells 支持](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for Java 开启您的 Excel 图表自定义之旅，提升您的数据呈现方式。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트 보호
 
 ## 소개
@@ -133,11 +127,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하�
 
 ### 더 많은 예를 어디서 볼 수 있나요?
 자세한 문서와 예를 살펴보실 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Datum aus Excel in C# extrahieren – Vollständige Schritt‑für‑Schr
 url: /de/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datum aus Excel extrahieren – Vollständiger Programmablauf
 
 Haben Sie jemals **extract date from Excel** müssen, waren sich aber nicht sicher, wie Sie kulturspezifische Formate handhaben? Sie sind nicht allein. Egal, ob Sie einen Finanzzeitraum aus einer japanischen Tabelle ziehen oder einfach Daten für eine Reporting‑Pipeline normalisieren, das Wesentliche ist, die Arbeitsmappe korrekt zu laden, die richtige Zelle zu lesen und .NET mitzuteilen, welche Kultur verwendet werden soll.
@@ -197,8 +193,3 @@ Viel Spaß beim Coden, und möge jede Tabelle, die Sie begegnen, saubere, korrek
 ---  
 
 ![Beispiel für Datum aus Excel extrahieren](image.png "Datum aus Excel extrahieren"){: alt="Datum aus Excel extrahieren"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

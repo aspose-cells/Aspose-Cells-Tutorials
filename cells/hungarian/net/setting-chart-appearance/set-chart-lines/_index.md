@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagramvonalak beállítása
 
 ## Bevezetés
@@ -203,11 +197,3 @@ Igen, az Aspose különféle típusú diagramokat támogat, beleértve a vonal-,
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Pályázatot tehet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) az Aspose weboldalán keresztül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

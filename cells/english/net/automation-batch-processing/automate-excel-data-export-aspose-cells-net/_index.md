@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Export Named Range Data Using Aspose.Cells for .NET
 
 ## Introduction
@@ -169,11 +162,3 @@ Ready to dive deeper? Implement this solution in your project today!
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Free Trial and Temporary Licenses](https://releases.aspose.com/cells/net/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

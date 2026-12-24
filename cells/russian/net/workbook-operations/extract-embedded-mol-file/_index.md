@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечь встроенный файл Mol из рабочей книги
 
 ## Введение
@@ -99,11 +93,3 @@ Aspose.Cells — это коммерческая библиотека, но вы
 Конечно! Вы можете автоматизировать этот процесс, поместив код в запланированную задачу или скрипт.
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Вы можете проверить [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения более подробной информации и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Nyomtatási terület beállítása Excelben és exportálás PowerPointba
 url: /hu/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyomtatási terület beállítása Excelben és exportálás PowerPointba – Teljes programozási útmutató
 
 Szükséged volt már arra, hogy **nyomtatási területet állíts be** egy Excel munkalapon, majd ezt a szeletet PowerPoint diára alakítsd? Nem vagy egyedül. Sok jelentéskészítő folyamatban ugyanazok az adatok, amelyek nyomtatásra jól néznek ki, prezentációban is meg kell jelenjenek, gyakran az első sor címként ismétlődik. A jó hír? Néhány C# sorral **excel to powerpoint konvertálást** hajthatunk végre, az összes szövegdobozt szerkeszthetővé tehetjük, és akár **cím sor ismétlését** is automatikusan megoldhatjuk.
@@ -180,8 +176,3 @@ namespace ExcelToPowerPointDemo
 Készen állsz a következő lépésre? Próbáld ki egy tucatnyi jelentés kötegelt konvertálását, vagy adj egyedi diaelrendezéseket a PowerPoint SDK‑val az export után. A lehetőségek végtelenek – kísérletezz, hibázz, és élvezd a programozott dokumentumgenerálás erejét.
 
 Ha hasznosnak találtad ezt az útmutatót, oszd meg, írj egy megjegyzést a saját trükkjeiddel, vagy nézd meg a többi útmutatónkat a **export excel to pptx** és kapcsolódó automatizálási témákban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

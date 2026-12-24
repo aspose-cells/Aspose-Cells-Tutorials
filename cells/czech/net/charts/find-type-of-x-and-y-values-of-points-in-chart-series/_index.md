@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nalezení typu hodnot X a Y v bodech grafu pomocí Aspose.Cells  
 
 tomto tutoriálu se naučíte, jak určit typy hodnot X a Y pro body grafu v souboru aplikace Excel pomocí Aspose.Cells pro .NET. To je užitečné při dynamické analýze dat grafu v aplikaci .NET. Začneme načtením souboru aplikace Excel obsahujícího graf, otevřeme list a graf, vypočítáme data grafu a extrahujeme typy hodnot z konkrétního datového bodu. Nakonec tyto hodnoty vypíšeme do konzole pro ověření.  
@@ -19,11 +13,6 @@ Aspose.Cells pro .NET usnadňuje programově práci s grafy v Excelu a umožňuj
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 Chcete-li ve svém projektu použít Aspose.Cells pro .NET, postupujte takto:  
@@ -58,11 +47,3 @@ Pro bezplatnou zkušební verzi navštivte [Bezplatná zkušební verze Aspose](
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

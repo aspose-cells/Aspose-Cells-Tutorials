@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel चार्ट को SVG में कैसे परिवर्तित करें
 
 ## परिचय
@@ -167,12 +160,3 @@ Aspose.Cells के साथ काम करते समय प्रदर�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही अपने एक्सेल चार्ट को SVG में परिवर्तित करना शुरू करें और अपने डेटा विज़ुअलाइज़ेशन कौशल को अगले स्तर तक ले जाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

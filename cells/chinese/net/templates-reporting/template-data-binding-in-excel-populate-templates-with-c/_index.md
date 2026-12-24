@@ -21,10 +21,6 @@ title: Excel 中的模板数据绑定：使用 C# 填充模板
 url: /zh/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的模板数据绑定 – 使用 C# 填充模板
 
 有没有想过如何在 Excel 中进行 **template data binding** 而不编写无尽的 VBA 循环？你并不孤单。许多开发者在需要从代码填充 Excel 报表时会遇到瓶颈，尤其是当布局已经设计好的情况下。好消息是？只需几行 C# 代码，你就可以填充 Excel 模板、自动化 Excel 报表，并在几秒钟内从模板生成报表。
@@ -237,8 +233,3 @@ Smart Markers 会遵循单元格已有的数字格式。如果目标单元格的
 有问题或棘手的场景吗？在下方留言吧，祝编码愉快！ 
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

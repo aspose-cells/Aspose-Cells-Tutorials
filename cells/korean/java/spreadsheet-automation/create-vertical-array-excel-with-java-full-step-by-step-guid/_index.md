@@ -29,10 +29,6 @@ title: Java로 Excel에서 세로 배열 만들기 – 전체 단계별 가이�
 url: /ko/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 세로 배열 Excel 만들기 – 전체 단계별 가이드
 
 Ever wondered how to **create vertical array Excel** directly from Java code? You’re not the only one—many developers hit a wall when they need a dynamic list of numbers without manually typing them into cells. The good news? With a few lines of Java and the right formula, you can generate that array in a flash.
@@ -237,8 +233,3 @@ IDE에서 혹은 `javac` / `java` 명령으로 실행하세요. 모든 설정이
 - [Java에서 Aspose.Cells를 사용해 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java로 Excel을 HTML로 만들고 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

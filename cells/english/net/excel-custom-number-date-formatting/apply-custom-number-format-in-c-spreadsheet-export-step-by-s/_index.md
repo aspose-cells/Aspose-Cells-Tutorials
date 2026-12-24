@@ -21,10 +21,6 @@ title: Apply Custom Number Format in C# Spreadsheet Export – Step‑by‑Step 
 url: /net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Custom Number Format in C# Spreadsheet Export – Complete Tutorial
 
 Ever needed to **apply custom number format** to a cell and then pull that formatted string out of a spreadsheet? You’re not alone. Many developers hit a wall when they discover the raw value comes out instead of the pretty‑looking, locale‑aware string they expect. In this guide we’ll show you exactly how to format number in spreadsheet cells and how to export cell value as a formatted string using a popular C# spreadsheet library.
@@ -205,8 +201,3 @@ You now know how to **apply custom number format** to a spreadsheet cell, **form
 Ready for the next challenge? Try combining this technique with **how to format numeric cell** for dates, currency symbols, or conditional formatting. Or explore exporting multiple cells as a CSV while preserving each cell’s custom format. The sky’s the limit, and with these fundamentals you’ve got a solid foundation.
 
 Happy coding, and don’t forget to experiment—sometimes the best answers surface when you tweak the format string just a little bit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

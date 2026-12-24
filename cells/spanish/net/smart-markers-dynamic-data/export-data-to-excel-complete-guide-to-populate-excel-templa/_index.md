@@ -45,10 +45,6 @@ title: Exportar datos a Excel – Guía completa para rellenar una plantilla de 
 url: /es/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar datos a Excel – Guía completa con Smart Markers
 
 ¿Alguna vez te has preguntado cómo **exportar datos a Excel** sin escribir cientos de líneas de código repetitivo? No eres el único. Muchos desarrolladores se encuentran atascados cuando necesitan rellenar una plantilla de hoja de cálculo existente con datos jerárquicos: informes maestro‑detalle, facturas o resúmenes de pedidos. ¿La buena noticia? Con los Smart Markers de Aspose.Cells puedes **poblar la plantilla de Excel** con una sola llamada, agregar automáticamente una **hoja de detalle** y, finalmente, **guardar el libro xlsx** sin complicaciones.
@@ -212,8 +208,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

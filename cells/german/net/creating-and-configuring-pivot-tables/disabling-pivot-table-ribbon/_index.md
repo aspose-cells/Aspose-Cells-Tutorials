@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PivotTable-Menüband programmgesteuert in .NET deaktivieren
 
 ## Einführung
@@ -93,11 +87,3 @@ Absolut! Sie können Fragen stellen und sich beraten lassen auf der Aspose [Foru
 Aspose.Cells unterstützt eine Vielzahl von Formaten, darunter XLS, XLSX, ODS und viele mehr.
 ### Wie kann ich eine temporäre Lizenz für Aspose.Cells erwerben?
 Sie können eine temporäre Lizenz erhalten, indem Sie die [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

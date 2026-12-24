@@ -68,10 +68,6 @@ title: Cara menyematkan font saat mengonversi Excel ke PDF – Panduan Langkah d
 url: /id/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font saat mengonversi Excel ke PDF – Tutorial Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menyematkan font saat mengonversi Excel ke PDF** sehingga hasilnya persis seperti spreadsheet asli? Anda tidak sendirian—font yang hilang atau diganti adalah masalah umum, terutama ketika Anda membagikan PDF kepada rekan yang tidak memiliki jenis huruf yang sama terpasang. Dalam panduan ini kami akan membahas solusi singkat yang berfungsi penuh yang tidak hanya **mengonversi Excel ke PDF** tetapi juga memastikan bahwa font ikut terbawa dalam file.  
@@ -256,8 +252,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

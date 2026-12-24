@@ -7,12 +7,6 @@ weight: 90
 url: /net/excel-workbook/extract-embedded-mol-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extract Embedded Mol File
 
 ## Introduction
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 This initializes the workbook using the Excel file that contains your embedded MOL files.
-
 
 Let's break down the extraction process into easy-to-follow steps.
 
@@ -147,11 +140,3 @@ While we demonstrated using Visual Studio, you can use any C# compatible IDE to 
 
 ### Where can I find support for Aspose.Cells?  
 You can access [Aspose support forums](https://forum.aspose.com/c/cells/9) for guidance and troubleshooting.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

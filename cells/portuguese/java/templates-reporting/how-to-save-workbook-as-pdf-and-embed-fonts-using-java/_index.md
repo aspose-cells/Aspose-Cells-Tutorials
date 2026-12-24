@@ -39,10 +39,6 @@ title: Como salvar a pasta de trabalho como PDF e incorporar fontes usando Java
 url: /pt/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar uma pasta de trabalho como PDF e incorporar fontes usando Java
 
 Se você precisa **salvar uma pasta de trabalho como PDF** e garantir que o arquivo resultante exiba as mesmas fontes em qualquer dispositivo, este tutorial mostra exatamente como fazer isso. Incorporar fontes evita problemas de glifos ausentes quando o PDF é aberto em um sistema que não tem as tipografias originais instaladas. Neste guia você também aprenderá **como incorporar fontes em PDF** enquanto **converte uma pasta de trabalho do Excel para PDF** com apenas três linhas de código.
@@ -246,8 +242,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como incorporar fontes em PDF – Salvar pasta de trabalho como PDF em C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [Como incorporar fontes ao converter Excel para PDF com Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [Como exportar PDF do Excel – Guia completo para salvar pasta de trabalho como PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

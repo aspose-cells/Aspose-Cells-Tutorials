@@ -24,10 +24,6 @@ title: Como criar Tabela Dinâmica em C# – Guia completo com Aspose.Cells
 url: /pt/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Tabelas Dinâmicas em C# – Tutorial Completo do Aspose.Cells
 
 Já se perguntou **como criar tabelas dinâmicas** em C# sem lidar com COM interop? Você não está sozinho. Em muitas aplicações orientadas a dados precisamos de uma maneira rápida de transformar números de vendas brutos em um resumo organizado, e o Aspose.Cells torna isso muito simples.  
@@ -249,8 +245,3 @@ Salve o arquivo, execute-o e abra o **PivotRefresh.xlsx** gerado – você acabo
 ## Conclusão
 
 Cobremos **como criar tabelas dinâmicas** programaticamente, como **adicionar dados**, como **habilitar atualização automática** e, por fim, como **salvar a pasta de trabalho como xlsx** usando Aspose.Cells. O código
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

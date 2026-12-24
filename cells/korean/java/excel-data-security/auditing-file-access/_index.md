@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일 액세스 감사
-
 
 ## 파일 액세스 감사 소개
 
@@ -135,11 +128,3 @@ public class Main {
 ### 파일을 열고 저장하는 것 외에 어떤 다른 작업을 기록할 수 있나요?
 
 확장할 수 있습니다 `ExcelFileManager` 애플리케이션의 요구 사항에 따라 파일 편집, 삭제 또는 공유와 같은 다른 작업을 기록하는 클래스입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

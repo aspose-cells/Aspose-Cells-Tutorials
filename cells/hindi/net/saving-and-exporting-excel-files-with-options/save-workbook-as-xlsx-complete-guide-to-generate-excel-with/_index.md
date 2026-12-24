@@ -30,10 +30,6 @@ title: वर्कबुक को XLSX के रूप में सहेज
 url: /hi/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक को XLSX के रूप में सहेजें – डेटा के साथ Excel जनरेट करने की पूर्ण गाइड
 
 क्या आपको कभी **save workbook as XLSX** करने की ज़रूरत पड़ी लेकिन यह नहीं पता था कि कौन से API कॉल वास्तव में फ़ाइल को डिस्क पर लिखते हैं? आप अकेले नहीं हैं। चाहे आप एक रिपोर्टिंग डैशबोर्ड बना रहे हों या एक‑क्लिक एक्सपोर्ट बटन, **generate Excel with data** को महारत हासिल करना किसी भी .NET डेवलपर के लिए आवश्यक कौशल है।
@@ -194,8 +190,3 @@ worksheet.Cells["C1"].PutValue("Result");
 - [Aspose.Cells .NET स्मार्ट मार्कर्स का उपयोग करके डायनामिक Excel रिपोर्ट जनरेट करें](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells .NET के साथ Excel वर्कबुक को ऑटोमेट करें: कुशल डेटा प्रोसेसिंग के लिए स्मार्ट मार्कर्स का उपयोग](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [ASP.NET में Aspose.Cells का उपयोग करके Excel वर्कबुक को PDF के रूप में बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

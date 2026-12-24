@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式将数据透视表保存为 ODS 格式
 
 ## 介绍
@@ -133,11 +127,3 @@ Aspose.Cells 是一个复杂的库，可让您在 .NET 应用程序中创建和�
 您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 ### 有临时执照吗？
 是的，您可以通过 Aspose 网站申请临时许可证 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

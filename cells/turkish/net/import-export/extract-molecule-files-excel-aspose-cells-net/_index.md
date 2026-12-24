@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'den Gömülü Molekül Dosyaları Nasıl Çıkarılır
 
 ## giriiş
@@ -171,12 +164,3 @@ Kesinlikle! Aspose.Cells for .NET çeşitli .NET framework'leriyle oldukça uyum
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzun faydalı olduğunu umuyoruz. Çözümü uygulamaya çalışın ve Aspose.Cells for .NET kullanarak veri işleme yeteneklerinizi geliştirmek için daha fazla araştırma yapın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中建立工作簿範圍命名範圍
 
 ## 介紹
@@ -161,11 +154,3 @@ workbook.Save(OutputDir + "outputAddWorkbookScopedNamedRange.xlsx");
 - **免費試用**： [臨時執照](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [在此申請](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

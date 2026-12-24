@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 将 JSON 数据导入 Excel
 ## 介绍
 您是否正在为将 JSON 数据转换为结构化 Excel 格式而苦恼？您并不孤单！这个常见的挑战，尤其是在处理复杂数据集或集成多个系统时，可能会令人望而生畏。但是，使用 **Aspose.Cells for Java** 简化将 JSON 文件转换为 Excel 工作簿的过程，高效且无缝。
@@ -164,12 +157,3 @@ workbook.save(outDir + "ImportingFromJson.out.xlsx");
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 深入研究这些资源，提升您对 Aspose.Cells for Java 的掌握，并探索其全部潜力。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

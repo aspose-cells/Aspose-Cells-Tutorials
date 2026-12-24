@@ -48,10 +48,6 @@ title: 在将 Excel 导出为 HTML 时如何嵌入字体 – 完整 C# 指南
 url: /zh/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在导出 Excel 为 HTML 时嵌入字体 – 完整 C# 指南
 
 是否曾好奇 **如何在从 Excel 工作簿生成的 HTML 中嵌入字体**？也许你正在构建一个报表门户，需要导出的表格看起来与原始电子表格完全一致——包括自定义字体。在本教程中，我们将完整演示整个过程，从加载 `.xlsx` 文件到将其保存为包含所有字体的 HTML 页面。无需外部 CSS 技巧，也不会出现缺失字符。
@@ -218,8 +214,3 @@ public class ExcelExportController : ControllerBase
 - [使用 Aspose.Cells for .NET 将 Excel 导出为带网格线的 HTML 方法](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML 时导出相似的边框样式](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [使用 Aspose.Cells for .NET 将 Excel 转换为带工具提示的 HTML：分步指南](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

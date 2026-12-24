@@ -7,12 +7,6 @@ weight: 30
 url: /net/protect-excel-file/protect-cells-in-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Cells In Excel Worksheet
 
 ## Introduction
@@ -165,11 +159,3 @@ The documentation can be found [here](https://reference.aspose.com/cells/net/).
 
 ### What file formats can I save Excel files in?
 Aspose.Cells supports multiple formats including XLSX, XLS, CSV, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

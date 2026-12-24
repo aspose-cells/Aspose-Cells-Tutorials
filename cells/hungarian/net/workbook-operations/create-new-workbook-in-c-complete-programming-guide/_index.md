@@ -23,10 +23,6 @@ title: Új munkafüzet létrehozása C#-ban – Teljes programozási útmutató
 url: /hu/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Teljes programozási útmutató
 
 Valaha szükséged volt már **új munkafüzet létrehozására** C#‑ban, de nem tudtad, hol kezdjed? Nem vagy egyedül. Akár jelentéskészítő csővezeték automatizálásáról van szó, akár csak Excel képletekkel játszol a kódban, a munkafüzet létrehozásának, `EXPAND` vagy `COT` képletek beillesztésének, majd **munkafüzet fájlba mentésének** képessége alapvető készség minden .NET fejlesztő számára.
@@ -176,8 +172,3 @@ Most már tudod, **hogyan hozz létre új munkafüzet objektumokat** C#‑ban, h
 Nyugodtan kísérletezz: változtasd meg a tömbértékeket, módosítsd a szöget, vagy írd az eredményt egy másik munkalapra. A határ csak a képzeleted, amikor a C#‑t kombinálod az Excel modern képletmotorjával.
 
 Boldog kódolást, és legyenek a táblázataid mindig helyesen számoltak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

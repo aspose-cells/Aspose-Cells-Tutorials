@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 的 Excel OLE 物件和嵌入式內容教學
 
 使用我們的 Aspose.Cells 教學掌握 Java 中 OLE 物件和嵌入內容的複雜文件元件。這些詳細的指南示範如何插入、提取和操作嵌入物件、管理連結檔案以及以程式設計方式處理複合文件。每個教學都包含可用的 Java 程式碼範例，展示如何實作包含來自各種來源的嵌入內容的豐富 Excel 文檔，並使用多媒體和互動元素增強您的電子表格。
@@ -22,7 +15,6 @@
 - 完整的程式碼範例逐步實現
 - 最佳實踐和優化技術
 - OLE 物件和嵌入內容常見問題的解決方案
-
 
 ## 可用教程
 
@@ -57,12 +49,3 @@ Aspose.Words Java 程式碼教程
 - [下載 Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

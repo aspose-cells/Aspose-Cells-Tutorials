@@ -48,10 +48,6 @@ title: Jak použít WRAPCOLS v C# pro Excelové pole a ukládání sešitu
 url: /cs/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat WRAPCOLS v C# – přidávat vzorce, vynutit výpočet a uložit Excel
 
 Pokud potřebujete **how to use WRAPCOLS** v C# projektu, tento průvodce vám přesně ukáže, jak na to a proč je to důležité. Také se naučíte, jak **force formula calculation**, **write Excel file C#**, a **save workbook to file** pomocí knihovny Aspose.Cells.
@@ -240,8 +236,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit nový sešit v C# – přidat vzorec a uložit Excel soubor](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Jak vypočítat kotangens v Excelu s C# – vytvořit sešit, použít EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Jak uložit konkrétní stránky Excel souboru jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

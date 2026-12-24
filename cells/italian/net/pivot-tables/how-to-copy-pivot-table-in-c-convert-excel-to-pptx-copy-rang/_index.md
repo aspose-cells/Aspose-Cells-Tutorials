@@ -26,10 +26,6 @@ title: Come copiare una tabella pivot in C# – Convertire Excel in PPTX, copiar
 url: /it/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Copiare una Tabella Pivot in C# – Guida Completa da Excel a PPTX
 
 Come copiare una tabella pivot da una cartella di lavoro all'altra è una domanda frequente quando si automatizzano report basati su Excel. In questo tutorial vedremo tre scenari reali usando **Aspose.Cells for .NET**: copiare un intervallo di tabella pivot, esportare un foglio di lavoro in un file PPTX con una casella di testo modificabile e popolare una singola cella con un array JSON tramite Smart Markers.  
@@ -245,8 +241,3 @@ R: Sì. Itera su ogni foglio di lavoro, chiama `Save` con le stesse `ImageOrPrin
 
 **D: E se il mio array JSON contiene oggetti nidificati?**  
 R: Imposta `ArrayAsSingle = false` e usa un modello personalizzato che itera su
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

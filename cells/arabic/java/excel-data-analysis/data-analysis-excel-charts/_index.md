@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مخططات تحليل البيانات في Excel
-
 
 ## مقدمة
 
@@ -121,11 +114,3 @@ workbook.save("data_analysis_report.xlsx", SaveFormat.XLSX);
 ### أين يمكنني العثور على المزيد من الموارد والبرامج التعليمية حول Aspose.Cells لـ Java؟
 
 للحصول على المزيد من الموارد والبرامج التعليمية حول Aspose.Cells لـ Java، تفضل بزيارة الوثائق على [هنا](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

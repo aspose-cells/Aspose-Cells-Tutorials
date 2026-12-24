@@ -55,10 +55,6 @@ title: Aspose.Cells Akıllı İşaretçi ile Koşullu Hücre Değeri Oluştur
 url: /tr/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Smart Marker ile Koşullu Hücre Değeri Oluşturma
 
 Bir Excel dosyasında **koşullu hücre değeri** oluşturmak için milyonlarca satır VBA yazmak zorunda kaldınız mı? Tek başınıza değilsiniz. Birçok geliştirici, “Premium” ve “Standard” fiyatlandırma gibi iş kurallarına göre şablonları doldurmak zorunda—Excel çalışma kitabını temiz ve sürdürülebilir tutmak istiyor.
@@ -250,14 +246,8 @@ namespace ConditionalCellDemo
 
 Run
 
-
 ## İlgili Öğreticiler
 
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

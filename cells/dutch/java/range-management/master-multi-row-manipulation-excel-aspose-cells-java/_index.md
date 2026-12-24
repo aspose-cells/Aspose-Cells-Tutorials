@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers de manipulatie van meerdere rijen in Excel met Aspose.Cells Java
 
 ## Invoering
@@ -195,11 +188,3 @@ A5: Sla uw werkmap op en open deze in Excel om de wijzigingen visueel te inspect
 - **Steun**: Voor eventuele problemen kunt u contact opnemen via de [Aspose-forum](https://forum.aspose.com/c/cells/9).
 
 Ontdek deze bronnen om je kennis en vaardigheden met Aspose.Cells voor Java te vergroten. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

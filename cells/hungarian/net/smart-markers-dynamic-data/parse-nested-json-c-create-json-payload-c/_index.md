@@ -21,10 +21,6 @@ title: Beágyazott JSON feldolgozása C# – JSON payload létrehozása C#
 url: /hu/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott JSON elemzése C# – JSON payload létrehozása C#  
 
 Szükséged volt már **beágyazott JSON C#** elemzésére, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő elakad, amikor az adataik tömböket tartalmaznak objektumokban. A jó hír, hogy néhány sor kóddal **JSON payload C#**-t is létrehozhatsz, és a SmartMarkers végigjárja a beágyazott struktúrát helyetted.  
@@ -182,8 +178,3 @@ Végigvezettünk egy teljes **parse nested json c#** példán, a **create json p
 Nyugodtan kísérletezz – cseréld le az `Orders` tömböt ügyfelekre, számlákra vagy bármilyen hierarchikus adatra, amelyet **parse nested json c#**‑vel kell feldolgoznod. A minta változatlan marad.
 
 Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 教學：掌握 Aspose.Cells Java 辨識指定範圍內的單元格
 
 ## 介紹
@@ -198,11 +191,3 @@ public class IdentifyRangeCells {
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells 之旅，將您的 Java 應用程式提升到新的高度！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

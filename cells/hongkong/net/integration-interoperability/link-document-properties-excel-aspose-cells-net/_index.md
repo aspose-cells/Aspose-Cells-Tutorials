@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：在 Excel 中連結文件屬性
 
 **介紹**
@@ -197,11 +190,3 @@ workbook.Save(outputDir + "out_sample-document-properties.xlsx");
 - **支援論壇**：與其他用戶和專家交流 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 進一步探索，創造性地實施，並繼續使用 Aspose.Cells for .NET 增強基於 Excel 的應用程式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

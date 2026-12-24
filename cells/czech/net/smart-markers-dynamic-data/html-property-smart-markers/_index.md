@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití HTML vlastnosti v inteligentních markerech Aspose.Cells .NET
 
 ## Zavedení
@@ -91,11 +85,3 @@ Ano, pokud správně naformátujete inteligentní značky, můžete HTML použí
 Pracuje primárně s formáty aplikace Excel, jako jsou XLS, XLSX a CSV.
 ### Je pro Aspose.Cells k dispozici zákaznická podpora?
 Ano, můžete využít podporu od [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

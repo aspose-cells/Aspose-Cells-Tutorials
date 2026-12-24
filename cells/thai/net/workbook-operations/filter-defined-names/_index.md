@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กรองชื่อที่กำหนดขณะโหลดสมุดงาน
 
 ## การแนะนำ
@@ -89,12 +83,3 @@ Console.WriteLine("FilterDefinedNamesWhileLoadingWorkbook executed successfully.
 ใช่! คุณสามารถทดลองใช้ Aspose.Cells ได้ฟรีด้วยเวอร์ชันทดลองใช้ที่มีจำหน่าย [ที่นี่](https://releases-aspose.com/).
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถค้นหาการสนับสนุนและมีส่วนร่วมกับชุมชนบนฟอรัม Aspose ได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: كيفية تنسيق الأعمدة في Excel باستخدام C# – �
 url: /ar/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنسيق الأعمدة في Excel باستخدام C# – استيراد DataTable
 
 هل تساءلت يومًا **كيف تنسق الأعمدة** في ورقة عمل Excel أثناء سحب البيانات مباشرة من `DataTable`؟ لست الوحيد. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى لمسة سريعة من اللون—ربما أحمر للعمود الأول، أزرق للثاني—دون تعديل كل خلية يدويًا بعد الاستيراد.  
@@ -260,8 +256,3 @@ class Program
 - استخدام **conditional formatting** لتسليط الضوء على القيم ديناميكيًا (يرتبط بـ “color second column excel”).  
 - تصدير أوراق عمل متعددة من مجموعة `DataTable` واحدة (مفيد للوحة التحكم الشهرية).  
 - دمج ذلك مع تحويل **CSV → DataTable** لبناء عملية من‑إلى‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

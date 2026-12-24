@@ -24,10 +24,6 @@ title: Wie man Schriftarten in HTML einbettet – Vollständiger C#‑Leitfaden
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in HTML einbettet – Vollständiger C# Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man Schriftarten in HTML einbettet**, wenn man eine Excel‑Arbeitsmappe exportiert? Sie sind nicht der Einzige. Viele Entwickler stoßen auf das Problem, dass das erzeugte HTML auf ihrem Rechner gut aussieht, aber auf einem anderen Gerät die Typografie verliert. Die gute Nachricht? Mit Aspose.Cells für .NET können Sie die genauen Schriftdateien direkt in die HTML‑Ausgabe einbetten – keine fehlenden Glyphen mehr.
@@ -196,8 +192,3 @@ Wir haben **wie man Schriftarten in HTML einbettet** mit Aspose.Cells behandelt,
 Bereit für den nächsten Schritt? Versuchen Sie, die eingebettete Schriftart durch eine benutzerdefinierte, markenspezifische Schrift zu ersetzen, oder experimentieren Sie mit dem `Subset`‑Einbettungsmodus, um Ihr HTML leichtgewichtig zu halten. Das gleiche Muster funktioniert für PDFs, Bilder und sogar CSV‑Exporte – ändern Sie einfach die `SaveOptions`‑Klasse.
 
 Haben Sie weitere Fragen zum Einbetten von Schriftarten, zum Umgang mit Formeln oder zu Druckbereich‑Tricks? Hinterlassen Sie unten einen Kommentar oder melden Sie sich in den Aspose‑Community‑Foren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

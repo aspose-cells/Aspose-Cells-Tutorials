@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nazwany zakres komórek w programie Excel
 
 ## Wstęp
@@ -153,11 +147,3 @@ Aspose.Cells obsługuje przede wszystkim języki .NET, takie jak C#, VB.NET i in
 
 ### Gdzie mogę znaleźć dodatkową dokumentację dotyczącą Aspose.Cells?
 Obszerną dokumentację i przykłady można znaleźć na stronie [Strona dokumentacji Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

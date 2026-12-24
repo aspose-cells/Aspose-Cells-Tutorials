@@ -15,12 +15,6 @@ url: /fr/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des graphiques Excel dynamiques avec Aspose.Cells Java : guide complet pour les développeurs
 
 ## Réponses rapides
@@ -228,11 +222,3 @@ R : Utilisez `Worksheet.getProtection().setAllowEditObject(true)` pour autoris
 **Dernière mise à jour :** 2026-04-08  
 **Testé avec :** Aspose.Cells 25.3 for Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

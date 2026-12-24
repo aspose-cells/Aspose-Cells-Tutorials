@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: Excel을 XPS로 간편하게 내보내기
 
 현대 사회에서는 데이터가 가장 중요합니다. 비즈니스 프로세스를 간소화하려는 개발자든, 보고서 자동화를 목표로 하는 조직이든, Excel 파일을 XPS 형식으로 변환하는 것은 문서의 일관성과 보안을 위해 매우 중요합니다. 이 가이드는 Aspose.Cells for .NET을 활용하여 Excel 파일을 XPS 문서로 손쉽게 내보내는 방법을 안내합니다.
@@ -208,11 +201,3 @@ Excel 파일을 XPS 문서로 내보내는 방법을 이해하면 다양한 시�
 - **지원 포럼**: 커뮤니티 및 전문가와 소통하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET을 완벽하게 활용하면 문서 처리 작업의 수준을 한 단계 높일 수 있습니다. 이 강력한 라이브러리가 제공하는 무한한 가능성을 마음껏 탐험해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

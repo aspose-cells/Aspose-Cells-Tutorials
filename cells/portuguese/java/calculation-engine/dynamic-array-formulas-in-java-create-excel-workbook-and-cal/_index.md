@@ -34,10 +34,6 @@ title: 'Fórmulas de Matriz Dinâmica em Java: Crie uma Pasta de Trabalho Excel 
 url: /pt/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fórmulas de Matriz Dinâmica em Java: Crie uma Pasta de Trabalho Excel e Calcule Todas as Fórmulas
 
 Já se perguntou como as **fórmulas de matriz dinâmica** funcionam quando você está automatizando o Excel a partir do Java? Você não está sozinho—muitos desenvolvedores encontram dificuldades quando precisam inserir fórmulas sofisticadas como `EXPAND` ou `REDUCE` em uma pasta de trabalho sem abrir o próprio Excel.  
@@ -218,8 +214,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Criar uma Pasta de Trabalho Excel usando Aspose.Cells em Java: Um Guia Passo a Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calcular Fórmulas Excel Java: Otimizar com Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Dominar Fórmulas de Matriz Excel com Aspose.Cells Java: Simplificar Cálculos e Formatação](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

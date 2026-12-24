@@ -35,10 +35,6 @@ title: Excel munkafüzet létrehozása és dátum hozzáadása a munkalaphoz C#�
 url: /hu/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása és dátum hozzáadása a munkalaphoz C#-ban
 
 Ha programozott módon **excel munkafüzetet** kell létrehoznod, ez az útmutató megmutatja, hogyan **írj dátumot az excelbe** és **mentsd el az excel fájlt** *.xlsx* munkafüzetként. Egy teljes, futtatható példát látsz, amely egy japán császári korszak karakterláncot dolgoz fel, és az eredményül kapott `DateTime`-ot az A1 cellába helyezi.
@@ -229,8 +225,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Excel munkafüzet létrehozása C# – Megjegyzés hozzáadása és mentés XLSX-ként](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Új munkafüzet létrehozása C#-ban – Képlet hozzáadása és Excel fájl mentése](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel munkafüzet létrehozása – Oszlopok tördelése és mentés XLSX-ként](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

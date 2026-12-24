@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Nama Sel Excel menjadi Indeks Baris dan Kolom Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -158,12 +151,3 @@ A5: Versi uji coba mencakup semua fitur tetapi menambahkan tanda air pada hasil.
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells dan tingkatkan aplikasi .NET Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

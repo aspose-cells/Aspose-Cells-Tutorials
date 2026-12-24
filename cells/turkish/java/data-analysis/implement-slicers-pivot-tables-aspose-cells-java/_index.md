@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Pivot Tablolarda Dilimleyiciler Nasıl Uygulanır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -210,11 +203,3 @@ Dilimleyiciye erişim, daha fazla özelleştirme veya kontrol yapılmasına olan
 **Açıklama:**
 - **Parametreler ve Dönüş Değerleri:** Bir tane alır `Worksheet` Ve `PivotTable` girdi olarak kullanır ve herhangi bir değer döndürmez ancak dilimleyici ekleyerek çalışma sayfasını değiştirir.
 - **Amaç:** Pivot tablo içindeki veri etkileşimini artırmak için bir dilimleyici ekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

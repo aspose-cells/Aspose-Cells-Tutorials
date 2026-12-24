@@ -58,10 +58,6 @@ title: ฝังฟอนต์ใน HTML – ส่งออก Excel เป�
 url: /th/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน HTML – ส่งออก Excel เป็น HTML ด้วย C#
 
 เคยสงสัยไหมว่า **จะฝังฟอนต์ใน HTML** อย่างไรเมื่อคุณส่งออกเวิร์กบุ๊ก Excel? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ เมื่อคุณแชร์สเปรดชีตเป็นหน้าเว็บ ฟอนต์ที่หายไปอาจทำให้รายงานที่ดูดีกลายเป็นข้อความที่อ่านไม่ออก—โดยเฉพาะอย่างยิ่งถ้าผู้ดูไม่มีแบบอักษรต้นฉบับติดตั้งอยู่  
@@ -243,8 +239,3 @@ Aspose.Cells สามารถฝังฟอนต์ได้เฉพาะ�
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

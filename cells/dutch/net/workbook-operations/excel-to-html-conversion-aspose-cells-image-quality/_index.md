@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Excel naar HTML-conversie met aangepaste afbeeldingsinstellingen met Aspose.Cells .NET
 
 ## Invoering
@@ -160,11 +153,3 @@ Volgende stappen zijn onder meer het verkennen van aanvullende functies van Aspo
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze uitgebreide handleiding bent u nu klaar om hoogwaardige Excel-naar-HTML-conversies te implementeren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Jak osadzić czcionki przy konwersji Excela do HTML za pomocą Aspose.Cel
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki przy konwertowaniu Excela do HTML przy użyciu Aspose.Cells
 
 Osadzanie czcionek w HTML podczas konwertowania skoroszytu Excel jest niezbędne, aby zachować oryginalny wygląd we wszystkich przeglądarkach. Jeśli potrzebujesz konwertować Excel do HTML, zachowując własne czcionki, ten przewodnik pokazuje kompletny proces. Zobaczysz także, jak wyeksportować Excel jako HTML oraz dlaczego osadzanie czcionek w HTML ma znaczenie dla spójnego renderowania.
@@ -239,8 +235,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak wyeksportować Excel do HTML – przewodnik krok po kroku](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Jak osadzić czcionki w HTML – kompletny przewodnik C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Jak osadzić czcionki przy konwertowaniu Excela do PDF – przewodnik krok po kroku](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

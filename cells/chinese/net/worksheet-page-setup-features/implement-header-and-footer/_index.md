@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中实现页眉和页脚
 
 ## 介绍
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 在这里，我们创建了一个 `Workbook` 对象，代表我们的 Excel 文件。 `PageSetup` 工作表是我们可以修改页眉和页脚选项的地方。
 
-
 ## 步骤 2：访问工作表和页面设置属性
 
 在 Aspose.Cells 中，每个工作表都有一个 `PageSetup` 控制布局功能（包括页眉和页脚）的属性。让我们获取 `PageSetup` 我们工作表的对象。
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 这样， `pageSetup` 现在拥有自定义页眉和页脚所需的所有设置。
 
-
 ## 步骤 3：设置页眉左侧部分
 
 Excel 中的标题分为三个部分：左、中、右。让我们首先设置左侧部分以显示工作表名称。
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 使用 `&A` 允许您动态显示工作表名称。如果您的工作簿中有多个工作表，并且希望每个标题都反映其工作表标题，此功能尤其有用。
-
 
 ## 步骤 4：将日期和时间添加到页眉的中心
 
@@ -96,7 +87,6 @@ pageSetup.SetHeader(1, "&\"Times New Roman,Bold\"&D-&T");
 - `&T` 插入当前时间。
 - `"Times New Roman,Bold"` 对这些元素应用 Times New Roman 粗体。
 
-
 ## 步骤5：在标题右侧显示文件名
 
 为了完成标题，让我们在右侧显示文件名，并进行字体调整。
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` 代表文件名，可以清楚地了解打印的页面属于哪个文件。
 - `&12` 将此部分的字体大小更改为 12。
 
-
 ## 步骤 6：将自定义字体的文本添加到左页脚部分
 
 继续讨论页脚！我们首先设置左页脚部分，其中包含自定义文本和指定的字体样式。
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 这 `&\"Courier New\"&14` 上述代码中的设置将大小为 14 的“Courier New”字体应用于指定的文本（`123`）。其余文本保留默认页脚字体。
-
 
 ## 步骤 7：在页脚中心插入页码
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 这里， `&P` 将当前页码添加到页脚的中间部分。这是一个小细节，但对于专业外观的文档来说至关重要。
 
-
 ## 步骤 8：在右侧页脚部分显示总页数
 
 最后，让我们通过在右侧部分显示总页数来完成页脚。
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` 提供总页数，让读者知道文档的长度。
 
-
 ## 步骤 9：保存工作簿
 
 设置好页眉和页脚后，就可以保存工作簿了。这是生成完全自定义页眉和页脚的 Excel 文件的最后一步。
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 此行将文件保存到您指定的目录中，并带有自定义的页眉和页脚。
-
 
 ## 结论
 
@@ -178,11 +163,3 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 
 ### 如何调整页眉或页脚的高度？  
 Aspose.Cells 提供了 `PageSetup` 类来调整页眉和页脚边距，让您控制间距。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm tiền tố cho kiểu bảng trong HTML bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -180,12 +173,3 @@ Hướng dẫn này trình bày cách sử dụng Aspose.Cells for Java để đ
 - **Dùng thử miễn phí:** [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời:** [Yêu cầu giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Tham gia diễn đàn Aspose để được trợ giúp](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

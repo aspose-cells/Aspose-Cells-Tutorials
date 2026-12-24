@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalapok másolása munkafüzetek között
 
 ## Bevezetés
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Ez az egyszerű kódsor importálja az Aspose.Cells könyvtárat, amely a kapu az összes Excel varázslathoz, amin most dolgozunk.
-
 
 Most, hogy mindent beállítottál, nézzük át a munkalapok Excel-munkafüzetek közötti másolásának folyamatát. Minden lépést lebontottunk a könnyű megértés érdekében. Tehát még ha újonc vagy az Aspose.Cells használatában, akkor is követni fogod a folyamatot.
 
@@ -127,11 +120,3 @@ Igen! Az Aspose.Cells teljes mértékben támogatja a diagramokat, képeket és 
 ### Hogyan másolhatok egy munkalapot az új munkafüzet egy adott pozíciójába?
 
 Megadhatja azt az indexet, ahová a másolt munkalapot helyezni kell, a `Worksheets.AddCopy` módszer, amely nagyobb kontrollt biztosít a lap elhelyezése felett.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

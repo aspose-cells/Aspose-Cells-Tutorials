@@ -25,10 +25,6 @@ title: Supprimer l’en-tête du tableau dans Aspose.Cells – Guide complet
 url: /fr/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # supprimer l'en-tête du tableau dans Aspose.Cells – Guide complet
 
 Vous devez **supprimer l'en-tête du tableau** dans une feuille Excel en utilisant Aspose.Cells ? Vous n'êtes pas seul. De nombreux développeurs rencontrent des difficultés lorsqu'ils essaient de **how to delete rows** depuis un ListObject et se retrouvent avec une `InvalidOperationException`.  
@@ -186,8 +182,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **remove table header** da
 Et ensuite ? Essayez de combiner ces techniques avec des scripts d'automatisation **delete rows excel table** qui traitent plusieurs feuilles, ou explorez `ListObject.Clear()` pour une opération de nettoyage en une ligne. Vous pourriez également vous intéresser à **how to delete rows** basé sur une condition (par ex., supprimer les lignes où la valeur d'une colonne est nulle) – les mêmes principes s'appliquent.
 
 Vous avez une variante de ce problème ? Laissez un commentaire, et continuons la discussion. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

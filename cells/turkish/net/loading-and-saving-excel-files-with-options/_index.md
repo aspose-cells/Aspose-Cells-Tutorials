@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seçeneklerle Excel Dosyalarını Yükleme ve Kaydetme
 
 ## giriiş
@@ -36,11 +30,3 @@ Bu detaylı adım adım kılavuzla, Aspose.Cells for .NET kullanarak bir Excel �
 Aspose.Cells for .NET kullanarak Japon takvimini destekleyen yeni bir çalışma kitabı oluşturun ve Excel dosyasını yükleyin.
 ### [Excel Dosyasını Okuma C# – Excel Çalışma Kitabını C# ile Verimli Şekilde Yükleme](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Aspose.Cells for .NET kullanarak C# ile Excel dosyalarını hızlı ve etkili bir şekilde nasıl okuyup yükleyeceğinizi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

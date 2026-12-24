@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ausblenden oder Anzeigen von Registerkarten im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -129,11 +123,3 @@ Absolut! Sie können auf eine [kostenlose Testversion](https://releases.aspose.c
 
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?
 Sie können Hilfe im entsprechenden Support-Forum suchen. [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

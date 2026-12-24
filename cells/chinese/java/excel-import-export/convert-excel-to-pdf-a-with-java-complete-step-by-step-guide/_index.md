@@ -29,10 +29,6 @@ title: 使用 Java 将 Excel 转换为 PDF/A – 完整的分步指南
 url: /zh/java/excel-import-export/convert-excel-to-pdf-a-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 转换为 PDF/A（Java） – 完整分步指南
 
 是否曾需要**将 Excel 转换为 PDF/A**，却不明白为什么输出有时会验证失败？你并不孤单。在许多企业项目中，需求不仅仅是“PDF”，而是归档级别的 PDF/A 格式，而在 Java 中正确实现它常常像在追逐一个移动的目标。
@@ -210,8 +206,3 @@ Conversion successful! PDF/A file created at YOUR_DIRECTORY/output.pdf
 - [如何在 Java 中使用 Aspose.Cells 将 Excel 转换为 PDF：分步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells 在 Java 中将 Excel 转换为符合标准的 PDF：完整指南](/cells/english/java/workbook-operations/convert-excel-to-compliant-pdf-aspose-cells-java/)
 - [Aspose.Cells Java：将 Excel 工作簿转换为 PDF 的完整指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-pdf-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

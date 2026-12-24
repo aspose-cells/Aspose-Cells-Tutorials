@@ -7,14 +7,7 @@ weight: 12
 url: /java/excel-data-analysis/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Data Analysis
-
 
 ## Introduction to Excel Data Analysis with Aspose.Cells for Java
 
@@ -39,11 +32,3 @@ Learn Data Analysis in Excel with Aspose.Cells for Java: Step-by-step guide for 
 Unlock Data Analysis Excellence with Aspose.Cells for Java. Create Stunning Excel Charts & Reports.
 ### [Data Analysis Excel Formulas](./data-analysis-excel-formulas/)
 Unlock the Power of Data Analysis in Excel with Aspose.Cells for Java. Learn Essential Formulas and Techniques.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

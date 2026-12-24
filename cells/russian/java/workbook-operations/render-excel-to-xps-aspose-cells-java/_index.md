@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать таблицы Excel в формат XPS с помощью Aspose.Cells Java
 
 ## Введение
@@ -190,11 +183,3 @@ A3: Распространенные проблемы включают ошиб�
 - **Покупка:** Купить лицензию напрямую через [Страница покупки Aspose](https://purchase.aspose.com/buy) если необходимо.
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы оценить возможности программного обеспечения. [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/java/).
 - **Поддерживать:** Присоединяйтесь к обсуждениям и ищите помощь на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

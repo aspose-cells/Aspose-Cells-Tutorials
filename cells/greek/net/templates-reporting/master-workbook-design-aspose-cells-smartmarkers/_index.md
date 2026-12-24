@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξειδίκευση στη σχεδίαση βιβλίου εργασίας χρησιμοποιώντας SmartMarkers στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -205,11 +198,3 @@ class CustomerList : ArrayList
 
 **Ε3: Μπορώ να χρησιμοποιήσω το SmartMarkers για μορφές αρχείων εκτός Excel;**
 Το Aspose.Cells έχει σχεδιαστεί κυρίως για αρχεία Excel. Ωστόσο, μπορείτε να μετατρέψετε άλλες μορφές αρχείων σε Excel πριν εφαρμόσετε SmartMarkers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

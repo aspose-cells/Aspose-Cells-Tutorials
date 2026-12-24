@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man laddar och verifierar en VBA-projektsignatur i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -171,12 +164,3 @@ A: Börja med att utforska Aspose.Cells omfattande bibliotek med funktioner, med
 - **Gratis provperiod**: [Skaffa en gratis provperiod av Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

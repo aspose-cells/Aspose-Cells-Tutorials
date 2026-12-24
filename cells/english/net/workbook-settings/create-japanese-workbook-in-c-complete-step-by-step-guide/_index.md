@@ -19,10 +19,6 @@ title: Create Japanese Workbook in C# – Complete Step‑by‑Step Guide
 url: /net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Japanese Workbook in C# – Complete Step‑by‑Step Guide
 
 Ever needed to **create Japanese workbook** in C# but weren’t sure which settings to tweak? You’re not alone; handling era‑based dates can feel like navigating a maze, especially when the default Gregorian calendar just won’t cut it.  
@@ -229,8 +225,3 @@ If you can’t use a commercial library, you can still **create Japanese workboo
 - **Pro tip:** Set `workbook.Settings.CultureInfo` **before** you write any date strings. Changing it later won’t retroactively re‑interpret existing cells.  
 - **Watch out:** The default `DateTime` format in `Console.WriteLine` respects the current thread culture. If you need a stable ISO format, use `date:yyyy-MM-dd`.  
 - **Performance note:** If you’re processing thousands of rows, batch the culture and calendar settings once at the workbook level—don’t toggle them
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

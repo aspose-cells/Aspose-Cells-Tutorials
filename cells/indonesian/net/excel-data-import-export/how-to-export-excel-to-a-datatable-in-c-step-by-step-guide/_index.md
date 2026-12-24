@@ -25,10 +25,6 @@ title: Cara Mengekspor Excel ke DataTable di C# – Panduan Langkah demi Langkah
 url: /id/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Excel ke DataTable di C# – Panduan Langkah‑per‑Langkah
 
 Pernah bertanya-tanya **bagaimana cara mengekspor data Excel** ke dalam `DataTable` tanpa kehilangan format? Anda bukan satu-satunya—para pengembang terus-menerus perlu mengambil sebagian lembar kerja ke memori untuk pelaporan, validasi, atau operasi bulk‑insert. Kabar baiknya? Dengan beberapa baris C# Anda dapat mengekspor rentang yang tepat (misalnya *A1:F11*), memaksa setiap sel diperlakukan sebagai string, dan bahkan menerapkan format angka khusus.
@@ -269,8 +265,3 @@ Silakan bereksperimen: ubah rentang, alihkan `ExportAsString`, atau alirkan `Dat
 - **Memformat sel saat ekspor** – jelajahi lebih jauh `ExportTableOptions` untuk format tanggal, pengaturan budaya khusus, dan lainnya.
 
 Punya pertanyaan atau kasus penggunaan yang berbeda? Tinggalkan komentar, dan mari teruskan diskusinya. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Save workbook as CSV using Aspose.Cells for Java – step‑by‑step gui
 url: /java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save workbook as CSV using Aspose.Cells for Java – step‑by‑step guide
 
 If you need to **save workbook as CSV** quickly and reliably, this tutorial walks you through the complete process with Aspose.Cells for Java. Whether you are building a data‑pipeline, generating reports for downstream systems, or simply need a portable text representation of an Excel file, you’ll learn how to **export Excel to CSV**, force every cell to be treated as a string, and even apply custom transformations such as upper‑casing values.
@@ -226,17 +222,10 @@ You now know how to **save workbook as CSV** with Aspose.Cells for Java, how to 
 * Explore `CsvSaveOptions` to set custom delimiters, encoding, or quoting rules.  
 * Combine this approach
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

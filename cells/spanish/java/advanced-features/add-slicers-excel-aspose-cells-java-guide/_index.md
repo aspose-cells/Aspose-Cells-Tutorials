@@ -11,12 +11,6 @@ url: /es/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un slicer a Excel con Aspose.Cells para Java: Guía del desarrollador
 
 ## Introducción
@@ -245,11 +239,3 @@ A: Use `worksheet.getSlicers().removeAt(index)` donde `index` es la posición de
 **Última actualización:** 2026-02-11  
 **Probado con:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

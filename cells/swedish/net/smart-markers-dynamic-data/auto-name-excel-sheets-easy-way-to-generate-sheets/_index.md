@@ -22,10 +22,6 @@ title: Auto namnge Excel‑ark – Enkelt sätt att skapa ark
 url: /sv/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatiskt namnge Excel-blad – Komplett C#-handledning
 
 Har du någonsin undrat hur man **automatiskt namnge Excel-blad** utan att skriva en loop som manuellt byter namn på varje flik? Du är inte ensam. I många rapporteringsprojekt ökar antalet blad vid körning, och att hålla namnen prydliga blir ett problem. De goda nyheterna? Med Aspose.Cells’ **SmartMarkers** kan du låta biblioteket hantera namngivningen åt dig, och det låter dig dessutom **hur man genererar blad** i realtid.
@@ -252,8 +248,3 @@ Kör programmet, öppna den resulterande *AutoNamedSheets.xlsx*, och du kommer a
 Du vet nu **hur man automatiskt namnger Excel-blad** med Aspose.Cells SmartMarkers, och du har också sett ett robust mönster för **hur man genererar blad** dynamiskt i C#. Kärnidén är enkel: konfigurera `SmartMarkerOptions.DetailSheetNewName`, mata in en samling och låt biblioteket sköta resten. Detta tillvägagångssätt eliminerar onödiga loopar, garanterar unika namn och skalar smidigt.
 
 Ready for the next step? Try swapping the data source for a `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

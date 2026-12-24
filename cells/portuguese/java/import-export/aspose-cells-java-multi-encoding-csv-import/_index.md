@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Carregando CSVs de codificação múltipla com Aspose.Cells Java
 ## Importação e Exportação
 ### Dominando a importação de dados: Manipulação contínua de arquivos CSV multicodificados usando Aspose.Cells para Java
@@ -150,11 +143,3 @@ Experimente implementar esta solução hoje mesmo e simplifique seus processos d
 - **Apoiar**: [Suporte do Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com a Aspose.Cells hoje mesmo e domine a arte de lidar com dados complexos com eficiência!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ordenación personalizada en tablas dinámicas con Aspose.Cells para .NET
 
 ## Introducción
@@ -165,11 +158,3 @@ Para obtener información y documentación más detallada sobre Aspose.Cells:
 - **Licencia temporal**: Obtenga una licencia temporal para desbloquear funciones completas para evaluación desde [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 
 ¡Sumérjase en Aspose.Cells .NET y revolucione sus habilidades de manipulación de datos de Excel hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

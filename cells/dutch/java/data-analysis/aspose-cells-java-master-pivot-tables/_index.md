@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen in Java onder de knie krijgen met Aspose.Cells
 **Draaitabellen maken en wijzigen met Aspose.Cells voor Java**
 
@@ -172,11 +165,3 @@ Ontdek andere functies van Aspose.Cells, zoals het maken van diagrammen, formule
 - **Downloaden:** [Aspose Cells Releases](https://releases.aspose.com/cells/java/)
 - **Aankoop & proefperiode:** [Aspose Aankoop & Gratis Proefperiode](https://purchase.aspose.com/buy)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

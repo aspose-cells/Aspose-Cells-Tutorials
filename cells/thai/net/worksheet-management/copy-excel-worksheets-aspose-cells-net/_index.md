@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการคัดลอกแผ่นงาน Excel ระหว่างสมุดงานโดยใช้ Aspose.Cells สำหรับ .NET
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญในการจัดการและจัดการเวิร์กบุ๊ก Excel อย่างมีประสิทธิภาพ ไม่ว่าคุณจะเป็นนักพัฒนาที่กำลังสร้างรายงานอัตโนมัติหรือเป็นนักวิเคราะห์ที่กำลังปรับปรุงเวิร์กโฟลว์ การคัดลอกเวิร์กชีตระหว่างไฟล์ Excel จะช่วยประหยัดเวลาและลดข้อผิดพลาดได้ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อคัดลอกเวิร์กชีตระหว่างเวิร์กบุ๊ก Excel ได้อย่างราบรื่น
@@ -188,11 +181,3 @@ excelWorkbook1.Save(outputPath);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและเสริมทักษะในการใช้งาน Aspose.Cells สำหรับ .NET เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

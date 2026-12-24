@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan AutoFilter 'Dimulai Dengan' Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -187,11 +180,3 @@ Untuk informasi lebih rinci dan sumber daya tambahan:
 - **Támogatás:** [Forum Aspose untuk Dukungan](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan ini, Anda akan siap untuk mulai menggunakan Aspose.Cells di aplikasi Java Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσδιορισμός κελιών σε ονομασμένη περιοχή στο Excel
 
 ## Εισαγωγή
@@ -135,11 +129,3 @@ Console.WriteLine("IdentifyCellsInNamedRange executed successfully.");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Cells;
 Ελέγξτε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για ολοκληρωμένους οδηγούς και αναφορές API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'i Aspose.Cells .NET ile PDF/A-1a'ya dönüştürün
 
 ## giriiş
@@ -168,11 +161,3 @@ C5: Evet, Aspose.Cells PDF belgelerinizin görünümünü ve meta verilerini öz
 - **Ücretsiz Deneme**: Bir ile başlayın [ücretsiz deneme lisansı](https://releases.aspose.com/cells/net/) Özellikleri test etmek için.
 - **Geçici Lisans**: Daha fazla süre için başvurun [geçici lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Topluluğa katılın ve şu konuda sorular sorun: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

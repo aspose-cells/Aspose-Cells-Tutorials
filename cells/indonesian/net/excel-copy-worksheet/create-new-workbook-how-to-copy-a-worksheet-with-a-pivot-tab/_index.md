@@ -23,10 +23,6 @@ title: Buat Buku Kerja Baru – Cara Menyalin Lembar Kerja dengan Tabel Pivot
 url: /id/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Baru – Salin Worksheet & Pivot Table di C#
 
 Pernah membutuhkan **create new workbook** yang berisi pivot table siap pakai tanpa harus membangunnya dari awal? Anda bukan satu-satunya. Dalam banyak skenario pelaporan Anda memiliki file master (`src.xlsx`) dengan pivot yang kompleks, dan Anda ingin mengirim salinan bersih (`dest.xlsx`) ke klien atau sistem lain. Kabar baiknya? Anda dapat melakukannya hanya dengan dua baris C#—dan panduan ini akan menunjukkan cara tepatnya.
@@ -254,8 +250,3 @@ Anda sekarang tahu cara **create new workbook** dengan menyalin worksheet yang b
 - Menyelami `WorkbookDesigner` milik Aspose.Cells untuk pembuatan laporan berbasis templat.
 
 Cobalah, sesuaikan jalur, dan lihat betapa mudahnya mengirim workbook bersih yang siap pivot. Ada pertanyaan tentang kasus tepi atau lisensi? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

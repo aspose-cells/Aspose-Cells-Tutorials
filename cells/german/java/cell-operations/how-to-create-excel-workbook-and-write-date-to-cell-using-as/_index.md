@@ -37,10 +37,6 @@ title: Wie man eine Excel-Arbeitsmappe erstellt und ein Datum in eine Zelle schr
 url: /de/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Excel-Arbeitsmappe erstellt und ein Datum in eine Zelle schreibt mit Aspose.Cells in Java
 
 Wenn Sie **eine Excel-Arbeitsmappe** programmgesteuert erstellen müssen, zeigt Ihnen dieses Tutorial genau, wie es geht. Sie sehen ein vollständiges Java‑Beispiel, das ein japanisches Ära‑Datum parst und den resultierenden `DateTime`‑Wert in eine Arbeitsblattzelle schreibt. Am Ende der Anleitung können Sie die Lösung in jedem Java‑Projekt, das Aspose.Cells verwendet, reproduzieren.
@@ -208,17 +204,10 @@ Diese Erweiterungen vertiefen Ihr Verständnis von **how to use aspose** für um
 
 *Sie haben gelernt, wie man programmgesteuert eine Excel‑Datei erzeugt, ein kulturspezifisches Datum parst und es in einer Arbeitsblattzelle speichert – alles mit einer einzigen, kompakten Java‑Klasse.*
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

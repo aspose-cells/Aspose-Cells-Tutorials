@@ -24,10 +24,6 @@ title: Hoe WRAPCOLS te gebruiken in C# – Maak een Excel-werkmap met wrap-funct
 url: /nl/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe WRAPCOLS te gebruiken in C# – Maak Excel-werkmap met Wrap-functies
 
 Heb je je ooit afgevraagd **hoe je WRAPCOLS kunt gebruiken** wanneer je Excel automatiseert met C#? Je bent niet de enige—veel ontwikkelaars lopen tegen een muur aan wanneer ze een horizontaal bereik moeten omzetten naar een verticale array zonder een hoop code te schrijven. Het goede nieuws is dat Aspose.Cells het kinderspel maakt.
@@ -205,8 +201,3 @@ Dus je ziet een kolom waarden beginnend bij **C1** en een rij waarden beginnend 
 * **Pro tip:** Plaats de creatie van de werkmap in een `using`‑block als je richt op .NET Core 3.1+ om ervoor te zorgen dat alle resources tijdig worden vrijgegeven.
 * **Let op:** Het instellen van dezelfde formule in een groot bereik zonder `CalculateFormula()` aan te roepen kan prestatie‑knelpunten veroorzaken. Verwerk formules in batches wanneer mogelijk.
 * **Tip:** Als je de berekende waarden terug in code moet lezen, roep dan `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

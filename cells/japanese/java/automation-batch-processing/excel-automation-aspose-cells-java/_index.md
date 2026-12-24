@@ -81,12 +81,6 @@ url: /ja/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 自動化のマスター: Aspose.Cells Java を使用して Excel ワークブックを作成し、チャートを追加する
 
 ## はじめに
@@ -313,11 +307,3 @@ A: Purchase a perpetual license, a subscription, or request an extended temporar
 - [Aspose.Cells for Java でワークブックを作成しチャートを追加する: 包括的ガイド](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Excel ワークブックの作成と保存 - ステップバイステップガイド](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Aspose.Cells Java 用 Excel 自動化とバッチ処理チュートリアル](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

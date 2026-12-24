@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adattamento automatico delle righe per le celle unite Aspose.Cells .NET
 
 ## Introduzione
@@ -146,11 +140,3 @@ Puoi installarlo facilmente utilizzando NuGet in Visual Studio con il comando: `
 Progettato principalmente per .NET, Aspose.Cells può essere utilizzato anche con altri linguaggi compatibili con .NET come C# e VB.NET.
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi trovare aiuto e risorse sul forum Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

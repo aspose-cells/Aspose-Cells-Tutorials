@@ -22,10 +22,6 @@ title: 如何加载 Markdown 并将其转换为 Excel——一步步指南
 url: /zh/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何加载 Markdown 并将其转换为 Excel – 步骤指南
 
 是否曾好奇 **如何加载 markdown** 并立即得到一个 Excel 文件？你并不是唯一的提问者。许多开发者在需要将文档、报告，甚至是用 Markdown 编写的简单笔记转换为业务用户可以操作的电子表格时，都会碰壁。
@@ -237,7 +233,4 @@ foreach (Cell cell in wb.Worksheets[0].Cells)
 
 欢迎实验、分享你的发现，或在评论区提问。祝编码愉快，享受将 markdown 变为强大电子表格的过程！  
 
-![Diagram showing how a markdown file flows through MarkdownLoadOptions into a Workbook and finally an Excel file – illustrating how to load markdown and convert it to Excel]{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+![Diagram showing how a markdown file flows through MarkdownLoadOptions into a Workbook and finally an Excel file – illustrating how to load markdown and convert it to Excel]

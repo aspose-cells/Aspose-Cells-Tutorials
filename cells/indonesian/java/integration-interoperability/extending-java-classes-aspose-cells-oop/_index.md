@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Ekstensi Kelas Java dengan Aspose.Cells
 ## Bevezetés
 Ketika berhadapan dengan data yang kompleks, pengorganisasian struktur secara efisien sangatlah penting. Tutorial ini menunjukkan perluasan kelas menggunakan Pemrograman Berorientasi Objek (OOP) di Java, dengan fokus pada `Person` kelas dalam aplikasi memanfaatkan **Aspose.Cells untuk Java**Dengan menggabungkan prinsip OOP dengan Aspose.Cells, Anda dapat mengelola dan memanipulasi data secara efektif.
@@ -143,11 +136,3 @@ A5: Anda dapat memulai dengan uji coba gratis tetapi harus memperoleh lisensi ya
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

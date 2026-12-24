@@ -55,10 +55,6 @@ title: C#로 Excel 워크북 만들기 – 셀에 배열 삽입 완전 가이드
 url: /ko/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 만들기 C# – 셀에 배열 삽입하기 전체 가이드
 
 전체 배열을 하나의 Excel 셀에 넣는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 제품 코드나 태그와 같은 값 목록이 있으며, 이를 행에 흩어지게 하지 않고 하나의 셀에 `A, B, C` 형태로 표시하고 싶습니다. 좋은 소식은 Aspose.Cells의 SmartMarker 엔진을 사용하면 이 작업이 매우 쉬워진다는 것입니다.
@@ -256,8 +252,3 @@ worksheet.Cells["B2"].PutValue(joined);
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan töltsünk be csak látható lapokat Excelben az Aspose.Cells for .NET használatával
 ## Bevezetés
 A nagyméretű Excel-munkafüzetek kezelése nehézkes lehet, ha nincs szüksége az összes adatra. Csak a látható lapok betöltése jelentősen javítja a teljesítményt és a hatékonyságot. Ez az oktatóanyag végigvezeti Önt a használatán. **Aspose.Cells .NET-hez** Ennek eléréséhez egy hatékony könyvtárat kell létrehozni, amely lehetővé teszi a zökkenőmentes interakciót az Excel fájlokkal .NET környezetekben.
@@ -130,11 +123,3 @@ Látogatás [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temp
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

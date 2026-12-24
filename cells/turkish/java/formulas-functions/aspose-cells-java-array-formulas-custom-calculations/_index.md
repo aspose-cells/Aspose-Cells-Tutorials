@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Dizi Formülleri ve Özel Hesaplamalarda Ustalaşma
 
 ## giriiş
@@ -233,11 +226,3 @@ Bir sonraki adımı atmaya hazır mısınız? Daha gelişmiş konulara dalın ve
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Java için Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)
 - [Lisans Satın Alın](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

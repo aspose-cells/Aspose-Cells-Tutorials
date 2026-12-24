@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange extern anslutningsdatakälla i .NET
 
 ## Introduktion
@@ -90,11 +84,3 @@ Absolut! Du kan få hjälp från Aspose-communityn via deras [Supportforum](http
 Ja! Aspose.Cells erbjuder funktioner för att läsa, modifiera och skapa pivottabeller samt interagera med externa datakällor.
 ### Hur kan jag få en tillfällig licens för Aspose.Cells?  
 Du kan ansöka om en [tillfällig licens här](https://purchase.aspose.com/temporary-license/) för utvärderingsändamål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le style des classeurs et l'exportation HTML avec Aspose.Cells pour Java
 Dans le monde du développement logiciel, la gestion programmatique des fichiers Excel peut s'avérer complexe. Que vous génériez des rapports ou que vous traitiez des analyses de données, disposer des bons outils est crucial. **Aspose.Cells pour Java**— une bibliothèque puissante conçue pour simplifier la manipulation des fichiers Excel dans les applications Java. Ce tutoriel vous guidera dans la récupération des informations de version, la stylisation des classeurs et l'exportation de feuilles de calcul au format HTML avec des styles CSS séparés. À la fin de ce guide, vous maîtriserez parfaitement ces fonctionnalités et serez en mesure d'intégrer des fonctionnalités Excel sophistiquées à vos projets Java.
 
@@ -189,11 +182,3 @@ Dans ce tutoriel, vous avez appris à exploiter la puissance d'Aspose.Cells pour
 ### Prochaines étapes
 - Expérimentez avec des fonctionnalités supplémentaires offertes par Aspose.Cells.
 - Explorez des mises en œuvre pratiques dans vos projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

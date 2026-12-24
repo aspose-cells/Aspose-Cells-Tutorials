@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai Tìm kiếm công thức trong Tệp Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -152,11 +145,3 @@ Các bước tiếp theo bao gồm thử nghiệm các truy vấn tìm kiếm ph
 - **Diễn đàn hỗ trợ**: [Cộng đồng Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Với các tài nguyên này, bạn sẽ được trang bị đầy đủ để nâng cao khả năng xử lý Excel của mình bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

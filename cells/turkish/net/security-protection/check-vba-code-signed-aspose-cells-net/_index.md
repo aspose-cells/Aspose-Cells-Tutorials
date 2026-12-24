@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanılarak VBA Kodunun İmzalanıp İmzalanmadığı Nasıl Kontrol Edilir
 
 ## giriiş
@@ -158,11 +151,3 @@ Güvenliğini artırmak için bu adımları kendi .NET uygulamanızda uygulamaya
 - **Geçici Lisans**: Geçici bir lisansı güvence altına alın [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells for .NET ile VBA projelerinizi Excel dosyalarında etkin bir şekilde güvence altına alma ve yönetme yolculuğunuza başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

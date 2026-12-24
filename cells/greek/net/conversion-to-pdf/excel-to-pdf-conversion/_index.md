@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Excel σε PDF σε .NET
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ System.Console.WriteLine("Conversion completed.");
 Εκτός από PDF, μπορείτε να αποθηκεύσετε σε μορφές όπως XLSX, CSV και άλλες!
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να ανατρέξετε στο [τεκμηρίωση εδώ](https://reference.aspose.com/cells/net/) για πιο εμπεριστατωμένες πληροφορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

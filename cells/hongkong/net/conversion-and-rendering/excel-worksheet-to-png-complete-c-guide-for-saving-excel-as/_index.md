@@ -29,10 +29,6 @@ title: Excel 工作表轉 PNG – 完整 C# 指南：將 Excel 儲存為圖片
 url: /zh-hant/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 工作表轉 PNG – 完整 C# 指南：將 Excel 儲存為影像
 
 有沒有想過要 **excel worksheet to png** 而不需要截圖？你並不是唯一的開發者。許多開發者需要 **save excel as image** 來製作報表、電郵附件或 API 回傳，而在 C# 中以程式方式完成遠比手動操作剪貼簿來得乾淨利落。
@@ -230,8 +226,3 @@ for (int i = 0; i < pageCount; i++)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Render Excel Worksheet Image Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

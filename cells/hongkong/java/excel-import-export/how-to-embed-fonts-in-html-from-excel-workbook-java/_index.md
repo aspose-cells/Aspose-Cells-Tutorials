@@ -51,10 +51,6 @@ title: 如何從 Excel 工作簿在 HTML 中嵌入字型 – Java
 url: /zh-hant/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 中嵌入字體（來自 Excel 工作簿） – Java
 
 有沒有想過在使用 Java 轉換 Excel 工作簿時，**如何在 HTML 中嵌入字體**？你並不孤單——許多開發者在產生的 HTML 退回到通用字體，導致在 Excel 中精心設計的版面被破壞。
@@ -191,14 +187,8 @@ Workbook workbook = new Workbook("YOUR_DIRECTORY/fonts.xlsx", loadOptions);
 
 ## What Should You Learn Next?
 
-
 以下教學與本指南緊密相關，能進一步深化你對 API 的掌握，並探索其他實作方式：
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

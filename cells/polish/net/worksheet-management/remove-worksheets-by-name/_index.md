@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie arkuszy roboczych według nazwy za pomocą Aspose.Cells
 
 ## Wstęp
@@ -85,11 +79,3 @@ Po usunięciu i zapisaniu arkusza kalkulacyjnego nie można go odzyskać z tego 
 ### Jak uzyskać tymczasową licencję na Aspose.Cells?
 Możesz uzyskać tymczasową licencję od [Strona zakupu Aspose](https://purchase.aspose.com/temporary-license/).
 Z Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

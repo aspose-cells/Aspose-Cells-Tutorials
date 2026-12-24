@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lembar Kerja Salinan Excel
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Ya, untuk menghindari tanda air dan membuka potensi penuh perpustakaan, Anda mem
 
 ### Bisakah saya menjalankan Aspose.Cells di .NET Core?
 Ya, Aspose.Cells sepenuhnya kompatibel dengan .NET Framework dan .NET Core, membuatnya serbaguna untuk aplikasi lintas-platform.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

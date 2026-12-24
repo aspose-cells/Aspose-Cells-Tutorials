@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como remover comentários encadeados de pastas de trabalho do Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -181,11 +174,3 @@ Pronto para experimentar? Implemente a solução em seus projetos e veja como el
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada para dominar a manipulação de arquivos do Excel com o Aspose.Cells para .NET e aumente sua produtividade hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

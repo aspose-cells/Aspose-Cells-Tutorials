@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Önde Kesme İşaretine İzin Ver
 
 ## giriiş
@@ -162,11 +156,3 @@ Aspose.Cells, XLS, XLSX, CSV ve daha birçok formatı destekler.
 
 ### Aspose.Cells için lisans nasıl satın alabilirim?
 Aspose.Cells için lisansı doğrudan satın alma sayfasından satın alabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

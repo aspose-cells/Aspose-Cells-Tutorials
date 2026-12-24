@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stosować style komórek w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -187,11 +180,3 @@ Kolejne kroki mogą obejmować zbadanie opcji formatowania warunkowego lub zinte
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do opanowania stosowania stylów komórek w programie Excel przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

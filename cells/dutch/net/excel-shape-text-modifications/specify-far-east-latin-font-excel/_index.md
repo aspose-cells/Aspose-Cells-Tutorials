@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificeer het Verre Oosten en Latijnse lettertype in Excel
 
 ## Invoering
@@ -107,11 +101,3 @@ Ja, Aspose biedt een gratis proefperiode aan. U kunt [download het hier](https:/
 U kunt om ondersteuning vragen en waardevolle bronnen vinden op de [Aspose-forums](https://forum.aspose.com/c/cells/9).
 ### Waar kan ik Aspose.Cells kopen?
 U kunt Aspose.Cells rechtstreeks bij de [Aspose-website](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

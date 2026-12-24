@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中注册并调用插件函数
 
 ## 介绍
@@ -113,11 +107,3 @@ Excel 插件是一种向 Excel 添加自定义特性、功能或命令的程序�
 是的！您可以使用 `RegisterAddInFunction` 方法。
 ### 在哪里可以找到有关 Aspose.Cells 的更多文档？  
 您可以在网站上浏览其全面的文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的にドキュメント変換の進行状況を追跡する
 
 ## 導入
@@ -112,11 +106,3 @@ Aspose.Cells は、開発者がプログラムによって Excel ファイルを
 もちろんです！ワークブックを保存するときに、出力ファイルに任意の名前を指定できます。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 サポートを受けるには、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

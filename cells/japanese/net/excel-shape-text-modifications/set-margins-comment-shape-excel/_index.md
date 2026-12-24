@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでコメントや図形の余白を設定する
 
 ## 導入
@@ -114,11 +108,3 @@ Aspose.Cellsのライセンスは、こちらで購入できます。 [購入リ
 もちろんです! Aspose.Cells は .NET プロジェクトに簡単に統合でき、API もわかりやすいです。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 Asposeを通じてサポートを受けることができます [フォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

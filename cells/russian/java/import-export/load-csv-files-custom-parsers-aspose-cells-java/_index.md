@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как загрузить CSV-файлы с помощью пользовательских парсеров в Java с Aspose.Cells
 
 ## Введение
@@ -242,12 +235,3 @@
 
 5. **Где я могу найти поддержку, если у меня возникнут проблемы?**
    - Посетите [Форум Aspose](https://forum.aspose.com/) за помощь со стороны экспертов сообщества.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

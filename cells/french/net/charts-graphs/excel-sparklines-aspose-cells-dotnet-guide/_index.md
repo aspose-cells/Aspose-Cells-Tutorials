@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les graphiques Sparklines Excel avec Aspose.Cells dans .NET : Lire et ajouter
 
 Les graphiques sparkline Excel sont des représentations graphiques concises des tendances des données au sein des cellules, offrant un aperçu rapide sans occuper beaucoup d'espace dans votre feuille de calcul. Cependant, leur gestion par programmation peut s'avérer complexe. Ce tutoriel vous guidera dans la lecture et l'ajout de graphiques sparkline à une feuille de calcul Excel avec Aspose.Cells pour .NET, simplifiant ainsi votre flux de travail et améliorant votre productivité.
@@ -183,11 +176,3 @@ A5 : D’autres bibliothèques existent, mais Aspose.Cells offre des fonctionna
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 En exploitant ces ressources, vous pouvez approfondir votre compréhension et améliorer vos applications avec Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

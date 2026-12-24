@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn tạo và lưu sổ làm việc Excel bằng Aspose.Cells trong Java
 ## Giới thiệu
 Quản lý các tệp Excel theo chương trình có thể là một nhiệm vụ phức tạp, đặc biệt là khi xử lý các thao tác dữ liệu phức tạp. Thư viện Aspose.Cells đơn giản hóa các hoạt động này đáng kể cho các nhà phát triển Java. Cho dù bạn đang tự động hóa báo cáo hay xử lý các tập dữ liệu lớn, việc thành thạo Aspose.Cells sẽ nâng cao năng suất của bạn.
@@ -134,11 +127,3 @@ Các bước tiếp theo có thể bao gồm việc tích hợp các chức năn
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

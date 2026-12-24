@@ -19,10 +19,6 @@ title: 在 Excel 中解析日本元号日期 – C# 开发者完整指南
 url: /zh/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解析日本纪元日期 – 完整 C# 教程
 
 是否曾经需要从 Excel 表格中 **解析日本纪元日期**，并且疑惑为什么这些值会变成奇怪的数字？你并不孤单。许多开发者在默认的 `DateTime` 解析器无法识别日历中使用的 “Reiwa 1/04/01” 样式时都会遇到这个问题。  
@@ -235,8 +231,3 @@ Workbook saved as japan_dates_converted.xlsx
 尝试一下，调整选项，让库为你完成繁重的工作。祝编码愉快！  
 
 ![在控制台窗口中解析日本纪元日期的截图 – parse japanese era dates example](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

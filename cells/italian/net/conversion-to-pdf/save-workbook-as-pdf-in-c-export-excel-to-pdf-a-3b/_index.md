@@ -24,10 +24,6 @@ title: Salva cartella di lavoro come PDF in C# – Esporta Excel in PDF/A‑3b
 url: /it/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Cartella di Lavoro come PDF in C# – Esporta Excel in PDF/A‑3b
 
 Hai bisogno di **salvare la cartella di lavoro come PDF** da un'applicazione C#? Sei nel posto giusto. Che tu stia costruendo un motore di reporting, un sistema di fatturazione, o semplicemente abbia bisogno di un modo rapido per trasformare un file `.xlsx` in un PDF curato, questo tutorial ti guida attraverso l'intero processo.
@@ -240,8 +236,3 @@ class PdfAExportDemo
 ## Conclusion
 
 Abbiamo appena dimostrato come **salvare la cartella di lavoro come PDF** usando C#, coprendo tutto dal flusso base di **convertire xlsx in pdf** fino allo scenario più avanzato di **incorporare metadati XMP pdf** per la conformità PDF/A‑3b.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Создать новую книгу Excel — копировать и 
 url: /ru/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать новую книгу Excel – копировать и дублировать сводную таблицу
 
 Когда‑нибудь вам нужно было **create new Excel workbook**, который переносит сложную сводную таблицу из существующего файла? Вы не одиноки — многие разработчики сталкиваются с этой проблемой при автоматизации конвейеров отчетности. Хорошая новость в том, что с несколькими строками C# и библиотекой Aspose.Cells вы можете быстро **how to copy pivot**, **duplicate pivot table** и **save workbook as new**, не открывая Excel вручную.
@@ -200,8 +196,3 @@ class Program
 * Экспорт книги в PDF или CSV для последующих систем.
 
 Попробуйте, подкорректируйте диапазон, и позвольте автоматизации снять рутинную работу из вашего процесса отчетности. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

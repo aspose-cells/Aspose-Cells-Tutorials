@@ -60,10 +60,6 @@ title: Cara menyalin lembar Excel dan menjaga pivot table tetap utuh di Java
 url: /id/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menduplikasi lembar Excel dan mempertahankan tabel pivot tetap utuh di Java
 
 Jika Anda perlu **duplicate Excel sheet** sambil mempertahankan setiap tabel pivot tetap aktif, panduan ini menunjukkan cara tepatnya. Anda akan melihat solusi singkat yang menyalin sebuah lembar, menyalin rentang tertentu, dan bahkan menyalin tabel pivot ke workbook lain—semua dalam Java murni menggunakan Aspose.Cells.
@@ -214,8 +210,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menduplikasi worksheet dan mempertahankan tabel pivot di Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [Cara Menyalin Tabel Pivot di Java – Panduan Lengkap Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Cara menyalin rentang dan mempertahankan tabel pivot di Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

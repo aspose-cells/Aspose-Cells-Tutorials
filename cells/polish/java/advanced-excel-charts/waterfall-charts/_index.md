@@ -75,10 +75,6 @@ url: /pl/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykresy wodospadowe
 
 ## Wprowadzenie do wykresów wodospadowych przy użyciu Aspose.Cells for Java
@@ -170,14 +166,6 @@ A: Tak. Po modyfikacji wartości komórek, po prostu ponownie zapisz skoroszyt �
 **Testowano z:** Aspose.Cells for Java (latest)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -222,11 +210,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Dostosuj etykiety danych wykresu Excel przy użyciu Aspose.Cells for Java: Przewodnik krok po kroku](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Dodaj etykiety danych do wykresu Excel za pomocą Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Jak tworzyć i eksportować wykresy w Javie przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

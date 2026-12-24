@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereik verkrijgen met externe koppelingen in werkblad
 
 ## Invoering
@@ -103,12 +97,3 @@ Het ondersteunt een breed scala aan bestandsformaten, waaronder XLS, XLSX, CSV e
 Ja, u kunt de `GetReferredAreas` Methode om toegang te krijgen tot externe referenties die gekoppeld zijn aan een benoemd bereik.
 ### Is er een gratis proefversie voor Aspose.Cells?
 Ja, je kunt beginnen met een [gratis proefperiode hier](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

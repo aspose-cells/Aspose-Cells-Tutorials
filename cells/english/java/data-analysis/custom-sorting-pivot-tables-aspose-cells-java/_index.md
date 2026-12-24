@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing Custom Pivot Table Sorting in Aspose.Cells with Java
 
 ## Introduction
@@ -189,11 +182,3 @@ For further reading and support, refer to these resources:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start exploring Aspose.Cells today and enhance your data manipulation capabilities with Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

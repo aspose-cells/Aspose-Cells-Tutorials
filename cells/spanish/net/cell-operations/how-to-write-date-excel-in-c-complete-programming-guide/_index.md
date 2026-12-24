@@ -31,10 +31,6 @@ title: Cómo escribir fechas en Excel con C# – Guía completa de programación
 url: /es/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo escribir fechas en Excel con C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado **cómo escribir fechas en Excel** desde C# sin luchar con formatos de cadena? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando el calendario del Emperador japonés u otras fechas específicas de la localidad aparecen en sus hojas de cálculo. ¿La buena noticia? Con unas pocas líneas de código puedes **establecer el valor de la celda como fecha** correctamente, y todo el libro de trabajo puede ser creado, cargado y guardado desde tu proyecto .NET.
@@ -272,8 +268,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Master Workbook Operations in Aspose.Cells .NET: Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

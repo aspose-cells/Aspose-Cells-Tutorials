@@ -34,10 +34,6 @@ title: 데이터세트를 Excel로 변환하고 Excel 템플릿에 채우기
 url: /ko/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 데이터셋을 Excel로 변환하고 Excel 템플릿 채우기
 
 데이터셋을 **Excel로 변환**하고 기존 워크북을 자동으로 채워야 한다면, 이 가이드는 Aspose.Cells for .NET을 사용하여 수행하는 방법을 보여줍니다. **Excel 템플릿 로드**, 스마트 마커를 데이터로 교체하고 **템플릿에서 Excel 생성**을 몇 줄의 코드만으로 배우게 됩니다.
@@ -211,8 +207,3 @@ class Program
 - [Excel에 주석 추가 – 스마트 마커로 Excel 템플릿 채우기](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [템플릿 로드 및 스마트 마커로 Excel 보고서 생성 방법](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Aspose.Cells Java용 Excel 템플릿 및 보고서 튜토리얼](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

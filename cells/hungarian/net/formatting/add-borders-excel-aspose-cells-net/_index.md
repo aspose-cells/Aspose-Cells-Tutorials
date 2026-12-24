@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk szegélyeket egy Excel-tartományhoz az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -164,12 +157,3 @@ A5: Igen, a próbaverzióval vásárlás előtt felfedezheti a funkciókat.
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd a tudásodat és kihasználd az Aspose.Cells for .NET teljes erejét. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

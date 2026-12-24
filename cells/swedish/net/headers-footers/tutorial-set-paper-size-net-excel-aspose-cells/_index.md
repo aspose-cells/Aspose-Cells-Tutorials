@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man ställer in pappersstorlek i .NET Excel med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -160,12 +153,3 @@ För dina nästa steg, överväg att fördjupa dig i andra funktioner som tillha
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Utforska dessa resurser för mer djupgående information och support. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

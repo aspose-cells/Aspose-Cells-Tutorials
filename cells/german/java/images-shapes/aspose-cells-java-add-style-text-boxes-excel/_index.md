@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java-Tutorial: Hinzufügen und Gestalten von Textfeldern in Excel
 
 Im Bereich Datenmanagement ist die effektive Präsentation von Informationen entscheidend. Ob Sie detaillierte Berichte oder interaktive Dashboards erstellen – eine gut strukturierte Excel-Datei kann den entscheidenden Unterschied machen. Diese Anleitung führt Sie durch das Hinzufügen und Gestalten von Textfeldern mit Aspose.Cells für Java – einer leistungsstarken Bibliothek, die Ihre Anwendungen nahtlos mit Microsoft Excel-Dateien verbindet.
@@ -189,11 +182,3 @@ Versuchen Sie noch heute, diese Techniken in Ihren Projekten zu implementieren u
 ## Ressourcen
 - [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/java/)
 - [Laden Sie Aspose.Cells für Java herunter](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

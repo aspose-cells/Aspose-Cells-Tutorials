@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zugriff auf externe PivotTable-Datenquellen in .NET mit Aspose.Cells
 
 ## Einführung
@@ -142,12 +135,3 @@ A5: Überprüfen Sie Ihre Dateipfade und Netzwerkberechtigungen. Spezifische Tip
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Beherrschung der Datenmanipulation mit Aspose.Cells für .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

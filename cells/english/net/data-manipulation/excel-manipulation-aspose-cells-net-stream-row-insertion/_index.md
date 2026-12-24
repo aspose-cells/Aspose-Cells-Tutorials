@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel File Manipulation with Aspose.Cells .NET: Stream Creation & Row Insertion
 
 In today's data-driven world, handling Excel files programmatically is a common task that many developers encounter. Whether you're automating reports or integrating systems, efficiently managing Excel documents can be challenging without the right tools. This tutorial will guide you through leveraging the powerful Aspose.Cells for .NET library to create file streams and insert rows with formatting options in Excel files.
@@ -213,12 +206,3 @@ Try implementing these solutions in your projects and see the difference they ma
 - **Purchase & Trial**: Access different licensing options via [Aspose Purchase](https://purchase.aspose.com/buy) and [Free Trials](https://releases.aspose.com/cells/net/).
 
 For further support, visit the [Aspose Forum](https://forum.aspose.com/c/cells/9). Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

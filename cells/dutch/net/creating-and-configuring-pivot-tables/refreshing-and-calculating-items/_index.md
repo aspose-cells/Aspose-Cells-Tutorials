@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Items in een draaitabel vernieuwen en berekenen in .NET
 
 ## Invoering
@@ -86,11 +80,3 @@ Uitgebreide documentatie vindt u op de [Aspose referentie site](https://referenc
 Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS, CSV, PDF en meer.
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt hulp zoeken in de communityforums die beschikbaar zijn voor Aspose.Cells [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

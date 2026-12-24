@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # التجهيز التلقائي للصفوف في Excel باستخدام Aspose.Cells لـ Java
 
 في مجال إدارة البيانات، يُعد عرض المعلومات بشكل منظم أمرًا بالغ الأهمية. يوضح هذا الدليل كيفية ضبط الصفوف تلقائيًا داخل ملفات Excel باستخدام **Aspose.Cells لـ Java**، مما يجعل مجموعات البيانات الخاصة بك أكثر قابلية للقراءة.
@@ -162,12 +155,3 @@ A4: يدعم Aspose.Cells تنسيقات مختلفة، بما في ذلك XLSX�
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 باستخدام هذه الموارد، يمكنك التعمق أكثر في إمكانيات Aspose.Cells لجافا وتطبيقها على احتياجاتك الخاصة. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

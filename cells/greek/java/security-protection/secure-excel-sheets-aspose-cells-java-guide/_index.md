@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ασφαλίσετε φύλλα Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -173,12 +166,3 @@ excel.save(outDir + "/AdvancedProtection_out.xls");
 Για επιπλέον υποστήριξη, εγγραφείτε στο [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/cells/9) για να συνδεθείτε με άλλους χρήστες και ειδικούς.
 
 Ξεκινήστε το ταξίδι σας για να ασφαλίσετε τα βιβλία εργασίας του Excel σας σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

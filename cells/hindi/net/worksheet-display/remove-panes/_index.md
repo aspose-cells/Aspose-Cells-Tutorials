@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट से पैन निकालें
 
 ## परिचय
@@ -79,11 +73,3 @@ Aspose.Cells XLS, XLSX, CSV, PDF, और अधिक सहित कई प्
 आप यहां जा सकते हैं [Aspose.Cells समर्थन मंच](https://forum.aspose.com/c/cells/9) प्रश्न पूछने और विशेषज्ञों से सहायता प्राप्त करने के लिए।
 ### क्या Aspose.Cells .NET कोर के साथ काम करता है?  
 हां, Aspose.Cells .NET Core के साथ-साथ .NET फ्रेमवर्क के साथ संगत है, जो इसे विभिन्न प्रोजेक्ट सेटअप के लिए बहुमुखी बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

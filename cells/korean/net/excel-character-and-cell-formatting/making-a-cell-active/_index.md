@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 셀 활성화하기
 
 ## 소개
@@ -115,12 +109,3 @@ Aspose.Cells for .NET은 컴퓨터에 Excel을 설치하지 않고도 Excel 파�
 아니요, Aspose.Cells는 Microsoft Excel과 독립적으로 작동하므로 어떤 서버나 환경에서나 Excel 파일을 만들고 조작할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 Aspose.Cells에 대한 지원은 다음을 통해 액세스할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9)다른 사용자와 질문을 하고 경험을 공유할 수 있는 곳입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

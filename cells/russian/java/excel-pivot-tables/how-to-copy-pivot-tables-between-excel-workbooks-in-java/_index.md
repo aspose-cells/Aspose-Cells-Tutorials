@@ -64,10 +64,6 @@ title: Как копировать сводные таблицы между ра
 url: /ru/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как копировать сводные таблицы между книгами Excel в Java
 
 Если вам нужно **how to copy pivot** таблицы из одного файла Excel в другой, это руководство предоставляет готовое решение. К концу первых двух предложений вы точно узнаете, какие вызовы API сохраняют определение сводной таблицы при копировании диапазона данных.
@@ -262,8 +258,3 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

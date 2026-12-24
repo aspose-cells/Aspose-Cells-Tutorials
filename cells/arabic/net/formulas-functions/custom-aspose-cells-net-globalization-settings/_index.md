@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تخصيص صيغ الخلايا باستخدام Aspose.Cells .NET
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ تخصيص صيغ جداول البيانات وتوطينها أمرًا بالغ الأهمية للشركات العاملة في مناطق مختلفة. يستكشف هذا البرنامج التعليمي كيفية استخدام Aspose.Cells .NET لتخصيص إعدادات عولمة صيغ الخلايا، وهي ميزة فعّالة للمطورين الذين يعملون على تطبيقات متعددة اللغات.
 
@@ -149,11 +142,3 @@ A5: تحقق من الوثائق الرسمية ومنتديات المجتمع 
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 الآن، يجب أن يكون لديك فهمٌ متينٌ لكيفية تنفيذ إعدادات العولمة المُخصّصة والاستفادة منها في Aspose.Cells .NET. برمجةً ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

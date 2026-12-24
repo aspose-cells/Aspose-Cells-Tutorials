@@ -41,10 +41,6 @@ title: วิธีลบหัวตารางใน Excel ด้วย Java 
 url: /th/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Delete Table Header in Excel with Java – Full Guide
 
 **How to delete table header in Excel using Java** เป็นคำถามที่มักปรากฏบ่อยเมื่อคุณเริ่มทำอัตโนมัติกับสเปรดชีต บางครั้งคุณอาจกำลังสร้างรายงานและหัวตารางเริ่มต้นเป็นเพียงข้อมูลที่ไม่ต้องการ หรือบางครั้งคุณต้อง **delete multiple rows Excel** เพื่อลบข้อมูลที่ล้าสมัย ไม่ว่ากรณีใด คุณจะพบแนวทางที่ชัดเจนที่นี่ และเราจะสาธิตวิธี **remove first data row** โดยไม่ทำลายโครงสร้างของตาราง
@@ -240,8 +236,3 @@ Workbook saved as sample_modified.xlsx
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Efficient Row Management in Excel using Aspose.Cells for Java: Insert and Delete Rows](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [How to Remove Blank Rows from Excel Files using Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

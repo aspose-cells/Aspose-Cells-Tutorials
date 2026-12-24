@@ -22,10 +22,6 @@ title: วิธีสร้าง Workbook ใน C# – คู่มือแ�
 url: /th/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Workbook ใน C# – การสอนโปรแกรมแบบครบถ้วน
 
 เคยสงสัย **วิธีสร้าง workbook** ใน C# โดยไม่ต้องเสียเวลาหาตัวอย่างหลายชั่วโมงหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการ—ไม่ว่าคุณจะสร้างเครื่องมือรายงาน, ตัวสร้างใบแจ้งหนี้, หรือเครื่องมือส่งออกข้อมูล—การสามารถสร้างไฟล์ Excel ได้ทันทีเป็นตัวช่วยเพิ่มประสิทธิภาพอย่างแท้จริง
@@ -255,8 +251,3 @@ foreach (Worksheet sheet in wb.Worksheets)
 * **เคล็ดลับ:** ใช้ชื่อแผ่นที่มีความหมาย (`Detail_${MasterId}`) เพื่อทำให้การนำทางง่ายขึ้นสำหรับผู้ใช้ปลายทาง.  
 * **ระวัง:** ชื่อแผ่นซ้ำเมื่อสองแถว master มี ID เดียวกัน ตรวจสอบให้แน่ใจว่าคีย์ master ของคุณเป็นเอกลักษณ์จริง.  
 * **เคล็ดลับประสิทธิภาพ:** หากคุณกำลังสร้างหลายพันแถว ให้เรียก `Workbook.BeginUpdate()` ก่อนการประมวลผลและ `Workbook.EndUpdate`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

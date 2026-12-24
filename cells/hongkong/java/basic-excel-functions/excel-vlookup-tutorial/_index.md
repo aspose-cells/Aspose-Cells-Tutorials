@@ -59,12 +59,6 @@ url: /zh-hant/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 執行 VLOOKUP
 
 ## 介紹
@@ -188,17 +182,8 @@ A: 雖然 VLOOKUP 只返回第一筆匹配，但您可以結合 `CellsHelper.fin
 **測試環境：** Aspose.Cells for Java 23.12  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Cells Java 從 Excel 儲存格檢索資料：完整指南](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [使用 Aspose.Cells 在 Java 中自動化 Excel 資料排序：完整指南](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 從 Excel 提取 URL – 載入資料連接](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

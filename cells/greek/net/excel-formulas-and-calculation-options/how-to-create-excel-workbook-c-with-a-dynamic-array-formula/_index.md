@@ -50,10 +50,6 @@ title: Πώς να δημιουργήσετε ένα βιβλίο εργασία
 url: /el/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας Excel C# με έναν τύπο δυναμικού πίνακα
 
 Αν χρειάζεστε να **create Excel workbook C#** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε χρησιμοποιώντας το Aspose.Cells. Θα λάβετε επίσης ένα **dynamic array formula example** που δείχνει τον καλύτερο τρόπο για **write Excel formula C#** για σύγχρονες λειτουργίες του Excel όπως το `SORT`.
@@ -277,8 +273,3 @@ workbook.Calculate(); // call once when ready
 - [Δημιουργία νέου βιβλίου εργασίας σε C# – Προσθήκη τύπου και αποθήκευση αρχείου Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Αυτοματοποίηση Excel με Aspose.Cells .NET: Κατακτώντας το βιβλίο εργασίας & τους υπολογισμούς τύπων](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Δημιουργία βιβλίου εργασίας Excel C# – Πλήρης οδηγός με Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

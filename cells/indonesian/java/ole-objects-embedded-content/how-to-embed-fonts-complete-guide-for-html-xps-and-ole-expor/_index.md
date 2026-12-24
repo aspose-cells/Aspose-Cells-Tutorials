@@ -24,10 +24,6 @@ title: Cara Menyematkan Font – Panduan Lengkap untuk Ekspor HTML, XPS, dan OLE
 url: /id/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font – Panduan Lengkap untuk HTML, XPS, dan Ekspor OLE
 
 Pernah bertanya-tanya **how to embed fonts** ketika Anda mengubah workbook Excel menjadi halaman web atau dokumen yang dapat dicetak? Anda tidak sendirian. Banyak pengembang mengalami kendala ketika output terlihat baik di mesin mereka tetapi rusak di mesin lain karena font yang diperlukan tidak ada.  
@@ -227,8 +223,3 @@ Workbook baru (`smartMarkerResult.xlsx`) di mana placeholder template digantikan
 1. Buka `embeddedFonts.html` di Chrome/Firefox. Tabel harus ditampilkan menggunakan font yang disematkan (misalnya Arial) meskipun font tersebut tidak terpasang di mesin.  
 2. Buka `withVariations.xps` di Windows XPS Viewer. Emoji seperti 👍 harus ditampilkan dengan benar.  
 3. Buka `oleEditable.pptx` di PowerPoint. Klik ganda pada bentuk OLE;  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

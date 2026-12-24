@@ -7,14 +7,7 @@ weight: 19
 url: /java/spreadsheet-automation/data-integration-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data Integration in Excel
-
 
 Data integration is a crucial aspect of working with Excel, enabling you to bring together information from various sources, analyze it, and make informed decisions. In this guide, we'll walk you through the process of data integration in Excel using Aspose.Cells for Java. You'll find step-by-step instructions and source code examples to streamline your workflow.
 
@@ -111,11 +104,3 @@ Absolutely! Aspose.Cells for Java provides a powerful API for automation, allowi
 While Aspose.Cells for Java is a robust choice, alternatives like Apache POI also provide Excel integration capabilities.
 
 This comprehensive guide should help you master data integration in Excel using Aspose.Cells for Java. Feel free to explore further and adapt these steps to your specific needs. Happy data integrating!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

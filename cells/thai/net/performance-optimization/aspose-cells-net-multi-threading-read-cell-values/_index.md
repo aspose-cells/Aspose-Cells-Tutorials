@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพการทำงานแบบมัลติเธรดด้วย Aspose.Cells สำหรับ .NET: การอ่านค่าเซลล์ที่มีประสิทธิภาพ
 
 ในขอบเขตของการพัฒนา .NET การจัดการชุดข้อมูลขนาดใหญ่ที่มีประสิทธิภาพถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อทำงานกับโมเดลทางการเงินหรือการวิเคราะห์ข้อมูลจำนวนมาก ประสิทธิภาพอาจลดลงอย่างรวดเร็วเมื่ออ่านค่าจากเซลล์จำนวนมากในสเปรดชีต บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET เพื่ออ่านค่าเซลล์พร้อมกันโดยใช้มัลติเธรด เมื่ออ่านบทความนี้จบ คุณจะสามารถปรับแต่งแอปพลิเคชันและปรับปรุงการตอบสนองของแอปพลิเคชันได้อย่างมีนัยสำคัญ
@@ -162,11 +155,3 @@ A: แน่นอน! ไลบรารีนี้รองรับภาษ
 - **ทดลองใช้งานฟรี**- [ลองใช้ Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

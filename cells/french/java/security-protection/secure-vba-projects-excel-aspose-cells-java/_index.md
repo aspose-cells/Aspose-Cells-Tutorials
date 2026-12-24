@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sécuriser les projets Excel VBA avec Aspose.Cells en Java
 
 ## Introduction
@@ -211,12 +204,3 @@ Dans ce tutoriel, nous avons expliqué comment charger un classeur Excel, accéd
 
 ## Ressources
 - **Documentation**: [Documentation Java d'Aspose.Cells](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

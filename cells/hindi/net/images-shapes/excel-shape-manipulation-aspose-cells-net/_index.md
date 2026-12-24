@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel में आकार हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -177,11 +170,3 @@ Aspose.Cells for .NET के साथ आकार में हेरफेर
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.Cells के साथ Excel दस्तावेज़ हेरफेर में महारत हासिल करने के अपने रास्ते पर अच्छी तरह से आगे बढ़ेंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

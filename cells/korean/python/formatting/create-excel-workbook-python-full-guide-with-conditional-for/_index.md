@@ -35,10 +35,6 @@ title: Python으로 Excel 워크북 만들기 – 조건부 서식 완전 가이
 url: /ko/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 Python 만들기 – 조건부 서식 전체 가이드
 
 Ever wondered how to **create excel workbook python** scripts that look polished without opening Excel manually? You're not alone. In many data‑driven projects we need to generate spreadsheets, color‑code cells, and even flag dates that fall inside a specific range—all from pure Python code.
@@ -210,8 +206,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells .NET를 사용한 Excel 자동화: 워크북 만들기 및 외부 링크 설정](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose Cells Java로 Excel 워크북 만들기 및 저장](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose Cells .NET로 Excel 워크북 만들기 및 저장](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

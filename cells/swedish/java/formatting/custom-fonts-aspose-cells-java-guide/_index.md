@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementera anpassade teckensnitt i Aspose.Cells för Java: Säkerställa konsekvent arbetsboksrendering
 
 ## Introduktion
@@ -200,11 +193,3 @@ Vi uppmuntrar dig att prova att implementera dessa lösningar i dina projekt. Om
 
 4. **Hur uppdaterar jag Aspose.Cells i Maven?**
    - Ändra versionsnumret i din `pom.xml` filen till den senaste versionen och uppdatera beroenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

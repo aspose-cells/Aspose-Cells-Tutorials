@@ -20,10 +20,6 @@ title: 以编程方式创建 Excel 文件 – 添加批注并保存为 XLSX
 url: /zh/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 编程创建 Excel 文件 – 完整指南
 
 是否曾经需要**编程创建 Excel 文件**却不知从何入手？也许你盯着空白工作表发呆，心想，*“如何在不打开 Excel 的情况下在 B2 中添加评论？”* 你并不孤单。在本教程中，我们将逐步演示如何生成 `.xlsx` 文件，使用 Smart Markers 在单元格中添加评论，最后将结果保存到磁盘。
@@ -189,8 +185,3 @@ class Program
 我们已经完整演示了**编程创建 Excel 文件**的整个生命周期，从加载模板、**向单元格添加评论**、使用**Smart Markers**，到最终**将工作簿保存为 XLSX**。代码简洁，概念清晰，您可以将其应用于任何自动化场景——无论是 QA 报告、财务汇总还是每日仪表盘。
 
 动手试一试，修改评论文本，尝试使用多个标记，您会惊讶于无需打开 UI 就能快速生成精美的 Excel 文件。如果遇到问题，欢迎在下方留言；祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

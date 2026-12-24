@@ -22,10 +22,6 @@ title: Jak vložit řádky v GridJs – Efektivně přidávejte více řádků d
 url: /cs/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit řádky v GridJs – Efektivně přidávat více řádků do mřížky
 
 Už jste se někdy zamysleli **jak vložit řádky** do obrovské tabulky GridJs, aniž by se UI zamrzlo? Možná jste narazili na problém při **přidávání řádků** po jednom a výkon se rozpadl. Dobrou zprávou je, že GridJs nabízí batch API, které vám umožní **přidat více řádků do mřížky** v jediném volání, takže vše zůstane rychlé i při práci s miliony záznamů.
@@ -250,8 +246,3 @@ Probrali jsme **jak vložit řádky** v GridJs pomocí batch API, ukázali **jak
 Dále byste mohli chtít prozkoumat **jak mazat řádky**, implementovat **undo/redo** pro dávkové úpravy, nebo integrovat GridJs s backendovou službou, která streamuje data na požádání. Všechny tyto témata staví přímo na konceptech, které jste se právě naučili.
 
 Neváhejte experimentovat – změňte velikost dávky, zkuste vložit na úplný začátek mřížky nebo zkombinovat více dávek v jedné transakci. Čím více si s tím pohráváte, tím jistěji se budete cítit při práci s velkými
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

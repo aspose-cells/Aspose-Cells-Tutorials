@@ -6,13 +6,6 @@ weight: 1
 url: /net/getting-started/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Getting Started with Aspose.Cells for .NET
 
 ## Introduction
@@ -65,12 +58,3 @@ Discover specialized techniques for initializing Excel workbooks and applying su
 
 ### [Set Up Directories and Create Workbooks with Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Learn how to properly structure your project directories and create Excel workbooks programmatically using Aspose.Cells for .NET. This tutorial demonstrates best practices for file organization and workbook management in .NET applications.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

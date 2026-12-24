@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET 中的 Excel 註解與註解
 
 評論和註釋對於 Excel 文件的協作工作至關重要，它們在電子表格中提供上下文、回饋和解釋。 Aspose.Cells for .NET 提供了以程式設計方式新增、編輯和管理註解的全面功能，使開發人員能夠在其應用程式中實現文件審查和註解功能。這些教學將指導您處理 Excel 文件中的評論和主題討論。
@@ -19,7 +12,6 @@
 您將學習如何使用自訂文字、作者資訊和可見性設定來建立和格式化儲存格註釋，使用現代線程註釋進行多人討論，編輯現有註釋以更新回饋，以及提取註釋資訊以進行審核追蹤。這些註釋功能使應用程式能夠實現文件審查工作流程、追蹤變更、提供上下文協助並促進 Excel 文件內的團隊協作。
 
 無論您是建立協作文件系統、實施審查流程還是向電子表格添加上下文指導，這些教程都提供了在 .NET 應用程式中有效管理 Excel 註釋和註解的實用範例，而無需 Microsoft Excel。
-
 
 ## 評論和註釋教程
 ### [使用 Aspose.Cells .NET 為 Excel 表新增註解：逐步指南](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Aspose.Cells Net 代碼教程
 
 ### [使用 Aspose.Cells for .NET 從 Excel 檔案中刪除執行緒註釋](./remove-threaded-comments-aspose-cells-net)
 了解如何使用 Aspose.Cells for .NET 從 Excel 工作簿中有效地刪除執行緒註解。本指南涵蓋設定、實作和效能技巧。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

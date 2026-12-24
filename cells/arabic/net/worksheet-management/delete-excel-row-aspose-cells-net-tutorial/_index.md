@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حذف صف في Excel باستخدام Aspose.Cells .NET: دليل شامل
 
 ## مقدمة
@@ -194,11 +187,3 @@ workbook.Save(outputPath);
 - **تحميل**:احصل على أحدث إصدار من [صفحة الإصدارات](https://releases.aspose.com/cells/net/).
 - **الشراء والترخيص**: يزور [صفحة شراء Aspose](https://purchase.aspose.com/buy) لمزيد من المعلومات.
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ بفترة تجريبية مجانية أو احصل على ترخيص مؤقت من [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

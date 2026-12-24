@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट में रेंज संपादित करें
 
 ## परिचय
@@ -158,11 +152,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 
 ### मैं Aspose.Cells के बारे में अधिक जानकारी कहां पा सकता हूं?  
 आप पूरा दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /el/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Μεγάλων Αρχείων Excel – Εξαγωγή Ετικετών Άξονα με το Aspose
 
 ## Εισαγωγή
@@ -178,11 +172,3 @@ ArrayList<String> lstLabels = ch.getCategoryAxis().getAxisLabels();
 **Last Updated:** 2026-04-08  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

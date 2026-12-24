@@ -24,10 +24,6 @@ title: Phân tích ngày theo niên hiệu Nhật trong Excel – Hướng dẫn
 url: /vi/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích ngày theo niên hiệu Nhật – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **phân tích ngày theo niên hiệu Nhật** từ một bảng Excel và thắc mắc tại sao các giá trị lại biến thành những con số lạ không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề này khi bộ phân tích `DateTime` mặc định không nhận ra định dạng “Reiwa 1/04/01” được sử dụng trong lịch Nhật Bản.  
@@ -240,8 +236,3 @@ Có niên hiệu khác hoặc bảng tính hỗn hợp lịch? Chỉ cần thay 
 Hãy thử, tinh chỉnh các tùy chọn, và để thư viện thực hiện phần việc nặng. Chúc lập trình vui vẻ!  
 
 ![Screenshot of parsed Japanese era dates in a console window – parse japanese era dates example](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Crear una nueva hoja de cálculo y copiar un rango de Excel con Aspose.Ce
 url: /es/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nueva hoja de cálculo y copiar rango de Excel con Aspose.Cells
 
 Si necesita **crear nueva hoja de cálculo** y mover datos dentro de un archivo Excel, Aspose.Cells lo hace sencillo. Esta guía muestra exactamente cómo copiar un rango de Excel de una hoja a otra mientras se preservan las tablas dinámicas dentro del rango.
@@ -222,8 +218,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Copiar formas entre hojas de Excel usando Aspose.Cells para .NET: Guía completa](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copiar imágenes entre hojas en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Copiar datos de rango](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

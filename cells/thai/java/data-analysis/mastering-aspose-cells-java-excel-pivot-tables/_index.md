@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells สำหรับ Java: เพิ่มประสิทธิภาพเวิร์กบุ๊ก Excel ของคุณด้วยตารางสรุปแบบไดนามิก
 
 ## การแนะนำ
@@ -212,11 +205,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose.Cells]
 - **สนับสนุน**- [ฟอรั่มชุมชน](https://forum.aspose.com/c/cells/9)
 
 เพลิดเพลินไปกับการเขียนโค้ด และอย่าลังเลที่จะสำรวจเพิ่มเติมด้วย Aspose.Cells สำหรับ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση αναλυτών Excel
 
 ## Εισαγωγή
@@ -51,11 +45,3 @@
 Κατακτήστε την εμπειρία των αναλυτών απόδοσης με το Aspose.Cells για .NET. Ακολουθήστε τον λεπτομερή οδηγό μας και δημιουργήστε οπτικά ελκυστικές παρουσιάσεις Excel χωρίς κόπο.
 ### [Ενημέρωση αναλυτών στο Aspose.Cells .NET](./update-slicers/)
 Μάθετε πώς να ενημερώνετε αναλυτές στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον οδηγό βήμα προς βήμα και βελτιώστε τις δεξιότητές σας στην ανάλυση δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Adicionar senha ao Excel – Guia completo de proteção de planilha
 url: /pt/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar senha ao Excel – Guia Completo de Proteção de Planilha
 
 Já se perguntou como **adicionar senha ao Excel** sem perder a cabeça? Você não está sozinho—muitos desenvolvedores esbarram em um obstáculo quando precisam proteger dados sensíveis em planilhas. A boa notícia? Com algumas linhas de C# e Aspose.Cells você pode habilitar a proteção da planilha, escolher exatamente as opções de proteção de planilha do Excel que precisa e ainda permitir a seleção de células desbloqueadas para uma experiência de usuário mais fluida.
@@ -214,8 +210,3 @@ Sinta‑se à vontade para experimentar—talvez você bloqueie toda uma suíte 
 ---
 
 *Feliz codificação! Se este guia ajudou você a adicionar senha ao Excel, deixe seu comentário ou compartilhe suas próprias adaptações. Quanto mais aprendemos juntos, mais seguras ficam nossas planilhas.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

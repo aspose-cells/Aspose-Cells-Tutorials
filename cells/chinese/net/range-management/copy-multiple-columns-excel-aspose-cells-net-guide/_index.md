@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中复制多列
 
 ## 介绍
@@ -166,12 +159,3 @@ string outputDir = @"YOUR_OUTPUT_DIRECTORY";
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 探索这些资源，加深您的理解，并使用 Aspose.Cells for .NET 增强您的应用程序。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

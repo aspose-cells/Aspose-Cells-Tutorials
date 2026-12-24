@@ -24,10 +24,6 @@ title: Konwersja ciągu znaków na DateTime w C# – Zapisywanie i odczytywanie 
 url: /pl/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja ciągu znaków na DateTime – Zapisywanie i odczytywanie dat w Excelu przy użyciu C#
 
 Czy kiedykolwiek musiałeś **konwertować ciąg znaków na DateTime** podczas pracy z plikami Excel w C#? Być może otrzymałeś datę w formacie `"R3/04/01"` z zewnętrznego systemu i nie wiesz, jak przekształcić ją w prawidłowy obiekt `DateTime`. Dobra wiadomość jest taka, że rozwiązanie jest dość proste – kilka linii kodu i mały trik „wymuszenia obliczenia formuły”.
@@ -183,8 +179,3 @@ Masz teraz solidny, kompleksowy wzorzec do **konwersji ciągu znaków na datetim
 Śmiało eksperymentuj: zmień ciąg wejściowy, wypróbuj różne locale lub rozszerz logikę na całą kolumnę. Gdy opanujesz te podstawy, obsługa dat w Excelu stanie się bułką z masłem.
 
 **Kolejne kroki** – zapoznaj się z pokrewnymi tematami, takimi jak **formatowanie komórek jako daty**, **używanie własnych formatów liczbowych** czy **eksportowanie workbooka do strumienia dla API webowych**. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

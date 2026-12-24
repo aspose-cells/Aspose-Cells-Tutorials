@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kopírovat více sloupců v listu aplikace Excel pomocí Aspose.Cells v Javě
 ## Zavedení
 Efektivně uspořádejte data v Excelu pomocí Aspose.Cells pro Javu. Tato komplexní příručka vám ukáže, jak automatizovat kopírování více sloupců v rámci listu, ušetřit čas a snížit počet chyb.
@@ -126,11 +119,3 @@ Tato příručka se zabývá tím, jak kopírovat více sloupců v rámci listu 
 - [Bezplatné zkušební verze ke stažení](https://releases.aspose.com/cells/java/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

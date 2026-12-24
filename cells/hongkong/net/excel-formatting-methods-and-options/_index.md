@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 格式化方法和選項
 
 ## 介紹 
@@ -26,11 +20,3 @@
 ## Excel 格式化方法與選項教學課程
 ### [在 Excel 中以程式設計方式使用複製方法](./using-copy-method/)
 了解如何使用 Aspose.Cells for .NET 中的複製方法有效地操作 Excel 檔案。包含逐步指南。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

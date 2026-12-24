@@ -12,12 +12,6 @@ url: /id/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Data ke Sel di Excel Menggunakan Aspose.Cells untuk Java
 
 Dalam aplikasi yang berbasis data saat ini, operasi **menambahkan data ke sel** merupakan bagian inti dari otomatisasi alur kerja Excel. Baik Anda sedang membangun model keuangan, pengimpor data survei, atau mesin pelaporan, kemampuan untuk menempatkan nilai secara programatis dan kemudian mengatur sel aktif membuat pengalaman pengguna jauh lebih mulus. Panduan ini akan membawa Anda melalui pemasangan Aspose.Cells untuk Java, menambahkan data ke sebuah sel, serta menggunakan pustaka untuk mengatur sel aktif, menyimpan workbook, dan mengontrol tampilan awal.
@@ -151,11 +145,3 @@ J: Ya, Anda dapat menyesuaikan jendela yang terlihat menggunakan `setFirstVisibl
 **Terakhir Diperbarui:** 2026-03-07  
 **Diuji Dengan:** Aspose.Cells 25.3 untuk Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

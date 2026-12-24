@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyhněte se prázdné stránce ve výstupním PDF v Aspose.Cells
 
 ## Zavedení
@@ -90,11 +84,3 @@ Ano, Aspose.Cells je navržen tak, aby efektivně zpracovával velké sešity be
 Můžete si ho stáhnout z [webové stránky](https://releases.aspose.com/cells/net/).
 ### Jak mohu ve svém projektu použít Aspose.Cells?
 Po stažení můžete Aspose.Cells do projektu zahrnout pomocí Správce balíčků NuGet nebo přidáním odkazů přímo do knihoven DLL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

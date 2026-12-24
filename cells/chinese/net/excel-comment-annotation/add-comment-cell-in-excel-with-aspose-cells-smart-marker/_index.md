@@ -57,10 +57,6 @@ title: 使用 Aspose.Cells Smart Marker 在 Excel 中添加批注单元格
 url: /zh/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Aspose.Cells Smart Marker 添加注释单元格
 
 是否曾经需要以编程方式 **add comment cell** 内容，并且想让注释文本保持灵活？你并不是唯一遇到这种情况的人——许多开发者在生成需要审阅者备注或审计追踪的报告时都会碰到这个难题。好消息是，Aspose.Cells 的 **Smart Marker** 功能让 **populate Excel comment** 字段的即时填充变得轻而易举。
@@ -223,8 +219,3 @@ workbook.Save("dynamicComment.xlsx");
 - [在 Java 中使用 Aspose.Cells 添加图片到 Excel 注释：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [在 Java 中添加图片 Excel 注释 Aspose Cells](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [在 Java 中添加图片 Excel 注释 Aspose Cells](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

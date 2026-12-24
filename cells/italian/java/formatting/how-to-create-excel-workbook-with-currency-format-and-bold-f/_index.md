@@ -61,10 +61,6 @@ title: Come creare una cartella di lavoro Excel con formato valuta e carattere g
 url: /it/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel con formato valuta e carattere grassetto in Java
 
 Se hai bisogno di **creare una cartella di lavoro Excel** programmaticamente, questa guida ti mostra esattamente come fare. Cammineremo attraverso la creazione di una cartella di lavoro, l'applicazione di un formato valuta, l'aggiunta di un carattere grassetto e l'uso della funzionalità **how to import style** di Aspose.Cells affinché ogni cella importata abbia un aspetto coerente.
@@ -254,8 +250,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Come creare e formattare celle Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Come stilizzare celle Excel e aggiungere collegamenti ipertestuali usando Aspose.Cells per Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

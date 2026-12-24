@@ -24,10 +24,6 @@ title: Adatok kötése C#-ban – Excel munkafüzet létrehozása
 url: /hu/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kössünk adatot C#‑ban – Excel munkafüzet létrehozása
 
 Gondoltad már valaha, **hogyan kössünk adatot** egy diagramra C#‑ban anélkül, hogy a hajadba ragadnál? Nem vagy egyedül. Sok fejlesztő akad el, amikor programozott módon kell Excel fájlokat generálni, amelyek valóban *úgy* néznek ki, mint a kézzel épített változatok.  
@@ -190,8 +186,3 @@ Most már van egy teljes, vég‑től‑végig példád, amely bemutatja, **how 
 Készen állsz a következő lépésre? Próbálj meg több sorozatot hozzáadni, kísérletezz halmozott diagramokkal, vagy automatizáld a havi jelentések generálását, amelyeket e‑mailben küldesz az érintetteknek. A lehetőségek határtalanok, amint elsajátítottad az Excel automatizálás alapjait az Aspose.Cells‑szel.
 
 Boldog kódolást, és legyenek a táblázataid mindig tökéletesen megjelenítve!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

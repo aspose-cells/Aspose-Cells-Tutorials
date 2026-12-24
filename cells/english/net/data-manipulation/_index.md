@@ -5,13 +5,6 @@ weight: 17
 url: "/net/data-manipulation/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Data Manipulation with Aspose.Cells for .NET
 
 Effective data manipulation is the cornerstone of spreadsheet processing applications. Aspose.Cells for .NET equips developers with powerful tools to programmatically cleanse, transform, merge, and organize data within Excel files. These tutorials demonstrate practical techniques to handle common data operations that would otherwise require manual intervention or complex macros.
@@ -19,7 +12,6 @@ Effective data manipulation is the cornerstone of spreadsheet processing applica
 You'll learn how to implement regular expression replacements for advanced text processing, extract XML data from list objects, handle duplicate columns, automate search and replace operations, convert text to columns, and apply filters for data segmentation. These skills enable you to build applications that efficiently process large datasets, standardize information formats, and transform raw data into meaningful insights. By automating these data manipulation tasks, you can significantly reduce processing time and minimize human error.
 
 Whether you're building data import/export utilities, data cleansing tools, or business intelligence applications, these tutorials provide the code examples and step-by-step guidance needed to implement robust Excel data manipulation features in your .NET applications.
-
 
 ## Data Manipulation Tutorials
 
@@ -97,11 +89,3 @@ Learn how to efficiently trim redundant spaces from HTML data using Aspose.Cells
 
 ### [How to create array in Excel with C# – Step-by-Step Guide](./how-to-create-array-in-excel-with-c-step-by-step-guide/)
 Learn how to create and populate arrays in Excel using C# with Aspose.Cells, including code examples and best practices.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

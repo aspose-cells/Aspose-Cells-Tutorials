@@ -73,10 +73,6 @@ title: Exporter Excel vers HTML – Guide complet pour préserver les volets fig
 url: /fr/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter Excel vers HTML – Guide complet pour préserver les volets figés
 
 Vous avez déjà eu besoin d'**exporter Excel vers HTML** mais vous craigniez que vos lignes figées disparaissent dans le navigateur ? Vous n'êtes pas le seul. Dans de nombreux tableaux de bord, les lignes d'en‑tête supérieures restent visibles pendant le défilement, et perdre ce comportement rend l'interface utilisateur cassée. Bonne nouvelle : avec quelques lignes de C#, vous pouvez **convertir xlsx en HTML**, conserver ces volets figés et obtenir un fichier propre, prêt pour le navigateur.
@@ -322,8 +318,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Verberg filterpijlen in Excel met C# – Complete gids
 url: /nl/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # filterpijlen verbergen in Excel – Complete gids
 
 Heb je je ooit afgevraagd hoe je **filterpijlen in Excel** kunt verbergen zonder handmatig elke kolom aan te klikken? Je bent niet de enige—die kleine vervolgkeuzepijlen kunnen storend zijn wanneer je een werkblad in een rapport insluit of een bestand deelt met niet‑technische gebruikers. Het goede nieuws is dat je ze programmatisch kunt uitschakelen met slechts een paar regels C#.
@@ -243,8 +239,3 @@ Vanaf hier kun je gerelateerde onderwerpen verkennen, zoals **Excel‑bestand la
 Veel plezier met coderen, en moge je spreadsheets netjes blijven!
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

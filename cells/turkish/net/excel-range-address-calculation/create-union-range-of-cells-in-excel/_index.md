@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücrelerin Birleşim Aralığını Oluşturma
 
 ## giriiş
@@ -88,11 +82,3 @@ Yardım için şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://forum.as
 Evet! Aspose.Cells, Java, Python ve daha fazlası dahil olmak üzere birden fazla dil için kullanılabilir. Tercih ettiğiniz dil için desteği Aspose belgelerinde bulabilirsiniz.
 ### Aspose.Cells için geçici lisans almanın bir yolu var mı?
 Evet, bir tane alabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) değerlendirme amaçlı.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

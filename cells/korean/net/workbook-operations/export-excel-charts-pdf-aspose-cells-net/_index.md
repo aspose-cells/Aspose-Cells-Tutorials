@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 차트를 PDF로 내보내는 방법
 
 ## 소개
@@ -153,12 +146,3 @@ Aspose.Cells의 추가 기능, 예를 들어 새로운 차트를 만들거나 �
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 리소스를 탐색하여 이해를 높이고 구현 프로세스를 간소화하세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

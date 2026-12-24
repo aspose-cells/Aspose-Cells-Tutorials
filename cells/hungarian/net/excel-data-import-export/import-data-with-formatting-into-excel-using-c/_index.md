@@ -23,10 +23,6 @@ title: Adatok importálása formázással Excelbe C#‑val
 url: /hu/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok importálása formázással Excel-be C#-al
 
 Valaha is szükséged volt **adatok importálására formázással** egy Excel munkafüzetbe, de csak egy egyszerű, unalmas lapot kaptál? Nem vagy egyedül. A legtöbb fejlesztő erre a problémára fut, amikor rájön, hogy az alapértelmezett import eltávolítja az összes színt és stílust, amelyet gondosan beállítottak a forrásadatokban.
@@ -283,8 +279,3 @@ Futtasd a programot (`dotnet run`), majd nyisd meg a generált *Report.xlsx*-t, 
 ## Összegzés
 
 Most már egy szilárd, befejezést rendelkezel, amely lehetővé teszi az adatok importálását formázással Excel-be C#-al. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

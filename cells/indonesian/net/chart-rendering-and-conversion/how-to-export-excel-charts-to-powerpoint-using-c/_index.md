@@ -59,10 +59,6 @@ title: Cara mengekspor grafik Excel ke PowerPoint menggunakan C#
 url: /id/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor diagram Excel ke PowerPoint menggunakan C#
 
 Jika Anda perlu **mengekspor diagram Excel ke PowerPoint**, panduan ini akan memandu Anda melalui solusi lengkap yang siap dijalankan. Baik Anda sedang membangun dasbor pelaporan atau mengotomatisasi deck slide, Anda akan melihat bagaimana beberapa baris kode C# menjaga bentuk diagram Anda tetap dapat diedit sepenuhnya setelah konversi.
@@ -226,8 +222,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Mengekspor diagram Excel ke PowerPoint dengan C# – panduan lengkap Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [Cara Mengekspor Excel ke PowerPoint dengan C# – Panduan Lengkap](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [Cara Mengekspor Bentuk dari Excel ke PowerPoint – Panduan Lengkap](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

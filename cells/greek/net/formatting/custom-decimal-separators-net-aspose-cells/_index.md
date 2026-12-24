@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με προσαρμοσμένα δεκαδικά και διαχωριστικά ομάδων σε .NET Excel με Aspose.Cells
 
 ## Εισαγωγή
@@ -148,11 +141,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/CustomSeparator_out.pdf");
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/cells/net/)
 
 Αυτός ο ολοκληρωμένος οδηγός θα σας δώσει τη δυνατότητα να προσαρμόσετε αποτελεσματικά τα δεκαδικά και τα διαχωριστικά ομάδων σε αρχεία Excel χρησιμοποιώντας το Aspose.Cells για .NET, βελτιώνοντας τις δυνατότητες διαχείρισης δεδομένων σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

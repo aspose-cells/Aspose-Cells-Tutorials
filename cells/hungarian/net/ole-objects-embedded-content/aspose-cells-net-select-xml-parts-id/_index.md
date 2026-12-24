@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Egyéni XML alkatrészek kiválasztása azonosító alapján
 
 ## Bevezetés
@@ -200,11 +193,3 @@ További tanulásért és támogatásért tekintse meg ezeket a forrásokat:
 - **Támogatási fórum**Csatlakozz a beszélgetéshez a következőn: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Aspose.Cells for .NET elsajátításának útját, és tárja fel az Excel adatkezelés új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

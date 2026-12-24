@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'de HTML İçeriği ve Otomatik Sığdırma Sütunları Nasıl Uygulanır
 
 ## giriiş
@@ -139,11 +132,3 @@ Aspose.Cells for .NET'i projelerinize entegre ederek Excel'in sunum yeteneklerin
 - **Ücretsiz Deneme:** https://releases.aspose.com/hücreler/net/
 - **Geçici Lisans:** https://purchase.aspose.com/geçici-lisans/
 - **Destek:** https://forum.aspose.com/c/hücreler/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

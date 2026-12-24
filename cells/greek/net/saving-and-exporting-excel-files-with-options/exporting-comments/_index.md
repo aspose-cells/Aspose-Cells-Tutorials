@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή σχολίων κατά την αποθήκευση αρχείου Excel σε HTML
 
 ## Εισαγωγή
@@ -87,11 +81,3 @@ ExportCommentsWhileSavingExcelFileToHtml executed successfully.
 Το Aspose.Cells χειρίζεται αυτόματα την τοποθέτηση των σχολίων, διασφαλίζοντας ότι εμφανίζονται στις κατάλληλες θέσεις όπως και στο αρχείο Excel.
 ### Είναι το Aspose.Cells συμβατό με όλες τις εκδόσεις του Excel;  
 Ναι, το Aspose.Cells έχει σχεδιαστεί για να λειτουργεί με όλες τις κύριες εκδόσεις του Excel, διασφαλίζοντας τη συμβατότητα με τα αρχεία σας, είτε αυτά βρίσκονται σε μορφή XLS, XLSX είτε σε άλλες μορφές Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

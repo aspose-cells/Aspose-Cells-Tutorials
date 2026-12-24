@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как улучшить ваши книги Excel с помощью Aspose.Cells Java: добавление веб-расширения и панели задач
 
 ## Введение
@@ -206,12 +199,3 @@ workbook.save(outDir + "AddWebExtension_Out.xlsx");
 - **Бесплатная пробная версия и временная лицензия**: Оцените и протестируйте с лицензиями, доступными на [Загрузки Aspose](https://releases.aspose.com/cells/java/) и [Временная лицензия](https://purchase.aspose.com/temporary-license/).
 
 Это руководство поможет вам интегрировать мощные веб-расширения и области задач в ваши книги Excel, повышая функциональность и эффективность рабочего процесса с помощью Aspose.Cells для Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

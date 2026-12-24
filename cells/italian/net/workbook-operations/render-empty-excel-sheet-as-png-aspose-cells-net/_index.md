@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come trasformare un foglio di lavoro vuoto in un'immagine PNG utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -160,12 +153,3 @@ Pronti a provare a implementare la soluzione? Approfondite l'argomento esplorand
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Approfitta di queste risorse per approfondire la tua comprensione e applicazione di Aspose.Cells per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

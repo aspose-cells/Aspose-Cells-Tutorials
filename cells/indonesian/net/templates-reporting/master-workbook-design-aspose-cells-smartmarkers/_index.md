@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-tervezés elsajátítása SmartMarkers használatával az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -205,11 +198,3 @@ Fontolja meg a munkafüzetek kisebb kötegekben történő feldolgozását, és 
 
 **3. kérdés: Használhatom a SmartMarkereket nem Excel fájlformátumokhoz?**
 Az Aspose.Cells elsősorban Excel fájlokhoz készült; azonban más fájlformátumokat is konvertálhat Excel formátumba a SmartMarkers alkalmazása előtt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

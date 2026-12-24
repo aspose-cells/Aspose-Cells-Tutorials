@@ -35,10 +35,6 @@ title: Jak ustawić obszar wydruku w Excelu i wyeksportować PNG
 url: /pl/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak ustawić obszar wydruku w Excelu i wyeksportować PNG
 
 Jeśli potrzebujesz **set print area excel** przed tworzeniem obrazu, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Dowiesz się także, jak **how to export png** pliki z określonego zakresu, **save range as image**, oraz **add picture to worksheet** w jednym, powtarzalnym procesie.
@@ -194,8 +190,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Ustaw obszar wydruku w Excelu i wyeksportuj do PowerPoint – przewodnik krok po kroku](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Eksportuj obszar wydruku Excel do HTML z Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Jak ustawić obszar wydruku w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

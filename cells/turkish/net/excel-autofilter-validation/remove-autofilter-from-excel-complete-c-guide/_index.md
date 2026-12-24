@@ -24,10 +24,6 @@ title: Excel'den Otomatik Filtreyi Kaldır – Tam C# Rehberi
 url: /tr/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den AutoFilter'ı Kaldırma – Tam C# Kılavuzu
 
 Hiç **Excel'den AutoFilter'ı kaldırmanız** gerekti ama hangi API çağrısının gerçekten devre dışı bıraktığını bilmiyor muydunuz? Tek başınıza değilsiniz. Birçok raporlama hattında filtre arayüzü, sonraki işlemlerin önüne geçiyor, bu yüzden temiz bir başlangıç yapmak yaygın bir gereksinim. Bu öğreticide, **AutoFilter'ı nasıl silinir** sorusunun cevabını gösteren, üretim‑hazır bir çözümü adım adım inceleyecek ve **turn off AutoFilter Excel** tarzı filtreleri nasıl kapatacağınızı ve **clear Excel table filter** işlemini tamamen nasıl yapacağınızı açıklayacağız.
@@ -224,8 +220,3 @@ Sorularınız mı var, yoksa kapsamadığımız bir senaryo mı var? Aşağıya 
 ---
 
 ![Excel sayfasında filtre açılır menüsü olmadan bir ekran görüntüsü – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

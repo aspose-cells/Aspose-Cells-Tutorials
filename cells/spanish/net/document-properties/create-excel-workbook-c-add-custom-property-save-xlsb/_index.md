@@ -25,10 +25,6 @@ title: Crear libro de Excel en C# – Añadir propiedad personalizada y guardar 
 url: /es/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel Workbook C# – Añadir Propiedad Personalizada y Guardar como XLSB
 
 ¿Necesitas **create Excel workbook C#** e incrustar algunos metadatos personalizados? En esta guía recorreremos cómo añadir una propiedad personalizada, **save workbook as XLSB**, y más tarde **retrieve the custom property value**, todo con código conciso y listo para ejecutar.  
@@ -200,8 +196,3 @@ Ahora sabes cómo **create Excel workbook C#**, incrustar una propiedad personal
 Siéntete libre de modificar el ejemplo, cambiar el ID numérico por un GUID, o experimentar con diferentes formatos de archivo. La API es directa; el verdadero poder proviene de cómo utilizas los metadatos ocultos en tu lógica de negocio.
 
 ¡Feliz codificación! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

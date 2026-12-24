@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作簿打印预览
 
 ## 介绍
@@ -149,11 +143,3 @@ Aspose.Cells 是一个功能强大的处理 Excel 文件格式的库，并提供
 
 ### 如果我在使用 Aspose.Cells 时遇到问题怎么办？
 如果您遇到任何问题或有疑问，您可以通过 Aspose 论坛寻求支持： [Aspose 支持](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

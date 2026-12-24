@@ -21,10 +21,6 @@ title: Aspose Cells ta bort rader – skydda rubrikrad i Excel
 url: /sv/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Skydda rubrikrad i Excel
 
 Har du någonsin försökt **aspose cells delete rows** från en tabell bara för att upptäcka att rubriken försvann? Det är en vanlig fallgrop när man manipulerar Excel‑ark programmässigt. I den här guiden går vi igenom en komplett, körbar lösning som **skyddar rubrikraden**, visar hur du **retrieve first table**, och säkert **delete Excel table rows** utan att förstöra strukturen.
@@ -273,8 +269,3 @@ Om du fann den här handledningen hjälpsam, ge den en tumme‑upp, dela den med
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

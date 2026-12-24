@@ -45,10 +45,6 @@ title: วิธีอ่านวันที่ Excel จากเซลล์
 url: /th/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีอ่านวันที่ Excel จากเซลล์ใน Java ด้วย Aspose.Cells
 
 หากคุณต้องการ **how to read Excel** ค่าที่จัดเก็บเป็นสตริงยุคญี่ปุ่น คุณมาถูกที่แล้ว หนังสือทำงานเก่าหลายไฟล์มีวันที่เช่น “Reiwa 3/04/01” และการแยก `java.time.LocalDateTime` ที่เหมาะสมอาจรู้สึกเหมือนถอดรหัส Aspose.Cells สำหรับ Java เข้าใจการระบุยุคเหล่านั้น และยังช่วยให้คุณ **write value to excel** เซลล์โดยไม่สูญเสียรูปแบบ ในคู่มือนี้คุณจะได้รับขั้นตอนเต็มรูปแบบที่สามารถคัดลอกไปใส่ในโครงการ Maven ใดก็ได้วันนี้
@@ -266,11 +262,3 @@ A: ใช่, จำเป็นต้องมีลิขสิทธิ์ As
 - [aspose cells performance: Retrieve Excel Cell Data with Java](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Change Excel 1904 date system with Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Master Java File Handling with Aspose.Cells: Read, Write & Process Data Efficiently](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

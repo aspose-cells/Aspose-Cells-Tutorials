@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auditování přístupu k souborům
-
 
 ## Úvod do auditování přístupu k souborům
 
@@ -135,11 +128,3 @@ Logiku filtrování můžete implementovat v `FileAccessLogger` třída. Před z
 ### Jaké další akce mohu zaznamenávat kromě otevírání a ukládání souborů?
 
 Můžete prodloužit `ExcelFileManager` třída pro zaznamenávání dalších akcí, jako je úprava, mazání nebo sdílení souborů, v závislosti na požadavcích vaší aplikace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

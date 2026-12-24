@@ -54,10 +54,6 @@ title: C#에서 Excel 템플릿을 처리하고 시트를 자동으로 이름 �
 url: /ko/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 템플릿을 처리하고 시트 이름을 자동으로 지정하는 방법
 
 .NET 애플리케이션에서 **Excel 템플릿을 처리**해야 할 때, 이 가이드는 워크북을 생성하고 **시트 이름을 자동으로 지정**하는 신뢰할 수 있는 방법을 보여줍니다. GroupDocs.Parser의 `SmartMarkerProcessor`를 사용하면 템플릿에 데이터를 바인딩하고, 상세 시트를 즉시 생성하며, 수동으로 이름을 바꾸지 않아도 워크북을 깔끔하게 유지할 수 있습니다.
@@ -299,8 +295,3 @@ class ExcelTemplateProcessor
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni indici di riga nascosti dopo aver aggiornato il filtro automatico in Excel
 
 ## Introduzione
@@ -138,11 +132,3 @@ Puoi cercare supporto dalla comunità Aspose tramite [Forum di Aspose](https://f
 
 ### Dove posso trovare la documentazione per Aspose.Cells?
 La documentazione completa è disponibile [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment afficher les formules d'une feuille de calcul avec Aspose.Cells pour Java
 
 ## Introduction
@@ -141,11 +134,3 @@ R : Aspose.Cells est hautement compatible et peut être intégré à Spring, Hi
 - **Version d'essai gratuite**: [Essayez gratuitement](https://releases.aspose.com/cells/java/)
 - **Demande de licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

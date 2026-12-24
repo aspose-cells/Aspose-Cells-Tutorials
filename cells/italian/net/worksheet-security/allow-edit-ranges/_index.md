@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Consenti agli utenti di modificare gli intervalli nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -106,11 +100,3 @@ Assolutamente. Ogni `ProtectedRange` può avere una password univoca, garantendo
 Se non si definiscono intervalli modificabili, l'intero foglio di lavoro non sarà modificabile una volta protetto.
 ### L'intervallo protetto è visibile agli altri utenti?
 No, la protezione è interna. Agli utenti verrà richiesto di inserire una password solo se tentano di modificare l'area protetta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

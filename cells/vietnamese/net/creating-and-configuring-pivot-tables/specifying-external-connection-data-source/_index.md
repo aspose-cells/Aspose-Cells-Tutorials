@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định nguồn dữ liệu kết nối bên ngoài trong .NET
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Chắc chắn rồi! Bạn có thể nhận được sự trợ giúp từ cộn
 Có! Aspose.Cells cung cấp các chức năng để đọc, sửa đổi và tạo bảng trục cũng như tương tác với các nguồn dữ liệu bên ngoài.
 ### Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells?  
 Bạn có thể nộp đơn xin một [giấy phép tạm thời ở đây](https://purchase.aspose.com/temporary-license/) cho mục đích đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

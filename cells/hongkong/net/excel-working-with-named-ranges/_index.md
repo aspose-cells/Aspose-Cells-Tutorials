@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用命名區域
 
 ## 介紹
@@ -38,11 +32,3 @@ Excel 中的命名範圍就像是小小的能量袋。透過為儲存格或儲�
 透過這個全面的、循序漸進的教學和範例程式碼，了解如何使用 Aspose.Cells for .NET 存取 Excel 中的特定命名範圍。
 ### [使用 C# 在 Excel 中定義命名範圍 – 建立工作簿](./define-named-range-in-excel-with-c-create-workbook/)
 透過 C# 建立工作簿並定義命名範圍的步驟說明，快速上手 Aspose.Cells for .NET。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

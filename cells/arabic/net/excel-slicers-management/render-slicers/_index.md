@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # شرائح العرض في Aspose.Cells .NET
 
 ## مقدمة
@@ -104,11 +98,3 @@ Aspose.Cells هي مكتبة قوية تسمح لك بإنشاء ملفات Exce
 نعم، يمكنك تعيين منطقة الطباعة إلى نطاق يتضمن شرائح متعددة وعرضها معًا.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟  
 يمكنك الحصول على دعم المجتمع في [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hogyan hozzunk létre hierarchiát a SmartMarkerrel – Lépésről lép�
 url: /hu/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre hierarchiát a SmartMarker‑rel – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan lehet hierarchiát** létrehozni egy SmartMarker sablonban anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Sok jelentéskészítési helyzetben szülő‑gyermek kapcsolat szükséges – gondolj csak a részlegekre és az ott dolgozó emberekre. A jó hír, hogy a SmartMarker egyszerűvé teszi ezt, ha ismered a megfelelő lépéseket.
@@ -231,8 +227,3 @@ Készen állsz a következő kihívásra? Próbáld meg az anonim típusokat er�
 ![How to create hierarchy diagram](image.png){alt="Hierarchia diagram, amely a részleg‑alkalmazott kapcsolatot mutatja"}
 
 *Boldog kódolást! Ha elakadsz, írj egy megjegyzést alul – szívesen segítek.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

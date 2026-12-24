@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosya Yükleme ve Ayrıştırma
 
 ## giriiş
@@ -73,11 +67,3 @@ C# ve Aspose.Cells kullanarak JSON verilerinden Excel dosyası oluşturmayı ad�
 Aspose.Cells for .NET ile C# kullanarak Excel çalışma kitabı oluşturun ve hücrelerdeki tarihleri nasıl okuyacağınızı öğrenin.
 ### [C#'ta Japon era tarihini ayrıştırma – Tam Kılavuz](./parse-japanese-era-date-in-c-complete-guide/)
 Aspose.Cells for .NET ile C# içinde Japon era tarihlerini nasıl ayrıştıracağınızı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

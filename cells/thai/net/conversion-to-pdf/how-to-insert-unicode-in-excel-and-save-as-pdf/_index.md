@@ -44,10 +44,6 @@ title: วิธีแทรกยูนิโค้ดใน Excel และบ
 url: /th/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแทรก Unicode ใน Excel และบันทึกเป็น PDF
 
 เคยสงสัย **how to insert unicode** ลงในแผ่นงาน Excel แล้วไม่อยากเจอข้อความที่เป็นอักขระผสมกันหรือเปล่า? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจออุปสรรคเมื่อต้องจัดเก็บอักขระหายากเช่นอีโมจิหรือ glyph ประวัติศาสตร์ ข่าวดีคือ ด้วยเพียงไม่กี่บรรทัดของ C# คุณก็สามารถ **how to insert unicode** แล้ว **save excel as pdf** ได้ในขั้นตอนเดียวที่เรียบง่าย
@@ -215,8 +211,3 @@ namespace UnicodeExcelToPdf
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [วิธี Export แผนภูมิ Excel ไปเป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอน](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

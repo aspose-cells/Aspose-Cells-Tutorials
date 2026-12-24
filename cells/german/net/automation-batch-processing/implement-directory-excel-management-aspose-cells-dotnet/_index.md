@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verzeichnis- und Excel-Verwaltung mit Aspose.Cells für .NET meistern
 
 ## Einführung
@@ -180,11 +173,3 @@ Entdecken Sie erweiterte Funktionen von Aspose.Cells wie Diagrammerstellung, Dat
 - **Herunterladen:** [Holen Sie sich Aspose.Cells für .NET](https://releases.aspose.com/cells/net/)
 - **Kauf und Testversion:** Informieren Sie sich über die Kaufoptionen oder laden Sie eine kostenlose Testversion herunter unter [Aspose-Kaufseite](https://purchase.aspose.com/buy)
 - **Temporäre Lizenz:** Beantragen Sie eine vorläufige Lizenz auf [Asposes Website](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: كيفية استيراد قائمة إلى Excel وتنسيق الأعم
 url: /ar/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استيراد قائمة إلى Excel وتنسيق الأعمدة في Java
 
 إذا كنت بحاجة إلى **import list to Excel** من تطبيق Java، يوضح لك هذا الدليل حلاً كاملاً وجاهزًا للتنفيذ. سترى كيفية إنشاء مصنف Excel، استيراد قائمة من الخرائط كجدول بيانات، تطبيق نمط غامق على عمود محدد، وحفظ النتيجة كملف **xlsx**.
@@ -233,8 +229,3 @@ public class ImportListToExcelFull {
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

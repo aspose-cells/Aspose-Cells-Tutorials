@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Zoomanpassung von Excel-Arbeitsblättern mit Aspose.Cells für .NET
 
 Möchten Sie Ihre Excel-Präsentationen durch Anpassen des Arbeitsblatt-Zooms verbessern? Diese Anleitung zeigt Ihnen, wie Sie den Zoomfaktor von Arbeitsblättern mithilfe der leistungsstarken Aspose.Cells-Bibliothek in einer .NET-Umgebung mühelos ändern und so Ihre Daten zugänglicher und optisch ansprechender gestalten.
@@ -159,11 +152,3 @@ A5: Die Zoomstufen liegen typischerweise zwischen 10 % und 400 %. Stellen Sie si
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

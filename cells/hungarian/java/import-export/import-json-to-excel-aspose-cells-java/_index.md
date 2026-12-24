@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JSON hatékony importálása Excelbe az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -171,12 +164,3 @@ V: Teljesen biztos! Az Aspose.Cells kétirányú konverziós képességeket kín
 
 **K: Hol találok további példákat és közösségi támogatást?**
 V: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) megbeszélésekért és támogatásért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

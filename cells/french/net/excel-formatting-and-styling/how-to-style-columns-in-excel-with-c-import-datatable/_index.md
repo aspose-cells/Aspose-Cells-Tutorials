@@ -25,10 +25,6 @@ title: Comment mettre en forme les colonnes dans Excel avec C# – Importer Data
 url: /fr/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment styliser les colonnes dans Excel avec C# – Importer DataTable
 
 Vous vous êtes déjà demandé **comment styliser les colonnes** dans une feuille Excel tout en récupérant les données directement depuis un `DataTable` ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'une touche rapide de couleur—peut‑être rouge pour la première colonne, bleu pour la deuxième—sans devoir manipuler manuellement chaque cellule après l'importation.  
@@ -277,8 +273,3 @@ L’approche est évolutive : ajoutez d’autres objets `Style` pour des colon
 - Utiliser le **formatage conditionnel** pour mettre en évidence les valeurs dynamiquement (lié à “color second column excel”).  
 - Exporter plusieurs feuilles de calcul à partir d’un même ensemble de `DataTable` (idéal pour les tableaux de bord mensuels).  
 - Combiner cela avec la conversion **CSV → DataTable** pour construire une chaîne de bout en bout…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

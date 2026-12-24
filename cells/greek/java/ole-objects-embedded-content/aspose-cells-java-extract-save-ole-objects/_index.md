@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή και αποθήκευση αντικειμένων OLE από το Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -196,11 +189,3 @@ oleBook.save("YOUR_OUTPUT_DIRECTORY/object.xlsx");
 - [Δωρεάν δοκιμαστικές λήψεις](https://releases.aspose.com/cells/java/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

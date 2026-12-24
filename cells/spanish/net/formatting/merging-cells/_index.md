@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo combinar celdas en Excel con Aspose.Cells para .NET
   
 Aspose.Cells para .NET es una potente biblioteca para trabajar con archivos de Excel mediante programación. En este tutorial, aprenderá a combinar celdas en una hoja de cálculo de Excel con C#. Comenzamos creando un nuevo libro, accediendo a una hoja de cálculo y combinando celdas específicas para dar formato al documento de forma eficiente. Esta guía paso a paso le ayudará a optimizar la manipulación de hojas de cálculo con Aspose.Cells para .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación  
 Para utilizar Aspose.Cells para .NET en su proyecto, siga estos pasos:  
 
@@ -49,11 +38,3 @@ Para utilizar Aspose.Cells para .NET en su proyecto, siga estos pasos:
 Para comprar una licencia, vaya a [Página de compra de Aspose](https://purchase.aspose.com/buy).  
 Para obtener la documentación completa, visite [Documentación de Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar la referencia completa de la API, consulte [Referencia de la API de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: ทำซ้ำข้อมูลใน Excel – เติมเทม�
 url: /th/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ทำซ้ำข้อมูลใน Excel – เติมเทมเพลตด้วย SmartMarker
 
 เคยต้องการ **repeat data in Excel** แต่ไม่แน่ใจว่าจะหลีกเลี่ยงการคัดลอก‑วางด้วยมือได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายสถานการณ์การรายงานคุณมีรายการของรายการที่ต้องขยายเป็นแถวโดยอัตโนมัติ และการทำด้วยมือเป็นสูตรสำหรับข้อผิดพลาด
@@ -209,8 +205,3 @@ class Program
 ## สรุป
 
 คุณตอนนี้รู้วิธี **repeat data in excel** อย่างมีประสิทธิภาพโดยใช้ SmartMarkerProcessor โดยการกำหนดอ็อบเจ็กต์ข้อมูลง่าย ๆ โหลดเทมเพลตเวิร์กบุ๊ก และเรียก `Process` คุณสามารถ **populate excel template**, **repeat rows in excel**, และโดยทั่วไป **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックから埋め込まれた Mol ファイルを抽出する
 
 ## 導入
@@ -99,11 +93,3 @@ Aspose.Cellsは商用ライブラリですが、 [期間限定で無料でお試
 もちろんです！スケジュールされたタスクまたはスクリプトにコードを配置することで、このプロセスを自動化できます。
 ### Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?
 ぜひチェックしてみてください [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 詳細と例についてはこちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

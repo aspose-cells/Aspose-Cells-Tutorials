@@ -23,10 +23,6 @@ title: C# में वर्कबुक कैसे बनाएं और �
 url: /hi/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कबुक कैसे बनाएं और स्ट्रिंग को तिथि में बदलें
 
 क्या आपने कभी सोचा है **how to create workbook** जो साधारण टेक्स्ट जैसे `"R3-04-01"` को वास्तविक `DateTime` मान में बदल देता है? आप अकेले नहीं हैं—कई डेवलपर्स को लेगेसी सिस्टम या यूज़र इनपुट से डेटा खींचते समय यही समस्या आती है। अच्छी खबर? कुछ ही लाइनों के C# और Aspose.Cells के साथ आप इसे तुरंत कर सकते हैं, बिना मैन्युअल पार्सिंग के।
@@ -186,8 +182,3 @@ targetCell.PutValue(cleaned);
 उन्नत स्तर पर जाने के लिए तैयार हैं? कस्टम नंबर फॉर्मेट (`Number = 22`) लागू करके तिथियों को `yyyy-mm-dd` के रूप में दिखाने की कोशिश करें, या अधिक जटिल परिदृश्यों के लिए Aspose.Cells के `DateTimeConversion` यूटिलिटीज़ को एक्सप्लोर करें।
 
 कोडिंग का आनंद लें! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

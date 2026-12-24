@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export z Excelu do HTML se zachováním stylů ohraničení pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -208,11 +201,3 @@ Jste připraveni ponořit se hlouběji? Zkuste tato řešení implementovat ve s
 - **Dokumentace**Prozkoumejte podrobné průvodce na [Referenční stránky Aspose](https://reference.aspose.com/cells/java/).
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Nákup**Kupte si licenci na [Nákupní stránka Aspose](https://purchase.aspose.com/temporary-license/) pro dlouhodobé užívání.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

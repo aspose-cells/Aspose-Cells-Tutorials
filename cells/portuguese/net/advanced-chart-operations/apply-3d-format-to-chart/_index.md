@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar formato 3D ao gráfico
 
 ## Introdução
@@ -220,11 +214,3 @@ Sim, você pode aplicar vários efeitos, como sombras, gradientes e estilos dife
 
 ### Onde posso encontrar suporte para o Aspose.Cells?
 Para obter suporte, você pode visitar o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência e ajuda da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

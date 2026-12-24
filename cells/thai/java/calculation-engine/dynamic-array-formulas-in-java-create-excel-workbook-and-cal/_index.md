@@ -30,10 +30,6 @@ title: 'สูตรอาร์เรย์แบบไดนามิกใน
 url: /th/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สูตรอาเรย์แบบไดนามิกใน Java: สร้าง Excel Workbook และคำนวณสูตรทั้งหมด
 
 เคยสงสัยไหมว่า **สูตรอาเรย์แบบไดนามิก** ทำงานอย่างไรเมื่อคุณทำการอัตโนมัติ Excel ด้วย Java? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องใส่สูตรซับซ้อนอย่าง `EXPAND` หรือ `REDUCE` ลงในเวิร์กบุ๊กโดยไม่ต้องเปิด Excel เอง.  
@@ -230,8 +226,3 @@ public class DynamicArrayDemo {
 - [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนต่อขั้น](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [คำนวณสูตร Excel ด้วย Java: ปรับประสิทธิภาพด้วย Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [เชี่ยวชาญสูตรอาเรย์ Excel ด้วย Aspose.Cells Java: ปรับการคำนวณและการจัดรูปแบบ](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /ko/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 복사 및 붙여넣기 옵션으로 값 붙여넣는 방법
 
 Java에서 Excel 보고서를 자동화한다는 것은 Excel을 직접 열지 않고도 워크북을 생성, 통합 및 서식 지정할 수 있음을 의미합니다. **Aspose.Cells**를 사용하면 수식, 숨겨진 행 및 셀 값에 대한 완전한 제어가 가능하므로 보고서가 정확하고 가볍게 유지됩니다. 이 튜토리얼에서는 **CopyOptions.ReferToDestinationSheet**를 사용하여 수식을 올바르게 유지하고 **PasteOptions**를 사용해 필요한 표시된 값만 붙여넣는 방법을 배웁니다.
@@ -220,11 +216,3 @@ A: 예, 먼저 `CopyOptions`로 복사한 다음 대상 범위에 `PasteOptions`
 - [Excel 파일 읽기 Java – Aspose.Cells를 사용한 워크북 셀 조작 마스터](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells for Java를 사용하여 Excel 셀에 데이터 추가](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose.Cells Java로 Excel 셀 행 열 인덱스 변환](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

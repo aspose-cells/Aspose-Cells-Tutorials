@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accéder aux sources de données externes du tableau croisé dynamique dans .NET à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -142,12 +135,3 @@ A5 : Vérifiez vos chemins d'accès aux fichiers et vos autorisations réseau. 
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise de la manipulation des données avec Aspose.Cells pour .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

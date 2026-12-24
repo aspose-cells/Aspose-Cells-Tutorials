@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementeer variabelenarray met slimme markers Aspose.Cells
 
 ## Invoering
@@ -94,12 +88,3 @@ Absoluut! Smart Markers kunnen worden gebruikt voor elk gegevenstype dat u in da
 U kunt ondersteuning vinden op de [Aspose-forum](https://forum.aspose.com/c/cells/9), waar de community en het personeel u kunnen helpen met uw vraag.
 ### Is er een gratis proefversie beschikbaar voor Aspose.Cells?  
 Ja, u kunt Aspose.Cells gratis uitproberen door de proefversie te downloaden! [Download het hier](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

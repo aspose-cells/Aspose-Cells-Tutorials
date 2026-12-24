@@ -60,10 +60,6 @@ url: /ar/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صورة Excel قابلة للنقر باستخدام Aspose.Cells للـ Java
 
 ## المقدمة
@@ -250,12 +246,3 @@ workbook.save("AIHyperlinks_out.xls");
 - [كيفية إنشاء روابط تشعبية في Excel باستخدام Aspose.Cells للـ Java - دليل خطوة بخطوة](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [كيفية تنسيق خلايا Excel وإضافة روابط تشعبية باستخدام Aspose.Cells للـ Java](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [إضافة صورة إلى تعليق Excel باستخدام Aspose.Cells للـ Java: دليل كامل](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

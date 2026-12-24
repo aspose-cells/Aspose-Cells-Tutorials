@@ -23,10 +23,6 @@ title: Jak vložit písma do exportů Excel v C# – Kompletní průvodce
 url: /cs/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma v C# Excel exportech – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vložit písma** do Excel exportu, aby výstup vypadal naprosto stejně na každém počítači? Nejste v tom sami. Když pošlete list klientovi, který nemá nainstalované stejné typy písma, dokument může vypadat poškozeně, zejména pokud obsahuje speciální Unicode symboly. V tomto tutoriálu projdeme praktické řešení, které nejen ukazuje **jak vložit písma**, ale také se zabývá **export excel to svg**, **how to write unicode** a **how to export xps** pomocí Aspose.Cells.
@@ -172,8 +168,3 @@ Probrali jsme **how to embed fonts** v exportech do XPS i SVG, ukázali **how to
 Jste připraveni na další výzvu? Zkuste vložit vlastní TrueType písmo, které není nainstalováno na serveru, nebo experimentujte s exportem do PDF při zachování vložených písem. Oba přístupy staví na stejných principech, které jsme zde prozkoumali.
 
 Šťastné programování a ať vaše exportované dokumenty vždy vypadají pixel‑perfektně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

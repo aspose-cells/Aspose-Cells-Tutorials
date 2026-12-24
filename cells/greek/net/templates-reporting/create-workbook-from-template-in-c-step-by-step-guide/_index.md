@@ -24,10 +24,6 @@ title: Δημιουργία βιβλίου εργασίας από πρότυπ�
 url: /el/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας από πρότυπο σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε βιβλίο εργασίας από πρότυπο** αλλά δεν ήξερτε από πού να ξεκινήσετε; Ίσως έχετε ένα κενό φύλλο εργασίας, ένα προ‑μορφοποιημένο τιμολόγιο ή ένα απόρριμμα δεδομένων που θέλετε να επαναχρησιμοποιήσετε ξανά και ξανά. Σε αυτό το tutorial θα περάσουμε ακριβώς από αυτό—πώς να δημιουργήσετε ένα νέο αρχείο Excel από ένα υπάρχον πρότυπο, να αντιγράψετε μια περιοχή με τρόπο Excel, να αποθηκεύσετε το αποτέλεσμα ως αρχείο XLSX και ακόμη να το εξάγετε σε PDF—όλα με το Aspose.Cells σε C#.
@@ -193,8 +189,3 @@ Next, you might explore:
 - **Ροή μεγάλων βιβλίων εργασίας** για αποφυγή υψηλής κατανάλωσης μνήμης (`Workbook.LoadOptions` με `MemoryOptimization`)
 
 Νιώστε ελεύθεροι να πειραματιστείτε με αυτές τις ιδέες και ενημερώστε την κοινότητα πώς λειτουργούν για εσάς. Καλή προγραμματιστική, και εύχομαι τα φύλλα εργασίας σας να παραμένουν πάντα τακτοποιημένα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

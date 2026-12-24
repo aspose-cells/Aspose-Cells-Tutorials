@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-sidhuvuden och -fötter i Aspose.Cells för .NET
 
 Professionella Excel-dokument kräver noggrann uppmärksamhet på sidlayout och utskriftsinställningar. Aspose.Cells för .NET erbjuder kraftfulla funktioner för att programmatiskt konfigurera sidhuvuden, sidfot, marginaler och andra sidinställningar som förbättrar dokumentpresentationen. Dessa handledningar guidar dig genom att implementera omfattande sidlayoutlösningar som säkerställer att dina kalkylblad ser snygga ut oavsett om de visas på skärmen eller i tryck.
@@ -19,7 +12,6 @@ Professionella Excel-dokument kräver noggrann uppmärksamhet på sidlayout och 
 Du lär dig tekniker för att skapa anpassade sidhuvuden och sidfot med text, bilder och dynamiska fält, justera sidmarginaler för optimal innehållsvisning, ställa in utskriftsområden för att fokusera på relevant data, konfigurera pappersstorlekar för olika utskriftskrav och styra sidbrytningar för logisk innehållsseparation. Dessa sidinställningar är viktiga för att generera professionella rapporter, officiella dokument och utskrivbara kalkylblad som bibehåller ett enhetligt utseende i olika visningsmiljöer.
 
 Oavsett om du behöver skapa företagsrapporter med varumärkta rubriker, förbereda finansiella rapporter med enhetliga sidlayouter eller generera dataexporter med korrekta utskriftsinställningar, ger dessa handledningar den praktiska vägledning som behövs för att bemästra Excels sidlayoutfunktioner programmatiskt med Aspose.Cells för .NET.
-
 
 ## Handledningar för sidhuvuden och sidfot
 
@@ -109,13 +101,3 @@ Lär dig hur du anger jobbnamn när du skriver ut Excel-filer med Aspose.Cells f
 
 ### [Så här ställer du in pappersstorlek i .NET Excel med hjälp av Aspose.Cells för korrekt utskrift](./tutorial-set-paper-size-net-excel-aspose-cells)
 Lär dig hur du justerar pappersstorleksinställningar i .NET Excel-dokument med Aspose.Cells, vilket säkerställer exakta utskriftsformat som A4 eller Letter.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

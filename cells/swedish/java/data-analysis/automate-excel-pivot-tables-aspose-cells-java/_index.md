@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel-pivottabeller med hjälp av Aspose.Cells Java för dataanalys
 
 ## Introduktion
@@ -176,12 +169,3 @@ Redo att prova det? Dyk ner i [Aspose.Cells-dokumentation](https://reference.asp
 - **Köpa:** Köp en licens på [Aspose köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** Testfunktioner med en [Gratis provlicens](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens:** Ansök om tillfällig åtkomst via [Sida för tillfällig licens](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

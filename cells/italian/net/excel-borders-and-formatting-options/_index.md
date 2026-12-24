@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bordi e opzioni di formattazione di Excel
 
 ## Introduzione
@@ -38,11 +32,3 @@ Scopri come impostare i bordi a livello di codice in Excel utilizzando Aspose.Ce
 Scopri come impostare i font a livello di codice in Excel utilizzando Aspose.Cells per .NET. Arricchisci i tuoi fogli di calcolo con font eleganti.
 ### [Impostazione del modello a livello di programmazione in Excel](./setting-pattern/)
 Scopri come impostare modelli a livello di programmazione in Excel utilizzando Aspose.Cells per .NET con questo tutorial passo dopo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

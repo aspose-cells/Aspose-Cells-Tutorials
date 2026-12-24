@@ -54,10 +54,6 @@ title: How to Apply Styles When Converting DataTable to Excel – Full Java Guid
 url: /java/formatting/how-to-apply-styles-when-converting-datatable-to-excel-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Apply Styles When Converting DataTable to Excel – Full Java Guide
 
 Ever wondered **how to apply styles** when you need to **convert DataTable to Excel**? You're not the only one. In many internal tools we pull data from databases, stick it into a `DataTable`, and then expect a pretty‑looking spreadsheet without any extra work. Spoiler: you have to tell the library *exactly* what “pretty” means.
@@ -263,17 +259,10 @@ Next, you might explore **add custom styles excel** for charts, or experiment wi
 
 Got questions
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Merge Cells & Apply Styles in Excel using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

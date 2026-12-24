@@ -57,10 +57,6 @@ title: Excel munkafüzet létrehozása C#‑ban – Teljes útmutató a tömbök
 url: /hu/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#-ban – Teljes útmutató a tömbök cellákba illesztéséhez
 
 Valaha szükséged volt **create excel workbook c#**-ra, de nem tudtad, hogyan juttasd egy teljes tömböt egyetlen Excel cellába? Nem vagy egyedül. Sok jelentéskészítési helyzetben van egy értéklista – például termékkódok vagy címkék – és azt szeretnéd, hogy `A, B, C` formában jelenjen meg egy cellában, ahelyett, hogy sorokra oszlana. A jó hír, hogy az Aspose.Cells SmartMarker motorja ezt gyerekjátékká teszi.
@@ -258,8 +254,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet ODS formátumban az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells .NET-ben](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

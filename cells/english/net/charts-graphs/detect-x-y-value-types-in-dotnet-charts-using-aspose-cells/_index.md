@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detect X & Y Value Types in .NET Charts Using Aspose.Cells: A Comprehensive Guide
 ## Introduction
 Understanding the exact nature of your chart's data points is crucial in data visualization. Whether you're a business analyst or a developer, knowing if your chart's X and Y values are dates, categories, or numbers can influence analysis and decision-making processes. This guide walks you through using Aspose.Cells for .NET to identify these value types in Excel charts efficiently.
@@ -126,11 +119,3 @@ Visit [Aspose's support forum](https://forum.aspose.com/c/cells/9) for assistanc
 - **Purchase Licenses**: Learn more about purchasing a license or obtaining a free trial at [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Support and Forums**: Access community support and forums for additional help.
 With these resources, you're all set to enhance your data visualization capabilities using Aspose.Cells in .NET applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

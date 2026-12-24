@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल कैरेक्टर और सेल फ़ॉर्मेटिंग
 
 ## परिचय
@@ -36,11 +30,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 हमारे चरण-दर-चरण ट्यूटोरियल के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में चयनित वर्णों को प्रारूपित करना सीखें।
 ### [एक्सेल में प्रोग्रामेटिक रूप से सेल को सक्रिय बनाना](./making-a-cell-active/)
 इस व्यापक गाइड के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में एक सक्रिय सेल को प्रोग्रामेटिक रूप से सेट करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

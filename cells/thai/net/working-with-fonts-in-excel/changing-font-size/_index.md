@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนขนาดตัวอักษรใน Excel
 
 ## การแนะนำ
@@ -123,11 +117,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 คุณสามารถบันทึกในรูปแบบต่างๆ รวมถึง XLS, XLSX, CSV และอื่นๆ
 ### ฉันสามารถซื้อ Aspose.Cells ได้จากที่ไหน?
 คุณสามารถซื้อใบอนุญาตได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells में महारत हासिल करना: एक्सेल लोड करें और पीडीएफ निर्माण समय निर्धारित करें
 
 ## परिचय
@@ -172,11 +165,3 @@ Aspose.Cells को विभिन्न वास्तविक दुनि�
 - **खरीदना:** के माध्यम से लाइसेंस प्राप्त करें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** Aspose.Cells को निःशुल्क आज़माएँ [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/) और एक अस्थायी लाइसेंस का अनुरोध करें [Aspose अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** समुदाय में शामिल हों [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: 使用 Aspose.Cells 套用儲存格樣式 – 匯入具格式的 DataTabl
 url: /zh-hant/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 套用儲存格樣式 – 匯入 DataTable 並保留格式
 
 有沒有想過在將 `DataTable` 拉入 Excel 工作表時如何 **套用儲存格樣式**？你並不是唯一有此疑問的人。在許多報表情境下，你需要資料一開始就呈現良好外觀——不需要之後手動格式化。好消息是 Aspose.Cells 讓 **匯入並保留格式** 變得輕鬆，讓你的列可以是紅色、藍色、粗體或任何你想要的樣式。
@@ -275,8 +271,3 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 - [如何使用 Aspose.Cells for .NET 將 DataTable 匯入 Excel（步驟指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中設定字型樣式（步驟指南）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [如何使用 Aspose.Cells .NET 在 Excel 中套用文字陰影（步驟指南）](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

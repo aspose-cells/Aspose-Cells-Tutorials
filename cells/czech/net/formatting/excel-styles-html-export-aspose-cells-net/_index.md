@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace sešitů aplikace Excel pomocí Aspose.Cells .NET: Správa stylů a exportu HTML
 
 ## Zavedení
@@ -206,11 +199,3 @@ A: Rozhodně. Jeho všestrannost umožňuje integraci do různých automatizovan
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte optimalizovat své excelovské soubory s Aspose.Cells pro .NET ještě dnes a vylepšete své schopnosti správy dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

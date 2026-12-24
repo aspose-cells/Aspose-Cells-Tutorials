@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportar la segmentación de datos de Excel a PDF con Aspose.Cells para Java
 
 ### Introducción
@@ -136,12 +129,3 @@ Siguiendo esta guía, ha aprendido a exportar de manera eficiente gráficos de s
 - **Apoyo**:Para obtener más ayuda, visite el sitio [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo estas pautas y utilizando Aspose.Cells para Java, estará perfectamente preparado para convertir sus segmentaciones de datos de Excel en archivos PDF de forma eficiente. ¡Empiece a implementar esta solución en sus proyectos hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

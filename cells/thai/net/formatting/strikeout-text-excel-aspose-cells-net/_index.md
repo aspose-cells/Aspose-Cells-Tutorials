@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ข้อความขีดฆ่าใน Excel โดยใช้ Aspose.Cells .NET กับ C#
 
 ## การแนะนำ
@@ -168,11 +161,3 @@ A: แน่นอน มันได้รับการออกแบบม�
 - **ทดลองใช้งานฟรี**:ลองใช้ Aspose.Cells พร้อมทดลองใช้งานฟรี [ที่นี่](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว**:ยื่นขอใบอนุญาตชั่วคราวผ่าน [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: หากมีคำถามใด ๆ โปรดไปที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java をマスターする: リッチテキストセルとフォント設定の更新
 
 ## 導入
@@ -201,12 +194,3 @@ A5: Java ベースの Web アプリケーションまたはデータ処理スク
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 次の Java プロジェクトでこのソリューションを実装し、Aspose.Cells のパワーを直接体験してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

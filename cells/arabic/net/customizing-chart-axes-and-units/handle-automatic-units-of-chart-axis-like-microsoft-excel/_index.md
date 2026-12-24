@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع وحدات المحور البياني التلقائية مثل Microsoft Excel
 
 ## مقدمة
@@ -160,11 +154,3 @@ Aspose.Cells هي مكتبة .NET قوية لإنشاء ملفات Excel ومع�
 
 ### أين يمكنني العثور على الدعم إذا واجهت مشاكل؟
 يمكنك طلب المساعدة من مجتمع Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

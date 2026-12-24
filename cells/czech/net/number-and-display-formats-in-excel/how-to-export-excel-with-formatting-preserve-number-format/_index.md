@@ -24,10 +24,6 @@ title: Jak exportovat Excel s formátováním – zachovat číselný formát
 url: /cs/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel s formátováním – zachovat formát čísel
 
 Už jste se někdy zamysleli nad tím, **jak exportovat Excel** data a přitom zachovat vzhled každé buňky přesně tak, jak jej vidíte v sešitu? Možná potřebujete poslat zprávu klientovi, naplnit grid control, nebo jen uložit hodnoty do databáze. Problémem je často ztráta formátování čísel nebo převod vzorců na surové řetězce.  
@@ -247,8 +243,3 @@ Odtud můžete:
 Neváhejte experimentovat s různými formáty (měna, procenta) a většími bloky dat. Pokud narazíte na nějaké potíže, vraťte se k tabulce **častých úskalí** – pokrývá nejčastější problémy při **exportu Excelu s formátováním**.
 
 Šťastné programování a ať jsou vaše exportované tabulky vždy tak upravené jako originály!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

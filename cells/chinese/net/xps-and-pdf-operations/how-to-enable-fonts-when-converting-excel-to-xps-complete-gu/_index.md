@@ -48,10 +48,6 @@ title: 将 Excel 转换为 XPS 时如何启用字体 – 完整指南
 url: /zh/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在将 Excel 转换为 XPS 时如何启用字体 – 完整指南
 
 是否曾想过 **如何启用字体**，以便您的 Excel‑to‑XPS 转换看起来与原始工作簿完全一致？您并非唯一遇到此问题的人。许多开发者在生成的 XPS 文件丢失自定义字体变体时会卡住，导致文档显得暗淡。
@@ -193,8 +189,3 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 - [如何使用 Aspose.Cells for .NET 在 Excel 中设置字体样式（分步指南）](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [如何使用 Aspose.Cells for .NET 从 Excel 文件中提取字体](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像（分步指南）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

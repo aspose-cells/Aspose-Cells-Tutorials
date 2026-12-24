@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoạt động của ô với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -104,11 +97,3 @@ Nắm vững quy trình cập nhật nhật ký lịch sử sửa đổi trong s
 
 ### [Cách ghi ngày Excel trong C# – Hướng dẫn lập trình toàn diện](./how-to-write-date-excel-in-c-complete-programming-guide/)
 Hướng dẫn chi tiết cách ghi ngày vào ô Excel bằng C# sử dụng Aspose.Cells, bao gồm định dạng, vùng thời gian và các lưu ý quan trọng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

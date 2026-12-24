@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Bir Akıştan Excel Çalışma Kitabı Nasıl Açılır
 
 **giriiş**
@@ -171,11 +164,3 @@ Bu kılavuzda, Java için Aspose.Cells kullanarak bir akıştan bir Excel çalı
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek projelerinizde Aspose.Cells for Java'yı en iyi şekilde kullanabilir, hem işlevselliği hem de verimliliği artırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

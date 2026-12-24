@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Редактирование гиперссылок рабочей книги с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -184,12 +177,3 @@ tworkbook.Save("outputEditingHyperlinksOfWorksheet.xlsx");
 - **Форум поддержки:** [Сообщество поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells сегодня и измените подход к обработке файлов Excel в приложениях .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

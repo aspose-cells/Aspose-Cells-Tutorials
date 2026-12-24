@@ -20,10 +20,6 @@ title: Excel から PPT を作成 – 完全な C# 自動化ガイド
 url: /ja/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PPT を作成 – 完全 C# 自動化ガイド
 
 PowerPoint を手動で開かずに **Excel から PPT を作成** したいと思ったことはありませんか？ 同じ悩みを抱える開発者は多く、週次レポートや売上ダッシュボード、自動メールニュースレターなど、スプレッドシートをスライドデッキに変換する必要があります。朗報です！数行の C# コードで **Excel を PPT に変換** でき、さらに **Excel から PPT への自動化** をワークフローの一部として組み込めます。
@@ -265,8 +261,3 @@ A: Aspose.Cells は表示データとチャートを読み取りますが、VBA 
 
 **Q: PowerPoint 97‑2003（`.ppt`）形式で保存できますか？**  
 A: 可能です。`SaveFormat` 列挙体を変更すれば `presentation.Save(output`  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

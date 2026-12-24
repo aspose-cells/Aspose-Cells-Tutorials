@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 파일의 특정 페이지를 PDF로 저장하는 방법
 
 ## 소개
@@ -183,11 +176,3 @@ Excel 파일을 열고, 특정 페이지에 대한 PDF 저장 옵션을 구성�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 종합 가이드에서는 Aspose.Cells for .NET을 사용하여 Excel 문서의 특정 페이지를 PDF로 변환하는 과정을 안내해 드렸습니다. 이제 이 기술을 여러분의 프로젝트에 직접 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

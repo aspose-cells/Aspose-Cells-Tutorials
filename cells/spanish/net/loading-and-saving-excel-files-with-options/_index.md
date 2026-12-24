@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar y guardar archivos de Excel con opciones
 
 ## Introducción
@@ -36,11 +30,3 @@ Aprenda cómo deshabilitar los comentarios revelados de nivel inferior al guarda
 Aprenda a crear un nuevo libro de trabajo en C# y cargar un archivo Excel con calendario japonés usando Aspose.Cells para .NET.
 ### [Leer archivo Excel C# – Cómo cargar eficientemente un libro de Excel en C#](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Aprenda a leer archivos Excel de forma rápida y eficiente en C# usando Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

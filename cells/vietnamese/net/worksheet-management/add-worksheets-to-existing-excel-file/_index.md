@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm trang tính vào tệp Excel hiện có bằng Aspose.Cells
 
 ## Giới thiệu
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 Nếu bạn đang làm việc trên phiên bản được cấp phép, hãy áp dụng giấy phép của bạn để mở khóa toàn bộ tiềm năng của thư viện. Đối với giấy phép tạm thời, hãy kiểm tra [liên kết này](https://purchase.aspose.com/temporary-license/).
 
-
 ## Nhập gói
 
 Trước khi tìm hiểu mã, hãy đảm bảo bạn đã nhập gói Aspose.Cells và System.IO cần thiết để xử lý tệp.
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Chúng ta hãy chia nhỏ quy trình thành các bước rõ ràng để giúp bạn hiểu cách mọi thứ kết hợp với nhau.
-
 
 ## Bước 1: Xác định đường dẫn tệp
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 Thư mục này sẽ trỏ đến nơi bạn `book1.xls` tập tin được lưu. Nếu bạn không chắc chắn về đường dẫn, hãy sử dụng đường dẫn tuyệt đối (ví dụ: `C:\\Users\\YourName\\Documents\\`).
 
-
 ## Bước 2: Mở tệp Excel dưới dạng FileStream
 
 Để làm việc với một tệp Excel hiện có, hãy mở nó dưới dạng `FileStream`. Điều này cho phép Aspose.Cells đọc và xử lý dữ liệu tệp.
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 Đây, `FileMode.Open` yêu cầu chương trình mở tệp nếu nó tồn tại. Đảm bảo `book1.xls` được đặt tên chính xác và đặt trong thư mục của bạn để tránh lỗi.
-
 
 ## Bước 3: Khởi tạo đối tượng Workbook
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 Hiện nay, `workbook` lưu trữ tệp Excel của bạn, sẵn sàng để chỉnh sửa.
 
-
 ## Bước 4: Thêm một trang tính mới vào sổ làm việc
 
 Với phiên bản sổ làm việc được tạo, bước tiếp theo là thêm một bảng tính mới. Ở đây, Aspose.Cells cung cấp một `Add()` phương pháp để xử lý việc này.
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 Các `Add()` phương pháp này trả về chỉ mục của bảng tính mới được thêm vào, bạn có thể sử dụng chỉ mục này để truy cập và sửa đổi nó.
-
 
 ## Bước 5: Truy cập Bảng tính mới được thêm vào theo Chỉ mục
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 Đây, `worksheet` đại diện cho trang tính trống mới của bạn trong bảng tính.
 
-
 ## Bước 6: Đổi tên trang tính mới
 
 Đặt tên cho bảng tính có thể giúp tổ chức, đặc biệt là khi xử lý nhiều bảng tính. Đặt tên bằng `Name` tài sản.
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 Bạn có thể thoải mái đổi tên thành tên có ý nghĩa hơn cho bối cảnh dự án của bạn.
-
 
 ## Bước 7: Lưu tệp Excel đã sửa đổi
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 Lưu nó dưới dạng `output.out.xls` giữ nguyên tệp gốc. Nếu bạn muốn ghi đè lên tệp hiện có, chỉ cần sử dụng cùng tên tệp với tệp đầu vào.
 
-
 ## Bước 8: Đóng FileStream
 
 Cuối cùng, đóng FileStream để giải phóng tài nguyên.
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 Việc đóng luồng là điều cần thiết để tránh rò rỉ bộ nhớ, đặc biệt nếu bạn đang làm việc với các tệp lớn hoặc nhiều luồng trong một chương trình.
-
 
 ## Phần kết luận
 
@@ -165,11 +149,3 @@ Có, bạn có thể đặt mật khẩu bằng cách sử dụng `workbook.Sett
 
 ### Aspose.Cells có hỗ trợ các định dạng tệp khác như CSV hoặc PDF không?
 Có, Aspose.Cells hỗ trợ nhiều định dạng tệp, bao gồm CSV, PDF, HTML, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

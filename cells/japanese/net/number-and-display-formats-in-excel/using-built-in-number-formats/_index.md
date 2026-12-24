@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel の組み込み数値書式をプログラムで使用する
 
 ## 導入
@@ -124,12 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 使用することができます `Range` オブジェクトを使用して複数のセルを選択し、それらすべてに一度でスタイルを適用します。
 ### Aspose.Cells を使用するには Microsoft Excel をインストールする必要がありますか?
 いいえ、Aspose.Cells は Microsoft Excel とは独立して動作するため、マシンに Excel をインストールする必要はありません。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

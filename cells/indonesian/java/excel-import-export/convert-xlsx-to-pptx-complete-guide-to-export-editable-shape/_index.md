@@ -63,10 +63,6 @@ title: Konversi XLSX ke PPTX – Panduan Lengkap untuk Mengekspor Bentuk yang Da
 url: /id/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi XLSX ke PPTX – Panduan Lengkap untuk Mengekspor Bentuk yang Dapat Diedit
 
 Pernah bertanya-tanya bagaimana cara **mengonversi XLSX ke PPTX** tanpa mengubah grafik dan diagram indah Anda menjadi gambar datar? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka membutuhkan deck PowerPoint yang masih memungkinkan penerima mengubah bentuk, mengubah ukuran kotak teks, atau menyesuaikan konektor. Kabar baiknya? Aspose membuat proses ini mudah, dan dalam tutorial ini kami akan menunjukkan **cara mengekspor bentuk** dan **cara menjaga bentuk tetap dapat diedit** selama konversi.
@@ -258,8 +254,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Mengonversi SmartArt ke Bentuk Grup di Java menggunakan Aspose.Cells: Panduan Komprehensif](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [Cara Menambahkan dan Menata Bentuk di Excel Menggunakan Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

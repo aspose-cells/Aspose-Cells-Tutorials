@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java osztálybővítés elsajátítása az Aspose.Cells segítségével
 ## Bevezetés
 Komplex adatok kezelésekor a struktúrák hatékony szervezése kulcsfontosságú. Ez az oktatóanyag bemutatja az osztályok bővítését objektumorientált programozás (OOP) használatával Java nyelven, a következőkre összpontosítva: `Person` osztály az alkalmazásokon belül, amelyek a **Aspose.Cells Java-hoz**Az OOP alapelvek és az Aspose.Cells kombinálásával hatékonyan kezelheti és manipulálhatja az adatokat.
@@ -143,11 +136,3 @@ A5: Ingyenes próbaverzióval kezdheti, de kereskedelmi célú felhasználáshoz
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

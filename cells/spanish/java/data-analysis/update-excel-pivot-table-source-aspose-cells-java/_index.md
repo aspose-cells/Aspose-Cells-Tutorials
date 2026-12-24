@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo actualizar el código fuente de una tabla dinámica de Excel con Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -201,11 +194,3 @@ En esta guía, aprendió a cambiar los datos de origen de una tabla dinámica ut
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con estos recursos y esta guía completa, ya está preparado para gestionar eficazmente los cambios en los datos fuente de las tablas dinámicas mediante Aspose.Cells en Java. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

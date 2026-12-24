@@ -68,10 +68,6 @@ title: Aspose.Cells के साथ Excel को PowerPoint में निर
 url: /hi/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel को PowerPoint में निर्यात करें – पूर्ण प्रोग्रामिंग गाइड
 
 यदि आपको प्रोग्रामेटिक रूप से **Excel को PowerPoint में निर्यात** करना है, तो यह गाइड आपको Aspose.Cells for .NET के साथ इसे कैसे करें, बिल्कुल दिखाता है। आप यह भी सीखेंगे कि **कोड में Excel फ़ॉर्मूले कैसे गणना करें**, पिवट टेबल को परिभाषा खोए बिना कॉपी करें, और डायनामिक एरेज़ के लिए नया Office‑365 EXPAND फ़ंक्शन कैसे उपयोग करें।
@@ -219,7 +215,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 ---
 
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच का अन्वेषण कर सकें।
@@ -227,8 +222,3 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 - [Automate Excel Data Export Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Sheet Removal onder de knie krijgen met Aspose.Cells Java: een uitgebreide handleiding
 
 ## Invoering
@@ -195,11 +188,3 @@ Je hebt nu geleerd hoe je een werkblad op naam kunt verwijderen met Aspose.Cells
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed toegerust om Excel-sheets efficiënt te beheren met Aspose.Cells in Java. Begin vandaag nog met de implementatie en ontdek hoe het uw projecten kan verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

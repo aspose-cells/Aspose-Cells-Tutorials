@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation in .NET with Aspose.Cells: A Comprehensive Guide
 
 ## Introduction
@@ -199,12 +192,3 @@ For further reading and support:
 - ".NET Excel batch processing"
 - "Automating worksheets with .NET"
 - "Freezing panes in Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

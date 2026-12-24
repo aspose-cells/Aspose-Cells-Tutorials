@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat AutoFilter 'Začíná s' pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -187,11 +180,3 @@ Pro podrobnější informace a další zdroje:
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S touto příručkou jste dobře vybaveni k tomu, abyste mohli začít používat Aspose.Cells ve svých aplikacích v Javě. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

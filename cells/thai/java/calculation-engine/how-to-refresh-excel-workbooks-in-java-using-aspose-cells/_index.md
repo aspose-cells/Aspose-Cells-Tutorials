@@ -57,10 +57,6 @@ title: วิธีรีเฟรชเวิร์กบุ๊ก Excel ใน
 url: /th/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรีเฟรชเวิร์กบุ๊ก Excel ใน Java ด้วย Aspose.Cells
 
 หากคุณต้องการ **how to refresh Excel** ไฟล์โดยอัตโนมัติ คู่มือนี้จะแสดงวิธีทำโดยใช้ Java และ Aspose.Cells โดยตอนท้ายของบทเรียนคุณจะรู้วิธีโหลดเวิร์กบุ๊ก Excel, เรียกการคำนวณสูตรทั้งหมดใหม่, และบันทึกผลลัพธ์ที่รีเฟรชแล้ว—ทั้งหมดในไม่กี่ขั้นตอนสั้นๆ.
@@ -221,8 +217,3 @@ System.out.println("Recalculated value: " + cell.getStringValue());
 - [วิธีเปิดไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java&#58; คู่มือเต็ม](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [วิธีโหลดไฟล์ Excel โดยไม่มีแผนภูมิด้วย Aspose.Cells สำหรับ Java&#58; คู่มือเชิงลึก](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [วิธีบันทึกเวิร์กบุ๊ก Excel ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

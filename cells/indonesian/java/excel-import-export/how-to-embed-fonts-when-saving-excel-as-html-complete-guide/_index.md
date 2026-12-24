@@ -54,10 +54,6 @@ title: Cara menyematkan font saat menyimpan Excel sebagai HTML – panduan lengk
 url: /id/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font saat menyimpan Excel sebagai HTML – panduan lengkap
 
 Jika Anda perlu **menyematkan font** saat mengekspor workbook Excel ke HTML, panduan ini menunjukkan langkah‑langkah tepatnya. Menyematkan font menjamin bahwa file HTML yang dihasilkan menampilkan tipografi yang sama dengan workbook asli, bahkan pada sistem yang tidak memiliki jenis huruf yang diperlukan. Anda juga akan belajar cara **mengaktifkan penyematan font** menggunakan Aspose.Cells for Java, cara yang andal untuk **menyimpan Excel HTML** dengan fidelitas visual penuh.
@@ -218,8 +214,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara menyematkan font saat menyimpan Excel ke HTML dengan Aspose.Cells untuk C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Cara menggunakan wrapcols dan menyematkan font saat menyimpan Excel ke HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Cara menyematkan font dalam HTML saat menyimpan workbook](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

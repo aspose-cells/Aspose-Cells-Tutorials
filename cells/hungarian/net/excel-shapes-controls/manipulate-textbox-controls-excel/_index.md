@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szövegmező-vezérlők kezelése Excelben
 
 ## Bevezetés
@@ -100,11 +94,3 @@ Igen, az Aspose.Cells lehetővé teszi új szövegdobozok hozzáadását a `AddT
 Igen, licencet kell vásárolnod, de az Aspose egyet is kínál [ingyenes próba](https://releases.aspose.com/).
 ### Használhatom az Aspose.Cells-t más programozási nyelvekkel is a C#-on kívül?
 Igen, az Aspose.Cells bármilyen .NET által támogatott nyelvvel használható, például a VB.NET-tel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

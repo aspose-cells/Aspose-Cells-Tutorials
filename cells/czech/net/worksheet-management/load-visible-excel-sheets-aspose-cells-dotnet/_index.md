@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst pouze viditelné listy v Excelu pomocí Aspose.Cells pro .NET
 ## Zavedení
 Práce s rozsáhlými sešity aplikace Excel může být těžkopádná, pokud nepotřebujete všechna data. Načítání pouze viditelných listů výrazně zvyšuje výkon a efektivitu. Tento tutoriál vás provede používáním... **Aspose.Cells pro .NET** k dosažení tohoto cíle je k dispozici výkonná knihovna, která umožňuje bezproblémovou interakci s excelovými soubory v prostředí .NET.
@@ -130,11 +123,3 @@ Návštěva [Stránka s dočasnou licencí společnosti Aspose](https://purchase
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

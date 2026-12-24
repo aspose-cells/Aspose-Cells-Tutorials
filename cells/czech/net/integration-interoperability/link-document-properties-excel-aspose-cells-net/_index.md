@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Propojení vlastností dokumentu v Excelu
 
 **Zavedení**
@@ -197,11 +190,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Cells, zvažte experimentování s d
 - **Fóra podpory**Spolupracujte s ostatními uživateli a odborníky na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte dále, kreativně implementujte a pokračujte v vylepšování svých aplikací založených na Excelu s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

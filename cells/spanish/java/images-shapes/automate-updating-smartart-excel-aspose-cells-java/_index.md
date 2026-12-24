@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizar la actualización de gráficos SmartArt en Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -175,11 +168,3 @@ A5: Visita [Documentación de Aspose](https://reference.aspose.com/cells/java/) 
 - **Licencia de compra**Considere comprar una licencia para tener acceso completo a las funciones.
 - **Prueba gratuita**Pruebe Aspose.Cells con una versión de prueba gratuita disponible en su sitio web.
 - **Foros de soporte**Únase a las discusiones y busque ayuda en [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

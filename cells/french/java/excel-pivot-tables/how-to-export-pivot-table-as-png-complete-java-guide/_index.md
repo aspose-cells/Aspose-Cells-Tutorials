@@ -32,10 +32,6 @@ title: Comment exporter un tableau croisé dynamique au format PNG – Guide com
 url: /fr/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter un tableau croisé dynamique en PNG – Guide complet Java
 
 Vous vous êtes déjà demandé **comment exporter les données d’un tableau croisé dynamique** d’un classeur Excel sans perdre son style ? Peut‑être avez‑vous besoin de ce graphique croisé dynamique pour un rapport, une pièce jointe d’e‑mail ou une vignette rapide sur un tableau de bord. Dans ce tutoriel, nous parcourrons les étapes exactes pour **enregistrer une plage en PNG** avec Aspose.Cells for Java, et nous expliquerons pourquoi chaque ligne est importante. Pas de blabla, juste une solution exécutable que vous pouvez copier‑coller dès aujourd’hui.
@@ -219,17 +215,10 @@ Si vous rencontrez un problème, revérifiez les chemins de fichiers, assurez‑
 
 ![exemple d'exportation de pivot](pivot_export_example.png "exemple d'exportation de pivot – Java Aspose.Cells PNG export")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment exporter une feuille Excel en PNG avec Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Exporter un classeur Excel en image avec Aspose.Cells for Java : guide étape par étape](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Comment créer des tableaux croisés dynamiques dans Excel avec Aspose.Cells for Java : guide complet](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

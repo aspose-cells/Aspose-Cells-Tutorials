@@ -22,10 +22,6 @@ title: Export Chart to PowerPoint with C# – Complete Step‑by‑Step Guide
 url: /net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart to PowerPoint – Complete Programming Tutorial
 
 Ever wondered how to **export chart to PowerPoint** without losing editability? In many reporting scenarios you need a live chart inside a slide deck, yet copying and pasting manually is a pain. The good news is you can do it programmatically with a few lines of C#.
@@ -231,8 +227,3 @@ We’ve covered how to **export chart to PowerPoint** using C#, demonstrated the
 If you run into any hiccups, drop a comment below or check the official Aspose.Cells documentation for the latest API changes. Happy coding, and enjoy turning those Excel charts into polished PowerPoint presentations with just a few lines of C#!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

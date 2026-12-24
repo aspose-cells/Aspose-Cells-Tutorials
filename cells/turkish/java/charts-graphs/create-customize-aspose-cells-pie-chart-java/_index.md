@@ -44,10 +44,6 @@ url: /tr/java/charts-graphs/create-customize-aspose-cells-pie-chart-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Java'da pasta grafiği oluşturma
 
 ## Giriş
@@ -272,11 +268,3 @@ Aspose.Cells ile **create pie chart java** için eksiksiz, uçtan uca bir tarifi
 - [Aspose.Cells for Java ile Excel Grafik Veri Etiketlerini Özelleştirme&#58; A Step-by-Step Guide](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells Java ile Dinamik Excel Grafikler Oluşturma&#58; A Comprehensive Guide for Developers](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Aspose.Cells Java ile Excel Çalışma Kitapları Oluşturma ve Özelleştirme&#58; A Step-by-Step Guide](/cells/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

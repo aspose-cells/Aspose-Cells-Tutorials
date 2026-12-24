@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validação de Dados Condicionais
-
 
 ## Introdução ao Aspose.Cells para Java
 
@@ -114,11 +107,3 @@ Com certeza! Você pode personalizar a mensagem de erro, o título e a aparênci
 ### Existem limitações para validação condicional de dados no Aspose.Cells para Java?
 
 Embora o Aspose.Cells para Java forneça recursos robustos de validação de dados, é essencial revisar a documentação para quaisquer limitações ou considerações específicas ao implementar regras de validação complexas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

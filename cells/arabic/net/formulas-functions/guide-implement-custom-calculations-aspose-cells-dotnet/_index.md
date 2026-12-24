@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ الحسابات المخصصة في Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,11 +163,3 @@ public class ImplementDirectCalculationOfCustomFunction
 - **تحميل:** احصل على نسختك من [هذا الرابط](https://releases.aspose.com/cells/net/).
 - **شراء:** للحصول على التراخيص الكاملة، قم بزيارة [صفحة الشراء الخاصة بـ Aspose](https://purchase.aspose.com/buy).
 - **النسخة التجريبية المجانية والترخيص المؤقت:** يمكنك الوصول إلى خيارات الترخيص التجريبي والمؤقت في [صفحة التنزيلات](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

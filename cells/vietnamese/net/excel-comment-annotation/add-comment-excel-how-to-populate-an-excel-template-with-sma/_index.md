@@ -24,10 +24,6 @@ title: Thêm bình luận Excel – Cách điền mẫu Excel bằng Smart Marke
 url: /vi/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Bình luận Excel – Hướng dẫn đầy đủ để Điền mẫu Excel bằng C#
 
 Bạn đã bao giờ cần **add comment Excel** nhanh chóng nhưng không chắc cách chèn văn bản tùy chỉnh vào một worksheet đã được thiết kế trước chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo hoặc QA, giải pháp đơn giản nhất là thả một bình luận vào ô mà không cần mở Excel thủ công.  
@@ -212,8 +208,3 @@ Chúng ta vừa đi qua cách **add comment Excel** một cách lập trình, s�
 Tiếp theo bạn muốn làm gì? Hãy thử nối nhiều marker—bình luận, giá trị ô, hình ảnh—vào một mẫu duy nhất, hoặc tích hợp quy trình này vào một service nền tạo báo cáo QA hàng ngày. Mô hình này mở rộng, và các nguyên tắc vẫn áp dụng dù workbook của bạn có phức tạp đến đâu.
 
 Có trường hợp nào chưa được đề cập? Hãy để lại bình luận, chúng tôi sẽ cùng khám phá. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

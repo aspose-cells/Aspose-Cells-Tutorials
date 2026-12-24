@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में प्रोग्रामेटिक रूप से फ़ॉन्ट सेट करना
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.Cells एक वाणिज्यिक उत्पाद है, ल�
 हाँ! आप सशर्त स्वरूपण का उपयोग करके किसी विशिष्ट सेल के मान के आधार पर संपूर्ण पंक्ति या स्तंभ के लिए स्वरूपण सेट कर सकते हैं।
 ### मैं Aspose.Cells पर अधिक जानकारी कहां पा सकता हूं?  
 आप यहाँ पर विस्तृत दस्तावेज और संसाधन पा सकते हैं। [Aspose.Cells दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

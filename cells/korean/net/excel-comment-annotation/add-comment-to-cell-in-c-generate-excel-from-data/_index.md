@@ -29,10 +29,6 @@ title: C#에서 셀에 주석 추가 – 데이터에서 Excel 생성
 url: /ko/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 셀에 주석 추가 – 데이터로부터 Excel 생성
 
 자동으로 Excel 파일을 C#에서 만들면서 **셀에 주석을 추가**해야 했던 적이 있나요? 데이터 기반 보고서를 다루면서 필요한 곳에 작은 메모가 나타나길 원하는 분은 많습니다. 좋은 소식은 몇 줄의 코드만으로 **데이터로부터 Excel 생성**과 **워크북을 xlsx로 저장**을 손쉽게 할 수 있다는 것입니다.
@@ -179,8 +175,3 @@ class Program
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

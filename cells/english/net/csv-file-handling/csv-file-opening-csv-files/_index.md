@@ -7,12 +7,6 @@ weight: 10
 url: /net/csv-file-handling/csv-file-opening-csv-files/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opening CSV Files
 
 ## Introduction
@@ -76,11 +70,3 @@ No additional software installations are necessary, but having a .NET developmen
 You can browse their [support forum](https://forum.aspose.com/c/cells/9) for assistance or to connect with other users. It's a great community to be part of!
 ### Where can I buy Aspose.Cells if I decide to use it?
 To purchase Aspose.Cells, simply visit [this link](https://purchase.aspose.com/buy) for different licensing options.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

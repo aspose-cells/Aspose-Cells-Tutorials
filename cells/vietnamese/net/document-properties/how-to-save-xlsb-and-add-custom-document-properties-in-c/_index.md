@@ -31,10 +31,6 @@ title: Cách lưu XLSB và thêm thuộc tính tài liệu tùy chỉnh trong C#
 url: /vi/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu XLSB và Thêm Thuộc Tính Tài Liệu Tùy Chỉnh trong C#
 
 Bạn đã bao giờ tự hỏi **cách lưu XLSB** mà không mất đi siêu dữ liệu mà bạn đã tỉ mỉ thêm vào chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, định dạng nhị phân XLSB là bắt buộc vì nó nhanh chóng và gọn nhẹ, nhưng các nhà phát triển thường gặp khó khăn khi cần gắn thêm thông tin—như ID dự án, cờ kiểm duyệt, hoặc dấu thời gian phiên bản.
@@ -201,17 +197,10 @@ Bước tiếp theo? Hãy thử gắn các kiểu dữ liệu phong phú hơn (n
 
 Có cách tiếp cận nào bạn muốn chia sẻ? Để lại bình luận, thử nghiệm, và để hành trình tự động hoá bảng tính tiếp tục. Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ và các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

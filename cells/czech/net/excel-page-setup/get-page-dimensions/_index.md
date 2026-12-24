@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat rozměry stránky
 
 ## Zavedení
@@ -149,11 +143,3 @@ Ano! Bezplatnou zkušební verzi si můžete stáhnout zde: [Bezplatná zkušebn
 
 ### Jak mohu získat podporu pro Aspose.Cells?
 Pomoc můžete získat na fóru podpory Aspose: [Podpora Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các phiên bản tài liệu Excel với Aspose.Cells .NET
 
 ## Giới thiệu
@@ -174,11 +167,3 @@ A: Không có giới hạn rõ ràng, nhưng hãy lưu ý đến tác động đ
 - **Diễn đàn hỗ trợ**: Nhận trợ giúp và chia sẻ hiểu biết sâu sắc trong [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể quản lý các phiên bản tài liệu Excel hiệu quả bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

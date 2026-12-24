@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-page-setup/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Page Setup
 
 ## Introduction
@@ -60,7 +54,6 @@ Formatting your Excel documents correctly can often be the difference between a 
 
 With so many tutorials at your fingertips, mastering Aspose.Cells for .NET doesn’t have to be a daunting task. Each guide is designed to provide clarity and hands-on solutions that enhance your spreadsheet management skills. From printing settings to page dimensions, each tutorial brings you closer to becoming an Excel pro. So, are you ready to give your spreadsheets the upgrade they deserve? Start exploring our tutorials today and unlock the potential of your data management! 
 
-
 ## Tutorials 
 | Title | Description |
 | --- | --- |
@@ -82,11 +75,3 @@ With so many tutorials at your fingertips, mastering Aspose.Cells for .NET doesn
 | [Set Excel Print Quality](./set-excel-print-quality/) | Learn how to set Excel print quality using Aspose.Cells for .NET with our step-by-step guide. Simple coding techniques for better print results. |  
 | [Set Excel Print Title](./set-excel-print-title/) | Learn to efficiently set Excel print titles using Aspose.Cells for .NET. Streamline your printing process with our step-by-step guide. |  
 | [Set Excel Scaling Factor](./set-excel-scaling-factor/) | Learn to easily manipulate Excel files and customize the scaling factor using Aspose.Cells for .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

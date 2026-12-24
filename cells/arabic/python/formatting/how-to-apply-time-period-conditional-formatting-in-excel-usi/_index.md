@@ -77,10 +77,6 @@ title: كيفية تطبيق تنسيق شرطي للفترات الزمنية �
 url: /ar/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تطبيق تنسيق شرطي لفترة زمنية في Excel باستخدام Python
 
 إذا كنت بحاجة إلى **تنسيق شرطي لفترة زمنية** في ملف Excel، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك باستخدام Python. ستشاهد مثالًا كاملاً وقابلًا للتنفيذ ينشئ مصنفًا، يبرز تواريخ الأمس، و**يحفظ المصنف بصيغة XLSX** في بضع أسطر من الشيفرة فقط.
@@ -253,8 +249,3 @@ def apply_yesterday_highlight(worksheet, address):
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

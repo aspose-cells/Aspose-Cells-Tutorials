@@ -55,10 +55,6 @@ title: C#でExcelのカスタムプロパティを管理する方法 – ステ�
 url: /ja/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel カスタム プロパティ チュートリアル – C# 開発者向け完全ガイド
 
 Excel ワークブック内にレビュアー名、バージョン番号、プロジェクト識別子などのメタデータを保存する必要がある場合、この **excel custom properties tutorial** では C# を使ってその方法を正確に示します。ガイドの最後までに、*.xlsb* ファイルで Aspose.Cells ライブラリを使用してカスタム プロパティを追加、取得、永続化できるようになります。
@@ -255,8 +251,3 @@ namespace ExcelCustomPropertiesDemo
 - [Excel ワークブックの作成 – カスタム プロパティを追加して XLSB として保存](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Aspose.Cells for .NET を使用して Excel のカスタム ドキュメント プロパティにアクセスする方法](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [データ管理を強化するための Aspose.Cells .NET を使用した Excel カスタム プロパティのマスター](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

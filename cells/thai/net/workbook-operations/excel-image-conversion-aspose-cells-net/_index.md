@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแปลง Excel เป็นรูปภาพโดยใช้ Aspose.Cells .NET
 
 คุณกำลังมองหาวิธีที่มีประสิทธิภาพในการแปลงหน้าเฉพาะของแผ่นงาน Excel เป็นรูปภาพหรือไม่ ค้นพบวิธีการ **เซลล์ Aspose .NET** สามารถเปลี่ยนแปลงเวิร์กโฟลว์การแสดงภาพข้อมูลของคุณได้อย่างราบรื่น! คู่มือนี้จะแนะนำคุณตลอดกระบวนการนำโซลูชันที่แข็งแกร่งมาใช้ในการเรนเดอร์แผ่นงาน Excel เป็นรูปภาพอย่างแม่นยำ
@@ -153,12 +146,3 @@ Workbook book = new Workbook("path_to_your_excel_file.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและใช้ประโยชน์จากศักยภาพทั้งหมดของ Aspose.Cells ในแอปพลิเคชัน .NET ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

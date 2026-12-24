@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Bir Sütunu Silme
 
 ## giriiş
@@ -91,11 +85,3 @@ Dahili bir geri alma fonksiyonu bulunmuyor, ancak değişiklik yapmadan önce do
 Bir sütunu silmek kalan sütunları sola kaydırır; bu da başvuruları veya formülleri etkileyebilir.
 ### Sütunlar yerine satırları silmek mümkün müdür?  
 Kesinlikle! Kullan `DeleteRow()` benzer şekilde satırları kaldırmak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

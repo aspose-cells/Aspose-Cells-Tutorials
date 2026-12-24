@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykryj międzynarodowy arkusz makro w skoroszycie
 
 ## Wstęp
@@ -84,11 +78,3 @@ Tak, możesz znaleźć pełną dokumentację Aspose.Cells [Tutaj](https://refere
 Aspose.Cells obsługuje różne formaty Excela, w tym: `.xls`, `.xlsx`, `.xlsm`, `.csv`i wiele więcej.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Dostęp do pomocy technicznej można uzyskać za pośrednictwem forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

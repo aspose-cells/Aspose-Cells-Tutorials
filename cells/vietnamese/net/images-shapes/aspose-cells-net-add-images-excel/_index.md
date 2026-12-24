@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm và định vị hình ảnh trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện
 
 **Giới thiệu**
@@ -148,11 +141,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
    - Xác minh đường dẫn thư mục đầu ra là chính xác và có quyền ghi.
 5. **Tôi có thể thay đổi kích thước hình ảnh theo chương trình không?**
    - Có, sử dụng các thuộc tính như `picture.WidthScale` Và `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

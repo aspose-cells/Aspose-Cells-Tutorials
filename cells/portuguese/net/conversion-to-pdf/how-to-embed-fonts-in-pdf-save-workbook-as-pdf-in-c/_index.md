@@ -24,10 +24,6 @@ title: Como incorporar fontes em PDF – Salvar a pasta de trabalho como PDF em 
 url: /pt/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes em PDF – Salvar Pasta de Trabalho como PDF em C#
 
 Já se perguntou **como incorporar fontes** ao exportar uma planilha do Excel para PDF? Você não está sozinho. Muitos desenvolvedores se deparam com o temido aviso “missing font” ao salvar uma pasta de trabalho como PDF, apenas para descobrir que o arquivo final parece errado em outra máquina.  
@@ -221,8 +217,3 @@ Salve isso como `Program.cs`, compile o projeto e execute‑o. O PDF aparecerá 
 Cobremos **how to embed fonts** ao **save workbook as pdf** usando Aspose.Cells, percorremos cada linha de código e explicamos por que a incorporação é importante para um fluxo de trabalho confiável de **convert excel to pdf**. Agora você sabe como **export spreadsheet to pdf**, verificar a incorporação e lidar com casos de borda típicos, como fontes personalizadas ou pastas de trabalho grandes.  
 
 Next, you might explore adding headers/footers, protecting the PDF with a password, or batching multiple workbooks in a single run. Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

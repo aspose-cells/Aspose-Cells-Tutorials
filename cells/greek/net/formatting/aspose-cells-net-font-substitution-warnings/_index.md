@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε προειδοποιήσεις αντικατάστασης γραμματοσειράς χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -159,12 +152,3 @@ public static class ConvertWorkbookToPdfWithWarnings
 - **Δωρεάν δοκιμή:** Εξερευνήστε τα χαρακτηριστικά με ένα [δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια:** Αποκτήστε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** Λάβετε βοήθεια σχετικά με το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/) για επιπλέον βοήθεια και συζητήσεις.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

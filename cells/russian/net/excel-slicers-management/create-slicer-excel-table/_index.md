@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать срез для таблицы Excel в Aspose.Cells .NET
 
 ## Введение
@@ -106,11 +100,3 @@ Aspose.Cells предлагает бесплатную пробную верси
   
 ### Как мне обратиться за поддержкой по Aspose.Cells?
 Вы можете получить помощь через специальный форум поддержки, доступный [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

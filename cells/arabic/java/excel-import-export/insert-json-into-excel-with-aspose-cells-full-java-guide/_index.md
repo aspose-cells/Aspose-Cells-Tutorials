@@ -34,10 +34,6 @@ title: إدراج JSON في Excel باستخدام Aspose Cells – دليل Jav
 url: /ar/java/excel-import-export/insert-json-into-excel-with-aspose-cells-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج JSON في Excel – دليل Java كامل مع Aspose.Cells
 
 هل تساءلت يومًا كيف **إدراج JSON في Excel** دون الحاجة لكتابة محلل CSV أو نسخ الخلايا يدويًا؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى أخذ حمولة JSON—مثل قائمة المستخدمين—وإسقاطها مباشرةً في جدول بيانات منسق بشكل جميل. الخبر السار؟ مع Aspose.Cells for Java وميزة ذكية تُدعى *smart markers*، يصبح العملية بأكملها بضع أسطر من الشيفرة فقط.
@@ -214,8 +210,3 @@ public class JsonSmartMarkerDemo {
 - [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [استيراد JSON إلى Excel بفعالية باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [كيفية إدراج صفوف في مصنفات Excel باستخدام Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

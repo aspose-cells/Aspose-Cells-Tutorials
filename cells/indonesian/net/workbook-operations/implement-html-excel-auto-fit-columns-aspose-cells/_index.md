@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML tartalom és oszlopok automatikus illesztésének megvalósítása Excelben az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -139,11 +132,3 @@ Az Aspose.Cells for .NET integrálásával projektjeibe könnyedén bővítheti 
 - **Ingyenes próbaverzió:** https://releases.aspose.com/cells/net/
 - **Ideiglenes engedély:** https://purchase.aspose.com/temporary-license/
 - **Támogatás:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

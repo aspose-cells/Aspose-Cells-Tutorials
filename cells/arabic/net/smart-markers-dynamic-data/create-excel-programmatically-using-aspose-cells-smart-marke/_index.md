@@ -31,10 +31,6 @@ title: إنشاء ملف إكسل برمجياً باستخدام علامات A
 url: /ar/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف Excel برمجياً باستخدام علامات Aspose.Cells الذكية
 
 هل تساءلت يوماً كيف **تنشئ ملف Excel برمجياً** دون الغرق في كتابة كود خلية‑بخلية ممل؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحاولون *كتابة محتوى ملف Excel* الذي يجب أن يتكيف مع مجموعات بيانات متغيرة. الخبر السار؟ تسمح لك **العلامات الذكية** في Aspose.Cells بتعريف صيغة مرة واحدة وتترك المكتبة تعبئتها بالأرقام نيابةً عنك.  
@@ -213,7 +209,6 @@ namespace ExcelSmartMarkerDemo
 
 ---
 
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -221,8 +216,3 @@ namespace ExcelSmartMarkerDemo
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

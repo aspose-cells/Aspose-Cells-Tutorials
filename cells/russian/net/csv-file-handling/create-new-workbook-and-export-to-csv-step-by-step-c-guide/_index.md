@@ -24,10 +24,6 @@ title: Создание новой рабочей книги и экспорт �
 url: /ru/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги и экспорт в CSV – Полный C#‑урок
 
 Когда‑то вам нужно **создать новую книгу** в C#, а потом задаться вопросом *как экспортировать CSV* без потери точности? Вы не одиноки. Во многих проектах конвейера данных финальный шаг – чистый CSV‑файл, и правильное форматирование может стать головной болью.  
@@ -212,8 +208,3 @@ namespace CsvExportDemo
 Экспериментируйте с этими идеями и оставляйте комментарии, если возникнут трудности. Приятного кодинга, и пусть ваши CSV‑экспорты всегда сохраняют нужное количество значимых цифр! 
 
 ![Иллюстрация сохранения книги C# как CSV‑файла – create new workbook](/images/create-new-workbook-csv.png "create new workbook illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

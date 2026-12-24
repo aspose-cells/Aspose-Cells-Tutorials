@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำการตั้งค่าการป้องกันขั้นสูงไปใช้งานด้วยโค้ดตัวอย่างโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -137,12 +131,3 @@ Aspose.Cells เป็นส่วนประกอบ .NET ที่มีป�
 Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLS, XLSX, CSV และอื่นๆ
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถเข้าถึงการสนับสนุนชุมชนได้ผ่านทาง [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

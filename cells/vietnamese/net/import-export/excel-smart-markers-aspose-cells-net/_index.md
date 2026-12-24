@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai Excel Smart Markers với Aspose.Cells cho .NET
 
 Khám phá cách khởi tạo sổ làm việc Excel mới một cách dễ dàng và xử lý các dấu hiệu thông minh bằng Aspose.Cells cho .NET. Hướng dẫn này sẽ hướng dẫn bạn thiết lập, cung cấp dữ liệu và lưu các tệp Excel đã xử lý.
@@ -182,11 +175,3 @@ Bạn đã sẵn sàng tự động hóa các tác vụ Excel của mình chưa?
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

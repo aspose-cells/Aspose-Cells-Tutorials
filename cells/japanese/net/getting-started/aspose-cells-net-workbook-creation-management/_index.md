@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用した Excel ブックの作成と管理の習得
 
 ## 導入
@@ -191,11 +184,3 @@ workbook.Save(outputDir + "/ScalingFactor_out.xls");
 - **無料トライアル**無料トライアルで機能をテスト [試用版ダウンロード](https://releases。aspose.com/cells/net/).
 - **一時ライセンス**一時ライセンスを取得する [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ディスカッションに参加して助けを求める [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

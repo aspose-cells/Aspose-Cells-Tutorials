@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod excelových tabulek do obrázků JPEG pomocí Aspose.Cells pro .NET
 
 dnešním uspěchaném světě může efektivní převod excelových listů do obrázků zefektivnit pracovní postupy a vylepšit prezentace. Tento tutoriál vás provede transformací excelových listů do obrázků JPEG pomocí Aspose.Cells pro .NET – výkonné knihovny, která zjednodušuje úlohy manipulace se soubory.
@@ -148,11 +141,3 @@ Další kroky zahrnují experimentování s různými možnostmi vykreslování 
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

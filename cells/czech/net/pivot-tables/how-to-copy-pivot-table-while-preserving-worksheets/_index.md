@@ -73,10 +73,6 @@ title: Jak zkopírovat kontingenční tabulku při zachování listů
 url: /cs/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat kontingenční tabulku při zachování listů
 
 Pokud potřebujete **jak zkopírovat kontingenční tabulku** z jednoho sešitu do druhého, aniž byste ztratili podkladovou pivotní mezipaměť, tento průvodce poskytuje připravené řešení. Také uvidíte, jak **kopírovat list s pivotem** a jak **uložit sešit jako pptx**, přičemž zachováte editovatelné textové pole. Všechny příklady používají nejnovější Aspose.Cells pro .NET, takže můžete kód vložit do libovolného C# projektu a okamžitě vidět výsledky.
@@ -329,8 +325,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit nový sešit – Jak zkopírovat list s kontingenční tabulkou](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Jak zkopírovat kontingenční tabulku v C# – Převést Excel na PPTX, kopírovat oblast a vytvořit textové pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Kopírovat listy v rámci sešitu pomocí Aspose.Cells pro .NET – Krok za krokem](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

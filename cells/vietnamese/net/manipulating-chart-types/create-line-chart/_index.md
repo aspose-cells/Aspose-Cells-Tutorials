@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ đường
 
 ## Giới thiệu
@@ -164,11 +158,3 @@ Chắc chắn rồi! Bạn có thể tìm thấy câu trả lời và đặt câ
 
 ### Làm thế nào để mua giấy phép?  
 Giấy phép có thể được mua dễ dàng thông qua [trang mua hàng](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

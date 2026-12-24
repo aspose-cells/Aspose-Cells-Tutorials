@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan módosíthatjuk a pivot tábla forrásadatait az Aspose.Cells for .NET használatával?
 
 mai adatvezérelt világban az Excel-fájlok programozott kezelése és frissítése számtalan órát takaríthat meg, amelyet egyébként manuális frissítésekkel töltene. Ez az oktatóanyag végigvezeti Önt a forrásadatok módosításán egy kimutatástáblában az Aspose.Cells .NET-hez készült könyvtár használatával – ez egy hatékony eszköz az Excel-feladatok automatizálására.
@@ -191,12 +184,3 @@ A: Az új adatok alkalmazása előtt ellenőrizze azokat, ügyelve arra, hogy a 
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

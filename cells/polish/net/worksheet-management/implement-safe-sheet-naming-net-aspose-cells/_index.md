@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć bezpieczne nazewnictwo arkuszy w .NET przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -146,11 +139,3 @@ A5: Wdrożenie dodatkowej logiki w celu dodawania unikalnych identyfikatorów do
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wdróż to rozwiązanie w swoim kolejnym projekcie i odkryj pełen potencjał Aspose.Cells dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra rad- och kolumnklistring i .NET med Aspose.Cells för Excel-datahantering
 
 Har du problem med effektiv Excel-datahantering i dina .NET-applikationer? Upptäck hur du smidigt klistrar in rader och kolumner med Aspose.Cells för .NET. Den här handledningen täcker avancerade alternativ som `PasteOptions` för optimal datahantering.
@@ -169,11 +162,3 @@ Redo att ta nästa steg? Fördjupa dig i den officiella [dokumentation](https://
 - **Köpa**Köp en licens via [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Ladda ner och testa funktioner på [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**För utökad testning, erhåll från [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

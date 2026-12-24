@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Akıllı İşaretleyiciler ve Aspose.Cells for .NET Kullanarak Excel Raporlarını Otomatikleştirin
 
 ## giriiş
@@ -199,11 +192,3 @@ Aspose.Cells for .NET kullanarak özel bir veri kaynağıyla akıllı işaretley
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek artık projelerinizde Aspose.Cells for .NET'in tüm potansiyelinden yararlanmaya hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Add Comment Excel – C# में स्मार्ट मार्क�
 url: /hi/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – C# के साथ Excel टेम्प्लेट को भरने के लिए पूर्ण गाइड
 
 क्या आपको कभी तुरंत **add comment Excel** फ़ाइलें जोड़ने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि प्री‑डिज़ाइन किए गए वर्कशीट में कस्टम टेक्स्ट कैसे डालें? आप अकेले नहीं हैं। कई रिपोर्टिंग या QA वर्कफ़्लो में सबसे सरल समाधान है बिना Excel को मैन्युअली खोले सेल में टिप्पणी डालना।  
@@ -196,8 +192,3 @@ foreach (Comment c in wb.Worksheets[0].Comments)
 अगला क्या? कई मार्कर—टिप्पणियाँ, सेल वैल्यू, इमेजेज़—को एक ही टेम्प्लेट में जोड़ने की कोशिश करें, या इस रूटीन को बैकग्राउंड सर्विस में इंटीग्रेट करें जो दैनिक QA रिपोर्ट बनाता है। पैटर्न स्केलेबल है, और वही सिद्धांत लागू होते हैं चाहे आपका वर्कबुक कितना भी जटिल हो।
 
 क्या आपके पास कोई ऐसा परिदृश्य है जो यहाँ कवर नहीं हुआ? टिप्पणी छोड़ें, और हम इसे मिलकर देखेंगे। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

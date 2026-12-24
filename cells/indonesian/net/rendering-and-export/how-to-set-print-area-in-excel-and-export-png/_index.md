@@ -35,10 +35,6 @@ title: Cara mengatur area cetak di Excel dan mengekspor PNG
 url: /id/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur area cetak di Excel dan mengekspor PNG
 
 Jika Anda perlu **set print area excel** sebelum membuat gambar, panduan ini menunjukkan secara tepat cara melakukannya. Anda juga akan belajar **how to export png** file dari rentang tertentu, **save range as image**, dan **add picture to worksheet** dalam satu alur kerja yang dapat diulang.
@@ -194,8 +190,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Mengatur Area Cetak di Excel dan Mengekspor ke PowerPoint – Panduan Langkah‑per‑Langkah](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Mengekspor Area Cetak Excel ke HTML dengan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

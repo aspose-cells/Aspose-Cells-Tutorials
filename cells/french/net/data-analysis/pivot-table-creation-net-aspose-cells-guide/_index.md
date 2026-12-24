@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des tableaux croisés dynamiques dans .NET avec Aspose.Cells : guide complet
 
 ## Introduction
@@ -173,12 +166,3 @@ Pour une exploration et un soutien plus approfondis :
 - [Forum de soutien communautaire](https://forum.aspose.com/c/cells/9) 
 
 Exploitez ces ressources pour approfondir votre compréhension et améliorer vos applications avec Aspose.Cells. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

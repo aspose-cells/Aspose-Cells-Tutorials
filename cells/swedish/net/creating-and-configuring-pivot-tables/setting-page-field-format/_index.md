@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in sidfältsformat programmatiskt i .NET
 
 ## Introduktion
@@ -116,11 +110,3 @@ Ja, Aspose.Cells är ett fristående bibliotek som inte kräver att Microsoft Ex
 Du kan få tillgång till detaljerad support och forum på [Aspose-stöd](https://forum.aspose.com/c/cells/9).
 ### Hur kan jag få en tillfällig licens?
 Du kan få en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

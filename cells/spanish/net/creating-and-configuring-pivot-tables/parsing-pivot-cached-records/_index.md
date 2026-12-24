@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Análisis de registros en caché de Pivot al cargar un archivo de Excel en .NET
 
 ## Introducción
@@ -131,11 +125,3 @@ Puedes comenzar a usar Aspose.Cells descargándolo desde su [sitio](https://rele
 Puede encontrar documentación detallada [aquí](https://reference.aspose.com/cells/net/).
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Para obtener ayuda, puede visitar el foro de Aspose para obtener ayuda. [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

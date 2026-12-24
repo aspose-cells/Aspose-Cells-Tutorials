@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja programu Excel z Aspose.Cells Java: Tworzenie skoroszytu głównego i widoczność kolumn/wierszy
 
 ## Wstęp
@@ -225,12 +218,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak tworzyć i manipulować skorosz
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Teraz, gdy dysponujesz już wszystkimi zasobami i wiedzą, możesz rozpocząć optymalizację przepływów pracy w programie Excel za pomocą Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

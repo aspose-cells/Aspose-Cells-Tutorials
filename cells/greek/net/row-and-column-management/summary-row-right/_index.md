@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία γραμμής σύνοψης δεξιά με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ workbook.Save(dataDir + "output.xls");
 Μπορείτε να λάβετε υποστήριξη επισκεπτόμενοι την [Φόρουμ υποστήριξης Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Μπορώ να δημιουργήσω γραφήματα με το Aspose.Cells;
 Απολύτως! Το Aspose.Cells υποστηρίζει τη δημιουργία μιας ευρείας γκάμας γραφημάτων, επιτρέποντάς σας να απεικονίσετε τα δεδομένα σας αποτελεσματικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

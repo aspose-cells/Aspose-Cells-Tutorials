@@ -23,10 +23,6 @@ title: كيفية حفظ المصنف في C# – دليل شامل لإزالة
 url: /ar/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المصنف في C# – دليل شامل لإزالة الفلاتر وتصدير Excel
 
 هل تساءلت يومًا **كيفية حفظ المصنف** بعد أن تخلصت من أسهم الفلاتر المزعجة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى إزالة فلتر برمجيًا، قراءة ملف Excel في C#، ثم حفظ التغييرات دون فقدان البيانات. الخبر السار؟ الأمر بسيط جدًا بمجرد معرفة الخطوات الصحيحة.
@@ -223,8 +219,3 @@ namespace ExcelFilterDemo
 هل لديك أسئلة أو سيناريو Excel معقد؟ اترك تعليقًا أدناه، ولنحل المشكلة سويًا. برمجة سعيدة!  
 
 ![مخطط يوضح تحميل المصنف، مسح الفلتر، وعملية الحفظ – كيفية حفظ المصنف](/images/save-workbook-flow.png "كيفية حفظ المصنف")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

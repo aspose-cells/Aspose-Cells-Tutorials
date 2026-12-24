@@ -33,10 +33,6 @@ title: 如何使用 Java 從 Excel 表格中移除自動篩選
 url: /zh-hant/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 從 Excel 表格中移除自動篩選
 
 如果您需要在 Excel 活頁簿中 **remove autofilter from table**，本指南將逐步說明。您將學會 **disable autofilter in Excel**、使用 Java 載入活頁簿，並可選擇隱藏篩選箭頭以獲得更整潔的外觀。
@@ -150,8 +146,3 @@ Excel 表格儲存在每個工作表所附的集合中。您可以依位置或�
 - [使用 Java 從 Excel 移除自動篩選 – 完整指南](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [如何使用 Java 清除 Excel 自動篩選 – 完整指南](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [如何使用 Java 關閉 Excel 自動篩選 – 完整指南](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

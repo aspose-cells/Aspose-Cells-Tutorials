@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Adlandırılmış Aralıkları Yönetme
 
 ## giriiş
@@ -32,11 +26,3 @@ Adlandırılmış aralıkların modası geçtiği veya çalışma kitabınızı 
 Ayrıntılı adım adım kılavuzumuzla .NET için Aspose.Cells'i kullanarak Excel'de adlandırılmış aralıkları nasıl kopyalayacağınızı öğrenin. Yeni başlayanlar için mükemmel.
 ### [Excel'de Adlandırılmış Aralığı Kaldır](./remove-named-range/)
 .NET için Aspose.Cells'i kullanarak Excel'de adlandırılmış aralıkların nasıl kaldırılacağını ayrıntılı adım adım talimatlarla öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

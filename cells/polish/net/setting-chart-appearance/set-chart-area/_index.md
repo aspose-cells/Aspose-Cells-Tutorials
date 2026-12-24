@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw obszar wykresu
 
 ## Wstęp
@@ -183,11 +177,3 @@ Możesz szukać pomocy i wsparcia w społeczności Aspose.Cells i na dostępnych
 
 ### Jak mogę zakupić licencję?
 Licencję można zakupić bezpośrednio na stronie internetowej Aspose [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

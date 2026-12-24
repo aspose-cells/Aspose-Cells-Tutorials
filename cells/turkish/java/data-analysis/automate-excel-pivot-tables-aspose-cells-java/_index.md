@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Veri Analizi için Aspose.Cells Java'yı Kullanarak Excel Pivot Tablolarını Otomatikleştirin
 
 ## giriiş
@@ -176,12 +169,3 @@ Denemeye hazır mısınız? Dalın [Aspose.Cells Belgeleri](https://reference.as
 - **Satın almak:** Lisans satın al [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** Özellikleri test edin [Ücretsiz Deneme Lisansı](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans:** Geçici erişim için şu şekilde başvuruda bulunun: [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

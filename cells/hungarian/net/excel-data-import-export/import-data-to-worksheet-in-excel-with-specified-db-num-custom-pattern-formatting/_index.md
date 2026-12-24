@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok importálása Excelbe egyéni adatbázis-számozási minta formázással
 
 ## Bevezetés
@@ -170,11 +164,3 @@ Az Aspose.Cells számos formátumot támogat, beleértve az XLSX, XLS, CSV, PDF 
 
 ### Hol találok további támogatást?  
 Ha segítségre van szüksége, látogassa meg őket [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért a közösségtől és a szakértőktől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

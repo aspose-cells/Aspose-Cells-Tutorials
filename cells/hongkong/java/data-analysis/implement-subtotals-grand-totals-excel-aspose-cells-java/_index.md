@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中實作小計和總計
 
 ## 介紹
@@ -203,11 +196,3 @@ wb.save(dataDir + "ImplementTotallabels_out.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9) 
 
 擁抱 Aspose.Cells for Java 的強大功能，將您的 Excel 自動化提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad Waardebewerkingen
 
 ## Invoering
@@ -48,11 +42,3 @@ Leer hoe u werkbladen tussen Excel-werkmappen kopieert met Aspose.Cells voor .NE
 Leer hoe u werkbladen in Excel-werkmappen kunt verplaatsen met Aspose.Cells voor .NET met deze stapsgewijze tutorial. Verbeter uw Excel-bestandsbeheer.
 ### [Specifieke pagina-einde uit werkblad verwijderen met Aspose.Cells](./remove-specific-page-break/)
 Leer hoe u specifieke pagina-einden in Excel-werkbladen verwijdert met Aspose.Cells voor .NET met deze gedetailleerde stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

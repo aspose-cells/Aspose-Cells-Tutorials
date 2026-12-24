@@ -23,10 +23,6 @@ title: 在 C# 中将工作簿保存为 CSV – 将 Excel 导出为 CSV
 url: /zh/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将工作簿保存为 CSV（C#）– 导出 Excel 为 CSV
 
 是否曾需要 **将工作簿保存为 CSV**，但不确定如何保持数字整齐？你并不孤单。在许多数据管道场景中，我们必须 **导出 Excel 为 CSV** 并保留特定的有效数字位数，Aspose.Cells 库让这变得轻而易举。
@@ -248,8 +244,3 @@ class CsvExporter
 - 若需要将 CSV 读取回工作簿，探索 Aspose.Cells 的 `CsvLoadOptions`。
 
 随意调整精度、添加自定义标题，或将导出器挂接到你的业务流程中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

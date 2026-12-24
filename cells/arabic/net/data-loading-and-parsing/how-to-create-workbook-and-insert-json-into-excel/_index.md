@@ -22,10 +22,6 @@ title: كيفية إنشاء مصنف وإدراج JSON في إكسل
 url: /ar/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر عمل وإدراج JSON في Excel
 
 هل تساءلت يومًا **كيف تنشئ دفتر عمل** يحتوي بالفعل على البيانات التي تحتاجها، دون الحاجة إلى نسخ‑لصق الصفوف يدويًا؟ ربما لديك حمولة JSON تأتي من خدمة ويب وتريد رؤيتها داخل ورقة Excel فورًا. في هذا الدرس سنستعرض ذلك بالضبط — **كيف تنشئ دفتر عمل**، تحميل JSON إلى Excel، وحتى تعديل خيارات SmartMarker بحيث تتعامل المصفوفات بالطريقة التي تتوقعها.
@@ -208,8 +204,3 @@ namespace JsonToExcelDemo
 لديك أسئلة أو حالة استخدام مميزة تريد مشاركتها؟ اترك تعليقًا أدناه، ولنستمر في النقاش. برمجة سعيدة!  
 
 ![how to create workbook illustration](workbook-json.png){alt="مثال على إنشاء دفتر عمل"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa rader och kolumner i Aspose.Cells .NET
 
 ## Introduktion
@@ -108,11 +102,3 @@ Absolut! Du kan ladda ner en gratis testversion från [Aspose webbplats](https:/
 Du kan visa flera rader i en loop och ange olika höjder efter behov. Kom bara ihåg att justera radindexen i din loop.
 ### Vad ska jag göra om jag stöter på ett fel när jag arbetar med Excel-filer?  
 Om du stöter på problem, kontrollera felmeddelandet för ledtrådar. Du kan också söka hjälp från Asposes supportforum för felsökning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

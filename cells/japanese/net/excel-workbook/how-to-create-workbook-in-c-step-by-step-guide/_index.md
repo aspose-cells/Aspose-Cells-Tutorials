@@ -21,10 +21,6 @@ title: C#でワークブックを作成する方法 – ステップバイステ
 url: /ja/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でワークブックを作成する方法 – 完全プログラミングチュートリアル
 
 Ever wondered **how to create workbook** in C# without spending hours hunting for examples? You're not alone. In many projects—whether you're building a reporting engine, an invoice generator, or a data‑export tool—being able to spin up an Excel file on the fly is a real productivity booster.
@@ -254,8 +250,3 @@ Manual looping requires you to create sheets, copy styles, and manage row indice
 * **Pro tip:** エンドユーザーがナビゲーションしやすいように、意味のあるシート名（`Detail_${MasterId}`）を使用してください。  
 * **Watch out for:** 2 つのマスターロウが同じ ID を持つ場合、シート名が重複します。マスターキーが本当に一意であることを確認してください。  
 * **Performance tip:** 数千行を生成する場合は、処理前に `Workbook.BeginUpdate()` を呼び出し、処理後に `Workbook.EndUpdate
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

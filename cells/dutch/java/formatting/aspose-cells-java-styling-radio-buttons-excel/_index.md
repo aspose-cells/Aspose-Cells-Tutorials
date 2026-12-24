@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: Excel-sheets stylen en keuzerondjes toevoegen
 
 ## Invoering
@@ -200,11 +193,3 @@ In deze tutorial hebben we uitgelegd hoe je een werkblad kunt maken en vormgeven
 
 ## Bronnen
 - **Documentatie**: Uitgebreide handleidingen en API-referenties vindt u op [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

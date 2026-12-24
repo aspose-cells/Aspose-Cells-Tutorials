@@ -62,10 +62,6 @@ title: C# ile Excel'e Yorum Ekle – Tam Adım Adım Rehber
 url: /tr/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Excel'e Yorum Ekle – Tam Adım‑Adım Kılavuz
 
 C# uygulamasından dosyayı manuel olarak açmadan **add comment to Excel** yapmanın nasıl olduğunu hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, denetim izleri, inceleme notları veya dinamik raporlar için programlı olarak **write comment to cell** yapmaya ihtiyaç duyuyor. Bu öğreticide, Aspose.Cells'in Smart Marker özelliğini kullanan temiz, uçtan uca bir çözümü adım adım inceleyeceğiz ve her adımın “neden”ini de ele alarak bu deseni kendi projelerinize nasıl uyarlayabileceğinizi göstereceğiz.
@@ -310,8 +306,3 @@ C# kullanarak **add comment to Excel** yapmayı, Smart Marker'larla **write comm
 - [Excel'de Görüntülü Yorum Ekle](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Aspose.Cells for Java ile Excel Yorumuna Görüntü Ekle: Tam Kılavuz](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Görüntülü Yorum Ekleyin Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση του ICellsDataTableDataSource για το Workbook Designer
 
 ## Εισαγωγή
@@ -141,11 +135,3 @@ workbook.Save(outputDir + "dest.xlsx");
 Απολύτως! Απλώς συμπληρώστε το `CustomerList` με πρόσθετες καταχωρήσεις πριν από την εκτέλεση του προγράμματος.
 ### Πού μπορώ να βρω βοήθεια αν έχω κολλήσει;  
 Η Άσπο έχει ένα [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) όπου οι χρήστες μπορούν να κάνουν ερωτήσεις και να λάβουν βοήθεια από την κοινότητα και την ομάδα Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

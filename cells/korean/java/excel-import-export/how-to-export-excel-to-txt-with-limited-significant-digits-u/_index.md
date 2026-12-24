@@ -68,10 +68,6 @@ title: Java를 사용하여 제한된 유효숫자로 Excel을 TXT로 내보내�
 url: /ko/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 제한된 유효숫자로 Excel을 TXT로 내보내기
 
 Excel을 **TXT로 내보내면서** 유효숫자 개수를 제어해야 할 때, 이 가이드는 바로 실행 가능한 솔루션을 제공합니다. 숫자 자리수를 설정하고, Excel을 텍스트로 변환하며, 단일 설정 변경만으로 출력 파일을 깔끔하게 유지하는 방법을 확인할 수 있습니다.
@@ -272,17 +268,10 @@ public class SignificantDigitsDemo {
 
 행복한 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Convert Text to Numbers in Excel Using Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

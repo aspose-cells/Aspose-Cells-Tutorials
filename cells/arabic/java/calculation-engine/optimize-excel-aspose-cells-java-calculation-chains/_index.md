@@ -63,10 +63,6 @@ url: /ar/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تبعية Aspose.Cells Maven لصيغ Excel في Java
 
 يمكن أن تكون حساب صيغ Excel في Java عنق زجاجة في الأداء، خاصةً مع المصنفات الكبيرة التي تحتوي على آلاف الخلايا المتداخلة. بإضافة **aspose cells maven dependency**، ستحصل على محرك حساب قوي من Aspose.Cells، والذي يتيح لك تمكين سلاسل الحساب، تشغيل تقييم الصيغة بنقرة واحدة، وتحديث الخلايا التابعة تلقائيًا. يشرح هذا الدليل الإعداد الكامل، ويظهر أربع ميزات رئيسية، ويظهر كيفية الحفاظ على سرعة ودقة المصنف الخاص بك. لمزيد من التفاصيل، راجع [الوثائق الرسمية](https://reference.aspose.com/cells/java/).
@@ -257,10 +253,3 @@ workbook.calculateFormula();
 - [كيفية استخدام Aspose Cells – دروس محرك Excel للـ Java](/cells/java/calculation-engine/)
 - [إتقان Aspose.Cells Java: كيفية إيقاف حساب الصيغ في مصنفات Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: دليل محرك الحساب المخصص](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 列の書式設定をカスタマイズする
 
 ## 導入
@@ -127,11 +121,3 @@ Aspose.Cells for .NET は、開発者がプログラムによって Excel ファ
 はい、Aspose.Cells for .NET は .NET Framework と .NET Core の両方をサポートしています。
 ### 購入前に Aspose.Cells を試すことはできますか?  
 はい、 [無料トライアル](https://releases.aspose.com/) またはリクエスト [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

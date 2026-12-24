@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ चार्ट के बिना एक्सेल फ़ाइलों को कुशलतापूर्वक लोड करना
 
 ## परिचय
@@ -179,11 +172,3 @@ workbook.Save(outputDir + "outputLoadExcelFileWithoutChart.pdf", SaveFormat.Pdf)
 - **प्रलेखन**: यहां पर गहन मार्गदर्शिकाएं देखें [Aspose.Cells .NET दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/).
 - **Aspose.Cells डाउनलोड करें**: नवीनतम संस्करण प्राप्त करें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/cells/net/).
 - **खरीद लाइसेंस**: पूर्ण पहुँच के लिए लाइसेंस खरीदें [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -87,10 +87,6 @@ url: /ru/java/advanced-features/aspose-cells-java-excel-data-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь URL из Excel с помощью Aspose.Cells для Java
 
 ## Как извлечь URL из Excel с помощью Aspose.Cells для Java
@@ -304,10 +300,3 @@ A: Используйте потоковые методы, задавайте п
        // Access the URL with webQuery.getUrl()
    }
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

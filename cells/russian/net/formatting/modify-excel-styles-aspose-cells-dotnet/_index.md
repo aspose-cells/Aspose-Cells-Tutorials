@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как изменить стили Excel с помощью Aspose.Cells в .NET
 
 ## Введение
@@ -177,12 +170,3 @@ cells["C8"].PutValue(43105); // Пример значения даты в вид
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Не стесняйтесь изучать эти ресурсы для получения более подробной информации и поддержки. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Tingkat Kompresi
 
 ## Bevezetés
@@ -155,11 +149,3 @@ Aspose.Cells mendukung beberapa tingkat kompresi mulai dari Tingkat 1 (kompresi 
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda bisa mendapatkan dukungan dan mengajukan pertanyaan di [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

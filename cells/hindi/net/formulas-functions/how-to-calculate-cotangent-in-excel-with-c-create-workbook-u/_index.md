@@ -23,10 +23,6 @@ title: C# के साथ Excel में कोटैन्जेंट कै
 url: /hi/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ कोटैन्जेंट कैसे गणना करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to calculate cotangent** को सीधे C# द्वारा जेनरेट किए गए Excel फ़ाइल में? शायद आप एक वित्तीय मॉडल, एक वैज्ञानिक रिपोर्ट बना रहे हैं, या सिर्फ एक उबाऊ स्प्रेडशीट कार्य को ऑटोमेट कर रहे हैं। अच्छी खबर? आप इसे कुछ कोड लाइनों में कर सकते हैं—कोई मैन्युअल फ़ॉर्मूला नहीं, कोई कॉपी‑पेस्ट जिम्नास्टिक नहीं।
@@ -196,8 +192,3 @@ workbook.Save(outputPath);
 अगला कदम? `COT` फ़ॉर्मूला में कोण को रेफ़रेंस सेल (`=COT(PI()*A1/180)`) से बदलें ताकि उपयोगकर्ता डिग्री इनपुट कर सकें। या अन्य गणितीय फ़ंक्शन जैसे `SIN`, `COS`, और `ATAN2` को एक्सप्लोर करें—वे सभी जेनरेटेड वर्कबुक में समान रूप से काम करते हैं।
 
 कोडिंग का आनंद लें, और आपकी स्प्रेडशीट्स त्रुटि‑रहित रहें! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

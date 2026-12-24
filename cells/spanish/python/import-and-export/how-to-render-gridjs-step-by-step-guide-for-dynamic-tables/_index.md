@@ -63,10 +63,6 @@ title: Cómo renderizar Gridjs – Guía paso a paso para tablas dinámicas
 url: /es/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Renderizar Gridjs – Guía Paso a Paso para Tablas Dinámicas
 
 ¿Alguna vez te has preguntado **cómo renderizar Gridjs** en una página HTML simple sin cargar un framework pesado? No estás solo. Muchos desarrolladores necesitan una tabla ligera y ordenable que pueda alimentarse con datos de un archivo JSON, y Gridjs lo hace muy fácil. En este tutorial recorreremos cada línea que necesitas, desde cargar la CDN de la biblioteca Gridjs hasta obtener perezosamente una configuración JSON y, finalmente, llamar al método render.
@@ -301,8 +297,3 @@ Los tutoriales siguientes cubren temas estrechamente relacionados que amplían l
 - [Cómo Renderizar Hojas de Excel como Imágenes Usando Aspose.Cells .NET para una Visualización de Datos Fluida](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [Cómo Renderizar Hojas de Excel como Imágenes Usando Aspose.Cells para Java (Operaciones de Libro de Trabajo)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [Cómo Filtrar Datos de Forma Eficiente al Cargar Libros de Excel Usando Aspose.Cells en Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

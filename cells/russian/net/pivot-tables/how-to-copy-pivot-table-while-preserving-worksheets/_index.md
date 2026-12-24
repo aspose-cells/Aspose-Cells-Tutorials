@@ -72,10 +72,6 @@ title: Как скопировать сводную таблицу, сохран
 url: /ru/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать сводную таблицу, сохраняя листы
 
 Если вам нужно **how to copy pivot table** из одной книги в другую, не теряя базовый кэш сводной таблицы, это руководство предоставляет готовое решение. Вы также увидите, как **copy worksheet with pivot** и как **save workbook as pptx**, сохраняя редактируемые текстовые поля. Все примеры используют последнюю версию Aspose.Cells for .NET, так что вы можете вставить код в любой проект C# и увидеть мгновенный результат.
@@ -328,8 +324,3 @@ class Program
 - [Создание новой книги – Как скопировать лист со сводной таблицей](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Как скопировать сводную таблицу в C# – Конвертация Excel в PPTX, копирование диапазона и создание текстового блока](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Копирование листов внутри книги с помощью Aspose.Cells for .NET – Пошаговое руководство](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

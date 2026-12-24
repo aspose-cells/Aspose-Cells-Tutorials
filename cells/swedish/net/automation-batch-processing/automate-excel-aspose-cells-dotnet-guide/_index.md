@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och anpassar Excel-arbetsböcker med Aspose.Cells .NET
 
 ## Introduktion
@@ -199,11 +192,3 @@ A5: Aspose.Cells för .NET är plattformsoberoende, så du kan köra det på all
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här omfattande guiden kan du effektivt implementera funktioner för hantering av Excel-arbetsböcker i dina .NET-applikationer med hjälp av Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

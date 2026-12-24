@@ -35,10 +35,6 @@ title: Java kullanarak Excel'den aralığı kopyalayıp PowerPoint'e dışa akta
 url: /tr/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile Excel'den Aralık Kopyalama ve PowerPoint'e Aktarma
 
 Eğer bir Excel çalışma kitabından **aralık nasıl kopyalanır** ve ardından **Excel'i PowerPoint'e aktar** ihtiyacınız varsa, bu kılavuz size eksiksiz, çalıştırmaya hazır bir çözüm sunar. Pivot tablo içeren bir aralığı nasıl kopyalayacağınızı, kopya için yeni bir çalışma sayfası oluşturmayı ve sonunda tek bir metod çağrısıyla **Excel'i PPTX'e dönüştürmeyi** göreceksiniz.
@@ -220,7 +216,6 @@ Artık **aralık nasıl kopyalanır**, **Excel'i PowerPoint'e aktar** ve **excel
 
 Seçeneklerle denemeler yapın ve kodu kendi raporlama hattınıza uyarlayın. Sorun yaşarsanız, Aspose.Cells for Java dokümantasyonu `CopyOptions` ve `ImageOrPrintOptions` hakkında daha derin bilgiler sunar. Kodlamanın tadını çıkarın!
 
-
 ## What Should You Learn Next?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları ayrıntılı bir şekilde ele alan tam çalışan kod örnekleri içerir. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalar sunar.
@@ -228,8 +223,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Excel'i PowerPoint'e Aktarma – Adım Adım Kılavuz](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Aspose.Cells Java ile Excel'de Birden Fazla Sütunu Kopyalama: Tam Kılavuz](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Aspose.Cells for .NET ile Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

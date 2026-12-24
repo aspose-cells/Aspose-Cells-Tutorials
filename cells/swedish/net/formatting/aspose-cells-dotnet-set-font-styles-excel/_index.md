@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in teckensnitt i Excel med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -173,11 +166,3 @@ Redo att förbättra dina Excel-filer? Börja experimentera med Aspose.Cells ida
 - **Gratis provperiod**Testa funktioner utan begränsningar. [Börja här](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**Förläng din provperiod med en tillfällig licens. [Ansök nu](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Gå med i gemenskapen för frågor och diskussioner. [Besök forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

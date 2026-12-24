@@ -71,10 +71,6 @@ title: Cách Sử Dụng AutoFilter trong Tự Động Hóa Excel bằng C# – 
 url: /vi/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng AutoFilter trong Tự Động Hóa Excel bằng C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách sử dụng AutoFilter** khi tạo file Excel từ mã C# chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần ẩn các hàng không đáp ứng một tiêu chí nhất định.  
@@ -298,8 +294,3 @@ Thử nghiệm, phá vỡ, rồi sửa lại—
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

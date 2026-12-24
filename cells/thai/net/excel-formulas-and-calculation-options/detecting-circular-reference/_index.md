@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจจับการอ้างอิงแบบวงกลมในโปรแกรม Excel
 
 ## การแนะนำ
@@ -125,11 +119,3 @@ public class CircularMonitor : AbstractCalculationMonitor
 ใช่ Aspose.Cells มีการทดลองใช้ฟรีซึ่งคุณสามารถใช้เพื่อสำรวจฟีเจอร์ต่างๆ ได้
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ไหน
 คุณสามารถเยี่ยมชม [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับข้อมูลโดยละเอียดและตัวอย่าง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

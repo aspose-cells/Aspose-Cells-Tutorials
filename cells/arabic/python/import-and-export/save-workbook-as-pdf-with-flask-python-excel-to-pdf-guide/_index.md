@@ -49,10 +49,6 @@ title: حفظ دفتر العمل كملف PDF باستخدام Flask – دلي
 url: /ar/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر العمل كملف PDF باستخدام Flask – دليل Python لتحويل Excel إلى PDF
 
 هل تحتاج إلى **حفظ دفتر العمل كملف PDF** من خدمة ويب؟ لست الوحيد الذي يتساءل عن كيفية تحويل ملف Excel تم تحميله إلى PDF أنيق في الوقت الفعلي. في هذا الدليل سنستعرض عملية حفظ دفتر العمل كملف PDF باستخدام Flask و Aspose.Cells، بالإضافة إلى شرح كيفية **تحويل XLSX إلى PDF**، ضبط أعمدة Excel تلقائيًا، وأخيرًا تسليم النتيجة باستخدام `flask send_file pdf`.
@@ -227,8 +223,3 @@ print("PDF saved as downloaded.pdf")
 - [كيفية حفظ صفحات محددة من ملف Excel كملف PDF باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [حفظ دفتر عمل Excel كملف PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [تحويل Excel إلى PDF مع ضبط الأعمدة في Java باستخدام Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

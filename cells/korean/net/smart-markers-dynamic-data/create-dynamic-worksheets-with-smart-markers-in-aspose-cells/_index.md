@@ -19,10 +19,6 @@ title: Aspose.Cells에서 스마트 마커를 사용해 동적 워크시트 만�
 url: /ko/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에서 스마트 마커를 사용해 동적 워크시트 만들기
 
 데이터에 따라 자동으로 확장되는 **동적 워크시트**를 만들고 싶으신가요? 정적인 Excel 템플릿을 보며 “좀 더 똑똑한 방법이 없을까?” 라고 생각해 본 적이 있다면, **smart markers aspose.cells**를 활용하면 순식간에 **동적 워크시트**를 만들 수 있다는 좋은 소식이 있습니다.  
@@ -240,8 +236,3 @@ namespace ExcelDynamicDemo
 이제 Aspose.Cells의 스마트 마커를 사용해 **동적 워크시트**를 만드는 완전한 엔드‑투‑엔드 레시피를 갖추었습니다. 데이터 소스를 준비하고, 마커가 풍부한 템플릿을 로드한 뒤, `SmartMarkerOptions`를 조정하고 프로세서를 호출하면 라이브러리가 모든 무거운 작업을 대신해 줍니다.  
 
 다음 단계부터
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

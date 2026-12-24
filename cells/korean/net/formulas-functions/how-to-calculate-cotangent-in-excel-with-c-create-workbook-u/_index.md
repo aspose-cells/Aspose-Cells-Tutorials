@@ -22,10 +22,6 @@ title: C#를 사용하여 Excel에서 코탄젠트 계산하기 – 워크북 �
 url: /ko/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Excel에서 코탄젠트 계산하기 – 완전 가이드
 
 Excel 파일을 C#으로 생성하면서 **코탄젠트를 직접 계산**하는 방법이 궁금하셨나요? 재무 모델, 과학 보고서, 혹은 지루한 스프레드시트 작업을 자동화하고 싶을 때도 마찬가지입니다. 좋은 소식은 몇 줄의 코드만으로도 가능하다는 것입니다—수동으로 수식을 입력하거나 복사‑붙여넣기 할 필요가 없습니다.
@@ -208,8 +204,3 @@ C#로 생성한 Excel 시트에서 **코탄젠트를 계산**하는 방법, **EX
 다음 단계는 `COT` 수식의 각도를 셀 참조(`=COT(PI()*A1/180)`) 로 바꿔 사용자가 도 단위로 입력하도록 하는 것이 좋습니다. 혹은 `SIN`, `COS`, `ATAN2` 같은 다른 수학 함수도 탐색해 보세요—모두 동일한 방식으로 작동합니다.
 
 코딩 즐겁게, 스프레드시트는 오류 없이! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

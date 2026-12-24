@@ -23,10 +23,6 @@ title: Hoe een draaitabel opslaan als afbeelding – Stapsgewijze handleiding
 url: /nl/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel opslaan als afbeelding – Complete C# Tutorial
 
 Heb je je ooit afgevraagd **how to save pivot** direct vanuit een Excel-werkblad op te slaan zonder het bestand handmatig te openen? Je bent niet de enige. In veel rapportage‑pipelines is de draaitabel het uiteindelijke beeld, en de volgende stap — deze in een PDF insluiten, e‑mailen, of op een dashboard plaatsen — vereist een statische afbeelding. Het goede nieuws? Met slechts een paar API‑aanroepen kun je **how to save pivot** uitvoeren zonder enige UI‑interactie.
@@ -251,8 +247,3 @@ Volgende stappen? Probeer de gegenereerde PNG in een PDF te embedden met Aspose.
 Heb je vragen over randgevallen, licenties of prestaties? Laat een reactie achter hieronder, en happy coding! 
 
 ![hoe draaitabel opslaan](/images/pivot-save-example.png "hoe draaitabel opslaan")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

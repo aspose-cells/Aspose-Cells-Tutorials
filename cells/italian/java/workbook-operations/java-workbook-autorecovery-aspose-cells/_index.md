@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ripristino automatico della cartella di lavoro Java: gestione dei file Excel con Aspose.Cells
 
 **Introduzione**
@@ -180,11 +173,3 @@ Pronto a prendere il controllo dei tuoi file Excel? Prova a implementare questa 
 - **Prova gratuita**: Inizia con una prova completa di 30 giorni tramite [Prova gratuita di Aspose](https://releases.aspose.com/cells/java/).
 - **Licenza temporanea**: Ottienine uno per la valutazione [Qui](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Partecipa alla discussione e chiedi aiuto nel [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация AutoFilter в .NET C# с Aspose.Cells: подробное руководство
 
 ## Введение
@@ -150,11 +143,3 @@ using Aspose.Cells;
 - **Временная лицензия:** [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 
 Погрузитесь в автоматизированное управление данными Excel и повысьте свою производительность уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

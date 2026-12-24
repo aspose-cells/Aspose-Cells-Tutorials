@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Aspose.Cells .NET để áp dụng bộ lọc Excel nâng cao
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ Aspose.Cells được tối ưu hóa về hiệu suất, nhưng hãy luôn cân 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để nâng cao hiểu biết và ứng dụng Aspose.Cells trong các dự án .NET của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

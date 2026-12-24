@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-celzoekopdrachten in .NET onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -221,11 +214,3 @@ Klaar om aan de slag te gaan? Ontdek onze middelen en begin vandaag nog met de i
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed toegerust om robuuste Excel-zoekfunctionaliteiten te implementeren in uw .NET-applicaties met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

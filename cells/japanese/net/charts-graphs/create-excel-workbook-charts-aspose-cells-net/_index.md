@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET をマスターする: グラフとデータを含む Excel ブックを作成する
 
 ## 導入
@@ -214,11 +207,3 @@ A5: 使用 `PlotArea.Area.FillFormat.ImageData` プロパティを使用して�
 ## リソース
 - **ドキュメント**： [Aspose.Cells .NET リファレンス](https://reference.aspose.com/cells/net/)
 - **ダウンロード**： [最新リリースを入手](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

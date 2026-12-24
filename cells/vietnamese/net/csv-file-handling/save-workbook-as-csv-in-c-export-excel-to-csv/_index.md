@@ -25,10 +25,6 @@ title: Lưu sổ làm việc dưới dạng CSV trong C# – Xuất Excel sang C
 url: /vi/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu workbook dưới dạng CSV trong C# – Xuất Excel sang CSV
 
 Bạn đã bao giờ cần **save workbook as CSV** nhưng không chắc làm sao để giữ cho các số gọn gàng? Bạn không phải là người duy nhất. Trong nhiều kịch bản dữ liệu‑pipeline, chúng ta phải **export Excel to CSV** trong khi bảo toàn một số lượng chữ số có nghĩa nhất định, và thư viện Aspose.Cells làm cho việc này trở nên dễ dàng.
@@ -250,8 +246,3 @@ Bây giờ bạn đã có một công thức vững chắc, sẵn sàng cho sả
 - Khám phá `CsvLoadOptions` của Aspose.Cells nếu bạn cần đọc lại CSV vào workbook.
 
 Hãy tự do điều chỉnh độ chính xác, thêm tiêu đề tùy chỉnh, hoặc kết nối bộ xuất
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

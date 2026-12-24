@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So exportieren Sie Excel mit Gitternetzlinien mit Aspose.Cells für .NET nach HTML
 
 ## Einführung
@@ -181,12 +174,3 @@ Zur weiteren Erkundung von Aspose.Cells .NET ziehen Sie diese Ressourcen in Betr
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Viel Spaß beim Programmieren und genießen Sie die Leistung von Aspose.Cells für .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

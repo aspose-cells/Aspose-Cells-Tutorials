@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка десятичных данных в Excel
 
 ## Введение
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Представьте себе рабочую книгу как чистый холст для ваших данных. На этом этапе в ней нет контента, но она готова к раскрашиванию.
 
 ## Шаг 4: Создание и доступ к рабочему листу
-
 
 Теперь давайте создадим рабочий лист и откроем первый лист в рабочей книге:
 
@@ -218,11 +211,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### Где я могу найти дополнительную документацию по Aspose.Cells?
 Вы можете изучить обширную документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Vytvořte Excel z JSON – Kompletní krok‑za‑krokem průvodce
 url: /cs/java/excel-import-export/create-excel-from-json-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excelu z JSON – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamysleli, jak **vytvořit Excel z JSON** bez ručního psaní CSV parseru? Nejste v tom sami. V mnoha aplikacích založených na datech získáte JSON payload z webové služby a potřebujete přehlednou tabulku pro reportování nebo další analýzu.
@@ -278,8 +274,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

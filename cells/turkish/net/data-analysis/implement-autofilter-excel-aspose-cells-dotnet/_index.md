@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel'de Otomatik Filtre Nasıl Uygulanır
 
 ## giriiş
@@ -190,11 +183,3 @@ Uygulamanızın işlevselliğini daha da artırmak için daha gelişmiş filtrel
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kavramları deneyin ve projelerinizde Aspose.Cells for .NET'in tüm potansiyelini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

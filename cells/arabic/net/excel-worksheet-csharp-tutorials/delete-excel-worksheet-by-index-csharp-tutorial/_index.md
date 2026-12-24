@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف ورقة عمل Excel حسب الفهرس - برنامج تعليمي C#
 
 ## مقدمة
@@ -135,11 +129,3 @@ Aspose.Cells هي مكتبة .NET تُتيح للمطورين إمكانيات �
 
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية حول Aspose.Cells؟
 يمكنك التحقق من الوثائق [هنا](https://reference.aspose.com/cells/net/) للحصول على أدلة شاملة وميزات إضافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

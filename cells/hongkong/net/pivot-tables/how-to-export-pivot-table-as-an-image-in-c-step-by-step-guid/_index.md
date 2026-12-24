@@ -21,10 +21,6 @@ title: 如何在 C# 中將樞紐分析表匯出為圖片 – 步驟指南
 url: /zh-hant/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中將樞紐分析表匯出為圖片 – 完整指南
 
 有沒有想過 **如何在 C# 中將樞紐分析表匯出為圖片**，卻不想使用第三方截圖工具？你並不是唯一的開發者——很多時候我們需要一張乾淨的樞紐圖表圖片，以嵌入 PDF、網頁或電子郵件報告中。好消息是，只要幾行程式碼，就能直接從 Excel 檔案中抓取樞紐分析表，並寫入 PNG。
@@ -275,8 +271,3 @@ namespace PivotExportDemo
 本文完整說明了 **如何在 C# 中將樞紐分析表匯出為圖片**：從載入活頁簿、抽取樞紐範圍，到儲存為圖片檔案。提供的可執行範例展示了每一步的實作細節、背後原因以及常見的注意事項。
 
 快把它套用到自己的 Excel 檔案上，調整解析度或一次處理多個樞紐——發揮無限可能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

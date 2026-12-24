@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv Excel-datahantering med Aspose.Cells .NET: Ladda, komma åt och validera data i ODS-filer
 
 ## Introduktion
@@ -149,11 +142,3 @@ För att utforska funktionerna i Aspose.Cells ytterligare, överväg att dyka in
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Genom att följa den här guiden bör du vara på god väg att bemästra Excel-datahantering med Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

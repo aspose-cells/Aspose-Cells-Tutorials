@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chiến lược khóa tế bào
-
 
 ## Giới thiệu
 
@@ -140,11 +133,3 @@ Có, bạn có thể khóa ô có điều kiện dựa trên các tiêu chí c�
 ### Tôi có thể kiểm tra chiến lược khóa ô của mình như thế nào?
 
 Để đảm bảo hiệu quả của các chiến lược khóa ô của bạn, hãy kiểm tra kỹ lưỡng chúng với nhiều tình huống và vai trò người dùng khác nhau. Xác minh rằng các quy tắc khóa của bạn phù hợp với mục tiêu bảo mật dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

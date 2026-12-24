@@ -70,10 +70,6 @@ title: Créer un classeur Excel en Python et définir le fond de la cellule
 url: /fr/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel en Python et définir la couleur d’arrière‑plan d’une cellule
 
 Créer un classeur Excel en Python et appliquer une mise en forme conditionnelle en quelques lignes de code. Ce tutoriel vous montre **comment créer des fichiers Excel** de façon programmatique, définir la couleur d’arrière‑plan d’une cellule, ajuster automatiquement les colonnes Excel et remplir des dates dans Excel à l’aide de la bibliothèque Aspose.Cells.
@@ -235,8 +231,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create Excel Workbook Python – Full Guide](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Create Excel Workbook Python – Complete Step‑by‑Step Guide](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

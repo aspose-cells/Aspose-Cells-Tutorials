@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: Excel फ़ाइलों में नामित रेंज बनाएँ और प्रबंधित करें
 
 ## परिचय
@@ -214,12 +207,3 @@ Java के लिए Aspose.Cells संभावनाओं की एक द
 
 5. **मुझे और अधिक संसाधन या सामुदायिक सहायता कहां मिल सकती है?**
    - दौरा करना [Aspose.Cells दस्तावेज़ीकरण](https://docs.aspose.com/cells/java/) और उनके साथ जुड़ें [सामुदायिक मंच](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

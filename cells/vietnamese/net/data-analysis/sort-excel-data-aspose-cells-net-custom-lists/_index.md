@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tiêu đề: Master sắp xếp dữ liệu Excel với danh sách tùy chỉnh bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -193,11 +186,3 @@ Khám phá thêm các tính năng của Aspose.Cells để nâng cao khả năng
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai các giải pháp này ngay hôm nay và hợp lý hóa các tác vụ quản lý dữ liệu Excel của bạn với Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

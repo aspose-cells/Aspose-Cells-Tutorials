@@ -12,19 +12,11 @@ url: /tr/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-
-
 Now translate each piece.
 
 We need to keep bold formatting and code formatting.
 
 Let's produce final translation.
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 
 # Aspose.Cells for Java ile Çalışma Kitabı Oluşturma: Hücrelere HTML Gömme
 
@@ -221,14 +213,6 @@ A: Kesinlikle. Kütüphane saf Java'dır ve JRE'nin bulunduğu herhangi bir orta
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

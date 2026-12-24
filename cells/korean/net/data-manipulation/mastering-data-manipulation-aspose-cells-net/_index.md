@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용한 데이터 조작 마스터링: 서식을 적용한 통합 문서 및 데이터 테이블 내보내기
 
 ## 소개
@@ -248,11 +241,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 
 - **선적 서류 비치**: [Aspose.Cells .NET 설명서](https://reference.aspose.com/cells/net/)
 - **다운로드**: [Aspose.Cells 출시](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

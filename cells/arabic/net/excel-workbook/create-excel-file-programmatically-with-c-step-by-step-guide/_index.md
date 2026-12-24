@@ -20,10 +20,6 @@ title: إنشاء ملف إكسل برمجيًا باستخدام C# – دلي�
 url: /ar/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف Excel برمجياً باستخدام C# – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء ملف Excel برمجياً** لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواءً كنت تبني محرك تقارير، أو تصدر بيانات من واجهة ويب API، أو مجرد أتمتة جدول بيانات يومي، فإن إتقان هذه المهمة يمكن أن يوفر لك ساعات من العمل اليدوي.
@@ -209,8 +205,3 @@ sheet.Cells["C3"].PutValue(12345);
 لا تتردد في التجربة—غيّر النص، غير عنوان الخلية، أو جرّب صيغة حفظ مختلفة (CSV، PDF، إلخ). النمط الأساسي يبقى هو نفسه، ومع Aspose.Cells لديك مجموعة أدوات قوية في متناول يدك.
 
 برمجة سعيدة، ولتظل جداولك دائمًا منظمة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

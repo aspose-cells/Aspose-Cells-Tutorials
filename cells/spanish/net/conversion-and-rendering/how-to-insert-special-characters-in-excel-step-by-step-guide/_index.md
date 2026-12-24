@@ -40,10 +40,6 @@ title: Cómo insertar caracteres especiales en Excel – Guía paso a paso
 url: /es/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Insertar Caracteres Especiales en Excel – Tutorial Completo en C#
 
 ¿Alguna vez te has preguntado **cómo insertar caracteres especiales en Excel** sin copiar‑y‑pegar desde una página web? No eres el único. En muchos escenarios de generación de informes necesitas una nota musical, el símbolo de marca registrada o incluso un selector de variación dentro de una celda, y luego quizás quieras compartir esa hoja como un gráfico vectorial.  
@@ -254,7 +250,6 @@ Desde aquí puedes experimentar con rangos más extensos, aplicar formato condic
 
 ![ejemplo de cómo insertar caracteres especiales en excel](https://example.com/images/unicode-excel.png "ejemplo de cómo insertar caracteres especiales en excel")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -262,8 +257,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

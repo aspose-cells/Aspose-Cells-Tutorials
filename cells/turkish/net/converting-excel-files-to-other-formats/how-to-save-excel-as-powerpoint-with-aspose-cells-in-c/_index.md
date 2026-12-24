@@ -39,10 +39,6 @@ title: C#'ta Aspose.Cells kullanarak Excel'i PowerPoint olarak kaydetme
 url: /tr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PowerPoint olarak kaydetme Aspose.Cells ile C#'ta
 
 Programlı olarak **Excel'i PowerPoint olarak kaydetmeniz** gerekiyorsa, bu öğretici size eksiksiz, çalıştırmaya hazır bir çözüm sunar. Raporlama motoru ya da otomatik slayt oluşturucu geliştiriyor olsanız da, aşağıdaki adımlar bir Excel çalışma sayfasını sadece birkaç kod satırıyla düzenlenebilir bir PPTX slaytına dönüştürmenizi sağlar.
@@ -209,8 +205,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [C# ve Aspose.Cells kullanarak Excel'i PowerPoint olarak kaydetme](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Excel'den PPTX Kaydetme – Excel Sayfasını PowerPoint'e Dışa Aktarma Tam Kılavuzu](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Excel'i PowerPoint'e Dönüştür – Tam Adım Adım Kılavuz](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

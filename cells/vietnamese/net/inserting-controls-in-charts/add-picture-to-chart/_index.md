@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm hình ảnh vào biểu đồ
 
 ## Giới thiệu
@@ -166,11 +160,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để có đầy �
 
 ### Tôi có thể tìm thêm ví dụ ở đâu?
 Kiểm tra các [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết thêm ví dụ và chức năng chi tiết hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

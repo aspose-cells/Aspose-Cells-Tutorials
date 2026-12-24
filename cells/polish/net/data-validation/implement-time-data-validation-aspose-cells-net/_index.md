@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć walidację danych czasowych za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -181,11 +174,3 @@ A5: Oczywiście. Przejrzyj każdy arkusz kalkulacyjny. `Validations` kolekcja um
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/cells/9)
 
 Ten kompleksowy przewodnik wyposaża Cię w wiedzę i narzędzia do implementacji walidacji danych czasowych w programie Excel przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,10 +74,6 @@ title: 如何将 Excel 工作表保存为图像 – 完整的 C# 指南
 url: /zh/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Excel 工作表保存为图像 – 完整 C# 指南
 
 如果你曾经想了解 **how to save excel sheet as image**，那么你来对地方了。无论是需要为报告快速截取快照，还是想在网页中嵌入图表，将 Excel 工作表转换为 PNG 在合适的库的帮助下出奇地简单。在本教程中，我们还将介绍如何 **export pivot table as image**，如何 **save workbook as png**，甚至如何 **convert excel range to image**，以应对那些特殊场景。
@@ -291,8 +287,3 @@ class Program
 - [如何使用 Aspose.Cells for Java 创建带趋势线的 Excel 图表并导出为图像](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像：一步一步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [使用 Aspose Cells for Java 将 Excel 工作簿导出为图像](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

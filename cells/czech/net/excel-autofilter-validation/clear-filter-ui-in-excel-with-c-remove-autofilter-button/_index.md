@@ -24,10 +24,6 @@ title: Vymazat UI filtru v Excelu pomocí C# – Odebrat tlačítko AutoFilter
 url: /cs/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vymazání UI filtru v Excelu pomocí C# – Odstranění tlačítka AutoFilter
 
 Už jste někdy potřebovali **vymazat UI filtru** v listu Excel, ale nebyli jste si jisti, která řádka kódu skutečně skryje tu malou rozbalovací šipku? Nejste v tom jediní. Tlačítko filtru může být otravné, když odesíláte zprávu koncovým uživatelům, kteří nikdy nemusí měnit zobrazení.
@@ -227,8 +223,3 @@ Spusťte `dotnet add package EPPlus --version 6.0.8` (nebo nejnovější) před 
 ## Závěr
 
 Právě jsme vám ukázali **jak odstranit AutoFilter** a **vymazat UI filtru** v sešitu Excel pomocí C#. Třířádkové jádro (`AutoFilter = null;`, `ShowHeader = true;`) provádí těžkou práci, zatímco okolní boilerplate dělá řešení
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

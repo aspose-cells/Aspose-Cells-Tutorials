@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zarządzać zgodnością tabeli przestawnej programu Excel z Aspose.Cells dla platformy .NET
 ## Wstęp
 Praca z plikami Excel często wiąże się z problemami ze zgodnością podczas obsługi tabel przestawnych w różnych wersjach lub na różnych platformach Excela. Różnice w obsłudze danych między starszymi wersjami, takimi jak Excel 2003, a nowszymi, mogą powodować komplikacje. Ten przewodnik pokaże Ci, jak radzić sobie z tymi wyzwaniami, używając Aspose.Cells dla .NET.
@@ -163,12 +156,3 @@ O: Tak, możesz dostosować styl, taki jak rozmiar czcionki i kolor, a także za
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś opanowywać zarządzanie plikami w programie Excel dzięki Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: जावा में WRAPCOLS का उपयोग कैसे क�
 url: /hi/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में WRAPCOLS का उपयोग कैसे करें – मैट्रिक्स रूपांतरण के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है **WRAPCOLS का उपयोग कैसे करें** जब आपको मानों की एक सपाट सूची को एक साफ़ टेबल में बदलना हो? शायद आपने फ़ॉर्मूला हाथ से लिखने की कोशिश की और डरावनी “#VALUE!” त्रुटि से फँस गए। इस ट्यूटोरियल में हम ठीक‑ठीक चरणों के माध्यम से फ़ॉर्मूला को सेल में लिखना, फ़ॉर्मूला की गणना को मजबूर करना, और अंत में स्ट्रिंग परिणाम को पढ़ना सीखेंगे—सभी Aspose.Cells for Java का उपयोग करके।
@@ -195,8 +191,3 @@ System.out.println(sheet.getCells().get("C1").getStringValue());
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

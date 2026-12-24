@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تكامل البيانات: استخدام علامات Aspose.Cells .NET الذكية
 
 في بيئة الأعمال المتسارعة اليوم، تُعدّ إدارة البيانات وعرضها بكفاءة أمرًا بالغ الأهمية. سواء كنت مطورًا يسعى لأتمتة إنشاء التقارير أو محللًا يسعى لتبسيط سير العمل، فإن دمج البيانات في جداول بيانات Excel قد يكون أمرًا صعبًا، خاصةً مع مجموعات البيانات الضخمة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لدمج البيانات بسهولة في Excel باستخدام العلامات الذكية.
@@ -173,11 +166,3 @@ workbook.Save("output.xlsx", SaveFormat.Xlsx);
 - **يدعم**: قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا للاستفادة من علامات Aspose.Cells .NET الذكية بفعالية في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

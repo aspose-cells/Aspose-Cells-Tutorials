@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Membuat dan Menyimpan Buku Kerja Excel - Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -202,11 +195,3 @@ Untuk mempelajari lebih dalam kemampuan Aspose.Cells, pertimbangkan untuk menjel
 
 2. **Bisakah saya menggunakan Aspose.Cells dengan alat pembangun lain selain Maven/Gradle?**
    - Ya, Anda dapat mengunduh dan menambahkan file JAR secara manual ke classpath proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

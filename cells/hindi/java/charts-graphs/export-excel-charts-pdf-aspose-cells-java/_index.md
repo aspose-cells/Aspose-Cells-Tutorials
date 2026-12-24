@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel चार्ट को PDF में निर्यात करें: कस्टम पेज आकार गाइड
 
 Aspose.Cells for Java के साथ कस्टम पेज साइज़ बनाए रखते हुए Excel चार्ट को उच्च-गुणवत्ता वाले PDF के रूप में निर्यात करने की कला में महारत हासिल करें। यह ट्यूटोरियल आपको इस प्रक्रिया के माध्यम से मार्गदर्शन करेगा, यह सुनिश्चित करते हुए कि आपके दस्तावेज़ दिखने में आकर्षक और पेशेवर रूप से स्वरूपित हैं।
@@ -176,12 +169,3 @@ ch.toPdf(outDir + "/outputCreateChartPDFWithDesiredPageSize.pdf", 7, 7,
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for Java के साथ अपनी यात्रा शुरू करें और अपने व्यावसायिक या शैक्षणिक परियोजनाओं में Excel डेटा को संभालने के तरीके को बदलें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

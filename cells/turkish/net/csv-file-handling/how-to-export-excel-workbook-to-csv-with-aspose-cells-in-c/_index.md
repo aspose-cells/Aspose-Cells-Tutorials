@@ -47,10 +47,6 @@ title: C#'ta Aspose.Cells kullanarak Excel çalışma kitabını CSV'ye nasıl d
 url: /tr/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile C#'ta Excel Çalışma Kitabını CSV'ye Dışa Aktar
 
 Eğer **Excel çalışma kitabını CSV'ye dışa aktarmanız** gerekiyorsa, bu kılavuz Aspose.Cells ile C#'ta bunu nasıl yapacağınızı gösterir. Ayrıca **xlsx dosyasını CSV'ye dönüştürmeyi**, ondalık ayırıcıları ve anlamlı basamakları kontrol ederek nasıl yapacağınızı göreceksiniz.
@@ -319,8 +315,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [Boş Satırlarla Excel'i CSV'ye Dışa Aktarma Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose.Cells .NET Kullanarak Excel'i CSV'ye Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [C#'ta Çalışma Kitabını CSV Olarak Kaydet – Excel'i CSV'ye Dışa Aktar](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

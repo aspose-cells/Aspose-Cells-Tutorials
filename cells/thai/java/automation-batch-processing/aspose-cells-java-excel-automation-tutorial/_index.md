@@ -58,12 +58,6 @@ url: /th/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook Java – วิธีอัตโนมัติ Excel ด้วย Aspose.Cells สำหรับ Java
 
 **บทนำ**
@@ -285,16 +279,8 @@ A: Visit the [เอกสาร Aspose.Cells for Java](https://reference.aspose
 **ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีสร้างและจัดรูปแบบเซลล์ Excel ด้วย Aspose.Cells for Java: คู่มือขั้นตอน](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [วิธีลบแถวใน Excel ด้วย Aspose.Cells for Java | คู่มือและบทแนะนำ](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

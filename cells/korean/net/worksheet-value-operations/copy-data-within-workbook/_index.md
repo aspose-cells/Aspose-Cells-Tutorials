@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 통합 문서 내에서 데이터 복사
 
 ## 소개
@@ -80,11 +74,3 @@ Aspose.Cells는 단일 호출로 여러 시트를 복사하는 것을 지원하�
 그만큼 `AddCopy` 이 방법을 사용하면 모든 내용과 서식이 보존되므로 복사한 시트는 원본과 똑같이 보입니다.
 ### 시트를 다른 통합 문서에 복사하려면 어떻게 해야 하나요?
 당신은 사용할 수 있습니다 `Copy` 다른 통합 문서에 대한 참조가 있는 방법 `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

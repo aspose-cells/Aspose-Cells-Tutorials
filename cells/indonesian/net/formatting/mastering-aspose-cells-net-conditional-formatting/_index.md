@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pemformatan Bersyarat di Excel Menggunakan Aspose.Cells .NET
 ## Bevezetés
 Apakah Anda ingin menyorot titik data penting secara visual di lembar kerja Excel Anda menggunakan C#? Panduan lengkap ini akan menunjukkan kepada Anda cara menerapkan pemformatan kondisional dinamis dengan mudah menggunakan Aspose.Cells untuk .NET. Dengan memanfaatkan kemampuannya yang canggih, Anda dapat menerapkan format yang dapat disesuaikan yang menyempurnakan analisis dan penyajian data.
@@ -156,11 +149,3 @@ Látogassa meg a [Repositori GitHub Aspose.Cells](https://github.com/aspose-cell
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 Dengan mengikuti panduan ini, Anda akan siap memanfaatkan potensi penuh Aspose.Cells for .NET dalam proyek Excel Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

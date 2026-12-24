@@ -23,10 +23,6 @@ title: Esporta la tabella dati di Excel in C# – Guida completa
 url: /it/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta Tabella Dati Excel – Guida Completa C#
 
 Hai bisogno di **esportare una tabella dati excel** da una cartella di lavoro in un .NET `DataTable`? Sei nel posto giusto—questa guida ti mostra esattamente come farlo, mantenere le intestazioni di colonna, limitare i decimali e prelevare solo le prime 100 righe.  
@@ -206,8 +202,3 @@ Esegui il programma e vedrai le prime 100 righe del tuo foglio, arrotondate corr
 |----------|--------|
 | **E se il mio foglio ha celle unite?** | `ExportDataTable` appiattisce le celle unite prendendo il valore della cella in alto a sinistra. Se ti serve una gestione personalizzata, separa prima le unioni o leggi gli oggetti `Cell` grezzi. |
 | **Posso esportare in un `DataSet` invece?** | Sì—usa `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

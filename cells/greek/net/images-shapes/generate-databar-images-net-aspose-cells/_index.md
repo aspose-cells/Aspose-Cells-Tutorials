@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία γραμμών δεδομένων σε .NET χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -168,11 +161,3 @@ File.WriteAllBytes(outputDir + "outputGenerateDatabarImage.png", imgBytes);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι οπτικοποίησης δεδομένων με το Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके कार्यपुस्तिका में डेटा कॉपी करें
 
 ## परिचय
@@ -80,11 +74,3 @@ Aspose.Cells एकल कॉल में एकाधिक शीटों �
 The `AddCopy` विधि सभी सामग्री और स्वरूपण को सुरक्षित रखती है, इसलिए आपकी कॉपी की गई शीट मूल जैसी ही दिखाई देगी।
 ### यदि मैं किसी शीट को किसी भिन्न कार्यपुस्तिका में कॉपी करना चाहूँ तो क्या होगा?
 आप इसका उपयोग कर सकते हैं `Copy` किसी अन्य कार्यपुस्तिका के संदर्भ वाली विधि, जैसे `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: JSON fájl betöltése Java – Teljes útmutató a JSON Excelbe konvert�
 url: /hu/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON fájl betöltése Java – Teljes útmutató a JSON Excel-be konvertálásához
 
 Volt már szükséged arra, hogy **load JSON file Java** és varázslatosan megtekintsd az adatokat egy táblázatban? Sok projektben—jelentéskészítő műszerfalak, adat‑migrációs eszközök vagy egyszerű adminisztrációs szkriptek—arra fogsz vágyani, hogy egyetlen kattintással JSON‑t egy rendezett Excel‑fájlba alakíts.
@@ -234,8 +230,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [JSON adatok importálása Excelbe Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [JSON adatok importálása Excelbe Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [JSON adatok importálása Excelbe Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

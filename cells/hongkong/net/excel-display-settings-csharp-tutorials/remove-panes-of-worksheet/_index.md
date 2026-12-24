@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除工作表窗格
 
 ## 介紹
@@ -128,11 +122,3 @@ Aspose.Cells 是一個強大的函式庫，用於在 .NET 應用程式中以程�
 
 ### 如何獲得 Aspose.Cells 的支援？
 如需支持，您可以造訪 Aspose 論壇 [關聯](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

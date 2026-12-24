@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 和智慧標記建立動態 Excel 報告
 
 ## 介紹
@@ -235,11 +228,3 @@ workbook.save(outDir + "/UsingGenericList_out.xlsx");
 
 **Q：Aspose.Cells 有哪些授權選項？**
 答：選項包括免費試用、臨時許可和完全購買。訪問 [Aspose的網站](https://purchase.aspose.com/buy) 了解更多。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

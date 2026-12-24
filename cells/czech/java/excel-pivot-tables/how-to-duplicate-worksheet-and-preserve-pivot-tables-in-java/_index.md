@@ -50,10 +50,6 @@ title: Jak duplikovat list a zachovat kontingenční tabulky v Javě
 url: /cs/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak duplikovat list a zachovat kontingenční tabulky v Javě
 
 Duplikovat list při zachování jeho kontingenční tabulky je častá potřeba při automatizaci reportování v Excelu. Tento průvodce vám ukáže, jak zkopírovat kontingenční tabulku do nového sešitu pomocí Aspose.Cells pro Java a také jak zachovat kontingenční tabulku při vytváření sešitu z listu.
@@ -178,8 +174,6 @@ Přidáním listu do nového `Workbook` po úplném definování kontingenční 
 
 Níže je kompletní program, který zahrnuje všechny diskutované kroky. Uložte jej jako `CopyPivotTable.java`, upravte cesty k souborům a spusťte jej ve svém preferovaném IDE nebo pomocí `javac`/`java`.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -187,8 +181,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Jak implementovat řezače (Slicers) v kontingenčních tabulkách pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

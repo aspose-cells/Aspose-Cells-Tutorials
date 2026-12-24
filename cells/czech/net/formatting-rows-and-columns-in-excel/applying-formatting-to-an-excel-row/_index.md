@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové použití formátování na řádek v Excelu
 
 ## Zavedení
@@ -123,12 +117,3 @@ Více řádků můžete procházet pomocí `for` smyčku a stejný styl aplikujt
 Ano, podobně jako u řádků můžete přistupovat ke sloupcům pomocí `Columns` kolekci a aplikovat na ně styly.
 ### Mohu používat Aspose.Cells s aplikacemi .NET Core?  
 Ano, Aspose.Cells je plně kompatibilní s .NET Core, což vám umožňuje používat jej na různých platformách.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

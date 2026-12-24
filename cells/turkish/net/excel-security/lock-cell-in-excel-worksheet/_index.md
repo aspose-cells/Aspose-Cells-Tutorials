@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasında Hücreyi Kilitle
 
 ## giriiş
@@ -121,11 +115,3 @@ Kesinlikle! Hücrelerin kilidini, şu şekilde ayarlayarak açabilirsiniz: `IsLo
 
 ### Aspose.Cells'i kullanmak ücretsiz mi?
 Aspose.Cells, kullanıcılar için ücretsiz deneme sunar. Ancak, sürekli kullanım için bir lisans satın almanız gerekir. Ziyaret edin [Aspose satın alma sayfası](https://purchase.aspose.com/buy) Daha detaylı bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

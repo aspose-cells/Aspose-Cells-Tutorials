@@ -50,10 +50,6 @@ title: Come collegare i fogli in Excel con SmartMarker – Guida passo passo
 url: /it/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come collegare i fogli in Excel con SmartMarker – Guida passo‑passo
 
 Ti sei mai chiesto **come collegare i fogli** in Excel senza copiare manualmente le righe o scrivere loop VBA interminabili? Non sei solo. La maggior parte degli sviluppatori si blocca quando ha bisogno di un report master‑detail pulito che rimanga sincronizzato con le modifiche dei dati. La buona notizia? SmartMarkerProcessor fa il lavoro pesante per te, trasformando poche righe di C# in un workbook master‑detail completo.
@@ -218,8 +214,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Formule di collegamento esterno master in Excel usando Aspose.Cells per Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Fogli Excel dinamici master in Java con Aspose.Cells&#58; Guida completa](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Report Excel dinamici master usando Aspose.Cells Java&#58; Intervalli denominati & Formule complesse](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование градиентных заливок Excel в HTML с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -146,11 +139,3 @@ A5: Для оценки достаточно бесплатной пробной
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните экспортировать файлы Excel с градиентной заливкой в HTML с помощью Aspose.Cells для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

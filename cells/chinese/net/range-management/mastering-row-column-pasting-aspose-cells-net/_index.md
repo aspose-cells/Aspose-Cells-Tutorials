@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 进行 Excel 数据管理，掌握 .NET 中的行和列粘贴
 
 还在为 .NET 应用程序中的 Excel 数据管理而苦恼吗？了解如何使用 Aspose.Cells for .NET 无缝粘贴行和列。本教程涵盖以下高级选项： `PasteOptions` 以实现最佳数据处理。
@@ -169,11 +162,3 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 - **购买**：通过购买许可证 [Aspose 购买](https://purchase.aspose.com/buy)
 - **免费试用**：下载并测试功能 [免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照**：获取扩展测试 [临时许可证页面](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

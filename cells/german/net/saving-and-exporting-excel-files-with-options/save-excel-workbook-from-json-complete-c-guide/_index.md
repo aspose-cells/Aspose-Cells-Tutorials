@@ -32,10 +32,6 @@ title: Excel‑Arbeitsmappe aus JSON speichern – Vollständiger C#‑Leitfaden
 url: /de/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe aus JSON speichern – Vollständiger C# Leitfaden
 
 Haben Sie sich jemals gefragt, wie man eine **Excel-Arbeitsmappe** speichert, nachdem man JSON-Daten darin zusammengeführt hat? Sie sind nicht der Einzige. In vielen Reporting‑ oder Daten‑Export‑Szenarien haben Sie ein JSON‑Payload, Sie müssen **JSON nach Excel konvertieren**, und der letzte Schritt ist, das Blatt auf der Festplatte zu speichern.  
@@ -202,8 +198,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 Unten finden Sie eine ausgefeilte Version, die **JSON nach Excel konvertiert**, eine Kopfzeile hinzufügt, leere Arrays behandelt und in drei Formaten speichert. Kopieren Sie dies in ein neues Konsolenprojekt und führen Sie es aus.
 
-
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -211,8 +205,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [JSON-Daten in Excel mit Aspose.Cells Java importieren: Ein umfassender Leitfaden](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [JSON-Daten in Excel mit Aspose Cells Java importieren](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [JSON-Daten in Excel mit Aspose Cells Java importieren](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

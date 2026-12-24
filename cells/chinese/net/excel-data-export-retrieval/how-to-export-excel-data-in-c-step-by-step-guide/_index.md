@@ -21,10 +21,6 @@ title: 如何在 C# 中导出 Excel 数据——一步步指南
 url: /zh/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中导出 Excel 数据 – 完整编程指南
 
 是否曾经想过 **如何导出 excel** 数据而不丢失原始格式？也许你尝试过快速复制‑粘贴，结果日期显示成 “44728” 或者缺少列标题。那真让人沮丧，对吧？在本教程中，你将看到一种简洁、端到端的方式来读取 Excel 工作表、保留数字格式、导出带列名的数据，甚至只挑选你需要的行。
@@ -251,8 +247,3 @@ namespace ExcelExportDemo
 准备好下一个挑战了吗？尝试直接导出为 CSV 并保持原始数字格式，或将 `DataTable` 推入 Entity Framework Core 上下文进行批量数据库插入。这两种场景都基于我们这里讲解的相同基础。
 
 If you found this guide helpful
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

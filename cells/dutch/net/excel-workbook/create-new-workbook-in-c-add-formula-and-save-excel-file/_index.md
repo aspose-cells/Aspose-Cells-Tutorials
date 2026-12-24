@@ -24,10 +24,6 @@ title: Nieuw werkboek maken in C# – Formule toevoegen en Excel‑bestand opsla
 url: /nl/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe Werkmap Maken in C# – Formule Toevoegen en Excel‑bestand Opslaan
 
 Heb je je ooit afgevraagd hoe je **nieuwe werkmap**‑objecten vanuit code kunt maken zonder Excel te openen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een spreadsheet on‑the‑fly moeten genereren—misschien voor een rapport, een export, of een snelle data‑dump.  
@@ -230,8 +226,3 @@ Je weet nu hoe je **nieuwe werkmap** maakt, **formule toevoegt aan een cel**, en
 Wat nu? Probeer de constante array te vervangen door een bereik‑referentie, experimenteer met verschillende `EXPAND`‑dimensies, of combineer meerdere formules over verschillende bladen. Hetzelfde patroon werkt voor grafieken, opmaak en zelfs draaitabellen—dus blijf ontdekken.
 
 Als je tegen problemen aanloopt, laat dan een reactie achter. Veel plezier met coderen, en geniet van de kracht van programmatisch Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

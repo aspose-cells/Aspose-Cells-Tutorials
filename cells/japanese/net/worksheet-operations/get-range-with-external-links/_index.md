@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシート内の外部リンクを含む範囲を取得する
 
 ## 導入
@@ -103,12 +97,3 @@ XLS、XLSX、CSV など、幅広いファイル形式をサポートしていま
 はい、使えます `GetReferredAreas` 名前付き範囲にリンクされた外部参照にアクセスする方法。
 ### Aspose.Cells の無料トライアルはありますか?
 はい、まずは [無料トライアルはこちら](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

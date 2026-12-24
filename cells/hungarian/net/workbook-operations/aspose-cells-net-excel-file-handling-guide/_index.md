@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok kezelésének elsajátítása .NET-ben az Aspose.Cells segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -175,11 +168,3 @@ V5: Igen, az Aspose.Cells teljes mértékben kompatibilis mind a .NET Framework,
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az útmutató felvértezi Önt az Aspose.Cells for .NET hatékony használatához a projektjeiben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

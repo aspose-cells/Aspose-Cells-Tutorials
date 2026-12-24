@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Programatik Olarak Doğrudan Hesaplama Formülü
 
 ## giriiş
@@ -93,11 +87,3 @@ Yararlı olsa da, kesinlikle gerekli değildir. Aspose.Cells'i kullanmak Excel i
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells için nasıl destek alabilirim?
 Destek için lütfen bizimle iletişime geçmekten çekinmeyin [destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

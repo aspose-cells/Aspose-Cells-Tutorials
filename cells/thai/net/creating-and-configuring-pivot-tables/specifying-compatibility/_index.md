@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุความเข้ากันได้ของโปรแกรมไฟล์ Excel ใน .NET
 
 ## การแนะนำ
@@ -248,11 +242,3 @@ Aspose.Cells คือไลบรารี .NET ที่ออกแบบม�
 
 ### ฉันสามารถปรับแต่งการจัดรูปแบบเซลล์เกินความสูงและความกว้างของแถวได้หรือไม่  
 แน่นอน! Aspose.Cells ช่วยให้จัดรูปแบบเซลล์ได้หลากหลาย คุณสามารถเปลี่ยนรูปแบบฟอนต์ สี ขอบ รูปแบบตัวเลข และอื่นๆ อีกมากมายได้ผ่าน `Style` ระดับ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

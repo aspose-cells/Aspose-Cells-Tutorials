@@ -54,10 +54,6 @@ title: Aspose.Cellsでピボットをコピーする方法 – 範囲をワー�
 url: /ja/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cellsでピボットをコピーする方法 – 範囲をブックにコピー
 
 Aspose.Cellsを使用してExcelファイルで**ピボットをコピーする方法**が必要な場合、このガイドでは正確な手順を示します。チュートリアルの最後までに、**範囲をブックにコピー**し、ピボットテーブルの定義を保持できるようになります。
@@ -201,8 +197,3 @@ Aspose.Cells は対象セルを上書きします。データ損失を防ぐた�
 - [Aspose.Cells for Java を使用した Excel でのピボットテーブル作成方法：包括的ガイド](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel ピボットテーブル ソースの更新方法：包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java を使用したピボットテーブルのスライサー実装方法：包括的ガイド](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

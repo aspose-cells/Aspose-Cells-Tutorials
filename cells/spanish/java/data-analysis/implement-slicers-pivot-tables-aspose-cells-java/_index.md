@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar segmentaciones de datos en tablas dinámicas con Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -210,11 +203,3 @@ El acceso a la segmentación de datos permite realizar más personalizaciones o 
 **Explicación:**
 - **Parámetros y valores de retorno:** Toma un `Worksheet` y `PivotTable` como entradas y no devuelve ningún valor pero modifica la hoja de cálculo agregando una segmentación de datos.
 - **Objetivo:** Agrega una segmentación de datos para mejorar la interactividad de los datos dentro de la tabla dinámica.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

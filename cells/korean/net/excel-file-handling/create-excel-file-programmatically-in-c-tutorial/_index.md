@@ -34,10 +34,6 @@ title: C#에서 프로그래밍으로 엑셀 파일 만들기 – 튜토리얼
 url: /ko/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 프로그래밍으로 Excel 파일 만들기 – 튜토리얼
 
 프로그램으로 **Excel 파일을 생성**해야 하는 경우, 몇 줄의 C# 코드만으로 가능합니다. 이 가이드는 Aspose.Cells를 사용해 Excel 워크북을 생성하고, **DateTime.ParseExact 사용자 지정 형식**으로 일본 연호 날짜를 파싱한 뒤, 해당 날짜를 워크시트 셀에 기록하고, 마지막으로 **C# 스타일로 Excel 파일을 저장**하는 방법을 보여줍니다. 최종적으로 올바르게 변환된 그레고리력 날짜가 포함된 *.xlsx* 파일을 바로 사용할 수 있게 됩니다.
@@ -198,14 +194,8 @@ class Program
 
 ## 다음에 배워야 할 내용은?
 
-
 다음 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 다양한 구현 방법을 탐색하는 데 도움이 됩니다. 각 자료에는 완전한 코드 예제와 단계별 설명이 포함되어 있습니다.
 
 - [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel 파일의 특정 페이지를 PDF로 저장하기](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 만들고 저장하기](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

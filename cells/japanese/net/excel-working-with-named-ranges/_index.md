@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで名前付き範囲を操作する
 
 ## 導入
@@ -38,11 +32,3 @@ Aspose.Cells for .NET を使った簡単なガイドで名前付き範囲にア�
 この包括的なステップバイステップのチュートリアルとサンプル コードを使用して、Aspose.Cells for .NET を使用して Excel 内の特定の名前付き範囲にアクセスする方法を学習します。
 ### [C# で Excel に名前付き範囲を定義する – ワークブックの作成](./define-named-range-in-excel-with-c-create-workbook/)
 C# を使用してワークブックを作成し、名前付き範囲を定義する手順を示します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

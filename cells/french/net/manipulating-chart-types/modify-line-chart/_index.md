@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier le graphique linéaire
 
 ## Introduction
@@ -166,11 +160,3 @@ Consultez la documentation [ici](https://reference.aspose.com/cells/net/).
 
 ### Que faire si je rencontre un problème lors de l’utilisation d’Aspose.Cells ?
 Assurez-vous de demander de l'aide dans le forum d'assistance Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm đầu mũi tên vào hình dạng trong Excel
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Không, Aspose.Cells là một thư viện độc lập. Đảm bảo bạn tham
 Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều hình dạng khác nhau, bao gồm hình chữ nhật, hình elip, v.v.
 ### Tôi có thể tìm tài liệu bổ sung ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện về việc sử dụng Aspose.Cells cho .NET [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

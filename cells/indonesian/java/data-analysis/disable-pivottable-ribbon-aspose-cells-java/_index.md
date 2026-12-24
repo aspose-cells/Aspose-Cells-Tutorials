@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menonaktifkan Pita PivotTable di Excel dengan Aspose.Cells untuk Java
 
 Dalam lingkungan yang digerakkan oleh data saat ini, mengelola dan menganalisis kumpulan data besar sangatlah penting. Sering kali, ini melibatkan pengerjaan file Excel yang menyertakan PivotTable—alat yang ampuh untuk meringkas informasi yang kompleks. Namun, ada kalanya Anda mungkin ingin menyederhanakan antarmuka Excel dengan menonaktifkan Pita PivotTable menggunakan Aspose.Cells untuk Java. Tutorial ini akan memandu Anda melalui proses untuk mencapai hal tersebut.
@@ -163,12 +156,3 @@ A5: Kunjungi [Az Aspose hivatalos dokumentációja](https://reference.aspose.com
 - **Ingyenes próbaverzió:** [Aspose Cells ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Kérdések feltevése az Aspose fórumon](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar caixa de seleção à planilha no Excel
 
 ## Introdução
@@ -109,11 +103,3 @@ Embora você possa usar a versão de teste gratuitamente, uma licença paga é n
 A documentação completa está disponível [aqui](https://reference.aspose.com/cells/net/).
 ### Como posso obter suporte para o Aspose.Cells?
 Se você tiver alguma dúvida ou precisar de ajuda, visite o fórum de suporte do Aspose [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: C#でExcelの数値を丸める方法 – 完全プログラミングガ�
 url: /ja/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelの数値を丸める方法 – 完全プログラミングガイド
 
 自動化されたワークフローで **Excel の数値を丸める方法** が必要な場合、このガイドでは正確な手順を示します。Aspose.Cells for .NET を使用すると、**load Excel workbook C#** ができ、**significant digits Excel** の保持数を定義し、そして **export Excel with precision** を新しいファイルにエクスポートできます。  
@@ -259,8 +255,3 @@ C#で **how to round Excel numbers** が分かったので、以下の関連ト�
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

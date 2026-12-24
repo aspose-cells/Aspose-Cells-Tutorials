@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação de relatórios dinâmicos do Excel usando Aspose.Cells Java e marcadores inteligentes
 
 ## Introdução
@@ -235,11 +228,3 @@ R: Os marcadores inteligentes permitem propriedades aninhadas, possibilitando qu
 
 **P: Quais são as opções de licenciamento para o Aspose.Cells?**
 R: As opções incluem teste gratuito, licença temporária e compra integral. Visite [Site da Aspose](https://purchase.aspose.com/buy) para maiores informações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

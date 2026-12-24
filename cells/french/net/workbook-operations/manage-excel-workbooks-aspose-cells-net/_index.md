@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des classeurs Excel avec Aspose.Cells pour .NET
 ## Un guide étape par étape
 ### Introduction
@@ -153,11 +146,3 @@ Prêt à améliorer vos compétences en gestion Excel ? Commencez à expérimen
 - **Licence d'achat :** [Acheter une licence](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire :** [Démarrer avec Aspose.Cells](https://releases.aspose.com/cells/net/)
 Explorez ces ressources pour approfondir votre compréhension d’Aspose.Cells pour .NET et améliorer vos compétences en gestion de classeurs Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

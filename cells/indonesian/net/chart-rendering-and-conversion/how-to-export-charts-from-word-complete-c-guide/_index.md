@@ -23,10 +23,6 @@ title: Cara Mengekspor Grafik dari Word – Panduan Lengkap C#
 url: /id/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Grafik dari Word – Panduan Lengkap C#
 
 Pernah membutuhkan **how to export charts** dari dokumen Word tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian; banyak pengembang mengalami kendala ini saat mengotomatisasi laporan. Dalam tutorial ini kami akan membahas solusi praktis end‑to‑end yang tidak hanya menunjukkan **how to export charts**, tetapi juga menjelaskan **how to include charts** dalam file yang diekspor. Pada akhir tutorial Anda akan dapat mengekspor grafik dari Word dengan hanya beberapa baris kode C#.
@@ -155,8 +151,3 @@ We’ve just covered **how to export charts** from a Word document using Aspose.
 What’s next? Try extracting only selected charts, converting them to PNG for web use, or automating a batch process that walks through a folder of Word files and exports their charts in one go. Each of those extensions builds on the core technique you’ve just mastered.
 
 Feel free to drop a comment if you hit any snags, or share how you’ve adapted this pattern for your own projects. Happy coding, and may your charts always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

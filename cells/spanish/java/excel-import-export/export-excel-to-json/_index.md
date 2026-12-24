@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Excel a JSON
-
 
 En este tutorial, le guiaremos a través del proceso de exportación de datos de Excel a formato JSON mediante la biblioteca Aspose.Cells para Java. Esta guía paso a paso le proporcionará ejemplos de código fuente para ayudarle a convertir fácilmente sus archivos de Excel a datos JSON.
 
@@ -78,11 +71,3 @@ Ahora puede trabajar con los datos JSON según sea necesario. Puede analizarlos,
    Sí, puedes descargar una versión de prueba de Aspose.Cells para Java desde su sitio web para evaluar sus funciones.
 
 Siéntase libre de explorar más posibilidades con Aspose.Cells para Java para mejorar sus capacidades de procesamiento de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

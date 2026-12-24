@@ -36,10 +36,6 @@ title: Как добавить чередующиеся цвета столбц�
 url: /ru/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить чередующиеся цвета столбцов в Excel с помощью C#
 
 Если вам нужны **чередующиеся цвета столбцов в Excel** в отчёте, генерируемом вашим приложением, это руководство покажет полное решение. Вы увидите, как создать файл Excel из `DataTable`, задать цвет фона ячейки C#‑стилем и импортировать `DataTable` в Excel, применяя отдельный стиль к каждому столбцу.
@@ -247,17 +243,10 @@ class Program
 
 Не стесняйтесь менять цвета, формат файла или источник данных под нужды вашего проекта. Приятного кодинга!
 
-
 ## Что стоит изучить дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

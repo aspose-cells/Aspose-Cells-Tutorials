@@ -37,10 +37,6 @@ title: Create Excel Workbook Python – Full Guide with Aspose.Cells
 url: /python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook Python – Full Guide with Aspose.Cells
 
 Ever wondered how to **create Excel workbook python** scripts that look polished without opening Excel manually? You're not the only one. Whether you're building a reporting dashboard or automating daily data dumps, the ability to generate an Excel file from Python is a game‑changer.
@@ -197,17 +193,10 @@ Each of these topics builds on the same foundational concepts we used here, so y
 
 *Happy coding! If you hit any snags, drop a comment below or check the Aspose.Cells for Python documentation for deeper dives.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Auto-Fit Rows & Columns in Excel using Aspose.Cells Java for Seamless Workbook Management](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Column Widths&#58; Auto-Fit Columns using Aspose.Cells for .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

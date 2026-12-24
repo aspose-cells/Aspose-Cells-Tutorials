@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Watermarks in Excel Using Aspose.Cells .NET
 
 In today's digital world, protecting your sensitive data is crucial when sharing documents like spreadsheets. Adding watermarks—a subtle yet powerful visual cue—can indicate confidentiality or ownership. This comprehensive guide walks you through using Aspose.Cells for .NET to add and customize watermark text effects in Excel sheets.
@@ -176,12 +169,3 @@ Explore further customization options in the [Aspose.Cells documentation](https:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Now that you have the knowledge, it's time to put these techniques into practice and secure your Excel documents effectively!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

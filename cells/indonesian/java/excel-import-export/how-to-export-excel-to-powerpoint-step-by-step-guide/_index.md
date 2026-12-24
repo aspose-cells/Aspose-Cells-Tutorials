@@ -56,10 +56,6 @@ title: Cara mengekspor Excel ke PowerPoint – panduan langkah demi langkah
 url: /id/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor Excel ke PowerPoint – panduan langkah demi langkah
 
 Jika Anda perlu **how to export Excel** ke dalam presentasi PowerPoint yang dapat diedit, panduan ini menyediakan solusi lengkap. Anda akan melihat cara mengonversi Excel ke PPTX, mengatur area cetak, dan menghasilkan satu set slide yang dapat Anda edit langsung di PowerPoint.
@@ -204,8 +200,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET&#58; Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cara Menyalin Pivot Table di C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและกำหนดค่ากล่องข้อความใน Excel โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -147,11 +140,3 @@ A: แม้ว่า Aspose.Cells จะให้ความยืดหยุ
 - **สนับสนุนชุมชน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคู่มือนี้ คุณจะมีความพร้อมในการเริ่มบูรณาการ Aspose.Cells Java เข้ากับโปรเจ็กต์ของคุณเพื่อเพิ่มความสามารถด้านการทำงานอัตโนมัติและการจัดรูปแบบของ Excel ให้ดียิ่งขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

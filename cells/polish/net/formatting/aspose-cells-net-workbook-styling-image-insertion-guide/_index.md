@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja programu Excel za pomocą Aspose.Cells: stylizacja skoroszytu i wstawianie obrazów
 
 ## Opanowanie Aspose.Cells .NET: kompleksowy przewodnik po stylach skoroszytów i wstawianiu obrazów
@@ -198,11 +191,3 @@ Teraz powinieneś być dobrze wyposażony do inicjowania skoroszytów, stylizowa
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz możesz już wdrożyć swoje rozwiązanie, korzystając z Aspose.Cells dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

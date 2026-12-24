@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : Simplifier la manipulation des graphiques Excel pour les développeurs et les analystes
 
 ## Introduction
@@ -193,11 +186,3 @@ Pour une exploration plus approfondie et des informations détaillées :
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce tutoriel, vous êtes sur la bonne voie pour maîtriser Aspose.Cells pour Java, faisant de la manipulation de graphiques Excel un jeu d'enfant dans vos projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

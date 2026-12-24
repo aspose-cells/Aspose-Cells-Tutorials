@@ -33,10 +33,6 @@ title: C#でセルを折り返し、ExcelをPowerPointに変換する方法
 url: /ja/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でセルをラップし、ExcelをPowerPointに変換する方法
 
 If you need to **how to wrap cells** in an Excel sheet and then turn that sheet into a PowerPoint presentation, this guide shows you a complete, ready‑to‑run solution. By the end of the first two sentences you’ll know exactly which API calls perform the wrap and which method saves the file as a PPTX.
@@ -203,8 +199,3 @@ dotnet run
 - [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換方法&#58; 完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET を使用した Excel のテキストラップ方法 | フォーマットチュートリアル](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel ワークブックとワークシートのプロパティを HTML にエクスポート](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geschiedenis van het revisielogboek bijwerken in gedeelde werkmap
 
 ## Invoering
@@ -95,12 +89,3 @@ Ja! Je kunt een gratis proefversie krijgen om de functies te testen. Probeer het
 Als u hulp nodig heeft, bezoek dan de [Aspose.Cells forum](https://forum.aspose.com/c/cells/9).
 ### Hoe koop ik Aspose.Cells?
 U kunt het veilig kopen [hier](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

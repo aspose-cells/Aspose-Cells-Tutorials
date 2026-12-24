@@ -67,10 +67,6 @@ title: ملء قالب إكسل بالبيانات – إنشاء تقرير إ�
 url: /ar/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ملء قالب Excel بالبيانات – إنشاء تقرير Excel من القالب
 
 هل احتجت يومًا إلى **ملء قالب Excel بالبيانات** لكنك لم تكن متأكدًا أي مكتبة يمكنها التعامل مع العمل الشاق؟ لست وحدك. عندما تقوم بإنشاء لوحات تحكم شهرية، فواتير، أو أي نوع من جداول البيانات المدفوعة بالبيانات، يصبح القيام بذلك يدويًا كابوسًا سريعًا.  
@@ -303,8 +299,3 @@ Smart Markers تحترم تنسيق الخلية. إذا قمت بتنسيق خ�
 - [ملء Excel ببيانات متداخلة باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [تصدير بيانات XML من Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir fonte programaticamente no Excel
 
 ## Introdução
@@ -114,11 +108,3 @@ Aspose.Cells é um produto comercial, mas você pode experimentá-lo gratuitamen
 Sim! Você pode definir a formatação de uma linha ou coluna inteira com base no valor de uma célula específica usando a formatação condicional.
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?  
 Você pode encontrar ampla documentação e recursos sobre [Página de documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

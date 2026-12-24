@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy rozsahů v Excelu s Aspose.Cells pro Javu
 
 ## Zavedení
@@ -164,12 +157,3 @@ Pro další čtení a zdroje:
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento průvodce pomohl a povzbudil vás k hlubšímu prozkoumání možností Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

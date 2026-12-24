@@ -21,10 +21,6 @@ title: Excelのテンプレートデータバインディング：C#でテンプ
 url: /ja/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel におけるテンプレート データ バインディング – C# でテンプレートを埋め込む
 
 Excel で **テンプレート データ バインディング** を、無限に続く VBA ループを書かずに行う方法を考えたことはありませんか？ あなたは一人ではありません。レイアウトがすでに設計されている状態でコードから Excel レポートを埋める必要があると、多くの開発者が壁にぶつかります。良いニュースは、数行の C# で Excel テンプレートにデータを埋め込み、Excel レポートを自動化し、数秒でテンプレートからレポートを生成できることです。
@@ -249,8 +245,3 @@ Smart Marker はセルの既存の数値書式を尊重します。対象セル�
 質問や難しいシナリオがあれば下のコメント欄へどうぞ。Happy coding!
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

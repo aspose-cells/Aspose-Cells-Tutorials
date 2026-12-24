@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-PivotTables mit Aspose.Cells in Java meistern: Ein umfassender Leitfaden zur Datenanalyse
 
 ## Einführung
@@ -188,11 +181,3 @@ A5: Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Com
 - **Kaufen**: Erwerben Sie eine Volllizenz, um alle Funktionen des [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion**: Testen Sie Aspose.Cells mit ihren [Kostenlose Testversion](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz**: Sicherer temporärer Zugang für umfassende Tests bei [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

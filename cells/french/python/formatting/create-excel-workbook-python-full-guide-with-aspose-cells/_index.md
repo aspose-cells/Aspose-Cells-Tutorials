@@ -39,10 +39,6 @@ title: Créer un classeur Excel en Python – Guide complet avec Aspose.Cells
 url: /fr/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec Python – Guide complet avec Aspose.Cells
 
 Vous êtes-vous déjà demandé comment **créer un classeur Excel python** avec des scripts qui ont l’air soignés sans ouvrir Excel manuellement ? Vous n’êtes pas le seul. Que vous construisiez un tableau de bord de reporting ou que vous automatisiez des exportations de données quotidiennes, la capacité de générer un fichier Excel depuis Python est un véritable atout.
@@ -199,17 +195,10 @@ Chacun de ces sujets s’appuie sur les concepts fondamentaux que nous avons uti
 
 *Bon codage ! Si vous rencontrez des difficultés, laissez un commentaire ci‑dessous ou consultez la documentation Aspose.Cells for Python pour approfondir.*
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Ajustement automatique des lignes et colonnes dans Excel avec Aspose.Cells Java pour une gestion fluide des classeurs](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [Créer un classeur Excel avec Aspose.Cells en Java : Guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automatiser la largeur des colonnes Excel : Auto‑Fit Columns avec Aspose.Cells pour .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

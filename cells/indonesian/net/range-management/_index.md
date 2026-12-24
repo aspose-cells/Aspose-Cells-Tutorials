@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manajemen Rentang dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -164,11 +157,3 @@ Kelola apa yang dapat dilihat pengguna:
 - **Izinkan Edit Rentang**: Tentukan area yang dapat diedit tertentu dalam lembar kerja yang dilindungi
 
 Dengan menguasai teknik manajemen rentang tingkat lanjut ini, Anda dapat membuat solusi otomatisasi Excel yang lebih efisien yang bekerja dengan kelompok data logis daripada sel individual, mengurangi kerumitan kode dan meningkatkan kinerja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

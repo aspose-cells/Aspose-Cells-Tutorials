@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metody i opcje formatowania w programie Excel
 
 ## Wstęp 
@@ -26,11 +20,3 @@ Jednym z wyróżniających się narzędzi jest metoda kopiowania, która jest fa
 ## Samouczki dotyczące metod i opcji formatowania w programie Excel
 ### [Programowe używanie metody kopiowania w programie Excel](./using-copy-method/)
 Dowiedz się, jak używać metody kopiowania w Aspose.Cells dla .NET, aby efektywnie manipulować plikami Excel. Zawiera przewodnik krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

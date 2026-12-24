@@ -43,10 +43,6 @@ title: Come eliminare l'intestazione della tabella in Excel con Java – Guida c
 url: /it/java/spreadsheet-automation/how-to-delete-table-header-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come eliminare l'intestazione della tabella in Excel con Java – Guida completa
 
 **Come eliminare l'intestazione della tabella in Excel usando Java** è una domanda che compare spesso quando inizi ad automatizzare i fogli di calcolo. Forse stai generando un report e l'intestazione predefinita è solo rumore, oppure potresti aver bisogno di **eliminare più righe in Excel** per rimuovere dati obsoleti. In ogni caso, troverai qui una soluzione chiara, e ti mostreremo anche come **rimuovere la prima riga di dati** senza rompere la struttura della tabella.
@@ -242,8 +238,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come eliminare righe in Excel usando Aspose.Cells per Java | Guida & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Gestione efficiente delle righe in Excel usando Aspose.Cells per Java: Inserire ed eliminare righe](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Come rimuovere righe vuote dai file Excel usando Aspose.Cells per Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

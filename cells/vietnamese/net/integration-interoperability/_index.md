@@ -5,13 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tích hợp Excel & Khả năng tương tác API với Aspose.Cells .NET
 
 Phát triển hiện đại thường đòi hỏi phải kết nối các công nghệ và hệ thống khác nhau một cách liền mạch. Aspose.Cells for .NET vượt trội trong việc kết nối chức năng Excel với các ứng dụng, dịch vụ và nguồn dữ liệu khác. Các hướng dẫn này trình bày cách tích hợp Aspose.Cells với các sản phẩm Aspose khác, hệ thống của bên thứ ba và môi trường hiện có để mở rộng khả năng của ứng dụng của bạn.
@@ -19,7 +12,6 @@ Phát triển hiện đại thường đòi hỏi phải kết nối các công 
 Các kịch bản tích hợp bao gồm truy cập và quản lý tiện ích mở rộng web, truy xuất kết nối SQL từ tệp Excel, xử lý thuộc tính tài liệu và làm việc với các dự án và tham chiếu VBA. Bằng cách thành thạo các kỹ thuật tương tác này, bạn sẽ tạo ra các ứng dụng mạnh mẽ hơn tận dụng khả năng của Excel trong khi kết nối với hệ sinh thái công nghệ rộng hơn của bạn. Aspose.Cells for .NET giúp các tích hợp này trở nên đơn giản, loại bỏ rào cản tương thích và giảm thời gian phát triển.
 
 Thực hiện theo các hướng dẫn thực tế này để mở rộng khả năng tự động hóa Excel của bạn vượt ra ngoài phạm vi thao tác bảng tính cơ bản và thành các hệ thống tích hợp mạnh mẽ hoạt động hài hòa với cơ sở hạ tầng kỹ thuật hiện có của bạn.
-
 
 ## Hướng dẫn về Tích hợp & Khả năng tương tác
 
@@ -37,13 +29,3 @@ Tìm hiểu cách truy cập và quản lý thông tin tiện ích mở rộng w
 
 ### [Cách lấy kết nối SQL trong Excel bằng Aspose.Cells cho .NET](./retrieve-sql-connections-excel-aspose-cells-net)
 Tìm hiểu cách truy xuất hiệu quả thông tin chi tiết về kết nối SQL từ các tệp Excel bằng Aspose.Cells cho .NET, nâng cao khả năng quản lý dữ liệu của bạn.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

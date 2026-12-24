@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 访问和验证 Excel 中的单元格属性
 
 ## 介绍
@@ -168,11 +161,3 @@ Console.WriteLine("Ignore blank: " + ignoreBlank);
 - [社区支持论坛](https://forum.aspose.com/c/cells/9)
 
 如果您需要进一步的帮助，欢迎查阅文档或社区论坛。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

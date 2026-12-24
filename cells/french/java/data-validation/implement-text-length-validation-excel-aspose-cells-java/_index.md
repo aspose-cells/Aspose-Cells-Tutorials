@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter la validation de la longueur du texte dans Excel avec Aspose.Cells pour Java : guide étape par étape
 
 Bienvenue dans ce tutoriel complet sur l'utilisation de la bibliothèque Aspose.Cells en Java pour implémenter la validation de la longueur du texte dans un classeur Excel. Ce guide vous aidera à gérer efficacement la saisie des données en garantissant la conformité des saisies utilisateur aux contraintes de longueur de texte spécifiées, améliorant ainsi l'intégrité des données et réduisant les erreurs.
@@ -193,11 +186,3 @@ N'hésitez pas à explorer les autres fonctionnalités d'Aspose.Cells, comme la 
 
 **Q4 : Puis-je appliquer plusieurs types de validations dans une feuille de calcul ?**
 - Oui, Aspose.Cells prend en charge différents types de validation de données, vous permettant d’appliquer différentes règles dans votre classeur.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

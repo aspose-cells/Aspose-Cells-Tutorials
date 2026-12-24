@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Excel中套用漸層填滿效果
 
 ## 介紹
@@ -137,11 +131,3 @@ Aspose.Cells 是一個強大的 .NET 程式庫，它允許您建立、操作和�
 免費試用有一定的限制，包括輸出檔案上的浮水印。考慮購買許可證以獲得完整功能。
 ### 在哪裡可以找到 Aspose.Cells 文件？
 您可以找到全面的文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: Dockerで最新イメージをプルし、ポートマッピングでコ�
 url: /ja/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image とポートマッピングでコンテナを実行
 
 Ever wondered how to **docker pull latest image** and instantly have a service listening on your machine? You’re not alone—many developers hit that snag when they first spin up a container. The good news? It’s a piece of cake once you know the exact commands.
@@ -187,8 +183,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET でチャートに画像を追加する方法：ステップバイステップガイド](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Java で Excel を画像に変換する方法：Aspose.Cells を使用したステップバイステップガイド](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel ワークブックを画像としてエクスポートする方法：ステップバイステップガイド](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # यदि Aspose.Cells में प्रिंट करने के लिए कुछ नहीं है तो खाली पृष्ठ आउटपुट करें
 
 ## परिचय
@@ -87,11 +81,3 @@ Aspose.Cells Microsoft Excel स्थापित किए बिना Excel 
 हां, आप Aspose.Cells के लिए एक अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
 ### यदि मुझे कोई समस्या आए तो मुझे क्या करना चाहिए?  
 जाँचें [सहयता मंच](https://forum.aspose.com/c/cells/9) सामुदायिक सहायता के लिए या Aspose समर्थन से संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

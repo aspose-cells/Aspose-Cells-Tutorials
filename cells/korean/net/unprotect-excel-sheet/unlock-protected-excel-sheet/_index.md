@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 보호된 Excel 시트 잠금 해제
 
 ## 소개
@@ -134,11 +128,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 실제 운영 환경에서 
 
 ### Aspose.Cells에 대한 더 많은 튜토리얼은 어디에서 볼 수 있나요?
 확인할 수 있습니다 [Aspose 문서](https://reference.aspose.com/cells/net/) 자세한 가이드와 예시를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

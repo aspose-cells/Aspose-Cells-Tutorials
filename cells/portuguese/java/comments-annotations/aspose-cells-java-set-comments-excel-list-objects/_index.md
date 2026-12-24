@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir comentários em objetos de lista do Excel usando Aspose.Cells para Java
 
 No âmbito da gestão de dados, anotar planilhas de forma eficaz é essencial para clareza e colaboração. Se você já enfrentou dificuldades para adicionar comentários diretamente a objetos específicos em uma pasta de trabalho do Excel usando Java, este guia ajudará. Exploraremos como definir comentários para objetos de tabela ou lista em uma planilha do Excel com o Aspose.Cells para Java — sua solução completa para manipulações avançadas do Excel.
@@ -171,11 +164,3 @@ Parabéns! Você aprendeu a definir comentários em objetos de lista do Excel us
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore esses recursos enquanto continua sua jornada com o Aspose.Cells para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

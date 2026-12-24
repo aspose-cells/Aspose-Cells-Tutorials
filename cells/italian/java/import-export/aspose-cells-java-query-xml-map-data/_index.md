@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: interrogare e manipolare i dati delle mappe XML in Excel
 
 ## Introduzione
@@ -149,11 +142,3 @@ Padroneggiando la libreria Aspose.Cells per l'interrogazione di dati di mappe XM
 - **Forum di supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questo tutorial, sarai pronto a sfruttare la potenza di Aspose.Cells per Java per interrogare i dati di mappe XML all'interno di file Excel. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

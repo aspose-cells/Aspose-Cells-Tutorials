@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondere più righe e colonne in Aspose.Cells .NET
 
 ## Introduzione
@@ -109,11 +103,3 @@ No, nascondere righe o colonne non influisce sulle dimensioni del file, poiché 
 Aspose.Cells supporta vari formati di file, tra cui XLS, XLSX, CSV e altri. Controlla [documentazione](https://reference.aspose.com/cells/net/) per l'elenco completo.
 ### Come posso provare Aspose.Cells gratuitamente?  
 Puoi scaricare un [prova gratuita](https://releases.aspose.com/) o richiedere un [licenza temporanea](https://purchase.aspose.com/temporary-license/) per Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

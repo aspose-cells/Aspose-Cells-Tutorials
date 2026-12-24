@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java：添加 XML 映射并保存为 XLSX
 
 在当今数据驱动的世界中，高效地管理和转换数据对于各种规模的企业都至关重要。无论您是寻求简化运营的企业，还是致力于复杂数据集成项目的开发人员，掌握以编程方式操作 Excel 文件的技巧都能显著提高生产力。本教程将指导您使用 Aspose.Cells Java 将 XML 映射添加到工作簿并将其保存为 XLSX 文件，从而解锁强大的数据处理功能。
@@ -139,11 +132,3 @@ Workbook wb = new Workbook();
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用](https://releases.aspose.com/cells/java/)
 - [临时许可证信息](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

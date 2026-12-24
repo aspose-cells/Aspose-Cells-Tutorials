@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء وتكوين مخططات محورية في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -188,11 +181,3 @@ workbook.Save(outputDir + "outputCreatePivotChart.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في استكشاف هذه الموارد للحصول على معلومات أكثر تفصيلاً ودعم في رحلتك مع Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: ExcelのグラフをWordにエクスポートする方法 – Javaガイ�
 url: /ja/java/integration-interoperability/how-to-export-charts-from-excel-to-word-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から Word へチャートをエクスポートする方法 – Java ガイド
 
 Ever wondered **チャートをエクスポートする方法** from an Excel file straight into a Word document? You're not the only one. Whether you're preparing a sales deck, a technical report, or a classroom hand‑out, moving those slick Excel charts into Word can feel like pulling teeth.  
@@ -207,8 +203,3 @@ Workbook workbook = new Workbook(excelPath.toString());
 - [Aspose.Cells Java を使用して Excel チャートを SVG としてエクスポートする方法（スケーラブルベクターグラフィックス）](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel チャートを PDF にエクスポートする方法（カスタムページサイズガイド）](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Aspose.Cells Java を使用して Excel ワークシートを PNG にエクスポートする方法](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,12 +49,6 @@ url: /pl/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj etykiety danych do wykresu Excel i zmień typ wykresu – Aspose.Cells Java
 
 Interaktywne wykresy zapewniają Twoim raportom Excel nowy poziom wglądu, a **jak dodać podpowiedzi** sprawia, że informacje są od razu czytelne. W tym samouczku nauczysz się, jak **dodać etykiety danych do wykresu Excel**, **zmienić typ wykresu** oraz tworzyć interaktywne rozwiązania w Javie przy użyciu Aspose.Cells. Pokażemy również, jak dodać podpowiedzi oraz prosty hiperłącze drill‑down, aby Twoi odbiorcy mogli dogłębnie eksplorować dane.
@@ -211,12 +205,3 @@ Teraz wiesz, jak **dodać etykiety danych do wykresu Excel**, **zmienić typ wyk
 - [Jak modyfikować wykresy Excel i etykiety danych przy użyciu Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Wyodrębnianie etykiet osi wykresu Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Tworzenie wykresów bąbelkowych w Excel przy użyciu Aspose.Cells for Java: Przewodnik krok po kroku](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

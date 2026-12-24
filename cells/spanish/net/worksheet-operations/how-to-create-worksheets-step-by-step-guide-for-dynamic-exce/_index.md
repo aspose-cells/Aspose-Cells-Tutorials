@@ -24,10 +24,6 @@ title: Cómo crear hojas de cálculo – Guía paso a paso para la generación d
 url: /es/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear hojas de cálculo – Tutorial completo en C#
 
 ¿Alguna vez te has preguntado **cómo crear hojas de cálculo** al vuelo sin tener que abrir Excel manualmente cada vez? No estás solo. Muchos desarrolladores se quedan atascados cuando necesitan **generar hojas de Excel** a partir de fuentes de datos y quieren que cada hoja tenga un nombre significativo y dinámico. ¿La buena noticia? Con Aspose.Cells puedes automatizar todo el proceso, **procesar la hoja maestra**, y finalmente **guardar el libro como XLSX** en solo unas pocas líneas de código.
@@ -272,8 +268,3 @@ Cada una de estas extensiones se basa en el mismo concepto de **process master s
 Hemos cubierto todo el pipeline: desde inicializar un workbook, insertar un smart‑marker, configurar **nombres de hoja dinámicos**, procesar la hoja maestra para **generar hojas de Excel**, y finalmente **guardar el libro como XLSX**. El ejemplo está completo, ejecutable y muestra buenas prácticas tanto de rendimiento como de mantenibilidad.  
 
 Pruébalo, ajusta el patrón de nombres, aliméntalo con datos reales de tu negocio y observa cómo tu automatización de Excel despega. Si encuentras algún problema, deja un comentario abajo—¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

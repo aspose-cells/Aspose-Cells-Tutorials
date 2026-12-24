@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvando arquivo de texto com separador personalizado
 
 ## Introdução
@@ -87,11 +81,3 @@ Sim! Você pode criar, modificar e salvar arquivos existentes do Excel usando a 
 Verifique os caminhos dos arquivos e certifique-se de que os arquivos do Excel não estejam abertos em outro programa. Se o problema persistir, você pode buscar ajuda no [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9).
 ### Posso salvar em outros formatos além de CSV?
 Com certeza! O Aspose.Cells suporta vários formatos, incluindo XLSX, XLS e até PDF. Você só precisa alterar a extensão do arquivo ao salvar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

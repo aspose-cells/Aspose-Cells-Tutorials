@@ -30,10 +30,6 @@ title: تضمين الخطوط في PDF باستخدام Aspose.Cells – دلي
 url: /ar/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج الخطوط في PDF باستخدام Aspose.Cells – دليل C# كامل
 
 هل تساءلت يومًا كيف **embed fonts PDF** عندما تقوم بتحويل دفتر عمل Excel باستخدام Aspose.Cells؟ لست وحدك—العديد من المطورين يواجهون مشكلة عندما يبدو ملف PDF الناتج غير صحيح على الأجهزة التي لا تتوفر فيها الخطوط الأصلية مثبتة.  
@@ -226,8 +222,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 بجمع كل شيء معًا، إليك البرنامج الكامل الذي يمكنك وضعه في تطبيق Console وتشغيله فورًا:
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -235,8 +229,3 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 - [حفظ دفتر عمل Excel كملف PDF مع خطوط مخصصة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [كيفية تصدير مقاطع Excel إلى PDF باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

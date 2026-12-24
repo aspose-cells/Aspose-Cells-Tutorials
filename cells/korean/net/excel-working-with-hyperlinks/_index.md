@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 하이퍼링크 작업
 
 ## 소개
@@ -35,11 +29,3 @@ Aspose.Cells for .NET을 사용하여 Excel에 외부 파일 링크를 추가하
 Aspose.Cells for .NET을 사용하여 Excel 시트의 셀에 내부 링크를 추가하는 방법을 알아보세요. 스프레드시트의 탐색 기능을 손쉽게 향상시켜 보세요.
 ### [Excel에서 URL에 링크 추가](./add-link-to-url/)
 Aspose.Cells for .NET을 사용하여 Excel에 URL 하이퍼링크를 쉽게 추가하는 방법을 자세히 알아보세요. 스프레드시트를 간소화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

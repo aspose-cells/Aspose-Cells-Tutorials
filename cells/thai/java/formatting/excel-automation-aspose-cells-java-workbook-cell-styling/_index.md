@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -228,11 +221,3 @@ Aspose.Cells สำหรับ Java นำเสนอแอปพลิเค�
    - ใช่ คุณสามารถใช้รูปแบบกับช่วงต่างๆ ได้โดยใช้ `StyleFlag` ระดับ.
 3. **Aspose.Cells รองรับรูปแบบไฟล์ใดบ้างสำหรับ Java?**
    - รองรับรูปแบบ Excel ต่างๆ รวมถึง XLSX และ CSV
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

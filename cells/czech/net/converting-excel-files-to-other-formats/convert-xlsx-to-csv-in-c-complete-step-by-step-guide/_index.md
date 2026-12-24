@@ -31,10 +31,6 @@ title: Převod XLSX na CSV v C# – Kompletní průvodce krok za krokem
 url: /cs/net/converting-excel-files-to-other-formats/convert-xlsx-to-csv-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod XLSX na CSV v C# – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak **convert XLSX to CSV in C#** provést bez strávení hodin laděním s COM interop? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují exportovat data z Excel sešitu do prostého CSV pro následné zpracování, a běžný přístup s Office automatizací působí těžkopádně.  
@@ -209,8 +205,3 @@ Máte otázky ohledně okrajových případů nebo alternativ knihoven? Zanechte
 - [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Načíst a uložit Excel CSV Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

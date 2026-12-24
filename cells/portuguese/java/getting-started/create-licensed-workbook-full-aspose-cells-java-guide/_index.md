@@ -23,10 +23,6 @@ title: Criar Pasta de Trabalho Licenciada – Guia Completo do Aspose.Cells Java
 url: /pt/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Licenciada – Guia Completo do Aspose.Cells Java
 
 Já se perguntou como **criar pasta de trabalho licenciada** sem encontrar erros de licenciamento? Você não está sozinho—muitos desenvolvedores esbarram nessa barreira ao primeiro contato com o Aspose.Cells. A boa notícia? A solução é simples, e este guia o conduzirá passo a passo.
@@ -215,8 +211,3 @@ A seguir, você pode explorar:
 - Trabalho com grandes volumes de dados – use `WorkbookDesigner` para modelagem.
 
 Sinta‑se à vontade para experimentar e, se encontrar algum obstáculo, deixe um comentário abaixo. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

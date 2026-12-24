@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 條件資料驗證
-
 
 ## Aspose.Cells for Java簡介
 
@@ -114,11 +107,3 @@ workbook.save("ConditionalValidationExample.xlsx");
 ### Aspose.Cells for Java 中的條件資料驗證有什麼限制嗎？
 
 雖然 Aspose.Cells for Java 提供了強大的資料驗證功能，但在實施複雜的驗證規則時，請務必查看文件以了解任何特定的限製或註意事項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

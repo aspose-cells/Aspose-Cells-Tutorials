@@ -44,10 +44,6 @@ title: Aplicar SmartMarker a la hoja de cálculo en C# – Guía completa
 url: /es/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar SmartMarker a una hoja de cálculo en C# – Guía completa
 
 ¿Alguna vez te has preguntado cómo **aplicar SmartMarker a una hoja de cálculo** sin luchar con referencias de celdas de bajo nivel? No eres el único. En muchos escenarios de informes, tienes un modelo de datos maestro‑detalle y necesitas que la hoja de cálculo se expanda automáticamente—exactamente donde SmartMarker brilla.
@@ -239,8 +235,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Automatización de Excel en .NET: Uso de Aspose.Cells para creación de FileStream y protección de hojas de cálculo](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Cómo dividir paneles de hoja de cálculo en Excel usando Aspose.Cells .NET para análisis de datos mejorado](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Generar miniaturas de hojas de cálculo Excel usando Aspose.Cells para .NET | Guía paso a paso](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

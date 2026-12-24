@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkbladen ontgrendelen en beveiligen met Aspose.Cells voor .NET
 Haal het maximale uit uw Excel-spreadsheets door te leren hoe u kolommen ontgrendelt, rijen vergrendelt en werkbladen beveiligt met Aspose.Cells voor .NET. Deze uitgebreide handleiding begeleidt u bij het effectief implementeren van deze functies, waardoor u zowel flexibiliteit als veiligheid in uw gegevensbeheertaken kunt garanderen.
 
@@ -191,11 +184,3 @@ Voor meer informatie en bronnen:
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het beheersen van Excel-automatisering met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

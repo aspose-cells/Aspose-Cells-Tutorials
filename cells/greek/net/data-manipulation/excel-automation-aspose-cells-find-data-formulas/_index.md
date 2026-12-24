@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε τις αναζητήσεις δεδομένων και τύπων του Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -168,11 +161,3 @@ else
 - **Δωρεάν δοκιμή:** Δοκιμάστε το Aspose.Cells με δωρεάν δοκιμαστική περίοδο διαθέσιμη στη διεύθυνση [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια:** Αποκτήστε προσωρινή πρόσβαση για αξιολόγηση μέσω [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Συμμετέχετε στη συζήτηση σχετικά με κοινά προβλήματα και λύσεις στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Excel REDUCE函数示例：使用Python计算阶乘
 url: /zh/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE 函数示例：使用 Python 计算阶乘
 
 有没有想过如何在不使用 VBA 宏的情况下获得一个简洁的 **Excel REDUCE 函数示例**？你并不孤单。在本指南中，我们将演示如何结合 REDUCE 函数和 SEQUENCE 函数来计算阶乘——全部通过与 Excel 工作簿交互的 Python 脚本完成。
@@ -157,8 +153,3 @@ print(worksheet.cells["B1"].value)  # → 5040
 - [如何使用 Excel IF 函数](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [如何使用 Excel IF 函数](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [如何使用 Excel IF 函数](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

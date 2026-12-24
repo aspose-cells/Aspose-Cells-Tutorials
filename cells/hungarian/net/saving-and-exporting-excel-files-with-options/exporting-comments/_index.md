@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megjegyzések exportálása Excel fájl HTML-be mentése közben
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Igen! Az Aspose.Cells több exportálási formátumot is támogat, beleértve a 
 Az Aspose.Cells automatikusan kezeli a megjegyzések elhelyezését, biztosítva, hogy azok a megfelelő helyeken jelenjenek meg, ahogyan az Excel fájlban is.
 ### Az Aspose.Cells kompatibilis az Excel összes verziójával?  
 Igen, az Aspose.Cells úgy lett kialakítva, hogy az Excel összes főbb verziójával működjön, biztosítva a fájlokkal való kompatibilitást, legyenek azok XLS, XLSX vagy más Excel formátumúak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

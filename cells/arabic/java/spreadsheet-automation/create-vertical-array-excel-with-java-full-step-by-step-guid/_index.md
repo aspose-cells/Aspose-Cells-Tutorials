@@ -29,10 +29,6 @@ title: إنشاء مصفوفة عمودية في إكسل باستخدام جا�
 url: /ar/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصفوفة رأسية في Excel باستخدام Java – دليل شامل خطوة بخطوة
 
 هل تساءلت يومًا كيف **تنشئ مصفوفة رأسية في Excel** مباشرةً من كود Java؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى قائمة ديناميكية من الأرقام دون كتابة القيم يدويًا في الخلايا. الخبر السار؟ ببضع أسطر من Java والصيغة المناسبة، يمكنك توليد تلك المصفوفة في لحظة.
@@ -235,8 +231,3 @@ public class VerticalArrayDemo {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

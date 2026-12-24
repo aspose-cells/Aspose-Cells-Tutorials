@@ -78,10 +78,6 @@ title: Wie man in Excel mit Python bedingte Formatierung für Zeiträume anwende
 url: /de/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Zeitperioden‑Bedingte Formatierung in Excel mit Python anwendet
 
 Wenn Sie **time period conditional formatting** in einer Excel‑Datei benötigen, zeigt Ihnen dieses Tutorial genau, wie Sie es mit Python umsetzen. Sie sehen ein vollständiges, ausführbares Beispiel, das eine Arbeitsmappe erstellt, die Daten von gestern hervorhebt und **save workbook as XLSX** in nur wenigen Codezeilen.
@@ -254,8 +250,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Meistern der bedingten Formatierung in Excel mit Aspose.Cells .NET : Ein umfassender Leitfaden](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Meistern von Aspose.Cells .NET : Bedingte Formatierung auf alternierende Zeilen in Excel anwenden](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Meistern der bedingten Formatierung mit benutzerdefinierten Schriftarten in Excel mithilfe von Aspose.Cells für .NET und C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

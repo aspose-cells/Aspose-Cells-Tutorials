@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET-hez: Excel-műveletek egyszerűen
 
 ## Első lépések az Aspose.Cells for .NET használatához
@@ -200,12 +193,3 @@ Most már megtanultad, hogyan használhatod az Aspose.Cells for .NET funkciót a
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Próbálja ki még ma ezeket a megoldásokat, és nézze meg, hogyan tudják egyszerűsíteni az Excellel kapcsolatos feladatait .NET-ben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

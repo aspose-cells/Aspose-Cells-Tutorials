@@ -71,10 +71,6 @@ title: 편집 가능한 도형이 포함된 Excel을 PPTX로 내보내는 방법
 url: /ko/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 편집 가능한 도형이 포함된 PPTX로 내보내는 방법
 
 PowerPoint로 **how to export Excel** 파일을 내보내면서 편집 가능한 텍스트 상자와 도형을 보존해야 한다면, 이 가이드는 전체 과정을 안내합니다. 또한 집중된 슬라이드를 위해 **set print area**를 설정하는 방법과 **convert Excel chart** 객체를 변환하여 내보낸 후에도 완전히 편집 가능하도록 하는 방법을 배울 수 있습니다.
@@ -235,8 +231,3 @@ workbook.save("Converted.pdf", SaveFormat.PDF);
 - [Excel에서 인쇄 영역을 설정하고 PowerPoint로 내보내는 방법](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Excel을 PowerPoint로 변환하고 인쇄 영역 설정하기](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Excel에서 인쇄 영역을 설정하고 PowerPoint로 내보내기 – 단계별 가이드](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

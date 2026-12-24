@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel VBA projektek digitális aláírása az Aspose.Cells for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -184,12 +177,3 @@ Készen áll a megoldás megvalósítására? További részletekért látogassa
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/net/)
 - [Digitális aláírás áttekintése](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2?view=net-7.0)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

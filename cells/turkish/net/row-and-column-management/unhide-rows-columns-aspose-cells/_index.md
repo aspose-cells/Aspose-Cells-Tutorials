@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Satırları ve Sütunları Göster
 
 ## giriiş
@@ -108,11 +102,3 @@ Kesinlikle! Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose web
 Bir döngüde birden fazla satırı, gerektiği gibi farklı yükseklikler belirterek gizleyebilirsiniz. Döngünüzdeki satır endekslerini ayarlamayı unutmayın.
 ### Excel dosyalarıyla çalışırken bir hatayla karşılaşırsam ne yapmalıyım?  
 Sorunlarla karşılaşırsanız, ipuçları için hata mesajını kontrol edin. Sorun giderme için Aspose destek forumundan da yardım alabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

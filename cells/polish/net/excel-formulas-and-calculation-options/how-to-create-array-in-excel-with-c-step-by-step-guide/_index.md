@@ -48,10 +48,6 @@ title: Jak stworzyć tablicę w Excelu przy użyciu C# – Przewodnik krok po kr
 url: /pl/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć tablicę w Excelu przy użyciu C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **how to create array** w arkuszu Excel bez otwierania interfejsu? Nie jesteś jedyny — programiści często pytają *how to create array* programistycznie, gdy potrzebują dużych zestawów danych, szablonowych raportów lub dynamicznych pulpitów. Dobra wiadomość? Kilka linijek C# wystarczy, aby utworzyć skoroszyt, wstawić formułę, która rozciąga się na tablicę, przeliczyć i zapisać plik — bez ręcznego otwierania Excela.
@@ -225,14 +221,8 @@ Każdy z tych tematów powiązany jest z naszymi drugorzędnymi słowami kluczow
 
 Śmiało eksperymentuj, modyfikuj formułę lub włącz ten fragment kodu do większego silnika raportowego. Jeśli napotkasz problem lub masz pomysły na ulepszenia, zostaw komentarz poniżej. Szczęśliwego kodowania!
 
-
 ## Co powinieneś nauczyć się dalej?
 
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

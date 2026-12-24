@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtrování definovaných názvů při načítání sešitu
 
 ## Zavedení
@@ -89,12 +83,3 @@ Rozhodně! Aspose.Cells je vynikající pro programově vytvářet, upravovat, p
 Ano! Aspose.Cells si můžete vyzkoušet zdarma, je k dispozici jejich zkušební verze. [zde](https://releases.aspose.com/).
 ### Kde najdu podporu pro Aspose.Cells?  
 Podporu a možnost zapojení se do komunity najdete na fóru Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

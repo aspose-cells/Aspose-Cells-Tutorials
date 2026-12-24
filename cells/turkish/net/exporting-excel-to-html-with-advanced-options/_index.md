@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gelişmiş Seçeneklerle Excel'i HTML'ye Aktarma
 
 ## giriiş
@@ -63,7 +57,6 @@ Tablo verilerini biçimlendirmek okunabilirliği ve estetik çekiciliği artıra
 Son olarak, büyük fark yaratan küçük ayrıntılardan bahsedelim. HTML dışa aktarma sırasında tek bir sayfa sekmesi adı ayarlayabilmek, HTML raporlarınızla etkileşim kuran kullanıcılara netlik sağlayabilir. Bu küçük değişiklik, özellikle birden fazla sayfa içeren karmaşık raporlarla uğraşırken daha iyi gezinme sağlar. Sonuçta, kim biraz organizasyonu takdir etmez ki? [Sekmelerinizi nasıl daha verimli hale getireceğinizi buradan öğrenin](./setting-single-sheet-tab-name/).
 
 ### [How to embed fonts when exporting Excel to HTML with C#](./how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
-
 
 ### [Excel'i HTML'ye Aktar – Dondurulmuş Satırları C#'ta Koru](./export-excel-to-html-preserve-frozen-rows-in-c/)
 Aspose.Cells for .NET kullanarak Excel dosyalarındaki dondurulmuş satırları koruyarak HTML'ye nasıl dışa aktaracağınızı öğrenin.
@@ -168,11 +161,3 @@ Aspose.Cells for .NET kullanarak xlsx dosyalarını dondurulmuş bölmelerle HTM
 Aspose.Cells for .NET kullanarak XLSX dosyasını HTML'ye dönüştürürken yazı tiplerini nasıl gömeceğinizi adım adım öğrenin.
 
 ### [C# ile Tam Biçimlendirme Kullanarak Excel'i HTML'ye Dönüştürme](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

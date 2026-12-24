@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-shapes-controls/add-arrow-head-to-shape-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Arrow Head to Shape in Excel
 
 ## Introduction
@@ -127,11 +121,3 @@ No, Aspose.Cells is a standalone library. Ensure you reference it correctly in y
 Absolutely! Aspose.Cells supports various shapes, including rectangles, ellipses, and more.
 ### Where can I find additional documentation?
 You can find comprehensive documentation on using Aspose.Cells for .NET [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

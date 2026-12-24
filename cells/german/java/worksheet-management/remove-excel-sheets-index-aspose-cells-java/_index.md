@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effizientes Entfernen von Excel-Tabellen nach Index mit Aspose.Cells für Java
 ## Einführung
 Die programmgesteuerte Verwaltung von Excel-Arbeitsmappen kann eine Herausforderung sein, insbesondere wenn Sie unnötige Blätter effizient entfernen müssen. Dieses Tutorial zeigt die Verwendung von **Aspose.Cells für Java** um Arbeitsblätter schnell und effektiv anhand ihres Indexes zu entfernen.
@@ -135,11 +128,3 @@ Ausführlichere Anleitungen und Dokumentationen:
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
 Wir hoffen, dass dieses Tutorial Ihnen hilft, das volle Potenzial von Aspose.Cells für Java bei Ihren Datenverwaltungsaufgaben auszuschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

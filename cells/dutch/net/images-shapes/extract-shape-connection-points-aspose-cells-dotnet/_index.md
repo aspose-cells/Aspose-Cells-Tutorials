@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vormverbindingspunten extraheren met Aspose.Cells voor .NET
 ## Invoering
 In de wereld van Excel-automatisering is het extraheren van shape connection points een cruciale taak voor ontwikkelaars die werken aan complexe diagrammen en stroomdiagrammen. Deze tutorial maakt gebruik van de krachtige Aspose.Cells voor .NET-bibliotheek om deze punten efficiënt op te halen met C#. Of u nu rapporten automatiseert of datavisualisatietools bouwt, inzicht in de toegang tot shape connection points kan de functionaliteit van uw applicatie aanzienlijk verbeteren.
@@ -118,11 +111,3 @@ Je hebt geleerd hoe je shape connection points kunt extraheren met Aspose.Cells 
 - [Gratis proefversie](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

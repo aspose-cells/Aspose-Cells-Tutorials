@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как установить высоту всех строк на листе с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -157,12 +150,3 @@ A5: Он предназначен для эффективного управле
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы глубже изучить Aspose.Cells и расширить возможности управления файлами Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

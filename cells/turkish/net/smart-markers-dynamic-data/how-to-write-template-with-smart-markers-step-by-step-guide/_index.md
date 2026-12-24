@@ -24,10 +24,6 @@ title: Akıllı İşaretçilerle Şablon Nasıl Yazılır – Adım Adım Rehber
 url: /tr/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şablonu Akıllı İşaretçilerle Nasıl Yazılır – Tam Kılavuz  
 
 Verilerinize göre otomatik olarak genişleyen **how to write template** hakkında hiç merak ettiniz mi? Yalnız değilsiniz—birçok geliştirici dinamik bir Excel raporuna ihtiyaç duyduğunda ama hangi API özelliğini kullanacaklarını bilmediğinde bir duvara çarpar. İyi haber? Aspose.Cells Smart Markers ile tek bir hücre şablonu oluşturabilir, hiyerarşik verileri bağlayabilir ve kütüphanenin satırları sizin için tekrarlamasını sağlayabilirsiniz. Bu rehberde ayrıca **how to repeat rows**, **how to bind data** ve hatta **how to generate report** dosyalarını çalışma sayfalarında manuel döngü yapmadan nasıl oluşturacağınızı da ele alacağız.
@@ -290,8 +286,3 @@ Aspose.Cells Smart Markers kullanarak **how to write template** sorusunu yanı
 Denemekten çekinmeyin—veri kaynağını değiştirin, daha fazla iç içe seviye ekleyin veya formüllerle birleştirin. Smart Markers'ın esnekliği, döngü kodlamaya daha az, değer sunmaya daha çok zaman harcamanız anlamına gelir.
 
 *Kodlamada iyi çalışmalar! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da `aspose-cells` etiketiyle Stack Overflow'da bana mesaj atın. Sohbeti sürdürelim.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Hoe WRAPCOLS te gebruiken in Java – Volledig Excel WRAPCOLS‑voorbeeld
 url: /nl/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe WRAPCOLS te gebruiken in Java – Volledig Excel WRAPCOLS voorbeeld
 
 Heb je je ooit afgevraagd **hoe je WRAPCOLS** moet gebruiken wanneer je een eenvoudige array moet omzetten in een nette tabel in Excel? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze de `WRAPCOLS`‑functie voor het eerst zien en denken: “Hoe schrijf ik die formule eigenlijk naar een cel vanuit Java?” Het goede nieuws? Het is vrij eenvoudig zodra je de juiste stappen kent.
@@ -239,17 +235,10 @@ Als je ergens vastloopt, laat dan een reactie achter of bekijk de uitgebreide do
 
 ![how to use wrapcols example](/images/wrapcols-demo.png "how to use wrapcols in Java – screenshot of spilled data")
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

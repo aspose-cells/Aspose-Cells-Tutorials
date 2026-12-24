@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 텍스트 상자 조작 마스터하기
 
 ## 소개
@@ -190,12 +183,3 @@ Excel 자동화 프로젝트를 더욱 효과적으로 활용하려면 차트 �
 
 ## 자원
 - **선적 서류 비치**: 자세한 가이드를 탐색하고 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการไฟล์ Java ด้วย Aspose.Cells: อ่าน เขียน และประมวลผลข้อมูลอย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -191,11 +184,3 @@ license.setLicense("path_to_your_license_file");
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) 
 
 หากทำตามคำแนะนำที่ครอบคลุมนี้ คุณก็จะสามารถเรียนรู้การจัดการไฟล์ใน Java ด้วย Aspose.Cells ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 'Aspose Cells Smart Markers : charger le modèle Excel et générer un 
 url: /fr/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers : charger un modèle Excel et générer Excel à partir du modèle
 
 Vous vous êtes déjà demandé comment **charger un modèle Excel** et le remplir instantanément avec des données sans écrire de boucles désordonnées ? Vous n'êtes pas le seul. Avec **Aspose Cells Smart Markers**, vous pouvez prendre un classeur statique, le lier à une source de données, et laisser la bibliothèque développer les lignes, recalculer les formules et produire un tout nouveau fichier—le tout en quelques lignes de code.
@@ -215,8 +211,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Mastering Aspose.Cells Java&#58; Implement Smart Markers & Formulas for Excel Automation](/cells/english/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Creating Dynamic Excel Reports Using Aspose.Cells Java and Smart Markers](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

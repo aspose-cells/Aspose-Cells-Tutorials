@@ -67,10 +67,6 @@ title: 如何在 C# 中对 Excel 数字进行四舍五入——完整编程指�
 url: /zh/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中对 Excel 数字进行四舍五入 – 完整编程指南
 
 如果您在自动化工作流中需要 **如何对 Excel 数字进行四舍五入**，本指南将为您展示完整步骤。使用 Aspose.Cells for .NET，您可以 **load Excel workbook C#**，定义 Excel 应保留的 **significant digits Excel** 数量，然后 **export Excel with precision** 到新文件。
@@ -260,8 +256,3 @@ namespace ExcelRoundingDemo
 - [How to Load HTML into Excel with Aspose.Cells for .NET: A Precision Guide](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

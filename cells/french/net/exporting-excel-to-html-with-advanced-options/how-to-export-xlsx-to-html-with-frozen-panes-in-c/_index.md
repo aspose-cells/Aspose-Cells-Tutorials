@@ -54,10 +54,6 @@ title: Comment exporter un fichier xlsx en HTML avec des volets figés en C#
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter xlsx en html avec des volets figés en C#
 
 Si vous devez **exporter xlsx en html** tout en conservant les volets figés d'origine, ce guide vous présente une solution complète, prête à l'emploi. Vous verrez pourquoi la préservation des volets figés est importante, comment configurer les options d'enregistrement, et à quoi ressemble le HTML résultant.
@@ -234,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment exporter Excel en HTML – Conserver les volets figés en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Comment exporter Excel en HTML avec des lignes de grille en utilisant Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Exporter Excel en HTML avec Aspose.Cells for .NET : Guide complet](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

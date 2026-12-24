@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converter planilhas do Excel em imagens JPEG usando Aspose.Cells para .NET
 
 No mundo acelerado de hoje, converter planilhas do Excel em imagens com eficiência pode otimizar fluxos de trabalho e aprimorar apresentações. Este tutorial guiará você na transformação de planilhas do Excel em imagens JPEG usando o Aspose.Cells para .NET — uma biblioteca poderosa que simplifica as tarefas de manipulação de arquivos.
@@ -148,11 +141,3 @@ Os próximos passos incluem experimentar diferentes opções de renderização e
 - [Teste grátis](https://releases.aspose.com/cells/net/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

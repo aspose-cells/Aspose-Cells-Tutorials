@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak používat automatický filtr „Neobsahuje“ s Aspose.Cells .NET
 
 ## Zavedení
@@ -175,11 +168,3 @@ A: Ano, Aspose.Cells podporuje podmíněné formátování, které lze použít 
 - **Podpora**Zapojte se do diskusí a vyhledejte pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 
 Dodržováním tohoto návodu jste nyní vybaveni k vylepšení úloh zpracování dat v Excelu pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

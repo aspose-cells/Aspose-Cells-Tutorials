@@ -25,10 +25,6 @@ title: Enregistrer le classeur au format PDF avec Aspose.Cells – Guide complet
 url: /fr/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le classeur en pdf – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **save workbook as pdf** mais vous n'étiez pas sûr de la bibliothèque qui garderait vos nombres intacts ? Vous n'êtes pas seul. Dans de nombreux projets, nous devons transformer des données Excel en un PDF soigné, et le faire correctement permet d'économiser des heures de débogage.  
@@ -240,8 +236,3 @@ Vous avez une variante que vous aimeriez essayer ? Peut‑être devez‑vous pro
 *Bon codage ! Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous et nous les résoudrons ensemble.*
 
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="exemple de save workbook as pdf montrant le fichier PDF généré"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

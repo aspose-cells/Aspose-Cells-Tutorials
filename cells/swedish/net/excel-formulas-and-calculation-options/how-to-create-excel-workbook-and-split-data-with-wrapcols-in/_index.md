@@ -56,10 +56,6 @@ title: Hur man skapar en Excel-arbetsbok och delar upp data med WRAPCOLS i C#
 url: /sv/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Excel workbook och delar data med WRAPCOLS i C#
 
 Om du behöver **create Excel workbook** programatiskt, visar den här guiden exakt hur du gör det och hur du **split array data** över kolumner med hjälp av `WRAPCOLS`‑funktionen. Du får ett komplett, körbart exempel som producerar en `.xlsx`‑fil med data fördelade i tre kolumner.
@@ -254,8 +250,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man använder WRAPCOLS i C# – Skapa Excel workbook med wrap‑funktioner](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Skapa Excel workbook – Konvertera array till matris med WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Skapa Excel workbook C# – Steg‑för‑steg‑guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

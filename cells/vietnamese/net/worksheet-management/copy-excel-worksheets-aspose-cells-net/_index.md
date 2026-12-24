@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sao chép bảng tính Excel giữa các sổ làm việc bằng Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc quản lý và thao tác sổ làm việc Excel hiệu quả là vô giá. Cho dù bạn là nhà phát triển tự động hóa báo cáo hay nhà phân tích hợp lý hóa quy trình làm việc, việc sao chép các bảng tính giữa các tệp Excel có thể tiết kiệm thời gian và giảm lỗi. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để sao chép các bảng tính giữa các sổ làm việc Excel một cách liền mạch.
@@ -188,11 +181,3 @@ Sẵn sàng thử chưa? Triển khai giải pháp này vào dự án tiếp the
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao kỹ năng làm việc với Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

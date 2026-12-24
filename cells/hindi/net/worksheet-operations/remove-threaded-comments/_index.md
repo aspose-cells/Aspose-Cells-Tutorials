@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट से थ्रेडेड टिप्पणियाँ हटाएँ
 
 ## परिचय
@@ -92,12 +86,3 @@ Aspose.Cells Excel में थ्रेडेड टिप्पणियो�
 हां, Aspose.Cells Excel के सभी संस्करणों के साथ संगत है, जिसमें XLS और नए XLSX जैसे पुराने प्रारूप भी शामिल हैं।
 ### क्या लाइब्रेरी मल्टी-थ्रेडिंग का समर्थन करती है?
 Aspose.Cells को मुख्यतः एकल-थ्रेड उपयोग के लिए डिज़ाइन किया गया है; हालाँकि, यदि आवश्यक हो तो आप अपने एप्लिकेशन लॉजिक में थ्रेडिंग को लागू कर सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

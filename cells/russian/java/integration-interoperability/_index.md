@@ -5,13 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Учебники по интеграции Aspose.Cells для приложений Java
 
 Наши руководства по интеграции покажут вам, как объединить Aspose.Cells с другими системами для создания комплексных решений по обработке документов в Java. Эти пошаговые руководства демонстрируют интеграцию с другими продуктами Aspose, сторонними библиотеками Java и внешними службами. Каждое руководство включает практические примеры кода Java для реализации кросс-форматных рабочих процессов и обмена данными между различными типами документов, помогая вам создавать связанные приложения, которые используют всю мощь экосистемы обработки документов Aspose.
@@ -23,11 +16,9 @@
 - Лучшие практики и методы оптимизации
 - Решения распространенных проблем интеграции и взаимодействия
 
-
 ## Доступные обучающие материалы
 
 ### [How to convert Excel to PowerPoint in C# – step‑by‑step guide](./how-to-convert-excel-to-powerpoint-in-c-step-by-step-guide/)
-
 
 ### [Интеграция VBA в Excel с Aspose.Cells для Java: пошаговое руководство](./aspose-cells-java-integration-vba-excel/)
 Узнайте, как интегрировать VBA в Excel с помощью Aspose.Cells для Java. Это пошаговое руководство охватывает настройку, реализацию кода и устранение неполадок.
@@ -113,12 +104,3 @@
 - [Загрузить Aspose.Cells для Java](https://releases.aspose.com/cells/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

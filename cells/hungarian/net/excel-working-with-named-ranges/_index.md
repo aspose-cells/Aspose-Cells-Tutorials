@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elnevezett tartományok használata Excelben
 
 ## Bevezetés
@@ -38,11 +32,3 @@ Engedd szabadjára az Excel erejét a névvel ellátott tartományok elérésév
 Tanulja meg, hogyan férhet hozzá adott elnevezett tartományokhoz az Excelben az Aspose.Cells for .NET használatával ezzel az átfogó, lépésről lépésre bemutató oktatóanyaggal és mintakóddal.
 ### [Névvel ellátott tartomány definiálása Excelben C#-val – munkafüzet létrehozása](./define-named-range-in-excel-with-c-create-workbook/)
 Tanulja meg, hogyan hozhat létre és definiálhat névvel ellátott tartományt Excelben C#-ban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

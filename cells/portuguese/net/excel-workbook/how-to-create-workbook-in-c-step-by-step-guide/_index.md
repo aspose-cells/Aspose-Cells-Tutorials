@@ -24,10 +24,6 @@ title: Como criar uma pasta de trabalho em C# – Guia passo a passo
 url: /pt/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar um Workbook em C# – Tutorial de Programação Completo
 
 Já se perguntou **como criar workbook** em C# sem passar horas procurando exemplos? Você não está sozinho. Em muitos projetos—seja construindo um motor de relatórios, um gerador de faturas ou uma ferramenta de exportação de dados—ser capaz de gerar um arquivo Excel na hora é um verdadeiro impulsionador de produtividade.
@@ -257,8 +253,3 @@ Percorrer manualmente exige que você crie planilhas, copie estilos e gerencie �
 * **Dica profissional:** Use nomes de planilha significativos (`Detail_${MasterId}`) para facilitar a navegação dos usuários finais.  
 * **Cuidado com:** Nomes de planilha duplicados quando duas linhas mestre compartilham o mesmo ID. Garanta que sua chave mestre seja realmente única.  
 * **Dica de desempenho:** Se você estiver gerando milhares de linhas, chame `Workbook.BeginUpdate()` antes do processamento e `Workbook.EndUpdate` depois.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

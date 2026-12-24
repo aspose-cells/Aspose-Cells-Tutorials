@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างตารางสรุปข้อมูลอย่างเชี่ยวชาญโดยใช้ Aspose.Cells ใน .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -193,12 +186,3 @@ A: ใช่ โดยทำซ้ำในแต่ละเวิร์กบ�
 ## ทรัพยากร
 - **เอกสารประกอบ:** [เอกสารอ้างอิง Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **ดาวน์โหลด:** [Aspose.Cells สำหรับ .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

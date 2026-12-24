@@ -31,10 +31,6 @@ title: Aspose.Cells के साथ PDF में फ़ॉन्ट एम्�
 url: /hi/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ फ़ॉन्ट्स को PDF में एम्बेड करें – पूर्ण C# गाइड
 
 क्या आप कभी सोचते हैं कि Aspose.Cells के साथ Excel वर्कबुक को कनवर्ट करते समय **फ़ॉन्ट्स को PDF में एम्बेड** कैसे किया जाए? आप अकेले नहीं हैं—कई डेवलपर्स को यह समस्या आती है जब जनरेट किया गया PDF उन मशीनों पर गलत दिखता है जिनमें स्रोत फ़ॉन्ट्स इंस्टॉल नहीं होते।  
@@ -227,8 +223,6 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 
 सब कुछ मिलाकर, यहाँ पूरा प्रोग्राम है जिसे आप एक कंसोल एप्लिकेशन में डाल सकते हैं और तुरंत चला सकते हैं:
 
-
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन तरीकों का अन्वेषण करने में मदद करेंगे।
@@ -236,8 +230,3 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 - [Aspose.Cells for .NET का उपयोग करके कस्टम फ़ॉन्ट्स के साथ Excel वर्कबुक को PDF के रूप में सहेजें](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel चार्ट्स को PDF में एक्सपोर्ट करने का तरीका: चरण‑दर‑चरण गाइड](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel स्लाइसर को PDF में एक्सपोर्ट करने का तरीका](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

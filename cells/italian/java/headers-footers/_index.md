@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial su intestazioni e piè di pagina di Excel per Aspose.Cells Java
 
 Gestisci il layout di pagina e le impostazioni di stampa con i nostri tutorial dettagliati di Aspose.Cells per intestazioni e piè di pagina in Java. Queste guide pratiche illustrano come creare documenti Excel professionali pronti per la stampa configurando l'orientamento della pagina, i margini, le opzioni di ridimensionamento e intestazioni e piè di pagina personalizzati. Ogni tutorial include esempi di codice Java funzionante che mostrano come implementare un'impaginazione e un layout coerenti su più fogli di lavoro, garantendo che i fogli di calcolo appaiano perfetti sia a schermo che in stampa.
@@ -22,7 +15,6 @@ Gestisci il layout di pagina e le impostazioni di stampa con i nostri tutorial d
 - Implementazione passo passo con esempi di codice completi
 - Migliori pratiche e tecniche di ottimizzazione
 - Soluzioni alle sfide comuni nelle intestazioni e nei piè di pagina
-
 
 ## Tutorial disponibili
 
@@ -92,8 +84,6 @@ Scopri come configurare il tuo file Excel per il formato A4 utilizzando Aspose.C
 ### [Impostazione del formato carta principale in Aspose.Cells Java: configura intestazioni e piè di pagina facilmente](./set-paper-size-aspose-cells-java-guide/)
 Scopri come impostare e recuperare formati carta come A4, A3, A2 e Letter utilizzando Aspose.Cells per Java. Questa guida copre tutto, dall'installazione alle configurazioni avanzate.
 
-
-
 ## Risorse aggiuntive
 
 - [Documentazione di Aspose.Cells per Java](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Scopri come impostare e recuperare formati carta come A4, A3, A2 e Letter utiliz
 - [Scarica Aspose.Cells per Java](https://releases.aspose.com/cells/java/)
 - [Supporto gratuito](https://forum.aspose.com/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

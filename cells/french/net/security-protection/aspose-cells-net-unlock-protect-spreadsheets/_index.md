@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment déverrouiller et protéger des feuilles de calcul Excel avec Aspose.Cells pour .NET
 Exploitez tout le potentiel de vos feuilles de calcul Excel en maîtrisant le déverrouillage des colonnes, le verrouillage des lignes et la protection des feuilles de calcul avec Aspose.Cells pour .NET. Ce guide complet vous guidera dans la mise en œuvre efficace de ces fonctionnalités, garantissant flexibilité et sécurité dans vos tâches de gestion de données.
 
@@ -191,11 +184,3 @@ Pour plus de lectures et de ressources :
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre parcours vers la maîtrise de l'automatisation Excel avec Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

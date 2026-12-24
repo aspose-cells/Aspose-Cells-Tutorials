@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení grafického pozadí v souborech ODS pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -192,11 +185,3 @@ A5: Bezplatná zkušební verze zahrnuje vodoznaky pro hodnocení a limity použ
 - **Fórum podpory:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte s Aspose.Cells ještě dnes vytvářet vizuálně ohromující soubory ODS!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

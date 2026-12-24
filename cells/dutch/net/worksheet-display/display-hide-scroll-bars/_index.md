@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schuifbalken in werkblad weergeven of verbergen
 
 ## Invoering
@@ -95,11 +89,3 @@ Hoewel Aspose.Cells een gratis proefperiode aanbiedt, moet u een licentie aansch
 De bibliotheek ondersteunt een breed scala aan functies, zoals lezen, schrijven, opmaken van spreadsheets en uitvoeren van complexe berekeningen.
 ### Waar kan ik meer documentatie vinden?  
 U kunt uitgebreide documentatie vinden over alle functies en functionaliteiten van Aspose.Cells [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

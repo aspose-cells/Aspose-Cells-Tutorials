@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從工作表中刪除現有的印表機設置
 
 ## 介紹
@@ -114,11 +108,3 @@ Aspose.Cells 是一個 .NET 函式庫，讓開發人員無需安裝 Microsoft Ex
 不會，刪除印表機設定不會影響工作表中的實際資料。
 ### 在哪裡可以找到 Aspose.Cells 的協助？
 您可以在以下位置找到社區支持和資源 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

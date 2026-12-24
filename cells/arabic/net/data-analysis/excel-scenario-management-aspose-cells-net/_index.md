@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة السيناريوهات في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -157,12 +150,3 @@ Console.WriteLine("Scenario management executed successfully.\r\n");
 - **منتدى الدعم**:التفاعل مع المجتمع على [دعم Aspose](https://forum.aspose.com/c/cells/9) 
 
 مع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من Aspose.Cells لـ .NET في مشاريعك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

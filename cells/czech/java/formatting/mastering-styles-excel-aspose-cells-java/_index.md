@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládání stylů v souborech Excelu pomocí Aspose.Cells v Javě
 ## Zavedení
 Chcete vylepšit vizuální atraktivitu svých excelových souborů pomocí Javy? Ať už jste vývojář nebo administrátor, programové vytváření a úpravy stylů mohou být zásadní. Tento tutoriál vás provede vytvořením objektu stylu pomocí třídy CellsFactory v knihovně Aspose.Cells for Java – výkonné knihovny, která zjednodušuje práci s excelovými soubory.
@@ -133,11 +126,3 @@ Dalšími kroky jsou prozkoumání dalších funkcí Aspose.Cells nebo jeho inte
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildlaufleiste zum Arbeitsblatt in Excel hinzufügen
 
 ## Einführung
@@ -147,11 +141,3 @@ Sie können ähnliche Methoden wie für die Bildlaufleiste verwenden. Weitere St
 Aspose.Cells unterstützt hauptsächlich .NET-Sprachen, einschließlich C# und VB.NET.
 ### Wo finde ich Hilfe, wenn ich auf Probleme stoße?
 Hilfe finden Sie auf der [Aspose Forum](https://forum.aspose.com/c/cells/9) für alle Fragen oder Anliegen, die Sie haben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

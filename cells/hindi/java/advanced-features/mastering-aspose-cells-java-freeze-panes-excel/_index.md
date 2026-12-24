@@ -34,12 +34,6 @@ url: /hi/java/advanced-features/mastering-aspose-cells-java-freeze-panes-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Excel (Java) में पेन को फ्रीज़ कैसे करें
 
 ## परिचय
@@ -187,11 +181,3 @@ workbook.save(outDir + "FreezePanes_out.xls");
 - [Java में वर्कबुक ऑपरेशन्स में महारत: Excel फ़ाइलें लोड करें और Aspose.Cells के साथ नेम्ड रेंजेज़ मैनेज करें](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [Aspose.Cells के साथ Java में Excel फ़ाइल सहेजें – वर्कबुक ऑटोमेशन में महारत](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Aspose.Cells for Java के साथ Excel से URL निकालें – डेटा कनेक्शन्स लोड करें](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

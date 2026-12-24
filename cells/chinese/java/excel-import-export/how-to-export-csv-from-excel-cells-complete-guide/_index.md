@@ -44,10 +44,6 @@ title: 如何从 Excel 单元格导出 CSV – 完整指南
 url: /zh/java/excel-import-export/how-to-export-csv-from-excel-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Excel 单元格导出 CSV – 完整指南
 
 如何从 Excel 工作表导出 CSV 是每当数据管道需要平面文件时都会出现的问题。在本教程中，我们将使用 Aspose.Cells for Java 逐步演示 **how to export CSV**，并展示 **how to set digits**，以确保数字保持所需的精度。无论您是想 **export excel data csv**、**export excel cells csv**，还是 **export selected cells csv**，下面的步骤都能帮助您顺利完成。
@@ -196,8 +192,3 @@ Bob,88.34,2023-01-16
 - [如何使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV：全面指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells Java 将 Excel 数据导出为 HTML5](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

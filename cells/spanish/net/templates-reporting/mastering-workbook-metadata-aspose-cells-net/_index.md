@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar los metadatos de los libros de trabajo con Aspose.Cells .NET
 
 En el mundo actual, impulsado por los datos, administrar y organizar las hojas de cálculo es crucial para un análisis y generación de informes eficientes. Un aspecto que a menudo se pasa por alto en la administración de hojas de cálculo es el uso de metadatos (información sobre la información), que pueden mejorar significativamente el seguimiento de datos, el cumplimiento normativo y la colaboración. Este tutorial le guiará en la configuración de metadatos de libros de trabajo con Aspose.Cells .NET, una potente biblioteca para la manipulación de archivos de Excel en C#. Tanto si es un desarrollador experimentado como si está empezando con C#, esta guía paso a paso le ayudará a aprovechar al máximo el potencial de Aspose.Cells para administrar las propiedades de los documentos de forma eficaz.
@@ -177,11 +170,3 @@ Al trabajar con grandes conjuntos de datos y numerosas entradas de metadatos:
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, estará bien preparado para aprovechar al máximo el potencial de Aspose.Cells para administrar metadatos de libros en sus aplicaciones .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

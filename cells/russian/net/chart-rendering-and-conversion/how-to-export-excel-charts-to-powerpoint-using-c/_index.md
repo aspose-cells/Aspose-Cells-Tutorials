@@ -60,10 +60,6 @@ title: Как экспортировать диаграммы Excel в PowerPoin
 url: /ru/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать диаграммы Excel в PowerPoint с помощью C#
 
 Если вам нужно **экспортировать диаграммы Excel в PowerPoint**, это руководство проведёт вас через полностью готовое решение. Независимо от того, создаёте ли вы панель отчётов или автоматизируете набор слайдов, вы увидите, как несколько строк кода C# сохраняют ваши диаграммы полностью редактируемыми после конвертации.
@@ -222,14 +218,8 @@ namespace ExcelToPowerPointDemo
 
 ## Что изучать дальше?
 
-
 В следующих учебниках рассматриваются тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Export Excel chart to PowerPoint with C# – complete Aspose.Cells guide](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [How to Export Excel to PowerPoint with C# – Complete Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [How to Export Shapes from Excel to PowerPoint – Complete Guide](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

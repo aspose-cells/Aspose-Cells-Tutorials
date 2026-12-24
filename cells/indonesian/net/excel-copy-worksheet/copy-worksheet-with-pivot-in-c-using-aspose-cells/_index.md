@@ -48,10 +48,6 @@ title: Menyalin lembar kerja dengan pivot di C# menggunakan Aspose.Cells
 url: /id/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin lembar kerja dengan pivot di C# menggunakan Aspose.Cells
 
 Jika Anda perlu **copy worksheet with pivot** dari satu file Excel ke file lain, panduan ini menyediakan solusi lengkap. Anda akan melihat cara **copy pivot to new workbook**, memuat file sumber, dan mempertahankan semua data pivot tanpa harus membuat ulang secara manual.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Workbook Excel Baru – Salin & Gandakan Tabel Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Salin Lembar Kerja dari Satu Workbook ke Workbook Lain menggunakan Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Cara Menyalin Tabel Pivot di C# – Konversi Excel ke PPTX, Salin Rentang & Buat Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

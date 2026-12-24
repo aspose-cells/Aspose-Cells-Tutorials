@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup
 
 ## Introduction
@@ -176,11 +169,3 @@ A5: Visit the [Aspose.Cells documentation](https://reference.aspose.com/cells/ne
 - **Free Trial**: Test out features with a free trial available on their website.
 - **Temporary License**: Apply for a temporary license to evaluate the full functionality.
 - **Support**: For further assistance, visit the Aspose support forum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

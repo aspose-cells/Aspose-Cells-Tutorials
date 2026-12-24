@@ -59,10 +59,6 @@ url: /zh/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Excel 图表保存为图像并在 Java 中创建 3D 饼图
 
 ## 3D 图表简介
@@ -188,13 +184,6 @@ A: 可以。使用 `chart.toImage("chart.pdf", ImageFormat.getPdf())` 或使用 
 - [aspose cells java – 使用注释创建 Excel 图表](/cells/java/advanced-excel-charts/chart-annotations/)
 - [使用 Aspose.Cells Java 为 Excel 图表添加数据标签](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -239,10 +228,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

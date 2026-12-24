@@ -23,10 +23,6 @@ title: Cara Menyisipkan JSON ke dalam Template Excel – Langkah demi Langkah
 url: /id/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyisipkan JSON ke dalam Template Excel – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara menyisipkan JSON** ke dalam template Excel tanpa menulis puluhan baris kode berantakan? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus memasukkan data dinamis—seperti daftar orang—ke dalam workbook yang sudah dirancang. Kabar baik? Dengan beberapa langkah sederhana Anda dapat memuat template Excel, menyuntikkan JSON mentah, dan membiarkan mesin SmartMarker melakukan pekerjaan berat.
@@ -197,8 +193,3 @@ Semua hal ini dibangun di atas konsep inti yang telah kami bahas: memuat templat
 Kami telah menelusuri **cara menyisipkan JSON** ke dalam template Excel langkah demi langkah, mulai dari memuat template hingga menyimpan workbook akhir. Anda kini memiliki potongan kode siap produksi yang mendemonstrasikan **load excel template**, **how to populate workbook**, dan **populate workbook from json**—semua dalam satu alur yang koheren.
 
 Cobalah, ubah payload JSON, dan saksikan Aspose.Cells melakukan pekerjaan berat untuk Anda. Jika Anda menemui kendala, tinjau kembali tabel “Kesalahan Umum & Tip Pro” atau tinggalkan komentar di bawah. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 행 및 열 자동 맞춤
 
 ## Java용 Aspose.Cells를 사용하여 Excel 파일에 대한 자동 맞춤 기능을 구현하는 방법
@@ -180,12 +173,3 @@ Aspose.Cells는 다양한 시나리오에서 사용될 수 있습니다.
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/cells/java/)
 
 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9)즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

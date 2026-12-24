@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Разблокируйте и защитите таблицы Excel с помощью Aspose.Cells в C#: полное руководство
 
 ## Введение
@@ -200,11 +193,3 @@ Worksheet sheet = wb.Worksheets[0];
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Предложение бесплатной пробной версии](https://releases.aspose.com/cells/net/)
 - [Запросить временную лицензию](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

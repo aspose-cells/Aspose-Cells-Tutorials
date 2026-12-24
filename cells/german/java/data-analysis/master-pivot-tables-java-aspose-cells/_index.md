@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot-Tabellen in Java mit Aspose.Cells meistern
 
 ## Einführung
@@ -247,11 +240,3 @@ Sie beherrschen nun die Grundlagen zum Einrichten und Bearbeiten von Pivot-Tabel
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser umfassenden Anleitung sind Sie bestens gerüstet, die leistungsstarken Funktionen von Aspose.Cells für Java in Ihren datengesteuerten Projekten optimal zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

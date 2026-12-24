@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat Aspose.Cells .NET pro použití pokročilých filtrů v Excelu
 
 ## Zavedení
@@ -173,11 +166,3 @@ Aspose.Cells je optimalizován pro výkon, ale při práci s velmi velkými soub
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste si lépe porozuměli a lépe využili Aspose.Cells v projektech .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

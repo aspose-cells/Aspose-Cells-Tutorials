@@ -32,10 +32,6 @@ title: 使用Python创建Excel工作簿的日期条件格式
 url: /zh/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Python 创建 Excel 工作簿的日期条件格式化
 
 如果您需要 **create Excel workbook Python** 并自动突出显示匹配特定日期的单元格，本教程将准确展示操作方法。您将学习如何使用 **conditional formatting based on date**，使昨天的日期以粉红色显示，使用 Aspose.Cells 库。
@@ -249,8 +245,3 @@ print(f"Workbook saved to: {output_path}")
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

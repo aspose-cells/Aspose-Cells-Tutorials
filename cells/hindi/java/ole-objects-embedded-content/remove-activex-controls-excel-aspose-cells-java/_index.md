@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel कार्यपुस्तिकाओं से ActiveX नियंत्रण कैसे हटाएँ
 
 ## परिचय
@@ -190,11 +183,3 @@ Aspose.Cells के साथ काम करते समय प्रदर�
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9)
 
 आज Aspose.Cells Java के साथ अपनी यात्रा शुरू करें और Excel फ़ाइल हेरफेर की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

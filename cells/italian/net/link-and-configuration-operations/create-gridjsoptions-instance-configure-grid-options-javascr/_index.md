@@ -54,10 +54,6 @@ title: Crea un'istanza di GridJsOptions – Configura le opzioni della griglia J
 url: /it/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un'istanza GridJsOptions – Configura le opzioni della griglia JavaScript
 
 Ti sei mai chiesto come **create GridJsOptions instance** senza dover cercare tra documenti sparsi? Non sei il solo. Quando ti serve una tabella elegante e ordinabile su una pagina web, padroneggiare come **configure grid options JavaScript** è il primo passo verso un'interfaccia utente raffinata.
@@ -260,8 +256,3 @@ Hai un caso d'uso di cui non sei sicuro? Lascia un commento e lo esploreremo ins
 - [Come creare e configurare cartelle di lavoro Excel con Aspose.Cells .NET: Guida passo‑passo](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Come creare e formattare tabelle Excel usando Aspose.Cells per .NET | Guida passo‑passo](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Come creare e formattare celle Excel usando Aspose.Cells per Java: Guida passo‑passo](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

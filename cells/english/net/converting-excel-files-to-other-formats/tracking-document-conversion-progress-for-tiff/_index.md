@@ -7,12 +7,6 @@ weight: 21
 url: /net/converting-excel-files-to-other-formats/tracking-document-conversion-progress-for-tiff/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tracking Document Conversion Progress for TIFF Programmatically in .NET
 
 ## Introduction
@@ -114,11 +108,3 @@ While you can try it for free, a license is required for full functionality in p
 You can visit the [Aspose support forum](https://forum.aspose.com/c/cells/9) for assistance from the community and the Aspose team.
 ### How do I get started with Aspose.Cells?  
 You can download the library and check out the [documentation](https://reference.aspose.com/cells/net/) for tutorials and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

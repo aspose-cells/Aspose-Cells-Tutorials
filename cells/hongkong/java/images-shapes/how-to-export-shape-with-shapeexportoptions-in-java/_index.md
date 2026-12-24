@@ -64,10 +64,6 @@ title: 如何在 Java 中使用 ShapeExportOptions 匯出圖形
 url: /zh-hant/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 ShapeExportOptions 匯出圖形
 
 如果您需要從 Excel 活頁簿 **export shape with ShapeExportOptions** 匯出圖形，本指南將向您展示具體步驟。您將了解在將圖形轉換為 PPTX 檔案時如何保持圖形可編輯，這對於在 PowerPoint 中的後續編輯至關重要。
@@ -252,8 +248,3 @@ public class ExportShapeExample {
 - [如何在 Excel 中使用 Aspose.Cells for Java 調整圖形邊距](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [如何在 Excel 中使用 Aspose.Cells for Java 套用 3D 圖形格式](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java 活頁簿圖形複製指南](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

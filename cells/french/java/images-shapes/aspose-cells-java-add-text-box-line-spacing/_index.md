@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter une zone de texte et définir l'espacement des lignes dans Excel à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -280,12 +273,3 @@ Vous avez appris à ajouter une zone de texte et à définir l'interligne dans u
 - « Définir l'espacement des lignes dans Excel »
 - « Classeur Excel avec texte stylisé »
 - « Java et Aspose.Cells »
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

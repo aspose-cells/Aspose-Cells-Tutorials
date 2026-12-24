@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déprotéger la feuille de protection à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -96,12 +90,3 @@ Absolument ! Aspose.Cells est compatible avec VB.NET, F# et d'autres langages .
 Si le mot de passe est incorrect, une exception est levée pour empêcher tout accès non autorisé. Assurez-vous que le mot de passe fourni correspond à celui utilisé pour protéger la feuille.
 ### Aspose.Cells est-il compatible avec différents formats de fichiers Excel ?  
 Oui, Aspose.Cells prend en charge divers formats Excel, notamment XLSX, XLS et XLSM, vous offrant ainsi la flexibilité de travailler avec différents types de fichiers.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

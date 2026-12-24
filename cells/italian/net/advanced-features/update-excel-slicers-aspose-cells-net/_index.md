@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiornare gli elementi del filtro Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -204,12 +197,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Cells o approfondire le s
 - **Prova gratuita**Prova le funzionalità con una prova gratuita scaricando da [Download di Aspose](https://releases.aspose.com/cells/net/).
 - **Licenza temporanea**: Richiedi una licenza temporanea per la valutazione a [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Accedi al supporto tramite il forum Aspose o contatta il servizio clienti.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

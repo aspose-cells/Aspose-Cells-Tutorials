@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنسيق قيم سلسلة المخططات في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -183,11 +176,3 @@ A5: استكشف الأدلة التفصيلية وعينات التعليمات
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 بفضل هذه الموارد، أنت جاهز تمامًا للبدء في استخدام Aspose.Cells لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

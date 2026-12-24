@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में चार्ट शीट के लिए पीडीएफ बुकमार्क बनाएं
 
 ## परिचय
@@ -126,11 +120,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 बिल्कुल! आप कोड में समान संरचना का पालन करके जितनी चाहें उतनी शीट के लिए बुकमार्क बना सकते हैं।
 ### मुझे और अधिक सहायता कहां मिल सकती है?
 आप इसकी जांच कर सकते हैं [Aspose समुदाय समर्थन मंच](https://forum.aspose.com/c/cells/9) किसी भी समस्या या प्रश्न के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

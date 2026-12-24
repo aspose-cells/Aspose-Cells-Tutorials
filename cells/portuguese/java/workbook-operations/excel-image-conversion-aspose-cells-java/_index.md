@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a conversão de Excel para imagem em Java com Aspose.Cells
 
 ## Introdução
@@ -141,12 +134,3 @@ Com o Aspose.Cells para Java, converter planilhas do Excel em imagens é simples
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Com este guia completo, você está pronto para implementar conversões de Excel para imagem em seus projetos Java usando Aspose.Cells. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

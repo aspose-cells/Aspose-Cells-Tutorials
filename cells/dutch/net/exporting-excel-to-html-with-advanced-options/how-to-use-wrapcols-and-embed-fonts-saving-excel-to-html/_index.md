@@ -38,10 +38,6 @@ title: Hoe wrapcols te gebruiken en lettertypen in te sluiten bij het opslaan va
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe wrapcols te gebruiken en lettertypen in te sluiten bij het opslaan van Excel naar HTML
 
 Als je **hoe wrapcols te gebruiken** in een Aspose.Cells-formule nodig hebt, laat deze gids je de exacte stappen zien. Je leert ook hoe je **lettertypen in HTML kunt insluiten** en **Excel als HTML kunt opslaan**, zodat de output er in alle browsers identiek uitziet.  
@@ -137,7 +133,6 @@ Wanneer `EmbedFonts` `true` is, converteert Aspose.Cells elk gebruikte TrueType/
 
 > **Edge case:** Als de bronwerkmap een lettertype verwijst dat niet op de server is geïnstalleerd, zal Aspose.Cells terugvallen op een standaardlettertype en een waarschuwing geven. Zorg ervoor dat de benodigde lettertypen beschikbaar zijn
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -145,8 +140,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Embed Fonts in HTML – Convert Excel to HTML with C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

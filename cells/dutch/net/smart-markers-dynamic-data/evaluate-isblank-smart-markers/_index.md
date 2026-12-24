@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # IsBlank evalueren met slimme markers in Aspose.Cells
 
 ## Invoering
@@ -118,11 +112,3 @@ Als de dataset leeg is, worden de slimme markeringen niet gevuld met gegevens en
 Hoewel er een gratis proefversie beschikbaar is, is voor verder gebruik een aangeschafte licentie vereist. Meer informatie vindt u hier. [hier](https://purchase.aspose.com/buy).
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 Je kunt ondersteuning vinden in de [Aspose-forum](https://forum.aspose.com/c/cells/9) waar de community en technische ondersteuning actief zijn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

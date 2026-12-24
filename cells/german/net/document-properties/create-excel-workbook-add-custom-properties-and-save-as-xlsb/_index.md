@@ -24,10 +24,6 @@ title: Excel-Arbeitsmappe erstellen – benutzerdefinierte Eigenschaften hinzuf�
 url: /de/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen – Benutzerdefinierte Eigenschaften hinzufügen und als XLSB speichern
 
 Haben Sie jemals **eine Excel-Arbeitsmappe** programmgesteuert erstellen müssen, dabei aber auch Metadaten beibehalten wollen? Vielleicht bauen Sie eine Reporting‑Engine, die jede Datei mit einer Bericht‑ID, dem Autorennamen oder einer Versionsnummer versieht. In diesem Fall wird Ihnen das Erlernen, wie Sie **benutzerdefinierte Eigenschaften** hinzufügen, während Sie **den Arbeitsblattnamen festlegen** und schließlich **als XLSB speichern**, viel manuelle Nachbearbeitung ersparen.
@@ -240,8 +236,3 @@ Hinterlassen Sie gern einen Kommentar, falls Sie auf Probleme stoßen, oder teil
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Excel-Arbeitsmappe mit benutzerdefinierten Eigenschaften erstellen"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

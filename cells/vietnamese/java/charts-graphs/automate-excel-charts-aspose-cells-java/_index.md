@@ -49,12 +49,6 @@ url: /vi/java/charts-graphs/automate-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Biểu Đồ vào Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -223,17 +217,8 @@ A: Diễn đàn [Aspose Forum](https://forum.aspose.com/c/cells/9) là cộng đ
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Tạo Workbook & Thêm Biểu Đồ với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Thành thạo Excel với Aspose.Cells Java: Tạo Workbook và Tùy Chỉnh Biểu Đồ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Cách Thêm Nhãn vào Biểu Đồ Excel Sử Dụng Aspose.Cells cho Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

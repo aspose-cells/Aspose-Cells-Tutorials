@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi controllo arco con punti di connessione
 
 ## Introduzione
@@ -115,11 +109,3 @@ Sì! Puoi provare una prova gratuita. Visita [questo collegamento](https://relea
 È possibile creare e manipolare vari formati Excel, tra cui XLS, XLSX, CSV e altri.
 ### È disponibile supporto tecnico per Aspose.Cells?
 Assolutamente! Puoi accedere al [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

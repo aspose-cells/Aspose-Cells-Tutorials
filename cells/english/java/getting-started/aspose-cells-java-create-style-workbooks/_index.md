@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create & Style Excel Workbooks with Aspose.Cells Java
 ## Introduction
 In the world of data management, creating visually appealing and well-structured spreadsheets is crucial. Whether you're a developer building automated report systems or simply looking to enhance your Excel workbooks programmatically, Aspose.Cells for Java provides an efficient solution. This guide will walk you through using Aspose.Cells to create workbooks, style cells, and save documents as PDFs with advanced customization options.
@@ -150,11 +143,3 @@ Ready to take on the next challenge? Try implementing a solution in your project
 - [Free Trial](https://releases.aspose.com/cells/java/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

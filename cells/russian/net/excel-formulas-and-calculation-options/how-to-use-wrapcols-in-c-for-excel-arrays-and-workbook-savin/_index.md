@@ -50,10 +50,6 @@ title: Как использовать WRAPCOLS в C# для массивов Ex
 url: /ru/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать WRAPCOLS в C# – добавлять формулы, принудительно вычислять и сохранять Excel
 
 Если вам нужно **как использовать WRAPCOLS** в проекте C#, это руководство покажет именно это и объяснит, почему это важно. Вы также узнаете, как **принудительно вычислять формулы**, **записывать Excel файл C#** и **сохранять книгу в файл** с помощью библиотеки Aspose.Cells.
@@ -244,8 +240,3 @@ class Program
 - [Создать новую книгу в C# – добавить формулу и сохранить файл Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Как вычислить котангенс в Excel с C# – создать книгу, использовать EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Как сохранить отдельные листы Excel‑файла в PDF с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

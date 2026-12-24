@@ -26,10 +26,6 @@ title: Hogyan mentse el a munkafüzetet C#-ban – Teljes útmutató a szűrők 
 url: /hu/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a munkafüzetet C#‑ban – Teljes útmutató a szűrők törléséhez és az Excel exportálásához
 
 Gondolta már, **hogyan mentse el a munkafüzetet** miután megszabadult a bosszantó szűrőnyilaktól? Nem egyedül van ezzel. Sok fejlesztő elakad, amikor programozottan kell eltávolítani egy szűrőt, beolvasni egy Excel‑fájlt C#‑ban, majd a módosításokat elmenteni adatvesztés nélkül. A jó hír? Egészen egyszerű, ha ismeri a megfelelő lépéseket.
@@ -226,8 +222,3 @@ Próbálja ki, módosítsa az útvonalakat, és kísérletezzen további táblá
 Van kérdése vagy egy bonyolult Excel‑szituációja? Hagyjon megjegyzést alább, és együtt megoldjuk. Boldog kódolást!  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

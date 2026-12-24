@@ -23,10 +23,6 @@ title: Set Cell Custom Format in C# – Complete Guide to Writing & Reading Date
 url: /net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Cell Custom Format – Write & Read Dates in Excel Using C#
 
 Ever needed to **set cell custom format** in an Excel file from C# but weren’t sure where to start? You’re not alone. In many reporting tools or data‑export utilities the date has to appear in a specific locale—think Japanese era dates, fiscal calendars, or ISO‑8601 strings.  
@@ -199,8 +195,3 @@ We’ve shown how to **set cell custom format** in C# to display Japanese era da
 - Try **reading large CSV files** and converting them to Excel with the same date handling logic.  
 
 Feel free to experiment with different locales, custom patterns, or even time zones. If you run into any hiccups, drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tiện ích mở rộng web
 
 ## Giới thiệu
@@ -152,11 +146,3 @@ Aspose.Cells chủ yếu dành cho các ứng dụng .NET nhưng cũng có phiê
 
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Nếu bạn gặp bất kỳ vấn đề hoặc có thắc mắc nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

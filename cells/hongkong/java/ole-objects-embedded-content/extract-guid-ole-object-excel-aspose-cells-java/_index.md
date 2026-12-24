@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 從 Excel 中的 OLE 物件擷取 GUID
 
 ## 介紹
@@ -192,12 +185,3 @@ A5：參觀 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社�
 - **購買**： [Aspose 購買頁面](https://purchase.aspose.com/buy)
 - **免費試用**： [Aspose 免費試用版下載](https://releases.aspose.com/cells/java/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

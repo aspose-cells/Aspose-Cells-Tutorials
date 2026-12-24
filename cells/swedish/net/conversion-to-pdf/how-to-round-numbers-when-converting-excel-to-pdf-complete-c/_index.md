@@ -64,10 +64,6 @@ title: Hur man avrundar tal när man konverterar Excel till PDF – Komplett C#�
 url: /sv/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man avrundar tal vid konvertering av Excel till PDF – Komplett C#‑guide
 
 Har du någonsin undrat **hur man avrundar tal** när du konverterar en Excel‑arbetsbok till en PDF? Du är inte ensam—utvecklare måste ofta hålla finansiella siffror prydliga eller vetenskapliga data läsbara, och standardkonverteringen kan lämna dig med en vägg av otympliga decimaler.  
@@ -237,8 +233,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man konverterar Excel till PDF/A med Aspose.Cells för .NET (Omfattande guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Hur man exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

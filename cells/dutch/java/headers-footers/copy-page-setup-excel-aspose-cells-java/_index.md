@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pagina-instellingen kopiëren tussen werkbladen in Excel met Aspose.Cells Java
 
 ## Invoering
@@ -179,11 +172,3 @@ Overweeg als volgende stap om andere functies van Aspose.Cells te verkennen, zoa
 - **Gratis proefperiode:** [Begin met een gratis proefperiode](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** [Tijdelijk aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

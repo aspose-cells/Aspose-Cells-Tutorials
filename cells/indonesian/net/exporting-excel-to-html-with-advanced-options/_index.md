@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspor Excel ke HTML dengan Opsi Lanjutan
 
 ## Bevezetés
@@ -61,7 +55,6 @@ Penataan data tabular dapat meningkatkan keterbacaan dan daya tarik estetika. De
 ## Mengatur Nama Tab Lembar Tunggal
 
 Terakhir, mari kita bahas detail-detail kecil yang membuat perbedaan besar. Mampu menetapkan nama tab lembar tunggal selama ekspor HTML dapat memberikan kejelasan kepada pengguna yang berinteraksi dengan laporan HTML Anda. Perubahan kecil ini memungkinkan navigasi yang lebih baik, terutama saat menangani laporan kompleks yang berisi beberapa lembar. Lagi pula, siapa yang tidak menghargai sedikit organisasi? [Pelajari cara menyederhanakan tab Anda di sini](./setting-single-sheet-tab-name/).
-
 
 ## Mengekspor Excel ke HTML dengan Tutorial Opsi Lanjutan
 ### [Mengecualikan Gaya yang Tidak Digunakan saat Mengekspor Excel ke HTML](./excluding-unused-styles/)
@@ -150,11 +143,3 @@ Pelajari cara menyematkan font dalam output HTML saat menyimpan Excel ke HTML de
 Pelajari cara menyematkan font dalam output HTML saat mengonversi file XLSX ke HTML menggunakan Aspose.Cells untuk .NET dalam panduan langkah demi langkah.
 ### [Cara mengonversi Excel ke HTML dengan format lengkap di C#](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
 Pelajari cara mengonversi file Excel ke HTML dengan semua format tetap terjaga menggunakan Aspose.Cells untuk .NET dalam panduan langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

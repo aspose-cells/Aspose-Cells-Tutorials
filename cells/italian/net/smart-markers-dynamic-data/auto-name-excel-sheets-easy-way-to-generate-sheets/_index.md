@@ -22,10 +22,6 @@ title: Denomina automaticamente i fogli Excel – Modo facile per generare fogli
 url: /it/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Denominazione Automatica dei Fogli Excel – Tutorial Completo C#
 
 Ti sei mai chiesto come **auto name excel sheets** senza scrivere un ciclo che rinomina manualmente ogni scheda? Non sei l'unico. In molti progetti di reporting il numero di fogli cresce a runtime, e mantenere i nomi ordinati diventa un problema. La buona notizia? Con gli **SmartMarkers** di Aspose.Cells puoi lasciare che la libreria gestisca la denominazione per te, e ti permette anche di **how to generate sheets** al volo.
@@ -236,8 +232,3 @@ Esegui il programma, apri il file risultante *AutoNamedSheets.xlsx* e vedrai la 
 Ora sai **how to auto name excel sheets** usando gli SmartMarkers di Aspose.Cells, e hai anche visto un solido modello per **how to generate sheets** dinamicamente in C#. L'idea fondamentale è semplice: configura `SmartMarkerOptions.DetailSheetNewName`, fornisci una collezione e lascia che la libreria faccia il resto. Questo approccio elimina i cicli boilerplate, garantisce nomi unici e scala in modo fluido.
 
 Ready for the next step? Try swapping the data source for a `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

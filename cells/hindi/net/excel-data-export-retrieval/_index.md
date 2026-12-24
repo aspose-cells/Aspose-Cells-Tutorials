@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल डेटा निर्यात और पुनर्प्राप्ति
 
 ## परिचय
@@ -40,13 +36,6 @@
 ### [C# में वर्कशीट रेंज निर्यात – पूर्ण प्रोग्रामिंग गाइड](./export-worksheet-range-in-c-complete-programming-guide/)
 इस गाइड में .NET के लिए Aspose.Cells का उपयोग करके C# में वर्कशीट रेंज को निर्यात करना सीखें।
 
-
-
-
-
-
-
-
 ### [वर्कबुक बनाएँ C# – फ़ॉर्मेटिंग के साथ DataTable को Excel में निर्यात करें](./create-workbook-c-export-datatable-to-excel-with-formatting/)
 
 ### [नया वर्कबुक बनाएं और सटीकता के साथ Excel को TXT में निर्यात करें](./create-new-workbook-and-export-excel-to-txt-with-precision/)
@@ -59,10 +48,3 @@ Aspose.Cells का उपयोग करके सेल रेंज को �
 
 ### [Excel के लिए ExportAsStrin के दौरान कस्टम ExportTableOptions](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Excel में ExportAsStrin का उपयोग करते समय कस्टम ExportTableOptions को कैसे सेट करें, यह सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

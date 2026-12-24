@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Criando e estilizando pastas de trabalho do Excel programaticamente
 
 No ambiente de negócios atual, baseado em dados, automatizar tarefas do Excel pode aumentar significativamente a eficiência e a produtividade. Com o Aspose.Cells para .NET, você pode criar e estilizar arquivos do Excel programaticamente, economizando tempo e garantindo consistência em todos os seus fluxos de trabalho. Este tutorial guiará você pelo uso do Aspose.Cells para gerenciar pastas de trabalho do Excel com precisão.
@@ -190,11 +183,3 @@ Para mais informações:
 - [Versão de teste gratuita](https://releases.aspose.com/cells/net/)
 - [Aquisição de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

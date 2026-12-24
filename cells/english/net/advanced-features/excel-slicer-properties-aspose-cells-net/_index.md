@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Optimize Excel Slicer Properties Using Aspose.Cells .NET for Dynamic Data Filtering
 
 ## Introduction
@@ -210,12 +203,3 @@ In this tutorial, you've learned how to optimize Excel slicer properties using A
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to explore these resources and reach out to the Aspose community if you encounter any challenges. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

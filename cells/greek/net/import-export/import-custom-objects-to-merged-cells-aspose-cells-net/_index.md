@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Εισαγωγή προσαρμοσμένων αντικειμένων σε συγχωνευμένα κελιά
 
 ## Εισαγωγή
@@ -187,11 +180,3 @@ workbook.Save("outputDirectory/sampleMergedTemplate_out.xlsx", SaveFormat.Xlsx);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Καλή κωδικοποίηση και εξερευνήστε πλήρως τις δυνατότητες του Aspose.Cells για τις εφαρμογές .NET σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

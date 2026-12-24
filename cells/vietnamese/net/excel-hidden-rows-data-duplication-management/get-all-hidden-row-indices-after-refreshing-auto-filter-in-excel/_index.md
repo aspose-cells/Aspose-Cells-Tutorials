@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận chỉ mục hàng ẩn sau khi làm mới bộ lọc tự động trong Excel
 
 ## Giới thiệu
@@ -138,11 +132,3 @@ Bạn có thể tìm kiếm sự hỗ trợ từ cộng đồng Aspose thông qu
 
 ### Tôi có thể tìm tài liệu về Aspose.Cells ở đâu?
 Tài liệu đầy đủ có sẵn [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

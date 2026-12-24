@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stosowanie obramowań do zakresu komórek w programie Excel
 
 ## Wstęp
@@ -96,11 +90,3 @@ Dokumentację można znaleźć [Tutaj](https://reference.aspose.com/cells/net/).
 Aspose.Cells może obsługiwać różne formaty plików Excel, w tym XLS, XLSX, ODS i inne.
 ### Gdzie mogę uzyskać pomoc w rozwiązywaniu problemów z Aspose.Cells?
 Możesz uzyskać pomoc odwiedzając stronę [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Сохранить Excel как текст — Полное руково�
 url: /ru/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Excel как текст – Полное руководство C#
 
 Когда‑то вам нужно было **save Excel as text**, но вы не знали, какой вызов API использовать? Вы не одиноки. Многие разработчики сталкиваются с проблемой при попытке **export Excel to txt**, потому что стандартные библиотеки interop громоздки и медленны.  
@@ -216,8 +212,3 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 ---
 
 *Happy coding! If you run into any hiccups, drop a comment below or ping the Aspose community forums. We’re all in this together.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

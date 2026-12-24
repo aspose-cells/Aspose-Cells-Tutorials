@@ -7,12 +7,6 @@ weight: 10
 url: /net/color-settings-and-customization-in-excel/compute-color-chosen-by-ms-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Compute Color Chosen by MS Excel Programmatically
 
 ## Introduction
@@ -93,11 +87,3 @@ Yes, Aspose.Cells is available for various platforms, including Java, C++, and A
 You can download a free trial of Aspose.Cells for .NET from [here](https://releases.aspose.com/).
 ### How do I handle large Excel files with Aspose.Cells?
 Aspose.Cells is optimized for performance, even when dealing with large files. You can utilize streaming APIs to handle large data efficiently.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

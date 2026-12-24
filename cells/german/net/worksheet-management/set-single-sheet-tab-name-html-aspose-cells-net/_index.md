@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So passen Sie den Namen einzelner Blattregisterkarten in HTML mit Aspose.Cells für .NET an
 
 ## Einführung
@@ -149,12 +142,3 @@ A: Überprüfen Sie die Konsolenausgabe und die Protokolle auf Fehlermeldungen. 
 - **Unterstützung:** [Aspose Forum-Support](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dieser Leitfaden war hilfreich für Sie. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

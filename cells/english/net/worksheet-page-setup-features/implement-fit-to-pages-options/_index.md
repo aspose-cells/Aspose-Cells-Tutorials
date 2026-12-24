@@ -7,12 +7,6 @@ weight: 12
 url: /net/worksheet-page-setup-features/implement-fit-to-pages-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Fit to Pages Options in Worksheet
 
 ## Introduction
@@ -86,12 +80,3 @@ The [documentation](https://reference.aspose.com/cells/net/) provides comprehens
 Absolutely! You can find the purchase options [here](https://purchase.aspose.com/buy).
 ### What should I do if I encounter issues while using Aspose.Cells?
 If you need assistance, you can post your queries on the Aspose [support forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

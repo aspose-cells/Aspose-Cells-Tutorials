@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek védelme az Aspose.Cells segítségével Java-ban: Jelszóvédelem és titkosítás
 
 ## Bevezetés
@@ -157,11 +150,3 @@ Ebben az oktatóanyagban megtanultad, hogyan teheted biztonságossá Excel-munka
    - Győződjön meg arról, hogy minden elérési út helyesen van megadva, és hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz.
 5. **Kompatibilis az Aspose.Cells az Excel fájlok különböző verzióival?**
    - Igen, az Aspose.Cells számos Excel fájlformátumot támogat, beleértve a régebbi verziókat is, mint például a `.xls` és az újabbak, mint például `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

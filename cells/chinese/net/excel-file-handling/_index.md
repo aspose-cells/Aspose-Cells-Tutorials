@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 文件处理
 
 ## 介绍
@@ -40,11 +34,3 @@ Aspose.Cells for .NET 最便捷的功能之一就是能够将自定义属性从 
 在本分步指南中了解如何使用 Aspose.Cells for .NET 从 Excel 文件中仅加载可见工作表。
 ### [在 C# 中以编程方式创建 Excel 文件 – 教程](./create-excel-file-programmatically-in-c-tutorial/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中以编程方式创建 Excel 文件的步骤和代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

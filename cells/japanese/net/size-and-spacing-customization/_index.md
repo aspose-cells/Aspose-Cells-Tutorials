@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # サイズと間隔のカスタマイズ
 
 ## 導入
@@ -62,11 +56,3 @@ Aspose.Cells for .NET を使えば、Excel ワークシートの行の高さを�
 Aspose.Cells for .NETライブラリを使用して、Excelファイルの列幅を設定する方法を学びましょう。ステップバイステップガイドに従って、この機能をアプリケーションに簡単に組み込むことができます。
 ### [Aspose.Cells for .NET ですべての列の幅を設定する](./setting-width-of-all-columns/)
 ステップバイステップのチュートリアルで、Aspose.Cells for .NET を使用して Excel シート内のすべての列の幅を設定する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

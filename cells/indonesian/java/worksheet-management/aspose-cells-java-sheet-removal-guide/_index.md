@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Judul: Menguasai Penghapusan Lembar dengan Aspose.Cells Java: Panduan Lengkap
 
 ## Bevezetés
@@ -195,11 +188,3 @@ Anda kini telah mempelajari cara menghapus lembar kerja berdasarkan namanya meng
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk mengelola lembar Excel menggunakan Aspose.Cells di Java secara efisien. Mulailah menerapkannya hari ini dan lihat bagaimana hal itu dapat meningkatkan proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で PDF レンダリング用にカスタム用紙サイズを設定する方法
 ## 導入
 .NETライブラリを使用してワークシートをPDFにレンダリングする際、デフォルトの用紙サイズに困っていませんか？Aspose.Cells for .NETを使えば、特定のビジネス要件や印刷要件に合わせて用紙サイズをカスタマイズできます。このチュートリアルでは、ワークシートをレンダリングする際にカスタム用紙サイズを設定する方法について説明します。
@@ -144,11 +137,3 @@ Aspose.Cells でカスタム用紙サイズを設定するのは、シンプル�
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 Aspose.Cells を使用してドキュメントのレンダリングを制御し、今すぐワークフローの最適化を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

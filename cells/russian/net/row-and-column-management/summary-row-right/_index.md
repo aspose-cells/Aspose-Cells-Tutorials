@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте строку сводки справа с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -94,11 +88,3 @@ Aspose.Cells может работать с различными формата�
 Вы можете получить поддержку, посетив [Форум поддержки Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Можно ли создавать диаграммы с помощью Aspose.Cells?
 Конечно! Aspose.Cells поддерживает создание широкого спектра диаграмм, позволяя вам эффективно визуализировать ваши данные.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

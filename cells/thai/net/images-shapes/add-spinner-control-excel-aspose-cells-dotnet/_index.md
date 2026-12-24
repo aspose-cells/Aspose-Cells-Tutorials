@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มตัวควบคุม Spinner ให้กับ Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -157,12 +150,3 @@ A5: ตรวจสอบให้แน่ใจว่าโค้ดของ�
 - **ฟอรั่มสนับสนุน**- [ชุมชน Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 หากทำตามบทช่วยสอนนี้ คุณก็สามารถสร้างแอปพลิเคชัน Excel แบบไดนามิกและโต้ตอบได้โดยใช้ Aspose.Cells สำหรับ .NET ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

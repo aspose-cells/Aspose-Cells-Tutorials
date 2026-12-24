@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-készítés és kimutatástábla-megvalósítás elsajátítása Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -176,11 +169,3 @@ Következő lépésként fedezze fel az Aspose.Cells további funkcióit, péld�
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)
 - **Letöltések:** Szerezd meg az Aspose.Cells legújabb verzióját Java-hoz a hivatalos weboldalukról.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

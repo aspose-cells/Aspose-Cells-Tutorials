@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание и настройка диаграмм Excel с помощью Aspose.Cells для Java: подробное руководство
 
 ## Введение
@@ -225,11 +218,3 @@ A4: Используйте предопределенные идентифика
 
 **В5: Каковы наилучшие методы управления большими файлами Excel с помощью Aspose.Cells в Java?**
 A5: Оптимизируйте диапазоны данных, минимизируйте сложность диаграмм и эффективно управляйте памятью, удаляя ненужные объекты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

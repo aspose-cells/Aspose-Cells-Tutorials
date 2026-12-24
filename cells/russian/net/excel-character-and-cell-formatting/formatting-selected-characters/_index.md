@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование выбранных символов в Excel
 
 ## Введение
@@ -96,11 +90,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Вы можете проверить [Документация](https://reference.aspose.com/cells/net/) для более подробных примеров и руководств.
 ### Как получить временную лицензию для Aspose.Cells?
 Вы можете получить временную лицензию через это [Ссылка на временную лицензию](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

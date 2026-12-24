@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod Excelu do PDF pomocí Aspose.Cells v Javě: Průvodce shodou s PDFA-1a
 
 ## Zavedení
@@ -146,11 +139,3 @@ A5: Ano, s odpovídajícím zakoupením licence nebo zkušební verze. Ujistěte
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato příručka vám poskytne nástroje a znalosti pro efektivní využití Aspose.Cells pro Javu a rozšíření vašich možností zpracování dokumentů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

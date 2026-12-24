@@ -21,10 +21,6 @@ title: ExcelからHTMLへフォントを埋め込む方法 – 完全ガイド
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から HTML にフォントを埋め込む方法 – 完全ガイド
 
 Excel ワークブックから生成された HTML ファイルに **フォントを埋め込む方法** を考えたことがありますか？ あなただけではありません。エクスポートされた HTML が自分のマシンでは問題なく表示されても、別のデバイスでは元のタイポグラフィが失われるという壁にぶつかる開発者は多いです。良いニュースは、Aspose.Cells を使えば解決はかなりシンプルで、フォントを HTML 出力に直接組み込むことができます。
@@ -190,8 +186,3 @@ htmlSaveOptions.FontsList = new string[] { "Calibri", "Times New Roman" };
 - **ASP.NET Core で動的 HTML を生成** – ファイルシステムに保存せずにブラウザへ直接ストリーム配信できます。
 
 オプションをいろいろ試してみて、問題があればコメントで教えてください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

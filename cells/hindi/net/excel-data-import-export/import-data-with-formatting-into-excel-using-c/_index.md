@@ -23,10 +23,6 @@ title: C# का उपयोग करके फ़ॉर्मेटिंग 
 url: /hi/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके फ़ॉर्मेटिंग के साथ डेटा को Excel में इम्पोर्ट करें
 
 क्या आपको कभी **फ़ॉर्मेटिंग के साथ डेटा को इम्पोर्ट** करने की ज़रूरत पड़ी है Excel वर्कबुक में, लेकिन आपको हमेशा एक साधारण, बोरिंग शीट मिलती रही? आप अकेले नहीं हैं। अधिकांश डेवलपर्स इस समस्या का सामना करते हैं जब वे पाते हैं कि डिफ़ॉल्ट इम्पोर्ट सभी रंगों और शैलियों को हटा देता है जो उन्होंने अपने स्रोत डेटा में मेहनत से सेट किए होते हैं।
@@ -291,8 +287,3 @@ class Program
 ## निष्कर्ष
 
 आपके पास अब एक ठोस, एंड‑टू‑एंड समाधान है जिससे आप **फ़ॉर्मेटिंग के साथ डेटा को Excel में इम्पोर्ट** कर सकते हैं, बिना अतिरिक्त पोस्ट‑प्रोसेसिंग के। यह तरीका न केवल कोड को साफ़ रखता है, बल्कि आपके रिपोर्ट्स को प्रोफ़ेशनल लुक भी देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

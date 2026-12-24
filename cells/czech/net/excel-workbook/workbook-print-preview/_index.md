@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Náhled tisku sešitu
 
 ## Zavedení
@@ -149,11 +143,3 @@ Rozsáhlou dokumentaci si můžete prohlédnout na adrese [Dokumentace k Aspose.
 
 ### Co když se při používání Aspose.Cells setkám s problémy?
 Pokud narazíte na jakékoli problémy nebo máte dotazy, můžete vyhledat podporu prostřednictvím fóra Aspose: [Podpora Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

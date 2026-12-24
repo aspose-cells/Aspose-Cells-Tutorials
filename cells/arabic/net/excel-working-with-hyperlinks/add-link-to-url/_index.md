@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة رابط إلى عنوان URL في Excel
 
 ## مقدمة
@@ -107,11 +101,3 @@ Console.WriteLine("AddingLinkToURL executed successfully.");
 بالتأكيد! يمكنك ضبط خصائص تنسيق الخلايا لتغيير الخط أو اللون أو الأنماط باستخدام مكتبة Aspose.Cells.
 ### هل هناك دعم مجتمعي لـ Aspose.Cells؟  
 نعم! تحقق من ذلك [منتدى الدعم](https://forum.aspose.com/c/cells/9) للحصول على المساعدة والمشورة المجتمعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

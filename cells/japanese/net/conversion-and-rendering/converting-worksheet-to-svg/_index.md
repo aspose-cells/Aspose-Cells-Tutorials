@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でワークシートを SVG に変換する
 
 ## 導入
@@ -133,11 +127,3 @@ SVG（スケーラブル・ベクター・グラフィックス）は、品質�
 
 ### SVG 出力をカスタマイズできますか?
 はい、調整できます `ImageOrPrintOptions` 解像度やスケーリングなど、SVG 出力のさまざまな側面をカスタマイズします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

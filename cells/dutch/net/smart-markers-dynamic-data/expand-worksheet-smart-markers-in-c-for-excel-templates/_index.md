@@ -47,10 +47,6 @@ title: Werkblad‑slimme markers uitbreiden in C# voor Excel‑sjablonen
 url: /nl/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad‑smart‑markers uitbreiden in C# voor Excel‑sjablonen
 
 Als je **werkblad‑smart‑markers** moet **uitbreiden** in een C#‑applicatie, laat deze gids je precies zien hoe je dat doet. Je leert om **Excel‑sheets** collecties te **doorlopen** en **Excel‑sjabloon C#** projecten te **vullen** zonder handmatige lussen of cel‑voor‑cel code te schrijven.
@@ -248,8 +244,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Automatiseer Excel‑werkboeken met Aspose.Cells .NET: Smart Markers gebruiken voor efficiënte gegevensverwerking](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Excel‑sjabloon maken met Smart Markers in C# – Complete gids](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [Hoe smart‑marker‑gegevens maken en Excel‑sjabloon‑gegevens vullen](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ url: /ja/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel からハイパーリンクを抽出する方法 – 高度な管理
 
 In today's data‑driven world, **Excel からハイパーリンクを抽出する方法** を迅速かつ確実に実行することは、Excel レポートの自動化を行うすべての人にとって重要な要件です。財務ダッシュボード、データ移行ツール、文書生成サービスのいずれを構築していても、ハイパーリンクが多数含まれるワークブックの処理は一般的な課題となります。このチュートリアルでは、Excel ワークブックの読み込み方法、ワークシートへのアクセス方法、そして Aspose.Cells for Java を使用して **Excel からハイパーリンクを取得する方法** を学びます。最後には、ハイパーリンク処理を自分のアプリケーションに統合し、さらには大規模シナリオ向けに **Excel ファイルをバッチ処理** できるようになります。
@@ -274,11 +270,3 @@ A: 可能な限り単一の `Workbook` インスタンスを再利用し、入�
 - [Aspose.Cells for Java を使用して Excel にハイパーリンクを追加する方法 – ステップバイステップガイド](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [大規模 Excel ファイルの処理: Aspose.Cells でハイパーリンクを管理](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel ワークブックの隠れた外部リンクを検出する方法](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

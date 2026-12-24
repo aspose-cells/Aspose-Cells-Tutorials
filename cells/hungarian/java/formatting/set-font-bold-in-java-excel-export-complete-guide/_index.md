@@ -56,10 +56,6 @@ title: Betűtípus félkövér beállítása Java Excel exportálásnál – Tel
 url: /hu/java/formatting/set-font-bold-in-java-excel-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Félkövér betűkészlet beállítása Java Excel exportálásban – Teljes útmutató
 
 Valaha is elgondolkodtál **arról, hogyan állítsd be a félkövér betűt** bizonyos oszlopoknál, amikor **adatbázis táblát importálsz Excel** fájlokba? Nem vagy egyedül. Sok fejlesztő akad el, amikor egy szépen formázott táblázatra van szüksége anélkül, hogy manuálisan minden cellát módosítana. A jó hír? Néhány Java sorral importálhatsz egy `DataTable`-t, alkalmazhatsz félkövér betűket, és még **conditional formatting code**-ot is beilleszthetsz – mind programozott módon.
@@ -322,8 +318,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel feltételes formázás automatizálása Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [Hogyan valósítsd meg az egyéni betűkészlet beállításokat Aspose.Cells Java-ban az Excel formázáshoz](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
 - [Betűméret beállítása Excelben Aspose.Cells Java használatával – Átfogó útmutató](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e acessar planilhas do Excel e adicionar marcadores de PDF usando Aspose.Cells para Java
 
 ## Introdução
@@ -198,11 +191,3 @@ Este tutorial mostrou como usar o Aspose.Cells para Java para carregar arquivos 
 - Licença temporária: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/) 
 
 Comece sua jornada com o Aspose.Cells hoje mesmo e transforme a maneira como você interage com dados do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

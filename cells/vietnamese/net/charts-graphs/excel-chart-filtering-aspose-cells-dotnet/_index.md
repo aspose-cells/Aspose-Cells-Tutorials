@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lọc biểu đồ từ sổ làm việc Excel bằng Aspose.Cells .NET để xử lý dữ liệu nâng cao
 
 ## Giới thiệu
@@ -165,11 +158,3 @@ Thường xuyên ghé thăm [Tài liệu Aspose](https://reference.aspose.com/ce
 - **Tài liệu:** Khám phá hướng dẫn tại [Tài liệu Aspose](https://reference.aspose.com/cells/net/).
 - **Tải xuống:** Nhận phiên bản Aspose.Cells mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/net/).
 - **Mua và dùng thử:** Hãy cân nhắc mua hàng hoặc dùng thử miễn phí qua [Mua Aspose](https://purchase.aspose.com/buy) Và [Dùng thử miễn phí](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

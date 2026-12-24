@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 셀에 유효성 검사 영역 추가
 
 ## 소개
@@ -134,11 +128,3 @@ Aspose는 C#, Java, Python 등 다양한 프로그래밍 언어에 대한 라이
 
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 당신은 그들을 통해 도움을 구할 수 있습니다 [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Chuyển đổi chuỗi thành DateTime trong C# – Ghi và Đọc ngày
 url: /vi/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi Chuỗi thành DateTime – Ghi & Đọc Ngày trong Excel với C#
 
 Bạn đã bao giờ cần **convert string to DateTime** khi làm việc với các tệp Excel trong C# chưa? Có thể bạn nhận được một ngày ở định dạng `"R3/04/01"` từ một hệ thống bên ngoài và không chắc làm thế nào để chuyển nó thành một đối tượng `DateTime` thích hợp. Tin tốt là giải pháp khá đơn giản—chỉ vài dòng mã và một mẹo nhỏ “force formula calculation”.
@@ -182,8 +178,3 @@ Bạn giờ đã có một mẫu mẫu end‑to‑end vững chắc cho **conver
 Hãy thoải mái thử nghiệm: thay đổi chuỗi đầu vào, thử các ngôn ngữ khác nhau, hoặc mở rộng logic cho toàn bộ cột. Khi bạn nắm vững những kiến thức cơ bản này, việc xử lý ngày trong Excel sẽ trở nên dễ dàng như ăn bánh.
 
 **Bước tiếp theo** – khám phá các chủ đề liên quan như **định dạng ô dưới dạng ngày**, **sử dụng định dạng số tùy chỉnh**, hoặc **xuất workbook về stream cho các API web**. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

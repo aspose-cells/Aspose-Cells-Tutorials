@@ -30,10 +30,6 @@ title: Mengonversi Worksheet ke DataTable di C# – Panduan Pemrograman Lengkap
 url: /id/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Worksheet ke DataTable di C# – Panduan Pemrograman Lengkap
 
 Pernah perlu **convert worksheet to DataTable** tetapi tidak yakin API mana yang harus dipanggil? Anda bukan satu‑satunya—banyak pengembang mengalami kendala ini saat mengotomatisasi laporan atau memasukkan data Excel ke dalam basis data. Kabar baiknya? Dengan beberapa baris kode C# Anda dapat membaca file Excel ke dalam `DataTable` dan siap menjalankan kueri LINQ, bulk insert, atau apa pun yang berikutnya.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

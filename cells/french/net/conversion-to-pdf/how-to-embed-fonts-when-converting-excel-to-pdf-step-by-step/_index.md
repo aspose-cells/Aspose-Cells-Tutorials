@@ -70,10 +70,6 @@ title: Comment intégrer les polices lors de la conversion d'Excel en PDF – Gu
 url: /fr/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer les polices lors de la conversion d'Excel en PDF – Tutoriel complet
 
 Vous vous êtes déjà demandé **comment intégrer les polices lors de la conversion d'Excel en PDF** afin que le résultat ressemble exactement à la feuille de calcul originale ? Vous n'êtes pas seul — les polices manquantes ou substituées sont un problème récurrent, surtout lorsque vous partagez des PDF avec des collègues qui n'ont pas les mêmes polices installées. Dans ce guide, nous parcourrons une solution concise et pleinement fonctionnelle qui non seulement **convertit Excel en PDF** mais garantit également que les polices voyagent avec le fichier.  
@@ -258,8 +254,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer le classeur Excel en PDF avec des polices personnalisées en utilisant Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Enregistrer le classeur Excel Pdf Polices personnalisées Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Enregistrer le classeur Excel Pdf Polices personnalisées Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에 이미지 마커를 사용하여 이미지 삽입
 
 ## 소개
@@ -120,12 +114,3 @@ Aspose.Cells는 사용자가 Excel 파일을 프로그래밍 방식으로 만들
 네, 프로덕션 용도로는 라이선스가 필요합니다. 임시 라이선스를 받으실 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Cells에 대한 기술 지원을 받으려면 어떻게 해야 하나요?
 기술적인 문의사항은 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

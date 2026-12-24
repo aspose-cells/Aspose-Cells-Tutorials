@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET में एक कॉलम डालें
 
 ## परिचय
@@ -99,11 +93,3 @@ fstream.Close();
 दाईं ओर के स्तंभों का डेटा एक स्तंभ आगे खिसक जाएगा, जिससे समस्त मौजूदा डेटा सुरक्षित रहेगा।
 ### क्या Aspose.Cells .NET कोर के साथ संगत है?  
 हां, Aspose.Cells .NET कोर का समर्थन करता है, जो इसे विभिन्न .NET अनुप्रयोगों के लिए बहुमुखी बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

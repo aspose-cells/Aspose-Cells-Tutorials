@@ -25,10 +25,6 @@ title: Çalışma Kitabını PDF'ye Dışa Aktarma – Tam C# Rehberi
 url: /tr/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını PDF Olarak Dışa Aktarma – Tam C# Kılavuzu
 
 Çalışma kitabını PDF olarak dışa aktarmak, Excel yüklü olmayan paydaşlarla raporları paylaşmanız gerektiğinde yaygın bir gereksinimdir. Bu öğreticide ayrıca **grafikleri PowerPoint'e dışa aktarmayı**, bir **pivot tablo çalışma sayfasını kopyalamayı** ve PDF'nin ekranınızdaki tasarım gibi görünmesi için yazı tiplerini gömmeyi göstereceğiz.  
@@ -221,8 +217,3 @@ Kopyalama işlemi önbelleği içerir, dış bağlantıyı değil. Pivot tablo �
 
 - **Dinamik Veri Kaynakları** – Gerçek zamanlı raporlama için JSON veya DataTable'ı Smart Markers'a nasıl besleyeceğinizi öğrenin.  
 - **Gelişmiş PDF Stilizasyonu** – Keşfedin `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

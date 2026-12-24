@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de C#: Obtener una hoja de cálculo de Excel por nombre
 
 ## Introducción
@@ -127,11 +121,3 @@ Si bien hay una [prueba gratuita](https://releases.aspose.com/) disponible, even
 
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede obtener apoyo a través de ellos. [foro de soporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

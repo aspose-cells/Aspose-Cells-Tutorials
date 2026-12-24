@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizować elementy fragmentatora programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -204,12 +197,3 @@ Aby lepiej poznać funkcje Aspose.Cells lub zagłębić się w jego możliwości
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje za pomocą bezpłatnej wersji próbnej, pobierając ją ze strony [Pobieranie Aspose](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Poproś o tymczasową licencję do oceny na [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**: Uzyskaj pomoc poprzez forum Aspose lub skontaktuj się z działem obsługi klienta.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

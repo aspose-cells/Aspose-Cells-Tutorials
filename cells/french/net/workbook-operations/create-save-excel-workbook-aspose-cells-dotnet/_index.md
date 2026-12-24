@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer et enregistrer un classeur Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -172,11 +165,3 @@ A5 : Consultez leur documentation officielle à l'adresse [Documentation d'Aspos
 - **Soutien**:Rejoignez les discussions sur le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien de la communauté. 
 
 Lancez-vous dès aujourd'hui dans votre aventure pour créer des solutions Excel dynamiques à l'aide d'Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

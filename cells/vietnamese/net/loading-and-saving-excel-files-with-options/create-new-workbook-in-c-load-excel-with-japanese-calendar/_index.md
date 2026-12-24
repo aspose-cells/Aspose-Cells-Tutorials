@@ -23,10 +23,6 @@ title: Tạo sổ làm việc mới trong C# – Tải Excel với lịch Nhật
 url: /vi/net/loading-and-saving-excel-files-with-options/create-new-workbook-in-c-load-excel-with-japanese-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Mới trong C# – Tải Excel với Lịch Nhật Bản
 
 Bạn đã bao giờ cần **create new workbook** trong C# nhưng không chắc làm sao để Excel tuân theo lịch Nhật Bản? Bạn không phải là người duy nhất. Trong nhiều tình huống doanh nghiệp, bạn sẽ nhận được các bảng tính lưu trữ ngày tháng theo hệ thống niên hiệu Nhật Bản, và việc trích xuất những ngày này một cách chính xác có thể cảm giác như giải mã một ngôn ngữ bí mật.
@@ -230,8 +226,3 @@ Bây giờ bạn đã biết cách **create new workbook**, đúng cách **how t
 Hãy thoải mái thử nghiệm—thay `CalendarType.Japanese` bằng `CalendarType.Hijri` hoặc `CalendarType.Gregorian` và xem cùng một đoạn mã tự động thích nghi. Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc kiểm tra tài liệu Aspose.Cells để có những hiểu biết sâu hơn về API.
 
 Chúc lập trình vui vẻ, và tận hưởng việc chuyển những ngày niên hiệu Nhật Bản bí ẩn thành các giá trị .NET `DateTime` sạch sẽ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

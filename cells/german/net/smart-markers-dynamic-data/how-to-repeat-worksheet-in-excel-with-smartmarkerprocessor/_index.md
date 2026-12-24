@@ -50,10 +50,6 @@ title: Wie man ein Arbeitsblatt in Excel mit SmartMarkerProcessor wiederholt
 url: /de/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsblatt in Excel mit SmartMarkerProcessor wiederholt
 
 Wenn Sie **wie man ein Arbeitsblatt wiederholt** beim Erstellen von Excel‑Berichten benötigen, zeigt Ihnen dieser Leitfaden eine vollständige, ausführbare Lösung. Am Ende des Tutorials können Sie **Excel mit Array‑Daten füllen**, **mehrere Arbeitsblätter erzeugen** und **ein Arbeitsblatt aus einer Liste füllen** mithilfe der SmartMarkerProcessor‑Bibliothek.
@@ -267,8 +263,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Arbeitsblätter wiederholt – Komplett‑Leitfaden für Excel‑Automatisierung](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Arbeitsblatt pro Element erstellen – Wie man ein Arbeitsblatt in C# wiederholt](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Wie man ein Array in Excel erweitert und eine Vorlage füllt](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

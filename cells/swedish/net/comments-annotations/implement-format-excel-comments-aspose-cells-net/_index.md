@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar och formaterar Excel-kommentarer med Aspose.Cells för .NET: En steg-för-steg-guide
 
 Att hantera Excel-filer programmatiskt kan vara utmanande, särskilt när det gäller att lägga till kommentarer som är både funktionella och visuellt tilltalande. Med Aspose.Cells för .NET kan du enkelt skapa arbetsböcker, lägga till kalkylblad och hantera kommentarer med precision. Den här handledningen guidar dig genom processen att implementera och formatera Excel-kommentarer med Aspose.Cells för .NET.
@@ -165,11 +158,3 @@ För vidare utforskning, se:
 - **Ladda ner**: [Senaste utgåvorna](https://releases.aspose.com/cells/net/)
 - **Köp och provspelning**Utforska alternativen på [Köpsida](https://purchase.aspose.com/buy) och [Gratis provversion nedladdning](https://releases.aspose.com/cells/net/).
 - **Licenshantering**Skaffa en tillfällig licens från [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

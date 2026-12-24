@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan dan Penataan Buku Kerja dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -234,11 +227,3 @@ Siap untuk melangkah ke tahap berikutnya? Cobalah terapkan solusi ini hari ini!
 - **Letöltés**:Akses versi terbaru dari [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Pembelian & Uji Coba Lisensi**:Jelajahi opsi pembelian dan lisensi uji coba di [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) halaman.
 - **Támogatási fórum**: Bergabunglah dalam diskusi atau ajukan pertanyaan di [Aspose támogató közösség](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

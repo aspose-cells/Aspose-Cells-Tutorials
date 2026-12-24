@@ -58,10 +58,6 @@ title: Lettertypen insluiten in PDF – Complete C#‑gids voor het exporteren v
 url: /nl/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in PDF – Complete C# Gids voor Exporteren van Excel naar PDF
 
 Heb je je ooit afgevraagd hoe je **lettertypen in PDF** kunt insluiten wanneer je een Excel‑blad omzet naar een PDF vanuit C#? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer de gegenereerde PDF terugvalt op standaardlettertypen, waardoor de lay-out die ze zo hard hebben opgebouwd, wordt verbroken.  
@@ -243,8 +239,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel-werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear un gráfico circular en .NET con Aspose.Cells: guía paso a paso
 
 ## Introducción
@@ -264,11 +257,3 @@ Ya aprendió a crear un gráfico circular en .NET con Aspose.Cells. Esta potente
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, ya estás preparado para crear gráficos circulares visualmente atractivos en aplicaciones .NET con Aspose.Cells. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

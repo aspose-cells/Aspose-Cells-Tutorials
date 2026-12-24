@@ -69,10 +69,6 @@ url: /hu/java/advanced-features/aspose-cells-java-excel-external-data-connection
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel adatkapcsolatok létrehozása az Aspose.Cells for Java segítségével
 
 A modern adatközpontú alkalmazásokban programozottan **create excel data connections** lehetővé teszi, hogy élő adatokat húzzunk adatbázisokból közvetlenül a munkafüzetekbe. Az Aspose.Cells Maven függőség hozzáadása egyetlen, jól dokumentált API-t biztosít, amely mindent kezel a meglévő kapcsolatok listázásától a teljes kapcsolati karakterláncok kinyeréséig – mindezt anélkül, hogy a szerveren a Microsoft Office-ra lenne szükség. Ez az útmutató végigvezet a beállításon, a lekérdezésen és a gyakorlati használaton, így magabiztosan integrálhatja az Excelt a SQL háttérrendszerrel.
@@ -263,11 +259,3 @@ A: A valid Aspose.Cells license removes evaluation limitations and enables full 
 - [URL kinyerése Excelből az Aspose.Cells for Java segítségével – Adatkapcsolatok betöltése](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
 - [Aspose.Cells Java: Excel munkafüzet kapcsolatok elsajátítása adatintegrációhoz és elemzéshez](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Excel adatkapcsolatok módosítása az Aspose.Cells for Java segítségével – Lépésről lépésre útmutató](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

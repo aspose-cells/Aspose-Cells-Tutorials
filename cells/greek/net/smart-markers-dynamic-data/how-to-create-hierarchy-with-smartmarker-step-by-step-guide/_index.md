@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε ιεραρχία με το SmartMa
 url: /el/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ιεραρχία με το SmartMarker – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε ιεραρχία** μέσα σε ένα πρότυπο SmartMarker χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε οι μόνοι. Σε πολλές περιπτώσεις αναφοράς χρειάζεται μια σχέση γονέα‑παιδιού—σκεφτείτε τμήματα και τα άτομα που εργάζονται σε αυτά. Τα καλά νέα είναι ότι το SmartMarker το κάνει παιχνιδάκι μόλις γνωρίζετε τα σωστά βήματα.
@@ -231,8 +227,3 @@ class Program
 ![How to create hierarchy diagram](image.png){alt="Διάγραμμα δημιουργίας ιεραρχίας που δείχνει τη σχέση τμήματος‑υπαλλήλου"}
 
 *Καλό κώδικα! Αν συναντήσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω—είμαι στη διάθεσή σας για βοήθεια.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

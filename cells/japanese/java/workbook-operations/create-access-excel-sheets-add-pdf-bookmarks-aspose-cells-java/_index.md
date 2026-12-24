@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel シートを作成してアクセスし、PDF ブックマークを追加する方法
 
 ## 導入
@@ -198,11 +191,3 @@ Aspose.Cells を使用する場合は、次の点に注意してください。
 - 一時ライセンス: [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/) 
 
 今すぐ Aspose.Cells を使い始めて、Excel データの操作方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

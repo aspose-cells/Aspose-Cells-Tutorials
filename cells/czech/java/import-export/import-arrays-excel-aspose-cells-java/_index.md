@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak efektivně importovat pole do sešitu aplikace Excel pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -191,11 +184,3 @@ A: Seznamte se se základními koncepty Javy a nastavte vývojové prostředí. 
 - [Stáhnout Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Informace o bezplatné zkušební verzi a dočasné licenci](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

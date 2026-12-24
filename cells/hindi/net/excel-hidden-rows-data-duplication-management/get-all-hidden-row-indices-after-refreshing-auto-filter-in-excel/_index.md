@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में ऑटो फ़िल्टर को रिफ्रेश करने के बाद छुपे हुए पंक्ति सूचकांक प्राप्त करें
 
 ## परिचय
@@ -138,11 +132,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 
 ### मैं Aspose.Cells के लिए दस्तावेज़ कहां पा सकता हूं?
 सम्पूर्ण दस्तावेज उपलब्ध है [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

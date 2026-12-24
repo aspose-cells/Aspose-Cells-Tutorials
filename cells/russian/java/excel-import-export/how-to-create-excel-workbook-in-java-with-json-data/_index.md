@@ -51,10 +51,6 @@ title: Как создать книгу Excel в Java с данными JSON
 url: /ru/java/excel-import-export/how-to-create-excel-workbook-in-java-with-json-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу Excel в Java с данными JSON
 
 Если вам нужно **create Excel workbook java**, разработчики часто сталкиваются с задачей загрузки данных JSON в таблицу. Это руководство покажет, как **populate Excel from JSON**, включая то, как **convert JSON array excel** и **populate workbook from json** чистым и повторяемым способом.
@@ -269,8 +265,3 @@ template.save("ReportFromTemplate.xlsx", SaveFormat.XLSX);
 - [Создать Excel из JSON – Полное руководство Java с Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
 - [Как использовать aspose smart markers для преобразования JSON в Excel в Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
 - [Загрузить JSON файл Java – Полное руководство по преобразованию JSON в Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

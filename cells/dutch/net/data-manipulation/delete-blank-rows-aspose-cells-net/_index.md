@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lege rijen in Excel verwijderen met Aspose.Cells .NET voor gegevensopschoning
 
 ## Invoering
@@ -171,11 +164,3 @@ A5: Bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net
 - **Gratis proefperiode**: Test de functies uit met een gratis proefversie die beschikbaar is op hun website.
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan om de volledige functionaliteit te evalueren.
 - **Steun**: Voor verdere hulp kunt u terecht op het Aspose-ondersteuningsforum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

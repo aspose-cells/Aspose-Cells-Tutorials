@@ -24,10 +24,6 @@ title: Excel'den PowerPoint'e Nasıl Dışa Aktarılır – Adım Adım Rehber
 url: /tr/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PowerPoint'e Aktarma – Tam Kılavuz
 
 Hiç **Excel'i nasıl PowerPoint'e aktaracağınızı** güzel grafiklerinizi sabit görüntülere dönüştürmeden merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama hattında **Excel'i PowerPoint'e dönüştürme** ihtiyacı günlük olarak ortaya çıkıyor ve geleneksel kopyala‑yapıştır yöntemleri ya yerleşimi bozuluyor ya da grafik verilerini kilitliyor.  
@@ -184,8 +180,3 @@ Yolları istediğiniz gibi değiştirin, dışa aktarma seçeneklerini ayarlayı
 ---
 
 *Kodlamada iyi çalışmalar! **Excel'i PowerPoint olarak kaydetmeye** çalışırken herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya en son güncellemeler için Aspose.Cells dokümantasyonuna göz atın.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

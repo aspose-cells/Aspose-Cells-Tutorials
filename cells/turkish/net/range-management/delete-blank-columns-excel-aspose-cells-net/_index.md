@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel'deki Boş Sütunlar Nasıl Silinir
 
 ## giriiş
@@ -168,12 +161,3 @@ Daha detaylı bilgi için şu kaynakları ziyaret edin:
 - **Ücretsiz Deneme ve Geçici Lisanslar**: [Ücretsiz Deneme veya Geçici Lisans Alın](https://releases.aspose.com/cells/net/)
 
 Aspose.Cells for .NET anlayışınızı derinleştirmek ve yeteneklerinden tam olarak yararlanmak için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

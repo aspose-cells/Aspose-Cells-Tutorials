@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบตามเงื่อนไขของ Excel
 
 ## การแนะนำ
@@ -25,8 +19,6 @@
 
 ต้องการสำรวจตัวอย่างเพิ่มเติมหรือไม่? เจาะลึก [การใช้การจัดรูปแบบตามเงื่อนไขในระหว่างการทำงานใน Excel](./applying-conditional-formatting-at-runtime/) คำแนะนำในการฝึกฝนการใช้งานฟีเจอร์นี้
 
-
-
 ## บทช่วยสอนการจัดรูปแบบตามเงื่อนไขของ Excel
 ### [การใช้การจัดรูปแบบตามเงื่อนไขในระหว่างการทำงานจริงใน Excel](./applying-conditional-formatting-at-runtime/)
 เรียนรู้วิธีการใช้การจัดรูปแบบตามเงื่อนไขในระหว่างการรันไทม์ใน Excel ด้วย Aspose.Cells สำหรับ .NET ในคู่มือทีละขั้นตอนที่ครอบคลุมนี้
@@ -35,11 +27,3 @@
 
 ### [สร้างการจัดรูปแบบตามเงื่อนไขใน Excel ด้วย Aspose.Cells – คู่มือทีละขั้นตอน](./create-conditional-formatting-in-excel-with-aspose-cells-ste/)
 เรียนรู้วิธีสร้างการจัดรูปแบบตามเงื่อนไขใน Excel ด้วย Aspose.Cells ผ่านคู่มือทีละขั้นตอนที่เข้าใจง่าย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

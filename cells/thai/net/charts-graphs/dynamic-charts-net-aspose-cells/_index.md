@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้างแผนภูมิแบบไดนามิกใน .NET โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ Aspose.Cells รองรับแผนภูมิ 3 มิติหลาย�
 - [ดาวน์โหลด Aspose.Cells สำหรับ .NET](https://releases.aspose.com/cells/net/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

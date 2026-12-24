@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 更改 Excel 单元格对齐方式而不丢失格式
 
 ## 介绍
@@ -184,11 +178,3 @@ Aspose.Cells 主要通过各自的库支持.NET、Java 和其他几种语言。
 
 ### 我可以同时应用多种风格吗？
 是的，您可以创建多个 Style 对象并根据需要按顺序或有条件地应用它们。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

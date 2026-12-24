@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में Excel कार्यपुस्तिकाओं को सुरक्षित करें: लेखन सुरक्षा और लेखक विशेषता लागू करें
 
 ## परिचय
@@ -164,11 +157,3 @@ A5: हां, यह एक मजबूत अनुप्रयोग से�
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET के साथ Excel कार्यपुस्तिकाओं को प्रभावी ढंग से सुरक्षित और प्रबंधित करने के लिए अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

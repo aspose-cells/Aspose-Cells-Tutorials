@@ -56,10 +56,6 @@ title: إنشاء دفتر عمل جديد ونسخ جدول محوري في ج�
 url: /ar/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف جديد ونسخ جدول محوري في Java – دليل كامل خطوة‑بخطوة
 
 هل تساءلت يومًا كيف **create new workbook** مع الحفاظ على جدول محوري معقد من ملف موجود؟ إذا وجدت نفسك تنظر إلى ورقة Excel وتفكر “أحتاج هذا الجدول المحوري في مصنف آخر”، ثم تشعر بالحيرة، فأنت لست وحدك. الخبر السار هو أنه باستخدام Aspose.Cells for Java يمكنك تكرار جدول محوري ببضع أسطر فقط.
@@ -257,8 +253,3 @@ public class CopyPivotTableDemo {
 - [كيفية إنشاء جداول محورية في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [كيفية تحديث مصدر جدول محوري Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [معالجة جداول محورية Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

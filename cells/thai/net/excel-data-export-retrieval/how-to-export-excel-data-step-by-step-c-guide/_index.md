@@ -22,10 +22,6 @@ title: วิธีส่งออกข้อมูล Excel – คู่ม�
 url: /th/net/excel-data-export-retrieval/how-to-export-excel-data-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกข้อมูล Excel – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **how to export Excel** ว่าอย่างไรโดยไม่ต้องเปิดสเปรดชีตด้วยตนเองหรือไม่? บางครั้งคุณอาจต้องการดึงตารางไปเก็บในไฟล์ข้อความง่าย ๆ สำหรับระบบเก่า, หรือคุณต้องการส่งออก CSV อย่างรวดเร็วสำหรับกระบวนการวิเคราะห์ข้อมูล. ในบทเรียนนี้เราจะพาไปผ่านโซลูชันแบบครบวงจรที่ **writes a string to file** และแสดงให้คุณเห็นอย่างชัดเจนว่า **convert Excel table** ทำอย่างไรเป็นรูปแบบข้อความที่คั่นด้วยตัวคั่นโดยใช้ C#.
@@ -227,8 +223,3 @@ using (StreamWriter writer = new StreamWriter(outputPath))
 มีสถานการณ์อื่นที่คุณอยากจัดการไหม? บางทีคุณอาจต้องการ **write string to file** แบบอะซิงโครนัส, หรืออยากบีบอัดผลลัพธ์ทันที. ตรวจสอบบทเรียนต่อไปของเราเกี่ยวกับ *asynchronous file I/O in C#* และ *zipping files with .NET* เพื่อรักษาแรงต่อเนื่อง.
 
 ขอให้เขียนโค้ดอย่างสนุก! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

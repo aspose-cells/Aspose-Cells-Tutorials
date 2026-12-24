@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Serisinde Microsoft Tema Rengini Uygula
 
 ## giriiş
@@ -176,11 +170,3 @@ Aspose.Cells belgelerini inceleyebilirsiniz [Burada](https://reference.aspose.co
 
 ### Sorunla karşılaşırsam destek alabileceğim bir yer var mı?
 Evet! Aspose forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/cells/9) Topluluk desteği almak ve sorularınıza yanıt almak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

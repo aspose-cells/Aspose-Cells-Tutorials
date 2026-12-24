@@ -70,10 +70,6 @@ title: Hoe Excel exporteren naar TXT met beperkte significante cijfers met Java
 url: /nl/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel naar TXT met beperkt aantal significante cijfers met Java
 
 Als je **Excel naar TXT wilt exporteren** en tegelijkertijd het aantal significante cijfers wilt beheersen, biedt deze gids een kant‑klaar werkende oplossing. Je ziet hoe je cijfers instelt, Excel naar tekst converteert en de output netjes houdt met één configuratiewijziging.
@@ -274,17 +270,10 @@ Voel je vrij om te experimenteren met verschillende cijferlimieten en locales. A
 
 Happy coding!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe tekst naar getallen converteren in Excel met Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Hoe een Excel‑bestand maken en exporteren naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hoe aangepaste Excel‑eigenschappen exporteren naar PDF met Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

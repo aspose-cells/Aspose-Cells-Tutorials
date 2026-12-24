@@ -81,10 +81,6 @@ url: /el/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία δυναμικών διαγραμμάτων java χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells
 
 ## Εισαγωγή
@@ -316,10 +312,3 @@ A: Ναι, το Aspose.Cells for Java υποστηρίζει Java 8 και ν�
 - [Δημιουργία δυναμικών διαγραμμάτων Excel με Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός για προγραμματιστές](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Κατακτώντας τα Pivot Charts σε Java: Δημιουργία δυναμικών οπτικοποιήσεων Excel με Aspose.Cells](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
 - [Δημιουργία δυναμικών αναφορών Excel χρησιμοποιώντας Aspose.Cells Java και Smart Markers](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: กำหนดชื่อให้ตาราง Excel และหล
 url: /th/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดชื่อให้ตาราง Excel และหลีกเลี่ยงการชนกันของชื่อ
 
 หากคุณต้อง **กำหนดชื่อให้ตาราง Excel** ในโปรเจกต์ C# คู่มือนี้จะแสดงขั้นตอนที่แม่นยำให้คุณเห็น คุณยังจะได้เห็น **วิธีกำหนด named range** อย่างถูกต้องและเข้าใจผลกระทบเมื่อคุณ **เพิ่มตารางลงใน worksheet** ด้วย
@@ -219,17 +215,10 @@ static void AddTableWithUniqueName(Worksheet ws, string baseName, int rows, int 
 
 *พร้อมที่จะทำอัตโนมัติงาน Excel เพิ่มเติมหรือยัง? สำรวจหัวข้อที่เกี่ยวข้องเช่น “working with charts in Aspose.Cells”, “exporting workbook to PDF”, และ “using formulas programmatically”.*
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดตัวอย่างที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบต่าง ๆ ในโปรเจกต์ของคุณเอง
 
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

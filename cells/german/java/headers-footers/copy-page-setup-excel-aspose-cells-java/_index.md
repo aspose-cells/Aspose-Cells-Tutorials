@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopieren Sie die Seiteneinrichtungseinstellungen zwischen Arbeitsblättern in Excel mit Aspose.Cells Java
 
 ## Einführung
@@ -179,11 +172,3 @@ Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.Cells zu erkund
 - **Kostenlose Testversion:** [Starten Sie mit einer kostenlosen Testversion](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Vorübergehend anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí inicializace sešitu a stylování dolních indexů pomocí Aspose.Cells .NET
 
 V oblasti manipulace s daty může programově vytvářet a stylovat soubory Excelu zefektivnit pracovní postupy a zvýšit produktivitu. Pro vývojáře pracující v ekosystému .NET nabízí Aspose.Cells výkonné řešení pro automatizaci těchto úkolů. Tento tutoriál vás provede inicializací sešitu a aplikací stylů dolního indexu pomocí Aspose.Cells pro .NET.
@@ -173,11 +166,3 @@ Naučili jste se, jak inicializovat sešit a aplikovat styly dolních indexů po
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte implementovat tyto techniky ve svých .NET aplikacích a vylepšete si možnosti práce se soubory v Excelu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

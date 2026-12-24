@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Mendesain Sel & Menambahkan Kontrol ComboBox
 ## Bevezetés
 Kesulitan mengotomatiskan tugas Excel atau meningkatkan fungsionalitas spreadsheet dengan Java? **Aspose.Cells untuk Java** memungkinkan Anda membuat, menata, dan mengelola lembar kerja Excel secara terprogram. Tutorial ini memandu Anda melalui fitur-fitur penting seperti menata sel dan menambahkan kontrol kotak kombo dalam lembar kerja Excel menggunakan Aspose.Cells untuk Java.
@@ -136,11 +129,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda untuk melihat bagaimana solusi i
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells untuk Java dan buka potensi penuh otomatisasi Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

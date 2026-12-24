@@ -51,10 +51,6 @@ title: Mở rộng mảng trong Excel bằng Java – Hướng dẫn từng bư�
 url: /vi/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở Rộng Mảng trong Excel bằng Java – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **mở rộng mảng trong Excel** mà không cần kéo ô thủ công chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần tạo một phạm vi động một cách lập trình—đặc biệt khi hàm `EXPAND` mới của Excel vẫn còn mới mẻ. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn **cách sử dụng EXPAND**, chèn công thức vào một worksheet, và làm cho kết quả tràn vào các hàng bạn muốn. Khi kết thúc, bạn sẽ có thể **mở rộng mảng thành các hàng** chỉ với một dòng mã Java.
@@ -277,14 +273,8 @@ Có câu hỏi hoặc muốn chia sẻ một trường hợp sử dụng thú v�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã mẫu hoàn chỉnh cùng các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Chèn Dòng Vào Workbook Excel Bằng Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Cách Chèn Cột Trong Excel Bằng Aspose.Cells for Java - Hướng Dẫn Toàn Diện](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Cách Chọn Dải Ô Trong Excel Bằng Aspose.Cells for Java (Hướng Dẫn 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

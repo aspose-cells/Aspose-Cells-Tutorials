@@ -25,10 +25,6 @@ title: Excel'den ISO tarih biçimlendirme – Tam C# Rehberi
 url: /tr/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den ISO tarih formatı – Tam C# Kılavuzu
 
 Excel sayfasından tarihleri çekerken **format date iso** yapmanız gerektiğini hiç düşündünüz mü? Belki Japon dönemi tarihleriyle uğraşıyorsunuz ya da bir API yükü için temiz bir `yyyy‑MM‑dd` dizesi istiyorsunuz. Bu öğreticide **read Excel datetime** hücrelerini, **extract datetime Excel** değerlerini nasıl okuyacağınızı ve ISO‑8601 formatına nasıl dönüştüreceğinizi adım adım göreceksiniz—tahmin yürütmeye gerek yok.
@@ -212,8 +208,3 @@ Excel çalışma kitabından C# kullanarak **format date iso** yapmanız için g
 Sonraki adımlar? Tüm bir tarih sütununu döngüye almayı, ISO sonuçlarını yeni bir sayfaya yazmayı ya da doğrudan bir web servisi için JSON yüküne eklemeyi deneyin. Diğer takvim sistemleri (İbrani, İslami) hakkında meraklıysanız, Aspose.Cells ve .NET'in `CultureInfo` bu deneyleri aynı kolaylıkla yapmanızı sağlar.
 
 Sorularınız veya çözemediğiniz zor bir tarih formatı mı var? Aşağıya bir yorum bırakın, iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

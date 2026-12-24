@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasında Belirli Sütunu Koru
 
 ## giriiş
@@ -163,11 +157,3 @@ Aspose.Cells, XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli forma
 
 ### Aspose.Cells için desteği nasıl alabilirim?
 Yardım ve toplum desteğini şu adreste bulabilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

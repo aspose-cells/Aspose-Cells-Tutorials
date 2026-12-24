@@ -31,10 +31,6 @@ title: 스마트 마커를 사용하여 프로그래밍 방식으로 Excel 워�
 url: /ko/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers를 사용하여 프로그래밍 방식으로 Excel 워크북 만들기
 
 프로그래밍 방식으로 **Excel 워크북을 만들** 필요가 있다면, 이 가이드는 Aspose.Cells .NET을 사용하여 정확히 수행하는 방법을 보여줍니다. 또한 단일 데이터 소스에서 **여러 상세 시트 만들기**와 최종적으로 **워크북을 xlsx 파일로 저장**하는 방법을 알아볼 수 있습니다.  
@@ -249,8 +245,3 @@ Excel에서 파일을 열면 각 직원이 별도의 시트에 표시되어, 우
 - [Excel 워크북 만들기 C# – 주석 추가 및 XLSX로 저장](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [C#에서 새 워크북 만들기 – 수식 추가 및 Excel 파일 저장](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel 워크북 만들기 C# – JSON 삽입 및 XLSX로 저장](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Excel을 HTML로 저장 – Excel 파일 내보내기 및 변환 완전 �
 url: /ko/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 저장 – 완전한 C# 내보내기 튜토리얼
 
 Excel을 **HTML로 저장**하려고 시도했지만 인라인 스타일이 가득한 엉망진창 페이지가 나왔던 적 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—예를 들어 보고 대시보드나 웹 기반 데이터 뷰어—에서 **Excel을 HTML로 내보내기**는 일상적인 고충입니다. 좋은 소식은? 몇 줄의 C# 코드와 올바른 라이브러리만 있으면 **Excel을 HTML로 변환**하면서 레이아웃, 고정 창, 심지어 수식까지 깔끔하게 보존할 수 있다는 것입니다.
@@ -243,8 +239,3 @@ class Program
 - [Aspose.Cells for .NET을 사용한 Excel을 HTML로 내보내기: 완전 가이드](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 그리드 라인과 함께 Excel을 HTML로 내보내는 방법](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 툴팁과 함께 Excel을 HTML로 변환하기: 단계별 가이드](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

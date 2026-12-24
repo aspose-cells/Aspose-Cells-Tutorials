@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení šířky všech sloupců pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -89,11 +83,3 @@ Ano! Aspose.Cells podporuje více formátů souborů aplikace Excel, včetně .x
 Rozhodně! Bezplatnou zkušební verzi si můžete vyzkoušet zde [tento odkaz](https://releases.aspose.com/).
 ### Jak získám podporu pro Aspose.Cells?
 Můžete se obrátit na podporu na [Fórum Aspose](https://forum.aspose.com/c/cells/9), kde je vám k dispozici ochotná komunita a tým.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

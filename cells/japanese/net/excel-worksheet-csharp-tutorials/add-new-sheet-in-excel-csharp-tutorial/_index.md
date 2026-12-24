@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel C# で新しいシートを追加するチュートリアル
 
 ## 導入
@@ -134,11 +128,3 @@ Aspose.Cells for .NET は、Microsoft Excel をインストールしなくても
 
 ### さらに詳しい情報やサポートはどこで入手できますか?  
 探索することができます [ドキュメント](https://reference.aspose.com/cells/net/) 詳細なガイドとコミュニティサポートに参加してください [フォーラム](https://forum。aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

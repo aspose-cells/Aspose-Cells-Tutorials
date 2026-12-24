@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 合併 Excel 中的儲存格
   
 Aspose.Cells for .NET 是一個功能強大的函式庫，可以透過程式處理 Excel 檔案。在本教學中，您將學習如何使用 C# 合併 Excel 工作表中的儲存格。我們首先建立一個新的工作簿，存取工作表，然後合併特定的儲存格以有效地格式化文件。本逐步指南將協助您使用 Aspose.Cells for .NET 簡化電子表格操作。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明  
 若要在您的專案中使用 Aspose.Cells for .NET，請依照下列步驟操作：  
 
@@ -49,11 +38,3 @@ Aspose.Cells for .NET 是一個功能強大的函式庫，可以透過程式處�
 要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).  
 如需完整文檔，請訪問 [Aspose.Cells for .NET文檔](https://docs。aspose.com/cells/net/).  
 若要探索完整的 API 參考，請查看 [Aspose.Cells for .NET API參考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

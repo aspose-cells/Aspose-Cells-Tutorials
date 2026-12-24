@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте изменения Excel с помощью Aspose.Cells в .NET
 ## Введение
 Хотите ли вы оптимизировать свой рабочий процесс, автоматизировав изменения Excel с помощью .NET? Независимо от того, являетесь ли вы разработчиком, работающим над проектами по интеграции данных, или тем, кто часто обновляет электронные таблицы, освоение программной обработки файлов Excel может значительно повысить производительность. Это всеобъемлющее руководство покажет, как загрузить существующий файл Excel, вставить столбцы и сохранить обновленную книгу — все это с помощью Aspose.Cells для .NET.
@@ -140,11 +133,3 @@ workbook.Save(outputFile);
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Поддерживать](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

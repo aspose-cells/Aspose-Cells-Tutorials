@@ -42,10 +42,6 @@ title: Điền dữ liệu vào mẫu Excel – Nhập dữ liệu Excel qua Sma
 url: /vi/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điền Dữ Liệu Vào Mẫu Excel – Populated Excel Data bằng SmartMarker
 
 Bạn đã bao giờ cần **điền dữ liệu vào mẫu Excel** nhưng không biết cách tự động hoá quá trình? Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách **điền dữ liệu vào Excel** bằng Aspose.Cells SmartMarker — một công cụ biến một workbook tĩnh thành một trình tạo báo cáo động.
@@ -218,15 +214,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 Dưới đây là chương trình đầy đủ, tự chứa mà bạn có thể sao chép‑dán vào một console app. Nó bao gồm tất cả các using directive, chuẩn bị dữ liệu, xử lý và lưu.
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Populate Excel Cells with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Automate Excel Data Export Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

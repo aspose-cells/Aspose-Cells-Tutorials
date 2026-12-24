@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai đặt tên Safe Sheet trong .NET bằng Aspose.Cells
 
 ## Giới thiệu
@@ -146,11 +139,3 @@ A5: Triển khai logic bổ sung để thêm mã định danh duy nhất cho cá
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Triển khai giải pháp này vào dự án tiếp theo của bạn và khám phá toàn bộ tiềm năng của Aspose.Cells dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

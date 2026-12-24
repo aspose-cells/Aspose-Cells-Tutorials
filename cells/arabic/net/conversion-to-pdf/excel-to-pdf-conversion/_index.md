@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Excel إلى PDF في .NET
 
 ## مقدمة
@@ -92,11 +86,3 @@ System.Console.WriteLine("Conversion completed.");
 بالإضافة إلى تنسيق PDF، يمكنك الحفظ بتنسيقات مثل XLSX وCSV والمزيد!
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟
 يمكنك الرجوع إلى [التوثيق هنا](https://reference.aspose.com/cells/net/) لمزيد من المعلومات المتعمقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

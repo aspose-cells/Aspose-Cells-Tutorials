@@ -67,10 +67,6 @@ title: Cómo incrustar fuentes al convertir Excel a PDF – Guía paso a paso
 url: /es/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes al convertir Excel a PDF – Tutorial completo
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes al convertir Excel a PDF** para que el resultado se vea exactamente como la hoja de cálculo original? No estás solo—las fuentes faltantes o sustituidas son un dolor de cabeza frecuente, especialmente cuando compartes PDFs con colegas que no tienen instaladas las mismas tipografías. En esta guía recorreremos una solución concisa y totalmente funcional que no solo **convierte Excel a PDF**, sino que también garantiza que las fuentes viajen con el archivo.
@@ -241,8 +237,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Guardar libro de Excel PDF fuentes personalizadas Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Guardar libro de Excel PDF fuentes personalizadas Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

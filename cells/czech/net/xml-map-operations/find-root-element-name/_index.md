@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Najít název kořenového prvku mapy XML pomocí Aspose.Cells
 
 ## Zavedení
@@ -79,11 +73,3 @@ Ačkoli Aspose.Cells neověřuje XML podle schématu, podporuje import a práci 
 Ne, název kořenového elementu je určen schématem XML a nelze jej přímo upravovat prostřednictvím Aspose.Cells.
 ### Existuje bezplatná verze Aspose.Cells pro testování?
 Ano, Aspose nabízí [bezplatná zkušební verze](https://releases.aspose.com/) abyste si mohli vyzkoušet Aspose.Cells před zakoupením licence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

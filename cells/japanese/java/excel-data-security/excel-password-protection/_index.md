@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のパスワード保護
-
 
 ## Excel のパスワード保護の概要
 
@@ -131,11 +124,3 @@ public class ExcelPasswordProtection {
 ### Excel ファイルのパスワード保護には制限がありますか?
 
 Excel ファイルのパスワード保護は強力なセキュリティ対策ですが、セキュリティを最大限に高めるには、強力なパスワードを選択し、それを秘密に保つことが不可欠です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

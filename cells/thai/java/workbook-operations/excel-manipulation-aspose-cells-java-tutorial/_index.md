@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างอินสแตนซ์และการกำหนดสไตล์เซลล์ด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ A: แน่นอน! คุณสามารถโหลดสมุดงา
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีจาก [ดาวน์โหลด Aspose](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวของคุณได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: เข้าร่วมชุมชนหรือรับความช่วยเหลือผ่าน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

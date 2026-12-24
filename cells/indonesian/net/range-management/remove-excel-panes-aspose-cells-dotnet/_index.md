@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menghapus Panel di Excel Menggunakan Aspose.Cells untuk .NET (Panduan C#)
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menghapus panel dari l
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan kemampuan Aspose.Cells untuk .NET, Anda dapat meningkatkan penanganan berkas Excel ke tingkat yang lebih tinggi. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

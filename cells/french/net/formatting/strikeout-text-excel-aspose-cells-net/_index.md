@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment appliquer du texte barré dans Excel avec Aspose.Cells .NET et C#
 
 ## Introduction
@@ -168,11 +161,3 @@ A : Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour partager 
 - **Essai gratuit**: Essayez Aspose.Cells avec leur essai gratuit disponible [ici](https://releases.aspose.com/cells/net/).
 - **Permis temporaire**:Demandez un permis temporaire via le [page de licence temporaire](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Pour toute question, rendez-vous sur le [forum d'assistance](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

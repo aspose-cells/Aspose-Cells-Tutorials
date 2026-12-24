@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить изображение в диаграмму с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -149,12 +142,3 @@ Console.WriteLine("AddingPictureInChart executed successfully.");
 - **Лицензия на покупку:** [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** [Бесплатные пробные загрузки](https://releases.aspose.com/cells/net/) и [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

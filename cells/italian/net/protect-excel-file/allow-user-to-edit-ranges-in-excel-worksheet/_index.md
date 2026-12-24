@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Consenti all'utente di modificare gli intervalli nel foglio di lavoro Excel
 
 ## Introduzione
@@ -150,11 +144,3 @@ Sì, Aspose offre una prova gratuita che puoi utilizzare per esplorare le funzio
 
 ### Dove posso trovare maggiori informazioni su Aspose.Cells?
 Puoi controllare il [documentazione](https://reference.aspose.com/cells/net/) per guide e riferimenti dettagliati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

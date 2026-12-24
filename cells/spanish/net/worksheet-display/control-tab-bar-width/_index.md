@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlar el ancho de la barra de pestañas en la hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -86,12 +80,3 @@ Aspose.Cells apunta principalmente a los lenguajes .NET, pero tiene bibliotecas 
 Configuración `ShowTabs` Si se establece en falso, se ocultarán todas las pestañas de las hojas del libro, lo que puede mejorar el diseño visual si no las necesita.
 ### ¿Cómo puedo obtener soporte técnico para Aspose.Cells?
 Puede buscar ayuda visitando el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

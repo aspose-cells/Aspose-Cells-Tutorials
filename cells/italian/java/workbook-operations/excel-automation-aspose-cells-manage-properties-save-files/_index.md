@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel con Aspose.Cells per Java: gestione delle proprietà e salvataggio dei file
 
 ## Introduzione
@@ -206,12 +199,3 @@ A5: Visita [Documentazione di Aspose](https://reference.aspose.com/cells/java/) 
 - **Forum di supporto**: [Unisciti alla comunità](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio con Aspose.Cells per Java e scopri nuove possibilità nell'automazione di Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

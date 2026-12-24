@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 테이블의 계산 필드
 
 ## 소개
@@ -85,11 +79,3 @@ pivotTable.calculateData();
 
 ### Java용 Aspose.Cells에 대한 추가 리소스는 어디에서 찾을 수 있나요?
    API 문서는 다음에서 살펴볼 수 있습니다. [Java용 Aspose.Cells 문서](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

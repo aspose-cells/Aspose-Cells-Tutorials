@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xem trước ngắt trang của bảng tính
 
 ## Giới thiệu
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Tạo một tệp C# mới
 
 Mở Visual Studio hoặc IDE của bạn và tạo một tệp C# mới nếu bạn chưa thực hiện. Đây là nơi chúng ta sẽ viết mã triển khai.
-
 
 Bây giờ, chúng ta hãy phân tích từng bước mã để bật tính năng xem trước ngắt trang trong tệp Excel.
 
@@ -135,11 +128,3 @@ Chắc chắn rồi! Bạn có thể nhận được sự hỗ trợ thông qua 
 
 ### Tôi có thể áp dụng bản xem trước ngắt trang trên nhiều trang tính không?
 Có, bạn có thể lặp qua các trang tính trong sổ làm việc và áp dụng cùng một thuộc tính cho từng trang tính riêng lẻ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

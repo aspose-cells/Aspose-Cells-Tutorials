@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc nhãn trục sau khi tính toán biểu đồ
 
 ## Giới thiệu
@@ -153,11 +147,3 @@ Bạn có thể ghé thăm diễn đàn Aspose để được hỗ trợ [đây]
 
 ### Tôi có thể xin giấy phép tạm thời không?
 Có! Aspose cung cấp giấy phép tạm thời mà bạn có thể yêu cầu từ [liên kết này](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

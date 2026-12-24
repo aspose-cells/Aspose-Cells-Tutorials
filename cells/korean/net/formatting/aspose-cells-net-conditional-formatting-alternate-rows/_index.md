@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 마스터하기: 교대 행에 조건부 서식 적용
 
 ## 소개
@@ -191,12 +184,3 @@ book.Save(outputDir + "/output_out.xlsx");
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 통해 Aspose.Cells를 이용한 조건부 서식을 완벽하게 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

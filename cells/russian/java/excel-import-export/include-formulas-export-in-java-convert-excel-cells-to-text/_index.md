@@ -64,10 +64,6 @@ title: Включить экспорт формул в Java — преобраз
 url: /ru/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Включение экспорта формул в Java – Преобразование ячеек Excel в текст
 
 Когда‑нибудь вам нужно было **включить экспорт формул** при извлечении данных из рабочей книги Excel? Возможно, вы создаёте сервис отчетности, который должен сохранять оригинальные формулы, одновременно предоставляя аккуратный текстовый блок. В этом случае вы попали по адресу. В этом руководстве мы покажем, как преобразовать ячейки Excel в обычный текст — *включая* любые встроенные формулы — с помощью Aspose.Cells for Java.
@@ -276,8 +272,3 @@ eto.setSeparator(',');
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Как конвертировать Excel в PDF в Java с помощью Aspose.Cells: пошаговое руководство](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Экспорт рабочей книги Excel в виде изображения с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

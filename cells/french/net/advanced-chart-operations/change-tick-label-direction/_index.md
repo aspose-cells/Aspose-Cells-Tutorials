@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier la direction de l'étiquette de graduation
 
 ## Introduction
@@ -148,11 +142,3 @@ N'hésitez pas à demander de l'aide sur le [Forum Aspose](https://forum.aspose.
 
 ### Puis-je obtenir un permis temporaire ?  
 Oui, vous pouvez demander une licence temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تسجيل واستدعاء الوظيفة من الوظيفة الإضافية في Excel
 
 ## مقدمة
@@ -113,11 +107,3 @@ Console.WriteLine("RegisterAndCallFuncFromAddIn executed successfully.");
 نعم! يمكنك تسجيل وظائف متعددة من ملف الإضافة نفسه باستخدام `RegisterAddInFunction` طريقة.
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟  
 يمكنك استكشاف وثائقهم الشاملة على الموقع [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

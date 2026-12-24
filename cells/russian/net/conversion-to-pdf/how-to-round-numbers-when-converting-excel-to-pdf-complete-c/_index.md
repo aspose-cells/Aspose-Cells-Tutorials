@@ -64,10 +64,6 @@ title: Как округлять числа при конвертации Excel 
 url: /ru/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как округлять числа при конвертации Excel в PDF – Полное руководство на C#  
 
 Когда‑то задавались вопросом **как округлять числа** при конвертации рабочей книги Excel в PDF? Вы не одиноки — разработчикам часто нужно поддерживать финансовые показатели в порядке или делать научные данные читаемыми, а стандартная конвертация может оставить вас с огромным набором неудобных десятичных знаков.  
@@ -241,8 +237,3 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 - [Как конвертировать Excel в PDF/A с помощью Aspose.Cells for .NET (Полное руководство)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Как сохранить отдельные страницы файла Excel в PDF с помощью Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

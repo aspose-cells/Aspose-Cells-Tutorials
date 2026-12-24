@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicazione di bordi a intervalli di celle in Excel
 
 ## Introduzione
@@ -96,11 +90,3 @@ Puoi trovare la documentazione [Qui](https://reference.aspose.com/cells/net/).
 Aspose.Cells può funzionare con vari formati Excel, tra cui XLS, XLSX, ODS e altri.
 ### Come posso ottenere supporto per i problemi di Aspose.Cells?
 Puoi ottenere supporto visitando il [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

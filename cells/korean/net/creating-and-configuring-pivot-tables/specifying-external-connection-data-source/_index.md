@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 외부 연결 데이터 소스 지정
 
 ## 소개
@@ -90,11 +84,3 @@ Aspose.Cells는 유료 라이브러리이지만 무료 평가판 버전에 액�
 네! Aspose.Cells는 피벗 테이블을 읽고, 수정하고, 생성하는 기능은 물론 외부 데이터 소스와 상호 작용하는 기능도 제공합니다.
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 받을 수 있나요?  
 당신은 신청할 수 있습니다 [여기 임시 면허증](https://purchase.aspose.com/temporary-license/) 평가 목적으로.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

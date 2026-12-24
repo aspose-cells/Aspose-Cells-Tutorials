@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 创建和设计 Excel 工作簿
 
 在当今数据驱动的环境中，生成精准且美观的 Excel 报表对企业和开发人员都至关重要。无论您是要自动生成报表还是自定义电子表格的美观度，掌握 .NET 中工作簿的创建和样式设置都能带来翻天覆地的变化。本指南将全面探讨 Aspose.Cells for .NET 库——一款功能强大的工具，可轻松简化这些任务。
@@ -186,12 +179,3 @@ Aspose.Cells 不仅限于基本任务；以下是它擅长的一些场景：
 - **支持**：https://forum.aspose.com/c/cells/9
 
 深入了解 Aspose.Cells for .NET 的功能，将您的 Excel 相关项目提升到新的高度！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

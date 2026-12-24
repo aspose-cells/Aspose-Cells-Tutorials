@@ -24,10 +24,6 @@ title: Hogyan töltsünk be sablont, és hozzunk létre Excel jelentést a Smart
 url: /hu/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsük be a sablont és készítsünk Excel jelentést a SmartMarkerrel
 
 Gondolkodtál már azon, **hogyan töltsük be a sablont**, és néhány C# sorral egy kifinomult Excel jelentést készítsünk? Nem vagy egyedül – sok fejlesztő ezzel a problémával szembesül, amikor először próbálja automatizálni a jelentéskészítést. A jó hír, hogy az Aspose.Cells SmartMarker segítségével **excel sablont dolgozhatunk fel**, automatikusan átnevezhetjük a munkalapokat, ha szükséges, és egy kész munkafüzetet hozhatunk létre anélkül, hogy megnyitnánk az Excelt.
@@ -245,8 +241,3 @@ Készen állsz a következő kihívásra? Próbáld meg a processzort egy SQL le
 Van kérdésed, vagy találtál egy nehezen kezelhető esetet? Írj egy megjegyzést alább – tartsuk a beszélgetést életben. Boldog kódolást! 
 
 ![Hogyan töltsük be a sablont Excelben a SmartMarkerrel](/images/how-to-load-template-excel.png "hogyan töltsük be a sablont")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

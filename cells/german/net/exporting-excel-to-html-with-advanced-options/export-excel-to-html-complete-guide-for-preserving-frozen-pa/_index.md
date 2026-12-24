@@ -74,10 +74,6 @@ title: Excel nach HTML exportieren – Vollständige Anleitung zum Erhalt gefror
 url: /de/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel nach HTML exportieren – Vollständige Anleitung zum Beibehalten von eingefrorenen Bereichen
 
 Haben Sie jemals **Excel nach HTML exportieren** müssen, aber befürchtet, dass Ihre eingefrorenen Zeilen im Browser verschwinden? Sie sind nicht allein. In vielen Reporting‑Dashboards bleiben die obersten Kopfzeilen beim Scrollen sichtbar, und wenn dieses Verhalten fehlt, wirkt die UI fehlerhaft. Die gute Nachricht? Mit ein paar Zeilen C# können Sie **xlsx in HTML konvertieren**, die eingefrorenen Bereiche beibehalten und erhalten eine saubere, browserbereite Datei.
@@ -321,8 +317,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

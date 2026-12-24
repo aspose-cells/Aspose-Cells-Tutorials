@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Display Version and Create a Shared Workbook
 
 Are you looking to harness the full power of Excel files in your Java applications? Struggling to track library versions or manage shared workbooks efficiently? This tutorial will guide you through using Aspose.Cells for Java to both display its version and create a shared workbook, ensuring you can fully leverage this powerful tool.
@@ -182,11 +175,3 @@ A: Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community as
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 By following this guide, you are now equipped to efficiently integrate and utilize Aspose.Cells for Java in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

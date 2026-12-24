@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ustalaşma: Çalışma Kitapları ve Çizgi Grafikleri Oluşturma ve Özelleştirme
 
 C# kullanarak Excel otomasyon becerilerinizi geliştirmek mi istiyorsunuz? İster iş uygulamaları geliştiriyor, ister raporları otomatikleştiriyor veya veri görselleştirme yeteneklerini keşfediyor olun, Aspose.Cells for .NET'te ustalaşmak iş akışınızı önemli ölçüde kolaylaştırabilir. Bu eğitim, Aspose.Cells for .NET kullanarak bir çalışma kitabı oluşturma ve çalışma sayfalarınıza özelleştirilebilir çizgi grafikler ekleme konusunda size rehberlik edecektir.
@@ -220,12 +213,3 @@ Bir sonraki adım olarak, daha gelişmiş grafik türlerini keşfetmeyi, birden 
 
 5. **Aspose.Cells öğrenmek için ek kaynakları nerede bulabilirim?**
    - Ziyaret edin [resmi belgeler](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 既存のワークブックに Excel ワークシートを追加する C# チュートリアル
 
 ## 導入
@@ -152,11 +146,3 @@ Aspose.Cellsは、購入前に製品をテストできる無料トライアル�
 
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?
 Asposeのウェブサイトから一時ライセンスをリクエストできます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

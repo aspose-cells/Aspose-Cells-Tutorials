@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in höjden på alla rader i Excel med Aspose.Cells
 
 ## Introduktion
@@ -95,11 +89,3 @@ Absolut! Du kan ställa in höjder för specifika rader med hjälp av `Cells.Set
 Ja, Aspose.Cells kan användas i alla .NET-ramverk, vilket gör det mångsidigt för olika applikationsscenarier.
 ### Hur kan jag få support för Aspose.Cells?
 Du kan söka hjälp eller ställa frågor i [Aspose-forumet](https://forum.aspose.com/c/cells/9) avsedd för Cells-användare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

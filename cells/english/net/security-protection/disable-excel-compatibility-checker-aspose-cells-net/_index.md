@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Disable the Excel Compatibility Checker Using Aspose.Cells for .NET
 
 ## Introduction
@@ -180,12 +173,3 @@ A5: Check directory permissions, ensure correct paths are specified, and verify 
 - **Support Forum**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to streamline Excel file management with Aspose.Cells for .NET today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

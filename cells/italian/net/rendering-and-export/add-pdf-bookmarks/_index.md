@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi segnalibri PDF con destinazioni denominate in Aspose.Cells
 
 ## Introduzione
@@ -117,11 +111,3 @@ Puoi acquistare una licenza direttamente da loro [pagina di acquisto](https://pu
 Può funzionare con vari formati, tra cui XLSX, XLS, CSV, PDF e molti altri.
 ### Dove posso trovare aiuto se riscontro dei problemi?
 Puoi trovare supporto nel [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Kitabı İçindeki Verileri Kopyalama
 
 ## giriiş
@@ -80,11 +74,3 @@ Kesinlikle! Aspose.Cells hem .NET Framework hem de .NET Core ortamlarını deste
 The `AddCopy` Bu yöntem tüm içeriği ve biçimlendirmeyi koruduğu için kopyaladığınız sayfa tıpkı orijinali gibi görünecektir.
 ### Ya bir sayfayı farklı bir çalışma kitabına kopyalamak istersem?
 Kullanabilirsiniz `Copy` başka bir çalışma kitabına referansı olan yöntem, örneğin `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

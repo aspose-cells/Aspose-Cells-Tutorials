@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 콘텐츠 문서 속성에 대한 링크 구성
 
 ## 소개
@@ -152,11 +146,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 
 ### CSV 등 다른 문서 형식에도 이 기능을 사용할 수 있나요?
 아니요. 이 기능은 특별히 Excel 파일 전용입니다. CSV 파일은 사용자 지정 문서 속성을 지원하지 않습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

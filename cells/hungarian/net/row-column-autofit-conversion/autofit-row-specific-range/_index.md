@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor automatikus illesztése adott tartományba Aspose.Cells .NET
 
 ## Bevezetés
@@ -95,12 +89,3 @@ Megnézheted a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/
 Természetesen! Szerezhetsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy korlátlanul felfedezhessük a könyvtár lehetőségeit.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?  
 Támogatásért látogassa meg a következőt: [Aspose fórumok](https://forum.aspose.com/c/cells/9) ahol kérdéseket tehet fel és megoszthatja tapasztalatait más felhasználókkal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort Excel-arbetsblad efter namn C#-handledning
 
 ## Introduktion
@@ -117,11 +111,3 @@ När ett kalkylblad har tagits bort och ändringarna har sparats kan du inte åt
 
 ### Var kan jag hitta fler resurser om Aspose.Cells?
 Du kan kolla in den omfattande [dokumentation](https://reference.aspose.com/cells/net/) tillgänglig för att utforska fler funktioner och funktionaliteter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

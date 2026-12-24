@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ganti Regex
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Ya, Anda dapat membuat pola regex yang lebih kompleks untuk mencocokkan beberapa
 
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi untuk Aspose.Cells?  
 Anda dapat menemukan dokumentasi yang lengkap [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

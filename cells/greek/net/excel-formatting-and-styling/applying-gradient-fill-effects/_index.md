@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή εφέ γεμίσματος με διαβάθμιση στο Excel
 
 ## Εισαγωγή
@@ -137,11 +131,3 @@ workbook.Save(dataDir + "output.xlsx");
 Η δωρεάν δοκιμαστική περίοδος έχει ορισμένους περιορισμούς, συμπεριλαμβανομένου ενός υδατογραφήματος στα αρχεία εξόδου. Σκεφτείτε το ενδεχόμενο να αγοράσετε μια άδεια χρήσης για πλήρη λειτουργικότητα.
 ### Πού μπορώ να βρω την τεκμηρίωση του Aspose.Cells;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

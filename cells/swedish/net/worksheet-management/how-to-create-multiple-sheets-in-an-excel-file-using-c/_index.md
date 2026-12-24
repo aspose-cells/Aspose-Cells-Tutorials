@@ -51,10 +51,6 @@ title: Hur man skapar flera blad i en Excel‑fil med C#
 url: /sv/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar flera blad i en Excel-fil med C#
 
 Om du behöver **create multiple sheets** i en Excel-arbetsbok från C#, ger den här handledningen dig en färdig‑att‑köra lösning. I slutet av guiden har du ett program som genererar ett master‑blad, skapar detaljblad via smart markers, och sparar resultatet som en **XLSX**‑fil—med säker hantering av **duplicate sheet names**.
@@ -245,8 +241,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Excel-arbetsbok C# – Steg‑för‑steg‑guide för att skriva datum & spara som XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Skapa ny arbetsbok i C# – Lägg till formel och spara Excel‑fil](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Skapa excel‑arbetsbok och spara den till fil i C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

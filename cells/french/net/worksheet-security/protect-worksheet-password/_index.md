@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protégez l'intégralité de la feuille de calcul avec un mot de passe à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -112,11 +106,3 @@ Vous pouvez restreindre des actions telles que la modification de la structure, 
 Absolument ! Vous pouvez facilement appeler le `Unprotect` méthode sur la feuille de calcul lorsque vous souhaitez lever la protection.
 ### Puis-je tester Aspose.Cells avant de l'acheter ?
 Oui ! Aspose.Cells propose un [essai gratuit](https://releases.aspose.com/) afin que vous puissiez explorer ses capacités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

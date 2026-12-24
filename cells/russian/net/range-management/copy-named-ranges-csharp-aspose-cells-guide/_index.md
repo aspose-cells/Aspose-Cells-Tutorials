@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Копирование именованных диапазонов в C# с использованием Aspose.Cells: пошаговое руководство
 
 ## Введение
@@ -167,12 +160,3 @@ A5: Внедряйте блоки try-catch в свой код для изящн
 - **Форум поддержки**: [Поддержка сообщества Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Отправьтесь в путешествие с Aspose.Cells и измените свой способ управления данными Excel в приложениях .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

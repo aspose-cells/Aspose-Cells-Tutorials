@@ -22,10 +22,6 @@ title: Jak vytvořit sešit pomocí inteligentních značek – Průvodce Aspose
 url: /cs/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sešit s inteligentními značkami – Průvodce Aspose.Cells
 
 Už jste se někdy zamysleli **jak vytvořit sešit**, který automaticky vyplní data ze zdroje JSON? Nejste jediní – vývojáři se neustále ptají, jak přidat značky, které načtou hodnoty z polí, zejména při práci s Aspose.Cells. Dobrá zpráva? Je to poměrně jednoduché, jakmile pochopíte koncept inteligentních značek. V tomto tutoriálu vás provedeme vytvořením sešitu, přidáním značek, použitím pole JSON a konfigurací inteligentních značek v Aspose.Cells, abyste mohli generovat soubory Excel za běhu.
@@ -202,8 +198,3 @@ Prošli jsme **jak vytvořit sešit**, **jak přidat značky** a **použít json
 Vyzkoušejte kód, upravte JSON a experimentujte s dalšími značkami. Když zvládnete tyto stavební bloky, generování složitých Excel reportů bude hračka. Máte otázky nebo chcete sdílet zajímavý případ použití? Zanechte komentář níže — šťastné kódování!
 
 ![Diagram ukazující, jak vytvořit sešit s inteligentními značkami v Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "jak vytvořit sešit s Aspose.Cells inteligentními značkami")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

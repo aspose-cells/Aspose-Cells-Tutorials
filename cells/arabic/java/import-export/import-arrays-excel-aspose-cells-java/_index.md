@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استيراد المصفوفات بكفاءة إلى مصنف Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -191,11 +184,3 @@ public class ImportingFromArray {
 - [تنزيل Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [معلومات عن النسخة التجريبية المجانية والترخيص المؤقت](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

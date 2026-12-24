@@ -11,12 +11,6 @@ url: /cs/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komplexní tutoriál: Přidání popisků do grafů Excelu pomocí Aspose Cells pro Java
 
 ## Úvod
@@ -176,11 +170,3 @@ Prozkoumejte více o Aspose Cells pro Java:
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,12 +11,6 @@ url: /hi/java/cell-operations/master-cell-manipulation-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Aspose.Cells for Java के साथ सेल्स को कैसे कट करें
 
 बड़े स्प्रेडशीट्स को कुशलतापूर्वक संभालना उन डेवलपर्स के लिए एक महत्वपूर्ण कार्य है जो रोज़ डेटा के साथ काम करते हैं। इस गाइड में, आप Aspose.Cells for Java का उपयोग करके **सेल्स को कैसे कट करें** जल्दी और भरोसेमंद तरीके से सीखेंगे, जिससे आप मैन्युअल कॉपी‑पेस्ट प्रयास के बिना **बड़े Excel** फ़ाइलों को अनुकूलित कर सकेंगे।
@@ -155,11 +149,3 @@ A: बिल्कुल। यह थ्रेड‑सेफ़ ऑपरे�
 **अंतिम अपडेट:** 2026-03-20  
 **परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

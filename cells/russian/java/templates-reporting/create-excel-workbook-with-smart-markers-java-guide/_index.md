@@ -64,10 +64,6 @@ title: Создание рабочей книги Excel с Smart Markers – р
 url: /ru/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook с помощью Smart Markers – Руководство Java
 
 Когда‑то вам нужно **создать Excel workbook** с нуля, но вы не знаете, как внедрить динамические данные без написания бесконечного кода ячейка‑за‑ячейкой? Вы не одиноки. Во многих корпоративных проектах повторяется один и тот же шаблон: шаблон хранится на общем диске, список объектов приходит из сервиса, а готовый Excel‑файл должен быть доступен для скачивания за секунды.  
@@ -270,8 +266,3 @@ Smart Markers — это заполнители, которые процессо
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

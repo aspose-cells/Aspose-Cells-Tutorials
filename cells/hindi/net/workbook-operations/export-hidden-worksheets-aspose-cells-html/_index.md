@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ छिपी हुई वर्कशीट को HTML में निर्यात करना
 
 ## परिचय
@@ -164,11 +157,3 @@ A5: सुनिश्चित करें कि आपका लाइसे
 - **मुफ्त परीक्षण:** [Aspose.Cells आज़माएँ](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस:** [यहां आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

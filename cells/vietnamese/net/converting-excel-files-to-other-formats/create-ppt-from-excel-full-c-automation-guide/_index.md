@@ -24,10 +24,6 @@ title: Tạo PPT từ Excel – Hướng dẫn tự động hóa C# đầy đủ
 url: /vi/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo PPT từ Excel – Hướng dẫn Tự động hoá C# đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create PPT from Excel** mà không cần mở PowerPoint thủ công? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần chuyển bảng tính thành bộ slide một cách nhanh chóng, cho các báo cáo hàng tuần, bảng điều khiển bán hàng, hoặc bản tin email tự động. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể **convert Excel to PPT**, và thậm chí **automate Excel to PPT** như một phần của quy trình lớn hơn.
@@ -267,8 +263,3 @@ A: Aspose.Cells đọc dữ liệu và biểu đồ hiển thị nhưng bỏ qua
 
 **Q: Tôi có thể tạo PowerPoint 97‑2003 (`.ppt`) thay vì `.pptx` không?**  
 A: Có—chỉ cần thay đổi enum `SaveFormat`: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

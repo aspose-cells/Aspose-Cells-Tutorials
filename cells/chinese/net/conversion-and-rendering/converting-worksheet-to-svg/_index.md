@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中将工作表转换为 SVG
 
 ## 介绍
@@ -133,11 +127,3 @@ SVG（可缩放矢量图形）是一种网页友好格式，可以无限缩放�
 
 ### 我可以自定义 SVG 输出吗？
 是的，你可以调整 `ImageOrPrintOptions` 自定义 SVG 输出的各个方面，例如分辨率和缩放比例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

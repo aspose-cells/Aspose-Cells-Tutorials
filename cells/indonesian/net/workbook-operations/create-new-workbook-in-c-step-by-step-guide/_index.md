@@ -23,10 +23,6 @@ title: Buat workbook baru di C# – Panduan Langkah demi Langkah
 url: /id/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat workbook baru di C# – Panduan Langkah‑ demi‑ Langkah
 
 Ingin **membuat workbook baru di C#** tanpa membuat rambut rontok? Dalam tutorial ini kami akan membahas seluruh proses, mulai dari **menambahkan baris header** hingga **mencatat pesan error** ketika sesuatu tidak berjalan dengan baik. Baik Anda mengotomatisasi pipeline pelaporan atau hanya membutuhkan spreadsheet cepat untuk tugas sesaat, langkah‑langkah di bawah ini akan membawa Anda ke sana dengan cepat.
@@ -189,8 +185,3 @@ Kami baru saja menunjukkan cara **membuat workbook baru** di C#, **menambahkan b
 Cobalah kode tersebut, ubah nama header, atau tambahkan lebih banyak lembar—sesuaikan dengan skenario Anda. Selanjutnya Anda bisa menjelajahi pemformatan sel, menyisipkan formula, atau mengekspor ke CSV. Topik‑topik itu secara alami melanjutkan apa yang telah kami bahas di sini, jadi silakan gali lebih dalam.
 
 Ada pertanyaan tentang library tertentu atau butuh bantuan menyesuaikan ini ke .NET 6? Tinggalkan komentar di bawah, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

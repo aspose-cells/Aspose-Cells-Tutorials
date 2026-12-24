@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kontrolkę linii do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -135,11 +129,3 @@ Aspose.Cells to płatna biblioteka, ale możesz zacząć od [bezpłatny okres pr
 Oczywiście! Możesz ustawić właściwości kolorów linii za pomocą linii `LineColor` nieruchomość.
 ### Gdzie mogę uzyskać pomoc techniczną?
 Możesz uzyskać wsparcie od [Forum Aspose](https://forum.aspose.com/c/cells/9) gdzie członkowie społeczności i członkowie zespołu Aspose pomagają użytkownikom.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

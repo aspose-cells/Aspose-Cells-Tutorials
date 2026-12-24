@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις λειτουργίες εκτύπωσης Excel με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -236,11 +229,3 @@ workbook.Save(OutputDir + "/PrintCellErrorsAsNA_out.xls");
 4. **Εκπαιδευτικό Υλικό**Παραγωγή ευανάγνωστου έντυπου υλικού για εκπαιδευτική χρήση.
 
 Κατακτώντας αυτές τις λειτουργίες, μπορείτε να βελτιώσετε σημαντικά την ποιότητα και την αποτελεσματικότητα των παρουσιάσεων εγγράφων Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

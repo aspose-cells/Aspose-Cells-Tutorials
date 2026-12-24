@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσαρμόσετε ένα πλαίσιο κειμένου σε γραφήματα Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -156,12 +149,3 @@ lineformat.DashStyle = Aspose.Cells.Drawing.MsoLineDashStyle.Solid;
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9)
 
 Εφαρμόζοντας αυτά τα βήματα, θα είστε σε καλό δρόμο για να χρησιμοποιήσετε αποτελεσματικά το Aspose.Cells για .NET για να βελτιώσετε τις παρουσιάσεις γραφημάτων Excel με προσαρμοσμένα στοιχεία ελέγχου πλαισίου κειμένου. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

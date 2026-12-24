@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية اكتشاف تنسيقات ملفات Excel المشفرة باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ التعامل الآمن مع الملفات المشفرة تحديًا شائعًا يواجهه المطورون ومحترفو تكنولوجيا المعلومات. سواءً كان ضمان سرية المعلومات الحساسة أو التحقق من تنسيق مستند مشفر لضمان توافقه مع برامج أخرى، فقد تكون هذه المهام معقدة. يُبسّط Aspose.Cells لـ .NET هذه العمليات.
@@ -146,11 +139,3 @@ public static void Run()
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

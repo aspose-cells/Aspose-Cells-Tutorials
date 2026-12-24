@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel lapok láthatóságának kezelése az Aspose.Cells segítségével Java-ban
 
 ## Bevezetés
@@ -145,12 +138,3 @@ Megtanultad, hogyan manipulálhatod az Excel lapok láthatóságát az Aspose.Ce
 - [Támogatás](https://forum.aspose.com/c/cells/9)
 
 Kezdd el az Excel tabulátorok kezelésének elsajátítását az Aspose.Cells for Java segítségével, és vedd át teljes mértékben az irányítást az adataid kezelése és megjelenítése felett!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

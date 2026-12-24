@@ -23,10 +23,6 @@ title: Cách sao chép Pivot trong C# – Hướng dẫn chi tiết từng bư�
 url: /vi/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép Pivot trong C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách sao chép pivot** bảng một cách lập trình mà không cần kéo chúng thủ công trong Excel chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, cùng một bố cục pivot cần được áp dụng trên một tập hàng mới, và việc thực hiện thủ công là lãng phí thời gian.  
@@ -184,8 +180,3 @@ Bước tiếp theo? Hãy thử điều chỉnh script để:
 - Tích hợp mã vào một API ASP.NET Core để người dùng có thể tải lên file và nhận ngay phiên bản pivot đã sao chép.
 
 Chúc lập trình vui vẻ, và chúc quá trình tự động hoá Excel của bạn luôn suôn sẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

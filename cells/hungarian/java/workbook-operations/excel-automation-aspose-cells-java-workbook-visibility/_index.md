@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás Aspose.Cells Java-val: Master Workbook létrehozása és oszlopok/sorok láthatósága
 
 ## Bevezetés
@@ -225,12 +218,3 @@ Mostanra már alaposan ismernie kell az Excel-munkafüzetek létrehozásának é
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 
 Most, hogy minden szükséges erőforrással és tudással rendelkezel, kezdd el optimalizálni az Excel munkafolyamataidat az Aspose.Cells for Java segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

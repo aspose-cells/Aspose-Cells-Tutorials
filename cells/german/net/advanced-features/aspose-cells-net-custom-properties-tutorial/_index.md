@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benutzerdefinierte Eigenschaften in Aspose.Cells.NET-Arbeitsmappen beherrschen
 
 In der heutigen datengetriebenen Welt ist die Fähigkeit, Excel-Arbeitsmappen anzupassen und effizient zu verwalten, für Unternehmen und Entwickler gleichermaßen entscheidend. Ob Sie die Datenorganisation verbessern oder Ihren Tabellen spezifische Metadaten hinzufügen möchten – die Beherrschung benutzerdefinierter Eigenschaften in .NET-Arbeitsmappen mit Aspose.Cells kann entscheidend sein. In diesem Tutorial führen wir Sie durch das Hinzufügen einfacher und benutzerdefinierter DateTime-Eigenschaften zu einer Excel-Arbeitsmappe mit Aspose.Cells für .NET.
@@ -186,11 +179,3 @@ Versuchen Sie noch heute, diese Lösungen zu implementieren, um Ihre Excel-Workf
 - **Unterstützung**: [Treten Sie dem Aspose-Forum bei](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen für fortgeschrittenere Themen und Community-Support. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

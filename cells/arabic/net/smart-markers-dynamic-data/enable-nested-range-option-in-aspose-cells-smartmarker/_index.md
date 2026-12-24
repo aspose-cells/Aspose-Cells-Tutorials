@@ -32,10 +32,6 @@ title: تمكين خيار النطاق المتداخل في Aspose.Cells Smart
 url: /ar/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تمكين خيار النطاق المتداخل في Aspose.Cells SmartMarker
 
 هل تساءلت يومًا كيف **تمكن خيار النطاق المتداخل** في Aspose.Cells SmartMarkerProcessor؟ يتيح لك تفعيل هذه الميزة العمل مع بيانات هرمية مثل الطلبات وبنودها دون أي مشاكل.  
@@ -246,8 +242,3 @@ class Program
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Populate Excel with Nested Data Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

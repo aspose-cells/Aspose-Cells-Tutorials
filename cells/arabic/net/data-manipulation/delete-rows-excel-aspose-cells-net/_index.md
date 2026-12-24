@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # حذف صفوف متعددة في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -139,11 +132,3 @@ fstream.Close();
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 قم بتنفيذ هذا الحل اليوم وشاهد كيف يمكن لـ Aspose.Cells for .NET تعزيز قدراتك في التعامل مع بيانات Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

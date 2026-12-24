@@ -37,10 +37,6 @@ title: Excel-werkmap maken met Python – Volledige gids met voorwaardelijke opm
 url: /nl/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkboek maken met Python – Volledige gids met voorwaardelijke opmaak
 
 Heb je je ooit afgevraagd hoe je **create excel workbook python**‑scripts kunt maken die er gepolijst uitzien zonder Excel handmatig te openen? Je bent niet de enige. In veel data‑gedreven projecten moeten we spreadsheets genereren, cellen kleuren en zelfs datums markeren die binnen een specifiek bereik vallen — allemaal vanuit pure Python‑code.
@@ -212,8 +208,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel‑automatisering met Aspose.Cells .NET: Werkboek maken & externe koppelingen instellen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Excel‑werkboek maken en opslaan Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel‑werkboek maken en opslaan Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обновить элемент формулы Power Query
 
 ## Введение
@@ -131,11 +125,3 @@ Aspose.Cells — мощная библиотека для работы с фай
 
 ### Как я могу получить поддержку по Aspose.Cells?
 Вы можете получить поддержку через [Форум Aspose](https://forum.aspose.com/c/cells/9), где вы можете задать вопросы и найти ответы от сообщества и команды Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

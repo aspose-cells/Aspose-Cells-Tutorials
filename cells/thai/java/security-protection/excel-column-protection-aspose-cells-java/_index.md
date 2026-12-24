@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การป้องกันคอลัมน์ Excel ด้วย Aspose.Cells สำหรับ Java
 
 ปลดล็อกศักยภาพทั้งหมดของเวิร์กบุ๊ก Excel ของคุณโดยเรียนรู้ฟีเจอร์การป้องกันคอลัมน์ด้วย Aspose.Cells สำหรับ Java คำแนะนำที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการปลดล็อกและล็อกคอลัมน์ รวมถึงการปกป้องเวิร์กชีตทั้งหมด
@@ -223,11 +216,3 @@ wb.save(dataDir + "PColumnWorksheet_out.xls");
 - [ดาวน์โหลดเวอร์ชั่นล่าสุด](https://releases.aspose.com/cells/java/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [แพ็คทดลองใช้งานฟรี](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

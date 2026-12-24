@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Creation and Manipulation Using Aspose.Cells .NET
 
 Efficiently manage Excel workbooks within .NET applications with the powerful Aspose.Cells library. This detailed guide will walk you through creating a new workbook, accessing worksheets, adding data to cells, inserting images with cell references, and saving your work seamlessly.
@@ -173,11 +166,3 @@ Explore further with these resources:
 - **Free Trial & License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Ready to take your .NET applications to the next level with Excel automation? Start experimenting today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

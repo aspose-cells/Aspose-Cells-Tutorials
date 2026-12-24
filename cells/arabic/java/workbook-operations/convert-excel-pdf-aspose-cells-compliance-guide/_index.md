@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل Excel إلى PDF باستخدام Aspose.Cells Java: دليل الامتثال لـ PDFA-1a
 
 ## مقدمة
@@ -146,11 +139,3 @@ A3: استخدم ممارسات إدارة الذاكرة الفعالة وقم 
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 يوفر لك هذا الدليل الأدوات والمعرفة اللازمة للاستفادة من Aspose.Cells for Java بشكل فعال، مما يعزز قدرات معالجة المستندات لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

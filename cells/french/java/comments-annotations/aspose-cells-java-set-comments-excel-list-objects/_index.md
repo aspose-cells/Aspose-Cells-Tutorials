@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des commentaires aux objets d'une liste Excel avec Aspose.Cells pour Java
 
 Dans le domaine de la gestion des données, annoter efficacement les feuilles de calcul est essentiel pour la clarté et la collaboration. Si vous rencontrez des difficultés pour ajouter des commentaires directement à des objets spécifiques dans un classeur Excel avec Java, ce guide vous sera utile. Nous découvrirons comment ajouter des commentaires aux objets de type tableau ou liste dans une feuille de calcul Excel avec Aspose.Cells pour Java, votre solution complète pour les manipulations Excel avancées.
@@ -171,11 +164,3 @@ Félicitations ! Vous avez appris à ajouter des commentaires aux objets de lis
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources tout en poursuivant votre voyage avec Aspose.Cells pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

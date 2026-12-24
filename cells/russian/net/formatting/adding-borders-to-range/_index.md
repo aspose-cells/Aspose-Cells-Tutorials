@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление границ к диапазону в Excel с помощью Aspose.Cells
   
 Aspose.Cells for .NET — это мощная библиотека, которая позволяет разработчикам программно создавать, изменять и форматировать файлы Excel. В этом примере мы демонстрируем, как добавлять границы к определенному диапазону ячеек в рабочей книге Excel с помощью C#. Вы узнаете, как создать рабочую книгу, получить доступ к рабочему листу, определить диапазон и применить толстые границы в разных направлениях. В этом руководстве представлен практический подход к форматированию Excel, что упрощает улучшение визуальной структуры ваших электронных таблиц.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке:  
 Чтобы использовать Aspose.Cells для .NET, выполните следующие шаги установки:  
 
@@ -49,11 +38,3 @@ Aspose.Cells for .NET — это мощная библиотека, котора
 Чтобы приобрести лицензию, перейдите по ссылке [Страница покупки Aspose](https://purchase.aspose.com/buy).  
 Для получения полной документации посетите [Документация Aspose.Cells для .NET](https://docs.aspose.com/cells/net/).  
 Чтобы изучить полный справочник API, посетите [Справочник API Aspose.Cells для .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

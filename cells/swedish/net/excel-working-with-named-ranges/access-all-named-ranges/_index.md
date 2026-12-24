@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till alla namngivna områden i Excel
 
 ## Introduktion
@@ -81,11 +75,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för full användning krävs en 
 Du kan besöka [Aspose-dokumentation](https://reference.aspose.com/cells/net/) för mer detaljerad information.
 ### Vad ska jag göra om jag stöter på problem?
 Om du stöter på problem kan du söka stöd hos [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

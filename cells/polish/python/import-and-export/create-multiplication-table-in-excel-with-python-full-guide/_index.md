@@ -32,10 +32,6 @@ title: Utwórz tabelę mnożenia w Excelu za pomocą Pythona – pełny przewodn
 url: /pl/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz tabelę mnożenia w Excelu przy użyciu Pythona – Pełny przewodnik
 
 Zastanawiałeś się kiedyś, jak **create multiplication table** w Excelu bez ręcznego wpisywania każdej komórki? Nie jesteś sam. W wielu scenariuszach raportowania potrzebna jest szybka siatka produktów 5×5 (lub większa), a robienie tego ręcznie jest stratą czasu.  
@@ -206,8 +202,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć i konfigurować skoroszyty Excel przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Samouczek Aspose.Cells .NET: Jak łatwo tworzyć i modyfikować skoroszyty Excel](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [Jak tworzyć i stylizować nazwane zakresy w Excelu przy użyciu Aspose.Cells .NET | przewodnik krok po kroku](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

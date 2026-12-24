@@ -36,10 +36,6 @@ title: Como criar uma pasta de trabalho Excel com datas de era japonesa em Java
 url: /pt/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar uma pasta de trabalho Excel com datas de era japonesa em Java
 
 Se você precisa **criar uma pasta de trabalho Excel** que armazene datas de era japonesa, este guia mostra os passos exatos. Você verá como formatar a célula como Geral, aplicar estilo à célula do Excel e, finalmente, **salvar a pasta de trabalho XLSX** para que a data seja interpretada corretamente.
@@ -200,8 +196,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

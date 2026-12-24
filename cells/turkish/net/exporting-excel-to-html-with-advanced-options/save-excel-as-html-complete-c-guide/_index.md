@@ -25,10 +25,6 @@ title: Excel'i HTML olarak kaydet – Tam C# Rehberi
 url: /tr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML Olarak Kaydet – Tam C# Rehberi
 
 Excel'i **HTML olarak kaydetmek** gerektiğinde ama hangi API'yi seçeceğinizi bilemediğiniz oldu mu? Yalnız değilsiniz. Birçok geliştirici bir `.xlsx` dosyasına bakar, onu web'de nasıl sunacaklarını merak eder ve ardından normal “farklı kaydet” iletişim kutusunun başsız bir hizmette bir seçenek olmadığını keşfeder.  
@@ -245,8 +241,3 @@ Artık tek‑sayfa ya da çok‑sayfalı çalışma kitapları için dondurulmu�
 Seçeneklerle denemeler yapmaktan çekinmeyin—belki gömülü resimleri kapatıp ayrı sunabilir, ya da CSS'i sitenizin temasıyla eşleştirebilirsiniz. Sorun yaşarsanız, Aspose.Cells dokümantasyonu ve topluluk forumları mükemmel kaynaklardır.
 
 Kodlamanın tadını çıkarın, ve elektronik tabloları şık web sayfalarına dönüştürmenin keyfini yaşayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

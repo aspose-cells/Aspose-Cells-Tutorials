@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Åtkomst till Excel-celler via index med hjälp av Aspose.Cells för Java
 
 Inom datamanipulation är det viktigt att programmatiskt komma åt specifika celler i en Excel-fil för uppgifter som att automatisera rapporter eller integrera data från olika källor. Den här handledningen guidar dig genom att använda Aspose.Cells för Java för att effektivt komma åt celler via deras rad- och kolumnindex. I slutändan kommer du att vara skicklig på att utnyttja Aspose.Cells i dina Java-applikationer.
@@ -176,12 +169,3 @@ Du har nu lärt dig hur du kommer åt celler via deras rad- och kolumnindex med 
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här handledningen är du på god väg att bemästra Aspose.Cells för Java. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

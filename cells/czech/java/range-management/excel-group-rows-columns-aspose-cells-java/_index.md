@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Seskupování a vytváření osnov v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -195,11 +188,3 @@ Nyní máte dovednosti seskupovat řádky a sloupce a také konfigurovat nastave
 
 ## Zdroje
 - **Dokumentace**: [Dokumentace k Aspose.Cells v Javě](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

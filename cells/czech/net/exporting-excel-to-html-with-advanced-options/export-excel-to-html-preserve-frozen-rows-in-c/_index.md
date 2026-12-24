@@ -25,10 +25,6 @@ title: Exportovat Excel do HTML – zachovat zmražené řádky v C#
 url: /cs/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel do HTML – Zachování zmražených řádků v C#
 
 Už jste někdy potřebovali **exportovat Excel do HTML** a přemýšleli, jestli zmražené řádky, které jste hodiny nastavovali, přežijí konverzi? Nejste v tom sami. V mnoha přehledových nástěnkách zůstávají nejvyšší řádky připnuté, zatímco uživatelé posouvají stránku, a ztráta tohoto rozvržení v HTML pohledu je skutečný problém.  
@@ -204,8 +200,3 @@ Pamatujte, klíčové kroky jsou:
 Odtud můžete dál experimentovat — například hromadně zpracovat celý adresář, vložit vlastní CSS, nebo embedovat HTML do většího reportovacího portálu. Stejný vzor funguje pro **save workbook as html** v jakémkoli .NET projektu, ať už cílíte na desktopovou utilitu nebo cloudovou službu.
 
 Máte otázky ohledně zpracování grafů, obrázků nebo ochrany citlivých dat během exportu? Zanechte komentář nebo se podívejte na naše související tutoriály o **convert xlsx to html** s vlastním stylingem a **export excel with freeze** pro více‑listové sešity. Šťastné kódování a užijte si hladký přechod z Excelu na web!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

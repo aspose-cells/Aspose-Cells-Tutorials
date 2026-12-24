@@ -52,10 +52,6 @@ title: Aspose.Cells का उपयोग करके Excel में टि�
 url: /hi/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Excel में टिप्पणी कैसे डालें
 
 क्या आपने कभी मैन्युअल रूप से फ़ाइल खोलें बिना Excel शीट में **how to insert comment** करने के बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को टेम्पलेट फ़ाइलों से Excel उत्पन्न करने, एनोटेशन जोड़ने, और परिणाम को अंतिम‑उपयोगकर्ताओं तक कोड के माध्यम से भेजने की आवश्यकता होती है। इस ट्यूटोरियल में हम एक व्यावहारिक उदाहरण के माध्यम से चलेंगे जो न केवल **how to insert comment** दिखाता है बल्कि यह भी दर्शाता है कि टेम्पलेट से Excel कैसे जेनरेट करें, Excel वर्कबुक टेम्पलेट कैसे बनाएं, और Aspose.Cells स्मार्ट मार्कर्स का उपयोग करके Excel टेम्पलेट डेटा कैसे भरें।
@@ -269,8 +265,3 @@ Next, you might explore:
 - [Aspose.Cells और स्मार्ट मार्कर्स का उपयोग करके डेटा के साथ Excel भरें](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Java के लिए Aspose.Cells के साथ Excel स्मार्ट मार्कर्स को ऑटोमेट कैसे करें](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [डायनामिक Excel रिपोर्टिंग के लिए C# में Aspose.Cells स्मार्ट मार्कर्स को कैसे लागू करें](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

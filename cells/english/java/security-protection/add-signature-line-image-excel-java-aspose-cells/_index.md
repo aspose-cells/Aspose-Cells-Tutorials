@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Signature Line to an Image in Excel Using Java and Aspose.Cells
 
 ## Introduction
@@ -180,12 +173,3 @@ We encourage you to try implementing these solutions and see how they can stream
 - **Documentation:** Explore detailed guides at [Aspose Reference](https://reference.aspose.com/cells/java/).
 - **Download Library:** Access the latest versions from [Releases Page](https://releases.aspose.com/cells/java/).
 - **Purchase License:** Visit [Buy Aspose Cells](https://purchase.aspose.com/buy) to get your permanent license.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

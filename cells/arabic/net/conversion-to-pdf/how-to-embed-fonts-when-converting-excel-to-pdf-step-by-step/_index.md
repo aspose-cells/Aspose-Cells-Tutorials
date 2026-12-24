@@ -67,10 +67,6 @@ title: كيفية تضمين الخطوط عند تحويل Excel إلى PDF –
 url: /ar/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند تحويل Excel إلى PDF – دليل كامل
 
 هل تساءلت يومًا **كيفية تضمين الخطوط عند تحويل Excel إلى PDF** بحيث يبدو الناتج مطابقًا تمامًا للجدول الأصلي؟ لست وحدك—فغياب الخطوط أو استبدالها مشكلة شائعة، خاصةً عندما تشارك ملفات PDF مع زملاء لا يمتلكون نفس الخطوط المثبتة. في هذا الدليل سنستعرض حلًا مختصرًا وعملًا بالكامل لا يقتصر فقط على **تحويل Excel إلى PDF** بل يضمن أيضًا أن الخطوط تُحمل مع الملف.
@@ -255,8 +251,3 @@ catch (Exception ex)
 - [حفظ مصنف Excel كملف PDF مع خطوط مخصصة باستخدام Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [حفظ مصنف Excel PDF خطوط مخصصة Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [حفظ مصنف Excel PDF خطوط مخصصة Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

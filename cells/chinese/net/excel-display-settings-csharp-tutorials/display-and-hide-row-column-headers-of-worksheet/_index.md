@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 显示和隐藏工作表的行列标题
 
 ## 介绍
@@ -133,11 +127,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于管理 Excel 电子表格
 
 ### 如何获得 Aspose.Cells 的临时许可证？  
 您可以申请临时许可证进行评估，网址为 [此链接](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

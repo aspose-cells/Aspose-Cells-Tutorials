@@ -11,12 +11,6 @@ url: /th/java/charts-graphs/add-pictures-to-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มรูปภาพในแผนภูมิ Java ด้วย Aspose.Cells
 
 ## บทนำ
@@ -169,11 +163,3 @@ A5: ใช่ – ดาวน์โหลดภาพด้วย `HttpURLConne
 **อัปเดตล่าสุด:** 2026-03-31  
 **ทดสอบด้วย:** Aspose.Cells for Java 25.3  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

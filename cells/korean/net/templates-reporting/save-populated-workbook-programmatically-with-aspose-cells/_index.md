@@ -50,10 +50,6 @@ title: Aspose.Cells를 사용하여 채워진 워크북을 프로그래밍 방�
 url: /ko/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 프로그램을 통해 채워진 워크북 저장 – 완전 C# 가이드
 
 Ever wondered how to **save populated workbook programmatically** without opening Excel manually? You’re not the only one—many developers need a reliable way to **generate Excel report from template** for invoices, dashboards, or audit logs.
@@ -275,8 +271,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 생성 및 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 생성 및 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET을 사용하여 사용자 정의 글꼴로 Excel 워크북을 PDF로 저장하는 방법](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

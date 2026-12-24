@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Özel Sıralama ve Gizleme ile Pivot Tabloları Kaydetme
 
 ## giriiş
@@ -116,11 +110,3 @@ Geçici lisans için başvuruda bulunabilirsiniz. [geçici lisans sayfası](http
 Herhangi bir soru veya sorununuz varsa, şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9)Topluluktan ve Aspose ekibinden destek bulabileceğiniz yer.
 ### Aspose.Cells için ücretsiz deneme sürümü mevcut mu?
 Evet! Satın almadan önce özelliklerini test etmek için Aspose.Cells'in ücretsiz deneme sürümünü indirebilirsiniz. Ziyaret edin [ücretsiz deneme sayfası](https://releases.aspose.com/) Başlamak için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

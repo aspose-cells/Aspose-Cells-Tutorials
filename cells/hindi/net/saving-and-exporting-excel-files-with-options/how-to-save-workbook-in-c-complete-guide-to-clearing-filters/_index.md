@@ -26,10 +26,6 @@ title: C# में वर्कबुक को कैसे सहेजें
 url: /hi/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कबुक कैसे सहेजें – फ़िल्टर साफ़ करने और Excel निर्यात करने की पूरी गाइड
 
 क्या आपने कभी **वर्कबुक को कैसे सहेजें** इस बात पर विचार किया है जब आप उन परेशान करने वाले फ़िल्टर एरो को हटा चुके हों? आप अकेले नहीं हैं। कई डेवलपर्स को प्रोग्रामेटिकली फ़िल्टर हटाने, C# में Excel फ़ाइल पढ़ने, और फिर डेटा खोए बिना बदलावों को स्थायी बनाने में दिक्कत होती है। अच्छी खबर? सही कदम जानने के बाद यह काफी सरल है।
@@ -226,8 +222,3 @@ namespace ExcelFilterDemo
 कोई सवाल या जटिल Excel परिदृश्य है? नीचे टिप्पणी छोड़ें, और हम साथ मिलकर समाधान निकालेंगे। Happy coding!  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "वर्कबुक लोडिंग, फ़िल्टर क्लियरिंग, और सेविंग प्रक्रिया")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

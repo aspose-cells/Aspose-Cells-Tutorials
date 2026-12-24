@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile HTML'de Tablo Stillerine Önek Nasıl Eklenir
 
 ## giriiş
@@ -180,12 +173,3 @@ Bu eğitim, çalışma kitabı hücrelerini biçimlendirmek ve HTML çıktısın
 - **Ücretsiz Deneme:** [Ücretsiz denemeyle başlayın](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans:** [Geçici lisans talebinde bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Yardım için Aspose forumuna katılın](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

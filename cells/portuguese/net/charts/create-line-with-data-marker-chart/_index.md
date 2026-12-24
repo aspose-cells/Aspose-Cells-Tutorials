@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie um gráfico de linhas com marcadores de dados em Aspose.Cells
 
 Este tutorial demonstra como criar um gráfico de linhas com marcadores de dados em uma pasta de trabalho do Excel usando o Aspose.Cells para .NET. Você aprenderá a gerar dados aleatórios, inseri-los em uma planilha e configurar um gráfico visualmente atraente com estilos personalizáveis. O guia abrange tudo, desde a configuração da sua pasta de trabalho até o salvamento do arquivo final. Seja para automatizar relatórios do Excel ou aprimorar a visualização de dados, este exemplo passo a passo ajudará você a implementar gráficos de linhas sem esforço usando C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação:  
 
 Para usar o Aspose.Cells para .NET em seu projeto, siga estas etapas:  
@@ -54,11 +43,3 @@ Para um teste gratuito, visite [Teste gratuito do Aspose](https://releases.aspos
 Para adquirir uma licença, acesse [Página de compra da Aspose](https://purchase.aspose.com/buy).  
 Para documentação completa, visite [Documentação do Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar a referência completa da API, confira [Referência da API Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

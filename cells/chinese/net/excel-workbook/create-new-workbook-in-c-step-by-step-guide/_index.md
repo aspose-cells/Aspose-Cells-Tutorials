@@ -20,10 +20,6 @@ title: 在 C# 中创建新工作簿 – 步骤指南
 url: /zh/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建新工作簿 – 完整编程指南
 
 是否曾经需要 **create new workbook**（创建新工作簿）却不确定该先操作哪些对象？你并不孤单；很多开发者在自动化 Excel 文件时都会遇到这个难题。在本教程中，我们将一步步演示如何创建全新的工作簿、插入表格、切换自动筛选，并最终 **save workbook as xlsx**（将工作簿保存为 xlsx）——所有代码均可直接运行。
@@ -194,8 +190,3 @@ public class WorkbookDemo
 - **读取已有工作簿** —— 将 `new Workbook()` 替换为 `new Workbook("ExistingFile.xlsx")`，即可在运行时修改现有文件。
 
 欢迎自由实验，如有疑问请在评论区留言。祝编码愉快，尽情享受 C# 自动化 Excel 的乐趣！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 'Aspose.Cells: تعيين الصيغة باستخدام دالة EXPAND �
 url: /ar/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل Java الكامل لاستخدام Aspose.Cells لتعيين الصيغة باستخدام الدالة EXPAND
 
 إذا كنت بحاجة إلى **aspose cells set formula** برمجياً، فإن هذا الدرس يوضح لك بالضبط كيفية القيام بذلك. ستتعلم كيفية استخدام الدالة EXPAND لإنشاء نطاق ديناميكي ينمو بخمسة صفوف وخمسة أعمدة من خلية بداية، كل ذلك من خلال كود Java.
@@ -231,8 +227,3 @@ public class ExpandFunctionDemo {
 - [إتقان Aspose.Cells Java: كيفية إيقاف حساب الصيغ في Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [تحويل جداول Excel إلى نطاقات باستخدام Aspose.Cells Java&#58; دليل خطوة بخطوة](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [كيفية تعيين إصدار مستند Excel باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

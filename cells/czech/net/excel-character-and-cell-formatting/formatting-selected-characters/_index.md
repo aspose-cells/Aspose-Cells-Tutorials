@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování vybraných znaků v Excelu
 
 ## Zavedení
@@ -96,11 +90,3 @@ Ano, Aspose.Cells je kompatibilní s .NET Core, takže je všestranný pro různ
 Můžete se podívat na [Dokumentace](https://reference.aspose.com/cells/net/) pro podrobnější příklady a návody.
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?
 Dočasnou licenci můžete získat tímto způsobem [Dočasný odkaz na licenci](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

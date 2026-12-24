@@ -24,10 +24,6 @@ title: Xuất Excel sang PowerPoint – Hướng dẫn C# đầy đủ
 url: /vi/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang PowerPoint – Hướng dẫn C# đầy đủ
 
 Cần **xuất Excel sang PowerPoint**? Bạn đã đến đúng nơi. Dù bạn đang tạo một bộ slide bán hàng hàng tuần hay tự động hoá quy trình báo cáo, việc chuyển một worksheet Excel thành một bộ slide PowerPoint có thể tiết kiệm hàng giờ công việc sao chép‑dán.  
@@ -241,8 +237,3 @@ Từ đây bạn có thể khám phá:
 Hãy chạy thử code, điều chỉnh print area, và xem dữ liệu Excel của bạn hiện ra trong PowerPoint một cách tự động — không cần sao chép‑dán thủ công. Nếu gặp khó khăn, hãy tham khảo tài liệu Aspose.Cells hoặc để lại bình luận bên dưới. Chúc lập trình vui!  
 
 ![Diagram showing export excel to powerpoint workflow](/images/export-excel-to-powerpoint.png "export excel to powerpoint workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Hoe WRAPCOLS in C# te gebruiken en een werkmap op te slaan als XLSX
 url: /nl/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe WRAPCOLS te gebruiken in C# en werkmap opslaan als XLSX
 
 Als je **hoe WRAPCOLS te gebruiken** nodig hebt om gegevens in een Excel‑bestand te reorganiseren, laat deze gids je een volledige, uitvoerbare oplossing zien. Je ziet een **excel wrapcols‑voorbeeld**, leert hoe je **een bereik in rijen splitst** met WRAPROWS, en eindigt met **werkmap opslaan als XLSX** — alles **programmatically** gedaan.
@@ -222,7 +218,6 @@ Je weet nu **hoe WRAPCOLS te gebruiken** om een verticaal bereik in meerdere kol
 
 Veel programmeerplezier, en geniet van het automatiseren van je Excel‑werkstromen!
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -230,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [hoe wrapcols te gebruiken in C# – Volledige gids met Excel WRAPROWS & Formules opnieuw berekenen](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Hoe WRAPCOLS te gebruiken in C# – Een array omvormen tot een matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [Hoe WRAPCOLS te gebruiken – Complete gids voor C# Excel‑automatisering](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: كيفية تصدير المخططات – دليل PowerPoint الكام
 url: /ar/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير المخططات – دليل PowerPoint كامل بلغة C#
 
 هل تساءلت يومًا **كيفية تصدير المخططات** من عرض PowerPoint دون فقدان القدرة على تعديلها لاحقًا؟ لست وحدك. في العديد من خطوط تقارير البيانات، تعيش بيانات المخطط داخل ملف PPTX، وبمجرد أن تسلم الملف، غالبًا ما يحتاج المستلم إلى تعديل قيمة أو تغيير تسمية. الخبر السار هو أنه ببضع أسطر من C# يمكنك الحفاظ على قابلية التحرير، ويمكنك أيضًا تصدير كائنات OLE المضمنة في نفس الوقت.
@@ -230,8 +226,3 @@ foreach (ISlide slide in presentation.Slides)
 - [كيفية تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells لـ .NET (دليل خطوة بخطوة)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [كيفية تطبيق السمات على مخططات Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

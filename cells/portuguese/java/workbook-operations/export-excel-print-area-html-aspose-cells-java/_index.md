@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Carregando e Exportando a Área de Impressão do Excel para HTML
 
 ## Introdução
@@ -228,11 +221,3 @@ Pronto para implementar essas soluções? Explore a documentação fornecida por
 - **Teste gratuito:** Acesse licenças de teste para testar recursos em [Testes gratuitos do Aspose](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** Solicite uma licença temporária para avaliação estendida em [Página de licença](https://purchase.aspose.com/temporary-license/).
 - **Apoiar:** Obtenha assistência da comunidade ou da equipe de suporte da Aspose em seu [Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

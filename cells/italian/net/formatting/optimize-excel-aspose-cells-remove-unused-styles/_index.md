@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ottimizza le tue cartelle di lavoro Excel con Aspose.Cells: rimuovi gli stili inutilizzati
 
 ## Introduzione
@@ -162,11 +155,3 @@ Visita il [documentazione ufficiale](https://reference.aspose.com/cells/net/) ed
 - **Prova gratuita**: [Per iniziare](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Fai domanda qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Fai domande](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

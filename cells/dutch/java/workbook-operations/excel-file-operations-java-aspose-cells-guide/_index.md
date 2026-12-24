@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestandsbewerkingen in Java onder de knie krijgen met Aspose.Cells
 
 In de huidige datagedreven omgeving is het efficiënt beheren en analyseren van Excel-bestanden cruciaal voor bedrijven in diverse sectoren. Of u nu financieel analist, business intelligence-professional of iemand bent die graag nauwgezet gegevens organiseert, het verwerken van complexe Excel-bestanden kan een uitdaging zijn. Deze uitgebreide handleiding laat zien hoe u moeiteloos een Excel-werkmap laadt en toegang krijgt tot de betreffende gebieden binnen benoemde bereiken met behulp van Aspose.Cells in Java.
@@ -193,11 +186,3 @@ In deze tutorial heb je geleerd hoe je een Excel-werkmap laadt met Aspose.Cells 
 
 ## Bronnen
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

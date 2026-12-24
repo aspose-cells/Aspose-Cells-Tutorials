@@ -20,10 +20,6 @@ title: 在 C# 中创建新工作簿 – 保留数据透视表
 url: /zh/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建新工作簿 – 保留数据透视表
 
 是否曾需要在 C# 中 **创建新工作簿**，并且其中包含另一个文件中数据透视表的完整副本？你并不是唯一遇到这种情况的人。在许多报表流程中，数据透视表是分析的核心，移动数据时丢失其定义简直是噩梦。
@@ -186,8 +182,3 @@ namespace PivotCopyDemo
 下一步可以尝试将复制的范围扩展到引用同一数据透视表的图表，或使用 `PasteOptions` 完全保留格式。相同的模式同样适用于 Aspose.Cells 的其他对象，如表格和命名范围，欢迎自行扩展。
 
 如果你遇到特殊情况——比如数据透视表从外部数据库获取数据，或工作簿存放在云端——欢迎在下方留言，我们一起解决。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

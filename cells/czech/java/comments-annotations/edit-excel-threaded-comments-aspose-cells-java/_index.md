@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Úprava komentářů ve vláknech v Excelu pomocí Aspose.Cells v Javě
 
 Excel je nezbytný pro spolupráci a správu dat, ale programově upravované vláknové komentáře mohou být náročné. Tento tutoriál vás provede používáním knihovny Aspose.Cells pro efektivní úpravu vláknových komentářů v souboru Excelu pomocí Javy.
@@ -161,12 +154,3 @@ Pokud vám tento tutoriál pomohl, zkuste tyto techniky implementovat ve svých 
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Cells zdarma](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

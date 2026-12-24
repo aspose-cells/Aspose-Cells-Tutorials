@@ -65,10 +65,6 @@ title: Uložit sešit jako XLSX – Generovat XLSX z JSON
 url: /cs/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako XLSX – Generování XLSX z JSON
 
 Už jste někdy potřebovali **save workbook as xlsx**, ale měli jste jen JSON data? Nejste jediní, kdo na to narazí. Ať už získáváte odpovědi z API, čtete konfigurační soubor, nebo jen experimentujete s datově řízenými Excel reporty, převod JSON do přehledné tabulky je častý požadavek.
@@ -239,8 +235,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit soubory XLSX pomocí Aspose.Cells pro .NET: krok za krokem průvodce](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [Jak uložit Excel sešit v Javě pomocí Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la largeur de toutes les colonnes d'une feuille de calcul avec Aspose.Cells
 
 ## Introduction
@@ -90,12 +84,3 @@ Oui, Aspose propose un [essai gratuit](https://releases.aspose.com/) pour Aspose
 Vous pouvez acheter Aspose.Cells pour .NET directement auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).
 ### Où puis-je trouver plus d’informations et d’assistance pour Aspose.Cells pour .NET ?
 Vous pouvez trouver le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) sur le site Web d'Aspose, et si vous avez besoin d'aide supplémentaire, vous pouvez contacter le [Équipe de support Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

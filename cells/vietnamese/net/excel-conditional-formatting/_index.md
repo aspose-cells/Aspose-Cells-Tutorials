@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng có điều kiện của Excel
 
 ## Giới thiệu
@@ -25,8 +19,6 @@ Với Aspose.Cells for .NET, việc áp dụng định dạng có điều kiện
 
 Bạn muốn khám phá thêm ví dụ? Hãy khám phá [áp dụng định dạng có điều kiện khi chạy trong Excel](./applying-conditional-formatting-at-runtime/) hướng dẫn để làm chủ tính năng này.
 
-
-
 ## Hướng dẫn định dạng có điều kiện trong Excel
 ### [Áp dụng Định dạng có Điều kiện tại Runtime trong Excel](./applying-conditional-formatting-at-runtime/)
 Tìm hiểu cách áp dụng định dạng có điều kiện khi chạy trong Excel với Aspose.Cells cho .NET trong hướng dẫn toàn diện, từng bước này.
@@ -35,11 +27,3 @@ Hướng dẫn chi tiết cách tạo định dạng có điều kiện trong Ex
 
 ### [Tạo Workbook Excel C# – Hướng dẫn từng bước với Định dạng có điều kiện](./create-excel-workbook-c-step-by-step-guide-with-conditional/)
 Hướng dẫn chi tiết cách tạo workbook Excel bằng C# và áp dụng định dạng có điều kiện trong Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

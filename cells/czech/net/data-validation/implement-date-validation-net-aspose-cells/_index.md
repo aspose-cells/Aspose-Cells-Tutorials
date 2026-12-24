@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat validaci data v .NET s Aspose.Cells
 ## Ověřování dat v .NET aplikacích pomocí Aspose.Cells
 
@@ -172,11 +165,3 @@ A5: Ano, integrujte to do logiky backendu pro dynamické ověřování uživatel
 - **Bezplatná zkušební verze:** Začněte experimentovat s bezplatnou zkušební verzí [zde](https://releases.aspose.com/cells/net/).
 - **Dočasná licence:** Požádejte o dočasnou licenci pro vyzkoušení všech funkcí [zde](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory:** případě dalších dotazů se zapojte do diskusí komunity [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

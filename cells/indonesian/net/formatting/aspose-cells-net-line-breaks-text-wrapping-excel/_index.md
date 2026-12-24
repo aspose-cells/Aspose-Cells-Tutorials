@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Pemisah Baris & Pembungkusan Teks di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -163,11 +156,3 @@ Untuk eksplorasi lebih lanjut, bereksperimenlah dengan berbagai gaya dan format 
 - **Licenc vásárlása:** Jelajahi opsi lisensi di [vásárlási oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc:** Cobalah fitur tanpa komitmen di [Bagian lisensi sementara Aspose](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Bergabunglah dengan forum komunitas untuk mendapatkan dukungan dan diskusi terkait Aspose.Cells di [halaman forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

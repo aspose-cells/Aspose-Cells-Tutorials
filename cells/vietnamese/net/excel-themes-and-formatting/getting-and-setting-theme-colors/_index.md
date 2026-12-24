@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận và thiết lập màu chủ đề trong Excel
 
 ## Giới thiệu
@@ -103,11 +97,3 @@ Có, bạn có thể thay đổi màu chủ đề của từng trang tính trong
 Có, nếu bạn muốn quay lại màu chủ đề mặc định, bạn có thể lấy lại và thiết lập lại chúng bằng các phương thức GetThemeColor và SetThemeColor tương tự.
 ### Tôi có thể tự động hóa quy trình này cho nhiều sổ làm việc không?
 Chắc chắn rồi! Aspose.Cells cho phép bạn áp dụng các thay đổi chủ đề theo chương trình trên nhiều sổ làm việc trong một quy trình hàng loạt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

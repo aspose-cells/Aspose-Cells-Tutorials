@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zabezpieczyć skoroszyty programu Excel za pomocą Aspose.Cells dla platformy .NET: kompleksowy przewodnik
 Odblokuj moc zabezpieczania współdzielonych skoroszytów programu Excel bez wysiłku, korzystając z Aspose.Cells dla .NET. W tym przewodniku dowiesz się, jak chronić i usuwać ochronę skoroszytów, zarządzać właściwościami i optymalizować wydajność.
 
@@ -148,11 +141,3 @@ Aby jeszcze bardziej poszerzyć swoją wiedzę specjalistyczną:
 - **Pobierać:** Uzyskaj dostęp do najnowszych wersji Aspose.Cells dla .NET [Tutaj](https://releases.aspose.com/cells/net/).
 - **Kup licencję:** Kup pełną licencję, aby odblokować wszystkie funkcje bez ograniczeń.
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnej wersji próbnej, aby ocenić możliwości Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

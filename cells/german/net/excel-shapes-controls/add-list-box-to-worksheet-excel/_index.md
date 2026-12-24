@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Listenfeld zum Arbeitsblatt in Excel hinzufügen
 
 ## Einführung
@@ -115,11 +109,3 @@ Sie können auf das Listenfeld zugreifen und es aus dem `Shapes` Sammlung mit `s
 Ja, ändern Sie einfach die `LinkedCell` -Eigenschaft in jede andere Zelle, in der Sie den ausgewählten Wert anzeigen möchten.
 ### Wie füge ich dem Listenfeld weitere Elemente hinzu?  
 Aktualisieren Sie einfach den Eingabebereich, indem Sie weitere Werte in die angegebenen Zellen einfügen, und das Listenfeld wird automatisch aktualisiert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

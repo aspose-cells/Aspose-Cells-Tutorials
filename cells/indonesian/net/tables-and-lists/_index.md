@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatok és listák
 
 ## Bevezetés
@@ -60,23 +56,9 @@ Pelajari cara menghapus baris dalam tabel Word menggunakan Aspose.Words for .NET
 
 ### [Cara menghapus tabel dari Excel menggunakan C# – Panduan Langkah demi Langkah](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 
-
-
-
-
-
-
-
 ### [Menghapus Header Tabel di Aspose.Cells – Panduan Lengkap](./remove-table-header-in-aspose-cells-complete-guide/)
 Pelajari cara menghapus header tabel di Aspose.Cells dengan panduan lengkap langkah demi langkah.
 
 ### [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah demi Langkah](./how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 Pelajari cara mengganti nama tabel di Excel menggunakan C# dengan panduan langkah demi langkah yang mudah diikuti.
 ### [Menghapus Beberapa Baris di Word – Panduan Lengkap Menghapus Baris Tabel](./delete-multiple-rows-word-complete-guide-to-removing-table-r/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

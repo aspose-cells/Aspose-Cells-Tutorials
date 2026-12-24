@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw obraz w nagłówku i stopce arkusza kalkulacyjnego
 
 ## Wstęp
@@ -106,11 +100,3 @@ Możesz zagłębić się w funkcje i funkcje Aspose.Cells odwiedzając stronę [
 Tak, o ile dysponujesz środowiskiem uruchomieniowym .NET, możesz używać Aspose.Cells w dowolnym środowisku programistycznym zgodnym z .NET.
 ### Co powinienem zrobić, jeśli napotkam problemy?
 Jeśli napotkasz jakiekolwiek problemy lub potrzebujesz pomocy, sprawdź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od społeczności i deweloperów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

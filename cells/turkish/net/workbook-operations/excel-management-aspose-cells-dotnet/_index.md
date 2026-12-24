@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile .NET'te Excel Dosya Yönetiminde Uzmanlaşma
 
 ## giriiş
@@ -153,11 +146,3 @@ Bu eğitim boyunca, Aspose.Cells for .NET kullanarak Excel dosyalarını nasıl 
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Sürümleri](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek ve Topluluk Forumu**Tartışmalara katılın ve destek alın [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

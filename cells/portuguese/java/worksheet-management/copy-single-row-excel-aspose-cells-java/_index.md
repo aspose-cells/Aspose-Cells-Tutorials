@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como copiar uma única linha no Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -170,11 +163,3 @@ R5: Arquivos grandes e operações complexas podem aumentar o uso de memória. O
 - **Fórum de Suporte**: [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para aprofundar seu conhecimento do Aspose.Cells para Java e liberar todo o potencial da manipulação do Excel em seus aplicativos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

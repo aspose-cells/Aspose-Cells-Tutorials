@@ -5,17 +5,10 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Graphiques et diagrammes dans Excel
 
 Les diagrammes et graphiques sont de puissants outils visuels qui transforment des données complexes en informations facilement compréhensibles. Aspose.Cells pour .NET offre aux développeurs une boîte à outils complète pour créer, manipuler et améliorer des graphiques Excel par programmation avec une flexibilité inégalée. Ces tutoriels vous guideront à travers des techniques graphiques avancées, de la création de graphiques de base à la personnalisation et l'automatisation sophistiquées. Apprenez à générer des graphiques dynamiques, à appliquer des styles personnalisés, à interagir avec les éléments graphiques et à exporter des visualisations dans différents formats. Que vous créiez des tableaux de bord d'entreprise, des rapports scientifiques ou des présentations de données interactives, vous découvrirez comment exploiter Aspose.Cells pour donner vie à vos données grâce à des représentations visuelles de qualité professionnelle.
     
-
 ## Tutoriels sur les graphiques et les diagrammes
 
 ### [Comment ajouter des étiquettes personnalisées aux points de données d'un graphique avec Aspose.Cells pour .NET](./add-custom-labels-chart-data-points-aspose-cells-net)
@@ -200,13 +193,3 @@ Apprenez à automatiser la conversion de graphiques Excel en documents PDF de ha
 
 ### [Modifier la source de données d'un graphique Excel à l'aide d'Aspose.Cells .NET : guide complet](./update-excel-chart-data-source-aspose-cells-net)
 Découvrez comment mettre à jour votre source de données de graphique Excel avec Aspose.Cells pour .NET grâce à ce guide détaillé. Idéal pour automatiser les jeux de données dynamiques.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

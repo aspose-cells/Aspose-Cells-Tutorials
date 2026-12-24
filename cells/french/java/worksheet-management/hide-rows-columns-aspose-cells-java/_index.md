@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment masquer des lignes et des colonnes dans Excel avec Aspose.Cells pour Java
 
 Dans le monde dynamique des affaires, une gestion efficace des feuilles de calcul est cruciale. Que vous génériez des rapports ou organisiez des données, masquer des lignes ou des colonnes spécifiques peut améliorer considérablement la lisibilité et simplifier les processus. Ce guide complet vous explique comment utiliser la bibliothèque Aspose.Cells avec Java pour masquer facilement des lignes et des colonnes dans vos fichiers Excel.
@@ -147,11 +140,3 @@ Vous avez appris à utiliser Aspose.Cells avec Java pour masquer des lignes et d
 - [Achetez une licence ou obtenez un essai gratuit](https://purchase.aspose.com/buy)
 
 Prêt à améliorer la gestion de vos fichiers Excel ? Implémentez ces solutions dans vos projets dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

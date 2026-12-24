@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Выравнивание текста по вертикали в ячейках Excel
 
 ## Введение
@@ -120,11 +114,3 @@ Aspose.Cells — это мощная библиотека для работы с
 Конечно! Aspose.Cells можно использовать в различных приложениях .NET, включая веб-приложения, настольные приложения и службы.
 ### Как получить поддержку по Aspose.Cells?  
 Если у вас есть вопросы или вам нужна помощь, вы можете обратиться на форум поддержки Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

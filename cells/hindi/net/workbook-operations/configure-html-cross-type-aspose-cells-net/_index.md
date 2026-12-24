@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-से-HTML रूपांतरण के लिए Aspose.Cells .NET में HTML क्रॉस-टाइप सेटिंग्स को कॉन्फ़िगर कैसे करें
 
 ## परिचय
@@ -192,12 +185,3 @@ HTML क्रॉस-टाइप सेटिंग्स कॉन्फ़ि
 
 - **दस्तावेज़ीकरण:** [Aspose.Cells .NET दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/)
 - **डाउनलोड करना:** [.NET के लिए Aspose.Cells प्राप्त करें](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

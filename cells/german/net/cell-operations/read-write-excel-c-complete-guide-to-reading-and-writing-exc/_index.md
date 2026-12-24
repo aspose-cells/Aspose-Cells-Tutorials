@@ -25,10 +25,6 @@ title: Excel lesen und schreiben mit C# – Vollständiger Leitfaden zum Lesen u
 url: /de/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Komplett‑Anleitung zum Lesen und Schreiben von Excel‑Zellen
 
 Haben Sie schon versucht, **read write Excel C#** zu verwenden, und sind dabei auf eine kryptische Ausnahme oder ein falsches Datum gestoßen? Sie sind nicht allein. Viele Entwickler geraten ins Straucheln, wenn sie ein japanisches Ära‑Datum aus einem Arbeitsblatt auslesen und anschließend ein korrektes `DateTime` wieder in dieselbe Zelle schreiben müssen.  
@@ -240,8 +236,3 @@ Sie haben gerade **read write Excel C#** gemeistert, indem Sie gelernt haben, **
 Was kommt als Nächstes? Versuchen Sie, das Skript zu erweitern, sodass eine ganze Spalte von Ära‑Daten verarbeitet wird, oder erkunden Sie die umfangreichen Formatierungsoptionen von Aspose.Cells, um die Ausgabezellen zu stylen. Sie können auch andere Bibliotheken wie EPPlus oder ClosedXML testen – die Kern‑Logik bleibt gleich, nur die API‑Aufrufe ändern sich.
 
 Fragen oder ein kniffliges Excel‑Problem? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

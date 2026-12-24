@@ -40,10 +40,6 @@ title: Excel munkafüzet létrehozása Pythonban – Teljes útmutató az Aspose
 url: /hu/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Pythonban – Teljes útmutató az Aspose.Cells segítségével
 
 Gondolkodtál már azon, hogyan lehet **create Excel workbook python** szkripteket készíteni, amelyek kifinomultak, anélkül hogy manuálisan megnyitnád az Excelt? Nem vagy egyedül. Akár jelentéskészítő irányítópultot építesz, akár napi adatkiírásokat automatizálsz, az Excel fájl Pythonból történő generálása igazi játékváltó.
@@ -207,8 +203,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Auto-Fit sorok és oszlopok Excelben Aspose.Cells Java-val a zökkenőmentes munkafüzetkezeléshez](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [Excel munkafüzet létrehozása Aspose.Cells Java-val: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel oszlopszélességek automatizálása: Auto-Fit oszlopok Aspose.Cells .NET-hez](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

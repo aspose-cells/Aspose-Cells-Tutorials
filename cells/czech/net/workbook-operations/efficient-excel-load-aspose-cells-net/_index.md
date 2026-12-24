@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak efektivně načítat soubory Excelu pomocí Aspose.Cells v .NET
 
 Soubory aplikace Excel mohou být obrovské a obsahovat širokou škálu datových typů a možností formátování, které zpomalují načítání. **Aspose.Cells pro .NET**, můžete tomu předejít selektivním načítáním pouze nezbytných částí souboru, jako jsou konkrétní listy nebo data buněk. Tento tutoriál vás provede používáním možností LoadFilter k optimalizaci zpracování souborů Excel v aplikacích .NET.
@@ -153,11 +146,3 @@ Navštivte [stránka s dočasnou licencí](https://purchase.aspose.com/temporary
 - **Zakoupit licenci**Prozkoumejte možnosti nákupu na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Vyzkoušejte funkce Aspose.Cells s využitím bezplatné zkušební verze na adrese [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Podpora**V případě jakýchkoli dotazů navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

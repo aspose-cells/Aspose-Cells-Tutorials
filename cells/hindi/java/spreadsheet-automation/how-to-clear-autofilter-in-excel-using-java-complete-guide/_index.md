@@ -54,10 +54,6 @@ title: जावा का उपयोग करके एक्सेल म�
 url: /hi/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Clear AutoFilter in Excel Using Java – Complete Guide
 
 क्या आपने कभी **ऑटोफ़िल्टर को साफ़ करने** के बारे में सोचा है जब आप प्रोग्रामेटिकली स्प्रेडशीट को प्रोसेस कर रहे हों? शायद आपने एक डेटा‑इम्पोर्ट रूटीन बनाया है, लेकिन बचा हुआ फ़िल्टर पंक्तियों को छिपा देता है और आपके गणनाओं को बिगाड़ देता है। इस ट्यूटोरियल में हम एक संक्षिप्त, प्रोडक्शन‑रेडी समाधान के माध्यम से दिखाएंगे कि **ऑटो‑फ़िल्टर को कैसे साफ़ किया जाए** एक Excel फ़ाइल में Java का उपयोग करके।  
@@ -286,8 +282,3 @@ POI रास्ता अधिक वर्बोज़ है, इसलि�
 - [How to Implement Autofilter in Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Filter Blank Cells in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

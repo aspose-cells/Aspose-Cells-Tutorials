@@ -24,10 +24,6 @@ title: Hapus AutoFilter dari Excel – Panduan Lengkap C#
 url: /id/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus AutoFilter dari Excel – Panduan Lengkap C#
 
 Pernah perlu **menghapus AutoFilter dari Excel** tetapi tidak yakin panggilan API mana yang benar‑benar menonaktifkannya? Anda bukan satu‑satunya. Dalam banyak alur kerja pelaporan, UI filter mengganggu proses selanjutnya, sehingga menghapusnya menjadi kebutuhan umum. Pada tutorial ini kita akan membahas solusi singkat yang siap produksi yang tidak hanya menunjukkan **cara menghapus AutoFilter**, tetapi juga menjelaskan **mematikan filter gaya AutoFilter Excel**, dan cara **menghapus filter tabel Excel** secara lengkap.
@@ -224,8 +220,3 @@ Ada pertanyaan, atau menemukan skenario yang belum kami bahas? Tinggalkan koment
 ---
 
 ![Screenshot menunjukkan lembar Excel tanpa dropdown filter – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání tlačítka do pracovního listu v Excelu
 
 ## Zavedení
@@ -123,11 +117,3 @@ Použijte `PlacementType.Move` vlastnost, která umožňuje měnit velikost tla�
 Rozhodně! Můžete přidat libovolný počet tlačítek voláním metody `AddButton` metodu několikrát.
 ### Mohu si vzhled tlačítka dále přizpůsobit?
 Ano, můžete upravit mnoho vlastností, včetně barvy pozadí, stylu ohraničení a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

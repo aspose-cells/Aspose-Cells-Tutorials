@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 通过名称访问工作表
 
 ## 介绍
@@ -82,12 +76,3 @@ Console.WriteLine(cell.Value);
 当然！Aspose.Cells 支持 .NET Core、.NET Framework 和 .NET Standard。
 ### 我可以使用 Aspose.Cells 编辑单元格格式吗？
 是的，Aspose.Cells 提供了广泛的单元格格式化选项，包括字体样式、颜色、边框等。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

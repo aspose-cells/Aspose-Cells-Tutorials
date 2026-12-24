@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come unire e formattare le celle in Excel utilizzando Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -171,12 +164,3 @@ In questa guida, abbiamo illustrato come unire e formattare efficacemente le cel
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfrutta la potenza di Aspose.Cells per Java nel tuo prossimo progetto Excel e trasforma con facilità il modo in cui gestisci i dati!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

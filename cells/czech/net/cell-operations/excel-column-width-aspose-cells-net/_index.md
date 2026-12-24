@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Název: Zvládnutí šířky sloupců v Excelu s Aspose.Cells .NET
 
 ## Zavedení
@@ -184,11 +177,3 @@ Jste připraveni implementovat tyto změny? Zkuste si nastavit své prostředí 
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a co nejlépe využili Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

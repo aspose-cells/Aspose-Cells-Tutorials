@@ -38,10 +38,6 @@ title: Crear SmartMarker de libro de trabajo – Poblar libro de Excel
 url: /es/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Workbook SmartMarker – Poblar Excel Workbook
 
 ¿Alguna vez necesitaste **create workbook smartmarker** pero no sabías por dónde empezar? No eres el único—muchos desarrolladores se topan con este obstáculo al intentar generar archivos Excel al vuelo. ¿La buena noticia? En realidad es bastante sencillo una vez que comprendes las dos ideas principales: inicializar un workbook habilitado para SmartMarker y luego alimentarlo con datos para que puedas *populate Excel workbook* celdas automáticamente.
@@ -174,8 +170,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cómo crear y exportar Excel a HTML usando Aspose.Cells Java | Guía de operaciones de libro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Crear un libro de Excel con un botón usando Aspose.Cells para Java: Guía completa](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Реализация интеллектуальных маркеров Excel с помощью Aspose.Cells для .NET
 
 Узнайте, как без усилий инициализировать новую книгу Excel и обрабатывать смарт-маркеры с помощью Aspose.Cells для .NET. Это руководство проведет вас через настройку, предоставление данных и сохранение обработанных файлов Excel.
@@ -182,11 +175,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - [Бесплатная пробная загрузка](https://releases.aspose.com/cells/net/)
 - [Информация о временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки сообщества](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

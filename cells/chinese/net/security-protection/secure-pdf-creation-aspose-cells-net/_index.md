@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 创建安全的 PDF 文档
 ## 介绍
 在数字时代，保护敏感信息至关重要。许多企业必须安全地分发文档，以防止未经授权的访问和数据泄露。本教程将指导您使用 Aspose.Cells for .NET 创建具有密码保护的安全 PDF 文档，从而控制哪些人可以查看、修改或打印您的文档。
@@ -144,11 +137,3 @@ Console.WriteLine("SecurePDFDocuments executed successfully.");
 - **购买：** [购买 Aspose.Cells 订阅](https://purchase.aspose.com/buy)
 - **免费试用：** [Aspose.Cells 免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

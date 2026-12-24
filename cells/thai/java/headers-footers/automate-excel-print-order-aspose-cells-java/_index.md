@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสั่งพิมพ์ Excel แบบอัตโนมัติโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -179,12 +172,3 @@ workbook.save(testFile);
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมแล้วที่จะเริ่มใช้ Aspose.Cells ในโปรเจ็กต์ Java ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

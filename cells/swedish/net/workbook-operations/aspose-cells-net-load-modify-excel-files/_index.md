@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Läs in och modifiera Excel-filer effektivt med Aspose.Cells för .NET
 
 ## Introduktion
@@ -236,11 +229,3 @@ A4: Aspose.Cells stöder olika Excel-filformat, inklusive äldre versioner som .
 
 **F5: Kan jag generera diagram med Aspose.Cells för .NET?**
 A5: Ja, Aspose.Cells erbjuder omfattande diagramfunktioner för att visualisera data effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

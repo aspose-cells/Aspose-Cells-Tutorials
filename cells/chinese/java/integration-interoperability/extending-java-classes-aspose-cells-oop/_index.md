@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 类扩展
 ## 介绍
 处理复杂数据时，高效地组织结构至关重要。本教程演示了如何使用 Java 中的面向对象编程 (OOP) 扩展类，重点介绍 `Person` 应用程序内的类利用 **Aspose.Cells for Java**。通过将 OOP 原则与 Aspose.Cells 相结合，您可以有效地管理和操作数据。
@@ -143,11 +136,3 @@ A5：您可以先免费试用，但必须获得适当的商业使用许可。
 - **免费试用**： [开始免费试用](https://releases.aspose.com/cells/java/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

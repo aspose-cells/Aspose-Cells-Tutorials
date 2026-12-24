@@ -47,10 +47,6 @@ title: Převod Excelu do HTML v C# – Kompletní průvodce
 url: /cs/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do HTML v C# – Kompletní průvodce
 
 Už jste někdy potřebovali **převést Excel do HTML** v .NET aplikaci, ale nevedeli jste, kde začít? Nejste sami – mnoho vývojářů narazí na tuto překážku, když chtějí zobrazit data z tabulky na webové stránce, aniž by museli načítat těžké knihovny na straně klienta.  
@@ -243,14 +239,8 @@ Vyzkoušejte to – vyměňte vstupní soubor, upravte `HtmlSaveOptions` a sledu
 
 ![Příklad převodu Excelu do HTML](excel-to-html.png "Snímek obrazovky Excelu převedeného do HTML – convert excel to html")
 
-
 ## Související tutoriály
 
 - [Jak převést soubory Excel do HTML pomocí Aspose.Cells pro .NET: Skrytí překrytého obsahu](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Převod HTML do Excelu pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ url: /hu/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Maven függőség hozzáadása Excel képletekhez Java-ban
 
 Az Excel képletek Java-ban történő számítása jelentős teljesítménybottleneck lehet, különösen nagy, több ezer egymástól függő cellát tartalmazó munkafüzetek esetén. Az **aspose cells maven dependency** hozzáadásával hozzáférhet az Aspose.Cells erőteljes számítási motorjához, amely lehetővé teszi a számítási láncok engedélyezését, egyetlen hívásos képletértékelést, valamint a függő cellák automatikus frissítését. Ez az útmutató végigvezeti a teljes beállításon, bemutat négy kulcsfontosságú funkciót, és megmutatja, hogyan tarthatja a munkafüzetét gyors és pontos. További részletekért tekintse meg a [hivatalos dokumentációt](https://reference.aspose.com/cells/java/).
@@ -265,11 +261,3 @@ V: Engedélyezze a számítási láncokat, dolgozza fel a lapokat egyenként, é
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/java/calculation-engine/)
 - [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: Custom Calculation Engine Guide](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie skoroszytu w ścisłym formacie arkusza kalkulacyjnego Open XML w środowisku .NET
 
 ## Wstęp
@@ -94,11 +88,3 @@ Aby uzyskać szczegółowe instrukcje i odniesienia do interfejsu API, zapoznaj 
 Jeśli masz pytania lub potrzebujesz pomocy, możesz odwiedzić forum wsparcia [Tutaj](https://forum.aspose.com/c/cells/9).
 ### Czy mogę zapisać skoroszyt w różnych formatach?
 Oczywiście! Aspose.Cells pozwala zapisać skoroszyt w różnych formatach, takich jak PDF, CSV i innych, w zależności od potrzeb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

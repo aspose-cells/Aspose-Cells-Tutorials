@@ -22,10 +22,6 @@ title: 如何將 Excel 匯出至 PowerPoint – 步驟教學
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Excel 匯出至 PowerPoint – 完整教學
 
 有沒有想過 **如何將 Excel 匯出** 到 PowerPoint 而不把您精美的圖表變成靜態圖片？您並不是唯一有此疑問的人。在許多報告流程中，每天都會需要 **將 Excel 轉換為 PowerPoint**，而常見的複製‑貼上技巧要麼會破壞版面配置，要麼會鎖定圖表資料。  
@@ -178,8 +174,3 @@ pres.Save(@"YOUR_DIRECTORY\FinalPresentation.pptx", SaveFormat.Pptx);
 歡迎自行調整路徑、匯出選項，或將此邏輯嵌入更大型的報告服務中。唯一的限制就是您在資料視覺化上的創意。
 
 *祝程式開發愉快！若在嘗試 **將 Excel 儲存為 PowerPoint** 時遇到任何問題，歡迎在下方留言或查閱 Aspose.Cells 文件以取得最新資訊。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

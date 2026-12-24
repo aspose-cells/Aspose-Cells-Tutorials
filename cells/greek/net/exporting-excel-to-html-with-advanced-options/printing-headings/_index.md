@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτύπωση επικεφαλίδων μέσω προγραμματισμού στο Excel
 
 ## Εισαγωγή
@@ -79,11 +73,3 @@ Console.WriteLine("PrintHeadings executed successfully.\r\n");
 Μπορείτε να αποκτήσετε πρόσβαση στο φόρουμ υποστήριξης [εδώ](https://forum.aspose.com/c/cells/9) για όλες τις απορίες σας και τις ανάγκες σας για επίλυση προβλημάτων.
 ### Μπορεί το Aspose.Cells να χρησιμοποιηθεί με άλλες γλώσσες προγραμματισμού;  
 Ναι, το Aspose.Cells διαθέτει εκδόσεις για Java, Python και άλλες γλώσσες, επιτρέποντας ευέλικτη ανάπτυξη σε όλες τις πλατφόρμες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

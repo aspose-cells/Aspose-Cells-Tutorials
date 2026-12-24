@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل مخطط الخط
 
 ## مقدمة
@@ -166,11 +160,3 @@ Console.WriteLine("ModifyLineChart executed successfully.");
 
 ### ماذا لو واجهت مشكلة أثناء استخدام Aspose.Cells؟
 تأكد من طلب المساعدة في منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

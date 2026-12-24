@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia instancji skoroszytu i zarządzania hiperlinkami za pomocą Aspose.Cells .NET
 
 dzisiejszym świecie opartym na danych, wydajne zarządzanie i manipulowanie plikami Excela programowo zmienia zasady gry zarówno dla firm, jak i deweloperów. Dzięki mocy Aspose.Cells dla .NET możesz usprawnić te zadania bez wysiłku. Ten kompleksowy przewodnik przeprowadzi Cię przez tworzenie skoroszytów, uzyskiwanie odniesień do arkuszy, dodawanie hiperłączy i zapisywanie Twojej pracy za pomocą Aspose.Cells. Do końca tego samouczka opanujesz podstawowe funkcje, które zwiększają możliwości obsługi plików Excela.
@@ -167,11 +160,3 @@ Poznaj bardziej zaawansowane funkcje w [Dokumentacja Aspose.Cells](https://refer
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 Rozpocznij przygodę z Aspose.Cells dla .NET już dziś i odkryj pełen potencjał automatyzacji plików Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

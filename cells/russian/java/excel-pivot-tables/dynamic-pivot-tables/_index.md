@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Динамические сводные таблицы
-
 
 Сводные таблицы — это мощный инструмент анализа данных, позволяющий суммировать и манипулировать данными в электронной таблице. В этом уроке мы рассмотрим, как создавать динамические сводные таблицы с помощью API Aspose.Cells for Java.
 
@@ -109,11 +102,3 @@ pivotTable.calculateData();
 ### В5: Поддерживает ли Aspose.Cells расширенные функции сводных таблиц Excel?
 
 Да, Aspose.Cells обеспечивает расширенную поддержку расширенных функций сводных таблиц Excel, позволяя создавать сложные сводные таблицы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

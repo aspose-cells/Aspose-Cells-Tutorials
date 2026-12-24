@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将形状发送到前面或后面
 
 ## 介绍
@@ -117,11 +111,3 @@ Console.WriteLine("SendShapeFrontOrBackInWorksheet executed successfully.\r\n");
 您可以访问他们的社区论坛以获取任何支持或疑问 [这里](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells 有临时许可证吗？  
 是的，您可以申请临时驾照 [这里](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

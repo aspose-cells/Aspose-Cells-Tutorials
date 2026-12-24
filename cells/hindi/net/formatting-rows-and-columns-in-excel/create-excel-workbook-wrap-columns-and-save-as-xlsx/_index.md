@@ -24,10 +24,6 @@ title: एक्सेल वर्कबुक बनाएं – कॉलम
 url: /hi/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक बनाएं – कॉलम रैप करें और XLSX के रूप में सहेजें
 
 क्या आपको कभी प्रोग्रामेटिकली **Excel वर्कबुक बनानी** पड़ी है और यह सोचते रहे हैं कि डेटा को मल्टी‑कॉलम लेआउट में कैसे सुगमता से फिट किया जाए? आप अकेले नहीं हैं। इस ट्यूटोरियल में हम वर्कबुक बनाने, `WRAPCOLS` फ़ॉर्मूला को **Excel में कॉलम रैप करने** के लिए लागू करने, इंजन को परिणाम की गणना करने के लिए मजबूर करने, और अंत में **वर्कबुक को XLSX के रूप में सहेजने** की प्रक्रिया को समझेंगे ताकि आप इसे किसी भी स्प्रेडशीट प्रोग्राम में खोल सकें।
@@ -207,8 +203,3 @@ class Program
 - इस लॉजिक को ASP.NET Core एंडपॉइंट में इंटीग्रेट करें ताकि उपयोगकर्ता एक क्लिक में कस्टमाइज़्ड रिपोर्ट डाउनलोड कर सकें।
 
 कॉलम संख्या, स्रोत रेंज, या आउटपुट पाथ को अपने प्रोजेक्ट की जरूरतों के अनुसार बदलने में संकोच न करें। यदि आपको कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें—हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copiare in modo efficiente una singola colonna in Excel utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -144,12 +137,3 @@ I prossimi passi potrebbero includere l'esplorazione di funzionalità più avanz
 - Licenza temporanea: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 
 Immergiti nel mondo dell'automazione programmatica di Excel con Aspose.Cells Java e semplifica le tue attività di gestione dei dati come mai prima d'ora!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

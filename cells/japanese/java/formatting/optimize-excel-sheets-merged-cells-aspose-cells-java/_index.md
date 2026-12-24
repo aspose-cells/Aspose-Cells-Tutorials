@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用した結合セルによる Excel シートの最適化の習得
 
 ## 導入
@@ -210,12 +203,3 @@ workbook.save(dataDir);
 - **無料トライアル**Aspose.Cellsの無料トライアルをお試しください。 [このリンク](https://releases.aspose.com/cells/java/)
 - **一時ライセンス**高度な機能を試すために一時ライセンスを申請してください [ここ](https://purchase.aspose.com/temporary-license/)
 - **サポート**ご質問がありましたら、 [Asposeフォーラム](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

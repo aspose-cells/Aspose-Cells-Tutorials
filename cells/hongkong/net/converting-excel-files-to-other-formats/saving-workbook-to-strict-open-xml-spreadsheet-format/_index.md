@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中將工作簿儲存為 Strict Open XML 電子表格格式
 
 ## 介紹
@@ -94,11 +88,3 @@ Console.WriteLine("SaveWorkbookToStrictOpenXMLSpreadsheetFormat executed success
 如果您有疑問或需要協助，可以造訪支援論壇 [這裡](https://forum。aspose.com/c/cells/9).
 ### 我可以將工作簿儲存為不同的格式嗎？
 絕對地！ Aspose.Cells 可讓您根據需要將工作簿儲存為各種格式，例如 PDF、CSV 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladen toevoegen aan Designer-spreadsheet met Aspose.Cells
 
 ## Invoering
@@ -103,12 +97,3 @@ Ja, u kunt de positie opgeven met behulp van de `Insert` methode in plaats van `
 Absoluut! Stel gewoon de `Name` eigendom van de `Worksheet` bezwaar maken tegen de nieuwe naam.
 ### 5. Moet Aspose.Cells Microsoft Excel geïnstalleerd hebben?
 Nee, Aspose.Cells is een zelfstandige bibliotheek. U hoeft Excel dus niet op uw computer te hebben geïnstalleerd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

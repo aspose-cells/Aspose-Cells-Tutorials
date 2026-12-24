@@ -24,10 +24,6 @@ title: Πώς να αντικαταστήσετε μεταβλητές σε JSON
 url: /el/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αντικαταστήσετε Μεταβλητές σε JSON με το SmartMarker – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να αντικαταστήσετε μεταβλητές** μέσα σε ένα JSON payload χωρίς να γράψετε έναν προσαρμοσμένο parser; Δεν είστε μόνοι. Σε πολλές περιπτώσεις ενσωμάτωσης—σκεφτείτε τιμολόγια, μηχανές τιμολόγησης ή δυναμικά αρχεία ρυθμίσεων—πρέπει να ενσωματώσετε τιμές χρόνου εκτέλεσης, να εφαρμόσετε απλούς όρους και ίσως ακόμη και να κάνετε μια γρήγορη πολλαπλασιαστική πράξη. Αυτό το tutorial σας δείχνει ακριβώς **πώς να αντικαταστήσετε μεταβλητές** χρησιμοποιώντας τη βιβλιοθήκη SmartMarker, διατηρώντας το JSON καθαρό και ευανάγνωστο.
@@ -249,8 +245,3 @@ Generated JSON:
 - Εξερευνήστε άλλες βιβλιοθήκες templating (π.χ., Handlebars.NET) για σύγκριση, ειδικά αν χρειάζεστε πιο πλούσια σύνταξη.
 
 Έχετε ερωτήσεις ή ένα συγκεκριμένο σενάριο χρήσης που αντιμετωπίζετε; Αφήστε ένα σχόλιο παρακάτω, και ας το αντιμετωπίσουμε μαζί. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: 创建动态 Excel 表格 – 智能标记指南
 url: /zh/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建动态 Excel 表格 – Smart Marker 指南
 
 是否曾需要 **创建动态 Excel 表格**，它能为数据集中的每条记录自动扩展？您并非唯一有此需求的人。无论是构建月度销售仪表板还是面向客户的发票包，能够 **从 JSON 填充 Excel** 而无需编写无尽循环，都能节省数小时的工作时间。
@@ -226,8 +222,3 @@ namespace DynamicExcelDemo
 
 arts-excel-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

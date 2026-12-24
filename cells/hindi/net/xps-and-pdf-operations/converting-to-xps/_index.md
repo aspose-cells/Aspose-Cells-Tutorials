@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में XPS में रूपांतरण
 
 ## परिचय
@@ -91,11 +85,3 @@ wr.ToImage(dataDir + "out_whole_printingxps.out.xps");
 आप अपनी इच्छित शीट का सूचकांक निर्दिष्ट कर सकते हैं `SheetRender` ऑब्जेक्ट को हमारे चरणों में दिखाए अनुसार रखें।
 ### मैं Aspose.Cells के बारे में अधिक जानकारी कहां पा सकता हूं?
 आप अन्वेषण कर सकते हैं [प्रलेखन](https://reference.aspose.com/cells/net/) लाइब्रेरी में उपलब्ध अधिक उन्नत सुविधाओं और विकल्पों के लिए कृपया यहां क्लिक करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

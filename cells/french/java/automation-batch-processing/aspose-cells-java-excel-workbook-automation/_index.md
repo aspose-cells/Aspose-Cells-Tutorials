@@ -67,12 +67,6 @@ url: /fr/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un exposant à une cellule Excel – Enregistrer le fichier Excel Java avec Aspose.Cells
 
 ## Introduction
@@ -261,16 +255,8 @@ Adoptez ces outils pour maîtriser les projets **create excel workbook java** qu
 **Testé avec :** Aspose.Cells 25.3 for Java  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Automatisation Excel avec Aspose.Cells pour Java : Guide du classeur et du style des cellules](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Maîtriser la manipulation des cellules du classeur avec Aspose.Cells en Java : Guide complet de l'automatisation Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Automatisation Excel et tutoriels de traitement par lots pour Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

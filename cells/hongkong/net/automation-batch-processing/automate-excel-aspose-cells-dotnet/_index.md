@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 .NET 中的 Aspose.Cells 實現 Excel 自動化
 
 ## 介紹
@@ -189,11 +182,3 @@ Aspose.Cells 可以無縫整合到企業系統中，執行產生發票或執行�
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以進一步增強您對 Aspose.Cells for .NET 的理解和能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des graphiques Excel en PDF avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -190,12 +183,3 @@ En suivant ce guide, vous avez appris à convertir des graphiques Excel en PDF a
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Grâce à Aspose.Cells pour .NET, vous pouvez intégrer facilement des données Excel à vos applications et les partager dans des formats accessibles à tous, comme le PDF. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

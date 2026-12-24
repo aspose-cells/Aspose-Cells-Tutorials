@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo exportar gráficos de Excel como SVG usando Aspose.Cells Java
 
 ## Introducción
@@ -153,11 +146,3 @@ En este tutorial, explicamos cómo exportar gráficos de Excel a SVG con Aspose.
 - **Licencia de compra:** [Compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita y licencia temporal:** [Prueba de Aspose](https://releases.aspose.com/cells/java/)
 - **Foro de soporte:** [Soporte comunitario de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

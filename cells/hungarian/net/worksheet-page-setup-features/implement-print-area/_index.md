@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap nyomtatási területének megvalósítása
 
 ## Bevezetés
@@ -82,11 +76,3 @@ Igen, az Aspose.Cells for .NET kompatibilis mind a .NET Framework, mind a .NET C
 Teljesen. Minden munkalapnak megvan a saját `PageSetup` tulajdonságok, amelyek lehetővé teszik, hogy mindegyikhez egyedi nyomtatási területet állítson be.
 ### Hogyan kaphatok ingyenes próbaverziót az Aspose.Cells-hez?  
 Ingyenes próbaverziót kaphatsz [itt](https://releases.aspose.com/) vagy kérjen egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

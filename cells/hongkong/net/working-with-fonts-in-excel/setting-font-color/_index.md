@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中設定字體顏色
 
 ## 介紹
@@ -122,11 +116,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓您以程式設計方式建立、�
 該文件提供了豐富的範例和指南。你可以查看一下 [這裡](https://reference。aspose.com/cells/net/).
 ### 如果我需要支援怎麼辦？  
 如果您遇到問題，可以訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

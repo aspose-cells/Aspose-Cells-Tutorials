@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter les paramètres de protection avancés dans la feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -105,12 +99,3 @@ Aspose.Cells prend en charge une large gamme de formats, notamment XLS, XLSX, CS
 Oui, Aspose.Cells vous permet de verrouiller et de déverrouiller sélectivement les cellules selon vos besoins.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez visiter le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien et les demandes de renseignements de la communauté.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

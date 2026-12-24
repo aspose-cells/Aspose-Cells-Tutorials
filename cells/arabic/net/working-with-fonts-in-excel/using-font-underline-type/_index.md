@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام نوع الخط المسطر في Excel
 
 ## مقدمة
@@ -124,11 +118,3 @@ Aspose.Cells for .NET عبارة عن مكتبة قوية للتعامل مع م
 يدعم Aspose.Cells تنسيقات مختلفة بما في ذلك XLS وXLSX وCSV وغيرها الكثير.
 ### أين يمكنني العثور على المساعدة أو الدعم لـ Aspose.Cells؟
 يمكنك الوصول إلى دعم المجتمع والمنتديات على موقع Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Create New Workbook in C# – Copy Pivot Table
 url: /net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create New Workbook in C# – Copy Pivot Table
 
 Ever needed to **create new workbook** in C# just to move a slice of data that includes a pivot table? You're not the only one. In many reporting pipelines you grab a handful of rows, maybe a few columns, and you expect the pivot to stay exactly as it was—no broken references, no missing calculations.  
@@ -252,17 +248,10 @@ A: Use `CopyRows`/`CopyColumns` overloads that accept a `CopyOptions` object—s
 
 We’ve just walked through a **create new workbook** scenario that **copy pivot table**, **preserve pivot table**, and **export selected range**—all in pure C#
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

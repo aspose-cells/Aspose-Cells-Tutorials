@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Complete Guide to Excel Workbook Manipulation Using Aspose.Cells for .NET
 ## Introduction
 In today's data-driven world, efficiently managing and manipulating Excel workbooks is crucial for businesses and developers. Automating tasks like processing large datasets or generating reports can save time and reduce errors.
@@ -149,11 +142,3 @@ A5: Always save workbooks to trusted directories, and use encryption or secure t
 - **Free Trial**: [Aspose.Cells Free Trial](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

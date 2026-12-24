@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi dan Rendering
 
 ## Bevezetés
@@ -58,13 +54,6 @@ Pelajari cara mengonversi file Word (docx) menjadi SVG dengan mudah menggunakan 
 ### [Menyematkan Font dalam HTML – Panduan Lengkap untuk Pengembang .NET](./embed-fonts-in-html-complete-guide-for-net-developers/)
 Pelajari cara menyematkan font ke dalam file HTML menggunakan Aspose.HTML untuk .NET dalam panduan lengkap ini.
 
-
-
-
-
-
-
-
 ### [Lembar Excel ke PNG – Ekspor Pivot Table sebagai PNG dalam C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Pelajari cara mengekspor Pivot Table dari Excel menjadi gambar PNG menggunakan Aspose.Cells dalam C# dengan langkah mudah.
 
@@ -89,10 +78,3 @@ Pelajari cara mengubah data JSON menjadi file Excel di C# dengan menempatkan sem
 
 ### [Cara Membuat Excel dari Markdown di C# – panduan langkah demi langkah](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Pelajari cara membuat file Excel dari Markdown menggunakan Aspose.Cells di C# dengan panduan langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

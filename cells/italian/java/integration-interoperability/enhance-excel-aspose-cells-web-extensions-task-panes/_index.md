@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come migliorare le cartelle di lavoro di Excel con Aspose.Cells Java: aggiunta di un'estensione Web e di un riquadro attività
 
 ## Introduzione
@@ -206,12 +199,3 @@ Controlla Aspose [forum di supporto](https://forum.aspose.com/c/cells/9) per sol
 - **Prova gratuita e licenza temporanea**: Valuta e testa con le licenze disponibili su [Download di Aspose](https://releases.aspose.com/cells/java/) E [Licenza temporanea](https://purchase.aspose.com/temporary-license/).
 
 Questa guida ti consente di integrare potenti estensioni web e riquadri attività nelle tue cartelle di lavoro Excel, migliorando la funzionalità e l'efficienza del flusso di lavoro utilizzando Aspose.Cells per Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

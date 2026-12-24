@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ ترتيب الصفحات في ورقة العمل
 
 ## مقدمة
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "SetPageOrder_out.xls");
 على الرغم من أن Aspose.Cells يسمح لك بإعداد الطباعة، فسوف تحتاج إلى فتح الملف المحفوظ في Excel لمعاينته حيث لا توجد معاينة مباشرة في Aspose.
 ### هل إعداد ترتيب الصفحات هذا متوافق مع التنسيقات الأخرى مثل PDF؟
 نعم، بمجرد تعيين ذلك، سيتم تطبيق ترتيب الصفحات على صادرات PDF أو التنسيقات الأخرى المدعومة، مما يضمن تدفقًا متسقًا للصفحات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

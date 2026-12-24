@@ -24,10 +24,6 @@ title: Utwórz skoroszyt Excel w C# – Dodaj komentarz i zapisz jako XLSX
 url: /pl/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel C# – Dodaj komentarz i zapisz jako XLSX
 
 Czy kiedykolwiek potrzebowałeś **create Excel workbook C#** i wstawić notatkę do komórki, ale nie wiedziałeś, od czego zacząć? Nie jesteś jedyny — programiści ciągle pytają *how to add comment* bez ręcznego otwierania Excela.
@@ -195,8 +191,3 @@ Jeśli jesteś ciekawy, jak **add excel comment** programowo w innych kontekstac
 Dodawanie komentarza do pliku Excel z C# nie musi być uciążliwe. Korzystając z silnika Smart Marker firmy Aspose.Cells, otrzymujesz zwięzły, oparty na danych sposób na **add excel comment**, **generate excel comment** i **save workbook as xlsx** przy minimalnym kodzie szablonowym.  
 
 Wypróbuj to, zmodyfikuj JSON i zobacz, jak szybko możesz przekształcić surowe dane w dopracowany arkusz z bogatymi komentarzami. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

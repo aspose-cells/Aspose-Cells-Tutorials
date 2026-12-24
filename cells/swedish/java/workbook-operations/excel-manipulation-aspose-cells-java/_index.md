@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ladda och iterera Excel-rader med Aspose.Cells i Java
 
 ## Introduktion
@@ -172,12 +165,3 @@ Du har framgångsrikt lärt dig hur man laddar och itererar över rader i en Exc
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att utforska dessa resurser kan du fördjupa din förståelse av Aspose.Cells och dess funktioner. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

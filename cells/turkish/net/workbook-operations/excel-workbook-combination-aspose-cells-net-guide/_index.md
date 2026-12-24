@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Çalışma Kitaplarını Birleştirme: Adım Adım Kılavuz
 
 ## giriiş
@@ -166,11 +159,3 @@ Uzmanlığınızı daha da geliştirmek için Aspose.Cells'in diğer özellikler
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynakları inceleyerek Aspose.Cells for .NET ile ilgili anlayışınızı ve yeterliliğinizi derinleştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

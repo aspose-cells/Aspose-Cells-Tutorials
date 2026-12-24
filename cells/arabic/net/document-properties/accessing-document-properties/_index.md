@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى خصائص المستند في .NET
 
 ## مقدمة
@@ -78,11 +72,3 @@ Aspose.Cells for .NET هي مكتبة مصممة لإنشاء ملفات Excel �
 نعم، يمكنك الوصول إلى موارد الدعم الشاملة، بما في ذلك المنتديات والوثائق المتاحة [هنا](https://forum.aspose.com/c/cells/9).
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟
 يمكنك التقدم بطلب للحصول على ترخيص مؤقت لتقييم المنتج عن طريق زيارة [هذا الرابط](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

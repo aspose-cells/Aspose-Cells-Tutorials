@@ -36,10 +36,6 @@ title: Wie man Excel mit Aspose.Cells in TXT exportiert und die Dezimalpräzisio
 url: /de/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel mit Aspose.Cells nach TXT exportiert und die Dezimalgenauigkeit steuert
 
 Wenn Sie **Excel nach TXT exportieren** müssen und sicherstellen wollen, dass die Ausgabe eine bestimmte Anzahl von Dezimalstellen einhält, bietet dieser Leitfaden eine vollständige Lösung. Sie sehen, wie Sie Dezimalstellen begrenzen, signifikante Stellen behalten und **die Arbeitsmappe als TXT speichern** mit der Aspose.Cells‑Bibliothek für Java.
@@ -180,14 +176,8 @@ Experimentieren Sie gern mit verschiedenen Stellenzahlen und Trennzeichen, um di
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

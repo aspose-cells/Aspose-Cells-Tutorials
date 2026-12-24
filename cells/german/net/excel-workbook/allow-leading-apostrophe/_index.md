@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Führenden Apostroph zulassen
 
 ## Einführung
@@ -162,11 +156,3 @@ Aspose.Cells unterstützt eine Vielzahl von Formaten, wie XLS, XLSX, CSV und vie
 
 ### Wie erwerbe ich eine Lizenz für Aspose.Cells?
 Sie können eine Lizenz für Aspose.Cells direkt von der Kaufseite kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

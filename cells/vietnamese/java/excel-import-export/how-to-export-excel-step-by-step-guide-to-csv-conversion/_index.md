@@ -31,10 +31,6 @@ title: 'Cách xuất Excel: Hướng dẫn từng bước chuyển đổi sang C
 url: /vi/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel: Hướng dẫn chuyển đổi CSV hoàn chỉnh
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel** dữ liệu mà không cần mở bảng tính thủ công chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển cần một cách nhanh chóng, lập trình để chuyển một workbook *.xlsx* thành tệp CSV dạng văn bản thuần. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn cách chuyển đổi một workbook Excel sang CSV, xuất một phạm vi cụ thể, và cuối cùng ghi chuỗi CSV đó vào tệp. Khi kết thúc, bạn sẽ có một đoạn mã Java tự chứa thực hiện chính xác điều đó.
@@ -191,8 +187,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Xuất Excel sang CSV với các hàng trống bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

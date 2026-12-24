@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تصميم المصنف وتصدير HTML باستخدام Aspose.Cells لـ Java
 في عالم تطوير البرمجيات، قد تكون إدارة ملفات Excel برمجيًا مهمة معقدة. سواء كنت تُنشئ تقارير أو تُجري تحليلات بيانات، فإن امتلاك الأدوات المناسبة أمر بالغ الأهمية. أدخل **Aspose.Cells لـ Java**—مكتبة فعّالة مُصممة لتبسيط التعامل مع ملفات Excel في تطبيقات Java. سيرشدك هذا البرنامج التعليمي خلال عملية استرداد معلومات الإصدار، وتصميم مصنفات العمل، وتصدير أوراق العمل بتنسيق HTML مع فصل أنماط CSS. بنهاية هذا الدليل، ستتقن هذه الميزات، مما يُمكّنك من دمج وظائف Excel المتطورة في مشاريع Java الخاصة بك.
 
@@ -189,11 +182,3 @@ public class ExportWorksheetCSSSeparatelyInHTML {
 ### الخطوات التالية
 - جرّب الميزات الإضافية التي يقدمها Aspose.Cells.
 - استكشف التطبيقات العملية في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

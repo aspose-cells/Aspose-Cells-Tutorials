@@ -53,10 +53,6 @@ title: 如何使用 Java 關閉 Excel 的自動篩選 – 完整指南
 url: /zh-hant/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Java 關閉自動篩選 – 完整指南
 
 有沒有想過 **如何在不手動開啟檔案的情況下關閉 Excel 工作簿的自動篩選**？你並不是唯一有此需求的人。在許多自動化流程中，我們需要 *remove auto filter excel* 行、清除下拉箭頭，或僅僅是提供一份乾淨的報告副本。好消息是，只要幾行 Java 程式碼，就能在任何表格上停用篩選，讓試算表變得整潔，方便分發。
@@ -236,8 +232,3 @@ table.setShowAutoFilter(true);
 - [如何使用 Aspose.Cells for Java 篩選 Excel 空白儲存格：完整指南](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [如何在載入 Excel 活頁簿時有效篩選資料（使用 Aspose.Cells for Java）](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [在 Excel 重新整理自動篩選後取得隱藏列索引](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

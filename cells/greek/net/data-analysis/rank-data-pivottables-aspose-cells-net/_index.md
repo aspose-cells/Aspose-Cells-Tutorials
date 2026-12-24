@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να κατατάξετε δεδομένα σε Συγκεντρωτικούς Πίνακες .NET χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -194,11 +187,3 @@ workbook.Save(outputDir + "PivotTableDataDisplayFormatRanking_out.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Εφαρμόστε αυτές τις πρακτικές για να αξιοποιήσετε πλήρως το Aspose.Cells στις εφαρμογές .NET σας και να βελτιώσετε τις δυνατότητες διαχείρισης δεδομένων Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

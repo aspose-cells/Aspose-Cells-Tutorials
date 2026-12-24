@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มตัวควบคุมสปินเนอร์ลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -128,11 +122,3 @@ Aspose.Cells นำเสนอรุ่นทดลองใช้งานฟ�
 หากต้องการความช่วยเหลือ โปรดไปที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) ที่คุณสามารถสอบถามและหาคำตอบได้
 ### เป็นไปได้ไหมที่จะเพิ่ม Spinner หลายตัวลงในเวิร์กชีตเดียวกัน?
 แน่นอน! คุณสามารถเพิ่ม Spinner ได้มากเท่าที่ต้องการโดยทำตามขั้นตอนเดียวกันสำหรับการควบคุมแต่ละรายการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

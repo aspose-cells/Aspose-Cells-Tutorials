@@ -55,10 +55,6 @@ title: Tạo các trang tính từ danh sách với Aspose.Cells Java – Hướ
 url: /vi/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo các worksheet từ danh sách với Aspose.Cells Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo các worksheet từ danh sách** mà không phải viết hàng trăm dòng mã lặp lại? Bạn không phải là người duy nhất. Khi bạn cần một sheet mới cho mỗi đơn hàng, hoá đơn hoặc dòng dữ liệu, việc làm thủ công là một cơn ác mộng. Tin tốt? Aspose.Cells cho Java làm cho việc này trở nên dễ dàng, và bạn thậm chí có thể cho engine **cho phép trùng tên sheet** khi phù hợp với kịch bản của bạn.
@@ -287,7 +283,6 @@ Bây giờ bạn đã biết cách **tạo các worksheet từ danh sách** bằ
 
 Tiếp theo gì? Hãy thử thêm hình ảnh, áp dụng kiểu ô, hoặc tạo các sheet tổng hợp tổng hợp dữ liệu từ tất cả các worksheet đã tạo. Bạn cũng có thể khám phá tính năng **định dạng có điều kiện SmartMarker** để làm nổi bật
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -295,8 +290,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Tạo một Excel Workbook bằng Aspose.Cells trong Java&#58; Hướng dẫn từng bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Tạo và Tùy chỉnh Excel Workbooks bằng Aspose.Cells Java&#58; Hướng dẫn từng bước](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Ẩn các Worksheet trong Excel bằng Aspose.Cells Java&#58; Hướng dẫn từng bước](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

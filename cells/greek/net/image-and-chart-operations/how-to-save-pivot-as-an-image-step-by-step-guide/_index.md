@@ -23,10 +23,6 @@ title: Πώς να αποθηκεύσετε το Pivot ως εικόνα – Ο�
 url: /el/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε ένα Pivot ως Εικόνα – Πλήρες Tutorial C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε pivot** απευθείας από ένα φύλλο Excel χωρίς να ανοίξετε το αρχείο χειροκίνητα; Δεν είστε μόνοι. Σε πολλές αλυσίδες αναφοράς ο πίνακας pivot είναι το τελικό οπτικό, και το επόμενο βήμα — η ενσωμάτωσή του σε PDF, η αποστολή του μέσω email ή η τοποθέτησή του σε έναν πίνακα ελέγχου — απαιτεί μια στατική εικόνα. Τα καλά νέα; Με λίγες κλήσεις API μπορείτε **πώς να αποθηκεύσετε pivot** χωρίς καμία αλληλεπίδραση UI.
@@ -251,8 +247,3 @@ namespace PivotExportDemo
 Έχετε ερωτήσεις σχετικά με ειδικές περιπτώσεις, άδειες ή απόδοση; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
 
 ![πώς να αποθηκεύσετε pivot](/images/pivot-save-example.png "πώς να αποθηκεύσετε pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

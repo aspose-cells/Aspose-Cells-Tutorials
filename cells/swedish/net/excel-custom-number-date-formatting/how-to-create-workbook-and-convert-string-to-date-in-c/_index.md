@@ -23,10 +23,6 @@ title: Hur man skapar en arbetsbok och konverterar sträng till datum i C#
 url: /sv/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar en arbetsbok och konverterar sträng till datum i C#
 
 Har du någonsin undrat **hur man skapar en arbetsbok** som omvandlar en vanlig text som `"R3-04-01"` till ett riktigt `DateTime`‑värde? Du är inte ensam—många utvecklare stöter på detta problem när de hämtar data från äldre system eller användarinmatning. Den goda nyheten? Med några rader C# och Aspose.Cells kan du göra det på ett ögonblick, utan manuell parsning.
@@ -186,8 +182,3 @@ Härifrån kan du utöka logiken till hela kolumner, importera CSV‑data, eller
 Redo att ta nästa steg? Prova att tillämpa ett anpassat nummerformat (`Number = 22`) för att visa datum som `yyyy-mm-dd`, eller utforska Aspose.Cells `DateTimeConversion`‑verktyg för mer komplexa scenarier.
 
 Lycka till med kodandet! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

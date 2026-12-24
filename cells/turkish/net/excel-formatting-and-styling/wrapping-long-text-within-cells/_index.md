@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücreler İçindeki Uzun Metni Sarma
 
 ## giriiş
@@ -109,11 +103,3 @@ Kesinlikle! İstediğiniz hücre aralığında dolaşabilir ve metin kaydırma s
 Aspose.Cells, XLSX, CSV ve PDF dahil olmak üzere çeşitli formatları destekler.
 ### Aspose.Cells hakkında detaylı dokümantasyonu nerede bulabilirim?  
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/cells/net/) Daha fazla bilgi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

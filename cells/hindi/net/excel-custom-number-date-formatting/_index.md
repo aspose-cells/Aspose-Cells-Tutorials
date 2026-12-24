@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल कस्टम संख्या और दिनांक स्वरूपण
 
 ## परिचय
@@ -57,23 +53,10 @@ C# में कस्टम नंबर फ़ॉर्मेटिंग क�
 ### [C# में जापानी युग तिथि को ग्रेगोरियन में बदलें](./how-to-convert-japanese-era-date-to-gregorian-in-c/)
 C# में जापानी युग तिथि को ग्रेगोरियन कैलेंडर में परिवर्तित करने की पूरी प्रक्रिया सीखें।
 
-
-
-
 ### [Aspose.Cells का उपयोग करके जापानी सम्राट के राजकाल के साथ DateTime पार्स करें](./parse-datetime-with-japanese-emperor-reign-using-aspose-cell/)
-
-
-
 
 ### [C# में सेल कस्टम फ़ॉर्मेट सेट करें – Excel में तिथियों को लिखने और पढ़ने की पूर्ण गाइड](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 इस गाइड में .NET के लिए Aspose.Cells का उपयोग करके Excel में तिथियों को लिखने और पढ़ने के लिए सेल कस्टम फ़ॉर्मेट कैसे सेट करें, सीखें।
-
-
-
-
-
-
-
 
 ### [C# में स्ट्रिंग को DateTime में बदलें – Excel में तिथियों को लिखें और पढ़ें](./convert-string-to-datetime-in-c-write-read-dates-in-excel/)
 इस ट्यूटोरियल में सीखें कि C# में स्ट्रिंग को DateTime में कैसे बदलें और Excel में तिथियों को लिखें व पढ़ें।
@@ -100,10 +83,3 @@ C# और Aspose.Cells के साथ जापानी कैलेंडर
 ### [C# का उपयोग करके Excel में डेटा आयात करते समय मुद्रा फ़ॉर्मेट सेट करें](./set-currency-format-while-importing-data-into-excel-using-c/)
 
 ### [C# में सेल नंबर फ़ॉर्मेट सेट करें और जापानी तिथियों को परिवर्तित करें](./set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

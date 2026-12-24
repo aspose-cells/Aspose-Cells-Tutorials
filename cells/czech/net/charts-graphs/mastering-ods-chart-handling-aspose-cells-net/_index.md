@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí práce s grafy ODS pomocí Aspose.Cells pro .NET
 
 Máte potíže se soubory ODS a jejich grafy v .NET? Tato komplexní příručka vás provede načtením souboru ODS, přístupem k jeho grafům a načtením podnadpisů grafů pomocí Aspose.Cells pro .NET. Na konci budete zdatní ve správě grafů ODS a vylepšíte tak své projekty vizualizace dat.
@@ -177,11 +170,3 @@ Nyní jste zvládli základy práce se soubory ODS pomocí Aspose.Cells pro .NET
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje a dále si prohloubete znalosti a schopnosti s Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

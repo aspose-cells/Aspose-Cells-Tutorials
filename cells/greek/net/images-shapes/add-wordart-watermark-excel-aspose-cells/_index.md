@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε ένα υδατογράφημα WordArt σε ένα φύλλο εργασίας Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -187,11 +180,3 @@ workbook.Save(outputDir + "outputAddWordArtWatermarkToWorksheet.xlsx");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Κάντε το επόμενο βήμα στο ταξίδι σας στον αυτοματισμό του Excel με το Aspose.Cells για .NET και εξερευνήστε τις ολοκληρωμένες δυνατότητές του. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -17,12 +17,6 @@ Make sure to keep markdown headings.
 
 Let's craft.
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 在 Excel 中插入多行
 
 Excel 是广泛使用的数据处理和分析工具，但手动执行 **insert multiple rows Excel** 等任务既耗时又容易出错。本文演示如何使用 **Aspose.Cells for Java** 高效地实现自动化，为 **excel automation java** 场景提供可靠的解决方案。
@@ -170,11 +164,3 @@ A: 添加 Maven/Gradle 依赖，将许可证配置为 Bean，并在服务层调�
 - [免费试用下载](https://releases.aspose.com/cells/java/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [社区支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

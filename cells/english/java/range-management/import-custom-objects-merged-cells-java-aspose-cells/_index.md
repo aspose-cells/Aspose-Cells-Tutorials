@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importing Custom Objects into Merged Excel Cells with Aspose.Cells for Java
 ## Introduction
 Have you ever faced the challenge of importing data efficiently into Excel files, particularly when dealing with merged cells? This task can be daunting without the right tools. Fortunately, with Aspose.Cells for Java, you can streamline this process effortlessly. This comprehensive guide walks you through importing custom objects into merged areas within Excel sheets using Aspose.Cells. By mastering this functionality, you'll enhance your data handling capabilities in Java applications.
@@ -169,12 +162,3 @@ Ready to take it further? Try implementing these techniques in your projects!
 - **Temporary License:** [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 Now that you’re equipped with the knowledge and tools, dive into your projects and see how Aspose.Cells can transform your data handling capabilities!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية نسخ المخططات البيانية في Excel باستخدام Aspose.Cells .NET: دليل شامل لمطوري C#
 ### المخططات والرسوم البيانية
 
@@ -160,11 +153,3 @@ workbook.Save(outputDir + "outputCopySparkline.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells .NET اليوم وقم برفع قدراتك في التعامل مع ملفات Excel إلى المستوى التالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

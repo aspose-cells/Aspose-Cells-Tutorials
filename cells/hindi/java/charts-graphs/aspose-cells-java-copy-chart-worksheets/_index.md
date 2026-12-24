@@ -12,12 +12,6 @@ url: /hi/java/charts-graphs/aspose-cells-java-copy-chart-worksheets/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java के साथ शीट्स के बीच चार्ट कैसे कॉपी करें
 
 ## परिचय
@@ -218,11 +212,3 @@ workbook.save(temporaryFile);
 **अंतिम अपडेट:** 2026-04-05  
 **टेस्टेड विथ:** Aspose.Cells 25.3 for Java  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

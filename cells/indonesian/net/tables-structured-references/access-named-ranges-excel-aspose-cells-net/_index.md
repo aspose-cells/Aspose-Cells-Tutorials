@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet elérni a megnevezett tartományokat Excelben az Aspose.Cells for .NET használatával
 ## Bevezetés
 Az adott adattartományok hatékony elérése kulcsfontosságú az összetett táblázatok kezelésekor. Akár jelentéseket automatizál, akár elemzéseket nyer ki, az elnevezett tartományok pontos meghatározása elengedhetetlen. Ez az útmutató végigvezeti Önt az Aspose.Cells for .NET használatán, amellyel C# segítségével elérhet és kezelhet egy adott elnevezett tartományt egy Excel-fájlban. A bemutató végére könnyedén egyszerűsítheti táblázatkezelési feladatait.
@@ -133,11 +126,3 @@ Készen állsz a további felfedezésre? Próbáld ki ezt a megoldást a projekt
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Merülj el az Excel automatizálás világában az Aspose.Cells segítségével, és tárj fel egy új termelékenységi szintet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

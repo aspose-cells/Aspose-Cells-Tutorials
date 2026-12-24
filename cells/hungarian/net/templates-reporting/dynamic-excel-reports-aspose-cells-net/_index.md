@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamikus Excel-jelentések elsajátítása intelligens jelölőkkel és diagramokkal az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -183,11 +176,3 @@ A2: Igen, képesek különféle adattípusokat, például karakterláncokat és 
 - **Támogatás**Kérdések esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 Most, hogy felvértezve ezzel a tudással, implementáld ezeket a funkciókat a projektjeidbe az adatszolgáltatás egyszerűsítése érdekében!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

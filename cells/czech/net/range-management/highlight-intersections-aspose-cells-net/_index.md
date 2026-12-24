@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvýraznění protínajících se oblastí v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -166,11 +159,3 @@ Nyní jste zvládli, jak detekovat a zvýrazňovat protínající se oblasti pom
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Nyní je řada na vás, abyste toto řešení implementovali a vylepšili správu tabulek v Excelu pomocí Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

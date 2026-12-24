@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modifier les légendes des graphiques Excel avec Aspose.Cells pour .NET
 ## Un guide complet
 Exploitez la puissance de la modification des légendes des graphiques Excel en toute simplicité avec Aspose.Cells pour .NET. Ce guide complet vous explique comment charger un classeur existant, accéder à des graphiques et feuilles de calcul spécifiques, modifier les propriétés des légendes et enregistrer vos modifications. Apprenez à améliorer vos compétences en visualisation de données en Java grâce à cette bibliothèque performante.
@@ -160,11 +153,3 @@ Pour plus d'informations et de ressources, visitez :
 - **Permis temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Bon codage et profitez de l'amélioration de vos manipulations de fichiers Excel avec Aspose.Cells !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

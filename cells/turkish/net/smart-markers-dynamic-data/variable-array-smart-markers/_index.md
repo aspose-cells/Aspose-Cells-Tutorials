@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretleyiciler Aspose.Cells ile Değişken Dizisini Uygulayın
 
 ## giriiş
@@ -94,12 +88,3 @@ Kesinlikle! Akıllı İşaretleyiciler, veri kümelerinde yönetebildiğiniz her
 Destek için buraya tıklayabilirsiniz. [Aspose forumu](https://forum.aspose.com/c/cells/9)Topluluğun ve personelin sorularınıza yardımcı olabileceği yer.
 ### Aspose.Cells için ücretsiz deneme sürümü mevcut mu?  
 Evet, Aspose.Cells'in deneme sürümünü indirerek ücretsiz deneyebilirsiniz! [Buradan indirin](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

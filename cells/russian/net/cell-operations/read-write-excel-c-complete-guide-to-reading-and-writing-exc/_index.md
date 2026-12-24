@@ -24,10 +24,6 @@ title: Чтение и запись Excel C# – Полное руководст
 url: /ru/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение и запись Excel C# – Полное руководство по чтению и записи ячеек Excel
 
 Когда‑либо пытались **read write Excel C#** и получали загадочное исключение или несоответствующую дату? Вы не одиноки. Многие разработчики сталкиваются с тем, что нужно извлечь дату в японской эре из листа и затем сохранить корректный `DateTime` обратно в ту же ячейку.  
@@ -239,8 +235,3 @@ Conversion complete – saved as EraDates_Converted.xlsx
 Что дальше? Попробуйте расширить скрипт для обработки целого столбца дат эпох, или изучите богатые возможности форматирования Aspose.Cells для стилизации выходных ячеек. Вы также можете поэкспериментировать с другими библиотеками, такими как EPPlus или ClosedXML — большая часть логики остаётся той же, меняются лишь вызовы API.
 
 Есть вопросы или сложный сценарий в Excel? Оставьте комментарий ниже, и счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

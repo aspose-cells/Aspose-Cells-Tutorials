@@ -77,10 +77,6 @@ title: إنشاء مصنف إكسل بتنسيق مخصص – دليل C#
 url: /ar/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel بتنسيق مخصص – دليل C#
 
 هل احتجت يوماً إلى **إنشاء مصنف Excel** من الصفر، وإدخال رقم في خلية، ثم إرسال هذا الملف كملف CSV؟ لست وحدك. في العديد من خطوط تقارير البيانات يكون الهدف من إنشاء ملف Excel هو تسليمه إلى نظام آخر لا يفهم سوى CSV، والحصول على التنسيق الصحيح قد يكون مرهقاً.  
@@ -224,8 +220,3 @@ workbook.Save(outputPath, options);
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

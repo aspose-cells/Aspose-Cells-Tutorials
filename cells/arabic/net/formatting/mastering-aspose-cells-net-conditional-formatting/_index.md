@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التنسيق الشرطي في Excel باستخدام Aspose.Cells .NET
 ## مقدمة
 هل ترغب في إبراز نقاط البيانات المهمة بصريًا في جداول بيانات Excel باستخدام C#؟ سيوضح لك هذا الدليل الشامل كيفية تطبيق التنسيق الشرطي الديناميكي بسهولة باستخدام Aspose.Cells لـ .NET. بالاستفادة من إمكانياته القوية، يمكنك تطبيق تنسيقات قابلة للتخصيص تُحسّن تحليل البيانات وعرضها.
@@ -156,11 +149,3 @@ Aspose.Cells for .NET هي مكتبة تسمح للمطورين بإنشاء ج�
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من كامل إمكانات Aspose.Cells لـ .NET في مشاريع Excel الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

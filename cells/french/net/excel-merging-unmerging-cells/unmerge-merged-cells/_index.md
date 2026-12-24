@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Annuler la fusion des cellules fusionnées dans Excel
 
 ## Introduction
@@ -151,11 +145,3 @@ Oui, Aspose.Cells est compatible avec .NET Core, ce qui le rend polyvalent pour 
 
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?  
 Vous pouvez explorer la documentation complète sur le [Page de référence d'Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

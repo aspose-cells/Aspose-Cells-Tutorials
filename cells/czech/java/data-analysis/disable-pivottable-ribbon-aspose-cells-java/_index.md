@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zakázat pás s kontingenční tabulkou v Excelu pomocí Aspose.Cells pro Javu
 
 V dnešním datově orientovaném prostředí je správa a analýza velkých datových sad zásadní. Často to zahrnuje práci s excelovými soubory, které obsahují kontingenční tabulky – výkonný nástroj pro shrnutí složitých informací. Někdy však můžete chtít zjednodušit rozhraní Excelu vypnutím pásu s nástroji kontingenční tabulky pomocí nástroje Aspose.Cells pro Javu. Tento tutoriál vás provede procesem, jak toho dosáhnout.
@@ -163,12 +156,3 @@ A5: Návštěva [Oficiální dokumentace Aspose](https://reference.aspose.com/ce
 - **Bezplatná zkušební verze:** [Bezplatná zkušební verze Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fóra podpory:** [Ptejte se na fóru Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

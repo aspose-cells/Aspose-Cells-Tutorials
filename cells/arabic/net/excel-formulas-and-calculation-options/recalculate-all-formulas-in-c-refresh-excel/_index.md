@@ -22,10 +22,6 @@ title: إعادة حساب جميع الصيغ في C# – تحديث Excel
 url: /ar/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعادة حساب جميع الصيغ في C# – تحديث Excel
 
 هل تساءلت يومًا كيف **إعادة حساب جميع الصيغ** في مصنف Excel دون فتحه يدويًا؟ لست وحدك—المطورون بحاجة مستمرة إلى طريقة للحفاظ على المصفوفات الديناميكية وغيرها من الحسابات محدثة من خلال الشيفرة. في هذا الدرس سنستعرض ذلك بالضبط: تحميل ملف Excel، إجبار تحديث كامل للصيغ، ثم حفظ المصنف أو فتحه مرة أخرى.  
@@ -240,8 +236,3 @@ A1 after recalculation: 12345
 <img src="placeholder.png" alt="إعادة حساب جميع الصيغ في مصنف Excel باستخدام C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

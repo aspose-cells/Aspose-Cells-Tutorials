@@ -73,10 +73,6 @@ url: /it/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come elaborare in batch file Excel con Aspose.Cells e Java
 
 Nelle moderne pipeline di dati, **elaborazione batch di file Excel** è una necessità comune—che tu debba generare report mensili, migrare cartelle di lavoro legacy o applicare la stessa macro VBA a migliaia di fogli di calcolo. Aspose.Cells per Java ti consente di automatizzare ogni passaggio senza installare Microsoft Office, offrendoti il pieno controllo da una semplice applicazione console a un microservizio cloud‑native. In questo tutorial vedrai come visualizzare la versione della libreria, creare workbook da zero, caricare file contenenti macro VBA e user form, copiare fogli di lavoro, copiare elementi del progetto VBA, trasferire moduli VBA e infine salvare i file aggiornati. Il tutto funziona su qualsiasi OS che supporti Java 8+.
@@ -321,11 +317,3 @@ A: Una singola licenza copre tutti gli ambienti in cui la libreria è utilizzata
 - [Elaborare più file Excel – Modificare i collegamenti ipertestuali con Aspose.Cells Java](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [Dominare l'automazione Excel con Aspose.Cells per Java: Guida completa](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [Ottimizzare i workbook Excel con Aspose.Cells Java: Prestazioni e miglioramenti VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

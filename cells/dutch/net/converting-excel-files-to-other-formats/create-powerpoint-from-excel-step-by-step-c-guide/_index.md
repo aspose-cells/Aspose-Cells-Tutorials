@@ -23,10 +23,6 @@ title: PowerPoint maken vanuit Excel – Stapsgewijze C#‑gids
 url: /nl/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint maken vanuit Excel – Complete C# Tutorial
 
 Heb je ooit moeten **PowerPoint maken vanuit Excel** maar wist je niet welke bibliotheek je grafieken bewerkbaar kon houden? Je bent niet de enige. In veel rapportagescenario's wil je een spreadsheet omzetten naar een presentatie zonder de mogelijkheid om later tekstvakken aan te passen te verliezen. Deze gids laat je precies zien hoe je **Excel naar PowerPoint** converteert met Aspose.Cells en Aspose.Slides, en behandelt ook hoe je **werkblad exporteert als afbeelding** en uiteindelijk **presentatie opslaat als PPTX**.
@@ -232,8 +228,3 @@ Je weet nu hoe je **PowerPoint maakt vanuit Excel** met de krachtige API's van A
 - **Geavanceerde styling:** Pas aangepaste dia‑achtergronden, overgangen of animaties toe via Aspose.Slides.  
 
 Voel je vrij om te experimenteren – wijzig de DPI, vervang `ShapeType.Ellipse` door een cirkelvormig picture frame, of voeg zelfs meerdere afbeeldingen per dia in. De mogelijkheden zijn eindeloos wanneer je programmatisch de controle hebt over
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

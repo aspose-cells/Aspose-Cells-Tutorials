@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách sao chép nhiều cột trong bảng tính Excel bằng Aspose.Cells Java
 ## Giới thiệu
 Sắp xếp lại dữ liệu hiệu quả trong Excel với Aspose.Cells for Java. Hướng dẫn toàn diện này chỉ cho bạn cách tự động sao chép nhiều cột trong một bảng tính, tiết kiệm thời gian và giảm lỗi.
@@ -126,11 +119,3 @@ Hướng dẫn này đề cập đến cách sao chép nhiều cột trong một
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

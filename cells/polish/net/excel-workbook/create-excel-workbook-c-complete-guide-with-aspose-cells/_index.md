@@ -45,10 +45,6 @@ title: Tworzenie skoroszytu Excel w C# – Kompletny przewodnik z Aspose.Cells
 url: /pl/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utworzenie skoroszytu Excel w C# – Kompletny przewodnik z Aspose.Cells
 
 Czy kiedykolwiek potrzebowałeś **create Excel workbook C#** od podstaw i zastanawiałeś się, jak wstrzyknąć żywe formuły bez otwierania Excela? Nie jesteś jedyny. Niezależnie od tego, czy budujesz silnik raportowy, generator faktur, czy po prostu automatyzujesz przetwarzanie danych, opanowanie, jak **write Excel formulas** programowo, oszczędza godziny ręcznej pracy.
@@ -254,8 +250,3 @@ Co dalej? Możesz:
 - [Wyświetlanie formuł w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik po efektywnym zarządzaniu skoroszytami](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Jak tworzyć nazwane zakresy scoped w skoroszycie Excel przy użyciu Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automatyzacja Excela z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

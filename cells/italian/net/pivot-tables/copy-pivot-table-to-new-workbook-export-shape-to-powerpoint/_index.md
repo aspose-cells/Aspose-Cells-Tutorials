@@ -69,10 +69,6 @@ title: Copia tabella pivot in una nuova cartella di lavoro, esporta forma in Pow
 url: /it/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia tabella pivot in una nuova cartella di lavoro, esporta forma in PowerPoint
 
 Se hai bisogno di **copy pivot table to new workbook** mantenendo la sua funzionalità, questa guida ti mostra esattamente come farlo con Aspose.Cells. Vedrai anche il modo più rapido per **export an editable shape to PowerPoint**, così la casella di testo rimane modificabile dopo la conversione.
@@ -235,8 +231,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

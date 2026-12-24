@@ -46,10 +46,6 @@ title: 建立含日本曆日期的 Excel 活頁簿 – 完整指南
 url: /zh-hant/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用日本曆日期建立 Excel 活頁簿 – 完整指南
 
 Ever needed to **create Excel workbook** that respects the Japanese era calendar? You’re not alone—many developers hit a wall when they try to parse dates like “令和3年5月1日” and shove them into a spreadsheet. The good news? It’s a piece of cake once you know the right steps.
@@ -239,17 +235,10 @@ Feel free to experiment: change the date string, try a different cell, or even a
 
 Happy coding, and may your spreadsheets always show the right era!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

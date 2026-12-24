@@ -56,10 +56,6 @@ title: Créer des options d’enregistrement HTML en C# – Guide complet
 url: /fr/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des options d’enregistrement HTML en C# – Tutoriel complet
 
 Vous vous êtes déjà demandé comment **créer des options d’enregistrement HTML** qui conservent chaque police exactement comme dans Excel ? Vous n'êtes pas seul. De nombreux développeurs rencontrent un problème lorsque le HTML exporté supprime les polices personnalisées, laissant la page terne. Bonne nouvelle ? En quelques lignes de C#, vous pouvez **intégrer toutes les polices dans le HTML** et **enregistrer le classeur au format HTML** sans accroc.
@@ -232,8 +228,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Préfixer les styles des éléments de tableau avec les options d’enregistrement HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Définir la police par défaut dans la conversion Excel‑vers‑HTML avec Aspose.Cells pour .NET \| Guide des opérations de classeur](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

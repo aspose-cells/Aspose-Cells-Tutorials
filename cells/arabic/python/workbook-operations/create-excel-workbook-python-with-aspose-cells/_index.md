@@ -30,10 +30,6 @@ title: إنشاء دفتر عمل إكسل باستخدام بايثون و Aspo
 url: /ar/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام Python و Aspose.Cells
 
 هل تساءلت يومًا كيف **create Excel workbook python** دون التعامل مع كائنات COM أو العبث بحيل CSV؟ أنت لست وحدك. في العديد من المشاريع التي تتعامل مع بيانات ضخمة تحتاج إلى طريقة نظيفة برمجية لإنشاء جدول بيانات، وإدخال صفوف من الأرقام، وترك Excel يقوم بالعمل الشاق—مثل جمع الأعمدة بصيغة واحدة.  
@@ -201,8 +197,3 @@ workbook.save("column_sums.xlsx")
 - [إنشاء مصنف Excel مع المخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [إنشاء مصنف Excel مع مخطط دائري باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [كيفية إنشاء ودمج مصنفات Excel باستخدام Aspose.Cells للـ Java | دليل كامل](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

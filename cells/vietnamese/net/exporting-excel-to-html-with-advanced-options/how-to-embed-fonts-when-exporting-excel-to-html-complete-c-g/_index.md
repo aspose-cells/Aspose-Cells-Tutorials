@@ -49,10 +49,6 @@ title: Cách nhúng phông chữ khi xuất Excel sang HTML – Hướng dẫn C
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ khi xuất Excel sang HTML – Hướng dẫn đầy đủ bằng C#
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ** vào HTML được tạo từ một workbook Excel chưa? Có thể bạn đang xây dựng một cổng báo cáo và cần các bảng xuất ra trông giống hệt như trong bảng tính gốc — ngay cả các phông chữ tùy chỉnh. Trong tutorial này chúng ta sẽ đi qua toàn bộ quy trình, từ việc tải một tệp `.xlsx` đến việc lưu nó dưới dạng trang HTML với mọi phông chữ được nhúng sẵn. Không có thủ thuật CSS bên ngoài, không thiếu glyph.
@@ -221,8 +217,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách xuất Excel sang HTML với đường viền lưới bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Cách xuất các kiểu viền tương tự từ Excel sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Chuyển đổi Excel sang HTML với Tooltip bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

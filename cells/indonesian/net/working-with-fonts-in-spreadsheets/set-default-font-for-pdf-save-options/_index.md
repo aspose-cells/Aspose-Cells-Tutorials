@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alapértelmezett betűtípus beállítása PDF mentési beállításokhoz
 
 ## Bevezetés
@@ -110,11 +104,3 @@ Abszolút! Az Aspose.Cells lehetővé teszi Excel fájlok konvertálását kül�
 Az Aspose.Cells egy kereskedelmi termék, de ingyenesen kipróbálható egy korlátozott próbaverzióval. A teljes funkcionalitás eléréséhez licencet kell vásárolnia.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Az Aspose.Cells támogatását a következő helyen találja: [Aspose fórum](https://forum.aspose.com/c/cells/9), ahol kérdéseket tehet fel és megoszthatja tapasztalatait más felhasználókkal és fejlesztőkkel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Praca z właściwościami typu zawartości
 
 ## Wstęp
@@ -129,11 +123,3 @@ Oczywiście! Możesz dodawać złożone obiekty do właściwości typu zawartoś
 
 ### Gdzie mogę znaleźć więcej dokumentacji?
 Aby uzyskać bardziej szczegółowe wskazówki, zapoznaj się z [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

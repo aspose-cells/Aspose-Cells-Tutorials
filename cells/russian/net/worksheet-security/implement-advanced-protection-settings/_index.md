@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализуйте расширенные параметры защиты на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -105,12 +99,3 @@ Aspose.Cells поддерживает широкий спектр формато
 Да, Aspose.Cells позволяет выборочно блокировать и разблокировать ячейки по мере необходимости.
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете посетить [Форум Aspose](https://forum.aspose.com/c/cells/9) для поддержки сообщества и запросов.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

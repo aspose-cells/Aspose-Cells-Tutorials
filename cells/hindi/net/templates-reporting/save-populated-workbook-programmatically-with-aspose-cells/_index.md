@@ -51,10 +51,6 @@ title: Aspose.Cells के साथ प्रोग्रामेटिक र
 url: /hi/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोग्रामेटिक रूप से भरा हुआ वर्कबुक सहेजें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है कि **प्रोग्रामेटिक रूप से भरा हुआ वर्कबुक** को बिना Excel मैन्युअली खोले कैसे सहेजा जाए? आप अकेले नहीं हैं—कई डेवलपर्स को इनवॉइस, डैशबोर्ड या ऑडिट लॉग के लिए **टेम्पलेट से Excel रिपोर्ट जेनरेट करने** का भरोसेमंद तरीका चाहिए।  
@@ -276,8 +272,3 @@ namespace ExcelReportDemo
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

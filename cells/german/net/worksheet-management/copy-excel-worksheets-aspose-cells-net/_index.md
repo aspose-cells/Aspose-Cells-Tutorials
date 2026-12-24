@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kopieren Sie Excel-Arbeitsblätter zwischen Arbeitsmappen mit Aspose.Cells für .NET
 
 In der heutigen datengetriebenen Welt ist die effiziente Verwaltung und Bearbeitung von Excel-Arbeitsmappen von unschätzbarem Wert. Ob Entwickler, der Berichte automatisiert, oder Analyst, der Arbeitsabläufe optimiert – das Kopieren von Arbeitsblättern zwischen Excel-Dateien spart Zeit und reduziert Fehler. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für .NET zum nahtlosen Kopieren von Arbeitsblättern zwischen Excel-Arbeitsmappen.
@@ -188,11 +181,3 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung in Ihrem nächsten Proje
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Fähigkeiten im Umgang mit Aspose.Cells für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

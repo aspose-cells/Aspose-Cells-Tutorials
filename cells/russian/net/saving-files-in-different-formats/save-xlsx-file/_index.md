@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить файл XLSX
 
 ## Введение
@@ -89,11 +83,3 @@ Aspose.Cells — мощная библиотека для обработки ф�
 Если вы не находитесь в веб-среде, вы можете просто сохранить книгу в файл, не используя `HttpResponse`.
 ### Где я могу найти дополнительную поддержку?
 Вы можете получить доступ к [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) по любым вопросам или проблемам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

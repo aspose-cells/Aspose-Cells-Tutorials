@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatelemzés Excel Pivot
-
 
 ## Bevezetés az Aspose.Cells Java-ba
 
@@ -118,11 +111,3 @@ Abszolút! Az Aspose.Cells for Java lehetővé teszi az adatelemzési feladatok 
 ### Vannak licencelési követelmények az Aspose.Cells for Java használatához?
 
 Igen, az Aspose.Cells for Java egy kereskedelmi célú könyvtár, és érvényes licencre lesz szükséged a projektekben való használatához. A licencelési részletekért és az árakért látogass el az Aspose weboldalára.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

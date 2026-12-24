@@ -24,10 +24,6 @@ title: Cómo calcular un libro de trabajo en C# – Guía de ordenación y fórm
 url: /es/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo calcular un libro de trabajo en C# – Guía de Ordenación y Fórmulas
 
 ¿Alguna vez te has preguntado **cómo calcular valores de un libro de trabajo** sobre la marcha sin abrir Excel? No estás solo. En muchos escenarios de automatización necesitas crear un archivo Excel, introducir algunos números, ordenarlos y extraer los resultados de vuelta a tu aplicación .NET, todo de forma programática.  
@@ -214,8 +210,3 @@ Acabamos de cubrir **cómo calcular valores de un libro de trabajo** programáti
 Siéntete libre de experimentar—cambiar los números, modificar el rango, o encadenar múltiples fórmulas. La automatización se trata de iterar rápidamente, y ahora tienes una base sólida sobre la cual construir.
 
 ¡Feliz codificación, y que tus libros de trabajo siempre calculen exactamente como esperas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

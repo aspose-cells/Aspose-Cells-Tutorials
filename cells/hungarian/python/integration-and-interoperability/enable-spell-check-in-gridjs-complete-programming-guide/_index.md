@@ -62,10 +62,6 @@ title: A helyesírás-ellenőrzés engedélyezése a GridJs-ben – Teljes progr
 url: /hu/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Helyesírás-ellenőrzés engedélyezése a GridJs-ben – Teljes programozási útmutató
 
 Valaha is elgondolkodtál **hogyan engedélyezheted a helyesírás-ellenőrzést** egy GridJs munkalapon anélkül, hogy végtelen dokumentációt kellene átfésülnöd? Nem vagy egyedül. Ebben az útmutatóban lépésről‑lépésre bemutatjuk, hogyan kapcsolhatod be a helyesírás‑ellenőrzést, a szintaxis‑ellenőrzést, hogyan állíthatod be a nyelvet a helyesírás‑ellenőrzéshez, és végül hogyan nyerheted ki a kliens konfiguráció JSON‑ját, hogy megvizsgálhasd vagy elmenthesd a beállításokat.
@@ -285,7 +281,6 @@ Ha bármilyen problémába ütköztél, vagy ötleteid vannak a funkcionalitás 
 
 ![A GridJs beállítási paneljének képernyőképe, ahol a helyesírás-ellenőrzés be van kapcsolva](https://example.com/images/enable-spell-check.png "Helyesírás-ellenőrzés engedélyezése a GridJs beállításokban")
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódpéldákat lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -293,8 +288,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állíts be nyelvet Excel fájlokban az Aspose.Cells .NET használatával a többnyelvű támogatáshoz](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Hogyan ellenőrizd a munkalap jelszóvédelmét Excelben az Aspose.Cells for .NET használatával](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Hogyan ellenőrizd a VBA projekt zárolásait Excel fájlokban az Aspose.Cells for .NET használatával](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

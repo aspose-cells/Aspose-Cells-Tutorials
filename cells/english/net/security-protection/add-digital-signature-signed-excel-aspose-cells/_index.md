@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add a Digital Signature to an Already Signed Excel File Using Aspose.Cells for .NET
 
 ## Introduction
@@ -169,12 +162,3 @@ Ready to take your skills further? Try implementing this solution in your next p
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With these resources at your disposal, you're well-equipped to start integrating digital signatures into your Excel files using Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

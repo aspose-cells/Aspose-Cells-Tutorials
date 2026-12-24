@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Hücre Aralığını Görüntüye Aktarma
 
 ## giriiş
@@ -114,11 +108,3 @@ Aspose.Cells oldukça sağlam olsa da, aşırı geniş aralıklar performansı e
 Kesinlikle! Excel görevlerinizi otomatikleştirmek için bu kodu daha büyük uygulamalara veya betiklere entegre edebilirsiniz.
 ### Ek desteği nereden alabilirim?
 Daha fazla yardım için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

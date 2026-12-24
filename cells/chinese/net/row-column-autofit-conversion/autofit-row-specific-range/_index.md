@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在特定范围内自动调整行 Aspose.Cells .NET
 
 ## 介绍
@@ -95,12 +89,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于以编程方式管理和�
 当然！您可以获得 [临时执照](https://purchase.aspose.com/temporary-license/) 不受限制地充分探索图书馆的功能。
 ### 我如何获得 Aspose.Cells 的支持？  
 如需支持，您可以访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 您可以在这里提出问题并与其他用户分享见解。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

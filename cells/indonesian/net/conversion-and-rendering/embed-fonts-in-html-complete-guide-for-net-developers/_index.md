@@ -55,10 +55,6 @@ title: Menyematkan font di HTML – Panduan Lengkap untuk Pengembang .NET
 url: /id/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # menyematkan font dalam html – Panduan Lengkap untuk Pengembang .NET
 
 Pernah bertanya-tanya bagaimana cara **menyematkan font dalam html** sehingga halaman web Anda terlihat persis seperti dokumen Word asli? Anda tidak sendirian. Ketika Anda perlu **mengonversi docx ke html** untuk portal klien atau platform e‑learning, font yang hilang menjadi penyebab utama hilangnya kesetiaan desain.  
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

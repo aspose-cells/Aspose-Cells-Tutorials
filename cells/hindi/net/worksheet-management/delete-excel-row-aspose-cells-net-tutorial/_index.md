@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel पंक्ति को कैसे हटाएँ: एक व्यापक गाइड
 
 ## परिचय
@@ -194,11 +187,3 @@ Aspose.Cells की क्षमताओं को और अधिक जा�
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/cells/net/).
 - **खरीद और लाइसेंसिंग**: मिलने जाना [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy) अधिक जानकारी के लिए.
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**निःशुल्क परीक्षण के साथ आरंभ करें या अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

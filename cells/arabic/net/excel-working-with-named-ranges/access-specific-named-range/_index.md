@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى نطاق مسمى محدد في Excel
 
 ## مقدمة
@@ -67,11 +61,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 نعم، يدعم Aspose.Cells تنسيقات مختلفة بما في ذلك .xls، و.xlsx، والمزيد.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 يمكنك العثور على الدعم لـ Aspose.Cells في [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 차트 만들기 및 서식 지정
 
 ## 소개
@@ -243,11 +236,3 @@ Excel 실력을 한 단계 끌어올릴 준비가 되셨나요? 지금 바로 �
 
 - **선적 서류 비치**: [Java용 Aspose.Cells 참조](https://reference.aspose.com/cells/java/)
 - **다운로드**: [Aspose.Cells for Java 다운로드 페이지](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

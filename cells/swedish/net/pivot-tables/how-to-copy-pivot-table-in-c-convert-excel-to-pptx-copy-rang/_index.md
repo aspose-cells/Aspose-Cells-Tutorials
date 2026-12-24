@@ -26,10 +26,6 @@ title: Hur man kopierar pivottabell i C# – Konvertera Excel till PPTX, kopiera
 url: /sv/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man kopierar pivottabell i C# – Komplett guide för Excel till PPTX
 
 Att kopiera en pivottabell från en arbetsbok till en annan är en vanlig fråga när du automatiserar Excel‑drivna rapporter. I den här handledningen går vi igenom tre verkliga scenarier med **Aspose.Cells for .NET**: kopiera ett pivottabell‑område, exportera ett kalkylblad till en PPTX‑fil med en redigerbar textruta och fylla i en enda cell med en JSON‑array via Smart Markers.  
@@ -245,8 +241,3 @@ A: Ja. Loopa igenom varje kalkylblad, anropa `Save` med samma `ImageOrPrintOptio
 
 **Q: Vad händer om min JSON‑array innehåller nästlade objekt?**  
 A: Sätt `ArrayAsSingle = false` och använd en anpassad mall som itererar över
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

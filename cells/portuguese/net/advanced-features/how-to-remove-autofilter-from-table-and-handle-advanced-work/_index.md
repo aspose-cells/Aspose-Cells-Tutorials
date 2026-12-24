@@ -37,10 +37,6 @@ title: Como remover o autofiltro de uma tabela e lidar com tarefas avançadas de
 url: /pt/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como remover autofilter de uma tabela e lidar com tarefas avançadas de planilha em C#
 
 Se você precisa **remover autofilter de uma tabela** em um arquivo Excel, este guia mostra os passos exatos usando Aspose.Cells for .NET. Você também verá como **copiar intervalo para a pasta de trabalho**, **exportar gráficos para Powerpoint** e **salvar a pasta de trabalho como pptx** mantendo as formas editáveis. O código completo e executável está incluído para que você possa inseri‑lo em seu projeto e ver os resultados imediatamente.
@@ -244,8 +240,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como remover autofilter de uma tabela no Excel usando Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Como copiar intervalo do Excel e exportá‑lo para PowerPoint usando Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Como salvar PPTX a partir do Excel – Guia completo para exportar planilha Excel para PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

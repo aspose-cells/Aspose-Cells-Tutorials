@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트의 열 보호
 
 ## 소개
@@ -118,12 +112,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 네, 매개변수로 비밀번호를 전달할 수 있습니다. `sheet.Protect("yourPassword")` 권한이 있는 사용자만 시트 보호를 해제할 수 있도록 합니다.
 ### 전체 열 대신 개별 셀을 보호하는 것이 가능합니까?  
 네, 각 셀의 스타일에 접근하고 잠금 속성을 적용하여 개별 셀을 잠글 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

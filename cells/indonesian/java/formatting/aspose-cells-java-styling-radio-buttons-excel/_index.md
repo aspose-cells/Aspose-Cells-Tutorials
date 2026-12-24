@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Mendesain Lembar Excel dan Menambahkan Tombol Radio
 
 ## Bevezetés
@@ -200,11 +193,3 @@ Dalam tutorial ini, kami mengeksplorasi cara membuat dan menata lembar kerja, me
 
 ## Erőforrás
 - **Dokumentáció**:Panduan lengkap dan referensi API dapat ditemukan di [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

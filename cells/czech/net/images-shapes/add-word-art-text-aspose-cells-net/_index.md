@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat text Word Art pomocí vestavěných stylů Aspose.Cells .NET
 
 ## Zavedení
@@ -145,11 +138,3 @@ Připraveni vylepšit své dokumenty v Excelu? Ponořte se do toho [Dokumentace 
 - **Fórum podpory**Zapojte se do komunity na [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k tvorbě úžasných dokumentů v Excelu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: C#에서 xlsx를 HTML로 내보내면서 틀 고정 적용하는 방법
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 고정 창이 있는 xlsx를 html로 내보내는 방법
 
 원본 고정 창을 유지하면서 **xlsx를 html로 내보내야** 할 경우, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. 고정 창을 보존하는 것이 왜 중요한지, 저장 옵션을 어떻게 구성하는지, 그리고 결과 HTML이 어떻게 생겼는지 확인할 수 있습니다.
@@ -234,8 +230,3 @@ Happy coding!
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

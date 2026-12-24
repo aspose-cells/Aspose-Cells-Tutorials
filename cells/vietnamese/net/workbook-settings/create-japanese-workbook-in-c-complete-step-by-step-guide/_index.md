@@ -20,10 +20,6 @@ title: Tạo Workbook tiếng Nhật trong C# – Hướng dẫn chi tiết từ
 url: /vi/net/workbook-settings/create-japanese-workbook-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Nhật Bản trong C# – Hướng Dẫn Bước‑đầu Hoàn Chỉnh
 
 Bạn đã bao giờ cần **create Japanese workbook** trong C# nhưng không chắc nên điều chỉnh cài đặt nào? Bạn không phải là người duy nhất; việc xử lý ngày dựa trên niên hiệu có thể giống như đi trong mê cung, đặc biệt khi lịch Gregorian mặc định không đáp ứng được.  
@@ -230,8 +226,3 @@ Nếu bạn không thể dùng thư viện thương mại, bạn vẫn có thể
 - **Pro tip:** Đặt `workbook.Settings.CultureInfo` **trước** khi bạn ghi bất kỳ chuỗi ngày nào. Thay đổi sau này sẽ không tự động giải thích lại các ô đã tồn tại.  
 - **Watch out:** Định dạng `DateTime` mặc định trong `Console.WriteLine` tuân theo culture của luồng hiện tại. Nếu bạn cần định dạng ISO ổn định, dùng `date:yyyy-MM-dd`.  
 - **Performance note:** Nếu bạn xử lý hàng ngàn dòng, hãy thiết lập culture và calendar một lần ở mức workbook — không nên bật tắt chúng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

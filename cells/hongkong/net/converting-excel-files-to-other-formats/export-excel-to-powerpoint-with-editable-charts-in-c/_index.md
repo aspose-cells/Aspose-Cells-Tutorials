@@ -65,10 +65,6 @@ title: 在 C# 中將 Excel 匯出至 PowerPoint，並保留可編輯的圖表
 url: /zh-hant/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 Excel 匯出至 PowerPoint 並保留可編輯圖表
 
 在需要於簡報中重複使用試算表視覺效果時，將 Excel 匯出至 PowerPoint 並保留可編輯圖表是一項常見需求。本指南將示範如何使用 Aspose.Cells for .NET **export Excel to PowerPoint**，同時保留圖表的可編輯性。
@@ -227,8 +223,3 @@ namespace ExcelToPowerPointDemo
 以下教學涵蓋與本指南技術密切相關的主題。每個資源皆提供完整的可執行程式碼範例與逐步說明，協助您精通更多 API 功能，並在專案中探索其他實作方式。
 
 - [如何使用 Aspose.Cells for .NET 將 Excel 轉換為 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

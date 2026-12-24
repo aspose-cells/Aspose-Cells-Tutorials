@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 检测 .NET 中的空工作表
 
 欢迎阅读我们关于使用 Aspose.Cells for .NET 检测空工作表的全面指南。此功能在处理大型工作簿时至关重要，因为识别未填充的工作表可以节省时间和资源。在本教程中，您将学习如何使用 C# 高效地识别工作簿中的空工作表。
@@ -173,11 +166,3 @@ else
 - [免费试用](https://releases.aspose.com/cells/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

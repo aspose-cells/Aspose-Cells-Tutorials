@@ -31,10 +31,6 @@ title: Docker En Son Görüntüyü Çek ve Port Eşlemesiyle Konteyneri Çalış
 url: /tr/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image ve Port Eşlemesiyle Konteyner Çalıştırma
 
 Hiç **docker pull latest image** nasıl yapılır ve anında makinenizde bir hizmetin dinlemesini sağlarsınız diye merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici bir konteyneri ilk kez çalıştırdıklarında bu soruna takılır. İyi haber? Tam olarak hangi komutları kullanmanız gerektiğini bildiğinizde işiniz çok kolay.
@@ -190,8 +186,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [How to Add an Image to a Chart with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Excel to Image Conversion in Java&#58; A Step-by-Step Guide Using Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

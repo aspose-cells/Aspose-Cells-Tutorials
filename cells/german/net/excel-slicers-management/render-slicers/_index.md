@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render-Slicer in Aspose.Cells .NET
 
 ## Einführung
@@ -104,11 +98,3 @@ Ja! Sie können mit einer kostenlosen Testversion beginnen. [Hier](https://relea
 Ja, Sie können den Druckbereich auf einen Bereich festlegen, der mehrere Slicer umfasst, und diese zusammen rendern.
 ### Wo finde ich Unterstützung für Aspose.Cells?  
 Community-Unterstützung erhalten Sie bei der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

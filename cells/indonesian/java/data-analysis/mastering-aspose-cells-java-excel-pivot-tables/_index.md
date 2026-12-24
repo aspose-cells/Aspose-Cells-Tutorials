@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells untuk Java: Tingkatkan Buku Kerja Excel Anda dengan Tabel Pivot Dinamis
 
 ## Bevezetés
@@ -212,11 +205,3 @@ A5: Látogassa meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/cells/9)
 
 Selamat membuat kode dan jangan ragu untuk mengeksplorasi lebih jauh dengan Aspose.Cells untuk Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

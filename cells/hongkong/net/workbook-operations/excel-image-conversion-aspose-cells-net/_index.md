@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 到影像的轉換
 
 您是否正在尋找一種有效的方法將 Excel 工作表的特定頁面轉換為映像？探索如何 **Aspose.Cells .NET** 可以無縫地轉換您的資料視覺化工作流程！本指南將引導您實現一個強大的解決方案，以精確的方式將 Excel 表渲染為影像。
@@ -153,12 +146,3 @@ Workbook book = new Workbook("path_to_your_excel_file.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以加深您的理解並在您的 .NET 應用程式中充分利用 Aspose.Cells 的潛力。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

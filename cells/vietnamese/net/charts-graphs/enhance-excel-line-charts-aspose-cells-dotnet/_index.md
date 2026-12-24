@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cải thiện biểu đồ đường Excel bằng Aspose.Cells cho .NET
 
 Excel nổi tiếng với khả năng trực quan hóa dữ liệu mạnh mẽ, đặc biệt là thông qua các công cụ biểu đồ mà các chuyên gia sử dụng hàng ngày. Đối với những người muốn quản lý và tùy chỉnh các biểu đồ này theo chương trình trong các ứng dụng .NET, Aspose.Cells for .NET cung cấp tính linh hoạt và khả năng kiểm soát vô song. Hướng dẫn toàn diện này khám phá cách cải thiện biểu đồ đường trong các tệp Excel bằng Aspose.Cells for .NET.
@@ -141,11 +134,3 @@ Bây giờ, bạn đã hiểu rõ cách thêm và tùy chỉnh chuỗi dữ li�
 - **Tải xuống Aspose.Cells**: Nhận phiên bản mới nhất từ [Trang phát hành](https://releases.aspose.com/cells/net/).
 - **Mua giấy phép**: Để có quyền truy cập đầy đủ tính năng, hãy mua giấy phép thông qua [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Kiểm tra các tính năng bằng bản dùng thử miễn phí hoặc xin giấy phép tạm thời từ [Thử nghiệm Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie jakości wydruku arkusza kalkulacyjnego
 
 ## Wstęp
@@ -78,12 +72,3 @@ Możesz otrzymać bezpłatną wersję próbną Aspose.Cells [Tutaj](https://rele
 Tak! W przypadku pytań i pomocy możesz odwiedzić stronę [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Jak uzyskać tymczasową licencję?
 Możesz złożyć wniosek o tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

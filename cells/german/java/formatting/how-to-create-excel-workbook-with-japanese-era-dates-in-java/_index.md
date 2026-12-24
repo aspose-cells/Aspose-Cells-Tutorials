@@ -36,10 +36,6 @@ title: Wie man in Java eine Excel-Arbeitsmappe mit japanischen Ära-Daten erstel
 url: /de/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Excel‑Arbeitsmappe mit japanischen Ära‑Daten in Java erstellt
 
 Wenn Sie **eine Excel‑Arbeitsmappe** erstellen müssen, die japanische Ära‑Daten speichert, zeigt Ihnen diese Anleitung die genauen Schritte. Sie sehen, wie Sie die Zelle als General formatieren, einen Stil auf die Excel‑Zelle anwenden und schließlich **die Arbeitsmappe als XLSX speichern**, sodass das Datum korrekt interpretiert wird.
@@ -195,14 +191,8 @@ Experimentieren Sie gern mit verschiedenen Kulturen, benutzerdefinierten Zahlenf
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

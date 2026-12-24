@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программная настройка автоматического форматирования сводной таблицы в .NET
 
 ## Введение
@@ -99,11 +93,3 @@ Aspose.Cells — мощная библиотека .NET для обработк�
 Убедитесь, что сводная таблица правильно указана и существует тип автоматического форматирования, в противном случае могут быть восстановлены настройки по умолчанию.
 ### Могу ли я автоматизировать этот процесс с помощью запланированных задач?
 Да! Включив этот код в запланированную задачу, вы можете автоматизировать генерацию и форматирование отчетов на регулярной основе.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

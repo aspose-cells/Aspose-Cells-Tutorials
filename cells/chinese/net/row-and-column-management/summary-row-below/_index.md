@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 创建下面的摘要行
 
 ## 介绍
@@ -80,12 +74,3 @@ Aspose.Cells for .NET 是一个 .NET 库，允许开发人员以编程方式创�
 它支持各种格式，包括 XLSX、XLS、CSV 等。
 ### 在哪里可以找到有关 Aspose.Cells 的更多信息？  
 您可以访问 [文档](https://reference.aspose.com/cells/net/) 以获取详细指南和 API 参考。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εισαγάγετε ένα DataGrid σε ένα βιβλίο εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -185,11 +178,3 @@ workbook.save(outputDir + "/output.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αξιοποιώντας το Aspose.Cells για .NET, μπορείτε να βελτιώσετε σημαντικά την ικανότητα της εφαρμογής σας να αλληλεπιδρά με αρχεία Excel, παρέχοντας μια ισχυρή λύση για τις ανάγκες εξαγωγής δεδομένων και αναφοράς. Δοκιμάστε να εφαρμόσετε αυτόν τον οδηγό στο έργο σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Как создать несколько листов в файле Excel
 url: /ru/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать несколько листов в файле Excel с помощью C#
 
 Если вам нужно **create multiple sheets** в книге Excel из C#, этот учебник предоставляет готовое к запуску решение. К концу руководства у вас будет программа, которая генерирует главный лист, создает листы деталей с помощью smart markers и сохраняет результат в файл **XLSX** — при этом безопасно обрабатывая **duplicate sheet names**.
@@ -245,8 +241,3 @@ namespace ExcelMultipleSheetsDemo
 - [Создать Excel Workbook C# – Пошаговое руководство по записи дат и сохранению как XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Создать новую книгу в C# – Добавить формулу и сохранить файл Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Создать Excel workbook и сохранить его в файл в C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

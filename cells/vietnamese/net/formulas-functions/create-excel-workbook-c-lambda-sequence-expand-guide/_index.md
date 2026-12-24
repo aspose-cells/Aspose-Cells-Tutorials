@@ -24,10 +24,6 @@ title: Tạo Sổ làm việc Excel bằng C# – Hướng dẫn Lambda, SEQUENC
 url: /vi/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel C# – Hướng dẫn Lambda, SEQUENCE & EXPAND
 
 Bạn đã bao giờ cần **tạo workbook Excel C#** cho một báo cáo tự động, nhưng không chắc nên dùng API nào? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn tương tự khi lần đầu tiếp cận việc tạo Excel bằng mã. Trong hướng dẫn này, bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, bao gồm mọi thứ từ **hàm SEQUENCE mới của Excel** đến **hàm LAMBDA mạnh mẽ của Excel**, và ngay cả cách **mở rộng mảng Excel**.  
@@ -206,8 +202,3 @@ Và khi mở *NewFunctions.xlsx* bạn sẽ thấy các số giống nhau đư�
 
 - **Lưu vào stream thay vì file?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

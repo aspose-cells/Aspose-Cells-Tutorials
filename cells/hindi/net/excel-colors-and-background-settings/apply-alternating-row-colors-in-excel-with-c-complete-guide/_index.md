@@ -56,10 +56,6 @@ title: C# के साथ Excel में वैकल्पिक पंक्
 url: /hi/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel में वैकल्पिक पंक्तियों के रंग लागू करें – पूर्ण गाइड
 
 क्या आपको कभी C# `DataTable` को Excel में एक्सपोर्ट करते समय **वैकल्पिक पंक्तियों के रंग लागू** करने की ज़रूरत पड़ी है? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते रहते हैं कि इन स्प्रेडशीट्स को बिना मैन्युअली Excel में हाथ डालें कैसे परिष्कृत दिखाया जाए। अच्छी खबर? आप इसे प्रोग्रामेटिकली कुछ ही कोड लाइनों में कर सकते हैं।
@@ -301,8 +297,3 @@ Got a twist
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

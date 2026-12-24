@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng Định dạng Số tích hợp trong Excel theo Chương trình
 
 ## Giới thiệu
@@ -124,12 +118,3 @@ Chắc chắn rồi! Bạn có thể áp dụng kiểu cho toàn bộ hàng ho�
 Bạn có thể sử dụng `Range` đối tượng để chọn nhiều ô và áp dụng kiểu cho tất cả cùng một lúc.
 ### Tôi có cần cài đặt Microsoft Excel để sử dụng Aspose.Cells không?
 Không, Aspose.Cells hoạt động độc lập với Microsoft Excel, do đó bạn không cần cài đặt Excel trên máy.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

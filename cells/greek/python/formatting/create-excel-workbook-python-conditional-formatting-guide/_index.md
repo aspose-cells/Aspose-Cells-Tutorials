@@ -49,10 +49,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με Python �
 url: /el/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook με Python – Οδηγός Μορφοποίησης υπό Συνθήκες
 
 Έχετε αναρωτηθεί ποτέ πώς να **create Excel workbook Python** από την αρχή και να το κάνετε να φαίνεται επαγγελματικό χωρίς να ανοίξετε το UI; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζεται να **set cell background color** ή να εφαρμόσουν στυλ βάσει ημερομηνίας προγραμματιστικά.  
@@ -266,8 +262,3 @@ print(f"Workbook saved to: {output_path}")
 - [Κατακτήστε τη Μορφοποίηση Κελιών Excel και τη Διαχείριση Workbook με Aspose.Cells για .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως ODS Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε Named Ranges με Πεδίο Εφαρμογής Workbook στο Excel Χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

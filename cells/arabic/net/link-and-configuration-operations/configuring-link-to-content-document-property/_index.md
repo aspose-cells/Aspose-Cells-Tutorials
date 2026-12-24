@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين الارتباط بخاصية مستند المحتوى في .NET
 
 ## مقدمة
@@ -152,11 +146,3 @@ workbook.Save(dataDir + "out_sample-document-properties.xlsx");
 
 ### هل يمكنني استخدام هذه الميزة مع تنسيقات المستندات الأخرى مثل CSV؟
 لا، هذه الميزة مخصصة لملفات Excel على وجه التحديد، لأن ملفات CSV لا تدعم خصائص المستند المخصصة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

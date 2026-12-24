@@ -32,10 +32,6 @@ title: วิธีลบแถวใน Excel ด้วย C# – ปกป้�
 url: /th/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบแถวใน Excel ด้วย C# – ปกป้องหัวตาราง
 
 หากคุณต้องการทราบ **วิธีลบแถว** ในแผ่นงาน Excel ด้วย C# คู่มือนี้จะแสดงวิธีที่ปลอดภัยซึ่งปกป้องหัวตาราง คุณจะได้เห็นวิธี **read excel file c#** โดยไม่ดึงหัวตารางเข้ามาในชุดข้อมูลของคุณ ซึ่งทำให้ **skip header rows** ได้อย่างมีประสิทธิภาพเมื่อประมวลผลแผ่นงาน
@@ -177,8 +173,6 @@ class ExcelRowDeletion
 
 ## ตัวอย่างเต็มที่สามารถรันได้  
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานแบบอื่น ๆ ในโครงการของคุณ
@@ -186,8 +180,3 @@ class ExcelRowDeletion
 - [วิธีแทรกและลบแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือครบถ้วน](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [วิธีปกป้องแถวใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [วิธีลบแถวว่างใน Excel ด้วย Aspose.Cells .NET สำหรับทำความสะอาดข้อมูล](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

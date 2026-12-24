@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uzyskać dostęp do nazwanych zakresów w programie Excel za pomocą Aspose.Cells dla .NET
 ## Wstęp
 Efektywny dostęp do określonych zakresów danych jest kluczowy w przypadku pracy ze złożonymi arkuszami kalkulacyjnymi. Niezależnie od tego, czy automatyzujesz raporty, czy wyodrębniasz spostrzeżenia, wskazanie nazwanych zakresów staje się niezbędne. Ten przewodnik przeprowadzi Cię przez korzystanie z Aspose.Cells dla .NET w celu uzyskania dostępu i manipulowania określonym nazwanym zakresem w pliku Excel przy użyciu języka C#. Pod koniec tego samouczka będziesz w stanie z łatwością usprawnić zadania związane z arkuszami kalkulacyjnymi.
@@ -133,11 +126,3 @@ Gotowy na więcej? Spróbuj wdrożyć to rozwiązanie w swoich projektach już d
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zanurz się w świecie automatyzacji programu Excel dzięki Aspose.Cells i osiągnij nowy poziom produktywności!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

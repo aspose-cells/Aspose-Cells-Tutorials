@@ -34,10 +34,6 @@ title: Ottieni la prima tabella da una cartella di lavoro Excel in C# – Guida 
 url: /it/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la Prima Tabella da una Cartella di Lavoro Excel in C# – Guida Completa
 
 Ti è mai capitato di dover **get first table** da una cartella di lavoro Excel in C# ma non sapevi come rimuovere quella fastidiosa riga AutoFilter? Non sei solo. Molti sviluppatori incontrano lo stesso ostacolo quando importano fogli di calcolo per attività di reporting o migrazione dati.  
@@ -300,8 +296,3 @@ Se hai trovato utile questa guida, metti una stella, condividila con i colleghi,
 - [Come Implementare AutoFilter in Excel usando Aspose.Cells per .NET (Guida Analisi Dati)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Come Implementare Excel Autofilter 'EndsWith' Usando Aspose.Cells per .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [Come Usare Autofilter Not Contains in Aspose.Cells .NET per Analisi Dati Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

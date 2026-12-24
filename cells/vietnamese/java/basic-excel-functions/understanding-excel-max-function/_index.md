@@ -10,12 +10,6 @@ url: /vi/java/basic-excel-functions/understanding-excel-max-function/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiểu về hàm MAX trong Excel
 
 ## Giới thiệu: find max value excel
@@ -124,11 +118,3 @@ Bạn có thể tham khảo tài liệu Aspose.Cells for Java tại [here](https
 **Cập nhật lần cuối:** 2026-03-07  
 **Kiểm tra với:** Aspose.Cells for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

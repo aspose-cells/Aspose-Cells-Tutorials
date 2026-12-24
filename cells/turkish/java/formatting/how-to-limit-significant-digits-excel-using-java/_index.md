@@ -36,10 +36,6 @@ title: Java kullanarak Excel'de anlamlı basamakları sınırlama
 url: /tr/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Kullanarak Excel'de Önemli Basamakları Sınırlama
 
 Büyük bir veri kümesi için **limit significant digits excel**'i sınırlamanız gerekiyorsa, bu kılavuz size tam bir çözüm sunar. Sayıları sabit bir önemli basamak sayısına yuvarlamayı, çalışma sayfalarınızı düzenli tutmayı ve sonraki hesaplama hatalarından kaçınmayı göreceksiniz.
@@ -238,8 +234,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Java için Aspose.Cells Kullanarak Excel Dosyası Açma: Tam Kılavuz](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Java için Aspose.Cells Kullanarak Excel'e Çalışma Sayfası Ekleme: Tam Kılavuz](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Java için Aspose.Cells Kullanarak Excel'i CSV Olarak Yükleme ve Kaydetme: Kapsamlı Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

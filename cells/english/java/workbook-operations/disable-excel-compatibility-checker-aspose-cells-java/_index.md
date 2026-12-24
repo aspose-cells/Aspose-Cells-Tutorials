@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Disable the Compatibility Checker in Excel Files Using Aspose.Cells for Java
 
 ## Introduction
@@ -139,11 +132,3 @@ By following this guide, you've learned how to disable the compatibility checker
 - [Get a Free Trial](https://releases.aspose.com/cells/java/)
 - [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

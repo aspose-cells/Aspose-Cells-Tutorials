@@ -32,10 +32,6 @@ title: Как использовать Excel для слияния писем �
 url: /ru/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Excel для слияния почты – Полное руководство на C#
 
 Когда‑то задумывались **как использовать Excel для слияния почты** без необходимости каждый раз вручную открывать Excel? Вы не одиноки. Во многих корпоративных дашбордах нам нужно «посыпать» данные в заранее отформатированную таблицу, а затем отправить результат клиенту или в систему отчётности. Хорошая новость: несколько строк кода на C# позволяют превратить пустую книгу в полностью готовый шаблон для слияния почты и позволить движку выполнить всю тяжёлую работу.
@@ -260,8 +256,3 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 - [Как получить ячейку Excel по имени с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Как добавить границы к ячейкам Excel с помощью Aspose.Cells for .NET: пошаговое руководство](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Как добавить разрывы страниц в Excel с помощью Aspose.Cells for .NET — полное руководство](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

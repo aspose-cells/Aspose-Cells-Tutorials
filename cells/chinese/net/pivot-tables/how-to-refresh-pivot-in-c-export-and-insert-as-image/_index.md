@@ -20,10 +20,6 @@ title: 如何在 C# 中刷新 Pivot——导出并插入为图像
 url: /zh/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中刷新数据透视表 – 导出并插入为图片
 
 在自动化 Excel 报表时，**如何刷新数据透视表** 是一个常见难点。在本指南中，你将看到 **如何刷新数据透视表**、将其导出为 PNG，并将该图片插入工作表占位符——全部通过一个可直接运行的程序实现。
@@ -254,8 +250,3 @@ class Program
 准备好迎接下一个挑战了吗？尝试将 **how to export pivot** 与批量处理多个文件结合，或探索 **refresh pivot table code** 在数据库、CSV 等动态数据源下的使用。模式相同：加载 → 刷新 → 导出 → 插入 → 保存。
 
 祝编码愉快，愿你的 Excel 自动化保持新鲜、图像完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

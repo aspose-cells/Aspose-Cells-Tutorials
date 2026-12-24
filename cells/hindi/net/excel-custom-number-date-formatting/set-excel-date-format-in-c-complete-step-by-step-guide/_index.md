@@ -23,10 +23,6 @@ title: C# में एक्सेल की तिथि फ़ॉर्मे
 url: /hi/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel तिथि प्रारूप सेट करें – पूर्ण C# गाइड
 
 क्या आप स्प्रेडशीट्स को तुरंत जनरेट करते समय **excel तिथि प्रारूप सेट करने** में संघर्ष कर रहे हैं? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब सेल में उचित तिथि के बजाय कच्चा स्ट्रिंग दिखता है, विशेषकर जापानी युग तिथियों या कस्टम लोकैल स्ट्रिंग्स के साथ।  
@@ -178,8 +174,3 @@ static List<DateTime> ExtractAllDates(string filePath)
 - **Time‑zone aware dates:** ग्लोबल एप्लिकेशन्स के लिए `DateTimeOffset` को Excel के सीरियल नंबरों के साथ संयोजित करें।
 
 बिना झिझक प्रयोग करें, कंडीशनल फ़ॉर्मेटिंग जोड़ें, या तिथियों को डेटाबेस में पुश करें। यदि आपको कोई समस्या आती है, तो कमेंट छोड़ें — हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

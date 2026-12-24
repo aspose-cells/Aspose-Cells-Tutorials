@@ -50,10 +50,6 @@ title: Aspose.Cells kullanarak C#'ta pivotlu çalışma sayfasını kopyala
 url: /tr/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Aspose.Cells kullanarak pivot içeren çalışma sayfasını kopyalama
 
 Bir Excel dosyasından diğerine **pivot içeren çalışma sayfasını kopyalamanız** gerektiğinde, bu kılavuz eksiksiz bir çözüm sunar. **Pivot'u yeni çalışma kitabına kopyalamayı**, kaynak dosyayı yüklemeyi ve tüm pivot verilerini manuel olarak yeniden oluşturmak zorunda kalmadan korumayı göreceksiniz.
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablosunu Kopyala ve Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Aspose.Cells kullanarak bir Çalışma Kitabından Diğerine Çalışma Sayfası Kopyalama](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [C# ile Pivot Tablosu Nasıl Kopyalanır – Excel'i PPTX'e Dönüştür, Aralığı Kopyala ve Metin Kutusu Oluştur](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 如何在 C# 中使用 Aspose.Cells 锁定 Excel 表头行
 url: /zh/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Cells 锁定 Excel 表头行
 
 如果您需要 **锁定 Excel 表头行** 以防止用户编辑列标题，本指南将为您展示完整步骤。您将看到如何保护表格的表头、验证保护是否生效，以及 **保存受保护的工作簿** 而无需额外配置。
@@ -195,7 +191,6 @@ foreach (Table tbl in ws.Tables)
 
 *准备好自动化更多 Excel 任务了吗？探索我们的教程，了解 **如何锁定表头单元格**、应用数据验证以及直接从 C# 生成图表。*
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -203,8 +198,3 @@ foreach (Table tbl in ws.Tables)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

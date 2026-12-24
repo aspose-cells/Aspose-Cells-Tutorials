@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestandsbeheer in .NET onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -153,11 +146,3 @@ Probeer de oplossing vandaag nog uit en zie hoe het uw Excel-bestandsbeheer vere
 - **Gratis proefperiode**: Begin met een gratis proefperiode bij [Aspose-releases](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan via [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteunings- en communityforum**Doe mee aan discussies en krijg ondersteuning op de [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

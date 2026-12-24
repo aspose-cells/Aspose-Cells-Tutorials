@@ -22,10 +22,6 @@ title: บันทึกเวิร์กบุ๊กเป็น PDF ด้�
 url: /th/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก workbook เป็น pdf – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **save workbook as pdf** แต่ไม่แน่ใจว่าห้องสมุดใดจะรักษาตัวเลขของคุณให้คงเดิม? คุณไม่ได้อยู่คนเดียว ในหลายโครงการเราต้องแปลงข้อมูล Excel ให้เป็น PDF ที่ดูดี และการทำอย่างถูกต้องจะช่วยประหยัดเวลาการดีบักหลายชั่วโมง.  
@@ -237,8 +233,3 @@ class Program
 *ขอให้สนุกกับการเขียนโค้ด! หากคุณเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่างและเราจะช่วยแก้ไขร่วมกัน.*
 
 ![ภาพหน้าจอการบันทึก workbook เป็น pdf](/images/save-workbook-as-pdf.png){alt="ตัวอย่างการบันทึก workbook เป็น pdf แสดงไฟล์ PDF ที่สร้าง"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

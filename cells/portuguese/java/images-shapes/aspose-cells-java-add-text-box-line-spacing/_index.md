@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adicionar uma caixa de texto e definir o espaçamento entre linhas no Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -280,12 +273,3 @@ Você aprendeu com sucesso a adicionar uma caixa de texto e definir o espaçamen
 - "Definir espaçamento de linha no Excel"
 - "Pasta de trabalho do Excel com texto estilizado"
 - "Java e Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

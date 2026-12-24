@@ -7,12 +7,6 @@ weight: 15
 url: /net/row-and-column-management/ungrouping-rows-and-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ungroup Rows and Columns in Excel with Aspose.Cells
 
 ## Introduction
@@ -102,11 +96,3 @@ Once you save an Excel file, the previous state cannot be restored unless you ha
 You can find support by visiting the [Aspose Support forum](https://forum.aspose.com/c/cells/9), where you can ask questions and find solutions.
 ### Can I use Aspose.Cells without a license?
 Yes, you can use Aspose.Cells for free with certain limitations, and you can start with a [temporary license](https://purchase.aspose.com/temporary-license/) for full functionality.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

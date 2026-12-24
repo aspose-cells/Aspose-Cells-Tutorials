@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzetek és munkalapok kezelésének elsajátítása Aspose.Cells for .NET segítségével
 
 Hatékonyan kezelheti az Excel munkafüzeteket .NET alkalmazásaiban a hatékony Aspose.Cells könyvtár segítségével. Ez az átfogó útmutató végigvezeti Önt új munkafüzetek létrehozásán, munkalapok elérésén, cellatartományok kezelésén, értékek beszúrásán, szövegkörnyezet alkalmazásán, sorok automatikus illesztésén és munkafüzetek mentésén.
@@ -192,11 +185,3 @@ Az Aspose.Cells különféle táblázatkezelő formátumokat támogat, például
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió igénylése](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose.Cells közösségi fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

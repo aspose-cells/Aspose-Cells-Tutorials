@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحويل HTML إلى Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -172,11 +165,3 @@ wb.Save(outputDir + "outputDivTagsLayout.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 لمزيد من المساعدة، فكر في زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9). 
 
 حاول تنفيذ هذه التقنيات في مشروعك التالي لتجربة الإمكانات الكاملة لـ Aspose.Cells لـ .NET بشكل مباشر!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

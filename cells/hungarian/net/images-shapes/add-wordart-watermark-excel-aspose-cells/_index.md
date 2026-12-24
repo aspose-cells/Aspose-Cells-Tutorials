@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # WordArt vízjel hozzáadása Excel munkalaphoz az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -187,11 +180,3 @@ V: Nincsenek explicit korlátok, de a teljesítmény romolhat a nagy dokumentumo
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Tedd meg a következő lépést az Excel automatizálási folyamatodban az Aspose.Cells for .NET segítségével, és fedezd fel átfogó képességeit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

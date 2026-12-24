@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer het filteren van lege cellen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -141,11 +134,3 @@ A: Geef het wachtwoord op wanneer u de werkmap laadt met `Workbook` constructorp
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ga vandaag nog aan de slag met Aspose.Cells voor .NET en verbeter uw mogelijkheden voor gegevensbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

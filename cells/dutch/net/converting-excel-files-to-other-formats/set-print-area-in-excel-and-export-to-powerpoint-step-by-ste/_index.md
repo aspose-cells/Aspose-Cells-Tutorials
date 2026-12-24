@@ -26,10 +26,6 @@ title: Printgebied instellen in Excel en exporteren naar PowerPoint – Stapsgew
 url: /nl/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel afdrukgebied in Excel in en exporteer naar PowerPoint – Complete programmeertutorial
 
 Heb je ooit moeten **set print area** in een Excel-werkblad en vervolgens dat deel omzetten naar een PowerPoint-dia? Je bent niet de enige. In veel rapportage‑pipelines moet dezelfde data die mooi afgedrukt wordt, ook in een presentatie verschijnen, vaak met de eerste rij herhaald als titel. Het goede nieuws? Met een paar regels C# kun je **convert excel to powerpoint**, alle tekstvakken bewerkbaar houden, en zelfs **repeat title row** automatisch.
@@ -178,8 +174,3 @@ We hebben behandeld hoe je **set print area** in een Excel‑werkblad instelt, d
 Klaar voor de volgende stap? Probeer een batch‑conversie van tientallen rapporten te automatiseren, of voeg aangepaste dia‑lay-outs toe met de PowerPoint‑SDK na de export. De mogelijkheden zijn eindeloos — experimenteer, breek dingen, en geniet van de kracht van programmatische documentgeneratie.
 
 Als je deze tutorial nuttig vond, deel hem, laat een reactie achter met je eigen aanpassingen, of bekijk onze andere gidsen over **export excel to pptx** en gerelateerde automatiseringsthema's. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

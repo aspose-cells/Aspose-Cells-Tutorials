@@ -51,10 +51,6 @@ title: Comment appliquer un format de nombre personnalisé dans Excel avec C#
 url: /fr/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment appliquer un format de nombre personnalisé Excel en C#
 
 Si vous avez besoin d’un **format de nombre personnalisé Excel** qui affiche un nombre précis de chiffres significatifs, ce guide vous montre exactement comment le faire en C#. Vous verrez comment définir les chiffres significatifs, créer un classeur Excel et enregistrer le classeur au format XLSX — le tout en quelques lignes de code.
@@ -208,8 +204,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [Custom Number Format Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Create Excel Workbook C# – Limit Significant Digits Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

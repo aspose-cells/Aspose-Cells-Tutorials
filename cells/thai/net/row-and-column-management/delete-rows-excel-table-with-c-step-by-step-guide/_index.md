@@ -22,10 +22,6 @@ title: ลบแถวในตาราง Excel ด้วย C# – คู่�
 url: /th/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบแถวในตาราง Excel ด้วย C# – การสอนโปรแกรมเต็มรูปแบบ
 
 เคยต้อง **delete rows excel table** จาก workbook แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคเดียวกันเมื่อต้องการตัดตารางโดยโปรแกรม  
@@ -236,8 +232,3 @@ class Program
 * อัตโนมัติการอัปเดตเป็นกลุ่มหลาย ๆ workbook ด้วยลูป `foreach (var file in Directory.GetFiles(...))`
 
 มีคำถามเพิ่มเติมเกี่ยวกับการทำงานอัตโนมัติของ Excel ใน C#? แสดงความคิดเห็นได้เลย แล้วเราจะต่อเนื่องกันต่อไป ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

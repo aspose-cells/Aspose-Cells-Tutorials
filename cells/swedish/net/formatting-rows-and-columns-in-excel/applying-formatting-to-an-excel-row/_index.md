@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillämpa formatering på en Excel-rad programmatiskt
 
 ## Introduktion
@@ -123,12 +117,3 @@ Du kan loopa igenom flera rader med hjälp av en `for` loopa och tillämpa samma
 Ja, precis som med rader kan du komma åt kolumner med hjälp av `Columns` samling och tillämpa stilar på dem.
 ### Kan jag använda Aspose.Cells med .NET Core-applikationer?  
 Ja, Aspose.Cells är helt kompatibel med .NET Core, vilket gör att du kan använda det på olika plattformar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

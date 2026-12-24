@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Referencia képcella Excelben
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Természetesen! Ingyenes próbaverziót kérhet a következő címen: [Aspose in
 Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, XLS, CSV, PDF és egyebeket.
 ### Hogyan kérhetek segítséget, ha problémákba ütközöm?
 Támogatást kaphatsz a következőn keresztül: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9), ahol a közösség és az Aspose munkatársai segíthetnek a kérdéseiddel kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

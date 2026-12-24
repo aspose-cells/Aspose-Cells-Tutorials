@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man anpassar en textruta i Excel-diagram med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -156,12 +149,3 @@ För vidare utforskning:
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Genom att implementera dessa steg är du på god väg att effektivt använda Aspose.Cells för .NET för att förbättra dina Excel-diagrampresentationer med anpassade textrutekontroller. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

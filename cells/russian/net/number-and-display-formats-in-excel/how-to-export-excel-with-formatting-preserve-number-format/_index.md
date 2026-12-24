@@ -24,10 +24,6 @@ title: Как экспортировать Excel с форматирование
 url: /ru/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel с форматированием – Сохранить числовой формат
 
 Когда‑нибудь задумывались **как экспортировать Excel** данные, сохранив внешний вид каждой ячейки точно таким же, как в рабочей книге? Возможно, вам нужно отправить отчёт клиенту, заполнить элемент управления сеткой или просто сохранить значения в базе данных. Основная проблема обычно заключается в потере числового форматирования или формулы, превращающихся в обычные строки.  
@@ -247,8 +243,3 @@ Press any key to exit...
 Не стесняйтесь экспериментировать с различными форматами (валюта, проценты) и большими блоками данных. Если столкнётесь с какими‑либо странностями, обратитесь к таблице **common pitfalls** — она охватывает самые частые проблемы при **export excel with formatting**.
 
 Счастливого кодинга, и пусть ваши экспортированные таблицы всегда выглядят так же безупречно, как оригиналы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

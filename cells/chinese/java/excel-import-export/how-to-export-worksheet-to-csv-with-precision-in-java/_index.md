@@ -54,10 +54,6 @@ title: 如何在 Java 中精确导出工作表为 CSV
 url: /zh/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 导出工作表为 CSV 并控制精度
 
 如果您需要 **导出工作表为 CSV** 并控制有效数字位数，本指南将展示如何使用 Aspose.Cells for Java 完成此操作。您将学习如何加载 Excel 文件、设置所需精度，以及 **将工作簿保存为 CSV** 的简洁步骤。
@@ -223,8 +219,3 @@ Aspose.Cells 会分块处理文件，从而降低内存消耗。
 - [如何使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV：全面指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [使用 Java 导出 CSV – 设置有效数字并导出范围到 CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [在 Java 中使用 Aspose.Cells 修剪并保存 Excel 为 CSV](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

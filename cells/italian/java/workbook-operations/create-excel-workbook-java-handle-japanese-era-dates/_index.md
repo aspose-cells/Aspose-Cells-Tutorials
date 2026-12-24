@@ -39,10 +39,6 @@ title: 'Creare cartella di lavoro Excel in Java: gestire le date dell''era giapp
 url: /it/java/workbook-operations/create-excel-workbook-java-handle-japanese-era-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea excel workbook java: gestisci le date dell'era giapponese
 
 Se hai bisogno di **create excel workbook java** e di lavorare con le date dell'era giapponese, questo tutorial ti mostra esattamente come fare. Imparerai a inserire una data come “R3/05/01”, far interpretare Aspose.Cells come data gregoriana, e poi **save workbook as xlsx**.
@@ -181,8 +177,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Crea e salva cartella di lavoro Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Crea e salva cartella di lavoro Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

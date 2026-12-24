@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como ajustar a largura da barra de guias do Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -186,11 +179,3 @@ Incentivamos você a implementar essas soluções em seus próprios projetos e e
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este guia tenha sido útil para ajustar a largura da barra de guias do Excel usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

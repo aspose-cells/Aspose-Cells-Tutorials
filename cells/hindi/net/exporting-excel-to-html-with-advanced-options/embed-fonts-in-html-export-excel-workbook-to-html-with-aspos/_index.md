@@ -31,10 +31,6 @@ title: HTML में फ़ॉन्ट एम्बेड करें – Asp
 url: /hi/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में फ़ॉन्ट एम्बेड करें – Aspose.Cells के साथ Excel वर्कबुक को HTML में एक्सपोर्ट करें
 
 क्या आपने कभी सोचा है कि Excel शीट को एक्सपोर्ट करते समय **HTML में फ़ॉन्ट एम्बेड** कैसे किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि जेनरेटेड HTML मूल Excel स्टाइलिंग की बजाय एक सामान्य सैंस‑सेरिफ दिखाता है। अच्छी खबर? कुछ ही लाइनों के कोड से आप **वर्कबुक को HTML के रूप में सेव** कर सकते हैं और सभी फ़ॉन्ट को बरकरार रख सकते हैं।
@@ -182,8 +178,3 @@ saveOptions.CssClassPrefix = "myExcel_";
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में कैसे बनाएं और एक्सपोर्ट करें | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for .NET के साथ Excel‑to‑HTML कन्वर्ज़न में डिफ़ॉल्ट फ़ॉन्ट सेट करें | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके ग्रिड लाइन्स के साथ Excel को HTML में कैसे एक्सपोर्ट करें](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

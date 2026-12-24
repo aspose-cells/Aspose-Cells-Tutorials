@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sparkline-ok másolása Excelben az Aspose.Cells .NET használatával: Átfogó útmutató C# fejlesztőknek
 ### Táblázatok és grafikonok
 
@@ -160,11 +153,3 @@ Fedezze fel az Aspose.Cells további funkcióit, például a diagramkezelést va
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el utazását még ma az Aspose.Cells .NET segítségével, és emelje Excel fájlkezelési képességeit a következő szintre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

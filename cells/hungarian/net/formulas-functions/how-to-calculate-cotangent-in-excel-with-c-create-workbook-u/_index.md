@@ -25,10 +25,6 @@ title: Hogyan számítsuk ki a kotangenset Excelben C#‑val – Munkafüzet lé
 url: /hu/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk ki a kotangenset Excelben C#‑val – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan számítsuk ki a kotangenset** közvetlenül egy C#‑ban generált Excel‑fájlban? Lehet, hogy pénzügyi modellt, tudományos jelentést építesz, vagy csak egy unalmas táblázati feladatot automatizálsz. A jó hír? Néhány sor kóddal megoldható – nincs szükség kézi képletekre, másolás‑beillesztés akrobáziára.
@@ -211,8 +207,3 @@ Természetesen, kiszámíthatod a C#‑ban (`Math.Cos(Math.PI / 4) / Math.Sin(Ma
 Következő lépés? Cseréld ki a `COT` képletben a szöget egy hivatkozott cellára (`=COT(PI()*A1/180)`) úgy, hogy a felhasználók fokban adhatnak meg értékeket. Vagy fedezz fel más matematikai függvényeket, mint a `SIN`, `COS`, és `ATAN2` – mind ugyanúgy működnek egy generált munkafüzetben.
 
 Boldog kódolást, és legyenek a táblázataid hibamentesek! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

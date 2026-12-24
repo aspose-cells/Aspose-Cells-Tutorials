@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल को किसी स्थान पर सहेजना
 
 ## परिचय
@@ -111,12 +105,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 बिल्कुल! आप यहाँ सहायता पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells कहां से खरीद सकता हूं?
 आप Aspose.Cells लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

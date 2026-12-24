@@ -25,10 +25,6 @@ title: Excel'i txt olarak kaydet – Önemli Basamaklarıyla Sayıları Dışa A
 url: /tr/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i txt olarak kaydet – Anlamlı Rakamlarla Sayıları Dışa Aktarmak için Tam C# Rehberi
 
 Excel'i **txt olarak kaydet**meniz gerektiğinde ama sayıların hassasiyetini kaybedeceğinden endişe ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, Excel'i txt'ye dışa aktarmaya çalıştığında ya çok fazla ondalık basamak ya da yuvarlanmış bir karmaşa ile karşılaşıyor.  
@@ -262,8 +258,3 @@ Herhangi bir sorunla karşılaşırsanız yorum bırakmaktan ya da kendi projele
 
 *Image: Oluşturulan `Numbers.txt` dosyasının yuvarlanmış değerleri gösteren bir ekran görüntüsü.*  
 *Alt metin: “Numbers.txt dosyası, Excel'i txt olarak kaydetme işlemi sonrası 4 anlamlı rakamla 12350, 0.0001235 ve -98800 değerlerini gösteriyor.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

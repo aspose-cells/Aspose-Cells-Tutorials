@@ -57,10 +57,6 @@ title: Chuyển đổi cột excel thành chuỗi trong Java – hướng dẫn 
 url: /vi/java/cell-operations/convert-cell-to-string-in-java-complete-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi cột excel sang chuỗi trong Java – hướng dẫn xuất
 
 Bạn đã bao giờ cần **convert excel column to string** khi làm việc với các tệp Excel trong Java chưa? Đó là một vấn đề thường gặp—đặc biệt khi dữ liệu nguồn chứa các số mà bạn muốn giữ nguyên như chúng xuất hiện, chẳng hạn như ID hoặc giá trị khoa học. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế không chỉ buộc giá trị ô được lưu dưới dạng chuỗi, mà còn cho thấy **how to export excel cell as text** bằng các cài đặt tùy chỉnh như ký hiệu khoa học.
@@ -281,10 +277,3 @@ Sau khi thành thạo việc chuyển đổi cột, bạn có thể khám phá c
 - [Chuyển đổi chỉ số hàng và cột của ô Excel bằng Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Chuyển đổi Excel sang Văn bản bằng Aspose.Cells cho Java&#58; Hướng dẫn toàn diện](/cells/java/workbook-operations/convert-excel-text-aspose-cells-java/)
 - [Cách chuyển đổi chỉ số sang tên ô với Aspose.Cells cho Java](/cells/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

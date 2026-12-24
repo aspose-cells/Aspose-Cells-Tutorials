@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรับสตริง HTML5 จากเซลล์ในโปรแกรม Excel
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ Aspose.Cells รองรับภาษาการเขียนโปรแ�
 Aspose.Cells ได้รับการปรับปรุงประสิทธิภาพและสามารถจัดการสเปรดชีตขนาดใหญ่ได้อย่างมีประสิทธิภาพ จึงเหมาะสำหรับแอปพลิเคชันระดับองค์กร
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมเกี่ยวกับการใช้ Aspose.Cells ได้ที่ไหน  
 คุณสามารถดูฉบับเต็มได้ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับตัวอย่างเพิ่มเติมและบทช่วยสอนแบบเจาะลึก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vonaldiagram létrehozása adatjelölővel
 
 ## Bevezetés
@@ -204,11 +198,3 @@ Igen, a diagramokat közvetlenül képként exportálhatja a `Chart.ToImage` mó
 
 ### Az Aspose.Cells támogatja a 3D-s diagramokat?  
 Igen, az Aspose.Cells a diagramtípusok széles skáláját támogatja, beleértve a 3D-s diagramokat is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

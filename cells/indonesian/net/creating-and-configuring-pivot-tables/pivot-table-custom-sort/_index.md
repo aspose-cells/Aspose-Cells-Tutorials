@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Urutkan Kustom Tabel Pivot Secara Terprogram di .NET
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Ya! Anda dapat mencobanya secara gratis dengan mengunjungi [Ingyenes próbaverzi
 Tentu saja! Anda dapat menambahkan dan mengurutkan beberapa kolom berdasarkan kebutuhan Anda.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Komunitasnya cukup aktif, dan Anda dapat mengajukan pertanyaan di forum mereka [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

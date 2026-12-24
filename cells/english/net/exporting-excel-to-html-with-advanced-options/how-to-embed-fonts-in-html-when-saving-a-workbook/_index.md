@@ -46,10 +46,6 @@ title: How to embed fonts in HTML when saving a workbook
 url: /net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to embed fonts in HTML when saving a workbook
 
 If you need to **how to embed fonts in HTML** while exporting a spreadsheet, this tutorial shows you a complete, ready‑to‑run solution. Whether you are building a reporting portal or a client‑side analytics view, embedding fonts guarantees that the rendered HTML looks exactly like the original workbook, regardless of the viewer’s installed fonts.
@@ -285,17 +281,10 @@ Running this program creates `output/report.html`. Open the file, and you’ll s
 
 You now know **how to embed fonts in HTML** when you **save workbook as
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

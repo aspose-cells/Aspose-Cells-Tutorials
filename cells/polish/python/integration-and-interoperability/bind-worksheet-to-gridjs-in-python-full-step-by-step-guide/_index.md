@@ -31,10 +31,6 @@ title: Powiązanie arkusza kalkulacyjnego z GridJS w Pythonie – Pełny przewod
 url: /pl/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Powiąż arkusz kalkulacyjny z GridJS w Pythonie – Pełny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **powiązać arkusz kalkulacyjny z GridJS** bez konieczności żonglowania JavaScriptem? Nie jesteś sam. Wielu programistów Pythona potrzebuje szybkiego sposobu na przekształcenie arkusza Excel w elegancką tabelę po stronie klienta, a połączenie skoroszytu `cells` i wrappera `gridjs` w Pythonie sprawia, że to dziecinnie proste.
@@ -224,8 +220,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

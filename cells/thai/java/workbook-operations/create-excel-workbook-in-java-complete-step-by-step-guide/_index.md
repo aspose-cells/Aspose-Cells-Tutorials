@@ -42,10 +42,6 @@ title: สร้างสมุดงาน Excel ด้วย Java – คู�
 url: /th/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ใน Java – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **สร้าง Excel workbook** ตั้งแต่เริ่มต้นใน Java แต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนมักเจออุปสรรคเมื่อต้องการ “แสดงค่าของเซลล์” หลังจากใส่สูตรที่ซับซ้อน ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างจริงที่แสดงให้เห็นวิธี **ตั้งสูตร Excel**, แปลง **array เป็น range Excel**, และสุดท้าย **แสดงค่าของเซลล์** ด้วยฟังก์ชัน `WRAPROWS` ที่ทรงพลัง
@@ -230,8 +226,3 @@ public class WrapDemo {
 - [สร้าง Excel Workbook ด้วย Aspose.Cells Java - คู่มือเต็ม](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [วิธีตั้งค่า Active Cell ใน Excel ด้วย Aspose.Cells for Java: คู่มือเต็ม](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [วิธีสร้าง Named Range ด้วย Workbook Scope ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดีขึ้น](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

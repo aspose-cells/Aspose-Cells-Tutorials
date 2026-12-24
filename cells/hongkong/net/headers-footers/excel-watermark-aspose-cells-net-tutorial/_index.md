@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中新增浮水印
 
 在當今的數位世界中，共享電子表格等文件時保護敏感資料至關重要。添加水印（一種微妙而有力的視覺提示）可以表明機密性或所有權。本綜合指南將指導您使用 Aspose.Cells for .NET 在 Excel 表中新增和自訂浮水印文字效果。
@@ -171,12 +164,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY\output_out.xlsx");
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 現在您已經掌握了知識，是時候將這些技術付諸實踐並有效地保護您的 Excel 文件了！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

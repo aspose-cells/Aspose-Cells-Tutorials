@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsunk be megjegyzéseket az Excel listaobjektumaihoz az Aspose.Cells for Java használatával
 
 Az adatkezelés területén a táblázatok hatékony annotálása elengedhetetlen az áttekinthetőség és az együttműködés érdekében. Ha már tapasztalt problémákat a megjegyzések közvetlen hozzáadásával egy Excel-munkafüzet adott objektumaihoz Java használatával, ez az útmutató segíteni fog. Megvizsgáljuk, hogyan állíthat be megjegyzéseket táblázat- vagy listaobjektumokhoz egy Excel-munkafüzetben az Aspose.Cells for Java segítségével – ez az átfogó megoldás a haladó Excel-manipulációkhoz.
@@ -171,11 +164,3 @@ Gratulálunk! Megtanultad, hogyan illessz be megjegyzéseket az Excel listaobjek
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezd fel ezeket az erőforrásokat, miközben folytatod az Aspose.Cells for Java fejlesztésével kapcsolatos utadon!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

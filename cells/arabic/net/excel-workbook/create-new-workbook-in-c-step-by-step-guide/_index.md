@@ -22,10 +22,6 @@ title: إنشاء دفتر عمل جديد في C# – دليل خطوة بخط�
 url: /ar/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد في C# – دليل برمجة كامل
 
 هل احتجت يومًا إلى **إنشاء دفتر عمل جديد** في C# لكن لم تكن متأكدًا من الكائنات التي يجب التعامل معها أولًا؟ لست وحدك؛ يواجه العديد من المطورين هذه المشكلة عند أتمتة ملفات Excel. في هذا الدرس سنستعرض إنشاء دفتر عمل جديد، إدراج جدول، تشغيل الفلتر التلقائي، وأخيرًا **حفظ دفتر العمل كملف xlsx**—كل ذلك مع كود واضح يمكن تشغيله.
@@ -196,8 +192,3 @@ public class WorkbookDemo
 - **قراءة دفاتر عمل موجودة** – استبدل `new Workbook()` بـ `new Workbook("ExistingFile.xlsx")` لتعديل ملفات موجودة مباشرة.
 
 لا تتردد في تجربة هذه الأفكار، وإذا كان هناك أي شيء غير واضح أترك تعليقًا. برمجة سعيدة، واستمتع بأتمتة Excel باستخدام C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

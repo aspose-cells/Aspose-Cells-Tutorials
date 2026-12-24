@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Criação e estilização de pastas de trabalho do Excel com Aspose.Cells para .NET
 
 No ambiente atual, baseado em dados, gerar relatórios precisos e visualmente atraentes em Excel é essencial para empresas e desenvolvedores. Seja automatizando a geração de relatórios ou personalizando a estética de planilhas, dominar a criação e o estilo de pastas de trabalho em .NET pode ser transformador. Este guia abrangente explora a biblioteca Aspose.Cells para .NET — uma ferramenta poderosa que simplifica essas tarefas com facilidade.
@@ -186,12 +179,3 @@ Pronto para dar o próximo passo? [Tente implementar Aspose.Cells](https://relea
 - **Apoiar**: https://forum.aspose.com/c/cells/9
 
 Mergulhe nos recursos do Aspose.Cells para .NET e eleve seus projetos relacionados ao Excel a novos patamares!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

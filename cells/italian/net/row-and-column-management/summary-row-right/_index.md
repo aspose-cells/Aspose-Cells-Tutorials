@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una riga di riepilogo a destra con Aspose.Cells per .NET
 
 ## Introduzione
@@ -94,11 +88,3 @@ Aspose.Cells può funzionare con vari formati Excel, tra cui XLS, XLSX, CSV e al
 Puoi ottenere supporto visitando il [Forum di supporto di Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Posso creare grafici con Aspose.Cells?
 Assolutamente sì! Aspose.Cells supporta la creazione di un'ampia gamma di grafici, consentendo di visualizzare i dati in modo efficace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

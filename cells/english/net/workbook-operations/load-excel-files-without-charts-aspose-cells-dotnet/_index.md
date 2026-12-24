@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Loading Excel Files Without Charts with Aspose.Cells .NET
 
 ## Introduction
@@ -184,11 +177,3 @@ Ready to start optimizing your Excel processing? Try implementing the solution t
 - **Documentation**: Explore in-depth guides at [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/).
 - **Download Aspose.Cells**: Get the latest version from [Releases Page](https://releases.aspose.com/cells/net/).
 - **Purchase License**: Buy a license for full access on [Aspose's Purchase Page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

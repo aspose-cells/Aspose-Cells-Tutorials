@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet feloldani és védeni a munkalap sorait Excelben az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -180,11 +173,3 @@ V5: Az ingyenes próbaverzió teljes hozzáférést biztosít, de vízjelet ad h
 - **Letöltés**Legújabb verzió innen: [Az Aspose letöltési oldala](https://releases.aspose.com/cells/java/).
 - **Vásárlás**: Vásároljon licencet közvetlenül a következőn keresztül: [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy) a zavartalan hozzáférés érdekében.
 - **Támogatás**Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) bármilyen kérdés esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

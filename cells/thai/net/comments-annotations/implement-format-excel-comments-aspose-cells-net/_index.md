@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้และจัดรูปแบบความคิดเห็นของ Excel โดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 การจัดการไฟล์ Excel ด้วยโปรแกรมอาจเป็นเรื่องท้าทาย โดยเฉพาะอย่างยิ่งเมื่อต้องเพิ่มความคิดเห็นที่ทั้งมีประโยชน์และสวยงาม ด้วย Aspose.Cells สำหรับ .NET คุณสามารถสร้างเวิร์กบุ๊ก เพิ่มเวิร์กชีต และจัดการความคิดเห็นอย่างแม่นยำ บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการในการนำความคิดเห็นของ Excel ไปใช้งานและจัดรูปแบบโดยใช้ Aspose.Cells สำหรับ .NET
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - **ดาวน์โหลด**- [ข่าวล่าสุด](https://releases.aspose.com/cells/net/)
 - **การซื้อและการทดลองใช้**:สำรวจตัวเลือกได้ที่ [หน้าการสั่งซื้อ](https://purchase.aspose.com/buy) และ [ดาวน์โหลดทดลองใช้งานฟรี](https://releases-aspose.com/cells/net/).
 - **การจัดการใบอนุญาต**: ขอใบอนุญาตชั่วคราวจาก [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

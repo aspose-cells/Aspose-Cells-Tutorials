@@ -48,10 +48,6 @@ title: Jak vytvořit duplicitní detailní listy v Aspose.Cells pro Java
 url: /cs/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit duplicitní listy detailů v Aspose.Cells pro Java
 
 Pokud potřebujete **vytvořit duplicitní listy detailů** v sešitu Excel, Aspose.Cells pro Java to dělá jednoduchým způsobem. Tento tutoriál přesně ukazuje, jak povolit duplicitní názvy listů při generování detailních listů pomocí **SmartMarkerProcessor**, takže můžete vytvořit sešit, který obsahuje několik listů se stejným názvem.
@@ -204,7 +200,6 @@ Každé z těchto rozšíření staví na stejném workflow Smart Marker, které
 
 *Dozvěděli jste se, jak vytvořit duplicitní listy detailů v Aspose.Cells pro Java a jak povolit duplicitní názvy listů pomocí SmartMarkerProcessor. Použijte kód, přizpůsobte šablonu a integrujte techniku do svých reportingových pipeline.*
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -212,8 +207,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

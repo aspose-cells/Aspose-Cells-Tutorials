@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất bảng tính Excel sang hình ảnh bằng Aspose.Cells cho Java
 ## Hướng dẫn toàn diện
 ### Giới thiệu
@@ -151,11 +144,3 @@ Sẵn sàng triển khai các giải pháp này trong dự án của bạn? Hãy
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 Khám phá sâu hơn về Aspose.Cells và bắt đầu xuất bảng tính Excel của bạn dưới dạng hình ảnh ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

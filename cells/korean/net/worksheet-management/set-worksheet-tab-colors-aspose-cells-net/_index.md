@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 조작 마스터링: 워크시트 탭 색상 설정
 
 ## 소개
@@ -165,12 +158,3 @@ Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 열고, 액세스�
 - **지원 포럼:** [토론에 참여하세요](https://forum.aspose.com/c/cells/9)
 
 즐거운 코딩을 통해 명확하고 체계적으로 정리된 Excel 파일을 만들어 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

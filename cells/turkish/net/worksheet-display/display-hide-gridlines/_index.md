@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Kılavuz Çizgilerini Göster veya Gizle
 
 ## giriiş
@@ -86,12 +80,3 @@ Aspose.Cells ücretsiz deneme sunuyor, ancak kapsamlı kullanım veya gelişmiş
 Kesinlikle! Aspose.Cells son derece çok yönlüdür ve hücreleri biçimlendirme, formül ekleme ve daha fazlası gibi çalışma sayfalarını düzenlemek için çok çeşitli özellikler sunar.
 ### Aspose.Cells kullanımıyla ilgili desteği nereden alabilirim?
 Aspose.Cells ile ilgili destek ve sorularınız için şu adresi ziyaret edebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

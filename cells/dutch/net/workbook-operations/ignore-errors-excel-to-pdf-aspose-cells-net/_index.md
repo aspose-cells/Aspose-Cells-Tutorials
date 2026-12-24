@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fouten negeren bij het renderen van Excel naar PDF met Aspose.Cells .NET
 
 ## Invoering
@@ -175,11 +168,3 @@ Als volgende stap kunt u overwegen om andere functies van Aspose.Cells te verken
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu vertrouwd met de implementatie van Aspose.Cells voor .NET in uw projecten, zodat u Excel-naar-PDF-conversies soepel kunt verwerken. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

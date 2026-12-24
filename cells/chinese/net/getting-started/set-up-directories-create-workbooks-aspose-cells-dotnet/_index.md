@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 设置目录和创建工作簿
 
 在现代软件开发中，高效管理文件目录和自动化创建 Excel 工作簿是数据处理任务的必备技能。本教程将指导您以编程方式创建目录，并使用 Aspose.Cells for .NET 创建和操作 Excel 工作簿，而无需安装 Microsoft Office。
@@ -244,11 +237,3 @@ license.SetLicense("path_to_your_license_file");
 - **免费试用**： [Aspose.Cells 免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

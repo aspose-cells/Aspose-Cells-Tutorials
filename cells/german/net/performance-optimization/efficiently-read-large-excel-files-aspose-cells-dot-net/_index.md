@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So lesen Sie große Excel-Dateien effizient mit Aspose.Cells .NET
 
 ## Einführung
@@ -150,12 +143,3 @@ Implementieren Sie diese Lösung gerne in Ihren Projekten und entdecken Sie das 
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9) für Fragen und Diskussionen
 
 Dieses Handbuch vermittelt ein umfassendes Verständnis des Lesens großer Excel-Dateien mit Aspose.Cells und gewährleistet effiziente Lösungen in Ihren .NET-Anwendungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

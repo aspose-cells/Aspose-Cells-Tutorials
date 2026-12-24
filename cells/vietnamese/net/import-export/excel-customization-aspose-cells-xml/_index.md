@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nâng cao trải nghiệm Excel của bạn: Đọc XML và tùy chỉnh Ribbons với Aspose.Cells .NET
 
 Trong thế giới dữ liệu ngày nay, việc tối đa hóa năng suất thường có nghĩa là tùy chỉnh các công cụ của bạn để phù hợp với các quy trình làm việc cụ thể. Đây là nơi sức mạnh của việc tự động tùy chỉnh ribbon Excel bằng các tệp XML phát huy tác dụng. Với Aspose.Cells for .NET, bạn có thể dễ dàng đọc các cấu hình XML và áp dụng chúng vào sổ làm việc Excel của mình, chuyển đổi cách bạn tương tác với bảng tính.
@@ -178,11 +171,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách đọc tệp 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể nâng cao ứng dụng Excel của mình bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

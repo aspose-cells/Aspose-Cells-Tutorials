@@ -49,10 +49,6 @@ title: C#에서 Excel에 사용자 지정 숫자 형식을 적용하는 방법
 url: /ko/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 **custom number format excel** 적용 방법
 
 특정 유효숫자 개수를 표시하는 **custom number format excel**이 필요하다면, 이 가이드는 C#에서 정확히 어떻게 수행하는지 보여줍니다. 유효숫자 설정, Excel 워크북 생성, 그리고 워크북을 XLSX 파일로 저장하는 방법을 몇 줄의 코드로 확인할 수 있습니다.
@@ -206,8 +202,3 @@ ws.Cells["E1"].SetStyle(negStyle);
 - [Custom Number Format Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Create Excel Workbook C# – Limit Significant Digits Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

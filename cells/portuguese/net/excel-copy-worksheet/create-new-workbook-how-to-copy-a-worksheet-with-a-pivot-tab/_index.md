@@ -23,10 +23,6 @@ title: Criar Nova Pasta de Trabalho – Como Copiar uma Planilha com uma Tabela 
 url: /pt/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho – Copiar Planilha & Tabela Dinâmica em C#
 
 Já precisou **create new workbook** que contenha uma tabela dinâmica pronta sem reconstruí‑la do zero? Você não está sozinho. Em muitos cenários de relatórios você tem um arquivo mestre (`src.xlsx`) com uma tabela dinâmica complexa, e deseja enviar uma cópia limpa (`dest.xlsx`) para um cliente ou outro sistema. A boa notícia? Você pode fazer isso em apenas duas linhas de C# — e este guia mostrará exatamente como.
@@ -254,8 +250,3 @@ Agora você sabe como **create new workbook** copiando uma planilha que contém 
 - Aprofunde‑se no `WorkbookDesigner` do Aspose.Cells para geração de relatórios baseada em modelos.
 
 Experimente, ajuste os caminhos e veja como é fácil distribuir pastas de trabalho limpas e prontas para tabelas dinâmicas. Tem perguntas sobre casos de borda ou licenciamento? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

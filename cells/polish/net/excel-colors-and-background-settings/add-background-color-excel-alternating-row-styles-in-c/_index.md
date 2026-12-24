@@ -25,10 +25,6 @@ title: Dodaj kolor tła w Excelu – naprzemienne style wierszy w C#
 url: /pl/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kolor tła w Excel – Naprzemienne style wierszy w C#
 
 Czy kiedykolwiek potrzebowałeś **dodać kolor tła w Excel** do wierszy, ale nie wiedziałeś, jak to zrobić bez tysiąca linijek skomplikowanego kodu? Nie jesteś sam — większość programistów napotyka ten problem, gdy po raz pierwszy chce, aby ich arkusze wyglądały na coś więcej niż surowy zrzut danych.  
@@ -287,8 +283,3 @@ class Program
 ```
 
 Uruchom program, otwórz `Report.xlsx` i zobaczysz naprzemienne tło dokładnie tak, jak opisano.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

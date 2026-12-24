@@ -30,10 +30,6 @@ title: Excel을 SVG로 내보내는 방법 – 단계별 Java 가이드
 url: /ko/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel를 SVG로 내보내는 방법 – 완전한 Java 튜토리얼
 
 Excel를 SVG로 **내보내면서** 멋진 글꼴 변형을 잃어버린 적이 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 생성된 SVG가 글꼴이 포함되지 않아 밋밋해지는 문제에 부딪히곤 합니다.  
@@ -240,8 +236,3 @@ Aspose.Cells for Java를 사용해 **Excel을 SVG로 내보내는 방법**을 �
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts Svg Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts Svg Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: जावा में एक्सेल को पावरपॉइं
 url: /hi/java/integration-interoperability/convert-excel-to-powerpoint-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Excel को PowerPoint में बदलें – चरण‑दर‑चरण गाइड
 
 यदि आपको **convert Excel to PowerPoint in Java** की आवश्यकता है, तो यह गाइड आपको Aspose.Cells के साथ यह कैसे करना है दिखाता है। चाहे आप रिपोर्टिंग इंजन बना रहे हों या स्लाइड डेक्स को स्वचालित कर रहे हों, आप प्रोग्रामेटिक रूप से **create PowerPoint from Excel file** करना सीखेंगे और प्रत्येक वर्कशीट को संपादन योग्य PPTX स्लाइड्स के रूप में निर्यात करेंगे।
@@ -230,8 +226,3 @@ import com.aspose.slides.*;
 - [Aspose.Cells के साथ जावा में Excel को PowerPoint में बदलें](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/)
 - [Aspose.Cells for .NET का उपयोग करके Excel को PowerPoint में बदलने की पूरी गाइड](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel को PowerPoint में बदलें – Aspose Cells Dotnet](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

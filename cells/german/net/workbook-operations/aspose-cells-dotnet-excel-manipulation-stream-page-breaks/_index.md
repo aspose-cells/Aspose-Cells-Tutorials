@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der .NET Excel-Dateimanipulation mit Aspose.Cells: Stream- und Seitenumbrüche
 
 Im dynamischen Bereich der Softwareentwicklung ist die programmgesteuerte Bearbeitung von Excel-Dateien unerlässlich. Ob Sie Berichte erstellen, die Datenverarbeitung automatisieren oder komplexe Systeme integrieren – die effiziente Handhabung von Excel-Dateien kann Ihnen unzählige Stunden sparen. Diese umfassende Anleitung führt Sie durch die Verwendung von Aspose.Cells für .NET, um eine Excel-Datei über FileStream zu öffnen und Arbeitsblattseitenumbrüche zu bearbeiten – und so Ihren Ansatz zur Excel-Automatisierung zu revolutionieren.
@@ -149,11 +142,3 @@ Um Ihre Möglichkeiten weiter zu erweitern, erkunden Sie zusätzliche Funktionen
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dass dieses Tutorial Ihnen hilft, Excel-Dateimanipulationen selbstbewusst anzugehen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

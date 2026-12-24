@@ -49,10 +49,6 @@ title: Guardar XLSX como PDF en C# – Guía completa con PDF/A‑1b
 url: /es/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar XLSX como PDF en C# – Guía completa con PDF/A‑1b
 
 ¿Alguna vez necesitaste **guardar XLSX como PDF** pero no estabas seguro de qué API elegir? No estás solo. Ya sea que estés construyendo un motor de informes o una función de exportación para una aplicación SaaS, la capacidad de **convertir Excel a PDF** de manera fiable es una habilidad imprescindible para cualquier desarrollador C#.
@@ -266,8 +262,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells (alemán)](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Crear y guardar libro de Excel como PDF en ASP.NET usando Aspose.Cells (francés)](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

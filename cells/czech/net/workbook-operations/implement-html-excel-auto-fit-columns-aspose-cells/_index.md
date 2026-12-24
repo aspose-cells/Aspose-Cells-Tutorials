@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat HTML obsah a automatické přizpůsobení sloupců v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -139,11 +132,3 @@ Integrací Aspose.Cells pro .NET do vašich projektů můžete bez námahy vylep
 - **Bezplatná zkušební verze:** https://releases.aspose.com/cells/net/
 - **Dočasná licence:** https://purchase.aspose.com/temporary-license/
 - **Podpora:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

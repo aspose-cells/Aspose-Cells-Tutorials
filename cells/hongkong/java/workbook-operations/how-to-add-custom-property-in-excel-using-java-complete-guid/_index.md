@@ -61,10 +61,6 @@ title: 如何在 Excel 中使用 Java 添加自訂屬性 – 完整指南
 url: /zh-hant/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Java 新增自訂屬性 – 完整指南
 
 在 Java 中是否曾想過 **如何新增自訂屬性** 到 Excel 工作簿？也許你正在建立報告引擎，需要為每個檔案標記專案識別碼、版本號碼或任何下游程序日後可讀取的中繼資料。好消息是？只要有合適的函式庫，這個動作相當簡單。
@@ -243,8 +239,3 @@ ProjectId = 12345
 - [如何使用 Aspose.Cells for Java 匯出自訂 Excel 屬性為 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells Java 為 Excel 工作簿新增自訂內容類型屬性](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [使用 Aspose.Cells for Java 高效將 Excel 轉換為 PDF 並套用自訂日期格式](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

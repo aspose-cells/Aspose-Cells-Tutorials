@@ -27,10 +27,6 @@ title: 使用 Java 创建 Excel 纵向数组 – 完整分步指南
 url: /zh/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 创建垂直数组 Excel – 完整分步指南
 
 是否曾想过直接从 Java 代码 **创建垂直数组 Excel**？你并不是唯一遇到这个问题的开发者——很多人在需要动态数字列表而不想手动在单元格中输入时都会卡住。好消息是，只需几行 Java 代码加上合适的公式，就能瞬间生成该数组。
@@ -226,7 +222,6 @@ public class VerticalArrayDemo {
 
 祝编码愉快，愿你的工作表始终完美填充！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索替代实现方式：
@@ -234,8 +229,3 @@ public class VerticalArrayDemo {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

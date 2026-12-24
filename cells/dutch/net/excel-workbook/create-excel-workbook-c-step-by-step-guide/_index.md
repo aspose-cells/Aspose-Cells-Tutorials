@@ -24,10 +24,6 @@ title: Maak een Excel‑werkmap in C# – Stapsgewijze handleiding
 url: /nl/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken met C# – Stapsgewijze handleiding
 
 Altijd al **een Excel-werkmap met C#** willen maken die formules schrijft en het bestand opslaat, maar niet wisten waar te beginnen? Je bent niet de enige. In deze tutorial lopen we een volledig, uitvoerbaar voorbeeld door dat laat zien **hoe je EXPAND gebruikt**, **hoe je cotangens berekent**, en precies **hoe je een formule naar een cel schrijft** met de populaire Aspose.Cells‑bibliotheek. Aan het einde heb je een .xlsx‑bestand dat je direct in Excel kunt openen en de resultaten kunt zien.
@@ -216,8 +212,3 @@ Vervolgens kun je overwegen:
 * De werkmap te exporteren naar PDF of CSV voor rapportage‑pijplijnen.
 
 Probeer deze ideeën, experimenteer met andere Excel‑functies, en laat de automatisering het zware werk doen. Veel programmeerplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

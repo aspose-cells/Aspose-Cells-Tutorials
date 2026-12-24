@@ -54,10 +54,6 @@ title: Πώς να επαναϋπολογίσετε το βιβλίο εργασ
 url: /el/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επαναϋπολογίσετε το βιβλίο εργασίας σε Python – Οδηγός αυτοματοποίησης Excel
 
 Έχετε αναρωτηθεί ποτέ **how to recalculate workbook** μετά που έχετε τοποθετήσει έναν τύπο σε ένα φύλλο; Δεν είστε μόνοι. Σε πολλά πραγματικά έργα, σπρώχνετε δεδομένα από την Python, προσθέτετε έναν κομψό συνδυασμό MAP/LAMBDA στο Excel, και μετά κοιτάζετε ένα αδρανές φύλλο επειδή η μηχανή δεν εκτέλεσε ποτέ τη μηχανή υπολογισμού.  
@@ -221,8 +217,3 @@ ws.cells["B1:B5"].style.number = "0 \"°F\""
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

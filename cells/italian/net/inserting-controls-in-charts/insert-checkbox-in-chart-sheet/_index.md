@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci casella di controllo nel foglio grafico
 
 ## Introduzione
@@ -149,11 +143,3 @@ Puoi acquistare Aspose.Cells dal loro [link di acquisto](https://purchase.aspose
 
 ### Come posso ottenere supporto se riscontro dei problemi?  
 Aspose offre un forum di supporto dove puoi porre domande e trovare soluzioni. Dai un'occhiata al loro [pagina di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

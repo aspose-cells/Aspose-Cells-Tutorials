@@ -50,10 +50,6 @@ title: Hogyan hozhatunk létre duplikált részletes munkalapokat az Aspose.Cell
 url: /hu/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre duplikált részletező munkalapokat az Aspose.Cells for Java-ban
 
 Ha **duplikált részletező munkalapokat** kell létrehoznia egy Excel munkafüzetben, az Aspose.Cells for Java egyszerűvé teszi ezt. Ez az útmutató pontosan bemutatja, hogyan engedélyezhetők a duplikált munkalapnevek a SmartMarkerProcessor használatával részletező munkalapok generálásakor, így olyan munkafüzetet hozhat létre, amely több, ugyanazt a nevet viselő munkalapot tartalmaz.
@@ -211,8 +207,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása az Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Excel munkalapok létrehozása és elérése, PDF könyvjelzők hozzáadása Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

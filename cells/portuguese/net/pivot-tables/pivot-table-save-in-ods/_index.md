@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Tabela Dinâmica como ODS no Aspose.Cells para .NET 
 
 O Aspose.Cells para .NET oferece recursos avançados para automação de planilhas, incluindo Tabelas Dinâmicas. Este tutorial explica como criar uma Tabela Dinâmica em uma pasta de trabalho, adicionar dados, definir as configurações da Tabela Dinâmica e salvá-la como um arquivo ODS. Com uma implementação simples em C#, você poderá gerar relatórios dinâmicos sem esforço. Seja para processar dados financeiros, relatórios de vendas ou qualquer informação tabular, este guia garante a criação e exportação perfeitas de Tabelas Dinâmicas no formato ODS.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/pivot-table-save-in-ods" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação
 Para começar a usar o Aspose.Cells para .NET, siga estas etapas:  
 
@@ -42,11 +31,3 @@ Para começar a usar o Aspose.Cells para .NET, siga estas etapas:
 Para adquirir uma licença, acesse [Página de compra da Aspose](https://purchase.aspose.com/buy).  
 Para documentação completa, visite [Documentação do Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar a referência completa da API, confira [Referência da API Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt a zobrazit pracovní list
 
 ## Zavedení
@@ -150,11 +144,3 @@ Rozhodně! Do kódu můžete implementovat podmíněnou logiku, která určí, z
 
 ### Jak získám podporu pro Aspose.Cells?
 Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro jakékoli dotazy nebo problémy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

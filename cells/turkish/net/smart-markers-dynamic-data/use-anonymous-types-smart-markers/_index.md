@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretleyicilerle Anonim Türleri Kullanın Aspose.Cells
 
 ## giriiş
@@ -120,12 +114,3 @@ Aspose.Cells ücretli bir üründür, ancak özelliklerini keşfetmek için ücr
 XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çok çeşitli dosya biçimlerini destekler.
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?
 Daha fazla ayrıntı için şuraya bakın: [belgeleme](https://reference.aspose.com/cells/net/) veya ziyaret edin [destek forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

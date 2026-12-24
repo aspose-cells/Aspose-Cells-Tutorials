@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 차트 만들기
 
 ## 소개
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 이 줄은 첫 번째 워크시트(인덱스 0)에 액세스합니다. Aspose.Cells를 사용하면 여러 워크시트를 사용할 수 있으므로 필요에 따라 워크시트를 선택할 수 있습니다.
 
 ## 4단계: 워크시트에 샘플 데이터 추가
-
 
 워크시트가 준비되었으니 이제 셀에 샘플 데이터를 추가할 차례입니다. 간단한 데이터세트를 사용하면 차트를 통해 더욱 효과적으로 시각화할 수 있습니다.
 
@@ -173,11 +166,3 @@ Visual Studio에서 NuGet을 통해 설치하거나 라이브러리를 직접 �
 
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 전체 문서를 탐색할 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

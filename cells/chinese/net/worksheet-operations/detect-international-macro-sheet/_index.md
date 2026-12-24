@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检测工作簿中的国际宏表
 
 ## 介绍
@@ -84,11 +78,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员以编程方式创建、操�
 Aspose.Cells 支持多种 Excel 格式，包括 `.xls`， `.xlsx`， `.xlsm`， `.csv`等等。
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 您可以通过 Aspose 论坛获得支持 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

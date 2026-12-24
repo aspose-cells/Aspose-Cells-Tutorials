@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellen in een benoemd bereik identificeren met Aspose.Cells voor .NET
 
 ## Invoering
@@ -173,12 +166,3 @@ Overweeg om meer functies van Aspose.Cells te verkennen, zoals het programmatisc
 - **Ondersteuningsforum:** [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
 
 Met deze handleiding bent u goed toegerust om de kracht van Aspose.Cells in uw .NET-toepassingen te benutten. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

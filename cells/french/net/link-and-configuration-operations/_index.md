@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opérations de liaison et de configuration
 
 ## Introduction
@@ -31,11 +25,3 @@ Découvrez comment lier les propriétés d'un document à son contenu dans Excel
 
 ### [Créer une instance GridJsOptions – Configurer les options de grille JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Apprenez à créer une instance GridJsOptions et à configurer les options de grille en JavaScript avec Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

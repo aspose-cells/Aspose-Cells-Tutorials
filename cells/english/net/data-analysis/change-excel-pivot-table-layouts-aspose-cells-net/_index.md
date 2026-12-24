@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Change Excel Pivot Table Layouts Using Aspose.Cells for .NET
 
 In today's data-driven world, managing and presenting complex datasets effectively is crucial. Whether you're a business analyst or software developer, mastering programmatic manipulation of Excel files can be a game-changer. This tutorial will guide you through changing PivotTable layouts using Aspose.Cells for .NET in C#. By leveraging this powerful library, you'll streamline your data analysis workflows.
@@ -182,11 +175,3 @@ For further reading and resources:
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 With this guide, you're ready to enhance your PivotTable presentations using Aspose.Cells .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

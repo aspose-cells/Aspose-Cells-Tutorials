@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatmező formátumának programozott beállítása .NET-ben
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Különböző formátumokat támogat, beleértve az XLS, XLSX, CSV és egyebeket
 Több lehetőséged is van! Licencet vásárolhatsz a következő címen: [Vásárlási oldal](https://purchase.aspose.com/buy)Alternatív megoldásként egy [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) is elérhető.
 ### Hol találok támogatást, ha problémáim vannak?
 Támogatást találhatsz náluk [Támogatási fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

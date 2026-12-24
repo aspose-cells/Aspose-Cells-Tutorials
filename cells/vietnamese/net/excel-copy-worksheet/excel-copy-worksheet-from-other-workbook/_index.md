@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sao Chép Bảng Tính Từ Sổ Làm Việc Khác
 
 ## Giới thiệu
@@ -149,11 +143,3 @@ Bạn có thể tìm thấy tài liệu chi tiết [đây](https://reference.asp
 
 ### Có hỗ trợ nào dành cho người dùng Aspose.Cells không?  
 Chắc chắn rồi! Bạn có thể nhận được sự hỗ trợ thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

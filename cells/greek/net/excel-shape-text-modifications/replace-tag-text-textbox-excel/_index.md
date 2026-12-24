@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντικατάσταση ετικέτας με κείμενο στο πλαίσιο κειμένου στο Excel
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ public static void sheetReplace(Workbook workbook, string sFind, string sReplace
 Μπορείτε να το αποθηκεύσετε σε διάφορες μορφές, όπως XLSX, PDF, CSV κ.λπ.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να βρείτε υποστήριξη και να κάνετε ερωτήσεις στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

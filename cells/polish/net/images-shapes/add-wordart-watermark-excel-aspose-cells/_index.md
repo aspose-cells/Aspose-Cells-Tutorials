@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać znak wodny WordArt do arkusza kalkulacyjnego programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -187,11 +180,3 @@ A: Nie ma wyraźnych ograniczeń, ale wydajność może się pogorszyć przy nad
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Zrób kolejny krok w swojej podróży automatyzacji Excela z Aspose.Cells dla .NET i odkryj jego kompleksowe możliwości. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

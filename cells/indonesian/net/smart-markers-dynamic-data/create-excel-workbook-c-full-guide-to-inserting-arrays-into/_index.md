@@ -56,10 +56,6 @@ title: Buat Workbook Excel C# – Panduan Lengkap Memasukkan Array ke Sel
 url: /id/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel C# – Panduan Lengkap Memasukkan Array ke Sel
 
 Pernahkah Anda perlu **create excel workbook c#** tetapi tidak yakin bagaimana memasukkan seluruh array ke dalam satu sel Excel? Anda tidak sendirian. Dalam banyak skenario pelaporan Anda memiliki daftar nilai—misalnya kode produk atau tag—dan Anda ingin mereka muncul sebagai `A, B, C` dalam satu sel alih‑alih tersebar di beberapa baris. Kabar baiknya, mesin SmartMarker Aspose.Cells membuat ini sangat mudah.
@@ -257,8 +253,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Membuat dan Menyimpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Membuat & Menyimpan Workbook Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

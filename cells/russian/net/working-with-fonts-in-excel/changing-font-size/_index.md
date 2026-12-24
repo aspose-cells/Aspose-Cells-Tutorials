@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение размера шрифта в Excel
 
 ## Введение
@@ -123,11 +117,3 @@ Aspose.Cells — мощная библиотека для создания и о
 Вы можете сохранять в различных форматах, включая XLS, XLSX, CSV и другие.
 ### Где я могу купить Aspose.Cells?
 Вы можете купить лицензию у [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

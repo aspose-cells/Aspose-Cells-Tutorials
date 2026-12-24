@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して VBA マクロなしで Excel ファイルを読み込む | ワークブック操作ガイド
 
 ## 導入
@@ -169,12 +162,3 @@ Aspose.Cells for .NET のパワーを最大限に活用するには、追加の�
 - **無料トライアルと一時ライセンス:** [一時ライセンスページ](https://purchase.aspose.com/temporary-license/)
 
 コミュニティに参加し、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) ご質問やご経験の共有はお気軽にどうぞ。楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

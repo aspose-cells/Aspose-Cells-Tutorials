@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการจัดเรียงรูปภาพเป็นพื้นผิวภายในรูปทรงต่างๆ โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -150,11 +143,3 @@ Console.WriteLine("TilePictureAsTextureInsideShape executed successfully.\r\n");
 - **ซื้อใบอนุญาต:** [ซื้อ Aspose.Cells](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** [ทดลองใช้ฟรีหรือรับใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/net/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells Kullanarak Verimli Excel-PDF Dönüşümü
 
 ## giriiş
@@ -136,11 +129,3 @@ C5: Dosya yollarını kontrol edin, doğru izinlere sahip olduğunuzdan emin olu
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Artık araçlara ve bilgiye sahip olduğunuza göre, Aspose.Cells ile Excel dosyalarını PDF'lere etkili bir şekilde dönüştürmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

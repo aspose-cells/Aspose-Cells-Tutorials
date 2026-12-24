@@ -53,10 +53,6 @@ title: Копирование сводной таблицы в Java – пош�
 url: /ru/java/excel-pivot-tables/copy-pivot-table-in-java-step-by-step-guide-using-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование сводной таблицы в Java – пошаговое руководство с использованием Aspose.Cells
 
 Если вам нужно **скопировать сводную таблицу** из одного листа в другой в Java, это руководство покажет, как сделать это с помощью Aspose.Cells. Независимо от того, генерируете ли вы отчёты программно или создаёте инструмент миграции данных, вы увидите полный, исполняемый пример, сохраняющий определение и данные сводной таблицы.
@@ -201,8 +197,3 @@ workbook.save("YOUR_DIRECTORY/FullCopy.xlsx");
 - [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Манипуляция сводными таблицами Excel Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Создание новой рабочей книги Excel – копирование и дублирование сводной таблицы](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

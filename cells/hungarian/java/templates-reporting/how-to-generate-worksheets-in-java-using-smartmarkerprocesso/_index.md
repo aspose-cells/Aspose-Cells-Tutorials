@@ -57,10 +57,6 @@ title: Hogyan generáljunk munkalapokat Java-ban a SmartMarkerProcessor használ
 url: /hu/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Módszerek munkalapok generálására Java-ban a SmartMarkerProcessor használatával
 
 Ha **munkalapok generálására** van szükséged egy Excel fájlban, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Az első két mondat végére megérted, hogyan lehet munkalapokat és dinamikus excel lapokat generálni objektumgyűjteményből, és lesz egy működő kódmintád, amely egyetlen metódushívással automatizálja az excel létrehozását.
@@ -245,8 +241,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan generáljunk dinamikus munkalap neveket Excelben Java-val](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Hogyan hozzunk létre Excel-t sablonból és generáljunk ismétlődő munkalapokat](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Hogyan generáljunk jelentést Excel Smart Markerekkel – Teljes Java útmutató](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

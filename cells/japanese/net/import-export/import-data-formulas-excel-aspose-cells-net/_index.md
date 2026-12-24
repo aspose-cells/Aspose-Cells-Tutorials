@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して数式を含むデータを Excel にインポートする
 
 ## 導入
@@ -206,12 +199,3 @@ Aspose.Cells for .NET を使用して、数式を含むデータを Excel ワー
 - **サポート**訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドでは、Aspose.Cells .NET を使って数式を使ったデータインポートを効率的に実装する方法を解説します。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

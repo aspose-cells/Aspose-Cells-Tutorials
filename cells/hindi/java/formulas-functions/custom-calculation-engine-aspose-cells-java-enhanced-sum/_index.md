@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # शीर्षक: Aspose.Cells में कस्टम कैलकुलेशन इंजन लागू करना Java: अपनी SUM कार्यक्षमता को बढ़ाएँ
 
 ## परिचय
@@ -219,11 +212,3 @@ public class CustomCalculationEngineDemo {
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 अब जब आपने Aspose.Cells Java में कस्टम कैलकुलेशन इंजन को लागू करने में महारत हासिल कर ली है, तो अपने कौशल का परीक्षण करें और अपनी स्प्रेडशीट को पहले से कहीं बेहतर तरीके से अनुकूलित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

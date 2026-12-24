@@ -35,10 +35,6 @@ title: Cách sử dụng wrapcols trong Java – chuyển đổi mảng trong Ex
 url: /vi/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng wrapcols trong Java – chuyển đổi mảng trong Excel
 
 Nếu bạn cần **how to use wrapcols** để chuyển một danh sách giá trị phẳng thành một dải đa hàng, hướng dẫn này sẽ cho bạn các bước chính xác. Bạn sẽ thấy một **excel wrapcols example** chuyển đổi một mảng 1‑D thành khối 3‑hàng × 2‑cột, và bạn sẽ học cách **save workbook to file** với Aspose.Cells.
@@ -242,8 +238,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách mở tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Cách tạo và hợp nhất Excel Workbooks bằng Aspose.Cells cho Java | Hướng dẫn đầy đủ](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Cách render các sheet Excel thành hình ảnh bằng Aspose.Cells cho Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

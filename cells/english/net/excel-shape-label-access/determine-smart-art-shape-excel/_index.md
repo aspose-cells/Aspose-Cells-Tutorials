@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-shape-label-access/determine-smart-art-shape-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determine if Shape is Smart Art in Excel
 
 ## Introduction
@@ -96,11 +90,3 @@ While there is a trial version available, Aspose.Cells is a paid library. You ca
 You can reach out for help on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### Where can I find more documentation for Aspose.Cells?
 Comprehensive documentation is available [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

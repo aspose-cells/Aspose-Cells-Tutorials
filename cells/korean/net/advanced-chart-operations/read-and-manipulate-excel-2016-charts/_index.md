@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 2016 차트 읽기 및 조작
 
 ## 소개
@@ -150,11 +144,3 @@ Aspose.Cells는 웹사이트에서 다운로드할 수 있습니다. [여기](ht
 
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 Aspose 포럼에서 지원 및 커뮤니티 토론을 찾을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

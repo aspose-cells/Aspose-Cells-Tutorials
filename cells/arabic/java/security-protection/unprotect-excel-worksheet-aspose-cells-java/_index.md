@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إلغاء حماية ورقة عمل Excel باستخدام Aspose.Cells لـ Java
 
 هل سئمت من التعامل مع ملفات Excel المحمية التي تمنع تعديلها؟ سواءً كنت تُحدّث ملفًا مشتركًا أو تحتاج إلى تعديل بعض البيانات، فقد تكون إدارة إعدادات الحماية مُرهقة. **Aspose.Cells لـ Java** يقدم حلاً سلسًا لإلغاء حماية أوراق عمل Excel، ودمجها بكفاءة في تطبيقاتك.
@@ -186,11 +179,3 @@ workbook.save(dataDir + "USPWorksheet_out.xls");
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتنفيذ هذا الحل اليوم لتبسيط إدارة ملفات Excel لديك باستخدام Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

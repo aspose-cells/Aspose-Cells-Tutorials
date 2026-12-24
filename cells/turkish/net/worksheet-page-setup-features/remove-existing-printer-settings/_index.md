@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mevcut Yazıcı Ayarlarını Çalışma Sayfalarından Kaldır
 
 ## giriiş
@@ -114,11 +108,3 @@ Evet! Eğitimde gösterdiğimiz gibi, ayarları kaldırmak için her çalışma 
 Hayır, yazıcı ayarlarını kaldırmak çalışma sayfalarınızdaki gerçek verileri etkilemez.
 ### Aspose.Cells ile ilgili yardımı nereden bulabilirim?
 Topluluk desteği ve kaynaklarını şu adreste bulabilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

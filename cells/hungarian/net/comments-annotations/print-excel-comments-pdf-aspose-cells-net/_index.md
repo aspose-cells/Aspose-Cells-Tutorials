@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-megjegyzések nyomtatása PDF-ben az Aspose.Cells for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -145,12 +138,3 @@ Az útmutató követésével megtanultad, hogyan nyomtathatsz megjegyzéseket eg
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells .NET projektjeibe integrálásával hatékony Excel-feldolgozási és PDF-generálási lehetőségeket oldhat fel. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

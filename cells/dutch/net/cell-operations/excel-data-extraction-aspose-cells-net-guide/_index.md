@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-gegevensextractie onder de knie krijgen: een uitgebreide handleiding voor het gebruik van Aspose.Cells voor .NET
 
 ## Invoering
@@ -189,11 +182,3 @@ Zorg ervoor dat celwaarden compatibel zijn met `Double` typeconversies en een so
 
 **2. Kan ik niet-numerieke gegevens exporteren met Aspose.Cells?**
 Ja, gebruik de juiste gegevenstypen of converteer ze naar strings voor compatibiliteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

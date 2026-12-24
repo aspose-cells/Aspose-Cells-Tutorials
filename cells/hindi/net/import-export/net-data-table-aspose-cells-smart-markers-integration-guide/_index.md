@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET DataTable को Aspose.Cells स्मार्ट मार्कर के साथ एकीकृत करें: चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -176,12 +169,3 @@ Aspose.Cells के साथ प्रदर्शन को अनुकूल
 - **डाउनलोड करना**: [Aspose.Cells विज्ञप्ति](https://releases.aspose.com/cells/net/)
 - **खरीद लाइसेंस**: [Aspose.Cells खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [नि: शुल्क आज़माइश करें](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

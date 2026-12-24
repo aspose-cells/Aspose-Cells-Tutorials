@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het parseren van in de cache opgeslagen draaitabelrecords tijdens het laden van een Excel-bestand in .NET
 
 ## Invoering
@@ -131,11 +125,3 @@ Ja! Aspose biedt een [gratis proefperiode](https://releases.aspose.com/) zodat u
 Gedetailleerde documentatie vindt u hier [hier](https://reference.aspose.com/cells/net/).
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 Voor ondersteuning kunt u terecht op het Aspose-forum voor hulp [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

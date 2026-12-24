@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Copy Multiple Columns in an Excel Worksheet Using Aspose.Cells Java
 ## Introduction
 Efficiently rearrange data in Excel with Aspose.Cells for Java. This comprehensive guide shows you how to automate copying multiple columns within a worksheet, saving time and reducing errors.
@@ -131,11 +124,3 @@ This guide covered how to copy multiple columns within a worksheet using Aspose.
 - [Free Trial Downloads](https://releases.aspose.com/cells/java/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

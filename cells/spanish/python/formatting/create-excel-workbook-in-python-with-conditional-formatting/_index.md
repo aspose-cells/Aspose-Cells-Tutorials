@@ -35,10 +35,6 @@ title: Crear libro de Excel en Python con formato condicional
 url: /es/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel en Python con formato condicional
 
 Si necesitas **create Excel workbook python** para una tarea de informes, esta guía te muestra cómo generar un libro de trabajo y aplicar una regla de formato condicional que resalta las fechas de ayer. Verás el código exacto, por qué existe cada línea y cómo adaptar la solución a otros rangos de fechas.
@@ -227,8 +223,6 @@ Al abrir `TimePeriodExample.xlsx`:
 
 Si deseas confirmar el formato sin abrir Excel, puedes inspeccionar el estilo de una celda después de guardar:
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -236,8 +230,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Automatización de Excel&#58; Crear un libro de trabajo y agregar un ListBox usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Crear libro de Excel y agregar etiquetas con Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Automatización de Excel: crear libro de trabajo y agregar ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

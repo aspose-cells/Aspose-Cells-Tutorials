@@ -23,10 +23,6 @@ title: Hoe een werkmap te maken met slimme markers – Aspose.Cells-gids
 url: /nl/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Workbook te Maken met Smart Markers – Aspose.Cells Gids
 
 Heb je je ooit afgevraagd **hoe je een workbook** automatisch kunt vullen met gegevens uit een JSON‑bron? Je bent niet de enige—ontwikkelaars vragen voortdurend hoe ze markers kunnen toevoegen die waarden uit arrays halen, vooral bij het werken met Aspose.Cells. Het goede nieuws? Het is best eenvoudig zodra je het smart‑marker‑concept begrijpt. In deze tutorial lopen we stap voor stap door het maken van een workbook, het toevoegen van markers, het gebruiken van een JSON‑array, en het configureren van smart markers in Aspose.Cells zodat je Excel‑bestanden on‑the‑fly kunt genereren.
@@ -203,8 +199,3 @@ We hebben stap voor stap **hoe je een workbook** vanaf nul maakt, **hoe je marke
 Probeer de code, pas de JSON aan, en experimenteer met extra markers. Zodra je deze bouwstenen onder de knie hebt, wordt het genereren van geavanceerde Excel‑rapporten een eitje. Vragen of een cool use‑case om te delen? Laat een reactie achter—happy coding!
 
 ![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

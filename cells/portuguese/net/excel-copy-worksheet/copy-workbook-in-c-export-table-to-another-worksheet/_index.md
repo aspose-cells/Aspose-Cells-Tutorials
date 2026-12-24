@@ -49,10 +49,6 @@ title: Copiar Pasta de Trabalho em C# – Exportar Tabela para Outra Planilha
 url: /pt/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar Pasta de Trabalho em C# – Exportar Tabela para Outra Planilha
 
 Já se perguntou como **copiar pasta de trabalho em C#** enquanto também move um intervalo específico de dados para uma nova planilha? Você não está sozinho. Muitos desenvolvedores encontram esse obstáculo ao automatizar relatórios, faturas ou migrações de dados. A boa notícia? Com algumas linhas de código Aspose.Cells você pode duplicar a pasta de trabalho e **exportar tabela para outra planilha** em um único fluxo de trabalho organizado.
@@ -194,7 +190,6 @@ Teste, ajuste o intervalo e veja como essa técnica simplifica seus pipelines de
 
 ![Diagrama de exemplo de copiar pasta de trabalho em C#](https://example.com/images/copy-workbook-diagram.png "Diagrama de exemplo de copiar pasta de trabalho em C# mostrando etapas de origem, exportação e destino")
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -202,8 +197,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Copiar Planilha de Uma Pasta de Trabalho para Outra usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Copiar Planilhas Dentro da Mesma Pasta de Trabalho Usando Aspose.Cells para .NET - Guia Passo a Passo](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copiar Dados Dentro da Pasta de Trabalho usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

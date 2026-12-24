@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Určení, zda je velikost papíru pracovního listu nastavena automaticky
 
 ## Zavedení
@@ -119,11 +113,3 @@ Jak je uvedeno v průvodci, můžete si zkontrolovat `IsAutomaticPaperSize` maje
 
 ### Kde najdu více informací o Aspose.Cells?
 Najdete zde komplexní dokumentaci a návody [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

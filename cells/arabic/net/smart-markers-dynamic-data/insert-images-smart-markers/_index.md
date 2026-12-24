@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج الصور باستخدام علامات الصور في Aspose.Cells
 
 ## مقدمة
@@ -120,12 +114,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح للمستخدمين ب
 نعم، للاستخدام الإنتاجي، ستحتاج إلى ترخيص. يمكنك الحصول على ترخيص مؤقت. [هنا](https://purchase.aspose.com/temporary-license/).
 ### كيف أحصل على الدعم الفني لـ Aspose.Cells؟
 للاستفسارات الفنية، يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

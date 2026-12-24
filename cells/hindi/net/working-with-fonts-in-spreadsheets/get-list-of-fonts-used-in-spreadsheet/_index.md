@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्प्रेडशीट में प्रयुक्त फ़ॉन्ट्स की सूची प्राप्त करें
 
 ## परिचय
@@ -75,12 +69,3 @@ for (int i = 0; i < fnts.Length; i++)
 यदि आपको सहायता की आवश्यकता हो तो [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) एक महान संसाधन है.
 ### क्या Aspose.Cells .NET कोर के साथ संगत है?
 हां, Aspose.Cells .NET कोर परियोजनाओं के साथ भी संगत है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

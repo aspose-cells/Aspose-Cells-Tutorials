@@ -46,10 +46,6 @@ title: Назначение имени ячейке в Excel с помощью J
 url: /ru/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Присвоение имени ячейке в Excel с помощью Java – Полное руководство
 
 Вы когда‑нибудь задумывались, как **присвоить имя ячейке** в листе Excel, не открывая пользовательский интерфейс? Вы не одиноки. Многие разработчики нуждаются в программном способе пометить отдельную ячейку, чтобы формулы и другой код могли ссылаться на неё по удобному идентификатору. В этом руководстве мы рассмотрим чистое решение на Java, которое не только присваивает имя ячейке, но и показывает, как **добавить именованный диапазон в Excel**, **создать именованную ячейку**, и, наконец, **сохранить книгу в формате XLSX**.
@@ -219,8 +215,3 @@ public class NamedCellDemo {
 - [Как преобразовать имена ячеек Excel в индексы с помощью Aspose.Cells for Java: пошаговое руководство](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Мастерство манипуляций ячейками книги с Aspose.Cells в Java: полное руководство по автоматизации Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Итерация по рабочей книге и ячейкам Excel с Aspose.Cells Java: руководство разработчика](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

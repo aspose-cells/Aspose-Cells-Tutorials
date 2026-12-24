@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Implementera en anpassad beräkningsmotor i Aspose.Cells Java: Förbättra din SUM-funktionalitet
 
 ## Introduktion
@@ -219,11 +212,3 @@ Som nästa steg, överväg att utforska mer avancerade funktioner i Aspose.Cells
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Nu när du har bemästrat implementeringen av en anpassad beräkningsmotor i Aspose.Cells Java, sätt dina färdigheter på prov och börja optimera dina kalkylblad som aldrig förr!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

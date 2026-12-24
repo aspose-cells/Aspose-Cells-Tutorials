@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握工作簿設計和 SmartMarker 處理
 
 歡迎閱讀利用 Aspose.Cells for Java 設計工作簿和高效處理智慧標記的權威指南！如果您希望簡化 Excel 自動化任務，尤其是在處理資料驅動的報表時，本教學將引導您完成所需的一切。在本旅程結束時，您將能夠熟練使用 SmartMarker 技術建立動態 Excel 報表。
@@ -202,11 +195,3 @@ report.process();
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 
 擁抱 Aspose.Cells for Java 的強大功能，輕鬆轉換您的資料處理任務！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

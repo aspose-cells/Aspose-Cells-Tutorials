@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu File Excel ở Định dạng xlsx 2007
 
 ## Giới thiệu
@@ -67,11 +61,3 @@ Bạn có thể kiểm tra tài liệu để biết ví dụ và thông tin chi 
 Có, bạn có thể sử dụng Aspose.Cells trong bất kỳ môi trường nào tương thích với .NET, không chỉ Visual Studio.
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Bạn có thể truy cập hỗ trợ cộng đồng thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Hoe Excel naar HTML te exporteren – Bevroren rijen behouden in C#
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel naar HTML exporteren – Bevroren rijen/kolommen behouden in C#
 
 Heb je je ooit afgevraagd **hoe je Excel** naar een web‑vriendelijk formaat kunt exporteren zonder die handige bevroren rijen of kolommen te verliezen? Je bent niet de enige. Wanneer je een spreadsheet op een website moet delen, is het laatste wat je wilt een kapotte weergave waarbij de koptekst verdwijnt tijdens het scrollen.  
@@ -255,8 +251,3 @@ Nu kun je spreadsheets in je intranet‑portaal insluiten, rapporten met klanten
 **Volgende stappen:** experimenteer met aangepaste CSS, probeer alleen specifieke werkbladen te exporteren, of integreer deze logica in een ASP.NET Core API zodat gebruikers een XLSX kunnen uploaden en direct een gepolijste HTML‑preview ontvangen.  
 
 Heb je vragen over *freeze panes export* of andere Excel‑naar‑HTML eigenaardigheden? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ डायरेक्टरी और एक्सेल प्रबंधन में महारत हासिल करना
 
 ## परिचय
@@ -180,11 +173,3 @@ Aspose.Cells for .NET के साथ डायरेक्टरी प्र�
 - **डाउनलोड करना:** [.NET के लिए Aspose.Cells प्राप्त करें](https://releases.aspose.com/cells/net/)
 - **खरीद और परीक्षण:** खरीदारी के विकल्प देखें या निःशुल्क परीक्षण डाउनलोड करें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **अस्थायी लाइसेंस:** अस्थायी लाइसेंस के लिए आवेदन करें [Aspose की साइट](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

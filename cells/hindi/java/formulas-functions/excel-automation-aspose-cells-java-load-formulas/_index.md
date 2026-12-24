@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में एक्सेल ऑटोमेशन: वर्कबुक लोड करें और Aspose.Cells के साथ साझा किए गए फ़ार्मुलों को लागू करें
 
 ## परिचय
@@ -171,12 +164,3 @@ workbook.save(outDir + "/SSharedFormula_out.xlsx", SaveFormat.XLSX);
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java के साथ Excel स्वचालन में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और डेटा को संभालने के तरीके को बदलें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

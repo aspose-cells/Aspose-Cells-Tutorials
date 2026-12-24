@@ -81,10 +81,6 @@ url: /nl/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersen van Excel-sliceraanpassing met Aspose.Cells voor Java
 
 ## Introductie
@@ -325,11 +321,3 @@ Begin aan je reis om Excel-sliceraanpassing te beheersen met Aspose.Cells voor J
 - [Excel-bestand opslaan Java & slicers bijwerken met Aspose.Cells voor Java](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Hoe Excel-werkboeken te vernieuwen in Java met Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [Hoe Aspose.Cells voor Java te gebruiken – Een knop toevoegen aan Excel](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

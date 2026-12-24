@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Névvel ellátott tartományképletek támogatása német területi beállításokban
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Igen, az Aspose.Cells for .NET metódusokat biztosít a képletek különböző 
 Igen, az Aspose.Cells for .NET egy hatékony függvénytár, amely lehetővé teszi Excel-fájlok programozott létrehozását, olvasását és módosítását. Számos műveletet végezhet, például munkalapokat hozhat létre, cellákat formázhat, valamint képleteket és függvényeket alkalmazhat.
 ### Hol találok további forrásokat és támogatást az Aspose.Cells for .NET-hez?
 Az Aspose.Cells for .NET dokumentációját a következő címen találja: [Aspose dokumentációs weboldal](https://reference.aspose.com/cells/net/)Ezenkívül letöltheti a könyvtár legújabb verzióját a következő helyről: [Aspose.Cells .NET letöltési oldal](https://releases.aspose.com/cells/net/)Ha további segítségre van szüksége, vagy bármilyen kérdése van, az Aspose ügyfélszolgálatához fordulhat a következő címen: [Aspose.Cells fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

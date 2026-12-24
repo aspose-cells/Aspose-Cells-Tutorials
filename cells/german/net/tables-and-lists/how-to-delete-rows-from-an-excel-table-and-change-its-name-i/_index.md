@@ -37,10 +37,6 @@ title: Wie man Zeilen aus einer Excel‑Tabelle löscht und ihren Namen in C# ä
 url: /de/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Zeilen aus einer Excel‑Tabelle löscht und ihren Namen in C# ändert
 
 Wenn Sie **Zeilen aus einer Excel‑Tabelle** in C# löschen müssen, zeigt Ihnen diese Anleitung die genauen erforderlichen Schritte. Sie erfahren, wie Sie **ein Excel‑Arbeitsbuch in C# laden**, bestimmte Zeilen aus einer Tabelle entfernen und anschließend **den Namen der Excel‑Tabelle aktualisieren**, damit die Datei konsistent bleibt.
@@ -248,14 +244,8 @@ Als Nächstes können Sie verwandte Themen erkunden, etwa **Zellwerte in einer E
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

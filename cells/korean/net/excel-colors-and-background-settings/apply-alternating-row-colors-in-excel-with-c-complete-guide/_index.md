@@ -54,10 +54,6 @@ title: C#로 Excel에서 교차 행 색상 적용하기 – 완전 가이드
 url: /ko/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 C#을 사용하여 교차 행 색상 적용 – 완전 가이드
 
 C# `DataTable`을 Excel로 내보낼 때 **교차 행 색상 적용**이 필요했던 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 스프레드시트를 수동으로 Excel을 만지지 않고도 깔끔하게 보이게 하는 방법을 지속적으로 묻습니다. 좋은 소식은? 몇 줄의 코드만으로 프로그래밍 방식으로 할 수 있다는 것입니다.
@@ -299,8 +295,3 @@ class Program
 - [Aspose.Cells for .NET을 사용해 DataTable을 Excel로 가져오는 방법 (단계별 가이드)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel에서 색상 및 배경 적용](/cells/english/net/formatting/colors-and-background/)
 - [Aspose.Cells .NET을 사용해 Excel 테마 색상 자동화 및 효율적인 서식 지정](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diagramok szűrése Excel-munkafüzetekből az Aspose.Cells .NET használatával a továbbfejlesztett adatfeldolgozáshoz
 
 ## Bevezetés
@@ -165,11 +158,3 @@ Rendszeresen látogassa meg a [Aspose dokumentáció](https://reference.aspose.c
 - **Dokumentáció:** Fedezze fel az útmutatókat itt: [Aspose dokumentáció](https://reference.aspose.com/cells/net/).
 - **Letöltés:** Szerezd meg a legújabb Aspose.Cells verziót innen: [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Vásárlás és próbaverzió:** Fontolja meg a vásárlást vagy az ingyenes próbaverziót a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

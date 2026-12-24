@@ -60,10 +60,6 @@ title: Aspose.Cells के साथ जावा में रेंज कै�
 url: /hi/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Cells के साथ रेंज कैसे कॉपी करें
 
 यदि आपको जावा में **रेंज कैसे कॉपी करें** की आवश्यकता है, तो Aspose.Cells इस कार्य को सरल बनाता है। चाहे आप एक सामान्य सेल ब्लॉक को ले जा रहे हों या एक पूर्ण‑विशेषताओं वाला पिवट टेबल, लाइब्रेरी कॉपी ऑपरेशन को संभालती है जबकि फ़ॉर्मूले, स्टाइल और पिवट कैश को अपरिवर्तित रखती है। इस गाइड में आप सीखेंगे **पिवट टेबल कॉपी करना**, **पिवट टेबल डुप्लिकेट करना**, और यहाँ तक कि **पिवट टेबल को निर्यात करना** एक नए वर्कबुक में पूरी फ़ॉर्मेटिंग के साथ।
@@ -270,8 +266,3 @@ public class CopyRangeDemo {
 - [जावा के लिए Aspose.Cells के साथ Excel पिवट टेबल स्रोत को अपडेट करने का तरीका: एक व्यापक गाइड](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells का उपयोग करके जावा में पिवट टेबल लोडिंग को ऑप्टिमाइज़ करना – एक व्यापक गाइड](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [C# में पिवट टेबल कॉपी करने का तरीका – Excel को PPTX में बदलें, रेंज कॉपी करें और टेक्स्टबॉक्स बनाएं](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

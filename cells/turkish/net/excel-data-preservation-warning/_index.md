@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Veri Saklama ve Uyarı
 
 ## giriiş
@@ -40,11 +34,3 @@ Bu eğitim, .NET için Aspose.Cells kullanarak sıralama uyarılarını belirtme
 Bu kolay adım adım eğitimle Aspose.Cells for .NET kullanarak Excel hücrelerinde tek tırnak öneklerinin nasıl korunacağını öğrenin.
 ### [Excel'de Veri Sıralanırken Sıralama Uyarısı Belirtin](./specify-sort-warning-while-sorting-data-in-excel/)
 Aspose.Cells for .NET kullanarak Excel verilerini zahmetsizce sıralayın. Bu kapsamlı eğitimde Excel verilerini etkili bir şekilde yönetmek için adım adım stratejileri öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

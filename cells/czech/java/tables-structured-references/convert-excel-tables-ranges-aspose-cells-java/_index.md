@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod tabulek Excelu na oblasti pomocí Aspose.Cells v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -174,12 +167,3 @@ Prozkoumejte dále s těmito zdroji:
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Využijte Aspose.Cells pro své Java projekty a zefektivnite správu souborů Excelu ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

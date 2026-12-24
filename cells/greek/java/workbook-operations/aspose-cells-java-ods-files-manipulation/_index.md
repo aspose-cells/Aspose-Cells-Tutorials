@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java για αρχεία ODS: Ένας πλήρης οδηγός για λειτουργίες βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -234,11 +227,3 @@ ImageIO.write(image, "png", new File(outDir + "/background.png"));
 ## Σύναψη
 
 Πλέον, έχετε κατακτήσει την ικανότητα φόρτωσης και χειρισμού αρχείων ODS με το Aspose.Cells για Java. Από την πρόσβαση σε φύλλα εργασίας έως την εξαγωγή λεπτομερειών υποβάθρου, είστε εξοπλισμένοι για να βελτιώσετε τις εφαρμογές σας με εξελιγμένες δυνατότητες επεξεργασίας υπολογιστικών φύλλων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

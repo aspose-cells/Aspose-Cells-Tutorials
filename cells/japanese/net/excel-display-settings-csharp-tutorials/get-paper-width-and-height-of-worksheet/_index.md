@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの用紙の幅と高さを取得する
 
 ## 導入
@@ -114,11 +108,3 @@ Aspose.Cellsは、カスタム用紙サイズを設定するオプションを�
 
 ### さらに例はどこで見つかりますか?
 その [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) 豊富な例とチュートリアルを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

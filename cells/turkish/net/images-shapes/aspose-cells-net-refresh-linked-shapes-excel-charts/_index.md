@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ustalaşma: Excel Grafiklerini ve Bağlantılı Şekilleri C# ile Verimli Şekilde Yenileyin
 
 ## giriiş
@@ -183,11 +176,3 @@ Excel becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikle
 - [.NET için Aspose.Cells'i indirin](https://releases.aspose.com/cells/net/)
 - [Aspose.Cells Lisansı Satın Alın](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

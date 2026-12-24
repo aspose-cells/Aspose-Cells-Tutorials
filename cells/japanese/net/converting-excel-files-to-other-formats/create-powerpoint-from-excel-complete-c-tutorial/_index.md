@@ -23,10 +23,6 @@ title: ExcelからPowerPointを作成する – 完全C#チュートリアル
 url: /ja/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PowerPoint を作成 – 完全 C# チュートリアル
 
 **Excel から PowerPoint を作成**したいけど、どの API を使えばいいか分からないことはありませんか？ 同じ悩みを抱える開発者は多いです。データが豊富なワークシートを洗練されたスライドデッキに変換したいとき、特に変換後もテキストボックスを編集可能にしたい場合は壁にぶつかりがちです。
@@ -215,8 +211,3 @@ Aspose.Cells を使って **Excel から PowerPoint を作成**する方法と�
 次のステップに挑戦したいですか？この手法と **Aspose.Slides** を組み合わせて、トランジションやスピーカーノートの自動追加、あるいは生成したスライドを大規模プレゼンテーションに埋め込むことも可能です。あるいは、ワークブック全体をマルチスライドデッキに変換して、レポート自動化パイプラインに活用してみてください。
 
 質問や便利なカスタマイズ方法があれば、下のコメント欄でシェアしてください。Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

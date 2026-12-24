@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มตัวควบคุม ActiveX ลงใน Excel โดยใช้ Aspose.Cells Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ A: แม้ว่าจะได้รับการปรับให้เ�
 - **ซื้อ**: ซื้อใบอนุญาตผ่านทาง [เว็บไซต์ซื้อของ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:เริ่มต้นด้วยการเข้าถึงฟรีหรือชั่วคราวผ่านลิงก์ที่ให้ไว้
 - **สนับสนุน**:เข้าร่วมการสนทนาหรือถามคำถามบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

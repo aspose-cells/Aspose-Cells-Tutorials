@@ -59,10 +59,6 @@ title: Utwórz nowy skoroszyt i skopiuj tabelę przestawną w Javie – pełny p
 url: /pl/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt i skopiuj tabelę przestawną w Javie – Pełny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **utworzyć nowy skoroszyt** zachowując skomplikowaną tabelę przestawną z istniejącego pliku? Jeśli kiedykolwiek patrzyłeś na arkusz Excel, pomyślałeś „Potrzebuję tej tabeli przestawnej w innym skoroszycie” i drapałeś się po głowie, nie jesteś sam. Dobrą wiadomością jest to, że dzięki Aspose.Cells for Java możesz zduplikować tabelę przestawną w zaledwie kilku linijkach.
@@ -258,8 +254,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Jak zaktualizować źródło tabeli przestawnej w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Manipulacja tabelą przestawną w Excelu przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

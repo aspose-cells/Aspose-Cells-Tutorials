@@ -7,12 +7,6 @@ weight: 16
 url: /net/working-with-fonts-in-excel/working-with-sub-script-effects/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Working with Sub Script Effects in Excel
 
 ## Introduction
@@ -108,11 +102,3 @@ Aspose.Cells offers a free trial, but for extended use, you will need to purchas
 You can find assistance and ask questions on the [Aspose support forum](https://forum.aspose.com/c/cells/9).
 ### How do I get a temporary license for Aspose.Cells?
 You can apply for a temporary license through the [Temporary license page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

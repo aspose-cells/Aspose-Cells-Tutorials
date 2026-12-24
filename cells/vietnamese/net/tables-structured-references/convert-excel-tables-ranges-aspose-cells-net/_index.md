@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ bảng Excel: Chuyển đổi sang phạm vi với Aspose.Cells .NET
 
 Trong thế giới quản lý dữ liệu, việc chuyển đổi bảng Excel thành phạm vi có thể là một bước ngoặt khi bạn cần tính linh hoạt cao hơn hoặc chức năng cụ thể mà các tính năng bảng tiêu chuẩn không cung cấp. Hướng dẫn toàn diện này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho .NET để chuyển đổi dễ dàng một bảng Excel thành phạm vi. Cho dù bạn đang tự động hóa báo cáo, tích hợp với các hệ thống khác hay chỉ đơn giản là tinh chỉnh các kỹ năng thao tác dữ liệu của mình trong C#, hướng dẫn này được thiết kế riêng cho bạn.
@@ -160,11 +153,3 @@ Sẵn sàng áp dụng kiến thức mới học được vào thực tế? Hãy
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells cho .NET ngay hôm nay và khai thác toàn bộ tiềm năng của việc xử lý dữ liệu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podgląd podziału strony arkusza kalkulacyjnego
 
 ## Wstęp
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Utwórz nowy plik C#
 
 Otwórz Visual Studio lub IDE i utwórz nowy plik C#, jeśli jeszcze tego nie zrobiłeś. Tutaj napiszemy nasz kod implementacji.
-
 
 Teraz przeanalizujemy krok po kroku kod, aby włączyć podgląd podziału stron w plikach Excela.
 
@@ -135,11 +128,3 @@ Oczywiście! Możesz uzyskać pomoc poprzez [Forum wsparcia Aspose](https://foru
 
 ### Czy mogę zastosować podgląd podziału stron w wielu arkuszach kalkulacyjnych?
 Tak, możesz przeglądać arkusze skoroszytu i stosować tę samą właściwość do każdego z nich osobno.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

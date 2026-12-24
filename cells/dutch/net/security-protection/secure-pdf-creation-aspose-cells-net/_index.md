@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maak een beveiligd PDF-document met Aspose.Cells voor .NET
 ## Invoering
 In het digitale tijdperk is het beschermen van gevoelige informatie van het grootste belang. Veel bedrijven moeten documenten veilig distribueren om ongeautoriseerde toegang en datalekken te voorkomen. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells voor .NET om beveiligde PDF-documenten met wachtwoordbeveiliging te maken. Zo bepaalt u zelf wie uw documenten mag bekijken, wijzigen of afdrukken.
@@ -144,11 +137,3 @@ De volgende stappen zijn het verkennen van andere functies van Aspose.Cells of h
 - **Aankoop:** [Koop een Aspose.Cells-abonnement](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Aspose.Cells gratis proefversies](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C#でExcelにスマートマーカープレースホルダーを挿入す
 url: /ja/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Excel にスマートマーカープレースホルダーを挿入する
 
 Excel ワークシートに **smart marker placeholder** を挿入する必要がある場合、このチュートリアルでは C# を使用した正確な手順を示します。請求書、レポート、またはパーソナライズされたスプレッドシートを生成する場合でも、スマートマーカーを使用すると手動で数式を書くことなくセルにデータをバインドできます。**Aspose.Cells** と **SmartMarkerProcessor** を使用して、クリーンで再利用可能なソリューションをデモします。
@@ -231,8 +227,3 @@ class Program
 - [Aspose.Cells スマートマーカーを使用した Excel コメントの挿入方法](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [Aspose.Cells for .NET を使用した Excel への画像挿入方法：ステップバイステップガイド](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Aspose.Cells スマートマーカーで JSON から Excel を作成する](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

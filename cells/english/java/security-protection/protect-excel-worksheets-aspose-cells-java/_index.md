@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Protect Excel Worksheets Using Aspose.Cells for Java: A Comprehensive Guide
 
 ## Introduction
@@ -203,11 +196,3 @@ In this tutorial, we explored how Aspose.Cells for Java can be used to restrict 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Documentation](https://reference.aspose.com/cells/java/)
 - **Download**: Get the latest version from [Aspose Releases](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

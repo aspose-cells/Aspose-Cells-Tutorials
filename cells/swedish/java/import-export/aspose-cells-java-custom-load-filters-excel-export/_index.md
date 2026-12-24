@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Implementering av anpassade laddningsfilter och export av Excel-ark som bilder
 
 ## Introduktion
@@ -187,12 +180,3 @@ Nästa steg inkluderar att experimentera med andra funktioner i Aspose.Cells ell
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du nu redo att utnyttja kraften i Aspose.Cells för Java i dina projekt. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

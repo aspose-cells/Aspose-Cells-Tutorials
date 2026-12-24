@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके नाम से वर्कशीट तक पहुँचें
 
 ## परिचय
@@ -82,12 +76,3 @@ Console.WriteLine(cell.Value);
 बिल्कुल! Aspose.Cells .NET Core, .NET Framework, और .NET Standard का समर्थन करता है।
 ### क्या मैं Aspose.Cells के साथ सेल फ़ॉर्मेटिंग संपादित कर सकता हूँ?
 हां, Aspose.Cells कोशिकाओं को प्रारूपित करने के लिए व्यापक विकल्प प्रदान करता है, जिसमें फ़ॉन्ट शैली, रंग, बॉर्डर और बहुत कुछ शामिल है।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

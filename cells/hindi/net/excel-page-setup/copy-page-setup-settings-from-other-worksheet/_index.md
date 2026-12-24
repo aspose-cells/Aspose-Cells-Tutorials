@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # अन्य वर्कशीट से पेज सेटअप सेटिंग्स कॉपी करें
 
 ## परिचय
@@ -158,11 +152,3 @@ Aspose.Cells मुख्य रूप से .NET भाषाओं का स
 
 ### क्या मुझे Aspose.Cells के लिए अस्थायी लाइसेंस मिल सकता है?  
 बिल्कुल! आप अनुरोध कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) उत्पाद का मूल्यांकन करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

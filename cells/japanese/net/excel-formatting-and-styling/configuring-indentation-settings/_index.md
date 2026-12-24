@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel でのインデント設定の構成
 
 ## 導入
@@ -109,11 +103,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても、プロ
 Aspose.Cells は、Excel 97 ～ 2003 などの古いバージョンを含むさまざまな Excel 形式をサポートしています。
 ### さらに詳しいドキュメントはどこで見つかりますか?
 包括的なドキュメントは以下でご覧いただけます。 [Asposeのリファレンスページ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

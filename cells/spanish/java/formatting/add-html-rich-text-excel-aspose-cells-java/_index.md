@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar texto enriquecido con HTML en Excel usando Aspose.Cells para Java
 
 ## Introducción
@@ -149,12 +142,3 @@ R: Si bien HTML puede aplicar estilo al texto, para formatos específicos como e
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Aprovecha el poder de Aspose.Cells para Java y transforma tu gestión y presentación de datos en Excel. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

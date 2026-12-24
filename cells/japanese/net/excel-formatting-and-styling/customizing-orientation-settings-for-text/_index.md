@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel でテキストの向きの設定をカスタマイズする
 
 ## 導入
@@ -159,11 +153,3 @@ Visual Studio の NuGet パッケージ マネージャーを使用して「Aspo
 
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればいいですか?
 Aspose の購入ページで一時ライセンスをリクエストできます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

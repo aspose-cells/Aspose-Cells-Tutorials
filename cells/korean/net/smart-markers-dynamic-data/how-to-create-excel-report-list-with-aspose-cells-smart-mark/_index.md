@@ -54,10 +54,6 @@ title: Aspose.Cells 스마트 마커로 Excel 보고서 목록 만드는 방법
 url: /ko/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 스마트 마커를 사용하여 Excel 보고서 목록 만들기
 
 중첩된 주문 데이터에서 **create excel report list**를 생성해야 한다면, 이 튜토리얼은 바로 실행할 수 있는 솔루션을 제공합니다. Aspose.Cells 스마트 마커를 활용하여 **export orders to excel**하는 방법을 확인하게 되며, 전체 프로세스가 단일 메서드 호출로 완료됩니다.
@@ -287,8 +283,3 @@ class Item
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementando Aspose.Cells: Manipulação de pasta de trabalho do Excel em Java
 
 ## Introdução
@@ -171,12 +164,3 @@ Explore recursos adicionais do Aspose.Cells, como manipulação de gráficos ou 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Este guia completo fornece o conhecimento necessário para manipular arquivos do Excel com eficiência usando o Aspose.Cells para Java. Comece a explorar todo o seu potencial hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Import a DataGrid into an Excel Workbook Using Aspose.Cells for .NET
 
 ## Introduction
@@ -192,11 +185,3 @@ To further explore what Aspose.Cells can offer, consider trying out its extensiv
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By leveraging Aspose.Cells for .NET, you can significantly enhance your application's ability to interact with Excel files, providing a robust solution for data export and reporting needs. Try implementing this guide in your project today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

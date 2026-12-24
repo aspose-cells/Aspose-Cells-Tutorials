@@ -55,12 +55,6 @@ url: /hu/java/charts-graphs/automate-chart-axis-units-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram exportálása PDF-be és a tengelyegységek automatizálása Java-ban
 
 ## Bevezetés
@@ -215,9 +209,3 @@ A: Hívja a `chart.getCategoryAxis().setMajorUnit(10.0)` (vagy `setMinorUnit`) m
 - [Excel diagramok exportálása PDF-be Aspose.Cells for Java használatával: Egyéni oldalméretek útmutatója](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Hogyan hozzunk létre és exportáljunk diagramokat Java-ban az Aspose.Cells használatával: Teljes útmutató](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Excel diagram tengelycímkék kinyerése Aspose.Cells Java használatával: Átfogó útmutató](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

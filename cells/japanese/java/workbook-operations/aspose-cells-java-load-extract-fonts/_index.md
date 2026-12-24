@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel からフォントを読み込み、抽出する方法
 
 ## 導入
@@ -164,12 +157,3 @@ for (int i = 0; i < fnts.length; i++) {
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのリソースを活用して理解を深め、実装を強化しましょう。楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

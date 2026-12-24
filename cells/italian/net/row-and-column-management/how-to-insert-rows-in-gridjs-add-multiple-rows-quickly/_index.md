@@ -23,10 +23,6 @@ title: Come inserire righe in GridJs – Aggiungi più righe rapidamente
 url: /it/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come inserire righe in GridJs – Aggiungere più righe rapidamente
 
 Ti sei mai chiesto **come inserire righe** in una griglia di dati GridJs senza dover scrivere un ciclo che dura all'infinito? Non sei l'unico. In molte applicazioni aziendali arriverai a un punto in cui devi fare spazio per un'importazione di massa, un modello, o semplicemente un segnaposto per dati futuri. La buona notizia? GridJs ti offre un unico metodo che fa il lavoro pesante per te.
@@ -204,8 +200,3 @@ Abbiamo illustrato una soluzione chiara, end‑to‑end per **come inserire righ
 Prossimi passi? Prova a combinare questa tecnica con importazioni di dati massivi da file CSV, oppure sperimenta la creazione condizionale di righe basata sull'input dell'utente. Se sei curioso di cancellare righe, ordinare o applicare formattazione condizionale, sono estensioni naturali della stessa API.  
 
 Buona programmazione, e che le tue griglie rimangano sempre perfettamente dimensionate!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

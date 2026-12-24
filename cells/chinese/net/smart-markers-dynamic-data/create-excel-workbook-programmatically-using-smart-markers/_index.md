@@ -29,10 +29,6 @@ title: 使用智能标记以编程方式创建 Excel 工作簿
 url: /zh/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Smart Markers 编程创建 Excel 工作簿
 
 如果您需要 **编程创建 Excel 工作簿**，本指南将手把手教您使用 Aspose.Cells .NET 完成此操作。您还将了解 **如何从单一数据源创建多个明细工作表**，以及最终 **将工作簿保存为 xlsx 文件**，全程无需手动步骤。
@@ -247,8 +243,3 @@ namespace ExcelSmartMarkerDemo
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

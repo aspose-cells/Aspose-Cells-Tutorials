@@ -60,12 +60,6 @@ url: /th/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำ vlookup ด้วย Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -182,17 +176,8 @@ A: แม้ VLOOKUP จะคืนค่าผลลัพธ์แรกเ�
 **ทดสอบด้วย:** Aspose.Cells for Java 23.12  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีดึงข้อมูลจากเซลล์ Excel ด้วย Aspose.Cells Java: คู่มือเชิงลึก](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [อัตโนมัติการจัดเรียงข้อมูล Excel ใน Java ด้วย Aspose.Cells: คู่มือเชิงลึก](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [ดึง URL จาก Excel ด้วย Aspose.Cells for Java – โหลดการเชื่อมต่อข้อมูล](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

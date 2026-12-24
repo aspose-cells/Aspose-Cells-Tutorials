@@ -55,10 +55,6 @@ title: Excel में तिथि कॉलम को फ़ॉर्मेट
 url: /hi/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ॉर्मेट डेट कॉलम एक्सेल – डेटा टेबल निर्यात के लिए पूर्ण C# गाइड
 
 क्या आपको कभी डेटाबेस से डेटा निकालते समय **format date column Excel** करने की ज़रूरत पड़ी है, लेकिन सेल्स में कच्चे टाइमस्टैम्प दिखते रहे? आप अकेले नहीं हैं। कई व्यावसायिक ऐप्स में डिफ़ॉल्ट निर्यात `DateTime` मान जैसे `2024‑03‑15 00:00:00` को डंप कर देता है और कोई भी इस अव्यवस्था को नहीं चाहता।
@@ -296,8 +292,3 @@ public class ExcelExporter
 - [Aspose.Cells for .NET का उपयोग करके DataTable को Excel में इम्पोर्ट कैसे करें (स्टेप‑बाय‑स्टेप गाइड)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel डेटा को DataTable में एक्सपोर्ट करें: एक पूर्ण गाइड](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel से HTML स्ट्रिंग्स को DataTable में एक्सपोर्ट करें: एक स्टेप‑बाय‑स्टेप गाइड](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

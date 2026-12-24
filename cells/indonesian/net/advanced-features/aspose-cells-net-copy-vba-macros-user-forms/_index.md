@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyalin Makro VBA dan Formulir Pengguna Menggunakan Aspose.Cells .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, mengotomatiskan tugas di Excel menggunakan makro VBA dapat meningkatkan produktivitas secara signifikan. Tutorial ini memandu Anda menggunakan Aspose.Cells .NET untuk menyalin Makro VBA dan Formulir Pengguna di antara file Excel dengan mudah.
@@ -201,11 +194,3 @@ Siap untuk membawa proyek Excel Anda ke tingkat berikutnya? Cobalah menerapkan s
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

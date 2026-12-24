@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 為 Excel 儲存格新增邊框
 在當今數據驅動的世界中，清晰有效地呈現資訊至關重要。無論您建立的是儀表板、財務報表還是專案計劃，新增邊框都可以顯著提高文件的視覺吸引力。本教學將指導您使用 Aspose.Cells for .NET 透過 C# 為 Excel 儲存格新增時尚邊框。
 
@@ -148,11 +141,3 @@ workbook.Save(dataDir + "StyledWorkbook.xls");
 - **免費試用**：免費試用該庫 [這裡](https://releases.aspose.com/cells/net/)
 - **臨時執照**：申請臨時許可證以完全存取所有功能 [這裡](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入討論或提問 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

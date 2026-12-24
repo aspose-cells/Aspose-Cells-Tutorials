@@ -52,10 +52,6 @@ title: Sao chép các hàng từ một bảng tính sang bảng tính khác – 
 url: /vi/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép các hàng từ một worksheet sang worksheet khác – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **sao chép các hàng từ một worksheet sang worksheet khác** nhưng không chắc làm sao để giữ nguyên công thức và bảng pivot? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, chúng ta phải lấy một phần dữ liệu từ bảng chính và đưa nó vào một workbook mới để xử lý tiếp theo. Tin tốt là gì? Với Aspose.Cells, bạn có thể thực hiện điều này bằng lập trình, và toàn bộ thao tác chỉ mất vài dòng mã.
@@ -226,8 +222,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Cách sao chép các hàng trong Excel bằng Aspose.Cells cho .NET&#58; Hướng dẫn C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Sao chép Worksheet từ một Workbook sang Workbook khác bằng Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Cách xuất các hàng Excel hiển thị bằng Aspose.Cells cho .NET&#58; Hướng dẫn từng bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Comment utiliser WRAPCOLS en C# – Transformer les tableaux en matrices
 url: /fr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser WRAPCOLS en C# – Remodeler des tableaux en matrices
 
 Vous vous êtes déjà demandé **comment utiliser WRAPCOLS** lorsque vous devez transformer une liste plate de nombres en un tableau ordonné ? Vous n'êtes pas seul—de nombreux développeurs se heurtent à un mur lorsqu'ils essaient de convertir une liste unidimensionnelle en une grille bidimensionnelle sans écrire beaucoup de boucles. Bonne nouvelle ? La fonction WRAPCOLS (parfois appelée fonction wrap columns) fait le travail lourd en une seule ligne, et vous pouvez l’insérer directement dans un classeur Excel depuis C#.
@@ -205,15 +201,8 @@ Vous avez maintenant **converted 1d to 2d** pour n’importe quelle longueur, et
 
 ## Exemple complet fonctionnel (prêt à copier‑coller)
 
-
-
 ## Tutoriels associés
 
 - [Comment utiliser Aspose.Cells pour .NET afin d’afficher les plages de cellules comme libellés de données dans les graphiques](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Comment utiliser Aspose.Cells pour .NET afin de regrouper les lignes et les colonnes dans Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Comment utiliser la fonction Excel IF](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

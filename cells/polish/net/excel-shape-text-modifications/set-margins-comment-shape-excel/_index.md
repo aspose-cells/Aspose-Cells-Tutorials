@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw marginesy dla komentarza lub kształtu w programie Excel
 
 ## Wstęp
@@ -114,11 +108,3 @@ Licencję Aspose.Cells możesz kupić, odwiedzając tę stronę [link do zakupu]
 Oczywiście! Aspose.Cells łatwo integruje się z projektami .NET, a jego API jest proste.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Możesz uzyskać wsparcie za pośrednictwem Aspose [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

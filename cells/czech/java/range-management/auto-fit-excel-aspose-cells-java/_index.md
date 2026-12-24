@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatické přizpůsobení řádků a sloupců v Excelu s Aspose.Cells pro Javu
 
 ## Jak implementovat funkce automatického přizpůsobení pro soubory Excelu pomocí Aspose.Cells pro Javu
@@ -180,12 +173,3 @@ Další informace naleznete na adrese:
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/java/)
 
 Pro podporu navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9)Šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

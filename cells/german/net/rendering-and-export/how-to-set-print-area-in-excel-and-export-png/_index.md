@@ -35,10 +35,6 @@ title: Wie man den Druckbereich in Excel festlegt und PNG exportiert
 url: /de/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Druckbereich in Excel festlegt und PNG exportiert
 
 Wenn Sie **set print area excel** vor dem Erstellen eines Bildes festlegen müssen, zeigt Ihnen diese Anleitung genau, wie Sie das tun. Sie lernen außerdem, **how to export png**‑Dateien aus einem bestimmten Bereich zu exportieren, **save range as image** und **add picture to worksheet** in einem einzigen, wiederholbaren Workflow.
@@ -196,8 +192,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Druckbereich in Excel festlegen und nach PowerPoint exportieren – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Excel‑Druckbereich nach HTML exportieren mit Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Wie man einen Druckbereich in Excel mit Aspose.Cells für .NET festlegt](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 使用 Java 将 Excel 转换为 PDF 时如何嵌入字体
 url: /zh/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中将 Excel 转换为 PDF 时嵌入字体的方法
 
 是否曾经想过 **如何嵌入字体**，以便你的 PDF 在任何电脑上都能与原始 Excel 表格保持完全一致的外观？你并不孤单——许多开发者都会遇到生成的 PDF 回退到默认字体，导致布局错乱的问题。好消息是，只需几行 Aspose.Cells Java 代码，你就可以 **将 Excel 转换为 PDF** 并保持所有字体完整。
@@ -227,8 +223,3 @@ PDF created successfully with embedded fonts at: C:/Documents/varPdf.pdf
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

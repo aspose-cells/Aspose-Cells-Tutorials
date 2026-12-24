@@ -46,10 +46,6 @@ title: Asposeでカスタムプロパティを作成 – 完全Excelガイド
 url: /ja/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カスタム プロパティ Aspose の作成 – 完全な Excel ガイド
 
 Ever wondered how to **create custom property aspose** for an Excel workbook without diving into VBA? You’re not alone. In many reporting scenarios you need to tag a sheet with a *ReportId* or some metadata that lives right inside the file. Luckily Aspose.Cells makes that a breeze, and in this tutorial you’ll see exactly how to add custom property excel, retrieve custom property value, and even read excel file aspose in a few lines of C#.
@@ -238,8 +234,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells .NET を使用した Excel ワークブック カスタム プロパティ管理](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Aspose.Cells を使用してカスタム区切り文字で Excel をテキストファイルとして保存](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Aspose Cells .NET の Excel ワークブック プロパティ管理](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

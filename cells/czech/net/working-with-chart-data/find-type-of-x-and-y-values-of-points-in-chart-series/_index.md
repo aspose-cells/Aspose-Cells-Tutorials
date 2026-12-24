@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nalezení typu hodnot X a Y bodů v sérii grafů
 
 ## Zavedení
@@ -143,11 +137,3 @@ Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.
 
 ### Je k dispozici dočasná licence pro Aspose.Cells?
 Ano, můžete požádat o [dočasná licence](https://purchase.aspose.com/temporary-license/) volně ohodnotit produkt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

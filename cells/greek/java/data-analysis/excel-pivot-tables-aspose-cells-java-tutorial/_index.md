@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση Συγκεντρωτικών Πινάκων στο Excel χρησιμοποιώντας Aspose.Cells για Java: Ένας Πλήρης Οδηγός για την Ανάλυση Δεδομένων
 
 ## Πώς να φορτώσετε, να αποθηκεύσετε και να τροποποιήσετε συγκεντρωτικούς πίνακες στο Excel χρησιμοποιώντας το Aspose.Cells για Java
@@ -175,12 +168,3 @@ pivotTable.calculateData();
 
 ## Πόροι
 - [Aspose.Cells για τεκμηρίωση Java](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells .NET 中配置 HTML 跨類型設定以實現 Excel 到 HTML 的轉換
 
 ## 介紹
@@ -192,12 +185,3 @@ wb.Save(outputDir + "out_FitToCell.htm", opts4);
 
 - **文件:** [Aspose.Cells .NET文檔](https://reference.aspose.com/cells/net/)
 - **下載：** [取得 Aspose.Cells for .NET](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

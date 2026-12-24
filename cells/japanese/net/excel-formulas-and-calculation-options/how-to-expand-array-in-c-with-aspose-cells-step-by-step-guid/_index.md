@@ -22,10 +22,6 @@ title: C# で Aspose.Cells を使って配列を拡張する方法 – ステッ
 url: /ja/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Cells で配列を拡張する方法 – ステップバイステップガイド
 
 Excel シート内で C# から **配列を拡張する方法** を、面倒なループを書かずに実現したいと思ったことはありませんか？ あなただけではありません。多くの開発者が、小さな固定配列を下流の計算用に大きな列や行に変換しようとして壁にぶつかります。朗報です。Aspose.Cells を使えば、たった一つの Excel 数式で簡単に実現できます。
@@ -216,8 +212,3 @@ Aspose.Cells を使ったより複雑なシナリオについて質問があり�
 Happy coding, and enjoy turning tiny arrays into mighty columns! 
 
 ![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Diagram of how to expand array using Aspose.Cells in C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

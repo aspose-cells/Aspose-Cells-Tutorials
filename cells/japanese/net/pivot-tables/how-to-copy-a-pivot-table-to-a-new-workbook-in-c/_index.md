@@ -71,10 +71,6 @@ title: C#でピボットテーブルを新しいブックにコピーする方�
 url: /ja/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でピボットテーブルを新しいブックにコピーする方法
 
 Excel ファイルから新しいブックへ **ピボットテーブルのコピー方法** が必要な場合、このガイドでは正確な手順を示します。**load excel workbook c#** の方法や、ソース範囲の定義、**copy range to new workbook** の方法を学び、ピボットをそのまま保持します。
@@ -282,8 +278,3 @@ A: できません。ピボットテーブルはキャッシュが必要です�
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

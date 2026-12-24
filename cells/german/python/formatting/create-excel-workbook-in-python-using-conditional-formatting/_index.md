@@ -36,10 +36,6 @@ title: Excel-Arbeitsmappe in Python mit bedingter Formatierung erstellen
 url: /de/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in Python mit bedingter Formatierung erstellen
 
 Wenn Sie **Excel‑Arbeitsmappe Python**‑Skripte benötigen, die Daten automatisch hervorheben, zeigt Ihnen diese Anleitung genau, wie das geht. Sie sehen, wie Sie **Zellenhintergrundfarbe setzen**, eine „Gestern“-Regel hinzufügen und die Datei speichern – alles mit Aspose.Cells für Python.
@@ -248,14 +244,8 @@ Experimentieren Sie gern mit verschiedenen Farben, Bereichen und Zeit‑Perioden
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Excel‑Zellformatierung und Arbeitsmappenverwaltung mit Aspose.Cells für .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Wie man arbeitsmappenbezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

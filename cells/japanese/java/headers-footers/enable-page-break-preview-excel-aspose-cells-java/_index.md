@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel で改ページプレビューを有効にする方法
 
 ## 導入
@@ -192,11 +185,3 @@ Aspose.Cells for Java の使用中にパフォーマンスを最適化するに�
 - **無料トライアルと一時ライセンス:** 無料トライアルまたは一時ライセンスで機能をお試しください。 [このリンク](https://releases.aspose.com/cells/java/)
 
 この包括的なガイドを読めば、Aspose.Cells for Java を活用してページ区切りのプレビューを効果的に実現できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

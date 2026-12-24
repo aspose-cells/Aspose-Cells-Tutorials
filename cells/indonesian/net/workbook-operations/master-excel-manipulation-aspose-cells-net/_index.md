@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok kezelésének mesteri elsajátítása az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -133,11 +126,3 @@ A: Optimalizálja a memóriahasználatot a munkafüzet-objektumok gondos kezelé
 - **Vásárlás és licencelés**: [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**Fedezze fel a funkciókat, mielőtt ideiglenes licenccel kötne szerződést.
 - **Támogatás**Kérdések esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

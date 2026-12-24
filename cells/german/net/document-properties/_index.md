@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumenteigenschaften
 
 ## Einführung
@@ -40,22 +36,8 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET XLSB-Dateien speichern und benu
 ### [Wie man benutzerdefinierte Eigenschaften zu einer Excel-Arbeitsmappe hinzufügt](./how-to-add-custom-properties-to-an-excel-workbook/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET benutzerdefinierte Eigenschaften zu einer Excel-Arbeitsmappe hinzufügen.
 
-
-
-
-
-
-
-
 ### [Wie man XLSB speichert – Benutzerdefinierte Eigenschaft in C# hinzufügen](./how-to-save-xlsb-add-custom-property-in-c/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine benutzerdefinierte Eigenschaft zu einer XLSB-Datei hinzufügen und speichern.
-
-
-
-
-
-
-
 
 ### [Wie man XLSB mit einer benutzerdefinierten Eigenschaft speichert – Schritt‑für‑Schritt C#‑Leitfaden](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Erfahren Sie in dieser Schritt‑für‑Schritt‑Anleitung, wie Sie mit Aspose.Cells für .NET XLSB-Dateien mit einer benutzerdefinierten Eigenschaft speichern.
@@ -71,10 +53,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET benutzerdefinierte Eigenschafte
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET XLSB-Dateien speichern und benutzerdefinierte Dokumenteigenschaften hinzufügen.
 ### [Wie man Excel‑Benutzerdefinierte Eigenschaften in C# verwaltet – eine Schritt‑für‑Schritt‑Anleitung](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET benutzerdefinierte Eigenschaften in Excel in C# verwalten – Schritt für Schritt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 VBAMacro 사용자 양식 디자이너 저장소를 통합 문서로 복사
 
 ## 소개
@@ -136,11 +130,3 @@ Aspose.Cells는 XLSX, XLSM, CSV 등 다양한 Excel 형식을 지원합니다.
 당신은 탐험할 수 있습니다 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 더 많은 예와 자세한 설명은 여기를 참조하세요.
 ### Aspose.Cells를 사용하는 동안 문제를 해결하려면 어떻게 해야 하나요?
 당신은 방문해야합니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 커뮤니티와 Aspose 지원 직원에게 도움을 요청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

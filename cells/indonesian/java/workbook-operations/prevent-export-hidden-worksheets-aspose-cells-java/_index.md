@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mencegah Pengeksporan Lembar Kerja Tersembunyi Menggunakan Aspose.Cells Java
 
 Dalam dunia yang digerakkan oleh data saat ini, mengelola file Excel secara terprogram secara efisien sangatlah penting bagi bisnis dan pengembang. Tutorial ini memandu Anda menggunakan Aspose.Cells untuk Java guna mencegah pengeksporan lembar kerja tersembunyi dari file Excel, sehingga memastikan hasil yang bersih.
@@ -177,11 +170,3 @@ A5: Tentu saja. Aspose.Cells mengelola dan mengekspor lembar kerja dengan kalkul
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés**Szerezd meg az Aspose.Cells legújabb verzióját innen: [Kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás**:Untuk akses penuh, pertimbangkan untuk membeli lisensi melalui [Aspose vásárlás](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

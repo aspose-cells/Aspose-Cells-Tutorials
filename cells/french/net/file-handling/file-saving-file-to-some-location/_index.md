@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le fichier à un emplacement donné
 
 ## Introduction
@@ -111,12 +105,3 @@ Oui, vous pouvez essayer Aspose.Cells gratuitement en accédant à une version d
 Absolument ! Vous trouverez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
 ### Où puis-je acheter Aspose.Cells ?
 Vous pouvez acheter des licences Aspose.Cells [ici](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

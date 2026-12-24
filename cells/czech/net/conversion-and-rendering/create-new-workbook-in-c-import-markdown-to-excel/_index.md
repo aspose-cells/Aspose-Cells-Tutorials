@@ -23,10 +23,6 @@ title: Vytvořit nový sešit v C# – Importovat Markdown do Excelu
 url: /cs/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu v C# – Import Markdownu do Excelu
 
 Už jste se někdy zamysleli, jak **vytvořit nový sešit** ze zdroje Markdown, aniž byste si trhali vlasy? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují převést prostý text dokumentace na pěkně formátovaný list v Excelu, zejména když data žijí v souboru `.md`.
@@ -277,7 +273,4 @@ Další kroky, které můžete zkusit:
 
 Vyzkoušejte to, dolaďte formátování a nechte automatizaci tabulek udělat těžkou práci za vás. Máte otázky nebo zvláštní Markdown soubor, který se nechce importovat? Zanechte komentář níže – šťastné kódování!  
 
-![Diagram ilustrující tok od Markdown souboru k Excel sešitu]{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+![Diagram ilustrující tok od Markdown souboru k Excel sešitu]

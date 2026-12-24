@@ -48,10 +48,6 @@ title: Hogyan állítsuk be a helyi beállítást egy Java munkafüzetben az Asp
 url: /hu/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a locale-t egy Java munkafüzetben az Aspose.Cells használatával
 
 A locale beállítása egy Java munkafüzetben gyakori követelmény, amikor a táblázatot különböző régiókhoz kell igazítani. Ebben az útmutatóban megtanulja, hogyan állítsa be a locale-t, hogyan változtassa meg a munkafüzet nyelvét, és hogyan állítsa be a naptárat japánra az Aspose.Cells API használatával.
@@ -250,8 +246,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Aspose Cells Date Format: How to Set Custom Date Format in Java](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [How to set cell number format and convert Japanese dates in C# using Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

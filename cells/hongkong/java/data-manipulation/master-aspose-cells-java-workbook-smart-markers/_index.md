@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：實例化、設定工作簿和使用智慧標記
 使用 Aspose.Cells for Java 釋放 Excel 資料處理的全部潛力。本綜合指南將指導您配置 Workbook 物件以處理引號前綴並利用智慧標記進行動態資料插入。非常適合希望簡化 Java 資料操作任務的開發人員。
 
@@ -162,11 +155,3 @@ workbook.save(outDir + "/AllowLeadingApostropheSample_out.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以加深您的理解並使用 Aspose.Cells for Java 增強您的 Excel 處理任務。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

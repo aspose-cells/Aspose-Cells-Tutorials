@@ -62,10 +62,6 @@ title: Buat lembar detail di Java dengan smart markers Aspose.Cells
 url: /id/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat lembar detail di Java dengan smart markers Aspose.Cells
 
 Jika Anda perlu **membuat lembar detail** dalam aplikasi Java, tutorial ini menunjukkan cara melakukannya dengan smart markers Aspose.Cells. Anda akan melihat contoh lengkap yang dapat dijalankan yang **java create worksheets**, menurunkan **sheet name from field**, dan **process data source** dalam hanya beberapa baris kode.
@@ -236,8 +232,6 @@ Untuk ribuan baris, pertimbangkan meningkatkan heap JVM (`-Xmx2g`) dan memanggil
 
 ## Kode sumber lengkap (siap disalin)
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -245,8 +239,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Diagram Dinamis dengan Smart Markers di Aspose.Cells untuk Java | Panduan Langkah‑per‑Langkah](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Buat & Akses Lembar Excel, Tambahkan Penanda PDF Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Cara Membuat dan Menggabungkan Workbook Excel Menggunakan Aspose.Cells untuk Java | Panduan Lengkap](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

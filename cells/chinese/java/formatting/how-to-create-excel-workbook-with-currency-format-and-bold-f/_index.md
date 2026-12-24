@@ -57,10 +57,6 @@ title: 如何在 Java 中创建带有货币格式和粗体字体的 Excel 工作
 url: /zh/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中创建带有货币格式和粗体字体的 Excel 工作簿
 
 如果您需要以编程方式**创建 excel 工作簿**，本指南将准确展示操作步骤。我们将逐步演示如何构建工作簿、应用货币格式、添加粗体字体，并使用 Aspose.Cells 的**how to import style**功能，使每个导入的单元格保持一致。
@@ -250,8 +246,3 @@ public class StyleArrayImportTutorial {
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：分步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 创建和格式化 Excel 单元格：分步指南](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [使用 Aspose.Cells for Java 为 Excel 单元格设置样式并添加超链接](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

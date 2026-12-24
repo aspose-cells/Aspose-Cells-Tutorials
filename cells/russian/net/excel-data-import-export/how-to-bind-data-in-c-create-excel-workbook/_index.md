@@ -24,10 +24,6 @@ title: Как привязать данные в C# — создать книг�
 url: /ru/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как привязать данные в C# – Создать книгу Excel
 
 Когда‑то задавались вопросом **как привязать данные** к диаграмме в C# без потери волос? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно программно генерировать файлы Excel, которые действительно *выглядят* так же, как те, что они создавали вручную.  
@@ -190,8 +186,3 @@ class WaterfallDemo
 Готовы к следующему шагу? Попробуйте добавить несколько серий, поэкспериментировать со stacked‑диаграммами или автоматизировать генерацию ежемесячных отчётов, которые будут отправляться по электронной почте заинтересованным сторонам. Возможности безграничны, как только вы освоите основы автоматизации Excel с Aspose.Cells.
 
 Счастливого кодинга, и пусть ваши таблицы всегда отображаются безупречно!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

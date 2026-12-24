@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและกำหนดค่าเวิร์กบุ๊ก Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -158,12 +151,3 @@ if (!IsExists)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มนำโซลูชันเหล่านี้ไปใช้ในโครงการของคุณ และใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET เพื่อปรับปรุงงานการจัดการไฟล์ Excel ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

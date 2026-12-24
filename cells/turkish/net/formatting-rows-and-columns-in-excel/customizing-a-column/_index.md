@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bir Sütunun Biçim Ayarlarını Özelleştirme
 
 ## giriiş
@@ -127,11 +121,3 @@ En son sürümü şu adresten indirebilirsiniz: [Burada](https://releases.aspose
 Evet, Aspose.Cells for .NET hem .NET Framework'ü hem de .NET Core'u destekler.
 ### Satın almadan önce Aspose.Cells'i deneyebilir miyim?  
 Evet, alabilirsiniz [ücretsiz deneme](https://releases.aspose.com/) veya bir talepte bulunun [geçici lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

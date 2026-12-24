@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد HTML CrossType في إخراج HTML برمجيًا في .NET
 
 ## مقدمة
@@ -95,11 +89,3 @@ Console.WriteLine("SpecifyHtmlCrossTypeInOutputHTML executed successfully.\r\n")
 يمكنك العثور على وثائق شاملة على Aspose.Cells [هنا](https://reference.aspose.com/cells/net/).
 ### ماذا يجب أن أفعل إذا واجهت خطأ أثناء حفظ ملف HTML؟  
 تأكد من صحة مسارات المجلدات وامتلاكك أذونات الكتابة لمجلد الإخراج. إذا استمرت المشكلة، فراجع منتدى دعم Aspose للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

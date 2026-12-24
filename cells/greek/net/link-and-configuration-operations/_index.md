@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λειτουργίες σύνδεσης και διαμόρφωσης
 
 ## Εισαγωγή
@@ -31,11 +25,3 @@
 
 ### [Δημιουργία αντικειμένου GridJsOptions – Διαμόρφωση επιλογών πλέγματος JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Μάθετε πώς να δημιουργήσετε ένα αντικείμενο GridJsOptions και να ρυθμίσετε τις επιλογές πλέγματος σε JavaScript με το Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

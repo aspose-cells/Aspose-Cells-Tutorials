@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyłączyć wstążkę tabeli przestawnej w Aspose.Cells dla .NET
 
 ## Wstęp
@@ -182,11 +175,3 @@ A: Wyłączenie elementów interfejsu użytkownika może nieznacznie poprawić w
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten samouczek był pomocny. Spróbuj wdrożyć te rozwiązania w swoich projektach i poznaj dalej Aspose.Cells dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

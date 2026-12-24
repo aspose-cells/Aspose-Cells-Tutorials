@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel に改ページを追加する方法
 
 現代のデータドリブンな世界では、大規模なスプレッドシートを効率的に管理することが不可欠です。レポートやドキュメントは複雑になることが多く、読みやすさと整理性を高めるために改ページが不可欠です。このガイドでは、Aspose.Cells for .NET を使用してExcelブックに水平および垂直の改ページを挿入する方法を説明します。これにより、ワークフローが効率化され、データのプレゼンテーションが向上します。
@@ -177,11 +170,3 @@ Aspose.Cells for .NET を使用して Excel ブックに改ページを追加す
 - [無料トライアル](https://releases.aspose.com/cells/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

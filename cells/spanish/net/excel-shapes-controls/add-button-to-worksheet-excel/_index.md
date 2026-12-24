@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar un botón a una hoja de cálculo en Excel
 
 ## Introducción
@@ -123,11 +117,3 @@ Utilice el `PlacementType.Move` propiedad para permitir que el botón cambie de 
 ¡Por supuesto! Puedes agregar tantos botones como necesites llamando al `AddButton` método varias veces.
 ### ¿Puedo personalizar aún más la apariencia del botón?
 Sí, puedes modificar muchas propiedades, incluido el color de fondo, el estilo del borde y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

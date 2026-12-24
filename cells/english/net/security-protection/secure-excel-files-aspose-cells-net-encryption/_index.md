@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Secure Excel Files with Strong Encryption Using Aspose.Cells for .NET
 
 ## Introduction
@@ -171,12 +164,3 @@ Next, explore more features of Aspose.Cells or integrate it further into your ap
 - [Free Trial Version](https://releases.aspose.com/cells/net/)
 - [Obtain Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

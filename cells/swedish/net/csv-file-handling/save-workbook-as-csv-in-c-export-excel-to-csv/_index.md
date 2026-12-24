@@ -24,10 +24,6 @@ title: Spara arbetsbok som CSV i C# – Exportera Excel till CSV
 url: /sv/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara arbetsbok som CSV i C# – Exportera Excel till CSV
 
 Har du någonsin behövt **spara arbetsbok som CSV** men varit osäker på hur du håller siffrorna prydliga? Du är inte ensam. I många data‑pipeline‑scenarier måste vi **exportera Excel till CSV** samtidigt som vi bevarar ett specifikt antal signifikanta siffror, och Aspose.Cells‑biblioteket gör det till en barnlek.
@@ -249,8 +245,3 @@ Du har nu ett robust, produktionsklart recept för **att spara en arbetsbok som 
 - Utforska Aspose.Cells `CsvLoadOptions` om du någonsin behöver läsa CSV‑filer tillbaka till en arbetsbok.
 
 Känn dig fri att justera precisionen, lägga till egna rubriker eller koppla in exportören
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

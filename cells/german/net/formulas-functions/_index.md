@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Formeln und -Funktionen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -117,11 +110,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells in C# den Kotangens berechnen, die EXPAND
 
 ### [Erstellen Sie eine Excel-Arbeitsmappe mit der EXPAND-Formel – Komplettanleitung](./create-excel-workbook-with-expand-formula-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET eine Excel-Arbeitsmappe erstellen und die EXPAND-Formel nutzen, um dynamische Datenbereiche zu erzeugen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

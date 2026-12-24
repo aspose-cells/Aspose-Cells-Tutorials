@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel टिप्पणियों में पाठ की दिशा बदलें
 
 ## परिचय
@@ -170,12 +163,3 @@ Aspose.Cells को अन्य प्रणालियों, जैसे CR
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells में गोता लगाएँ और आज ही Excel फ़ाइलों के साथ काम करने के तरीके को बदलें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

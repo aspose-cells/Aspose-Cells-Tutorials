@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avbryt eller avbryt formelberäkning av arbetsbok
 
 ## Introduktion
@@ -89,12 +83,3 @@ Inte alls! Aspose.Cells tillhandahåller utmärkt dokumentation och exempel som 
 Ja! Du kan tillämpa olika logiker och beräkningar baserat på din applikations behov, inklusive villkor för att avbryta beräkningar som visas i den här handledningen.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan få support via Aspose-forumet [här](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

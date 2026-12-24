@@ -24,10 +24,6 @@ title: C#'ta Yeni Çalışma Kitabı Oluştur – Adım Adım Rehber
 url: /tr/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Yeni Çalışma Kitabı Oluşturma – Tam Programlama Rehberi
 
 C#'ta **yeni bir çalışma kitabı oluşturma** ihtiyacı hiç duydunuz mu ama hangi nesnelere önce dokunmanız gerektiğinden emin değildiniz? Yalnız değilsiniz; birçok geliştirici Excel dosyalarını otomatikleştirirken bu duvara çarpıyor. Bu öğreticide, yeni bir çalışma kitabı oluşturmayı, bir tablo eklemeyi, otomatik filtreyi açıp kapatmayı ve sonunda **çalışma kitabını xlsx olarak kaydetmeyi** adım adım göstereceğiz — hepsi net, çalıştırılabilir kodlarla.
@@ -196,8 +192,3 @@ Programı çalıştırın, oluşturulan dosyayı açın ve daha önce açıklana
 - **Mevcut çalışma kitaplarını okuyun** – `new Workbook()` yerine `new Workbook("ExistingFile.xlsx")` kullanarak var olan dosyaları anında değiştirebilirsiniz.
 
 Bu fikirlerle denemeler yapmaktan çekinmeyin ve bir şey net değilse yorum bırakın. Mutlu kodlamalar ve C# ile Excel otomasyonunun tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

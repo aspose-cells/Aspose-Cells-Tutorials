@@ -23,10 +23,6 @@ title: Tạo sổ làm việc mới trong C# – Hướng dẫn từng bước
 url: /vi/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Mới trong C# – Hướng Dẫn Lập Trình Toàn Diện
 
 Bạn đã bao giờ cần **tạo workbook mới** trong C# nhưng không biết nên bắt đầu với đối tượng nào không? Bạn không phải là người duy nhất; nhiều lập trình viên gặp khó khăn khi tự động hoá file Excel. Trong tutorial này, chúng ta sẽ đi qua cách tạo một workbook mới, chèn bảng, bật/tắt bộ lọc tự động, và cuối cùng **lưu workbook dưới dạng xlsx**—tất cả đều bằng mã rõ ràng, có thể chạy ngay.
@@ -197,8 +193,3 @@ Chúng ta bắt đầu bằng **tạo workbook mới**, sau đó học **cách t
 - **Đọc workbook hiện có** – thay `new Workbook()` bằng `new Workbook("ExistingFile.xlsx")` để chỉnh sửa file có sẵn.
 
 Hãy thoải mái thử nghiệm các ý tưởng này, và đừng ngần ngại để lại bình luận nếu có điều gì chưa rõ. Chúc bạn lập trình vui vẻ và tận hưởng việc tự động hoá Excel bằng C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

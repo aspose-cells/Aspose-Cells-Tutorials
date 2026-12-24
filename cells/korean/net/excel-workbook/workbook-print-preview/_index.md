@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서 인쇄 미리보기
 
 ## 소개
@@ -149,11 +143,3 @@ Aspose.Cells는 Excel 파일 형식을 처리하는 강력한 라이브러리로
 
 ### Aspose.Cells를 사용하는 동안 문제가 발생하면 어떻게 해야 하나요?
 문제가 발생하거나 질문이 있는 경우 Aspose 포럼을 통해 지원을 요청할 수 있습니다. [Aspose 지원](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

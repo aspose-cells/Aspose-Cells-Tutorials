@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Définir la taille de la police dans Excel à l'aide d'Aspose.Cells
 
 Définir la taille de police dans un fichier Excel est essentiel pour améliorer la lisibilité et mettre en valeur les données clés. Avec Aspose.Cells pour .NET, vous pouvez facilement modifier la taille de police de n'importe quelle cellule par programmation. Ce tutoriel explique comment créer un classeur Excel, ajouter une feuille de calcul, remplir une cellule avec du texte, modifier sa taille de police et enregistrer le fichier au format Excel. En suivant ce guide étape par étape, vous maîtriserez la personnalisation de l'apparence du texte dans les fichiers Excel en C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation
 
 Pour démarrer avec Aspose.Cells pour .NET, suivez ces étapes d'installation :  
@@ -47,11 +36,3 @@ Pour démarrer avec Aspose.Cells pour .NET, suivez ces étapes d'installation :
 Pour acheter une licence, rendez-vous sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).  
 Pour une documentation complète, visitez [Documentation d'Aspose.Cells pour .NET](https://docs.aspose.com/cells/net/).  
 Pour explorer la référence complète de l'API, consultez [Référence de l'API Aspose.Cells pour .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

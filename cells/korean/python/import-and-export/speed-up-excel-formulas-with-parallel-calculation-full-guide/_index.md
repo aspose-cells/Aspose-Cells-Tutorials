@@ -54,10 +54,6 @@ title: 병렬 계산으로 엑셀 수식 속도 향상 – 전체 가이드
 url: /ko/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 병렬 계산으로 Excel 수식 가속 – 전체 가이드
 
 **Excel 수식 가속**은 Aspose.Cells에서 병렬 계산을 켜는 것으로 시작합니다. 이 튜토리얼에서는 **병렬 처리 활성화 방법**, **전체 수식 재계산** 방법, 그리고 대용량 워크북에 대한 **Excel 계산 속도 향상** 방법을 정확히 보여드립니다.  
@@ -247,8 +243,3 @@ if __name__ == "__main__":
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

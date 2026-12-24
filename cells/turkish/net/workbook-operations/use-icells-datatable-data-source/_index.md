@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı Tasarımcısı için ICellsDataTableDataSource'u kullanın
 
 ## giriiş
@@ -141,11 +135,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak tam erişim için ücretli lisans ge
 Kesinlikle! Sadece doldurun `CustomerList` Programı çalıştırmadan önce ek girdilerle.
 ### Sıkışırsam nereden yardım alabilirim?  
 Aspose'un bir [destek forumu](https://forum.aspose.com/c/cells/9) Kullanıcıların soru sorabilecekleri ve topluluktan ve Aspose ekibinden yardım alabilecekleri bir yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

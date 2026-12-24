@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φύλλο εργασίας απόκρυψης και επανεμφάνισης
 
 ## Εισαγωγή
@@ -150,11 +144,3 @@ worksheet.IsVisible = true;
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να έχετε πρόσβαση στην υποστήριξη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για τυχόν ερωτήσεις ή προβλήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

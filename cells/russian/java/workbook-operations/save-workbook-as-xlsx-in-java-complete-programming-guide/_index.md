@@ -45,10 +45,6 @@ title: Сохранить книгу Excel в формате XLSX на Java �
 url: /ru/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить книгу Excel как XLSX в Java – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **save workbook as XLSX** из Java‑приложения, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с тем же самым, когда впервые пытаются автоматизировать отчёты Excel.  
@@ -257,8 +253,3 @@ public class ExcelSmartMarkerDemo {
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

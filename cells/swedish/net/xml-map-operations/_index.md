@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML-kartoperationer
 
 ## Introduktion
@@ -38,11 +32,3 @@ Hitta och visa enkelt rotelementnamnet för en XML-mappning i Excel med hjälp a
 Lär dig hur du hämtar XML-sökvägen från en listobjekttabell i Excel med hjälp av Aspose.Cells för .NET. Steg-för-steg-guide för .NET-utvecklare.
 ### [Fråga cellområden mappade till XML-mappningssökväg med Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Lär dig hur du frågar XML-mappade cellområden i Excel med Aspose.Cells för .NET. Den här steg-för-steg-guiden hjälper dig att extrahera strukturerad XML-data sömlöst.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

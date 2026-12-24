@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Standaardlettertype instellen voor PDF-opslagopties
 
 ## Invoering
@@ -110,11 +104,3 @@ Absoluut! Met Aspose.Cells kunt u Excel-bestanden converteren naar verschillende
 Aspose.Cells is een commercieel product, maar u kunt het gratis uitproberen met een beperkte proefversie. Voor volledige functionaliteit moet u een licentie aanschaffen.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 Ondersteuning voor Aspose.Cells vindt u op de website [Aspose-forum](https://forum.aspose.com/c/cells/9), waar u vragen kunt stellen en inzichten kunt delen met andere gebruikers en ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

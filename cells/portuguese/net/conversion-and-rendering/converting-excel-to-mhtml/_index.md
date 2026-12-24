@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertendo Excel para MHTML no .NET
 
 ## Introdução
@@ -119,11 +113,3 @@ Você pode encontrar tópicos de suporte no [Fórum Aspose](https://forum.aspose
 
 ### Como obtenho uma licença temporária para o Aspose.Cells?
 Você pode obter uma licença temporária visitando [este link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

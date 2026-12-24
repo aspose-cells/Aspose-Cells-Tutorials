@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel'de Metin Kutularını Yönetin ve Adlandırın
 
 Excel çalışma kitaplarınızda metin kutularını etkili bir şekilde yönetmek, veri sunumunu kolaylaştırabilir ve kullanıcı etkileşimini geliştirebilir. Bu eğitim, Excel dosya düzenlemesini otomatikleştirmek için güçlü bir araç olan Aspose.Cells for Java'yı kullanarak metin kutularını yönetme ve adlandırma konusunda size rehberlik edecektir.
@@ -193,11 +186,3 @@ Bir sonraki adım olarak Aspose.Cells'in diğer özelliklerini keşfetmeyi veya 
 
 **5. Eksik bağımlılıklarla ilgili çalışma zamanı hatalarını nasıl çözebilirim?**
    - Tüm gerekli Aspose.Cells bağımlılıklarının doğru şekilde dahil edildiğinden emin olmak için projenizin yapı yapılandırmasını (Maven/Gradle) iki kez kontrol edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

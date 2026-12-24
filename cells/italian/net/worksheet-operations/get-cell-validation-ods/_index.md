@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni la convalida delle celle nel file ODS
 
 ## Introduzione
@@ -85,12 +79,3 @@ Aspose.Cells supporta principalmente i linguaggi .NET, tra cui C# e VB.NET.
 Puoi trovare assistenza nel forum della comunità [Qui](https://forum.aspose.com/c/cells/9).
 ### Come si applica la convalida delle celle in un file ODS?
 È possibile applicare la convalida utilizzando `Validation` proprietà del `Cell` classe nella libreria Aspose.Cells.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

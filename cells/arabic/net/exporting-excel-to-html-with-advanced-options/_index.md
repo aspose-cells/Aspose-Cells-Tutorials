@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير Excel إلى HTML باستخدام خيارات متقدمة
 
 ## مقدمة
@@ -116,11 +110,3 @@
 ### [كيفية استخدام wrapcols وتضمين الخطوط عند حفظ Excel إلى HTML](./how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 ### [كيفية تحويل Excel إلى HTML مع تنسيق كامل في C#](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
 تعرف على كيفية تحويل ملفات Excel إلى HTML مع الحفاظ على جميع التنسيقات باستخدام C# و Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

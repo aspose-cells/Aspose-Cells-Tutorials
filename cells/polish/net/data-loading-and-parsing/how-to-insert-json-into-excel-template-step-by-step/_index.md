@@ -22,10 +22,6 @@ title: Jak wstawić JSON do szablonu Excel – krok po kroku
 url: /pl/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wstawić JSON do szablonu Excel – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, **jak wstawić JSON** do szablonu Excel bez pisania dziesiątek linii nieczytelnego kodu? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą wprowadzić dynamiczne dane — na przykład listę osób — do wcześniej przygotowanego skoroszytu. Dobra wiadomość? Kilka prostych kroków pozwoli Ci załadować szablon Excel, wstrzyknąć surowy JSON i pozwolić silnikowi SmartMarker wykonać ciężką pracę.
@@ -196,8 +192,3 @@ Wszystko to opiera się na tych samych podstawowych koncepcjach, które omówili
 Przeszliśmy krok po kroku przez **to, jak wstawić JSON** do szablonu Excel, od załadowania szablonu po zapisanie finalnego skoroszytu. Masz teraz solidny, gotowy do produkcji fragment kodu, który demonstruje **load excel template**, **how to populate workbook** oraz **populate workbook from json** — wszystko w jednej spójnej sekwencji.
 
 Wypróbuj go, zmodyfikuj ładunek JSON i zobacz, jak Aspose.Cells wykonuje ciężką pracę za Ciebie. Jeśli napotkasz problemy, wróć do tabeli „Częste pułapki i wskazówki” lub zostaw komentarz poniżej. Powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

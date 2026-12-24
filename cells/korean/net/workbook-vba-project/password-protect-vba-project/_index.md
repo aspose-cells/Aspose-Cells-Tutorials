@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel 통합 문서의 VBA 프로젝트를 암호로 보호합니다.
 
 ## 소개
@@ -76,12 +70,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 전체 기능을 사용하�
 예, 다음을 사용하여 VBA 프로젝트의 보호를 해제할 수 있습니다. `Unprotect` 올바른 비밀번호를 제공하는 방법입니다.
 ### 모든 Excel 버전에서 암호 보호가 작동합니까?
 네, Excel 파일이 적합한 형식(.xlsm)이라면 암호 보호는 여러 Excel 버전에서도 작동합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

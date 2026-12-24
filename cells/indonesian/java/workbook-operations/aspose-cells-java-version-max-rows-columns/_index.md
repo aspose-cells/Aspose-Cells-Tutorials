@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells untuk Java: Memeriksa Versi & Batasan Excel
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Kunjungi situs resminya [Aspose dokumentáció](https://reference.aspose.com/cel
 ## Erőforrás
 - **Dokumentáció**: [Aspose Sel untuk Referensi Java](https://reference.aspose.com/cells/java/)
 - **Letöltés**: [Aspose sejtek kibocsátásai](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

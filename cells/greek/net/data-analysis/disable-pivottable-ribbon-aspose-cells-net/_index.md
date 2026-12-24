@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να απενεργοποιήσετε την Κορδέλα Συγκεντρωτικού Πίνακα με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -182,11 +175,3 @@ wb.Save("outputSamplePivotTableTest.xlsx");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ελπίζουμε ότι αυτό το σεμινάριο σας φάνηκε χρήσιμο. Δοκιμάστε να εφαρμόσετε αυτές τις λύσεις στα έργα σας και εξερευνήστε περαιτέρω με το Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

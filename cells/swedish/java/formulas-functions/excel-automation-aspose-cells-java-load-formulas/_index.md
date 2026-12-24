@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automation i Java: Läs in arbetsböcker och tillämpa delade formler med Aspose.Cells
 
 ## Introduktion
@@ -171,12 +164,3 @@ Redo att omsätta dessa färdigheter i praktiken? Implementera den här lösning
 - **Supportforum:** [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra Excel-automation med Aspose.Cells Java och förändra hur du hanterar data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

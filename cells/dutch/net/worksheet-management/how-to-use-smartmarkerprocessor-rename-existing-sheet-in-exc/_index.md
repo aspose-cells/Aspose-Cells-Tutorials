@@ -47,10 +47,6 @@ title: Hoe SmartMarkerProcessor te gebruiken – Bestaand blad hernoemen in Exce
 url: /nl/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe SmartMarkerProcessor te gebruiken – Bestaand blad in Excel hernoemen
 
 Heb je je ooit afgevraagd **hoe je SmartMarkerProcessor** kunt gebruiken om een bestaand blad te hernoemen terwijl je gegevens vult? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer hun sjabloon al een werkblad genaamd “Detail” bevat en de SmartMarker-engine probeert een ander met dezelfde naam te maken. Het goede nieuws? Met een paar regels code kun je **Excel-bladhernoeming automatiseren** zonder je workflow te onderbreken.
@@ -284,14 +280,8 @@ Voel je vrij om te experimenteren – misschien maak je een “Report_2024_Q1”
 
 Happy coding, en moge je Excel‑bestanden altijd georganiseerd blijven!
 
-
 ## Wat moet je hierna leren?
 
 - [Hoe Excel‑bladen samenvoegen en hernoemen met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Hoe Excel‑blad‑ID's wijzigen in .NET met Aspose.Cells: Een uitgebreide gids](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [Hoe Aspose.Cells voor .NET te gebruiken om rijen en kolommen in Excel te groeperen](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

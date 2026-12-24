@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مستند PDF آمن باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 في العصر الرقمي، تُعد حماية المعلومات الحساسة أمرًا بالغ الأهمية. يتعين على العديد من الشركات توزيع المستندات بشكل آمن لمنع الوصول غير المصرح به واختراق البيانات. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells for .NET لإنشاء مستندات PDF آمنة محمية بكلمة مرور، مما يتيح لك التحكم في من يمكنه عرض مستنداتك أو تعديلها أو طباعتها.
@@ -144,11 +137,3 @@ Console.WriteLine("SecurePDFDocuments executed successfully.");
 - **شراء:** [شراء اشتراك Aspose.Cells](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [تجارب مجانية لـ Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

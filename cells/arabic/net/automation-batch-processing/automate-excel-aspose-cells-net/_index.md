@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة مهام Excel باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 هل تبحث عن تبسيط عمليات Excel باستخدام C#؟ سواءً كان ذلك إنشاء التقارير أو معالجة مجموعات بيانات كبيرة، **Aspose.Cells لـ .NET** يوفر حلاً فعالاً. سيرشدك هذا البرنامج التعليمي خلال التعامل مع مصنفات وأوراق العمل، ويوضح كيفية استخدام كائنات مخصصة مجهولة المصدر في تطبيقاتك.
@@ -156,12 +149,3 @@ designer.Workbook.Save(outputPath);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 الآن بعد أن أصبحت لديك المعرفة اللازمة لأتمتة مهام Excel باستخدام Aspose.Cells لـ .NET، ابدأ في إنشاء تطبيقاتك وشاهد مقدار الوقت الذي يمكنك توفيره!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

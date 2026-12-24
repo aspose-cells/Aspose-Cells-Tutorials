@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer draaitabellen in Java met Aspose.Cells: een uitgebreide handleiding
 ## Invoering
 Wilt u uw data-analysemogelijkheden verbeteren door draaitabellen in uw Excel-bestanden te optimaliseren met Java? Zo ja, dan is deze tutorial ontworpen om dat probleem op te lossen door te laten zien hoe u de krachtige functies van Aspose.Cells voor Java kunt benutten. In de huidige datagedreven wereld kan het efficiënt beheren en bijwerken van draaitabellen uw workflow aanzienlijk verbeteren.
@@ -167,11 +160,3 @@ U beschikt nu over een grondige kennis van het optimaliseren van draaitabellen i
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java/)
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie](https://releases.aspose.com/cells/java/) (link naar de laatste proefversie)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

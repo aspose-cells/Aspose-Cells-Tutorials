@@ -6,14 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
 # Menyembunyikan Garis Kisi di Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -151,12 +143,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Ce
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah bereksperimen dengan Aspose.Cells hari ini dan tingkatkan manipulasi berkas Excel Anda ke tingkat berikutnya!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
